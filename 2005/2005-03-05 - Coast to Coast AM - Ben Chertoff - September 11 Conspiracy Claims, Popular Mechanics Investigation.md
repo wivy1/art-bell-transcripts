@@ -186,7 +186,7 @@ Well, what happened was this is going back to October when the idea came up. We 
 And we'll get to that. And the bottom line is, though, that Popular Mechanics dealt with this kind of thing. It had access to the scientists. It had access to engineers, and so you could actually take the evidence and really submit it to the real people here.
 
 [00:56:04] Ben Chertoff:  
-Exactly. They said that that the mainstream media was ignoring it, and we looked at ourselves and thought, well, I guess we're the mainstream media, and let's ask those questions. Let's investigate it.
+Exactly. They said that the mainstream media was ignoring it, and we looked at ourselves and thought, well, I guess we're the mainstream media, and let's ask those questions. Let's investigate it.
 
 [00:56:13] Art Bell:  
 All right. When did that begin? How long ago?

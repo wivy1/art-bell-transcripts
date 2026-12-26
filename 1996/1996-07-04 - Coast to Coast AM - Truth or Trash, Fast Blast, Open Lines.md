@@ -2857,7 +2857,7 @@ Nevertheless, short of any other reason for this knocking noise,
 We researched it, could never identify what it was. The aircraft came in a little bit a little bit hard. He required to sit there until the brakes cooled down. Went ahead, taxied out, took off, and flew on to Phoenix. Never did know what the noise was.
 
 [01:59:46] Art Bell:  
-Interesting story, but again, I'm not submitting it to the panel because it is so subjective. How how could we know? You don't want to think, of course, that some poor souls in a casket. I mean, they should have opened the casket if there was. What I don't understand is why didn't they open the casket? I mean, what if You imagine that on my truth or trash line, you're on the air. Hello. All right,
+Interesting story, but again, I'm not submitting it to the panel because it is so subjective. How could we know? You don't want to think, of course, that some poor souls in a casket. I mean, they should have opened the casket if there was. What I don't understand is why didn't they open the casket? I mean, what if You imagine that on my truth or trash line, you're on the air. Hello. All right,
 
 [02:00:12] Caller 78 (Raven):  
 This is the Raven Don from KPNW, Eugene, Oregon.
@@ -3379,7 +3379,7 @@ Yeah, it was. You know, it was. So the story was though the jaws of life. They w
 Right.
 
 [02:19:21] Caller 92 (Martin):  
-The two women were mashed, and the three guys were dead too. But one one little boy in the back, he flew and he flew out of the car, and he was dead. But when when they pried open the on the driver's on the passenger side, a little 5-year-old girl was down on the floor, and she was alive. And so that that was a pretty good news story. And she because they brought her to the hospital on the same floor as me.
+The two women were mashed, and the three guys were dead too. But one one little boy in the back, he flew and he flew out of the car, and he was dead. But when they pried open the on the driver's on the passenger side, a little 5-year-old girl was down on the floor, and she was alive. And so that that was a pretty good news story. And she because they brought her to the hospital on the same floor as me.
 
 [02:19:45] Art Bell:  
 Oh.
@@ -3967,7 +3967,7 @@ Yeah, it's pretty big. But we went out and we went bicycling, and we went down t
 Okay, we've got to hurry.
 
 [02:42:03] Caller 112 (Oliver):  
-And underneath there was you know a room where where you can go, and well, we were all staying there. And I was staying up late that night, and I was talking to a girl, and we had a little fire going. And I heard dogs barking way far away, and then all of a sudden, I saw a big flash in the sky. And by the way, that that same summer, we took a plane flight and we crashed. And I can't remember where it was, but our right engine caught on fire, and we crashed. And anyway, I was talking to this girl. It was real late at night, two, three in the morning. Everyone else was asleep.
+And underneath there was you know a room where you can go, and well, we were all staying there. And I was staying up late that night, and I was talking to a girl, and we had a little fire going. And I heard dogs barking way far away, and then all of a sudden, I saw a big flash in the sky. And by the way, that that same summer, we took a plane flight and we crashed. And I can't remember where it was, but our right engine caught on fire, and we crashed. And anyway, I was talking to this girl. It was real late at night, two, three in the morning. Everyone else was asleep.
 
 [02:42:37] Art Bell:  
 Got about 30 seconds, Oliver.

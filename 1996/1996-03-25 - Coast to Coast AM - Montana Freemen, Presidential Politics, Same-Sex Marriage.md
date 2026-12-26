@@ -520,7 +520,7 @@ Well, I have one. I have one question.
 Yes.
 
 [00:56:13] Art Bell:  
-When when the balance finally tips in America, and there are more people of color than there are white people, will there then still be affirmative action? And if there is, will it be given to the new minority?
+When the balance finally tips in America, and there are more people of color than there are white people, will there then still be affirmative action? And if there is, will it be given to the new minority?
 
 [00:56:28] Caller 8:  
 Well, it seems to me that whatever the cause, now it's becoming-it's not even whites or blacks or men or women. It's becoming guys with dark hair, blonde hair. I mean, whatever is fitting the argument they're going for, you know.
@@ -2558,7 +2558,7 @@ Well, yeah, I understand. Are you the Unabomber? No, you're not.
 No.
 
 [02:32:45] Art Bell:  
-How how can we know that?
+How can we know that?
 
 [02:32:47] Caller 31 (Nate):  
 Well, you have to take my word. I mean,

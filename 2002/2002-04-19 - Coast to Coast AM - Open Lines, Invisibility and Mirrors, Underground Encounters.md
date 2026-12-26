@@ -946,7 +946,7 @@ Really?
 Oh yeah, I've met just about you know I've met a lot of people in the field, and
 
 [01:11:17] Art Bell:  
-So when when you do that, for example, what you talked about with the camera and the monitor, and I've played with that a million times, it's so fascinating.
+So when you do that, for example, what you talked about with the camera and the monitor, and I've played with that a million times, it's so fascinating.
 
 [01:11:25] Caller 9 (Mike):  
 It is,

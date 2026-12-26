@@ -1786,7 +1786,7 @@ Yeah, you're right. I'll tell you what. I'll bet you now. Somebody can tell me, 
 Yes.
 
 [02:29:37] Art Bell:  
-All right. So I think that that if I know Keith at all, there's already a link there.
+All right. So I think that if I know Keith at all, there's already a link there.
 
 [02:29:42] Caller 6 (Dominic):  
 Okay, I'll check it out. Anyway, what I'd like to say is one question for you. Who's got control of Lake Mead? What happens when things get pushed to shove with California?
@@ -2073,7 +2073,7 @@ Yes, sir.
 Did anybody tell you who replaced Tom Likus?
 
 [02:38:22] Art Bell:  
-I don't think I know. I was driven to make that comment. I wouldn't have made it if that caller hadn't reminded me how Tom's always coming after me. I'm so sick of it. No, who who was it?
+I don't think I know. I was driven to make that comment. I wouldn't have made it if that caller hadn't reminded me how Tom's always coming after me. I'm so sick of it. No, who was it?
 
 [02:38:32] Caller 12:  
 I couldn't believe it when I tuned in. It was Mike Reagan.

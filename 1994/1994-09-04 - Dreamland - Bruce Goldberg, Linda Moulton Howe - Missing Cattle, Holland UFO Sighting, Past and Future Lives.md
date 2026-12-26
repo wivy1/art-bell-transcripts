@@ -804,7 +804,7 @@ Ah, no, he's not there now.
 [01:24:02] Bruce Goldberg:  
 He's not there, but probably didn't. So he probably chose him. So this is very common.
 
-People, you know, one of the things I deal with in my Los Angeles office here are bereavement issues. A lot of my patients are middle-aged people who have teenage sons or daughters who who either were killed or murdered or died by accident or parents or loved ones, grandparents, and they can't get over the bereavement, which has depression and many other characteristics. Not only can they do that by accessing them in their superconscious level, but they can also perceive future lives with them, so that-
+People, you know, one of the things I deal with in my Los Angeles office here are bereavement issues. A lot of my patients are middle-aged people who have teenage sons or daughters who either were killed or murdered or died by accident or parents or loved ones, grandparents, and they can't get over the bereavement, which has depression and many other characteristics. Not only can they do that by accessing them in their superconscious level, but they can also perceive future lives with them, so that-
 
 [01:24:31] Art Bell:  
 So then is the plane kind of like jail where you're allowed to make one phone call?
@@ -1040,7 +1040,7 @@ Right, right.
 I was wondering if the test was ever made on a person that was dying, and if they did photograph that, if the aura faded into the body, or did it gather into a mass and rise above the body?
 
 [01:38:09] Bruce Goldberg:  
-It's a very good question. The problem is that I don't know of any technology where they've had video cameras of Kirlian. It's always it's always still photos, and I don't know of any research of that being done. The only thing I know that's close to that is what I mentioned earlier, the MacDougall research where they weigh the body right when when it was expiring, and there was a three-quarter-of-an-ounce difference.
+It's a very good question. The problem is that I don't know of any technology where they've had video cameras of Kirlian. It's always it's always still photos, and I don't know of any research of that being done. The only thing I know that's close to that is what I mentioned earlier, the MacDougall research where they weigh the body right when it was expiring, and there was a three-quarter-of-an-ounce difference.
 
 [01:38:25] Art Bell:  
 Okay,

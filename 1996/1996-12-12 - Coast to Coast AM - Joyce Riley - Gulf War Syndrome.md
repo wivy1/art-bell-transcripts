@@ -1415,7 +1415,7 @@ I've heard a lot of good things about colloidal silver.
 Yeah, and I really think that that might be one of our only hopes. And also another substance called Immunol 500, that's a liver oil from the deep sea sharks off the coast of Scandinavia. And if I could mention it, it's one of the most effective things to boost the immune system, it has alkoxyl glycerols, and those are the main things found in our human immune system that boost our immune system.
 
 [02:24:25] Art Bell:  
-All right. Well, I appreciate the word, sir. Thank you. Well, there are a lot of alternative treatments that have a lot of value out there. There's absolutely no question about it. The problem is there are so many now that you know, like, what's a mother to do? How how do you know what to turn to? Everybody makes claims, and there are so many that it's becoming very confusing for somebody trying to figure out what kind of treatment in the alternative arena to pursue. First time caller line, you're on the air.
+All right. Well, I appreciate the word, sir. Thank you. Well, there are a lot of alternative treatments that have a lot of value out there. There's absolutely no question about it. The problem is there are so many now that you know, like, what's a mother to do? How do you know what to turn to? Everybody makes claims, and there are so many that it's becoming very confusing for somebody trying to figure out what kind of treatment in the alternative arena to pursue. First time caller line, you're on the air.
 
 [02:24:58] Caller 23 (Gary):  
 Yes. Hi, Art. Let me get my radio. Man, I wish I could have gotten a hold of earlier. This is Gary out in Modesto, California.

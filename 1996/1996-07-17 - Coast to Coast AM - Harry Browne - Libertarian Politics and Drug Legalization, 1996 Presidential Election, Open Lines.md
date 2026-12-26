@@ -1341,7 +1341,7 @@ Right.
 Right. All right. All right. Now
 
 [02:51:07] Harry Browne:  
-We Don't have to worry about foreign competition. What we have to worry about is our own government, which which hamstrings American business and makes it uncompetitive. But
+We Don't have to worry about foreign competition. What we have to worry about is our own government, which hamstrings American business and makes it uncompetitive. But
 
 [02:51:15] Art Bell:  
 Harry, the question. I understand that aspect of it. It makes sense with your ideology. But what about the Japanese? In other words, the Japanese have all of these. They're not libertarians.
@@ -1743,7 +1743,7 @@ Mm.
 Now $3,500 for six months of you know major surgery and six months of outpatient care, and then seven X rays, an IV, no dope, no drugs, nothing like that, and it's going to cost me $5,000. You know, I mean, go figure. I mean, these hospitals jack up these prices. I hate I didn't get a chance to ask Mister Browne this, but what is? I mean, he wants to do something about illegals and aliens and stuff, but why doesn't he do something about these hospitals' price gouge? You know, that's that's a that's a bigger, more important question.
 
 [03:20:55] Art Bell:  
-Well, his answer. All right. Well, all right, sir. His answer would be, if you get government out of the business of medical care and providing medical care, that the process of competition would lower the price, and he might be right. When when it comes down to basic ideology, I really agree a lot more with Harry Browne than I do with anybody else that's running. Period. The only question that that I have in my mind about Harry Browne is with regard to whether what he wants to do can still be done, 40 years ago in America, yes. Today, problematic. I'm not sure. That doesn't change the fact that I agree with a very great deal of what he had to say. Wildcard line, you're on the air. Hi.
+Well, his answer. All right. Well, all right, sir. His answer would be, if you get government out of the business of medical care and providing medical care, that the process of competition would lower the price, and he might be right. When it comes down to basic ideology, I really agree a lot more with Harry Browne than I do with anybody else that's running. Period. The only question that that I have in my mind about Harry Browne is with regard to whether what he wants to do can still be done, 40 years ago in America, yes. Today, problematic. I'm not sure. That doesn't change the fact that I agree with a very great deal of what he had to say. Wildcard line, you're on the air. Hi.
 
 [03:21:53] Caller 21:  
 Yes, I'm calling from Tucson.

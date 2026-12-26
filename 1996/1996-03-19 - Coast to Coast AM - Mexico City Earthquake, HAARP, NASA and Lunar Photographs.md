@@ -2508,7 +2508,7 @@ I can't sleep tonight.
 Good answer.
 
 [02:32:18] Caller 39:  
-And and another question of mine was, besides the people like me who can't sleep and and the people who are working who can afford to call while they're working, who who else listens to your show?
+And and another question of mine was, besides the people like me who can't sleep and and the people who are working who can afford to call while they're working, who else listens to your show?
 
 [02:32:32] Art Bell:  
 My mom.

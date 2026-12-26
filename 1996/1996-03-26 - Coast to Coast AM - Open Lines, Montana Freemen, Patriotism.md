@@ -638,7 +638,7 @@ Okay, they had a certain Dr. Laura Manuelidis of the Yale Medical School discuss
 Yes.
 
 [00:56:01] Caller 9 (Pete):  
-And how how there's a possible link with mad cow disease, and she let off a bombshell tonight.
+And how there's a possible link with mad cow disease, and she let off a bombshell tonight.
 
 [00:56:09] Art Bell:  
 What was that?
@@ -1547,7 +1547,7 @@ Well, relatively, yes. There's a couple things you should understand, probably a
 All right.
 
 [01:51:19] Caller 20 (Murph):  
-Here's my take on it, anyway. This is this has been going on for years and years. It started when land values depreciated and whatnot. Some of these people around here have gotten into trouble. There's been there was an epidemic and still is, quite frankly, of displaced ranchers and farmers. And what I think has happened is that, yeah, you're talking third and fourth generation farmers and ranchers and landowners. This is their way of life. These are these are most these guys are local, local boys, and and the they got themselves into way too much debt, and what you know their lives were, their lifestyles and their lives and everything they've ever done was in jeopardy. And what are you going to do? And I think what what happened then beyond that is that and there and there's still there's still quite a few freemen sprinkled around that aren't necessarily part of this compound.
+Here's my take on it, anyway. This is this has been going on for years and years. It started when land values depreciated and whatnot. Some of these people around here have gotten into trouble. There's been there was an epidemic and still is, quite frankly, of displaced ranchers and farmers. And what I think has happened is that, yeah, you're talking third and fourth generation farmers and ranchers and landowners. This is their way of life. These are these are most these guys are local, local boys, and and the they got themselves into way too much debt, and what you know their lives were, their lifestyles and their lives and everything they've ever done was in jeopardy. And what are you going to do? And I think what happened then beyond that is that and there and there's still there's still quite a few freemen sprinkled around that aren't necessarily part of this compound.
 
 [01:52:23] Art Bell:  
 Understood.
@@ -2675,7 +2675,7 @@ What was the attendance there? About. Well, it was probably over three thousand,
 Lot of people up there.
 
 [02:39:41] Art Bell:  
-I know. I know. I was actually able to sign for about, I think, twenty-one hundred and some odd people, and that had me signing from twelve noon until eight thirty at night, sir. Oh boy! I didn't quit until eight thirty at night. So what the people who got the doors closed on them did not understand, or were the hundreds and hundreds of people that were still inside when when that occurred, and that kept me going straight on without break except once. Yeah, until
+I know. I know. I was actually able to sign for about, I think, twenty-one hundred and some odd people, and that had me signing from twelve noon until eight thirty at night, sir. Oh boy! I didn't quit until eight thirty at night. So what the people who got the doors closed on them did not understand, or were the hundreds and hundreds of people that were still inside when that occurred, and that kept me going straight on without break except once. Yeah, until
 
 [02:40:15] Caller 28:  
 You were almost up to you when you took your first break. I figured you had to go in, go out, and have a cigarette.

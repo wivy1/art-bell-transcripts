@@ -1287,7 +1287,7 @@ Yeah, but you know they'd never let me put that on the air. Ham radio. See, I ca
 Well, don't you think it would be interesting to for people to understand about this emergency network in case-
 
 [01:49:09] Art Bell:  
-Well, what what should they know about it?
+Well, what should they know about it?
 
 [01:49:11] Caller 19 (Dennis):  
 Well, and if if other kinds of communication is out,
@@ -1302,7 +1302,7 @@ Then this is the system that the government would use to communicate.
 Well, that's great. So you just said it all, and we don't need to do a show on it. You just told us.
 
 [01:49:27] Caller 19 (Dennis):  
-Well, the problem is that that there's not much information about how we would how we can access the system.
+Well, the problem is that there's not much information about how we would how we can access the system.
 
 [01:49:36] Art Bell:  
 So okay, how do we do it?
@@ -2762,7 +2762,7 @@ Yeah, so he'll get along just beautifully with her.
 Oh, we'll see. Oh, but but I do think you're right. I think my cat is going to love it. They'll be buddies.
 
 [03:46:05] Caller 35:  
-How how old is your Abby cat?
+How old is your Abby cat?
 
 [03:46:08] Art Bell:  
 My Abby cat is now about three and a half, almost four, four years old. I four years old. Also,

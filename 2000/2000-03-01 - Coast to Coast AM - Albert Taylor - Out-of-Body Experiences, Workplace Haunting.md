@@ -329,7 +329,7 @@ Well, these milling machines-I really don't know what kind of machine. I was jok
 I would have about four seconds worth of life before it would be over. You don't have any time to react. You just can't.
 
 [00:32:45] Art Bell:  
-Well, I mean, what what would the machine do?
+Well, I mean, what would the machine do?
 
 [00:32:48] Caller 1:  
 It would crush me. It would it would it would either send an end mill through me or it would crush me.
@@ -1608,7 +1608,7 @@ Oh, yeah. I mean, there may be other places that angels defined, but that's one.
 No, you're. I mean, you're using that word angel. Right. Now maybe you shouldn't be word using the word angel. If you really think it's an angel, then you've got to accept the possibility that these are, like I said, not the in crowd. I mean, cast off from, you know, from God. And...
 
 [01:37:40] Albert Taylor:  
-One of the reasons that I use the word angel in this particular context because we because I don't want to say higher self right now because we haven't even touched on that area. Well, see, see. But that's where people can kind of still understand where I'm headed and what what kind of being or entity I'm kind of talking about. I can go into further and really tell you what I really feel this thing is, but I think angel for the amount of the description that I've given thus far in this conversation here, kind of still, people are still following me, so we can explore that a little more, and we can go back into what I really feel is this angelic-like thing, but not necessarily the angel type of thing that you would see in a lot of religions, the way they describe it. But it still, to me, a rose by any other name, still itself smells of sweet. So it doesn't matter what you call this thing; it still has its particular function, and it's independent of what you believe.
+One of the reasons that I use the word angel in this particular context because we because I don't want to say higher self right now because we haven't even touched on that area. Well, see, see. But that's where people can kind of still understand where I'm headed and what kind of being or entity I'm kind of talking about. I can go into further and really tell you what I really feel this thing is, but I think angel for the amount of the description that I've given thus far in this conversation here, kind of still, people are still following me, so we can explore that a little more, and we can go back into what I really feel is this angelic-like thing, but not necessarily the angel type of thing that you would see in a lot of religions, the way they describe it. But it still, to me, a rose by any other name, still itself smells of sweet. So it doesn't matter what you call this thing; it still has its particular function, and it's independent of what you believe.
 
 [01:38:35] Art Bell:  
 Okay, but if there is a creator, which you believe, right?
@@ -2391,7 +2391,7 @@ Mm-hmm.
 At `aol.com`.
 
 [02:33:18] Albert Taylor:  
-That's it. That's it, and I answer all my email. I just have to be patient because I, your show, you have so many wonderful listeners out there that they really rally when when you support someone. So it just takes me a while to get to them.
+That's it. That's it, and I answer all my email. I just have to be patient because I, your show, you have so many wonderful listeners out there that they really rally when you support someone. So it just takes me a while to get to them.
 
 [02:33:34] Art Bell:  
 But you will.
@@ -2896,7 +2896,7 @@ And Albert.
 Yes, sir.
 
 [03:02:50] Caller 13:  
-You know, I used to have out of body experiences quite a bit. I spent a lot of my time trying to and reading about it. Mm-hmm. And in one particular experience, once I realized what they were, I traveled around and made my way to New York City. And while I was there, you know, I saw the Statue of Liberty, and I wanted to return to my body. I drifted back towards the direction of California, where where I am. And when I got here, I couldn't find myself. I flew into a state of panic and was sucked back while in panic and just woke up with a start, sweating. Right. And I just wonder if you'd ever heard of this before.
+You know, I used to have out of body experiences quite a bit. I spent a lot of my time trying to and reading about it. Mm-hmm. And in one particular experience, once I realized what they were, I traveled around and made my way to New York City. And while I was there, you know, I saw the Statue of Liberty, and I wanted to return to my body. I drifted back towards the direction of California, where I am. And when I got here, I couldn't find myself. I flew into a state of panic and was sucked back while in panic and just woke up with a start, sweating. Right. And I just wonder if you'd ever heard of this before.
 
 [03:03:31] Albert Taylor:  
 Oh yeah, it's happened to me. I couldn't find my way back either.
@@ -3409,7 +3409,7 @@ Sometimes they're not.
 And so here you go, Albert. Another one. See.
 
 [03:29:34] Albert Taylor:  
-Well, you know, you got to. gotta. I have to back up to this. I'm a researcher. I'm a scientist. When when there's evidence, I look at the evidence. So far, I haven't seen any, and I'm open to evidence. I'm open to the other side. But I, after all these experiments that I've done, I have to go with what evidence I have, and I haven't seen the negative.
+Well, you know, you got to. gotta. I have to back up to this. I'm a researcher. I'm a scientist. When there's evidence, I look at the evidence. So far, I haven't seen any, and I'm open to evidence. I'm open to the other side. But I, after all these experiments that I've done, I have to go with what evidence I have, and I haven't seen the negative.
 
 [03:29:54] Art Bell:  
 Except, except perhaps for the hooded figures, you saw once.

@@ -1038,7 +1038,7 @@ Yeah. And it was something they discovered when I was very young. And when I was
 Maybe you should give us more of an idea of how conjoined you were. I mean, joined at the hip. Joined.
 
 [00:41:07] Caller 19 (Brock):  
-Well, see, that's it. It was. At first, we really didn't even know that that there was a twin because I was kind of absorbed it in the womb, apparently.
+Well, see, that's it. It was. At first, we really didn't even know that there was a twin because I was kind of absorbed it in the womb, apparently.
 
 [00:41:19] Art Bell:  
 Okay, I've heard of that.

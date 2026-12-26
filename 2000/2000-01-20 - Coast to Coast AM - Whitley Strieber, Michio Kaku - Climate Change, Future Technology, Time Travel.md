@@ -807,7 +807,7 @@ Yes.
 And if just one type two civilization were to emerge, it eventually would become type three, and populate the galaxy. And the sad thing is that we're probably too primitive to even know the fact that there's a type three civilization in our backyard.
 
 [00:59:41] Art Bell:  
-Well, how how would a type two, for example, which could travel to us, though I don't know that we've seen them yet, how would they perceive us? Would they even consider us beyond as we consider an ant? Would they be that far ahead, or would we have? Do you think we would be of some intellectual interest to them?
+Well, how would a type two, for example, which could travel to us, though I don't know that we've seen them yet, how would they perceive us? Would they even consider us beyond as we consider an ant? Would they be that far ahead, or would we have? Do you think we would be of some intellectual interest to them?
 
 [01:00:01] Michio Kaku:  
 Well, we would be of interest to them in the same way that you know animals are interesting to us. Type two, by definition, has the energy output about 100 billion times the output of the entire Earth. So their total megawattage generation is about 100 billion times that of the planet Earth. They're stellar. Their output corresponds that of a star. Okay, their energy, energy needs, and energy outputs. And on that scale, you're talking about a civilization, you know, maybe a thousand years, a few thousand years ahead of ours. In which case, they would consider us quite quaint, quite primitive, and they may not consider us very interesting. You know, we like to think that we're so marvelous that they're going to want to come to us and visit us and dance with us and perform forbidden experiments on us, but you know maybe maybe they just don't think of us being that interesting, you know. 
@@ -1279,7 +1279,7 @@ Hi, my name is Dobbin from East Greenwich, New York.
 Yes, sir.
 
 [01:39:21] Caller 2 (Dobbin):  
-Really fascinating show. I'm really enjoying it a lot. There's so many questions I could ask, but the one thing that's really sort of scary to me is the thought of these roving black holes. And something that just popped in my mind-it's a real curiosity-is what what should happen if one of these wandering black holes should run into a stationary black hole?
+Really fascinating show. I'm really enjoying it a lot. There's so many questions I could ask, but the one thing that's really sort of scary to me is the thought of these roving black holes. And something that just popped in my mind-it's a real curiosity-is what should happen if one of these wandering black holes should run into a stationary black hole?
 
 [01:39:45] Michio Kaku:  
 Oh, we have computer simulations of this. We have supercomputers now that can shoot two black holes into each other.

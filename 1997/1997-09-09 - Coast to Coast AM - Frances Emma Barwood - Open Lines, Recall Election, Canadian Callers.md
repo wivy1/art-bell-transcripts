@@ -2966,7 +2966,7 @@ Well, I don't know if the Canadarm is going to be you know completely put out of
 Yeah, they're always doing that. They probably took your plans.
 
 [02:42:37] Caller 32:  
-I don't know, but this temperature thing, you know, it's really got me going because everybody's talking about when when you are in the direct sunlight out there, it's blistering hot, and then when you get into the shade, it's you know it's
+I don't know, but this temperature thing, you know, it's really got me going because everybody's talking about when you are in the direct sunlight out there, it's blistering hot, and then when you get into the shade, it's you know it's
 
 [02:42:52] Art Bell:  
 No, I think no, I don't think that's right. I think it's cold and colder. In other words,
@@ -3008,7 +3008,7 @@ Well, that's what they were afraid. They didn't want it to burn up when they ree
 Oh.
 
 [02:43:52] Caller 32:  
-It may have broken off and hit the wing or something, eh? Because where where it came out, you know, where this icicle was located was just under the cockpit, sort of, or just in front of the wing. So they didn't want it coming off during reentry.
+It may have broken off and hit the wing or something, eh? Because where it came out, you know, where this icicle was located was just under the cockpit, sort of, or just in front of the wing. So they didn't want it coming off during reentry.
 
 [02:44:05] Art Bell:  
 Be a horrible footnote in the history books, wouldn't it?

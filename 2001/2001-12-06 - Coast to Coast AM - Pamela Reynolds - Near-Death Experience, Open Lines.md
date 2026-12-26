@@ -3338,7 +3338,7 @@ Well, if I know Doctor Spetzler, he would say there are so many things about the
 Well, I wonder. I mean, the brain is one thing, and many people feel the soul or the spirit, they may be separate or the same, are altogether something else, and maybe they cannot know about that or will not know about that. Who knows? But I know that they are making progress, so maybe they can be answered.
 
 [02:36:14] Pamela Reynolds:  
-I have a theory about that. I believe that the soul plugs into the brain. I believe that there is a symbiotic relationship between the soul and the brain. I don't think we'll ever really fully understand the nature of the soul on a physical level, but I do believe that that the brain is knowable. These are things that we can research and understand and find out, and we can use to benefit humanity and cure disease and end suffering. And I think if nothing else comes out of my story,
+I have a theory about that. I believe that the soul plugs into the brain. I believe that there is a symbiotic relationship between the soul and the brain. I don't think we'll ever really fully understand the nature of the soul on a physical level, but I do believe that the brain is knowable. These are things that we can research and understand and find out, and we can use to benefit humanity and cure disease and end suffering. And I think if nothing else comes out of my story,
 
 [02:36:43] Art Bell:  
 So the soul might be like a Netscape plug-in.

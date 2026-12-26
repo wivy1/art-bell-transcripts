@@ -44,7 +44,7 @@ I am. See, in the long run, people don't hire whores, is what they're called.
 Right,
 
 [00:07:19] Alexander Jason:  
-And and even someone who who is mad at me or resents my opinion of not my not cooperating fully, as he might think of it, will also I hope respect me for being truthful.
+And and even someone who is mad at me or resents my opinion of not my not cooperating fully, as he might think of it, will also I hope respect me for being truthful.
 
 [00:07:32] Art Bell:  
 All right, you've done an awful lot of work. You're an ex-cop. You worked as a what? As a detective in San Francisco.
@@ -248,7 +248,7 @@ Well, you shouldn't shoot him or shoot at him. All you can do is perhaps follow 
 Are the yeah? That's where I was going. Are the rules any different regarding use of deadly force for the police or for me?
 
 [00:23:11] Alexander Jason:  
-No, they're not really any different. They're really the same. The police are just better trained and better equipped. The police can go after somebody and grab them. And if they hit the police officer with their fist, they can take out their club. And then if the guy gets continues on, they can take out their tear gas. And then at some point, you can take out his gun. You don't have those options. You are you either probably have a gun or your hands, and that's about it. And you know, you're not really clear when when you can use either one.
+No, they're not really any different. They're really the same. The police are just better trained and better equipped. The police can go after somebody and grab them. And if they hit the police officer with their fist, they can take out their club. And then if the guy gets continues on, they can take out their tear gas. And then at some point, you can take out his gun. You don't have those options. You are you either probably have a gun or your hands, and that's about it. And you know, you're not really clear when you can use either one.
 
 [00:23:40] Art Bell:  
 Exactly.
@@ -257,7 +257,7 @@ Exactly.
 So I'm telling you, the advice I'm giving you is not necessarily what a real man might do, by your definition or someone's definition, but it is what will keep you out of trouble.
 
 [00:23:53] Art Bell:  
-Out of trouble. All right. There are a lot of people wandering about with concealed permits. Suppose you see some guy backing out of a bank. He's just robbed a bank, and by happenstance, you're there. What what are your options? Can you try and stop this man? Can you use any sort of force?
+Out of trouble. All right. There are a lot of people wandering about with concealed permits. Suppose you see some guy backing out of a bank. He's just robbed a bank, and by happenstance, you're there. What are your options? Can you try and stop this man? Can you use any sort of force?
 
 [00:24:16] Alexander Jason:  
 Let's let's clearly define that. You let's say you hear the bank alarm, the big bell going off, and he's running out with a money bag, and and and someone's running after, and the people in the bank are coming to say, "Stop, thief! Thief! Robbed the bank!"
@@ -581,7 +581,7 @@ Yes,
 And they were so those guys kind of ran on their own for quite a while. There was a one or two man department. He couldn't handle against them, but they finally put together enough power, and then they went there and did it.
 
 [00:57:16] Art Bell:  
-All right. Again, this will bear on my situation, not necessarily everybody's, but I'm in the country. I'm fenced and I'm posted, and the local police department tells us out here, you must post your property with no trespassing signs. What what sort of protection does that afford, or legal precedent does that establish when you post?
+All right. Again, this will bear on my situation, not necessarily everybody's, but I'm in the country. I'm fenced and I'm posted, and the local police department tells us out here, you must post your property with no trespassing signs. What sort of protection does that afford, or legal precedent does that establish when you post?
 
 [00:57:41] Alexander Jason:  
 You need to talk to a lawyer. I can just talk about use of deadly force in terms of what I know, what has happened, how it really works as a policeman and as a
@@ -722,7 +722,7 @@ Really?
 You're using deadly force, and all that's going to be considered is you shot the guy and you missed.
 
 [01:08:56] Art Bell:  
-Well, what what if you do hit his engine?
+Well, what if you do hit his engine?
 
 [01:08:58] Alexander Jason:  
 Well, what if you do and it stops? Okay, fine. But now you may be a hero. I mean, the way things may turn out. But what if that? What if you miss that? What if it ricochets off the hood and hits some innocent bystander? You're getting into a real big territory here. Real, you're exposing yourself to great personal liability. For what? To prevent a criminal from getting away if he's a threat, if he's a maniac guy with a machine gun mowing down people, well, okay. But I don't recommend that. And besides, a 357 Magnum is not going to penetrate an engine block, despite of what you hear and see. And that's one of the things I did in my Deadly Weapons tape.
@@ -929,7 +929,7 @@ Hi. This is Renee from Spokane, Washington.
 Hello, Renee. Hi,
 
 [01:19:45] Caller 4 (Renee):  
-Renee. Hi. I am. I have a concealed weapons permit, and I carry a Glock nine millimeter. If I'm driving through town at night and I come up to a red light and someone gets in my car and threatens rape, what what kind of rights do I have there as far as protecting myself with my gun?
+Renee. Hi. I am. I have a concealed weapons permit, and I carry a Glock nine millimeter. If I'm driving through town at night and I come up to a red light and someone gets in my car and threatens rape, what kind of rights do I have there as far as protecting myself with my gun?
 
 [01:20:03] Art Bell:  
 Good question.
@@ -1261,7 +1261,7 @@ Well, the gentleman, you're totally correct in stating that velocity is not the 
 No, no, no, no. What I'm, excuse me. What I'm asking is, what is the controversy between these two gentlemen mentioned? Between you, Jason, and the other gentleman.
 
 [01:50:25] Alexander Jason:  
-Well, the other, the Evan Marshall is. There really isn't a controversy. I don't know. I guess there's still people believe in that stuff. But he says that he went around and wrote down and collected data on shootings and in situations where someone fell over immediately after being shot, and other in times when they didn't, and saying the most effective bullets are the ones that make people fall over. Well, people people fall over for all sorts of reasons. People faint when when a gun is pointed at them. They faint when they're shot at and missed. There's a wide reaction, a wide variety of reaction to being shot, and it depends on all sorts of things, and attributing it to the bullet and then the velocity of the bullet is complete nonsense. So not only is it nonsense to begin with, his supposed data is completely fraudulent. It's all made up. I don't have time to really explain it to you, but that's my opinion.
+Well, the other, the Evan Marshall is. There really isn't a controversy. I don't know. I guess there's still people believe in that stuff. But he says that he went around and wrote down and collected data on shootings and in situations where someone fell over immediately after being shot, and other in times when they didn't, and saying the most effective bullets are the ones that make people fall over. Well, people people fall over for all sorts of reasons. People faint when a gun is pointed at them. They faint when they're shot at and missed. There's a wide reaction, a wide variety of reaction to being shot, and it depends on all sorts of things, and attributing it to the bullet and then the velocity of the bullet is complete nonsense. So not only is it nonsense to begin with, his supposed data is completely fraudulent. It's all made up. I don't have time to really explain it to you, but that's my opinion.
 
 [01:51:16] Caller 7 (Kevin):  
 All right. In your judgment about a specific handgun load and its ability to deliver the wanted effect, of course, stopping power. What do you base your data on, or or what's the data that you base your?
@@ -1270,7 +1270,7 @@ All right. In your judgment about a specific handgun load and its ability to del
 Oh, I have lots of data. Well, first of all, is common sense, and you know that there are no magic effects with bullets. What a bullet does is destroys tissue; it makes a hole in the body, and this is all explained in my tape, Deadly Effects, Wound Ballistics.
 
 [01:51:48] Alexander Jason:  
-It makes a hole, and where it hits, it destroys that tissue. If the tissue is not vital to the body's operational functioning, it doesn't do much in terms of stopping a person immediately. If it hits them in the spine or the central nervous system, the person will generally go down immediately. That's the important thing. Now there are people who who you shoot at, and you hit them in the pinky or skin them like I described, and they'll fly backwards. But that doesn't mean that the bullet had any particular effect. It's the reaction to it, and you can't attribute that to velocity. Velocity, the only velocity needed, bullet is is the minimum amount to penetrate deeply, and beyond that is counterproductive. It gives you more recoil, it does more harm to the gun, and it causes the bullet to over distort and come apart, which doesn't is not a good idea. So
+It makes a hole, and where it hits, it destroys that tissue. If the tissue is not vital to the body's operational functioning, it doesn't do much in terms of stopping a person immediately. If it hits them in the spine or the central nervous system, the person will generally go down immediately. That's the important thing. Now there are people who you shoot at, and you hit them in the pinky or skin them like I described, and they'll fly backwards. But that doesn't mean that the bullet had any particular effect. It's the reaction to it, and you can't attribute that to velocity. Velocity, the only velocity needed, bullet is is the minimum amount to penetrate deeply, and beyond that is counterproductive. It gives you more recoil, it does more harm to the gun, and it causes the bullet to over distort and come apart, which doesn't is not a good idea. So
 
 [01:52:33] Art Bell:  
 Your argument is you want mass on target.
@@ -1718,7 +1718,7 @@ The comment I wanted to make is, you had a lot of law enforcement people call.
 Yes.
 
 [02:17:40] Caller 13 (Rick):  
-And you know, telling about their experience, that they're all trained and everything. The reality, the reality of this situation is this. I live in a very small community. Four years ago, I was burglarized. House was trashed, possessions stolen. I don't care about possessions; they can be replaced. Luckily, we were not home. Two years ago, there was a very brutal rape and murder two miles from my home. It was so vicious. The guy actually tortured this young mother for hours before he finally murdered her. I have a petite wife and a young daughter at home. I own a handgun. It's right next to my bed. I have gone over the scenario of what I would do in a situation if someone were to break into my house and threaten us. This is the reality of the situation for all those people out there that don't think that that we should own handguns. I'm in my home, and I and the scenario is this: someone comes in my house, they turn at the bottom of my stairs, and I'm up and in time enough to see them turn at the bottom of my stairs. That's about 20 feet. I can say to them, "Halt! I have a gun. Don't come any further, or I can shoot." I would have enough time to do that. If, if on the other hand, I'm at the top of my stairs, and the guy is halfway up the stairs, the reality of it is, I'm thinking of my young daughter, and I'm thinking of my wife, and I'm thinking if he gets by me, they can't. They're what? They're helpless. Well, he's going down.
+And you know, telling about their experience, that they're all trained and everything. The reality, the reality of this situation is this. I live in a very small community. Four years ago, I was burglarized. House was trashed, possessions stolen. I don't care about possessions; they can be replaced. Luckily, we were not home. Two years ago, there was a very brutal rape and murder two miles from my home. It was so vicious. The guy actually tortured this young mother for hours before he finally murdered her. I have a petite wife and a young daughter at home. I own a handgun. It's right next to my bed. I have gone over the scenario of what I would do in a situation if someone were to break into my house and threaten us. This is the reality of the situation for all those people out there that don't think that we should own handguns. I'm in my home, and I and the scenario is this: someone comes in my house, they turn at the bottom of my stairs, and I'm up and in time enough to see them turn at the bottom of my stairs. That's about 20 feet. I can say to them, "Halt! I have a gun. Don't come any further, or I can shoot." I would have enough time to do that. If, if on the other hand, I'm at the top of my stairs, and the guy is halfway up the stairs, the reality of it is, I'm thinking of my young daughter, and I'm thinking of my wife, and I'm thinking if he gets by me, they can't. They're what? They're helpless. Well, he's going down.
 
 [02:19:20] Alexander Jason:  
 That's a reasonable expectation, generally, and you should check your local laws. But I want to tell you how in a minute. But generally, you don't have to wait until the guy's on top of you or anything like that in your house. But you might check your local I don't know what New York State laws are. But if you're in your home and someone's coming in there with criminal intent, either to burglarize a home or to kill somebody, you don't have a problem with that.
@@ -1904,7 +1904,7 @@ Amazing. It is amazing. You're right. West of the Rockies, you're on the air wit
 Hi, Art. You've had a lot of questions and things about guns and things. What about okay, using the pepper spray stuff? Is that considered a weapon, or what is it?
 
 [02:34:25] Art Bell:  
-Well, it's not deadly force, but what what is it, Alex?
+Well, it's not deadly force, but what is it, Alex?
 
 [02:34:28] Alexander Jason:  
 Well, each state I think defines it, and I think in California, just talking about making it a felony to use it to inappropriately. I forget how they define that, but you have to check on your own state. It's not deadly force, and you can use that even though if you're not in fear of your life. But you have to check your local laws about that.

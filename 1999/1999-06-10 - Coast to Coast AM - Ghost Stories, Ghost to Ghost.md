@@ -37,7 +37,7 @@ A book.
 All right.
 
 [00:10:59] Caller 1:  
-Actually, it all began when when my grandfather was preparing to pass away back in 1990.
+Actually, it all began when my grandfather was preparing to pass away back in 1990.
 
 [00:11:06] Art Bell:  
 Preparing to pass away. You mean he knew he was going to die, and so?

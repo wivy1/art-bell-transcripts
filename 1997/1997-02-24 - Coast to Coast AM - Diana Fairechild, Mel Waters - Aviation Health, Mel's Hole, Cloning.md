@@ -3177,7 +3177,7 @@ Hi, Art, um, calling from Reno.
 Yes, sir.
 
 [03:08:25] Caller 32:  
-I, I got a little bit of kind of humor for you. Me and a friend of mine, Travis, kind of toss this back and forth every once in a while. It's, uh, we're, uh, me and Travis were walking through a field and we saw something falling out of the sky. Ran over there and it turned out to be a mutilated cattle, and it fell right in the middle of a crop circle. And this Bigfoot come rushing out of the bushes trying to pick up the cattle. And then all of a sudden these chupacabras flew in and started attacking the Bigfoot when a UFO came over and beamed us all up. And I forget—
+I got a little bit of kind of humor for you. Me and a friend of mine, Travis, kind of toss this back and forth every once in a while. It's, uh, we're, uh, me and Travis were walking through a field and we saw something falling out of the sky. Ran over there and it turned out to be a mutilated cattle, and it fell right in the middle of a crop circle. And this Bigfoot come rushing out of the bushes trying to pick up the cattle. And then all of a sudden these chupacabras flew in and started attacking the Bigfoot when a UFO came over and beamed us all up. And I forget—
 
 [03:08:52] Art Bell:  
 It's a chain of things, sir. It's the way it occurs.

@@ -1308,7 +1308,7 @@ Let me just say that I recognized him as the person who people have said is the 
 Is that power being felt in the world now, at every level, from the lowly the talk show host to the world leader to the president of the United States, the leader of Russia, whoever that is today?
 
 [01:21:29] Kathleen A. Keating:  
-I think so. I think you're seeing that people have, through their lifestyles or whatever, have somewhat absorbed the Antichrist's DNA, so to speak. And I think that it's altered our own DNA to the point that that you're seeing world leaders getting involved with things. When I did some interviews with this antichrist, supposed antichrist people, he they claimed that the man is in constant touch with world leaders, and in some cases, on a daily basis, he's influencing policy, he's goading some leaders into wars. You've got a mess in Chechnya. You're going to see a bigger mess in Europe. More and more countries are going to start getting involved, and the signs are there that the that this entity is doing something.
+I think so. I think you're seeing that people have, through their lifestyles or whatever, have somewhat absorbed the Antichrist's DNA, so to speak. And I think that it's altered our own DNA to the point that you're seeing world leaders getting involved with things. When I did some interviews with this antichrist, supposed antichrist people, he they claimed that the man is in constant touch with world leaders, and in some cases, on a daily basis, he's influencing policy, he's goading some leaders into wars. You've got a mess in Chechnya. You're going to see a bigger mess in Europe. More and more countries are going to start getting involved, and the signs are there that the that this entity is doing something.
 
 [01:22:29] Art Bell:  
 Is he? precipitating a situation at which our destruction will occur by our own hand?
@@ -3047,7 +3047,7 @@ Hi, William. How are you?
 Fine, thank you. I have thought about many issues. I could take you to task on, but I'm going to boil it down to this. Considering that in the original Bible, after the time of Jesus, reincarnation was written in and removed later by man, and also through all the near-death experiences and reports of people like Dannion Brinkley, how do you reconcile that? What do you feel about reincarnation?
 
 [02:53:41] Kathleen A. Keating:  
-I do not believe in it. I know that that some Jews think that it's in the Bible. I think that the continuity is not there as far as the teachings of the church, or if you look in the in, it was messed with, as you said. It was in and out, and it was at a time when there was a lot of disturbance in the church about the writings as to whether they were apostle apostle written or not. So no, I don't believe in it. I do think there are things that we don't understand.
+I do not believe in it. I know that some Jews think that it's in the Bible. I think that the continuity is not there as far as the teachings of the church, or if you look in the in, it was messed with, as you said. It was in and out, and it was at a time when there was a lot of disturbance in the church about the writings as to whether they were apostle apostle written or not. So no, I don't believe in it. I do think there are things that we don't understand.
 
 [02:54:11] Caller 14 (William):  
 Well, considering all the near death experiences, are these people having demonic visions or how would you?
@@ -3202,7 +3202,7 @@ And that the Antichrist will show himself three and a half years into the seven-
 Well, I mentioned earlier, and perhaps you didn't hear this, or I didn't state it quite well enough. the The belief that I follow with the rapture is that it will start pre-tribulation, right after the warning, and that it will continue on through the three days of darkness. So technically, it's a pre- and post-tribulation. It's just going to be running all the time until the end when Jesus comes back.
 
 [03:02:10] Caller 17 (Nancy):  
-Yes, I believe that that people still can be saved after the rapture.
+Yes, I believe that people still can be saved after the rapture.
 
 [03:02:13] Kathleen A. Keating:  
 Yes, absolutely, until the last second.

@@ -272,7 +272,7 @@ Let me go back to the beginning. This all starts with the absolute central corne
 All right, prove they lied.
 
 [00:21:01] Richard C. Hoagland:  
-Well, let me let me see how how we start. All right.
+Well, let me let me see how we start. All right.
 
 [00:21:04] Art Bell:  
 All right.
@@ -1319,7 +1319,7 @@ Nope. As far as we know, and in fact, I can sit here tonight, and I am almost ce
 Okay. And
 
 [01:36:33] Richard C. Hoagland:  
-I'll and I'll get to why I'm pretty sure that that when they go in, it'll be the first time. All right. Do you have a commercial you can go to? Because I need to go and get a document. I want to read you something verbatim, and it's at the other end of the complex here,
+I'll and I'll get to why I'm pretty sure that when they go in, it'll be the first time. All right. Do you have a commercial you can go to? Because I need to go and get a document. I want to read you something verbatim, and it's at the other end of the complex here,
 
 [01:36:45] Art Bell:  
 Richard. I always have a commercial I can go to. Sure, stay right there. We'll be right back.

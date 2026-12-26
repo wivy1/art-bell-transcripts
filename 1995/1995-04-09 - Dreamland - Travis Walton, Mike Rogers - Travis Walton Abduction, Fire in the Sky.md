@@ -1016,7 +1016,7 @@ And what is the first thing that you can remember after that?
 [00:51:45] Travis Walton:  
 Just pain. I was just coming to, and I was in a lot of pain, and I didn't come to very quickly. It was kind of like in and out for a long time, and I was kind of half conscious and half wondering what had happened to me.
 
-I could hear movement around me, and I even remembered approaching the craft, but I figured that that I'd been injured somehow and that I'd been taken to a hospital.
+I could hear movement around me, and I even remembered approaching the craft, but I figured that I'd been injured somehow and that I'd been taken to a hospital.
 
 [00:52:19] Art Bell:  
 Were you lying on a table or in a bed?
@@ -1525,7 +1525,7 @@ Nothing like it? Wow. So what did you do, Mike? You heard he was back. You heard
 [01:17:54] Mike Rogers:  
 Well, obviously, I wanted to get down there and see him, you know, but I wasn't able to do that for another couple of days more. It was like maybe three days before I was actually able to see him for the first time.
 
-And this is one area where where the movie Fire in the Sky actually got real simple. They showed him in the movie being put in a local hospital and treated very normally. The hospital was quiet and I snuck in there during the night and got past the nurse to talk to my buddy for the first time. You know.
+And this is one area where the movie Fire in the Sky actually got real simple. They showed him in the movie being put in a local hospital and treated very normally. The hospital was quiet and I snuck in there during the night and got past the nurse to talk to my buddy for the first time. You know.
 
 [01:18:29] Art Bell:  
 That's right.

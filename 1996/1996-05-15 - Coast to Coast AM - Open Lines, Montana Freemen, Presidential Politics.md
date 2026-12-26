@@ -3277,7 +3277,7 @@ You think they only attack goats that tell lies?
 I think chupacabras are running around in people's tightly twisted minds.
 
 [03:06:39] Art Bell:  
-How how is something so cerebral able to put holes in necks and suck blood from so many hundreds of animals? Just curious.
+How is something so cerebral able to put holes in necks and suck blood from so many hundreds of animals? Just curious.
 
 [03:06:47] Caller 52:  
 Well, I think that what people are using this chupacabra, this one world order thing.

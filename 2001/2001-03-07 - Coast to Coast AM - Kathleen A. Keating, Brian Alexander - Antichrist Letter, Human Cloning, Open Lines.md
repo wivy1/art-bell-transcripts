@@ -3746,7 +3746,7 @@ I remember the man about. His children had hair that was no,
 no, no. If you'd heard the digestive call, you'd remember it. Anyway, proceed, Tony.
 
 [03:03:17] Caller 36 (Tony):  
-Okay, this thing has been talking to me. He talks to me at night, you know. I recorded a lot of it, you know, and he's got so that he talks when when I'm just sitting and watching TV, you know.
+Okay, this thing has been talking to me. He talks to me at night, you know. I recorded a lot of it, you know, and he's got so that he talks when I'm just sitting and watching TV, you know.
 
 [03:03:30] Art Bell:  
 Just wait, wait, wait, wait. You've recorded it, as in on a tape recorder?
@@ -4436,7 +4436,7 @@ Maybe, maybe it was a rocket.
 Well,
 
 [03:30:34] Art Bell:  
-They do fire them off, you know. From Vandenberg, we see them all the time here, and they, they look kind of like what you just said.
+They do fire them off, you know. From Vandenberg, we see them all the time here, and they look kind of like what you just said.
 
 [03:30:42] Caller 42:  
 Well, it was too close up, I think, to be a rocket. It also hovered around the hill that's right next to our house.

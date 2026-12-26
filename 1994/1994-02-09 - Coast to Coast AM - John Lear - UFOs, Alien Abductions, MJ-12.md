@@ -69,7 +69,7 @@ Okay, one other fact, John, that I did leave out, and that was that it was very 
 No,
 
 [00:09:34] Art Bell:  
-Not a sound. I mean, what what kind of A-12 Avenger? What is that?
+Not a sound. I mean, what kind of A-12 Avenger? What is that?
 
 [00:09:38] John Lear:  
 We have some very very quiet airplanes, and like I say, I'm not saying what it was, just what I think it was.
@@ -1861,7 +1861,7 @@ Yeah, that's what I meant.
 It seems that when you talked about, I want to ask, I'd like you to expand upon a little bit. Is when you referred to that the somehow humans were considered to be containers,
 
 [01:59:39] Art Bell:  
-Vessels? Even I've heard that word. Where where are you calling from, ma'am?
+Vessels? Even I've heard that word. Where are you calling from, ma'am?
 
 [01:59:43] Caller 26:  
 I'm in San Francisco.

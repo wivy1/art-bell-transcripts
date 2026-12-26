@@ -770,7 +770,7 @@ All right. Well, another thing we don't really know about AIDS is how many are i
 No, I don't. We spend most of our time looking at cures and things like that. Our our our free time in house, and that is one of our in house projects. And we're pursuing several aspects. We have to be careful when you do this, because if you're looking for a technology, let's say a technology in terms of a an antivirus or the sense against AIDS, you have to be careful where you are in time. If you go to if you're focused on a cure for AIDS and you're two or three generations of microbiological technology out there, it doesn't do any good for the next two generations of AIDS victims, and so we have to bring the cure, the idea of cure, is closer to home. When we do that, we can discern several different positive avenues that are being pursued now. One of them is what appears to be kind of a decoy, another type of a sera, a sera, or or something that is circulates in the body that's injected and circulates in the body and somehow acts as a decoy. The AIDS essentially goes after the decoy rather than deteriorating cells in the body, and we're looking to see who is produce who is going to produce that because this this these people particular institute or person that is working on that tact, may not know that they have the answer.
 
 [01:10:36] Art Bell:  
-Do you have any idea how how far away we are from some positive news about AIDS?
+Do you have any idea how far away we are from some positive news about AIDS?
 
 [01:10:43] Edward A. Dames:  
 No, I do not. I don't.
@@ -1175,7 +1175,7 @@ Yeah, okay. That particular working group, which was third or fourth hand inform
 In as far as being a member of that group, did you at any time or or have you verified the existence or validity of either the MJ12 group and or documents?
 
 [01:42:35] Edward A. Dames:  
-No, not as far as as we're concerned. What what we know to be true is this. The MJ12, the terms MJ12 and Aquarius, appeared to have been trapdoors. I think I've covered this story several times, so I'll go over it briefly again. Because of certain events that had occurred at Socorro in New Mexico in a nuclear nuclear weapon storage depot that dealt with unusual phenomena, UFO-related, the operations security officer, a colonel in the Air Force at the time, Air Force Office of Special Investigations, was tasked with coming up with answers to what had violated physical security of storage bunkers. Because civilian scientists were thought at the time to have more knowledge about UFO phenomena than military officers. Those particular operation, the security people had to go out on the streets and try to squeeze information, get obtain information about the about those events without giving away the fact that security had been compromised at Socorro. And so, certain things were invented. Certain documents were ginned up and released. Some of them were came in the form of MJ12 and Aquarius, where if someone spoke the words MJ12 and Aquarius on the phone, certain lights and bells and whistles would go off, and individuals would be followed and or observed to see if they had more information on what penetrated security.
+No, not as far as as we're concerned. What we know to be true is this. The MJ12, the terms MJ12 and Aquarius, appeared to have been trapdoors. I think I've covered this story several times, so I'll go over it briefly again. Because of certain events that had occurred at Socorro in New Mexico in a nuclear nuclear weapon storage depot that dealt with unusual phenomena, UFO-related, the operations security officer, a colonel in the Air Force at the time, Air Force Office of Special Investigations, was tasked with coming up with answers to what had violated physical security of storage bunkers. Because civilian scientists were thought at the time to have more knowledge about UFO phenomena than military officers. Those particular operation, the security people had to go out on the streets and try to squeeze information, get obtain information about the about those events without giving away the fact that security had been compromised at Socorro. And so, certain things were invented. Certain documents were ginned up and released. Some of them were came in the form of MJ12 and Aquarius, where if someone spoke the words MJ12 and Aquarius on the phone, certain lights and bells and whistles would go off, and individuals would be followed and or observed to see if they had more information on what penetrated security.
 
 [01:44:14] Caller 13 (Ron):  
 Wow. One last comment, too. You were talking earlier about the event beyond which you can't see, where you know the people's consciousness tends to change. If I remember correctly,
@@ -1511,7 +1511,7 @@ Let me say something else about it first. Remember what I said about MJ12 and Aq
 I do.
 
 [02:10:07] Edward A. Dames:  
-How how those trapdoors were put out on the streets because the Department of Defense did not know or did not have the assets in house to understand what they were dealing with.
+How those trapdoors were put out on the streets because the Department of Defense did not know or did not have the assets in house to understand what they were dealing with.
 
 [02:10:16] Art Bell:  
 Yes, Sir.
@@ -1523,7 +1523,7 @@ Suppose you had a material, the origin from whence you you did not understand, a
 Yes.
 
 [02:10:32] Edward A. Dames:  
-Why not do the same thing? Send it out to the civilian community and let them work on it until the cows come home. Maybe what what would you lose?
+Why not do the same thing? Send it out to the civilian community and let them work on it until the cows come home. Maybe what would you lose?
 
 [02:10:41] Art Bell:  
 Nothing.

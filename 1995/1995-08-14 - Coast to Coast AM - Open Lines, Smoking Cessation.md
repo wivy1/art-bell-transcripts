@@ -2907,7 +2907,7 @@ It should.
 Yes, it should.
 
 [02:33:19] Caller 40 (Bill):  
-I know that when when we worked it, there was a very high security on what we'd done.
+I know that when we worked it, there was a very high security on what we'd done.
 
 [02:33:25] Art Bell:  
 Can you tell me secrets?

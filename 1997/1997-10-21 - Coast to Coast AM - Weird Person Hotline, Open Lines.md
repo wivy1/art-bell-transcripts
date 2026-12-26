@@ -1024,7 +1024,7 @@ You remember the? I'm sure you do. The guy that freaked out and your satellite w
 Of course.
 
 [01:08:30] Caller 10:  
-Okay. You remember what he said right before things went haywire? He said that that the aliens were interdimensional creatures. I believe.
+Okay. You remember what he said right before things went haywire? He said that the aliens were interdimensional creatures. I believe.
 
 [01:08:39] Art Bell:  
 That's correct.

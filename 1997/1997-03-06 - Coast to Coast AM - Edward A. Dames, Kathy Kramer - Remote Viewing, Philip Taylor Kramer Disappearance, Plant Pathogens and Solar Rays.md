@@ -35,7 +35,7 @@ Into the third year.
 Yes.
 
 [00:06:30] Art Bell:  
-Huh. There was a recent flurry in the last few days when when you thought perhaps, or the police thought perhaps, and I guess you that they may have located his remains, his body, but that has turned out to be a dead end. Is that correct?
+Huh. There was a recent flurry in the last few days when you thought perhaps, or the police thought perhaps, and I guess you that they may have located his remains, his body, but that has turned out to be a dead end. Is that correct?
 
 [00:06:48] Kathy Kramer:  
 Yeah, as as far as we know, we don't have the official reports from the Los Angeles coroner. But as far as we know, it's not my brother because of dental discrepancies.
@@ -1842,7 +1842,7 @@ Ah, boy. First-time caller line. You're on the air. Hi. Hello, hello. Going once
 Hey, good morning, Art. Glad to talk to you. Listen, I had a question having to do with remote viewing that no one has ever asked him, and I'm sorry that he's gone.
 
 [02:47:05] Art Bell:  
-All right, where where are you?
+All right, where are you?
 
 [02:47:06] Caller 14:  
 Oh, sorry, Kansas City,

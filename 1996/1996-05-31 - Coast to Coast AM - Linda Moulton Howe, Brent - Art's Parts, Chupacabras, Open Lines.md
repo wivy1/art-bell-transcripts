@@ -785,7 +785,7 @@ I had a question. Wondering, you were talking about the density of the metal and
 Oh, I would think so, or something less significant, even than than a black hole. In other words, in a very different gravitational environment, as the nuclear physicist said a few moments ago, you could produce that. So the answer would be yes, I guess, right?
 
 [01:24:14] Linda Moulton Howe:  
-We really should do more interviews now with people who are physicists and specialty in this whole area of density. I hope to do that myself in the coming week. I feel that we're in an area where it's difficult for us to give any hard answers right now because all of the people that I have talked to so far, who are professionals, are having a difficult time understanding how how this density would be one point six times. They're having a difficult time with that. So the mechanism of how that would be accomplished, we need to learn more about.
+We really should do more interviews now with people who are physicists and specialty in this whole area of density. I hope to do that myself in the coming week. I feel that we're in an area where it's difficult for us to give any hard answers right now because all of the people that I have talked to so far, who are professionals, are having a difficult time understanding how this density would be one point six times. They're having a difficult time with that. So the mechanism of how that would be accomplished, we need to learn more about.
 
 [01:24:53] Art Bell:  
 Okay, wildcard line. You're on the air with Linda Moulton Howe.
@@ -1084,7 +1084,7 @@ All right. First time caller line, you're on the air with Linda Moulton Howe in 
 Yes, Art. I've been trying to get in touch with you for a couple days since I've been hearing about this aluminum deal.
 
 [01:43:56] Art Bell:  
-Yes, where where are you?
+Yes, where are you?
 
 [01:43:57] Caller 10:  
 Baton Rouge.
@@ -1689,7 +1689,7 @@ And before I mention this, there's at least 11 people there. Two of them childre
 And then there are some people accused of very serious crimes.
 
 [02:33:26] Caller 24:  
-Yes, and even Bo Gritz thinks that that there's at least four people there whom he calls the gang of four. Now, but the point is,
+Yes, and even Bo Gritz thinks that there's at least four people there whom he calls the gang of four. Now, but the point is,
 
 [02:33:36] Art Bell:  
 As a matter of fact, the Reuters report suggests that that Actually, there are some people charged, wanted on warrants of threatening to kill a federal judge and financial fraud-very serious charges.
@@ -2102,7 +2102,7 @@ I see. I hadn't heard anybody say it before. Well, in other ways, I had. I guess
 Absolutely, and to give some balance to that, on CNN today,
 
 [02:54:16] Art Bell:  
-Although not about the babies. Now, where where have you heard that?
+Although not about the babies. Now, where have you heard that?
 
 [02:54:19] Caller 33:  
 Well, working with the psychic field myself, I have heard the same thing.

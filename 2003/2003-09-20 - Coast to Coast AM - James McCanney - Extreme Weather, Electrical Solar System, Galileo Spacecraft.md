@@ -1453,7 +1453,7 @@ By the way,
 Thank you.
 
 [02:12:38] Caller 6 (Mel):  
-What I wanted to ask you is on your last show you speculated about NASA possibly sending Galileo off to a mission rather than slamming that into Jupiter, and I wanted to ask you as to how you arrived at that conclusion and what what could be that mission that you are talking about?
+What I wanted to ask you is on your last show you speculated about NASA possibly sending Galileo off to a mission rather than slamming that into Jupiter, and I wanted to ask you as to how you arrived at that conclusion and what could be that mission that you are talking about?
 
 [02:13:07] Art Bell:  
 Yes, James, you do believe there is a possibility, don't you, that they're lying to us, that they're not going to smash it into Jupiter as they say, but so you continue it on some kind of secret mission?

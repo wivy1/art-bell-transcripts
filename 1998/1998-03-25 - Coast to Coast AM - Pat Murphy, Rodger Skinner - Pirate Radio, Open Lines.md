@@ -1847,7 +1847,7 @@ That's right.
 All right. If somebody came along with a big signal, not twenty thousand watts, but big enough to be clobbering some of your coverage area with some sort of blasphemous pirate station, you'd, you, you'd, you'd really be ticked.
 
 [01:30:24] Pat Murphy:  
-Well, but I think that that the proper means of dealing with that would be what deal with it is a property right and go through a local court to actually counter that. I don't know that that the FCC is serving the function that it was ever intended to do. I mean, they're getting into culture control, and I'm not a big Howard Stern fan. I do find him humorous at times.
+Well, but I think that that the proper means of dealing with that would be what deal with it is a property right and go through a local court to actually counter that. I don't know that the FCC is serving the function that it was ever intended to do. I mean, they're getting into culture control, and I'm not a big Howard Stern fan. I do find him humorous at times.
 
 [01:30:50] Art Bell:  
 Ah, Howard's funny,

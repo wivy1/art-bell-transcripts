@@ -218,7 +218,7 @@ Also, Zena, where are you?
 I'm in Colorado, Denver.
 
 [00:32:03] Art Bell:  
-And what what time was it?
+And what time was it?
 
 [00:32:04] Caller 3 (Bobby):  
 Oh, it was about ten o'clock, about three weeks ago.
@@ -1912,7 +1912,7 @@ Do you know what the tenth planet is, ladies?
 I don't actually.
 
 [01:56:12] Art Bell:  
-It's Sitchin's work. He thinks that the human race originated from the visitation of an alien race that lived on a planet that returns every how how many years, sir?
+It's Sitchin's work. He thinks that the human race originated from the visitation of an alien race that lived on a planet that returns every how many years, sir?
 
 [01:56:28] Caller 20 (Mike):  
 Three thousand six hundred.

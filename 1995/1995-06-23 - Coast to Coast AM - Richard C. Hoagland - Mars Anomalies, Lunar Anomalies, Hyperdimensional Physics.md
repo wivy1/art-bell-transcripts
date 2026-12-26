@@ -943,7 +943,7 @@ A telescope - just an ordinary optical telescope, Art, in Hawaii, at Palomar, wh
 Right.
 
 [00:55:00] Richard C. Hoagland:  
-This laser blinking like a flashlight - you know, when when a plane is down, one of the survival instructions is they say take a mirror and try to bounce, you know, light to planes orbiting overhead so that they will see you.
+This laser blinking like a flashlight - you know, when a plane is down, one of the survival instructions is they say take a mirror and try to bounce, you know, light to planes orbiting overhead so that they will see you.
 
 [00:55:12] Art Bell:  
 Sure.

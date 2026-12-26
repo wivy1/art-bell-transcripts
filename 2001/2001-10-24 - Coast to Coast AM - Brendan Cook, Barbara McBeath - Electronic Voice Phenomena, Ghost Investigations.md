@@ -1352,10 +1352,10 @@ And you have yours.
 Yeah, basically. And I really don't believe that's what it is. And I brought this up on the show before that, you know, even the Vatican has looked into doing this.
 
 [01:11:10] Art Bell:  
-Yes. Yes. I wonder if people are aware that that the Vatican has looked into this.
+Yes. Yes. I wonder if people are aware that the Vatican has looked into this.
 
 [01:11:14] Brendan Cook:  
-I really don't think there are too many people who are aware that that they had looked into it and had two priests actually looking into it.
+I really don't think there are too many people who are aware that they had looked into it and had two priests actually looking into it.
 
 [01:11:21] Art Bell:  
 Mm-hmm. All right. Let's do another. Again, back to we're still at Rawlins Prison.

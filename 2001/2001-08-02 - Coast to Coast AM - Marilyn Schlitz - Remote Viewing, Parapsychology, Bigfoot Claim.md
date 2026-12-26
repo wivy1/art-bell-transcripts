@@ -1343,7 +1343,7 @@ We then replicated that study.
 You replicated it.
 
 [00:53:53] Marilyn Schlitz:  
-Yeah, with another, and actually, Hal Puthoff has told me that that our experiment happened at exactly the right time in terms of the SRI program because you know there were some doubts and suddenly an independent person had come in and replicated this and published it and you know in a peer-reviewed journal and it gave them a big boost in their program and it was about that time that I got involved as a consultant for the SRI program.
+Yeah, with another, and actually, Hal Puthoff has told me that our experiment happened at exactly the right time in terms of the SRI program because you know there were some doubts and suddenly an independent person had come in and replicated this and published it and you know in a peer-reviewed journal and it gave them a big boost in their program and it was about that time that I got involved as a consultant for the SRI program.
 
 [00:54:19] Art Bell:  
 How were the judges affected? I would assume certainly they were at the very least skeptical, prepared to be fair, but certainly skeptical. How were they affected when they saw six out of ten hits? That would have to affect those who were judging.
@@ -2252,7 +2252,7 @@ Yeah, I think so. I think that I do some research down in the Amazon with a grou
 Yes.
 
 [02:03:08] Marilyn Schlitz:  
-If we could begin to create more positive memes, I think that could really help to shift worldview. And then if you add on to that the possibility that that a collective consciousness may actually be causal in ways that you mention about, you know, the weather or about the ozone layer or anything else. You know, I don't know the answer whether we can actually do those big macro level things, but I am absolutely sure that we can do more by taking that kind of position of positive imaging for the future than we can if we don't.
+If we could begin to create more positive memes, I think that could really help to shift worldview. And then if you add on to that the possibility that a collective consciousness may actually be causal in ways that you mention about, you know, the weather or about the ozone layer or anything else. You know, I don't know the answer whether we can actually do those big macro level things, but I am absolutely sure that we can do more by taking that kind of position of positive imaging for the future than we can if we don't.
 
 [02:03:43] Art Bell:  
 Maybe we can do it. We just haven't tried yet.

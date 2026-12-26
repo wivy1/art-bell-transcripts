@@ -980,7 +980,7 @@ And and actually to to you know to address that as we were talking about the dou
 Well, it may happen. I'd love to see it happen, certainly in my lifetime. You've obviously done a great deal of thinking about this. I'm curious what your colleagues, other physicians who have read some of your material, and how they've reacted.
 
 [01:38:05] T. Lee Baumann:  
-What what I have been just very pleasantly impressed with is how favorably they have reacted. I was expecting quite the opposite. I was expecting to be accused of blasphemy, and you know the fact that I just didn't know what I was talking about. But I think my books argue. I would hope successfully that my research is built upon the shoulders of giants. These are not ideas that Lee Baumann, you know, came up with.
+What I have been just very pleasantly impressed with is how favorably they have reacted. I was expecting quite the opposite. I was expecting to be accused of blasphemy, and you know the fact that I just didn't know what I was talking about. But I think my books argue. I would hope successfully that my research is built upon the shoulders of giants. These are not ideas that Lee Baumann, you know, came up with.
 
 [01:38:36] Art Bell:  
 Got it. Hold it right there, Doctor. We'll be right back. I'm Art Bell. Doctor Lee Baumann is my guest. He is talking about the relationship of light to consciousness, and really to God. So God equals consciousness equals light. I think we'll ask about that in a moment.
@@ -1045,7 +1045,7 @@ Well, those are exactly the kind of books that I love, so I'll look forward to r
 Well, thank you.
 
 [01:51:33] Art Bell:  
-Ah, how how does the religious community, as opposed to your colleagues, react to you now? I would think there you'd likely run into some friction.
+Ah, how does the religious community, as opposed to your colleagues, react to you now? I would think there you'd likely run into some friction.
 
 [01:51:47] T. Lee Baumann:  
 Well, I did too, and I'm still somewhat mind boggled that I haven't been challenged more from them. My own minister has actually invited me to come and talk, and I did go and talk before a Sunday school church group.

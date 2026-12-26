@@ -695,7 +695,7 @@ That's going to be very, that's going to be very, very interesting. And one of t
 Our entire existence will be modified. In other words, yeah. With nanotechnology comes essentially replication, and that's what I was saying when I launched into that commercial. Elton, wouldn't it? Isn't it possible that this would produce a world of people at the extreme, who would have nothing to do physically or work to do physically? They would simply, you know, it's the horn of plenty.
 
 [00:52:34] Elton Elliott:  
-I think that it's very possible that that nanotechnology could bring about a world where you don't define yourself by work. But and there are some people who may sit back and become lazy and do nothing and become unproductive. However, there are going to be plenty of people who are going to be phenomenally creative. There are going to be plenty of people who who are going to want to essentially go into space. One of the things you can do with nanotechnology is you can create worldlets.
+I think that it's very possible that that nanotechnology could bring about a world where you don't define yourself by work. But and there are some people who may sit back and become lazy and do nothing and become unproductive. However, there are going to be plenty of people who are going to be phenomenally creative. There are going to be plenty of people who are going to want to essentially go into space. One of the things you can do with nanotechnology is you can create worldlets.
 
 [00:53:05] Art Bell:  
 Well, the entire definition of productivity is would likely change, wouldn't it?
@@ -1177,7 +1177,7 @@ Here's the Talk 102 forecast for Central Illinois. Clear and cooler tonight with
 If you enjoy Dreamland's weekly news segments by Linda Moulton Howe, which features updates about mysterious phenomena. Then you might want to know more about her books and documentaries. Linda Moulton Howe is an Emmy award-winning television producer, writer, and researcher of Earth mysteries linked to non-human intelligences. Her books and videos provide scientific data and firsthand eyewitnesses. Linda Moulton Howe's two books, "An Alien Harvest" and "Glimpses of Other Realities," are acclaimed for their quality, depth, photographs, and drawings. If you are interested in learning more about the mysterious animal mutilations, crop circles, UFO sightings, the human abduction syndrome, and government knowledge about these worldwide phenomena, you will enjoy these books and videos available directly from LMH Productions. You can dial 1-800-707-9993 to order. That's 1-800-707-9993.
 
 [01:27:16] Art Bell:  
-Good evening, everybody. I'm Art Bell. I wish I could tell you that what we're talking about this evening is nano nonsense, but it's not. It is the immediate and near future, and it is both a reason to be hopeful and a reason to be frightened, and maybe a reason to pray. I don't know. What what would you say, Elton? People ought to do more of out there. be hopeful, frightened, or pray.
+Good evening, everybody. I'm Art Bell. I wish I could tell you that what we're talking about this evening is nano nonsense, but it's not. It is the immediate and near future, and it is both a reason to be hopeful and a reason to be frightened, and maybe a reason to pray. I don't know. What would you say, Elton? People ought to do more of out there. be hopeful, frightened, or pray.
 
 [01:27:47] Elton Elliott:  
 Pray.

@@ -1113,7 +1113,7 @@ Oh come on!
 This is the honest to God truth.
 
 [01:18:54] Art Bell:  
-Now, how how can you receive retroactive pay for a job that you cannot prove you were going to go be interviewed for in the first place? That seems patently ridiculous, dear.
+Now, how can you receive retroactive pay for a job that you cannot prove you were going to go be interviewed for in the first place? That seems patently ridiculous, dear.
 
 [01:19:07] Caller 19 (Diane):  
 Well, I know it does, but let me tell you what happens.

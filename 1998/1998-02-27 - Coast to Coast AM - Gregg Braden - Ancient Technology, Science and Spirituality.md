@@ -919,7 +919,7 @@ Statistics range about 30% are used, about 60% are unused.
 I think that's right.
 
 [01:02:14] Gregg Braden:  
-Yeah, we've believed that that they were simply vestiges of something maybe from our past and really not well understood. And what researchers are documenting now, I'll lay out the generalities. We'll go into specifics.
+Yeah, we've believed that they were simply vestiges of something maybe from our past and really not well understood. And what researchers are documenting now, I'll lay out the generalities. We'll go into specifics.
 
 [01:02:28] Art Bell:  
 Okay,
@@ -979,7 +979,7 @@ Those portions, those of URFs, is where these new kinds of DNA are appearing fro
 Right.
 
 [01:10:54] Gregg Braden:  
-That no longer is true, and I believe, and maybe this is the optimist in me again, I believe that that we will never, as a global population, succumb to AIDS because there's a part of us collectively we've chosen to enable that portion of ourselves to enable Physiologically or biologically, the conditions that render us, if not immune, at least highly resistant to AIDS.
+That no longer is true, and I believe, and maybe this is the optimist in me again, I believe that we will never, as a global population, succumb to AIDS because there's a part of us collectively we've chosen to enable that portion of ourselves to enable Physiologically or biologically, the conditions that render us, if not immune, at least highly resistant to AIDS.
 
 [01:11:23] Art Bell:  
 Okay, Gregg. All right, let me stop you there.
@@ -1801,7 +1801,7 @@ To calm yourself down, Dan, and you may be aware of this, or maybe you're not. T
 I can do it any time.
 
 [02:09:37] Art Bell:  
-I believe you can do it. As I said, there was quite a discussion not long ago on a major news show about yogis who are able to do this. They can go beyond that. They can cause their heart to begin to fibrillate or actually stop, even stop for a period of time. So if they can do that, then I believe that that people can control bodily functions. I'm just I'm not certain that this automatically extends to control of DNA. DNA, turning on DNA, but I'm certainly willing to consider it. West of the Rockies, you're on the air with Gregg Braden. Hi.
+I believe you can do it. As I said, there was quite a discussion not long ago on a major news show about yogis who are able to do this. They can go beyond that. They can cause their heart to begin to fibrillate or actually stop, even stop for a period of time. So if they can do that, then I believe that people can control bodily functions. I'm just I'm not certain that this automatically extends to control of DNA. DNA, turning on DNA, but I'm certainly willing to consider it. West of the Rockies, you're on the air with Gregg Braden. Hi.
 
 [02:10:16] Caller 6 (Heather):  
 Good morning. Good morning. Good morning. This is Heather in Vancouver, BC, Canada.

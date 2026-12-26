@@ -364,7 +364,7 @@ That's right. It wouldn't rise up as a free republic with its own monetary auton
 I can hardly imagine that. No, I-
 
 [00:25:37] Andrew Gause:  
-Exactly. Exactly. You know, when when we were brought into the UN, it was all tongue in cheek, so to speak. Oh well, we're in the UN and we're we have voting power and we'll abide by their decisions. But if we don't like what they're doing, wink, wink, we'll veto it. And that's why the American people bought our membership in that body. But now, you know, with the World Trade Organization and that loss of sovereignty, who are the sanctions being put against? We, the people, we, the United States, and that's not what we intended, I'm sure.
+Exactly. Exactly. You know, when we were brought into the UN, it was all tongue in cheek, so to speak. Oh well, we're in the UN and we're we have voting power and we'll abide by their decisions. But if we don't like what they're doing, wink, wink, we'll veto it. And that's why the American people bought our membership in that body. But now, you know, with the World Trade Organization and that loss of sovereignty, who are the sanctions being put against? We, the people, we, the United States, and that's not what we intended, I'm sure.
 
 [00:26:08] Art Bell:  
 I'm sure. My God, that's a frightening scenario.
@@ -1649,7 +1649,7 @@ I want to ask you a little bit more about you know what would happen if the Unit
 Sure,
 
 [01:47:36] Caller 16 (Tim):  
-I have a friend that we argue about this all the time, and he says that if worst came to worst, you know, the United States government would just tell all their creditors to go take a hike. And my, what I'd like to know is what what would actually happen, you know, if if you allowed that as a possibility, what what would be the next things that would happen?
+I have a friend that we argue about this all the time, and he says that if worst came to worst, you know, the United States government would just tell all their creditors to go take a hike. And my, what I'd like to know is what what would actually happen, you know, if if you allowed that as a possibility, what would be the next things that would happen?
 
 [01:47:58] Andrew Gause:  
 Okay, well the first thing that would happen is the Social Security trust fund would be broke because the number one item in Social Security trust funds are Treasury bonds. So if the government defaults on its debt, then Social Security collapses immediately, not five years or seven years from now, but tomorrow, the next day, and then all the trust funds besides those, so all the civil service employee pensions are gone. All of the Federal Deposit Insurance Corporation insurance is gone. All of the every trust fund. Remember, 170 different ones with $3 trillion in bonds. All of it, United States debt. So three trillion would be wiped out of the money supply. And if the government defaulted on its debt, and this is a real technical point, if it defaulted on its debt, then technically that money is wiped out. And if you wipe three trillion out of the national money supply, a depression will ensue that will just rock the foundations of this nation.
@@ -2090,7 +2090,7 @@ Hi. This is Tim in Minneapolis.
 Hi, Tim.
 
 [02:03:38] Caller 22 (Tim):  
-Hi. I have two questions for you. They're not rhetorical. They're legitimate questions. One is concerning the gold. These companies that sell gold, how how do they make money on it if it's a good investment?
+Hi. I have two questions for you. They're not rhetorical. They're legitimate questions. One is concerning the gold. These companies that sell gold, how do they make money on it if it's a good investment?
 
 [02:03:52] Art Bell:  
 Well, they make money when they sell you the spread, and he admitted that he was frankly honest, and I say the same thing. If you buy a coin that is a very low grade coin in terms of collectability, it's very close to the actual price of gold.

@@ -290,7 +290,7 @@ That's right.
 Sure,
 
 [00:26:18] Sheila Ostrander:  
-That's right. That was part of this experimentation, and they were able to develop it to the point where you could beam specific frequencies at people. It would cause them to be very fearful or anxious, or have insomnia and depression, or suicidal thoughts, and even lead to cerebral thrombosis. They said that that he could actually kill somebody doing this.
+That's right. That was part of this experimentation, and they were able to develop it to the point where you could beam specific frequencies at people. It would cause them to be very fearful or anxious, or have insomnia and depression, or suicidal thoughts, and even lead to cerebral thrombosis. They said that he could actually kill somebody doing this.
 
 [00:26:43] Art Bell:  
 Really?

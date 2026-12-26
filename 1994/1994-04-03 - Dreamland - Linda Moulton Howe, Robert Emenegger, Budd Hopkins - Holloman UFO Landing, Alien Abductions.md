@@ -374,7 +374,7 @@ Oh, really? How do you react to that?
 Well, he was of course, immediate thing was to counterattack and say, well, you should have done it earlier, you know. And of course, it was an exercise in futility because the letter I got back from the FBI was exactly what I expected. You know, dear Mr. Hopkins, the FBI does not look into such cases. Please report it to MUFON, etc. Any rate, the basic point is that as recently as two weeks ago or three weeks ago, something like that, someone was interviewing him and he went into his FBI routine again and said, maybe because of the law against it, maybe that's why to this day no one has ever reported a UFO abduction to the FBI. Now that is an outright lie, which he knows to be a lie. I don't know what's eating the man. He certainly seems to be an unhappy human being, but I wish you well with your experience. I think I've talked as much as I want to about this man.
 
 [00:33:07] Art Bell:  
-Yeah, that's fine. My next question would be a really broad one, Budd. What is it in your view, which is and has been for years now been seen in our skies? What what are all these things? How many of them would you say are legitimate possible extraterrestrial visitors of some sort?
+Yeah, that's fine. My next question would be a really broad one, Budd. What is it in your view, which is and has been for years now been seen in our skies? What are all these things? How many of them would you say are legitimate possible extraterrestrial visitors of some sort?
 
 [00:33:28] Budd Hopkins:  
 Right. Well, the first point is as to what they are. I mean, obviously, none of us know what they are in any kind of absolute way. We know what they aren't. Yeah, the word alien defines something in terms of what it isn't. You know, when I'm in Mexico City, I'm an alien. It doesn't say about me. The basic point is they're not from Nebraska or wherever. I mean, they are an alien phenomenon. Therefore, what we can say about their origin and their nature is always speculative.
@@ -533,7 +533,7 @@ What happens, of course, is a terrible kind of split develops between the child 
 Sure.
 
 [00:48:48] Art Bell:  
-All right, Budd. One other thing you brought up politics. So one question, then we'll go to the phones, and that is, this administration-they've revealed an awful lot about the nuclear testing and a bunch of other baloney that's going on. What what kind of hopes do you have that they're going to release information or what they know about UFOs?
+All right, Budd. One other thing you brought up politics. So one question, then we'll go to the phones, and that is, this administration-they've revealed an awful lot about the nuclear testing and a bunch of other baloney that's going on. What kind of hopes do you have that they're going to release information or what they know about UFOs?
 
 [00:49:04] Budd Hopkins:  
 Well, my hopes are slender, sad to say. I mean, I, we have been hearing day after year after year after year that this is the year, and they're going to come clean and so on and so forth. I honestly don't see how they can do that without really terrifying the country. They've put themselves in a completely terrible position by the government cover-up program because by denigrating the experiences of literally millions of people. They're really saying you didn't have these experiences. You're either made them up, you're a liar, or you're mentally ill. It didn't happen. Some some problem psychologically.
@@ -1147,7 +1147,7 @@ More to her mother than to her. Yeah. Well, let's hope she wasn't taken. No. But
 Would you recommend somebody like that, Budd, investigate further, contact somebody, find out if, in fact, the child or the mother are both were taken?
 
 [01:22:21] Budd Hopkins:  
-Well, I certainly would. The mother has worked with a psychologist in the area. Who's very very helpful. Has done a very good job, and since I know Tim, there is there are various people in the area, including another pediatrician and others who who could be helpful.
+Well, I certainly would. The mother has worked with a psychologist in the area. Who's very very helpful. Has done a very good job, and since I know Tim, there is there are various people in the area, including another pediatrician and others who could be helpful.
 
 We do have quite a group. This is generally in the San Francisco area. We have some very good people out there. So he Tim has got some some support, which is very helpful to him.
 
@@ -1228,7 +1228,7 @@ Very good question. And have we detected any, Budd?
 [01:29:52] Budd Hopkins:  
 Yeah. Now, this is a complicated subject. I'm getting much more interested in as time goes on. There have I know now personally, of two cases where an X-ray indicated the presence of a strange object, and before the X-ray, before anybody could do anything about the situation, in one case the X-ray was not in the possession of the person with the implant until a week after it was taken. That person was re-abducted, found herself bleeding from the nostril when she woke up in the morning, and evidently our little friends in the sky had come back and removed it, as if when the X-ray was taken, some alarm bell goes off, so to speak, and they come and take it.
 
-The second case happened to be a woman in whose child it was actually the child involved was about a five-year-old girl who who had been having abduction experiences and she had an accident completely unconnected with UFOs. She fell off her bicycle or something such thing, and they thought she had fractured her skull and she was taken to the hospital. Whereupon the doctors, this again in Italy, discovered a strange object. By the time she was taken back to the army base where her father was stationed in Germany, and she was re-X-rayed again, the object was no longer there. Now I have those X-rays in my possession, and they, beyond any doubt, show foreign objects of metallic origin. These have been looked at by Dr. Paul Cooper, who is a neurosurgeon, who is a friend of mine who looks at such things for me.
+The second case happened to be a woman in whose child it was actually the child involved was about a five-year-old girl who had been having abduction experiences and she had an accident completely unconnected with UFOs. She fell off her bicycle or something such thing, and they thought she had fractured her skull and she was taken to the hospital. Whereupon the doctors, this again in Italy, discovered a strange object. By the time she was taken back to the army base where her father was stationed in Germany, and she was re-X-rayed again, the object was no longer there. Now I have those X-rays in my possession, and they, beyond any doubt, show foreign objects of metallic origin. These have been looked at by Dr. Paul Cooper, who is a neurosurgeon, who is a friend of mine who looks at such things for me.
 
 I have recently received a case from of again a woman, an abductee who in another accident thought she had fractured her skull, and the radiological report describes a metallic object in the parasagittal area of the brain. I know through the investigator Barbara Bartolick, who's done some very fine work on this. I have other images of actually it's a videotape of the X-ray and MRI showing a foreign object in the medulla, and another one which shows an odd object with a very clear-cut symmetrical shape in the hip bone, and the man had been abducted, had terrible pain in his hip, and even a scar right opposite where this object seemed to be. I don't know what Dr. What Barbara Bartlick is doing with those cases, but the point is, the ones that are in the head are in places where it would be extremely dangerous to try to retrieve them.
 
@@ -1663,7 +1663,7 @@ Okay. Now, and of course, we enter into these discussions. You have levels of cr
 Anyway, I have this thing in my nose, and it's like I always wondered what it was, and I've got these things in my ears too, but they're really small. They seem organic, and I didn't know what it was. Maybe like some kind of a calcium deposit or something, but I don't know. And you know, it's for me, it's not a scary thing because that's kind of me in a way.
 
 [01:55:28] Budd Hopkins:  
-Well, have you had them? I mean, how how do you know they're there?
+Well, have you had them? I mean, how do you know they're there?
 
 [01:55:31] Caller 17 (Brian):  
 Well, I can feel them.

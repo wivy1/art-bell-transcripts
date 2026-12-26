@@ -792,7 +792,7 @@ LaGuardia. LaGuardia. Interesting. What do you need an airport for? All right, s
 Well, that's what I call it because I remember a sensation, but it was almost you know instantaneous. There was there actually was a sense.
 
 [01:08:36] Art Bell:  
-What what kind of sense? Now sensations can be described. I once had the honor of being able to fly faster than the speed of sound between the United States and Paris, France. And as you pass the speed of sound, Robert, there is a kind of a all I can I can describe it this way: your body feels like it goes forward a little and then back, you know, like there's acceleration. So you go forward a little bit, which is sort of like dipping through the barrier, and then back again with the acceleration. It's kind of a weird, little subtle feeling, but that's what it feels like when you break the sound barrier. When when you teleported, is there any similar feeling you can describe?
+What kind of sense? Now sensations can be described. I once had the honor of being able to fly faster than the speed of sound between the United States and Paris, France. And as you pass the speed of sound, Robert, there is a kind of a all I can I can describe it this way: your body feels like it goes forward a little and then back, you know, like there's acceleration. So you go forward a little bit, which is sort of like dipping through the barrier, and then back again with the acceleration. It's kind of a weird, little subtle feeling, but that's what it feels like when you break the sound barrier. When you teleported, is there any similar feeling you can describe?
 
 [01:09:22] Robert D. Miles:  
 Well, it felt like a rush, you know. It just felt like I was just propelled, but it's so instantaneous. It was awesome.
@@ -1955,7 +1955,7 @@ Right. Well, Laurence Gardner in his book,
 Yeah,
 
 [02:16:36] Robert D. Miles:  
-*Lost Secrets of the Sacred Ark* talks about how you know down through the antiquity, you know, you have to ask yourself why did all these pharaohs surround themselves with gold? What what about this arm, the monatomic gold?
+*Lost Secrets of the Sacred Ark* talks about how you know down through the antiquity, you know, you have to ask yourself why did all these pharaohs surround themselves with gold? What about this arm, the monatomic gold?
 
 [02:16:52] Art Bell:  
 All right. Yeah, I'll give you. I'll give you this. I'll give you this, Robert. Listen, gold is, and every human I think can relate to this. I don't consider myself gold crazy, but when you hold a gold coin in your hand, or you hold us a solid gold chunk in your hand. There's something that can't even be explained about the reaction that human beings have to that. It is like there's some ancient, buried something about gold that puts it in a separate category. You can hold gold and it feels ooh so special. So there is that.
@@ -2437,7 +2437,7 @@ Yes,
 Indirectly, perhaps, but not not to the point that I could say definitely. But I do believe that the existence of that network exists.
 
 [02:43:45] Art Bell:  
-All right, but what what kind of indirect influence or contact have you had? I mean, was someone following you? Did someone tell you you were being followed?
+All right, but what kind of indirect influence or contact have you had? I mean, was someone following you? Did someone tell you you were being followed?
 
 [02:43:55] Robert D. Miles:  
 No, nothing like that. No.

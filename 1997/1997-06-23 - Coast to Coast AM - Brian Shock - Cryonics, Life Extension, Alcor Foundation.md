@@ -143,7 +143,7 @@ Yes.
 Let us finish up with the spiritual aspect of this. I would not really expect you to have any answers to these questions, but if somebody can come back after 100 years, would you dare to suggest that means that they really never went anywhere at all when they died? That what they are-the cells, they are the memories, the neurons that fire in their brain-that you would reanimate-that's what they are, and it would suggest to many people that when you're dead. You want to venture into that territory?
 
 [00:26:49] Brian Shock:  
-Well, I'll venture into the territory personally speaking. Okay, I wouldn't want to speak for our members, and I wouldn't want to necessarily speak for the organization on this matter, but I'd have to say that from my studies, from my experience, yes, it seems to me that that we are physical beings; that the important parts of us are encoded in the neurons in our brains, are objects of matter and energy rather than a spiritual element. But again, that's just me. I happen to feel this way, and everyone is welcome to disagree with me.
+Well, I'll venture into the territory personally speaking. Okay, I wouldn't want to speak for our members, and I wouldn't want to necessarily speak for the organization on this matter, but I'd have to say that from my studies, from my experience, yes, it seems to me that we are physical beings; that the important parts of us are encoded in the neurons in our brains, are objects of matter and energy rather than a spiritual element. But again, that's just me. I happen to feel this way, and everyone is welcome to disagree with me.
 
 [00:27:32] Art Bell:  
 Well, I'm sure they will. Anyway, we'll leave that now and tackle some other aspects of this. When you do what you're talking about, having done your brain or your body being frozen with cryonics, you in essence are traveling in time. Let us say that you're correct, and I think you might be. The way things are going with cloning and all the rest of it, we're making incredible advances. Let's say you come back in 100 years. Effectively, that's time travel.
@@ -257,7 +257,7 @@ We certainly have.
 All right. Well, look. A hundred years, five hundred years, a thousand years into the future, ten thousand years, the ethics and morals, as we think of them today, which are undergoing constant change. I mean, look at the last decade. May be very different. Is that also reasonable to conclude?
 
 [00:36:48] Brian Shock:  
-It's a possibility. On the other hand, I tend to think that unless we have something very similar, at least recognizable to the sort of ethics we have these days, probably we won't be reviving cryonics patients. I mean, a society that doesn't value human life and doesn't value individuals to some degree isn't going to bother with us. We'll you know frozen people will just be meat to them, and they probably wouldn't even bother to maintain them. So I can't make a prediction about the future, but I can say that that if cryonics patients are revived, chances are it will be in a future with some sort of recognizable ethics.
+It's a possibility. On the other hand, I tend to think that unless we have something very similar, at least recognizable to the sort of ethics we have these days, probably we won't be reviving cryonics patients. I mean, a society that doesn't value human life and doesn't value individuals to some degree isn't going to bother with us. We'll you know frozen people will just be meat to them, and they probably wouldn't even bother to maintain them. So I can't make a prediction about the future, but I can say that if cryonics patients are revived, chances are it will be in a future with some sort of recognizable ethics.
 
 [00:37:27] Art Bell:  
 Mm-hmm. Certainly, though, if you look at the last few decades, our ethics have changed greatly. I mean, in many areas of social behavior and function, our ethics really and our morality has shifted. There's no question about it. Maybe it cyclically sort of shifts back and forth and always maintains a rough center. I have no way of knowing about that sort of thing. Now,
@@ -1074,7 +1074,7 @@ My guest is Brian Shock. He's from the Alcor Life Extension Foundation. Really, 
 Back now to Brian Shock. Brian, a lot of people want to talk to you here and have questions. I've got a matter of fact, I've got a fact from a pastor here of all things, a pastor who says, "Art, great show tonight." I find the subject of great interest. It really makes one wonder at what stage death really occurs, and at what stage, if any, the spirit leaves the body of someone who has been frozen? Back in the early 1970s, there was a series named Night Gallery. They had one episode in which the spirit of someone who had been frozen wanted no longer to be frozen because it prevented him from passing over, and what he was now experiencing was more of a hell than anything else. Really makes one think. Then there was a study back in the early 1900s. Brian, I have talked about it on the air from time to time. A doctor did it, and what he did was at the exact moment of death, he measured the weight of the body, and he did this as an actual clinical study, and he discovered there was actually three quarters of an ounce of weight loss at the instant of death. Now this was a clinical study, not just of somebody messing around, and they did it again and again. They were unable to document any of it in animals, only in human beings. Three quarters of an ounce gone at the instant of death.
 
 [01:50:57] Brian Shock:  
-Well, that's I've heard about that, and I've always thought it was interesting because my understanding was that that a soul, whatever it might be, was a non-physical thing, a non-physical entity.
+Well, that's I've heard about that, and I've always thought it was interesting because my understanding was that a soul, whatever it might be, was a non-physical thing, a non-physical entity.
 
 [01:51:09] Art Bell:  
 What I always thought.
@@ -1733,7 +1733,7 @@ If we had all the answers, there would be no Alcor, or there would be lots of Al
 And now back to Brian Shock. A scenario for you, Brian, by fax: "Say, in the somewhat distant future, we learn through successful animal cryogenic experiments that the concept of cryogenics is indeed practical, but it can only work if the body is prepared in a very specific way—a way not currently used by your organization. Thus, all of your clients are beyond revival. Who gets the money in the trust fund, and would the descendants of that client sue?"
 
 [02:28:45] Brian Shock:  
-Well, I doubt if the descendants would sue. It's a-it's difficult to answer this kind of question. First of all, I-it seems unlikely that anyone could prove beyond the shadow of a doubt that that all of these people we have now could not be revived in any form.
+Well, I doubt if the descendants would sue. It's a-it's difficult to answer this kind of question. First of all, I-it seems unlikely that anyone could prove beyond the shadow of a doubt that all of these people we have now could not be revived in any form.
 
 [02:29:04] Art Bell:  
 True.
@@ -1898,7 +1898,7 @@ Yes.
 Yeah, I have a couple questions for your guest.
 
 [02:36:08] Art Bell:  
-Okay, where where are you?
+Okay, where are you?
 
 [02:36:08] Caller 19 (Robert):  
 I'm… This is Robert calling from Tennessee.
@@ -1973,7 +1973,7 @@ right? But you know, if science develops a way to bring back the dead, I doubt i
 Well, if that's what you get, is a Frankenstein kind of creature. But if, on the other hand, you get somebody revived and they are as they were, then there has been a personal service provided, and that's what this organization does.
 
 [02:41:25] Caller 20 (Chris):  
-Yeah, but the point isn't really them coming back as they were, but where the world and society is going to be when when they are brought back, if and when they are brought back. That's what I'm saying.
+Yeah, but the point isn't really them coming back as they were, but where the world and society is going to be when they are brought back, if and when they are brought back. That's what I'm saying.
 
 [02:41:38] Art Bell:  
 Sure, you're asking a larger question, and I'm not sure that any of us have the answer for that. He said there would be.

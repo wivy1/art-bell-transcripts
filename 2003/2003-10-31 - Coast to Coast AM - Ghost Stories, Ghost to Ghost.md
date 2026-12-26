@@ -79,7 +79,7 @@ Well, we walked, you know, a few more steps, and I would kind of, you know, do t
 Yep.
 
 [00:07:23] Caller 1 (Virginia):  
-But we got you know a few more feet closer, and then a few more feet closer, and I was gradually, you know, looking back over there to see if he had moved or anything, and he hadn't. And you know, I was beginning to know that that it wasn't a man just laying in the surf. I couldn't be that lucky. And the last time I shined the flashlight over there, I saw a wave come over his head, and he made no response, and his arms kind of floated funny, and I knew that he was dead. Well, I told my son that we needed to go, and I had been, you know, plodding along so slow, you know that that it scared him, you know that you know how about we
+But we got you know a few more feet closer, and then a few more feet closer, and I was gradually, you know, looking back over there to see if he had moved or anything, and he hadn't. And you know, I was beginning to know that it wasn't a man just laying in the surf. I couldn't be that lucky. And the last time I shined the flashlight over there, I saw a wave come over his head, and he made no response, and his arms kind of floated funny, and I knew that he was dead. Well, I told my son that we needed to go, and I had been, you know, plodding along so slow, you know that that it scared him, you know that you know how about we
 
 [00:08:13] Art Bell:  
 Need to go call 911.
@@ -1552,7 +1552,7 @@ All right.
 Thanks for the warning.
 
 [01:32:15] Caller 15 (Darrell):  
-All right. So, my dad, he was kind of obsessed with death, and he passed away January 31st of 1981. And about two months after that, I had a dream about him. And in the dream, you know, it was very vivid. I told him that he had died, and he didn't know, and all this and whatever. And he told me that that he could come back anytime I really needed him. So that was the dream and whatever. And so then, like 10 years later, some things were going on, and I was feeling very depressed about silly stuff and whatever. And I just had this feeling like somebody was tapping me on the shoulder. I just had this constant feeling like somebody was trying to tell me something, tapping me on the shoulder, whatever.
+All right. So, my dad, he was kind of obsessed with death, and he passed away January 31st of 1981. And about two months after that, I had a dream about him. And in the dream, you know, it was very vivid. I told him that he had died, and he didn't know, and all this and whatever. And he told me that he could come back anytime I really needed him. So that was the dream and whatever. And so then, like 10 years later, some things were going on, and I was feeling very depressed about silly stuff and whatever. And I just had this feeling like somebody was tapping me on the shoulder. I just had this constant feeling like somebody was trying to tell me something, tapping me on the shoulder, whatever.
 
 [01:33:01] Art Bell:  
 Right.

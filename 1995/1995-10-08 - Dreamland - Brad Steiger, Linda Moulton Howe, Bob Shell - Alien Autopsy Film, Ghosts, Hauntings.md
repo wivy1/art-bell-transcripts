@@ -315,7 +315,7 @@ Well, let's move to that. 11 years old, near death. How did that happen?
 That happened in a very severe farm accident, in which I mean the word was already out to prepare the funeral type of thing. That my father and my uncle decided they had nothing to lose. They were going to try to go all the way to Des Moines, where they heard there might be someone who could put - patch me together again.
 
 [00:25:51] Art Bell:  
-What what happened to you? Can you tell us?
+What happened to you? Can you tell us?
 
 [00:25:53] Brad Steiger:  
 It's extremely gory. I went through a piece of machinery that completely could have decapitated me, really scalped me, and crushed my skull.

@@ -1849,7 +1849,7 @@ Yes, absolutely correct. There's certain places where reversals will nearly alwa
 Yes.
 
 [02:18:05] David John Oates:  
-Mispronunciations of words, pauses in speech, rapid tonal shifts-those general type of things. Generally, the inconsistencies of speech, and I maintain that that these inconsistencies of speech are there for the sole purpose of creating and communicating speech reversals.
+Mispronunciations of words, pauses in speech, rapid tonal shifts-those general type of things. Generally, the inconsistencies of speech, and I maintain that these inconsistencies of speech are there for the sole purpose of creating and communicating speech reversals.
 
 [02:18:24] Art Bell:  
 All right, you need to move your wire a little bit again.

@@ -1320,7 +1320,7 @@ Yeah, where does it come from?
 In 1933, they passed the 20th Amendment, and it was called the lame-duck amendment. And what it did was get rid of, or made it so that the president was no longer in office after the 20th of January.
 
 [01:24:18] Art Bell:  
-Oh, I see. But what I mean is, where where does the expression actually derive from? Why lame duck?
+Oh, I see. But what I mean is, where does the expression actually derive from? Why lame duck?
 
 [01:24:28] Caller 22 (Scott):  
 Why lame duck?
@@ -3058,7 +3058,7 @@ That's a good idea.
 I'm all for that. That was pretty much pretty much the only point I wanted to make.
 
 [02:51:00] Art Bell:  
-Okay, when when you get hold of them, let us know what they say.
+Okay, when you get hold of them, let us know what they say.
 
 [02:51:04] Caller 50 (Larry):  
 Call you back about it.

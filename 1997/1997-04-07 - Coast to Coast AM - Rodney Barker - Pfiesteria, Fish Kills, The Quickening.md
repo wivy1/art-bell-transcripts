@@ -119,7 +119,7 @@ Was killing them?
 Well, that was what I didn't know until I went over to a meeting instead of going fishing, and it was a meeting of state officials, and there were angry fishermen and crabbers, and there were some scientists there, and that's where I first learned about what has been called the cell from hell.
 
 [00:13:31] Art Bell:  
-The cell from hell, of the cell from hell. Good name when when you hear folks what this thing is, Linda. When when I listened to the interview yesterday, Linda said this cell is part animal, part plant. Is that true?
+The cell from hell, of the cell from hell. Good name when you hear folks what this thing is, Linda. When I listened to the interview yesterday, Linda said this cell is part animal, part plant. Is that true?
 
 [00:13:49] Rodney Barker:  
 Well, actually, not exactly. It comes from the family called a dinoflagellate, and a dinoflagellate can be part plant, part animal. And in its animal form, it is responsible for things like the red tides we've heard about. As far as the animal form, there's been nothing before known like the creature that causes the kills in the North Carolina estuaries. Again, which is not a plant; it is an animal.
@@ -656,7 +656,7 @@ Pardon me.
 Linked in some way to estrogen as the story, yeah.
 
 [01:01:15] Caller 2:  
-So it's all over, basically. My question for Rodney is: What, in particular, as far as the areas where these organisms are located, is this industrialized areas, agricultural areas? What what type of runoff is this attributed to?
+So it's all over, basically. My question for Rodney is: What, in particular, as far as the areas where these organisms are located, is this industrialized areas, agricultural areas? What type of runoff is this attributed to?
 
 [01:01:34] Rodney Barker:  
 Yeah, yeah. Well, what they're finding is is that it's a system that has been really inundated with variety of runoffs, agriculture, industrial, sewage treatment plants, and even non what they call non point sources that would be acid deposition, runoffs from sewers, golf courses. But really, what has tipped the balance is the swine industry, and the that was courted by North Carolina that saw the writing on the wall with tobacco, and the way they treat hog influent is very primitive. They use hog lagoons there, and so it leaches into the water table and the nitrogen and phosphorus, the nutrients that are in that hog waste, have really thrown the ecological balance over the brink. So, yeah, that's what makes it so difficult because every time you point your finger at one sort of source of the problem, you got four fingers going in other directions. So all of it is contributing to it, and that's why they're having so much trouble getting people to clean up because it is economically costly, and no one person can be pointed to as you're the source of the blame. They're all contributing to it.
@@ -872,7 +872,7 @@ Certainly will. Let me just say before I do, Art, that it's really amazing when 
 All right. Now, suppose I lived in the state of Maine on the coast, and I'm going to take it. I'm going to just give you a reaction. I'm going to say, "Look, fine, that's North Carolina's problem. That's not my problem. I don't care."
 
 [01:21:33] Rodney Barker:  
-Well, I would say to them that that this organism has been found up and down the eastern seaboard. I would say to them that they should not be complacent just because they have not been impacted by this particular organism because I think what this organism indicates is that our coastal waters are being changed by environmental and pollution pressures. And if it's not this organism, it very well easily could be another organism. And all the scientists are predicting that this is the direction we're moving in. There's a global increase in these kind of pathogens, and they're going to be happening in Maine's waters sooner or later. And they've even had there was a big incident up in Canada dealing with toxicity.
+Well, I would say to them that this organism has been found up and down the eastern seaboard. I would say to them that they should not be complacent just because they have not been impacted by this particular organism because I think what this organism indicates is that our coastal waters are being changed by environmental and pollution pressures. And if it's not this organism, it very well easily could be another organism. And all the scientists are predicting that this is the direction we're moving in. There's a global increase in these kind of pathogens, and they're going to be happening in Maine's waters sooner or later. And they've even had there was a big incident up in Canada dealing with toxicity.
 
 [01:22:15] Art Bell:  
 I just picked on Maine as a yeah, I know, but I

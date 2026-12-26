@@ -1592,7 +1592,7 @@ In fact, you know, there is a number of lawsuits that are looking straight to Sa
 Well, and if you go back over the history of the last 40 years, the the communist alliance, the Russians, the Red Chinese, they have been the allies of these Arab states that have been sponsoring terrorism. And to think that that's all changed.
 
 [01:40:03] Art Bell:  
-And who who do you think we go to war with? Have you given that any thought?
+And who do you think we go to war with? Have you given that any thought?
 
 [01:40:07] Benjamin Baruch:  
 Ultimately,

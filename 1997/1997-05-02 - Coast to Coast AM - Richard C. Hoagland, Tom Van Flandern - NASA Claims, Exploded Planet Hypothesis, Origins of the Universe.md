@@ -91,7 +91,7 @@ All right. Last night, I'm sure you both had an opportunity to listen. We had tw
 Okay. Well, it seems as though NASA has had a long history of having difficulty dealing with new paradigms. I'm thinking, especially when it was first brought to NASA's attention that there were some unusual landforms that they'd photographed on Mars back in the late '70s, and when DiPietro and Molenaar first brought the so-called face on Mars to the attention of the American Astronomical Society, NASA's first reaction was denial, instead of interest. This is something that is a potential discovery. There is potential there for something to be artificial, to be built by intelligent beings. The evidence was very sketchy, very preliminary, but enough to be interested in following up on. But their gut reaction was to say it was a trick of light and shadow, and not to research it. It was left to private astronomers and other specialists in other fields to do the researching on it. And that pattern of denial seems to right down to the present. Any number of incidents can be cited. know that Don Savage and Ray Villard are doing their best. They are justifiably proud of what NASA is accomplishing with the massive new instrumentation that we have, bringing in data all the time. And none of the individual thousands of men and women who work for NASA necessarily agree with everything NASA as an agency says is its policy or its its consensus view. Nonetheless, it is strange how the official pronouncements of NASA always seem to be denial, even where there's a lot of good evidence, that one ought to be looking close, more closely at many of these issues, and I think we'll touch on several of them tonight.
 
 [00:07:39] Art Bell:  
-All right, I have one question for you. Give us all a little one. Why it's important that we understand the makeup, for example, of comets. What what will comets tell us about our own origins?
+All right, I have one question for you. Give us all a little one. Why it's important that we understand the makeup, for example, of comets. What will comets tell us about our own origins?
 
 [00:07:55] Tom Van Flandern:  
 Well, comets. It's a question of what are they and where did they come from. Initially, astronomers had no idea and began to formulate a number of theories. The one that Fred Whipple formulated in 1950 come down to us today as the dirty snowball model is one idea of what comets are.
@@ -883,7 +883,7 @@ And what he you know he made it sound like the Europa stuff came in out of someb
 To go. They didn't tell us what it was, or even that JPL proposed. Now, if you know what it is, tell us. What did JPL propose to do?
 
 [01:20:07] Richard C. Hoagland:  
-The same mission they're going to send to the moons of Mars. The idea was this proposal. I forget the name of the scientist, but he's one of the in crowd, you know. Remember, we've been doing this now for thirty some years, right? As a culture, there has developed a whole subculture. And Tom, please break in at any moment. The aerospace community, where everybody scratches everybody's back. You talk about the old boy network. I mean, this is really the old boy network. And there's only a small group of people who who know how to do this, and they all talk to each other, and they all work on each other's projects. And so when NASA puts out these requests, it isn't Joe Blow down the street proposing to go off to look at life on Europa. It's members of the club.
+The same mission they're going to send to the moons of Mars. The idea was this proposal. I forget the name of the scientist, but he's one of the in crowd, you know. Remember, we've been doing this now for thirty some years, right? As a culture, there has developed a whole subculture. And Tom, please break in at any moment. The aerospace community, where everybody scratches everybody's back. You talk about the old boy network. I mean, this is really the old boy network. And there's only a small group of people who know how to do this, and they all talk to each other, and they all work on each other's projects. And so when NASA puts out these requests, it isn't Joe Blow down the street proposing to go off to look at life on Europa. It's members of the club.
 
 [01:20:52] Art Bell:  
 I understand.
@@ -1553,7 +1553,7 @@ Yes.
 And another reason for a getting new pictures of Cydonia, and b getting better data on comets like Hale-Bopp.
 
 [02:07:45] Art Bell:  
-Well, what what is more interesting on Mars than Cydonia from a scientific point of view right now? Anything? Not
+Well, what is more interesting on Mars than Cydonia from a scientific point of view right now? Anything? Not
 
 [02:07:53] Tom Van Flandern:  
 To I think the two of us.

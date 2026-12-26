@@ -1484,7 +1484,7 @@ All right, thank you.
 Part one is we don't know that the entire world governments are covering it up. It may be just our government who is in possession of the information. But it's a good question. You know, is there some kind of conspiracy among the governments to keep this hushed up? Clearly,
 
 [01:48:32] Art Bell:  
-Well, I think Kevin, his question is more general, not just with respect to Roswell, but the whole UFO phenomenon. If it were real, how how could all of these governments worldwide be covering it up?
+Well, I think Kevin, his question is more general, not just with respect to Roswell, but the whole UFO phenomenon. If it were real, how could all of these governments worldwide be covering it up?
 
 [01:48:43] Kevin Randle:  
 And then the answer is the Belgians, of course, were just out with the sightings there in the early early part of this decade, talking about it. They may not be in possession of all the data our government is in possession of, and a lot of the governments, the French government, takes a much more serious look at the UFO phenomenon.

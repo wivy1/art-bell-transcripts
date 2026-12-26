@@ -92,7 +92,7 @@ Absolutely.
 So, in other words, that that could either it's going to be part of it.
 
 [00:03:49] Kevin Randle:  
-Yes. What what I think my point of view has been, and I think is what we need to do in the UFO phenomena is elevate us from the amateur, if you will, as science in other realms have done. Move move ourselves up to the next level where we're looking at it with a more logical mind, looking at it more seriously than we have in the past. It's great to have the people out there chasing the lights in the sky, but after you've found a hundred thousand cases or two hundred thousand cases, there's not much more that we can add to our knowledge. And I think we need to attempt to move ufology from that realm to the next level, where we're doing conscious research and performing experimentation, if you will, looking for the hard physical evidence that the phenomenon actually exists. I mean, you know it exists. I know it exists. We've got to convince the journalistic community and the scientific community that this is something that deserves a good scientific look. And I don't think there's been a good scientific investigation of the UFO phenomenon since it began.
+Yes. What I think my point of view has been, and I think is what we need to do in the UFO phenomena is elevate us from the amateur, if you will, as science in other realms have done. Move move ourselves up to the next level where we're looking at it with a more logical mind, looking at it more seriously than we have in the past. It's great to have the people out there chasing the lights in the sky, but after you've found a hundred thousand cases or two hundred thousand cases, there's not much more that we can add to our knowledge. And I think we need to attempt to move ufology from that realm to the next level, where we're doing conscious research and performing experimentation, if you will, looking for the hard physical evidence that the phenomenon actually exists. I mean, you know it exists. I know it exists. We've got to convince the journalistic community and the scientific community that this is something that deserves a good scientific look. And I don't think there's been a good scientific investigation of the UFO phenomenon since it began.
 
 [00:05:00] Art Bell:  
 Well, later we will talk of Dr. Steven Greer and his efforts and what you think of that and so forth. Let me turn for a second to René. René, you've got a segment coming up on the top ten UFO incidents, I guess, of all time.
@@ -179,7 +179,7 @@ Ooh, okay. René, when you began to do this, you know, move toward this segment 
 How did I select the top ten?
 
 [00:13:15] Art Bell:  
-Yeah, what what was the criteria for selecting?
+Yeah, what was the criteria for selecting?
 
 [00:13:18] René Barnett:  
 Well, certainly, as you mentioned, there were certain ones that immediately came to mind, and then that's when I made the call to Kevin Randle.
@@ -1555,7 +1555,7 @@ East of the Rockies, you're on the air with Kevin Randle. Hi.
 Good morning, gentlemen.
 
 [02:08:33] Art Bell:  
-Good morning. Where where are you, sir?
+Good morning. Where are you, sir?
 
 [02:08:37] Caller 16:  
 I'm in Chicago.
@@ -1671,7 +1671,7 @@ Believe me,
 Old green men run around here all the time.
 
 [02:17:17] Art Bell:  
-I hear you. I, I live in Pahrump, adjacent to or not far from Area 51, and we get the same questions all the time. And there are some good answers to it, by the way. All right, listen, Kevin. We're at the bottom of the hour. Hang tight. We'll be right back to you. My guest is Kevin Randle. The subject: ufology. I'm Art Bell, and this, of course, is CBC.
+I hear you. I live in Pahrump, adjacent to or not far from Area 51, and we get the same questions all the time. And there are some good answers to it, by the way. All right, listen, Kevin. We're at the bottom of the hour. Hang tight. We'll be right back to you. My guest is Kevin Randle. The subject: ufology. I'm Art Bell, and this, of course, is CBC.
 
 [02:18:07] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.

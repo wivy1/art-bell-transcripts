@@ -26,7 +26,7 @@ Oh, you're a ham, are you?
 Yes, I am.
 
 [00:07:26] Art Bell:  
-Oh, what what is your call?
+Oh, what is your call?
 
 [00:07:27] David John Oates:  
 VK5ADO.

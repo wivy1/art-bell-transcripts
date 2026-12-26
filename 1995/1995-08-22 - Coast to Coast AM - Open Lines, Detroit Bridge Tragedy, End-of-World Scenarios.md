@@ -3127,7 +3127,7 @@ Well, you know, I I don't I don't think that we really need it. I mean, it's kin
 Isn't the Space Needle sort of sacred in a way for Seattle?
 
 [03:11:46] Caller 43:  
-I think it is. You look at products that come from Washington State that go all over the world, and you see pictures of the Space Needle and everything, and you just. I don't know. It kind of makes me sick to think that that we are so commercialized in today's world that we need to see things like that.
+I think it is. You look at products that come from Washington State that go all over the world, and you see pictures of the Space Needle and everything, and you just. I don't know. It kind of makes me sick to think that we are so commercialized in today's world that we need to see things like that.
 
 [03:12:01] Art Bell:  
 I can only see it topped off with a rotating giant statue of Vanna White.

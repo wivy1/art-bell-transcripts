@@ -475,7 +475,7 @@ Oh yeah,
 You know, done away with people for being witches and warlocks and so on who exercised these visions and these ways of knowing.
 
 [00:55:30] Art Bell:  
-What what percentage of people today do you think of your patients, let's say, who had a dream like that, ladies, would pursue it to the degree that she would come to an internist like yourself and then a radiologist and demand that that be done? How many people would pursue it that far from a dream?
+What percentage of people today do you think of your patients, let's say, who had a dream like that, ladies, would pursue it to the degree that she would come to an internist like yourself and then a radiologist and demand that that be done? How many people would pursue it that far from a dream?
 
 [00:55:49] Larry Dossey:  
 Not many.

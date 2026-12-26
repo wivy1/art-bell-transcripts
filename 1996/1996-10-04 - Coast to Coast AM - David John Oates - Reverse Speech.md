@@ -1880,7 +1880,7 @@ Well then, she should produce that letter. Have you seen the letter? Yes, I have
 Do you see it? Yes.
 
 [01:35:53] David John Oates:  
-And you can see what happens there. Yes, quite clearly. Yeah, she responds to the letter, and I'm sure you've had many occasions happen to you where you've been about to say something or you're thinking something, and before you have a chance to say it, the response comes. The response comes, and they are receiving and responding to the speech reversals. Just an incredible phenomenon, you know. I'm, you know, I'm constantly amazed that that the world hasn't beaten the path to my door yet.
+And you can see what happens there. Yes, quite clearly. Yeah, she responds to the letter, and I'm sure you've had many occasions happen to you where you've been about to say something or you're thinking something, and before you have a chance to say it, the response comes. The response comes, and they are receiving and responding to the speech reversals. Just an incredible phenomenon, you know. I'm, you know, I'm constantly amazed that the world hasn't beaten the path to my door yet.
 
 [01:36:25] Art Bell:  
 Well, it is now going to.

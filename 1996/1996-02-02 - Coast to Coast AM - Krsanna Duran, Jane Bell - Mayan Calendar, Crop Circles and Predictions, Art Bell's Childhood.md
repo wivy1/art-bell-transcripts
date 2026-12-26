@@ -4432,7 +4432,7 @@ And your mom.
 Hi.
 
 [03:21:23] Caller 60:  
-I'm wondering how how do you feel about the flat tax?
+I'm wondering how do you feel about the flat tax?
 
 [03:21:31] Art Bell:  
 Oh, that's a good question. All right, there's a political question for you. Okay, we'll just leave it at that. What do you think about the flat tax?

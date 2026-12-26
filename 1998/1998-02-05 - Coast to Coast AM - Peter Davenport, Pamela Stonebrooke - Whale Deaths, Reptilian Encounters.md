@@ -1073,7 +1073,7 @@ I don't know that I necessarily scared him. I think that the job had been done, 
 Oh, that's really weird. That's like staring down a bear in the forest.
 
 [01:27:06] Pamela Stonebrooke:  
-Yeah, I've met many beasts face to face, and I think that that I'm a more powerful person for it. And if the meaning, if the reason that we're here on this planet is to overcome fear, because it is such a synthetic thing, it's man-made. It's not our natural state to be in fear.
+Yeah, I've met many beasts face to face, and I think that I'm a more powerful person for it. And if the meaning, if the reason that we're here on this planet is to overcome fear, because it is such a synthetic thing, it's man-made. It's not our natural state to be in fear.
 
 [01:27:29] Art Bell:  
 You've got to understand, though, Pamela, that it's doubly hard. I really mean this. It's doubly hard for the average man to understand that any Earth woman would prefer or even allow a totally different creature.

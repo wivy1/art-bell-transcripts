@@ -2189,7 +2189,7 @@ It's an established-
 Sure.
 
 [02:38:37] Whitley Strieber:  
-A very well-witnessed and established story. This happened to this guy, and how you compare the two? Gosh, that's a good question. It's almost as if there are more than one type of being here, and different ones do different things. Because there's in a way Travis's experience is a much grander experience. Mine was very, kind of down and dirty by comparison, I guess. And you'd almost think that that it was somebody else, and yet at the same time, the description of the beings is not all that dissimilar.
+A very well-witnessed and established story. This happened to this guy, and how you compare the two? Gosh, that's a good question. It's almost as if there are more than one type of being here, and different ones do different things. Because there's in a way Travis's experience is a much grander experience. Mine was very, kind of down and dirty by comparison, I guess. And you'd almost think that it was somebody else, and yet at the same time, the description of the beings is not all that dissimilar.
 
 [02:39:21] Art Bell:  
 No, no.

@@ -1004,7 +1004,7 @@ Yes.
 And there are a couple of things that have happened today. First of all, do the wild thing. It's 702-727-1295. For years, has never been able to get through, so I was meant.
 
 [02:29:05] Art Bell:  
-Well, I'm terribly sorry that that you didn't get through until now, but we've got you. So anyway, go ahead.
+Well, I'm terribly sorry that you didn't get through until now, but we've got you. So anyway, go ahead.
 
 [02:29:12] Caller 3 (Bonnie):  
 Okay, first of all, Robert, I wanted to tell you something that happened today here in Spokane. We had a double rainbow, and I have never seen that. I called an elderly lady that I know that's 83. She said she had never seen a double rainbow. Just four days ago, we had a hive of bees, a black cloud come over our place. The bees went into an old house which is 100 years old. I live on a 160-acre farm north of Spokane, and this hive of bees came and it went into the house. Now several of things have happened on this farm. My granddaughters are six generations. We have seen the circles in the crops. My fish have been going crazy, bouncing off the side of their tank. Our alfalfa has been dry. The temperature here is 15 degrees lower than normal.

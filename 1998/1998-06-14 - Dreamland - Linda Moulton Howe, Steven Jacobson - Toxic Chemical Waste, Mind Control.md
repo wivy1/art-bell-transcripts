@@ -507,7 +507,7 @@ Pardon?
 Why should we not imagine it was coincidence?
 
 [00:50:13] Steven Jacobson:  
-Well, I question it. It could be, but then again, it may not have been because shortly thereafter, while all this was being given a lot of coverage in the press, and we thought that that we might be going to war again with Iraq.
+Well, I question it. It could be, but then again, it may not have been because shortly thereafter, while all this was being given a lot of coverage in the press, and we thought that we might be going to war again with Iraq.
 
 [00:50:36] Art Bell:  
 That's right.

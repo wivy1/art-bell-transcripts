@@ -323,7 +323,7 @@ I'll I'll put the I'll put the work up. I'll have Joni Dourif put the work up on
 When you announce something like this, the fact that you have identified a hoax, and we're going to get to another one here in a moment, do you identify people?
 
 [00:37:51] Ed Dames:  
-I think so. Yes, we do. I think that people should be responsible and accountable. In the case of Mr. Santilli, who who was associated with the hoax, I more power to him. He's a good salesman. He has a that's a nice trick. He pulled the wool over a lot of people's eyes, and I think it teaches people to be more careful. So I really don't hold a grudge against Mr. Santilli. He was really a P.T. Barnum. He gives the people what they want.
+I think so. Yes, we do. I think that people should be responsible and accountable. In the case of Mr. Santilli, who was associated with the hoax, I more power to him. He's a good salesman. He has a that's a nice trick. He pulled the wool over a lot of people's eyes, and I think it teaches people to be more careful. So I really don't hold a grudge against Mr. Santilli. He was really a P.T. Barnum. He gives the people what they want.
 
 [00:38:22] Art Bell:  
 Huh. Can you?
@@ -604,7 +604,7 @@ The lesser developed countries will starve first, yes. But but I think this sets
 Okay.
 
 [01:04:55] Ed Dames:  
-So these things are happening down here now, and there's actually a coup de grâce coming. There's a special delivery package associated with that comet. And to backtrack a little, when when we are in training or when I give calibration targets to my professionals, sometimes I send them just a target to work, just to make sure they're still online and their skills are up. Well, when we use comets as training targets, I generally expect a sketchback of an icy, hot, rocky thing way out in space, a natural object.
+So these things are happening down here now, and there's actually a coup de grâce coming. There's a special delivery package associated with that comet. And to backtrack a little, when we are in training or when I give calibration targets to my professionals, sometimes I send them just a target to work, just to make sure they're still online and their skills are up. Well, when we use comets as training targets, I generally expect a sketchback of an icy, hot, rocky thing way out in space, a natural object.
 
 [01:05:32] Art Bell:  
 Sure.
@@ -973,7 +973,7 @@ Better find it wrong. I trained them. I trained his professionals, and I trained
 Imagination.
 
 [01:36:53] Ed Dames:  
-Imagination is just one part of it. Imagination, your preconceived notions start to come in, and you'll say that if something is long and appears to be cylindrical and metallic, well then it must be alien, and if it's alien, it must be a spaceship. That's what I mean about analysis. Whereas imagination, if it comes as as people who who purchase Psi Tech's tapes will know in the introductory tape, which I think is being sold for $49.95, and I think it's free if you buy the home study package. That tape shows you that if you have a clear picture in your mind. Because not all the information is visual. A clear, static, non-moving picture in your mind that you can return to time and again. That is always imagination, every single time.
+Imagination is just one part of it. Imagination, your preconceived notions start to come in, and you'll say that if something is long and appears to be cylindrical and metallic, well then it must be alien, and if it's alien, it must be a spaceship. That's what I mean about analysis. Whereas imagination, if it comes as as people who purchase Psi Tech's tapes will know in the introductory tape, which I think is being sold for $49.95, and I think it's free if you buy the home study package. That tape shows you that if you have a clear picture in your mind. Because not all the information is visual. A clear, static, non-moving picture in your mind that you can return to time and again. That is always imagination, every single time.
 
 [01:37:42] Art Bell:  
 Really.
@@ -1027,7 +1027,7 @@ Do you want me to answer that? Mm-hmm. This deals with what in-house we call the
 That's the spiritual event.
 
 [01:44:14] Ed Dames:  
-That's what it would appear to be. That something happens on Earth in the past that affects the entire Earth in the future all at once, and that when when you look around, everything is different. You appear to be somewhere else, and in fact, you're in a you've left on to a different event trajectory, a different time, parallel time, if you will. That's the best that we can do at this juncture. We're having a very difficult time with this. We'll continue to explore it, but we're being quickly overcome by other events, as I mentioned.
+That's what it would appear to be. That something happens on Earth in the past that affects the entire Earth in the future all at once, and that when you look around, everything is different. You appear to be somewhere else, and in fact, you're in a you've left on to a different event trajectory, a different time, parallel time, if you will. That's the best that we can do at this juncture. We're having a very difficult time with this. We'll continue to explore it, but we're being quickly overcome by other events, as I mentioned.
 
 [01:44:48] Art Bell:  
 All right, dear Art, and President Clinton just recently signed a bill to spend millions of dollars to clean up and thoroughly reorganize our food inspections, processing, and so forth. Might this have anything to do with what you're talking about tonight? Could the government secretly be remote viewing and know the food problems are on the way?
@@ -1315,7 +1315,7 @@ It would appear to be.
 So, so there really must be that must be the soul. What they call in that article the soul substance.
 
 [02:01:18] Ed Dames:  
-I can't confirm the the study article. I can just tell you that when when you die, based upon what we know, it's your soul is escorted away, and the little blue flicker that you see, impure and dark in the room, when somebody dies, is is the escort service, so to speak, or it's what we see, and our- we're bandwidth-limited in terms of our vision. It's the part that we see that extends into our our vision band.
+I can't confirm the the study article. I can just tell you that when you die, based upon what we know, it's your soul is escorted away, and the little blue flicker that you see, impure and dark in the room, when somebody dies, is is the escort service, so to speak, or it's what we see, and our- we're bandwidth-limited in terms of our vision. It's the part that we see that extends into our our vision band.
 
 [02:01:44] Art Bell:  
 An angel, another word. Yes, that's word we're using. An entity that is not nor has
@@ -1483,7 +1483,7 @@ Yes, sir.
 I wanted to ask both of you if you're aware that Mr. Shramek happened to be on a worldwide Christian broadcast about two weeks prior to your Courtney Brown show, and that I don't know to call it a hoax or whatever, or his involvement with it, but that may you know help you if you intend to remote view the source of the whatever you want to call it.
 
 [02:12:31] Ed Dames:  
-Sir, when when we actually look a target a specific event or a thing, we go in with no preconceived notions to speak of. Now, as individuals, we may have ideas about what something is. For instance, I truly thought that TWA Flight 800 was blown up by a bomb until I remote viewed it and saw that a part broke. So we can have predispositions consciously, but in the act of remote viewing, all that goes out. We shunt all our predispositions away. So even if we felt suspicious about someone or something, we adjudicate that in the process. The protocols shunt all our biases away, so it doesn't help us to have names or photos or things like that.
+Sir, when we actually look a target a specific event or a thing, we go in with no preconceived notions to speak of. Now, as individuals, we may have ideas about what something is. For instance, I truly thought that TWA Flight 800 was blown up by a bomb until I remote viewed it and saw that a part broke. So we can have predispositions consciously, but in the act of remote viewing, all that goes out. We shunt all our predispositions away. So even if we felt suspicious about someone or something, we adjudicate that in the process. The protocols shunt all our biases away, so it doesn't help us to have names or photos or things like that.
 
 [02:13:20] Caller 6 (Clyde):  
 I see. Well, since Shramek was involved there, I thought perhaps that would help you. Well,

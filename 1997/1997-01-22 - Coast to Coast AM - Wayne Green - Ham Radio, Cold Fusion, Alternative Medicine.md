@@ -1133,7 +1133,7 @@ Wayne Green had a submarine rest camp on Majuro Atoll in 1944, where several of 
 Right.
 
 [01:18:17] Wayne Green:  
-So it made sense that that they could have done that. A fellow named Fred Goerner spent several years researching this and found out the same thing with the Navy fighting him every inch of the way and reported it in his book about Amelia Earhart. So that's my input. This fellow, I had no reason to disbelieve him. We've known him for years. The mechanic right did this installation of the camera and the engines and the fuel tank.
+So it made sense that they could have done that. A fellow named Fred Goerner spent several years researching this and found out the same thing with the Navy fighting him every inch of the way and reported it in his book about Amelia Earhart. So that's my input. This fellow, I had no reason to disbelieve him. We've known him for years. The mechanic right did this installation of the camera and the engines and the fuel tank.
 
 [01:18:55] Art Bell:  
 Why nothing from the Japanese since?

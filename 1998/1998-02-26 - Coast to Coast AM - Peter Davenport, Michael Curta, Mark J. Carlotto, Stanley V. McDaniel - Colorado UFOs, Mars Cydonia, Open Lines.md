@@ -3299,7 +3299,7 @@ Well, I hope there's some truth in it. What there is is freedom of speech-true, 
 Right.
 
 [03:21:58] Art Bell:  
-But what what you don't have here is an agenda.
+But what you don't have here is an agenda.
 
 [03:22:02] Caller 25:  
 I wanted to challenge you. Would you consider having an open line, one open line, to have people call in about angel encounters, good angel encounters only, and then.

@@ -77,7 +77,7 @@ Well, absolutely.
 How come? How come you don't get a letter from Rome saying you're out?
 
 [00:11:11] Jack Ashcraft:  
-Well, Rome doesn't recognize any sedevacantists. But the point is, is that because we understand that that the current hierarchy is not valid, they don't have any authority over us anyway, so even if they did issue a letter, it would be meaningless because, according to traditional canon law, we are quite valid, and in fact, at this point, are the only valid clergy that the Catholic faith will have.
+Well, Rome doesn't recognize any sedevacantists. But the point is, is that because we understand that the current hierarchy is not valid, they don't have any authority over us anyway, so even if they did issue a letter, it would be meaningless because, according to traditional canon law, we are quite valid, and in fact, at this point, are the only valid clergy that the Catholic faith will have.
 
 [00:11:44] Art Bell:  
 So much like, I don't know, civil service workers, you can't be fired.

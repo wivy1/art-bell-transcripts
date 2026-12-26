@@ -2414,7 +2414,7 @@ Exactly. That's why I was calling. Is there's no way that any part of that could
 Well, there's a lot of things done. lot of things done in God's name, huh?
 
 [01:53:00] Caller 36:  
-Well, I just I don't know the whole point behind. I mean, what what are they trying to tell people by doing by burning those churches up?
+Well, I just I don't know the whole point behind. I mean, what are they trying to tell people by doing by burning those churches up?
 
 [01:53:08] Art Bell:  
 I don't know. I think I can only imagine, in my mind, that the motive is to begin a race war. To to even though white churches have also burned per capita, if you think about it, there's only 14% blacks in America, and there's more black churches than white that are burned. So per capita, you'd have to burn about 300 white churches to burn the same number. And so obviously, it is racially motivated, and I think it's to begin a race war.
@@ -2471,7 +2471,7 @@ Yeah, but what are they going to do? They're going to really come onto your prop
 Well, I feel like you do at my age. You know, I just can take two meals a day and carpets and maybe consoling visits. Maybe I don't even need Okay, I won't keep you. But it is a lot of truth in it, and I think people California they're going to be next. They are experimenting with it. New Jersey, from what I understand, right now.
 
 [01:56:09] Art Bell:  
-Well, thanks, Bob. I can just imagine that, gee whiz, folks, out in the middle of nowhere. There you are, trucking along on the interstate, and you see a big flashing red light. It's the EPA crunch car van, and it's sort of the opposite of Ed McMahon. You know, they get out and take your car, and you get to take all your stuff out right there on the side of the road, and they take your car away and they put a big crusher, crunch it up. Yeah, right. You know, what do they want? A revolution on their hands? That's what they'll get. Anything older than 1990, he said, or 91 or whatever it was. Oh, come on. I really can't believe they're going to do that. They might try. They might think about it, but they can't do it. America's a country of people who motivate around by cars, and you take people's car. It's like the old days when when you would steal somebody's horse. They used to hang him for that, and I'm sure the American people would do the equivalent of that to any government that would take their car.
+Well, thanks, Bob. I can just imagine that, gee whiz, folks, out in the middle of nowhere. There you are, trucking along on the interstate, and you see a big flashing red light. It's the EPA crunch car van, and it's sort of the opposite of Ed McMahon. You know, they get out and take your car, and you get to take all your stuff out right there on the side of the road, and they take your car away and they put a big crusher, crunch it up. Yeah, right. You know, what do they want? A revolution on their hands? That's what they'll get. Anything older than 1990, he said, or 91 or whatever it was. Oh, come on. I really can't believe they're going to do that. They might try. They might think about it, but they can't do it. America's a country of people who motivate around by cars, and you take people's car. It's like the old days when you would steal somebody's horse. They used to hang him for that, and I'm sure the American people would do the equivalent of that to any government that would take their car.
 
 [01:57:27] Art Bell:  
 West of the Rockies, you're on the air.

@@ -448,7 +448,7 @@ But you know, I don't feel much like talking about Albert Pike over and above th
 All this does not somehow connect to antisemitism or racism, does it?
 
 [00:44:38] Jordan Maxwell:  
-I don't think so. No. Matter of fact, some of the most maligned people in the world have been Jews. I believe that Jews have been maligned because someone behind the scene seeks to cause- If they're going to do something, if a criminal society is going to do something, it would be better to have a scapegoat in case you get caught, and consequently, I believe Jews have been made a scapegoat by other societies who who are not Jewish at all.
+I don't think so. No. Matter of fact, some of the most maligned people in the world have been Jews. I believe that Jews have been maligned because someone behind the scene seeks to cause- If they're going to do something, if a criminal society is going to do something, it would be better to have a scapegoat in case you get caught, and consequently, I believe Jews have been made a scapegoat by other societies who are not Jewish at all.
 
 [00:45:08] Art Bell:  
 I wanted to get that clear. All right, let's see.

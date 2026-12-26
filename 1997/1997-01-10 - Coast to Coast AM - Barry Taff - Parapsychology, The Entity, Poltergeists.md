@@ -413,7 +413,7 @@ No, that would have cost a fortune. And you know, what's interesting, what I wan
 Do you think there ever will come a day, this is speculation, of course, when we will figure it out?
 
 [00:48:04] Barry Taff:  
-Perhaps. But I one of the reasons, and this is my own philosophy. One of the reasons I think we're not going to discover this in the immediate future, let's say in the next oh 75 or 100 years. Well, I'm being you know that's perhaps pessimistic projection. Is that the knowledge gained is so potentially destabilizing in terms of society, we would make it into weapons. What what does the military want with all this paranormal knowledge? They wanted to make weapons and countermeasures.
+Perhaps. But I one of the reasons, and this is my own philosophy. One of the reasons I think we're not going to discover this in the immediate future, let's say in the next oh 75 or 100 years. Well, I'm being you know that's perhaps pessimistic projection. Is that the knowledge gained is so potentially destabilizing in terms of society, we would make it into weapons. What does the military want with all this paranormal knowledge? They wanted to make weapons and countermeasures.
 
 [00:48:36] Art Bell:  
 Of course.

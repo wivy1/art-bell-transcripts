@@ -397,7 +397,7 @@ Yeah.
 It definitely feels different. Definitely. All
 
 [00:48:47] Art Bell:  
-Right. Is this God or this spirit? Do you know it to be, at one time, a human being, who who has passed on, or is this, in the sense of an angel, or is it in the sense of an extraterrestrial, or what category?
+Right. Is this God or this spirit? Do you know it to be, at one time, a human being, who has passed on, or is this, in the sense of an angel, or is it in the sense of an extraterrestrial, or what category?
 
 [00:49:07] Albert Taylor:  
 Well, I would say, yeah. See, that's and when we talk about angels, I wouldn't say it's an extraterrestrial, not not to my knowledge. But when we talk about angels, that's kind of a belief system thing. And yes, it could be classified as an angel. A lot of people, if you saw this entity when you came out of body or were in an altered state and saw it at the end of your bed, because they are very beautiful to the eyes, not beautiful in the sense of nice features, but just pleasant to look at and to be with and to experience. Yes, a lot of people would experience this as an angel.
@@ -1843,7 +1843,7 @@ And basically, what you know, other than the question, I was wondering about the
 Instead of, you know, I can do it at will if I like, you know. But I'm not really. I used to do it when I was younger. Didn't bother me. But it seems to kind of, I don't know. Sometimes it shakes me up a little bit.
 
 [02:31:13] Art Bell:  
-That's a pretty good question. What what about that?
+That's a pretty good question. What about that?
 
 [02:31:16] Albert Taylor:  
 Your guides will pull on you. They will pull you out.

@@ -1247,7 +1247,7 @@ Okay, with with the with the Princeton information, they actually graph the nois
 Yes.
 
 [01:17:11] Art Bell:  
-And then when things begin to go nonrandom, they they receive that input and it shows up as an actual little rise in a graph of the conscious collective consciousness doing something coming up way up off the noise floor and either knowing something is about to happen or we're not exactly they're not exactly sure what it is they're seeing but they're seeing these giant responses to events like 9/11 and a lot of others. This work has been going on for some time now, and I'm wondering if you see a similar, for example, on 9/11, did you see a similar spike that you would yell and scream? Was that far above your noise level?
+And then when things begin to go nonrandom, they receive that input and it shows up as an actual little rise in a graph of the conscious collective consciousness doing something coming up way up off the noise floor and either knowing something is about to happen or we're not exactly they're not exactly sure what it is they're seeing but they're seeing these giant responses to events like 9/11 and a lot of others. This work has been going on for some time now, and I'm wondering if you see a similar, for example, on 9/11, did you see a similar spike that you would yell and scream? Was that far above your noise level?
 
 [01:17:58] Clif High:  
 We did, but it was in June. It was months ahead of schedule.
@@ -1385,7 +1385,7 @@ Right.
 And so what the web bot said was the entity is, and I'll read this verbatim: the Wahhabi entity is seen as preparing an attack on a site with aspects of South, with specific references to a place where the wood in the earth grows upward. Nearby will be an energy plant filled with tremendous effort work. The target chosen for the entity has associations with a vertical wall ascent, which is near, which is a low land or low lying area, from which there rises power and influence or confluence. This latter may suggest a site where a power plant sits at the base of a cliff or naturally occurring wall.
 
 [01:28:51] George Ure:  
-Huh. Now it goes on from there, including interest. You know, some of the more interesting phrases. Further, there are references to an empty city nearby the target, and one of my website readers suggested that sure sounds like an electrical switchyard with rows of transformers, because that looks kind of like an empty city when when you think about it.
+Huh. Now it goes on from there, including interest. You know, some of the more interesting phrases. Further, there are references to an empty city nearby the target, and one of my website readers suggested that sure sounds like an electrical switchyard with rows of transformers, because that looks kind of like an empty city when you think about it.
 
 [01:29:13] Art Bell:  
 You know, in the manner that you just described what turned out to be the power outage, I would have expected a very similar output, if you will, from a remote viewer. I mean, in almost the same language, in fact. Not quite, but almost the same language.
@@ -1892,7 +1892,7 @@ There was a tremendous contraction. I think it's a reasonable concern to look at
 Well, licensing. But again, we've already seen a huge deterioration in the internet itself, in the sense that when we began the project in the heyday of 1999 with the internet bubble really expanding to its maximum point. Since then, I have found hundreds, literally hundreds of servers that have been taken offline as companies have gone out of business. And these servers hosted far more than just company information. Frequently, they acted as email servers, routers for news groups, etc.
 
 [01:58:51] Art Bell:  
-So, what what are you trying to tell me? I mean, surely the internet is not in decline.
+So, what are you trying to tell me? I mean, surely the internet is not in decline.
 
 [01:58:56] Clif High:  
 It certainly is.
@@ -2303,7 +2303,7 @@ Oh yeah, yeah, gold's been great.
 And and what I mean, how else have you done?
 
 [02:37:57] George Ure:  
-Well, specifically when when we had the entities pointing to the U.S. dollar becoming irrelevant and and in other words, the Federal Reserve note becoming more or less irrelevant at the end of 2003, I tried going short in a massive way with put options on various indexes, and and what we expected would happen, the fall of the dollar, began right on schedule.
+Well, specifically when we had the entities pointing to the U.S. dollar becoming irrelevant and and in other words, the Federal Reserve note becoming more or less irrelevant at the end of 2003, I tried going short in a massive way with put options on various indexes, and and what we expected would happen, the fall of the dollar, began right on schedule.
 
 [02:38:27] Art Bell:  
 But guess what?

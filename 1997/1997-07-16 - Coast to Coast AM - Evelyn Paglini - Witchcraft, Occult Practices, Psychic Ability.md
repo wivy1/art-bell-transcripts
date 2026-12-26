@@ -1658,7 +1658,7 @@ Hi, my name is Ken. I'm calling from Southern California.
 Yes, Ken.
 
 [02:36:42] Caller 13 (Ken):  
-Hi. I wanted to pose this hypothetical question. We understand that that there is a force in magic. I myself have experienced it with druid rune magic. But wouldn't it be logical that since this is a power, that the government or the secret government could be experimenting with it?
+Hi. I wanted to pose this hypothetical question. We understand that there is a force in magic. I myself have experienced it with druid rune magic. But wouldn't it be logical that since this is a power, that the government or the secret government could be experimenting with it?
 
 [02:37:03] Art Bell:  
 Oh, that's actually a very, very good question. He's right, Evelyn. If this is a real power, if this is demonstrably real, then surely there are lots of secret societies. Some of them with government people on high people, and surely they would have been dabbling in this sort of thing, and not necessarily for the good.

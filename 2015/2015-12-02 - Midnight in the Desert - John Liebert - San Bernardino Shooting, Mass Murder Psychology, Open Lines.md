@@ -1109,7 +1109,7 @@ Rid of the state institutions, and we replaced it with a federal mental health s
 Well, all right, doctor, I'm so out of time. I've got to run, but I want to thank you for appearing on the program tonight, and we may well come back and consult you as we continue to discuss this. Thank you.
 
 [01:47:52] John Liebert:  
-Yeah, but there is it is true that that our public psychiatric system is basically gone.
+Yeah, but there is it is true that our public psychiatric system is basically gone.
 
 [01:47:57] Art Bell:  
 Yeah, I thank you, doctor. Trust me, I get that. Most of the mass murders are, well, frankly, done by very mentally ill individuals. So, there at the very last, he sort of got to the point I was trying to get to somewhat earlier. Hello, in Las Vegas, you're on the air.

@@ -428,7 +428,7 @@ I have, as most smokers will attest, occasionally dropped a cherry in my lap. Yo
 We wholly agree with that. That would be our conclusion. That's a very rare thing to happen. So then, how do we come up with cases like Barker family in 1966, Mrs. Maggie Rooney back in 1885, Illinois?
 
 [00:48:17] Art Bell:  
-What what can you tell us about that one?
+What can you tell us about that one?
 
 [00:48:18] Art Bell:  
 Oh,
@@ -677,7 +677,7 @@ The barn- the homesteader walked in and discovered that his maidservant had her 
 All right. Well, that leads us into this then, from Brian in Iowa. "Please ask Larry Arnold if any of the instances of spontaneous human combustion have been witnessed."
 
 [01:15:27] Larry Arnold:  
-Yes, Brian, they have. The case that we gave you a little bit ago about Peter Jones and his wife, clearly that was doubly witnessed once and singly witnessed a second time. We devote another chapter in our book specifically to the eyewitness cases. So once again, those who claim that spontaneous human combustion does not occur are going to have to deal with the eyewitness testimony, people who have seen it happen, and others people who who have survived it and reported seeing it happen in their own bodies.
+Yes, Brian, they have. The case that we gave you a little bit ago about Peter Jones and his wife, clearly that was doubly witnessed once and singly witnessed a second time. We devote another chapter in our book specifically to the eyewitness cases. So once again, those who claim that spontaneous human combustion does not occur are going to have to deal with the eyewitness testimony, people who have seen it happen, and others people who have survived it and reported seeing it happen in their own bodies.
 
 [01:15:52] Art Bell:  
 In what percentage of the cases, Larry, has it been documented that the people had really foul, fiery tempers?

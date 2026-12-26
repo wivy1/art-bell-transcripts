@@ -876,7 +876,7 @@ Yeah. So anyway, we snapped away, and about a week later, I guess I took about 1
 Yes.
 
 [01:11:52] Ellen Crystall:  
-It took about a year for me to decipher the photos, but it was ongoing. So little by little, we sort of pieced together the photos, and I realized that that the ships must have been doing something for the film to pick up what we didn't see. So I had to do the research. I mean, I went into the science books because I had no guide. And in the process, about a year after I took the photos, and everybody was looking at the photos because so many people were interested, and people started saying to me, you know, you have like figures in these photos. I said, no. What are you talking about?
+It took about a year for me to decipher the photos, but it was ongoing. So little by little, we sort of pieced together the photos, and I realized that the ships must have been doing something for the film to pick up what we didn't see. So I had to do the research. I mean, I went into the science books because I had no guide. And in the process, about a year after I took the photos, and everybody was looking at the photos because so many people were interested, and people started saying to me, you know, you have like figures in these photos. I said, no. What are you talking about?
 
 [01:12:30] Art Bell:  
 All right, so it's not interpretive then. In other words, you've got to look and look and look at it.

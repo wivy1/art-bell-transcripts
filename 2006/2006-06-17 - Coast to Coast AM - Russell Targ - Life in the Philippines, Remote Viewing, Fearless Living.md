@@ -517,7 +517,7 @@ Wow!
 So the medium did find a deceased Hungarian player who died in 1950. And being Hungarian, I've forgotten it. It's a complex name. I've forgotten his name. But through the medium, this deceased grandmaster played a lengthy game with Viktor Korchnoi, who I do know. the Russian grandmaster, who was a contender for the world championship, and Korchnoi, the living grandmaster, played a game lasting several years and sixty moves against the deceased Hungarian. And in the middle of the game, Korchnoi said, "I don't know who's going to win. This game is so complex; it's hard to tell." And the guy he was playing against through the medium was famous for playing very complex games.
 
 [01:21:33] Art Bell:  
-In the end, what what was the medium famous for? Was the medium a chess player?
+In the end, what was the medium famous for? Was the medium a chess player?
 
 [01:21:36] Russell Targ:  
 Medium was famous for helping people in Germany talk to their dead friends. Medium was a lady who wasn't a chess player at all.

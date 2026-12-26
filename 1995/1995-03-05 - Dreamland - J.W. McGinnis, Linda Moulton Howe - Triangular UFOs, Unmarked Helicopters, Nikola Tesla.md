@@ -181,7 +181,7 @@ All right. Well, they're fighting about everything else, so why not that?
 Yeah.
 
 [00:21:54] Art Bell:  
-All right. Well, so then, well, how did all this begin with Tesla? I mean, what what kind of a childhood did he have that led him into this later career?
+All right. Well, so then, well, how did all this begin with Tesla? I mean, what kind of a childhood did he have that led him into this later career?
 
 [00:22:08] J.W. McGinnis:  
 Well, he had a very auspicious childhood. He had a childhood in which he learned how to invent. He learned how to envision, and he got a lot of his creativity from his mother, who was an inventor herself.

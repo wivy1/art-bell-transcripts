@@ -233,7 +233,7 @@ You're going to have an interesting.
 What do you expect he will say? Just a little prediction. What do you expect?
 
 [00:26:38] Richard C. Hoagland:  
-Well, I don't want to supersede the conversation. I think that this is going to be you appealing to Ed Mitchell's higher nature. Ed Mitchell has a higher nature. Many years ago, when I was setting up one of my ship things, Ed Mitchell was involved in helping me craft it, the voyage beyond Apollo. I learned a great deal in working with Dr. Mitchell. He has become very good friends in recent years of someone that I worked very closely with, Carol Rosin, who was Wernher von Braun's protege when she was at Fairchild Industries. When when Wernher left the space program, he went to private industry before he died of cancer back in the mid '70s, and he developed this teacher, Carol Rosin, who when when he passed on turned and collaborated on some very interesting projects with Dr. Mitchell. I know that Ed believes that the human species needs to advance. It needs to evolve. It needs to reach and transcend its limits. And all I would say to him, if I were in your shoes, is Ed? You got one hell of an opportunity here. Go for it. The American people are ready. They're past ready for the truth, all the truth. Not spin doctor truth, not leave me out of it. I'm not to blame. Kind of truth, but all the truth. We're adults. We can take it, and we deserve it.
+Well, I don't want to supersede the conversation. I think that this is going to be you appealing to Ed Mitchell's higher nature. Ed Mitchell has a higher nature. Many years ago, when I was setting up one of my ship things, Ed Mitchell was involved in helping me craft it, the voyage beyond Apollo. I learned a great deal in working with Dr. Mitchell. He has become very good friends in recent years of someone that I worked very closely with, Carol Rosin, who was Wernher von Braun's protege when she was at Fairchild Industries. When when Wernher left the space program, he went to private industry before he died of cancer back in the mid '70s, and he developed this teacher, Carol Rosin, who when he passed on turned and collaborated on some very interesting projects with Dr. Mitchell. I know that Ed believes that the human species needs to advance. It needs to evolve. It needs to reach and transcend its limits. And all I would say to him, if I were in your shoes, is Ed? You got one hell of an opportunity here. Go for it. The American people are ready. They're past ready for the truth, all the truth. Not spin doctor truth, not leave me out of it. I'm not to blame. Kind of truth, but all the truth. We're adults. We can take it, and we deserve it.
 
 [00:28:04] Art Bell:  
 All right. Let's talk again about the photograph that you've got of Ed Mitchell.
@@ -1884,7 +1884,7 @@ It is big stuff. The reason I was going to ask about that is because any artifac
 Oh, not true at all. Not true. No, no, no, no. We should do a whole show. We'll put it up on the website. All right, we will actually lay out the elemental analyses of what were brought back in the Apollo samples from the moon.
 
 [02:03:52] Art Bell:  
-Well, that was a common belief that that they were rocks.
+Well, that was a common belief that they were rocks.
 
 [02:03:56] Richard C. Hoagland:  
 But but look, aren't the common belief is among a lot of people is we never went to the moon at all.

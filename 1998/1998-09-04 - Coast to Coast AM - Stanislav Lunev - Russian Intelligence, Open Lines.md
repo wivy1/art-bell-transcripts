@@ -404,7 +404,7 @@ Well, but you can't ignore the possibility that anything is real. For all I know
 That's right. That's right. Anything could be real. We know only one thing for sure. There was a third secret of Fatima, so terrible that they wouldn't. The popes would not allow it out, and still have not.
 
 [00:33:53] Caller 6 (Kevin):  
-Okay, right. I'm not. I'm not saying that that it's not this the secret. I think that that as a prediction, it's really meaningless. The people that are going to believe it are already praying, and the people that don't aren't praying.
+Okay, right. I'm not. I'm not saying that that it's not this the secret. I think that as a prediction, it's really meaningless. The people that are going to believe it are already praying, and the people that don't aren't praying.
 
 [00:34:09] Art Bell:  
 Well, that's. I guess that's fair. On an yet another tombstone, I've got a tombstone thing here. Mm-hmm. And where is it here? Is this the atheist one, all dressed up and no material? Yeah, no, that's it. Yeah,
@@ -2219,7 +2219,7 @@ It's in the Bible.
 It's in the Bible, but where? You can't remember, can you?
 
 [03:14:46] Art Bell:  
-No, I when when the whole Hale-Bopp mess was going on, I sat down and actually read the Bible and read about read all about wormwood. Thank you. The poisoning of the majority of the earth's waters and so forth and so on, but I don't remember where.
+No, I when the whole Hale-Bopp mess was going on, I sat down and actually read the Bible and read about read all about wormwood. Thank you. The poisoning of the majority of the earth's waters and so forth and so on, but I don't remember where.
 
 [03:15:04] Caller 18 (John):  
 And it was somehow reflecting or referring to Chernobyl.

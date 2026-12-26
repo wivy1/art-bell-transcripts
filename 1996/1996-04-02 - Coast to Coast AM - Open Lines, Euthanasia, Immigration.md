@@ -438,7 +438,7 @@ It doesn't. It doesn't. It doesn't matter to me. The only thing is, is they're l
 So not one one Jew was killed, is that it?
 
 [00:39:53] Caller 5 (Jeff):  
-Well, what what about the city of Dresden?
+Well, what about the city of Dresden?
 
 [00:39:56] Art Bell:  
 Where four million German citizens were killed. Let's have you stay with my question. Do you think not one Jew Jew was killed, and the whole thing is a lie?
@@ -1767,7 +1767,7 @@ Okay, well then, then how can you can sit there and condone what's going on with
 Basically, sir, I don't see it as being any of my business.
 
 [02:00:38] Caller 22 (Dave):  
-Well, I do because I know you do, and you should too, because you have a lot of Christian friends who who stand beside you with that.
+Well, I do because I know you do, and you should too, because you have a lot of Christian friends who stand beside you with that.
 
 [02:00:46] Caller 23 (John):  
 I but I do not, I do not, I do not relish the idea of living in a nation that is ruled ruled by the opinions of a bunch of religious zealots.
@@ -2419,7 +2419,7 @@ You know, I think going back to that other rambling caller, that a lot of people
 Wildcard line, you're on the air.
 
 [02:35:27] Caller 28 (Charlie):  
-Yeah, that, uh, this Charlie Liberal in California. Yeah, that debate I think demonstrated one clear thing, and that is is that it's the Bible thumpers who want to run our lives-they're the one. I mean, how how the heck does some of these guys get off thinking that they can tell that they know how someone should live their lives and when someone should conclude their lives that they're better at deciding that than the person is? I mean, it makes absolutely no sense to me. Seems to me that the person who who has these illnesses should be better equipped at making that decision than some guy sitting on his high horse thinking that he's got the insight direct insight with God. To me, that doesn't make any sense whatsoever. And besides that, if you're going to go on that track, what if a guy's like 300 pounds overweight? His doctors told him to stop smoking. He's got high blood pressure, and he continues to do it. Isn't that suicide? He's just doing it, just taking longer. But it seems to me that suicide-just
+Yeah, that, uh, this Charlie Liberal in California. Yeah, that debate I think demonstrated one clear thing, and that is is that it's the Bible thumpers who want to run our lives-they're the one. I mean, how how the heck does some of these guys get off thinking that they can tell that they know how someone should live their lives and when someone should conclude their lives that they're better at deciding that than the person is? I mean, it makes absolutely no sense to me. Seems to me that the person who has these illnesses should be better equipped at making that decision than some guy sitting on his high horse thinking that he's got the insight direct insight with God. To me, that doesn't make any sense whatsoever. And besides that, if you're going to go on that track, what if a guy's like 300 pounds overweight? His doctors told him to stop smoking. He's got high blood pressure, and he continues to do it. Isn't that suicide? He's just doing it, just taking longer. But it seems to me that suicide-just
 
 [02:36:33] Art Bell:  
 a slower suicide. Yeah, I agree.
@@ -3173,7 +3173,7 @@ I've got Apurimac One and Two, and the second cut on Apurimac Two is just wonder
 Oh yes, I know. I play it all the time.
 
 [03:18:58] Caller 40:  
-Yeah, I know. But what what are their new albums like?
+Yeah, I know. But what are their new albums like?
 
 [03:19:01] Art Bell:  
 Excellent. Are we? And and they've got another in the- it's going to be a trilogy that's going to deal with Native American music. I'm really looking forward to that. It'll be Apurimac Three.

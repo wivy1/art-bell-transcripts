@@ -456,7 +456,7 @@ Well, I think there are suspicions about other branches of government. I don't r
 Yeah, I'm sure they do a lot lately, as a matter of fact. All right, onward. I guess you know it stops where it stops until somebody figures out how to go further with this.
 
 [00:35:26] Steven Schiff:  
-Well, and there's a possibility that could happen. The GAO told me that about 20 members of Congress had registered requests with them for copies of the report when when it was available. And we just therefore a number of members are already showing interest in it, and they might have a suggestion. And that that brings me to the how to order part, if I can take a second here.
+Well, and there's a possibility that could happen. The GAO told me that about 20 members of Congress had registered requests with them for copies of the report when it was available. And we just therefore a number of members are already showing interest in it, and they might have a suggestion. And that that brings me to the how to order part, if I can take a second here.
 
 [00:35:51] Art Bell:  
 You certainly may. It's
@@ -574,7 +574,7 @@ Well, would be would presumably have to be, and he's given an explanation that h
 I don't, I don't blame him.
 
 [00:42:56] Steven Schiff:  
-Not at all. Although you have to say that that when someone declines to give their identity, it also means you can't check out their story.
+Not at all. Although you have to say that when someone declines to give their identity, it also means you can't check out their story.
 
 [00:43:02] Art Bell:  
 That's right.
@@ -1924,7 +1924,7 @@ Yes,
 And I'm certainly no expert on gas agents. Art, I, in boot camp, stood in the chamber and took my mask off and recited my general orders. But as I understand it, that's CN gas and CS gas. Again, as I understand it, is not tear gas, although that's what the media has been calling it. I think it's a much more debilitating agent than the tear gas that anybody that was in the service is familiar with.
 
 [02:29:43] Art Bell:  
-No, I'm not sure about that. I, I would suspect you are correct. I remember running through that little stupid house too, and it sure teared me, but good.
+No, I'm not sure about that. I would suspect you are correct. I remember running through that little stupid house too, and it sure teared me, but good.
 
 [02:29:53] Caller 18 (Libertarian Nationalist):  
 Yeah, well, it teared my eyes up a little bit, but I didn't feel any discomfort or any throat constriction, or it affected different people differently, but I think the administration is putting out that line with a complicit media that this is tear gas when, in fact, it's not the CS gas.
@@ -2561,7 +2561,7 @@ Fairbanks, Alaska. Yes.
 One thing that really bothers me, and and I haven't heard anybody really comment on. Maybe I've just missed it, but I get very angry and tired of hearing the cop-out by Doc Democrat, people such as that, saying, "Well, Janet Reno didn't know what the gas was all about." Why? I mean, this is a lady that is the top decision maker, and she they are going to allow whether it be Congress or anyone else to use a cop out. I didn't know what it was, and then they keep referring to the fact that her biggest concern was molestation of the children. That would have been a concern of mine had I been the proper law enforcement agency that should have been looking into that. But that is not a federal offense. That feds crossed the line to go after child molester. That would have been the Texas Rangers or the police officers within that area, which had checked on it and had found no sign of it.
 
 [03:01:13] Art Bell:  
-I know, but even even whether whether you're talking about allegations of child abuse or you're talking about possible weapons violations, none of it, none of it justifies all the people killed.
+I know, but even even whether you're talking about allegations of child abuse or you're talking about possible weapons violations, none of it, none of it justifies all the people killed.
 
 [03:01:27] Caller 27:  
 Not a thing. That's the point, and I do not agree with David Koresh. I don't know him well enough to disagree. All I know is the way our government handled it was, in my opinion, very improper. They're using cop outs, very cheap cop outs that the Republicans seem to be allowing them to get away with, which I don't understand. Being a Republican myself, a moderate to conservative person, I'm very disappointed in the whole process. I don't really truly understand what's going on here. If there was no intention of ever getting to the truth, they should not have put the American people through this, allowing them to believe that the truth was going to come out. Now I listened to you prior to the hearing starting, and you were a man that sounded very excited that now America is going to know the truth. I shared that same feeling, Art. I thought it's time, but as we've watched the hearings, it's one of the largest farces I've seen pulled on the American people. And even though I am a moderate conservative Republican, I am so disappoint- disappointed in the actions of most of the Republicans involved that I don't see what hopes they have for next year, as far as another sweep such as we had in-

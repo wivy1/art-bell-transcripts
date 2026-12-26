@@ -842,7 +842,7 @@ You want me to take that, Ron?
 Yeah, you're the expert on that.
 
 [01:08:58] Scott Nelson:  
-Yeah, yeah, we'd have to assume that they are influenced by other languages the same way that humans are. That and especially because virtually all Bigfoot researchers believe that that they are so observant and so elusive that they are able to hide. They could keep themselves hidden and be very observant of our languages and would be and it would serve them very well to know specific words that humans use,
+Yeah, yeah, we'd have to assume that they are influenced by other languages the same way that humans are. That and especially because virtually all Bigfoot researchers believe that they are so observant and so elusive that they are able to hide. They could keep themselves hidden and be very observant of our languages and would be and it would serve them very well to know specific words that humans use,
 
 [01:09:33] Art Bell:  
 Right?

@@ -965,7 +965,7 @@ Right, exactly, and that's why I don't place too much value on previous belief s
 Well, there are many people who believe that when you die, you simply your energy simply switches frequencies, more or less, to put it one way, that you switch frequencies and that you probably go into a range of frequencies that normal human beings under normal conditions would never see, would never be aware of.
 
 [01:18:37] Morgan Spence:  
-I would agree with that, absolutely. And I would also add that there are people who believe that there's no such thing as a soul and I actually believe that that they're basically deluding themselves because they're frightened of it. All maybe they're just a little too comfortable with feeling that they have an understanding of everything that exists. Because frankly, we don't want to believe that we don't understand anything that that exists, because that leaves us sort of clueless, and our egos don't like that.
+I would agree with that, absolutely. And I would also add that there are people who believe that there's no such thing as a soul and I actually believe that they're basically deluding themselves because they're frightened of it. All maybe they're just a little too comfortable with feeling that they have an understanding of everything that exists. Because frankly, we don't want to believe that we don't understand anything that that exists, because that leaves us sort of clueless, and our egos don't like that.
 
 [01:19:05] Art Bell:  
 That's right.
@@ -1688,7 +1688,7 @@ Well, it's difficult to say what it might be, but I can say this: it's very inte
 Yeah, that's interesting, and I almost got the sense that it wanted me to.
 
 [02:29:15] Morgan Spence:  
-Well, and it almost also sounds like you instinctively knew that that you were thinking rationally. You weren't so overcome with terror.
+Well, and it almost also sounds like you instinctively knew that you were thinking rationally. You weren't so overcome with terror.
 
 [02:29:25] Caller 8 (Sarah):  
 That's true.

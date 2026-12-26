@@ -602,7 +602,7 @@ I really like McCain. He's he's. They say he's got a temper. That was a big wrap
 Well, he can only rise to the challenge. Remember, if McCain is not willing to be honest with the American people on something that he knows, it's not like this is five states away and has nothing to do with him. The Phoenix Lights situation and what happened with 10,000 voters and the constituency was right in his backyard, and as their representative, as their senior senator in Congress, he owed them something more than an answer to Frances that I you know asked the Air Force and there's nothing there. You know, end of discussion.
 
 [01:09:30] Stephen Bassett:  
-At least he didn't put on a have one of his staff put on an ET mask and trot him out in front of a microphone as the governor did. Again, that's the old days. I mean, I think it's time for the politicians, the people who want our votes and our money to go and serve us, supposedly in Washington. It's time they got to realize that that those days are over, and that we expect straight answers, we expect honest answers, and we're going to keep asking them and bugging them until they give it to us.
+At least he didn't put on a have one of his staff put on an ET mask and trot him out in front of a microphone as the governor did. Again, that's the old days. I mean, I think it's time for the politicians, the people who want our votes and our money to go and serve us, supposedly in Washington. It's time they got to realize that those days are over, and that we expect straight answers, we expect honest answers, and we're going to keep asking them and bugging them until they give it to us.
 
 [01:10:01] Richard C. Hoagland:  
 I mean, Peter, you were involved in a project with Larry Bryant on disclosure, which from which cause I think Spranger was birthed or involved or whatever, right?
@@ -673,7 +673,7 @@ Precisely.
 All right. All right. No, that's a hint.
 
 [01:16:07] Richard C. Hoagland:  
-Or the military-industrial budget, or or you know how how the defense department is spending our higher-end tax dollars, or something like that.
+Or the military-industrial budget, or or you know how the defense department is spending our higher-end tax dollars, or something like that.
 
 [01:16:14] Art Bell:  
 Hammers, whatever.

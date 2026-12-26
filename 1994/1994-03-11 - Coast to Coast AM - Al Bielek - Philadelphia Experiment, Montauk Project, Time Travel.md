@@ -68,7 +68,7 @@ Well, if a state yes announced they were seceding from the union,
 Right?
 
 [00:16:14] Art Bell:  
-And what what would you do as president?
+And what would you do as president?
 
 [00:16:16] Caller 1:  
 I guess my thought in that case would be to tell them definitely oversee a complete election to find out if that's what the majority of the people wanted, and if so, then as one of your callers last night, let them go.
@@ -758,7 +758,7 @@ So we arranged a conference call, and that was back in 1989. And he says, "I'm i
 Oh, bang! So there you go.
 
 [00:52:36] Al Bielek:  
-Yes, this was on the phone without meeting me face to face, based on my voice only. Though that was rather phenomenal itself, and I've since met other people who were technically involved with the experiment in one phase or another, who remember the whole thing. They knew I was there. They knew many aspects of it in terms of the technical expertise required to produce the equipment for the experiment and what was theoretically behind it. Two of the people involved, one was on staff at the Institute of Advanced Study and has since died, and the other one, fairly recently last May, was a naval officer who who knew all about it, but he died in a nursing home. I did not ever get to see him.
+Yes, this was on the phone without meeting me face to face, based on my voice only. Though that was rather phenomenal itself, and I've since met other people who were technically involved with the experiment in one phase or another, who remember the whole thing. They knew I was there. They knew many aspects of it in terms of the technical expertise required to produce the equipment for the experiment and what was theoretically behind it. Two of the people involved, one was on staff at the Institute of Advanced Study and has since died, and the other one, fairly recently last May, was a naval officer who knew all about it, but he died in a nursing home. I did not ever get to see him.
 
 [00:53:19] Art Bell:  
 Boy, we are speaking with Al Bielek, who sounds as though he may be the last of those to tell the story of the Philadelphia Experiment, a story you're about to hear. Now, the Philadelphia Experiment itself. You were in the Navy, and how in the world did you get involved in this? And what was it?
@@ -1678,7 +1678,7 @@ Because no matter what techniques are used to remove memory, other than brain su
 The story, by now, becomes very difficult to believe. And nevertheless, things go on in the government which the average person has not the slightest cognizance of.
 
 [02:07:51] Art Bell:  
-Well, what what about the technology, Al? If they surely in the '80s they had pretty well perfected time travel itself, then where is it today in the '90s?
+Well, what about the technology, Al? If they surely in the '80s they had pretty well perfected time travel itself, then where is it today in the '90s?
 
 [02:08:03] Al Bielek:  
 In use.
@@ -1831,7 +1831,7 @@ All right, KPNW, go ahead.
 I'm curious. What's the difference between invisibility and time travel?
 
 [02:21:32] Art Bell:  
-All right, that actually is a pretty good question, Al. What what do you have to say?
+All right, that actually is a pretty good question, Al. What do you have to say?
 
 [02:21:36] Al Bielek:  
 Okay, invisibility in terms of techniques that are used now, because I did not mention the fact that in 1947 that project was resurrected at the request of the Navy, and John von Neumann eventually did solve the problems in 1953. I was not around for it, and I don't know what techniques he used. Invisibility is a standard technique today called cloaking, available for the Navy fighter aircraft, the B1 bomber, the B2 bomber, Israeli aircraft, and others, and involves techniques which are probably highly evolved from the original Philadelphia experiment and perhaps different.
@@ -1952,7 +1952,7 @@ Al, I want to ask you a question. Stop you right there because I wanted to ask i
 Okay.
 
 [02:30:21] Art Bell:  
-When when the switches became frozen and when there were arcs going on that you described of incredible voltage.
+When the switches became frozen and when there were arcs going on that you described of incredible voltage.
 
 [02:30:29] Al Bielek:  
 Yeah.

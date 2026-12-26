@@ -508,7 +508,7 @@ And right now they're building five of these things that can hold, I believe, si
 Hey, I'm curious, how much would you pay to take a ride in that thing?
 
 [00:33:14] Caller 7 (Adam):  
-Well, for my income, it's going to be a while. I mean, I'm 22, by the way. I've been listening to your show since I was about 11 years old. So you know, I've got a shot at it, of course, and I'm going to definitely go down to Upham. I I we've got a place down there in New Mexico in Taos area, pretty close to Richard C. Hoagland, actually. But when when we do go back down south, I'm definitely going to go check that out.
+Well, for my income, it's going to be a while. I mean, I'm 22, by the way. I've been listening to your show since I was about 11 years old. So you know, I've got a shot at it, of course, and I'm going to definitely go down to Upham. I I we've got a place down there in New Mexico in Taos area, pretty close to Richard C. Hoagland, actually. But when we do go back down south, I'm definitely going to go check that out.
 
 [00:33:43] Art Bell:  
 I think I'd do it.
@@ -1000,7 +1000,7 @@ So when you've got that mindset, it's difficult because, of course, those are pr
 If you're just tuning in, what the hell's wrong with you? This is important stuff. You should have been here some time ago. We've got Nick Pope here. He's the guy who ran the equivalent of Project Blue Book in Great Britain, and that's where we've got him on the phone from right now, is Great Britain. And he mentioned metal, and you know that that's an important one for me. If you get a pilot reporting a metallic UFO, in other words, you didn't just see a light, baby. You saw something big - you saw a disc or whatever - and you really saw it and you're a pilot. You reported it. That's serious stuff. What kind of reports in that category, Nick, have you had?
 
 [00:57:55] Nick Pope:  
-Well, several, and one that stands out in my mind-and this goes back to your question about interesting UFO incidents that happened on my watch-is that in March 1993 we had a massive wave of UFO sightings in the UK, particularly on the 30th and the 31st of March, and UFOs were seen all around the country, and the descriptions were fairly common. We were talking about our old friend, the triangular-shaped craft, which which of course, well, is is very much a feature in our skies. So it seems. Is it? And and this this UFO was seen, as I say, all around the country. But it was particularly noteworthy that it flew directly over two military bases in the Midlands.
+Well, several, and one that stands out in my mind-and this goes back to your question about interesting UFO incidents that happened on my watch-is that in March 1993 we had a massive wave of UFO sightings in the UK, particularly on the 30th and the 31st of March, and UFOs were seen all around the country, and the descriptions were fairly common. We were talking about our old friend, the triangular-shaped craft, which of course, well, is is very much a feature in our skies. So it seems. Is it? And and this this UFO was seen, as I say, all around the country. But it was particularly noteworthy that it flew directly over two military bases in the Midlands.
 
 [00:58:49] Art Bell:  
 Yes.
@@ -1063,7 +1063,7 @@ And there's an extremely interesting little postscript about that. I could talk 
 No, no, no, go on, go ahead.
 
 [01:02:47] Nick Pope:  
-Well, I launched a full investigation. Of course, I enlisted the defence intelligence staff here in the UK who who we worked with on investigations. We couldn't come up with anything that could explain this. We pushed it up the chain of command. Of course, it ended up on the desk of the assistant chief of the air staff, a two star air force officer. He again had no explanation. Everyone was extremely interested but totally puzzled. But you know the interesting little postscript to this is that something about this kind of you know niggled at the back of my mind. There was something that I was struggling to remember about all this that I thought might be important. And then suddenly I remembered. It was the same night, 30th and 31st of March, but 1990, that the UFOs had famously flown over Belgium and the F-16s had been scrambled.
+Well, I launched a full investigation. Of course, I enlisted the defence intelligence staff here in the UK who we worked with on investigations. We couldn't come up with anything that could explain this. We pushed it up the chain of command. Of course, it ended up on the desk of the assistant chief of the air staff, a two star air force officer. He again had no explanation. Everyone was extremely interested but totally puzzled. But you know the interesting little postscript to this is that something about this kind of you know niggled at the back of my mind. There was something that I was struggling to remember about all this that I thought might be important. And then suddenly I remembered. It was the same night, 30th and 31st of March, but 1990, that the UFOs had famously flown over Belgium and the F-16s had been scrambled.
 
 So this thing had come back, you know, 3 years later on exactly the same night.
 

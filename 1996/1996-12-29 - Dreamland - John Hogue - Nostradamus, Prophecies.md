@@ -245,7 +245,7 @@ Ha ha ha ha! Who are you kidding? It's getting cold. Well, in fact, this is a sy
 Yes.
 
 [00:38:45] John Hogue:  
-These, when when you have hotter equatorial regions, you the tropical moisture is pumped much farther north because of the strength of a warmer planet. And what we have happening in Seattle, and which happened also in the eastern seaboard in the fall, is tropical moisture that's pumped up and pushed so fast that it actually goes far enough north that it hits cold air and creates huge snow events. And the huge snow events are actually the first symptom of global warming. Right.
+These, when you have hotter equatorial regions, you the tropical moisture is pumped much farther north because of the strength of a warmer planet. And what we have happening in Seattle, and which happened also in the eastern seaboard in the fall, is tropical moisture that's pumped up and pushed so fast that it actually goes far enough north that it hits cold air and creates huge snow events. And the huge snow events are actually the first symptom of global warming. Right.
 
 [00:39:17] Art Bell:  
 I just want to make you say that. Yeah. I know what a lot of people up there are going to be saying. And when you have a change in one area, it produces a change in another area.

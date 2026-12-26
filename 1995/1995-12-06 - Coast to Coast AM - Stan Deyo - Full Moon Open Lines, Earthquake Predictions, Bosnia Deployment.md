@@ -1762,7 +1762,7 @@ This is the anti-extremist because they are the extremists. And I do want to say
 No.
 
 [02:00:00] Caller 29 (Anti-Extremist):  
-And as far as I'm concerned, the Democrats' agenda is against the poor, against the middle class, and against the elderly and against the children. If you look at any of their policies, they're all self-centered. All they want to do is get reelected back in to pass laws that are against the populace. And I don't want to get it too far into that, but I do want to say something. You've been talking about our U.S. talks in the past about stealth aircraft, and you had mentioned that that there's some studies that say that the stealth aircraft don't even really work. Do you recall saying anything like that?
+And as far as I'm concerned, the Democrats' agenda is against the poor, against the middle class, and against the elderly and against the children. If you look at any of their policies, they're all self-centered. All they want to do is get reelected back in to pass laws that are against the populace. And I don't want to get it too far into that, but I do want to say something. You've been talking about our U.S. talks in the past about stealth aircraft, and you had mentioned that there's some studies that say that the stealth aircraft don't even really work. Do you recall saying anything like that?
 
 [02:00:43] Art Bell:  
 Well, I know the F-117 works very well, thank you. The the B two doesn't work very well.
@@ -2404,7 +2404,7 @@ The quickening answer man, huh?
 That's me.
 
 [02:37:03] Art Bell:  
-All right, and what what do you have to say?
+All right, and what do you have to say?
 
 [02:37:06] Caller 38:  
 It's this. Actually, what I really think it is, it's this band here in Columbia, the Flying Scully MacAttack. They're just rocking so hard. They're blasting everyone all over the world with their sound.

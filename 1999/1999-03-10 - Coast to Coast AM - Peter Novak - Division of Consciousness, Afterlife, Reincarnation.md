@@ -1824,7 +1824,7 @@ I'm calling to talk about the Savior of the Miami Circle,
 Richard Hoagland.
 
 [02:18:11] Caller 17 (Tuwasi):  
-Yes, I would first of all like to thank you and him for saving the circle, and secondly, I would like to suggest that that the saving of the circle was a grand experiment number seven.
+Yes, I would first of all like to thank you and him for saving the circle, and secondly, I would like to suggest that the saving of the circle was a grand experiment number seven.
 
 [02:18:26] Art Bell:  
 Well, in a way, it was, which would make Richard's situation number eight. You certainly are correct about it being a miracle of kinds, but it was really one of the audience—a direct action, not indirect, not mental, but getting out there and saying. Sending faxes and letters and all the rest of that. We'll be right back.

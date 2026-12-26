@@ -885,7 +885,7 @@ Now, now there, yeah, that's right. Look, the police union in L.A. just said the
 Yeah. Well, I'd just like to say that they're probably racist too if they're saying he's not. I don't know. This is just whatever.
 
 [01:35:18] Art Bell:  
-Well, I don't know. That's all right. Thank you. It's quite a conclusion to make, and I don't make that. There are some racist cops. There are a lot of cops who have a natural prejudice based on what they do every day. A natural prejudice. I'm going to say this again. And in some cases, maybe in Mark Fuhrman's, maybe not, it crosses a line from a natural prejudice based on what they do every day to real racism. In other words, what what is real racism? It is an absolute hatred based on nothing more than a person's skin color, or religion, or whatever. But generally, we're talking. We know what we're talking about here-black people-and so when it crosses that line, then you've got self-bad cop. And how they keep from crossing that line amazes me. If you understood the pressure they're under every day, it is amazing to me. There are not more bad cops than there are, though that is kind of a contentious issue. How many are there? East of the Rockies, you're on the air. Hi.
+Well, I don't know. That's all right. Thank you. It's quite a conclusion to make, and I don't make that. There are some racist cops. There are a lot of cops who have a natural prejudice based on what they do every day. A natural prejudice. I'm going to say this again. And in some cases, maybe in Mark Fuhrman's, maybe not, it crosses a line from a natural prejudice based on what they do every day to real racism. In other words, what is real racism? It is an absolute hatred based on nothing more than a person's skin color, or religion, or whatever. But generally, we're talking. We know what we're talking about here-black people-and so when it crosses that line, then you've got self-bad cop. And how they keep from crossing that line amazes me. If you understood the pressure they're under every day, it is amazing to me. There are not more bad cops than there are, though that is kind of a contentious issue. How many are there? East of the Rockies, you're on the air. Hi.
 
 [01:36:38] Caller 17 (Anne):  
 Good morning, Art.
@@ -897,7 +897,7 @@ Good morning.
 This is the luck of the draw. I've been on redial.
 
 [01:36:45] Art Bell:  
-Oh, where where are you?
+Oh, where are you?
 
 [01:36:46] Caller 17 (Anne):  
 I'm in Phoenix. Phoenix. My name's Anne.
@@ -1002,7 +1002,7 @@ All right.
 It's as follows: that Jesse Jackson is, is, is a, is, is, is a liberal. But then, in order for a black to be a conservative, I think a conser the cons a conservative black politically is different than a white to be a conservative. So I would say that.
 
 [01:44:46] Art Bell:  
-All right, stop there. How how is a conservative black different than a conservative white?
+All right, stop there. How is a conservative black different than a conservative white?
 
 [01:44:51] Caller 18:  
 I'll say it right now because Louis Farrakhan represents a conservative black view, which is based on self-reliance and not blaming white people and the white power structure, whatever that is, you know, on the problems of Black America and taking all the responsibility upon themselves.

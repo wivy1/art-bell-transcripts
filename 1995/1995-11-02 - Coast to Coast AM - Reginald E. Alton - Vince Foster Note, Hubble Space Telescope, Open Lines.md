@@ -1885,7 +1885,7 @@ Hum.
 Hum.
 
 [01:57:09] Art Bell:  
-Okay. Okay. Yeah. Okay. All right, my friend. Thank you. Yeah, I was on with Mike Murphy yesterday. Occasionally, I do those. It's getting to be a problem, though, because now with 230 affiliates online, there are a lot of requested interviews, and it's getting harder. You know, it really is. I mean, we do five hours here all night long, five hours, and then when you add a sixth or a seventh hour, it does begin to get a little long. But, but still, I, I try when I can to do these, because it's kind of fun to go to the individual markets, you know, and talk to the people that otherwise don't get an opportunity to get through. East of the Rockies. You're on the air.
+Okay. Okay. Yeah. Okay. All right, my friend. Thank you. Yeah, I was on with Mike Murphy yesterday. Occasionally, I do those. It's getting to be a problem, though, because now with 230 affiliates online, there are a lot of requested interviews, and it's getting harder. You know, it really is. I mean, we do five hours here all night long, five hours, and then when you add a sixth or a seventh hour, it does begin to get a little long. But, but still, I try when I can to do these, because it's kind of fun to go to the individual markets, you know, and talk to the people that otherwise don't get an opportunity to get through. East of the Rockies. You're on the air.
 
 [01:57:52] Caller 21 (Jeremiah):  
 Hello, Art. This is Jeremiah from Evans.

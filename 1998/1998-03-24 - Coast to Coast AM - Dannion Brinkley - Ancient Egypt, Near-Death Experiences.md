@@ -772,7 +772,7 @@ No, I didn't know that.
 You know, that's not going to go down too well in some quarters.
 
 [01:07:07] Dannion Brinkley:  
-Well, it's but they will be coming. You know, it's not going to go down at all. And settlements being done, but this peace accord will come to pass. And I say it's not good. You know, I write about and say that it's really not good. And long ago, I talked about the combination of an Israeli and a Palestinian police force before anyone ever believed that that the Palestinians would ever have a police force. And now as they co-patrol, this is molding and coming into existence. And but a lot of advancements in spirituality, a lot of advancements in medicine, and us returning to light therapy and color therapy. And you know, I talk about the machines that will come into existence in healing and us recapturing our own identity.
+Well, it's but they will be coming. You know, it's not going to go down at all. And settlements being done, but this peace accord will come to pass. And I say it's not good. You know, I write about and say that it's really not good. And long ago, I talked about the combination of an Israeli and a Palestinian police force before anyone ever believed that the Palestinians would ever have a police force. And now as they co-patrol, this is molding and coming into existence. And but a lot of advancements in spirituality, a lot of advancements in medicine, and us returning to light therapy and color therapy. And you know, I talk about the machines that will come into existence in healing and us recapturing our own identity.
 
 [01:07:52] Art Bell:  
 All of that is happening.

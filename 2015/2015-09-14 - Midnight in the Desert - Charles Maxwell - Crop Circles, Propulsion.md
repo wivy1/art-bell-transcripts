@@ -104,7 +104,7 @@ Yep.
 Disguised yourself as a bush and went out there and waited.
 
 [00:14:35] Charles Maxwell:  
-That's right. You go out and you look for the hoaxes. Now, now what we do, we did actually, we thought we caught some people, and you can see in the film how we actually managed to ambush some Spanish backpackers who who most definitely were not making crop circles. So these are some of the problems you run into, and then you mentioned obviously hoaxing. You've just kind of touched on that. That's a huge, huge element where people go out and with boards and string,
+That's right. You go out and you look for the hoaxes. Now, now what we do, we did actually, we thought we caught some people, and you can see in the film how we actually managed to ambush some Spanish backpackers who most definitely were not making crop circles. So these are some of the problems you run into, and then you mentioned obviously hoaxing. You've just kind of touched on that. That's a huge, huge element where people go out and with boards and string,
 
 [00:15:01] Art Bell:  
 Right?

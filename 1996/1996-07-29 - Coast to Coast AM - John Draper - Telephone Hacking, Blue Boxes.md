@@ -473,7 +473,7 @@ It's one of many places that I usually wind
 Up sleeping. huh.
 
 [00:37:54] John Draper:  
-You. I've got a story to tell about why why I have become this way. An interesting story. It involves hacking, actually.
+You. I've got a story to tell about why I have become this way. An interesting story. It involves hacking, actually.
 
 [00:38:01] Art Bell:  
 It does. Yeah.
@@ -2677,7 +2677,7 @@ Ah, yeah.
 Oh, yeah.
 
 [01:54:11] John Draper:  
-Well, you think about how how many times somebody's going to be using some communication channel to organize this thing.
+Well, you think about how many times somebody's going to be using some communication channel to organize this thing.
 
 [01:54:23] Art Bell:  
 Exactly.
@@ -4132,7 +4132,7 @@ Ah, yes, sir.
 Alias Commander Keyboard here.
 
 [02:37:12] Art Bell:  
-Commander Keyboard. Where where are you, sir?
+Commander Keyboard. Where are you, sir?
 
 [02:37:16] Caller 28 (Commander Keyboard):  
 Calling from Las Vegas. All right. All right. And just tried to get through on your video line. Are you still using that?

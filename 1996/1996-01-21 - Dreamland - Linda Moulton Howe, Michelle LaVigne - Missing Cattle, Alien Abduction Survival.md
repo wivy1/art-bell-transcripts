@@ -565,7 +565,7 @@ And at some points, I've tried them even just to see if they've worked. Do you k
 Yes.
 
 [00:39:20] Michelle LaVigne:  
-Like I had a dear friend who who insisted, absolutely insisted, that she knew how to stop abductions. That if you hummed on this certain key, I think I believe it was the A above middle C, and if you hummed on that certain key, there was no way that they could touch you. Okay, that somehow it changed the frequency of their bodies and they couldn't get near you. Well,
+Like I had a dear friend who insisted, absolutely insisted, that she knew how to stop abductions. That if you hummed on this certain key, I think I believe it was the A above middle C, and if you hummed on that certain key, there was no way that they could touch you. Okay, that somehow it changed the frequency of their bodies and they couldn't get near you. Well,
 
 [00:39:44] Art Bell:  
 I take it you tried it.
@@ -952,7 +952,7 @@ Right.
 Number one, I'd like to know the gender makeup of the people, and number two, I'd like to know what ethnic types there were. Were they from all around the world, or were they from just the general? Oh,
 
 [01:03:57] Art Bell:  
-What a really yeah, good good question. What what about the other humans, Michelle? A blend, a mix, all white folks. Well, as
+What a really yeah, good good question. What about the other humans, Michelle? A blend, a mix, all white folks. Well, as
 
 [01:04:08] Michelle LaVigne:  
 Far as the gender makeup goes, yes, I've taught classes with mixed genders in the class. I've taught classes like one class I did recently was all boys who were teenagers. Another class might be all older people. Generally, though, you usually see the genders a mix. I've seen as far as races go, I've seen African American, white.
@@ -1039,7 +1039,7 @@ All right.
 I'm sure.
 
 [01:09:41] Michelle LaVigne:  
-I probably couldn't hum the A above high C very very well. When I had been doing it, I have a piano. When I had been doing it, I practiced for several days against the piano. As a matter of fact, when when I actually was trying it and it didn't work, I changed the key, the pitch of the key, a couple of times in case I am stone, yeah, stone deaf or something or tone deaf.
+I probably couldn't hum the A above high C very very well. When I had been doing it, I have a piano. When I had been doing it, I practiced for several days against the piano. As a matter of fact, when I actually was trying it and it didn't work, I changed the key, the pitch of the key, a couple of times in case I am stone, yeah, stone deaf or something or tone deaf.
 
 [01:10:02] Art Bell:  
 Stone... tone deaf, I think it is.
@@ -1501,7 +1501,7 @@ Well, if you believe what they're telling you, if you believe what they're telli
 It isn't real. Meaning our physical lives here on Earth aren't really part of reality, and we're sort of like a node in a physical existence that was created to be worked for for reality to work some some sort of problem out, so like a clockwork Earth type of thing. And it gets actually really complicated from there.
 
 [01:32:41] Art Bell:  
-Gee, that was complicated enough for me. Hold on one second, Michelle. We'll be right back to you. My guest is Michelle LaVigne, and all mannequins should now listen carefully. Betty Andreasson Luca said the alien abduction survival guide may be an aid to help one through the journey and psychological maze created by a UFO experience. I heartily recommend reading this book. That's pretty good, pretty good testimonial, I should say. And it's from Wild Flower Press. And I'm going to let you give the number one more time. What what is the number, Michelle?
+Gee, that was complicated enough for me. Hold on one second, Michelle. We'll be right back to you. My guest is Michelle LaVigne, and all mannequins should now listen carefully. Betty Andreasson Luca said the alien abduction survival guide may be an aid to help one through the journey and psychological maze created by a UFO experience. I heartily recommend reading this book. That's pretty good, pretty good testimonial, I should say. And it's from Wild Flower Press. And I'm going to let you give the number one more time. What is the number, Michelle?
 
 [01:33:20] Michelle LaVigne:  
 It's 1-800-366-0264.
@@ -1546,7 +1546,7 @@ That's surprising. Number two, in your conversations with the your fellow abduct
 All right, thanks. That's why he calls himself the Magic Christian. He is indeed a born again type, and it is actually it's a very interesting question. Of those in the community, those that you rub elbows with, are there generally many Christians, or is the group eventually bereft of them?
 
 [01:34:48] Michelle LaVigne:  
-Well, I think that that there's a very wide assortment of people, and many of the people have very strong Christian beliefs. My beliefs tend to be Christian in nature, but not not church religious.
+Well, I think that there's a very wide assortment of people, and many of the people have very strong Christian beliefs. My beliefs tend to be Christian in nature, but not not church religious.
 
 [01:35:02] Art Bell:  
 No, I understand.

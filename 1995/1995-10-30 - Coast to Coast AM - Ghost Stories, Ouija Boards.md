@@ -1563,7 +1563,7 @@ And it's up the Queets River. Anyway, we were there. Was four of us, and we had 
 Big rocks,
 
 [01:54:47] Caller 17 (Scott):  
-Big rocks. And so we got up there, and it was dusk. And when when it's dark up there, I mean, it is dark. I mean, you can't even see your hand in front of your face.
+Big rocks. And so we got up there, and it was dusk. And when it's dark up there, I mean, it is dark. I mean, you can't even see your hand in front of your face.
 
 [01:54:57] Art Bell:  
 Understood.
@@ -1665,7 +1665,7 @@ Awfully big, because it took us pushing with one truck and pulling with another 
 That's an incredible story. Do you swear that's true?
 
 [01:58:34] Caller 17 (Scott):  
-Oh yes, this happened in 1975 because it's when I got out of the service and all four of us got together because we used to go on camping trips when when we were in high school. And to this day, we when we get together, I mean, this you know, this is something we always talk.
+Oh yes, this happened in 1975 because it's when I got out of the service and all four of us got together because we used to go on camping trips when we were in high school. And to this day, we when we get together, I mean, this you know, this is something we always talk.
 
 [01:58:51] Art Bell:  
 You still talk about? I can imagine you would. Well, you know that one is almost a topper. I... what an absolutely incredible story there. And so that's where it ended. You hauled the rocks away, and that was it.

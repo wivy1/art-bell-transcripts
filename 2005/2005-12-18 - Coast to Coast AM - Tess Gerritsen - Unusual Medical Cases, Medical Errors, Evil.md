@@ -2020,7 +2020,7 @@ It's happening, and it's you know whoever has the money can pay for anything. So
 Well, there's the obvious old thing about people cloning themselves for body parts, and I'm not saying that's going on either, but you can see where they would do that.
 
 [02:27:30] Tess Gerritsen:  
-But you would you know these are evil uses of cloning. The idea that that you would grow a parallel human being who is actually a human being with thoughts and feelings to use them as spare parts. But then you know what I mean? What do we do with human beings who are already alive on this earth? People are constantly being killed in battles and in political disputes. So it's not as if evil is an unknown thing. We've been doing this for centuries, hurting each other.
+But you would you know these are evil uses of cloning. The idea that you would grow a parallel human being who is actually a human being with thoughts and feelings to use them as spare parts. But then you know what I mean? What do we do with human beings who are already alive on this earth? People are constantly being killed in battles and in political disputes. So it's not as if evil is an unknown thing. We've been doing this for centuries, hurting each other.
 
 [02:27:59] Art Bell:  
 Well, we're on the edge of the ability to be able to do it much better, yeah, much more efficiently, and more. It'll seem like magic. We're on the edge of all this stuff, and I just wonder who's in control. Who's, you know, who's heading the committee who will make the decision about? Wait a minute, this is going too far.

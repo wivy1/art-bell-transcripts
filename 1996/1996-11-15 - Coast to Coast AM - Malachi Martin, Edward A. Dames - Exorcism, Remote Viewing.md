@@ -406,7 +406,7 @@ I me give you just a little background about myself as a military officer, and l
 No, nothing, but I've heard about.
 
 [00:40:27] Edward A. Dames:  
-He himself wondered when he discovered the breakthrough techniques that we use, prior to the techniques that we use, only natural psychics, very gifted individuals, could be utilized for military intelligence collection missions. Prior to his breakthrough, but he himself, when he developed these techniques, wondered, wondered aloud to me, whether or not these were associated with something that was dark or the shadow. He was he himself was concerned about this. He was concerned. He was concerned. Yes, and so that was the beginning of my concerns also. And we were a human use team, and there was a board that watched ostensibly watched us to see if there would be any deleterious effects on our psyches during the use and the application of these techniques, it was an experimental team. Well, the board was not that effective, and in fact, what what happened was we found that in cases where individuals were already mentally unbalanced, we did run into some serious problems. We still experience that today.
+He himself wondered when he discovered the breakthrough techniques that we use, prior to the techniques that we use, only natural psychics, very gifted individuals, could be utilized for military intelligence collection missions. Prior to his breakthrough, but he himself, when he developed these techniques, wondered, wondered aloud to me, whether or not these were associated with something that was dark or the shadow. He was he himself was concerned about this. He was concerned. He was concerned. Yes, and so that was the beginning of my concerns also. And we were a human use team, and there was a board that watched ostensibly watched us to see if there would be any deleterious effects on our psyches during the use and the application of these techniques, it was an experimental team. Well, the board was not that effective, and in fact, what happened was we found that in cases where individuals were already mentally unbalanced, we did run into some serious problems. We still experience that today.
 
 [00:41:42] Malachi Martin:  
 You still experience that?
@@ -593,7 +593,7 @@ But Father, it has been the downfall of a number of people. I've seen it myself.
 Oh, I know it has.
 
 [00:52:31] Edward A. Dames:  
-And and yet it's given me it's given me more than I could possibly. It's giving me answers to many different things, and it's allowed me most of all when I wanted to give back the gift. When when I wanted to serve, I prayed for about six months to make sure that I knew I couldn't return the gift that I had been given.
+And and yet it's given me it's given me more than I could possibly. It's giving me answers to many different things, and it's allowed me most of all when I wanted to give back the gift. When I wanted to serve, I prayed for about six months to make sure that I knew I couldn't return the gift that I had been given.
 
 [00:52:52] Malachi Martin:  
 Of course not.
@@ -719,7 +719,7 @@ You have a profile of the people you wouldn't touch.
 It's not as much a profile as a as an art, not as much a science as a feeling.
 
 [01:07:52] Art Bell:  
-And and it's art. What what would be a red flag to you for somebody that you wouldn't want to deal with?
+And and it's art. What would be a red flag to you for somebody that you wouldn't want to deal with?
 
 [01:07:59] Edward A. Dames:  
 Frenetic behavior is one. That is one red flag. The the individual. Another thing that we see if an individual just cannot get away from, for instance, conspiracy theories. They just conspiracy, conspiracy, conspiracy. We we sometimes that is an indication that someone is perhaps a paranoid schizophrenic, and that's the worst case. We would absolutely never want to touch a paranoid schizophrenic.
@@ -1906,7 +1906,7 @@ Someone like me, I've never really been able to do that because there's so many 
 I know.
 
 [02:21:31] Caller 4 (Tim):  
-So how how would you advise someone like myself?
+So how would you advise someone like myself?
 
 [02:21:34] Malachi Martin:  
 I'll tell you. Did you ever kneel down and pray?

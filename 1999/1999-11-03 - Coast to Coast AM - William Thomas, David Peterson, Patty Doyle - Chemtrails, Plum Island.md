@@ -1289,7 +1289,7 @@ Yes. Name's Gord. I'm from Toronto. I'm a scientist. I'm retired now. I work in 
 Right.
 
 [02:04:01] Caller 10 (Gord):  
-What what I wanted to bring out, which he hasn't brought out, is this whole business of emerging viruses, which I've examined rather closely. And I got to say, I think that's a lot of hooey. This emerging virus thing seems to be more of a cover than a reality. So you think they're emerging, but they're not emerging? No, they're emerging from labs.
+What I wanted to bring out, which he hasn't brought out, is this whole business of emerging viruses, which I've examined rather closely. And I got to say, I think that's a lot of hooey. This emerging virus thing seems to be more of a cover than a reality. So you think they're emerging, but they're not emerging? No, they're emerging from labs.
 
 [02:04:23] Art Bell:  
 Yeah, emerging from labs.

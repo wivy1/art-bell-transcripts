@@ -638,7 +638,7 @@ Exactly, I do too. I experience that. Could you explain to the audience just who
 Each one of the ages, the two thousand year periods that we're talking about, is ages. There is a ruling hierarch of that age, who carries a specific flame, and the hierarch of the age of Aquarius is Saint Germain, and there are angels and legions of light, all of whom serve him, on that seventh ray of Aquarius. So it is his time to rule the world for that 2,000 year period. Saint Germain was embodied as Francis Bacon. He was embodied as the prophet Samuel. He had tremendous skills and ability in the French courts. He could change metals into gold. He was known as the wonder man of Europe. He made his ascension several hundred years ago, and he is the one who will guide us through this 2,000 year period. And he is greatly beloved by his students throughout the world.
 
 [01:06:41] Art Bell:  
-And has Saint Germain told you of, and I mean you, not your late husband only, but yourself as well. What what is just ahead for our world? This transition.
+And has Saint Germain told you of, and I mean you, not your late husband only, but yourself as well. What is just ahead for our world? This transition.
 
 [01:06:55] Elizabeth Clare Prophet:  
 I think that if we all recognize that we are facing major challenges in our home, in industry, all over the world, in our government, and we can meet those challenges by praying daily, we can set aside fifteen minutes or thirty minutes, give a few mantras to the Violet Flame to bring that into our households. That can make the difference. We need to realize that we need Saint Germain. He's here for us, and we have to call to him. We have to say, beloved Saint Germain, help us to right this planet. help our families, help our children, help the world, and we have to implore on our knees before God that that God might give us intercession through Saint Germain, through other saints in heaven. We have to be a part of the process, and we can't give up. We have to work as hard as we can to make this happen, to turn around the darkness of the world. And if it comes upon us, then we can say to our posterity, we tried, we gave it our best. This is what we were able to accomplish.
@@ -680,7 +680,7 @@ Thank you.
 You're welcome. You've obviously admitted that you didn't get to where you wanted to go, and everybody wants to go the first route. Maybe before that, you had other experiences than reincarnation. I believe that, and that's true. Now, for your people that are people, everyone that's listening, tell them how they would know if they're new or if they've been struggling for thousands of years.
 
 [01:09:25] Art Bell:  
-Well, that's an interesting question. Yes, how how do you know where you are in the process, Elizabeth?
+Well, that's an interesting question. Yes, how do you know where you are in the process, Elizabeth?
 
 [01:09:30] Elizabeth Clare Prophet:  
 Are you saying, are you talking about a brand new soul
@@ -695,7 +695,7 @@ That hasn't incarnated before, versus someone who's been here thousands of years
 Yeah, sure. Have I been around a lot of times previously, or am I relatively new at all this? What? How would you know?
 
 [01:09:46] Elizabeth Clare Prophet:  
-Well there are certain indicators that you see. First of all, the first root races, as they are called, never did sin, so they were on the planet fourteen thousand years each, each a series of fourteen thousand years, and they fulfilled their reason for being on planet Earth, and they moved on. Then came the fourth and fifth and sixth root races, and they got embired with the fallen angels, and the war that happened between Mars and Maldek, and the planet Earth, and these individuals have occupied Earth since that time, and this is why we have good and evil, because the bad intentions of many visitors who have come to planet have played themselves out over many centuries, and therefore we are in the grips of fallen angels and aliens who move against our children, who who are tools for drugs for tearing civilization down, for causing the burdens in people's bodies that have to do with why they're mentally ill, while that while why they are physically ill.
+Well there are certain indicators that you see. First of all, the first root races, as they are called, never did sin, so they were on the planet fourteen thousand years each, each a series of fourteen thousand years, and they fulfilled their reason for being on planet Earth, and they moved on. Then came the fourth and fifth and sixth root races, and they got embired with the fallen angels, and the war that happened between Mars and Maldek, and the planet Earth, and these individuals have occupied Earth since that time, and this is why we have good and evil, because the bad intentions of many visitors who have come to planet have played themselves out over many centuries, and therefore we are in the grips of fallen angels and aliens who move against our children, who are tools for drugs for tearing civilization down, for causing the burdens in people's bodies that have to do with why they're mentally ill, while that while why they are physically ill.
 
 [01:10:57] Art Bell:  
 Mm-hmm. Ah, but again, an individual-is there a way that a listener, for example, can discern whether they're a newbie or whether they've been around for a long time? Is there some way to discern that individually?
@@ -986,7 +986,7 @@ Well, first of all, what I want to tell you is that according to the Constitutio
 You betcha.
 
 [01:31:41] Elizabeth Clare Prophet:  
-The people who who live in our community and are a part of our ranch are free to own guns as they see fit as private citizens of the United States. The church itself does not stock weapons. Individuals may do so if they are concerned that we may have a nuclear war-not the scenario we've been discussing this evening.
+The people who live in our community and are a part of our ranch are free to own guns as they see fit as private citizens of the United States. The church itself does not stock weapons. Individuals may do so if they are concerned that we may have a nuclear war-not the scenario we've been discussing this evening.
 
 [01:32:04] Art Bell:  
 Right.
@@ -1031,7 +1031,7 @@ In what sense?
 The spiritual sense. There's a well, first for a lot, a lot, a lot of years. I guess you can call them witch cults or whatever. But there's a universal understanding of life, and it's called spiritualism, and it deals with everything that that lives and grows lives off the same energy, and it's you know it's the same energy that the grass grows from that puppies are born from everything that lives and moves it it comes from some energy and it exists throughout the universe it's called nature and a lot of people misinterpret it for God and you know I'm not saying that there's not somebody there that guides us.
 
 [01:35:34] Art Bell:  
-Why why do you think there is some great difference, sir, between what you might call nature and I might call God?
+Why do you think there is some great difference, sir, between what you might call nature and I might call God?
 
 [01:35:42] Caller 5 (Chris):  
 Well, I'm not saying there's a big difference. I'm saying that.
@@ -1202,7 +1202,7 @@ I would say I would say to her that I understand her concerns, but the scripture
 Well,
 
 [01:46:51] Elizabeth Clare Prophet:  
-I don't. I don't really see how how you can make a judgment of me simply because of this doctrine or that doctrine. There's more to me than just doctrine.
+I don't. I don't really see how you can make a judgment of me simply because of this doctrine or that doctrine. There's more to me than just doctrine.
 
 [01:47:01] Art Bell:  
 I'm sure there is. One thing that is clear to me, Elizabeth, after listening to you this morning, is that what the popular press has made you out to be is definitely not what you are at all. Whatever you are, you certainly are not what they say you are, and I hope that that's come clear to my listeners this morning. I suspect it has; those who have really listened. Wildcard line, you're on the air with Elizabeth Clare Prophet. Hi.
@@ -1655,7 +1655,7 @@ Yeah, yeah. You know, we had made some acquaintances up in the park of some pret
 Yeah, I know there's big fight going on about that. They just sort of wanted to lump her in with that.
 
 [02:13:52] Caller 18 (Bob):  
-Well, I just wanted to set that straight. But in any case, you know, their freedom to worship the way they want to worship is assuring that is assuring my freedom to worship the way I want to worship. And I think what happened at Waco, I mean, people are free to believe what they want to believe, and and and I was very concerned for the Church Universal Triumphant when when the thing happened down at Waco because I think they have a parallel thing to probably you you have and I have that is that I have collected firearms since I was a teenager and I believe that the Second Amendment means what it says and
+Well, I just wanted to set that straight. But in any case, you know, their freedom to worship the way they want to worship is assuring that is assuring my freedom to worship the way I want to worship. And I think what happened at Waco, I mean, people are free to believe what they want to believe, and and and I was very concerned for the Church Universal Triumphant when the thing happened down at Waco because I think they have a parallel thing to probably you you have and I have that is that I have collected firearms since I was a teenager and I believe that the Second Amendment means what it says and
 
 [02:14:44] Art Bell:  
 That's right

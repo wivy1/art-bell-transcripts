@@ -1961,7 +1961,7 @@ Well, mold should you should be able to test mold. In other words, if you put a 
 It seems the most sinister of everything that would drive somebody out of a house and make them sick on the way out.
 
 [02:17:09] Cleve Backster:  
-Well, listen. Once you get, I'm not sure that that the mold is going to be that spiteful, but I don't know either.
+Well, listen. Once you get, I'm not sure that the mold is going to be that spiteful, but I don't know either.
 
 [02:17:18] Caller 16 (Larry):  
 The other question was, if you're out there having to cut your hedges and trimming trees and stuff like that, is there an equivalence of saying grace before you have to take an armory

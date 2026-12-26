@@ -299,7 +299,7 @@ Yeah, probably. I mean, everyone likes to think that their area of science is yo
 Well, they sure do. They sure do. We'll talk about that too. But why do you think ice cores don't tell the detailed story that the experts in that field believe?
 
 [00:32:12] Roy Spencer:  
-I think it's possible that when when you get down to the through the lower layers of the ice, where these layers that they're measuring become very thin, I think it starts blurring the distinction between what they think is annual layers, things laid down by season, versus individual storms,
+I think it's possible that when you get down to the through the lower layers of the ice, where these layers that they're measuring become very thin, I think it starts blurring the distinction between what they think is annual layers, things laid down by season, versus individual storms,
 
 [00:32:35] Art Bell:  
 Right,

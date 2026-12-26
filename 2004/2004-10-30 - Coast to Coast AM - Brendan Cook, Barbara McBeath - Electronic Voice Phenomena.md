@@ -2479,7 +2479,7 @@ Wow.
 How old are you?
 
 [02:37:08] Art Bell:  
-Wow, that's a knockout. That you know, that indicates that that they may have read your mind. I mean, what other answer is there to that one?
+Wow, that's a knockout. That you know, that indicates that they may have read your mind. I mean, what other answer is there to that one?
 
 [02:37:19] Brendan Cook:  
 Yeah, there really isn't one.

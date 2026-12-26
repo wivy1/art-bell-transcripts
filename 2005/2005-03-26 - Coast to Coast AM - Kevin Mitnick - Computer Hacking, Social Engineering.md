@@ -1202,7 +1202,7 @@ Oh my God.
 Oh my God. Oh, that's so frightening, and and yet and it's all our convenience versus security, isn't it? In other words,
 
 [01:36:06] Kevin Mitnick:  
-Absolutely. There's the balance. There's the magic balance. And imagine a social engineering attack with wireless. Right? Imagine an industrial spy wants to get access to a company's secrets. So what they do is they will do a little bit of research on on the on the on the person, you know, the family, and what what if the executive, you know, received a gift around Christmas time, purportedly from a company they'd normally do business with, with a wireless access point and with instructions to install it.
+Absolutely. There's the balance. There's the magic balance. And imagine a social engineering attack with wireless. Right? Imagine an industrial spy wants to get access to a company's secrets. So what they do is they will do a little bit of research on on the on the on the person, you know, the family, and what if the executive, you know, received a gift around Christmas time, purportedly from a company they'd normally do business with, with a wireless access point and with instructions to install it.
 
 [01:36:35] Art Bell:  
 Oh.
@@ -2564,7 +2564,7 @@ Yeah. How do you, how do you see the internet developing from here? Already, it'
 Oh, I believe it's going to continue to grow. I believe that we're going to see our wireless, you know, our mobility, wireless mobility devices is is going, you know, because right now we're you know we're converging telephony and internet. So we're talking, you know, we have like voice over IP, and I think we're going to even have more integration with our wireless devices, our PDAs, and our cell phones. So that's what I think we're going to see in the future is a lot more wireless.
 
 [02:47:04] Art Bell:  
-What what will voice over internet do to the phone companies?
+What will voice over internet do to the phone companies?
 
 [02:47:08] Kevin Mitnick:  
 Well, I don't know. I haven't looked at their balance sheet lately, but like for example, I have a Vonage account that I use, and I was in Europe about two months ago, and I ended up running up a $6,000 cell phone bill. And then when I got back home, and you know was sick to my stomach over that, I go, I got to think of a solution. So then I realized that I could use Vonage softphone. So whenever I go to a hotel with broadband, I essentially bring my number with me, no matter no matter where I am in the world, and could actually make calls to and from the United States, and it doesn't cost anything over the internet. And it was, and it sound, and the quality was really good. So

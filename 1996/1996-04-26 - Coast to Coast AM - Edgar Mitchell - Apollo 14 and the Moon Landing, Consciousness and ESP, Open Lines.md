@@ -1512,7 +1512,7 @@ It's true.
 Harold Puthoff has written, and Russell Targ both have written several papers just this year, after twenty some years of secrecy about all of that work, and it was very successful work and very exciting. But as far as funding my company and any of my efforts, no, I've never had one penny of CIA funding.
 
 [01:43:29] Art Bell:  
-Okay, you did conduct an ESP experiment, it is now known. What what were the results of that experiment? What did you do?
+Okay, you did conduct an ESP experiment, it is now known. What were the results of that experiment? What did you do?
 
 [01:43:40] Edgar Mitchell:  
 Well, the standard sort of test that had been done in the laboratory by J. B. Rhine and other people for thirty years or more. I just simply conducted it in that environment, and I can only quote the results statistically because that's the way it was set up. The probability that chance could have produced our results was one in three thousand.

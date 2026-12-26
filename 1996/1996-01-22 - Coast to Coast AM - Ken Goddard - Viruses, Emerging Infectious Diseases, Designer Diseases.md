@@ -447,7 +447,7 @@ Ah, yeah, you bet. And but originally I'm from Eugene, Oregon. Oh yes. And you k
 I'm Jeff, and I understand that being in Ashland, as you are, that possibly a lot of I want to go back to the question you had before about devil worshiping. Uh huh. Because I've heard some rumors, and I've lived in South America and in Texas and Arizona and Oregon, and I've heard them from each state.
 
 [00:18:19] Art Bell:  
-And what what are the rumors, sir?
+And what are the rumors, sir?
 
 [00:18:21] Caller 6 (Jeff):  
 Well, the rumors are concerning. Now, I guess the occult, so to speak.
@@ -818,7 +818,7 @@ The immortality question.
 Isn't that a wonderful question? Do we, don't we?
 
 [00:34:04] Caller 9:  
-Well, first of all, I'm pretty convinced that that nobody walking this earth is immortal. And I'm sure-
+Well, first of all, I'm pretty convinced that nobody walking this earth is immortal. And I'm sure-
 
 [00:34:10] Ken Goddard:  
 But supposing we had the capability scientifically to turn the switch on.

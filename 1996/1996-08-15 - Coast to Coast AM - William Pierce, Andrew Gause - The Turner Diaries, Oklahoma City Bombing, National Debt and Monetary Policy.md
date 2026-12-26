@@ -272,7 +272,7 @@ Yes, I have spoken with him. Mr. Stuart has always been a bit of a renegade in t
 Do you want the future in The Turner Diaries to come true?
 
 [00:34:52] William Pierce:  
-Well, you know, I hope that we don't have to go through all of the bloodshed and the unpleasantness that I imagined back in the 1970s when I was writing the book. I would hope that we can wake up and try to choose a more prudent course before we get involved in this all out warfare that I imagined. But if I look at history, I don't see a lot of grounds for hope. It seems like we have very seldom wakened up to the you know and chosen a more prudent course. It looks like we've generally done things the hard way. We've generally done things the bloody way, and I don't have a lot of hope that that we won't end up going through a great deal of unpleasantness in the future.
+Well, you know, I hope that we don't have to go through all of the bloodshed and the unpleasantness that I imagined back in the 1970s when I was writing the book. I would hope that we can wake up and try to choose a more prudent course before we get involved in this all out warfare that I imagined. But if I look at history, I don't see a lot of grounds for hope. It seems like we have very seldom wakened up to the you know and chosen a more prudent course. It looks like we've generally done things the hard way. We've generally done things the bloody way, and I don't have a lot of hope that we won't end up going through a great deal of unpleasantness in the future.
 
 [00:35:55] Art Bell:  
 Would you consider more likely a race war or a civil war-that is, a war against waged against the government-or would they be concurrent?
@@ -422,7 +422,7 @@ Yeah he has complained about what this over industrialized lifestyle has done to
 What about his method?
 
 [00:52:34] William Pierce:  
-You mean of sending out mail bombs to various people? And his eventual. I don't. I really don't agree with that at all. Often I wondered why he chose some particular guy as a target when I couldn't really see that this guy was responsible for the things that Mister Kaczynski was complaining about. And I got the impression that maybe Mister Kaczynski was acting more out of frustration, out of the feeling that that he just had to do something and hadn't really worked out an effective plan of action to change the things that he found disagreeable.
+You mean of sending out mail bombs to various people? And his eventual. I don't. I really don't agree with that at all. Often I wondered why he chose some particular guy as a target when I couldn't really see that this guy was responsible for the things that Mister Kaczynski was complaining about. And I got the impression that maybe Mister Kaczynski was acting more out of frustration, out of the feeling that he just had to do something and hadn't really worked out an effective plan of action to change the things that he found disagreeable.
 
 [00:53:16] Art Bell:  
 Mr. Kaczynski said that the reason I killed was because had I not, would you have published me? Would you have listened to me? The answer is no. So he claims he did what he did so that what he had to say would be heard.

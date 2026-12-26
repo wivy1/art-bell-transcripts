@@ -491,7 +491,7 @@ No, I think chupacabras are something entirely else. You know, chupacabras are c
 Sometimes.
 
 [00:35:35] Loren Coleman:  
-Really talks about the whole idea that that these kangaroos, as people are calling them, are really probably some form of primate, and people will recognize what I'm talking about.
+Really talks about the whole idea that these kangaroos, as people are calling them, are really probably some form of primate, and people will recognize what I'm talking about.
 
 [00:35:50] Art Bell:  
 All right, we're going to break here at the top of the hour. But when we come back, what I want to ask you about is the source of these creatures. In other words, have they been around for a long, long time, and they have simply successfully hidden from us. Is there the possibility that some of these creatures, whatever they are, are new? Because there are new creatures that appear on the earth from time to time, right? Supposed to be, if evolution is as it is described. So they might be new, or of course there is a third possibility: they might be from elsewhere. Loren Coleman, a world-famous cryptozoologist, is our guest, and we will be back. This is Coast to Coast AM.

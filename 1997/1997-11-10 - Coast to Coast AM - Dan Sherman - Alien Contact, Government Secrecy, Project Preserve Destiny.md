@@ -2300,7 +2300,7 @@ Oh no, not at all. No, no, no.
 But have been called worse.
 
 [03:07:58] Caller 24:  
-Yeah, he tends to think that that these aliens or so-called aliens are another attempt of Satan to create a new race of Nephilim. Could be half angel, half human, so to speak.
+Yeah, he tends to think that these aliens or so-called aliens are another attempt of Satan to create a new race of Nephilim. Could be half angel, half human, so to speak.
 
 [03:08:14] Dan Sherman:  
 Well, you know, I've had a lot of people, or not a lot, but a few people write me and ask me if I felt that I was possessed in some way, and these were the communications that I was having, and of course I don't know I've never been actively possessed, so I don't know exactly what it feels like, but I don't think this was possession. And as far as your question about the spiritual realm, you know, there's just so many different avenues again that we can go down that way, and I have absolutely no idea. I believe, I firmly believe, because of the fabric of the content or the content of the conversations and the communication, I believe that it was another intelligence, a created intelligence from God. I didn't sense that it was evil intelligence, inherently evil anyway. So I don't know where to go with that question.

@@ -749,7 +749,7 @@ I mean, these are all just logical conclusions.
 Do you? Do by the way, we spent some time on this last night. Do you have any thoughts on the probably now beginning to exceed two thirds, considering the fate of the vehicle, probably going past two thirds of the missions failing, some in very suspicious ways? What are your thoughts?
 
 [00:59:23] James McCanney:  
-Oh, there's no question in my mind, and there never has been a question that that there is sabotage going on in outer space.
+Oh, there's no question in my mind, and there never has been a question that there is sabotage going on in outer space.
 
 [00:59:32] Art Bell:  
 Well, let's clarify that sabotage in outer space or sabotage for outer space missions done here on Earth. Which,

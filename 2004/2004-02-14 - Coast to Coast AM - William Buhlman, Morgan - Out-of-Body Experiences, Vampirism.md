@@ -648,7 +648,7 @@ You know, I never thought of that. Go to like Google, Google, and Google vampire
 Yes, there are churches in New York City, temples, and there's one in Seattle. We have them; they're growing.
 
 [00:25:43] Art Bell:  
-You know, I actually, I think I believe you. I really do. I think that that it may be so, and that's going to concern a lot of people. All right, a few questions from the audience. First-time caller line. You're on the air with Morgan the Vampire.
+You know, I actually, I think I believe you. I really do. I think that it may be so, and that's going to concern a lot of people. All right, a few questions from the audience. First-time caller line. You're on the air with Morgan the Vampire.
 
 [00:26:00] Caller 1 (David):  
 Yes. Hi, my name's David. I'm calling from New Jersey.

@@ -65,7 +65,7 @@ Do you think that the that kind of attendance has any effect on a federal judge?
 Well, I think maybe not generally, but in this particular case, it might have because one of his questions during the arguments was directed to the fact that I only had a sample number of affidavits from certain locations that he considered populated, and he wanted to know if this object was seen in populated areas. How come I wouldn't have more affidavits? So basically, I indicated to him that I could have produced hundreds and thousands of affidavits. These were just samples, and I alluded to the audience, and I made reference to the fact that I would say that at least half the people in the audience, if not more, has seen this object. So I would think the fact that not only was the audience packed, but it was full of people who were eyewitnesses to what it is that I was trying to prove existed, to infer that the Department of Defense would have to have information on it. I think for that effect, it was effective.
 
 [00:10:22] Art Bell:  
-What was the other side of the aisle like? What what kind of attorneys were there representing the DOD?
+What was the other side of the aisle like? What kind of attorneys were there representing the DOD?
 
 [00:10:27] Peter Gersten:  
 Well, it's funny because the DOD didn't even show up. I think they thought they had this in their pocket.
@@ -933,7 +933,7 @@ They had made just like we're talking about right now. This is in today's news.
 Exactly,
 
 [01:27:01] Art Bell:  
-And and there is a signal now. How likely is it that of all the things they bring up would be a mason's ring, which which would not float, obviously.
+And and there is a signal now. How likely is it that of all the things they bring up would be a mason's ring, which would not float, obviously.
 
 [01:27:09] Joel Rothschild:  
 Right. No, and these are the things that happened to me, and that's the nice thing about my book. Signals is that forget about all the hatred and and the crap like that. Faxes. I'm getting people coming forward and telling me that they were embarrassed to tell these stories. This guy at the book signing said he he never told anyone the story. He did, and it's amazing how many people I'm getting twenty thirty emails a day. People telling me similar things that have happened.
@@ -1451,7 +1451,7 @@ Did you?
 Yeah, and that was what the caller earlier was saying with this girl that you know the sister was going to have the abortion, and the only thing is I've never been able to turn them on or off.
 
 [02:04:32] Art Bell:  
-I understand that I've had a couple in my life, and I couldn't control them starting, and I couldn't control them stopping, and I even tried to bring them on on purpose and couldn't. It was a total waste of effort. But when when they came to me, they were so strong that they could not be ignored. I the comparison I made with the experience I had was it was like ocean waves washing over me, compelling me to go and do something, which I ultimately finally did, which was silly. I don't really want to tell this whole story again, but someone had a signal.
+I understand that I've had a couple in my life, and I couldn't control them starting, and I couldn't control them stopping, and I even tried to bring them on on purpose and couldn't. It was a total waste of effort. But when they came to me, they were so strong that they could not be ignored. I the comparison I made with the experience I had was it was like ocean waves washing over me, compelling me to go and do something, which I ultimately finally did, which was silly. I don't really want to tell this whole story again, but someone had a signal.
 
 [02:05:07] Joel Rothschild:  
 There you go, Art. You had one.
@@ -1968,7 +1968,7 @@ We constantly were having these synchronicities where we were running into each 
 Los Angeles, that's pretty synchronistic. Yeah,
 
 [02:40:08] Joel Rothschild:  
-Yeah, that's pretty key. Lankershim Boulevard in Sun Valley, when when you know I live in West Hollywood and he lived in L.A.
+Yeah, that's pretty key. Lankershim Boulevard in Sun Valley, when you know I live in West Hollywood and he lived in L.A.
 
 [02:40:15] Caller 16:  
 I

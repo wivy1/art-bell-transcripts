@@ -441,7 +441,7 @@ Hey, real quick here. I think we might run out of time, but you know, I agree wi
 I'd like to know where we're getting all this money to give all these windfall tax breaks.
 
 [00:43:43] Caller 12 (Cliff):  
-Exactly. Now, now, if even if they do go and they upgrade or do whatever, and people make cars or IBM work computers, the people wouldn't be able to afford it so to buy anything. Or nobody's working, you know. So I still I have a really hard time with what they've done. I would want to see something which which the media is not talking about. We're not getting any information. So they're supposedly working on it. The same thing with getting security, federalizing security-that's not going to fix the problem.
+Exactly. Now, now, if even if they do go and they upgrade or do whatever, and people make cars or IBM work computers, the people wouldn't be able to afford it so to buy anything. Or nobody's working, you know. So I still I have a really hard time with what they've done. I would want to see something which the media is not talking about. We're not getting any information. So they're supposedly working on it. The same thing with getting security, federalizing security-that's not going to fix the problem.
 
 [00:44:18] George Noory:  
 Now, would you be in favor though of these huge corporations getting some tax breaks if they created jobs?
@@ -1448,7 +1448,7 @@ Dark matter.
 Dark matter. Yeah, it's funny. The modern physicists are convinced that there was a Big Bang. I'm not. In fact, I'm quite sure there was no such thing as a Big Bang.
 
 [02:40:34] George Noory:  
-Oh, really? You may be one of the only ones who who does not.
+Oh, really? You may be one of the only ones who does not.
 
 [02:40:37] Eugene Mallove:  
 No, no, no. There are many, many scientists who do not believe that the Big Bang is the proper cosmology. One of the most famous cosmologists who believed in the steady state theory recently died, Sir Fred Hoyle, in England.
@@ -2024,7 +2024,7 @@ Some thousands.
 That's it.
 
 [03:20:54] Eugene Mallove:  
-Well, remember, at one time, Einstein was the only person who believed in relativity, and look what what happened with relativity.
+Well, remember, at one time, Einstein was the only person who believed in relativity, and look what happened with relativity.
 
 [03:21:00] George Noory:  
 That's true,

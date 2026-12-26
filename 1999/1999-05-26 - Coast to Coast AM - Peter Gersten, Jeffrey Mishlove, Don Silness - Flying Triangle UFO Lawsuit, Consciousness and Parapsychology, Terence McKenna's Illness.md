@@ -2046,7 +2046,7 @@ I'm afraid I'm not aware of any evidence that we've been used as
 alien tostadas or whatever.
 
 [02:47:25] Jeffrey Mishlove:  
-I do know that people have many dreams along these lines, and I think it's interesting when you look at the dreams and mental images that we have of that sort. But I'm not aware of any any physical evidence along those lines in terms of genetic engineering and genetic experiments. One of the most interesting hypotheses of which I'm aware is the work of Zecharia Sitchin, who who suggests that maybe about two three hundred thousand years ago, aliens created the human race by mixing their own genes with those of some of the local primates on the planet, so they may even be our ancestors.
+I do know that people have many dreams along these lines, and I think it's interesting when you look at the dreams and mental images that we have of that sort. But I'm not aware of any any physical evidence along those lines in terms of genetic engineering and genetic experiments. One of the most interesting hypotheses of which I'm aware is the work of Zecharia Sitchin, who suggests that maybe about two three hundred thousand years ago, aliens created the human race by mixing their own genes with those of some of the local primates on the planet, so they may even be our ancestors.
 
 [02:48:13] Art Bell:  
 What do you think of the concept of cloning, Doctor? Am

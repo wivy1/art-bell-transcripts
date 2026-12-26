@@ -516,7 +516,7 @@ Well, possibly, it has occurred to me that they might actually do something like
 
 I think we have a real problem, though, because we know now that it's possible to show us on film absolutely anything. In fact, we can even we have such impressive powers of illusion now. I think in Las Vegas, people know this better than practically anywhere else in the world.
 
-The kind of stage magic which turns up there, gives a strong indication of what is possible when when a guy like David Copperfield, you know, literally jumps off the stage and starts flying around the room, and oh, this guy can't fly, but hey, that doesn't help. There he is.
+The kind of stage magic which turns up there, gives a strong indication of what is possible when a guy like David Copperfield, you know, literally jumps off the stage and starts flying around the room, and oh, this guy can't fly, but hey, that doesn't help. There he is.
 
 [00:44:29] Art Bell:  
 Well, there's still a lot of people, Michael, that think we never went to the moon. The whole thing was done in a studio.

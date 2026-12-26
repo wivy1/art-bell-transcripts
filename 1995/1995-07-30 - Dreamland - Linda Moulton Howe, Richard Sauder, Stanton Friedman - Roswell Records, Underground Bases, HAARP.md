@@ -962,7 +962,7 @@ Yeah.
 There is whether you want to talk about the weather, geologic activity, sociological activity, crime, jitteriness. There's sort of a building, anticipatory crescendo headed toward something and speeding up. And I don't know what else to call it, so I've called it the quickening.
 
 [01:26:49] Richard Sauder:  
-Well, let me say that that there may be a biological basis for this, and we may be sensing what is actually happening on a molecular and cellular level in our bodies.
+Well, let me say that there may be a biological basis for this, and we may be sensing what is actually happening on a molecular and cellular level in our bodies.
 
 I'll give an example of what I mean. There was a little news item that appeared in the Albuquerque, New Mexico paper a couple of weeks ago, indicating that biological research teams that have gone into the vicinity of Chernobyl in Russia, where the nuclear disaster occurred back in the 1980s, have discovered that the mice there have mutated so quickly under the pressure or the impact of the extreme radioactive contamination of their environment that the native rice mice in the Chernobyl region have had such a great change in their DNA that their DNA is now different from other related species of mice, so much different that it varies from the DNA of related species of mice more than the DNA of mice differs from the DNA of rats. Wow! That's in 10 years.
 

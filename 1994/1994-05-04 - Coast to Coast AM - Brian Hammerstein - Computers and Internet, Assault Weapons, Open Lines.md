@@ -752,7 +752,7 @@ I guess it was two or three weeks ago. I heard that there is a map that consists
 Yeah, I guess we did touch on that one. There is such a map. There are all kinds of maps out there about dividing the United States up into these different zones.
 
 [01:02:48] Caller 9:  
-Right. I'm just wondering where where a person can get something like that.
+Right. I'm just wondering where a person can get something like that.
 
 [01:02:54] Art Bell:  
 Oh, you want a map like that?
@@ -809,7 +809,7 @@ Oh well, good.
 I just want to. I agree. In my work, I'm a retired police officer. Also, the crime in this country is getting way out of hand. It is, yes. And our police are, in most cases, don't want to do anything about it. And I hate to say that as a retired police officer.
 
 [01:04:04] Art Bell:  
-Well, why why do you say that as a retired police officer? I mean, most cops are out there trying to do the best they can, anyway.
+Well, why do you say that as a retired police officer? I mean, most cops are out there trying to do the best they can, anyway.
 
 [01:04:10] Caller 10:  
 I, that my own opinion is the old adage of you're you know stepping over nickels to pick up dimes. They're doing that. They're stepping over misdemeanors to try to get a felony to look good on their record. And a prime example is what I've just gone through recently. I live in an apartment complex. A neighbor lady, after 17 calls in the last four months of complaints and you know various problems, comes into my apartment and beats the Dickens out of my fiance, and the police do nothing about it.
@@ -2325,7 +2325,7 @@ No, I'm not in favor of banning all guns. I'm in favor of the assault ban. I, in
 I mean, there is no such thing as an assault weapon unless it's a fully automatic M16 or one of these fully automatic weapons.
 
 [02:04:22] Caller 29:  
-But what what is the need for all these high capacity ammunition weapons? Why do you need these for sport? I mean, either you're a really horrible shot, or you're out to kill a lot more than just.
+But what is the need for all these high capacity ammunition weapons? Why do you need these for sport? I mean, either you're a really horrible shot, or you're out to kill a lot more than just.
 
 [02:04:33] Caller 30:  
 Well, my plinking rifle carries 16 rounds.
@@ -2791,7 +2791,7 @@ Yeah, I just like to make a point, and that's that most of the senators that I'v
 What places are those?
 
 [02:24:48] Caller 36:  
-Well, cities that are prone to violence, where protection, where you really wouldn't need something to protect your house and your property. And the other thing, I was, I'd like to, I'd like, is just a statement. I'd like to say that I, I think that for felony offenders, they should have a thousand mile radius law, where anybody convicted of a felony can't step foot within 1,000 miles of where he committed that felony. And if they did something like that, they would lessen the chance of a felony felonious person reoffending.
+Well, cities that are prone to violence, where protection, where you really wouldn't need something to protect your house and your property. And the other thing, I was, I'd like to, I'd like, is just a statement. I'd like to say that I think that for felony offenders, they should have a thousand mile radius law, where anybody convicted of a felony can't step foot within 1,000 miles of where he committed that felony. And if they did something like that, they would lessen the chance of a felony felonious person reoffending.
 
 [02:25:26] Art Bell:  
 Well, we could call it the scene of the crime provision.
@@ -3194,7 +3194,7 @@ Yes, I'm calling from Hawaii.
 Hawaii, Hawaii, huh?
 
 [02:41:42] Caller 43:  
-Yeah. I just wanted a view on this gun control thing. Basically, how I look at it is the government is the one who's putting these guns on the street and letting everybody kill everybody, or whether whether it's over the drugs.
+Yeah. I just wanted a view on this gun control thing. Basically, how I look at it is the government is the one who's putting these guns on the street and letting everybody kill everybody, or whether it's over the drugs.
 
 [02:41:58] Art Bell:  
 Well, the government's trying to ban the gun, sir. What are you talking about?

@@ -890,7 +890,7 @@ I would say my definition of God would be the highest of information systems, an
 Or one could take it the other way, and of course, you know, Lucifer has a sort of a general rep out there, right? And so you could take it that you're in fear of that force of evil as it's perceived by most people.
 
 [01:11:38] Aaron C. Donahue:  
-No, I don't fear evil. Evil is something that humans create. It's not real. This dichotomy between good and evil is something that we create every day. When when a human being abuses a child or exploits it, that's evil.
+No, I don't fear evil. Evil is something that humans create. It's not real. This dichotomy between good and evil is something that we create every day. When a human being abuses a child or exploits it, that's evil.
 
 [01:11:52] Art Bell:  
 That's evil.

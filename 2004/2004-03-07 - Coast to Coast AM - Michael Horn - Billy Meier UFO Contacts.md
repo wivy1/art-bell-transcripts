@@ -1125,7 +1125,7 @@ Okay, but here's the thing: our enemies can also be right about things. That's t
 But it almost sounds like America turns into a sudden Nazi Germany, a power you know laying down colonial lines for themselves all over the place and taking over the world. That's how they're making it sound.
 
 [01:47:06] Michael Horn:  
-And there are those who who have certainly published adequately to present that point of view that it is something that our country, our military, our secret governments, whatever have done. We've interfered in the affairs of countries everywhere.
+And there are those who have certainly published adequately to present that point of view that it is something that our country, our military, our secret governments, whatever have done. We've interfered in the affairs of countries everywhere.
 
 [01:47:19] Art Bell:  
 All right, all right, hold it right there. We're at the break point, and shortly after we come back, I'm going to turn this over to all of you. It seems to me like you might have a thing or two you want to say to Michael Horn. I mean, this is impressive and interesting, and very concerning.
@@ -1951,7 +1951,7 @@ You're about to go see Billy, right?
 I'm going to ask him. You know, I'll see what they've got. You know, if you talk to,
 
 [02:38:44] Art Bell:  
-I mean, make a list of things that you want to ask about. I mean, being the official American spokesperson is a very large responsibility, and he should understand that that there are many considering his story in this country when you listen to a program like this, and you need as much evidence as he's willing to give.
+I mean, make a list of things that you want to ask about. I mean, being the official American spokesperson is a very large responsibility, and he should understand that there are many considering his story in this country when you listen to a program like this, and you need as much evidence as he's willing to give.
 
 [02:39:03] Michael Horn:  
 As he's willing to give or can give is still

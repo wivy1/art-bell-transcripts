@@ -147,7 +147,7 @@ If in fact this is a hoax, it's a hoax that was done a few years ago.
 I, I- why not ask you? You have seen, I guess we the audience should now know, you have seen at least 20 minutes of the film that none of the rest of us have yet seen, including apparent scenes of the wreckage. Is that correct?
 
 [00:07:48] Bob Shell:  
-Well, it's scenes of debris. There's, there's no scenes that I have seen of the field where where the thing crashed.
+Well, it's scenes of debris. There's, there's no scenes that I have seen of the field where the thing crashed.
 
 [00:07:57] Art Bell:  
 Right. I understand.
@@ -1236,7 +1236,7 @@ Yes. Hi. How are you doing?
 All right.
 
 [01:13:37] Caller 5:  
-You know, I think that that you can protect the identity of this photographer by setting up some kind of board of control that would look into this an independent board, but would still protect his identity. And I think this is important. But I had a couple of questions. Number one, you mentioned a B-26 cover story. Did you mean a B-29? That was the only atomic bomber at the time.
+You know, I think that you can protect the identity of this photographer by setting up some kind of board of control that would look into this an independent board, but would still protect his identity. And I think this is important. But I had a couple of questions. Number one, you mentioned a B-26 cover story. Did you mean a B-29? That was the only atomic bomber at the time.
 
 [01:13:57] Bob Shell:  
 I'm not an expert on aircraft. The person who told me the story said a B-26, but he may have misspoken.

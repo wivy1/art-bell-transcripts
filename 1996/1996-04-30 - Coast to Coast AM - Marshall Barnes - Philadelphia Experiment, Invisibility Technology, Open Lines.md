@@ -460,7 +460,7 @@ No, I don't believe that at all. Absolutely not. In fact, I don't believe in the
 Other words, jumping you're talking about jumping across the bent piece of paper,
 
 [00:45:18] Marshall Barnes:  
-Right? You know what what happens to everything that's in the bend? It doesn't make any sense, you know.
+Right? You know what happens to everything that's in the bend? It doesn't make any sense, you know.
 
 [00:45:25] Art Bell:  
 All right,
@@ -1843,7 +1843,7 @@ Yeah. The facility I work at, it's we pay a flat rate for telephone. I think it'
 at least nine hundred of that has got to be calls to us.
 
 [02:03:46] Caller 26 (Charlie Liberal):  
-All right. Anyway, let me just say that that I. I honestly believe that that this criminal mentality among large businesses, such as the tobacco industry and such as the oil companies, they indicate that that we liberals were right all along. You know, this is and it is a criminal mentality when you put people's health before when you put money before people's health, such as the tobacco industry has done, and when you put the dollar, your profits above anything else. I'm sorry, I have a problem with that, and I think most of the people on the left will understand that.
+All right. Anyway, let me just say that that I. I honestly believe that that this criminal mentality among large businesses, such as the tobacco industry and such as the oil companies, they indicate that we liberals were right all along. You know, this is and it is a criminal mentality when you put people's health before when you put money before people's health, such as the tobacco industry has done, and when you put the dollar, your profits above anything else. I'm sorry, I have a problem with that, and I think most of the people on the left will understand that.
 
 [02:04:23] Art Bell:  
 Well, you know, if people were actually forced to buy cigarettes, I would understand that. But I mean, it's an action you have to take. You go buy the cigarettes, you have to take the little wrapping off, and you have to take one out and smoke it.
@@ -2266,7 +2266,7 @@ Which struck me is very similar to a famous tape, I believe, taped in the '40s o
 Bigfoot. So you think it smacked of a little Yeti vanity?
 
 [02:24:19] Caller 33:  
-A bit, in the sense, in the sense that when when they froze the frame on this particular program, with the left hip facing the camera and the head turned towards the camera and the arms swinging astride, it seemed very reminiscent. I mean, again, I'm not in my league at all, but I mean,
+A bit, in the sense, in the sense that when they froze the frame on this particular program, with the left hip facing the camera and the head turned towards the camera and the arms swinging astride, it seemed very reminiscent. I mean, again, I'm not in my league at all, but I mean,
 
 [02:24:42] Art Bell:  
 Imagine how ugly we must seem to a yeti.
@@ -2479,7 +2479,7 @@ Yeah, it's kind of eclectic, and it reflects what's going on out there. And what
 Yeah, and that's scary. I mean, if you extrapolate that a little bit, that gets real scary. Well,
 
 [02:31:44] Art Bell:  
-I surely do agree with you, and I hold this program open the way it has always been in the sense that I don't screen calls, except in that rare instance when I'm looking for something special. And I gave that whole speech one night. You may recall when when I just couldn't get people to leave the line clear. They had to call up and play pranks, no matter what.
+I surely do agree with you, and I hold this program open the way it has always been in the sense that I don't screen calls, except in that rare instance when I'm looking for something special. And I gave that whole speech one night. You may recall when I just couldn't get people to leave the line clear. They had to call up and play pranks, no matter what.
 
 [02:32:03] Caller 36 (Andy):  
 Yeah.

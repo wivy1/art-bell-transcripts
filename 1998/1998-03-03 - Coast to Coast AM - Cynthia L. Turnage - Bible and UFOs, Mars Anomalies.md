@@ -656,7 +656,7 @@ Absolutely. Oh, just put gift to see alternate.
 Oh no no no! That's wonderful. I mean, based on what you've said, we absolutely have got to see some of this.
 
 [00:31:14] Cynthia L. Turnage:  
-Oh, I want to tell you something else I found on Mars that absolutely proves to me that that it is a Nibirian base. I found a giant serpent's head, and that was the cult symbol of Ea, Enki.
+Oh, I want to tell you something else I found on Mars that absolutely proves to me that it is a Nibirian base. I found a giant serpent's head, and that was the cult symbol of Ea, Enki.
 
 [00:31:25] Art Bell:  
 Really.

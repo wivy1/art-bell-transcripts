@@ -1348,7 +1348,7 @@ You never you never fail to blow me away. Every time you're on this program, I t
 Well, it's just direct knowledge. We all have these conspiracy theories, and we think we mind tries to figure it out. But the truth is always very simple, very direct. That's why I love my work. Remote viewing is a great tool. It gets right to the answers. Nothing hides. Even more interesting is to turn the tool onto oneself. Take a look at those unanswered questions that in your own life.
 
 [01:45:45] Art Bell:  
-Well, I know that certainly in all the early years you worked with real nuts and bolt stuff. I mean, remote viewing can be called nuts and bolts; it really can't. But I mean, looking for gas canisters or looking for biological development areas or that sort of thing for our government. And now, at some point there, you began to see anomalous phenomena, various sorts of anomalous phenomena, which began leaking into the information retrieval. That actually began even during the military aspect of what you did, and certainly has followed on and even gone a lot further. I think with SciTech and when was it that began to happen? And how how did you handle that?
+Well, I know that certainly in all the early years you worked with real nuts and bolt stuff. I mean, remote viewing can be called nuts and bolts; it really can't. But I mean, looking for gas canisters or looking for biological development areas or that sort of thing for our government. And now, at some point there, you began to see anomalous phenomena, various sorts of anomalous phenomena, which began leaking into the information retrieval. That actually began even during the military aspect of what you did, and certainly has followed on and even gone a lot further. I think with SciTech and when was it that began to happen? And how did you handle that?
 
 [01:46:38] Edward A. Dames:  
 Well, I think you're referring to the UFO problem. Well,
@@ -1423,7 +1423,7 @@ Yes.
 What is an angel, Ed?
 
 [01:51:19] Edward A. Dames:  
-It appears to be. They appear to be the way the church fathers describe them as individual rational entities without a form. We cannot distinguish, as remote viewers, we cannot distinguish the form of an angel. It appears to be in a dimension, in another dimension, perhaps the sixth dimension. Mind is the fifth. Maybe nominally we can say that dimension six is is populated by angels. We cannot distinguish the form of an angel, but we know that that there is a discrete intelligence involved, and that these are discrete entities. They appear to have access to our unconscious minds, not necessarily to manipulate, although sometimes they do that. But they're there and they're there constantly. We just did not know how omnipresent they are in our daily life because they are essentially invisible. Indeed, they're not even in our range of vision because they're in another dimension.
+It appears to be. They appear to be the way the church fathers describe them as individual rational entities without a form. We cannot distinguish, as remote viewers, we cannot distinguish the form of an angel. It appears to be in a dimension, in another dimension, perhaps the sixth dimension. Mind is the fifth. Maybe nominally we can say that dimension six is is populated by angels. We cannot distinguish the form of an angel, but we know that there is a discrete intelligence involved, and that these are discrete entities. They appear to have access to our unconscious minds, not necessarily to manipulate, although sometimes they do that. But they're there and they're there constantly. We just did not know how omnipresent they are in our daily life because they are essentially invisible. Indeed, they're not even in our range of vision because they're in another dimension.
 
 [01:52:24] Art Bell:  
 What can you tell me about their function?
@@ -1590,7 +1590,7 @@ Oh, there
 [02:07:57] Art Bell:  
 Has.
 
-Yeah, I thought that. I didn't really think you were going to say that, Ed. But since you have, what what do you think?
+Yeah, I thought that. I didn't really think you were going to say that, Ed. But since you have, what do you think?
 
 [02:08:07] Edward A. Dames:  
 A new perspective, new perspective on things. I began began to look at the idea of destiny as a reality that we're not so free-willed as we might think, and began to explore myself, my own life. I remote viewed my own death, which is something I had been putting off for quite a while.

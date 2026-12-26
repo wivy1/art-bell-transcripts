@@ -1344,7 +1344,7 @@ All right, Will.
 Of course,
 
 [02:35:33] William Thomas:  
-your president is an oil man, so I mean, really, what can we expect? I share I share Mark's concern and yours, Art. The there's been a lot of speculation linking HAARP to chemtrails, and again, HAARP is activated for short periods of time and then shut down. Chemtrails have been going on steadily and intensely for some two years now, and I do not believe that that they are directly related in an operational sense. I also feel that they could be indirectly and inadvertently related, insofar as the aluminum and or other chemical constituents of the chemtrails will definitely amplify and conduct HAARP emanations further than intended.
+your president is an oil man, so I mean, really, what can we expect? I share I share Mark's concern and yours, Art. The there's been a lot of speculation linking HAARP to chemtrails, and again, HAARP is activated for short periods of time and then shut down. Chemtrails have been going on steadily and intensely for some two years now, and I do not believe that they are directly related in an operational sense. I also feel that they could be indirectly and inadvertently related, insofar as the aluminum and or other chemical constituents of the chemtrails will definitely amplify and conduct HAARP emanations further than intended.
 
 [02:36:26] Art Bell:  
 And HAARP may, in fact, be working on weather modification. It's one of the stated.

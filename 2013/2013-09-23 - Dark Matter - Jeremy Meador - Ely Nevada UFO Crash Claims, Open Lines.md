@@ -1343,7 +1343,7 @@ Yeah, they're moving very quickly.
 Exactly.
 
 [02:04:06] Art Bell:  
-What what is your point of view about that, sir? Do you think that that rods are the real McCoy, or do you think they're a lot of people say, for example, they're bugs?
+What is your point of view about that, sir? Do you think that that rods are the real McCoy, or do you think they're a lot of people say, for example, they're bugs?
 
 [02:04:17] Caller 5:  
 No, Art. I've seen them a thousand times. I mean, I've had I mean rods and shadow people, but the rods, I see them all the time. The white streaks in front of my eyes. I mean, I see them. I don't know.

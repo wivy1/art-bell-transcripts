@@ -1367,7 +1367,7 @@ Paper trail. Computers and they can go and do it. Thank you very much.
 There's a documented paper trail. This is the nexus that we have had to be very careful about approaching until we have the absolute evidence, and we do.
 
 [01:54:28] Art Bell:  
-Richard, you mentioned nine ninety, and I want to let the program get by before asking you about flight nine ninety. What what do you know?
+Richard, you mentioned nine ninety, and I want to let the program get by before asking you about flight nine ninety. What do you know?
 
 [01:54:37] Richard C. Hoagland:  
 That is so complicated. In my opinion, based on our research for the last month, nine ninety was deliberately killed. It had too many of these key numbers, including 33 military officers, 33 passengers from Los Angeles, 33

@@ -1061,7 +1061,7 @@ Well, you know one of the things. Have you ever heard of a book? It's called Voi
 No.
 
 [01:45:32] Caller 12 (Gismo):  
-Okay, it's called Voices of Eternity, and I learned this because I used to hear voices in raindrops on the roof and stuff. I used to hear people call my name and try to talk to me, and little by little as I studied more and more metaphysics, I learned that that this is people on the other side trying to communicate, and they use static noises of the physical world to do it.
+Okay, it's called Voices of Eternity, and I learned this because I used to hear voices in raindrops on the roof and stuff. I used to hear people call my name and try to talk to me, and little by little as I studied more and more metaphysics, I learned that this is people on the other side trying to communicate, and they use static noises of the physical world to do it.
 
 [01:45:53] Art Bell:  
 Yes, sir. That makes sense. Okay, and is right down the alley of what we're talking about. Okay, they were using tones and vibrations at you know different ones, trying to figure out what could modulate more easily.

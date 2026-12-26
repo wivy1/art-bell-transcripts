@@ -131,7 +131,7 @@ As long as those were the values that that were prevailing.
 Yeah, and as long as they do, there will not be a one world government, so you don't have anything to worry about. But as I said, if there is, I want a high position.
 
 [00:26:03] Caller 2 (Gib):  
-Where do you think the quickening? I mean, when you talk about all of these things like the quickening, what what is your thoughts as to where it's leading?
+Where do you think the quickening? I mean, when you talk about all of these things like the quickening, what is your thoughts as to where it's leading?
 
 [00:26:10] Art Bell:  
 Or you know, that's a very good question. And the honest answer is, I have no idea. I am an observer. I am not a prophet. I am not a religious. I don't come at it from a religious angle. I don't think God's about to come down and rapture us all, or part of it. I don't. I have no idea, sir. What are you saying? I leave that to all of you. I simply observe the news, close in, close up, day in and day out for years and years and years, and I clearly see there is an acceleration.
@@ -1000,7 +1000,7 @@ Non symbiotic organism.
 Yeah, there you go.
 
 [01:41:33] Dr. Rod Lewis:  
-So, but yeah, it's interesting that that you should mention that because we we did we followed that story about the Nicaraguan outbreak and then they're not really sure what it is. They haven't identified it yet. But we have these hotspots around the world. We have the the Ebola virus and in Zaire that popped up this past summer. And there's just a lot of things I think they're really worried about, and they're telling us about it in the form of books like Laurie Garrett's book, The Coming Plague, Richard Preston's book, The Hot Zone. We saw the movie Outbreak. And by the way, we have found that this they they alluded to this Operation Clean Sweep, which if there's any area of the United States that is biologically contaminated, they basically go with a bomb of some type. It's non-nuclear, but it's a fuel air bomb and wipe out. And that is true. We found that there there is such a thing as Operation Clean Sweep.
+So, but yeah, it's interesting that you should mention that because we we did we followed that story about the Nicaraguan outbreak and then they're not really sure what it is. They haven't identified it yet. But we have these hotspots around the world. We have the the Ebola virus and in Zaire that popped up this past summer. And there's just a lot of things I think they're really worried about, and they're telling us about it in the form of books like Laurie Garrett's book, The Coming Plague, Richard Preston's book, The Hot Zone. We saw the movie Outbreak. And by the way, we have found that this they they alluded to this Operation Clean Sweep, which if there's any area of the United States that is biologically contaminated, they basically go with a bomb of some type. It's non-nuclear, but it's a fuel air bomb and wipe out. And that is true. We found that there there is such a thing as Operation Clean Sweep.
 
 [01:42:27] Art Bell:  
 There really is.
@@ -1402,7 +1402,7 @@ Well, go back to the Brookings Institute study back in 1959. Basically, they sai
 Sure.
 
 [02:12:23] Dr. Rod Lewis:  
-You have a group of Aborigines, you go in and you show them high technology, and they think it's magic, and that way you can control and manipulate a society. You have to remember that that we have a film, a tape of a show called The Outer Limits that was done back in the 1950s.
+You have a group of Aborigines, you go in and you show them high technology, and they think it's magic, and that way you can control and manipulate a society. You have to remember that we have a film, a tape of a show called The Outer Limits that was done back in the 1950s.
 
 [02:12:40] Art Bell:  
 I remember it.
@@ -1546,7 +1546,7 @@ Well, my point is, I'm really interested in how could you. I'm very open. I'm re
 All right. Well, I'll let you answer it, Doctor.
 
 [02:19:16] Dr. Rod Lewis:  
-Well, the thing is, there's plenty of data. I mean, there there's no dearth of hard data suggesting that that this type of phenomenon exists. In fact, the doctor who was the co-author of Stargate-I forgot her last name-it starts with the U-but she's a statistician, and she said that there's overwhelming statistical information or statistical data that that this exists, this phenomenon exists. I think it's just that there are very many people that are threatened by the idea that would put an end, a premature end, to their careers, especially all those people that are they're grounded in Newtonian physics. It's not unlike the psychiatry field, where for years and years they had the psychoanalytic view, and now we have a bio behavioral view.
+Well, the thing is, there's plenty of data. I mean, there there's no dearth of hard data suggesting that this type of phenomenon exists. In fact, the doctor who was the co-author of Stargate-I forgot her last name-it starts with the U-but she's a statistician, and she said that there's overwhelming statistical information or statistical data that that this exists, this phenomenon exists. I think it's just that there are very many people that are threatened by the idea that would put an end, a premature end, to their careers, especially all those people that are they're grounded in Newtonian physics. It's not unlike the psychiatry field, where for years and years they had the psychoanalytic view, and now we have a bio behavioral view.
 
 [02:20:03] Art Bell:  
 I'm not so sure. I'm not threatened by it. I said that to the major. He said himself, "It's going to be a very different kind of world." Now I don't know whether it's going to be good. He said that you can train somebody or a group to be 80 or 90% accurate. Now that means they can look at somebody or into somebody's mind or through their eyes or however it is done with remote viewing. And if it's real, it is going to change the world. And I don't know whether it's going to be for the better or not.
@@ -2170,7 +2170,7 @@ Well, I hadn't heard a word about it.
 Well, that's I'm giving it.
 
 [02:49:42] Art Bell:  
-I understand. Where where did you get it?
+I understand. Where did you get it?
 
 [02:49:45] Caller 23 (Susan):  
 From a trucker who said he was just taking C-rations to this place, and it was just phenomenal.

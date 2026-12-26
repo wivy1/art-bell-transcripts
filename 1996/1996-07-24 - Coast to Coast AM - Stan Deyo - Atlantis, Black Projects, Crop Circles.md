@@ -203,7 +203,7 @@ Well, they may have. I can't talk about it, Stan, on the air. Right.
 Right.
 
 [00:25:25] Art Bell:  
-Right. Right. Okay. Glad to tell you privately. I'm trying to hold it as a surprise for the audience, and it is going to be a surprise. What what do you know about about Atlantis?
+Right. Right. Okay. Glad to tell you privately. I'm trying to hold it as a surprise for the audience, and it is going to be a surprise. What do you know about about Atlantis?
 
 [00:25:34] Stan Deyo:  
 Well, actually, I've kind of renewed my interest in it. My second book, I had a whole couple of chapters on Atlantis and where it would be today, where it is today, from information we got out of the oil exploration files and microfilm from over in Saudi Arabia.
@@ -254,7 +254,7 @@ I am aware. Yes, does that that that would be volcanic related stuff, wouldn't i
 That's correct. There's a subsea volcano that's I think it's about 3,000 feet the top of 3,000 feet under or something like that under the ocean surface is apparently about to build again. It may just be a magma flow, or it could be a disruptive explosion. But certainly, my spotters who live On the island and near Kilauea, the Kilauea vent are keeping a close eye because it's going to rock their boat if it's anything bigger.
 
 [00:30:09] Art Bell:  
-Stan, hey, I've got an idea. What what are you in the middle of right now?
+Stan, hey, I've got an idea. What are you in the middle of right now?
 
 [00:30:14] Stan Deyo:  
 Oh, having a cup of coffee. Why?
@@ -955,7 +955,7 @@ It's that so?
 Yeah,
 
 [01:15:37] Stan Deyo:  
-You know how how much temperature are you talking about? Are we talking like 10 degrees or?
+You know how much temperature are you talking about? Are we talking like 10 degrees or?
 
 [01:15:42] Caller 12:  
 Well, I haven't measured it, and I don't know anyone who has, but it's something you can feel. You can even feel it on your face as you're canoeing through areas.
@@ -1392,7 +1392,7 @@ Of course.
 It says- And then there's a thing printed by- It says, "The ad hoc committee to halt the publication and circulation in America of a subversive literature called Zon."
 
 [01:35:48] Art Bell:  
-Well, we still look. We still have the First Amendment here in America. Well, what what about that down in Australia, Stan? Can you print anything, or are there things banned in Australia?
+Well, we still look. We still have the First Amendment here in America. Well, what about that down in Australia, Stan? Can you print anything, or are there things banned in Australia?
 
 [01:36:00] Stan Deyo:  
 Well, I'm not aware of them. If they are, I think they they do their fair share of censoring, you know, pretty weird porno magazines and pedophile magazines. But other than that, I think it's fairly open slather down here.
@@ -1974,7 +1974,7 @@ Ah, yes, with the creature.
 Yeah, I sent you a fax earlier this morning. I don't know if it came through or not.
 
 [02:05:30] Art Bell:  
-No, it. Well, what what did it say?
+No, it. Well, what did it say?
 
 [02:05:32] Caller 29:  
 Yeah, well, it was the newspaper article from today's. Oh man, I missed it. Did you get it?
@@ -3912,7 +3912,7 @@ Huh.
 But I live a very meager life.
 
 [03:13:32] Art Bell:  
-But what what you have, Annie, is opportunity, right?
+But what you have, Annie, is opportunity, right?
 
 [03:13:35] Caller 56 (Annie):  
 I wouldn't call it opportunity, though.

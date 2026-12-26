@@ -1436,7 +1436,7 @@ sir. I don't think it's a good idea to ask God to send you to hell. I mean, that
 After that first time, I knew what a dumb thing it was, and when it kept occurring to me, without me even wanting it or trying it, it became a scary thing because I definitely didn't want to experience it again.
 
 [02:21:04] Art Bell:  
-Got you. All right. Well, thank you very much. I don't know what to say. Five times-that's definitely too many times. And asking specifically to go visit that location just isn't the brightest bulb in the room. I don't know. No matter what you believe. I mean, even even if you're-I'm-I guess I'm agnostic, right? But I'm not dumb enough to actually ask to go have a little visit. I might ask to visit that other place. That'd be good for a tour. But what what can you say? Some people. Wildcard line, you're on the air. Hello.
+Got you. All right. Well, thank you very much. I don't know what to say. Five times-that's definitely too many times. And asking specifically to go visit that location just isn't the brightest bulb in the room. I don't know. No matter what you believe. I mean, even even if you're-I'm-I guess I'm agnostic, right? But I'm not dumb enough to actually ask to go have a little visit. I might ask to visit that other place. That'd be good for a tour. But what can you say? Some people. Wildcard line, you're on the air. Hello.
 
 [02:21:46] Caller 11:  
 Art, am I on?

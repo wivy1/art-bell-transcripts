@@ -694,7 +694,7 @@ See, now I'm glad you brought that up because that really is one of the biggest,
 Of course.
 
 [01:04:09] Brendan Cook:  
-You know, how how do you know this isn't a CB transmission or anything like that?
+You know, how do you know this isn't a CB transmission or anything like that?
 
 [01:04:13] Art Bell:  
 Fair question.
@@ -829,7 +829,7 @@ All right.
 I could say one thing, and then you will listen to it and go, "Oh, you know what? I hear that." But if somebody else said something completely different, you probably would have heard that also.
 
 [01:15:17] Art Bell:  
-Right. All right. So away we go. Number one. What what have we got?
+Right. All right. So away we go. Number one. What have we got?
 
 [01:15:21] Brendan Cook:  
 All right. Well, this voice. This was recorded in a place called the Inn on Capitol Hill, which was it's an old bed and breakfast in Salt Lake City, and we were called to do an overnight investigation in this area.

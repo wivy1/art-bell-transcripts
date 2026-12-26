@@ -35,7 +35,7 @@ West Virginia. All right, and your friend Sonny. Sonny, are you there?
 Yes, I am.
 
 [00:03:07] Art Bell:  
-Okay, and where are you? How how far away?
+Okay, and where are you? How far away?
 
 [00:03:10] Sonny Nestor:  
 Oh, about five miles, Nestorville.
@@ -473,7 +473,7 @@ So you've talked to a lot of people about this.
 Yes, I have.
 
 [00:23:30] Art Bell:  
-Oh, what what are the things? I mean, your mom, for goodness' sake. what specifically do you think scared her so much she finally left? I mean, why?
+Oh, what are the things? I mean, your mom, for goodness' sake. what specifically do you think scared her so much she finally left? I mean, why?
 
 [00:23:41] Lawrence Notts:  
 Well, I'd experienced it being them things that didn't like light because during a lightning storm, lightning flash, it'd let loose of ying under the bed and raise the bed up and down.
@@ -854,7 +854,7 @@ Are you a religious man, Lawrence? Aren't you?
 Yeah, right.
 
 [00:48:26] Art Bell:  
-What what kind of background?
+What kind of background?
 
 [00:48:28] Lawrence Notts:  
 Oh, Brethren, and I switched over to Pentecostal.
@@ -1373,7 +1373,7 @@ Yeah, I don't think I. I'm. I'm almost personally ruling that out. Just.
 But you know what the skeptics will say, Art. They'll look at that video. They'll go over it with a fine tooth comb. But in a way, that's good. You're a. You're a healthy skeptic yourself. And that's that. Your skepticism helps you keep in touch, keep a little down to earth. Well. You filter things that come your way. You filter stories. You put it. You put it through your. I've. I've listened to you many times. And that's good, but you. You don't go as far as being a naysayer. You are open to these possibilities.
 
 [01:19:22] Art Bell:  
-Oh yes. Well, look. When these things have happened to you. Your life changes. I mean, when when you see certain things and certain things occur to you, which they have to me in my life. If you ignore them, you're an idiot.
+Oh yes. Well, look. When these things have happened to you. Your life changes. I mean, when you see certain things and certain things occur to you, which they have to me in my life. If you ignore them, you're an idiot.
 
 [01:19:41] Katia Romanoff:  
 Right. They'll keep coming until they get your attention fully.
@@ -1652,7 +1652,7 @@ Once again, Dr. Katia and Lauri are on the air, and hi there, ladies. All right,
 Right.
 
 [01:42:55] Art Bell:  
-Right. Now, he did thousands and thousands of that series of Peanuts. It was all his adult life, and he died on the eve of his last one. He had announced his retirement, and he died on the eve of his last one. And the gentleman I spoke with last night thought that he regarded his mission as done, or his mission on Earth was done, and so it appropriately occurred to him. Or you know you can imagine a million different things. He brought it on himself mentally. It really was cosmically his time. God took him back at that moment. Think of it the way you will. I don't believe in that many coincidences. Although you know maybe sure it could have been a coincidence, but not very likely one in my opinion. So my attitude is that you're taken when you're done with what you're supposed to do. That's my attitude on death and dying. That you're kind of taken when you're done with what you're supposed to do, and who knows when that is. as I said to my wife during the break. Until the symbol of the mighty Dodge is bearing down on you, however it is you're going to go, and you might not even have any warning. So I think we have some sort of mission to accomplish in this life, and then when when you're done, you're done.
+Right. Now, he did thousands and thousands of that series of Peanuts. It was all his adult life, and he died on the eve of his last one. He had announced his retirement, and he died on the eve of his last one. And the gentleman I spoke with last night thought that he regarded his mission as done, or his mission on Earth was done, and so it appropriately occurred to him. Or you know you can imagine a million different things. He brought it on himself mentally. It really was cosmically his time. God took him back at that moment. Think of it the way you will. I don't believe in that many coincidences. Although you know maybe sure it could have been a coincidence, but not very likely one in my opinion. So my attitude is that you're taken when you're done with what you're supposed to do. That's my attitude on death and dying. That you're kind of taken when you're done with what you're supposed to do, and who knows when that is. as I said to my wife during the break. Until the symbol of the mighty Dodge is bearing down on you, however it is you're going to go, and you might not even have any warning. So I think we have some sort of mission to accomplish in this life, and then when you're done, you're done.
 
 [01:44:31] Katia Romanoff:  
 But are you recycled when you're finished?

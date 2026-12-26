@@ -2244,7 +2244,7 @@ How long have you lived?
 About 240 years.
 
 [02:01:13] Art Bell:  
-240 years. You sound young now. How how old chronologically are you now?
+240 years. You sound young now. How old chronologically are you now?
 
 [02:01:18] Caller 34 (Chris, The Crow):  
 19\.
@@ -2721,7 +2721,7 @@ Seems like inflation makes the makes it worse. But anyway, I wanted to get to th
 I do too.
 
 [02:33:31] Caller 39 (Gary):  
-And if they're so bloodthirsty and want to find out what hell is like, they need to board up all their windows and nail their doors shut, pour a couple gallons of gasoline in the rug around them, wait a couple of minutes, and strike a match. If they're that bloodthirsty, they want to see how how much into violence that they are. Then, and these are people who
+And if they're so bloodthirsty and want to find out what hell is like, they need to board up all their windows and nail their doors shut, pour a couple gallons of gasoline in the rug around them, wait a couple of minutes, and strike a match. If they're that bloodthirsty, they want to see how much into violence that they are. Then, and these are people who
 
 [02:33:50] Art Bell:  
 Well, I don't know.

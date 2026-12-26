@@ -868,7 +868,7 @@ Yeah, I've been trying to get through to you. I'm a first time caller. I just wa
 Thank you.
 
 [01:10:43] Caller 15 (Walter):  
-Dealing with this Freeman and and everybody else who who says, well, our rights have been violated. Well, you know, if you don't practice your responsibilities, you begin to lose your rights.
+Dealing with this Freeman and and everybody else who says, well, our rights have been violated. Well, you know, if you don't practice your responsibilities, you begin to lose your rights.
 
 [01:10:54] Art Bell:  
 Yes.
@@ -1257,7 +1257,7 @@ Well, what I think is that them is us.
 Uh-huh.
 
 [01:35:00] Art Bell:  
-In other words, I listen to people busily being paranoid, cynical, anti-government, blaming everything on the government when when the majority of the blame rests with the image in the mirror. Actually, in other words, the government may be a bit rascally and may do things that ought not do. I'm not saying it doesn't, but most of what it does, it does in response to what we're doing.
+In other words, I listen to people busily being paranoid, cynical, anti-government, blaming everything on the government when the majority of the blame rests with the image in the mirror. Actually, in other words, the government may be a bit rascally and may do things that ought not do. I'm not saying it doesn't, but most of what it does, it does in response to what we're doing.
 
 [01:35:26] Caller 21 (Tom):  
 Yeah, I agree. I think it is up to us to better this world in whatever way we can, and each person,
@@ -1526,7 +1526,7 @@ Yeah, Charlie, liberal in California.
 Mm.
 
 [01:52:49] Caller 27 (Charlie Liberal):  
-You know something? I am honestly sick and tired of listening to these extremist people calling in, defending the Montana types. You know something, Mike. One of my heroes was a guy named William Tecumseh Sherman. I don't know if you're familiar with that, but he was an individual in time of the Civil War who understood the fact that when when the government is threatened with violence, that you have to react violently. I do not believe that any government can stand that allows people to snub their nose at it for two months.
+You know something? I am honestly sick and tired of listening to these extremist people calling in, defending the Montana types. You know something, Mike. One of my heroes was a guy named William Tecumseh Sherman. I don't know if you're familiar with that, but he was an individual in time of the Civil War who understood the fact that when the government is threatened with violence, that you have to react violently. I do not believe that any government can stand that allows people to snub their nose at it for two months.
 
 [01:53:28] Art Bell:  
 I don't

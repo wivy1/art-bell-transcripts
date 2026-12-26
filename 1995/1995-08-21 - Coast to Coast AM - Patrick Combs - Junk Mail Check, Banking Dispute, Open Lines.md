@@ -282,7 +282,7 @@ Absolutely. I live out in San Francisco. You can't miss it.
 Yeah. Okay. Great. Well, all right. First of all, did NBC get it all right, or did they get any of it wrong?
 
 [00:47:47] Patrick Combs:  
-NBC got it all right. I think they did a really fantastic job with the story. They have a limited amount of time, so they can really hardly tell you the truth in this unbelievable odyssey that's happened. And the thing that's really visibly absent from their story is the fact that that I have a legal claim to that money three different ways. I mean, I heard you saying in the introduction, you're not sure that that they that they have a claim back to the money, despite the fact that they want it.
+NBC got it all right. I think they did a really fantastic job with the story. They have a limited amount of time, so they can really hardly tell you the truth in this unbelievable odyssey that's happened. And the thing that's really visibly absent from their story is the fact that I have a legal claim to that money three different ways. I mean, I heard you saying in the introduction, you're not sure that that they that they have a claim back to the money, despite the fact that they want it.
 
 [00:48:16] Art Bell:  
 Yeah, I'm really not. Legally, you know, I'm not an attorney, and and
@@ -726,7 +726,7 @@ You got it.
 Then I don't know. I might give my back up a little bit. That's about what's happening.
 
 [01:07:45] Patrick Combs:  
-You got it. You put your finger on it. I put it in these words. I put it like this. You know, they would have the money back already if when they first called me, they were nice, friendly, and that's where this whole you know take me to lunch thing came from because I almost imagined that they would. I thought twelve years at their bank, you know, they will when they find out that they legally lost money, they're going to get a VP to call me and treat me really nice and then you know and and thank me for not spending the money right away. Now, but but I'm I refuse to give to give that check back under circumstances where where I'm being intimidated, where I'm where I'm where they're trying to make me give it back out of fear.
+You got it. You put your finger on it. I put it in these words. I put it like this. You know, they would have the money back already if when they first called me, they were nice, friendly, and that's where this whole you know take me to lunch thing came from because I almost imagined that they would. I thought twelve years at their bank, you know, they will when they find out that they legally lost money, they're going to get a VP to call me and treat me really nice and then you know and and thank me for not spending the money right away. Now, but but I'm I refuse to give to give that check back under circumstances where I'm being intimidated, where I'm where I'm where they're trying to make me give it back out of fear.
 
 [01:08:25] Art Bell:  
 I mean, you could have gone down and at least got yourself a brand new hundred megahertz Pentium or something like that.
@@ -978,7 +978,7 @@ I think you started off with exactly what you're saying. You started off doing t
 Thank you very much. It's not, you know, I really appreciate that because it's not easy for me to stand up against this bank. I live now on a day-to-day basis, wondering if I'm going to be in court for the next two years.
 
 [01:21:42] Caller 10:  
-When when was the last time they contacted you?
+When was the last time they contacted you?
 
 [01:21:45] Patrick Combs:  
 July the 6th.

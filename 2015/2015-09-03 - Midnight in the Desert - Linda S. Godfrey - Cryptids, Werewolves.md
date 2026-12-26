@@ -44,7 +44,7 @@ Well, if they look like one and bite like one, then they must be one.
 Well, what people say is, if there was such a thing as werewolves, this would be it because they look like, except when you think about it, when most people picture a werewolf, they're thinking of something that looks at least part human. You know, at least with some trace of humanity. Really, I'd say ninety percent of the reports that people send to me don't have any sort of humanity in them, except they walk upright. But they are-they're still on their little dog feet. You know, with the hock up off the ground, they're not walking flat-footed like humans. They don't have any human characteristics, really. Although there's another set that that do. We can get into that later. It gets a little.
 
 [00:13:26] Art Bell:  
-Well, then what what are they like? Really, are they? Would you describe them more like some sort of canine variation, or what?
+Well, then what are they like? Really, are they? Would you describe them more like some sort of canine variation, or what?
 
 [00:13:38] Linda S. Godfrey:  
 Well, that's what I thought for a very long time, and I still, when I look at my reports, I have to say probably at least ninety percent of them show nothing more than what could be some kind of large adaptation of a timber wolf with slightly elongated paws. That's the only thing that's really different than most of them. But they have the natural canine color of eyeshine, which is the yellow, yellow, green.
@@ -242,7 +242,7 @@ Yeah, I agree, and that always is one of the very most germane questions. It's o
 That's right.
 
 [00:36:12] Linda S. Godfrey:  
-And cougars or mountain lions are one of the most elusive of all known natural animals, and even they will sometimes show up on a trail cam, or we can spot them. The one that ended up down near downtown Chicago five years ago was able to be shot and camp. You know, and we capture bears, and these things don't seem to have a big problem with being seen on trail cams. When it comes to the dogmen and the foot, I know this from experience because I do a lot of field work and have a trail cam work with people with trail cams. No matter how hard you try, you can have the trail cam working perfectly. It will take wonderful shots. You can see a raccoon coming, sniffing around. Most of the time, you'll see something like a dog or a coyote or some other mundane animal taking whatever the bait is. But on times when you can tell because there are prints or it's something that's impossible for something else to get, when when a bait is taken, either the trail camera will be somehow wrenched to the side, or it'll be something standing in front of it. It'll come out completely black, completely white, or there will be a misty thing covering what you see of the site that is being photographed.
+And cougars or mountain lions are one of the most elusive of all known natural animals, and even they will sometimes show up on a trail cam, or we can spot them. The one that ended up down near downtown Chicago five years ago was able to be shot and camp. You know, and we capture bears, and these things don't seem to have a big problem with being seen on trail cams. When it comes to the dogmen and the foot, I know this from experience because I do a lot of field work and have a trail cam work with people with trail cams. No matter how hard you try, you can have the trail cam working perfectly. It will take wonderful shots. You can see a raccoon coming, sniffing around. Most of the time, you'll see something like a dog or a coyote or some other mundane animal taking whatever the bait is. But on times when you can tell because there are prints or it's something that's impossible for something else to get, when a bait is taken, either the trail camera will be somehow wrenched to the side, or it'll be something standing in front of it. It'll come out completely black, completely white, or there will be a misty thing covering what you see of the site that is being photographed.
 
 [00:37:31] Art Bell:  
 Okay, so that indicates intelligence, if not perhaps superintelligence.
@@ -263,7 +263,7 @@ Okay, other than a guy named Bugs who I'm still worried for, who claims he shot 
 Mm-hmm.
 
 [00:38:13] Art Bell:  
-I don't know of any. I don't know of any reports of any of these animals being shot and then being put on display. So I, again, this is something I ask Bigfoot investigators, but it seems almost as though these things cannot be shot, and that leads one back toward the paranormal explanation. What what do you think?
+I don't know of any. I don't know of any reports of any of these animals being shot and then being put on display. So I, again, this is something I ask Bigfoot investigators, but it seems almost as though these things cannot be shot, and that leads one back toward the paranormal explanation. What do you think?
 
 [00:38:38] Linda S. Godfrey:  
 Right, it's inexplicable. I have a number of reports of people who ended up emptying automatic rounds into both Bigfoot and the Dog Man.
@@ -923,7 +923,7 @@ Thank you.
 I was going to ask Linda, and I give her courage for speaking about this subject because not many people are upright, and people will think you're crazy. Oh, in Mexico these creatures are known as naguales, the dogmen. And the last three months, I've been getting the oral stories from the family about their encounters with a naguales, whether it's my aunt or an uncle. How familiar are you with the Carlos Castaneda's works?
 
 [01:35:38] Linda S. Godfrey:  
-Yeah, I've read some of those, and I am fairly familiar with them. Not everyone agrees that they're entirely accurate. I've had a lot of correspondence with some Central and South American people who who study these things quite a bit. But did you have a special question about him or
+Yeah, I've read some of those, and I am fairly familiar with them. Not everyone agrees that they're entirely accurate. I've had a lot of correspondence with some Central and South American people who study these things quite a bit. But did you have a special question about him or
 
 [01:36:00] Caller 5:  
 Was just that because he talks about the being able to become a creature, and you know I somewhat tie that to that, and just talking to my family and what I've got them on camera talking in Spanish about what they see, I you know just started doing my own research. I also came upon an author known as Daniel Britton Garrison from the eighteen hundreds. I don't know if you're familiar with his works as well.

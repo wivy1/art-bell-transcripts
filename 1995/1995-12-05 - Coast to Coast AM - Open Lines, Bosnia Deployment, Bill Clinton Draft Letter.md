@@ -948,7 +948,7 @@ Yeah, but she wasn't on that long.
 If you were sitting here, then you could have left left her on. I know about the deep, and so do most people in America now. The deep ethnic differences, and what I pointed out after of all, was that we are, if anything, going over there, and we're saying we're making it one country, and we're not. We're standing in between the warring parties, and the Serbs are going to have to leave Sarajevo, and other people are going to have to leave, and it's all going to be divided off neatly into the respective ethnic areas.
 
 [01:13:51] Caller 13 (John):  
-Well, I realize that, but the point is that that you seem to spend more time talking to people who do not have an intimate knowledge of what's going on over there. That call up about their sort of Americanized views of what's going on, with very little knowledge. I just thought it might have been interesting to hear a little bit more from her, who is more intimately involved? Well,
+Well, I realize that, but the point is that you seem to spend more time talking to people who do not have an intimate knowledge of what's going on over there. That call up about their sort of Americanized views of what's going on, with very little knowledge. I just thought it might have been interesting to hear a little bit more from her, who is more intimately involved? Well,
 
 [01:14:16] Art Bell:  
 This show has a policy, sir, that allows you to call every day, so she'll be able to call back.
@@ -1110,7 +1110,7 @@ Yes, but the big difference there is Michael New puts America first, and Bill Cl
 Well, then he also is disobeying a lawful order and ought to be court-martialed.
 
 [01:22:28] Caller 17 (Ken):  
-Well, that's where where we disagree because I believe it could set
+Well, that's where we disagree because I believe it could set
 
 [01:22:32] Art Bell:  
 A precedent. Well, but see, but I'm right and you're wrong, sir. I appreciate your call. It is not the way to change an order you don't like. The way to do that is to get rid of the treaty. Ah, I'm sorry. I was in the military. In the military, you obey lawful orders. We'll be back.
@@ -1581,7 +1581,7 @@ Maybe you didn't. Maybe maybe it's maybe it's a lie.
 I hope not.
 
 [01:51:47] Art Bell:  
-No, you're on the air. Where where are you?
+No, you're on the air. Where are you?
 
 [01:51:50] Caller 24:  
 I'm in Wichita, Kansas.

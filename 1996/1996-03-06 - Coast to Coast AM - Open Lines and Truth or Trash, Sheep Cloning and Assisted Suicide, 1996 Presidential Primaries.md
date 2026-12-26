@@ -2314,7 +2314,7 @@ In the middle of the night, the fire was burning low. Somebody approached my ten
 You trying to tell us? You trying to tell us you were peeked by Bigfoot?
 
 [02:09:15] Caller 53 (Todd):  
-Well, yeah, and let me tell you why even more. Okay. Where where we go fishing and all around, there's no trails. Nobody goes up here. Just some deer trails, and you know Oregon's pretty brushy. We get a lot of rain, so there you know it's all overgrown, and you can only get a few little places here and there to poke your rod in to go fishing.
+Well, yeah, and let me tell you why even more. Okay. Where we go fishing and all around, there's no trails. Nobody goes up here. Just some deer trails, and you know Oregon's pretty brushy. We get a lot of rain, so there you know it's all overgrown, and you can only get a few little places here and there to poke your rod in to go fishing.
 
 [02:09:33] Art Bell:  
 Yeah.

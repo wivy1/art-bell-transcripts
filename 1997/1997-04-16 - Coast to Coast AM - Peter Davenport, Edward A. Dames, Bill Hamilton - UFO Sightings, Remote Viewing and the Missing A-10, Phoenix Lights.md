@@ -248,7 +248,7 @@ I was doing the same thing during the break. I agree with this gentleman, and th
 Close to the surface, within let's say 5 to 10 miles of the surface. That makes it very interesting, in my opinion.
 
 [00:34:06] Art Bell:  
-It sure does. And again, the fact that that it actually, whatever it was, cast a shadow on the Earth, kind of cast doubt in my mind on the possibility that it could have been some sort of strange artifact captured by several cameras, which seems unlikely at best anyway. Would you agree?
+It sure does. And again, the fact that it actually, whatever it was, cast a shadow on the Earth, kind of cast doubt in my mind on the possibility that it could have been some sort of strange artifact captured by several cameras, which seems unlikely at best anyway. Would you agree?
 
 [00:34:27] Peter Davenport:  
 Yes. You know, as you were talking, I would agree with that. One of the things that somebody might do is capture that photograph and do a little enhancement analysis with a computer to see if the object in fact casts a shadow, which can be detected because the sun is coming up at that hour. The object is fairly high. It should cast a fairly long shadow on the clouds below it, which might be detectable with computer enhancement.
@@ -566,7 +566,7 @@ Yeah, yeah, yeah. Yeah, I live right on the flight. They land right here. It's
 Really well. It would be Air Force Base. You bet. Yeah. Or would be Naval Air Station, I should say.
 
 [00:56:13] Art Bell:  
-Yeah, yeah. Yeah. All right. So you get to observe the activity day after day after day after day. Yeah. And it. How how much more was there today?
+Yeah, yeah. Yeah. All right. So you get to observe the activity day after day after day after day. Yeah. And it. How much more was there today?
 
 [00:56:22] Caller 6 (Pete):  
 Well, it was kind of like, you know, like when we're getting ready to go to war, and they upgrade around here ahead of time, and there's a lot of activity. Well, I would say that it's about the same as those types of movements. So it's tripled.
@@ -1307,7 +1307,7 @@ You have to be ready because if something pops out of the water, you've got to b
 Ed, what do you know about our ability to nail something in the boost phase? In other words, after it comes out of the sea and it's boosting, can we really nail something at that point?
 
 [01:39:04] Edward A. Dames:  
-I can't talk about that. Art, that those are all strategic operations data, and I just can't go into those details. But but it's you have to be able to know where where a launch is projected first, and as long as you have, as long as you can see through the water, or you can predict where a boomer will be, you're in much better shape. But if you don't know where that boomer is, or if it's parked somewhere very quietly, the way that submarines are so wont to do these days, at the bottom of some sea trench somewhere, then you may be in trouble.
+I can't talk about that. Art, that those are all strategic operations data, and I just can't go into those details. But but it's you have to be able to know where a launch is projected first, and as long as you have, as long as you can see through the water, or you can predict where a boomer will be, you're in much better shape. But if you don't know where that boomer is, or if it's parked somewhere very quietly, the way that submarines are so wont to do these days, at the bottom of some sea trench somewhere, then you may be in trouble.
 
 [01:39:45] Art Bell:  
 Well, there's, you know, the submarines, I guess, are generally always there. I mean, they cruise our coast as we cruise their coast.

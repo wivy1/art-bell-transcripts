@@ -497,7 +497,7 @@ I'm forty three, and I'm married now, and I have two stepchildren. I have a full
 Well, congratulations! As I'll tell you, as difficult a time as modern medicine has with paranoid schizophrenia in terms of treating it, if you are doing anything at all that's working, then you're doing something that medical science is not having a lot of luck with otherwise.
 
 [00:36:40] Caller 5 (Wally):  
-Yeah, that's right. Well, you know, it's just it's something that this is hard to deal with. One thing is, you know, when when they talk about it on TV and so, I mean, a lot of people don't have a lot of sympathy for it. They don't understand it a lot. They seem to
+Yeah, that's right. Well, you know, it's just it's something that this is hard to deal with. One thing is, you know, when they talk about it on TV and so, I mean, a lot of people don't have a lot of sympathy for it. They don't understand it a lot. They seem to
 
 [00:36:57] Art Bell:  
 Oh sure nobody understands it a lot. That's the point I was trying to make. Modern medical science doesn't really understand a very much about it, or let's put it this way: enough to in many cases actually successfully treat it. There are some really new, good new drugs they're trying, but it's a tough one. All right, so if you're having luck yourself, then you may be onto something. All right, in the next minutes, we're going to try to connect to Arecibo in Puerto Rico, and Seth Shostak, who directs the SETI program, it's really something. I'm going to go to Puerto Rico, and I am going to see that dish. I really want to stand there where Jodie Foster did in the movie and look at that dish and think about the world. That's something I'm going to do.
@@ -698,7 +698,7 @@ But it's this telescope has been continually upgraded, and in fact, the dish now
 Yep. Yep. That's almost impossible for me to comprehend. 18 acres. I really want to come to Puerto Rico and see it. I want to stand where Jodie did up there and look down. Is that possible?
 
 [00:52:57] Seth Shostak:  
-Well, you should definitely do that. Actually, I recommend to anybody who comes to Puerto Rico. Of course, given our experience here with a with the SETI Cam, maybe we shouldn't invite the listeners to do too much here. But the next the next time they they that anybody comes to Puerto Rico, they should take the hour and a half drive that's required to come on up here, they have a wonderful visitor center, and you know it's an impressive thing. But I have to say, Art, curiously enough, when you sit up here in the control room, we have a view of the antenna, but it just doesn't look that impressive when when you're up here. You have to walk down to the edge of the dish, and then you look over this thing. You know, it's 26 football fields in size, more or less, and then you really get some sense of how mammoth this antenna really is.
+Well, you should definitely do that. Actually, I recommend to anybody who comes to Puerto Rico. Of course, given our experience here with a with the SETI Cam, maybe we shouldn't invite the listeners to do too much here. But the next the next time they they that anybody comes to Puerto Rico, they should take the hour and a half drive that's required to come on up here, they have a wonderful visitor center, and you know it's an impressive thing. But I have to say, Art, curiously enough, when you sit up here in the control room, we have a view of the antenna, but it just doesn't look that impressive when you're up here. You have to walk down to the edge of the dish, and then you look over this thing. You know, it's 26 football fields in size, more or less, and then you really get some sense of how mammoth this antenna really is.
 
 [00:53:44] Art Bell:  
 Can I ask you a sort of a technical question?
@@ -1022,7 +1022,7 @@ You've looked at 500 stars out of 500 billion.
 Yeah, that's about the size of it. So this is early days to say that.
 
 [01:13:59] Art Bell:  
-Yeah, it really is. It really is. And and how long have you been? In the more modern terms, since you've had good computers to look at multiple frequencies, how how long have we been looking? How many years?
+Yeah, it really is. It really is. And and how long have you been? In the more modern terms, since you've had good computers to look at multiple frequencies, how long have we been looking? How many years?
 
 [01:14:15] Seth Shostak:  
 Well, the first modern experiment was done almost exactly 40 years ago by Frank Drake in West Virginia. But you know, the experiments keep getting better because they're largely based on developments in computer technology. It's kind of like you know that PC you've got on your desktop there is probably more powerful than all the previous PCs that have ever sat on that desktop, right?
@@ -1139,7 +1139,7 @@ Pretty much.
 Well, when you are, it should be used, in my opinion. So, Professor, you are. All right. Well, the billion dollar the billion watt question, and that is why not put 1 billion watts out in front of that dish, let it go out at I don't know what the ERP would be. It'd be big, and we'd really blast a signal out there near hydrogen, where we expect to perhaps find one. Why not send a signal out? What are the What's the downside to that?
 
 [01:25:00] Seth Shostak:  
-Well, in fact, I guess that the downside was revealed when when the very experiment you're describing was actually tried, and it was tried in 1974. They had just completed one of the many upgrades of this instrument.
+Well, in fact, I guess that the downside was revealed when the very experiment you're describing was actually tried, and it was tried in 1974. They had just completed one of the many upgrades of this instrument.
 
 [01:25:15] Art Bell:  
 Right.
@@ -1337,7 +1337,7 @@ Oh yeah, well if you just aim you know, blast it out in the direction opposite t
 A laser kind of.
 
 [01:34:03] Seth Shostak:  
-Yeah, when when you really want a big Hollywood searchlight. So you know it depends a little bit on the technology, but you could reach many many millions, if not billions, of stars this way, and some of them might be interesting indeed.
+Yeah, when you really want a big Hollywood searchlight. So you know it depends a little bit on the technology, but you could reach many many millions, if not billions, of stars this way, and some of them might be interesting indeed.
 
 [01:34:16] Art Bell:  
 But there is that political consideration, and really, when you think about it, it is a diplomatic act, isn't it?

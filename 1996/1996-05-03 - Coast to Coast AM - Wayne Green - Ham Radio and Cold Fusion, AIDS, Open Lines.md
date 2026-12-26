@@ -74,7 +74,7 @@ Yes. And
 Sperm count,
 
 [00:15:20] Art Bell:  
-And yeah, well, there's been some good news on sperm counts are up, brain cells down. Anyway, look, what what do you say to somebody other than a little girl of four can do it? Why should they want to be a ham? Why in this modern day and age should they want to get a ham license?
+And yeah, well, there's been some good news on sperm counts are up, brain cells down. Anyway, look, what do you say to somebody other than a little girl of four can do it? Why should they want to be a ham? Why in this modern day and age should they want to get a ham license?
 
 [00:15:39] Wayne Green:  
 Well, there's a couple of reasons. Of course, it depends somewhat on your age, but it does make it so that it is one heck of a lot of fun to learn about electronics and electricity, and which provides one heck of a good career path these days for younger people, and for older people, it's a way to never have to ever be lonely again because you turn on the switch no matter where you are in the world, and you've got friends right there to talk to.
@@ -503,7 +503,7 @@ So you put a-
 Just put it in a glass.
 
 [00:43:47] Art Bell:  
-And then apply how how much voltage?
+And then apply how much voltage?
 
 [00:43:49] Wayne Green:  
 Oh, put about thirty volts on it.
@@ -1841,7 +1841,7 @@ Zero three four five eight.
 Right.
 
 [01:44:50] Art Bell:  
-And what what can they get? I guess they can request information.
+And what can they get? I guess they can request information.
 
 [01:44:55] Wayne Green:  
 Well, information, and I have a little booklet here that lists all of the different publications that I put out that I've written, like my adventures in World War on a submarine and World War Two: the inside story of how it is to live on a submarine on five war patrols, and that includes the story of Amelia Earhart, which was part of that. And I have a booklet here on 83 books that you're crazy if you don't read. It was 49 on the first program, and it's up to 83 now.
@@ -4084,7 +4084,7 @@ Four years. Okay. Now that what is the
 Not not necessarily up there in Manitoba, though the FDA does not approve or disapprove things for Canada?
 
 [02:57:48] Caller 31 (Val):  
-Yes. Well, it'll be it'll be here. And what what is the name of that bill, please?
+Yes. Well, it'll be it'll be here. And what is the name of that bill, please?
 
 [02:57:52] Art Bell:  
 I'm sorry, I have no idea.

@@ -2374,7 +2374,7 @@ That's what—
 holds a dual citizenship.
 
 [02:52:45] Art Bell:  
-That's what I've heard, and I've also heard that that he has apologized.
+That's what I've heard, and I've also heard that he has apologized.
 
 [02:52:51] Caller 13 (Tim):  
 Yeah, he did. He issued a formal apology on Monday to both Canada for embarrassing us and to the United States for doing something to his own country like that. And so I just wanted to make sure that everybody understood that because Canadians do a better class in that, despite the issues we may have, the odd time.

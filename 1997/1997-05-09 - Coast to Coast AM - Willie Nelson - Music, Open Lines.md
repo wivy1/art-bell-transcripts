@@ -1242,7 +1242,7 @@ I'm in Bradenton, Florida.
 All right.
 
 [01:08:36] Caller 7:  
-Well, as one who is obsessed with talk radio, I'd like to ask Mr. Nelson something regarding pot. I'm not personally a pot smoker, but could we try having an experimental state where where they allow pot legally, and before we go total U.S.
+Well, as one who is obsessed with talk radio, I'd like to ask Mr. Nelson something regarding pot. I'm not personally a pot smoker, but could we try having an experimental state where they allow pot legally, and before we go total U.S.
 
 [01:08:56] Willie Nelson:  
 Well, I think this happened now. California and Arizona now have passed a law where medicinal marijuana is legal there, and the doctors can prescribe it. So that is happening, and I think it's good that it's happening in a small scale, one or two states, where everybody else can look at it and see, you know, just how affected is the population going to be, one way or another.
@@ -2856,7 +2856,7 @@ I mean, like you've hung in there for the entire five hours. What a total pleasu
 Same here.
 
 [02:10:38] Art Bell:  
-When when you come out play some golf here in Pahrump, we'll get together.
+When you come out play some golf here in Pahrump, we'll get together.
 
 [02:10:42] Willie Nelson:  
 I'd love to do it.

@@ -116,7 +116,7 @@ And why don't I run that forwards and immediately reverse? Here it is forwards. 
 Anybody can do this with a computer. Anybody can do this with a recorder that can be played backwards. It's no special trick. You have been not nominated for, but I know there has been a letter sent requesting a nomination for a Nobel Prize for your work. Your work is now recognized, I believe, by an official government agency. Correct?
 
 [00:12:20] David John Oates:  
-Yeah, that it's been recognized by the United States Department of Labor. It has its own occupational code, both in the analytical side of it as well as the therapeutic side of it. The therapeutic implications of this are really quite profound. My training school has also been licensed and approved by the state of California. We do classes in this. My next class starts the last weekend in January, so you know we're making some pretty good progress. My recommendation to the Nobel Committee has since been backed up by another letter as well, so it's just a matter of time, I think, before we really have no choice but to admit that that there is something.
+Yeah, that it's been recognized by the United States Department of Labor. It has its own occupational code, both in the analytical side of it as well as the therapeutic side of it. The therapeutic implications of this are really quite profound. My training school has also been licensed and approved by the state of California. We do classes in this. My next class starts the last weekend in January, so you know we're making some pretty good progress. My recommendation to the Nobel Committee has since been backed up by another letter as well, so it's just a matter of time, I think, before we really have no choice but to admit that there is something.
 
 [00:13:07] Art Bell:  
 All right. Well, you are certainly deserving of it, and I hope it happens, David. You have proven to me beyond any shadow of a doubt that speech in reverse actually begins before forward speech begins. Correct. In other words, when you were somewhat younger and your children were a lot younger, you would compulsively follow them around with a tape recorder and a microphone in their face, and you would record infant gugu sounds.
@@ -1601,7 +1601,7 @@ And the only thing that seems to make sense because even when I was just first s
 Yeah.
 
 [02:00:02] Caller 4:  
-Because I really believe this woman to be, you know, a Satan worshipper, and I am not, you know, by any stretch of the imagination. So it's really freaking me out. I'd also like to add that I really 100% believe, you know, that this technology is definitely going to make a lot of headway as well. You know, in how we examine ourselves and so forth. I believe that that we have to have some communication with our brain in some way while we're speaking, because you know, when we're speaking, we don't hear that inner voice that we all hear. It goes away.
+Because I really believe this woman to be, you know, a Satan worshipper, and I am not, you know, by any stretch of the imagination. So it's really freaking me out. I'd also like to add that I really 100% believe, you know, that this technology is definitely going to make a lot of headway as well. You know, in how we examine ourselves and so forth. I believe that we have to have some communication with our brain in some way while we're speaking, because you know, when we're speaking, we don't hear that inner voice that we all hear. It goes away.
 
 [02:00:39] David John Oates:  
 Yeah.

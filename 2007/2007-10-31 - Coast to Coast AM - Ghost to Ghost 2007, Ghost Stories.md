@@ -376,7 +376,7 @@ Yes, I do. Nothing at all.
 Thank you, Art.
 
 [00:33:02] Art Bell:  
-You're welcome. That is that's fairly normal in the world of spirits. Repetitive this and repetitive that. You know, I don't think anybody, any one of us, want to think that that we just sort of hang around in the place where our body is returning to the earth slowly, year by year, and do the same thing over and over again. Wildcard line, you're on the air. Hello.
+You're welcome. That is that's fairly normal in the world of spirits. Repetitive this and repetitive that. You know, I don't think anybody, any one of us, want to think that we just sort of hang around in the place where our body is returning to the earth slowly, year by year, and do the same thing over and over again. Wildcard line, you're on the air. Hello.
 
 [00:33:35] Caller 8 (Bill):  
 Yes. Hi. This is Bill from Southern California.

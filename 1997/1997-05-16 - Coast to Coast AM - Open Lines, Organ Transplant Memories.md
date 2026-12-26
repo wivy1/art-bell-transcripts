@@ -2828,7 +2828,7 @@ Can you? Can you tell me about Wicca, the Wiccan religion? Is that proper?
 Well, I don't know if you'd call it a religion.
 
 [02:37:42] Art Bell:  
-What what would you call it?
+What would you call it?
 
 [02:37:44] Caller 31 (Margie):  
 A belief.

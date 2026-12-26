@@ -2461,7 +2461,7 @@ Yeah, it was.
 You started to say to yourself, "Why should I give away my soul for $10?"
 
 [02:41:55] Caller 39 (Bryant):  
-No, it's like not my soul; it's just my conscience because I know that that her register was going to come up short $10.
+No, it's like not my soul; it's just my conscience because I know that her register was going to come up short $10.
 
 [02:42:03] Art Bell:  
 That is your soul.

@@ -545,7 +545,7 @@ To the extent I'm aware of those possibilities, and I would also like the people
 So again, encapsulated, those who have had NDEs or have experienced soul travel or some other form of meditation that gives them great insight or abilities, even abilities they come out of it able to prophesize or whatever, are in effect stumbling into it, bumbling into it. And what you have is you have discovered a woven ability to actually enter this state at will through codes in the Bible. That sums it up.
 
 [01:22:07] Stan Tenen:  
-Yeah, basically this is the time-proven path that the great sages of the Western world have recommended. It's this path that that all of our great leaders looked into and attempted to tread on, and so the benefit of this is that that it's a tested formula. It's not somebody's Rube Goldberg machine, which may or may not work.
+Yeah, basically this is the time-proven path that the great sages of the Western world have recommended. It's this path that that all of our great leaders looked into and attempted to tread on, and so the benefit of this is that it's a tested formula. It's not somebody's Rube Goldberg machine, which may or may not work.
 
 [01:22:28] Art Bell:  
 All right,
@@ -1025,7 +1025,7 @@ It's certainly possible. Water is very important to life as we know it.
 Yes. Yes, indeed.
 
 [02:12:55] Stan Tenen:  
-But then you know we've recently discovered life on Earth in places where we didn't think it was possible. We used to think that that the sun was necessary because of energy and information considerations.
+But then you know we've recently discovered life on Earth in places where we didn't think it was possible. We used to think that the sun was necessary because of energy and information considerations.
 
 [02:13:05] Art Bell:  
 We now know it's not.

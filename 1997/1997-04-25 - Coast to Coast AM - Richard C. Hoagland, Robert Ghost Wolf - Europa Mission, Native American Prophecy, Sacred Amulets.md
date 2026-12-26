@@ -940,7 +940,7 @@ Yes, it's quite incredible.
 It's also on my website, folks. It's the first one of the year, and it's in a very green crop, and it's quite incredible. When you look at these, and when other, when Native American elders of various tribes look at these, what do they see? What are their comments?
 
 [01:46:00] Robert Ghost Wolf:  
-Some of the comments that I have shared are that they can actually interpret the message. Some of the comments are languages that they don't understand. What we're seeing, in my belief, is a cross, a cross level of communication. There are many ancient languages. When when it is said that we must remember our original teachings, we must remember the old teachings. We're not necessarily talking about what we perceive through a myopic, narrow tunnel vision of what the Native American is to our, you know, it's a lot more than dances with wolves. We again, the pyramids were built here. The mathematics that the Mayans worked with, we still haven't figured out. The physics that they understood, we still can't calculate.
+Some of the comments that I have shared are that they can actually interpret the message. Some of the comments are languages that they don't understand. What we're seeing, in my belief, is a cross, a cross level of communication. There are many ancient languages. When it is said that we must remember our original teachings, we must remember the old teachings. We're not necessarily talking about what we perceive through a myopic, narrow tunnel vision of what the Native American is to our, you know, it's a lot more than dances with wolves. We again, the pyramids were built here. The mathematics that the Mayans worked with, we still haven't figured out. The physics that they understood, we still can't calculate.
 
 [01:46:56] Art Bell:  
 Well, the physics would appear to be similar. In other words, what was built in Egypt, what is on this continent, what we know to be in South America, I cannot fathom how the pyramid shape would be common to all these places with no interconnection whatsoever, all those thousands of years ago, that doesn't make sense.
@@ -1580,7 +1580,7 @@ Some of it was given to me. This is a head that was a copy of something that was
 All right, it's a pretty interesting question, actually. What about it? Can artifacts or even replicas of artifacts carry some sort of power with them?
 
 [03:21:12] Robert Ghost Wolf:  
-You know, ultimately, you're the master of your own destiny, and to put an empowerment into an object, there's no real empowerment that's put into an object. It more or less is the use of the object. It's how how it was used. It reflects the entity and the living soul that conducted whatever action they took with that. To turn around and say that we're looking at a picture and it's doing things. Well, well, maybe the concern or the focus should be on what memories it's waking up in you. And a lot of times we tend to think that when we're getting these emotional understandings coming up within us, we're dealing with unknown factors about ourselves. And I think that we can let our fantasy run away a little bit. Not that we have to learn to look at these things with a little little clarity. There's the spiritual world is really very cognizant. It's very it's very understandable. It's not vague.
+You know, ultimately, you're the master of your own destiny, and to put an empowerment into an object, there's no real empowerment that's put into an object. It more or less is the use of the object. It's how it was used. It reflects the entity and the living soul that conducted whatever action they took with that. To turn around and say that we're looking at a picture and it's doing things. Well, well, maybe the concern or the focus should be on what memories it's waking up in you. And a lot of times we tend to think that when we're getting these emotional understandings coming up within us, we're dealing with unknown factors about ourselves. And I think that we can let our fantasy run away a little bit. Not that we have to learn to look at these things with a little little clarity. There's the spiritual world is really very cognizant. It's very it's very understandable. It's not vague.
 
 [03:22:17] Art Bell:  
 All right, east of the Rockies, you're on the air with Robert Ghost Wolf. Hello. Let me kill the radio. Kill that radio and tell us where you're calling from.
@@ -2162,7 +2162,7 @@ I have a manuscript.
 It's a manuscript called Last Cry, and it's about Native American prophecy and prophecies for the end times.
 
 [04:19:42] Caller 18:  
-And how how do we go about getting that?
+And how do we go about getting that?
 
 [04:19:45] Art Bell:  
 All right, one more time. Here we go.
@@ -2249,7 +2249,7 @@ Absolutely,
 West of the Rockies. You're on the air with Robert Ghost Wolf. Not a lot of time here.
 
 [04:22:59] Caller 20:  
-Oh yeah. Good morning, yes, gentlemen. Yes, I've seen a V-shaped object like you two, and also it wavered, did it waver from side to side when when you guys saw it? And also, I've had a remote viewing of a town in the San Joaquin Valley being covered in white sand is this a premonition on my part or
+Oh yeah. Good morning, yes, gentlemen. Yes, I've seen a V-shaped object like you two, and also it wavered, did it waver from side to side when you guys saw it? And also, I've had a remote viewing of a town in the San Joaquin Valley being covered in white sand is this a premonition on my part or
 
 [04:23:21] Art Bell:  
 We will discuss when we come back premonitions that's a good question visions premonitions that sort of thing when we come back from the high desert you're listening to the American CBC Radio Network. I
@@ -2306,7 +2306,7 @@ Let me see if I can. That's an interesting way to put it.
 Again, let me see if I can understand, Robert. About Native American belief with regard to the body after our life has left it, after our soul has left it. Why, why are, I mean, to everybody, I guess to some degree, burial grounds for everybody in some way or another sacred. But others believe that when our soul is gone from our body, it is as nothing. So what is sacred about a burial ground? Straight out question.
 
 [04:35:46] Robert Ghost Wolf:  
-What is sacred about a burial ground is that we are literally walking on the dust of our ancestors. We're breathing that in, and when when we put people in the ground, when we bury them in that fashion, we're literally putting the consciousness of those people into the earth. It's the same reason why the pharaohs were buried in the manner that they were buried in Egypt, and why the the high Mayan people priests were buried the fashion that they were. They become batteries of the consciousness, so that that consciousness can continue on the earth plane. When we go to places like Machu Picchu or some of the mounds, Cahokia down in by St. Louis, those people are not here on this plane anymore. And when you walk there, you very often get a very strange feeling. It's like you don't feel anything. If anything, you feel a vacuum. And so, what we do by not desecrating these places is we keep that consciousness here, here on the plane with us, so we have something to attach to. But my question would be, how come they don't like want to go to New York City and build hotels over the cemeteries there?
+What is sacred about a burial ground is that we are literally walking on the dust of our ancestors. We're breathing that in, and when we put people in the ground, when we bury them in that fashion, we're literally putting the consciousness of those people into the earth. It's the same reason why the pharaohs were buried in the manner that they were buried in Egypt, and why the the high Mayan people priests were buried the fashion that they were. They become batteries of the consciousness, so that that consciousness can continue on the earth plane. When we go to places like Machu Picchu or some of the mounds, Cahokia down in by St. Louis, those people are not here on this plane anymore. And when you walk there, you very often get a very strange feeling. It's like you don't feel anything. If anything, you feel a vacuum. And so, what we do by not desecrating these places is we keep that consciousness here, here on the plane with us, so we have something to attach to. But my question would be, how come they don't like want to go to New York City and build hotels over the cemeteries there?
 
 [04:37:00] Art Bell:  
 Ah, well, we'll let that one hang in the air as an obvious good question. West of the Rockies, you're on the air with Robert Ghost Wolf. Hi.

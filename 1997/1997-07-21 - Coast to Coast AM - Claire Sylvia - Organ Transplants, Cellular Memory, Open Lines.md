@@ -772,7 +772,7 @@ Okay, what what is your point here?
 Oh, I was just going to say that the other guys in Southern California in some prison because they didn't want to die. And the other maybe this doesn't. I just thought.
 
 [00:53:38] Art Bell:  
-Okay, what I guess what I'm asking is why are you telling us all this? What what is the point you're trying to make?
+Okay, what I guess what I'm asking is why are you telling us all this? What is the point you're trying to make?
 
 [00:53:42] Caller 15 (Dorothy):  
 You're always mentioning murders and these killers in prisons, and they don't do they don't seem to do anything with them. Just lock them up, you know, incarcerate them.

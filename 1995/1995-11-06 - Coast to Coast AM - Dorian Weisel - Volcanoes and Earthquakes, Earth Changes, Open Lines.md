@@ -2124,7 +2124,7 @@ Okay.
 And to you, what is the good part of it?
 
 [02:31:06] Dorian Weisel:  
-The idea that that we actually have some specialness about our beings that goes beyond our mortal lifetime.
+The idea that we actually have some specialness about our beings that goes beyond our mortal lifetime.
 
 [02:31:18] Art Bell:  
 Uh huh. So in other words, the good part of it is we are not limited to our physical bodies. See, I think of it a very different way. Anyway, we'll be right back. I think
@@ -2199,7 +2199,7 @@ Hi.
 I'm here in Portland, sitting just a few tens of feet above sea level, while you're comfortably at 4,000 feet. Got it. With the melting icebergs. Yep. From a little while back. Now, actually, with the melting icebergs, that doesn't cause concern to me here at a few tens of feet above sea level, as the icebergs melt, that's not going to change sea level. They're already displacing the mass of water equal to their weight.
 
 [02:40:17] Dorian Weisel:  
-Yeah, I tried to think that out, and I you know, is what is it, forty to one or something? When we're talking about it's above below water level and above, and and like all I could come up with was these numbers that these people are talking about has to equate to that above sea level issue, and but I still haven't thought it out entirely. There is, if for those who who at the same time want to conjure this up and think about it and justify it with scientific data, you know, I really suggest going on the net because there's an awful lot of stuff out there about that that is just people's published material, etcetera, rather than my my off the wall thoughts. But is for those who want to follow this and maybe find another puzzle to what they've been exposed to through Gordon, I would suggest that there's a man named Hank Wesselman who wrote a book called Spiritwalker that is just segues into it incredibly, and it's about experiences 5,000 years hence from now, and it is incredibly tied to the Hawaiian people in an odd sense. But the the the what this man by being able to go forward in time and have an experience through another life, another person alive 5,000 years ago, came back with just segues perfectly all into all of this.
+Yeah, I tried to think that out, and I you know, is what is it, forty to one or something? When we're talking about it's above below water level and above, and and like all I could come up with was these numbers that these people are talking about has to equate to that above sea level issue, and but I still haven't thought it out entirely. There is, if for those who at the same time want to conjure this up and think about it and justify it with scientific data, you know, I really suggest going on the net because there's an awful lot of stuff out there about that that is just people's published material, etcetera, rather than my my off the wall thoughts. But is for those who want to follow this and maybe find another puzzle to what they've been exposed to through Gordon, I would suggest that there's a man named Hank Wesselman who wrote a book called Spiritwalker that is just segues into it incredibly, and it's about experiences 5,000 years hence from now, and it is incredibly tied to the Hawaiian people in an odd sense. But the the the what this man by being able to go forward in time and have an experience through another life, another person alive 5,000 years ago, came back with just segues perfectly all into all of this.
 
 [02:41:39] Art Bell:  
 All right, here's another one. Did you happen to hear Stan Deyo on my show?

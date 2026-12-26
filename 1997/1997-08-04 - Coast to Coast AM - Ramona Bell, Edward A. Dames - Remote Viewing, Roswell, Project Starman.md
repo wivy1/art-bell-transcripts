@@ -518,7 +518,7 @@ Huh.
 And that is the and we put 100 probability that is 100 likelihood on the data that the pilot was dead and the plane was not intact. The as I mentioned before, the information about the location was about 70 to 80%, and so that was not a 100 likelihood. In other words, we would have had to work another night or another day to determine the location of the aircraft, the wreckage itself, at a hundred percent.
 
 [00:46:57] Art Bell:  
-Indeed, I recall you were saying that that the location was at about 90%.
+Indeed, I recall you were saying that the location was at about 90%.
 
 [00:47:01] Ed Dames:  
 That's right, and we qualify all the data that we put out in reports. We recently worked a follow up report on JonBenet Ramsey murder, as well as the disappearance of a Hollywood screenwriter, Gary DeVore, and we put likelihoods on all of the data. What if a hundred percent likelihood is is is placed most of the time on life or death, whether or not a person is dead or alive? That's fairly easy for us to do fairly quickly.

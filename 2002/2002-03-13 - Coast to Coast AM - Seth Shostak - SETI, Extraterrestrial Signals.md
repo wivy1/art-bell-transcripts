@@ -465,7 +465,7 @@ Yeah. Well, I'd like to say something about the airplane, the in Washington D.C.
 Yes.
 
 [00:41:07] Caller 8 (Steve):  
-Well, I found that that when these things are happening live, you see and hear things that later on completely disappear. And one of the things that happened as that day progressed was that there was. At first, they said that there were four, three planes. Then they said there were four plane.
+Well, I found that when these things are happening live, you see and hear things that later on completely disappear. And one of the things that happened as that day progressed was that there was. At first, they said that there were four, three planes. Then they said there were four plane.
 
 [00:41:30] Art Bell:  
 That's right.
@@ -1671,7 +1671,7 @@ It is. It certainly would be profound. Of course, it would.
 I mean, to know that you're the only kid on the block is simultaneously indeed depressing and important to know. I actually wouldn't draw that conclusion if we did this for, say, another fifty or a hundred years and didn't find something. The conclusion I would probably draw, if I were around to draw it, is not that we're alone, but that we're somehow barking up the wrong tree. That we are using the wrong kind of physics, the wrong kind of technology. You know that that could be. Physics changes. 150 years ago, you wouldn't be using radio to hunt for cosmic company because you didn't know anything about it. So, you know, maybe 100 years from now, we'll have found something else. I mean, that's always possible. But I don't think I would give up on their existence.
 
 [02:22:25] Art Bell:  
-Well, the Big Bang occurred conservatively. How how long ago?
+Well, the Big Bang occurred conservatively. How long ago?
 
 [02:22:30] Seth Shostak:  
 Oh, fourteen or fifteen billion years ago.

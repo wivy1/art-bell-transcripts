@@ -1390,7 +1390,7 @@ You know when you think about it, to be documented by an organization to be 54% 
 Dr. Vaughan, welcome back. We are going to go to the phones in a bit here, but I want to ask you about several areas. One of obvious interest to everybody is our economy. The stock market fell a couple thousand points through the summer, has now come back, hit a new record high. Any thoughts on our economy looking into the future?
 
 [01:52:02] Alan Vaughan:  
-Oh yeah, well, in January, a client of mine asked me about the market, and I said that that the Dow Jones would finish the year at over 9,100, but that there would be a decline in the middle of the year. I thought around August.
+Oh yeah, well, in January, a client of mine asked me about the market, and I said that the Dow Jones would finish the year at over 9,100, but that there would be a decline in the middle of the year. I thought around August.
 
 [01:52:25] Art Bell:  
 I see.

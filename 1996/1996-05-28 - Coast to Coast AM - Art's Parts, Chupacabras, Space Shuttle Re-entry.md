@@ -193,7 +193,7 @@ And what do you? What can you tell us about what's going on inside? Do you know 
 They have their own form of government. They have their own. religion that society will never accept. I believe.
 
 [00:29:23] Art Bell:  
-What what kind of religion is it?
+What kind of religion is it?
 
 [00:29:25] Caller 3 (Steve):  
 Well, I can't speak for the freemen themselves, but I know that my ex-wife and her husband-they call themselves LDS.
@@ -2016,7 +2016,7 @@ What?
 I wonder who lives longer: people who work all night for years and years and years, or people who work during the day and sleep all night.
 
 [01:50:53] Caller 33:  
-I have a theory. I think that that we look younger and are probably healthier. We're not exposed to the ultraviolet rays.
+I have a theory. I think that we look younger and are probably healthier. We're not exposed to the ultraviolet rays.
 
 [01:51:01] Art Bell:  
 I happen to agree with that,

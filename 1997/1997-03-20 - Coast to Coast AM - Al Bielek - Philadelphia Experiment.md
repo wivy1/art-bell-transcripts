@@ -178,7 +178,7 @@ So they observed some effect on solid material, some kind of effect.
 Yes, and they continued work at the institute in 1940. September, if I remember correctly, they had the first really successful test with a small navy ship. Was a tender, small, about 250, 300 tons at Brooklyn Navy Yard, and using utilizing the same basic technical approach, it was fully successful. The important point was, while the ship became optically invisible to camera into the eye, There was no one on board that ship. They conducted it with a ship totally empty of any personnel.
 
 [00:15:50] Art Bell:  
-All right. What what was on that ship? How did they rig that ship? That first one. Do you know any details of that?
+All right. What was on that ship? How did they rig that ship? That first one. Do you know any details of that?
 
 [00:15:58] Al Bielek:  
 Some other details, yes. They had coils on the deck for the magnetic field. They had a an RF generator of a rather powerful transmitter, in effect.

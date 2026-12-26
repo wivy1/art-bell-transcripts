@@ -287,7 +287,7 @@ Oh, if it argued, it would argue for it as opposed to against it.
 Okay, all right. It seems as logical as any other. With regard to what we're supposed to do while we're here, beats the hell out of me. I think that we're probably supposed to do the best we can and cope. I, you know, life doesn't give you much else. What What do you think?
 
 [00:34:23] Bruce Moen:  
-Well, I guess I would say that after I answered my first great question, knowing or believing that reincarnation was true, I began to focus on that second one. What am I supposed to do while I'm here? And as a, I would submit that there's no twenty-something-year-old person that that has a prayer of answering that. But since that time, primarily as a result of exploring this afterlife and beyond there, I would say that that there are primarily two purposes, and the first one I would say is that, well, I'll cut it down to one, that we as human beings exist for the purpose of learning to experience and express unconditional love to an ever greater degree. That, in my opinion, that's the purpose of humankind.
+Well, I guess I would say that after I answered my first great question, knowing or believing that reincarnation was true, I began to focus on that second one. What am I supposed to do while I'm here? And as a, I would submit that there's no twenty-something-year-old person that that has a prayer of answering that. But since that time, primarily as a result of exploring this afterlife and beyond there, I would say that there are primarily two purposes, and the first one I would say is that, well, I'll cut it down to one, that we as human beings exist for the purpose of learning to experience and express unconditional love to an ever greater degree. That, in my opinion, that's the purpose of humankind.
 
 [00:35:14] Art Bell:  
 Unconditional love, that's a really strong statement. That means, for example, the people that blew up our buildings in New York and hit the Pentagon and all the rest of it. We should unconditionally love them. Is that right?
@@ -449,10 +449,10 @@ Yes, the answer is yes. And so, but it's easier to communicate with somebody who
 I wouldn't say it's easier. I would just say that it's that this process called retrieval that deals with people who are stuck was sort of the training wheels on the bicycle I used to ride around this afterlife and explore.
 
 [00:42:41] Art Bell:  
-Why? In other words, why? When when you say stuck, it conjures up in my mind visions of what we call a ghost, a spirit who's still earthbound for some reason or another, is attached to some material thing or was killed this quickly they didn't know that they're dead or something like that.
+Why? In other words, why? When you say stuck, it conjures up in my mind visions of what we call a ghost, a spirit who's still earthbound for some reason or another, is attached to some material thing or was killed this quickly they didn't know that they're dead or something like that.
 
 [00:43:03] Bruce Moen:  
-Precisely. In fact, in fact, I would say that that those are a couple of classic reasons why people get stuck. Let me talk a little bit about what it means to be stuck, just just for a moment.
+Precisely. In fact, in fact, I would say that those are a couple of classic reasons why people get stuck. Let me talk a little bit about what it means to be stuck, just just for a moment.
 
 [00:43:14] Art Bell:  
 Sure.
@@ -710,7 +710,7 @@ Yes, and if those were your feelings, I certainly wouldn't push the issue, becau
 Ah, Nevertheless, you have done these explorations. I might not, but you have, and so you would have presumably some answers for us. For example, not everybody gets stuck. One would imagine the majority of the people don't get stuck. You know, I agree. You go good. Okay, so so you might know from your work where a person goes when they die if they don't get stuck. Where do they go? I mean, is there is there heaven, as you know, as we understand it, and hell as we understand it from the preachers, you know the fiery pit of sewage or whatever it is. Is there a place like that?
 
 [01:03:09] Bruce Moen:  
-Well, I would say that that I've explored a number of heavens and a number of hells. I guess first, let me say, yeah, I completely agree. Are not everyone gets stuck, and I certainly don't want to have listeners think that, that—but I'm saying they do. And I think in the normal natural process of dying, if things are allowed to go as they should, right, a person doesn't get stuck.
+Well, I would say that I've explored a number of heavens and a number of hells. I guess first, let me say, yeah, I completely agree. Are not everyone gets stuck, and I certainly don't want to have listeners think that, that—but I'm saying they do. And I think in the normal natural process of dying, if things are allowed to go as they should, right, a person doesn't get stuck.
 
 [01:03:35] Art Bell:  
 I know. Right, I understand that. So my question is, where do they go?
@@ -779,7 +779,7 @@ Actually creates a reality that is that heaven.
 Ah.
 
 [01:10:49] Bruce Moen:  
-And that people who who hold the set of beliefs that that reality was created around at death may be attracted into it. So you know, good Lutherans may be attracted into Lutheran heaven, and that those places are populated exclusively by those who share that set of beliefs. So there are no Catholics in Lutheran heaven.
+And that people who hold the set of beliefs that that reality was created around at death may be attracted into it. So you know, good Lutherans may be attracted into Lutheran heaven, and that those places are populated exclusively by those who share that set of beliefs. So there are no Catholics in Lutheran heaven.
 
 [01:11:12] Art Bell:  
 What about bad Lutherans? Where do they go?
@@ -1070,7 +1070,7 @@ You know, in some ways, atheists may be in a good position.
 Why?
 
 [01:29:29] Bruce Moen:  
-If if it's an if it's someone who who essentially says, I really don't know what happens, and I'm choosing not to believe.
+If if it's an if it's someone who essentially says, I really don't know what happens, and I'm choosing not to believe.
 
 [01:29:40] Art Bell:  
 No, that's an agnostic.
@@ -1154,19 +1154,19 @@ Or whether we're talking about beings who exist. I guess I would say within such
 A lot of people are sending me computer messages suggesting that you are encounter you're being fooled. This would be a Christian perspective that you're being fooled. That these are demons that are painting a picture for you that ain't so, but you're buying it. What do you say to them?
 
 [01:32:56] Bruce Moen:  
-I would say that that I'm hearing the expression of a very strong belief, and that it's a difficult one to argue against because I if I encounter a deceased person who gives me information that I had no other way of knowing, that I then verify with some physically living person, I would say that you know Occam's razor, the simplest explanation is that's what happened. Someone like you're talking about would say, well, no, what you encountered was a demon who was pretending to be that person only as a way of tricking you into losing your soul.
+I would say that I'm hearing the expression of a very strong belief, and that it's a difficult one to argue against because I if I encounter a deceased person who gives me information that I had no other way of knowing, that I then verify with some physically living person, I would say that you know Occam's razor, the simplest explanation is that's what happened. Someone like you're talking about would say, well, no, what you encountered was a demon who was pretending to be that person only as a way of tricking you into losing your soul.
 
 [01:33:34] Art Bell:  
 That's correct, and perhaps coming on the radio and telling these kinds of stories even in order to capture more lost souls.
 
 [01:33:43] Bruce Moen:  
-Yes, and it's a belief held by many, by many people. In fact, some people who who have attended my workshop have held such beliefs.
+Yes, and it's a belief held by many, by many people. In fact, some people who have attended my workshop have held such beliefs.
 
 [01:33:54] Art Bell:  
 Right.
 
 [01:33:56] Bruce Moen:  
-One in particular was a woman who who held that belief, and unfortunately, or fortunately, her own perception had opened somewhat. And every time she laid down to go to sleep, she encountered these dark demons. And in the workshop, probably the one exercise I teach that it was the only one I could teach was one that she learned. One in which you do something to cause yourself to feel love, and then project that love. And in that exercise, as she closed her eyes to begin the exercise, she immediately perceived these demons she had always seen, and as she began to cause herself to feel love, realized there was a squirt gun in her hand, a non-physical squirt gun with a little tube connected to her heart, and so she took the little squirt gun and gave each one of them a shot, and they all disappeared.
+One in particular was a woman who held that belief, and unfortunately, or fortunately, her own perception had opened somewhat. And every time she laid down to go to sleep, she encountered these dark demons. And in the workshop, probably the one exercise I teach that it was the only one I could teach was one that she learned. One in which you do something to cause yourself to feel love, and then project that love. And in that exercise, as she closed her eyes to begin the exercise, she immediately perceived these demons she had always seen, and as she began to cause herself to feel love, realized there was a squirt gun in her hand, a non-physical squirt gun with a little tube connected to her heart, and so she took the little squirt gun and gave each one of them a shot, and they all disappeared.
 
 [01:34:52] Bruce Moen:  
 But yeah, Art, it's it's. I'm not here to change anyone's beliefs about anything, and if you choose to believe that there are demons out there, I would say that it's in some ways very similar to choosing to believe that the earth is flat, and that if you sail too far from the shore, you'll fall into the great abyss.
@@ -1229,7 +1229,7 @@ And maybe in maybe in losing, we can still learn more about what it means to exp
 Yeah, that's an interesting road to go down for a second. What? Of course, you've had conversations with the dead, so I was about to ask you what makes you. What is your understanding of the nature of our soul?
 
 [01:40:09] Bruce Moen:  
-Oh, the understanding of the nature of our soul. I would say that that the one you're talking to, this Bruce fellow, is an individual expression of a much larger being that some people might call their greater self, some might call their higher self. Monroe called it his I. There, I call it my disc only because, in my experience, that's how I encountered it. That that I exist as an individual expression of a larger being, and that even though I'm not aware, typically of that larger being, I and it are really the same being.
+Oh, the understanding of the nature of our soul. I would say that the one you're talking to, this Bruce fellow, is an individual expression of a much larger being that some people might call their greater self, some might call their higher self. Monroe called it his I. There, I call it my disc only because, in my experience, that's how I encountered it. That that I exist as an individual expression of a larger being, and that even though I'm not aware, typically of that larger being, I and it are really the same being.
 
 [01:40:49] Art Bell:  
 I don't suppose you've had any conversations with Robert Monroe, have you?

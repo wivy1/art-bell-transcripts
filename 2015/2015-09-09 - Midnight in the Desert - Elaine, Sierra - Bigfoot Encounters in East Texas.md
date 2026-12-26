@@ -95,7 +95,7 @@ Elaine, how how tall are you?
 I'm four eleven.
 
 [00:13:41] Art Bell:  
-Four eleven. Okay. How big when when this thing was standing erect? If it went fully erect, how how tall would you say it was?
+Four eleven. Okay. How big when this thing was standing erect? If it went fully erect, how how tall would you say it was?
 
 [00:13:53] Elaine:  
 Well, he was about ten or twelve feet away from me, and he was so big that when he kept going up taller and taller, I definitely knew it wasn't a regular thing. And I would say over ten, over eight feet tall.
@@ -227,7 +227,7 @@ Well, it gets pretty disgusting at times, and we have wanted to just move away b
 Have you done anything threatening toward him? I mean, my inclination be go run get the shotgun.
 
 [00:21:48] Elaine:  
-Oh no, no way, no way. I do have a pistol that I sleep with, and if he were, I would try to protect myself if he came through the house or something. I keep my doors locked. When when we moved in, there weren't no curtains on any of the windows or anything, and when I put curtains up, he growled.
+Oh no, no way, no way. I do have a pistol that I sleep with, and if he were, I would try to protect myself if he came through the house or something. I keep my doors locked. When we moved in, there weren't no curtains on any of the windows or anything, and when I put curtains up, he growled.
 
 [00:22:11] Art Bell:  
 He growled.

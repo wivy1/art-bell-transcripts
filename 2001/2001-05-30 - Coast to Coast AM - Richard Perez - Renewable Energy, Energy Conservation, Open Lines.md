@@ -3155,7 +3155,7 @@ You would think so.
 Yes, sure. Yeah, yeah. In other words, if you actually have the technology, don't tell me you're not going to give it a try.
 
 [03:12:43] Caller 33 (Mike):  
-Well, of course you're going to try, but what what are you going to do?
+Well, of course you're going to try, but what are you going to do?
 
 [03:12:46] Art Bell:  
 Well, I don't know.

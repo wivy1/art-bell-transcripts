@@ -809,7 +809,7 @@ John, I was going to ask you-you're familiar with the Casimir effect, correct?
 Not by that name necessarily, but explain it to me.
 
 [01:25:08] Caller 14 (Mark):  
-Well, the Casimir effect was where two heavy steel plates suspended from a point above were placed in a vacuum chamber, and as they were brought closer and closer together, the so-called background electromagnetic radiation you spoke about presses or pushed these two plates together with a great amount of force, and it was believed that that the cause of this was having to do with the difference in electromagnetic pressure on the outside of the plates and the relatively less amount that was available between the two plates.
+Well, the Casimir effect was where two heavy steel plates suspended from a point above were placed in a vacuum chamber, and as they were brought closer and closer together, the so-called background electromagnetic radiation you spoke about presses or pushed these two plates together with a great amount of force, and it was believed that the cause of this was having to do with the difference in electromagnetic pressure on the outside of the plates and the relatively less amount that was available between the two plates.
 
 [01:25:53] Art Bell:  
 Oh, I've got you. Very interesting. So, in other words, John, your theory should be able to be proven by two large plates placed together and the some measurement made of the pressure. There should be an anomaly in the amount of pressure on that between the plates. Would that not be correct?
@@ -2536,7 +2536,7 @@ West of the Rockies, West of the Rockies, you're on the air.
 Oh yeah, very good. Listen, Art, two things. Number one, my study of prophecy leads me to believe that there is an outside possibility of a limited nuclear war in the Middle East around the end of February next year, and we'll just go ahead mention that cursively. If it happens, I'll get back to you and tell you what. On this,
 
 [02:55:57] Art Bell:  
-You're not by any chance the same man who who predicted Editor's Note would win? Oh
+You're not by any chance the same man who predicted Editor's Note would win? Oh
 
 [02:56:05] Caller 38:  
 No, no, I'm not making a prediction. This is based on a fantastic set of mathematics that we don't have time to get into.

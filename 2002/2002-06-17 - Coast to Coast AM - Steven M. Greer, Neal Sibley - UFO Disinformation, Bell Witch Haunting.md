@@ -58,7 +58,7 @@ Right
 To me that means that our government, our military, at some level, they know they're here, and they're either frightened of them because they don't know or they wish to figure a way to defend against them because they assume, as our military would, they're probably hostile or at least could be hostile. That would be a military assumption to be on the safe side. And so maybe they would stage this. Actually, they could believe in our own best interest so that we would begin to develop the technology that we might truly need.
 
 [00:13:55] Steven M. Greer:  
-Well, you know, this is what I thought initially, but in actuality, it's a little more complicated. I think you're right that a lot of the people who are cogs in that machine do think exactly as you describe. But in reality, the people who are really the insiders know that there's no objective threat from outer space, but that it's an incredible opportunity in terms of propaganda. That if it's used in the right way, that can greatly expand a sort of a centralized militaristic kind of control mechanism over many, many peoples. For example, right now there are projects that would like to eventually spend an enormous amount of funding on putting active warfare systems and weapon systems in place. And most people feel that that's a reasonable thing to do if you're shooting down someone else's ICBM. Unfortunately, I've got folks who've worked on projects where these systems have been designed primarily to look not down towards the earth but out into space, and in fact have tracked and targeted extraterrestrial vehicles, and the people who have been personally present at those sort of things have told me that that they saw that there was no threat coming from that direction, and that there is sort of an agent provocateur, a tendency towards to provoke a situation, and I think these are the kinds of games, the sort of gamesmanship, I might call it brinksmanship, that's very very dangerous, and I think the world because you know it's so easy to motivate people through fear and hysteria and that kind of thing that the world is very vulnerable to this kind of manipulation, and I know that the first head of the Defense Intelligence Agency that I briefed, you know, I brought this issue up that there was a serious problem with senior military people who were not inside this sort of rogue and black operation being caught unawares, and certainly our political leaders, but even very senior military leaders could be caught unawares by
+Well, you know, this is what I thought initially, but in actuality, it's a little more complicated. I think you're right that a lot of the people who are cogs in that machine do think exactly as you describe. But in reality, the people who are really the insiders know that there's no objective threat from outer space, but that it's an incredible opportunity in terms of propaganda. That if it's used in the right way, that can greatly expand a sort of a centralized militaristic kind of control mechanism over many, many peoples. For example, right now there are projects that would like to eventually spend an enormous amount of funding on putting active warfare systems and weapon systems in place. And most people feel that that's a reasonable thing to do if you're shooting down someone else's ICBM. Unfortunately, I've got folks who've worked on projects where these systems have been designed primarily to look not down towards the earth but out into space, and in fact have tracked and targeted extraterrestrial vehicles, and the people who have been personally present at those sort of things have told me that they saw that there was no threat coming from that direction, and that there is sort of an agent provocateur, a tendency towards to provoke a situation, and I think these are the kinds of games, the sort of gamesmanship, I might call it brinksmanship, that's very very dangerous, and I think the world because you know it's so easy to motivate people through fear and hysteria and that kind of thing that the world is very vulnerable to this kind of manipulation, and I know that the first head of the Defense Intelligence Agency that I briefed, you know, I brought this issue up that there was a serious problem with senior military people who were not inside this sort of rogue and black operation being caught unawares, and certainly our political leaders, but even very senior military leaders could be caught unawares by
 
 [00:15:58] Art Bell:  
 All right.
@@ -295,7 +295,7 @@ But it wasn't a good sign.
 Yeah, not a good sign at all. So, but, but still, not anything that would have drawn Andrew Jackson to come and visit to try and see
 
 [00:50:27] Neal Sibley:  
-That. Yeah. Now, what what happened then was, at about the same time, the children began to see strange animals that they could not identify. And then sometime afterwards, they began to hear scratching sounds on the windows and the door and knocking sounds.
+That. Yeah. Now, what happened then was, at about the same time, the children began to see strange animals that they could not identify. And then sometime afterwards, they began to hear scratching sounds on the windows and the door and knocking sounds.
 
 [00:50:42] Art Bell:  
 Of course,
@@ -325,7 +325,7 @@ Well, in this case,
 It didn't.
 
 [00:52:05] Neal Sibley:  
-In this case, is really in a class all by itself. It's I mean it's there is nothing that compares to this haunting. It eventually developed. Well, what what happened before it actually spoke? The house would actually shake as if a clap of thunder went off in the house, and during the first year, John Bell did not want his wife or his. He had six or seven children living in the house at the time. None of them to speak of this to the neighbors for fear that they would think that they were practicing.
+In this case, is really in a class all by itself. It's I mean it's there is nothing that compares to this haunting. It eventually developed. Well, what happened before it actually spoke? The house would actually shake as if a clap of thunder went off in the house, and during the first year, John Bell did not want his wife or his. He had six or seven children living in the house at the time. None of them to speak of this to the neighbors for fear that they would think that they were practicing.
 
 [00:52:39] Art Bell:  
 Yeah, I was about to ask you how much, oh, witchcraft. How much of a family he had? So he had a big family.
@@ -409,7 +409,7 @@ Everybody was in the house.
 Everybody in the house.
 
 [00:55:42] Neal Sibley:  
-It was very easy to understand. And when when it began talking, it made it very clear that it was going to stay until it killed John Bell. Would never say why, but it said the mother Lucy Bell was the best woman that ever lived, and it loved her, absolutely loved her, praised her, would sing songs in the voice of an angel.
+It was very easy to understand. And when it began talking, it made it very clear that it was going to stay until it killed John Bell. Would never say why, but it said the mother Lucy Bell was the best woman that ever lived, and it loved her, absolutely loved her, praised her, would sing songs in the voice of an angel.
 
 [00:56:04] Art Bell:  
 Ah,
@@ -2351,7 +2351,7 @@ Thank you.
 You’re very welcome.
 
 [02:43:49] Neal Sibley:  
-One of the things that that happened when when I began to experience all this and talk about it, I was amazed at the number of people that would tell me their stories, and these are normal churchgoing people that would they don't talk about this stuff.
+One of the things that that happened when I began to experience all this and talk about it, I was amazed at the number of people that would tell me their stories, and these are normal churchgoing people that would they don't talk about this stuff.
 
 [02:44:01] Art Bell:  
 Yeah.

@@ -2312,7 +2312,7 @@ It does not.
 Well, it ought to.
 
 [02:01:00] Art Bell:  
-That's horrible. Void where prohibited by law. Hey, what what do you think Indiana ought to put on its quarter?
+That's horrible. Void where prohibited by law. Hey, what do you think Indiana ought to put on its quarter?
 
 [02:01:08] Caller 31 (John):  
 I don't know. Probably some sort of big smokestack blowing pollution.

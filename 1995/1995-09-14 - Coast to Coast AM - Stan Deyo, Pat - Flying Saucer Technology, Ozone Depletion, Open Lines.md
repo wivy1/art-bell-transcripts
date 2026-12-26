@@ -391,7 +391,7 @@ Oh yeah, I've seen his tapes.
 All right. Good. Bob Lazar also describes technology somewhat similar to what you are describing. He claims to have worked on, or claims to have been back engineering what he thought. I say again, what he thought were alien spacecraft. Is it possible that what he was working on was an experiment of a craft that is is indeed ours, not theirs?
 
 [00:53:11] Stan Deyo:  
-Possible, but look, I tend to believe that that we have other beings here. Understand, before 1952, the the we didn't have these things, but we had reports of them. Okay, I mean there have been reports and sightings and contacts for hundreds of years in our history. The crash in 1898, I think it was, in Texas, of the UFO that hit the water tower in that small town and came down. These things would indicate that they've been here before we built them. So he may have actually been back engineering some little critter's craft. I don't know. The biblical accounts and and the Vedic accounts and the Sumerian accounts talk about humanoids with superpowers, so they look like us.
+Possible, but look, I tend to believe that we have other beings here. Understand, before 1952, the the we didn't have these things, but we had reports of them. Okay, I mean there have been reports and sightings and contacts for hundreds of years in our history. The crash in 1898, I think it was, in Texas, of the UFO that hit the water tower in that small town and came down. These things would indicate that they've been here before we built them. So he may have actually been back engineering some little critter's craft. I don't know. The biblical accounts and and the Vedic accounts and the Sumerian accounts talk about humanoids with superpowers, so they look like us.
 
 [00:53:59] Art Bell:  
 Yes. you are you there?
@@ -1805,7 +1805,7 @@ And so yesterday would have been hers and my father's 65th wedding anniversary, 
 I know. Yeah, it really is everything we say it is, ma'am.
 
 [02:40:16] Caller 24:  
-Oh, I know they are gorgeous, absolutely gorgeous. Oh, and I had a remark for the gentleman who who talked about Cal Ripken.
+Oh, I know they are gorgeous, absolutely gorgeous. Oh, and I had a remark for the gentleman who talked about Cal Ripken.
 
 [02:40:24] Art Bell:  
 Oh yes, ma'am.

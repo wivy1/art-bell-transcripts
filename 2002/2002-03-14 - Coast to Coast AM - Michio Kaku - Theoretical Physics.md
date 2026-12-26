@@ -590,7 +590,7 @@ That turns them off. That shuts their brains off. Once they start to say to them
 That assumes that we are aware that they are beginning to entertain those thoughts.
 
 [00:39:10] Michio Kaku:  
-That's right. That means that we have to be as sophisticated enough to read their minds to know that that this is a definite possibility.
+That's right. That means that we have to be as sophisticated enough to read their minds to know that this is a definite possibility.
 
 [00:39:18] Art Bell:  
 Well, so then isn't building a computer that is inherently more intelligent, thinking in a totally different way than ourselves, just absolutely inherently dangerous?

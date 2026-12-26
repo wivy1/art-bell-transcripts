@@ -540,7 +540,7 @@ That's what's - that's what's happened at the artisan craft store. It has been v
 Oh, last week?
 
 [00:41:05] Sharon Gill:  
-Yes. Oh, yes. And it was just a couple of weeks ago that we were called to a historic house in Columbia City, and the people there said that the owners of the house had loved the place so much that they feel that that the lady is there because she didn't want to leave. She wants to make sure that the house is cared for, and the caretakers have seen this woman at her wood stove in the kitchen in her white apron as she did every day of her life cooking.
+Yes. Oh, yes. And it was just a couple of weeks ago that we were called to a historic house in Columbia City, and the people there said that the owners of the house had loved the place so much that they feel that the lady is there because she didn't want to leave. She wants to make sure that the house is cared for, and the caretakers have seen this woman at her wood stove in the kitchen in her white apron as she did every day of her life cooking.
 
 [00:41:45] Art Bell:  
 Ooh, and yet people accept this and live with it. Now, if I went into my kitchen and I saw a lady there cooking, and I knew my wife was in bed, it would bother me a lot. I mean, really bother. We can sit here and esoterically talk about these things, but if they actually happen to you, I just don't see how people could keep it together.

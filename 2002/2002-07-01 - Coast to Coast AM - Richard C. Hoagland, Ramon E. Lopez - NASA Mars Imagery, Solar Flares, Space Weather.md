@@ -926,7 +926,7 @@ Yeah, that's right. So, there are even scientists who say it's possible that we 
 Yes.
 
 [01:11:55] Art Bell:  
-And if we were to go into neutral and we didn't have a magnetic field, and then we had a big flare from the sun. What what would happen?
+And if we were to go into neutral and we didn't have a magnetic field, and then we had a big flare from the sun. What would happen?
 
 [01:12:03] Ramon E. Lopez:  
 Earth would get a lot more radiation. We would still have the atmosphere that would protect us because the atmosphere is just a lot of material. I mean, it's a pretty thick blanket and it absorbs a lot of radiation. But yes, we would get more than normal. It's not something we have to be particularly concerned about because even you know even if you estimate that the Earth's field is reducing very quickly, it would be thousands of years before that there would be a field reversal. But yes, there will be a field reversal. I mean, it's happened lots and lots of times.
@@ -1373,7 +1373,7 @@ Something that's going to happen, and as a result of that association, it does h
 But how do you know it's self-fulfilling, Doctor? In other words, people associate, as you mentioned, comets with impending events-you know, as warnings of impending events. But isn't it possible that at the nucleus of that myth, there is some truth?
 
 [01:54:21] Ramon E. Lopez:  
-I suspect not. I suspect that that people have always been in search of explanations.
+I suspect not. I suspect that people have always been in search of explanations.
 
 [01:54:28] Art Bell:  
 Of course.
@@ -1442,7 +1442,7 @@ Hard to say. Very hard to say.
 Maybe it's just one of those things that people know and they don't go out and try and prove. I don't know why.
 
 [01:59:05] Ramon E. Lopez:  
-Yeah, but I have heard of people who have who have looked at. In fact, there was some study in Moscow looking at things like suicide rates and the lunar cycle, and they found a correlation. So maybe there is something there, but what what do you mean by something is there? That's the real question. Is that what is is there cause and effect? Are there other things that are playing out that cause these two things to operate in cycles? You know, so the sunspot number is a very good example of that. That people try to correlate that with everything from the stock market to whatever you can think of. They try to look at is there a correlation between human behavior and human behavior or whatever. The most famous correlation with the sunspot cycle was the level of lake in Tanzania, and for a couple of decades, the data were very clear. I mean, it was very closely tied to the sunspot cycle, and so the researchers published a paper saying, you know, we've got 20 some years of data, and this looks really good. And people looked at it and said, yeah, this looks really good. And shortly after that paper was published, the correlation went away. Even though for 20 years it had been in cycle, in phase, at a very high confidence level, it just went away. Something else was happening.
+Yeah, but I have heard of people who have who have looked at. In fact, there was some study in Moscow looking at things like suicide rates and the lunar cycle, and they found a correlation. So maybe there is something there, but what do you mean by something is there? That's the real question. Is that what is is there cause and effect? Are there other things that are playing out that cause these two things to operate in cycles? You know, so the sunspot number is a very good example of that. That people try to correlate that with everything from the stock market to whatever you can think of. They try to look at is there a correlation between human behavior and human behavior or whatever. The most famous correlation with the sunspot cycle was the level of lake in Tanzania, and for a couple of decades, the data were very clear. I mean, it was very closely tied to the sunspot cycle, and so the researchers published a paper saying, you know, we've got 20 some years of data, and this looks really good. And people looked at it and said, yeah, this looks really good. And shortly after that paper was published, the correlation went away. Even though for 20 years it had been in cycle, in phase, at a very high confidence level, it just went away. Something else was happening.
 
 [02:00:35] Art Bell:  
 Well, maybe there is a relationship between the sun cycle, for example, or what the sun's doing, and the stock market. In which case, the Enron and WorldCom execs could point to the sun as
@@ -1664,19 +1664,19 @@ Well, I don't know very much about bees, although I have read that some bees do 
 Let's talk ozone for a second, because I have a lot of friends in Australia, New Zealand, and I'm told that the children there are required to wear head cover. They're actually required to wear head cover because, of course, toward the Antarctic, getting closer and closer, there's not as much ozone, and so radiation is just blasting through to the degree that it becomes dangerous for people on the ground. Doctor,
 
 [02:19:01] Ramon E. Lopez:  
-Yeah, anytime you're getting a lot of sunlight, actually, you do have to be careful, and I always put on you know sunscreen when when I go to the beach and stuff like that.
+Yeah, anytime you're getting a lot of sunlight, actually, you do have to be careful, and I always put on you know sunscreen when I go to the beach and stuff like that.
 
 [02:19:10] Art Bell:  
 Yeah, but and the ozone hole has actually made it to above you.
 
 [02:19:15] Ramon E. Lopez:  
-Then you're even in more danger from the bad ultraviolet. The whole question of the ozone hole is still, you know, we know that there's some solar cycle effect, and we also know that there was clearly a man-made effect with the chlorofluorocarbons, and I don't know where where current research on that stands at this point. You know whether the hole is continuing to grow, and when people expect that the man-made effect will clear out, because we have discontinued the use of that particular class of chemicals, the these ones that destroyed the ozone. So eventually they'll cycle out of the atmosphere. But I don't know where where we stand with predictions of when that's going to happen.
+Then you're even in more danger from the bad ultraviolet. The whole question of the ozone hole is still, you know, we know that there's some solar cycle effect, and we also know that there was clearly a man-made effect with the chlorofluorocarbons, and I don't know where where current research on that stands at this point. You know whether the hole is continuing to grow, and when people expect that the man-made effect will clear out, because we have discontinued the use of that particular class of chemicals, the these ones that destroyed the ozone. So eventually they'll cycle out of the atmosphere. But I don't know where we stand with predictions of when that's going to happen.
 
 [02:20:02] Art Bell:  
 Well, we don't make changes that affect economics very frequently. We just don't do it at that of that magnitude. So science must have been pretty damn sure that we were contributing to the size of the ozone hole, or it must have been a good enough bet to cause the economic dislocation that the change in not using a freon anymore, you know, and all the rest of it caused.
 
 [02:20:30] Ramon E. Lopez:  
-Yeah, the scientific community was pretty sure. In fact, the guys who who pioneered that work won the Nobel Prize.
+Yeah, the scientific community was pretty sure. In fact, the guys who pioneered that work won the Nobel Prize.
 
 [02:20:38] Art Bell:  
 Uh huh.
@@ -1775,7 +1775,7 @@ Yes.
 Hi, Dr. Lopez. I wondered if it's true that it takes a million years for energy to go from the core before it leaves the surface of the sun. And I had another question.
 
 [02:25:54] Ramon E. Lopez:  
-Yeah, the million year number is probably the most widely accepted number. There was a paper a few years ago that argued that it was much shorter, like maybe fifty or hundred thousand years. But I think that that most solar scientists are sticking with the million year number at this point.
+Yeah, the million year number is probably the most widely accepted number. There was a paper a few years ago that argued that it was much shorter, like maybe fifty or hundred thousand years. But I think that most solar scientists are sticking with the million year number at this point.
 
 [02:26:10] Caller 3:  
 That's kind of amazing.
@@ -2117,7 +2117,7 @@ Wouldn't we attempt to control it, for example, with a magnetic field?
 Yes, that's how. Well, actually, there are two ways of making fusion that people are experimenting with one is using a magnetic field to trap the plasma and to hold it in a magnetic bottle. The other way is to take a little pellet with deuterium and tritium and drop it into a chamber and blast it on all sides with lasers. And then the lasers create a shock wave that compresses this tiny little pellet to temperatures and densities similar to that of the center of the sun and cause fusion.
 
 [02:49:11] Art Bell:  
-If a fusion reaction were not contained suddenly, what what would be the result?
+If a fusion reaction were not contained suddenly, what would be the result?
 
 [02:49:19] Ramon E. Lopez:  
 It would die out quickly.

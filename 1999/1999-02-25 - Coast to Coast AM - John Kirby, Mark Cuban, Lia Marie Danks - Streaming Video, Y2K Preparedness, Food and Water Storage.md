@@ -2688,7 +2688,7 @@ Yeah, and we have been contacted, and I don't want to give out my organization's
 You mean for cash,
 
 [02:15:55] Caller 12 (Joe):  
-Right? They have contacted us. One of the organizations was the Federal Reserve, which is trying to establish if we can bring on additional trucks. How many times a week? They're quite concerned that they're not going to be able to meet the demand to get to the banks, and people really don't realize that that those funds need to get from point A to point B, and what the demand might be for organizations like ourselves.
+Right? They have contacted us. One of the organizations was the Federal Reserve, which is trying to establish if we can bring on additional trucks. How many times a week? They're quite concerned that they're not going to be able to meet the demand to get to the banks, and people really don't realize that those funds need to get from point A to point B, and what the demand might be for organizations like ourselves.
 
 [02:16:30] Art Bell:  
 Well, I hadn't even thought about that. That's really something. I know from talking to banks, if you can get a banker to level with you, which is not exactly an easy thing to do, they're scared to death about a run. And I don't blame them. Caller, can you hold on through the break?

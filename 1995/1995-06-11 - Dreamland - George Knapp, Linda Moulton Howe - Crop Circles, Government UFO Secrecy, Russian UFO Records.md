@@ -335,7 +335,7 @@ Sure, not anymore, though.
 Not- so that's really over now.
 
 [00:23:40] George Knapp:  
-Well, pretty much. There is another location where you can still see the base, but it's so far away it has really no practical value. And it's interesting that that we've signed the Open Skies Treaty, which allows any nation that that signs it, any signatory, to fly over and take all the pictures they want.
+Well, pretty much. There is another location where you can still see the base, but it's so far away it has really no practical value. And it's interesting that we've signed the Open Skies Treaty, which allows any nation that that signs it, any signatory, to fly over and take all the pictures they want.
 
 But the military has deemed that American citizens should not be allowed to take a look at the base that that they say officially doesn't exist. It makes you wonder who they think the real enemy is.
 
@@ -600,7 +600,7 @@ Okay. One other question. I need to know the number of any local UFO groups arou
 All right. Well, let's translate that a little bit, George. If you saw something and you wanted to report it, who would you call?
 
 [00:57:49] George Knapp:  
-Well, I mean, they have the National UFO Hotline. I think it's based in Seattle. I don't have the number at my fingertips, but that gets the information to some folks who who can run with it and do something. It seems like a lot of people who get UFO information call me or folks like Linda Moulton Howe. I would, I'd certainly like to hear any any kind of reports that people have. Linda is always interested in hearing that information, and the folks with MUFON and that National UFO Hotline are all good leads.
+Well, I mean, they have the National UFO Hotline. I think it's based in Seattle. I don't have the number at my fingertips, but that gets the information to some folks who can run with it and do something. It seems like a lot of people who get UFO information call me or folks like Linda Moulton Howe. I would, I'd certainly like to hear any any kind of reports that people have. Linda is always interested in hearing that information, and the folks with MUFON and that National UFO Hotline are all good leads.
 
 [00:58:17] Art Bell:  
 Well, you may want to be careful here, but is there a number that- or a way to contact you?

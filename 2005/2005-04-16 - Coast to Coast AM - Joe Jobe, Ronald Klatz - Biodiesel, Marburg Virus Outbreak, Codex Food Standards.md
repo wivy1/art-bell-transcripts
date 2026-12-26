@@ -1035,7 +1035,7 @@ Well, I'll tell you why I wouldn't travel to Africa. I wouldn't travel to Africa
 Well, I was in Africa. I went to a the Kruger Animal Preserve in Africa, and if I remember anything well and distinctly, Doctor, it was that they had gigantic mosquitoes, and that even the best little huts designed for Westerners didn't keep them out, and you had to sleep in a bed with a mosquito netting around it, and you still got the hell bit out of you when you were out.
 
 [01:39:45] Ronald Klatz:  
-Well, in this particular area of Africa, I won't mention where. My my my friends tell me that that the penetration of malaria is almost 100%, and so if they're not on anti-malarial medication, they will certainly succumb to malaria. And this particular area of Africa has a 20% fatality rate among newborns.
+Well, in this particular area of Africa, I won't mention where. My my my friends tell me that the penetration of malaria is almost 100%, and so if they're not on anti-malarial medication, they will certainly succumb to malaria. And this particular area of Africa has a 20% fatality rate among newborns.
 
 [01:40:11] Art Bell:  
 Well, even the supposedly relatively safe part of Africa I was in required that I take anti-malarial medicine while before I got there, and while I was there, and for I think five days after I left.
@@ -1152,7 +1152,7 @@ Right.
 And people are taking those stem cells now and and and just dropping, you know, dripping them into individuals through an IV for a shotgun approach for rejuvenation.
 
 [01:46:16] Art Bell:  
-And what what are the early reports?
+And what are the early reports?
 
 [01:46:18] Ronald Klatz:  
 The early reports are for some conditions, you know, chronic chronic fatigue problems with immune incompetence. That this appears to have some beneficial effect. Now, for things such as repairing the heart, you have to get right down to the heart tissue and and sort of catheter into the damaged tissue and inject the stem cells right into that damaged tissue.

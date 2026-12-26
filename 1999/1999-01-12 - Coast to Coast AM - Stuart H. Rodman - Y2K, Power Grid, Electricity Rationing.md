@@ -758,7 +758,7 @@ Okay, let me try to explain what their mission was.
 All right.
 
 [00:42:22] Stuart H. Rodman:  
-Getting back just a moment again to the United States Department of Energy, they selected this group, and I'm going to name it because it's important that that we discuss them and their work and who they are. This group is called the North American Electric Reliability Council. Actually, listeners of your program may be among the very first in the nation to know about them because a very gifted and talented correspondent Linda Moulton Howe broke that story on her Dreamland segment in December 13th.
+Getting back just a moment again to the United States Department of Energy, they selected this group, and I'm going to name it because it's important that we discuss them and their work and who they are. This group is called the North American Electric Reliability Council. Actually, listeners of your program may be among the very first in the nation to know about them because a very gifted and talented correspondent Linda Moulton Howe broke that story on her Dreamland segment in December 13th.
 
 [00:42:53] Art Bell:  
 That's correct.
@@ -1943,7 +1943,7 @@ I am.
 Okay.
 
 [01:50:08] Caller 8:  
-As far as the comment goes, what I'd like to say is that that I am aware that at least some major power companies are seeking legal opinions as to the extent of their liability due to a Y2K power outage.
+As far as the comment goes, what I'd like to say is that I am aware that at least some major power companies are seeking legal opinions as to the extent of their liability due to a Y2K power outage.
 
 [01:50:32] Art Bell:  
 Ah. Ah. Yes, I can imagine they would be doing that. Very interesting. So they're going to their attorneys and they're saying, "Look, what is our exposure? You know, if something happens."

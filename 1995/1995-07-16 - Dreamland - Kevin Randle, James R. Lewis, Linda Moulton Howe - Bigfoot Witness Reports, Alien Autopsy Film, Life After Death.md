@@ -914,7 +914,7 @@ And when I looked back, he was gone. But I saw him, plain as day. All right. How
 Well, all right. It is. Actually, it leads us into an interesting area. Apparitions, generally, Doctor. I have several photographs that I believe to be photographs of real ghosts. Yeah. And I solicit and I want those photographs. And anybody who sends them to me is rewarded somehow or another. They'll get it in my book or whatever. But are there apparitions? Are there ghosts? And can they be indeed photographed? And what do you think that lady saw?
 
 [01:07:15] James R. Lewis:  
-Well, it's hard to tell what she saw because she was coming directly out of a dream state. And when you're in a dream state, you're already in an altered state of consciousness. And as you know, when you first wake up, you're still sort of back in a dream, and so I think that that her consciousness was much more open when she woke up, so that perhaps she could see something on the other side. Perhaps she saw, you know, something that was more mentally produced, like a dream image.
+Well, it's hard to tell what she saw because she was coming directly out of a dream state. And when you're in a dream state, you're already in an altered state of consciousness. And as you know, when you first wake up, you're still sort of back in a dream, and so I think that her consciousness was much more open when she woke up, so that perhaps she could see something on the other side. Perhaps she saw, you know, something that was more mentally produced, like a dream image.
 
 As far as apparitions go, what again? The kind of traditional spiritualist literature says is that by have you heard of ectoplasm?
 
@@ -1281,7 +1281,7 @@ That- it's, it's, it's not what I would call universal, but it's something that 
 That seems to be so outside what somebody would normally imagine that it's a good example, I think, of adding to the credibility of this whole field of study. It just is not something you would expect to emanate from somebody's imagination. They would relate to things of this world, not of another.
 
 [01:31:19] James R. Lewis:  
-And it's interesting that you find even a few cases of that back in the 19th century where they, you know, people will start talking about lifetime they had on a different planet. There's even a few few recorded 19th-century cases of that in the Spiritism, which is a French variant on spiritualism. And unlike American spiritualists who denied reincarnation, the spiritists believed in reincarnation. And some some of the spiritists claimed that that they could remember lives on other planets.
+And it's interesting that you find even a few cases of that back in the 19th century where they, you know, people will start talking about lifetime they had on a different planet. There's even a few few recorded 19th-century cases of that in the Spiritism, which is a French variant on spiritualism. And unlike American spiritualists who denied reincarnation, the spiritists believed in reincarnation. And some some of the spiritists claimed that they could remember lives on other planets.
 
 [01:31:58] Art Bell:  
 Is that something embraced by the Native American belief system?

@@ -674,7 +674,7 @@ Uh huh.
 She didn't want to come to me when she finally did because he had left and had all these tremendous bills and found out all of the things that had been done. Plus, I heard the story of what he did to her, I.
 
 [00:57:46] Art Bell:  
-Wow. What what kind of ritual, without giving the absolute specifics, because I'm not sure we want to give that out on the air. But I mean, what kind of ritual would you go through to manifest that kind of ending for this person?
+Wow. What kind of ritual, without giving the absolute specifics, because I'm not sure we want to give that out on the air. But I mean, what kind of ritual would you go through to manifest that kind of ending for this person?
 
 [00:58:00] Evelyn Paglini:  
 Well, I would make an effigy of the individual, which is a representation of that person. Imitative magic,
@@ -2291,7 +2291,7 @@ Ever ask yourself if you believed and knew that the craft was real and true and 
 I would have to agree with it, yes, sir.
 
 [02:33:08] Art Bell:  
-How how can you have the power to take an innocent soul to hell?
+How can you have the power to take an innocent soul to hell?
 
 [02:33:17] Evelyn Paglini:  
 This person, if I remember correctly, had a heritage, and she had dedicated herself as well as her child, even though unborn, and then again born, dedicated to Satan.

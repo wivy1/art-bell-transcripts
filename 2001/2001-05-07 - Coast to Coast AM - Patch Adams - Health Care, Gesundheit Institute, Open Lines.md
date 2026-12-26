@@ -533,7 +533,7 @@ Oh yeah, multinational corporations are the power now. It used to be nations, an
 Do you think that's a direction that things eventually will go in? Any way that nation states will give way to something larger, ultimately?
 
 [00:40:59] Patch Adams:  
-Well, I wouldn't be a political activist if I didn't think that that we can do something. We, all of the listeners here. I mean, from what you say, it's almost as many people as voted, and
+Well, I wouldn't be a political activist if I didn't think that we can do something. We, all of the listeners here. I mean, from what you say, it's almost as many people as voted, and
 
 [00:41:13] Art Bell:  
 No, not that many, but millions.

@@ -629,7 +629,7 @@ Right about the aliens, the the aliens visiting our planet are basically the way
 Yeah, you're.
 
 [00:46:44] Caller 9:  
-Why why could not our beloved Creator create something somewhere else?
+Why could not our beloved Creator create something somewhere else?
 
 [00:46:52] Art Bell:  
 Well, he could, and the answer is sir. The answer is he could, but the people who worship want to think that they are the only ones that were created. Right,
@@ -2220,7 +2220,7 @@ You do. You do. And and you see, I have a different view of it, though. My view 
 [01:44:16] Caller 29:  
 See, there's a thing. I pay, yet I don't have the ability to hire, fire, or evaluate performance. I have to sit there and watch. For instance, and be a victim.
 
-Indeed, I had a friend who who had only had one moving violation.
+Indeed, I had a friend who had only had one moving violation.
 
 [01:44:32] Art Bell:  
 One moving violation,
@@ -3365,7 +3365,7 @@ Hi, Art. Enjoy your program.
 Thank you.
 
 [02:21:11] Caller 43:  
-Talked to you many years ago when you were on the other station out of Fresno, 1986. Anyway, this format, first time caller. Paranoid in the sense that a very good friend of mine, who is a stable, down to earth former pilot, confided something to me not long ago, which which really got my attention.
+Talked to you many years ago when you were on the other station out of Fresno, 1986. Anyway, this format, first time caller. Paranoid in the sense that a very good friend of mine, who is a stable, down to earth former pilot, confided something to me not long ago, which really got my attention.
 
 [02:21:39] Art Bell:  
 Yes.

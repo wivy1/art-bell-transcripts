@@ -241,7 +241,7 @@ Let's talk about that because that's one of the additional applications that HAA
 Is this technology from Tesla?
 
 [00:34:52] Nicholas J. Begich:  
-It's you know it it is and here's how it here's how it chases back when we when I first researched this subject again it wasn't my area but it kind of dropped in my lap and sure it was an important enough area for me to drop my work for a year and my other research and just follow this project and what we found first was these original patents by Bernard Eastlund who was hired by ARCO, Atlantic Richfield Company which is one of the biggest oil companies in the world. Oh yes. He was hired to find a way to burn natural gas on the North Slope and when when he developed this series of patents for this focused ionospheric heater and that's how he got the patent was that that very little bitty distinguishing characteristic but what was so profound was being able to focus that energy. On that basis, he was granted the patent, and which was assigned immediately to ARCO.
+It's you know it it is and here's how it here's how it chases back when we when I first researched this subject again it wasn't my area but it kind of dropped in my lap and sure it was an important enough area for me to drop my work for a year and my other research and just follow this project and what we found first was these original patents by Bernard Eastlund who was hired by ARCO, Atlantic Richfield Company which is one of the biggest oil companies in the world. Oh yes. He was hired to find a way to burn natural gas on the North Slope and when he developed this series of patents for this focused ionospheric heater and that's how he got the patent was that that very little bitty distinguishing characteristic but what was so profound was being able to focus that energy. On that basis, he was granted the patent, and which was assigned immediately to ARCO.
 
 [00:35:43] Art Bell:  
 Can you tell us how that occurs? In other words, normally, from a dipole radiator, as you pointed out earlier, the radiation starts with a narrow beam, and as it goes out, further it goes out, it spreads out. How do you technically reverse that process?
@@ -256,7 +256,7 @@ Do you think what they called a beam weapon then was focused RF?
 I think probably so. It's just that you know when you look back at Tesla patents and the terminology used, I mean, everything was you know evolving then, so the words just are confusing. You know, I think maybe they're better than they are now because they sort of talk more about the effect. But I think that's probably probably what was going on there. But the fact is, it was the stimulus for Bernard Eastlund to create this particular patent, and then two others that went with it. And then coming off of that, there were other scientists surrounding this project, and they then took Bernard Eastlund's ideas and using a much smaller antenna design, one on more the order of what HAARP currently is, and they developed these over the horizon radar effects, Power beaming technologies. In fact, the early power beaming systems that were being experimented by Raytheon Corporation in the '60s, the same scientist that was doing the work then is now sitting at the University of Fairbanks on a project called SABER.
 
 [00:38:44] Art Bell:  
-Okay, when when you talk about power beaming, you're talking about sending actual usable amounts of electrical energy in a beam.
+Okay, when you talk about power beaming, you're talking about sending actual usable amounts of electrical energy in a beam.
 
 [00:38:53] Nicholas J. Begich:  
 That's right. And what they visualize here is there's three patents. One is for the beaming system, one is for the reflector, and one is for a receiving antenna. And they look at it in a couple of different ways. One is suspending platforms in space where they can run these long term missions by sending energy up. And the biggest handicap has always been being able to get enough energy up because of that problem with the further you go, the less energy gets delivered at a point.
@@ -1761,7 +1761,7 @@ Yeah, he's dead.
 Right.
 
 [02:49:04] Art Bell:  
-When when I talk about Scallion, if there is a living real thing, he's the one. That's what I think.
+When I talk about Scallion, if there is a living real thing, he's the one. That's what I think.
 
 [02:49:11] Caller 23 (Kevin):  
 I see. That's a good way to.

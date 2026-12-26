@@ -173,7 +173,7 @@ And they're tough.
 The mountains.
 
 [00:23:23] Andrew Killgore:  
-They're delightful. I like the Kurds. So Saddam Hussein agreed to divide the Shatt al-Arab River. That's the common border between the from just below Basra, which is Iraq's southern city, and Iran, going on down to the head of the Persian Gulf, to divide that river right right down the right down the middle, right down the line. The thalweg, I think, is called in old German word, which which meant that Iraq's basically its only outlet to the sea essentially was traveling through its own territory and and Iranian territory to get from Basra, their port, on down to the sea, on down to the head of the Gulf. This was a very painful decision on the part of Saddam Hussein, and he didn't intend to accept it if he could. And then when you had the revolution in 1978-79 that overthrew the Shah, and Iran went into basically into chaos, and Saddam again wrongly felt that the Iranian army and military capability had had evaporated in this chaos attacked attacked Iran and the 8-year war ensued, which probably, as I say, six seven hundred thousand men died. Now, in effect, the outside world was meddling in northern Iraq for its own purposes. You could say, well, it was nice to help the Kurds, but where's the end game? Basically, no one is going to support, and no one is going to grant the Kurds any independence.
+They're delightful. I like the Kurds. So Saddam Hussein agreed to divide the Shatt al-Arab River. That's the common border between the from just below Basra, which is Iraq's southern city, and Iran, going on down to the head of the Persian Gulf, to divide that river right right down the right down the middle, right down the line. The thalweg, I think, is called in old German word, which meant that Iraq's basically its only outlet to the sea essentially was traveling through its own territory and and Iranian territory to get from Basra, their port, on down to the sea, on down to the head of the Gulf. This was a very painful decision on the part of Saddam Hussein, and he didn't intend to accept it if he could. And then when you had the revolution in 1978-79 that overthrew the Shah, and Iran went into basically into chaos, and Saddam again wrongly felt that the Iranian army and military capability had had evaporated in this chaos attacked attacked Iran and the 8-year war ensued, which probably, as I say, six seven hundred thousand men died. Now, in effect, the outside world was meddling in northern Iraq for its own purposes. You could say, well, it was nice to help the Kurds, but where's the end game? Basically, no one is going to support, and no one is going to grant the Kurds any independence.
 
 [00:25:20] Art Bell:  
 Right.
@@ -188,7 +188,7 @@ Right.
 It's just a sad, tragic situation.
 
 [00:26:29] Art Bell:  
-How how does that explain our actions, or does it?
+How does that explain our actions, or does it?
 
 [00:26:35] Andrew Killgore:  
 Well, I think you have to look at what happened in the invasion of Kuwait. In other words, he became a uniquely awful man. The things he did in Kuwait, the brutality down there, the fact that they set the oil fields on fire. Incidentally, I flew over those when they were still only about 30 burning, but looking down at them from an airplane.
@@ -464,7 +464,7 @@ No, I. What you know, we do have a law.
 Yes, we do.
 
 [00:52:00] Andrew Killgore:  
-We do have a law. We do have a law, and it's basically, despite the fact that that it would be awfully nice if Saddam Hussein wasn't there, I think that law is a good law because if we can assassinate foreign leaders, foreigners can assassinate our leaders.
+We do have a law. We do have a law, and it's basically, despite the fact that it would be awfully nice if Saddam Hussein wasn't there, I think that law is a good law because if we can assassinate foreign leaders, foreigners can assassinate our leaders.
 
 [00:52:18] Art Bell:  
 So your answer is no.
@@ -887,7 +887,7 @@ Right.
 So, you think we're going to go and bomb Baghdad?
 
 [01:16:09] Caller 6:  
-I don't know. I think that what is in the planning stage is a contingency. I think that that you are absolutely right about that, and it depends upon what he does. But for going back to the sociological part of this, we blew it with the coalition, and it's going to take us a long time, probably, to rebuild that coalition if we can ever get it done, because we have stepped so far out.
+I don't know. I think that what is in the planning stage is a contingency. I think that you are absolutely right about that, and it depends upon what he does. But for going back to the sociological part of this, we blew it with the coalition, and it's going to take us a long time, probably, to rebuild that coalition if we can ever get it done, because we have stepped so far out.
 
 [01:16:37] Art Bell:  
 I don't think we can. I think the answer is we can. So if we're going to proceed, it's going to be, I guess, with John Major and the British, and that's about it.
@@ -2267,7 +2267,7 @@ All right. Well, so
 If if you can see that, I checked NBC and ABC, no interruption. They're just regular programming. But CBS, who's carrying Dick Morris's smooching and what have you, is blocked out. And the whole thing lasted for the period of time that it was on.
 
 [02:39:31] Art Bell:  
-All right. Well, yeah. But thank you, Ed. Look, I'm sorry. I regard that as some political paranoia, Ed. I really do. For one thing, that may be when they got wind of it, and they had every every right to preempt. And I understand that you think it's for political reasons. Let me tell you something, Ed. I'm in a business where there are technical problems. Okay, every now and then an affiliate will lose the satellite signal of my show. Every now and then something will go wrong, and a little piece of something or another will be lost somewhere, or a listener won't be able to hear something, or there'll be a show not archived up on the internet. And inevitably, Ed, when that happens, I get a million faxes and telephone calls, and people say it was an agenda. Now, why wasn't that particular show available? Why wasn't I able to hear that? Why did they do their transmitter maintenance on this certain night? It's obviously because you had a hot show, and they didn't want the information out. I don't, I don't, I don't think so, Ed. I think that that there was every justification for a bulletin, for breaking into regular programming, and that you just saw it that way because you're seeing things through ideological, ideologically tinted glasses, Ed. So I would say you're probably wrong, and that there was plenty of justification for breaking into programming to report the U.S. is dropping, not dropping, firing more missiles at Iraq. That is a legitimate break-in. Let's stop the press's kind of story. First-time caller line, you're on the air. Hi.
+All right. Well, yeah. But thank you, Ed. Look, I'm sorry. I regard that as some political paranoia, Ed. I really do. For one thing, that may be when they got wind of it, and they had every every right to preempt. And I understand that you think it's for political reasons. Let me tell you something, Ed. I'm in a business where there are technical problems. Okay, every now and then an affiliate will lose the satellite signal of my show. Every now and then something will go wrong, and a little piece of something or another will be lost somewhere, or a listener won't be able to hear something, or there'll be a show not archived up on the internet. And inevitably, Ed, when that happens, I get a million faxes and telephone calls, and people say it was an agenda. Now, why wasn't that particular show available? Why wasn't I able to hear that? Why did they do their transmitter maintenance on this certain night? It's obviously because you had a hot show, and they didn't want the information out. I don't, I don't, I don't think so, Ed. I think that there was every justification for a bulletin, for breaking into regular programming, and that you just saw it that way because you're seeing things through ideological, ideologically tinted glasses, Ed. So I would say you're probably wrong, and that there was plenty of justification for breaking into programming to report the U.S. is dropping, not dropping, firing more missiles at Iraq. That is a legitimate break-in. Let's stop the press's kind of story. First-time caller line, you're on the air. Hi.
 
 [02:41:33] Caller 26:  
 My God! Don't tell me I finally made it. The great Art Bell.
@@ -2498,7 +2498,7 @@ Yeah, but it was a local affiliate that did that. You don't understand what I'm.
 I do, but according to the caller, now I'm not in L.A. I didn't see it, but according to the caller, he said the network broke in.
 
 [02:55:42] Caller 30 (Charlie):  
-Right, and and it was a local affiliate because I see that here on local television, for instance, where where we live.
+Right, and and it was a local affiliate because I see that here on local television, for instance, where we live.
 
 [02:55:51] Art Bell:  
 Well, okay, then if that's true, you're even imagining a bigger, a conspiracy because think how many local affiliates would have to decide that. My goodness, we can't let the president be exposed to this Morris story. Quick, let's break in and talk about the second attack on Iraq. That would require lots of local affiliates doing it, right?

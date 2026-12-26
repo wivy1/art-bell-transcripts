@@ -650,7 +650,7 @@ It's not too distant future. It's right upon us.
 I know. I know. That's what I'm concerned about. So how do we? How do we turn it around? Is it even possible? I hate to be on the negative side of things, but gee whiz!
 
 [00:56:12] Edgar Mitchell:  
-Sure, it's possible. I think it begins. That's what we're talking about. It begins with awareness. It begins with understanding how we are related to the Earth. That's why I think these processes we're talking about this morning. How does mind and matter relate? How do we tie in? What is the bigger picture? What is the process that brought us into being, and how how do we influence it? Is it an interactive system, or can we simply ignore the way nature is, what we're doing, and nature takes care of it? No, we can't ignore it.
+Sure, it's possible. I think it begins. That's what we're talking about. It begins with awareness. It begins with understanding how we are related to the Earth. That's why I think these processes we're talking about this morning. How does mind and matter relate? How do we tie in? What is the bigger picture? What is the process that brought us into being, and how do we influence it? Is it an interactive system, or can we simply ignore the way nature is, what we're doing, and nature takes care of it? No, we can't ignore it.
 
 [00:56:45] Art Bell:  
 Well, how do you tell people in developing Asia, South America, Bangladesh that no, you don't need televisions, you don't need motorcars running on fossil fuels, you don't need all of these things that you want when we know you want?

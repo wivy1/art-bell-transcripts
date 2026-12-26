@@ -1559,7 +1559,7 @@ Good morning. Thanks for taking my call. I'm calling from Phoenix, and you know 
 Well, we're getting it all for you up here.
 
 [02:36:35] Caller 13:  
-Oh, I know. It seems like you're getting our weather now, and also I wanted to make a quick comment on the so-called the phenomenon of bleaching of coral reefs. I understand that that they've been noting since 1983 the periodic and widespread incidences of this, and coral is can be how I understand it. And I want to ask your guest if I'm right on this: is that coral can be killed outright by extremes in either, or slight extremes in, I mean, slight changes in either colder or warmer water, or muddier or clean water, and it only I understand it only takes a couple degrees.
+Oh, I know. It seems like you're getting our weather now, and also I wanted to make a quick comment on the so-called the phenomenon of bleaching of coral reefs. I understand that they've been noting since 1983 the periodic and widespread incidences of this, and coral is can be how I understand it. And I want to ask your guest if I'm right on this: is that coral can be killed outright by extremes in either, or slight extremes in, I mean, slight changes in either colder or warmer water, or muddier or clean water, and it only I understand it only takes a couple degrees.
 
 [02:37:09] Art Bell:  
 Yeah, I think coral. That's right. Coral exists in a very narrow margin temperature-wise. Does it not, Stan?

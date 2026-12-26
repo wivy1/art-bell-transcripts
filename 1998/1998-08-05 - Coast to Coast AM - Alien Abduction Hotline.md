@@ -319,7 +319,7 @@ You know, I guess it's like what everyone else says. I can't say conclusively, b
 Okay, your sense is they are benign. They are not dangerous.
 
 [00:36:06] Caller 2 (Max):  
-Well, they definitely got their own agenda, whatever that is. I don't feel that they're dangerous anymore. If one of them would let me be in his mind, in his consciousness for a while, that kind of shows that that they're probably not real, real dangerous.
+Well, they definitely got their own agenda, whatever that is. I don't feel that they're dangerous anymore. If one of them would let me be in his mind, in his consciousness for a while, that kind of shows that they're probably not real, real dangerous.
 
 [00:36:22] Art Bell:  
 Having the but, you must consider the possibility that you are a dupe.
@@ -1855,7 +1855,7 @@ It was jabbed into my stomach, and at the same time, they removed semen. They br
 So, in other words, you believe somebody or somebody has have cloned you?
 
 [02:25:58] Caller 18:  
-Well, I'm understanding. From what I'm hearing is that a lot of people are saying that they're conducting genetic tests, and they're also mutilating cattle, and there's a possibility that that they're using cows as incubators.
+Well, I'm understanding. From what I'm hearing is that a lot of people are saying that they're conducting genetic tests, and they're also mutilating cattle, and there's a possibility that they're using cows as incubators.
 
 [02:26:18] Art Bell:  
 So, in other words, you're suggesting somewhere some cow may be having your baby.

@@ -1263,7 +1263,7 @@ All of these Americans.
 All of these Americans. All of the Americans.
 
 [01:18:35] Art Bell:  
-Well, well, it is an opportunity, really, to say something to all of these Americans. What what is the message you would most want to get?
+Well, well, it is an opportunity, really, to say something to all of these Americans. What is the message you would most want to get?
 
 [01:18:41] Caller 10:  
 In particular, there's one thing. When I started dialing you a couple weeks ago, back when 3W first came on the air,
@@ -1390,7 +1390,7 @@ Are you in Houston? Oh, you're a National Nationalist Socialist skinhead.
 Yeah, I'm also an identity Christian.
 
 [01:25:51] Art Bell:  
-Identity Christian. How how can you apply Christian principles to the concept of white supremacy?
+Identity Christian. How can you apply Christian principles to the concept of white supremacy?
 
 [01:25:58] Caller 12 (Jeff):  
 Well, first off, one of the main concept concepts of identity Christian is that the Jews are not God's chosen people?
@@ -1847,7 +1847,7 @@ And you must have had similar thoughts and been troubled in a similar way. I mea
 Thank God I didn't realize it until after he was dead. It didn't all come together for me until you know I was an adult. That's why I say probably. I'm not sure. I just remember as a small child, he took me with him a lot of times in the evening when he would go and get together with a bunch of his friends. And I remember some of the comments I heard and some of the attitudes, which were definitely very, very strongly racist, anti-black, very racist. And I remember you know a couple of things that that I was with him at. Nothing as obvious as a cross burning, of course. That looking back on it now, I think these must have been Klan Klan meetings, not you know the hood and robe. kind of making a point thing, but you know, just getting together and chewing the fat kind of thing.
 
 [01:50:57] Art Bell:  
-No, I understand. And where where are you? What part of the South?
+No, I understand. And where are you? What part of the South?
 
 [01:51:01] Caller 18:  
 Okay, I'm in Georgia, but at that time I was born and raised in North Alabama, Cullman County.
@@ -1889,7 +1889,7 @@ See.
 Earlier, and my father wound up with custody, and mother. Well, she went through a period of alcoholism, and and you know a lot of problems, and doesn't she remembers less about the time than I do, which is not much. I laugh. It's not. It's not funny. No, it's
 
 [01:52:29] Art Bell:  
-Not. But I, I really appreciate your call, and we will continue with this topic. No, it's not. There's nothing funny about it at all, except the irony of it, to me. With my, no doubt, as some of you would describe, limited understanding of Christianity, how it would fit together with white supremacist beliefs, I, I just, I don't compute that. I don't think many Christians would. It's an amazing thing that they can mix the two. And apparently believe that God looks on white people in some favorable, superior way. How do you come to believe these things? I wonder. I mean, no matter what you might cite in the way of a study about this or that or the bell curve or anything else, you you would have to look at then the apparent superiority of Asians over whites intellectually. How how would you account for that? I mean, the whole thing is just ridiculous. 
+Not. But I, I really appreciate your call, and we will continue with this topic. No, it's not. There's nothing funny about it at all, except the irony of it, to me. With my, no doubt, as some of you would describe, limited understanding of Christianity, how it would fit together with white supremacist beliefs, I, I just, I don't compute that. I don't think many Christians would. It's an amazing thing that they can mix the two. And apparently believe that God looks on white people in some favorable, superior way. How do you come to believe these things? I wonder. I mean, no matter what you might cite in the way of a study about this or that or the bell curve or anything else, you you would have to look at then the apparent superiority of Asians over whites intellectually. How would you account for that? I mean, the whole thing is just ridiculous. 
 
 So much time in America now appears to be wasted hating, hating, and for anybody to imagine that they would achieve anything, like in the fax, quote, keeping the niggers in their place, end quote. That's insane. The only thing you do when you burn somebody's place of worship is get them going, and make them very, very, very, very angry. That's you know it's equivalent of stomping on the flag or something to a patriot. You don't you don't do that. It's a it's a war cry. You know you'll end up with a race war. Maybe that's what this is all about. West of the Rockies, you're on the air. Hello.
 
@@ -2804,7 +2804,7 @@ I imagine it would. I mean, that's that's also another totally...
 And even some of the ones you know, they said they wanted to bring up up their children up gay. They said, "What's wrong with that?" They said that they felt there'd be a more peaceful world if we had more gay people around.
 
 [02:36:41] Art Bell:  
-Really? How how do you even equate the adult gay movement with NAMBLA? I think they're not the same thing at all. And most gay people, as far as I know, are not molesters of Children.
+Really? How do you even equate the adult gay movement with NAMBLA? I think they're not the same thing at all. And most gay people, as far as I know, are not molesters of Children.
 
 [02:36:57] Caller 33 (Andrew):  
 Well, I didn't say that. What I was saying though is that if you allow one to do it, then the other one will do it. They have that right to do it too. That's what they were discussing. That maybe a neat thing to do. I said these were, like I said, some of the radical elements. But you well, one person did, then the other one could do it too, and that's what I'm afraid of happening.
@@ -3469,7 +3469,7 @@ Yes, and you know, having having seen my father involved, both as you know, he w
 I know this is. You're absolutely right about that. This is a different problem. Yeah. It's the same old thing, but it's something new.
 
 [03:12:37] Caller 43 (Edward):  
-Yes, and you know what's what's bothered me greatly of late is the fact that that I can't see any innate source. I cannot find the source of the agitation. Right. But there is. There's a lot of it happening. I can't blame it on the media, but it almost. You know, I'm not a conspiratorialist at all. Somebody is agitating it beyond what you know. These militia types are generally disorganized. I mean.
+Yes, and you know what's what's bothered me greatly of late is the fact that I can't see any innate source. I cannot find the source of the agitation. Right. But there is. There's a lot of it happening. I can't blame it on the media, but it almost. You know, I'm not a conspiratorialist at all. Somebody is agitating it beyond what you know. These militia types are generally disorganized. I mean.
 
 [03:13:08] Art Bell:  
 Yeah.

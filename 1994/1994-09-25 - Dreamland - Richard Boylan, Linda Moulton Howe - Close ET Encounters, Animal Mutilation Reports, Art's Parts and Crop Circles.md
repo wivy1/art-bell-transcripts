@@ -333,7 +333,7 @@ Yeah.
 So that you don't end up like a couple of other recent researchers with egg on your face when somebody later comes back and says, "Guess what? I made it all up." You know the story of John Mack.
 
 [00:34:18] Richard Boylan:  
-Yeah, and the Donna Bassett infiltration. I've had a couple of those folks who who did that.
+Yeah, and the Donna Bassett infiltration. I've had a couple of those folks who did that.
 
 [00:34:26] Art Bell:  
 How do you weed them out?

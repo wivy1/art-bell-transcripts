@@ -23,7 +23,7 @@ Oh, you're very welcome, boy. Can I hear the New York in you?
 I know. I have the Brooklyn accent. I was from Brooklyn and moved to Staten Island.
 
 [00:04:21] Art Bell:  
-So Stephanie, what what is going on there? I mean, I just read a little bit, but there's a. This has been going on how long?
+So Stephanie, what is going on there? I mean, I just read a little bit, but there's a. This has been going on how long?
 
 [00:04:30] Stephanie:  
 Well, I don't know where you want me to begin. I could begin when I was 15, when things started, strange things started happening to me. You know, I could tell you the whole story, or you want to hear what happened two nights ago?
@@ -128,7 +128,7 @@ But.
 So I got rid of that Ouija board. I mean, I would never play with something like that again.
 
 [00:07:56] Art Bell:  
-Yeah, I know. But when when a door is open, someone comes through, and you close the door, all you do is lock it in. Sometimes, and and so I was thinking, here's some sort of evil spirit, perhaps, frankly, inhabiting you. But but but now you're telling me that at one point, it or something warned you of how to escape an otherwise fatal accident. So-
+Yeah, I know. But when a door is open, someone comes through, and you close the door, all you do is lock it in. Sometimes, and and so I was thinking, here's some sort of evil spirit, perhaps, frankly, inhabiting you. But but but now you're telling me that at one point, it or something warned you of how to escape an otherwise fatal accident. So-
 
 [00:08:21] Stephanie:  
 I don't know what it is.

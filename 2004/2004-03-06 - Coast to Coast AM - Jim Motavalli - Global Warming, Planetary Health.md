@@ -595,7 +595,7 @@ It's a similar situation to much of Holland, which we reported on in Feeling the
 Well, that's because the water's already going up there, right? What are they actually doing? Just building more levees? Doing what?
 
 [00:56:15] Jim Motavalli:  
-Well, they're trying to come up with areas where where the water can flow, and they're probably going to have to give up some of the land they've reclaimed from the sea, and they have very complicated seawalls that are able to regulate the flow of water to some degree, and they're prepared, they're ready, they're they're locked and loaded, as they say.
+Well, they're trying to come up with areas where the water can flow, and they're probably going to have to give up some of the land they've reclaimed from the sea, and they have very complicated seawalls that are able to regulate the flow of water to some degree, and they're prepared, they're ready, they're they're locked and loaded, as they say.
 
 [00:56:38] Art Bell:  
 I'm not sure that I believe that it's man's hand. I'll take your word for it on the chart, but even if it's not, we better start doing something about it. There was the Kyoto Treaty, and the United States, for its reasons, and and you know I understand our reasons. We're an economy based on oil. We run on oil. We have to have oil, and if we don't have it, we don't have an economy. So, we sort of turned our backs on this treaty, right?
@@ -1005,7 +1005,7 @@ Wow!
 So people should be aware these cars are having a big effect on the environment. Probably.
 
 [01:24:36] Art Bell:  
-What what is the actual principle behind what is such a drastic dramatic reduction?
+What is the actual principle behind what is such a drastic dramatic reduction?
 
 [01:24:42] Jim Motavalli:  
 Well, it's funny. It's not really all that complicated. One thing you do is you move the you move the intake, you move the catalyst, the catalytic converter, closer to the exhaust manifold, so it heats up faster. The catalytic converter doesn't start working until your engine is warm. If you place it closer to the exhaust manifold, it will heat up quicker.

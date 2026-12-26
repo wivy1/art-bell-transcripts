@@ -2058,7 +2058,7 @@ Good morning, Art and Mr. Steiger. How you doing? This is really an honor. You k
 Yes, Michael.
 
 [02:02:45] Caller 8 (Michael):  
-And you know the main question that I have right now for both of you, if I could address both of you, is Art and Rod, what influence do you think that these extraterrestrials these these beings that are not of our space and time, what do you think that they're doing? You know, how much are they influencing our destiny, and especially our evolution, our genetic evolution, which which might you know bring to mind the question, why do we have different races of human beings, and where are we going in evolution, and and
+And you know the main question that I have right now for both of you, if I could address both of you, is Art and Rod, what influence do you think that these extraterrestrials these these beings that are not of our space and time, what do you think that they're doing? You know, how much are they influencing our destiny, and especially our evolution, our genetic evolution, which might you know bring to mind the question, why do we have different races of human beings, and where are we going in evolution, and and
 
 [02:03:30] Art Bell:  
 I well, I mean that's a lot to answer. Yeah. How are they influencing us? In a way, we answered that toward the beginning of the program, or just after the beginning of the program, in that we are more than just physical beings and connected to more, but that's that's a pretty non-specific.

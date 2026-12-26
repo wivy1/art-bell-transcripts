@@ -1956,7 +1956,7 @@ That that was a question, Troy. Any appeals or no appeals?
 I don't know about these appeals.
 
 [01:52:08] Art Bell:  
-Well, you know, when you come on and say they should just be killed, you've got to be a little bit specific, Troy, because we do have a whole system set up. So I'm just asking, do you want to eliminate all the appeals, or you know, just I mean, take them off to the execution point when when the jury comes back and says guilty.
+Well, you know, when you come on and say they should just be killed, you've got to be a little bit specific, Troy, because we do have a whole system set up. So I'm just asking, do you want to eliminate all the appeals, or you know, just I mean, take them off to the execution point when the jury comes back and says guilty.
 
 [01:52:30] Caller 27 (Troy):  
 Yeah, they're done. They should
@@ -2581,7 +2581,7 @@ All right.
 Well, I have what's called a gravity yarder, which you could hook up a dragline to.
 
 [02:19:32] Art Bell:  
-All right. What I, I would suggest you do is submit your work to Graham Hancock.
+All right. What I would suggest you do is submit your work to Graham Hancock.
 
 [02:19:39] Caller 34 (Phil):  
 Uh-huh.

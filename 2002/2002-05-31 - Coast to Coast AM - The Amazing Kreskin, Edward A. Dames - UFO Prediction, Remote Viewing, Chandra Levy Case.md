@@ -598,10 +598,10 @@ Mean with regard to the location of the body, right?
 Yeah. Yes.
 
 [00:45:59] Art Bell:  
-Once you've got corpus delicti there, once you've got the corpse, then then you can either go for the location or for the person who who committed the crime.
+Once you've got corpus delicti there, once you've got the corpse, then then you can either go for the location or for the person who committed the crime.
 
 [00:46:08] Edward A. Dames:  
-Correct. Once we understand that that a person is dead and we know that we're dealing with a body instead of a living person, then we did if we're if we're sticking with the case, then we have to make a decision. Do we put our effort and our focus on locating the body or locating the killer or killers? Which one do we do?
+Correct. Once we understand that a person is dead and we know that we're dealing with a body instead of a living person, then we did if we're if we're sticking with the case, then we have to make a decision. Do we put our effort and our focus on locating the body or locating the killer or killers? Which one do we do?
 
 [00:46:29] Art Bell:  
 Okay.
@@ -856,7 +856,7 @@ Leaves me worried. I mean, I look at what's going on over there right now, and
 All right, we're not going to allow it. It can't happen. That's just too. That's too damaging to the world, to the planet, and we have we now have the situation is very different than the Cuban crisis. Very different indeed. We now have the wherewithal, you know, to stop that from happening. To see it beginning to happen, are and and and to stop it in place. You know that we can see it happening. You know that we can see a missile being readied. Sure. The signals intelligence, all the intelligence systems. Well, let
 
 [01:09:00] Art Bell:  
-Me ask you this, Ed. What what do you think would drive the State Department and other countries, allies of ours like Great Britain, to tell their citizens to get out? I mean, how how far does it go to get to that point?
+Me ask you this, Ed. What what do you think would drive the State Department and other countries, allies of ours like Great Britain, to tell their citizens to get out? I mean, how far does it go to get to that point?
 
 [01:09:16] Edward A. Dames:  
 As far as it's gone now, we were pretty. I think our government's pretty sure that the level of insanity there, especially with the Pakistanis, is enough that this may this the unthinkable may just happen.
@@ -1039,7 +1039,7 @@ Well, we cracked it, Art.
 You cracked it.
 
 [01:22:06] Edward A. Dames:  
-We did. Well, it's kind of sad in a way, don't you think? When the mystery was so much fun, it's so exciting to wonder how this guy did. I mean, what what could it be? Something supernatural or something? Did he did he discovers a lost science or whatever?
+We did. Well, it's kind of sad in a way, don't you think? When the mystery was so much fun, it's so exciting to wonder how this guy did. I mean, what could it be? Something supernatural or something? Did he did he discovers a lost science or whatever?
 
 [01:22:22] Art Bell:  
 The guy was a small man.
@@ -1402,7 +1402,7 @@ Yeah, it's early. As early
 Early as 2003, and there will be. But you're saying three months warning. You think you think the public would be aware three months beforehand?
 
 [01:45:54] Edward A. Dames:  
-I think I think that astronomers worldwide, including amateurs, would see this thing and know that that it's inbound. But there would be no way, really, because it's such a surprise until the trajectory is. That's very
+I think I think that astronomers worldwide, including amateurs, would see this thing and know that it's inbound. But there would be no way, really, because it's such a surprise until the trajectory is. That's very
 
 [01:46:09] Art Bell:  
 Interesting because I asked everybody about that, and they all seemed to indicate they thought there would be some sort of warning, but they didn't know how much.

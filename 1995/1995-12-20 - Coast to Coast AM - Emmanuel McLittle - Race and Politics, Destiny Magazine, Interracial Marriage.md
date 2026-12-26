@@ -730,7 +730,7 @@ It was almost, you know, one thought a town. And in my estimation, it became alm
 Self-destructed.
 
 [01:12:06] Caller 2:  
-Yes, and you know, had you any idea that that you were going to somehow break out of the mold or get away from Detroit in a way which which allowed yourself to be free thinking? You know, it it was almost impossible to do it there. So I can understand where you come from by going to Oregon. You know.
+Yes, and you know, had you any idea that that you were going to somehow break out of the mold or get away from Detroit in a way which allowed yourself to be free thinking? You know, it it was almost impossible to do it there. So I can understand where you come from by going to Oregon. You know.
 
 [01:12:37] Emmanuel McLittle:  
 Well, I didn't come to Oregon right away. I have gradually moved, and I wasn't leaving blacks. I was leaving pathology that I observed from my front porch. The crime, the hell, the stealing, the kinds of things that no individual, regardless of color, wants to live around. And let me tell you, one of the most threatening things, it seems to me, one of the most threatening things, especially to white liberals, is a black who's free thinking.
@@ -1105,13 +1105,13 @@ Right. No-
 It's something that I wouldn't do, that's all.
 
 [01:23:56] Caller 4:  
-But I understand. But don't you feel? Let me tell you that that I have an 18-year-old son who is black, a 17-year-old daughter who is white, and we have a 12-year-old who is a little bit of everything.
+But I understand. But don't you feel? Let me tell you that I have an 18-year-old son who is black, a 17-year-old daughter who is white, and we have a 12-year-old who is a little bit of everything.
 
 [01:24:07] Emmanuel McLittle:  
 Yes,
 
 [01:24:07] Caller 4:  
-And you know, marriage in at its best is is work, and I think that's true regardless of races involved. What what I would like to say is that our marriage has brought a tremendous amount of diversity into my life and to my husband's life, and it has genuinely strengthened our marriage. The work we've had to do around people's personal opinions and you know how we've dealt with that on a on an individual and together, you know, you know, our marriage has worked for going on 13 years now, and it's strengthened it. And the diversity that he's brought into my life, I am very very thankful for.
+And you know, marriage in at its best is is work, and I think that's true regardless of races involved. What I would like to say is that our marriage has brought a tremendous amount of diversity into my life and to my husband's life, and it has genuinely strengthened our marriage. The work we've had to do around people's personal opinions and you know how we've dealt with that on a on an individual and together, you know, you know, our marriage has worked for going on 13 years now, and it's strengthened it. And the diversity that he's brought into my life, I am very very thankful for.
 
 [01:25:02] Emmanuel McLittle:  
 Yes.

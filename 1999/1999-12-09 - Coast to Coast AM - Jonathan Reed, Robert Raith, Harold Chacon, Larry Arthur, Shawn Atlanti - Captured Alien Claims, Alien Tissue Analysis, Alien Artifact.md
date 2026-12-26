@@ -1714,7 +1714,7 @@ Sure.
 You know, at least I can bring back something.
 
 [02:23:41] Art Bell:  
-So how how many pictures did you take of the obelisk and the alien?
+So how many pictures did you take of the obelisk and the alien?
 
 [02:23:45] Jonathan Reed:  
 At the site, at the actual site, I took four rolls of thirty-six exposures.
@@ -2141,7 +2141,7 @@ So into the freezer it went.
 Absolutely.
 
 [02:43:10] Art Bell:  
-And how how long did it stay in that freezer, Doctor, before you retrieved it?
+And how long did it stay in that freezer, Doctor, before you retrieved it?
 
 [02:43:15] Jonathan Reed:  
 Well, I about about six hours went by, and I, I mean, I couldn't sleep. I couldn't sleep. I couldn't move. I went in the house and called my friends. I got nobody. I left messages. You know, I was pacing. I was trying to figure out, you know, what in the hell was I going to do, and I went back out and drug it out and looked just to see if it was really there, and it was there. It was still there.
@@ -2786,7 +2786,7 @@ Sorry about this. Yeah, I was just wanted to ask Dr. Reed about that that device
 Right.
 
 [03:11:39] Caller 4 (Jeremy):  
-Yeah. Last time he was on, I was wondering about more information about what what kind of needles or pins were coming out from it.
+Yeah. Last time he was on, I was wondering about more information about what kind of needles or pins were coming out from it.
 
 [03:11:48] Jonathan Reed:  
 There were gold needles, three three gold needles protruding from the bottom of the surface, and at the base of each one was an emerald-like sphere that it was going right through the center. These were thought to basically be impaled into the arm of the wearer.

@@ -1058,7 +1058,7 @@ Yeah, and I meant to get-I have a whole collection of crop circle photographs, a
 Again, referencing the deaths, one obviously a murder of a NASA scientist, computer scientist, and the other ostensibly said to be an accident with a tree falling on the fellow who was had overall management responsibility for Mars Pathfinder and more. All robot craft exploring beyond Earth. If you imagine the worst, Whitley, it's enough to reduce you to tears. Could it be?
 
 [01:43:22] Whitley Strieber:  
-Well, obviously, it's possible that that there is somebody here who does not want us to understand who they are and what they're doing. In which case, we would then view the efforts that that are made to get the sort of halting efforts that are made to reveal things, such as what I think is going to happen shortly with regard to Roswell and some more Air Force disclosures.
+Well, obviously, it's possible that there is somebody here who does not want us to understand who they are and what they're doing. In which case, we would then view the efforts that that are made to get the sort of halting efforts that are made to reveal things, such as what I think is going to happen shortly with regard to Roswell and some more Air Force disclosures.
 
 [01:43:56] Art Bell:  
 Yeah, we're going to get boy, wait a you folks here, what's going on with Roswell?
@@ -1559,7 +1559,7 @@ How's it going? I have two things. Comment for you, Art. Your rage over the cart
 Well, it's you know Benson has always been controversial and tasteless, but this one is way beyond that.
 
 [02:46:58] Caller 3 (James):  
-Mm-hmm. And for Whitley, my feeling and intuitive information I'm getting about this Phoenix thing and the alien thing is that that there are two camps or three or four camps of aliens that are here, and in one form or another, and they've infiltrated the government and the media, and they are pulling strings, I.e., finger snapping. What do you think, Arthur and Whitley?
+Mm-hmm. And for Whitley, my feeling and intuitive information I'm getting about this Phoenix thing and the alien thing is that there are two camps or three or four camps of aliens that are here, and in one form or another, and they've infiltrated the government and the media, and they are pulling strings, I.e., finger snapping. What do you think, Arthur and Whitley?
 
 [02:47:29] Whitley Strieber:  
 That's a real interesting idea because there's something. It's beginning to look like spin control out of control, right? I mean, take those crop circles and spin them. Governor dancing around and jumping through hoops while darting in out of a courtroom to find out whether or not he's going to go to jail. Right. You have a seemingly hilarious story coming out of the Air Force, which one, which I suppose, is going to have far more impact than we can really imagine, because it's going to be inexplicably adopted as gospel by the media.

@@ -1335,7 +1335,7 @@ Okay.
 And so this is an ordeal. It is protracted event. It's not something that's over quickly. You read the myths, legends, and you see the suffering that people were going through because it was something people were growing up and dying and never saw the sun as we see it. It was going on for thousands of years, and you know there are ways to, I believe, to prevent this from happening. Some defenses that we could do if this presented itself.
 
 [02:26:41] Caller 3 (Bob):  
-Art had a guest on a while back that was delving into the Book of Revelations, and he mentioned that that he thought we had reached the point where they were opening the sixth seal. Sixth seal is the way they described it, and was looking at the Bible tonight, and it described a black sun. Could something like that happen? Will we have a black sun if say all this dust?
+Art had a guest on a while back that was delving into the Book of Revelations, and he mentioned that he thought we had reached the point where they were opening the sixth seal. Sixth seal is the way they described it, and was looking at the Bible tonight, and it described a black sun. Could something like that happen? Will we have a black sun if say all this dust?
 
 [02:27:10] Paul LaViolette:  
 That would be due to the incursion of cosmic dust.
@@ -1449,7 +1449,7 @@ Hello.
 Hi. Where are you?
 
 [02:36:07] Caller 5 (Rainbow):  
-How how you doing?
+How you doing?
 
 [02:36:08] Art Bell:  
 Fine.

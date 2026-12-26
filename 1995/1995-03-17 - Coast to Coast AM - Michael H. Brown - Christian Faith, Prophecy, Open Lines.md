@@ -201,7 +201,7 @@ And I think it was the very next day I went to see a sister of mine, and- in Sta
 I see. I can understand that. My gosh, what an experience. It, it- I'm recalling, Michael, and again, I'm not Catholic, but the beginning of the genre of the movies was The Exorcist. No movie ever scared me as much as The Exorcist, and I guess it was because it involved the church and it all seemed so very real. So I've got a question for you: Do those things go on?
 
 [00:18:19] Michael H. Brown:  
-Yes, yes, but with greater frequency than the movie indicates, and with better success. There are definitely cases of- there are many, many thousands of cases of demonic possession, but most of the cases, of course, are not quite as dramatic as that. But there are. I have talked to priests, including one from Los Angeles area, who who have been involved in exorcisms that are literally, literally as dramatic as some of the parts of the movie.
+Yes, yes, but with greater frequency than the movie indicates, and with better success. There are definitely cases of- there are many, many thousands of cases of demonic possession, but most of the cases, of course, are not quite as dramatic as that. But there are. I have talked to priests, including one from Los Angeles area, who have been involved in exorcisms that are literally, literally as dramatic as some of the parts of the movie.
 
 Not that the head twists around in the back, and not that there's pea soup flying across your movie screen, but certainly physical manifestations of levitation and just tremendously, in some cases, gruesome phenomena that occurs. But like I said, they get rid of these spirits, whereas the movie kind of displayed the devil is more powerful than the force of good.
 
@@ -285,7 +285,7 @@ Oh, yes.
 And just a lot of bizarre events going on that I think are leading up to some type of high point event. I think that we're seeing a rise in societal manifestations of actual metaphysical evil. I don't want to use too many polysyllabic words here.
 
 [00:28:15] Art Bell:  
-All right, what what does The Final Hour mean?
+All right, what does The Final Hour mean?
 
 [00:28:17] Michael H. Brown:  
 The Final Hour is, talks about the final hour of our era, and what I say in the book, I report on various prophecies from around the world, a lot of them coming from the Catholic realm, including apparitions and alleged apparitions of the Virgin Mary.
@@ -831,7 +831,7 @@ Something big is about to happen,
 And you- and as in 2010, you wouldn't necessarily say it's something wonderful.
 
 [01:15:41] Michael H. Brown:  
-Well, at Medjugorje, the Virgin Mary gave these six visionaries nine or ten secrets, depending on some of them had- have ten secrets, some have nine. And these secrets pertain to events coming to the world, or at least some of the secrets do. And I interviewed one of the visionaries named Mirjana, who who said that the first three secrets she was given have to do with events that will come as warnings to mankind, along with some kind of great miracle.
+Well, at Medjugorje, the Virgin Mary gave these six visionaries nine or ten secrets, depending on some of them had- have ten secrets, some have nine. And these secrets pertain to events coming to the world, or at least some of the secrets do. And I interviewed one of the visionaries named Mirjana, who said that the first three secrets she was given have to do with events that will come as warnings to mankind, along with some kind of great miracle.
 
 And she says that when the first secret unfolds, a lot of people will just- and a lot of the media will just explain it away as a natural event. It'll be some type of, well, I take it to be some type of disaster or catastrophe on a regional scale. And we'll hear about it, we'll see it, but we won't, everyone won't experience it at once. And then she says that another event will come, and this time it'll be a lot harder for the scientists and for the media to just ignore it.
 
@@ -1455,7 +1455,7 @@ That's what I'm saying. Well, radical radicalism, whether it comes from religion
 Well, I'm just trying to point out, Charlie, that if you're warning us universally, whether you're warning us universally or just against Bible thumpers, in other words, what about all the other religions? Some of them very radical around the world, Charles.
 
 [02:21:33] Caller 13 (Charlie):  
-Well, I mean, it's amazing how how you can look at other religions and see and clearly see that they are radical, and yet people in this country who are just as radical.
+Well, I mean, it's amazing how you can look at other religions and see and clearly see that they are radical, and yet people in this country who are just as radical.
 
 [02:21:43] Art Bell:  
 What what about the what about the Koran thumpers?
@@ -1768,7 +1768,7 @@ Okay, I was going to talk about the- ask about the National Guard deal there in 
 Well, it's being debated mightily, and I can tell you, I yesterday I took call after call after call from New Orleans, and seven out of ten, maybe eight out of ten, wanted the National Guard there now.
 
 [02:39:55] Caller 20:  
-Yeah. Well, I'm calling a Kansas City, and it's starting to get real bad in this area too. But yeah, they're starting to have a lot of problems with drugs and stuff. But I don't know how how it is compared to New Orleans though. But-
+Yeah. Well, I'm calling a Kansas City, and it's starting to get real bad in this area too. But yeah, they're starting to have a lot of problems with drugs and stuff. But I don't know how it is compared to New Orleans though. But-
 
 [02:40:09] Art Bell:  
 Well, I think New Orleans is just up at the head of the parade right now. There's lots of other cities that are marching not very far behind.

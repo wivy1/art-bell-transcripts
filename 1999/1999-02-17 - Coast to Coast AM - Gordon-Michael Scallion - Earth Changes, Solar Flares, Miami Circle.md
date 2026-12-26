@@ -861,7 +861,7 @@ I saw that, and then the third one I saw was an area that was entirely fenced. I
 Right.
 
 [01:29:06] Gordon-Michael Scallion:  
-There's going to be some discussion or talk about that. There's enough indications that that this may very well be a burial site. I think in the end they will find that it isn't, but that it's a ceremonial site. I had just a stream of visions on it, and what I saw was actually it was like watching a movie of that. I got a date of around 1200 AD, and I saw it as a major trading area, and that was some kind of a spiritual center, a ceremonial center, where people came to for marriages. They came for festivals different times of the year.
+There's going to be some discussion or talk about that. There's enough indications that this may very well be a burial site. I think in the end they will find that it isn't, but that it's a ceremonial site. I had just a stream of visions on it, and what I saw was actually it was like watching a movie of that. I got a date of around 1200 AD, and I saw it as a major trading area, and that was some kind of a spiritual center, a ceremonial center, where people came to for marriages. They came for festivals different times of the year.
 
 [01:29:48] Art Bell:  
 Any sense of how long ago?

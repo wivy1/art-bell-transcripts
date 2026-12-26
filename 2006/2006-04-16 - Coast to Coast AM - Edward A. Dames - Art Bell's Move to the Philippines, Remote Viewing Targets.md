@@ -902,7 +902,7 @@ As I've mentioned on previous shows, when I train natural psychics, then there's
 Discipline problems.
 
 [01:11:53] Edward A. Dames:  
-It's a remote viewing. Is is not that rigorous. It's as rigorous as any other skill, whether whether it's playing the piano or skiing, it's it it takes some rigor. Otherwise, you can't do it. That's why you need a coach and you need a structure and a model. And that's what I do.
+It's a remote viewing. Is is not that rigorous. It's as rigorous as any other skill, whether it's playing the piano or skiing, it's it it takes some rigor. Otherwise, you can't do it. That's why you need a coach and you need a structure and a model. And that's what I do.
 
 [01:12:08] Art Bell:  
 Yeah, I can buy that. Yeah, that's really is the center of what you do. You teach people how to do this.
@@ -1691,7 +1691,7 @@ That's not going to happen. It's well.
 How do you know?
 
 [01:56:31] Edward A. Dames:  
-Because once, once the FAA came to me and their security chief and asked me for help in determining where Abu Nidal would strike next, what what kind of device he would make to put on an aircraft, and what they should look for in those kinds of things. Yes. But the problem with working directly for a responsible government agency, responsible to the citizens of the United States, is it. The directors would be fired if they work for me because we're still mixed up with a lot of. They're
+Because once, once the FAA came to me and their security chief and asked me for help in determining where Abu Nidal would strike next, what kind of device he would make to put on an aircraft, and what they should look for in those kinds of things. Yes. But the problem with working directly for a responsible government agency, responsible to the citizens of the United States, is it. The directors would be fired if they work for me because we're still mixed up with a lot of. They're
 
 [01:57:02] Art Bell:  
 Not ready. They're not ready for you anyway. Until you hit a few of the ones you've talked about tonight.

@@ -2607,7 +2607,7 @@ Exactly.
 So, I guess you know some things have to be learned and relearned and forgotten and relearned and it's an endless cycle.
 
 [02:42:32] Caller 49:  
-Right. But I find it interesting that that the president is so big on how he's reduced crime and yet the drug thing just keeps getting worse and worse and worse. Well,
+Right. But I find it interesting that the president is so big on how he's reduced crime and yet the drug thing just keeps getting worse and worse and worse. Well,
 
 [02:42:41] Art Bell:  
 I it's even more of a puzzle than that to me, because everybody has been telling me, pounding it into me, that drugs and crime are absolutely going hand in hand. And so then, how can drug use be going way up and crime be going down?

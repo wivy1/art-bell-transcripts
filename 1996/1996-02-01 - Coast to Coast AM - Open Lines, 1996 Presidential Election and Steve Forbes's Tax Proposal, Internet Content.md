@@ -624,7 +624,7 @@ Turn your radio to the off position.
 I just did. You surprised me.
 
 [00:44:47] Art Bell:  
-Well, I surprise everybody. Where where are you?
+Well, I surprise everybody. Where are you?
 
 [00:44:50] Caller 6:  
 Sacramento.
@@ -2957,7 +2957,7 @@ Doing this show.
 What about your show is it that you enjoy the most?
 
 [02:23:24] Art Bell:  
-The unexpectedness of it. You know. If you've been listening for a long time, you know that that we rarely do the same thing night after night. It's a good question. Thank you. I'm glad you asked, and that is the answer. Really, that is the answer. What do I enjoy most about being in radio is doing this show, this particular program. I love it because it is never the same.
+The unexpectedness of it. You know. If you've been listening for a long time, you know that we rarely do the same thing night after night. It's a good question. Thank you. I'm glad you asked, and that is the answer. Really, that is the answer. What do I enjoy most about being in radio is doing this show, this particular program. I love it because it is never the same.
 
 Now, this morning, we're in a broad discussion about the flat tax and Forbes and politics, but we as easily could be off onto something totally different, and it varies day to day to day. And I am absolutely more than ever convinced, particularly after this last round of surveys that have come in, that a broader scope in talk radio is being well received by the American public.
 

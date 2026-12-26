@@ -1898,7 +1898,7 @@ This is possible. I think the thing that we need to be looking at. I think the i
 Derrel, there's a lot of very strange behavior in modern society. Really strange, unaccountable behavior. How can we know that it isn't the result of repeated abduction and instilled memory? Manchurian candidate stuff.
 
 [02:40:11] Derrel Sims:  
-This is a that's a frightening aspect, and I certainly hope that that it is not the case. There are situations that that do bother me. One such situation is a case I had, and-
+This is a that's a frightening aspect, and I certainly hope that it is not the case. There are situations that that do bother me. One such situation is a case I had, and-
 
 [02:40:25] Art Bell:  
 Well, the caller mentioned Oklahoma City. I mean, that's just one.

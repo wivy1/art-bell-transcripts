@@ -428,7 +428,7 @@ This is Joe. I'd like to comment on my comment. All an exact quote for what I sa
 All right.
 
 [00:51:05] Joseph McMoneagle:  
-The claim was made that by Ed Dames that that he was the only person who who was qualified to train or or teach other people remote view, and that he was the most accurate remote viewer in the project, and the only one who was a responsible viewer. And my comment was that his primary job while he was with the unit was to act as a monitor and interface with the viewer in terms of handling or setting up remote viewings, and that he was not a primary trainer. He may have trained in the sense that he ran practice sessions and that sort of thing, and that's okay. Everybody had specific jobs within the unit, and everyone performed as they were required. And I suspected he performed, you know, righteously and did the job very, very well.
+The claim was made that by Ed Dames that that he was the only person who was qualified to train or or teach other people remote view, and that he was the most accurate remote viewer in the project, and the only one who was a responsible viewer. And my comment was that his primary job while he was with the unit was to act as a monitor and interface with the viewer in terms of handling or setting up remote viewings, and that he was not a primary trainer. He may have trained in the sense that he ran practice sessions and that sort of thing, and that's okay. Everybody had specific jobs within the unit, and everyone performed as they were required. And I suspected he performed, you know, righteously and did the job very, very well.
 
 [00:52:01] Art Bell:  
 Okay.
@@ -752,7 +752,7 @@ I...
 Not really. I think he was, I think he was set up for a trap and fell into it.
 
 [01:26:40] Joseph McMoneagle:  
-I, uh, this is Joe. I, you know, I really enjoyed his book, Cosmic Voyage. I, I think it was a wonderful book. I, I guess one of my problems is whenever someone needs to use remote viewing to validate their perceptions in a way that that creates possible, possible irresponsible panic or problems with the listening viewers. Then, then I think they're possibly playing with some ethical boundaries that need to be underscored or looked at.
+I, uh, this is Joe. I, you know, I really enjoyed his book, Cosmic Voyage. I think it was a wonderful book. I guess one of my problems is whenever someone needs to use remote viewing to validate their perceptions in a way that that creates possible, possible irresponsible panic or problems with the listening viewers. Then, then I think they're possibly playing with some ethical boundaries that need to be underscored or looked at.
 
 [01:27:20] Art Bell:  
 All right, Ed Dames has complained bitterly that Courtney Brown modified the original protocols that you all suggest you have maintained fairly closely the military protocols. And I would like to ask if there's any basis to that. But look, guys, we're at the Look, guys, we're at the top of the hour. Anybody here have to bail out or can you stick around a little bit?
@@ -818,7 +818,7 @@ Yes, the data I had did not specifically match a weather balloon, but it did ind
 All right, Joe. A fax for you from Orange County: "Art, in reading Joseph's book *Mind Trek*, which, by the way, I thought was a great book, He talks about a stage in which he sees creatures or ghosts or spirits..." And the person wants to know: "Does everybody who remote views eventually get there?"
 
 [01:36:04] Joseph McMoneagle:  
-In regard to what what they're referencing, are some chapters in there where I was discussing my interaction with what you might call entities? That this took place essentially as an experience outside of remote viewing. I want to make that very clear. While these these may have been a personal experience that I think is valid, they were not. This information was not obtained. These are the remote viewing. I believe it's my personal belief, based on 19 years of participation in the project and in the remote viewing that I've done. It's my personal belief that that we are by nature essentially existing in two worlds: one foot physical and one foot in the spiritual. And to ignore the experiences from a spiritual side would be tantamount to cutting off the left leg, so to speak.
+In regard to what what they're referencing, are some chapters in there where I was discussing my interaction with what you might call entities? That this took place essentially as an experience outside of remote viewing. I want to make that very clear. While these these may have been a personal experience that I think is valid, they were not. This information was not obtained. These are the remote viewing. I believe it's my personal belief, based on 19 years of participation in the project and in the remote viewing that I've done. It's my personal belief that we are by nature essentially existing in two worlds: one foot physical and one foot in the spiritual. And to ignore the experiences from a spiritual side would be tantamount to cutting off the left leg, so to speak.
 
 [01:37:03] Art Bell:  
 All right. Ah, here. Well, then here's another good question. Other than the remote viewing of Christ, can any of you or do any of you, aside from your personal religious beliefs, in the context of remote viewing, is it possible to confirm the fact that there is life beyond the physical?
@@ -1820,7 +1820,7 @@ I think that would be a biggie. Wildcard line, you're on the air with Lyn Buchan
 Yes. Hello, Lyn.
 
 [02:48:01] Art Bell:  
-Where where are you, sir?
+Where are you, sir?
 
 [02:48:03] Caller 9 (Gina):  
 I'm Gina. I'm a woman, and I'm in Las Vegas.
@@ -2152,7 +2152,7 @@ Yes, uh-huh.
 I have a number of questions. Is it possible that in the future that we will all be able to talk to each other and absorb all of the information at the same time, like a Pentium II computer?
 
 [03:18:22] Lyn Buchanan:  
-Excuse me. Here's another place where I would say I hope so. I hope that we can get to the point where we understand each other better, where where good intentions are realized as good intentions, and so forth. I think it's possible, and I know that there are many influences that hold people back, and I just hope that those influences aren't as strong as man's desire to go forward. One of the most frustrating things is that that we hear all the information coming at us, and that we can't interchange it as quickly as we wish to.
+Excuse me. Here's another place where I would say I hope so. I hope that we can get to the point where we understand each other better, where where good intentions are realized as good intentions, and so forth. I think it's possible, and I know that there are many influences that hold people back, and I just hope that those influences aren't as strong as man's desire to go forward. One of the most frustrating things is that we hear all the information coming at us, and that we can't interchange it as quickly as we wish to.
 
 [03:19:05] Caller 14 (John):  
 Do you know anything about Jane Roberts?
@@ -2272,7 +2272,7 @@ Changing it. One obvious question for a remote viewer is: Have you ever thought 
 Yes, I have. huh. I find it to be fairly peaceful death. I don't know how much that is wishful thinking, but that's you know the impression I got. Now this was in a sealed envelope, so that I didn't know what I was viewing, what the target was, and basically what I got was an old fat man with you know in a bed with people around him that cared.
 
 [03:26:15] Art Bell:  
-Well, that's good result. I I wonder though about the danger of giving somebody a target of that nature. In other words, if instead of the old fat guy in the bed with all his friends around, you saw you know a Mack truck bearing down on you, oh yeah, psychologically injuring injurious results.
+Well, that's good result. I wonder though about the danger of giving somebody a target of that nature. In other words, if instead of the old fat guy in the bed with all his friends around, you saw you know a Mack truck bearing down on you, oh yeah, psychologically injuring injurious results.
 
 [03:26:36] Lyn Buchanan:  
 Oh yeah, I wouldn't give that target to anyone else. I gave it to myself just basically out of curiosity,

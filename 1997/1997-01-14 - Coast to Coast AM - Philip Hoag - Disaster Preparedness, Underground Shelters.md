@@ -134,7 +134,7 @@ But if there were mass exposure, not everybody would get treatment, would they?
 Yeah, that would be my assessment. And then there are other more deadly biological agents like the Ebola virus, and we're already seeing mainline media preparation for that sort of event, and just some of the movies that have been out. But there's a lot of information out there that goes into the fact that there's a very good possibility that Ebola was man-made virus.
 
 [00:14:18] Art Bell:  
-When when I was young, a lot of the thinking was if there was a nuclear war, and I suppose this might translate to a biological assault as well. You might not want to be a survivor.
+When I was young, a lot of the thinking was if there was a nuclear war, and I suppose this might translate to a biological assault as well. You might not want to be a survivor.
 
 [00:14:36] Philip Hoag:  
 Well, let's let's back up on that. I think that in the mainline media, we've been barraged for years with propaganda from the unilateral disarmament groups, and you know they have certain jargon like nuclear winter, like the Earth will be sterilized for 1,000 years.

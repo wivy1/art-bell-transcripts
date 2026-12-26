@@ -1653,7 +1653,7 @@ My 12-year-old Chris gave him a golf ball and said, "Mr. President, would you ac
 Well, do you really think that in America today we could elect a president who was bluntly honest, told the truth? Would such a person be electable, or is lying a prerequisite to becoming president of the United States?
 
 [02:15:44] Jack Anderson:  
-I hope, Art. I hope that that we could elect somebody who told the truth, and that it would be so refreshing that he would be reelected, and everybody after that would decide that they had to tell the truth, but I'm not as confident as I'd like to be.
+I hope, Art. I hope that we could elect somebody who told the truth, and that it would be so refreshing that he would be reelected, and everybody after that would decide that they had to tell the truth, but I'm not as confident as I'd like to be.
 
 [02:16:05] Art Bell:  
 Yeah, I'm not either. I'm not.
@@ -1824,7 +1824,7 @@ Well, they believe. Did you know about this?
 Yes, Jack. And I say again, perhaps with good cause. In other words, we've not yet really earned a right to join such an organization.
 
 [02:28:59] Jack Anderson:  
-Well, they believed that dormant physical forces are activated by an all-powerful spiritual force. This latent force, they believed, was the key to the universe. That the intelligent beings, well, let me. They believe that active planets are quite different from one another. Each has its own unique plant and animal life. Yet, they believe that intelligent beings who inhabit these far-flung worlds are celestial cousins. The ones that that they have the same basic human characteristics. Though some civilizations are more advanced than others, and they believe that that the dormant physical forces are activated, as I said, by a spiritual force, and that it's with this spiritual force that they create through spiritual control. They allies from different planets form joint ventures in interplanetary construction. They are the planet makers. Believe that you have to keep the spiritual force pure. That wickedness and violence are contaminants.
+Well, they believed that dormant physical forces are activated by an all-powerful spiritual force. This latent force, they believed, was the key to the universe. That the intelligent beings, well, let me. They believe that active planets are quite different from one another. Each has its own unique plant and animal life. Yet, they believe that intelligent beings who inhabit these far-flung worlds are celestial cousins. The ones that that they have the same basic human characteristics. Though some civilizations are more advanced than others, and they believe that the dormant physical forces are activated, as I said, by a spiritual force, and that it's with this spiritual force that they create through spiritual control. They allies from different planets form joint ventures in interplanetary construction. They are the planet makers. Believe that you have to keep the spiritual force pure. That wickedness and violence are contaminants.
 
 [02:30:22] Art Bell:  
 Well, then we are at present contaminants.
@@ -2238,7 +2238,7 @@ Very, very. Certain allegations regarding mind control, the use of LSD to influe
 I don't have. I'm sorry to say, I don't have any information to dispute it either. But I don't know.
 
 [03:07:54] Art Bell:  
-One of the things that did shock me-I used to not be a believer in these conspiracy theories that people have cherished so long-but you know, when Hazel O'Leary, the Energy Secretary, walked in front of the country and said that that we had fed plutonium to children and pregnant women and stuff like that, I lost something. It's like I couldn't believe it. I just-I couldn't believe it. When I grew up, Jack, and I'm younger than you are by 20 years at least, and when the FBI would come out and they'd have a press conference, you know, about the latest person they've caught or whatever. I mean, you could take that to the bank; it was like solid gold. Now, in modern America, when the FBI comes out and has press conference, people almost automatically just believe them.
+One of the things that did shock me-I used to not be a believer in these conspiracy theories that people have cherished so long-but you know, when Hazel O'Leary, the Energy Secretary, walked in front of the country and said that we had fed plutonium to children and pregnant women and stuff like that, I lost something. It's like I couldn't believe it. I just-I couldn't believe it. When I grew up, Jack, and I'm younger than you are by 20 years at least, and when the FBI would come out and they'd have a press conference, you know, about the latest person they've caught or whatever. I mean, you could take that to the bank; it was like solid gold. Now, in modern America, when the FBI comes out and has press conference, people almost automatically just believe them.
 
 [03:08:41] Jack Anderson:  
 Yeah, Uncle Sam's word. When I first came to Washington, Uncle Sam's word was good as his gold. Today, he is not believed, and for good reason, because he tells lies.

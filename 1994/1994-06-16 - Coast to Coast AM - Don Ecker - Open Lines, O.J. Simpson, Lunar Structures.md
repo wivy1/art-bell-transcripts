@@ -203,7 +203,7 @@ I say two years and you're off. I mean, that's plenty of time. I went to a vocat
 Yeah. Okay. Here is my question, though. What about the welfare cow, the mom, 355 pounds? She's sitting there usually on the couch being interviewed. Has six kids running around the house. Seventh, seventh one's in the cooker. And what happens to those kids when you cut her off?
 
 [00:29:33] Caller 3:  
-I don't know. That's a really good question. And what's sad is that that she got in that situation in the first place. You know, I mean, I was- I'm only 20 years old. I was 17. I was a teenage pregnancy, and I mean, one was enough for me. So I never really had that problem where I started having more and more. You know, and usually people who do keep having kids, it seems to me as though they just want more and more money.
+I don't know. That's a really good question. And what's sad is that she got in that situation in the first place. You know, I mean, I was- I'm only 20 years old. I was 17. I was a teenage pregnancy, and I mean, one was enough for me. So I never really had that problem where I started having more and more. You know, and usually people who do keep having kids, it seems to me as though they just want more and more money.
 
 [00:29:56] Art Bell:  
 You know,
@@ -2209,7 +2209,7 @@ This is it's it it should be we should be able to charge them for something with
 Yeah, well, they should call it the it's it's the wind from. No, I'm going to have to think that one over. I'm trying to name his foreign policy, and I had a good one, and now it's gone. Something something about the winds of change, or just the winds. Period. As they seem to blow, so goes our foreign policy.
 
 [01:53:54] Caller 25 (Don):  
-Right, it's ridiculous that that this happens. You know, I'm well. My other phone quit ringing. Great, I'm at work.
+Right, it's ridiculous that this happens. You know, I'm well. My other phone quit ringing. Great, I'm at work.
 
 [01:54:03] Art Bell:  
 I see.
@@ -3891,7 +3891,7 @@ Oh, yes.
 Was what caused her to have to come forward because it had destroyed most of her credibility.
 
 [03:08:20] Art Bell:  
-Well, yeah, I really thought that that too made sense. In other words, she was depicted as somebody who who had sex with a guy, and so you can imagine if you were Paula and you had said all this to your family and friends, they knew the story, right?
+Well, yeah, I really thought that that too made sense. In other words, she was depicted as somebody who had sex with a guy, and so you can imagine if you were Paula and you had said all this to your family and friends, they knew the story, right?
 
 [03:08:37] Caller 45:  
 Right.

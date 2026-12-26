@@ -607,7 +607,7 @@ There's no doubt about it. What about near-death experiences of people who have 
 No, they're not. And the person who's an expert on this is Dr. Bruce Greyson of the University of Virginia, who, like me, has interviewed thousands of patients with near-death experiences. Beginning, Bruce did in 1975 was the first case of this he found and Bruce is an emergency psychiatrist so in a typical week's work he gets to interview several people who've attempted to kill themselves and some do and some do not have near-death experiences under these circumstances so what Bruce did was to follow these two groups for a long period thereafter and he found that whereas the people who did not have a near-death experience when they attempted suicide continue to have a high rate of subsequent attempts to kill themselves people who did have a near-death experience had an essentially zero rate of any further attempts.
 
 [01:17:17] Art Bell:  
-Okay, one other quick question. Of forget suicides for a second. Of those who have near death experiences, what percentage report report an NDE of those who go into you know clinical arrest? What what percentage actually report NDEs? It's rather small, isn't it?
+Okay, one other quick question. Of forget suicides for a second. Of those who have near death experiences, what percentage report report an NDE of those who go into you know clinical arrest? What percentage actually report NDEs? It's rather small, isn't it?
 
 [01:17:39] Raymond Moody:  
 It is rather small. Interestingly, and there was a study reported in the British Journal of Medicine a few years back that did a study of I think 600 plus survivors of cardiac arrest in Holland and found, as I recall, that about 18% of them reported these experiences. But you know an interesting thing that I have noted over the years is that there seems to me to be a tendency, whereas whereby older physicians, like people who've been in the business for a long time, tend to estimate this as higher. In other words, the older they get, the higher the percentage that they estimate. I talked oh in about 1980 with a cardiologist at St Luke's in Denver. And what was that guy's name? It will come to me. But anyway, he was a very experienced cardiologist, and he told me that he thought that about 60% of the patients that underwent a cardiac arrest, experienced something like this. Fred Schoonmaker was his name, and Fred was the kind of guy that you could naturally talk with. You know, he's just very easygoing and so on. And I think there's probably some. My guess is that patients would be less likely to talk with someone who came on as a sort of harsh and scolding figure, whereas they might be more likely to open up to someone who's more easygoing and personable. And so that's a factor that makes it, I think, essentially impossible to get a really accurate estimate.
@@ -918,7 +918,7 @@ So, is it necessary for the world to function to not be able to answer that ques
 You know, I've often puzzled about that very thing. It may be that there's something deep within us that people really don't want to know whether there's life after death because if they realize that if they did know, then it would make this whole existence we're in kind of illusory.
 
 [01:59:24] Art Bell:  
-Yeah, you've got a kind of an interesting segment and and the questions lined up to ask you, and that that is, I guess, you did work with criminally insane people, and you've got something on serial killers and mass murderers. What what do you know about them? How do they fit into this?
+Yeah, you've got a kind of an interesting segment and and the questions lined up to ask you, and that that is, I guess, you did work with criminally insane people, and you've got something on serial killers and mass murderers. What do you know about them? How do they fit into this?
 
 [01:59:40] Raymond Moody:  
 Well, I did. I worked for a while in a maximum security unit, Art, for the criminally insane, dealing with paranoid schizophrenic killers and mass murderers and occasional serial killers.
@@ -1104,7 +1104,7 @@ There's about three different patterns. Some people say that they just suddenly 
 Well, of course.
 
 [02:23:50] Raymond Moody:  
-And it's interesting that almost universally, Art, they say the same thing. They say the reason they chose to come back was that that they had young children left to raise. They said it if it been left up to them, they would have preferred to stay in the light. But they choose to come back most frequently because they have young children.
+And it's interesting that almost universally, Art, they say the same thing. They say the reason they chose to come back was that they had young children left to raise. They said it if it been left up to them, they would have preferred to stay in the light. But they choose to come back most frequently because they have young children.
 
 [02:24:14] Art Bell:  
 That absolutely of course makes sense. Wildcard line, you're on the air with Dr. Moody. Hello.

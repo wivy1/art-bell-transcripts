@@ -157,7 +157,7 @@ There is nothing to see because we run into a ditch through our own predictabili
 Do you fancy one over the other?
 
 [00:16:06] John Hogue:  
-I think it's a choice that each of us has to see which which one do we want to have happen, and which one are we going to make efforts in our personal lives to have to have happen. I know for me, the last one is the one I'm working for.
+I think it's a choice that each of us has to see which one do we want to have happen, and which one are we going to make efforts in our personal lives to have to have happen. I know for me, the last one is the one I'm working for.
 
 [00:16:21] Art Bell:  
 Well, it's very admirable, but again, I go back to my, I suppose, doomsday scenario, and that is that I see a social slide underway. And if I had to predict one of the outcomes you just talked about, based on present trends, I don't think I'd be very hopeful.
@@ -497,7 +497,7 @@ So, if a large event occurs, you go to the wall.
 Yeah, I go to the wall, and what I immediately observed is that the incredible accuracy of past predictions the man made about India, about things that would happen, the fact that he had foreseen the AIDS way ahead of a lot of people, and described a lot of things that people just laughed him off the map for about condoms and gloves and safe sex, and that it would be part of policy soon in many countries.
 
 [00:55:38] Art Bell:  
-Is there any, any- are there any contemporary predictions, or any at all, regarding what would seem to be AIDS and where where it's going to go, John?
+Is there any, any- are there any contemporary predictions, or any at all, regarding what would seem to be AIDS and where it's going to go, John?
 
 [00:55:46] John Hogue:  
 Unfortunately, many. And to expand the theme, not just AIDS, but in my first book on Nostradamus, I was pretty focused on AIDS. But one of the things to answer further that question, first facts, that it is expanded to include all diseases, if you will, that that affect the immune system of not only man but his animals and his food chains. And there, in The Millennium Book of Prophecy, I look at many prophecies in what I call the chapter "The Lemming Syndrome," looking at plagues, and there are a lot of prophecies about ozone holes.
@@ -1176,7 +1176,7 @@ I did find out that in the end of the '80s, after Tiananmen Square massacre, the
 
 Now, about there's a hopeful clue inside this prophecy, and that is the link is Mars. Now, if you most interpreters of Nostradamus, I would criticize them for not looking at the occult significance of the application of words in his prophecies. The man was a mystic and an occult scientist. You know, Mars is every everything in the occult has two aspects: one negative and one positive.
 
-Now, Mars can be quite negative if it's the god of war. That's the lower vibratory potentials of the planet in astrology. In the higher forms, it is Mars, the Magus, the magician, the one who holds the rod of Hermes, which is the rod of a religious point of view that sees as above, so below, all is divine. It is almost comparable to the tantric point of view in the East that all is divine. So how how can you divide the world into black and whites?
+Now, Mars can be quite negative if it's the god of war. That's the lower vibratory potentials of the planet in astrology. In the higher forms, it is Mars, the Magus, the magician, the one who holds the rod of Hermes, which is the rod of a religious point of view that sees as above, so below, all is divine. It is almost comparable to the tantric point of view in the East that all is divine. So how can you divide the world into black and whites?
 
 [01:55:10] Art Bell:  
 Yes,

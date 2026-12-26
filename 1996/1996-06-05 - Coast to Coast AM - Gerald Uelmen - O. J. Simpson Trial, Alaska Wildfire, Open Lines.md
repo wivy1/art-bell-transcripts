@@ -107,7 +107,7 @@ Well, all the lawyers I think are being consulted from time to time as the lawye
 Well, I'm going to try a question on you, and maybe you can and can't answer it. NBC, it was several days ago, reported that in deposition, Marcus Allen said that O.J. had called him and asked him to lie for him in suggesting that Marcus had had a an affair with Nicole, and that O.J. was trying to show that, in fact, he was not wildly jealous and had hosted Marcus's wedding and all the rest of it. Marcus denied all this and said O.J. lied. Well,
 
 [00:14:40] Gerald Uelmen:  
-I think we'll have to see who's lying about that. You have to bear in mind that there's lots of motivation to conceal the relationship, if it existed, on Marcus Allen's part too, and Marcus was a very very reluctant witness. He fought the subpoena when when he was subpoenaed at trial. So we'll see how that how that all shakes out. I would be very careful about what what stock you put into these leaks of what's coming out of the depositions. It's a it's really a replay of what happened at the trial where the the plaintiffs' lawyers have motives in terms of trying to shape public opinion by leaking selected true portions of the evidence without the whole thing coming out, and that's what was going on prior to the criminal trial with the LAPD leaking a lot of information.
+I think we'll have to see who's lying about that. You have to bear in mind that there's lots of motivation to conceal the relationship, if it existed, on Marcus Allen's part too, and Marcus was a very very reluctant witness. He fought the subpoena when he was subpoenaed at trial. So we'll see how that how that all shakes out. I would be very careful about what what stock you put into these leaks of what's coming out of the depositions. It's a it's really a replay of what happened at the trial where the the plaintiffs' lawyers have motives in terms of trying to shape public opinion by leaking selected true portions of the evidence without the whole thing coming out, and that's what was going on prior to the criminal trial with the LAPD leaking a lot of information.
 
 [00:15:49] Art Bell:  
 Speaking of reluctance, did your defense team have a terrible time trying to get witnesses to testify because of the you know the public nature of this whole thing? A lot of reluctance.
@@ -355,7 +355,7 @@ Ah, it should be in the bookstores. Ask for it if you don't see it. It's publish
 Certainly does. How long did it take you to write this?
 
 [00:42:02] Gerald Uelmen:  
-Actually, I didn't decide to even do a book until after the verdict came in. So I started writing it in November, and it took about three months of writing. When when the verdict came down, I was in the midst of writing a play, and I'm equally excited about my play. It's going to open in Omaha on June 13th. It's a one man play on the life of William Jennings Bryan.
+Actually, I didn't decide to even do a book until after the verdict came in. So I started writing it in November, and it took about three months of writing. When the verdict came down, I was in the midst of writing a play, and I'm equally excited about my play. It's going to open in Omaha on June 13th. It's a one man play on the life of William Jennings Bryan.
 
 [00:42:28] Art Bell:  
 Wow! Oh, wow! I had no idea you were doing that.
@@ -3096,7 +3096,7 @@ Yes.
 Ha ha ha. Well, good.
 
 [03:14:29] Caller 47:  
-You know, I just wanted to tease one little thing. To be saying, I don't think the problem is much that people don't care, because we do care about ourselves, and Clinton's just the one who's going to promise to give us what we want, whether whether he comes clean with it or not. Well, that's why it's a story.
+You know, I just wanted to tease one little thing. To be saying, I don't think the problem is much that people don't care, because we do care about ourselves, and Clinton's just the one who's going to promise to give us what we want, whether he comes clean with it or not. Well, that's why it's a story.
 
 [03:14:46] Art Bell:  
 Yeah, that's why I said Clinton is a reflection of us. You know, it's

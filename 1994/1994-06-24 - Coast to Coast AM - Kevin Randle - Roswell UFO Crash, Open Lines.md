@@ -3204,7 +3204,7 @@ Yes, and I saw Vance Davis up in the Puget Sound area tonight, and I listened to
 Huh?
 
 [03:13:25] Caller 44 (Kevin):  
-And I, I wanted to tell you a little bit about what he had to say, but first of all, I wanted to talk to you about the health care program.
+And I wanted to tell you a little bit about what he had to say, but first of all, I wanted to talk to you about the health care program.
 
 [03:13:33] Art Bell:  
 Sure.

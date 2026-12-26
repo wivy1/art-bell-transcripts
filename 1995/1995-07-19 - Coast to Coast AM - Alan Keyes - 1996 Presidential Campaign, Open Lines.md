@@ -129,7 +129,7 @@ In the last 20 or 30 years, we've redefined that. Freedom has been defined in te
 Let's see how pro, really pro-life you are. You know, the big test, of course, is always rape. If a 16-year-old girl is raped, no abortion, Ambassador?
 
 [00:11:35] Alan Keyes:  
-No abortion. The rape-incest exceptions have no ground in principle. You cannot punish an innocent human being for the sins of one of its parents. And the notion that that you can take the life of an innocent child because the father is guilty of rape is, I think, a travesty of justice.
+No abortion. The rape-incest exceptions have no ground in principle. You cannot punish an innocent human being for the sins of one of its parents. And the notion that you can take the life of an innocent child because the father is guilty of rape is, I think, a travesty of justice.
 
 [00:11:53] Art Bell:  
 What about the psychological survival of the victim?
@@ -385,7 +385,7 @@ Indeed, they are. And what is your position?
 Well, I'm a strong supporter of the Second Amendment, and I believe that the whole gun control agenda is actually based on a false premise: the notion that human beings are not responsible for their acts, but instead their instruments are. And I think that that's an absurd denial of human moral capacity and accountability. So I think that both in principle and in fact, because empirical gun control also doesn't have any impact on crime, it's a phony solution for a real problem.
 
 [00:35:00] Art Bell:  
-Okay, then what what is the motivation for those pushing for it?
+Okay, then what is the motivation for those pushing for it?
 
 [00:35:03] Alan Keyes:  
 Well, I think it's twofold. I think you have people who are just opposed to gun ownership and would like to see people in this country disarmed and wish the Second Amendment out of the Constitution.
@@ -3042,7 +3042,7 @@ Hello,
 Hey, this Art?
 
 [03:12:38] Art Bell:  
-Yes, where where are you?
+Yes, where are you?
 
 [03:12:39] Caller 38 (John):  
 I'm John, Noble, Oklahoma, USA.

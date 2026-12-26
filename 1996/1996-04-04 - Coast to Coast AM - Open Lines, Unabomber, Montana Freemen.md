@@ -452,7 +452,7 @@ Well, I would say number one, if he wants it, and if this is the Unabomber, then
 Yeah.
 
 [00:49:05] Art Bell:  
-What what would you do?
+What would you do?
 
 [00:49:07] Caller 7 (Matt):  
 Boy, that is a that's a hard question. I you know you'd hate to.

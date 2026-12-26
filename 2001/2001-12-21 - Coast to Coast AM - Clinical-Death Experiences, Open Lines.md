@@ -2073,7 +2073,7 @@ No, no, I don't know. I was just like totally calm about it. And then that night
 Yes.
 
 [03:14:44] Caller 22 (Stephen):  
-And I raised up and looked down, and I realized that that I was laying on her. She was laying across my bed, and I was laying on her. And I woke up, and I said, "Oh, it's okay, Mama." Because I called my grandmother Mama.
+And I raised up and looked down, and I realized that I was laying on her. She was laying across my bed, and I was laying on her. And I woke up, and I said, "Oh, it's okay, Mama." Because I called my grandmother Mama.
 
 [03:14:57] Art Bell:  
 Yeah.

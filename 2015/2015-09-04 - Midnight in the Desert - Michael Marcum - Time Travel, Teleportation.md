@@ -1055,7 +1055,7 @@ And the same thing happened to the inanimate objects They showed up.
 Obviously, that stuff's not going to run. So
 
 [00:58:32] Art Bell:  
-No, no. But where where did it show up?
+No, no. But where did it show up?
 
 [00:58:36] Michael Marcum:  
 Same place. I mean, the small scale, the low power tests, basically anywhere from a few feet to a few yards from where they disappeared.
@@ -2187,7 +2187,7 @@ Hi, hi, Art. This is Kevin. A comment. A couple comments.
 Sure.
 
 [02:24:01] Caller 11 (Kevin):  
-First, the question from the caller about why why you wouldn't have ended up in space.
+First, the question from the caller about why you wouldn't have ended up in space.
 
 [02:24:08] Art Bell:  
 Yes.

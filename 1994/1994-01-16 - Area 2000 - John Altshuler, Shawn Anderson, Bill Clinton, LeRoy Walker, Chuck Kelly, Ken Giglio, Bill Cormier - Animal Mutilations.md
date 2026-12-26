@@ -118,7 +118,7 @@ The finding that the border of the tissues show rather clearly that there has be
 All right, Doctor. Tissue samples or even organs removed. Little this, I suppose, for some of the audience is going to get a little gory, but I'm going to ask, what about the cause of death of the animal? Is that, or is the tissue taking the apparent cause of death of the animal, or has there been any investigation into that?
 
 [00:14:09] John Altshuler:  
-That's really a very good question. I wish I could give you an answer. I can't. I can only tell you that that the incisions that have been made in some of the animals clearly could cause death. For example, in the in the horse that had been killed up in Alamosa,
+That's really a very good question. I wish I could give you an answer. I can't. I can only tell you that the incisions that have been made in some of the animals clearly could cause death. For example, in the in the horse that had been killed up in Alamosa,
 
 [00:14:24] Art Bell:  
 Yes,

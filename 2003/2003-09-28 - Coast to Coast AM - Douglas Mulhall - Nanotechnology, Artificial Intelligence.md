@@ -1577,7 +1577,7 @@ Oh my goodness! I didn't know it was me. I didn't hear any click or anything.
 Modern technology.
 
 [02:30:40] Caller 10:  
-Yeah, amazing. When when is NASA going to get its elevator going?
+Yeah, amazing. When is NASA going to get its elevator going?
 
 [02:30:46] Art Bell:  
 Douglas?

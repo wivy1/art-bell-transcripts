@@ -401,7 +401,7 @@ Yes, and that was actually part of something we wanted to do was to actually go 
 And what has it been like?
 
 [00:38:10] Lori Toye:  
-Well, so far, so good. Very interesting. I try to, you know, catalog as many different reports from different people who do end up moving to a golden city vortex because they do claim that that there's a higher and a finer energy, and I would say that yes, there is. Is there safety in these areas? I don't know. I mean, because we haven't had any, you know, real catastrophic changes, so I wouldn't be able to say are they or are they not. But according to the prophecies, they are, and a lot of people also report having a lot of psychic and a more pronounced feeling of ESP when they're in these vortex areas.
+Well, so far, so good. Very interesting. I try to, you know, catalog as many different reports from different people who do end up moving to a golden city vortex because they do claim that there's a higher and a finer energy, and I would say that yes, there is. Is there safety in these areas? I don't know. I mean, because we haven't had any, you know, real catastrophic changes, so I wouldn't be able to say are they or are they not. But according to the prophecies, they are, and a lot of people also report having a lot of psychic and a more pronounced feeling of ESP when they're in these vortex areas.
 
 [00:38:58] Art Bell:  
 Now, my area, Southern Nevada. In fact, generally Nevada altogether, according to about every prophet I have ever talked to, is completely dead meat. I mean, we are absolutely white, and I believe that many think there will be a strike from a meteor or a large astronomical body of some sort that will strike in Southern Nevada. Is that so?
@@ -1661,7 +1661,7 @@ Mhm.
 And Gordon said that these that would only be stage one of the changes, and that the people who fled into this area would be the victims of the changes that would follow on very quickly. Does that sound logical to you?
 
 [02:14:13] Lori Toye:  
-Well, it sounds very logical. I didn't get that type of detail in terms of migrations. I know that that they talked about how we would be changing. They spoke about now. This is interesting. They talked about ascension, which is, I guess, equal to rapture, equal to what a lot of UFO people would call liftoff. But that we would be changing ourselves and this vibrational frequency that we would actually access another dimension, and we would cross over. I know it's hard to imagine because we have physical bodies now.
+Well, it sounds very logical. I didn't get that type of detail in terms of migrations. I know that they talked about how we would be changing. They spoke about now. This is interesting. They talked about ascension, which is, I guess, equal to rapture, equal to what a lot of UFO people would call liftoff. But that we would be changing ourselves and this vibrational frequency that we would actually access another dimension, and we would cross over. I know it's hard to imagine because we have physical bodies now.
 
 [02:14:53] Art Bell:  
 Oh, Lori, not so hard to imagine.

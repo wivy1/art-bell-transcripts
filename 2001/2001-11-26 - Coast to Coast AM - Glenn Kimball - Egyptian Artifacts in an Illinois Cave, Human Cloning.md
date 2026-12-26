@@ -1217,7 +1217,7 @@ And we're not talking about people who have grandiose ideas, by and large, about
 All right, fine. How do we take this story from myth and legend to some sort of grounding in reality? In other words, what have you done in the last two weeks?
 
 [01:25:11] Glenn Kimball:  
-Well, it's very important that that we understand that if we go to the second page of the photos, there's a map. Let's see how far down is it. I think it's three pictures down.
+Well, it's very important that we understand that if we go to the second page of the photos, there's a map. Let's see how far down is it. I think it's three pictures down.
 
 [01:25:25] Art Bell:  
 Okay, I see it.

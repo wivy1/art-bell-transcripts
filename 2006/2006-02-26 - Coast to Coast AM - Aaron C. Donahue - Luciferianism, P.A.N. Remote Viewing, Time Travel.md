@@ -968,7 +968,7 @@ That's a great question. In fact, to talk about this last segment, I'm by the wa
 That's non-locality. That's the basis of remote viewing, right?
 
 [01:17:38] Aaron C. Donahue:  
-It can be. It depends on who's teaching this. For me, no, because I feel that that there's so much more to this, and PAN explains it. As you do it, as you learn PAN, you understand the limitations of remote viewing. Okay. In PAN, we're looking at the mind is an actual time machine because you see in remote viewing you're locked 99% of the time into historical sources of information.
+It can be. It depends on who's teaching this. For me, no, because I feel that there's so much more to this, and PAN explains it. As you do it, as you learn PAN, you understand the limitations of remote viewing. Okay. In PAN, we're looking at the mind is an actual time machine because you see in remote viewing you're locked 99% of the time into historical sources of information.
 
 [01:18:03] Art Bell:  
 Right.

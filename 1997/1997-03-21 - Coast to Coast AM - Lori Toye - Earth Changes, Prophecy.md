@@ -95,7 +95,7 @@ Yes, yes, as I understand it, this is what they are.
 All right, so I've always been trying to get this straight in my mind. I lean toward reincarnation. I think reincarnation is probably true. That's a personal view. But what you're saying is, this person, this master, somehow got off that great cycle of reincarnation, life after life after life after life, and ascended to something greater and eternal.
 
 [00:11:56] Lori Toye:  
-That's right, to another dimension. And when when they do go to this next dimension of understanding and expression, that then they dedicate their life in service to their other brothers and sisters who are still trapped, so to speak, in this other other lower dimension. And they help them develop spiritually so that they may achieve the same freedom that they are now enjoying. It was really fascinating to me at the time because I hadn't ever been exposed to anything of that nature. I had, you know, been raised on a farm and was a Missouri Synod Lutheran. So this was very intriguing to me. And so I said, well, listen, why don't you give me some material that I can read, you know, about this man and his teaching, and I'll see if it's something that I'm interested in. And I picked up [unclear: a rat] and I left. And at that moment, Art, I didn't realize it then, but I became a student of the Ascended Masters, and I studied their teachings for about five years. The lady later on, her name Florence, became a good friend of mine, and she sort of directed me to different teachings that I could read, you know, where I could gain a greater understanding.
+That's right, to another dimension. And when they do go to this next dimension of understanding and expression, that then they dedicate their life in service to their other brothers and sisters who are still trapped, so to speak, in this other other lower dimension. And they help them develop spiritually so that they may achieve the same freedom that they are now enjoying. It was really fascinating to me at the time because I hadn't ever been exposed to anything of that nature. I had, you know, been raised on a farm and was a Missouri Synod Lutheran. So this was very intriguing to me. And so I said, well, listen, why don't you give me some material that I can read, you know, about this man and his teaching, and I'll see if it's something that I'm interested in. And I picked up [unclear: a rat] and I left. And at that moment, Art, I didn't realize it then, but I became a student of the Ascended Masters, and I studied their teachings for about five years. The lady later on, her name Florence, became a good friend of mine, and she sort of directed me to different teachings that I could read, you know, where I could gain a greater understanding.
 
 [00:13:16] Art Bell:  
 You must have later asked her to come out of the blue and to make a comment the way she did to you in the store.
@@ -182,7 +182,7 @@ It is.
 And I'm not a prophet. I'm just a talk show host. But Lori, I know something's coming, and it's not very far away.
 
 [00:22:51] Lori Toye:  
-Because you are an aware and observant individual, but not everyone is. You know, I don't. I think it's undeniable truth that is you know happening right now. The Hopis have a prophecy. They say that that it is an honor to be alive at this time. That not everyone you know can withstand what is coming.
+Because you are an aware and observant individual, but not everyone is. You know, I don't. I think it's undeniable truth that is you know happening right now. The Hopis have a prophecy. They say that it is an honor to be alive at this time. That not everyone you know can withstand what is coming.
 
 [00:23:13] Art Bell:  
 Well, perhaps in the spirit of today is a good day to die.
@@ -206,10 +206,10 @@ Yeah, I think we all do. How could we not?
 How could we not?
 
 [00:23:40] Art Bell:  
-Okay, you're one who does know what's coming. Yes. So I, I guess you know the really important question is, what what is coming?
+Okay, you're one who does know what's coming. Yes. So I, I guess you know the really important question is, what is coming?
 
 [00:23:52] Lori Toye:  
-Well, the prophecies that we were shown, you know, getting back to the story when when I saw the map again, it's not going to be an easy time. The first event that the masters spoke about was meteor asteroid that was coming towards a planet. They referred. I've come to understand now from updated work with the master teachers. They taught. There's two prophecies. They talk about the blue star, which we are experiencing right now.
+Well, the prophecies that we were shown, you know, getting back to the story when I saw the map again, it's not going to be an easy time. The first event that the masters spoke about was meteor asteroid that was coming towards a planet. They referred. I've come to understand now from updated work with the master teachers. They taught. There's two prophecies. They talk about the blue star, which we are experiencing right now.
 
 [00:24:29] Art Bell:  
 That's the one in our sky now.
@@ -245,7 +245,7 @@ That is something I do not know.
 Okay.
 
 [00:26:01] Lori Toye:  
-What I was shown in the prophecies is is where where it was prophesied to hit. They did say it was. It's a smaller, smaller piece. I don't know, you know, how how far across in diameter or anything like that.
+What I was shown in the prophecies is is where it was prophesied to hit. They did say it was. It's a smaller, smaller piece. I don't know, you know, how far across in diameter or anything like that.
 
 [00:26:16] Lori Toye:  
 Okay, but they did explain. Now this might give some explanation. They talked about the seven days of light, and they said that what that was, as they showed it, that small pieces of this asteroid meteor impact would hit the atmosphere of the Earth, and then they would fall randomly, kind of across the whole planet.
@@ -491,7 +491,7 @@ I have heard that before. Yes.
 Ed Dames, Major Ed Dames, who was in the military's remote viewing program and who now runs a civilian company, has been on my program doing his version of prophecy, collected in a very different manner, but I must say, with precisely the same predictions. He looks out at about the year 2000, 1998 to 2000, and there comes a point past which he cannot see, and he's saying there is going to be a great spiritual event. He says spiritual, and he doesn't know the nature of the event, but he can't see past it. I wonder if that is when it's going to happen.
 
 [00:47:58] Lori Toye:  
-I don't. I don't know either. Like I said before, I had always thought that that we would start seeing these changes around the year 1992. But according to the teachings, they say we are in the times of changes now, and just depending on you know how quickly these changes happen, we could be into changes for up to 600 years. The earth could be going through tremendous change, generations and generations of people born onto this earth, the remaining population of this earth, all know is is earth changes and and but I I also I also do know from these prophecies that there is also prophecy to be a global spiritual awakening alongside those changes.
+I don't. I don't know either. Like I said before, I had always thought that we would start seeing these changes around the year 1992. But according to the teachings, they say we are in the times of changes now, and just depending on you know how quickly these changes happen, we could be into changes for up to 600 years. The earth could be going through tremendous change, generations and generations of people born onto this earth, the remaining population of this earth, all know is is earth changes and and but I I also I also do know from these prophecies that there is also prophecy to be a global spiritual awakening alongside those changes.
 
 [00:48:48] Art Bell:  
 Do you have any sense of what percentage of the population will be left after the changes?
@@ -812,13 +812,13 @@ It's most likely very possible.
 See, I'm outdoing you in the doom and gloom area here. I can actually outdo you. I really think it's coming, and I do believe there will be a better day. And I don't think mankind will be totally wiped out. But the fact of the matter is, I think most of us will.
 
 [01:14:19] Lori Toye:  
-Well, ultimately, good will come from all of it, all all of it. But I do agree with you. You know that we do have to be practical too. We have to think about what is ahead, and how how do we properly plan? Of course, you know what we just were talking about. We're talking about spiritual preparation, but you know there is the other side of actual physical preparation. You know, are we living in the right place? Are we living where we should be living?
+Well, ultimately, good will come from all of it, all all of it. But I do agree with you. You know that we do have to be practical too. We have to think about what is ahead, and how do we properly plan? Of course, you know what we just were talking about. We're talking about spiritual preparation, but you know there is the other side of actual physical preparation. You know, are we living in the right place? Are we living where we should be living?
 
 [01:14:42] Art Bell:  
 Good. Let's talk about that. A lot of times, you know, I mean, we live in a practical world. You're talking to a lot of people living in Los Angeles right now, Lori. They have jobs, they have families, they have careers. They just can't pick up and move so easily. I mean, what do you say to these people?
 
 [01:15:01] Lori Toye:  
-Well, it's difficult. I mean, what what can you say if a person's not prepared to leave because of of you know those types of factors? They're not going to leave. They're just not going to art, and that's the truth of it. I always like to you know talk about the Hopis at this point because you know after they emerged, you know, into the new world after they had gone through catastrophic earth changes and their emergence and migration stories, they always listened inside to where they were told to live by their creator, and sometimes they were not led to go live in the nicest place that had the cushiest job or or or that you know had the nicest perks.
+Well, it's difficult. I mean, what can you say if a person's not prepared to leave because of of you know those types of factors? They're not going to leave. They're just not going to art, and that's the truth of it. I always like to you know talk about the Hopis at this point because you know after they emerged, you know, into the new world after they had gone through catastrophic earth changes and their emergence and migration stories, they always listened inside to where they were told to live by their creator, and sometimes they were not led to go live in the nicest place that had the cushiest job or or or that you know had the nicest perks.
 
 [01:15:41] Art Bell:  
 Sure.
@@ -1127,7 +1127,7 @@ You'll see the northern slope gone. Oh, gosh. At least one eighth of it is gone.
 One eighth gone.
 
 [01:29:01] Lori Toye:  
-Oh, I. You can see in the I AM America Map. You get a really clear idea, or go to my website. I have a map downloaded there. You'll be able to see quite clearly how how that is depleted.
+Oh, I. You can see in the I AM America Map. You get a really clear idea, or go to my website. I have a map downloaded there. You'll be able to see quite clearly how that is depleted.
 
 [01:29:13] Art Bell:  
 God, you know you're giving it all away. You've got a map up up there. It's
@@ -1460,7 +1460,7 @@ Well, you know, you're what you're speaking about is very like thousands of othe
 Exactly and I had a lot going for me I had no reason to really do it very
 
 [01:49:03] Lori Toye:  
-That and that too is typical of what's happening during this time all of a sudden someone they wake up one day and they say gosh it's time for us to move we need to go to this place and it seems that things always sort of work out for people too when when they are led in that way
+That and that too is typical of what's happening during this time all of a sudden someone they wake up one day and they say gosh it's time for us to move we need to go to this place and it seems that things always sort of work out for people too when they are led in that way
 
 [01:49:20] Caller 7 (Mike):  
 I'm married and I have a 4-year-old daughter and I worry about them I've always had a feeling that something is going to happen soon before I'm into my 30s even I've always had this urge to learn how to ride a horse be able to take care of myself if there was no modern technology for me to use, growing plants, things like that, stockpiling canned goods, and I always thought I was weird in some way.
@@ -1820,13 +1820,13 @@ The European prophecies. We're working on those right now. Of course, we've got 
 Assume that, as a general rule, as bad as it may be here, the industrialized world, with its stronger buildings, with its more advanced society, will fare far better than third world nations where they've got houses, for example, in Hong Kong, packed on hills on top of each other.
 
 [02:09:20] Lori Toye:  
-Yeah, where where they haven't prepared for these types of changes. Interesting enough, South America and Africa are two countries that that experience less change. Wow! And it's more of the Western industrialized way of life that I see in this series of prophecies, where the changes are.
+Yeah, where they haven't prepared for these types of changes. Interesting enough, South America and Africa are two countries that that experience less change. Wow! And it's more of the Western industrialized way of life that I see in this series of prophecies, where the changes are.
 
 [02:09:40] Art Bell:  
 Well, maybe there's a message there. Here's a good question. Please ask Lori to explain how she came upon the name of her organization, specifically, I Am America.
 
 [02:09:52] Lori Toye:  
-That was a name that was chosen by the Master Teachers. In fact, they have picked every name. The name for the the United States prophecy map. They wanted that to be called I Am America. They said that that was very important to them. That it be called that. They said that that there would actually be an energy and a vibration in that. That the people who were supposed to get that information would then be drawn through that name.
+That was a name that was chosen by the Master Teachers. In fact, they have picked every name. The name for the the United States prophecy map. They wanted that to be called I Am America. They said that that was very important to them. That it be called that. They said that there would actually be an energy and a vibration in that. That the people who were supposed to get that information would then be drawn through that name.
 
 [02:10:20] Art Bell:  
 Well, it works.

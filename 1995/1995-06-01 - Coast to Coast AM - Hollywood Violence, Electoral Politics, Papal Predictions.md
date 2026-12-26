@@ -840,7 +840,7 @@ Yeah.
 Now I just see where where Dole is positioning himself too early, way too far right, to where that leaves a lot of room for Clinton to slide over in the middle and easily win the thing.
 
 [01:07:14] Art Bell:  
-Well, that's a very good point. Thank you. What what you have to do generally is, as you're headed toward the convention and the nomination, you do have to go either very far right or very far left, because those are generally the delegates and the people who attend the conventions. They're very, very much at the extreme. And then after that, when you get into the real campaign, you got to pull yourself back to the center.
+Well, that's a very good point. Thank you. What you have to do generally is, as you're headed toward the convention and the nomination, you do have to go either very far right or very far left, because those are generally the delegates and the people who attend the conventions. They're very, very much at the extreme. And then after that, when you get into the real campaign, you got to pull yourself back to the center.
 
 So that is right. It's just that somehow, somehow, what Bob Dole did yesterday seemed. God, I hate doing this. Insincere. Now that's a very rough word, and it may well be that Bob Dole does feel somewhat this way, but it seemed like a purely political blast with one particular intent that was to attract the religious right as much as possible from Pat Buchanan, who, by the way, I think is the genuine article. I don't even like saying that. I mean, Bob Dole is a genuine article in the sense that he is a a good man with a lot of distinguished service to the United States and a great war record and a hell of an individual and a very brave person and he's all of that. I just don't think that he's the right man to run against Bill Clinton. And to me, that's important, because as I sit here contemplating the possibility of another four years of Bill Clinton, the psychic hairs and the political hairs, and even the hair hairs, all stand up on the back of my neck. On the first-time caller line, you are on the air.
 
@@ -1226,7 +1226,7 @@ Yes, sir.
 And I just wanted to know what station I could get from Quitman, Mississippi, because I'm out visiting my dad for the summer. Right now.
 
 [01:51:07] Art Bell:  
-Oh, where where are you going in Mississippi?
+Oh, where are you going in Mississippi?
 
 [01:51:09] Caller 22 (Josh):  
 I live in Mississippi in Quitman right now, but I'm visiting my dad in Portland right now.
@@ -1801,7 +1801,7 @@ All right.
 Okay.
 
 [02:15:06] Art Bell:  
-Where where are we headed with all this?
+Where are we headed with all this?
 
 [02:15:08] Caller 31 (Paul):  
 Just general knowledge, and I don't know. Maybe it's got something to do with your quickening idea. I don't. I really don't know.

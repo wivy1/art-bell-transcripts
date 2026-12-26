@@ -2821,7 +2821,7 @@ Yeah. My father went to Russia a few years ago, and I know that the stories he t
 Yes,
 
 [03:30:21] Caller 28:  
-and you know, liquor and stuff like that, and they let us through. But the people who didn't have anything and fought, they just took them away. And you know, it just amazes me how people put down America so much, and they don't understand how how it is a very good country, you know.
+and you know, liquor and stuff like that, and they let us through. But the people who didn't have anything and fought, they just took them away. And you know, it just amazes me how people put down America so much, and they don't understand how it is a very good country, you know.
 
 [03:30:35] Art Bell:  
 Well, when I went to the Far East about a little over a year ago now, I almost went to Saigon.

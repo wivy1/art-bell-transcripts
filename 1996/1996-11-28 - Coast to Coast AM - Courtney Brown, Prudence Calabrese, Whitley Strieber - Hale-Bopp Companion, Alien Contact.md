@@ -1006,7 +1006,7 @@ In dealing with that, we all did. Yeah, you bet.
 I bet you did. And so I have a lot of respect for you on that level. And I, you know, it's just a matter of reassuring your listeners on that, I believe. And that's just what I really want to touch base with you guys on.
 
 [01:30:30] Prudence Calabrese:  
-All right. And Jeff, one thing that I'd like to bring up is that there have been rumors that other other people also have some type of confirmation that there is an object out there, and we're hoping that that this is going to give them enough courage to, at the very least, pass their information on to someone who's willing to come forward with the information. So
+All right. And Jeff, one thing that I'd like to bring up is that there have been rumors that other other people also have some type of confirmation that there is an object out there, and we're hoping that this is going to give them enough courage to, at the very least, pass their information on to someone who's willing to come forward with the information. So
 
 [01:30:56] Caller 1 (Jeff):  
 Yeah, well, if this information is all correct, I think it's a wonderful thing. I really do. I have no fear, and I think people need to be relieved of their fear.
@@ -1159,7 +1159,7 @@ Well, okay. When I remote viewed Hale-Bopp and his companion, I came in from the
 All right, us meeting us. Does that make any sense to you, Prudence?
 
 [01:40:11] Prudence Calabrese:  
-It actually does follow along with some of the remote viewing data seems to suggest. What what what some of these remote viewers are walking away from this session is with the feeling that that this object is very much involved in some type of consciousness in that, in that its expressed purpose is to have some kind of interaction with humanity on Earth, with the intention of helping us achieve some kind of higher level, and so, those things kind of go along with.
+It actually does follow along with some of the remote viewing data seems to suggest. What what what some of these remote viewers are walking away from this session is with the feeling that this object is very much involved in some type of consciousness in that, in that its expressed purpose is to have some kind of interaction with humanity on Earth, with the intention of helping us achieve some kind of higher level, and so, those things kind of go along with.
 
 [01:40:48] Art Bell:  
 All right. In the last program with Professor Brown, he suggested this object is sending us a very definitive signal. Now he wasn't then talking about a radio signal that we now have information about.
@@ -1476,7 +1476,7 @@ Absolutely. Absolutely.
 Any final advice for those listening to all this tonight.
 
 [02:01:31] Prudence Calabrese:  
-My only advice is that you should just keep an open mind and wait for all the evidence to come in, and just keep in your thoughts this astronomer, and as he is in our thoughts, and we're hoping that that he continues to have the courage to come forward with this information, and that others who have heard this, who also have information, will come forward as well.
+My only advice is that you should just keep an open mind and wait for all the evidence to come in, and just keep in your thoughts this astronomer, and as he is in our thoughts, and we're hoping that he continues to have the courage to come forward with this information, and that others who have heard this, who also have information, will come forward as well.
 
 [02:01:56] Art Bell:  
 Prudence, it has been a distinct pleasure.
@@ -1668,7 +1668,7 @@ Yeah, well, I don't think that you know. I on the other on the other hand, the f
 Well, I don't know if I find that benign.
 
 [02:28:59] Whitley Strieber:  
-Well, I don't either. I wouldn't say that. I wouldn't say that. Let me put it this way: I've never suggested. I've never tried to suggest that. I think that the grazer, or that this whole experience is a benign experience. I don't even know for certain if it's an extraterrestrial experience in the sense that we all assume, there could be still many surprises connected with this. Like the caller earlier, who said that that she felt that in some way they were us. I have had that feeling too. I don't even know what that quite means. But what I do know is this: we can have, if my life is any example, in my family's life or any example, in the lives of hundreds of thousands of other people I've come into contact with, we can have a relationship with them that actually does work. Whether they're pleasant or not is another question. But in the 10 years that I have had conscious relationship with them, in all of that time, they have never hurt me or my family, and they have had plenty of opportunity. I have spent many, many a dark night out in that, out in the cabin and out in the woods alone, exposed to them in every conceivable way, without a weapon or a lock on the door or anything. And I'm here. I'm still here.
+Well, I don't either. I wouldn't say that. I wouldn't say that. Let me put it this way: I've never suggested. I've never tried to suggest that. I think that the grazer, or that this whole experience is a benign experience. I don't even know for certain if it's an extraterrestrial experience in the sense that we all assume, there could be still many surprises connected with this. Like the caller earlier, who said that she felt that in some way they were us. I have had that feeling too. I don't even know what that quite means. But what I do know is this: we can have, if my life is any example, in my family's life or any example, in the lives of hundreds of thousands of other people I've come into contact with, we can have a relationship with them that actually does work. Whether they're pleasant or not is another question. But in the 10 years that I have had conscious relationship with them, in all of that time, they have never hurt me or my family, and they have had plenty of opportunity. I have spent many, many a dark night out in that, out in the cabin and out in the woods alone, exposed to them in every conceivable way, without a weapon or a lock on the door or anything. And I'm here. I'm still here.
 
 [02:30:22] Art Bell:  
 That's true. Yeah. So a lot of the fear that you experienced may have been generated from within.
@@ -1686,7 +1686,7 @@ Yeah, and but I think they can be lived with. On bottom line, whether or not the
 Indeed, with all your experience, Whitley, what do you think they want with us, or what do they want to do for us, or what is their motivation for contact? I guess is the best question.
 
 [02:31:38] Whitley Strieber:  
-Well, let me tell you that that this is going to surprise you. For all of the bravado that I have seen from them, and the posturing, and there's been a lot of that. Bottom line, they find us extremely appealing. They're they are. I think they're fascinated by our minds. We have actually, in my years of relationship with them, as my opinion of human beings has begun to be more and more a reflection of theirs. My estimation of mankind has risen dramatically. I think that we are literally a sleeping giant, and they know it. And I think they're very excited by that. I think they find us extremely exciting and fascinating. And and I think that they've at times been tempted to try to take like genetic material and stuff from us that they should have asked for. Probably would have been given if they had been asked for, if we had been asked for, because we're also a very generous creatures.
+Well, let me tell you that this is going to surprise you. For all of the bravado that I have seen from them, and the posturing, and there's been a lot of that. Bottom line, they find us extremely appealing. They're they are. I think they're fascinated by our minds. We have actually, in my years of relationship with them, as my opinion of human beings has begun to be more and more a reflection of theirs. My estimation of mankind has risen dramatically. I think that we are literally a sleeping giant, and they know it. And I think they're very excited by that. I think they find us extremely exciting and fascinating. And and I think that they've at times been tempted to try to take like genetic material and stuff from us that they should have asked for. Probably would have been given if they had been asked for, if we had been asked for, because we're also a very generous creatures.
 
 [02:32:42] Art Bell:  
 On a scale of ten, all the information presented tonight, how high a probability do you give it that what we are experiencing right now is indeed first contact?
@@ -2211,7 +2211,7 @@ I still have about 158 pages I need to send you. I hope you understand what kind
 Well, don't send me anything that's classified.
 
 [03:14:39] Caller 15 (John):  
-All right, I got you. As for the show tonight, really, really interesting about this object. I'm not quite sure what it is. And as for the people who who are involved in this case, I mean, we're talking about something that that is unknown and has some intelligence. I'm a little bit lost right now with this because I haven't looked into this or or heard any of this. And
+All right, I got you. As for the show tonight, really, really interesting about this object. I'm not quite sure what it is. And as for the people who are involved in this case, I mean, we're talking about something that that is unknown and has some intelligence. I'm a little bit lost right now with this because I haven't looked into this or or heard any of this. And
 
 [03:15:19] Whitley Strieber:  
 You probably have about as much information as everybody else

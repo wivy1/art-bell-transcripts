@@ -1302,7 +1302,7 @@ Right.
 So where is our free will in this?
 
 [01:39:10] David Scott:  
-Okay, well, you- you still have your free will, but you- I have to be very careful on how I address this question because when when you're speaking to someone who has been violently abused in their lives in some way or another, and to place the expectation of living their life in a normal manner as though they were raised in a perfect environment is unreasonable.
+Okay, well, you- you still have your free will, but you- I have to be very careful on how I address this question because when you're speaking to someone who has been violently abused in their lives in some way or another, and to place the expectation of living their life in a normal manner as though they were raised in a perfect environment is unreasonable.
 
 On the other hand, though, that individual, whoever they may be, came into this world to learn a certain thing, and that thing may have been that the only way they can learn it is by going through such an experience, and if they grasp the principle or grasp the understanding of their existence here on Earth, they can turn every negative into a positive in their life, and so they have a choice to make.
 
@@ -1953,7 +1953,7 @@ South Carolina. Okay. Go ahead.
 [02:09:50] Caller 27:  
 I just wanted to- I've been comforted by some of the things that have been said tonight because I'm a Baptist preacher's daughter, quote unquote, born again. But I've been through hell through trying to live by the Bible word for word, literally, literally, because that's what I was taught to do.
 
-And finally, I just took leave of the whole thing and decided that that I really have no control over what I believe, truly believe, and that's- I- I just can't accept all that I was taught. And as a result, I don't know exactly what I do believe. All I know is I believe that there is another being, and I'm doing the very best I can. I feel very much in tune. I feel like I'm on the right way. I can't condemn other believers of who are on these other paths for believing what they believe.
+And finally, I just took leave of the whole thing and decided that I really have no control over what I believe, truly believe, and that's- I- I just can't accept all that I was taught. And as a result, I don't know exactly what I do believe. All I know is I believe that there is another being, and I'm doing the very best I can. I feel very much in tune. I feel like I'm on the right way. I can't condemn other believers of who are on these other paths for believing what they believe.
 
 And then the gender thing-that is so silly, because God is a spirit, and what in the world does he need to be a man or a woman for anyway?
 

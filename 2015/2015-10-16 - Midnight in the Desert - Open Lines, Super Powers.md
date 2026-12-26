@@ -1075,7 +1075,7 @@ I thought you would. I mean, I normally listen on WTWW shortwave, but tonight si
 Wow.
 
 [01:06:26] Caller 17 (Plasmon Polariton):  
-And I think that that I had a hand in making ALMA happen. It uses a photonic local oscillator. It uses two lasers that have a difference frequency, and it can actually receive in the submillimeter band all the way up to 950 gigahertz, 0.95 terahertz. And I think that's the radio telescope that may be able to resolve the composition of what these gigantic things around that star are made of, because you can look at atomic structure and molecular structure.
+And I think that I had a hand in making ALMA happen. It uses a photonic local oscillator. It uses two lasers that have a difference frequency, and it can actually receive in the submillimeter band all the way up to 950 gigahertz, 0.95 terahertz. And I think that's the radio telescope that may be able to resolve the composition of what these gigantic things around that star are made of, because you can look at atomic structure and molecular structure.
 
 [01:07:00] Art Bell:  
 Well, we've got a satellite that can look, but it's out of order at the moment.

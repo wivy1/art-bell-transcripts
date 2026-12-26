@@ -1987,7 +1987,7 @@ He called a local number and got a lady in Kansas.
 Uh huh.
 
 [01:30:41] Art Bell:  
-Well, why why would you necessarily think that's Y2K-related? I mean, I just think it has to do with the fact that we broke up the phone company, and they don't know what the hell they're doing anymore.
+Well, why would you necessarily think that's Y2K-related? I mean, I just think it has to do with the fact that we broke up the phone company, and they don't know what the hell they're doing anymore.
 
 [01:30:51] Caller 22:  
 Yeah, he said that wasn't the first time he had that on payphones too, and all over the state.

@@ -1658,7 +1658,7 @@ Now, the other part, since I happen to be in an intelligence organization, the m
 Oh yes.
 
 [02:23:40] Dale Graff:  
-So when you look at it from that basic philosophical point of view, no, I would have no problems with it. It's no more different than having a clandestine traveler move around somewhere and come back with a hidden camera full of information. You know, in principle, what's the difference? We're trying to get information so that we know what's going on, so that we don't go off to war. And I think intelligence has been a major contributor as why why the Cold War came to an end.
+So when you look at it from that basic philosophical point of view, no, I would have no problems with it. It's no more different than having a clandestine traveler move around somewhere and come back with a hidden camera full of information. You know, in principle, what's the difference? We're trying to get information so that we know what's going on, so that we don't go off to war. And I think intelligence has been a major contributor as why the Cold War came to an end.
 
 [02:24:03] Art Bell:  
 Okay, here is the touchiest one of all for you, Dale.

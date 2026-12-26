@@ -415,7 +415,7 @@ This is an encore presentation of Coast to Coast AM with Art Bell. You're listen
 Stay planted, everybody. I've got guests, Mike Rogers, who was the crew chief, along with Travis Walton. Travis is also here, and we're talking about an incident that occurred, an abduction, the abduction of Travis Walton, as depicted in Fire in the Sky, and sometimes not as depicted in Fire in the Sky. In other words, we're getting the real story. Travis had already encountered the vehicle, the craft, whatever it is you want to call it, and it had thrown a light on him, zapped him backwards, literally almost blowing him up. Mike and the rest of the guys had taken off down the hill. They were down the hill, as a matter of fact, about a quarter of a mile away. Finally decided to turn around and go go back and get Travis as soon as they calmed down after that truck careened down the hill, and they're just about to start back up, and we'll get to them in just a moment. Let me take care of the commercial continuity right now. Back now with Mike Rogers and Travis Walton, welcome back, both of you. Yeah. Okay, Mike. So here you are, I guess, headed back up the hill with everybody in the truck. You're going to find Travis, and I take it you go up a little slower than you came down.
 
 [00:23:29] Mike Rogers:  
-A lot slower. Yeah, we headed back up there and very very slowly, very cautiously. We were still in a mild state of panic. I mean, it wouldn't have taken much to cause us to turn around and run, but we were headed that way, and we did get back to the site where where this had happened. Upon doing so, since the thing was gone and there was no trace of it, it took a little bit of time to actually make certain that we had the right clearing, but once we had done that and were certain we had the right place, and we're sure that we were in the right spot, we took a flashlight out of the glove box and shone it around there while we were still in the truck. Not seeing anything, shone the flashlight into the clearing where Travis had fallen, and he wasn't there either.
+A lot slower. Yeah, we headed back up there and very very slowly, very cautiously. We were still in a mild state of panic. I mean, it wouldn't have taken much to cause us to turn around and run, but we were headed that way, and we did get back to the site where this had happened. Upon doing so, since the thing was gone and there was no trace of it, it took a little bit of time to actually make certain that we had the right clearing, but once we had done that and were certain we had the right place, and we're sure that we were in the right spot, we took a flashlight out of the glove box and shone it around there while we were still in the truck. Not seeing anything, shone the flashlight into the clearing where Travis had fallen, and he wasn't there either.
 
 [00:24:27] Art Bell:  
 No depression in the ground, like in the cartoons? You know, a Travis Walton depression in the ground.
@@ -463,7 +463,7 @@ Yeah, well, everything put together, all this put together, made that very stron
 All right, so you guys drove back to town, probably half in a state of shock the whole way, and reached this cafe gas station that they showed in the movie. Is that accurate?
 
 [00:27:58] Mike Rogers:  
-Ah, fairly. There, there wasn't, there wasn't a lot of people around, like in the movie. They, they added more people and whatnot into that. But what actually happened was that we, we stopped there. In fact, on the way into town, see, I wasn't the one that actually made the call. I guess they just chose to use my character throughout the movie. There, in certain places, they do things like that to simplify movies. I understand that.
+Ah, fairly. There, there wasn't, there wasn't a lot of people around, like in the movie. They added more people and whatnot into that. But what actually happened was that we, we stopped there. In fact, on the way into town, see, I wasn't the one that actually made the call. I guess they just chose to use my character throughout the movie. There, in certain places, they do things like that to simplify movies. I understand that.
 
 [00:28:25] Art Bell:  
 And because you had been the crew chief, so in certain, they would imagine that you would act in. Who did call?
@@ -475,7 +475,7 @@ Well, a guy who they even changed his name in the movie. His real name is Ken Pe
 Had you guys made a decision, all of you, that you would call? I mean, you knew.
 
 [00:28:46] Mike Rogers:  
-No, that was the problem. I would have called normally, but I was against it. I didn't believe that that we would be believed. I thought that we should report it as a person in our crew missing. Somebody got lost, and and try to get somebody to help us search for him. In fact, I didn't even want to notify the authorities. I thought we ought to just get some people. I didn't have a deliberate plan in mind. I just
+No, that was the problem. I would have called normally, but I was against it. I didn't believe that we would be believed. I thought that we should report it as a person in our crew missing. Somebody got lost, and and try to get somebody to help us search for him. In fact, I didn't even want to notify the authorities. I thought we ought to just get some people. I didn't have a deliberate plan in mind. I just
 
 [00:29:12] Art Bell:  
 Go up and find Travis.
@@ -547,7 +547,7 @@ Well, it's funny. I think the movie was trying to play kind of a murder mystery 
 Oh,
 
 [00:31:33] Mike Rogers:  
-In reality, this stick to it is you know. Let's not have contention among us here, even though we have differences of opinion of what we should do and what we should say to the authorities. It was like, you know, Ken says I'm gonna I'm gonna call him, and I'm gonna tell him the whole truth here, and and I hope you guys don't don't you know, try to act differently because this is what we need to do. We need to tell the complete whole truth about this thing and just let the chips fall where where they may.
+In reality, this stick to it is you know. Let's not have contention among us here, even though we have differences of opinion of what we should do and what we should say to the authorities. It was like, you know, Ken says I'm gonna I'm gonna call him, and I'm gonna tell him the whole truth here, and and I hope you guys don't don't you know, try to act differently because this is what we need to do. We need to tell the complete whole truth about this thing and just let the chips fall where they may.
 
 [00:31:59] Art Bell:  
 Well, you had to know one of the places places those chips were gonna fall was in the murder column. In other words, they were gonna suspect this because of the nature of the story. There was no way not to.
@@ -559,7 +559,7 @@ At the time. We you know I really didn't have that in mind because we did not kn
 I know. I'm curious, Travis. I don't mean to leave you out, but this is the part where you're left out, Travis. When you hear all this now, you know about all that went on and what they thought and what they did. I know that after the whole thing, you felt, according to the movie, some some resentment that Mike and company didn't come, didn't stay there and try to get you. That they took off. When you hear all of this now, from Mike and others, what goes through your mind? I mean, do you suddenly understand, or do you still feel any resentment?
 
 [00:33:16] Travis Walton:  
-Well, you know, I felt less resentment than than Mike might have believed for a while. I mean, you know, back when this happened, Mike, every time he was interviewed, you know, the the somebody would ask him, how could you go off and leave your friend like this? You know, so they were really dumping this load of guilt on him, which which really added to the sort of feelings that he was getting from my family, you know, during the search and things.
+Well, you know, I felt less resentment than than Mike might have believed for a while. I mean, you know, back when this happened, Mike, every time he was interviewed, you know, the the somebody would ask him, how could you go off and leave your friend like this? You know, so they were really dumping this load of guilt on him, which really added to the sort of feelings that he was getting from my family, you know, during the search and things.
 
 [00:33:43] Art Bell:  
 Sure.
@@ -889,7 +889,7 @@ Right.
 And what is the first thing that you can remember after that?
 
 [00:54:26] Travis Walton:  
-Just pain. I was just coming to, and I was in a lot of pain, and I didn't come to very quickly. It was kind of like in and out for a long time, and I was kind of half conscious and half wondering what had happened to me. I could hear movement around me, and I even remembered approaching the craft. But I figured that that I'd been injured somehow and that I'd been taken to a hospital.
+Just pain. I was just coming to, and I was in a lot of pain, and I didn't come to very quickly. It was kind of like in and out for a long time, and I was kind of half conscious and half wondering what had happened to me. I could hear movement around me, and I even remembered approaching the craft. But I figured that I'd been injured somehow and that I'd been taken to a hospital.
 
 [00:54:57] Art Bell:  
 Were you lying on a table or in a bed?
@@ -1262,7 +1262,7 @@ When
 A lot to adjust to and a lot to cope with. So
 
 [01:14:11] Art Bell:  
-Yeah, when when you go through something like this tonight with Mike, and you sort of go back through the whole story again. Is it like reliving it?
+Yeah, when you go through something like this tonight with Mike, and you sort of go back through the whole story again. Is it like reliving it?
 
 [01:14:22] Travis Walton:  
 Yeah, you know, it never fails to just get me all wrenched up inside. And for a long time, I didn't talk about it hardly at all. But when the movie happened, you know, I was kind of in a situation where you know I was being pressed for large numbers of interviews all of a sudden, and I was afraid that it was going to just make me so sick of the subject I never could speak of it again. That it would just build up to a point where it get worse and worse. But actually, it's kind of had a desensitizing effect on me.
@@ -1277,7 +1277,7 @@ Even even though you know I'm still there to a certain extent, I do you know fee
 All right. Right at the end of the movie, Mike, this is for you. They rolled something that said, and I think this audience ought to know, that another lie detector test was administered, and every single one of you passed.
 
 [01:15:16] Mike Rogers:  
-Well, there were only three of us that took this new series of tests. What happened was there was a fellow by the name of Jerry Black who caught wind of the movie being made, just just as the movie was beginning to be filmed, yeah, back in the summer of 1992. And Jerry Black approached the screenwriter Tracy Tormé on the phone at first, and he was trying to get Tracy to cease the movie, to chop it off, because he said that you know this whole thing is a hoax. Jerry Black was a personal friend of some major skeptics, although he himself is a believer in the UFO phenomena, and that was his first initial approach to this thing. And then after launching eventually a whole new investigation into the thing, because Jerry Black, the UFO investigator, he came to the point where he thought, well, what we need now is is some new tests because the first tests everybody took them, everybody passed. Even Allen Dalis, of course, according to the police report that was finally came through after all these years, showed that Allen passed the part of the test that he took, but what Jerry Black wanted for his own personal conclusion to his investigation was a new lie detector test for me and Travis and Allen Dalis, who he considered to be the lead characters of the thing. Allen, because Allen was not only a lead character but was the one who had an inconclusive test in 1975. So in February, first week of February 1993, just a month and a half before the movie came out, we all submitted to a new lie detector test, and Jerry Black chose the same state police polygraph examiner examiner Cyrus Gilson, who then had you know 20 years experience, something like that. He had been in it all these years since then, and he was a very experienced examiner at the time in 1975. And by this time, Cyrus Gilson had worked to develop equipment and machinery that is unbeatable and is computer assisted in analysis. And Jerry Black was very convinced that that the last niche in this investigation was these new polygraph tests. It would you know just polish it off. So we finally, reluctantly, but finally agreed to the to these tests and took them, and Travis, as a matter of fact, took two. He was in there all day long.
+Well, there were only three of us that took this new series of tests. What happened was there was a fellow by the name of Jerry Black who caught wind of the movie being made, just just as the movie was beginning to be filmed, yeah, back in the summer of 1992. And Jerry Black approached the screenwriter Tracy Tormé on the phone at first, and he was trying to get Tracy to cease the movie, to chop it off, because he said that you know this whole thing is a hoax. Jerry Black was a personal friend of some major skeptics, although he himself is a believer in the UFO phenomena, and that was his first initial approach to this thing. And then after launching eventually a whole new investigation into the thing, because Jerry Black, the UFO investigator, he came to the point where he thought, well, what we need now is is some new tests because the first tests everybody took them, everybody passed. Even Allen Dalis, of course, according to the police report that was finally came through after all these years, showed that Allen passed the part of the test that he took, but what Jerry Black wanted for his own personal conclusion to his investigation was a new lie detector test for me and Travis and Allen Dalis, who he considered to be the lead characters of the thing. Allen, because Allen was not only a lead character but was the one who had an inconclusive test in 1975. So in February, first week of February 1993, just a month and a half before the movie came out, we all submitted to a new lie detector test, and Jerry Black chose the same state police polygraph examiner examiner Cyrus Gilson, who then had you know 20 years experience, something like that. He had been in it all these years since then, and he was a very experienced examiner at the time in 1975. And by this time, Cyrus Gilson had worked to develop equipment and machinery that is unbeatable and is computer assisted in analysis. And Jerry Black was very convinced that the last niche in this investigation was these new polygraph tests. It would you know just polish it off. So we finally, reluctantly, but finally agreed to the to these tests and took them, and Travis, as a matter of fact, took two. He was in there all day long.
 
 [01:18:05] Art Bell:  
 Wow!
@@ -1325,7 +1325,7 @@ Well, see, this is where I kind of got left out. Everything that happened when T
 You see, what happened at the time was my brother had been watching what had been happening to my mother and the way the police and the media were just unmerciful. You know, she'd had to be sedated and and the kinds of things that were being done to the family and in the community and everything. And they just felt that, you know, he said that mob is not going to get hold of this guy.
 
 [01:20:50] Art Bell:  
-How how were they treating it in the media, Travis? Well, you must have read all the clippings now. Were they making a big joke out of it? Was it a murder mystery in the media? What were they doing?
+How were they treating it in the media, Travis? Well, you must have read all the clippings now. Were they making a big joke out of it? Was it a murder mystery in the media? What were they doing?
 
 [01:21:00] Travis Walton:  
 Well, you know, it was one theory after another. You know, of course, right at first it was just a murder, and then it was a drug hallucination, and then it was a transitory psychosis. It was just one thing after another. You know,
@@ -1358,7 +1358,7 @@ No, nothing.
 Nothing like it. Wow. So what did you do, Mike? You heard he was back. You heard he was in Phoenix, and after you sighed a big sigh of relief, I'm sure, because you were accused, and your friend's back. What did you do?
 
 [01:22:24] Mike Rogers:  
-Well, obviously, I wanted to get down there and see him, you know, I wasn't able to do that for another couple of days more. It was like maybe three days before I was actually able to see him for the first time. And this is one area where where the movie Fire in the Sky actually got real simple. They showed him in the movie being put in a local hospital and treated very normally. The hospital was quiet, and I snuck in there during the night and got past the nurse to talk to my buddy for the first time. You know.
+Well, obviously, I wanted to get down there and see him, you know, I wasn't able to do that for another couple of days more. It was like maybe three days before I was actually able to see him for the first time. And this is one area where the movie Fire in the Sky actually got real simple. They showed him in the movie being put in a local hospital and treated very normally. The hospital was quiet, and I snuck in there during the night and got past the nurse to talk to my buddy for the first time. You know.
 
 [01:22:59] Art Bell:  
 That's right.
@@ -1819,7 +1819,7 @@ Yeah, sure. So you thought you might have either a fire or a plane down or both.
 Something like that. Nobody knew until we got up around a thicket of trees there and broke into an opening where they could see it clearly. And when that happened, somebody yelled out for me to stop the truck, and I hit hit the brakes. I didn't have to hit them hard. I wasn't going that fast. Very rough road. I leaned over where I could see this thing after turning the truck off and noticed that Travis was already walking up to it, and he was the only one. Nobody else was.
 
 [01:49:23] Art Bell:  
-When when you say this thing, what what thing?
+When you say this thing, what what thing?
 
 [01:49:26] Mike Rogers:  
 Ah, a UFO type object. know, a
@@ -2372,7 +2372,7 @@ Well, you know, it's kind of hard to explain the incredible fear. You know, I wa
 No, look, I do understand. I think it would be what your parents kind of fear myself. I mean, just so totally alien, no pun intended, that you would you'd you'd be out of your mind.
 
 [02:30:17] Travis Walton:  
-Yeah. Well, I came to a room eventually, a short distance, and looking in, it was empty, except for this large chair, small chair, but on the opposite side of the room there were outlines, rectangles that I took to possibly be doorways. You know, so I was thinking, well, maybe I could go over and open one of these and get out. So, when I first entered the room, I kind of sidled around to the side, you know, because I couldn't see if there was someone sitting in this chair. When I got around to where I could see that it was empty, I started towards it, and then a very strange thing started to happen. The room darkened, and at first, you know, I didn't connect this to my motion. I thought I looked around to see if there was someone doing this, but I stepped back, and the darkening effect diminished and moved forward and increased. And I quickly figured out that it had to do with my position. The closer to the center of the room that I got, the darker it came became, and I saw these points of light all around me, on the floor, walls, ceiling, resembling stars. Wow. And. figured out pretty quick, you know, that this could be, was a projection or a map or some kind of a thing. It might even be where where I was at. You know, I didn't know. But
+Yeah. Well, I came to a room eventually, a short distance, and looking in, it was empty, except for this large chair, small chair, but on the opposite side of the room there were outlines, rectangles that I took to possibly be doorways. You know, so I was thinking, well, maybe I could go over and open one of these and get out. So, when I first entered the room, I kind of sidled around to the side, you know, because I couldn't see if there was someone sitting in this chair. When I got around to where I could see that it was empty, I started towards it, and then a very strange thing started to happen. The room darkened, and at first, you know, I didn't connect this to my motion. I thought I looked around to see if there was someone doing this, but I stepped back, and the darkening effect diminished and moved forward and increased. And I quickly figured out that it had to do with my position. The closer to the center of the room that I got, the darker it came became, and I saw these points of light all around me, on the floor, walls, ceiling, resembling stars. Wow. And. figured out pretty quick, you know, that this could be, was a projection or a map or some kind of a thing. It might even be where I was at. You know, I didn't know. But
 
 [02:31:41] Art Bell:  
 Had you concluded, by the way, at this point that you were on a ship?
@@ -2473,7 +2473,7 @@ And the next conscious memory,
 I woke up pretty quickly. It was cold air outside. It was dark. I was lying face down, my face across my arm, and there was a light above me. I looked to see where this light was coming from, and just as I looked, it went off.
 
 [02:38:20] Art Bell:  
-All right, let me stop you, Travis, so I can understand what might be the timeline. Not that I suppose we're going to really ever understand, but the conscious time you had in the craft, from the time that you regained consciousness until you found yourself back on the ground in Earth time, how how much time did that seem to you?
+All right, let me stop you, Travis, so I can understand what might be the timeline. Not that I suppose we're going to really ever understand, but the conscious time you had in the craft, from the time that you regained consciousness until you found yourself back on the ground in Earth time, how much time did that seem to you?
 
 [02:38:43] Travis Walton:  
 You Know, I've you know being hysterical. You know, it's very difficult to estimate accurately, but kind of like going back through and reconstructing the motions and everything. At first, I thought maybe two hours, but it could be you know a lot less than that.

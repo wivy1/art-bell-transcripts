@@ -1367,7 +1367,7 @@ One sixth. Okay. Well, you know, the astronauts, even with that equipment on, yo
 No, wait a minute. I did see some of that.
 
 [02:17:54] Don Ecker:  
-Yeah, I was going to mention I did too. But you know, now remember, these guys were approximately a quarter of a million miles away. If there would have been an accident, if something would have happened, they would have torn their suit or something. They would have had some serious problems. And and they had a very very tight schedule on scientific experiments that they were carrying out and various things. Plus those suits, from all accounts that I've read about those lunar suits, the space suits that they were wearing, are extraordinarily restrictive. I mean, they were pressurized suits, and it was pretty darn tough to operate in those. So, I would have to say that that I wouldn't judge the entire Apollo program by the fact that you didn't see these guys jumping around and playing all the time.
+Yeah, I was going to mention I did too. But you know, now remember, these guys were approximately a quarter of a million miles away. If there would have been an accident, if something would have happened, they would have torn their suit or something. They would have had some serious problems. And and they had a very very tight schedule on scientific experiments that they were carrying out and various things. Plus those suits, from all accounts that I've read about those lunar suits, the space suits that they were wearing, are extraordinarily restrictive. I mean, they were pressurized suits, and it was pretty darn tough to operate in those. So, I would have to say that I wouldn't judge the entire Apollo program by the fact that you didn't see these guys jumping around and playing all the time.
 
 [02:18:49] Caller 2:  
 Okay. Well, what about the video footage when they sped up the video footage? It clearly looked like that we're dealing with Earth-bound physics.
@@ -1739,7 +1739,7 @@ Yes, you're telling me that's what what what is in your book is like a generatio
 That's correct.
 
 [02:42:13] Art Bell:  
-What what is the name of your book?
+What is the name of your book?
 
 [02:42:16] Don Ecker:  
 We are calling it the Dark Side of the Moon. Now I realize that there is no real dark side of the moon. I mean, it's the far side.

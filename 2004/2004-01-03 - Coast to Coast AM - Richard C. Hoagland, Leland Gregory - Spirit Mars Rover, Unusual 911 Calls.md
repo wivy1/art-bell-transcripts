@@ -701,7 +701,7 @@ They sent you away.
 They eliminated everybody. They paid us for that day and up to a week in time, and they said the whole.
 
 [00:33:36] Art Bell:  
-Now what what kind of people were these?
+Now what kind of people were these?
 
 [00:33:39] Caller 5:  
 They came to us as regular freelance foremen and construction workers and subcontractors, and

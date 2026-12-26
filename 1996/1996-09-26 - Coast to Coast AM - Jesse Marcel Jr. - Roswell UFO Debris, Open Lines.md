@@ -323,7 +323,7 @@ Had the story ballooned and was it big by the time you did get back to school th
 No, I think it had been pretty well buried by that time.
 
 [00:18:44] Art Bell:  
-Buried by that time. When when did the interest or the rush of interest come back, and people began trying to interview your father in the press? You know, trying to get as much as they could from your father.
+Buried by that time. When did the interest or the rush of interest come back, and people began trying to interview your father in the press? You know, trying to get as much as they could from your father.
 
 [00:18:57] Jesse Marcel Jr.:  
 Well, you know, not for years. No, as a matter of fact, the first interview I know that my dad officially gave to was Stan Friedman, and that was in 1978, I believe.
@@ -515,7 +515,7 @@ No, he was Very generous with me, and I was the only kid, you know, the spoiled 
 Doctor, has all this in some way affected you now in life? I'm sure that everybody who knows the name Marcel asks you questions about this. Have you developed an interest in the subject, or have you gone the opposite way?
 
 [00:29:00] Jesse Marcel Jr.:  
-Well, you know what I do is since this happened, I surmise that that we're not alone in the universe. So I, I am a very avid astronomer, and I read everything I can about cosmology, and that's why I find that Martian meteorites so intriguing because this is the first crack in the door where they're being able to prove perhaps that we are not alone. That there is certainly life forms elsewhere, and as close as our doorstep on Mars.
+Well, you know what I do is since this happened, I surmise that we're not alone in the universe. So I, I am a very avid astronomer, and I read everything I can about cosmology, and that's why I find that Martian meteorites so intriguing because this is the first crack in the door where they're being able to prove perhaps that we are not alone. That there is certainly life forms elsewhere, and as close as our doorstep on Mars.
 
 [00:29:32] Art Bell:  
 So you are you are interested. Is this something that you developed later in life, or
@@ -1129,7 +1129,7 @@ If you wish to believe that. What do you want to say about the Illuminati?
 Well, I was just wondering if you had any insight onto what was going on because I've been reading that book for a while.
 
 [01:12:30] Art Bell:  
-Well, then you should have insight. What what did the book teach you?
+Well, then you should have insight. What did the book teach you?
 
 [01:12:33] Caller 6 (Rick):  
 The book is just teaching me a lot of weird stuff.

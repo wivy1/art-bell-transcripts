@@ -1033,7 +1033,7 @@ Right. Well, the AP today promised a number of people that called in the media w
 Okay, so what happened at the AP?
 
 [01:10:36] Christopher Ruddy:  
-So we're told that that this decision was made at the highest levels of the AP.
+So we're told that this decision was made at the highest levels of the AP.
 
 [01:10:44] Art Bell:  
 That the story would be run this way,
@@ -1120,7 +1120,7 @@ No, I did not.
 Well, yes, they have high high high powered scanners and also pen machines that can mimic the president's signature. Well,
 
 [01:18:52] Christopher Ruddy:  
-More than that. And in fact, they believe that some of the words and sentences were so similar in stroke structure within the document itself that there's the possibility that that in fact whole sentences were lifted from other documents.
+More than that. And in fact, they believe that some of the words and sentences were so similar in stroke structure within the document itself that there's the possibility that in fact whole sentences were lifted from other documents.
 
 [01:19:11] Art Bell:  
 God, Chris, would you? How would you describe this moment in the continuing investigation? Is this a linchpin? Is this a crucial, critical moment where either damn it, this story is going to be pursued, or the princes of darkness that cover this kind of thing up are going to win?
@@ -1399,7 +1399,7 @@ Art. Good morning.
 Good morning.
 
 [01:52:05] Caller 14:  
-You know, it's interesting the way the press is covering this thing with the Vince Foster deal. When when I was in the service during the breaking of the Watergate story, I was overseas in Germany, and I was reading European newspapers to get more information.
+You know, it's interesting the way the press is covering this thing with the Vince Foster deal. When I was in the service during the breaking of the Watergate story, I was overseas in Germany, and I was reading European newspapers to get more information.
 
 [01:52:25] Art Bell:  
 Sure.

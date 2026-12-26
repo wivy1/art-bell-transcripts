@@ -907,7 +907,7 @@ Okay, I'm calling about my mother. She has been doctoring with Guillain-Barré a
 There again, I am going to have to beg out, mainly because I deal strictly with the new mutated microbial mutations, and to since I'm not an MD, to say that I know about a certain particular product.
 
 [01:21:36] Art Bell:  
-All right, all right. My line. Caller, listen on the air, though. Your point suggests a question. What is the function of steroids? Steroids, I know, build things up, possibly at the expense of something or another. What what does steroids do, Lindsey?
+All right, all right. My line. Caller, listen on the air, though. Your point suggests a question. What is the function of steroids? Steroids, I know, build things up, possibly at the expense of something or another. What does steroids do, Lindsey?
 
 [01:21:59] Lindsey Williams:  
 There again, I'm going to have to beg off because we're dealing with a particular product.
@@ -1134,7 +1134,7 @@ And you are saying it worked?
 It definitely worked.
 
 [01:36:36] Art Bell:  
-Lindsey, why would we not think that it would be a sort of psychological placebo? Depression is a mental condition, and he thought it was caused by that. Had it removed, and how how can we not know that it's just a placebo?
+Lindsey, why would we not think that it would be a sort of psychological placebo? Depression is a mental condition, and he thought it was caused by that. Had it removed, and how can we not know that it's just a placebo?
 
 [01:36:51] Caller 8 (Ron):  
 Well, I think we each individual is their own best doctor by knowing yourself and knowing your, you know,

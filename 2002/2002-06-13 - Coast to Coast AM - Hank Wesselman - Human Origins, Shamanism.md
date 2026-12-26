@@ -738,7 +738,7 @@ But-
 It's a very exact science now.
 
 [00:47:44] Art Bell:  
-Oh, but but what I don't understand is how you could be sure that. I mean, you describe the process that gets the argon gas, but what what if the argon gas got there through some other process? Is that possible?
+Oh, but but what I don't understand is how you could be sure that. I mean, you describe the process that gets the argon gas, but what if the argon gas got there through some other process? Is that possible?
 
 [00:47:55] Hank Wesselman:  
 Well, what you do is you step heat the crystal so you burn off any contaminating argon.
@@ -825,7 +825,7 @@ Well, here's a question.
 Maybe as recently as six million years ago, maybe as old as 8 million years ago. But it's in this magic time.
 
 [00:52:02] Art Bell:  
-Okay. Well, here's a question for you then. When when I hear people say the kinds of things you're saying right now, usually, you know, we end up comparing the way apes act and think and are able to, you know, they can do sign language and stuff. It's really amazing what they can do. But we compare them to humans. I wonder, with all that shared genetic material, what do humans do that's really, really ape-like?
+Okay. Well, here's a question for you then. When I hear people say the kinds of things you're saying right now, usually, you know, we end up comparing the way apes act and think and are able to, you know, they can do sign language and stuff. It's really amazing what they can do. But we compare them to humans. I wonder, with all that shared genetic material, what do humans do that's really, really ape-like?
 
 [00:52:28] Hank Wesselman:  
 Well, we do a lot of things that are ape-like.
@@ -2388,7 +2388,7 @@ Yes. The question that I had was about your dating methods.
 Dating. You're interested in geochronology.
 
 [02:36:40] Caller 11:  
-Yes. Yes. I've had people tell me that to know if the methods are accurate or not, we have to know how much of the C-14 there is at the beginning when when they first date the wood and everything. They have to know how much is in the wood, you know, when it's first I guess made, basically. And my question was, how do we know how to answer that question? Then,
+Yes. Yes. I've had people tell me that to know if the methods are accurate or not, we have to know how much of the C-14 there is at the beginning when they first date the wood and everything. They have to know how much is in the wood, you know, when it's first I guess made, basically. And my question was, how do we know how to answer that question? Then,
 
 [02:37:15] Hank Wesselman:  
 Well, geochronology. You know, we're getting into an area here which is extremely technical and very well known in the scientific world. There's an extensive literature. There's an extensive methodology now for doing geochronology, which is very sophisticated. lot of it, you know, if you're doing carbon-14 work, that was sort of the preliminary, the precursor to all of the very sophisticated dating techniques we have today, which are carried out in very powerful labs with grants and machinery and vacuum tubes and the whole thing. Part of the key is collecting the samples in the field and making sure that you get good samples from inside rocks from which have not been contaminated on the outside. And geologists are trained to do this. Geologists are very highly trained scientists.

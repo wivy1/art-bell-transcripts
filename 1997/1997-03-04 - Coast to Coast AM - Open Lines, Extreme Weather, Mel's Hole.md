@@ -1857,7 +1857,7 @@ I'm sorry.
 It's been there for 20 years.
 
 [01:38:23] Art Bell:  
-Okay. How how old are you now?
+Okay. How old are you now?
 
 [01:38:28] Art Bell:  
 Roughly.
@@ -3985,7 +3985,7 @@ This is an apparent endless hole.
 Well, actually, we don't. We've never found a bottom, and this one's full of water. And it's next to a lake.
 
 [02:46:11] Art Bell:  
-What what could possibly have motivated you to go down?
+What could possibly have motivated you to go down?
 
 [02:46:18] Caller 59 (Peerless):  
 Well, I wanted to go swimming.
@@ -4438,7 +4438,7 @@ Wait. Earlier you talked about call in if you have a suggestion why drug problem
 People are turning to drugs? Yes, and you think it is nutrition.
 
 [02:59:02] Caller 64 (Chris):  
-Well, I just think that that people are getting depressed because they're not getting the proper nutrients.
+Well, I just think that people are getting depressed because they're not getting the proper nutrients.
 
 [02:59:09] Art Bell:  
 Well, what should they be getting that they're not?
@@ -5185,7 +5185,7 @@ Well, no, no. I mean, I agree.
 I'm also associated with the CIA and
 
 [03:20:18] Caller 72 (Ron):  
-The FBI and the DEA. If you don't have any information on it, yeah, that's fine. I understand the fact that that you're saying that you don't have any information.
+The FBI and the DEA. If you don't have any information on it, yeah, that's fine. I understand the fact that you're saying that you don't have any information.
 
 [03:20:28] Art Bell:  
 I give up. I I appreciate that. Goodbye. I give up. Get a new phone. East of the Rockies, you're on the air. Hello.

@@ -163,7 +163,7 @@ Ah, first of all, my parents were divorced, and my mother got remarried.
 I see.
 
 [00:21:55] Luba Brezhneva:  
-So I had the absolutely normal, wonderful, intelligent family, and my mother belonged to the noble family, and from the Ural Kazakhs, her great father was the colonel of the Tsar Army, and he was killed by the Red commissar. So my mother, I belonged to this family, to mother who really hated this system, the Soviet system. But from the other side, from the other hand, I belonged to the family of my father, who who built this system.
+So I had the absolutely normal, wonderful, intelligent family, and my mother belonged to the noble family, and from the Ural Kazakhs, her great father was the colonel of the Tsar Army, and he was killed by the Red commissar. So my mother, I belonged to this family, to mother who really hated this system, the Soviet system. But from the other side, from the other hand, I belonged to the family of my father, who built this system.
 
 [00:22:27] Art Bell:  
 Yes.
@@ -672,7 +672,7 @@ Dobro utro, Luba.
 Dobro utro.
 
 [01:06:59] Caller 5:  
-If I understand the situation, I have two questions. If I understand the situation over there correctly, the next government will be a Kerensky type government, whether whether it's Yuganov or Yeltsin.
+If I understand the situation, I have two questions. If I understand the situation over there correctly, the next government will be a Kerensky type government, whether it's Yuganov or Yeltsin.
 
 [01:07:15] Luba Brezhneva:  
 Kerensky would mean
@@ -1285,7 +1285,7 @@ Okay, well, I'll grant you that.
 And I'm not saying, look, I'm not saying that it may not change. I'm just saying that with the revelations over the last oh I don't know two or three weeks there was a dip in the president's popularity and it popped right back again.
 
 [02:00:53] Caller 19 (JD):  
-Right. Well, I agree. That's kind of disturbing. And anytime you have a poll that shows a, you know, 60% or 70% or whatever it is doesn't don't trust him, you know, and but 50 something percent will still vote for him. That is very disturbing. And I think, but I do think I'll stand by. I think that that the polls are flawed at this point. And I think maybe as we get a little closer, maybe more people will be inclined to participate. But I think at this point, I think you have so many people, and I think they're basically conservatives that are just not wanting to opt into the poll.
+Right. Well, I agree. That's kind of disturbing. And anytime you have a poll that shows a, you know, 60% or 70% or whatever it is doesn't don't trust him, you know, and but 50 something percent will still vote for him. That is very disturbing. And I think, but I do think I'll stand by. I think that the polls are flawed at this point. And I think maybe as we get a little closer, maybe more people will be inclined to participate. But I think at this point, I think you have so many people, and I think they're basically conservatives that are just not wanting to opt into the poll.
 
 [02:01:29] Art Bell:  
 Well, sir, I would say to you, if it feels better for you to believe that, I'm happy for you, and have a good night.
@@ -1418,7 +1418,7 @@ I believe Bill Cosby would be.
 Bill Cosby.
 
 [02:12:37] Caller 22 (Dick):  
-Yeah, I mean, he was a hospital corpsman in the Navy, who who served with the Marines during the Vietnam War. He's got a doctorate in psychology, so he's a learned man. And I mean, if I would vote for him because I firmly believe that I am not racist at all. And if we were to put in a man like Bill Cosby, I mean, I think that bring a little humor to the White House.
+Yeah, I mean, he was a hospital corpsman in the Navy, who served with the Marines during the Vietnam War. He's got a doctorate in psychology, so he's a learned man. And I mean, if I would vote for him because I firmly believe that I am not racist at all. And if we were to put in a man like Bill Cosby, I mean, I think that bring a little humor to the White House.
 
 [02:13:09] Caller 22 (Dick):  
 Well, sometimes maybe that's what is needed too. You know.
@@ -1591,7 +1591,7 @@ Washington D.C.
 So because they never called you, they're wrong.
 
 [02:17:32] Caller 24 (Barb):  
-No, but who who are they polling? They never identify where they've called the geographic area.
+No, but who are they polling? They never identify where they've called the geographic area.
 
 [02:17:42] Art Bell:  
 Barb, write to Gallup. Ask them to send you the methodology and scientific methods that are used in polling. Read about it.

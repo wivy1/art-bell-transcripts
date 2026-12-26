@@ -142,7 +142,7 @@ All right. Well, you're the photographic person, so I'll ask you a hard question
 I think I probably ought to defer that one to Richard since they've analyzed it, and mostly I just wind up the person that had a little foresight to think that we shouldn't throw all of the stuff away.
 
 [00:12:58] Richard C. Hoagland:  
-Okay, here is a very critical political question art because when when we got Ken's data and there's a massive amount, it's voluminous, and you know we have only really intensively looked at you know a tiny portion of a large collection of prints and other material that he has you know bequeathed to us on this long term loan arrangement.
+Okay, here is a very critical political question art because when we got Ken's data and there's a massive amount, it's voluminous, and you know we have only really intensively looked at you know a tiny portion of a large collection of prints and other material that he has you know bequeathed to us on this long term loan arrangement.
 
 [00:13:20] Art Bell:  
 Yes.
@@ -196,7 +196,7 @@ So this looks like plausible deniability because at any point that we get in the
 All right, Richard. Very quickly, I've got to ask you about this. A number of people said that the reason C-SPAN did not cover was because you had refused to give them a list of who was going to be there.
 
 [00:17:34] Richard C. Hoagland:  
-Well, we have held two press conferences before at the National Press Club on this investigation. The first was in 1988 when when the Russians launched to Mars. We thought it was important that they you know go and take pictures of Cydonia. The second was on the date that the Mars Observer spacecraft was supposed to enter Mars orbit, and we had planned to you know hold a press conference at that time anyway to encourage NASA with Mars Observer to take new pictures of Cydonia.
+Well, we have held two press conferences before at the National Press Club on this investigation. The first was in 1988 when the Russians launched to Mars. We thought it was important that they you know go and take pictures of Cydonia. The second was on the date that the Mars Observer spacecraft was supposed to enter Mars orbit, and we had planned to you know hold a press conference at that time anyway to encourage NASA with Mars Observer to take new pictures of Cydonia.
 
 [00:18:01] Art Bell:  
 Yes.
@@ -232,7 +232,7 @@ And the answer is yes, we did. You have to understand that I had these pictures,
 All right, a fax. “Please ask Ken, and I think you just answered it. If he knew there were artifacts and/or structures or anything anomalous in the photos he possessed before he met Richard?”
 
 [00:24:07] Ken Johnston:  
-Well, the answer I just gave is no. I really didn't have a chance to pay that much attention to it. I guess when when they came over and we started looking at them and they started pointing out some of the features, I was taken aback because here I had had them in my possession for well eighteen, twenty some odd years, and really never seriously sat down and looked at them. They were just great pictures of the lunar surface as well as orbital shots and the astronauts in them. These were men that I had worked with and knew quite well when I was one of the consultant test pilots with Grumman on the lunar module, and I never considered it there might be something there that I wasn't told to see.
+Well, the answer I just gave is no. I really didn't have a chance to pay that much attention to it. I guess when they came over and we started looking at them and they started pointing out some of the features, I was taken aback because here I had had them in my possession for well eighteen, twenty some odd years, and really never seriously sat down and looked at them. They were just great pictures of the lunar surface as well as orbital shots and the astronauts in them. These were men that I had worked with and knew quite well when I was one of the consultant test pilots with Grumman on the lunar module, and I never considered it there might be something there that I wasn't told to see.
 
 [00:24:45] Art Bell:  
 Hiding in plain sight.

@@ -83,7 +83,7 @@ Yeah, sure. So you thought you might have either a fire or a plane down or both.
 Something like that. Nobody knew until we got up around a thicket of trees there and broke into an opening where they could see it clearly. And when that happened, somebody yelled out for me to stop the truck, and I hit hit the brakes. I didn't have to hit them hard. I wasn't going that fast. Very rough road. I leaned over where I could see this thing after turning the truck off and noticed that Travis was already walking up to it, and he was the only one. Nobody else was.
 
 [00:03:57] Art Bell:  
-When when you say this thing, what what thing?
+When you say this thing, what what thing?
 
 [00:04:01] Mike Rogers:  
 Ah, a UFO type object. You know, the typical a
@@ -617,7 +617,7 @@ Well, you know, it's kind of hard to explain the incredible fear. You know, I wa
 No, look, I do understand. I think it would be wet your pants kind of fear myself. I mean, just so totally alien, no pun intended, that you would you'd you'd be out of your mind.
 
 [00:44:49] Travis Walton:  
-Yeah. Well, I came to a room eventually, a short distance, and looking in, it was empty except for this large chair, small chair. But on the opposite side of the room, there were outlines, rectangles that I took to possibly be doorways. You know, so I was thinking, well, maybe I could go over and open one of these and get out. So when I first entered the room, I kind of sidled around to the side, you know, because I couldn't see if there was someone sitting in this chair. When I got around to where I could see that it was empty, I started towards it, and then a very strange thing started to happen. The room darkened, and at first, you know, I didn't connect this to my motion. I thought I looked around to see if there was someone doing this, but I stepped back, and the darkening effect diminished, and moved forward and increased, and I quickly figured out that it had to do with my position. The closer to the center of the room that I got, the darker it came became, and I saw these points of light all around me, on the floor, walls, ceiling, resembling stars. And figured out pretty quick, you know, that this could be was a projection or a map or some kind of a thing. It might even be where where I was at. You know, I didn't know. But
+Yeah. Well, I came to a room eventually, a short distance, and looking in, it was empty except for this large chair, small chair. But on the opposite side of the room, there were outlines, rectangles that I took to possibly be doorways. You know, so I was thinking, well, maybe I could go over and open one of these and get out. So when I first entered the room, I kind of sidled around to the side, you know, because I couldn't see if there was someone sitting in this chair. When I got around to where I could see that it was empty, I started towards it, and then a very strange thing started to happen. The room darkened, and at first, you know, I didn't connect this to my motion. I thought I looked around to see if there was someone doing this, but I stepped back, and the darkening effect diminished, and moved forward and increased, and I quickly figured out that it had to do with my position. The closer to the center of the room that I got, the darker it came became, and I saw these points of light all around me, on the floor, walls, ceiling, resembling stars. And figured out pretty quick, you know, that this could be was a projection or a map or some kind of a thing. It might even be where I was at. You know, I didn't know. But
 
 [00:46:13] Art Bell:  
 Had you concluded, by the way, at this point that you were on a ship?
@@ -716,7 +716,7 @@ And the next conscious memory,
 I woke up pretty quickly. It was cold air outside. It was dark. I was lying face down, my face across my arm, and there was a light above me. I looked to see where this light was coming from, and just as I looked, it went off.
 
 [00:52:51] Art Bell:  
-All right, let me stop you, Travis, so I can understand what might be the timeline. Not that I suppose we're going to really ever understand, but the conscious time you had in the craft, from the time that you regained consciousness until you found yourself back on the ground in Earth time, how how much time did that seem to you?
+All right, let me stop you, Travis, so I can understand what might be the timeline. Not that I suppose we're going to really ever understand, but the conscious time you had in the craft, from the time that you regained consciousness until you found yourself back on the ground in Earth time, how much time did that seem to you?
 
 [00:53:15] Travis Walton:  
 You know, I'm, you know, being hysterical. You know, it's very difficult to estimate accurately. But kind of like going back through and reconstructing the motions and everything. At first, I thought maybe two hours, but it could be, you know, a lot less than that.

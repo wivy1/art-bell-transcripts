@@ -562,7 +562,7 @@ All right, good. On the on the toll-free line, you're on the air with Doctor Mac
 Yes, I have two questions.
 
 [00:54:31] Art Bell:  
-All right, where where are you?
+All right, where are you?
 
 [00:54:32] Caller 9:  
 Oregon.

@@ -967,7 +967,7 @@ This is pretty wild stuff.
 It's true.
 
 [00:55:10] Art Bell:  
-How how many police departments nationwide are beginning to use sensitives either early on, if there's been a lot of success, and or as a last resort? I mean, how? See, we're not told about it. Police don't really talk about it publicly. They will occasionally admit to consulting with psychics. That's pretty rare, but I mean, in cases it gets solved.
+How many police departments nationwide are beginning to use sensitives either early on, if there's been a lot of success, and or as a last resort? I mean, how? See, we're not told about it. Police don't really talk about it publicly. They will occasionally admit to consulting with psychics. That's pretty rare, but I mean, in cases it gets solved.
 
 [00:55:38] Beverly Jaegers:  
 There are three people that I know of who can claim at least a hundred under their belt. They are not associated with the squad. That they are people that I know, and Dorothy Allison, who recently died, was one of those. Nellie Rainey, Nancy Fatway, our group. Between ourselves, probably 500 police departments.
@@ -1141,7 +1141,7 @@ I can imagine. Actually, I interviewed a poor fellow the other day in West Virgi
 West Virginia? No. To be honest, I was teaching that night. I came in at one thirty when he was gone.
 
 [01:09:11] Art Bell:  
-I see. Hell of a case. He cut timber on Native American land, Cherokee, I believe, and he's been haunted ever since. He's lost everybody in his family. His mother took off. His fiancee took off. He gets gouged in the eyes. Things move. He's tortured, actually, and that is still the case right now. But all of these things-they're important to investigate from my point of view in wanting to know about, you know, what comes next. It's man's biggest question. His biggest fear is death, and his biggest question is whether whether it's really all over.
+I see. Hell of a case. He cut timber on Native American land, Cherokee, I believe, and he's been haunted ever since. He's lost everybody in his family. His mother took off. His fiancee took off. He gets gouged in the eyes. Things move. He's tortured, actually, and that is still the case right now. But all of these things-they're important to investigate from my point of view in wanting to know about, you know, what comes next. It's man's biggest question. His biggest fear is death, and his biggest question is whether it's really all over.
 
 [01:09:53] Beverly Jaegers:  
 Right.
@@ -1804,7 +1804,7 @@ Well, who owns your mind? You do. You have to realize that it can be shut off. Y
 Same way.
 
 [01:41:22] Art Bell:  
-You know, I kind of join with the caller in this because I have had one inescapable precognitive event in my life. I've had, you know, two or three now events that fall into this category, and I was never in control of any of them, Beverly. They just happened, and they happened against my will. I didn't think about it. I wasn't thinking about it. I wasn't considering it. Boom! It just happened. And so I don't know how how you would turn something like that off.
+You know, I kind of join with the caller in this because I have had one inescapable precognitive event in my life. I've had, you know, two or three now events that fall into this category, and I was never in control of any of them, Beverly. They just happened, and they happened against my will. I didn't think about it. I wasn't thinking about it. I wasn't considering it. Boom! It just happened. And so I don't know how you would turn something like that off.
 
 [01:41:56] Beverly Jaegers:  
 You have to take control of it, and you have to tell yourself that you need to shut that off. Now, if you're talking about your Eiffel Tower thing,

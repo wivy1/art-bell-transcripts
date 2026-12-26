@@ -819,7 +819,7 @@ And that the fabric of space is altered as due to mass. And so, for in our conte
 Okay, you still have something of an energy problem, right? Because you're going to be when you begin talking about something the size of, say, a flying saucer. You're going to generate have to generate a lot of continuous energy. Now,
 
 [01:24:33] David Pares:  
-I don't based on weight and based on how how much do you want to compress the fabric of space? Because this is an aggregate. In other words, for example, like we go 15 seconds, we go 30 seconds. The the distance of linear displacement on the motors
+I don't based on weight and based on how much do you want to compress the fabric of space? Because this is an aggregate. In other words, for example, like we go 15 seconds, we go 30 seconds. The the distance of linear displacement on the motors
 
 [01:24:51] Art Bell:  
 That's true

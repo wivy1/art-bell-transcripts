@@ -113,7 +113,7 @@ Right.
 The program content, people's names, names of songs, the times all this stuff happens. And when I couldn't find any mistakes in my logbook. Why I sent off for the QSL cards and they all came back.
 
 [00:03:52] Art Bell:  
-So you kept a very meticulous entry. There must have. So what what happened in your logbook then? There was simply a final entry, and then it was three days from that date.
+So you kept a very meticulous entry. There must have. So what happened in your logbook then? There was simply a final entry, and then it was three days from that date.
 
 [00:04:04] Robert Bodell:  
 My final entry was coming to the dock in Long Island.
@@ -222,7 +222,7 @@ Right, and I see fog all the time. I know the difference.
 Huh. All right. Well, we've moved a little bit away from what we really wanted to talk about, and that is Tampa. We know about the Bermuda Triangle. What is the Tampa Triangle? And then and then further, what? Your book is actually called Tampa Triangle Dead Zone. That's pretty ominous. What do you mean, dead zone?
 
 [00:12:46] Bill Miller:  
-Okay, well, Tampa Triangle is the describes the atmosphere of paranormal activity in the Tampa Bay area, and the dead zone is an actual stretch of shipping channel in the Tampa Bay shipping the Tampa Bay shipping channel is 48 miles long, and yet one small stretch of channel, four miles long, there's been over three major maritime disasters with a loss of over 58 lives. And when when you consider, a lot of people say, well, you know, gosh, there's shipwrecks all the time. Well, I'm up here in New York Harbor. There's tons of bridges. There's all kinds of ships coming and going like crazy, and yet they don't have anything like the shipwrecks we've had in this short little benign stretch of shipping channel in southern lazy southern Tampa Bay, Florida.
+Okay, well, Tampa Triangle is the describes the atmosphere of paranormal activity in the Tampa Bay area, and the dead zone is an actual stretch of shipping channel in the Tampa Bay shipping the Tampa Bay shipping channel is 48 miles long, and yet one small stretch of channel, four miles long, there's been over three major maritime disasters with a loss of over 58 lives. And when you consider, a lot of people say, well, you know, gosh, there's shipwrecks all the time. Well, I'm up here in New York Harbor. There's tons of bridges. There's all kinds of ships coming and going like crazy, and yet they don't have anything like the shipwrecks we've had in this short little benign stretch of shipping channel in southern lazy southern Tampa Bay, Florida.
 
 [00:13:30] Art Bell:  
 Apparently so benign.
@@ -745,7 +745,7 @@ And he was told, "Jim, we don't care about the submarine. It's what's near it th
 What
 
 [00:53:07] Bill Miller:  
-It's really quite an interesting story, and we don't he wouldn't really say what he thinks is sunk out there near that sub, or what is near that sub, so that's open to question. But there's been a huge cover-up, which which I meticulously researched and documented in my book, of where our local congressman, Congressman Young, inquired with the Navy Department about that sub, and the Navy Department came back and told him it wasn't out there, that it was off Louisiana. So I spoke to the congressman.
+It's really quite an interesting story, and we don't he wouldn't really say what he thinks is sunk out there near that sub, or what is near that sub, so that's open to question. But there's been a huge cover-up, which I meticulously researched and documented in my book, of where our local congressman, Congressman Young, inquired with the Navy Department about that sub, and the Navy Department came back and told him it wasn't out there, that it was off Louisiana. So I spoke to the congressman.
 
 [00:53:37] Art Bell:  
 So maybe somebody should go look again. Not me, not you, but somebody.
@@ -935,7 +935,7 @@ Jupiter.
 All right. Here's another one for you, Captain. You're just not going to believe the quality of some of what we're getting in here: "Dear Art and Captain Miller. My name is," and I'm going to eliminate it, "and I'm a pilot for a major airline. Having been interested in aviation all my life, I have over the years compiled a nice aviation library. Most professional pilots, like myself, particularly enjoy reading the technical information, like model development, test pilot reports, and so forth. While reading "The Spirit of St. Louis" by Charles Lindbergh, I came across something rather interesting in the log of the Spirit. After Lindbergh completed his historic Atlantic crossing, he and his airplane went on an extended tour of the U.S. and neighboring countries. The entire log of the Spirit of St. Louis is contained in the appendix of the book, and the entry for February 13th is as follows: 'February 13th, Havana to Lambert Field, St. Louis, Missouri, 15 hours 35 minutes. Both compasses malfunctioned over the Florida Strait at night. The Earth inductor needle wobbled back and forth. The liquid compass card rotated without stopping. Could recognize no stars through heavy haze. Located position at daybreak over Bahama Islands, nearly 300 miles off course, liquid compass card kept rotating until the Spirit of St. Louis reached the Florida coast.' The Spirit made two more flights and then was retired to museum for life. I feel this gives a certain amount of credibility to the Triangle legends, and I think it's interesting that none of the authors of the Triangle books have ever, at least to my knowledge, mentioned this in any of their books. Thought you might find it interesting." He gives the name of his airline and his name, which I will withhold. Captain,
 
 [01:03:35] Bill Miller:  
-Sharp guy. He's a good researcher too, and it's fun when when you discover things like this. And certainly he's on the ball with that.
+Sharp guy. He's a good researcher too, and it's fun when you discover things like this. And certainly he's on the ball with that.
 
 [01:03:45] Art Bell:  
 Boy, I had never, never heard that, and that is in the log of the Spirit of St. Louis. Anyway, another item, very quick fax, Captain. Maybe these people who spontaneously combust have actually died, and their souls have gone to hell. The intense heat of hell, if you believe it, would explain how a human body, which is 70% water, could be consumed so quickly. And I think I'll just leave that one alone, and we'll go to the wild card line. You're on the air with Captain Bill Miller. Hi.
@@ -1354,7 +1354,7 @@ First, the the Mary picture that's on the finance building in Clearwater,
 Yes,
 
 [01:22:38] Caller 14:  
-Is quite realistic when when you're actually there in person looking at it.
+Is quite realistic when you're actually there in person looking at it.
 
 [01:22:43] Art Bell:  
 You've been there. You've seen it.

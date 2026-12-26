@@ -307,7 +307,7 @@ Sure, but if there's ever any inclination that that person had a mental illness 
 Okay, well, not all suicide is irrational necessarily. I mean, that's subjective. But you know, if you've got something wrong with you, then of course it's a likelihood. Another another thing that occurred to me that I want to ask you about is the possibility, and I haven't actually heard the details of any of these cases yet, and I want to do that. But does any of this lead you to the conclusion that we could be dealing with a serial killer or even a series of serial killers?
 
 [00:30:02] David Paulides:  
-So, if I could just back up a little bit, when when you talk about people who want to commit suicide, there's large numbers in the books that I write about that are very young children, and so that issue of suicide or voluntary disappearance is kind of washed away. And if you remember that, if you just stick to those profile points I gave you, no scent. They bring in professional trackers. There's no track that they can find. The people doesn't the people don't call for help. It's like they have vanished completely. There there is no track to follow. There is no scent. Sometimes the canines will walk in a circle and lay down. Sometimes they look at the trail and they just don't want anything to do with it.
+So, if I could just back up a little bit, when you talk about people who want to commit suicide, there's large numbers in the books that I write about that are very young children, and so that issue of suicide or voluntary disappearance is kind of washed away. And if you remember that, if you just stick to those profile points I gave you, no scent. They bring in professional trackers. There's no track that they can find. The people doesn't the people don't call for help. It's like they have vanished completely. There there is no track to follow. There is no scent. Sometimes the canines will walk in a circle and lay down. Sometimes they look at the trail and they just don't want anything to do with it.
 
 [00:30:50] Art Bell:  
 No, David, I'm with you. I mean, everything you've laid down leads me toward the paranormal. I'm trying to sort of back up and see if there's any other thing that might make sense. You know, a serial killer, of course, doesn't make sense, and there would be scents, and there would be tracks, and there would be a lot of things. So, you know, I'm with you. I'm just reaching,
@@ -1007,7 +1007,7 @@ There is that.
 So has he tried this or thought of trying this because that that seems to be a good end run.
 
 [01:46:46] Art Bell:  
-Well, he's right, David. When when you get stubborn people in the federal government, generally going to Congress or a senator, if you can get them to help, gets rather immediate attention.
+Well, he's right, David. When you get stubborn people in the federal government, generally going to Congress or a senator, if you can get them to help, gets rather immediate attention.
 
 [01:47:01] David Paulides:  
 You would think so. I went to a congressman on a case involving a girl who disappeared in Yosemite, Stacey Arras. She disappeared over 30 years ago. She was 14 years old at the time. She lived in a city next to me when I lived in California. She lived in Saratoga, California.
@@ -1192,7 +1192,7 @@ I get it. Yeah.
 Exactly. And thank you both. I'll take it off the air.
 
 [02:06:25] Art Bell:  
-All right. I don't know that there was a question there to answer, but there are, there certainly are places that don't feel right. As a parent, you know about them when when you come up against them. On the phone, you're on the air with David. Hi.
+All right. I don't know that there was a question there to answer, but there are, there certainly are places that don't feel right. As a parent, you know about them when you come up against them. On the phone, you're on the air with David. Hi.
 
 [02:06:40] Caller 11 (Ray):  
 Hi, Art. This is Ray in Citrus Heights. I have two questions, and I'll take the answers off the air. All right. Number one, I want the an approximation of the ratio of male to female abductions from the national parks and forests. And number two, I know why he won't answer as to a hypothesis, but what I would like to know is why he thinks the feds are being so secretive about this incident, these incidents. And I'll take my answers off the air. Thank you.

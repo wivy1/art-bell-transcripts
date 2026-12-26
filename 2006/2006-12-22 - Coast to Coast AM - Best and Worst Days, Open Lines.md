@@ -78,7 +78,7 @@ Hey, Art. Wow, I'm overwhelmed to talk to you again. The last time was when you 
 That was many years ago, but thanks. Worst day when I woke up drug addicted in a cardboard box in the rain in 1977 in San Rafael, California, and that was the end of my drug addiction. I've been 30 years now without.
 
 [00:24:25] Art Bell:  
-How how long had you been drug addicted?
+How long had you been drug addicted?
 
 [00:24:27] Caller 2 (Tommy):  
 God, I was a hippie street kid in Haight-Ashbury when I was 15 in 1967.
@@ -793,7 +793,7 @@ Good, good. I'm a fellow radio person. I never heard your show before, but I'm h
 Okay.
 
 [01:41:27] Caller 17 (Sean):  
-Back when I was 18 years old, I was friends with a news anchor who who had relocated to Presque Isle, Maine, which is, for those of you who don't know, the northern tip of Maine. I was in Boston, Massachusetts, seven hours away. In my infinite knowledge, this is my worst day ever, by the way, I decide I'm going to go up there to visit her. Now she's back in Boston to visit her family for you know her birthday. I decide, you know what, this Sunday I'm going to come up and visit you, Marcia. She's like, all right, sure. So I pack my clothes, I pack some music for the road because I'm going to be driving in the sticks, and there's no radio in the sticks. I forget my clothes. I forget my music. So I start driving. Pass through New Hampshire. Pass through Maine. Get just south of Bangor, and I see a sign for food. I haven't eaten yet, so I'm like, all right, sure, go over there. I'm driving an '89 Volkswagen Cabriolet, small car, convertible, definitely a girl car, but I was driving. Lovely. I get my food. Let the car rest for a couple minutes. Get back on the road. Now, when you scarf down food, Art, what's the first thing that comes to mind? Get a little gassy. So I got a little gassy on the road, and I felt I'm going 100 miles an hour, and it's a convertible, so no one will smell it. It wasn't gas. In the middle of nowhere,
+Back when I was 18 years old, I was friends with a news anchor who had relocated to Presque Isle, Maine, which is, for those of you who don't know, the northern tip of Maine. I was in Boston, Massachusetts, seven hours away. In my infinite knowledge, this is my worst day ever, by the way, I decide I'm going to go up there to visit her. Now she's back in Boston to visit her family for you know her birthday. I decide, you know what, this Sunday I'm going to come up and visit you, Marcia. She's like, all right, sure. So I pack my clothes, I pack some music for the road because I'm going to be driving in the sticks, and there's no radio in the sticks. I forget my clothes. I forget my music. So I start driving. Pass through New Hampshire. Pass through Maine. Get just south of Bangor, and I see a sign for food. I haven't eaten yet, so I'm like, all right, sure, go over there. I'm driving an '89 Volkswagen Cabriolet, small car, convertible, definitely a girl car, but I was driving. Lovely. I get my food. Let the car rest for a couple minutes. Get back on the road. Now, when you scarf down food, Art, what's the first thing that comes to mind? Get a little gassy. So I got a little gassy on the road, and I felt I'm going 100 miles an hour, and it's a convertible, so no one will smell it. It wasn't gas. In the middle of nowhere,
 
 [01:42:57] Art Bell:  
 Oh my god!

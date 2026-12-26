@@ -1262,7 +1262,7 @@ And I wanted to make a suggestion.
 Sure.
 
 [01:43:21] Caller 15:  
-I think that the Tenth Amendment is certainly a very important one in the Constitution because it does reserve powers left left over to the states, and really the federal government, by theory, is supposed to be a limited government, which which operates by consent of the states.
+I think that the Tenth Amendment is certainly a very important one in the Constitution because it does reserve powers left left over to the states, and really the federal government, by theory, is supposed to be a limited government, which operates by consent of the states.
 
 [01:43:39] Charles Duke:  
 Right.
@@ -3020,7 +3020,7 @@ Something that you just doesn't make any sense.
 Grunge to me always indicated exactly that-grungy, something not favorable, something awful, and bad.
 
 [03:08:42] Caller 44 (Sir Charles):  
-Grunge, and it is in a sense, it is much like the hippie music of the '60s, in that the hippies were the kids who didn't go to Vietnam, who who could afford the college deferments.
+Grunge, and it is in a sense, it is much like the hippie music of the '60s, in that the hippies were the kids who didn't go to Vietnam, who could afford the college deferments.
 
 [03:08:51] Art Bell:  
 Yes,

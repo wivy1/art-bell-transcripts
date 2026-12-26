@@ -1103,7 +1103,7 @@ In other words, they gave you the medical records of the test results and everyt
 Yeah, all the results, and I have witnesses to prove that I was done it. And like I say, all I can do is just hope people will understand that there are other people out there besides us. There's people who's trying to help us, and you're talking about the crop circles. I have five. There's five. less than three city blocks where I lived in the mountains up here and down in a flat valley. Been some of them's been there for over 1886. I traced back, burnt in the ground.
 
 [00:48:59] Art Bell:  
-So you think you live in this other dimension, Stan? Is there a parallel physically? In other words, when you move into the fifth dimension from there and where where you are in Oregon, is the other side very much the same from a climatic point of view, a physical point of view, the foliage? Is it similar?
+So you think you live in this other dimension, Stan? Is there a parallel physically? In other words, when you move into the fifth dimension from there and where you are in Oregon, is the other side very much the same from a climatic point of view, a physical point of view, the foliage? Is it similar?
 
 [00:49:25] Stan Johnson:  
 Timber is it is in a way, but you when you go in, I weighed about approximately 190 pounds, and I in there it seemed like I weighed about 100 pounds because it's lighter. The air is lighter. I had a little trouble breathing for a few minutes.

@@ -209,7 +209,7 @@ I'm sure it is. Yes,
 Stealing them all, and then went up to Broward County and stole them all. Went up to Palm Beach County and stole them all, and called the sheriff and said arrest us.
 
 [00:16:43] Art Bell:  
-Well, what what did you do? Walk in like the burglars at Watergate and rifle drawers and safes, or how'd you get them?
+Well, what did you do? Walk in like the burglars at Watergate and rifle drawers and safes, or how'd you get them?
 
 [00:16:50] James Collier:  
 We did that in Dade County and in Broward County. We went up to the counter and asked for them, and they took them out, and then we just walked out with them. In the same in Palm Beach County, we just walked out with them. And when we got them home, it's a great scene in the book. We get them home. I throw them on my pool table in my living room, and we look at them, and we're convinced that these are forgeries, and we take them to the police department in De Kalb County, the organized crime bureau, and the cop there, Sergeant Blue Walter Blue, he takes us into the lab and he puts it under a microscope and and the pencil that they use, they like the kind they use at racetracks, floated right over the top. Not a fiber was broken on the paper,
@@ -233,7 +233,7 @@ Well, now wait a minute. They're all forgeries.
 I mean, we went back to the handwriting analyst to throw us off.
 
 [00:18:11] Art Bell:  
-Yeah. How how was it determined? Just because there were no messy marks, that determines it to be a forgery. How do you?
+Yeah. How was it determined? Just because there were no messy marks, that determines it to be a forgery. How do you?
 
 [00:18:19] James Collier:  
 Yeah, because no, not a fiber was broken on the paper with the pointed lead pencil, and
@@ -521,7 +521,7 @@ Right. What they do is they have duplicate seals. We later proved that they have
 Duplicate seals.
 
 [00:34:11] James Collier:  
-If people are investigating in their area, you go to your elections division and find out who who makes the seals and how many do they order. It's one of the things, the paper trail that you look for. Anyway, they have duplicate seals and they regularly substitute ballots in their cars on the way out to the central place, and they bring them and they put new seals on, or they're given duplicate seals in the box, and they seal it up in the precinct. Then they break it in the car and put a new seal on. So from that point, it goes down to this computer, this data processing center, where they had guards, metro cops, security guards, dogs, TV cameras, and we were told, you know, we weren't supposed to get in, and we got in, and we got up three stories, up three flights of steps, and we got in, and we videotaped the League of Women Voters punching thousands of holes in the vote. And we had gone to the Miami Herald because we knew all the guys there.
+If people are investigating in their area, you go to your elections division and find out who makes the seals and how many do they order. It's one of the things, the paper trail that you look for. Anyway, they have duplicate seals and they regularly substitute ballots in their cars on the way out to the central place, and they bring them and they put new seals on, or they're given duplicate seals in the box, and they seal it up in the precinct. Then they break it in the car and put a new seal on. So from that point, it goes down to this computer, this data processing center, where they had guards, metro cops, security guards, dogs, TV cameras, and we were told, you know, we weren't supposed to get in, and we got in, and we got up three stories, up three flights of steps, and we got in, and we videotaped the League of Women Voters punching thousands of holes in the vote. And we had gone to the Miami Herald because we knew all the guys there.
 
 [00:35:10] Art Bell:  
 You've got this on tape.
@@ -925,7 +925,7 @@ James Collier is my guest. He wrote "Votescam" along with Kenneth Collar. Collie
 Yeah, you would think so, wouldn't you?
 
 [01:02:08] Art Bell:  
-I do think so, and how how do you argue otherwise?
+I do think so, and how do you argue otherwise?
 
 [01:02:11] James Collier:  
 I've sat in right in the middle of them and infiltrated the group, and they would sit there and talk about the good old days when they could punch holes in the card. Believe me, believe me. I hate that line. It's most Americans are good Americans. That's a romantic feeling. A lot of Americans who have special interest and participate in politics are good Americans. I mean, I would go to war with them and all that, but they'll rig elections on you in a flash.
@@ -2863,7 +2863,7 @@ The third world war?
 No, I'm kidding. I know when you get out of the country, you feel out of touch. What's going on? Well, there's all kinds of things going on. What are you interested in?
 
 [02:22:44] Caller 28:  
-I'm actually my my particular issue is drug legalization. I've lived for quite some time in the Netherlands as well, and there they have developed a workable paradigm which which allows people the freedom to smoke marijuana without to without to say 10 years in prison, like like is the law in Nevada.
+I'm actually my my particular issue is drug legalization. I've lived for quite some time in the Netherlands as well, and there they have developed a workable paradigm which allows people the freedom to smoke marijuana without to without to say 10 years in prison, like like is the law in Nevada.
 
 [02:23:05] Art Bell:  
 Oh yes.
@@ -2875,7 +2875,7 @@ And it's unfortunate. I've been discussing this with my colleague. I don't think
 How do they treat drugs in Germany?
 
 [02:23:29] Caller 28:  
-In Germany, the law is just in the process of changing. A year and a half or so ago, the German Supreme Court struck down the laws making use and possession of marijuana for personal use illegal, and thus they left it up to the individual German states to determine what is an acceptable amount. Later on, another court in one of the northern states, issued a ruling that said that the allowable personal amount would be 4 kilograms, which which is about 8 pounds. That's quite a lot. That scandalized everybody. And mostly, what the situation is is that until 10 grams of marijuana, nothing happens to
+In Germany, the law is just in the process of changing. A year and a half or so ago, the German Supreme Court struck down the laws making use and possession of marijuana for personal use illegal, and thus they left it up to the individual German states to determine what is an acceptable amount. Later on, another court in one of the northern states, issued a ruling that said that the allowable personal amount would be 4 kilograms, which is about 8 pounds. That's quite a lot. That scandalized everybody. And mostly, what the situation is is that until 10 grams of marijuana, nothing happens to
 
 [02:24:20] Art Bell:  
 You. All right. Well, look, I'm going to have to run, but I that's fine. Sincerely appreciate your call. Sure. You've got our international number. Call anytime.
@@ -3845,7 +3845,7 @@ Well, yesterday now, actually.
 That's true.
 
 [03:02:44] Art Bell:  
-And what what happened so long ago on this day?
+And what happened so long ago on this day?
 
 [03:02:49] Caller 41:  
 Oh, perhaps it was the independence of the country.

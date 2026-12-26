@@ -3164,7 +3164,7 @@ Oh, that's—that's—that's a huge—
 Yeah. And were it to let go, which, by the way, they're not saying they think it will do, but they are concerned. They call it. Well, let's see. "There's nothing as striking as this one," said Scott. "This is quite a prominent uplift." But he goes on to say, "Nothing right now that makes us think there's an imminent danger of eruption." Usually, these are the kinds of things that are said about a day or two before it lets go.
 
 [03:31:14] Caller 25 (Christopher):  
-Yeah. Oh, yeah. Well, the guys were on the mountain taking measurements when when the Saint Helens went. Remember?
+Yeah. Oh, yeah. Well, the guys were on the mountain taking measurements when the Saint Helens went. Remember?
 
 [03:31:19] Art Bell:  
 Yes.

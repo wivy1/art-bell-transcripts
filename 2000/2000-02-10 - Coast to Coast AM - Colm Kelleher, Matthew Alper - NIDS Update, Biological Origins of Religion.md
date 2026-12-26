@@ -70,7 +70,7 @@ The miles per hour.
 So from just loafing along at not a speed that aerodynamically would keep anything in the air to thousands of miles an hour in seconds.
 
 [00:08:01] Colm Kelleher:  
-That's right, and there was no no discernible increase or decrease in the lights, no no afterburn, no sound, nothing. It just, according to the police officer, it appeared to be right beside him at one stage, and then the next time, next seconds, as he was talking on the walkie-talkie, it was right across the sky. So he was just in mid-conversation when when they picked it up at the next. Oh
+That's right, and there was no no discernible increase or decrease in the lights, no no afterburn, no sound, nothing. It just, according to the police officer, it appeared to be right beside him at one stage, and then the next time, next seconds, as he was talking on the walkie-talkie, it was right across the sky. So he was just in mid-conversation when they picked it up at the next. Oh
 
 [00:08:30] Art Bell:  
 Well, this is interesting because there is a kind of a mythology growing on the internet and everywhere about these triangular objects. I had my beautiful sighting, my almost third degree close encounter with mine. So I know they're up there. I have no question in my mind. I saw it. It was there. I could have thrown a rock at the damn thing. We've got them in our skies. People are saying, well, it's a blimp. You know that it's some sort of military blimp, but a blimp would not accelerate from floating speed to thousands of miles per hour instantly. Not any blimp I know of, anyway.
@@ -178,7 +178,7 @@ Well, on the night of the sixth, and the we have four separate eyewitnesses who 
 Really?
 
 [00:22:33] Colm Kelleher:  
-Then we've got another four who who talked about exactly the same thing on the night of the seventh and into the early morning of the eighth.
+Then we've got another four who talked about exactly the same thing on the night of the seventh and into the early morning of the eighth.
 
 [00:22:42] Art Bell:  
 Well, see, now that's dumb and dumber because again, if it was our government, assuming they were dumb enough to fly it once in front of witnesses, then you get the mainstream press running stories on it because cops saw it. You certainly wouldn't come back in successive days and do it again.
@@ -1557,7 +1557,7 @@ Yes, I'm a strict Darwinist.
 Are you aware of the many credentialed scientists who are attacking Darwinism on scientific ground? For instance, Dembski and Michael Denton, and particularly Michael Behe. Have you read those books, Darwin's Black Box? Have you read it, sir?
 
 [02:12:22] Matthew Alper:  
-There are so many scientists out there who are whose ideas are adulterated by their spiritual function. As a matter of fact, while we took the last commercial break, a friend of mine faxed me a letter showing me an article from Scientific American, which which said that of 90% of scientists, of I mean, of scientists that were polled, 90% were shown to believe in a higher power. 10% were atheists. In the article, it said reflected basically the standard of any human population.
+There are so many scientists out there who are whose ideas are adulterated by their spiritual function. As a matter of fact, while we took the last commercial break, a friend of mine faxed me a letter showing me an article from Scientific American, which said that of 90% of scientists, of I mean, of scientists that were polled, 90% were shown to believe in a higher power. 10% were atheists. In the article, it said reflected basically the standard of any human population.
 
 [02:12:56] Caller 2:  
 Well, that's true. But I asked you if if you do believe that Michael Behe wrote that book on religious grounds? Actually, it's very it's very scientific and factual. Have you read it, sir?

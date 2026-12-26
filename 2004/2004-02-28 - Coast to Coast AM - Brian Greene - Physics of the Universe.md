@@ -294,7 +294,7 @@ Well, I'm calling because of his epiphany, his experience.
 Yes.
 
 [00:34:05] Caller 6 (Kathy):  
-And I think that there are people. I know that people doubt that that we even went to the moon. So by interviewing him and having him explain that on the way his way back.
+And I think that there are people. I know that people doubt that we even went to the moon. So by interviewing him and having him explain that on the way his way back.
 
 [00:34:16] Art Bell:  
 All right. Well, I yes that
@@ -830,7 +830,7 @@ Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 77
 You know, ever since I've heard about it, I've wondered about that equation, that short equation, one maybe as long as your thumb that would explain everything, answer everything. How I wonder, would it really answer everything? That's a good question. We'll ask it in a moment.
 
 [01:07:35] Art Bell:  
-Well, all right, Doctor. I've heard about this now for many years from you and others like yourself, Doctor Kaku and others, and this short equation that might answer it all. Can you even begin to speculate for me on how how would it answer everything, and what what kind of answers would we get from this magic equation if we had it?
+Well, all right, Doctor. I've heard about this now for many years from you and others like yourself, Doctor Kaku and others, and this short equation that might answer it all. Can you even begin to speculate for me on how how would it answer everything, and what kind of answers would we get from this magic equation if we had it?
 
 [01:07:58] Brian Greene:  
 Sure. Well, first of all, when one says that it will answer everything, one really has to put everything in quotes because it's a very very specific kind of everything. When we say everything, we mean that it would tell us what the fundamental ingredients making up everything in the universe actually are, and it would also tell us the fundamental laws by which those ingredients interact and influence each other. Now, if you believe, as I do, that you can understand in principle how something behaves if you understand how its ingredients behave, then from that point of view, we would answer every physical question that you might have about things in the universe around you. But make no mistake: if you want to understand why it is you got up, got dressed, and went to work today from the basic laws of physics, we're not able to do that, and we'll never probably be able to do that. The gap between an understanding of the little molecules, the little atoms, the little subatomic particles that make you up, and the processes that go on inside your brain, is such a huge gap that we currently and perhaps never will be able to bridge it fully. But if you understand the basic ingredients and the basic laws, we feel that we have an understanding of the essential underpinnings of the physical universe. That's our goal.

@@ -343,7 +343,7 @@ Okay. Well, I think the thing is, is that in creation, you know, I mean, when I 
 Betty and Jason.
 
 [00:22:27] Joy Gilbert:  
-Yeah. Yeah, I think they won, and and I briefly paused on the channel, and I remember, you know, listening to the hypnotic tape or something like that. Betty was talking or something, and and the fear that came through me was just as powerful and just as real as I'm sure what everyone feels who who thinks that that could be something that is happening to them.
+Yeah. Yeah, I think they won, and and I briefly paused on the channel, and I remember, you know, listening to the hypnotic tape or something like that. Betty was talking or something, and and the fear that came through me was just as powerful and just as real as I'm sure what everyone feels who thinks that that could be something that is happening to them.
 
 [00:22:50] Art Bell:  
 Okay, let me try this angle. I guess maybe the reason I say I don't want an experience like that is I'm kind of a control freak. I would go nuts if I thought somebody had something in me or was in some way controlling me. That would drive me crazy. I want to be in control myself. Totally.
@@ -1014,7 +1014,7 @@ Oh, no, it's a good question.
 Both Hoagland, they both, they both seem more realistically about it in that it could be friendly or even trying to deceive us.
 
 [00:57:43] Art Bell:  
-All right, where where are you, sir?
+All right, where are you, sir?
 
 [00:57:45] Caller 5:  
 Gilbert, Oceanside.

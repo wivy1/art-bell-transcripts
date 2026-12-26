@@ -619,7 +619,7 @@ Yeah, I know, but you know, when but to verbalize it is quite simple, and most o
 Yeah, that's a nice answer, but you know, Al Qaeda and this group that blew up our buildings and so forth-they only seem to really want us dead.
 
 [00:51:00] Phillip H. Krapf:  
-Oh, absolutely. Yeah. Yeah. Absolutely. And you know, you know, when when you get fanatics like that, who believe that their group is is has you know God's blessing to rule the world.
+Oh, absolutely. Yeah. Yeah. Absolutely. And you know, you know, when you get fanatics like that, who believe that their group is is has you know God's blessing to rule the world.
 
 [00:51:19] Art Bell:  
 Oh, everybody goes to war with saying God's on my side.
@@ -715,7 +715,7 @@ Well, there are factions among them that that became evident on my second visit,
 And by now, the factions are probably saying, "We told you so."
 
 [00:57:14] Phillip H. Krapf:  
-We told you so. Yeah. Right. Yeah. Yeah. Yeah. I think. I think there. You know, there are. There are even actually some ambassadors who who believe that we just haven't measured up. It just hasn't worked out, and that we're not ready yet. Yeah.
+We told you so. Yeah. Right. Yeah. Yeah. Yeah. I think. I think there. You know, there are. There are even actually some ambassadors who believe that we just haven't measured up. It just hasn't worked out, and that we're not ready yet. Yeah.
 
 [00:57:31] Art Bell:  
 Are you going to write another book? Are you going to continue to give talks? What are you going to do?

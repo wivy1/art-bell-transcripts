@@ -2135,7 +2135,7 @@ You know, I'm beginning to get a lot of email messages about you.
 Oh yeah, what are they saying?
 
 [02:23:22] Art Bell:  
-They say a lot of things about you, sir. Some people think that you're a psychic. Some people think that that you've got an inside track. Some people think that we should employ you.
+They say a lot of things about you, sir. Some people think that you're a psychic. Some people think that you've got an inside track. Some people think that we should employ you.
 
 [02:23:41] Caller 21 (Carl):  
 Well, hey, I'm not cheap. You got—you got deep pockets. Did you bet that C-note like you said you were gonna?

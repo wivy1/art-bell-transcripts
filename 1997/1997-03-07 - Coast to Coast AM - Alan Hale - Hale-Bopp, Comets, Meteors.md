@@ -2161,7 +2161,7 @@ Oh yes, there is a message. Yeah, it was in Morse code, and there's a definite m
 Well, that's well. The thing is, what I wanted to say, I was going between both frequencies, and I noticed in the six point nine nine, it was very weak and almost in the mud. However, for a couple of dots and dashes, it got real strong, and then it went back to its normal low level again.
 
 [02:27:35] Art Bell:  
-All right. Well, I appreciate the report. We'll continue to hold that line open for HAARP reports, particularly anybody out there who made a recording. Now, I can't believe that that some of you didn't get it on tape. On my hard line, you're on the air. Good morning. No, you're not. See, that's somebody just just kidding around, just calling up to see what could happen. Wildcard line, you're on the air. Hi.
+All right. Well, I appreciate the report. We'll continue to hold that line open for HAARP reports, particularly anybody out there who made a recording. Now, I can't believe that some of you didn't get it on tape. On my hard line, you're on the air. Good morning. No, you're not. See, that's somebody just just kidding around, just calling up to see what could happen. Wildcard line, you're on the air. Hi.
 
 [02:28:01] Caller 14:  
 KQMS, Southern California.

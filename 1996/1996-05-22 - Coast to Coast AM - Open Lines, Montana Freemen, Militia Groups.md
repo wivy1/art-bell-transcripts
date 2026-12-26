@@ -1936,7 +1936,7 @@ That's true.
 All these things. So when people start talking about they hate this and they hate that, they need to go back to see why they're alive in the first place. If the story of Thanksgiving holds true, my ancestors helped the white people live through that first winter. There wouldn't be anybody here if it wasn't for that. The black people helped build this nation because they were slaves, they were forced to. There wouldn't be anything without black people. There wouldn't be anything without white people who built the ships to come over here in the first place. We all need each other. That's my point. We all still need each other, no matter what.
 
 [02:11:49] Art Bell:  
-Your point is a very good one. How how do you account for this growing time and energy spent by so many Americans in purity blind hatred? This energy dispersed hating. How do you account for that?
+Your point is a very good one. How do you account for this growing time and energy spent by so many Americans in purity blind hatred? This energy dispersed hating. How do you account for that?
 
 [02:12:05] Caller 28 (Brian):  
 It's a bandwagon that everybody likes to get on to feel important to themselves to to say, "Hey, yeah, I support that guy. I'm down with them. I want to be like them because they're the most popular people right now."
@@ -2035,7 +2035,7 @@ Well, that's wonderful. We're looking forward to being on there. It's five days 
 Well, it's kind of hard to pick you up in that area, so that'll be real nice having you there.
 
 [02:16:12] Art Bell:  
-Right. We realize that that it's going to fill in a lot of spots for us. The affiliates are coming on like crazy right now. The ratings are through the roof, and apparently, and I'm very thankful for it. People appreciate this slightly different brand of talk.
+Right. We realize that it's going to fill in a lot of spots for us. The affiliates are coming on like crazy right now. The ratings are through the roof, and apparently, and I'm very thankful for it. People appreciate this slightly different brand of talk.
 
 [02:16:27] Caller 30 (Roy):  
 I sure do. It's fantastic. Keeps me awake at night.

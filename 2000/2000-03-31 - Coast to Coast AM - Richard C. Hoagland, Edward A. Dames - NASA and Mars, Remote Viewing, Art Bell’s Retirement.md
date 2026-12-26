@@ -1273,7 +1273,7 @@ Yeah, I'm kind of surprised you didn't ask this question yourself, but must have
 Yeah.
 
 [02:28:06] Caller 11:  
-Mr. Dames said that that they tried remote viewing it, and that they couldn't target on one person because there seemed to be other people involved.
+Mr. Dames said that they tried remote viewing it, and that they couldn't target on one person because there seemed to be other people involved.
 
 [02:28:17] Ed Dames:  
 Two others.

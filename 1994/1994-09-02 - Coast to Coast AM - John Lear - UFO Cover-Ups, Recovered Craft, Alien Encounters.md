@@ -93,7 +93,7 @@ All right. Also, in that same timeline, 1947, the establishment, the original es
 The information is legitimate, not necessarily the documents. President Truman certainly formed MJ-12 on September 24, 1947. There's enough evidence in government documents that he did have a meeting with certain people, and did form this body, which of course has been in charge ever since.
 
 [00:11:21] Art Bell:  
-What what was the job of MJ-12? Did it have- it had a charter, right? What was it supposed to do?
+What was the job of MJ-12? Did it have- it had a charter, right? What was it supposed to do?
 
 [00:11:28] John Lear:  
 The charter of MJ-12 was basically to research the craft, determine what it was made of, whether there was a threat to this country, and determine what should be done to tell, if at all, the public about what was going on.
@@ -155,7 +155,7 @@ All right, you know we're very efficient in this country at doing this kind of t
 We go in, and with money, we say, you know, we need to have this craft and here's so many millions of dollars. Be sure that nobody ever finds out about it. We had a recovery in Bolivia, one in Argentina, one in South Africa, just a very few years ago, all over the world except for Russia. We didn't have any control over those, and I don't know how that happened. I mean I don't know what happened in Russia. If there's any crashes there, if there's any recoveries there, so
 
 [00:17:42] Art Bell:  
-What? In 1948, the Aztec recovery, possible EBE one. What what does all that mean? The Mantell incident.
+What? In 1948, the Aztec recovery, possible EBE one. What does all that mean? The Mantell incident.
 
 [00:17:51] John Lear:  
 As Aztec recovery was a saucer crash in Aztec, New Mexico, and they recovered a few bodies from that one. It's not sure where they got their first live alien, but they were called, they were named EBEs, Extraterrestrial Biological Entities, by Dr. Detlev Bronk, who was one of the first members of MJ-12. At some point in that '47, '48, '49, they recovered their first live alien.
@@ -2013,7 +2013,7 @@ Yeah. Well, you know, my opinion is, is it's not that they're- they came here lo
 So they have an intense interest in following their handiwork.
 
 [02:19:02] John Lear:  
-Yeah, their handiwork being the breeding of the human race over 200,000 years, in which they made 65 separate corrections to make us what we are today, which which they refer to as containers. You know, I doubt if the experiment is over. I think that you know it's continuing on.
+Yeah, their handiwork being the breeding of the human race over 200,000 years, in which they made 65 separate corrections to make us what we are today, which they refer to as containers. You know, I doubt if the experiment is over. I think that you know it's continuing on.
 
 Each of these separate corrections, they have to you know when they bring in the new model, they have to recall the old model, and they do that with you know mass plagues, floods, gyroscopic precessions of the Earth, which I might mention.
 
@@ -2637,7 +2637,7 @@ Yeah, I've read a lot of his stuff.
 Yeah, that's what I meant. It seems that when you talked about, I want to, I'd like you to expand upon a little bit, is when he's referred to that somehow humans are considered to be containers,
 
 [02:45:26] Art Bell:  
-Vessels. Even I've heard that word. Where where are you calling from, ma'am?
+Vessels. Even I've heard that word. Where are you calling from, ma'am?
 
 [02:45:29] Caller 33:  
 I'm in San Francisco.

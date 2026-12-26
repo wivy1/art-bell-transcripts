@@ -262,7 +262,7 @@ Okay.
 And unfortunately, we had our first suicide this week. And my, the people who control my experiments or my work, have asked it be placed on hold. The technique is so successful that we were having over a ninety-eight percentile of successful induced contacts. This was a significantly beneficial therapy for these men.
 
 [00:34:02] Art Bell:  
-Well, why why would the suicide have stopped the work?
+Well, why would the suicide have stopped the work?
 
 [00:34:05] Caller 4:  
 Because the patients started doing it to themselves. The algorithm is so simple that they wanted to continue to visit this person that they had cared for or.
@@ -1891,7 +1891,7 @@ Right. The engineering part. You know what? I downloaded probably 1,000 pages fr
 Really?
 
 [02:15:38] Tess Gerritsen:  
-Now I caution people who want to go on and find it that this is pre-9/11. That this was before NASA tightened up its security, and they were very open about everything, every single little engineering detail you wanted from you know what button pushed which which you know rocket. And when I went there, you know, one of the questions I had was I had a scene in mind where I wanted to have an autopsy of these infected bodies, but for that I needed the shuttle to crash not so badly that the bodies would be damaged.
+Now I caution people who want to go on and find it that this is pre-9/11. That this was before NASA tightened up its security, and they were very open about everything, every single little engineering detail you wanted from you know what button pushed which you know rocket. And when I went there, you know, one of the questions I had was I had a scene in mind where I wanted to have an autopsy of these infected bodies, but for that I needed the shuttle to crash not so badly that the bodies would be damaged.
 
 [02:16:10] Art Bell:  
 Right.

@@ -530,7 +530,7 @@ No, it begins at Armageddon. You know, it's from the biblical text and from the 
 I just got back from Egypt, where I learned all about the Great Pyramid of the Sphinx, what's going on, and why that's probably the most important thing in 1995 that's about to happen.
 
 [00:52:29] Art Bell:  
-What what is going to happen there?
+What is going to happen there?
 
 [00:52:32] Gordon-Michael Scallion:  
 There is going to be major discoveries made momentarily here. I am involved in it in a small way, but we are going to find the records that were left, like an archive, like a time capsule that was left there. And what it's going to show is that the site there, the structure, is much older than than anybody could imagine. And it's also going to have prophecies for our days, for the years, for the '90s, literally up to the year 1998. So we're going to have prophecies for our times.
@@ -584,7 +584,7 @@ Cities themselves are going to be the most difficult place to be. Rural areas ar
 [00:58:54] Gordon-Michael Scallion:  
 If you look at Manhattan themselves, And Manhattan is is going to be devastated before the end of this decade. Everything comes over a bridge or an aqueduct.
 
-You lose water, and all we have to do is just look at what's going on in Kobe. I mean, here was an earthquake preparedness country, and they had drills and they really worked at this, and yet all of that, I'm convinced that the people, many of the people who who were saved, were saved from an intuitive flash, you know, to maybe be away that day or to pay attention to your dreams that that are constantly giving us guidance.
+You lose water, and all we have to do is just look at what's going on in Kobe. I mean, here was an earthquake preparedness country, and they had drills and they really worked at this, and yet all of that, I'm convinced that the people, many of the people who were saved, were saved from an intuitive flash, you know, to maybe be away that day or to pay attention to your dreams that that are constantly giving us guidance.
 
 [00:59:29] Art Bell:  
 So much of it came to naught. The earthquake buildings that wouldn't fall down, the highways and railway trestles that wouldn't fall down. Gordon, they all fell down.
@@ -610,7 +610,7 @@ Yes, this is a one of my visions back in '92, '82 rather, guided me to come up t
 Is New Hampshire through all of this that's coming, Gordon, a good place to be?
 
 [01:01:11] Gordon-Michael Scallion:  
-Parts of it are the fifty miles from where I am would not be towards the coast. Anything anything near a coastal area or any kind of a tributary, a river, major rivers like the Saint Louis, Saint Lawrence Seaway, or the Mississippi, which which will break all the way and go down to the Gulf. So you want to be away from water. And I, and personally, I love water. So you know, given my choice, I would still be down in Florida. But the place where I am is, my visions have indicated is a is a solid long term area.
+Parts of it are the fifty miles from where I am would not be towards the coast. Anything anything near a coastal area or any kind of a tributary, a river, major rivers like the Saint Louis, Saint Lawrence Seaway, or the Mississippi, which will break all the way and go down to the Gulf. So you want to be away from water. And I, and personally, I love water. So you know, given my choice, I would still be down in Florida. But the place where I am is, my visions have indicated is a is a solid long term area.
 
 [01:01:47] Art Bell:  
 Well, you mentioned Florida just before we go. You predict hundred mile an hour winds hitting the south, hitting Florida. I guess the Florida Keys, Georgia, the southeast.

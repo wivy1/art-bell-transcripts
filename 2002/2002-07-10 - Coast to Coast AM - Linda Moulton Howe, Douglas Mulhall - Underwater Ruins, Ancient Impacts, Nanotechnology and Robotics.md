@@ -935,7 +935,7 @@ You just exactly the replicators that they talk about in Star Trek, and we have 
 So then the money would be in the hands of those who write the software enabling this.
 
 [02:10:00] Douglas Mulhall:  
-Yes, and that is why you know the whole issue of the you mentioned earlier. Why do computers sometimes not work properly? A lot of it has to do with intellectual property. You know who I mean? Why why does everyone have Windows? All of the arguments about how strong the control is over software today.
+Yes, and that is why you know the whole issue of the you mentioned earlier. Why do computers sometimes not work properly? A lot of it has to do with intellectual property. You know who I mean? Why does everyone have Windows? All of the arguments about how strong the control is over software today.
 
 [02:10:23] Art Bell:  
 Douglas, we're at a break point. Hold on, we'll come back to that after the news. I'm Art Bell. Douglas Mulhall is my guest.

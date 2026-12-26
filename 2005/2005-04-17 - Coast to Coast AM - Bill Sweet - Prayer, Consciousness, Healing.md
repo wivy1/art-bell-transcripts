@@ -795,7 +795,7 @@ Forget the chapter. You're on the air. I want to know why. What? What? Tell me t
 Of how it happened.
 
 [01:36:42] Art Bell:  
-No, of why it happened. I want to under. I want to understand what thinking drove these men, father and son, to commit suicide that way. What what were their reasons?
+No, of why it happened. I want to under. I want to understand what thinking drove these men, father and son, to commit suicide that way. What were their reasons?
 
 [01:36:55] Bill Sweet:  
 Well, okay, I'll do my best.

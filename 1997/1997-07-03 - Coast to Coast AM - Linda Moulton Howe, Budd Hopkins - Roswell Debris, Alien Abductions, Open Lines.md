@@ -1852,7 +1852,7 @@ I was just wondering if you still sell the Levitron.
 Oh yes, we do. It's advertised on Dreamland Sundays.
 
 [02:40:12] Caller 23 (Greg):  
-Because I just like to say that that my dad bought me that, and it's a really neat toy.
+Because I just like to say that my dad bought me that, and it's a really neat toy.
 
 [02:40:18] Art Bell:  
 It is. You should turn your radio off.

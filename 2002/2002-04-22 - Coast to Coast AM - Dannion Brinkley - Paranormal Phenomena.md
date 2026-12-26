@@ -579,7 +579,7 @@ Yep. Yep. Yep.
 Well, when she hit my chest and I didn't feel it, when she hit my chest and I didn't feel it, that's the end of all that life stuff. All of a sudden, I'm back in that blue gray place, and I'm floating, and I roll over like a like rolling over or changing perspective is a better term. And I see see her frantically working on me. I see, I see myself. Tommy gets there. I didn't know what auras were then. Art. I never heard of aura, and I wouldn't have given a crap what an aura was.
 
 [00:36:12] Art Bell:  
-Yeah, I, I want to understand this though. Here you are now, out again of your body after getting whacked, and you didn't feel it so obviously. You were gone again, but yes, were you? You were in the room above the room. You were observing this from what sort of vantage point?
+Yeah, I want to understand this though. Here you are now, out again of your body after getting whacked, and you didn't feel it so obviously. You were gone again, but yes, were you? You were in the room above the room. You were observing this from what sort of vantage point?
 
 [00:36:30] Dannion Brinkley:  
 I have to say, I was. I mean, when you start to think about it from those points, I was to the left where the doorway, the bed. You came in down the hallway, then there was the doorway, and then there was the bed, which was like perpendicular to the doorway, and I was on the floor. Then the doorway was to my right, and to my dead right, to the person lying there, to his right, and I was from a vantage point above the door, which was my left, the real me,
@@ -2376,7 +2376,7 @@ John, I've done programs with John. I mean, I don't do programs with John now, b
 Everybody. Everybody. I'm going to have James on next week.
 
 [02:44:05] Dannion Brinkley:  
-As good as gold. But as to John Edward, what what do you want to know about it?
+As good as gold. But as to John Edward, what do you want to know about it?
 
 [02:44:10] Caller 14 (Sean):  
 Well, actually, he is the only one that I would... Or actually, I do. I do pay attention to. I mean, you get these these 900 psychic lines.

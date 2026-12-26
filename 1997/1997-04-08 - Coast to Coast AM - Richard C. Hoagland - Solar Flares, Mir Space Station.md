@@ -110,7 +110,7 @@ The so-called solar cycle.
 Right.
 
 [00:05:47] Richard C. Hoagland:  
-The spottedness increases, comes to a peak, and then fades away. And you can actually draw almost a sine curve where where the curve goes up and down, up and down, in a very regular fashion. Except it isn't absolutely regular, and that's the detail we don't need to get into tonight. Then, in the nineteen early 1900s, when people like Hale established observatories out west, the Palomar Observatory, Mount Wilson Observatory, whatever, they invented devices to actually measure the magnetic fields of the sun by remote sensing. And Hale discovered that the sunspots waxed and waned, you know, grew and receded in frequency, in the same period as the magnetic field of the sun changed. Except it was half the period, so the full period is not 11 years; it's 22 years.
+The spottedness increases, comes to a peak, and then fades away. And you can actually draw almost a sine curve where the curve goes up and down, up and down, in a very regular fashion. Except it isn't absolutely regular, and that's the detail we don't need to get into tonight. Then, in the nineteen early 1900s, when people like Hale established observatories out west, the Palomar Observatory, Mount Wilson Observatory, whatever, they invented devices to actually measure the magnetic fields of the sun by remote sensing. And Hale discovered that the sunspots waxed and waned, you know, grew and receded in frequency, in the same period as the magnetic field of the sun changed. Except it was half the period, so the full period is not 11 years; it's 22 years.
 
 [00:06:36] Art Bell:  
 Right.

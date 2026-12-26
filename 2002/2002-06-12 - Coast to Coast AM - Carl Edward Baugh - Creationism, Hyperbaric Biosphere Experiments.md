@@ -680,7 +680,7 @@ All right. What I'd like to do, Doctor Baugh, is ask you some fairly rapid-fire 
 Oh, certainly.
 
 [01:05:50] Art Bell:  
-All right. When did man, in your estimation, and/or with the best scientific evidence you have, first walk on the Earth? How how many years ago?
+All right. When did man, in your estimation, and/or with the best scientific evidence you have, first walk on the Earth? How many years ago?
 
 [01:06:00] Carl Edward Baugh:  
 If we're speaking scientifically, not with a preconceived idea in mind, in the past, as I've been on your program before, you know that I was an evolutionist, believed and taught the theory of evolution, but that is absolute speculation. If we go to actual scientific data, we must include the data regarding the decay of Earth's magnetic field. In my opinion, man appeared full blown on planet Earth approximately 6,000 years ago, along with all the other systems.
@@ -1865,7 +1865,7 @@ I have discovered and directed the excavation of 11 dinosaurs at one site, one a
 Right.
 
 [02:43:57] Carl Edward Baugh:  
-When when we get to the rib proportion to the body, if we have enough of the fossil remaining, the rib section containing, of course, the lungs. Rib section is considerably small in relation to that of mammals. Oh. So we know that the lung capacity was quite small. In fact, paleontology admits now in the technical footnotes that dinosaurs did have small lungs.
+When we get to the rib proportion to the body, if we have enough of the fossil remaining, the rib section containing, of course, the lungs. Rib section is considerably small in relation to that of mammals. Oh. So we know that the lung capacity was quite small. In fact, paleontology admits now in the technical footnotes that dinosaurs did have small lungs.
 
 [02:44:22] Caller 15 (Matthew):  
 And pre-flood, you were talking about the oxygen concentration on Earth. Yes. Would that be high enough to actually poison us?

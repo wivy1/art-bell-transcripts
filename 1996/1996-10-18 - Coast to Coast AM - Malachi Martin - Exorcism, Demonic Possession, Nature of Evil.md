@@ -1252,7 +1252,7 @@ Doctor, we talked about earlier the quickening. You talked about an increase in 
 Since about 1969 to 1989, in that time, it's a funny thing. A lot of things have happened in that time in the world and in the Church of Rome, my church, about which I've just written that book, Windswept House. And it's all a lot of it is negative. There's a lot of negativity, and there's been a lot of bloodshed in that time, by the way, and there's been a lot of environmental damage, and surely Lucifer, who wants the death of the human race, will use any means, especially radiation, to destroy human hopes and human life.
 
 [02:22:52] Art Bell:  
-Ah, when when we come back after the bottom of this hour, I would like to ask you whether we are approaching the final days. I want to ask you about the rapture.
+Ah, when we come back after the bottom of this hour, I would like to ask you whether we are approaching the final days. I want to ask you about the rapture.
 
 [02:23:01] Malachi Martin:  
 Okay.
@@ -2452,7 +2452,7 @@ And it turns out our own government, for 20 years, has been involved in remote v
 Oh yeah. Oh yeah.
 
 [03:47:11] Art Bell:  
-What is a person doing when when they remote view? It's not exactly an out of body or is it out of body and they are subject then to all kinds of things as you are when you open other doors with Ouija boards or whatever.
+What is a person doing when they remote view? It's not exactly an out of body or is it out of body and they are subject then to all kinds of things as you are when you open other doors with Ouija boards or whatever.
 
 [03:47:24] Malachi Martin:  
 I'll tell you what it is, Art, really what is at stake and it's a very volatile. It's like nitroglycerin for the soul. It's this. There are latent powers in us all.

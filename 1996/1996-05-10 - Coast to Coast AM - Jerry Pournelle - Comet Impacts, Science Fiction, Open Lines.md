@@ -515,7 +515,7 @@ There have been a couple, there are a couple things I want to talk to you about.
 It could be, of course, as you get more people and you get the communications are better, of course. I mean, when I was a young man, they had a big tornado in Tupelo, Mississippi. I was in Memphis, and we saw people being brought up to the Memphis hospitals on flatcars from the railroad. There were that many, but nationally, almost nobody knew about it. Today, that would be on television if you see what I mean. I certainly did. Yeah, I think you're right. The pace of bizarre happenings is picking up. It is also the case that more of them get reported.
 
 [00:46:57] Art Bell:  
-It's true. How how do you feel? You'll recall the the Unabomber and his manifesto, which call which decry technology and the march of technology and the fact that we're not keeping up with technology and it will eventually ruin civilization. How do you feel about that?
+It's true. How do you feel? You'll recall the the Unabomber and his manifesto, which call which decry technology and the march of technology and the fact that we're not keeping up with technology and it will eventually ruin civilization. How do you feel about that?
 
 [00:47:15] Jerry Pournelle:  
 Well, I think that you have no choice.

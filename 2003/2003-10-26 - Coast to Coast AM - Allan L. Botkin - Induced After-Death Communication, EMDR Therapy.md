@@ -1124,7 +1124,7 @@ If you got two people looking at the same thing,
 In fact, what does that say?
 
 [01:30:28] Allan L. Botkin:  
-Then it offers a strong argument that that there's some objective reality going on.
+Then it offers a strong argument that there's some objective reality going on.
 
 [01:30:33] Art Bell:  
 Ah, indeed.

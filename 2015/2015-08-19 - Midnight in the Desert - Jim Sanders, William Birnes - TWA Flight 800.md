@@ -644,7 +644,7 @@ Hello, Art. How am I coming in?
 Fine, fine. Go right ahead.
 
 [01:17:57] Caller 1 (Scott):  
-All right, great. I just want to tell you that for everybody that is on, that's listening to you, and they do tweets. Also, they wish that that you had a fourth hour. Well, I maybe. Oh, I'm sorry, Art, but maybe Phil Hendry could do the fourth hour if you didn't want to do it.
+All right, great. I just want to tell you that for everybody that is on, that's listening to you, and they do tweets. Also, they wish that you had a fourth hour. Well, I maybe. Oh, I'm sorry, Art, but maybe Phil Hendry could do the fourth hour if you didn't want to do it.
 
 [01:18:16] Art Bell:  
 Yes, maybe he could. You know, I know a lot of people have a question. Yes, go ahead.

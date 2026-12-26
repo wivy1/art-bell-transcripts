@@ -323,7 +323,7 @@ Yeah, I might try to do some things in Las Vegas that I would never otherwise at
 Ah, now there's another interesting question, and that is how the Las Vegas oddsmakers would approach this entire thing. I'm sure they'd take bets on it, Whitley. I'm sure they would. And with regard to large bets made on sporting events, I suppose their attitude would be much like the credit companies. What the hell?
 
 [00:29:19] Whitley Strieber:  
-But you know, I think that that most people would become very concerned about themselves and their immediate surroundings, the people around them. They would want to enact what was left of their lives in whatever particular way. I don't think, for example, you'd find policemen staying on the job or the military remaining organized or anything like that. I don't think companies would remain organized. I think there would be a whole different - people's perspective would shift very rapidly.
+But you know, I think that most people would become very concerned about themselves and their immediate surroundings, the people around them. They would want to enact what was left of their lives in whatever particular way. I don't think, for example, you'd find policemen staying on the job or the military remaining organized or anything like that. I don't think companies would remain organized. I think there would be a whole different - people's perspective would shift very rapidly.
 
 [00:29:50] Art Bell:  
 It's a good point.
@@ -2122,7 +2122,7 @@ Until I hear you now. Now I'm okay. You see, your program tells me I'm run on th
 Well, then we serve some purpose.
 
 [03:01:23] Caller 23 (Virginia):  
-Bless you. You can't know how how grateful I am. But then, of course, I'm still within the circle of people who who have put me out of their circle and don't believe me. You know, because they don't listen to Art Bell at night.
+Bless you. You can't know how how grateful I am. But then, of course, I'm still within the circle of people who have put me out of their circle and don't believe me. You know, because they don't listen to Art Bell at night.
 
 [03:01:37] Art Bell:  
 Yeah, well, look, to hell with ’em.
@@ -2365,7 +2365,7 @@ But anyway, I just wanted to clear that one up. So, until next time, Art.
 All right. Take care, my friend. Take care. East of the Rockies. Whoops, would have been on the air. Let's make it the Wild Card Line. You are on the air. Hi. Hello there.
 
 [03:16:44] Caller 29:  
-Hello. How how you doing, Art?
+Hello. How you doing, Art?
 
 [03:16:47] Art Bell:  
 I'm doing. To
@@ -2440,7 +2440,7 @@ Okay, Ray.
 Yeah, I'm calling about what's the latest word on Hale-Bopp with the remote viewing, and can you also play that selection that the guy called up that time? I had the interview with the lady with the lizard. Program.
 
 [03:18:52] Art Bell:  
-Yeah, I remember that program. But what what are you talking about?
+Yeah, I remember that program. But what are you talking about?
 
 [03:18:55] Caller 30 (Ray):  
 The guy who called up and he blasted you for a few minutes.

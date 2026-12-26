@@ -913,7 +913,7 @@ I know there's some type of a relationship, but I don't know what type. I think 
 Yes.
 
 [01:31:02] Edward A. Dames:  
-Because they're there at the moment of death, and then the soul or light is gone, as well as the angels. But what's left behind many times is this electromagnetic mind pattern. It flaps off, you know, like the shell of a caterpillar when it transitions. It leaves this cocoon behind. Well, the cocoon is like this electromagnetic entity that thinks it's alive. That's why many people who who think that they're channeling spirits who are dead, they're channeling these residual energies. And you know, I noticed that you have Dr. Raymond Moody on tomorrow night.
+Because they're there at the moment of death, and then the soul or light is gone, as well as the angels. But what's left behind many times is this electromagnetic mind pattern. It flaps off, you know, like the shell of a caterpillar when it transitions. It leaves this cocoon behind. Well, the cocoon is like this electromagnetic entity that thinks it's alive. That's why many people who think that they're channeling spirits who are dead, they're channeling these residual energies. And you know, I noticed that you have Dr. Raymond Moody on tomorrow night.
 
 [01:31:43] Art Bell:  
 That is correct.
@@ -988,7 +988,7 @@ Sorry.
 Oh, I see.
 
 [01:36:34] Edward A. Dames:  
-If even though it wasn't the Spiricom, where you have interactive communication and a dialogue going on, which which wasn't the case with the child's voice, which was totally spontaneous and apparently random. I felt, you know, I felt subjectively that that sounded like a living voice, a living entity.
+If even though it wasn't the Spiricom, where you have interactive communication and a dialogue going on, which wasn't the case with the child's voice, which was totally spontaneous and apparently random. I felt, you know, I felt subjectively that that sounded like a living voice, a living entity.
 
 [01:36:54] Art Bell:  
 It sure did.

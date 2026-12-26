@@ -168,7 +168,7 @@ Well, I first have to imagine the sentiment was definitely against Timothy McVei
 [00:14:56] Art Bell:  
 Well, I suspect they may, and based on what you've said, maybe it's justified. So he's all yours, folks. I'll pass on this one. You can have, you can have Douglas, in- and I suspect there'll be a mixture of reaction.
 
-By the way, just before I take calls, we're very close to the bottom of the hour. Maybe I ought to hold the calls till then. I, I want to ask a question, Douglas.
+By the way, just before I take calls, we're very close to the bottom of the hour. Maybe I ought to hold the calls till then. I want to ask a question, Douglas.
 
 [00:15:26] Douglas Palaschak:  
 Yes.
@@ -180,7 +180,7 @@ Why do you think that his current attorneys are begging to get off the case?
 Well, I think if I had a friend who had been blown up in the building, I probably would not want to be in the case either.
 
 [00:15:42] Art Bell:  
-Either, yeah. Well, I guess that makes sense. Do you think there might be motives beyond that? In other words, I, I don't know how attorneys think. Frankly, maybe you can help me out, Douglas. I mean, when, when you represent somebody like that, oftentimes, if you do a good job and you come to their defense zealously, people treat you as their proxy.
+Either, yeah. Well, I guess that makes sense. Do you think there might be motives beyond that? In other words, I don't know how attorneys think. Frankly, maybe you can help me out, Douglas. I mean, when, when you represent somebody like that, oftentimes, if you do a good job and you come to their defense zealously, people treat you as their proxy.
 
 [00:16:06] Douglas Palaschak:  
 That's right.
@@ -674,7 +674,7 @@ So you think Timothy McVeigh, oh, is aligned with the abortion?
 No, I don't think he's saying that. I think, or are you, caller?
 
 [00:43:29] Caller 9:  
-Well, I don't think that they're part of the same group in any way. But when when our country broke down, when we started killing people over a political difference of opinion, that's when it started about a year ago. And it's the same type, these right wingers.
+Well, I don't think that they're part of the same group in any way. But when our country broke down, when we started killing people over a political difference of opinion, that's when it started about a year ago. And it's the same type, these right wingers.
 
 [00:43:46] Douglas Palaschak:  
 Well, tell me your question again. I don't quite understand. I see. I understand where you're coming from. I don't understand what you're asking of me.
@@ -730,7 +730,7 @@ Yes, I do.
 Okay, go right ahead.
 
 [00:45:32] Caller 10:  
-Well, sir, isn't it true that that when when we go in the military, we take an oath to defend the Constitution of the United States against all foes, foreign and domestic, and that includes the commander in chief if he demonstrates himself to be a foe of the Constitution?
+Well, sir, isn't it true that that when we go in the military, we take an oath to defend the Constitution of the United States against all foes, foreign and domestic, and that includes the commander in chief if he demonstrates himself to be a foe of the Constitution?
 
 [00:45:52] Douglas Palaschak:  
 Yes, the question you've posed is is a dilemma at its worst. Yeah, what if the president violated the Constitution? Yeah, I think that's true. I don't know exactly what oath you take. I've never been in the military, but if you say that's the oath you take, I guess that's the way it goes.
@@ -757,7 +757,7 @@ Was wondering how a truckload of explosives could have done that much damage mys
 All right, that's a very, very interesting direction. Is that a direction that you would explore as a defense?
 
 [00:46:53] Douglas Palaschak:  
-Absolutely. I'll tell you why. I, I also have a background in engineering and I have been looking into explosives just from a scientific point of view, of course. And I was amazed that explosives of that nature could do that much damage. I don't know for sure if they ruined the steel structure, but gosh, like was eight floors up or something? I- that really surprised me. I'm not saying it couldn't be done, but we would certainly have to have an expert witness to compute the forces and the distance and recreate it, sort of like accident reconstruction, see if it could have been done.
+Absolutely. I'll tell you why. I also have a background in engineering and I have been looking into explosives just from a scientific point of view, of course. And I was amazed that explosives of that nature could do that much damage. I don't know for sure if they ruined the steel structure, but gosh, like was eight floors up or something? I- that really surprised me. I'm not saying it couldn't be done, but we would certainly have to have an expert witness to compute the forces and the distance and recreate it, sort of like accident reconstruction, see if it could have been done.
 
 Well, I don't want to be an alarmist and say that the federal government was in on it. I have no evidence, but I've heard people talk about this, and it certainly is something we'd want to check out.
 
@@ -1885,7 +1885,7 @@ Okay. First of all, I'd like to say that as far as the subject of war was concer
 All right. So you're on the air. Let's have it.
 
 [01:43:02] Caller 31 (Lynn):  
-All right. There's three points here that I have. The first one, you know, I'd like to tell Mr. Douglas, I guess, that that as far as his defense of this fellow is concerned, I have the way he's approaching it. I have more respect for him than than I do Simpson's lawyers. He, he apparently is approaching it from the standpoint that at least if the guy is guilty, he's going to defend the guy and try to explain why the guy did it, rather than to say that he didn't do it at all.
+All right. There's three points here that I have. The first one, you know, I'd like to tell Mr. Douglas, I guess, that that as far as his defense of this fellow is concerned, I have the way he's approaching it. I have more respect for him than than I do Simpson's lawyers. He apparently is approaching it from the standpoint that at least if the guy is guilty, he's going to defend the guy and try to explain why the guy did it, rather than to say that he didn't do it at all.
 
 Then there's another point I'd like to cover in a minute, dealing with something you said, Art, later- earlier, about your uneasiness about attorneys and the way they do certain things. I- yeah, yes, yeah, yes, yes, yes.
 
@@ -1918,7 +1918,7 @@ All right, ma'am. Thank you. I think we'll hold that right there, too. In a way,
 Okay.
 
 [01:46:31] Art Bell:  
-But you know, McVeigh, I'm sure, calls himself a patriot. He, he was allegedly a member of a group that was an offshoot of a militia, not part of the militia, called itself the Patriots. Ah, and and I would take it you think of yourself as a patriot in that same sense, correct?
+But you know, McVeigh, I'm sure, calls himself a patriot. He was allegedly a member of a group that was an offshoot of a militia, not part of the militia, called itself the Patriots. Ah, and and I would take it you think of yourself as a patriot in that same sense, correct?
 
 [01:46:51] Douglas Palaschak:  
 I don't belong to an organized group.
@@ -3145,7 +3145,7 @@ Did I'd rather have the courts deciding these issues rather than people with gun
 You're damn right. Oh, you're damn right.
 
 [03:12:33] Caller 54 (Greg):  
-That's completely irresponsible to keep egging these people on. You know, saying their Second Amendment rights are being infringed when when they got to go to the courts.
+That's completely irresponsible to keep egging these people on. You know, saying their Second Amendment rights are being infringed when they got to go to the courts.
 
 [03:12:40] Art Bell:  
 No, sir. Sir, look, reality, the truth should not egg anybody on. Certainly not to violence. I don't think anybody can argue that there has been enough infringement on the Second Amendment. You know, banning these assault rifles was stupid, meaningless. I'm not going to go into a big speech about it, but it was stupid and meaningless, and the NRA and anybody else was perfectly right to be opposing it. I opposed it too. It was stupid, did nothing, affected nothing, and so it is an infringement.

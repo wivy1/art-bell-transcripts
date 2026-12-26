@@ -1239,7 +1239,7 @@ Those are reused, yes.
 So what are you talking about?
 
 [01:24:41] Caller 14 (Mike):  
-The large main fuel tank. Yes. It is claimed that that it burns up over the Indian Ocean right now.
+The large main fuel tank. Yes. It is claimed that it burns up over the Indian Ocean right now.
 
 [01:24:46] Art Bell:  
 Yes.

@@ -405,7 +405,7 @@ All right, I appreciate your call with regard to Waco. I agree, Ruby Ridge. Ther
 Good morning, Art.
 
 [00:48:21] Art Bell:  
-Where where are you, pray tell?
+Where are you, pray tell?
 
 [00:48:23] Caller 7 (David):  
 I'm calling from Murfreesboro, Tennessee.
@@ -3031,7 +3031,7 @@ I'll probably about oh 700 miles north of the forty ninth, I believe.
 I see. Oh, that's way up. Yeah.
 
 [02:42:48] Caller 51:  
-Yeah, yeah. We're doing pretty good. Listen, now I'd really like to address, you know, the people that are beefing about smoking and all that. I mean, we get forest fires, we get a lot of things that contaminate, you know, one's body. Yeah. I really have a hard time understanding how how they would actually care about that when we got by, you know, the antibiotics are not working as good anymore. There are so many more things coming up. Are they bored? Are they that bored?
+Yeah, yeah. We're doing pretty good. Listen, now I'd really like to address, you know, the people that are beefing about smoking and all that. I mean, we get forest fires, we get a lot of things that contaminate, you know, one's body. Yeah. I really have a hard time understanding how they would actually care about that when we got by, you know, the antibiotics are not working as good anymore. There are so many more things coming up. Are they bored? Are they that bored?
 
 [02:43:19] Art Bell:  
 Maybe that
@@ -3093,7 +3093,7 @@ Well, you know what I'm talking about is
 So. Then if you're why if you're walking along the sidewalk, you are constantly walking in front of buildings.
 
 [02:44:34] Caller 52 (Nick):  
-Well, of course, but it's not what the law is when when we leave our office to go out and have a smoke. You know, cannot do that anymore. You can't. Those smoking areas are banned.
+Well, of course, but it's not what the law is when we leave our office to go out and have a smoke. You know, cannot do that anymore. You can't. Those smoking areas are banned.
 
 [02:44:47] Art Bell:  
 Really.

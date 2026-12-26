@@ -1408,7 +1408,7 @@ Oh, there we there we go. How do you connect and read a person?
 Yes, sir.
 
 [02:02:40] Art Bell:  
-Is a question. All right, Alan. What what is the actual process? I mean, if somebody was standing before you, what do you do?
+Is a question. All right, Alan. What is the actual process? I mean, if somebody was standing before you, what do you do?
 
 [02:02:49] Alan Mesher:  
 I do very little. I just sense. I just open up my energy field and let the information come in. And generally, what happens is there's a place on the right side of my temple, on my right temple. It's just a little outside of my temple, maybe an inch away from my temple. And it's like there's a camera there, and it's taking pictures and it's giving me information. It sounds a little strange.

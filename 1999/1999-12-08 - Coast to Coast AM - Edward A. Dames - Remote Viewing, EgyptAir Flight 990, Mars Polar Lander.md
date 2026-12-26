@@ -41,7 +41,7 @@ Now remember that that our company's reputation is on the line on something like
 Well, it sure did blow me away. I mean, when they came out with the news the next week after they brought up those flight recorders, I went, "Oh my God!"
 
 [00:06:37] Edward A. Dames:  
-Yeah, I told you what they were bringing. When when the voice, the cockpit voice recorder is brought up, it will validate what I just said, you know,
+Yeah, I told you what they were bringing. When the voice, the cockpit voice recorder is brought up, it will validate what I just said, you know,
 
 [00:06:46] Art Bell:  
 And it did. Is there any more on it? Have you done any further work on 990? Interesting thing, you know, they were saying rather conclusively on our side what had occurred, what they thought had occurred, and then the Egyptian government began to apply incredible pressure politically, and now you don't even hear about Flight

@@ -702,7 +702,7 @@ It would take civil engineering a couple days to knock down those walls to prove
 How do you know they're there?
 
 [00:55:41] Robert Collins:  
-Oh, because they've been seen on radar. I work. I don't. I don't work by myself. I work with a group of people, and I have a lot of people in important places, like at Wright-Patt, who who have access to things, and they tell me certain things. And also, too, I've got thousands and thousands of drawings taken from Wright-Patt that are official. In fact, as the guy who gave them to me had a security clearance pulled.
+Oh, because they've been seen on radar. I work. I don't. I don't work by myself. I work with a group of people, and I have a lot of people in important places, like at Wright-Patt, who have access to things, and they tell me certain things. And also, too, I've got thousands and thousands of drawings taken from Wright-Patt that are official. In fact, as the guy who gave them to me had a security clearance pulled.
 
 [00:56:10] Art Bell:  
 Really?

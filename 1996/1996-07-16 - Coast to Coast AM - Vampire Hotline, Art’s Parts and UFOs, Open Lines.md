@@ -595,7 +595,7 @@ Please. But-
 Of course.
 
 [01:02:25] Art Bell:  
-But I mean, what what happened to you?
+But I mean, what happened to you?
 
 [01:02:29] Caller 11 (Wade):  
 A feeling of euphoria is the only thing I can say. Euphoria,
@@ -2287,7 +2287,7 @@ Really?
 Yep. Yep.
 
 [02:17:28] Caller 29 (Rex):  
-Well, maybe it might be a minor psychosis or something. I don't know, but it didn't sound like when when they talk about being born in 1910 or when they came into being a vampire or something.
+Well, maybe it might be a minor psychosis or something. I don't know, but it didn't sound like when they talk about being born in 1910 or when they came into being a vampire or something.
 
 [02:17:38] Art Bell:  
 Yes,
@@ -3136,7 +3136,7 @@ No, I don't. He will be on again. When? No, the answer is no. I don't know.
 Okay. And secondly, you were talking months ago, Roy, about getting coast to coast on the short wave. Yes. What's the deal with that situation?
 
 [02:47:43] Art Bell:  
-Well, when when I go to Russia, I am going to be meeting with some people on that topic.
+Well, when I go to Russia, I am going to be meeting with some people on that topic.
 
 [02:47:50] Caller 39 (Adam):  
 Okay. Well, great. And lastly, I was-he was telling me to mention this. I was talking to a guy earlier on the channel. He said he's going to email this to you, this wave file. He claims it's an actual recording of Satan that was recorded by some guys that are satans at a church late one night about two months ago.

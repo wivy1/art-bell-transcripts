@@ -1389,7 +1389,7 @@ Well, too late for that, obviously.
 I also have some questions for you.
 
 [02:45:48] Art Bell:  
-Well, not too late for that. Where where are you?
+Well, not too late for that. Where are you?
 
 [02:45:51] Caller 8 (Dale):  
 Dallas, Texas.

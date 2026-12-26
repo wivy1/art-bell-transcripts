@@ -659,7 +659,7 @@ Oh, so it actually virtually landed almost.
 Ah, yes. I'd say maybe it was fifty hundred foot off the.
 
 [01:23:55] Art Bell:  
-And how how long ago was all of this?
+And how long ago was all of this?
 
 [01:23:57] Caller 8 (Joseph):  
 October this year.

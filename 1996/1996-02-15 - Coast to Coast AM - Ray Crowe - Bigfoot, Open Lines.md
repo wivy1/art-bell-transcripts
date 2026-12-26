@@ -1835,7 +1835,7 @@ Right now, right now, with our present tax code the way it is, there's actually 
 Right. So what I'm proposing is that all domestic partnerships be treated the same way from a legal and economic standpoint, whether it is homosexual or heterosexual, provided there are no children and obviously no third party involved. In other words, bigamy is not permitted. As soon as someone decides to have a child, an entirely different contractual relationship.
 
 [02:37:32] Art Bell:  
-Well, all right. Let me ask you this: Once we give up on the traditional relationship that we support or penalize, however it may be at the time, with tax manipulation, then why why don't we give up on it all? In other words, why would bigamy under such a circumstance remain a taboo? Why would any
+Well, all right. Let me ask you this: Once we give up on the traditional relationship that we support or penalize, however it may be at the time, with tax manipulation, then why don't we give up on it all? In other words, why would bigamy under such a circumstance remain a taboo? Why would any
 
 [02:37:56] Caller 22 (Mike):  
 Well, what I'm

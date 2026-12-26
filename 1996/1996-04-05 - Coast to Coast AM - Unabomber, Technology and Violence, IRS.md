@@ -1926,7 +1926,7 @@ Not Not if you volunteer.
 Right, but they're still saying that.
 
 [02:06:39] Art Bell:  
-Well, they can say that all they want. As a matter of fact, some officials in the state of Texas now determined that that he is going to be able to do that. Not that they're going to make him, but he is volunteering. So, I see no harm in it. I suppose, in the interest of science, they should go ahead and do it and find out if that really is a deterrent. It would be at least one case study, eh? First time caller line, you're on the air. Hi.
+Well, they can say that all they want. As a matter of fact, some officials in the state of Texas now determined that he is going to be able to do that. Not that they're going to make him, but he is volunteering. So, I see no harm in it. I suppose, in the interest of science, they should go ahead and do it and find out if that really is a deterrent. It would be at least one case study, eh? First time caller line, you're on the air. Hi.
 
 [02:07:12] Caller 34:  
 Yeah, I had a question about. I've been getting some information about some pictures about I don't know something seen on the moon.

@@ -1430,7 +1430,7 @@ Well, the further you go, Mike, the more foreign it seems to get. Is that a fair
 It's fair to say that the only thing really fair to say, Art, to be honest with you, would be the fact that the guy we are looking at is of Iraqi descent. Period.
 
 [01:47:42] Art Bell:  
-Right, but what I mean is, when when you refer then to there having been another individual, foreign individual, who spoke with what you suspect to be John Doe No. 2, that was definitely in a foreign language.
+Right, but what I mean is, when you refer then to there having been another individual, foreign individual, who spoke with what you suspect to be John Doe No. 2, that was definitely in a foreign language.
 
 [01:47:54] Mike:  
 And and you must not have caught me also. Then he was also McVeigh was also seen speaking in a foreign language. She just could not pick out the language.
@@ -3120,7 +3120,7 @@ Well, I'm sure you're listening to the reports. Have you heard the word debate u
 Well, you know, people in reporting it, but no, not debate. I've heard Newt say it's not a debate. He just wants to talk Medicare.
 
 [03:21:24] Art Bell:  
-Ah, well, we, we could hope it would turn into a debate now. If it did, now, now, now, that would be something to behold.
+Ah, well, we could hope it would turn into a debate now. If it did, now, now, now, that would be something to behold.
 
 [03:21:29] Caller 40 (Joe):  
 Oh, yes, it would, and I think something is going to happen. They just kind of find some sort of neutral ground and they'll talk about Medicare. But first of all, if he runs, which I think he will, he's going to win. There's just there's no doubt about it.

@@ -3190,7 +3190,7 @@ Oh, okay.
 I didn't say that.
 
 [02:19:05] Caller 38:  
-The other thing is, what what about that?
+The other thing is, what about that?
 
 [02:19:07] Art Bell:  
 But one of them might be.

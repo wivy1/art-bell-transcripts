@@ -661,7 +661,7 @@ Yes, sir, that's right.
 The cycle, the cycle ending or at least coming by the end of the year, he predicts. Yes.
 
 [01:09:04] Caller 10 (Joseph):  
-Yes, so I'm interested to see that now that June is over to look towards December and one last question. You had said something, no, or I had heard something. By this, this was from a militia group in Montana, which which was talking about weather modification, and had even alluded to the fact that the UN had, they had actually had some conferences in the mid-'70s to this fact, and that they have the actual patents. Have you heard anything like this?
+Yes, so I'm interested to see that now that June is over to look towards December and one last question. You had said something, no, or I had heard something. By this, this was from a militia group in Montana, which was talking about weather modification, and had even alluded to the fact that the UN had, they had actually had some conferences in the mid-'70s to this fact, and that they have the actual patents. Have you heard anything like this?
 
 [01:09:41] Art Bell:  
 Yes, the Boudreux Boudreux weather machine. Sure, sir. Everybody knows about that. The Boudreux Boudreux by golly weather machine. That's old news. East of the Rockies, you're on the air.
@@ -2148,7 +2148,7 @@ He thought he heard that guy call.
 Benson.
 
 [02:34:15] Caller 30:  
-He was right. There was a guy who who sounded exactly like that cartoonist.
+He was right. There was a guy who sounded exactly like that cartoonist.
 
 [02:34:18] Art Bell:  
 Oh, look! I don't doubt it for a second. I'll bet you Benson listens to my show. I bet he's out there right this minute.

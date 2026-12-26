@@ -631,7 +631,7 @@ Sure is.
 But on the other hand, I also see the strength and vitality of people, and I've seen some people who rise above those experiences and come to recognize that when they learn to forgive others, when they learn to forgive themselves for being in those kind of situations, that they recognize them as important lessons, but not as threatening as they once saw. And
 
 [01:14:38] Art Bell:  
-So, speaking of threatening, the work of Dr. Jacobs, I would bet you you read a book called *The Threat*, which really lays out a case that yes, oh yes, all of this is absolutely real. But come on, wise up, folks! These are not our friends; they're not doing friendly things. And he views it as as a threat. How how do you weigh in on that?
+So, speaking of threatening, the work of Dr. Jacobs, I would bet you you read a book called *The Threat*, which really lays out a case that yes, oh yes, all of this is absolutely real. But come on, wise up, folks! These are not our friends; they're not doing friendly things. And he views it as as a threat. How do you weigh in on that?
 
 [01:15:03] R. Leo Sprinkle:  
 Yeah, in his earlier book, The Secret Life, and his first book on the UFO controversy in America, based upon his PhD dissertation. I know Dave, and we're friends, and we disagree. And I suspect there are a lot of good reasons why he has obtained the kind of data that he has from UFO experiencers. And I have seen some of those same kinds of situations, but I've also seen other kinds of situations with people describing them. And instead of just focusing on abductions, some people focus on adductions, you know, we can abduct, take away, and adduct, go toward. And some people think of themselves as being taken away from Earth, and some people think of themselves as being taken toward the stars. Just like when I was in the service in '52, some guys around me said we were taken out of our homes. We were
@@ -1461,7 +1461,7 @@ All right, I appreciate the call, sir. Thank you. What am I to say about that? T
 Art, I have one thing for you here.
 
 [02:12:06] Art Bell:  
-All right, where where are you, sir?
+All right, where are you, sir?
 
 [02:12:08] Caller 12:  
 I'm calling from Edmonton, Alberta, Canada.
@@ -1926,7 +1926,7 @@ Yeah, because it's either you get it or you don't. How do we know there's a? I
 I actually think there. Well, that seems reasonable to me, because there's a gatekeeper everywhere.
 
 [02:31:40] Caller 20:  
-Well, it seems to me that if there's a gatekeeper, why why wouldn't you be able to remote view the winner of the Super Bowl right now? I mean, if there's a gatekeeper to prevent you from gambling, obviously you couldn't gamble on the Super Bowl right now. So could you remote view the winner of the Super Bowl right now?
+Well, it seems to me that if there's a gatekeeper, why wouldn't you be able to remote view the winner of the Super Bowl right now? I mean, if there's a gatekeeper to prevent you from gambling, obviously you couldn't gamble on the Super Bowl right now. So could you remote view the winner of the Super Bowl right now?
 
 [02:31:57] Art Bell:  
 Let me stop you for a second. I'm going to surely have Ingo Swann on, who's kind of like the father of remote viewing. And you heard Professor Sprinkle tonight refer to Ingo Swann. I don't think there's any doubt about the fact that remote viewing is real. You know, I've interviewed too many people, too many scientists, too many, you know, PhD types who have studied this really carefully, and they all say it's absolutely real.

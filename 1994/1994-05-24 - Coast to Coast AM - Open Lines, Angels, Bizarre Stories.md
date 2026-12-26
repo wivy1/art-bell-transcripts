@@ -1580,7 +1580,7 @@ You know there is procedures in place. You know, without for the for the police 
 Well, why is it not reasonable? In other words, if your son, your 13-year-old, say, is caught with a gun marching down the street, why isn't it reasonable they would check the house to see if there are more guns?
 
 [01:41:07] Caller 20 (Craig):  
-Well, because you know, why why should it make a difference if it's a child or an adult? They'd still seem to me need to get a go to the judge and get a search warrant. Because you know, I believe the law is that if if your phone with a weapon or something like that, they can only do a reasonable search of the general area that you're in. They want to go to your house, they need to get a search warrant. So why should we deviate from that?
+Well, because you know, why should it make a difference if it's a child or an adult? They'd still seem to me need to get a go to the judge and get a search warrant. Because you know, I believe the law is that if if your phone with a weapon or something like that, they can only do a reasonable search of the general area that you're in. They want to go to your house, they need to get a search warrant. So why should we deviate from that?
 
 [01:41:29] Art Bell:  
 Well, not if you allow them in. In other words, it seems reasonable to me. The police would go to the home and say, "Look, right, you know, your son had a gun. Is would you mind if we search?" And I suppose.

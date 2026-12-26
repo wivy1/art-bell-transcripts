@@ -755,7 +755,7 @@ Edgar Cayce had that ability. He had an amazing ability that, as far as I know, 
 Are there any modern day people that you would name who have some good portion of that talent?
 
 [01:38:48] Douglas G. Richards:  
-It's very hard to say because Edgar Cayce had a number of different talents. The talent that is, I can't say unique because I'm sure that that if you looked hard enough, you might be able to find someone. But was his talent for medical diagnosis?
+It's very hard to say because Edgar Cayce had a number of different talents. The talent that is, I can't say unique because I'm sure that if you looked hard enough, you might be able to find someone. But was his talent for medical diagnosis?
 
 [01:39:01] Art Bell:  
 Right.
@@ -1298,7 +1298,7 @@ Well, they have been open to quite a variety of things as far as actual research
 Tell you a little interesting story. My wife is able to water witch. She's really good at it. I was about to buy a piece of property years ago, up on a hill. I'm a ham operator. Hams love hills. I had this wonderful hill just coming into this little town of Pahrump I live in. And when we were considering buying the property, she water witched it. Went looked for water. It was very rocky because was high on a hill, and she found it down in the lower left hand corner of the property. It turned out, and she said, "There's the water." Turned out, well, we didn't buy the property. Somebody else years later bought the property, and I watched the drilling rig up there go through about three different locations looking for water. It must have cost the person a bloody fortune, and they finally found water in exactly the spot my wife said that it would be found. It astounded me. I mean, that well went exactly where she said the only water would be found. That's where they found it. Any has there been any research on that sort of thing on how that is done?
 
 [02:32:47] Douglas G. Richards:  
-There has been some research, and as usual with these things, some of it shows that it works, and some of it shows that it doesn't work so well. But there have been some interesting studies, some published in a journal called the Journal of Scientific Exploration, which is a great journal of basically scientists studying anomalous phenomena, ranging from psychic things to the face on Mars, and some evidence that that people can do that. I have formulated my first rule of dowsing, which is that when a dowser finds a site, say an archaeological site, they get to dig and I get to watch.
+There has been some research, and as usual with these things, some of it shows that it works, and some of it shows that it doesn't work so well. But there have been some interesting studies, some published in a journal called the Journal of Scientific Exploration, which is a great journal of basically scientists studying anomalous phenomena, ranging from psychic things to the face on Mars, and some evidence that people can do that. I have formulated my first rule of dowsing, which is that when a dowser finds a site, say an archaeological site, they get to dig and I get to watch.
 
 [02:33:19] Art Bell:  
 Very practical. Very practical, and I assume that you try and remain fairly serious when they dig and dig and dig and dig and stop finally digging.

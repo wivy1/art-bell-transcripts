@@ -2453,7 +2453,7 @@ Good morning, gentlemen. Morning. I have a couple questions for Father Malachi. 
 Uh huh. Well, we shared that common love.
 
 [02:56:29] Caller 15 (Keith):  
-There, and so many people think that that they're contradictory to one another. Like, I'm not saying I'm. So much of our philosophies are just like mine. Like, I'm not saying there are aliens. I haven't seen any. I know I've seen a couple of somethings now, but I haven't even been that lucky. But I still hold open possibility that they're there. And why is that contradictory with Christianity by so many people's standards? Do you have any idea?
+There, and so many people think that they're contradictory to one another. Like, I'm not saying I'm. So much of our philosophies are just like mine. Like, I'm not saying there are aliens. I haven't seen any. I know I've seen a couple of somethings now, but I haven't even been that lucky. But I still hold open possibility that they're there. And why is that contradictory with Christianity by so many people's standards? Do you have any idea?
 
 [02:56:56] Malachi Martin:  
 I better formulate that question.

@@ -315,7 +315,7 @@ Well, was there any reason to believe it was other than a meteorite?
 No. I just didn't know what it was for sure.
 
 [00:41:35] Art Bell:  
-Well, then it was a meteorite. When when they come down, you're supposed to wish upon them.
+Well, then it was a meteorite. When they come down, you're supposed to wish upon them.
 
 [00:41:40] Caller 7:  
 Okay.
@@ -461,7 +461,7 @@ And well now how is it somebody for example from the Knesset or would it be the 
 Palestinian Authority, and but it had to be done in conjunction with the Israeli Mossad knowing about it, or there was no way to arrange the meetings. So
 
 [00:57:21] Art Bell:  
-Well, usually when when the Mossad knows the location of an Al Qaeda operative or even more so a kingpin, they dispatch missiles and blow them up.
+Well, usually when the Mossad knows the location of an Al Qaeda operative or even more so a kingpin, they dispatch missiles and blow them up.
 
 [00:57:33] Craig Winn:  
 That's right. They did not the way this was arranged. They did not know the location or even the name of the people I was going to meet with. They know them now, but they did not know them then.
@@ -1091,7 +1091,7 @@ Well, sure,
 It's a real smart thing for us to go and attack the Japanese. Now we were attacked on 9/11, but that does not mean you go off and attack somebody who was not responsible for 9/11. Iraq was not responsible for nine eleven.
 
 [01:50:21] Craig Winn:  
-Okay, so that's the second reason. The third reason is something that we as a nation have a tendency to lose sight of, and is the justification we're using here, but incorrectly, which is there are times when when a defenseless group of people are tyrannized to the point where millions are dying at the hands of some despot.
+Okay, so that's the second reason. The third reason is something that we as a nation have a tendency to lose sight of, and is the justification we're using here, but incorrectly, which is there are times when a defenseless group of people are tyrannized to the point where millions are dying at the hands of some despot.
 
 [01:50:41] Art Bell:  
 Well, you know it happens all over the world. Look, it happened in Africa. It happened in Cambodia. We should have gone trooping into Cambodia if that's the case. When
@@ -1106,7 +1106,7 @@ The Sudan. In the last 13 years, that is the most traditional, the most fundamen
 Well, I'm not even sure that I agree with you on that last one. I it's debatable. I'm not sure that any number of foreign suffering folk justify American military movements in blood and coin, as you put it. I but but let me go ahead and accept that for the sake of the discussion here. Why, in fact, did we go to war with Iraq?
 
 [01:52:25] Craig Winn:  
-Just thought I understand in a situation where where it reaches the Cambodian stage, and we're dealing with millions. Well,
+Just thought I understand in a situation where it reaches the Cambodian stage, and we're dealing with millions. Well,
 
 [01:52:32] Art Bell:  
 We didn't, though.
@@ -1511,7 +1511,7 @@ Admit the reason for the reason it happened. Now to get back to what your guest 
 All right, all right. I'm going to hold it right there. All right, let me instead of listening to her go down the path, I could hear her going down. There are a lot of people who think that our government, in some conspiratorial manner, is tied up with actual with these actual operations, and somehow, in some way, secretly ordering these things to happen rather than trying to prevent them, they're actually behind them. I guess
 
 [02:15:47] Craig Winn:  
-That's utter nonsense. I mean, the fact of the matter is that that if there was such a secret, it could not be held. Now, I you are right. You brought this up, and the fact is that America has routinely manufactured its own enemies. Our State Department runs on Sun Tzu's philosophy of the enemy of my enemy is my friend.
+That's utter nonsense. I mean, the fact of the matter is that if there was such a secret, it could not be held. Now, I you are right. You brought this up, and the fact is that America has routinely manufactured its own enemies. Our State Department runs on Sun Tzu's philosophy of the enemy of my enemy is my friend.
 
 [02:16:05] Art Bell:  
 Yes,
@@ -2006,7 +2006,7 @@ Well, 80% of mosques in America are funded by and staffed by the Fahd family fou
 What about the millions of illegal immigrants? And when these guys get out of penitentiary, what kind of threat do they pose to us?
 
 [02:45:17] Craig Winn:  
-Well, you know, fairly fairly significant. But it's my view that that the majority of the problem we'll face from the fundamentalists is not in America, because in America it's really hard to maintain that level of hatred and indoctrination. And so I think that that what you'll see is that there'll be situations where a cell of guys come in like they did in 9/11, and they will. This next time, I think they'll come in either with a biological weapon, a thermonuclear device, or a radiological dispersion device, and you'll see very few people kill a lot of people in a grand act of martyrdom.
+Well, you know, fairly fairly significant. But it's my view that that the majority of the problem we'll face from the fundamentalists is not in America, because in America it's really hard to maintain that level of hatred and indoctrination. And so I think that what you'll see is that there'll be situations where a cell of guys come in like they did in 9/11, and they will. This next time, I think they'll come in either with a biological weapon, a thermonuclear device, or a radiological dispersion device, and you'll see very few people kill a lot of people in a grand act of martyrdom.
 
 [02:45:56] Caller 14:  
 What is this fourth political reason you mentioned? My radio faded out while ago. The main reason we went the political reason.

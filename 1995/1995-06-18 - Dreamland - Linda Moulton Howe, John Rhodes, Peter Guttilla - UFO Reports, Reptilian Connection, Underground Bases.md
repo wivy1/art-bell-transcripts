@@ -819,7 +819,7 @@ I I hesitate to answer simply because it hit so close to home.
 
 This last year, our five-year-old girl had recently awoken one morning, and was worrying about her ears and scratching them. And when I looked inside, and just on the inside of the ear, but still within the actual outside fleshy piece against the temple, was a perfectly circular cored-out hole. Now, what that in itself would not be so remarkable if it weren't for the fact that when I looked in the opposite ear, 180 degrees around, on her other side of her head was another perfectly cylindrical hole, right in the exact same location.
 
-So, yes, I haven't heard very many other people talk about it, but it's really strange that that your caller should happen to ask that question.
+So, yes, I haven't heard very many other people talk about it, but it's really strange that your caller should happen to ask that question.
 
 [01:16:08] Art Bell:  
 What?

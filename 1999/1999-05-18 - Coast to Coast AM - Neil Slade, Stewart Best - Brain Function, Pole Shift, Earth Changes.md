@@ -2476,13 +2476,13 @@ I can't believe that.
 But if it was as slow as you suggest, then you're going to have to tell me where the woolly mammoth, the and all the rest of this sort of thing, where there was vegetation, where it was tropical, and then suddenly it was ice.
 
 [02:36:34] Caller 8 (John):  
-Well, Art, Art, there's no scientific literature over the last 30 years where they've looked at these mammoths, where it says that the vegetation was tropical. What what it says is that you had arctic type plants in the stomach of these animals.
+Well, Art, Art, there's no scientific literature over the last 30 years where they've looked at these mammoths, where it says that the vegetation was tropical. What it says is that you had arctic type plants in the stomach of these animals.
 
 [02:36:48] Art Bell:  
 Arctic type plants.
 
 [02:36:50] Caller 8 (John):  
-I don't know where where this claim is coming from. I've heard creationists make this argument about buttercups being inside, but they fail to point out that there are a number of species of buttercups, and some of them are arctic plants, meaning the plants that grow in the Arctic. These are what you find in the stomach of these animals. Now, certainly the climate was warmer, you know, 15,000 years ago, when it was the end of the Ice Age.
+I don't know where this claim is coming from. I've heard creationists make this argument about buttercups being inside, but they fail to point out that there are a number of species of buttercups, and some of them are arctic plants, meaning the plants that grow in the Arctic. These are what you find in the stomach of these animals. Now, certainly the climate was warmer, you know, 15,000 years ago, when it was the end of the Ice Age.
 
 [02:37:11] Art Bell:  
 It had to have been. I mean, you don't get buttercups at a hundred below.

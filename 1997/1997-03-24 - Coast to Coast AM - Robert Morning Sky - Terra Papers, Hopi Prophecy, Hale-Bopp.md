@@ -2401,7 +2401,7 @@ Well.
 No, no more even the other show. Dreamland. No, Dreamland, nothing. Aww. But I want to know if I would like to talk to Robert Morning Sky about correlation between Hale-Bopp and our lunar eclipse last night,
 
 [03:14:50] Art Bell:  
-Which was very well. The correlation was obvious. When when the eclipse occurred, the sky darkened and Hale-Bopp was all the more visible.
+Which was very well. The correlation was obvious. When the eclipse occurred, the sky darkened and Hale-Bopp was all the more visible.
 
 [03:14:59] Caller 35 (Brother Bob):  
 Right, but it was beautiful.

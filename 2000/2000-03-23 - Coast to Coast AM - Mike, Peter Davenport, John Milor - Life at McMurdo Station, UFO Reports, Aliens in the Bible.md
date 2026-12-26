@@ -1763,7 +1763,7 @@ Well, yeah. Well, you're talking about the rapture, and yes, hardly the same doc
 What do you think?
 
 [02:23:20] John Milor:  
-Reincarnation suggests that that you die.
+Reincarnation suggests that you die.
 
 [02:23:23] Art Bell:  
 That's right.

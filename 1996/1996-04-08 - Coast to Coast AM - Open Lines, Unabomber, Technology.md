@@ -1020,7 +1020,7 @@ You can get all that material art.
 Okay.
 
 [01:24:23] Art Bell:  
-You can find the people who who will do it.
+You can find the people who will do it.
 
 [01:24:25] Caller 13 (Mike):  
 Now I can tell you this for fact. This is what I believe firmly. Okay, myself.

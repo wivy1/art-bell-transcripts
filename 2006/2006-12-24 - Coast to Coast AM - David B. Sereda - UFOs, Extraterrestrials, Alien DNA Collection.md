@@ -527,7 +527,7 @@ Well, I wouldn't give the government that much credit. I mean, you know, we are 
 That'll be impressive.
 
 [01:15:25] David B. Sereda:  
-That's supposed to be. I mean, it's already perfected. He's going to say that we already have the technology to go to the stars, and if I can get that documented and where this is going to happen, you know, I'm not going to say. But once it actually occurs, then we can verify that yes, we already have this technology. So again, why? What do you think, Art? What do you think their reason is that they don't, you know, reveal this right now at this critical juncture? Would they rather destroy the whole planet and see it die and all of us die? I mean, what what do they have up their sleeves? What's better than this planet?
+That's supposed to be. I mean, it's already perfected. He's going to say that we already have the technology to go to the stars, and if I can get that documented and where this is going to happen, you know, I'm not going to say. But once it actually occurs, then we can verify that yes, we already have this technology. So again, why? What do you think, Art? What do you think their reason is that they don't, you know, reveal this right now at this critical juncture? Would they rather destroy the whole planet and see it die and all of us die? I mean, what do they have up their sleeves? What's better than this planet?
 
 [01:16:00] Art Bell:  
 No, I don't have that answer, David. It's actually my question to you. You're closer to a lot of this than I am. I'm mystified by it. Absolutely mystified by it.

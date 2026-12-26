@@ -1409,7 +1409,7 @@ This is what a lot of people say because they're completely blind. Completely bl
 [01:09:09] Caller 8:  
 We'll fix this. Art was talking about the people just all of a sudden shooting.
 
-It confounds me how how I was so blind until I moved out of Suffolk County until I moved off of Long Island really. Now I'm just here.
+It confounds me how I was so blind until I moved out of Suffolk County until I moved off of Long Island really. Now I'm just here.
 
 [01:09:24] Preston Nichols:  
 You're sitting right in the midst of this emanation.

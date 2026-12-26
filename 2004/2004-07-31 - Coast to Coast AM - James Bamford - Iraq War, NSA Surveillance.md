@@ -923,7 +923,7 @@ You know, ironically, the anything that happened from that point on is still cla
 Well, yes, but hard as it is to contemplate, one does have to imagine that such a plan really, amazing as it is to think about, such a plan should be there because that's a contingency that that could occur, couldn't it?
 
 [01:21:33] James Bamford:  
-Right. I'm not criticizing it so much as just saying I was amazed to find it. It did exist. I think there it's debatable whether that's efficient or whether that's useful or whatever. I'm not sure which side it come down on. I'm just kind of amazed that that it's out there and that these plans were devised.
+Right. I'm not criticizing it so much as just saying I was amazed to find it. It did exist. I think there it's debatable whether that's efficient or whether that's useful or whatever. I'm not sure which side it come down on. I'm just kind of amazed that it's out there and that these plans were devised.
 
 [01:21:56] Art Bell:  
 Well, if a nuclear attack occurred in Washington or a biological attack, it's conceivable that most of our leaders could be killed.

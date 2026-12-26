@@ -1155,7 +1155,7 @@ When I originally investigated the chupacabra, it was when I was one of the orig
 Right.
 
 [02:28:58] Sean David Morton:  
-Now I was in Puerto Rico for the better part of three weeks, and I was actually I'm good friends with Jorge Martín. And actually, Jorge is the man who is the Lord God Supreme of UFOs down there in Puerto Rico. Right. But in our around the island, for example, we went to. I spoke to the Secretary of Agriculture, who said that that these attacks were nothing but monkeys that had escaped from a local park, claiming that they were baboons. Now there's no baboons in Puerto Rico, by the way. That these conceivably might be wild dogs that are attacking these animals, and there was nothing to it. That it was just something that these the Puerto Rican peasants had simply made up.
+Now I was in Puerto Rico for the better part of three weeks, and I was actually I'm good friends with Jorge Martín. And actually, Jorge is the man who is the Lord God Supreme of UFOs down there in Puerto Rico. Right. But in our around the island, for example, we went to. I spoke to the Secretary of Agriculture, who said that these attacks were nothing but monkeys that had escaped from a local park, claiming that they were baboons. Now there's no baboons in Puerto Rico, by the way. That these conceivably might be wild dogs that are attacking these animals, and there was nothing to it. That it was just something that these the Puerto Rican peasants had simply made up.
 
 [02:29:40] Art Bell:  
 Well, here's the dividing line, though, Sean. As far as I know, there is no animal that sucks the blood from its victim. There are bats that bite and lick, but they don't suck the blood from their victims. Now, did you find animals with blood removed?

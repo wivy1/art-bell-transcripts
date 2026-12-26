@@ -14,7 +14,7 @@ Once again, here I am. It's a very very interesting morning. Water discovered on
 Yes, I'm here.
 
 [00:02:43] Art Bell:  
-All right, where where are you located?
+All right, where are you located?
 
 [00:02:45] Lee Shargel:  
 I'm located in Fort Lauderdale, Florida.
@@ -32,7 +32,7 @@ Yeah, it's after four o'clock in the morning in Fort Lauderdale. Would you fill 
 I have a doctorate in materials science and also in robotics. That's primarily what I worked in. I worked for NASA and the Department of Defense for over 20 years until I left to become a full-time author and lecturer. And when I formed the Galactic Observer Foundation, as the more or less frontman scientists for a group of other scientists that are still employed by those various agencies.
 
 [00:03:30] Art Bell:  
-And where where are your doctorates from?
+And where are your doctorates from?
 
 [00:03:33] Lee Shargel:  
 Northeastern University.

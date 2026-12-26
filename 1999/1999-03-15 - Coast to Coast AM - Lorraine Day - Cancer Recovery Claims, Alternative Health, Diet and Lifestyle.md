@@ -791,7 +791,7 @@ I would say
 That's a kind of a touchy question. I know.
 
 [01:07:34] Lorraine Day:  
-No, I would say that that most of them would go with traditional therapy because they don't know anything else. And I didn't know anything else for a long time. In fact, I will have to say publicly, and I try to do this frequently, is thank the good listeners out there in Radio Land who actually started sending me information that put me on my search to find out that this was the way to get well. I found this out before I ever developed cancer because they clued me in. And if I had never found out all the skulduggery that was going on in the AIDS epidemic, I could never have believed that there was such a big cover up in cancer cures.
+No, I would say that most of them would go with traditional therapy because they don't know anything else. And I didn't know anything else for a long time. In fact, I will have to say publicly, and I try to do this frequently, is thank the good listeners out there in Radio Land who actually started sending me information that put me on my search to find out that this was the way to get well. I found this out before I ever developed cancer because they clued me in. And if I had never found out all the skulduggery that was going on in the AIDS epidemic, I could never have believed that there was such a big cover up in cancer cures.
 
 [01:08:14] Art Bell:  
 Read me the list. If you've got cancer and you want to get rid of it, you mentioned vegetables, but there's got to be a lot more to it than that. What change in lifestyle? Change in diet? From what to what?

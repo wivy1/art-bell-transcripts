@@ -308,7 +308,7 @@ That I have, along with many other things, have no answer for. And that's what I
 And lose a claw?
 
 [00:27:00] Roger Leir:  
-Yeah, how how did the slug get mummified to the state in which it was found? Now we just found out recently, and I haven't even published this yet. That slugs in the Bakersfield area are no longer than a half an inch. This slug was almost three quarters of an inch in its mummified state. And when we look at the DNA again, follow the science. We got a 97% match to a slug from New Zealand.
+Yeah, how did the slug get mummified to the state in which it was found? Now we just found out recently, and I haven't even published this yet. That slugs in the Bakersfield area are no longer than a half an inch. This slug was almost three quarters of an inch in its mummified state. And when we look at the DNA again, follow the science. We got a 97% match to a slug from New Zealand.
 
 [00:27:32] Art Bell:  
 New Zealand
@@ -1862,7 +1862,7 @@ Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. Eas
 Want to take a ride? Maybe go where somewhere else. Someone else has actually gone before. I wonder if that's the kind of ride it would be if we went to Mars. God, man, and ET. Richard C. Hoagland and Mike Heiser are here. By the way, Mike, I don't mean to cut you short on your interpretations of why the you know what's written in Genesis may have an alternative meaning. I simply think if this panel God, Man, and E.T. is to be effective, it has to deal with what people believe, and probably won't have a chance to teach them something else. And Richard R.G. in Rockville, Maryland says, " Why is C.B.N. receptive to Richard H. Because they put a human face on God and Satan. Why not Mars too? In other words, it's still they're still just saying, sure, God could do something of that magnitude. That's Man, you know, and they're pretty pretty.
 
 [01:50:06] Richard C. Hoagland:  
-But isn't that what we've been saying for a while now that the data indicates that Cydonia and Mars is somehow part of the family, the human family, and this is what with all this evidence. See, look, when Mike and I met and actually did this panel at Roswell, it was clear to me from the discussions we had with the religious and theological people that we met there, some pretty neat people, that this is an issue whose whose time has come. In fact, it's well overdue. We have now assembled a body of evidence, apart from the whole E.T. UFO question, which stands still. We've got official government imagery, which even blows Art Bell's mind.
+But isn't that what we've been saying for a while now that the data indicates that Cydonia and Mars is somehow part of the family, the human family, and this is what with all this evidence. See, look, when Mike and I met and actually did this panel at Roswell, it was clear to me from the discussions we had with the religious and theological people that we met there, some pretty neat people, that this is an issue whose time has come. In fact, it's well overdue. We have now assembled a body of evidence, apart from the whole E.T. UFO question, which stands still. We've got official government imagery, which even blows Art Bell's mind.
 
 [01:50:50] Art Bell:  
 Yeah, all of that. All of that's true, but the issue.

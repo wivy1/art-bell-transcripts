@@ -3638,7 +3638,7 @@ But we can call you God.
 Yeah.
 
 [03:02:34] Art Bell:  
-The clear implication there is that that you are our creator.
+The clear implication there is that you are our creator.
 
 [03:02:39] Caller 47 (Purvis):  
 Oh yeah.
@@ -3701,7 +3701,7 @@ After you pass away.
 After I pass away, I don't know how to get back to my planet. Unless I pick Christianity, I'm going to give back my Christianity after I die.
 
 [03:06:39] Art Bell:  
-Oh, you mean, you'll make a dimensional hop when when this tired old alien body of yours dries up.
+Oh, you mean, you'll make a dimensional hop when this tired old alien body of yours dries up.
 
 [03:06:46] Caller 48:  
 Yes, yes, sir. When my people on my planet found me asleep under a tree with the book Earth, they had to meekly immediately close the gap of the planet, or it would be infiltrated by all kinds of Earthers and everybody. So what happens is I have to get back there myself, and I don't know how. It really worries me.

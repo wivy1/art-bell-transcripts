@@ -644,7 +644,7 @@ That's right. You'd have to kill and kill fast.
 Yeah.
 
 [00:57:39] Caller 10:  
-Huh. Yeah. Exactly. I got it. That's my philosophy on that. Some would say that that this would happen because of the chaos that the world's in right now. And boy, it is a mess, and it deserves to be snuffed out. But you know, there was another thing that I was thinking. You know, the fact that at this particular point in history, it seems very interesting that we're having this expanded worldwide human consciousness going on right now.
+Huh. Yeah. Exactly. I got it. That's my philosophy on that. Some would say that this would happen because of the chaos that the world's in right now. And boy, it is a mess, and it deserves to be snuffed out. But you know, there was another thing that I was thinking. You know, the fact that at this particular point in history, it seems very interesting that we're having this expanded worldwide human consciousness going on right now.
 
 [00:58:08] Caller 10:  
 And and getting a little metaphysical, I was wondering if a global consciousness might be the one thing that could save us.
@@ -1280,7 +1280,7 @@ Yeah, Owensboro, Kentucky. Yes, Sam.
 I was just calling about that Planet X thing.
 
 [01:26:33] Art Bell:  
-Yeah, you've been yeah you've been hearing about it. What what do you think? Bunch baloney.
+Yeah, you've been yeah you've been hearing about it. What do you think? Bunch baloney.
 
 [01:26:38] Caller 19 (Sam):  
 I don't know. It could be out there. If it is, I hope there's life on it.

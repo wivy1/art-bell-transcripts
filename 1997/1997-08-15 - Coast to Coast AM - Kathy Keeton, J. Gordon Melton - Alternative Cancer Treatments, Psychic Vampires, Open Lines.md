@@ -1999,7 +1999,7 @@ Well, I know that there certainly are some behavior differences that occur aroun
 Yes.
 
 [01:41:50] J. Gordon Melton:  
-I don't know how many of them have a lot of data to it, but we certainly know that that some things tend to reoccur around the lunar cycle.
+I don't know how many of them have a lot of data to it, but we certainly know that some things tend to reoccur around the lunar cycle.
 
 [01:42:03] Art Bell:  
 People get strange.

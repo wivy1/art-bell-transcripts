@@ -61,7 +61,7 @@ But you know, you were talking earlier about Ivan and rainfalls. The rainfalls i
 To which many people out there will go, "What are you okay? Then, so what's all this screeching about this global warming baloney?"
 
 [00:10:12] Whitley Strieber:  
-Oh, I know. Well, the reason for it is quite simple. And if you, when you, I have this quick watch on my website on Unknown Country, and if you click on it, one of the first things you can see is the is something that it shows a temperature gradient of the oceans, and off and on all summer, both the North Atlantic and the North Pacific have been much colder than normal, and that's because the great currents that normally drive up that far in the summer are not there. They're ocean currents. They're just not strong. And the result is that that we're going to have, by the way, quite a cold winter too. I would think for the same reason.
+Oh, I know. Well, the reason for it is quite simple. And if you, when you, I have this quick watch on my website on Unknown Country, and if you click on it, one of the first things you can see is the is something that it shows a temperature gradient of the oceans, and off and on all summer, both the North Atlantic and the North Pacific have been much colder than normal, and that's because the great currents that normally drive up that far in the summer are not there. They're ocean currents. They're just not strong. And the result is that we're going to have, by the way, quite a cold winter too. I would think for the same reason.
 
 [00:10:59] Art Bell:  
 A cold winter,
@@ -582,7 +582,7 @@ That's true, but
 A major project. Aluminum oxide, I'm told by scientists, is about as common and ubiquitous as sand. It's a pretty easy material to come by.
 
 [01:15:15] Art Bell:  
-Well, okay, that's true, but there would be a point, a place at which, at some factory where where they would have to introduce this safely to the fuel, right?
+Well, okay, that's true, but there would be a point, a place at which, at some factory where they would have to introduce this safely to the fuel, right?
 
 [01:15:25] William Thomas:  
 I imagine so. Yes, that and the barium when they use the barium.

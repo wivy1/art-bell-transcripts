@@ -710,7 +710,7 @@ Oh,
 Sure,
 
 [00:43:27] Richard Roeper:  
-Sure. But this, this, you know, this whole horror story element about the kidney theft. Now, what I love about that story is that this gal or gals who are out there doing this harvesting of vital organs that they're nice enough to submerge the guy in a tub of ice and put him near a phone and then give him a note saying call nine one one. You think if they're going to be as heartless to heartless enough to take the kidney that they'd go ahead and let the guy die? I love that part of the story. I also like the idea that that some woman who's wearing a short skirt and high heels and picks up a guy in a bar has the skills, the surgical skills to actually remove the organ and take it, and that she has the connections that she knows where to sell it in the black market.
+Sure. But this, this, you know, this whole horror story element about the kidney theft. Now, what I love about that story is that this gal or gals who are out there doing this harvesting of vital organs that they're nice enough to submerge the guy in a tub of ice and put him near a phone and then give him a note saying call nine one one. You think if they're going to be as heartless to heartless enough to take the kidney that they'd go ahead and let the guy die? I love that part of the story. I also like the idea that some woman who's wearing a short skirt and high heels and picks up a guy in a bar has the skills, the surgical skills to actually remove the organ and take it, and that she has the connections that she knows where to sell it in the black market.
 
 [00:44:08] Art Bell:  
 Oh well, now wait a minute. You got to imagine there's a skilled team of you know very dark surgeons waiting that will rush in once the Mickey takes its effect and do their job and take the kidney away in one of those little things with ice in it. In
@@ -1319,7 +1319,7 @@ Yeah, the Wizard of Oz, and
 Another could be wrong without other than the witch getting crunched under the house.
 
 [01:33:18] Richard Roeper:  
-Yeah, unfairly, you know that witch has been unfairly maligned all these years. Well, the Wizard of Oz is, of course, you know, a beloved film, but also kind of a cult film. There are people who who own copies of that movie and study it very, very closely. And there was a story going around, and still goes around, that that that that one of the Munchkin actors hired by the Wizard of Oz hanged himself, himself, committed suicide, and that there's actually a scene where you could see him dangling from a tree. The reality is,
+Yeah, unfairly, you know that witch has been unfairly maligned all these years. Well, the Wizard of Oz is, of course, you know, a beloved film, but also kind of a cult film. There are people who own copies of that movie and study it very, very closely. And there was a story going around, and still goes around, that that that that one of the Munchkin actors hired by the Wizard of Oz hanged himself, himself, committed suicide, and that there's actually a scene where you could see him dangling from a tree. The reality is,
 
 [01:33:52] Art Bell:  
 Yeah, right. I mean, even if that happened, like they're going to really include that in the film,

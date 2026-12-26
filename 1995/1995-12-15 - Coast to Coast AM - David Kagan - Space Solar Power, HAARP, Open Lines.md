@@ -263,7 +263,7 @@ I'll tell you right now, people at NAB are not going to like this one bit.
 Absolutely not. They're going to be very upset. A lot of folks will be upset. I will be upset if I cannot hear you.
 
 [00:18:44] Art Bell:  
-I will be upset if you cannot hear me. I don't. I you know. I had no idea that that it would have this effect. Egad, Zooks!
+I will be upset if you cannot hear me. I don't. I you know. I had no idea that it would have this effect. Egad, Zooks!
 
 [00:18:53] David Kagan:  
 It is something that is being kept under wraps because it is it's a negative effect.

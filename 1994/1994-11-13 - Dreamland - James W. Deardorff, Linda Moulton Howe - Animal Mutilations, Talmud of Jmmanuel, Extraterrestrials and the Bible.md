@@ -729,7 +729,7 @@ Well, in terms of planning Jmmanuel's life and his mission, it seems to have bee
 They don't seem to want to force their views upon us. Maybe that's impossible anyhow.
 
 [00:56:38] Art Bell:  
-Well, what what are we to them?
+Well, what are we to them?
 
 [00:56:42] James W. Deardorff:  
 We seem to be related to them. That's why they're just genetically, so to say, so much the same. And in Meier's- Eduard Meier's contact notes, there are long stories of the history of Earth that involve the Pleiadians earlier, where the Pleiadians are said to have not acted too honorably in various instances, many thousands of years in the past, and they therefore feel some obligation back a couple thousand years ago as well as now to see if there's certain little things they could do to implant the right ideas in people's heads so that we can at least discuss them and try to push good ideas along with the bad.
@@ -812,7 +812,7 @@ All right. Or as the baby is actually born into the world. Of course, it is a ve
 That's right.
 
 [01:01:31] Art Bell:  
-And so you're a little unclear from this work when when that occurs.
+And so you're a little unclear from this work when that occurs.
 
 [01:01:38] James W. Deardorff:  
 Well, we wouldn't be able to trust anything we heard anyhow, unless we could check it out for ourselves. And we have no device that will test for the presence or absence of a spirit.

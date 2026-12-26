@@ -280,7 +280,7 @@ Well, this was the point, and the vets were not doing this. The vets here were a
 You mean even the even the vets
 
 [00:18:01] Ann N. Martin:  
-Even the vets the vets were shocked when when this information came to light.
+Even the vets the vets were shocked when this information came to light.
 
 [00:18:06] Art Bell:  
 So what happens, Ann? Does some obscure little truck pull up behind the veterinary clinics and collect up all the dead animals or the animal shelters or whatever and collect them all up and?
@@ -2737,7 +2737,7 @@ Kill all girls.
 What that is what abortion will lead to. You, if you get homosexuals up there, they might want to kill the women. If you get lesbians up there, they may want to kill the baby boys, just like they did in the Bible. And I think my solution to homelessness is in the Bible. I think it's Exodus 2 verse 2 or something like that. What happened was when the midwives refused to kill the boy babies, like Pharaoh said, it said God remembered and built them houses.
 
 [02:48:27] Art Bell:  
-I think though that the manufacturer in this case, thank you, was not intending it in the way that you're thinking. You know, before you discover girls as a desirable presence on earth, when you're young, kill all girls or kill all boys is sort of a thing that young people have in their head. You know, it's not they don't really mean it. It's just like girls, yuck. Now I do remember a time in my life, very early on, when when I felt that way. Girls, all girls, yuck. Girls were just yucky, icky, and I think that's the spirit in which they meant that. I don't think it was any deeper than that, and so they just put it on there, I think, for fun. And I don't take it to mean anything deeper than that or more sinister than that. You remember that when you were young, don't you remember? Then I'm trying to remember when I changed my mind about that. I think that it was about. I think that it was between eleven and twelve. I began to form a very different attitude about women, and that one stuck with me to the present day. Indeed. East of the Rockies, you're on the air. Hello.
+I think though that the manufacturer in this case, thank you, was not intending it in the way that you're thinking. You know, before you discover girls as a desirable presence on earth, when you're young, kill all girls or kill all boys is sort of a thing that young people have in their head. You know, it's not they don't really mean it. It's just like girls, yuck. Now I do remember a time in my life, very early on, when I felt that way. Girls, all girls, yuck. Girls were just yucky, icky, and I think that's the spirit in which they meant that. I don't think it was any deeper than that, and so they just put it on there, I think, for fun. And I don't take it to mean anything deeper than that or more sinister than that. You remember that when you were young, don't you remember? Then I'm trying to remember when I changed my mind about that. I think that it was about. I think that it was between eleven and twelve. I began to form a very different attitude about women, and that one stuck with me to the present day. Indeed. East of the Rockies, you're on the air. Hello.
 
 [02:50:03] Caller 31 (Lynn):  
 Good morning.

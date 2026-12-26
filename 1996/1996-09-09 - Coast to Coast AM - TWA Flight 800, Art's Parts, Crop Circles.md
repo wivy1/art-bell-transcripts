@@ -1977,7 +1977,7 @@ Oh.
 They're not telling. They're not telling us the whole story.
 
 [01:59:53] Caller 25:  
-Let me ask you: if if there are men that are suspicious, why don't they put out some composite sketches where where you know they could help with you know witnesses identifying?
+Let me ask you: if if there are men that are suspicious, why don't they put out some composite sketches where you know they could help with you know witnesses identifying?
 
 [02:00:02] Art Bell:  
 Well, I think the answer is they don't have they haven't gotten to that stage. Thank you. They don't have anybody like that, or they would have certainly done so by now. Or at least one would hope they would have done so by now. Wildcard line, you're on the air. Hi.
@@ -2004,7 +2004,7 @@ Yeah.
 They have this other author. His name is Raymond Buckland. I would love for you to interview him. He wrote a book called Witchcraft from the Inside.
 
 [02:00:43] Art Bell:  
-Well, yeah, but don't you want to hear from Amber, who who is a real witch?
+Well, yeah, but don't you want to hear from Amber, who is a real witch?
 
 [02:00:46] Caller 26 (Jenny):  
 I've got that book.
@@ -2283,7 +2283,7 @@ Well, I think some kind of investigation should be done on it, and I don't think
 Yeah,
 
 [02:12:09] Caller 28 (David):  
-And he was in there saying that he dealt directly with intelligence agencies and he made a deal where where he shipped drugs to the contras.
+And he was in there saying that he dealt directly with intelligence agencies and he made a deal where he shipped drugs to the contras.
 
 [02:12:19] Art Bell:  
 Why would he ship drugs to the contras?
@@ -2908,7 +2908,7 @@ What are you talking about? What kind of crap?
 Well, look. If I had that extra $700 a month, I could invest that. I could be making way more interest than just giving it to the government for free interest. What? What? That's not taking care of me. That's screwing me. And that's what big government is like.
 
 [02:38:56] Caller 32 (Socialist from Kansas City):  
-Society. Okay. Number one, it's a complex problem. You might be, you might say, okay, give me my money now, give me my money now. But but what what happens when the boats come to your state, you know, and where you're in a gamble? Oh my gosh, I'm hooked on gambling. Well, there goes your 401. Well, then when you reach 65 and you're laying out in the ditch,
+Society. Okay. Number one, it's a complex problem. You might be, you might say, okay, give me my money now, give me my money now. But but what happens when the boats come to your state, you know, and where you're in a gamble? Oh my gosh, I'm hooked on gambling. Well, there goes your 401. Well, then when you reach 65 and you're laying out in the ditch,
 
 [02:39:18] Caller 33 (Ben):  
 Excuse me, I have-

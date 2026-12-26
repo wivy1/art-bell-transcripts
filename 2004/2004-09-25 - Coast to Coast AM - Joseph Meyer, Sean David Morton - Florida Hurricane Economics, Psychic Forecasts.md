@@ -1724,7 +1724,7 @@ Once again, I think that by people focusing and by people meditating, I think yo
 Well, I'm not going to argue with praying. I'm just not going to argue with it. Prayer's fine, but you know, I'm talking about a secular mass consciousness attempt to affect weather systems. Any foreboding about that at all?
 
 [02:26:41] Sean David Morton:  
-It happens. I think it happens all the time, and I think that that people have managed to divert hurricanes. That you know, I've directly been experienced with people that have actually stopped earthquakes or you know pushed things away from them.
+It happens. I think it happens all the time, and I think that people have managed to divert hurricanes. That you know, I've directly been experienced with people that have actually stopped earthquakes or you know pushed things away from them.
 
 [02:26:56] Art Bell:  
 Do you think that 12 minds would have a power equal to twelve million minds

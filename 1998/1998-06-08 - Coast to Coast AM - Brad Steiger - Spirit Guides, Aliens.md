@@ -188,7 +188,7 @@ Well, you have you've written a lot about mysterious powers of the mind, ESP, th
 But that's what the great books of prophecy have always said that at this time, you know, your young men shall have visions, your old men shall have dreams, and so forth. So we know that in this time of transition, the seeds of awakening are sprouting forth, you know, so abundantly and so strongly, and so many people. I mean, people are just awakening. It's a marvelous time. It's an exciting time.
 
 [00:17:12] Art Bell:  
-The most sensitive first, the least sensitive, no doubt, last, or maybe not at all. But it is-it is. There is an awareness, a general awareness, burgeoning everywhere. Do you think? Well, you obviously don't think that that we can ameliorate this situation in any way with positive thoughts. We're going to be a massive jelly on the bottom of the elevator floor.
+The most sensitive first, the least sensitive, no doubt, last, or maybe not at all. But it is-it is. There is an awareness, a general awareness, burgeoning everywhere. Do you think? Well, you obviously don't think that we can ameliorate this situation in any way with positive thoughts. We're going to be a massive jelly on the bottom of the elevator floor.
 
 [00:17:42] Brad Steiger:  
 Well, what we feel is every day is judgment day, and how you prepare yourself is by living as noble and enriched and as in spiritual life as you possibly can, so that whatever happens, you are spiritually prepared.

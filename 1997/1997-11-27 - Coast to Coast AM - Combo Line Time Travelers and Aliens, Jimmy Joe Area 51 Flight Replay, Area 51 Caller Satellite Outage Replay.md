@@ -2779,7 +2779,7 @@ Well, I agree. I'm telling you, it sounds very suspicious. It sounds as a commun
 Well, the Ku band is a very sharp narrow beam width, and that's the nature of Ku band. And when we called GE Americom, when my network did, they said that the satellite lost Earth lock. Would you accept that?
 
 [02:12:33] Caller 23:  
-Well, no, I wouldn't. I wouldn't. I wouldn't. I'd say that that it's a pretty rare event that would happen. And for them, how long did it take them to get control of it again?
+Well, no, I wouldn't. I wouldn't. I wouldn't. I'd say that it's a pretty rare event that would happen. And for them, how long did it take them to get control of it again?
 
 [02:12:43] Art Bell:  
 About 30 or 45 minutes, somewhere between 30 and 45 minutes.

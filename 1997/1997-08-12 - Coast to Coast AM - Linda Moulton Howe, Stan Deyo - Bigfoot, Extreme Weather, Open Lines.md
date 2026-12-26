@@ -1838,7 +1838,7 @@ Hello.
 Ah, this is Ice Man from Anchorage.
 
 [02:18:54] Art Bell:  
-Yes. How how you doing up there?
+Yes. How you doing up there?
 
 [02:18:57] Caller 19 (Ice Man):  
 It's raining. I'm doing fine. I was wondering, are you coming up on the Noordam? Are you going to make it all the way to Seward?

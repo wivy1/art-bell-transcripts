@@ -280,7 +280,7 @@ Yes, I have spoken with him. Mr. Stuart has always been a bit of a renegade in t
 Do you want the future in the Turner Diaries to come true?
 
 [00:32:39] William Pierce:  
-Well, you know, I hope that we don't have to go through all of the bloodshed and the unpleasantness that I imagined back in the 1970s when I was writing the book. I would hope that we can wake up and try to choose more prudent course before we get involved in this this all out warfare that I imagined. But if I look at history, I don't see a lot of grounds for hope. It seems like we have very seldom woken up to the to the the you know and chosen a more prudent course. It looks like we've generally done things the hard way. We've generally done things the bloody way, and I don't have a lot of hope that that we won't end up going through a great deal of unpleasantness in the future.
+Well, you know, I hope that we don't have to go through all of the bloodshed and the unpleasantness that I imagined back in the 1970s when I was writing the book. I would hope that we can wake up and try to choose more prudent course before we get involved in this this all out warfare that I imagined. But if I look at history, I don't see a lot of grounds for hope. It seems like we have very seldom woken up to the to the the you know and chosen a more prudent course. It looks like we've generally done things the hard way. We've generally done things the bloody way, and I don't have a lot of hope that we won't end up going through a great deal of unpleasantness in the future.
 
 [00:33:41] Art Bell:  
 Would you consider more likely a race war or civil war-that is, a war against waged against the government-or would they be concurrent?
@@ -374,7 +374,7 @@ They were reporting that other unexploded bombs had been found in the building.
 I recall that, yes.
 
 [00:42:35] William Pierce:  
-And so that was very interesting to me. I was trying to figure out well, just what has gone on here, what what caused this explosion? Other unexploded unexploded bombs in the building. That must mean it was an inside job. And then later on, there was never an explanation of this. They just stopped talking about these other bombs that they had found. And this, of course, has fueled all sorts of wild speculation. A lot of people that are speculating that the government blew up the building themselves, to serve as a pretext for cracking down on the militias and for outlawing fire. I don't believe that. I don't believe the government blew up the building themselves. But I always wondered what what happened to these unexploded bombs that they were talking about early in the newsreel coverage of this thing.
+And so that was very interesting to me. I was trying to figure out well, just what has gone on here, what what caused this explosion? Other unexploded unexploded bombs in the building. That must mean it was an inside job. And then later on, there was never an explanation of this. They just stopped talking about these other bombs that they had found. And this, of course, has fueled all sorts of wild speculation. A lot of people that are speculating that the government blew up the building themselves, to serve as a pretext for cracking down on the militias and for outlawing fire. I don't believe that. I don't believe the government blew up the building themselves. But I always wondered what happened to these unexploded bombs that they were talking about early in the newsreel coverage of this thing.
 
 [00:43:25] Art Bell:  
 Oh, I don't know. Any large event like that gets conspiracy theories wound into conspiracy theories, right? I've heard them all. The
@@ -442,7 +442,7 @@ What about his method?
 [00:49:20] William Pierce:  
 You mean of sending out mail bombs to the various people? I don't.
 
-I really don't agree with that at all. I often I wondered why he chose some particular guy as a target when I couldn't really see that this guy was responsible for the things that Mister Kaczynski was complaining about, and I got the impression that maybe Mister Kaczynski was acting more out of frustration, out of the feeling that that he just had to do something and hadn't really worked out a an effective plan of action to change the things that he found disagreeable. Mister Kaczynski said that
+I really don't agree with that at all. I often I wondered why he chose some particular guy as a target when I couldn't really see that this guy was responsible for the things that Mister Kaczynski was complaining about, and I got the impression that maybe Mister Kaczynski was acting more out of frustration, out of the feeling that he just had to do something and hadn't really worked out a an effective plan of action to change the things that he found disagreeable. Mister Kaczynski said that
 
 [00:50:02] Art Bell:  
 The reason I killed was because had I not, would you have published me? Would you have listened to me? The answer is no. So he claims he did what he did so that what he had to say would be heard.

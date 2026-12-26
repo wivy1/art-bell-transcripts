@@ -296,7 +296,7 @@ Well, Hause's job last week, and I think this played into why he called me, was 
 So he got he really. It sounds to me like he just got pissed off when he heard what was happening to Cogswell.
 
 [00:25:58] Christopher Ruddy:  
-I think so, but it would be unfair for me as a reporter to characterize it that way. No, I think he's a professional, and I think that that there is a concern here that he said that there needed to be an autopsy. Now he didn't examine the X-rays, Hause. He said that he left it up to the pathologist that did, and it's usually hard not to miss a .45.
+I think so, but it would be unfair for me as a reporter to characterize it that way. No, I think he's a professional, and I think that there is a concern here that he said that there needed to be an autopsy. Now he didn't examine the X-rays, Hause. He said that he left it up to the pathologist that did, and it's usually hard not to miss a .45.
 
 [00:26:18] Art Bell:  
 Sure, Chris. Of the photographs that you've got of the X-rays, have you yet had an opportunity to let a pathologist independently look at them?

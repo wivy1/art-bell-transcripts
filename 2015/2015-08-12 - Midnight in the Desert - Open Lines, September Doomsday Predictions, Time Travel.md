@@ -1638,7 +1638,7 @@ Yes.
 Filipinos somehow were watching YouTube videos that someone came up with a theory that HAARP caused that storm. Have you heard this?
 
 [01:18:09] Art Bell:  
-I'm not surprised. You know, I'm sure that that they feel that it did. I personally don't think that it did. Now, what I do think is that HAARP has screwed with the ionosphere and may have contributed to bad radio conditions, but you know, even that's a guess. I don't know for sure.
+I'm not surprised. You know, I'm sure that they feel that it did. I personally don't think that it did. Now, what I do think is that HAARP has screwed with the ionosphere and may have contributed to bad radio conditions, but you know, even that's a guess. I don't know for sure.
 
 [01:18:30] Caller 14 (Pete):  
 Right, weather modification. I just heard this. I thought it was interesting. Now about this time thing you're feeling.

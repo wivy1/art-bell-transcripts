@@ -1874,7 +1874,7 @@ Yeah, I agree, and that's you know that's I wrote in one of my papers for Comple
 Yes,
 
 [02:28:18] James Gardner:  
-It could be that deep, that profound a juncture. Because what it really would mean is that that we have in effect directed evolution. We've assumed control of the future direction of evolution.
+It could be that deep, that profound a juncture. Because what it really would mean is that we have in effect directed evolution. We've assumed control of the future direction of evolution.
 
 [02:28:35] Art Bell:  
 Yes, but you know, if this were common, and even ruling out those who would blow themselves to smithereens before they made it, doggone it, James, there ought to be numerically quite a number out there.

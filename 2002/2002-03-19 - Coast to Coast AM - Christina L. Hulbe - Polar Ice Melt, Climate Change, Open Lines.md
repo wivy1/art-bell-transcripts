@@ -549,7 +549,7 @@ Yeah. So...
 And if that happened?
 
 [01:14:03] Christina L. Hulbe:  
-Yeah, it would be pretty dramatic. There's no doubt about it. During the last deglaciation, so 18,000 years ago, there were big ice sheets in Canada, big ice sheets in Northern Europe. When those ice sheets started to melt, just because of the way the process works, the melting goes a lot faster than than the ice buildup. When those ice sheets started to melt, if you look at the sea level record, there's a big pulse. Sea level increases very rapidly, and then all of a sudden it stops. That's a time period we call the Younger Dryas. And one of the best explanations for why that happened, why all of a sudden the Northern Hemisphere got cold again, is that you shut down North Atlantic Deep Water production. And there's no doubt that that what goes on in the North Atlantic is globally important. One of the problems that we have in understanding those processes, though, is that in the ocean circulation models, the way I understand it, in the ocean circulation models, they're all pretty good at shutting North Atlantic bottom water formation off, but models are not so good at turning it back on. Clearly, in the natural system, it turns back on.
+Yeah, it would be pretty dramatic. There's no doubt about it. During the last deglaciation, so 18,000 years ago, there were big ice sheets in Canada, big ice sheets in Northern Europe. When those ice sheets started to melt, just because of the way the process works, the melting goes a lot faster than than the ice buildup. When those ice sheets started to melt, if you look at the sea level record, there's a big pulse. Sea level increases very rapidly, and then all of a sudden it stops. That's a time period we call the Younger Dryas. And one of the best explanations for why that happened, why all of a sudden the Northern Hemisphere got cold again, is that you shut down North Atlantic Deep Water production. And there's no doubt that what goes on in the North Atlantic is globally important. One of the problems that we have in understanding those processes, though, is that in the ocean circulation models, the way I understand it, in the ocean circulation models, they're all pretty good at shutting North Atlantic bottom water formation off, but models are not so good at turning it back on. Clearly, in the natural system, it turns back on.
 
 [01:15:19] Art Bell:  
 Well, that's a little worrisome.
@@ -783,7 +783,7 @@ Huge, and people sort of need to understand that. We exist in a you know our pre
 Oh no, without a doubt. I mean, changes changes are occurring all the time. We live in a particularly equable time. If you look back again, I always cleave to the icy things. So if you look back in the ice core record, we know that glacial climates there is large-scale oscillations. The last 10,000 years, oscillations have been relatively small. But you know the planet, aside from whatever we're doing with CO2, and aside from whatever the last century or so record is, the planet as a whole has been cooling.
 
 [01:39:32] Art Bell:  
-What what is your view on the CO2 emissions? Big factor, little factor?
+What is your view on the CO2 emissions? Big factor, little factor?
 
 [01:39:39] Christina L. Hulbe:  
 Oh well, that of course is we're going to fall back on that. That's not my field.
@@ -798,7 +798,7 @@ Having said that,
 Yes,
 
 [01:39:49] Christina L. Hulbe:  
-I mean the people that I look to to be the experts with regard to climate warming, greenhouse gases, and all of the both the positive and negative feedbacks are increasingly saying that that there is a strong CO2 component to the warming that we're seeing, and you know I have to rely on them for their expertise. So there seems to be increasingly, you know, a larger and larger number of people who are saying there is a credible connection.
+I mean the people that I look to to be the experts with regard to climate warming, greenhouse gases, and all of the both the positive and negative feedbacks are increasingly saying that there is a strong CO2 component to the warming that we're seeing, and you know I have to rely on them for their expertise. So there seems to be increasingly, you know, a larger and larger number of people who are saying there is a credible connection.
 
 [01:40:18] Art Bell:  
 And so that could take what would be a normal oscillation that you've watched through ice cores for gazillions of years and exacerbate it in some way or to some magnitude that we don't right now understand.
@@ -1152,7 +1152,7 @@ Until the amazing events began to occur.
 Yeah.
 
 [02:00:25] Art Bell:  
-I understand, sir. Thank you very much. Well, there are many who believe that that we are in a really incredible time, and I'm certainly one of those people. It is going to be interesting now to watch how it unfolds. Whatever it is, but there is something certainly rapidly, increasingly rapidly unfolding, and you're going to get to see a lot of it. Most of you alive now are going to see a lot of it, more than you may want. West of the Rockies, you're on the air. Good morning.
+I understand, sir. Thank you very much. Well, there are many who believe that we are in a really incredible time, and I'm certainly one of those people. It is going to be interesting now to watch how it unfolds. Whatever it is, but there is something certainly rapidly, increasingly rapidly unfolding, and you're going to get to see a lot of it. Most of you alive now are going to see a lot of it, more than you may want. West of the Rockies, you're on the air. Good morning.
 
 [02:00:59] Caller 15 (Olan):  
 Good morning. This is Olan in Culver City, California.
@@ -1275,7 +1275,7 @@ Anything's- anything is possible. Sure. And the Russians, you know,
 Russians, right?
 
 [02:13:17] Art Bell:  
-Yeah, Russians had a lot of errors occur and a lot of things occur they never told us about in their space program. You know, I mean, Yuri Gagarin was the first one who who lived. You know, they had a bunch who died. They never talked about them,
+Yeah, Russians had a lot of errors occur and a lot of things occur they never told us about in their space program. You know, I mean, Yuri Gagarin was the first one who lived. You know, they had a bunch who died. They never talked about them,
 
 [02:13:30] Caller 17 (Jim):  
 Right? But I'm saying, you know, something will, you know, like that were to happen, you know, a couple miles down in the ocean, it would definitely warm things up. I know that here in Jersey, we had a very mild winter. I mean, you know, we were in the 50s most of the time.

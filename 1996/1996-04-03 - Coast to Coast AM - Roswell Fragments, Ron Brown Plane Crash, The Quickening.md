@@ -771,7 +771,7 @@ Hey, how's it going?
 We covered that already. Just fine. Go ahead, sir.
 
 [01:04:41] Caller 11 (Jay):  
-Good deal. Hey, first first things first. You know, like I mentioned to you, I got lots lots to talk about and lots I want to say, but I'm going to limit myself pretty much, I guess, with the alien thing. But first thing I want to ask you, that's an awesome guitar lick that just came on right now. Can you tell me who who is that?
+Good deal. Hey, first first things first. You know, like I mentioned to you, I got lots lots to talk about and lots I want to say, but I'm going to limit myself pretty much, I guess, with the alien thing. But first thing I want to ask you, that's an awesome guitar lick that just came on right now. Can you tell me who is that?
 
 [01:04:58] Art Bell:  
 "Classical Gas" by Mason Williams.
@@ -1461,7 +1461,7 @@ I'm an artist.
 Huh.
 
 [01:40:36] Caller 19 (Scott):  
-And it's kind of odd how how it came to me. I was working on a painting that really had no significance to this, but after I guess in hindsight it really did. It's basically about push and pull.
+And it's kind of odd how it came to me. I was working on a painting that really had no significance to this, but after I guess in hindsight it really did. It's basically about push and pull.
 
 [01:40:54] Art Bell:  
 Yes.
@@ -1667,7 +1667,7 @@ I was listening the other day when the fellow called and accused you of being on
 Yes.
 
 [02:06:54] Caller 21 (Joe):  
-And I wasn't aware that that there were going to be more than one of them. At any rate, however many of them there are, I don't think you're it. And I know
+And I wasn't aware that there were going to be more than one of them. At any rate, however many of them there are, I don't think you're it. And I know
 
 [02:07:04] Art Bell:  
 I, I might be, though. I mean, I you know who knows? Any of us might be, and would we even know it?

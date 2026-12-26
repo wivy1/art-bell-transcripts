@@ -2763,7 +2763,7 @@ Yeah. It was pretty pathetic, but you didn't-you-you didn't hear it, huh?
 Well, I heard it, but I taped it and played it back.
 
 [02:54:11] Art Bell:  
-Okay. Well, I-I think it is an historic document, and you should keep it forever. I plan to. I immediately pulled the tab on mine, and I shall keep it forever. Every now and then, playing it to remind myself of the regard they have for our intelligence, it's either that, or it's that they actually want us to believe that that what occurred at Roswell was real in 1947. Because it was so lame, what they did was so lame yesterday that a body simply can't come to any other conclusion.
+Okay. Well, I-I think it is an historic document, and you should keep it forever. I plan to. I immediately pulled the tab on mine, and I shall keep it forever. Every now and then, playing it to remind myself of the regard they have for our intelligence, it's either that, or it's that they actually want us to believe that what occurred at Roswell was real in 1947. Because it was so lame, what they did was so lame yesterday that a body simply can't come to any other conclusion.
 
 [02:54:49] Art Bell:  
 East of the Rockies, you're on the air.

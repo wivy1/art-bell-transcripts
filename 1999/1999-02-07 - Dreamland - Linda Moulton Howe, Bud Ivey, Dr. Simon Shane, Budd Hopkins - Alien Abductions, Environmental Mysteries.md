@@ -916,7 +916,7 @@ Well, it's certainly possible. I would never discount that at all. I am. I'm afr
 Thank you. Thank you for your comment. It was a very actually a very good question. I've always been curious, and I too think there is at least the possibility, certainly within even within mainstream science, with that period of time missing at such an opportune moment in our history.
 
 [01:39:27] Budd Hopkins:  
-Well, and of course, I believe it was Crick who posited the idea that that we had been artificially seeded by DNA that happened to be floating here and there. And then there is of course, there's such and there are all sorts of theories and areas of evidence and so on.
+Well, and of course, I believe it was Crick who posited the idea that we had been artificially seeded by DNA that happened to be floating here and there. And then there is of course, there's such and there are all sorts of theories and areas of evidence and so on.
 
 [01:39:51] Art Bell:  
 Then there's one more thing, Budd. There's one other time that's very curious in our history, recent. That of course being 1947, 1948. When you look at the whole Corso story, and I think I spent more hours interviewing the late Colonel Corso than anybody in the media. You've got to look at that time as a bit of an exponential jump in technological capability. I mean, there's no question about it. The transistor, all of that's a little foggy when you start looking into Bell Labs. The jump we took right after the alleged crash at Roswell, the idiotic performance of the Air Force in recently trying to debunk Roswell. When you look at all of that, there's a kind of a suspicious little period right around the alleged Roswell crash that should be telling us or may be telling us something as well.

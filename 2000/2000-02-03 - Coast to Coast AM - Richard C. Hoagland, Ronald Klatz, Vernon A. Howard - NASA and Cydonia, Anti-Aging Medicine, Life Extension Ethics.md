@@ -575,7 +575,7 @@ Right.
 But have we really opened the door? Really opened the door to anti-aging? You told us where it is. We know where it is now. How far ahead is the door to the first big step? And by that I mean, I don't know, doubling the lifespan, for example, of a human being, or tripling it, or some gigantic step in the lifespan business here.
 
 [00:50:10] Ronald Klatz:  
-You know, we need to have a historic view of man, which which really none of us have because we're so much exposed to here and now, thanks to the media that surrounds us, which is good in some ways and perhaps not so good in others. Realize that if you subscribe to the fossil record, man in one form or another has walked this planet for 3.1, 3.2 million years.
+You know, we need to have a historic view of man, which really none of us have because we're so much exposed to here and now, thanks to the media that surrounds us, which is good in some ways and perhaps not so good in others. Realize that if you subscribe to the fossil record, man in one form or another has walked this planet for 3.1, 3.2 million years.
 
 [00:50:37] Art Bell:  
 Yes. Some of the audience said yes. Some said no. Just about 13,000 years. But okay. But anyway, I'll go. I'll go with you.
@@ -1264,7 +1264,7 @@ Well, certainly, many of the established religions are not. And once again, I th
 You're just stating a fact.
 
 [01:49:07] Vernon A. Howard:  
-Yes, I'm stating a fact that that there will be considerable social distress over these matters, and as well as the other matters that we have discussed, and that they have to be dealt with at least investigated to diminish the amount of social stress and chaos that may result.
+Yes, I'm stating a fact that there will be considerable social distress over these matters, and as well as the other matters that we have discussed, and that they have to be dealt with at least investigated to diminish the amount of social stress and chaos that may result.
 
 [01:49:28] Art Bell:  
 Doctor Klatz, how frequently, as you plunge forth in your research, do you stop and think about things like this?
@@ -1741,7 +1741,7 @@ Well, it's win win win win for people. Say in Hollywood, people who are doctors,
 I don't know how to address that, Art.
 
 [02:26:25] Art Bell:  
-Well, that's the problem. You don't know how to address that, and these people are just-they-they have unshakable faith, and I-I don't ever try to get it in the way of that. I know better, and anybody who who has a debate knows better than to try to argue somebody away from their faith.
+Well, that's the problem. You don't know how to address that, and these people are just-they-they have unshakable faith, and I-I don't ever try to get it in the way of that. I know better, and anybody who has a debate knows better than to try to argue somebody away from their faith.
 
 [02:26:46] Ronald Klatz:  
 Well, after all, the patriarchs were living quite prodigious lifespans. Certainly before the flood, if you know if you believe in the literal translation, you know the pre-flood patriarchs were living. You know, Noah lived nine hundred and something years. Methuselah lived 969 years. Moses was another nine hundred and something years. Even after the flood, the patriarchs were living a hundred and twenty years. So maybe maybe we're not that far apart after all. What do you think, Vernon?
