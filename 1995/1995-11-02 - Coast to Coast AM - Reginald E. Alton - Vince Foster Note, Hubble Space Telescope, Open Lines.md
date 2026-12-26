@@ -801,7 +801,7 @@ Right.
 The race is going to be Bill Clinton, Bob Dole, and probably Colin Powell as an independent, or it's going to be Powell Clinton. That's what's really going to happen. So we can talk about these other candidates, but I'm very pragmatic, and I know there's a core of really strong, strong support for people like Buchanan and Keyes, but it's very small, sir. And so I'm sorry. I believe that what I just said to you is accurate. It's going to be Dole. It's going to be obviously the president and maybe Colin Powell.
 
 [00:59:12] Caller 9:  
-Well, you're probably, you're probably right. I know. I just think that the issues that they talk about and that he's bringing forward are not overlookable if we're going to try and solve some of the problems.
+Well, you're probably right. I know. I just think that the issues that they talk about and that he's bringing forward are not overlookable if we're going to try and solve some of the problems.
 
 [00:59:25] Art Bell:  
 What they're doing, sir, is not trivial. Pat Buchanan, Alan Keyes, and others will push some issues into the campaign as it takes shape that need to be talked about. And so that's, I guess, how I view their function, and they will do it very admirably. Great. In other words, in other words, they will shape, to some degree, the debate and make the other candidates talk about things they otherwise wouldn't touch with a ten-foot pole.

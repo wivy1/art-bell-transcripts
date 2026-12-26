@@ -172,7 +172,7 @@ And I think it's also important to report about seven years ago, a man who, as f
 Wow, that's what I say to that. Wow. Did he happen to tell you any of those frequencies?
 
 [00:13:05] Linda Moulton Howe:  
-No, those are the kinds of things that when you get into details, none of us really ever get, and that may or may not be wise on the part of some of the people in the government who have some assignments in some of this. They're monitoring, and I think they monitor. I don't, I don't think the government has all the answers, Art. I think that the government, like we, are trying to struggle with a phenomena that is so complex and ever changing that they themselves must study it.
+No, those are the kinds of things that when you get into details, none of us really ever get, and that may or may not be wise on the part of some of the people in the government who have some assignments in some of this. They're monitoring, and I think they monitor. I don't think the government has all the answers, Art. I think that the government, like we, are trying to struggle with a phenomena that is so complex and ever changing that they themselves must study it.
 
 [00:13:36] Art Bell:  
 That then would certainly make sense. That's very intriguing, Linda. And if you can find out any more, or if anybody out there knows any more about this...

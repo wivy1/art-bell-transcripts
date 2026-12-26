@@ -1259,7 +1259,7 @@ Sorry, sorry. Is that better?
 Much better, yes.
 
 [01:59:40] Caller 9 (Nathan):  
-Okay, okay. Sorry again. Thank you again so much for having me, Art. I've been obsessed with the Jersey Devil since I've been a kid. Obviously, grown up. Right. In the town that he'd been spotted in, and that's a very interesting thing for me. I'd love to hear what Linda has to say, but also just out of curiosity, I'm wondering why there aren't more cat, if there are cat creatures or, you know, more cat-like creature sightings. That'd be really interesting to hear. I know there's a lot of dog creatures and whatnot, but, but yeah, I'll take I'll take my question off the air. And thanks again for having me, Art.
+Okay, okay. Sorry again. Thank you again so much for having me, Art. I've been obsessed with the Jersey Devil since I've been a kid. Obviously, grown up. Right. In the town that he'd been spotted in, and that's a very interesting thing for me. I'd love to hear what Linda has to say, but also just out of curiosity, I'm wondering why there aren't more cat, if there are cat creatures or, you know, more cat-like creature sightings. That'd be really interesting to hear. I know there's a lot of dog creatures and whatnot, but, but yeah, I'll take my question off the air. And thanks again for having me, Art.
 
 [02:00:21] Art Bell:  
 Sure. You bet.

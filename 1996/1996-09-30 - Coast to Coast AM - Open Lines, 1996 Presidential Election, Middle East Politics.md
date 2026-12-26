@@ -1555,7 +1555,7 @@ Oh, it's beautiful country. It's hot and humid, and it's green the whole year ro
 And we would like for you to visit us, Art Bell.
 
 [01:43:37] Art Bell:  
-I would love to visit Malaysia. So you get you get tapes of the program, then, huh?
+I would love to visit Malaysia. So you get tapes of the program, then, huh?
 
 [01:43:44] Caller 24 (Foon Yen):  
 Yeah, a friend of mine from Kirkland keeps the tape for me until I next go. I'll be going in November.

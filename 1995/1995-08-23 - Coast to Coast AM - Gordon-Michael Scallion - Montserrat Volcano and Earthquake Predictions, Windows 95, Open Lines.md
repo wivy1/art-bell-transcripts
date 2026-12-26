@@ -1339,7 +1339,7 @@ Yes,
 Is do you know what the format on that's going to be? Is that going to be a documentary?
 
 [02:09:19] Art Bell:  
-No, no, and I don't know. And I think it's you know they're not telling. And I think it's very critical. I would I would advise them, not that they're going to listen to me, to try to be neutral, to try to make it simply a presentation of here it is, you decide for yourself. Maybe have a sit down discussion afterward with some scientists or pathologists or various sorts of people. And I hope they don't whoop it up. I hope they don't laugh at it, chuckle at it. I hope they just as they do in England, present it and allow people to decide for themselves. That's what I hope.
+No, no, and I don't know. And I think it's you know they're not telling. And I think it's very critical. I would advise them, not that they're going to listen to me, to try to be neutral, to try to make it simply a presentation of here it is, you decide for yourself. Maybe have a sit down discussion afterward with some scientists or pathologists or various sorts of people. And I hope they don't whoop it up. I hope they don't laugh at it, chuckle at it. I hope they just as they do in England, present it and allow people to decide for themselves. That's what I hope.
 
 [02:09:57] Caller 24 (Quadraphonic Ross):  
 Is it going to be a BBC production?

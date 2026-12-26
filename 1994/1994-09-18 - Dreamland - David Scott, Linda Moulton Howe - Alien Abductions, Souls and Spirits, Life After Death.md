@@ -412,7 +412,7 @@ All right. Well, then back to the mechanics, because that's what I find absolute
 Well, yes, yes, and I don't know. I- yes, you can know what you can expect when you die, and you can know at this very instant. What are your thoughts right now? What's your true desire in your heart this very moment? And if you know what that is, then you pretty much have a good idea of what kind of plane of existence you can experience if you were to die at this moment.
 
 [00:41:24] Art Bell:  
-Boy, I don't know, David. If I do that, I'm going to be honest with you. I've done things in my life that I'm not proud of, that I worry may be held against me in some judgment city-like place. If I'm forced to even review all of my own actions, I'm not so sure. You know, I have- I have my doubts. I've been okay, but then again, maybe I haven't.
+Boy, I don't know, David. If I do that, I'm going to be honest with you. I've done things in my life that I'm not proud of, that I worry may be held against me in some judgment city-like place. If I'm forced to even review all of my own actions, I'm not so sure. You know, I have my doubts. I've been okay, but then again, maybe I haven't.
 
 [00:41:45] David Scott:  
 Well, did you learn from your experiences? Did they make you a better person? That's the question that needs to be asked. Also, too, and this is something that I find absolutely astonishing to me.
@@ -693,7 +693,7 @@ Reincarnation seems to sound like it to me.
 Yeah, that's what- that's what it sounds like to me, too. As far as reincarnation is concerned, other-
 
 [01:00:33] Art Bell:  
-Well, I want- I want to circle back to the Fairbanks man's question. In other words, if that is the ensuing process, and you seem to confirm that it is, then are these, in essence, fresh souls, souls that have not been on the Earth plane previously?
+Well, I want to circle back to the Fairbanks man's question. In other words, if that is the ensuing process, and you seem to confirm that it is, then are these, in essence, fresh souls, souls that have not been on the Earth plane previously?
 
 [01:00:47] David Scott:  
 Well, you know, I hesitate to answer that question specifically, but I'll attempt to do so in a way to satisfy the interest. I have a personal belief that we have opportunities to continue to continue to experience to the degree where we accomplish what we came here for.
@@ -1276,7 +1276,7 @@ Our soul, you said?
 That's correct. When you consider that everything is composed of matter, including us, each particle of matter inherits automatically the light of Christ or the light of our Heavenly Father.
 
 [01:37:31] Art Bell:  
-But I always, I always thought there was a delta, a difference between biological matter, which is a vessel for the soul, and matter, matter. You know, the rock.
+But I always thought there was a delta, a difference between biological matter, which is a vessel for the soul, and matter, matter. You know, the rock.
 
 [01:37:41] David Scott:  
 Absolutely, I understand what you're asking, and it is quite a stretch, I guess, for most people to believe that matter, such as a rock, has a spirituality to it. But let me say this: it doesn't have the spirituality of a sentient being like you and I. But it is composed of spiritual matter. Does that make sense?

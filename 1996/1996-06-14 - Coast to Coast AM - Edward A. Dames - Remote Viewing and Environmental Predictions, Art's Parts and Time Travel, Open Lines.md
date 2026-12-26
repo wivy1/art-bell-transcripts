@@ -1897,7 +1897,7 @@ The mysterious origins of humankind, mankind.
 Yeah, we'd be.
 
 [02:32:20] Art Bell:  
-I will look. I will. I will have him back. I will ask him all these things. I just there was only so much time, and so many questions, and I packed as many as I could in there. But we'll get we'll get him back, and we'll ask him about that because I want to know too.
+I will look. I will. I will have him back. I will ask him all these things. I just there was only so much time, and so many questions, and I packed as many as I could in there. But we'll get him back, and we'll ask him about that because I want to know too.
 
 [02:32:37] Caller 8:  
 Yeah, that was interesting show.

@@ -1059,7 +1059,7 @@ What is your attitude, doctor, about religion?
 [00:59:26] Louis Turi:  
 I understand that God is the ultimate creator. He created the stars, and it's written in the Bible. The first few words will tell you. God created the stars in the heavens, and if you look forward, to be used as sign.
 
-However, man has lost his cosmic consciousness by being more scientifically oriented around the 16th century, and I do believe that 875 different religions have killed mother, children, father, brothers and sisters much more than what he should have. So following a god which is based on fear, negativity, which is promising hell forever is not the type of God I will- I will follow. God speaks to me through the stars, and it is the only way to speak to him through the stars.
+However, man has lost his cosmic consciousness by being more scientifically oriented around the 16th century, and I do believe that 875 different religions have killed mother, children, father, brothers and sisters much more than what he should have. So following a god which is based on fear, negativity, which is promising hell forever is not the type of God I will follow. God speaks to me through the stars, and it is the only way to speak to him through the stars.
 
 However, when you ask, you shall receive. If you don't ask, and if you're not curious enough, or if for some reason you have negative stars that stop your cosmic consciousness or your mental exploration, you're not going to ask for the light. Ask, and you shall receive.
 

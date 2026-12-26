@@ -1303,7 +1303,7 @@ Okay. Am I on Art?
 Yes, you are.
 
 [01:48:49] Caller 11:  
-Okay. Yeah. Good evening, Art and Kevin. Yeah, I can I can tell you this, Kevin, that I've been on two black programs and they were seven years. Was the debriefing on it? But I had a question for you, and actually it was a fax I sent to Art. But anyway, the question is, have you ever run across? I think it was a major Keyhoe, K-E-H-O-E. You you aware who he is?
+Okay. Yeah. Good evening, Art and Kevin. Yeah, I can tell you this, Kevin, that I've been on two black programs and they were seven years. Was the debriefing on it? But I had a question for you, and actually it was a fax I sent to Art. But anyway, the question is, have you ever run across? I think it was a major Keyhoe, K-E-H-O-E. You you aware who he is?
 
 [01:49:15] Kevin Randle:  
 Oh, absolutely. Yes.

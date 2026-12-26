@@ -449,7 +449,7 @@ I think UFOs would show up all over the place. After all, there was a star that.
 Wasn't there some mention about lots of strange things in the sky prior to that moment when Gabe's horn lets loose?
 
 [00:41:02] Caller 4 (Walter):  
-Well, we shouldn't be afraid of it. I mean, we gotta we gotta meet it if it exists. And there was a star that that showed the wise men to Jesus when he was born. That's documented in history. So I think UFOs would be everywhere.
+Well, we shouldn't be afraid of it. I mean, we gotta meet it if it exists. And there was a star that that showed the wise men to Jesus when he was born. That's documented in history. So I think UFOs would be everywhere.
 
 [00:41:17] Art Bell:  
 Well, I'm sure they would be, but it would be, you know, the horsemen of the apocalypse. It would be the crumbling walls. It would be the end of everything. And why wouldn't you want to just wait a little bit longer for all of that to come down? It's drastic.
@@ -1146,7 +1146,7 @@ Well, you know, all the way you have to go through the highest echelon of the. Y
 No, drop money here and there.
 
 [01:23:18] Ky Michaelson:  
-Well, sometimes you know, sometimes you gotta you gotta talk to them. Oh boy, that brings up one. But anyways, yeah, you know, I mean, there's that. Sometimes you just have to talk to people that you know. They do that.
+Well, sometimes you know, sometimes you gotta talk to them. Oh boy, that brings up one. But anyways, yeah, you know, I mean, there's that. Sometimes you just have to talk to people that you know. They do that.
 
 [01:23:35] Art Bell:  
 Yeah, people do that.
@@ -2775,7 +2775,7 @@ Well, I mean, you know, it's something that we could not and yes, it would be mu
 Well, you need the belly of a B-52, and that's not going to be cheap right away.
 
 [02:51:51] Ky Michaelson:  
-Yeah, I mean, you got you got to realize this thing is going over 4,000 miles an hour in 15 seconds. Can you imagine how far that that can go in 15 seconds?
+Yeah, I mean, you got to realize this thing is going over 4,000 miles an hour in 15 seconds. Can you imagine how far that that can go in 15 seconds?
 
 [02:51:59] Art Bell:  
 Yes, I.

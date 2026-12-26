@@ -257,7 +257,7 @@ Well, I was with KLAS-TV here in Las Vegas for 10 years, general reporter, gener
 I'm curious, George. Since you've been such a mainline journalist for so many years, when you began to look into the UFO business, I know you you produced UFOs: The Best Evidence, which is one of the best things ever done on the subject. And how did Channel Eight react then when all of this was thought of in not quite the friendly light that it is today?
 
 [00:17:03] George Knapp:  
-Well, there was some trepidation going in, but I think they had enough confidence in me to know that I would treat it seriously and fairly, and so they were very supportive. It's my other colleagues in journalism that didn't seem to care for us covering this. It's interesting. I've been - I've been chastised on an ongoing basis. It's really never stopped by - mainly by the newspapers, but other TV and radio stations here in Las Vegas as well. They just can't seem to stand the fact that someone would take this stuff seriously. So they have a lot of fun at my expense.
+Well, there was some trepidation going in, but I think they had enough confidence in me to know that I would treat it seriously and fairly, and so they were very supportive. It's my other colleagues in journalism that didn't seem to care for us covering this. It's interesting. I've been chastised on an ongoing basis. It's really never stopped by - mainly by the newspapers, but other TV and radio stations here in Las Vegas as well. They just can't seem to stand the fact that someone would take this stuff seriously. So they have a lot of fun at my expense.
 
 [00:17:35] Art Bell:  
 I know. I experienced the very same thing since I do a regular weekday show, and I've always let it just sort of run off my back like water off a duck's back. And I hope you've managed to do the same thing.
@@ -403,7 +403,7 @@ Talk 102.
 Interesting to note when that occurs. Network lines all lit up. My fax machine went bananas. Everybody said the subject material is too sensitive. They've cut you off.
 
 [00:37:39] George Knapp:  
-Well, I think people don't trust the government. Figure that the government was somehow behind it, and I don't- I don't rule that entirely out.
+Well, I think people don't trust the government. Figure that the government was somehow behind it, and I don't rule that entirely out.
 
 [00:37:47] Art Bell:  
 Well, you know what? I don't either. So let's see. What could we have missed? What could they have missed? The one thing that we were into that was damn sensitive. Let's try it again. Let's see if they cut us off again. The Russian- I would bet, George, that it was right as we were talking about this Russian launch sequence business. And again, the report was that something hovered over a Russian launch site, that the whole panel lit up. The thing went into a launch sequence, which it ought not be able to do. There were UFOs all over the area, and that's extremely frightening to me. I can't imagine how that could happen. They tore the whole panel apart. They didn't find a thing. And you verify that story is essentially correct, isn't it?

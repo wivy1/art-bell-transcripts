@@ -2179,7 +2179,7 @@ So possibly that you know maybe maybe their genes reflect that. I mean, this is 
 I don't know. That's as good a theory as anybody's, Lloyd.
 
 [02:48:32] Lloyd Pye:  
-I don't. I don't really think so because progeria is a genetic defect that's pretty well known. For those who don't know what it is, it's the disease that afflicts children and makes them age very rapidly, and they all have a very distinct look about themselves. That's right. Very easy to see a progeria child, but the problem there is they occur in, as far as I know, in all races across the broad spectrum of humanity. Always have, and perhaps always will. It is a fundamental genetic flaw in our gene pool, and we have many like that. And I don't I don't think it was one that got loose and just put one put a few progeria children in their area. It would have had to be when humanity was first getting started.
+I don't. I don't really think so because progeria is a genetic defect that's pretty well known. For those who don't know what it is, it's the disease that afflicts children and makes them age very rapidly, and they all have a very distinct look about themselves. That's right. Very easy to see a progeria child, but the problem there is they occur in, as far as I know, in all races across the broad spectrum of humanity. Always have, and perhaps always will. It is a fundamental genetic flaw in our gene pool, and we have many like that. And I don't think it was one that got loose and just put one put a few progeria children in their area. It would have had to be when humanity was first getting started.
 
 [02:49:19] Art Bell:  
 All right, then in fact, not a very likely scenario. Not a scenario. All right, west of the Rockies, you're on the air with Lloyd Pye. Hello,

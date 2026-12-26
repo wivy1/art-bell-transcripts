@@ -1247,7 +1247,7 @@ Yes, for sure.
 And I think the war in Iraq will continue to cost us tremendous sums of money. You know, we're being told that we're going to be pulling out once we install an Iraqi government, but this seems to me, having been through Vietnam, like a very similar situation,
 
 [01:39:48] Art Bell:  
-I too was in Vietnam, Joseph. It does have, there are some parallels, aren't there? I don't, I don't see how we're going to get out. I don't fully, I guess, understand our reasons for going in. You know, we talked about weapons of mass destruction, and of course they haven't yet been found. Do you want to stick your neck out at all and talk about the war?
+I too was in Vietnam, Joseph. It does have, there are some parallels, aren't there? I don't see how we're going to get out. I don't fully, I guess, understand our reasons for going in. You know, we talked about weapons of mass destruction, and of course they haven't yet been found. Do you want to stick your neck out at all and talk about the war?
 
 [01:40:15] Joseph Meyer:  
 Well, the only thing I can say is I really question whether we had an exit strategy from when we entered the country, and I think when you do get involved in these conflicts, and certainly Vietnam is certainly something that I was part of. Your question at the time we made the commitment: Did we have an exit strategy in place?

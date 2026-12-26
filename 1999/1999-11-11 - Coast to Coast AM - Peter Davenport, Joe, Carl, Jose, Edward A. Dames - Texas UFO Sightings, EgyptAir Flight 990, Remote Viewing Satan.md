@@ -1031,7 +1031,7 @@ Excuse me, that makes me a little bit uncomfortable. I
 Don't think that's a way to go.
 
 [01:11:53] Captain Carl:  
-Really? Well, they seem to think that the technology exists for us to be able to use basically super super TCAS to conduct our own air traffic control separation at altitude. I'm not I'm not real keen on that idea.
+Really? Well, they seem to think that the technology exists for us to be able to use basically super super TCAS to conduct our own air traffic control separation at altitude. I'm not real keen on that idea.
 
 [01:12:09] Jose:  
 That would be a long time coming. I I would personally I don't think our union nor would our airline go for something like that because there's a lot of factors that go into flying at night. And yes, it's easy to see lights in the distance. And transponder or not, you never know how a little electric shock or a little thunderstorm in the area could affect electrics like that. But I don't know about that. I wouldn't bet that that's going to be in the making anytime really soon.

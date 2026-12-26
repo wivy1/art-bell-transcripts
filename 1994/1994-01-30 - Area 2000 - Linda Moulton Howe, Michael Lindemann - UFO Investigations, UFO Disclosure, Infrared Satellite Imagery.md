@@ -427,7 +427,7 @@ Because when a paradigm begins to actually be challenged, when the whole basic s
 Yeah.
 
 [00:35:58] Michael Lindemann:  
-And no one wants to be in that position. I just, I just lived through the periphery of the Los Angeles earthquake a couple of weeks ago. Okay,
+And no one wants to be in that position. I just lived through the periphery of the Los Angeles earthquake a couple of weeks ago. Okay,
 
 [00:36:06] Art Bell:  
 Right.

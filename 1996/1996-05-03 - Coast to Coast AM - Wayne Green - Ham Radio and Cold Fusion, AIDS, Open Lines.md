@@ -3050,7 +3050,7 @@ And I'm gonna, I have tons of questions. I mean, I could talk to this guy foreve
 All right, I answer everything. All right, we'll go ahead and launch a question.
 
 [02:18:23] Caller 13:  
-Well, I'm gonna, I'm gonna send off for his things and everything. I've got his address, but I just wanted to tell you that this is just the greatest program you've ever had. I'm just laughing. I love it.
+Well, I'm gonna send off for his things and everything. I've got his address, but I just wanted to tell you that this is just the greatest program you've ever had. I'm just laughing. I love it.
 
 [02:18:34] Art Bell:  
 All right. Well, I'm glad you're enjoying high entertainment at very least, Wayne. All right, time for one more at the bottom of the hour here. You're on the air with Wayne Green on the first-time caller line. Where are you, please?

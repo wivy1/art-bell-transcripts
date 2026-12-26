@@ -71,7 +71,7 @@ That's amazing. Ah, really is amazing.
 We had calls from Canada. We had calls from all over the United States, and yeah, we had a lot of people call. All
 
 [00:08:18] Art Bell:  
-Right. Well, I wish that the news, Kathy, was better. And I understand. I hear your coughing. I know you got the flu on top of everything else. So I'm gonna I'm gonna put you back on hold for a second, Kath, and bring Ed Dames on so that everybody understands what it is they're about to hear. So sit tight for just a minute. Ed, are you there?
+Right. Well, I wish that the news, Kathy, was better. And I understand. I hear your coughing. I know you got the flu on top of everything else. So I'm gonna put you back on hold for a second, Kath, and bring Ed Dames on so that everybody understands what it is they're about to hear. So sit tight for just a minute. Ed, are you there?
 
 [00:08:39] Edward A. Dames:  
 I'm here.

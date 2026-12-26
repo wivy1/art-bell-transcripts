@@ -860,7 +860,7 @@ Yeah, and I just had a few questions for your guest.
 Okay.
 
 [01:02:39] Caller 7:  
-Well, I was kind of wondering, you know, I've seen, I've seen a lot of weird things around here too, you know, in New Mexico and stuff like that. But, I mean, and they're talking about all this stuff of where they're coming from. You never know. They could be, like, from galaxies far away, you know what I mean? What does he think on that?
+Well, I was kind of wondering, you know, I've seen a lot of weird things around here too, you know, in New Mexico and stuff like that. But, I mean, and they're talking about all this stuff of where they're coming from. You never know. They could be, like, from galaxies far away, you know what I mean? What does he think on that?
 
 [01:02:54] Art Bell:  
 That, I suppose, is what he thinks.
@@ -2172,7 +2172,7 @@ I doubt that would pass legal muster.
 I was just curious. I it just seemed like it would.
 
 [02:28:23] Art Bell:  
-I, well, all right. I would think they might regard that as a legitimate investigatory tool. Investigative tool. Um, I don't know. Blood is a little bit... a little bit different, and you make you make a very good point. It'd be an interesting legal argument to see pursued. On the wild card line, you're on the air. Hello.
+I, well, all right. I would think they might regard that as a legitimate investigatory tool. Investigative tool. Um, I don't know. Blood is a little bit... a little bit different, and you make a very good point. It'd be an interesting legal argument to see pursued. On the wild card line, you're on the air. Hello.
 
 [02:28:45] Caller 31 (Virginia):  
 Hi, Art. It's Virginia in Tucson.

@@ -756,7 +756,7 @@ Well, it's hype because it's just like any other event. Y2K. Sorry, Art. I got t
 Really? Apparently, he had a written outline of something that he's got to go get. It's interesting to me, and of course, everybody wraps this into Jade Helm as well.
 
 [00:39:22] Caller 8:  
-Well, I will I will say that Art, you're going to have a heck of a night, a heck of a time staying on the air that night, so you shouldn't plan a guest.
+Well, I will say that Art, you're going to have a heck of a night, a heck of a time staying on the air that night, so you shouldn't plan a guest.
 
 [00:39:29] Art Bell:  
 Really?

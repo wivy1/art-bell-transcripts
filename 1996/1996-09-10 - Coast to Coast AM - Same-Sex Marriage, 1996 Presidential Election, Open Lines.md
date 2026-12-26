@@ -238,7 +238,7 @@ Yeah, I think probably Clinton's got a glass chin.
 I think a couple of qualifying things could be if they make it for federal matching funds. Yes. If they're on the ballot in all 50 states, that would seem fair, wouldn't it?
 
 [00:34:29] Art Bell:  
-Yes, it would. Thank you very much for the call. I, you know, I don't know. On the ballot in all states would seem to be one good criterion. Federal matching funds. Ah, maybe. Why not just on the ballot? It seems to me, if you're on the ballot in all of the states, you have demonstrated sufficiently support to be worthy of being part of the debate. That's my take, but I don't, I don't think it's going to play, folks. On the first-time caller line, you're on the air.
+Yes, it would. Thank you very much for the call. I, you know, I don't know. On the ballot in all states would seem to be one good criterion. Federal matching funds. Ah, maybe. Why not just on the ballot? It seems to me, if you're on the ballot in all of the states, you have demonstrated sufficiently support to be worthy of being part of the debate. That's my take, but I don't think it's going to play, folks. On the first-time caller line, you're on the air.
 
 [00:35:07] Caller 4:  
 Hello, Art.

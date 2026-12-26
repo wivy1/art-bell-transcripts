@@ -1924,7 +1924,7 @@ Hey, Art. It's an honor to talk to you, and I think she's a good witch, and I wa
 Yes,
 
 [01:54:53] Caller 14:  
-I wanted to tell you that I saw I saw a video of a kind of a spaceship, and I took it down to Homeland Security.
+I wanted to tell you that I saw a video of a kind of a spaceship, and I took it down to Homeland Security.
 
 [01:55:02] Art Bell:  
 Okay, sir. See, we've got a witch on now, so

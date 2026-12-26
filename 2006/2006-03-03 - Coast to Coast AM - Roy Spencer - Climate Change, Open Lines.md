@@ -173,7 +173,7 @@ Definitely warmed more towards the pole. Yes, it has.
 How come?
 
 [00:19:16] Roy Spencer:  
-Well, we don't know. Some people think they know. I guess someday I'm what I've got. I've had this idea rolling around in my head. I think someday I'm gonna I'm gonna make Jim Hansen a bet, like maybe $1,000.
+Well, we don't know. Some people think they know. I guess someday I'm what I've got. I've had this idea rolling around in my head. I think someday I'm gonna make Jim Hansen a bet, like maybe $1,000.
 
 [00:19:46] Art Bell:  
 Once again, Dr. Roy Spencer, Doctor, how big a wager would you make that, and what would be the terms if you could set it up?

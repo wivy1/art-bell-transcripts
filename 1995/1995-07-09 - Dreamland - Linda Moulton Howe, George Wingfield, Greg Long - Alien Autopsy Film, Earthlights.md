@@ -485,7 +485,7 @@ Well, that's beyond me. I'm not. I'm not an anthropologist. You know, Bigfoot up
 Bigfoot was also heavily reported in Pennsylvania in the 1970s, and that Bigfoot though is a much different variety. It had fangs and glowing red eyes and extremely vicious and a very violent creature. And it was observed in Rome, Ohio, for example, in Dennis Pilichis, who I'm not sure if he's active in the field anymore, but he had documented right in his hometown sightings of this Bigfoot creature and UFOs that were operating over a farmer's farmer's property there.
 
 [01:01:57] Art Bell:  
-You like sounds, Greg? I'll tell you, Linda Moulton Howe. Did you happen to hear? I think it was two weeks ago. She had the sound of something that sounded horrible. I mean, it raised the hair on the back of your neck. We're gonna we're gonna hear it again next week, and it it was-it certainly could have been like the creature you just described. It sounded awful.
+You like sounds, Greg? I'll tell you, Linda Moulton Howe. Did you happen to hear? I think it was two weeks ago. She had the sound of something that sounded horrible. I mean, it raised the hair on the back of your neck. We're gonna hear it again next week, and it it was-it certainly could have been like the creature you just described. It sounded awful.
 
 [01:02:19] Greg Long:  
 No, I'd love to hear that. You know, I have a recording as well that I might send you. Art, I'll just send it to you later. It's also a Bigfoot cry up in Snohomish, Washington. Snohomish has historically been a very active area for Bigfoot.

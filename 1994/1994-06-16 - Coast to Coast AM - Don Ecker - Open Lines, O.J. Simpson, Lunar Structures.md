@@ -3307,7 +3307,7 @@ The president's a busy man.
 I know. I think in Sam's case, he'd probably have to pause and ponder the question carefully, and you never know what you might get for an answer.
 
 [02:40:17] Caller 37:  
-No, I agree with your analysis. Though she came- she came across well, and to me she made a telling point about this Ferguson trooper.
+No, I agree with your analysis. Though she came across well, and to me she made a telling point about this Ferguson trooper.
 
 [02:40:27] Art Bell:  
 Yes.

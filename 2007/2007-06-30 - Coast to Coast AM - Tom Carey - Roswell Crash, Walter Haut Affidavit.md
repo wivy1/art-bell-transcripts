@@ -422,7 +422,7 @@ Did who was aware of the fact that he wrote this?
 His family, my co-author Don Schmitt, and myself.
 
 [00:49:12] Art Bell:  
-So he wrote he wrote this and put it where?
+So he wrote this and put it where?
 
 [00:49:18] Tom Carey:  
 Well, I don't know if he kept it in a you know a empty box of White Owls or a safe. I don't I don't know, but certainly with the family,

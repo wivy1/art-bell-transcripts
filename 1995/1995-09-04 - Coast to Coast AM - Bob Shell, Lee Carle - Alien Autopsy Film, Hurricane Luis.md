@@ -1164,7 +1164,7 @@ It makes sense. Although I think that there is probably factional fighting withi
 Here's somebody asking, what is the difference between a dissection and an autopsy? I'm not sure I know myself.
 
 [01:09:25] Bob Shell:  
-The dictionary definition of an autopsy is a dissection performed to determine the cause of death, and we're not, we're not dissecting these guys to figure out why they died. That's pretty obvious what they died from. The dissection is to get the internal organs out and into preservative situation fairly rapidly, so that more detailed study can be done later. And according to the cameraman, these creatures, once they're dead, decompose much more rapidly than humans would. So that's one of the reasons that the dissections are done fairly more quickly than a traditional autopsy would be done.
+The dictionary definition of an autopsy is a dissection performed to determine the cause of death, and we're not dissecting these guys to figure out why they died. That's pretty obvious what they died from. The dissection is to get the internal organs out and into preservative situation fairly rapidly, so that more detailed study can be done later. And according to the cameraman, these creatures, once they're dead, decompose much more rapidly than humans would. So that's one of the reasons that the dissections are done fairly more quickly than a traditional autopsy would be done.
 
 [01:10:04] Art Bell:  
 They seem to be pulling out a lot of what appeared to be non-connective tissue, mush, gush. I don't know what you'd call it. It was pretty icky. Any comments on that?

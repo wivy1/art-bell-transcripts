@@ -2185,7 +2185,7 @@ Thank you.
 [02:00:07] Art Bell:  
 Take care.
 
-I used to think he was in the closet. I mean, everybody. Do you know? I hate to admit this, but my wife would tell you it is true. I still, to this day, do not go to sleep with closets open. I know it seems silly, but everybody knows there's something in the closet, right? Because it's very dark in there, and you can't see into all the areas. And so, if there's anything in there, that's where it's going to be in the closet. It's obvious. So I always, I always close the closet. My wife thinks it's very humorous, and maybe it's just an old habit, you know. But I do that. I close closet doors. I mean, who wants to go to sleep with a monster in the closet? It's obvious.
+I used to think he was in the closet. I mean, everybody. Do you know? I hate to admit this, but my wife would tell you it is true. I still, to this day, do not go to sleep with closets open. I know it seems silly, but everybody knows there's something in the closet, right? Because it's very dark in there, and you can't see into all the areas. And so, if there's anything in there, that's where it's going to be in the closet. It's obvious. So I always close the closet. My wife thinks it's very humorous, and maybe it's just an old habit, you know. But I do that. I close closet doors. I mean, who wants to go to sleep with a monster in the closet? It's obvious.
 
 [02:00:48] Art Bell:  
 East of the Rockies. You're on the air. Hello.

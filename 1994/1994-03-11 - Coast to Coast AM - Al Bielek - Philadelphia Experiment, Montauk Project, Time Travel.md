@@ -2595,7 +2595,7 @@ Yes, Art. I know you're trying to squeeze in as many calls as possible, and befo
 Well, yes, I'll try and let you finish. You should just get to it.
 
 [03:00:32] Caller 14:  
-Okay. I was I was in the middle of a question earlier, and you cut me off. I didn't get to finish asking the question.
+Okay. I was in the middle of a question earlier, and you cut me off. I didn't get to finish asking the question.
 
 [03:00:36] Art Bell:  
 Well, all right. Finish it, please, quickly.

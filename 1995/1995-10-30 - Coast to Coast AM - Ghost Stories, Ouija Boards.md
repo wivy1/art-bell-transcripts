@@ -137,7 +137,7 @@ And anyway, this guy, he was working on the inside, and he was doing a game, a b
 And
 
 [00:30:48] Caller 1 (Jeff):  
-My sister, she works over on the AM, and she does she does games every once in a while. But I usually work on the FM side.
+My sister, she works over on the AM, and she does games every once in a while. But I usually work on the FM side.
 
 [00:30:58] Art Bell:  
 Right.
@@ -2722,7 +2722,7 @@ Hairy Man, and they've got a good article in the Alaska Magazine.
 Mm-hmm.
 
 [02:42:08] Caller 27:  
-Which I should I should put one in an envelope and send it to you.
+Which I should put one in an envelope and send it to you.
 
 [02:42:11] Art Bell:  
 I would very much enjoy that.

@@ -1568,7 +1568,7 @@ It's when the two witnesses are killed in Jerusalem. That gives us a three and a
 And my dream, I had, was that actually going back to you know I told you in that letter that that we attacked Israel. I want to show you that it's true that you know Sunni happened to be a son of Gad. Gad was one of the twelve sons of Israel or Jacob. Jacob prophesied that that at first a troop will overcome them.
 
 [01:47:47] Art Bell:  
-All right, sir. I don't I don't mean to cut you short, but I need a specific prediction.
+All right, sir. I don't mean to cut you short, but I need a specific prediction.
 
 [01:47:52] Caller 38 (Peter):  
 Right. It's you got to have ready. You have to have ready 30 days of food and a barrel of water. That's my dream.

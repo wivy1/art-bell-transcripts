@@ -200,7 +200,7 @@ You know.
 So why not why not why not save the just plunge ahead with the best first?
 
 [00:14:59] Richard C. Hoagland:  
-Precisely. So that was one of the first telltales I had that something about this was not copacetic. Then, and I'm gonna I'm gonna get this guy a bottle of champagne. This guy deserves from Enterprise Mission an absolute best bottle of champagne for the new year that money can buy. It was the correspondent for Irish Television, and I have his name. I recorded it. I have it on tape, so I know who he is. I forget his name at the moment, but he was the senior correspondent for Irish Television, sitting there in a cardigan sweater. You know, you're doing what reporters used to do: think and ask real questions.
+Precisely. So that was one of the first telltales I had that something about this was not copacetic. Then, and I'm gonna get this guy a bottle of champagne. This guy deserves from Enterprise Mission an absolute best bottle of champagne for the new year that money can buy. It was the correspondent for Irish Television, and I have his name. I recorded it. I have it on tape, so I know who he is. I forget his name at the moment, but he was the senior correspondent for Irish Television, sitting there in a cardigan sweater. You know, you're doing what reporters used to do: think and ask real questions.
 
 [00:15:36] Art Bell:  
 Yeah.

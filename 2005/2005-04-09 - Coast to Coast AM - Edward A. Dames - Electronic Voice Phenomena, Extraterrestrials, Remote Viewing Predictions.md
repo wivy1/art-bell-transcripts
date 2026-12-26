@@ -1222,7 +1222,7 @@ Well, the sightings idea that that I used to lead scientific teams in the Southw
 Do you want to say where?
 
 [01:57:28] Edward A. Dames:  
-No, I cannot at this juncture. Perhaps on another show, I'll tell you privately, but I don't, I don't want to broadcast that. The last time I talked about the hot zone in America, that zone which was on a national park, got overrun with joy seekers.
+No, I cannot at this juncture. Perhaps on another show, I'll tell you privately, but I don't want to broadcast that. The last time I talked about the hot zone in America, that zone which was on a national park, got overrun with joy seekers.
 
 [01:57:48] Art Bell:  
 Oh, did it really?

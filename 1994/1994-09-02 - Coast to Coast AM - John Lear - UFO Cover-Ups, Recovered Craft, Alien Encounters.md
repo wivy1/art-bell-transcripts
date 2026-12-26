@@ -1506,7 +1506,7 @@ Religious writings concerning metaphysical how about stuff like the Tibetan Book
 No, but that's an interesting thing - a dark light. I haven't heard that before.
 
 [01:53:28] Caller 10 (Bryce):  
-Yeah, you gotta you gotta read the Tibetan Book of the Dead, and I would recommend people like you to get in touch with people like, say, the Dalai Lama, and talk to them about this kind of stuff and see what they think.
+Yeah, you gotta read the Tibetan Book of the Dead, and I would recommend people like you to get in touch with people like, say, the Dalai Lama, and talk to them about this kind of stuff and see what they think.
 
 [01:53:39] Art Bell:  
 Well, all right.

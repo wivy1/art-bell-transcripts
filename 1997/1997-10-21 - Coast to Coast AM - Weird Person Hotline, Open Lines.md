@@ -3781,7 +3781,7 @@ I see.
 Because I heard you playing that there song, and figured I might send you the one I wrote. But I don't I don't exactly have your address.
 
 [03:02:42] Art Bell:  
-Well, I could I could give you my address, but I frankly would like to hear a little of the song before I stick my neck out.
+Well, I could give you my address, but I frankly would like to hear a little of the song before I stick my neck out.
 
 [03:02:50] Caller 33 (Rockabilly Reverend):  
 Well, I just ain't got it on me right about now.

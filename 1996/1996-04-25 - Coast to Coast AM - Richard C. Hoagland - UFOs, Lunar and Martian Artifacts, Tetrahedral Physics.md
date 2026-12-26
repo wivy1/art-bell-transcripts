@@ -645,7 +645,7 @@ On my birthday, it is up. I got a call before we went on the air from Keith Rowl
 Yes,
 
 [00:53:39] Richard C. Hoagland:  
-And in the next you know a few days, we're going to add a lot more interesting things, a lot more images, and part of what I want to do is to provide a lot of ancillary explanation. We've got geologists; they're going to be having comments. We're going to have analyses by geologists of what you're seeing. We're going to have photographic, interpretive, almost mini-courses of how to look at pictures. We're gonna we're gonna expand this thing to where the gentleman that called in from Memphis, you know, who said that after six hours he got it, he saw it.
+And in the next you know a few days, we're going to add a lot more interesting things, a lot more images, and part of what I want to do is to provide a lot of ancillary explanation. We've got geologists; they're going to be having comments. We're going to have analyses by geologists of what you're seeing. We're going to have photographic, interpretive, almost mini-courses of how to look at pictures. We're gonna expand this thing to where the gentleman that called in from Memphis, you know, who said that after six hours he got it, he saw it.
 
 [00:54:13] Art Bell:  
 Yes.

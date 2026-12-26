@@ -1512,7 +1512,7 @@ Okay.
 I'm not aware of that. That would be a lesser disciplinary measure in which rank could be taken.
 
 [01:51:31] Caller 13 (Scott):  
-Yeah. If anybody else has heard of that, you know, this thing has just been bugging me to death. I couldn't sleep tonight. I was I was in the Air Force, and and I when I came back from overseas, I made a reference to a new female that had just come in the Air Force, and I said the word "babe." I said, "Hey, babe, shut the trunk." You know, she was walking off to the post because she didn't shut the trunk, and I couldn't drive the car off. Well-
+Yeah. If anybody else has heard of that, you know, this thing has just been bugging me to death. I couldn't sleep tonight. I was in the Air Force, and and I when I came back from overseas, I made a reference to a new female that had just come in the Air Force, and I said the word "babe." I said, "Hey, babe, shut the trunk." You know, she was walking off to the post because she didn't shut the trunk, and I couldn't drive the car off. Well-
 
 [01:51:57] Art Bell:  
 Yeah.

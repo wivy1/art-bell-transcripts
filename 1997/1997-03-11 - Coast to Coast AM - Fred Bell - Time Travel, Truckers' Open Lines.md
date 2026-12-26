@@ -4163,7 +4163,7 @@ Thank you.
 Take care. Six thirty, Western Rockies. You're on the air. Hi.
 
 [03:11:29] Caller 54:  
-Hi. I just I just wondered if you ever realized that, or has anybody ever realized that all the predictions, all these people make, the scientists and everything, the poll, the polls shifting, all that. Yep. It's being generated through the media and it's like building in everybody's head and it's reality is being created right before everybody's eyes and it's the blind truth that nobody knows.
+Hi. I just wondered if you ever realized that, or has anybody ever realized that all the predictions, all these people make, the scientists and everything, the poll, the polls shifting, all that. Yep. It's being generated through the media and it's like building in everybody's head and it's reality is being created right before everybody's eyes and it's the blind truth that nobody knows.
 
 [03:11:54] Art Bell:  
 You know what? I've wondered about the same thing myself, sir. In other words, are we, in effect, creating our own reality? Are we creating it? Are we observing it? Or are we, in effect, creating it? That is a topic unto itself, and we'll spend a lot of time on that one night. I'm not sure myself. I don't have all those answers. First-time caller line, you're on the air, huh?
@@ -4286,7 +4286,7 @@ No, I don't think so. No, they don't. They don't come to your door. No, I've don
 Well, then how do they get their money?
 
 [03:15:42] Caller 56 (Rob):  
-I don't know. Actually, I never thought about it. I just I just get exchange on my credit card when I order the stuff. It's that simple. I don't know of a tax.
+I don't know. Actually, I never thought about it. I just get exchange on my credit card when I order the stuff. It's that simple. I don't know of a tax.
 
 [03:15:50] Art Bell:  
 Maybe I could be wrong. Maybe that's a way around it. All right. Well, thank you very much. I yeah, I don't know. Am I going to get the remote viewing tapes? I don't know. I don't know if I want to do it.

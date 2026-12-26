@@ -1205,7 +1205,7 @@ Yeah.
 Must be hard.
 
 [01:17:19] Caller 18:  
-Yeah. I just wonder who how it's going to be hard- how hard it's going to be on him because I sort of plugged you over at the station. Well, I didn't- I didn't give him the time slot though.
+Yeah. I just wonder who how it's going to be hard- how hard it's going to be on him because I sort of plugged you over at the station. Well, I didn't give him the time slot though.
 
 [01:17:32] Art Bell:  
 I see. Well, we're very glad to be in Los Angeles of course.
@@ -2424,7 +2424,7 @@ Well, yeah, but I believe there's a critical mass building, and I think if you l
 Well, the best way to realize that is travel.
 
 [02:12:59] Caller 34 (Patriot Mark):  
-Oh, definitely. And if you look in the rest of the world, you see that hardly anywhere, even Europe, is going more towards socialistic. You know, a European Union, and you know, China is horrible. China- China is never going to change. I'm convinced they are. They it is ingrained in their people that they are very subservient, much like the Japanese. And I believe we're feeding- we're feeding the dragon directly. I mean, Hitler in Germany relied on the West to provide him with the capital, he would have never been able to accomplish what he did without that capital. And we're doing exactly the same thing now, in the belief that they're going to change. Okay,
+Oh, definitely. And if you look in the rest of the world, you see that hardly anywhere, even Europe, is going more towards socialistic. You know, a European Union, and you know, China is horrible. China- China is never going to change. I'm convinced they are. They it is ingrained in their people that they are very subservient, much like the Japanese. And I believe we're feeding the dragon directly. I mean, Hitler in Germany relied on the West to provide him with the capital, he would have never been able to accomplish what he did without that capital. And we're doing exactly the same thing now, in the belief that they're going to change. Okay,
 
 [02:13:39] Art Bell:  
 Well, China is a little farther down the line. What about Russia? Tell me what you think will occur there now. Communism, as they knew it, is gone, replaced by- I don't know what it is.

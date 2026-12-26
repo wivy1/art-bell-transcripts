@@ -1290,7 +1290,7 @@ Okay. What is your problem with the racial aspect that we're talking about here?
 No need to be antagonistic. It's not my problem. And if you're trying to cast aspersions upon me, make this an ad hominem argument.
 
 [01:25:56] Art Bell:  
-Okay. Well, he hasn't he hasn't said anything to you yet.
+Okay. Well, he hasn't said anything to you yet.
 
 [01:25:59] Caller 23 (Douglas):  
 No. What he said was, "What is your problem?".
@@ -2670,7 +2670,7 @@ Do you know about the committee to vote down, initiative twenty four?
 I've heard of it. Yes.
 
 [02:31:08] Caller 40 (Elizabeth):  
-He made a coalition of the right wing and the left wing, and it's called something like the committee to vote down silly politicians who just want to grab our power committee or something like that. It's really funny, but I mean, he did he did something quite remarkable.
+He made a coalition of the right wing and the left wing, and it's called something like the committee to vote down silly politicians who just want to grab our power committee or something like that. It's really funny, but I mean, he did something quite remarkable.
 
 [02:31:24] Art Bell:  
 Well, maybe you'll get reinstated if you keep saying nice things. West of the Rockies, you're on the air. Hi.

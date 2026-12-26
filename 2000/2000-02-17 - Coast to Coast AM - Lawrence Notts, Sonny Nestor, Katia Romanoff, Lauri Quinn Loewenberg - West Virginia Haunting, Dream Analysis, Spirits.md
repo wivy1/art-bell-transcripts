@@ -272,7 +272,7 @@ Well, yes. Now, at first, I was out there with the cracker people. Maybe we trav
 What what happened?
 
 [00:10:22] Sonny Nestor:  
-Well, we had taken 98 summer to ride bikes on Sundays, and I had recently went up to a flea market up at Elkins and bought a nice leather hat, and I never I never took it off except to eat and everything. It was my favorite hat, but I went down there on a Sunday evening, and he had the family in, and I just was speaking with him this afternoon, and he said, "Well, that was a family reunion going on, and that was the aftermath of it." I went into the house because I didn't go to his house in all the summer. I did not go to his house because of that, and I'm a God fearing man. I went down there, and he had some people down there, and he'll tell you the story about it. But a person I hadn't seen for a long time, Kenny and his wife, since high school.
+Well, we had taken 98 summer to ride bikes on Sundays, and I had recently went up to a flea market up at Elkins and bought a nice leather hat, and I never took it off except to eat and everything. It was my favorite hat, but I went down there on a Sunday evening, and he had the family in, and I just was speaking with him this afternoon, and he said, "Well, that was a family reunion going on, and that was the aftermath of it." I went into the house because I didn't go to his house in all the summer. I did not go to his house because of that, and I'm a God fearing man. I went down there, and he had some people down there, and he'll tell you the story about it. But a person I hadn't seen for a long time, Kenny and his wife, since high school.
 
 [00:11:06] Art Bell:  
 Right.

@@ -1962,7 +1962,7 @@ Yes, Mike.
 On KABC.
 
 [03:31:07] Art Bell:  
-Yes, sir. I've got I've got some news that I'm going to release about KABC tomorrow.
+Yes, sir. I've got some news that I'm going to release about KABC tomorrow.
 
 [03:31:13] Caller 26 (Mike):  
 We love you out here. Yeah, I think that I heard a news report that somebody reported Eyewitness said that there was a that either it looked like a flare was shot up, and when the plane exploded like a Christmas tree, either so it's either there was a something burning on the plane as it was flying up, or somebody launched some sort of a surface-to-air rocket launcher. But

@@ -1391,7 +1391,7 @@ Yes.
 It's not going to be. Hey, how's it going? You ever have an accident on black ice? You can't control what's happening.
 
 [01:28:34] Art Bell:  
-Yeah, your car hits black. Your car hits black ice. You hit the brakes, and you don't even begin to slow down. You just you just keep going at the same speed.
+Yeah, your car hits black. Your car hits black ice. You hit the brakes, and you don't even begin to slow down. You just keep going at the same speed.
 
 [01:28:42] Caller 20 (Trevor):  
 That's exactly what it'll be. They'll be rolling out the windows, going, "We're having an accident."

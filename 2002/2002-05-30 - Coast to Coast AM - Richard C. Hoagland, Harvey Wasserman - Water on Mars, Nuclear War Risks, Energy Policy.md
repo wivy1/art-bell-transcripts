@@ -1002,7 +1002,7 @@ Oh, it's many orders of magnitude worse. A couple of orders. I mean, you know, i
 Well, I was in. I was talking to Richard C. Hoagland privately before the last hour's program started, and he said maybe Rumsfeld's going over there to tell him, "Don't do it, or we'll blow you both up." I mean, you don't-
 
 [00:53:30] Harvey Wasserman:  
-If I was Rumsfeld, I would I would threaten these leaders with individual assassination. I mean, you know, the height of irresponsibility would be.
+If I was Rumsfeld, I would threaten these leaders with individual assassination. I mean, you know, the height of irresponsibility would be.
 
 [00:53:38] Art Bell:  
 You would threaten them with individual assassination? What do you mean?

@@ -383,7 +383,7 @@ Yeah. Well, I was indirectly associated with some of those programs years ago my
 Oh, you were.
 
 [00:34:56] Stan Deyo:  
-And oh yeah, well that's how. Yeah, yeah. We were we were kind of like brainwashed is what it amounts to. But the program did have failures, and a number of the people, according to my trainers, said that they said that certain of the people died because of the way they rearrange your mind, you can almost tune your thoughts like a radio, by getting into a-I forget what it's called-an alpha state or what. But anyway, just before you wake up in the morning, when you're just semi-conscious, you can project out and start to eavesdrop. But what they showed or what they did to us never enabled me to know who I was eavesdropping on. I was just able to draw the information of the data from various research.
+And oh yeah, well that's how. Yeah, yeah. We were kind of like brainwashed is what it amounts to. But the program did have failures, and a number of the people, according to my trainers, said that they said that certain of the people died because of the way they rearrange your mind, you can almost tune your thoughts like a radio, by getting into a-I forget what it's called-an alpha state or what. But anyway, just before you wake up in the morning, when you're just semi-conscious, you can project out and start to eavesdrop. But what they showed or what they did to us never enabled me to know who I was eavesdropping on. I was just able to draw the information of the data from various research.
 
 [00:35:37] Art Bell:  
 So I had no idea that you had done remote viewing.

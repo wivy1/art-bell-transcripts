@@ -493,7 +493,7 @@ Yeah.
 Now, what's happening there is that is that part of the road toward a reincarnated state? Do you believe, or
 
 [00:30:51] James R. Lewis:  
-Well, no. I mean, I think what the near-death experience is, and here again, I'm talking about my own my own beliefs, which I try I try not to talk about. But I believe that that's a foretaste of what will happen when you finally actually do die. And again, even a reincarnationist scheme, when you die in this lifetime, you don't immediately reincarnate into a new body, but you spend a greater or lesser time in a heaven world.
+Well, no. I mean, I think what the near-death experience is, and here again, I'm talking about my own my own beliefs, which I try not to talk about. But I believe that that's a foretaste of what will happen when you finally actually do die. And again, even a reincarnationist scheme, when you die in this lifetime, you don't immediately reincarnate into a new body, but you spend a greater or lesser time in a heaven world.
 
 [00:31:26] Art Bell:  
 Okay. Well, from the stories we get, there seems to be consciousness during this whole process.

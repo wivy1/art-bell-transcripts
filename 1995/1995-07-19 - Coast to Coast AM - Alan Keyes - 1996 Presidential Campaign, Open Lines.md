@@ -307,7 +307,7 @@ Then target those disadvantages. Go to those areas where you have low-income peo
 But the mere fact that my children, for instance, are black children, should not mean that in spite of their you know favorable economic circumstances, they get special privileges in the society and special consideration. It is wrong.
 
 [00:26:36] Art Bell:  
-Well, you use you use the word target. Target how? I mean, how do you target the disadvantage without providing advantage?
+Well, you use the word target. Target how? I mean, how do you target the disadvantage without providing advantage?
 
 [00:26:43] Alan Keyes:  
 But what I'm saying is, when I say target the disadvantage, the notion that you provide help for people, say scholarship help to people who are from low-income families, I don't think people object to that, and yet that's a form of affirmative action for low-income people, isn't it?

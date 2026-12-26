@@ -2618,7 +2618,7 @@ Oh, you mean our yes, our mailing list on
 Yeah, the list on the web page that Keith handles. Yeah, and anyway, we got I brought out something, and I've gotten a few posts back on it, and I thought it might be worthwhile tossing up in the air and seeing how many other people respond about it. And what it is is, well, I call it beating of wings. Oh
 
 [03:25:15] Art Bell:  
-Yeah, I got I got a message about that.
+Yeah, I got a message about that.
 
 [03:25:17] Caller 47:  
 Yeah, I faxed you something.

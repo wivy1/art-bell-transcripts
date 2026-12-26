@@ -203,7 +203,7 @@ Yes.
 What properties it has and what it's made out of?
 
 [00:15:32] James Hughes:  
-Yes, yes, I have. First of all, I did my own testing, and I found that it would not the metal would not dissolve in concentrated nitric acid, but it turned into a white, yellowish powder. But it did not dissolve. And chemistry books say that apparently that all nitrates are soluble. But then we went to the professional testers, and I had I had Lehigh University test the piece, and they said it was made of indium antimonide.
+Yes, yes, I have. First of all, I did my own testing, and I found that it would not the metal would not dissolve in concentrated nitric acid, but it turned into a white, yellowish powder. But it did not dissolve. And chemistry books say that apparently that all nitrates are soluble. But then we went to the professional testers, and I had Lehigh University test the piece, and they said it was made of indium antimonide.
 
 [00:16:09] Art Bell:  
 What the heck is that?
@@ -592,7 +592,7 @@ Yeah, the link that I'm talking about has to do with indium antimonide, and one 
 You know, I have a very similar piece, is very, very interesting, and I've had that for years. It is also a layered piece, and it's a whole other story. Anyway, I if you could get me some JPEGs and get me that link, we'll get up the information on all of this.
 
 [00:29:32] Paul:  
-Okay, sure, no problem. I'll put I'll put Jim back on.
+Okay, sure, no problem. I'll put Jim back on.
 
 [00:29:35] Art Bell:  
 Okay, very good. Okay, James.
@@ -1446,7 +1446,7 @@ Yeah,
 I've done a lot with aliens, and I have a feeling that we may be at opposite ends of this spectrum. You are actually a participant in SETI, aren't you?
 
 [01:27:39] David Brin:  
-Yes, I've been I've been on the International Astronomical Union's Committee, Committee 51 on the search for extraterrestrial life. I'm a member of one of the NASA groups on exobiology, the study of the possibility of life. And my, I have a paper that people can download from my website, `davidbrin.com`, that was one of the one of the main review articles about the whole idea of why we don't seem to be in contact and the list of maybe about 40 or 50 possible explanations.
+Yes, I've been on the International Astronomical Union's Committee, Committee 51 on the search for extraterrestrial life. I'm a member of one of the NASA groups on exobiology, the study of the possibility of life. And my, I have a paper that people can download from my website, `davidbrin.com`, that was one of the one of the main review articles about the whole idea of why we don't seem to be in contact and the list of maybe about 40 or 50 possible explanations.
 
 [01:28:14] Art Bell:  
 Oh, I'd like to talk about all of that. Anyway, since you're I interview frequently, I interview Seth Shostak. You must know him.
@@ -1734,7 +1734,7 @@ Yeah, they just certainly didn't put their first team forward. They were, but th
 You do.
 
 [01:43:56] David Brin:  
-Well, of course. Look, I'm not, I'm not going to say there's no such thing as any conspiracy.
+Well, of course. Look, I'm not going to say there's no such thing as any conspiracy.
 
 [01:44:00] Art Bell:  
 Okay. Oh, really? Okay.

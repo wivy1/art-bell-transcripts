@@ -1225,7 +1225,7 @@ The second thing is I think you made a great choice in George Noory.
 Thank you.
 
 [01:20:23] Caller 11 (Jeff):  
-A great guy. Okay, first this goes back a couple years, but you were you were on this show *Millennium*.
+A great guy. Okay, first this goes back a couple years, but you were on this show *Millennium*.
 
 [01:20:29] Art Bell:  
 Yes, I was.

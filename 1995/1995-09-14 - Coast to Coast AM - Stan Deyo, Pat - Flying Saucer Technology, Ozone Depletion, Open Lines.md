@@ -649,7 +649,7 @@ I'd like to ask your guest why he was expelled from the Air Force Academy. I bel
 All right, stay on the line and let him answer, Stan.
 
 [01:11:53] Stan Deyo:  
-Okay. First question: I resigned, as did 180 others. If you look at the newspapers of the time in '64, you'll see that 180 resigned. The first press release was that we were cheating on exams. The U.S. government later recanted and admitted that we'd had a disciplinary disagreement with U.S. Air Force for becoming involved in cadet activities to the point of hypnosis. And we had we had passed our final exams or like waived them because we refused to take them if they didn't get out of our affairs.
+Okay. First question: I resigned, as did 180 others. If you look at the newspapers of the time in '64, you'll see that 180 resigned. The first press release was that we were cheating on exams. The U.S. government later recanted and admitted that we'd had a disciplinary disagreement with U.S. Air Force for becoming involved in cadet activities to the point of hypnosis. And we had passed our final exams or like waived them because we refused to take them if they didn't get out of our affairs.
 
 [01:12:24] Caller 4:  
 Wait a minute, you say you were expelled for hypnosis?
@@ -1228,7 +1228,7 @@ By all means.
 Okay.
 
 [02:00:38] Art Bell:  
-I don't. You know, I'm open to anything. Okay, I know. I get I get shot full of holes for it, but I'm open to anything. I'll listen to anything. So yeah, fax me, write me, whatever you want to do.
+I don't. You know, I'm open to anything. Okay, I know. I get shot full of holes for it, but I'm open to anything. I'll listen to anything. So yeah, fax me, write me, whatever you want to do.
 
 [02:00:48] Caller 15 (Dave):  
 Okay, what's the fax?

@@ -1535,7 +1535,7 @@ Yes.
 And I'll tell you, I just cried like a baby. Well, you know,
 
 [03:27:21] Art Bell:  
-I didn't mention it to Doctor Greer, but I have talked. I've talked to some people, sir, who were in the hospital with their loved one, and I talked to a lady who told me a story that I will never ever forget. She was actually she was crying. She was with a person who was dying, and she leaned over the person to hug them. And at that moment, you know, the heart monitor went to flat line, and the person died. Actually, as she was hugging them, and she felt she felt the person or the essence of the person actually move through her. I will never forget that call. You would have had to have heard the way it was described to understand it. But oh God, it was amazing.
+I didn't mention it to Doctor Greer, but I have talked. I've talked to some people, sir, who were in the hospital with their loved one, and I talked to a lady who told me a story that I will never ever forget. She was actually she was crying. She was with a person who was dying, and she leaned over the person to hug them. And at that moment, you know, the heart monitor went to flat line, and the person died. Actually, as she was hugging them, and she felt the person or the essence of the person actually move through her. I will never forget that call. You would have had to have heard the way it was described to understand it. But oh God, it was amazing.
 
 [03:28:14] Caller 6 (Dave):  
 Eerie. I mean, like on Valentine's Day in '94, we buried my dad in Fort Logan Cemetery, Vietnam veteran, been in the Air Force for a number of years. I mean, I just I could not believe it. It was very strange.

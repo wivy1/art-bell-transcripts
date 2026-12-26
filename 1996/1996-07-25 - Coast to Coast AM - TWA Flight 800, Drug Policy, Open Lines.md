@@ -2359,7 +2359,7 @@ Yeah.
 To the Supreme Court, and then after that, a three-judge panel would review and reject any inmate's appeal or reappeal as trivial before it could proceed. So, in other words, they'd get one shot at the Supreme Court, and that's it. Goodbye, good night.
 
 [02:06:17] Caller 30 (Chris):  
-Exactly. Oh, you have you have a lot of people on condemned—in the condemned units in the prisons right now that their appeals, their their life expectancy will run out before their appeals do.
+Exactly. Oh, you have a lot of people on condemned—in the condemned units in the prisons right now that their appeals, their their life expectancy will run out before their appeals do.
 
 [02:06:31] Art Bell:  
 Yeah.

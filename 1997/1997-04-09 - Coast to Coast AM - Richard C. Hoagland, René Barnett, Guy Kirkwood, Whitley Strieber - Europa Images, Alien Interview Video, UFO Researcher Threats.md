@@ -511,7 +511,7 @@ Roger Leir is a is he's a podiatrist and works, by the way, with other surgeons 
 Sure.
 
 [00:32:32] Whitley Strieber:  
-And he looked and he saw, and by goodness, he started taking them out of people, and got involved with another surgeon who, who I won't name, who doesn't, I don't think, wants to be named, and who works with him. He's one of the Leir is one of the most honest, straightforward people I've ever met. These are a pleasure to know as a human being and a. a scientist of a kind that we don't have enough of, in the sense that he's really only interested in what's there. He's not terribly interested in theories. He doesn't he doesn't come at things with a set of beliefs. He just comes at them, and if they're there, he reacts to that. If they're not there, then he reacts to that.
+And he looked and he saw, and by goodness, he started taking them out of people, and got involved with another surgeon who, who I won't name, who doesn't, I don't think, wants to be named, and who works with him. He's one of the Leir is one of the most honest, straightforward people I've ever met. These are a pleasure to know as a human being and a. a scientist of a kind that we don't have enough of, in the sense that he's really only interested in what's there. He's not terribly interested in theories. He doesn't come at things with a set of beliefs. He just comes at them, and if they're there, he reacts to that. If they're not there, then he reacts to that.
 
 [00:33:17] Art Bell:  
 Hands on,

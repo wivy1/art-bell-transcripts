@@ -1578,7 +1578,7 @@ I'm calling from Memphis.
 Oh yes, sir.
 
 [01:25:37] Caller 18 (Mark):  
-My name's Mark, and I never, I never listened to your show. I have a coworker that listens to it, and that's how I picked up on it. But I wanted to ask you about that, that Sasquatch noise you had.
+My name's Mark, and I never listened to your show. I have a coworker that listens to it, and that's how I picked up on it. But I wanted to ask you about that, that Sasquatch noise you had.
 
 [01:25:49] Art Bell:  
 Yes.

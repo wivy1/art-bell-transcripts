@@ -2863,7 +2863,7 @@ Listen, hold on for a few. And
 They they looked at each other and laughed.
 
 [02:31:13] Art Bell:  
-I know. Listen, I've got, I've got a break. Can you hold on?
+I know. Listen, I've got a break. Can you hold on?
 
 [02:31:15] Caller 14:  
 Okay, sure.

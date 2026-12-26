@@ -919,7 +919,7 @@ I don't know.
 Think so.
 
 [01:36:44] Caller 9:  
-Yeah. The first question is earlier in the conversation you made reference to the Revelation, and I wondered to your thoughts about the great deception as this relates to the emergence, if you will, of ETs and the announcements that are forthcoming. And secondly, in speaking with some of the spiritual people that I and my wife are associated with, they've indicated a spiritual transition in the general population of the world, and I wondered, I wondered your thoughts on that.
+Yeah. The first question is earlier in the conversation you made reference to the Revelation, and I wondered to your thoughts about the great deception as this relates to the emergence, if you will, of ETs and the announcements that are forthcoming. And secondly, in speaking with some of the spiritual people that I and my wife are associated with, they've indicated a spiritual transition in the general population of the world, and I wondered your thoughts on that.
 
 [01:37:22] Art Bell:  
 All right, let's do it. First Contact, that motion picture, so many other motion pictures, part of a plan to get us ready?

@@ -1788,7 +1788,7 @@ Hi.
 Yes, I'd like to ask the guest. He seemed to have left out the military threat, the open one, like from people like Red China, and those other countries that are still communist and still declare that we're their number one enemy.
 
 [02:19:13] Art Bell:  
-Okay. There's China. There's Cuba. There's North Korea, and then there's the terror mongers. But yeah, okay. You wanna you wanna talk about China or even even even Russia for that matter?
+Okay. There's China. There's Cuba. There's North Korea, and then there's the terror mongers. But yeah, okay. You wanna talk about China or even even even Russia for that matter?
 
 [02:19:25] Gerald Celente:  
 Well, you know, they're minimal threats compared to you know who we are and what we have, and we have a military budget around $400 billion. You know, I think China's is around 17 to 20 billion now, maybe 35, depending on whose number you look at. And Russia, of course, is probably down in under $10 billion. I mean, they're no match. And I always get a kick out of you know, like you know, the North Korea has missiles. So what? You know, we got the thirty thousand of them, and we can make the country dust in six seconds.

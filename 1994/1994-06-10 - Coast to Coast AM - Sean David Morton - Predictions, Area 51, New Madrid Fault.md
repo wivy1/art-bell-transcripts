@@ -16,7 +16,7 @@ Has a deep psychic background, is the author of the Millennium Factor, which not
 Some news on Korea. He's got some knowledge about Korea of all things. So, why don't we find out just who this Sean Morton is? And he's tied up with Vance Davis since they co-authored a book. So, hello, Sean.
 
 [00:05:03] Sean David Morton:  
-Hello, Art. Gosh, what an honor it is to be on your program. I just, I just want to let you know that I've been listening to you for a long time, and you're doing a fabulous job in getting the word out to people. And it's so many people have called me and said, you know, look, you ought to, you ought to call Art. You guys would get along great. And, you know, you probably hear this all the time, but I don't think I can say it enough that you're doing a fabulous job and a real service to everyone that listens to you and everyone that tunes in your station.
+Hello, Art. Gosh, what an honor it is to be on your program. I just want to let you know that I've been listening to you for a long time, and you're doing a fabulous job in getting the word out to people. And it's so many people have called me and said, you know, look, you ought to, you ought to call Art. You guys would get along great. And, you know, you probably hear this all the time, but I don't think I can say it enough that you're doing a fabulous job and a real service to everyone that listens to you and everyone that tunes in your station.
 
 [00:05:28] Art Bell:  
 Very, very kind of you, Sean. Boy, I tell you, you've got some background, my friend. Really, quite a background.
@@ -1227,7 +1227,7 @@ Of course,
 I live close to Mount Rainier, just northeast of Tacoma. Mm-hmm. And so I'm wondering, you have any dates in mind that I should know about?
 
 [01:50:45] Sean David Morton:  
-Well, I gave I gave a trigger once again, which was the best trigger that I could find, which was Vance's trigger, Vance Davis's trigger of a 5.4 quake in the Seattle area. That if there is a substantial quake in Seattle, that the countdown will begin for Rainier of about 60 to 90 days.
+Well, I gave a trigger once again, which was the best trigger that I could find, which was Vance's trigger, Vance Davis's trigger of a 5.4 quake in the Seattle area. That if there is a substantial quake in Seattle, that the countdown will begin for Rainier of about 60 to 90 days.
 
 I am surprised that Rainier has not blown already. I know that there have been a lot of steam that's been coming out of Rainier. There've been a number of minor earthquakes, one one and a half to about two and a half, almost as high as threes in the at the foot of Mount Rainier, and the fact that we are looking at more volcanic activity and more earthquake activity in the Klamath Falls area on the border of Oregon and California. I think within the next couple of weeks.
 

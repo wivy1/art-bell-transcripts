@@ -668,7 +668,7 @@ Yeah, yeah. Well, transformer lamination, so I could build my own. So right,
 Right. That's a lot of help, actually.
 
 [00:44:09] Michael Marcum:  
-Yeah, I mean, actually, yeah. I mean, I got I got some money out of it, but most of it was actually equipment. And
+Yeah, I mean, actually, yeah. I mean, I got some money out of it, but most of it was actually equipment. And
 
 [00:44:16] Art Bell:  
 I believe somehow you also came up with a warehouse.
@@ -1241,7 +1241,7 @@ Yeah, I was on the ground, basically in the middle of a field. So.
 Oh, that's actually at least lucky, I guess. Middle of a field.
 
 [01:12:14] Michael Marcum:  
-Well, yeah. I mean, I guess it rides the Earth's gravitational field, so I don't I don't end up in space. So, which was basically one of my other concerns if I tried to leave too far. So.
+Well, yeah. I mean, I guess it rides the Earth's gravitational field, so I don't end up in space. So, which was basically one of my other concerns if I tried to leave too far. So.
 
 [01:12:27] Art Bell:  
 Of course. Oh my goodness! So here you are coming. Your clothes were okay. You were okay. You were stunned.

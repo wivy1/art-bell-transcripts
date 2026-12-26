@@ -159,7 +159,7 @@ Yes.
 And it has been known for some time that it is airborne.
 
 [00:18:41] Art Bell:  
-Okay, Lindsey, let me stop you there. You heard me mention again in coverage that we've been getting from a lot of sources that the hospital in Kikwit was abandoned. They said the CDC team said it was one of the most eerie things they've ever seen. Doctors and nurses fleeing, and they have no idea where they've gone. By the way, even the patients gone. Now, if it was not airborne, what about it could scare them so much to do that? I've been- I've been thinking about that today.
+Okay, Lindsey, let me stop you there. You heard me mention again in coverage that we've been getting from a lot of sources that the hospital in Kikwit was abandoned. They said the CDC team said it was one of the most eerie things they've ever seen. Doctors and nurses fleeing, and they have no idea where they've gone. By the way, even the patients gone. Now, if it was not airborne, what about it could scare them so much to do that? I've been thinking about that today.
 
 [00:19:13] Lindsey Williams:  
 Well, I don't think there was anything that would. Let me put it the best that I think I've ever seen it put, and that was in the New York Times. I never believed I would see it in this tabloid. Well,

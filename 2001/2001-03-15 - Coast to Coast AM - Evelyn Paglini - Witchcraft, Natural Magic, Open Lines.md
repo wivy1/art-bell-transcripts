@@ -227,7 +227,7 @@ Yeah, he's the madman of Giza. He really runs that thing, and he let me do it. H
 East of the Rockies, call toll-free 1-800-825-5033.
 
 [00:25:00] Art Bell:  
-Hey, now look, I've gotta, I've gotta blow that away because you're not allowed to give your last name on the air.
+Hey, now look, I've gotta blow that away because you're not allowed to give your last name on the air.
 
 [00:25:04] Caller 4 (Eric):  
 Oh no, that's my first name.

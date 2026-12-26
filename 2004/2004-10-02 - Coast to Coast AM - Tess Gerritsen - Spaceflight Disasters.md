@@ -1594,7 +1594,7 @@ Right. His mother and sister were put in prison by the Romans, and years later t
 Right.
 
 [01:58:48] Tess Gerritsen:  
-And it does. It has, you know, was mentioned 41 times in the Bible. It's usually mentioned in terms of being, you know, punishment for sin. And through history, lepers have been horribly treated. They were burned alive. They were buried alive. In medieval times, they were forced to wear cloaks and walk around with these clappers or bells so that people could know the monster was coming and they could flee. So we've always we've always had this ancient history of this particular disease, and you ask why? Because it doesn't really kill you. What it does is it does something which a lot of women think is much worse: it disfigures you, it completely destroys your face.
+And it does. It has, you know, was mentioned 41 times in the Bible. It's usually mentioned in terms of being, you know, punishment for sin. And through history, lepers have been horribly treated. They were burned alive. They were buried alive. In medieval times, they were forced to wear cloaks and walk around with these clappers or bells so that people could know the monster was coming and they could flee. So we've always had this ancient history of this particular disease, and you ask why? Because it doesn't really kill you. What it does is it does something which a lot of women think is much worse: it disfigures you, it completely destroys your face.
 
 [01:59:26] Art Bell:  
 So better to be dead for some women.

@@ -283,7 +283,7 @@ An older fellow.
 And and it just disappeared. You know, I've had when when we do ghost nights, I have had people describe dogs that weren't dogs that disappeared and did other things as well. That's not so unusual.
 
 [00:50:03] Neal Sibley:  
-That's right. I have I have read actually many accounts of that of supposedly the way the counts accounts I read that the devil himself can take the form of a dog for whatever reason, I don't know.
+That's right. I have read actually many accounts of that of supposedly the way the counts accounts I read that the devil himself can take the form of a dog for whatever reason, I don't know.
 
 [00:50:16] Art Bell:  
 Interesting. That's why. That's why I have cats.

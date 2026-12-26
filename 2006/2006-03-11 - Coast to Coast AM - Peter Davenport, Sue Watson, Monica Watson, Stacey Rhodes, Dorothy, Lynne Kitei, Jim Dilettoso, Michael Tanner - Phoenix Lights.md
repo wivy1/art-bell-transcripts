@@ -887,7 +887,7 @@ Well, I guess what I mean by that is, do you believe that you saw a craft from a
 I would say yes, because I've never seen anything so quiet and so large flying in these skies ever in my life. And what would you say?
 
 [00:59:46] Monica Watson:  
-Well, I gotta I gotta admit that before ever seeing anything like this or having experienced this, I definitely I was definitely a skeptic. And when we came inside and called the airport, and just because we were curious about what it was and they couldn't give us an explanation, they said they had picked nothing up on their radar or whatever anywhere in our area.
+Well, I gotta admit that before ever seeing anything like this or having experienced this, I definitely I was definitely a skeptic. And when we came inside and called the airport, and just because we were curious about what it was and they couldn't give us an explanation, they said they had picked nothing up on their radar or whatever anywhere in our area.
 
 [01:00:05] Art Bell:  
 Did they sound like they had received a lot of calls in addition to yours?
