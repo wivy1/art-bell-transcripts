@@ -1896,7 +1896,7 @@ A safe scientific thing to say would be there's there's obviously an increase in
 All right.
 
 [02:18:00] Dorian Weisel:  
-And tectonics and and volcanism are one and the same, realistically.
+And tectonics and volcanism are one and the same, realistically.
 
 [02:18:08] Art Bell:  
 All right, and-

@@ -1117,7 +1117,7 @@ Perceive, I guess, as a result of their environmental conditioning, they might p
 [01:40:41] Bruce Goldberg:  
 Right. I mean, see, to me, I don't even like, for example, like the concept of angels is another one I have a problem with. In the sense that I'm not saying there aren't spirit entities that are what you would call angels, but I wouldn't call them angels. I would call them masters or guides or a representation of your own superconscious. I don't. I don't. I've never myself had a patient describe a winged entity with a chubby little cheek, you know, floating around.
 
-But they do describe entities that are of energy forms that are astral bodies or things that even beyond that. And so therefore, again, we can call them angels just like we can call past, present, and future isolated, and and think that's a reality, but you know it's just a matter of there's a lot of things out in the universe, energy-wise, that we don't label and aren't trained with in our normal educational aspect. That you know we can also call different things.
+But they do describe entities that are of energy forms that are astral bodies or things that even beyond that. And so therefore, again, we can call them angels just like we can call past, present, and future isolated, and think that's a reality, but you know it's just a matter of there's a lot of things out in the universe, energy-wise, that we don't label and aren't trained with in our normal educational aspect. That you know we can also call different things.
 
 [01:41:26] Art Bell:  
 All right, a lot of calls, little time. Toll-free line, you're on the air with Doctor Goldberg. Hi.

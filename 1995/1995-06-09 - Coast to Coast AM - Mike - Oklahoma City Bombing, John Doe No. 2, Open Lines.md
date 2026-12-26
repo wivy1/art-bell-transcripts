@@ -1077,7 +1077,7 @@ It's this simple. I, we've- not only myself, but Jayna Davis herself has guarant
 And I commend you for standing on that. And then I all of a sudden think I do understand the hesitation of some of the major networks to go because you can't give them, you really can't give them what you've got, can you?
 
 [01:19:09] Mike:  
-No, sir. They'd have to be going on our word, and and there's been so much disinformation and misinformation out there from, you know, you know everything out there already that you know has been reported.
+No, sir. They'd have to be going on our word, and there's been so much disinformation and misinformation out there from, you know, you know everything out there already that you know has been reported.
 
 This, that, and the other, and you know there was the problem with the big report on arrests soon to be made out in eastern Oklahoma in a religious cult area of Elohim City, and that was all over the press. And there's just been so much misinformation out there. I personally, I believe they're just kind of getting a little skeptical and just watching what goes. You know, I don't blame them for that.
 

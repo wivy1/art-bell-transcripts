@@ -1214,7 +1214,7 @@ And and in fact, I contend in the Millennium Book of Prophecy that there's two w
 
 And certainly, I think we're a few years away from having some understanding that there is intelligent life out there that no one can deny. I would almost say that we've been slowly prepared for it for the last 50 years, and to where when it does finally happen, we'll almost take it for granted, and that there's intelligent life out there.
 
-But but in another aspect, Arthur C. Clarke said it best in one of his sequels to 2001. I think 2060 or something, where he said the - when they discovered that there was life on Jupiter in his fictional story, overnight all - a lot of the people solved their differences on national levels and became a global body. The UN overnight became the law of the Earth, simply because now there's someone out there that we have to deal with.
+But in another aspect, Arthur C. Clarke said it best in one of his sequels to 2001. I think 2060 or something, where he said the - when they discovered that there was life on Jupiter in his fictional story, overnight all - a lot of the people solved their differences on national levels and became a global body. The UN overnight became the law of the Earth, simply because now there's someone out there that we have to deal with.
 
 [01:58:31] Art Bell:  
 A lot of people fear that right now. A lot of talk about it on talk shows. On the toll-free line, you're on the air with John Hogue. Good morning. Where are you calling from, please?

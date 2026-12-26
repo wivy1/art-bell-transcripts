@@ -3100,7 +3100,7 @@ And it has embedded in it some of the pieces. in essence is sand, glass, sand, a
 Okay, well, that's the only one that really had me interested. By the way, I did catch your program last night. It did keep me awake. It was excellent. I mean, I really cannot believe how good the level of discourse between those two men.
 
 [02:54:50] Art Bell:  
-It was it was it was remarkable. Yes. Yes. Thank you very much for the call, and and I recommend anybody get a copy of that. The thing that's got me, I think, more upset and angry this morning than anything else, is this total twit of a representative of the HARP project, who said that ham radio operators are violating the ionosphere with their transmissions worldwide, and to even begin to suggest that the radiation in the manner radiated from amateur radio operators to the ionosphere is the same thing as a focused narrow beam intended to actually heat the ionosphere in a single point at a single point, with 1 billion watts ultimately, to compare that to ham radio operators is one of the most ludicrous, stupid arguments I've ever heard in my whole life, and frankly, it really makes me suspicious of what they're going to do with HARP. If I wasn't before, I damn sure am now. Amateur radio operators, what's the matter with those people? Looks to me like angels indeed do not play that harp.
+It was it was it was remarkable. Yes. Yes. Thank you very much for the call, and I recommend anybody get a copy of that. The thing that's got me, I think, more upset and angry this morning than anything else, is this total twit of a representative of the HARP project, who said that ham radio operators are violating the ionosphere with their transmissions worldwide, and to even begin to suggest that the radiation in the manner radiated from amateur radio operators to the ionosphere is the same thing as a focused narrow beam intended to actually heat the ionosphere in a single point at a single point, with 1 billion watts ultimately, to compare that to ham radio operators is one of the most ludicrous, stupid arguments I've ever heard in my whole life, and frankly, it really makes me suspicious of what they're going to do with HARP. If I wasn't before, I damn sure am now. Amateur radio operators, what's the matter with those people? Looks to me like angels indeed do not play that harp.
 
 [02:56:08] Art Bell:  
 The real Art Bell. Gee whiz! In the Grassy Knoll chat room, there's an impostor Art Bell, and somebody sent me a fax, and I logged in. Sure enough, it's an impostor. There's only one way you can know for sure. It'll be Art with a space and then Bell. That's me. The other guy is putting you people on imposters. People with little minds. West of the Rockies, you're on the air.
@@ -3475,7 +3475,7 @@ Well, you don't, you don't, you don't make an omelet without breaking eggs, and 
 Yeah, definitely.
 
 [03:13:15] Art Bell:  
-All right, thanks for the call, and and you can tell it scares liberals. It really does. The tone of Charlie's call, even Elizabeth's well modulated tone, seemed a little stressed tonight. West of the Rockies, you're on the air.
+All right, thanks for the call, and you can tell it scares liberals. It really does. The tone of Charlie's call, even Elizabeth's well modulated tone, seemed a little stressed tonight. West of the Rockies, you're on the air.
 
 [03:13:28] Caller 56:  
 Hi, Art. Hello. you know something? You're going to think I'm crazy, but I'm still not convinced that the Freemans have done anything wrong.

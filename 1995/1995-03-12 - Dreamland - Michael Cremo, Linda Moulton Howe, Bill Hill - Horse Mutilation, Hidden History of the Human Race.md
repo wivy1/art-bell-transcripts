@@ -1452,7 +1452,7 @@ The Bible?
 The Darwinian textbooks, or-
 
 [01:49:27] Art Bell:  
-Oh, Darwinian or the Bible. So it argues. It argues with both, and and I take it, caller, you're uncomfortable with that.
+Oh, Darwinian or the Bible. So it argues. It argues with both, and I take it, caller, you're uncomfortable with that.
 
 [01:49:35] Caller 16 (Nick):  
 Well, I'm looking at The Sex Contract right now by Helen E. Fisher. Have you read that?

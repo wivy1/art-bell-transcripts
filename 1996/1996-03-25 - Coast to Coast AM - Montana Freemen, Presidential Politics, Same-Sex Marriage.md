@@ -1242,7 +1242,7 @@ But that's not what we're here for.
 Right.
 
 [01:33:11] Caller 18 (Alice):  
-Okay. The planet itself-if you take it as this whole process-it, it, it depends on every other thing that's on this planet to, for this planet to keep surviving. You know, I mean, it feeds off of this energy, or the water comes along and it cleanses something and and feeds this and etc. Okay?
+Okay. The planet itself-if you take it as this whole process-it, it, it depends on every other thing that's on this planet to, for this planet to keep surviving. You know, I mean, it feeds off of this energy, or the water comes along and it cleanses something and feeds this and etc. Okay?
 
 [01:33:37] Caller 17 (Anson):  
 Sure.
