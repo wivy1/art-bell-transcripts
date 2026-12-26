@@ -1169,7 +1169,13 @@ All right. Thank you very much for that clarification. And that too is what I ha
 Morning, Art.
 
 [01:34:47] Art Bell:  
-Good morning. First time callers, call area 702-727-1222. Okay, well, whatever. First-time caller line, you're on the air.
+Good morning.
+
+[01:34:49] Unknown Speaker 1 (recording):  
+First-time callers, call area 702-727-1222.
+
+[01:34:54] Art Bell:  
+Okay, well, whatever. First-time caller line, you're on the air.
 
 [01:34:59] Caller 18 (Wayne):  
 Good morning, Art.

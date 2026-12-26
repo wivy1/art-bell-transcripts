@@ -2764,10 +2764,10 @@ Well, I don't know. It depends, caller, obviously, on what you believe. But I'll
 Thank you, Art.
 
 [02:06:49] Art Bell:  
-All right, here we go. First time caller line, you're on the air with Doctor.
+All right, here we go. First-time caller line, you're on the air with Doctor—
 
-[02:06:53] Art Bell (recording):  
-First time callers, area 702-727-1222,
+[02:06:53] Unknown Speaker 1 (recording):  
+First-time callers, area 702-727-1222.
 
 [02:06:58] Caller 24 (Larry):  
 California.
@@ -2785,10 +2785,10 @@ You are?
 This is Larry from Prunedale, California.
 
 [02:07:11] Art Bell:  
-That's the way to do it.
+That's the way to do it. All right.
 
-[02:07:12] Caller 24 (Larry):  
-All right. I have a couple of questions. One for Mister Raith and a couple for Doctor Reed. Mister Raith, what was your prior relationship with Doctor Reed, and what do you do for living?
+[02:07:13] Caller 24 (Larry):  
+I have a couple of questions. One for Mister Raith and a couple for Doctor Reed. Mister Raith, what was your prior relationship with Doctor Reed, and what do you do for living?
 
 [02:07:26] Robert Raith:  
 Right now, I'm mainly just doing this. I'm writing, working with other people, and I want to be working on some other cases involving other things. As far as prior, I didn't know Jonathan prior to any of this. He called me. He contacted me.

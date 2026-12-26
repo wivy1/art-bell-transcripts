@@ -636,14 +636,23 @@ Oh, well, they bailed me out, so you know it's hours. But I was under, you know,
 [00:40:44] Art Bell:  
 Yeah, she's been saying she's sick of getting those petitions.
 
-[00:40:47] Unknown Speaker 1:  
-Yeah,
-
 [00:40:47] James Collier:  
-She's sick of getting it. Right.
+Yeah, she's sick of getting them. Right.
 
 [00:40:48] Art Bell:  
-I know. So believe me, James. Listen, we're at the top of the hour. Hold on. We'll come back. We'll talk about the primaries. This is CBC.
+I know.
+
+[00:40:49] James Collier:  
+So believe me—
+
+[00:40:49] Art Bell:  
+All right. James. Listen, we're at the top of the hour. Hold on.
+
+[00:40:52] James Collier:  
+Okay.
+
+[00:40:52] Art Bell:  
+We'll come back. We'll talk about the primaries. This is CBC.
 
 [00:41:24] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
@@ -2222,16 +2231,22 @@ Okay.
 And in our county, the way they did it was our voting place, our polling place, just disappeared. And so I called up and asked why, and they said they couldn't afford to have it there. There wasn't enough people, and yet the houses had grown. It was middle upper income or middle class, you know, nice homes, a predominantly Republican area. So I called and asked why, and they said, "Well, you'll have to mail them in." Now, what I found strange was you have to do the mail in early, but they don't count those until late. In other words, they don't count those till last.
 
 [01:46:48] James Collier:  
-Right,
+Right. Mail—
 
-[01:46:48] Unknown Speaker 2:  
-Mail
+[01:46:48] Caller 18:  
+And they—
 
 [01:46:49] James Collier:  
-Mail in across the country, the state of Oregon, and everywhere is a licensed deal.
+Mail-in across the country, the state of Oregon, and everywhere is a license to steal.
 
 [01:46:53] Caller 18:  
-Yeah, and they don't count them in the same place. No, they and and I saw a van full of votes going to a building. I inquired about it. They did not count votes there. I did that quite, you know, cleverly, I think. And I think it's a it's a it's a shame. What I want to ask you is this. Therefore, isn't it likely that the press and the media would know for sure and be able to say with certainty, Clinton? You got to give it to him. Clinton's going to win.
+Yeah, and they don't count them in the same place.
+
+[01:46:56] James Collier:  
+No.
+
+[01:46:57] Caller 18:  
+They and and I saw a van full of votes going to a building. I inquired about it. They did not count votes there. I did that quite, you know, cleverly, I think. And I think it's a it's a it's a shame. What I want to ask you is this. Therefore, isn't it likely that the press and the media would know for sure and be able to say with certainty, Clinton? You got to give it to him. Clinton's going to win.
 
 [01:47:23] James Collier:  
 Yeah.
@@ -2678,6 +2693,9 @@ Right.
 [02:13:36] Caller 25 (Harry):  
 When he mentioned how Janet Reno had used the statute of limitations to quash the investigation into the Dade County vote fraud, that brought back déjà vu all over again for me because I was part of a campaign organization that was the victim of one of the first, if not the first, cases of computer vote fraud back in the general election of 1964.
 
+[02:13:59] Art Bell:  
+Hmm.
+
 [02:13:59] Caller 25 (Harry):  
 And
 
@@ -2687,11 +2705,17 @@ Did Janet Reno throw you in the pokey?
 [02:14:03] Caller 25 (Harry):  
 No, no.
 
-[02:14:05] Art Bell:  
-First time callers, area 702-727-1222.
+[02:14:05] Unknown Speaker 1 (recording):  
+First-time callers, area 702-727-1222.
 
 [02:14:11] Caller 25 (Harry):  
-Who rejected our petition for a recount of selected precincts on the grounds that we had exceeded the statute of limitations. That sounds familiar.
+Who rejected our petition for a recount of selected precincts—
+
+[02:14:16] Art Bell:  
+Mm-hmm.
+
+[02:14:17] Caller 25 (Harry):  
+On the grounds that we had exceeded the statute of limitations. That sounds familiar, doesn't it?
 
 [02:14:20] Art Bell:  
 Well, according to James, there is no statute of limitations on vote fraud.
