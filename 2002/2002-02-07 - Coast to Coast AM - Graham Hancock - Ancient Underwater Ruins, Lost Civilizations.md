@@ -429,7 +429,7 @@ Oh, okay.
 I said it would depend on what you believe.
 
 [00:57:12] Caller 8:  
-I think there's a, I think there's a strong possibility that if it is coming into our neighborhood, that the gravitational and the magnetic forces could be causing some of these effects.
+I think there's a strong possibility that if it is coming into our neighborhood, that the gravitational and the magnetic forces could be causing some of these effects.
 
 [00:57:25] Art Bell:  
 Well, at some point, as we had in the interview about with Mark Hazlewood, if all of this is true, then astronomers are going to begin to tell us. You know, it's going to be an impossible secret to keep, and there'll be a sort of a critical mass point where they simply cannot keep the secret any longer, if it is one, and we'll all know. Until then, I don't know.

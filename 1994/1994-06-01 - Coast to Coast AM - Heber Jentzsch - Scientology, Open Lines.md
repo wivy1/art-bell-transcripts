@@ -1663,7 +1663,7 @@ Well, I don't think so. I think what you would do is just make foreign aid manda
 So we virtually enslaved third world countries to enrich ourselves is that about right?
 
 [02:13:33] Caller 24 (Charlie Liberal):  
-Somalia is a Somalia is a perfect example. The instability there is directly a result of the Cold War. No question about it. And the poverty there is a result of the Cold War. So is starvation. And so if we caused all this instability and all this poverty and all this starvation, I think we have the richer countries have a obligation take care of that situation. You cause poverty, you should reinvest.
+Somalia is a perfect example. The instability there is directly a result of the Cold War. No question about it. And the poverty there is a result of the Cold War. So is starvation. And so if we caused all this instability and all this poverty and all this starvation, I think we have the richer countries have a obligation take care of that situation. You cause poverty, you should reinvest.
 
 Not only that, but investing. This is what you conservatives don't understand. This is what's so sickening about you guys. You don't understand that when you make someone's life better, when you invest in other countries, they become more stable, less warlike. The world becomes more stable, and actually, we probably would end up doing, making money on the deal, not losing.
 

@@ -2672,7 +2672,7 @@ Yes.
 And how cool is it?
 
 [02:37:09] Caller 42:  
-Well, it is visible with the naked eye. It's as described as as a fuzzy patch, but it does seem to have a central, you know, a star like dot to it. You know, the actual core.
+Well, it is visible with the naked eye. It's as described as a fuzzy patch, but it does seem to have a central, you know, a star like dot to it. You know, the actual core.
 
 [02:37:22] Art Bell:  
 That would be the comet core.

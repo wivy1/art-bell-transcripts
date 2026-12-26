@@ -846,7 +846,7 @@ That's called yellow press, and I used those exact words on him, and that's when
 Yes.
 
 [01:22:13] Lindsey Tackett:  
-And she taught me very well in the ways and forays and mores of journalism. You are not supposed to slant your article. If you do slant your article, that's when you begin to get into all these tabloids and all that business and jabberwocky, and that's when you begin to get into yellow press journalism. You are supposed to report the fact as as as they all represent it. And that when what he did was the NASA facts result, and Richard was not report the fact. He reported what he wanted to write. Well, now
+And she taught me very well in the ways and forays and mores of journalism. You are not supposed to slant your article. If you do slant your article, that's when you begin to get into all these tabloids and all that business and jabberwocky, and that's when you begin to get into yellow press journalism. You are supposed to report the fact as they all represent it. And that when what he did was the NASA facts result, and Richard was not report the fact. He reported what he wanted to write. Well, now
 
 [01:22:50] Richard C. Hoagland:  
 This raises a very interesting question.

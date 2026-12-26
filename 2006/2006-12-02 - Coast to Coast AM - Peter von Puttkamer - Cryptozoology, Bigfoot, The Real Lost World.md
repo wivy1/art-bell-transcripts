@@ -488,7 +488,7 @@ Good for you! I love high definition. It's one thing I'm missing terribly over h
 Oh, it's phenomenal. I mean, we're going to be premiering the show on a big screen here in Los Angeles tomorrow night, actually, and it's just fabulous. Even like forty, thirty, forty feet across, it still looks amazing. And no,
 
 [01:16:57] Art Bell:  
-Well, Peter, I've got to I've got to ask you. Don't have to answer because the you know you're very close to the debut. But did you? I've got to try. Did you catch anything on film that you've been describing?
+Well, Peter, I've got to ask you. Don't have to answer because the you know you're very close to the debut. But did you? I've got to try. Did you catch anything on film that you've been describing?
 
 [01:17:13] Peter von Puttkamer:  
 Well, this is what I'm going to tell you. I think if we caught a dinosaur, you might have heard about it by now.

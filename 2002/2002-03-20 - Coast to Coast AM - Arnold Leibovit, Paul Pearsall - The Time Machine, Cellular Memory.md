@@ -1028,7 +1028,7 @@ And and some much longer. And that's why I'm very careful. And we can tell these
 My my.
 
 [01:17:59] Paul Pearsall:  
-And I'm very cautious. And remember the criterion. I want to I want to interview everybody here that I can, and I want to just take their tape down as they say it. So, if I can just tell you one of the stories that came in today. Before we get to the other ones,
+And I'm very cautious. And remember the criterion. I want to interview everybody here that I can, and I want to just take their tape down as they say it. So, if I can just tell you one of the stories that came in today. Before we get to the other ones,
 
 [01:18:13] Art Bell:  
 Sure.

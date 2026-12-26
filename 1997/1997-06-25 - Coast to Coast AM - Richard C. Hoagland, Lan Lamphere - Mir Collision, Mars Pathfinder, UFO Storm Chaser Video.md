@@ -2225,7 +2225,7 @@ You want to know the truth? I actually enjoy doing things that upset people.
 I know. That's why I call my morning show here, and I like vent. And I said, you know, if everybody hates me, then just according to the bell, I'm good.
 
 [02:52:12] Art Bell:  
-I mean, I'll tell you the I'll tell you the proof of it. I upset a lot of morning shows. I'm not kidding.
+I mean, I'll tell you the proof of it. I upset a lot of morning shows. I'm not kidding.
 
 [02:52:19] Caller 21:  
 Well, yeah, it's just like you say. So if you if everybody hates you, well, you know what? If that theory is true, though, then

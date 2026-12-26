@@ -2894,7 +2894,7 @@ And when I was 18 years old, I was I met what I can only describe as a man in bl
 Well, we've had quite a range of men in black.
 
 [02:14:03] Caller 21:  
-When I was when I was nineteen, I met my father for the first time, and he and my mother were divorced early. I guess when I was a couple months old.
+When I was nineteen, I met my father for the first time, and he and my mother were divorced early. I guess when I was a couple months old.
 
 [02:14:14] Art Bell:  
 Yes.

@@ -1112,7 +1112,7 @@ It's Charlie Liberal in California.
 Now,
 
 [01:56:07] Caller 20 (Charlie Liberal):  
-First of all, you had some religious guy calling. You know something. Here's what religious people do not understand. They try to they try to combine religion and science, and they're two completely different topics.
+First of all, you had some religious guy calling. You know something. Here's what religious people do not understand. They try to combine religion and science, and they're two completely different topics.
 
 [01:56:19] Art Bell:  
 How do you know? How do you know that?

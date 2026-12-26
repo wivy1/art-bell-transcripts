@@ -1775,7 +1775,7 @@ Okay, but here's my take on it: remote viewing, remote sensing, whatever it is w
 Yeah,
 
 [02:28:30] Art Bell:  
-is just a power or an ability, or I don't care, pick your word. But if you can, for example, heal somebody, if you can cause an irregular heartbeat to become regular, and we know science knows, for example, yogis can literally stop their own heart. Now, so so if you could, if you could literally heal somebody or help them, then it seems to me you could take somebody with a regular heartbeat and make it irregular. But that's just me. I look at as a power that could be used either way.
+is just a power or an ability, or I don't care, pick your word. But if you can, for example, heal somebody, if you can cause an irregular heartbeat to become regular, and we know science knows, for example, yogis can literally stop their own heart. Now, so so if you could literally heal somebody or help them, then it seems to me you could take somebody with a regular heartbeat and make it irregular. But that's just me. I look at as a power that could be used either way.
 
 [02:29:03] Dale Graff:  
 I don't look at as a power. I look at it as information, and the person on the receiving end, let's say in principle, can sense or know what that intent is and make the subconscious decision to accept or reject. So it's information coming in, which the other individual, the healer, for example, has said subconsciously, "Hey, I'm willing to help you in whatever way I can." If it's accepted, then it's positive. If it's rejected, then it's just bounced away and has no impact.

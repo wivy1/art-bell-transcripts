@@ -253,7 +253,7 @@ Cherokee, North Carolina.
 Yes, sir.
 
 [00:35:10] Caller 4:  
-You were talking about the debates and so forth a few minutes ago. I'm a person that it may seem odd. I'm a person who voted for Bill Clinton in in '92,
+You were talking about the debates and so forth a few minutes ago. I'm a person that it may seem odd. I'm a person who voted for Bill Clinton in '92,
 
 [00:35:21] Art Bell:  
 Right.

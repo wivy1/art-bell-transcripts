@@ -533,7 +533,7 @@ Yeah, but see, also, but I feel like that's irrelevant because it comes to a poi
 But sir, but sir, sir, you are confusing, sir. You're confusing the way you say no. You don't do it as a member of the military service. You get out of the military service. You run for office. You call your congressman. You get the U.S. out of the treaty that you don't like. You don't join the military where you swear to obey lawful orders.
 
 [00:54:49] Caller 9 (Rob):  
-Yeah, but you don't get the same people that put us in the mess we're in to get us out of it. The people that the people that fired at the British soldiers in Lexington were breaking the law, but they got our country, they got the people, the colonists out from under the king's rule.
+Yeah, but you don't get the same people that put us in the mess we're in to get us out of it. The people that fired at the British soldiers in Lexington were breaking the law, but they got our country, they got the people, the colonists out from under the king's rule.
 
 [00:55:04] Art Bell:  
 Look, if Michael New wants to do it the way he's doing it, that's fine. He can do it, and he will get exactly what you get when you disobey orders in the military: a court martial. So he will get his day in court.

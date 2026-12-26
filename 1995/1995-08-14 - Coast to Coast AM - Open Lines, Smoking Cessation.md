@@ -521,7 +521,7 @@ Yeah,
 You'd be costing yourself twice as much.
 
 [00:48:13] Caller 7 (Steve):  
-Yeah, well, basically what you do is you smoke half a cigarette and you- and that's the reason why you don't destroy it. You just kind of- you just kind of kill the end of the cigarette and you save it for later.
+Yeah, well, basically what you do is you smoke half a cigarette and you- and that's the reason why you don't destroy it. You just kind of kill the end of the cigarette and you save it for later.
 
 [00:48:23] Art Bell:  
 No, I see.

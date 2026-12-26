@@ -1385,7 +1385,7 @@ Yes.
 If you are to be reincarnated, how come abortion is considered such a big issue in this country? If you're just going to simply going to be reborn somewhere else,
 
 [01:56:53] Bruce Goldberg:  
-Abortion is considered a big issue. Has nothing to do with really a reincarnation. It's a issue because it's an issue. As as is gun control as is everything else in the world I can think of.
+Abortion is considered a big issue. Has nothing to do with really a reincarnation. It's a issue because it's an issue. As is gun control as is everything else in the world I can think of.
 
 It's simply an issue that has been based upon society's mentality. Religion has a lot to do with it. You know there is a correlation between this country's belief, which is only 40% reincarnation, and the theological systems, which do not like to believe in reincarnation, even though it's a part of all religions, because it conflicts with the self interests of if you believe in reincarnation, what do you need a church for? You see, so it's simply a political issue, or it's a- it has nothing to do with the reality of the universe's function.
 

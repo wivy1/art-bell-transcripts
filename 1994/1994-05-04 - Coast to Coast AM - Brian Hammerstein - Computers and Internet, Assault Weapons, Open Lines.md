@@ -61,7 +61,7 @@ Oh, I have found I'm on internet now. I'm on I've joined America Online.
 Right.
 
 [00:09:11] Art Bell:  
-And there's just all kinds of there's there's daily news stories. Reuters news service is on there. I find that I can go on and my mailbox is always full. I can never I can never seem to empty it. I'm getting messages from people all over the place.
+And there's just all kinds of there's there's daily news stories. Reuters news service is on there. I find that I can go on and my mailbox is always full. I can never seem to empty it. I'm getting messages from people all over the place.
 
 [00:09:26] Brian Hammerstein:  
 Right.
@@ -1971,7 +1971,7 @@ Well, we don't have it out enough. Not if seven out of ten are convinced this wi
 Well, absolutely, I agree with you. But the right-thinking people are staying up really late and listening to your program.
 
 [01:50:28] Art Bell:  
-All right, all right. Well, thank you, dear. And listen to what I'm going to do next. All right, all right. What I want right now is somebody who thinks the assault ban is a good idea. Now, let me give out let me give out the number for that. All right, it's area code 702-727-1222. The only reason you should call that number right now is if you want to argue in favor of the assault ban. Repeating, if you want to, I'll be as clear as I can. The only reason you should call this number is if you want to argue in favor of the assault ban. If you do, call me right now at area code 702-727-1222.
+All right, all right. Well, thank you, dear. And listen to what I'm going to do next. All right, all right. What I want right now is somebody who thinks the assault ban is a good idea. Now, let me give out the number for that. All right, it's area code 702-727-1222. The only reason you should call that number right now is if you want to argue in favor of the assault ban. Repeating, if you want to, I'll be as clear as I can. The only reason you should call this number is if you want to argue in favor of the assault ban. If you do, call me right now at area code 702-727-1222.
 
 By the way, somebody sent me this devoted mother writing to her son, Charlie. Dear son, just a few lines to let you know I'm still alive. I'm writing this letter slowly because I know you cannot read fast. You won't know the house when you come home. We've moved.
 

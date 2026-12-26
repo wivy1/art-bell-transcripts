@@ -4534,7 +4534,7 @@ No, that's I. I suppose I'm getting too deep, but that supposedly would be a rev
 This gives me the creeps.
 
 [03:19:04] Caller 39:  
-I'm sorry. I'm not trying to do that. I just I heard a lot of stuff that you know is just not there. So I don't want to I don't want to take up the whole night. I called very reluctantly, but I understand. And I would not have called on your 800 number because your 800 number registers. So I would only call when it's me paying for the call.
+I'm sorry. I'm not trying to do that. I just I heard a lot of stuff that you know is just not there. So I don't want to take up the whole night. I called very reluctantly, but I understand. And I would not have called on your 800 number because your 800 number registers. So I would only call when it's me paying for the call.
 
 [03:19:26] Art Bell:  
 Well, even I know that, so I that's why I opened this particular line for that. I don't want to know where you are,

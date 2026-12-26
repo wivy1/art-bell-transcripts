@@ -1399,7 +1399,7 @@ Yeah. Okay. Well, here's what bothers me, Richard.
 They if it weren't for this one guy,
 
 [02:10:16] Art Bell:  
-Richard, they know the frequency, they know the nature of the signal, how it's going to be modulated, if it is. So they're going to have a pretty good idea of whether or not you know they're getting some something random from Earth or even a Earth or even a military satellite or the real thing.
+Richard, they know the frequency, they know the nature of the signal, how it's going to be modulated, if it is. So they're going to have a pretty good idea of whether or not you know they're getting some something random from Earth or even a military satellite or the real thing.
 
 [02:10:32] Richard C. Hoagland:  
 Well, Linscott says they were at the right frequency. He said they changed pitch just as the lander's transmission do when its communications gear is warming up. It looks like it could be it, but you can't tell unless you do a test. So yesterday afternoon, yesterday morning, JPL commanded the computer on the Mars Polar Lander in the blind to send another transmission to Stanford.

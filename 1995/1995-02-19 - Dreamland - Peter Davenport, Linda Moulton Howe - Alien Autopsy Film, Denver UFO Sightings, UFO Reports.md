@@ -1128,7 +1128,7 @@ I work in- for the military. I'm in the Navy. I'm a cryptologist. I work with se
 You bet.
 
 [01:16:08] Caller 15:  
-I've been looking for years for evidence in the realms of of, you know, classified areas and stuff for, you know, a conspiracy or whatever that the government is trying to do.
+I've been looking for years for evidence in the realms of, you know, classified areas and stuff for, you know, a conspiracy or whatever that the government is trying to do.
 
 [01:16:19] Peter Davenport:  
 Yes.

@@ -785,7 +785,7 @@ I went to work at Calvert Cliffs right after Three Mile Island. They instituted 
 No, he didn't say that. I did.
 
 [01:15:42] Caller 6 (Lenny):  
-Oh, I'm sorry. I called. By By the way, I called Chernobyl two weeks before it happened. A friend of mine said, "When's it going to happen?" I said, "Well, every day that they run, there's an accident waiting to happen."
+Oh, I'm sorry. I called. By the way, I called Chernobyl two weeks before it happened. A friend of mine said, "When's it going to happen?" I said, "Well, every day that they run, there's an accident waiting to happen."
 
 [01:15:53] Art Bell:  
 Well, you heard his description, I'm sure, of what occurred at Three Mile Island.
@@ -1586,7 +1586,7 @@ All right. Well, Scott, do you send out any information to people, or do you wan
 Yeah, I would contact the Nuclear Information Resource Services. If they don't have the information, they know who would they're in Washington D.C. and I could probably well I don't have my Rolodex in front of me so you could get to them through my link on the page and I don't have a I have some answers to the safety issues but I don't have the expertise I need to discuss all of them.
 
 [01:58:45] Art Bell:  
-Do you have on on your web page is there a way to send you email?
+Do you have on your web page is there a way to send you email?
 
 [01:58:49] Scott Portzline:  
 Yes.
@@ -2309,7 +2309,7 @@ I think you might find it interesting. Um, it's a nonfiction book, and you know 
 Yes.
 
 [02:33:08] Caller 34 (Sam):  
-Well, this book really tickled something inside of me, and something that you were discussing about about Egypt and what they will find in the tomb-
+Well, this book really tickled something inside of me, and something that you were discussing about Egypt and what they will find in the tomb-
 
 [02:33:17] Art Bell:  
 Yes.

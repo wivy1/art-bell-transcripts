@@ -182,7 +182,7 @@ I don't know how you do that.
 You ask. Well, you ask. If you're the president of the United States, I guess you just ask.
 
 [00:26:32] Richard S. Hahn:  
-But you'd have to have you'd have to have an NSA-like agency with you know vast computer resources to monitor the Twitter accounts of virtually everyone and every terrorist organization. Every one of them uses some sort of trade craft. They don't say, "Hey, on September 11th, we're going to run planes into the World Trade Center in New York City. Of course, it's all in code, and it's all encrypted in some sort of coded language that's innocuous. And so, you know, how do you do that? The bottom line is is that you can't.
+But you'd have to have an NSA-like agency with you know vast computer resources to monitor the Twitter accounts of virtually everyone and every terrorist organization. Every one of them uses some sort of trade craft. They don't say, "Hey, on September 11th, we're going to run planes into the World Trade Center in New York City. Of course, it's all in code, and it's all encrypted in some sort of coded language that's innocuous. And so, you know, how do you do that? The bottom line is is that you can't.
 
 [00:27:15] Art Bell:  
 Well, I think Twitter could, for example, if they wanted to, Twitter could. They could actually stop messages from that part of the world if they wished to, I suppose. Or maybe I don't properly understand the nature of the internet. Maybe they couldn't. But that is where, as you pointed out, a lot of the recruiting for this kind of thing is going on.

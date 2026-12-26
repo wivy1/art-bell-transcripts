@@ -318,7 +318,7 @@ Well, yeah. A lead atom is a lot heavier. Your plastic telephone is made out of 
 It's a good thing. I'm glad it's not lead.
 
 [00:50:55] Wil McCarthy:  
-Right, and those are all those are all light elements, and so the plastic feels light when you pick it up, whereas a block of lead feels a lot heavier, and that's because of the nucleus. There are more particles in the nucleus of an atom of lead than there are in an atom of carbon.
+Right, and those are all light elements, and so the plastic feels light when you pick it up, whereas a block of lead feels a lot heavier, and that's because of the nucleus. There are more particles in the nucleus of an atom of lead than there are in an atom of carbon.
 
 [00:51:10] Art Bell:  
 However, the atoms in my telephone and the atoms in the lead they act roughly the same way. In other words, they have the center, they have the revolving cloud, same to that degree.

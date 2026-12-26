@@ -384,7 +384,7 @@ Oh yes.
 [00:31:38] Gordon-Michael Scallion:  
 And I and so I wasn't. I wasn't even. Nobody was even addressing the possibility that there was a prophetic thing to this. I didn't. I had no no thoughts at all about that.
 
-But I did. I did observe the differences in the colors, and I I was I went into denial from, from '79 and through '81. I was in a total state of denial. I would literally, you know, pray that these visions would go away because I I just I felt that there was something really wrong with me.
+But I did. I did observe the differences in the colors, and I I was I went into denial from '79 and through '81. I was in a total state of denial. I would literally, you know, pray that these visions would go away because I I just I felt that there was something really wrong with me.
 
 [00:32:06] Art Bell:  
 Of course.
@@ -960,7 +960,7 @@ Through your state to the middle of your state of Nevada, down to Phoenix, anoth
 My God.
 
 [01:31:04] Gordon-Michael Scallion:  
-Then by '98 to 2001, it happens again for the third time, and this time you'd have to draw a line up further north of Newport. You'd have to you'd have to look at that area there, and then in Salt Lake City area, just just north of Salt Lake City, for example, becomes a part of a coastline, and east of Cheyenne into the just into the southwest portion of Nebraska becomes a part of a coastline.
+Then by '98 to 2001, it happens again for the third time, and this time you'd have to draw a line up further north of Newport. You'd have to look at that area there, and then in Salt Lake City area, just just north of Salt Lake City, for example, becomes a part of a coastline, and east of Cheyenne into the just into the southwest portion of Nebraska becomes a part of a coastline.
 
 [01:31:35] Art Bell:  
 So literally, about the western third, or not quite, but near third, breaks off.
@@ -1239,7 +1239,7 @@ All right, Alaska, Alaska, which of course has experienced a tragic earthquake i
 Alaska stays pretty much the same. There's a there's an inland sea that develops inside of it, so it does lose some of its land mass because of the rising water. But most of northern Canada and good portions of the central portion of the United States, but Canada, North, and including good portions of Alaska remain geophysically stable.
 
 [01:56:13] Art Bell:  
-So if you were to- you were to look at what you see for the future of this country, and you wanted to move to one of the safest places, the center of what will be fairly geologically stable, something you could live through, where would you go?
+So if you were to look at what you see for the future of this country, and you wanted to move to one of the safest places, the center of what will be fairly geologically stable, something you could live through, where would you go?
 
 [01:56:30] Gordon-Michael Scallion:  
 Well, I'm there. I could live anywhere in the world, and I've chosen this area. The reason, and there's many, there's many areas in my Future Map of the United States. If you look at the contours, and I suggest that people take about a 50- to 100-mile radius inside of that of the lines that I put, what the new coastline is, like and find places in there.

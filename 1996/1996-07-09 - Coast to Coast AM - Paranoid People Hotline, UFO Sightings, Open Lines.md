@@ -3303,7 +3303,7 @@ Take care.
 Take care.
 
 [02:19:17] Art Bell:  
-Bye bye. Yeah, we take a lot of hits on the webpage. Matter of fact, I was talking to I was talking to Keith earlier, and this will amaze you. My website `www.artbell.com` takes, I think it was in May. May it took 1.8 million hits. 1.8 million hits. Can you imagine that? And it varies around 1.4, 1.5, 1.7, 1.8, somewhere in there. Million hits a month. That's a lot of people. West of the Rockies, you're on the air. Hello.
+Bye bye. Yeah, we take a lot of hits on the webpage. Matter of fact, I was talking to Keith earlier, and this will amaze you. My website `www.artbell.com` takes, I think it was in May. May it took 1.8 million hits. 1.8 million hits. Can you imagine that? And it varies around 1.4, 1.5, 1.7, 1.8, somewhere in there. Million hits a month. That's a lot of people. West of the Rockies, you're on the air. Hello.
 
 [02:19:58] Caller 42 (Doc):  
 Hello, Art Bell.

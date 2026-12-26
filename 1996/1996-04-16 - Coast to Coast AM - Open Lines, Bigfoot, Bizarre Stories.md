@@ -3250,7 +3250,7 @@ Exactly.
 What are your feelings? It would depend on what I suppose what the scientists were telling me, Charles. But the bottom line, of course, would be if there was a near sure Result that the general population would be infected, that 90% would die, then you would be weighing the rights of the many versus the rights of the few, and I think that gives you your answer. But it would be very hard, Charles.
 
 [03:10:14] Caller 50 (Charlie Liberal):  
-Well, yeah, I would agree with that to an extent, and I think unfortunately there are people out there who do not who do not understand that people in the government, sometimes, including the president on down, sometimes have to make decisions between two evils: one being one being terribly evil, the other one being not as evil. And sometimes you have to make that decision. It's not a good decision.
+Well, yeah, I would agree with that to an extent, and I think unfortunately there are people out there who do not understand that people in the government, sometimes, including the president on down, sometimes have to make decisions between two evils: one being one being terribly evil, the other one being not as evil. And sometimes you have to make that decision. It's not a good decision.
 
 [03:10:42] Art Bell:  
 Well, some some sometimes, Charles, people in the government view as evil things that you, well, I, for example, might not.
@@ -3277,7 +3277,7 @@ Do you think just your best guess? Do you think there'll be repercussions this A
 Yes, and I think some people are going to blame. I don't think you'll have anything as big as what happened in Oklahoma, but I think you'll have some small incidents, and I think it's terrible how people blame that on the government. I'll tell you this though: if you have another Oklahoma, you are going to have a semi civil war in this country, and who you know who you have to blame it on? Blame it on the extremists because it's not the government's fault.
 
 [03:12:48] Art Bell:  
-All right, I agree with that last part. Another Oklahoma-sized incident, God help us, would bring about. He said a semi civil war. I don't know what it would bring. It would bring something awful. It would bring something awful. Is it possible? Yes. Oh, yeah. Is it probable? I don't know that I'd go that far. Possible, definitely. It's got to stop. The collision that I've been warning and talking about for so long is inevitable if we don't if we don't change our direction. I just see it coming, and I've described it as two freight trains coming at each other with unstoppable motion and inertia. And I've not yet seen anything that's going to get in the way or prevent the collision if we continue on this course.
+All right, I agree with that last part. Another Oklahoma-sized incident, God help us, would bring about. He said a semi civil war. I don't know what it would bring. It would bring something awful. It would bring something awful. Is it possible? Yes. Oh, yeah. Is it probable? I don't know that I'd go that far. Possible, definitely. It's got to stop. The collision that I've been warning and talking about for so long is inevitable if we don't change our direction. I just see it coming, and I've described it as two freight trains coming at each other with unstoppable motion and inertia. And I've not yet seen anything that's going to get in the way or prevent the collision if we continue on this course.
 
 [03:13:55] Art Bell:  
 Now back to the phones. First-time caller line, you're on the air. Hi.

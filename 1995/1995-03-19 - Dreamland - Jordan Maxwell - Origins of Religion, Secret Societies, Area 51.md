@@ -82,7 +82,7 @@ I'm just wondering, and I don't know for sure. This is not a field in which I am
 All right, let me talk to some- about something for a second that I think you are somewhat familiar with. My Area 51. I say my Area 51 because it is just adjacent to me here. Jordan, what are they doing there?
 
 [00:07:59] Jordan Maxwell:  
-Well, I'll tell you. I went up to see Pat and Joe, good friends of mine, up at Little A'Le'Inn, and I took two friends with me, Paul Tice, a publisher, and Ivy West, a lady from Hawaii who has a radio show. And she happened to be in town at the time I was going- and I was on my way to speak at- at Mesquite, I believe it was, and I was speaking at a UFO Congress there. And this was the first weekend in December.
+Well, I'll tell you. I went up to see Pat and Joe, good friends of mine, up at Little A'Le'Inn, and I took two friends with me, Paul Tice, a publisher, and Ivy West, a lady from Hawaii who has a radio show. And she happened to be in town at the time I was going- and I was on my way to speak at Mesquite, I believe it was, and I was speaking at a UFO Congress there. And this was the first weekend in December.
 
 And on our way back on a Sunday morning, the three of us decided that we would go up to Area 51 because the three of us had never been there. One- we met and we had a lunch up there and talked with the people, and then when they were closing up that night, the Little A'Le'Inn, I asked Joe, "Well, where do we go to see UFOs?" And so he said, "Well, if you're going to see anything, go out to the right, go out on the highway, turn right and go a couple of miles, and you'll see a black mailbox."
 

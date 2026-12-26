@@ -353,7 +353,7 @@ He dies.
 [00:44:28] Dave Talbott:  
 So you say when he dies, that star pictographically in the center of the sun becomes a flaming serpent or dragon, which is the ancient hieroglyph around the world, together with maybe four or five other hieroglyphs that are very prominent for the comet. The birth of the comet Venus is synchronous with, in the global mythological tradition, the death of the ancient sun god, who is Saturn. 
 
-Now, whatever else one may think about these ideas, and you have to just gradually draw them out. It's a universal tradition, and it has not been previously detected by scholars. The reason it has not been previously detected by scholars is that they have tended to work in specialized realms, and when they have seen such anomalies as as the name for the the word translated, or let's say the name for the sun, meaning actually the planet Saturn, they think they're dealing with a local anomaly.
+Now, whatever else one may think about these ideas, and you have to just gradually draw them out. It's a universal tradition, and it has not been previously detected by scholars. The reason it has not been previously detected by scholars is that they have tended to work in specialized realms, and when they have seen such anomalies as the name for the the word translated, or let's say the name for the sun, meaning actually the planet Saturn, they think they're dealing with a local anomaly.
 
 [00:45:37] Art Bell:  
 So, what is that suggesting occurred that there was a pass close enough to us?

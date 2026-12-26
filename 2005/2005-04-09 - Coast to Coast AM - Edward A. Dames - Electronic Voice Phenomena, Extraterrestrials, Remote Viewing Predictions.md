@@ -778,7 +778,7 @@ Right. And even they even they admit it's the strangest thing they've ever recor
 Right.
 
 [01:16:44] Edward A. Dames:  
-And here's this child. There's the sound of apparently what sounds, of course, appearances can be deceiving, but it sounds like a child's voice. A young child can be heard saying, "Help me! I can't breathe. I couldn't breathe." And then you hear the rest of of of the recording, which I'm sure many of your listeners listened to.
+And here's this child. There's the sound of apparently what sounds, of course, appearances can be deceiving, but it sounds like a child's voice. A young child can be heard saying, "Help me! I can't breathe. I couldn't breathe." And then you hear the rest of the recording, which I'm sure many of your listeners listened to.
 
 [01:17:01] Art Bell:  
 Oh yes.

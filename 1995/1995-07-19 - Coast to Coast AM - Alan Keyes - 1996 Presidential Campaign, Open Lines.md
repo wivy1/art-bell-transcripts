@@ -1229,7 +1229,7 @@ If you look at every single law enforcement agency, and I've done this in Southe
 And you will find a person of color in every single one.
 
 [01:48:26] Caller 8 (Charles):  
-If you the majority of people at the power structure and all- most of the supervisors are white men, I took a- I took a fireman's test about four years ago. I didn't even talk to a black person. I wasn't interviewed by a black person. I didn't see a black man.
+If you the majority of people at the power structure and all- most of the supervisors are white men, I took a fireman's test about four years ago. I didn't even talk to a black person. I wasn't interviewed by a black person. I didn't see a black man.
 
 [01:48:42] Caller 9 (DJ):  
 Maybe you were there on the wrong day, Charlie. Did you go back and find out if there was anyone in that position that happened to be out sick that day or on another assignment?

@@ -998,7 +998,7 @@ The massive amount of when they when they go into his office and they start all 
 Why are they- Why are they ignoring the testimony of this late witness who saw the bodies, saw the hands in a different position, saw a lot, and they seem to be just ignoring it? How come?
 
 [01:57:20] Don McAlvany:  
-They don't want the- They don't want the truth to come out, and even the Republicans are not pursuing this thing like they should. The Republicans could have put this guy down so long ago. They keep helping him along, and they have they have they they have no smell for blood. They could end this presidency if they had chosen to do so, and even they don't want to do so. They're going to ignore that witness as much as they can.
+They don't want the truth to come out, and even the Republicans are not pursuing this thing like they should. The Republicans could have put this guy down so long ago. They keep helping him along, and they have they have they they have no smell for blood. They could end this presidency if they had chosen to do so, and even they don't want to do so. They're going to ignore that witness as much as they can.
 
 It may be that this thing gets away from him. I don't know. I have friends in Washington that believe that between Whitewater, then it's Vince Foster murder, and all the bimbo eruptions, et cetera, et cetera, that that he can't survive. I'm not so sure. I hope they're right. I'm not so sure. We'll have to see this guy. Their ability to cover up is great, and witnesses die very quickly. Let me give you a story. The a friend of mine knows the editor of the Washington Times.
 

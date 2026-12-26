@@ -2522,7 +2522,7 @@ Now it's a whole coverall word for anomalous perception?
 Then, like everything else in the world, Stephan, would you say that the successful remote viewers in America and the world are the world's movers, shakers, rich people, and powerful people?
 
 [02:47:03] Stephan A. Schwartz:  
-The people who are the people who are the best remote viewers, as a group, are accomplished people who have had successful careers in other fields and whose primary self-definition is not that they are remote viewers.
+The people who are the best remote viewers, as a group, are accomplished people who have had successful careers in other fields and whose primary self-definition is not that they are remote viewers.
 
 [02:47:20] Art Bell:  
 Oh no!

@@ -1186,7 +1186,7 @@ Yeah.
 And that's putting it mildly. I mean, you know, what's going on on planet Earth right now is incredible.
 
 [01:11:00] David Darling:  
-Exactly. And those sort of changes will be easily detectable over great distances, and will tell you that there is a species that's messing up his planet, and another reason to you know, to put it under heavy surveillance, either from afar or locally with probes, or even, you know, inhabited spacecraft. So yeah, I'm open to that idea. I think that there are more reasons for an extraterrestrial to worry about the way we treat our planet than than than maybe lobbing missiles around. But you know, both of them are causes for concern, and to worry about letting the species infect the rest of the galaxy until it's mended its ways.
+Exactly. And those sort of changes will be easily detectable over great distances, and will tell you that there is a species that's messing up his planet, and another reason to you know, to put it under heavy surveillance, either from afar or locally with probes, or even, you know, inhabited spacecraft. So yeah, I'm open to that idea. I think that there are more reasons for an extraterrestrial to worry about the way we treat our planet than maybe lobbing missiles around. But you know, both of them are causes for concern, and to worry about letting the species infect the rest of the galaxy until it's mended its ways.
 
 [01:11:44] Art Bell:  
 You think they could then be in our backyard, which raises the question. I mean, virtually in our backyard. So that raises the question: Why are we searching everywhere but?

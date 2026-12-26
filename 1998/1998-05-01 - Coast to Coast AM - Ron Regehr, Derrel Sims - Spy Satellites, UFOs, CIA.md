@@ -424,7 +424,7 @@ Yes, sir.
 Oh, okay. I guess you're online on h o dot something, H O S or something. They have got some weird stuff.
 
 [00:27:59] Art Bell:  
-All right. Well, listen. I appreciate the call. Thank you very much, and you have a you have a good morning. That would have been horrible. I wonder if they wonder if the video of that got out. Two happy little cleaned up healthy seals swim out, and in less than 60 seconds, they're gone. East of the Rockies, you're on the air. Hi.
+All right. Well, listen. I appreciate the call. Thank you very much, and you have a good morning. That would have been horrible. I wonder if they wonder if the video of that got out. Two happy little cleaned up healthy seals swim out, and in less than 60 seconds, they're gone. East of the Rockies, you're on the air. Hi.
 
 [00:28:23] Caller 6 (Bruno):  
 Hello, Mr. Bell.

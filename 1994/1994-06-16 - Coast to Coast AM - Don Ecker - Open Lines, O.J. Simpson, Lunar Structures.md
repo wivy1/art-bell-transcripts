@@ -1180,7 +1180,7 @@ Yeah. Well, it was a ship.
 Oh, it was a ship. Okay.
 
 [01:07:35] Caller 16:  
-Yeah, it came to the- it came to the docks out there before you get up there past the Interstate Bridge.
+Yeah, it came to the docks out there before you get up there past the Interstate Bridge.
 
 [01:07:41] Art Bell:  
 Yes.

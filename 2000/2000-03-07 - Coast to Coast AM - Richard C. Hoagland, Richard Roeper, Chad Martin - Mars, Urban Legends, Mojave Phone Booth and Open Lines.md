@@ -1640,7 +1640,7 @@ Yeah, that's a good one. The Love Rollercoaster Death Scream, which actually is 
 Oh, it's not true.
 
 [01:48:15] Richard Roeper:  
-No, and actually the other rumor about the other rumor about that one is that because the song was called Love Rollercoaster that you're actually hearing the sound of a woman who was killed on a roller coaster in an accident. And they had obtained that tape and they were using it.
+No, and actually the other rumor about that one is that because the song was called Love Rollercoaster that you're actually hearing the sound of a woman who was killed on a roller coaster in an accident. And they had obtained that tape and they were using it.
 
 [01:48:29] Caller 5 (Charles):  
 Okay, so the whole thing's bogus then.

@@ -365,7 +365,7 @@ Trajectory appeared to be correct, but the calculations for the atmosphere. We N
 Could we even through through remote viewing, Ed? Could we even find out? For example, Mars once had a really thick atmosphere. It once had abundant water. I mean, rivers of water. It had a stronger magnetic field. It was a viable planet. It may well have had life. We've got this rock from Mars that has microbial life. They say within. And I remember you're once saying that something beneath the surface of Mars was awakening. Does whatever awakening beneath Mars have anything to do with our terrible, terrible record, as well as the Russians, of getting probes to Mars?
 
 [00:29:25] Edward A. Dames:  
-Only one probe that I talked about before was, and I'll go over that again momentarily. I did a BBC television show with Ray Bradbury about two years ago, where I called Mars the Forbidden Planet, and predicted that we would have some very bad luck when we attempted to fly some no-fly zones on Mars. No, there is an area on Mars that, for all intents and purposes, could be called a no-fly zone, and there is something there that will react to inbound objects, and the reason we knew that is because I used my military remote viewing team in the late '80s to take a look at at at this. And then when SciTech was first formed and when I founded it in 1989, the Russians approached us because they were desperately seeking an answer to why they lost the Phobos Two spacecraft. This was a Martian probe.
+Only one probe that I talked about before was, and I'll go over that again momentarily. I did a BBC television show with Ray Bradbury about two years ago, where I called Mars the Forbidden Planet, and predicted that we would have some very bad luck when we attempted to fly some no-fly zones on Mars. No, there is an area on Mars that, for all intents and purposes, could be called a no-fly zone, and there is something there that will react to inbound objects, and the reason we knew that is because I used my military remote viewing team in the late '80s to take a look at this. And then when SciTech was first formed and when I founded it in 1989, the Russians approached us because they were desperately seeking an answer to why they lost the Phobos Two spacecraft. This was a Martian probe.
 
 [00:30:29] Art Bell:  
 Right.
@@ -455,7 +455,7 @@ Yes, I walked to that point and looked back at my life to get a perspective on m
 Been. Were you disappointed in what you have become versus what you could have been?
 
 [00:35:50] Edward A. Dames:  
-Well, I want very much what I to be what I saw from that perspective. And so it has changed my life as much as as as learning remote viewing did. It was worth learning remote viewing and mastering the skills to have seen what I saw.
+Well, I want very much what I to be what I saw from that perspective. And so it has changed my life as much as learning remote viewing did. It was worth learning remote viewing and mastering the skills to have seen what I saw.
 
 [00:36:09] Art Bell:  
 What could you have been that you did not become?

@@ -4227,7 +4227,7 @@ The fins on the back look like wings. Maybe it's a subspecies. Maybe the Bigfoot
 It's as good a guess as any.
 
 [03:25:22] Caller 71 (Mike):  
-The some UFOs, you know, they might be they might be like remote viewing from other planets.
+The some UFOs, you know, they might be like remote viewing from other planets.
 
 [03:25:31] Art Bell:  
 Well, any of this could be.

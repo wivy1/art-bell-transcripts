@@ -3154,7 +3154,7 @@ I'm not comfortable with it.
 Well, exactly. That's the same way I feel about it. You know, I believe marriage-it's between a man and a woman. There's something terribly wrong between you know two men or two women. Just doesn't. To me, just does not make any sense. You know what I'm saying?
 
 [02:27:37] Art Bell:  
-Well, I, you know, I don't. I'm not in favor of getting, thank you very much, Jose, into the middle of people's lives, and as as you know, this is what Forbes said, and I kind of agree with it. You know what they do if they want to live together-that's their business. But as far as the state sanctioning that kind of a relationship, I don't think so. That's one step toward the way Rome was, or one one big step for mankind, to use an Armstrongism. We'll be back.
+Well, I, you know, I don't. I'm not in favor of getting, thank you very much, Jose, into the middle of people's lives, and as you know, this is what Forbes said, and I kind of agree with it. You know what they do if they want to live together-that's their business. But as far as the state sanctioning that kind of a relationship, I don't think so. That's one step toward the way Rome was, or one one big step for mankind, to use an Armstrongism. We'll be back.
 
 [02:28:16] Art Bell:  
 Ah, it's good to be here. It's a fine morning in the desert. The rain has kind of cleared out. We're hoping to have a nice sunny day today. I was hoping for a little desert sun for my mom, who's here from the northeast, which is preparing to get hit again. Thought before she goes, hopefully today and the weekend will be that west of the Rockies. You're on the air. Hi.

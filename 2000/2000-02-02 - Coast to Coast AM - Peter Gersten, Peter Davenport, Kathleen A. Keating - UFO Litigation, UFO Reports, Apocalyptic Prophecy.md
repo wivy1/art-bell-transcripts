@@ -72,7 +72,7 @@ Well, it's 10 a.m. Monday morning, and they start promptly. So, anybody who want
 Or if they're listening in Phoenix, what if they just want to look? They don't have a computer. They want to go to the phone book to find out where or whatever.
 
 [00:05:46] Peter Gersten:  
-Well, you can call me at at at my number at my office at home 480-609-9120.
+Well, you can call me at my number at my office at home 480-609-9120.
 
 [00:05:56] Art Bell:  
 Give that. Give that one more time.

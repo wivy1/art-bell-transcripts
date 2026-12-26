@@ -253,7 +253,7 @@ Oh wow! This is not exactly the first report I've heard of small objects of this
 Yeah, well, the animals definitely reacted to it. It was it made them extremely nervous. And as I mentioned, this is an area that is host to multiple different types of craft. But this is the first time we've heard of something that's this small. That and as you mentioned, the usual types of craft we're talking about are either disc-shaped objects, dome shapes, or even cigar shapes.
 
 [00:29:48] Art Bell:  
-What we would describe as as a craft,
+What we would describe as a craft,
 
 [00:29:51] Colm Kelleher:  
 Yeah,

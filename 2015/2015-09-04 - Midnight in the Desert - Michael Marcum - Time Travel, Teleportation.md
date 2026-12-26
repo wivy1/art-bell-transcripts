@@ -287,7 +287,7 @@ Three of us. Basically, it was him, a friend. Basically, him and a friend of his
 Well.
 
 [00:22:06] Michael Marcum:  
-And it was still, it was still basically a struggle to get them in there. So, but we managed.
+And it was still basically a struggle to get them in there. So, but we managed.
 
 [00:22:12] Art Bell:  
 You know, Mike, the police would usually call those people co-conspirators or something else.

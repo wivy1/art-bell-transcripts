@@ -1528,7 +1528,7 @@ I don't think it's the whole Earth. I think it's just belts. The Earth. I don't 
 Well, we we we Ed, we could I guess probably take a pretty good shot. If we saw an incoming near-Earth asteroid type deal that was going to hit, we could try and move it. You know, we could launch and put rockets on it, or you know, explode nukes and try to change its directory, a trajectory, or whatever. But something the size of a planet or a burned-out sun, we can't do squat about that.
 
 [01:49:53] Edward A. Dames:  
-You're right, but the effects of a large asteroid hitting the Earth are far more catastrophic than than than the passage, the distant passage of a planet-sized object that wobbles the planet on. Wobbling,
+You're right, but the effects of a large asteroid hitting the Earth are far more catastrophic than the passage, the distant passage of a planet-sized object that wobbles the planet on. Wobbling,
 
 [01:50:07] Art Bell:  
 Yeah, but wobbling the planet is right up there on the scale of really big things, Ed.

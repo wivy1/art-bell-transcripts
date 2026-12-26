@@ -611,7 +611,7 @@ St. Louis. Came in. Hi. Elton. Could an implanted computer chip change our thoug
 Yes.
 
 [00:47:12] Elton Elliott:  
-That's a very. That's an extremely good question. An extremely, extremely-I mean, it's an extremely scary piece of speculation. I certainly hope, I certainly hope not. I will say, however, that what fascinates me is the crudity with which most so-called alien implantation devices that you read about in the UFO technology-how crude they are compared to nanotech. I mean, you know, if these are, if this is an advanced alien civilization, it seems like they've had a long time to come up with something better than than what we've seen.
+That's a very. That's an extremely good question. An extremely, extremely-I mean, it's an extremely scary piece of speculation. I certainly hope, I certainly hope not. I will say, however, that what fascinates me is the crudity with which most so-called alien implantation devices that you read about in the UFO technology-how crude they are compared to nanotech. I mean, you know, if these are, if this is an advanced alien civilization, it seems like they've had a long time to come up with something better than what we've seen.
 
 [00:47:41] Art Bell:  
 Maybe we're the ones that are going to make all the developments. We're the ones that are going to spread from this planet to others. Maybe we are going to be the masters of the universe.

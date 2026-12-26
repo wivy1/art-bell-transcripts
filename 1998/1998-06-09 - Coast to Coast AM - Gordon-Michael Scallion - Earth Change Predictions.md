@@ -673,7 +673,7 @@ The middle of the country fares fairly well. You know, Nebraska, Kansas, Oklahom
 You can see the map?
 
 [01:46:15] Gordon-Michael Scallion:  
-And you can see the map, and you can click on you can click on the continent, so wherever your callers are, if they're in North America or the Caribbean or wherever in the world, you can click on it, and it will pull up that section, and you can get an idea.
+And you can see the map, and you can click on the continent, so wherever your callers are, if they're in North America or the Caribbean or wherever in the world, you can click on it, and it will pull up that section, and you can get an idea.
 
 [01:46:29] Art Bell:  
 All right, we're going to get that link up right now. What is it?

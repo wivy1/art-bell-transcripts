@@ -320,7 +320,7 @@ We're starting to see just how wayward our society has become, and I think, quit
 Oh, boy!
 
 [00:31:23] Michael H. Brown:  
-As far as as actual warnings, I mean, I-
+As far as actual warnings, I mean, I-
 
 [00:31:29] Art Bell:  
 Had, I had on the show not long ago Michael Scallion, Michael Gordon, Gordon Michael Scallion. I'm sure you know of him.
@@ -479,7 +479,7 @@ And I believe that it a lot of it taps into a real supernatural force, but it's 
 While we're on the subject of getting away from it quick, one thing did once scare me. Somebody had delivered to me anonymously an old, even ancient, Michael, Ouija board. When I used to work in Las Vegas up at the radio station, it was delivered to me, and it looked a zillion years old, and I guess it was. And some strange things happened associated with that Ouija board, and I didn't even play with the damn thing. What do you have to say about Ouija boards? Are they an invitation to the dark side?
 
 [00:47:11] Michael H. Brown:  
-Well, it's like taking a bullhorn into downtown New York City, to Times Square, and saying, "Hi out there! Anyone who wants to come into my parlor is welcome." I mean, would you do that? You know, that's what you're doing in a spiritual realm with a Ouija board. You're saying, "Whoever wants to come through, come on in." And, and guess who's going to come in first? You know, you have to be careful with that, with tarot cards, with astrology, and so forth, because these are all - these are all things that are mentioned even biblically as being extremely dangerous and putting you in touch with wizards and witches and the dark side. And again, I don't want to insult any of your listenership, but you have to be very careful with this stuff.
+Well, it's like taking a bullhorn into downtown New York City, to Times Square, and saying, "Hi out there! Anyone who wants to come into my parlor is welcome." I mean, would you do that? You know, that's what you're doing in a spiritual realm with a Ouija board. You're saying, "Whoever wants to come through, come on in." And, and guess who's going to come in first? You know, you have to be careful with that, with tarot cards, with astrology, and so forth, because these are all things that are mentioned even biblically as being extremely dangerous and putting you in touch with wizards and witches and the dark side. And again, I don't want to insult any of your listenership, but you have to be very careful with this stuff.
 
 I've seen phenomena with the Ouija board. I've, I've, I have - I used to investigate that type of thing to see if there was anything behind it. I've been in the rooms when they turn stone cold all of a sudden, and yes, and everyone gets prickly skin, and it's a big thrill and everything, and these messages come through the board.
 
@@ -2274,7 +2274,7 @@ Yes, and it, it, it's, it's [unclear: discerning and brightening]. But you know,
 [03:02:23] Art Bell:  
 All right, ma'am, I have got to run, but thank you.
 
-Well, look, I'm going to say this again. The three hours that we spent with Michael Brown, I thought were particularly interesting, particularly disturbing, if you were listening carefully to the parallels with that which Scallion had to say. I mean, there were right down the line. So, coming from a secular perspective, one who really did not associate himself with God as, as Michael Brown would explain God or Michael Brown's God, but yet both of these men, very insightful in their own way, even brilliant, really had the same thing to say if you were listening carefully.
+Well, look, I'm going to say this again. The three hours that we spent with Michael Brown, I thought were particularly interesting, particularly disturbing, if you were listening carefully to the parallels with that which Scallion had to say. I mean, there were right down the line. So, coming from a secular perspective, one who really did not associate himself with God as Michael Brown would explain God or Michael Brown's God, but yet both of these men, very insightful in their own way, even brilliant, really had the same thing to say if you were listening carefully.
 
 So you all, as usual, with what I give you on the air, take it for what you will, make of it what you will, dismiss it if you wish. I think that taken together, they are not so easily dismissed. The knocking is getting louder.
 

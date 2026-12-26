@@ -1446,7 +1446,7 @@ Yeah,
 I've done a lot with aliens, and I have a feeling that we may be at opposite ends of this spectrum. You are actually a participant in SETI, aren't you?
 
 [01:27:39] David Brin:  
-Yes, I've been on the International Astronomical Union's Committee, Committee 51 on the search for extraterrestrial life. I'm a member of one of the NASA groups on exobiology, the study of the possibility of life. And my, I have a paper that people can download from my website, `davidbrin.com`, that was one of the one of the main review articles about the whole idea of why we don't seem to be in contact and the list of maybe about 40 or 50 possible explanations.
+Yes, I've been on the International Astronomical Union's Committee, Committee 51 on the search for extraterrestrial life. I'm a member of one of the NASA groups on exobiology, the study of the possibility of life. And my, I have a paper that people can download from my website, `davidbrin.com`, that was one of the main review articles about the whole idea of why we don't seem to be in contact and the list of maybe about 40 or 50 possible explanations.
 
 [01:28:14] Art Bell:  
 Oh, I'd like to talk about all of that. Anyway, since you're I interview frequently, I interview Seth Shostak. You must know him.

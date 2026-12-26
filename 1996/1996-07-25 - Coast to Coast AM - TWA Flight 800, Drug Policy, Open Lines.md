@@ -695,7 +695,7 @@ I just wanted to make a brief comment regarding the capital punishment issue and
 Yes, please.
 
 [00:50:48] Caller 9:  
-You're familiar with Rubin “Hurricane” Carter. He was a boxer. Bob Dylan basically tried to make him famous in his his problem in in a song called Hurricane, and the guy was a champion boxer.
+You're familiar with Rubin “Hurricane” Carter. He was a boxer. Bob Dylan basically tried to make him famous in his his problem in a song called Hurricane, and the guy was a champion boxer.
 
 [00:51:04] Art Bell:  
 Uh huh.

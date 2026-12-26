@@ -288,7 +288,7 @@ Yeah. They got it showing a picture of it here, and it looks like, I don't know,
 Robo- Robonaut. That's pretty good.
 
 [00:37:48] Caller 6 (Experiment 626):  
-Yeah, it looks pretty- Looks pretty cool. Looks like a- Looks like a robot with a base like the Segway.
+Yeah, it looks pretty- Looks pretty cool. Looks like a robot with a base like the Segway.
 
 [00:37:55] Art Bell:  
 Well, they've got a lot of work to do with robots to get them really, really where we expect. You know, robots by now were supposed to be doing everything for us, the dishes, everything, and it just hasn't happened. It's very disappointing.

@@ -996,7 +996,7 @@ And then he bought all the land around it and created a site six became Havasu C
 He bought the wrong bridge.
 
 [00:58:46] Fred Bell:  
-Yeah, it was a big joke to the people in Britain. He thought he was he thought he was buying the bridge that was in London Bridge that's falling down, you know.
+Yeah, it was a big joke to the people in Britain. He thought he was buying the bridge that was in London Bridge that's falling down, you know.
 
 [00:58:53] Art Bell:  
 And it wasn't.

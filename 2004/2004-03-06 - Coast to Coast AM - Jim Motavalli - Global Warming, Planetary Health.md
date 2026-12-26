@@ -1439,7 +1439,7 @@ Mm-hmm. Well, I don't think that's a far-off scenario. I mean, because when we t
 Well, what? What? Okay, Europe. Let's go back there for a second. If if Europe, which is at the same rough latitude, I think, as Labrador takes on. You know, if this current quits and it takes on the same climate as Labrador, what's going to happen to Europe? I mean, they're going to suddenly have a gigantic need for, unless all the Europeans are going to move to northern Africa or something, they're going to need a lot of coal and oil and ways to heat and stay alive because they're going to be frozen there, right?
 
 [01:59:39] Jim Motavalli:  
-Right, and they don't have they don't have themselves that kind of natural resources. I mean, they do have some coal resources. Obviously, England has massive coal resources. They don't have oil except in the North Sea. They have some some some oil resources, but I certainly they would be dramatically unprepared for that kind of climatic shift, also it would hugely affect the agricultural cycle and their ability to produce food.
+Right, and they don't have themselves that kind of natural resources. I mean, they do have some coal resources. Obviously, England has massive coal resources. They don't have oil except in the North Sea. They have some some some oil resources, but I certainly they would be dramatically unprepared for that kind of climatic shift, also it would hugely affect the agricultural cycle and their ability to produce food.
 
 [02:00:06] Art Bell:  
 Yes, well, this last summer alone showed how unprepared they were. That much heat, and look how many dead.

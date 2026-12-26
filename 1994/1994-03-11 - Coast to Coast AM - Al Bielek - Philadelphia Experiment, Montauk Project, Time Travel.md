@@ -2183,7 +2183,7 @@ Yes.
 He's been doing a lot of very good work and expose of the conspiracy. He's sort of a latecomer to it, but nevertheless, when I say latecomer, the last five years, he's done a great deal of homework and he has had some excellent material released on this, and he's very heavily into it.
 
 [02:42:03] Art Bell:  
-Well, I had him on a program called Area 2000, Al. I'm going to have him on again shortly, so on on a program called Dreamland. So oh, yeah, he's fascinating guy.
+Well, I had him on a program called Area 2000, Al. I'm going to have him on again shortly, so on a program called Dreamland. So oh, yeah, he's fascinating guy.
 
 [02:42:13] Al Bielek:  
 Right. What was the other part of that question about Dr. Adamski?

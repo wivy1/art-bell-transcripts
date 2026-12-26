@@ -1509,7 +1509,7 @@ Exactly.
 And I said, "You're going to go back to the future, and you're going to bring back proof for me." Well, I do not know how he calibrated it, but I did go back several times, and finally I came back. The final piece de resistance for him was a Life magazine. What specific issue I don't recall. Why it was of importance to him, I don't know.
 
 [01:40:12] Art Bell:  
-Can you tell me any about about that time travel that you did? It was by then refined. In what way did it differ than what you had done? The sort of blunder blunderbuss experiment you did with the Eldridge.
+Can you tell me any about that time travel that you did? It was by then refined. In what way did it differ than what you had done? The sort of blunder blunderbuss experiment you did with the Eldridge.
 
 [01:40:27] Al Bielek:  
 What was different was that it was specifically tuned to send a person or an object through time, and how we calibrated it to come out in the right era, I don't know. But it was a Neumann's design, and it was the first crude attempt at a true time machine, and it worked. And after he had his proof, he abandoned that, and of course went on to the Los Alamos project, the bomb project, in October of '43, intermittently from that point on.

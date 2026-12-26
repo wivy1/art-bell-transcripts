@@ -456,7 +456,7 @@ Well, the rumors are concerning. Now, I guess the occult, so to speak.
 What about it?
 
 [00:18:27] Caller 6 (Jeff):  
-Well, when I was when I was in Scottsdale, Scottsdale, Arizona, before about a year ago, I met a lady at a cafe, and I started talking to her, and she was telling me about how she had been just basically run out of Ashland, Oregon, because she had gotten to mysticism, and she got into it deeply.
+Well, when I was in Scottsdale, Scottsdale, Arizona, before about a year ago, I met a lady at a cafe, and I started talking to her, and she was telling me about how she had been just basically run out of Ashland, Oregon, because she had gotten to mysticism, and she got into it deeply.
 
 [00:18:48] Art Bell:  
 Where are you going?

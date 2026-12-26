@@ -236,7 +236,7 @@ I've got you.
 They use two tones out of six.
 
 [00:28:55] Art Bell:  
-So you began to get very interested, I presume, in, I mean, the word is hacking, in in trying to figure out how the phone company worked. In the meantime, had you begun to make a whole lot of long distance calls and?
+So you began to get very interested, I presume, in, I mean, the word is hacking, in trying to figure out how the phone company worked. In the meantime, had you begun to make a whole lot of long distance calls and?
 
 [00:29:10] John Draper:  
 Initially, when I first discovered it, when when the when the occurred to me, I just completely went off the wall. I was bouncing off the walls, real happy that I was able to do it. After about the first few calls, where I called a few of my buddies back in the Air Force that I knew, you know, it started getting old, and I just thought I just stopped making long-distance calls. There's nobody to call. I mean, I-

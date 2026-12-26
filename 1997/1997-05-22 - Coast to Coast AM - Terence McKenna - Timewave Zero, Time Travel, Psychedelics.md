@@ -1567,7 +1567,7 @@ But I can report that in Fairbanks, least the veterinary clinic that I deal with
 Well, that's right. You want to ask? I think everybody needs to know. You should ask.
 
 [02:29:09] Caller 14:  
-Animal shelter takes the crematory, heats the building, goes into a heat pump under a heat pump under the building, and that's what heats the animal shelter.
+Animal shelter takes the crematory, heats the building, goes into a heat pump under the building, and that's what heats the animal shelter.
 
 [02:29:19] Art Bell:  
 All right, I appreciate. Oh, that's what heat. So they use it as fuel? Huh. Great. Well, I think I prefer that a disposal method certainly to the one described the other night. In other words, recirculation. In other words, cannibalism. But you know, I don't. I really don't want to get back into that right now. I'm going to try and avoid that. That was rough to do. First-time caller line. You're on the air. Hi.

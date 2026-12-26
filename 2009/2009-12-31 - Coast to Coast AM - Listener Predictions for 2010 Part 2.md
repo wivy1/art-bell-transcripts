@@ -597,7 +597,7 @@ A lot of people bought gold, and I bet you're right, boy. I bet you're right. Ne
 I'm kind of worried about the lower class and the middle class people losing their fortunes. You know, their family heirlooms.
 
 [00:42:14] Art Bell:  
-Well, yes, and you know, it's happening anyway. I mean, people's wealth is there's no question about it at risk. When the government begins printing the kind of money they had to print to keep us from going into a serious depression, there are side effects to that, and one of them is inflation. And when it begins, it's going to begin. I'm afraid it's going to be it's going to be pretty bad, and people's wealth, if they have not protected it in some way, is going to vanish. And so, gold is a place to go, as we know. You can see it by the price. And so, people will always take advantage of other people. And so, you're right, sir.
+Well, yes, and you know, it's happening anyway. I mean, people's wealth is there's no question about it at risk. When the government begins printing the kind of money they had to print to keep us from going into a serious depression, there are side effects to that, and one of them is inflation. And when it begins, it's going to begin. I'm afraid it's going to be pretty bad, and people's wealth, if they have not protected it in some way, is going to vanish. And so, gold is a place to go, as we know. You can see it by the price. And so, people will always take advantage of other people. And so, you're right, sir.
 
 [00:42:59] Caller 12 (James):  
 Well, bless you, sir, and have a hope you have a good and everybody else has a good year this year.

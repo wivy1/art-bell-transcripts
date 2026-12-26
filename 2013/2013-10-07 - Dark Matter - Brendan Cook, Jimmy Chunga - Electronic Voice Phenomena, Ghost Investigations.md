@@ -1876,7 +1876,7 @@ Have you ever come to the point where you said, "That's it, no more. I'm not doi
 Not yet, but I've been close.
 
 [02:06:03] Jimmy Chunga:  
-It was, you know, when we were at that private home, when we got, you know, audible EVP of, of, you know, something speaking Latin and throwing things at us. That was the only time in, you know, since 1999 where Brendan has actually come to me and said, "Look, I can't. We got to get out of here. I can't do this."
+It was, you know, when we were at that private home, when we got, you know, audible EVP of, you know, something speaking Latin and throwing things at us. That was the only time in, you know, since 1999 where Brendan has actually come to me and said, "Look, I can't. We got to get out of here. I can't do this."
 
 [02:06:21] Brendan Cook:  
 I did. I mean, I forced everybody to leave. I mean-

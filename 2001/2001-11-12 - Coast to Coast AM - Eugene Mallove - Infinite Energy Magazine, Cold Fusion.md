@@ -2077,7 +2077,7 @@ Right.
 And it just eats up engines. And he would take and tear that engine down almost every night, rebuild it because it was eating the pistons and the rings and the valves.
 
 [03:24:50] George Noory:  
-Okay, so that's where the that's where the fraud came in.
+Okay, so that's where the fraud came in.
 
 [03:24:53] Caller 26 (Rick):  
 That's where the fraud came in, and that's how he collected his money. That's how he earned his money, and he went from town to town, so they couldn't catch him.

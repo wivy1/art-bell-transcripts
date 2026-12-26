@@ -953,7 +953,7 @@ Thanks for allowing me to hold. Well, I've got to get a Cusco tape. I've been en
 I know it's great stuff.
 
 [01:07:36] Caller 13 (JV):  
-It really is. Anyway, as I sit here looking at the San Diego Union-Tribune, today's, and I'm, and I've nearly half a page on these militias. And again, the thought occurred to me that occurred to me last night as I listened to you as I try to put myself in their mindset and just try to get inside their heads, and it's scary. But what has me concerned is, is as, as they begin to perceive, there seems to be a growing tide of perception that we are somehow now a people with a government turned against us
+It really is. Anyway, as I sit here looking at the San Diego Union-Tribune, today's, and I'm, and I've nearly half a page on these militias. And again, the thought occurred to me that occurred to me last night as I listened to you as I try to put myself in their mindset and just try to get inside their heads, and it's scary. But what has me concerned is, is as they begin to perceive, there seems to be a growing tide of perception that we are somehow now a people with a government turned against us
 
 [01:08:01] Art Bell:  
 Okay, I want to - the reason I held you on is I want to take you back for a second. You referred to a government that gave us a - what was your figure, seven trillion dollars?

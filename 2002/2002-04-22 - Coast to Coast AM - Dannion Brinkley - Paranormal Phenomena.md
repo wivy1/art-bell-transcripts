@@ -3643,7 +3643,7 @@ I will never ever forget Sarah.
 Well, I think that Sarah, when I had the third near-death experience, those levels of consciousness that exist that people get can get trapped in and not go through the tunnel like I did twice. They can get trapped and exist, and it explains so much of what I would have never believed. I mean, sometimes when we have time to get to that, or.
 
 [03:50:09] Art Bell:  
-In fact, I'm going to I'm going to bring Sarah's NDE back and play it again on the air. I'm going to get for me. Listen, Dan.
+In fact, I'm going to bring Sarah's NDE back and play it again on the air. I'm going to get for me. Listen, Dan.
 
 [03:50:18] Dannion Brinkley:  
 Yep.

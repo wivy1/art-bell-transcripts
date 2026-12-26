@@ -2014,7 +2014,7 @@ See you later.
 Okay. Thanks.
 
 [02:21:50] Art Bell:  
-Bye. It's as good a it's as good a thought as any. It's easier to explain than black.
+Bye. It's as good a thought as any. It's easier to explain than black.
 
 [02:21:55] Art Bell:  
 West of the Rockies, you're on the air. Hello.

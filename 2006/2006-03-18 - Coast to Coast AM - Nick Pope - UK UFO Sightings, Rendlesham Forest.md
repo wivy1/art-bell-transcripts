@@ -1060,7 +1060,7 @@ Well, he said it was almost as if the thing was looking for something.
 Uh-huh.
 
 [01:01:59] Nick Pope:  
-He said there was a faint sound. He didn't hear it at first, but it was a low frequency humming sound. He said it was one of those sounds that you could feel as well as hear, and he said it was quite disturbing. And suddenly, the beam just flicked off, and the craft shot away. He said, "Suddenly, from just 20 or 30 miles an hour, it accelerated away to the horizon." Now, this guy is in the air force, and he said, "Well, significantly faster than than a fast jet," and that was the story of of what happened.
+He said there was a faint sound. He didn't hear it at first, but it was a low frequency humming sound. He said it was one of those sounds that you could feel as well as hear, and he said it was quite disturbing. And suddenly, the beam just flicked off, and the craft shot away. He said, "Suddenly, from just 20 or 30 miles an hour, it accelerated away to the horizon." Now, this guy is in the air force, and he said, "Well, significantly faster than than a fast jet," and that was the story of what happened.
 
 [01:02:36] Art Bell:  
 Well, that's one hell of a story.

@@ -2547,7 +2547,7 @@ Yeah, I have a question for your guest.
 Okay, speak up, good and loud, and let her rip.
 
 [02:21:51] Caller 14:  
-Okay. My question is, is that I'm a psychol, I'm a psychology student right now, and I've been doing a lot of study on. You haven't reached the topic of ESP yet, but I have been I have been studying that, and you mentioned before when you was talking way at the beginning on antigravity and on resonance and how on like all the frequencies basically all have a signature.
+Okay. My question is, is that I'm a psychol, I'm a psychology student right now, and I've been doing a lot of study on. You haven't reached the topic of ESP yet, but I have been studying that, and you mentioned before when you was talking way at the beginning on antigravity and on resonance and how on like all the frequencies basically all have a signature.
 
 [02:22:19] Jan Newcombe Hodges:  
 Yes.

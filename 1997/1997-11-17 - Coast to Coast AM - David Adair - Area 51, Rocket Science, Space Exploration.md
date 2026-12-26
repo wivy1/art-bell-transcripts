@@ -1178,7 +1178,7 @@ Right. So that's the height from the floor to a basketball goal hoop.
 Yeah, that'd be about right, I guess.
 
 [01:18:21] David Adair:  
-10 foot. So it was in- it was in my shop, and I was allowed to work on it all the time. So it became the only thing we had to do, though, or I had to agree to, was we had to stop letting the press in to photograph. Although I did get some neat- I was on the front page of Mount Vernon News, standing alongside of it.
+10 foot. So it was in my shop, and I was allowed to work on it all the time. So it became the only thing we had to do, though, or I had to agree to, was we had to stop letting the press in to photograph. Although I did get some neat- I was on the front page of Mount Vernon News, standing alongside of it.
 
 [01:18:41] Art Bell:  
 I take it you've got photographs of it.

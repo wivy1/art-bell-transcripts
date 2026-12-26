@@ -1809,7 +1809,7 @@ But it doesn't.
 No, we don't. Well, we don't have a real. You know, I'm not a free marketeer, but we don't have a market economy in energy. It's all perverted by the monopolization, and that was the big myth of deregulation.
 
 [01:52:29] Art Bell:  
-Well, that's why I'm more of a pessimist than you are. If they can, if they can control things that strongly in what's supposed to be a market economy, then I don't know, Harv. It doesn't seem like we got a lot, a big chance there.
+Well, that's why I'm more of a pessimist than you are. If they can control things that strongly in what's supposed to be a market economy, then I don't know, Harv. It doesn't seem like we got a lot, a big chance there.
 
 [01:52:43] Harvey Wasserman:  
 Well, look look at what happened in Sacramento there, where the public owns the utility.

@@ -964,7 +964,7 @@ Yes, I would. I think symbolically it's extremely important, and I think it can 
 
 But I think it goes further than that. I think that the idea of revealing the truth about the alien presence is extremely important. But I think too we have to reveal the truth about a great many other things. And our government has become so used to operating in a caretaker and kind of paternalistic capacity that they have forgotten how to actually follow the lead of the people.
 
-And we have to redo the American constitutional framework. We don't need a new constitution. I think it's very important for people to understand our constitution is just fine, but we have to we have to get back to doing it the way it was written.
+And we have to redo the American constitutional framework. We don't need a new constitution. I think it's very important for people to understand our constitution is just fine, but we have to get back to doing it the way it was written.
 
 Now, as for the alien business, I do think that is going to strongly restructure, above all, our religious beliefs. It's going to be, and it's going to take a tremendous amount of wisdom and patience and forbearance to get through that little upheaval. It's going to be quite nasty.
 

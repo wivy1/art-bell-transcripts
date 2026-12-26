@@ -698,7 +698,7 @@ Yeah, I believe there is. Probably, if you went to the website for MAPS, which i
 Yes,
 
 [01:14:19] Daniel Pinchbeck:  
-Which is `maps.org`, and did a search for iboga or ibogaine. You know, stuff would pop up. There's a lot of there's a lot of information about ibogaine on the internet. The Journal of American Medical Association did an article last year looking at it and taking it very seriously. And I have a number of friends who've been cured, you know, cured from heroin addiction from ibogaine, taking it once or several times.
+Which is `maps.org`, and did a search for iboga or ibogaine. You know, stuff would pop up. There's a lot of information about ibogaine on the internet. The Journal of American Medical Association did an article last year looking at it and taking it very seriously. And I have a number of friends who've been cured, you know, cured from heroin addiction from ibogaine, taking it once or several times.
 
 [01:14:44] Art Bell:  
 And you think that this is entirely psychological? In other words,

@@ -1021,7 +1021,7 @@ Excuse me.
 I said, let's see what else you two have in common.
 
 [00:58:32] Caller 14 (Head Banger):  
-No, well, I was gonna, I was gonna comment on the Tom Leykis.
+No, well, I was gonna comment on the Tom Leykis.
 
 [00:58:39] Art Bell:  
 Well, don't, sir. We have a guest here right now.
@@ -1069,7 +1069,7 @@ However, Jim wants to call me. He knows how to get hold of me. I'm in the phone 
 All right. West of the Rockies, you're on the air with Douglas. Hello.
 
 [01:02:11] Caller 16:  
-Good evening, Art and Doug. First of all, I think that we need to, we need to address this issue that it very well could be psychological warfare. In my hand, I have an Army Field Manual thirty one twenty one. If you will study the very basics psychological warfare, you'll find all the earmarks for psychological warfare.
+Good evening, Art and Doug. First of all, I think that we need to address this issue that it very well could be psychological warfare. In my hand, I have an Army Field Manual thirty one twenty one. If you will study the very basics psychological warfare, you'll find all the earmarks for psychological warfare.
 
 And I think that one of the things that we have to also approach is the fact that after Waco, many independent investigators did a lot of research. There's, there are independent investigators doing research into this matter.
 
@@ -3037,7 +3037,7 @@ It. I mean, it does its job. Not only does it terrorize the people, but it makes
 And you know, I was thinking about that too. What McBay done, and you know, it's a good thing. And I don't mean it in a morbid sense. But listen to my premise. It's a good thing that he didn't place that bomb outside that building at 12 o'clock at night. Because if he'd have done that, he wouldn't have killed all those people. I don't think that we would have had the same intensity. The FBI surely would have gone after him, but I think it would have sent a more cohesive message to these people that are on the fringe, saying that well, yeah, we can attack you whenever we want, see what we can do, but when there was personal lives, especially children, involved, I think us people in America all banded together and say, well, these people are so evil, let's get after them.
 
 [03:05:37] Art Bell:  
-You make a- you make a very good point. Thank you, sir. He really does make a very good point. It sounds a little sick, unless, unless, you know, you're listening very carefully. He's saying, I guess, that had they done this, say at midnight, when there would have been minimal, certainly there still would have been loss of life. I mean, there's no question about it. But it would have been very minimal compared to 9 o'clock in the morning, huh?
+You make a very good point. Thank you, sir. He really does make a very good point. It sounds a little sick, unless, unless, you know, you're listening very carefully. He's saying, I guess, that had they done this, say at midnight, when there would have been minimal, certainly there still would have been loss of life. I mean, there's no question about it. But it would have been very minimal compared to 9 o'clock in the morning, huh?
 
 Now, had they sent the message at midnight, it might have been more of a- it might have received more sympathy. Let's put it that way from some segments of the American people. But that they did it at 9 o'clock and killed so many people, I think, is going to turn the American people against any claim they might have of injustice with regard to Waco or whatever in the hell they're going to use as an excuse for that murderous act.
 

@@ -3864,7 +3864,7 @@ Missouri, yeah. He's this kid's a smart kid. I also, if he's still listening, an
 Oh, he's going to make a lot of new friends. I'll try. I mean, I gave him his choice. He didn't have to do that.
 
 [02:49:54] Caller 34 (Reluctant Prophet):  
-Perhaps he's going to he's going to meet the one friend like Wilbur Norville. You know, the minus of the plus that's going to help him.
+Perhaps he's going to meet the one friend like Wilbur Norville. You know, the minus of the plus that's going to help him.
 
 [02:50:00] Art Bell:  
 You are exactly right. He might connect with just the right person, sir. I have got to go.

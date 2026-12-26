@@ -3707,7 +3707,7 @@ Oh yeah! I mean, during those 25 seconds, it's just it's incredible. It's really
 How long? You won't have very long in a weightless condition. Your weightless condition will be produced not exactly like the vomit comet does, in a different sort of way, I suppose.
 
 [03:34:05] Brian Walker:  
-There will be a little bit, but you know what? I'm going to be I'm going to be scrunched up in this thing. You should see the way I'm seated. This isn't like sitting in a chair. I'm going to be laying on my back with my knees to my chest, with these straps holding my legs compressed against me.
+There will be a little bit, but you know what? I'm going to be scrunched up in this thing. You should see the way I'm seated. This isn't like sitting in a chair. I'm going to be laying on my back with my knees to my chest, with these straps holding my legs compressed against me.
 
 [03:34:20] Art Bell:  
 You mean? Now.

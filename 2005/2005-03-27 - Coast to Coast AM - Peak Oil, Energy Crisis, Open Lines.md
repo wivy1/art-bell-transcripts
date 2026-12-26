@@ -551,7 +551,7 @@ Well, you bought gas in Europe. I mean, we were happy to cruise around at $5 a g
 But at $5 a gallon, your lifestyle would radically begin to change.
 
 [00:52:26] Caller 7 (Jim):  
-Mine wouldn't, but it doesn't depend on a lot of driving in the first place. I have a bad back, so I've you know, I've. But I will say it'll make everybody happy to hear that my Chevy Suburban is parked right now. You know, partially because you know, it's I have another car to use that's cheaper when I need it. So it has effects, but no. But that my lifestyle is not everybody's lifestyle. People really are pinched on this. You're right. You know, especially you know people that are on on you know assistance or something.
+Mine wouldn't, but it doesn't depend on a lot of driving in the first place. I have a bad back, so I've you know, I've. But I will say it'll make everybody happy to hear that my Chevy Suburban is parked right now. You know, partially because you know, it's I have another car to use that's cheaper when I need it. So it has effects, but no. But that my lifestyle is not everybody's lifestyle. People really are pinched on this. You're right. You know, especially you know people that are on you know assistance or something.
 
 [00:52:49] Art Bell:  
 Well, how do you think your brothers and sisters will behave when? You let me take you back. I you're old enough, right? You remember.

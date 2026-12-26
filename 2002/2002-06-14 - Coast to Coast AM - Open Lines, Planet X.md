@@ -497,7 +497,7 @@ Yeah. And and there was everybody perished. Right. Except for Noah and his- well
 And that's when the planets realigned.
 
 [00:49:22] Art Bell:  
-Well, I know, but sir, okay, you know, granted, you know, we had mixtures between fallen angels and human women, and all the rest of it, and so it was a mess. And God said, "You know, reset button." If you examine the world today and what's going on, how upside down everything is, you know, if you're if you're a staunch believer in in the creator, then
+Well, I know, but sir, okay, you know, granted, you know, we had mixtures between fallen angels and human women, and all the rest of it, and so it was a mess. And God said, "You know, reset button." If you examine the world today and what's going on, how upside down everything is, you know, if you're if you're a staunch believer in the creator, then
 
 [00:49:46] Caller 8 (Ookie):  
 Needs to make perfect sense to me.

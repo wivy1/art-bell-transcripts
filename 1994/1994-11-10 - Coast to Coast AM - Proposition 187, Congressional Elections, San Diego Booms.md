@@ -821,7 +821,7 @@ You know, instead of prisons and punishment and sentences that are carried out, 
 Yeah, but well, yeah, but the Democrats didn't get it done either.
 
 [01:01:38] Art Bell:  
-Oh well, excuse me. Yes, they did, sir. It's in the it's in the crime bill now. Believe me, we've got midnight basketball and such. First-time caller line, you're on the air. Hi,
+Oh well, excuse me. Yes, they did, sir. It's in the crime bill now. Believe me, we've got midnight basketball and such. First-time caller line, you're on the air. Hi,
 
 [01:01:50] Caller 14:  
 I'm calling up from in Canada, Edmonton, Alberta.

@@ -1409,7 +1409,7 @@ Yeah, I couldn't make it. I—after the first time, it happened without me wanti
 Anything like what he talked about?
 
 [02:19:33] Caller 10 (Howard):  
-Well, I would I would like I'd fall asleep in the back room, or just sort of go under, and then I would be back in my waking consciousness. But I would be, I would be descending into this. Into it's not something. My experience was not something I could see, but it was a state of mind, and in this strange existence where.
+Well, I would I would like I'd fall asleep in the back room, or just sort of go under, and then I would be back in my waking consciousness. But I would be descending into this. Into it's not something. My experience was not something I could see, but it was a state of mind, and in this strange existence where.
 
 [02:19:53] Art Bell:  
 Okay, well then, then apparently you were not convinced enough of what was happening to you to change your ways.

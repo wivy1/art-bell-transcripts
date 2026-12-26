@@ -234,7 +234,7 @@ I would say roughly within three days.
 All right. So you worked on this story from that period until when it aired. What was it, Wednesday?
 
 [00:19:12] Mike:  
-That was- no, sir. We've worked on it continually through today, but it did not first air Wednesday. It aired some time back. It's been a continuing series and updates as far as the as far as the programs and the stories.
+That was- no, sir. We've worked on it continually through today, but it did not first air Wednesday. It aired some time back. It's been a continuing series and updates as far as the programs and the stories.
 
 [00:19:24] Art Bell:  
 Well, there must have been something about the story on Wednesday that lit everybody's fire. Maybe it was a culmination, or maybe it just built to some sort of crescendo or something. But it was as though KFOR broke it the other day.
@@ -1345,7 +1345,7 @@ I, I'm not aware of the- I know, I know WNBC did for certain. You have to realiz
 Sure.
 
 [01:42:29] Mike:  
-I'm out there in the field, just making sure you know. In in the you know craziness, it's starting the snowball effect, starting to hit here. You know, we keep- Jayna and I keep where we're at as far as the investigation. Don't lose sight of it.
+I'm out there in the field, just making sure you know. In the you know craziness, it's starting the snowball effect, starting to hit here. You know, we keep- Jayna and I keep where we're at as far as the investigation. Don't lose sight of it.
 
 I personally, I don't care. I hope everybody gets it and wants it because the truth needs to come out. One, two, this is America. Freedom of the press. Everybody has a right to know because everybody in that building that died, the families that lost their loved ones, they're all Americans, and they didn't just blow up part of Oklahoma City. They blew up part of the United States, and
 
