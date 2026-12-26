@@ -1071,7 +1071,19 @@ Thanks very much.
 All right, thank you, sir, for the call. And with respect to the cranky caller a little while ago, it's all right. Don't don't let it bother you all. It does not bother me. I'm used to it over the last 13 years now of doing this program. I've had lots of them, and I include them in. As far as I'm concerned, talk radio should be free, open, unlimited, and those who want to come along and take a shot at me are perfectly welcome to do it. I don't mind a bit. That's part of what open lines is all about, and if it's not, then it's not open lines, and I happen to believe in it. West of the Rockies, you're on the air. Hello.
 
 [00:48:45] Caller 14 (Dorothy):  
-Well, hello, Art. This is your old friend Dorothy. Hi, Dorothy. Formerly from the land of Oz, now from the land of make believe.
+Well, hello, Art. This is your old friend Dorothy.
+
+[00:48:48] Art Bell:  
+Hi, Dorothy.
+
+[00:48:49] Caller 14 (Dorothy):  
+Formerly from the land of Oz-
+
+[00:48:50] Art Bell:  
+Oh, yes.
+
+[00:48:51] Caller 14 (Dorothy):  
+Now from the land of make believe.
 
 [00:48:53] Art Bell:  
 That would be us, I guess.
@@ -1083,7 +1095,13 @@ Right.
 Right.
 
 [00:48:57] Caller 14 (Dorothy):  
-Listen, you know what's the guess that they've had on? That makes three that are predicting three and a half years, three years, and I know of a fourth source that's saying the same thing. The most logical to me to put up for election at this time is Charlton Heston and Steven Spielberg. They're asking those other turkeys all the wrong questions. Now, Charlton, all he has to do is walk off that mountaintop, and everybody will take notice.
+Listen, you know, with the guest that you've had on, that makes three that are predicting three and a half years, three years, and I know of a fourth source that's saying the same thing.
+
+[00:49:09] Art Bell:  
+Mm-hmm.
+
+[00:49:10] Caller 14 (Dorothy):  
+The most logical to me to put up for election at this time is Charlton Heston and Steven Spielberg. They're asking those other turkeys all the wrong questions. Now, Charlton, all he has to do is walk off that mountaintop, and everybody will take notice.
 
 [00:49:27] Art Bell:  
 Did you know I interviewed Charlton?
@@ -3252,13 +3270,13 @@ Okay.
 I just don't do that. I vote for the person.
 
 [02:16:35] Caller 45:  
-Hey, has anybody ever asked you this question? What kind of car do you have? Our vehicles, cars.
+Hey, has anybody ever asked you this question? What kind of car do you have? Or vehicles, cars.
 
 [02:16:41] Art Bell:  
 I have two Geo Metros.
 
 [02:16:44] Caller 45:  
-Two Geo.
+Two Geo- oh.
 
 [02:16:45] Art Bell:  
 My wife and myself.
@@ -3267,16 +3285,28 @@ My wife and myself.
 All right. How big is your house?
 
 [02:16:52] Art Bell:  
-You mean in square foot? Sure. Footage. I think it's about 1,600 square feet.
+You mean in square foot-
+
+[02:16:53] Caller 45:  
+Sure.
+
+[02:16:53] Art Bell:  
+Footage. I think it's about 1,600 square feet.
 
 [02:16:57] Caller 45:  
-Sixteen hundred, and you got all that, and you got what now? A good thirty. You missed your computer. You got a clock on your computer, right?
+Sixteen hundred, and you got all that, and you got what now? A good thirty. You missed your computer too. You got a clock on your computer, right?
 
 [02:17:06] Art Bell:  
 Sir, I have clocks on everything.
 
 [02:17:08] Caller 45:  
-I know. 1,600 square foot home, and you got a good 40 clocks.
+I know. 1,600 square foot home-
+
+[02:17:10] Art Bell:  
+Yes.
+
+[02:17:10] Caller 45:  
+And you got a good 40 clocks?
 
 [02:17:12] Art Bell:  
 Okay.

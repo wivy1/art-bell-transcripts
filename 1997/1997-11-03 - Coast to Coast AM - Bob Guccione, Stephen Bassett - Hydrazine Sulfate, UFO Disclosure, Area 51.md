@@ -1164,13 +1164,13 @@ Yeah, they don't sign that. Listen, hold on. We're at the bottom of the hour, an
 All right, back now to Stephen Bassett. We're discussing Area 51, and there is a specific legal battle going on right now regarding Area 51, and I guess it's breaking out into the open. There is going to be a challenge to, I guess it'll move to the Ninth U.S. Circuit Court of Appeals on Wednesday. That's very interesting. The Ninth is very likely, in my opinion, going to be very sympathetic to this claim and may well overturn. That's just my take on it. What do you think about the Ninth?
 
 [02:17:26] Stephen Bassett:  
-Well, I don't have personal information about the status of that court. I know that what I do know is that the government's kind of painted itself into a corner and gotten itself into an all-or-nothing position, so that if they lose the case, a significant, to some degree, a lot of the security and national security issues that they have used to try to thwart this case may be dismantled. And if they win the case, well, then basically these guys are pretty much finished, and they can pretty much go on as they want. There's a lot at stake here, but without more background, it's going to be hard for your listeners to understand this. Again, this is a very, very significant case.
+Well, I don't have personal information about the status of that court. I know that what I do know is that the government's kind of painted itself into a corner and gotten itself into an all-or-nothing position, so that if they lose the case, a significant, to some degree, a lot of the security and national security issues that they have used to try to thwart this case may be dismantled. And if they win the case, well, then basically these guys are pretty much finished, and they can pretty much go on as they want. There's a lot at stake here, but without more background, it's going to be hard for your listeners to understand this. Again, this is a very, very significant case, which-
 
 [02:18:12] Art Bell:  
 Okay, we've got sick guys. That's not hard to understand.
 
 [02:18:15] Stephen Bassett:  
-So what started out, what something that could have been virtually ended by simply addressing their problems, getting them some medical care, getting them attention, trying to mitigate their issues, and providing some funds if they're missing work, basically then now has escalated to the point where the government's facing a formidable opponent, opponent in Jonathan Turley.
+Okay. So what started out, what- something that could have been virtually ended by simply addressing their problems, getting them some medical care, getting them attention, trying to mitigate their issues, and providing some funds if they're missing work, basically then now has escalated to the point where the government's facing a formidable opponent, opponent in Jonathan Turley.
 
 [02:18:35] Art Bell:  
 Sure.

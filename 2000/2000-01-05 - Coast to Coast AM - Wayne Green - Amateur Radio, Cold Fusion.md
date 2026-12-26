@@ -2819,7 +2819,7 @@ You sent me one.
 I sent you one.
 
 [02:45:25] Art Bell:  
-All right. Well, we have a backlog, and as I said, I just found my cards. So hang in there, and maybe you might want to send another card. I'm not sure. Did you send a self addressed and stamp envelope?
+All right. Well, we have a backlog, and as I said, I just found my cards. So hang in there, and maybe you might want to send another card. I'm not sure. Did you send a self-addressed and stamped envelope?
 
 [02:45:40] Caller 19 (Ken):  
 You bet I did.

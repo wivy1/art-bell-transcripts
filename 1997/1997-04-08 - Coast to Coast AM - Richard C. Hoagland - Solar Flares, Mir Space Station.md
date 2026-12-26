@@ -368,10 +368,10 @@ Yeah,
 I understand. What was his advice to you when it was going to be either cloudy or raining that day?
 
 [00:16:23] Richard C. Hoagland:  
-Well, then we had to tell the truth. But the partly business was interesting. We could shade it, kind of tend it
+Well, then we had to tell the truth. But the partly business was interesting. We could shade it, pun intended.
 
 [00:16:29] Art Bell:  
-At the margins.
+At the margins, yeah.
 
 [00:16:29] Richard C. Hoagland:  
 Yes, at the margins. So, all right. The fact that they're not saying anything. The fact that John Holliman actually got on and said, "We thought you ought to know."

@@ -2003,7 +2003,13 @@ All right. Now they use a what's called SELinux,
 Right?
 
 [02:15:11] Caller 8 (Bill):  
-To secure Linux. Correct. Could you give us some input on that of the security measures or you know whatever? That's all I have.
+Which is secure Linux.
+
+[02:15:13] Kevin Mitnick:  
+Correct.
+
+[02:15:13] Caller 8 (Bill):  
+Could you give us some input on that of the security measures or you know whatever? That's all I have.
 
 [02:15:20] Art Bell:  
 Okay, so you're just asking if this Linux you have is secure?

@@ -1046,10 +1046,10 @@ The sixteenth tarot card. Look at the tower, because that's the destruction of t
 I depend on it. I certainly will.
 
 [01:45:58] Sean David Morton:  
-Here's what's weird. A lot of people were saying to me, "Well, why New York?" Of course, I live in you know I live in Los Angeles, where everybody's pretty dirt ignorant. It's not happening within arm's reach or five miles where they happen to be sitting. It doesn't exist in the universe, and they're like, "Why? Why do they? Why do they hate New York? I don't understand why the Islamic fundamentalists are going after New York. Why the World Trade Center?
+Here's what's weird. A lot of people were saying to me, "Well, why New York?" Of course, I live in you know I live in Los Angeles, where everybody's pretty dirt ignorant. It's not happening within arm's reach or five miles where they happen to be sitting. It doesn't exist in the universe, and they're like, "Why? Why do they? Why do they hate New York? I don't understand why the Islamic fundamentalists are going after New York. Why the World Trade Center?" And-
 
 [01:46:22] Art Bell:  
-And that's easy. It's the center of the financial universe.
+That's easy. It's the center of the financial universe.
 
 [01:46:25] Sean David Morton:  
 Exactly, but to them in Islam, it represents the Tower of Babel, and the Tower of Babel specifically. If you actually look in the Old Testament,

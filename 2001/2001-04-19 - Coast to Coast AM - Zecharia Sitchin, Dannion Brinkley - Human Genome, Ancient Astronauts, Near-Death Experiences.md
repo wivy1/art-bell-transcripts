@@ -2347,7 +2347,7 @@ Okay.
 [02:39:12] Caller 2 (Sean):  
 Okay.
 
-[02:39:13] Art Bell:  
+[02:39:13] Dannion Brinkley:  
 Yeah. Your name, sir?
 
 [02:39:15] Caller 2 (Sean):  
@@ -2368,8 +2368,11 @@ Twice? Oh wow. Okay.
 [02:39:26] Dannion Brinkley:  
 1975, 1978.
 
+[02:39:28] Caller 2 (Sean):  
+Ah.
+
 [02:39:28] Art Bell:  
-Ah. Destroying yet another old myth about lightning never striking.
+Destroying yet another old myth about lightning never striking tw-
 
 [02:39:33] Dannion Brinkley:  
 Talking on the telephone in my bedroom, two different houses, 13 miles apart, three years apart.
@@ -2378,7 +2381,7 @@ Talking on the telephone in my bedroom, two different houses, 13 miles apart, th
 Okay. Well, I apologize. I picked up your show kind of late. I'm third-shift employed, so-
 
 [02:39:44] Dannion Brinkley:  
-No, no, go ahead. I'm sorry.
+No, no, go ahead. I'm sorry. Go ahead, Sean.
 
 [02:39:45] Caller 2 (Sean):  
 Okay. Have you ever thought about- are you familiar with John Edwards?

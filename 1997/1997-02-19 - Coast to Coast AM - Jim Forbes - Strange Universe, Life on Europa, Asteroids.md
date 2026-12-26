@@ -1521,24 +1521,40 @@ Right. Actually, he was a bass player.
 Oh, the bass player. Yeah. Yeah. Well, I just wondered if I didn't pick up on all that. I tuned in kind of late, and I had just gotten home, so I just wondered if you would fill me in on that a little bit.
 
 [01:45:33] Jim Forbes:  
-Well, we also, as Art did, we did the story on Philip Taylor Kramer. Ours originally aired last Wednesday, February the 12th, which was the two-year anniversary of his disappearance, and then as part of that particular story, Representative James Traficant, a Democratic congressman from Ohio, represents Youngstown, Ohio, where the Kramer family is originally from, had written to Lyn Buchanan to ask him to remote view and with his Assigned Witness Program, and to see if he, in fact, was getting any idea as to the whereabouts or whether Kramer was alive or not. And we aired the piece this Monday concerning his thoughts about upstate New York, as you said. Now, Kathy Kramer, Philip's- Philip Taylor Kramer's sister, who Art did have on a couple weeks ago, called this morning to say that she, in the two days since, has received several hundred phone calls from people with leads based on that story alone. Now, of course, none of the leads have panned out.
+Well, we also, as Art did, we did the story on Philip Taylor Kramer. Ours originally aired last Wednesday, February the 12th, which was the two-year anniversary of his disappearance, and then as part of that particular story, Representative James Traficant, a Democratic congressman from Ohio, represents Youngstown, Ohio, where the Kramer family is originally from, had written to Lyn Buchanan to ask him to remote view and with his Assigned Witness Program, and to see if he, in fact, was getting any idea as to the whereabouts or whether Kramer was alive or not. And we aired the piece this Monday concerning his thoughts about upstate New York, as you said. Now, Kathy Kramer, Philip's- Philip Taylor Kramer's sister, who Art did have on a couple weeks ago, called this morning to say that she, in the two days since, has received several hundred phone calls from people with leads based on that story alone. Now, of course, none of the leads have-
 
-Yeah, panned out. Yeah, but it's that's much too soon to tell.
+[01:46:44] Art Bell:  
+Panned out, yeah.
+
+[01:46:45] Jim Forbes:  
+Yeah, panned out. Yeah, but it's- that's much too soon to tell.
 
 [01:46:48] Art Bell:  
-All right, I had Kathy's number, and I need, as a matter of fact, while I've got you here, Jim, tomorrow let's get in contact. I need Kathy's number because Major Ed Dames also did a remote viewing session on Kathy's brother, and before I air the results of that, I need to speak with Kathy, and I've lost her number.
+All right, I had Kathy's number, and I need, as a matter of fact, while I've got you here, Jim, tomorrow let's get in contact. I need Kathy's number because Major Ed Dames also did a remote viewing session on Kathy's brother-
+
+[01:47:05] Jim Forbes:  
+Mm-hmm.
+
+[01:47:05] Art Bell:  
+And before I air the results of that, I need to speak with Kathy, and I've lost her number.
 
 [01:47:09] Jim Forbes:  
 Okay.
 
 [01:47:10] Art Bell:  
-Absolutely. Okay. Good. As a matter of fact, I think she's probably listening tonight.
+All right?
+
+[01:47:10] Jim Forbes:  
+Absolutely.
+
+[01:47:11] Art Bell:  
+Okay, good.
 
 [01:47:12] Jim Forbes:  
-She probably is.
+As a matter of fact, I think she's probably listening tonight, so she'll know that.
 
-[01:47:15] Art Bell:  
-All right, a wild card line. You're on the air with Jim Forbes. Hi.
+[01:47:14] Art Bell:  
+She probably is. All right, a wild card line. You're on the air with Jim Forbes. Hi.
 
 [01:47:19] Caller 14 (Sam Spy):  
 Hi, Art. You have a great show.

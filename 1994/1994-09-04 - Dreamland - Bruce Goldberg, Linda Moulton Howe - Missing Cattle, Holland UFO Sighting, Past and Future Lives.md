@@ -1080,7 +1080,10 @@ Robert from St. Louis. Okay, Robert, speak up, good and loud for us.
 [01:38:52] Caller 8 (Robert):  
 All right, I had a story and I wanted to know if he ever heard of anybody else who seen something like this. But when we were growing up, this was about 15 years ago, and one of my brothers, or two of my brothers, they seen. Well, we thought it to be a demon.
 
-One brother said that one night, I guess he was about 13. He woke up and he said it was standing at the foot of the bed. Mm-hmm.
+One brother said that one night, I guess he was about 13. He woke up and he said it was standing at the foot of the bed.
+
+[01:39:15] Bruce Goldberg:  
+Mm-hmm.
 
 [01:39:15] Caller 8 (Robert):  
 He said it was about 2:30 in the morning, and he said this thing was as tall as the room, probably eight and a half foot tall. He said it was standing about the eight feet away from him. He said it was so much darker than what you normally consider, you know, dark at night that you could see it like the lights on. And he said it was darker than pitch black. He said it was huge, muscular.
@@ -1089,7 +1092,13 @@ He said it was about 2:30 in the morning, and he said this thing was as tall as 
 What does this? What does this? let's call this spirit - do, if anything?
 
 [01:39:41] Caller 8 (Robert):  
-It didn't do anything. But he said it stood there staring at it. He said it had a glowing black eyes, and he said that it stood there at the foot of his, staring at it for about two hours.
+It didn't do anything. But he said it stood there staring at him. He said it had a glowing black eyes.
+
+[01:39:46] Bruce Goldberg:  
+Mm-hmm.
+
+[01:39:47] Caller 8 (Robert):  
+And he said that it stood there at the foot of his, staring at him for about two hours.
 
 [01:39:50] Bruce Goldberg:  
 Yeah,
