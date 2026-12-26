@@ -1829,7 +1829,7 @@ Mm-hmm.
 And you can spell it any way you want because if you have the zip code, it gets here. Matter of fact, I've had letters with my picture on it and the zip code, and they get here.
 
 [01:44:34] Art Bell:  
-I know the post office is amazing. It's like I get I get stuff addressed to Radio Guy, Pahrump. Right. And it gets here. All right, so let me see. It's Wayne Green, Peterborough,
+I know the post office is amazing. It's like I get stuff addressed to Radio Guy, Pahrump. Right. And it gets here. All right, so let me see. It's Wayne Green, Peterborough,
 
 [01:44:46] Wayne Green:  
 Peterborough, New Hampshire,

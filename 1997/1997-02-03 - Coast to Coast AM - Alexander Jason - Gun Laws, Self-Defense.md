@@ -689,7 +689,7 @@ I am, but I think they should be trained. My kids, for example, I've taken them 
 Well, I absolutely agree with you, officer. And Alex, I did the same thing when my son was about eight years old, nine maybe. I took him out because I've got guns in the house, and I let him shoot and at at some targets. As a matter of fact, you know, water bottles, that kind of thing, plastic water bottles. And he was so impressed with the with what a what what a gun was that never ever was he tempted to ever touch one in the home. In other words, he knew from that moment on exactly what a gun really was. Good advice.
 
 [01:06:31] Alexander Jason:  
-Well, it sounds like you did you did the right thing. You handled it correctly. I agree with the officer. It's a responsibility. I don't encourage everyone to have a firearm. I don't. If you have doubts about whether you can use it, how to use it, whether you're going to be able to safeguard it, you shouldn't have a gun. Don't just just let someone else do the have a gun, but don't do it if you're not sure about it.
+Well, it sounds like you did the right thing. You handled it correctly. I agree with the officer. It's a responsibility. I don't encourage everyone to have a firearm. I don't. If you have doubts about whether you can use it, how to use it, whether you're going to be able to safeguard it, you shouldn't have a gun. Don't just just let someone else do the have a gun, but don't do it if you're not sure about it.
 
 [01:06:52] Art Bell:  
 All right, let's move away from the gun for a second.

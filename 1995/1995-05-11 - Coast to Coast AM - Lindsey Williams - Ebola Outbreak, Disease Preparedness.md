@@ -197,7 +197,7 @@ This just happened.
 Oh my!
 
 [00:22:56] Lindsey Williams:  
-I was- I was sitting in the studio of KFYI this morning. We were halfway through the program with Barry Young. His producer walked in, handed him a piece of paper. He looked across from the microphone at me with rather a stare in his eyes as he said, "Lindsey, it's just been announced over our newsline here at KFYI that it has spread to an additional area in Zaire."
+I was sitting in the studio of KFYI this morning. We were halfway through the program with Barry Young. His producer walked in, handed him a piece of paper. He looked across from the microphone at me with rather a stare in his eyes as he said, "Lindsey, it's just been announced over our newsline here at KFYI that it has spread to an additional area in Zaire."
 
 Now, there was only one city as of yesterday, Kikwit. There was 100 people, they said, were dead. Then this morning, look at the progression: 170 people. So they said on Good Morning America, Morning Dean said this morning, 170 people. Now the progression and the rapidity of the multiplication of this thing, and then mid morning this morning, between 11 and 12 o'clock, this off of the newsline saying it had spread to another town. Now just this afternoon, late this afternoon, evening, public television Minneapolis says 6 million are quarantined. I would say this is a rapid spread.
 

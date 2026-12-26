@@ -1688,7 +1688,7 @@ Right. Twenty ten, yeah. Right. So, I see.
 Anyway, that's my theory, and I just you know I wonder what happened. It seems to me that life life exists only in this certain range that we have here.
 
 [02:29:12] Art Bell:  
-Listen, sir, it's as good as anybody else's theory. I gotta I gotta run.
+Listen, sir, it's as good as anybody else's theory. I gotta run.
 
 [02:29:15] Caller 8 (Bob):  
 Okay, thanks.

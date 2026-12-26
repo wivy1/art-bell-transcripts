@@ -2365,7 +2365,7 @@ Okay. East of the Rockies, you're on the air with Father Coomaraswamy. Hi.
 Yes. Hi, Father. I just want to know, with the exception of using a sixth sense of the five senses that God gave us, is there any way to recognize pure evil using sight, hearing, touch, taste, smell? I mean, I have come across some people that I am sure are pure evil, but I'm not quite sure what I saw in them, what I felt in them, what I smelled in them. You know, I mean, is there a way to recognize pure evil using our God-given senses?
 
 [02:24:33] Rama P. Coomaraswamy:  
-I would, I would be inclined to answer no. Nevertheless, I think there are There's something like a sixth sense when you come up against evil, where something just tells you to avoid it.
+I would be inclined to answer no. Nevertheless, I think there are There's something like a sixth sense when you come up against evil, where something just tells you to avoid it.
 
 [02:24:54] Art Bell:  
 Well, Father, there was a Supreme Court justice commenting on obscenity, and well, maybe it wasn't obscenity. I guess pornography, and he said something like he cannot define it legally, but he knows it when he sees it. I think that's an excellent answer to the question. West of the Rockies, you're on the air with Father Coomaraswamy.

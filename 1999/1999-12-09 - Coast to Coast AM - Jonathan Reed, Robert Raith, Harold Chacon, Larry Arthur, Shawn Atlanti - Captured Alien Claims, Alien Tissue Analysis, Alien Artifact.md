@@ -3116,7 +3116,7 @@ Gary's anything but all right. Gary is a mess.
 Oh man.
 
 [03:27:30] Robert Raith:  
-He's been he's been put through the most rigorous psychological hell you could imagine.
+He's been put through the most rigorous psychological hell you could imagine.
 
 [03:27:35] Jonathan Reed:  
 He was also physically beaten in his you know around and about his head, where it did some very serious damage. I mean, mean, we're not talking about just you know a whack you know on the arm. We're talking about somebody beating him literally to death.

@@ -779,7 +779,7 @@ Oh boy. Okay, Art. Let's see. The conclusion that this could be done safely agai
 Yeah, a lot of people would be in front of congressional committees trying explain it. Why did you do that?
 
 [01:53:16] Ray Villard:  
-Now, this other, I, without getting into a lot of detail with the other science, we had released a picture, I believe in '95 that showed spiral shape of plumes coming off the nucleus. Yes. You expect that the nucleus is rotating. The nucleus is eruptive. It's explosive, and those things are happening. We did monitor this nucleus for more than a year before it went into solar avoidance. There was a lot of research from that that was published in Science magazine, and I think we've made a very meaningful contribution. And again, it's unfortunate, but because comets do go around the sun, they get close to the sun, and we can't we can't follow them.
+Now, this other, I, without getting into a lot of detail with the other science, we had released a picture, I believe in '95 that showed spiral shape of plumes coming off the nucleus. Yes. You expect that the nucleus is rotating. The nucleus is eruptive. It's explosive, and those things are happening. We did monitor this nucleus for more than a year before it went into solar avoidance. There was a lot of research from that that was published in Science magazine, and I think we've made a very meaningful contribution. And again, it's unfortunate, but because comets do go around the sun, they get close to the sun, and we can't follow them.
 
 [01:53:57] Art Bell:  
 Understand?

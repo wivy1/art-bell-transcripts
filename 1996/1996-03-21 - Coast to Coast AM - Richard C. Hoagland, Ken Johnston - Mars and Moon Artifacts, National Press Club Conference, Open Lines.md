@@ -691,7 +691,7 @@ Unless art, we really don't want to know.
 Unless we don't want to know.
 
 [01:00:04] Richard C. Hoagland:  
-I am, I am beginning to feel that we're dealing much less with conspiracy, which is a word I'm becoming to really, you know, detest.
+I am beginning to feel that we're dealing much less with conspiracy, which is a word I'm becoming to really, you know, detest.
 
 [01:00:12] Art Bell:  
 I know.
@@ -1395,7 +1395,7 @@ Well, obviously it was. They will They will claim a lack of knowledge. They will
 And we'll get back to all of this, previous civilizations, religion, Hoagland, all the rest of it in just a moment.
 
 [02:10:19] Art Bell:  
-Well, I'm getting as predictable. I'm getting a million little faxes like this: “Art, do not mess around with a cat bite. It can be terribly serious. I experienced the same with my feral cat. Go to the emergency room. I'm not kidding. Especially if the cat's teeth came down on the top and bottom of a joint.” Uh, yes, they did. “I had 1.2 million units penicillin. Was on Keflex for 21 days. The injury is no joke.” Yeah, I know. I'm watching it closely. I was, I was an Air Force medic and I, you know, I got peroxide on it early and fast and Epsom salts and started on some antibiotics that I've got. And so I'm watching it. If it swells or gets weird or begins to streak or infect, I will rush over to the local emergency room and have them stick me in the butt, whatever it is they're going to do. So I'm watching it. I'm not going to panic.
+Well, I'm getting as predictable. I'm getting a million little faxes like this: “Art, do not mess around with a cat bite. It can be terribly serious. I experienced the same with my feral cat. Go to the emergency room. I'm not kidding. Especially if the cat's teeth came down on the top and bottom of a joint.” Uh, yes, they did. “I had 1.2 million units penicillin. Was on Keflex for 21 days. The injury is no joke.” Yeah, I know. I'm watching it closely. I was an Air Force medic and I, you know, I got peroxide on it early and fast and Epsom salts and started on some antibiotics that I've got. And so I'm watching it. If it swells or gets weird or begins to streak or infect, I will rush over to the local emergency room and have them stick me in the butt, whatever it is they're going to do. So I'm watching it. I'm not going to panic.
 
 No, no. Now, if you notice any more of that, be sure and let me know. He let me have it. He really, really let me have it. You know, it was just my own stupidity. I never see what led me to believe that I could pick this cat up was that the previous day, even though he bounced off the walls, he went running into a mirror at about a hundred miles an hour. Ought to have a little cat headache that won't quit. I figured he was that active the previous day, and I was able to pick him up, and he submitted to it. Today I try it, and he turned around and gave me the most vicious set. Not one, but I was dumb enough to try twice. In other words, I got him. He turned around and bit the hell out of me, and so I let him go naturally. And then, an instant later, before he really got away, I grabbed him again, and he turned around, bit the hell out of me again. So I was a massive bleeding. Somebody on video in here. Some I showed my hand to him. They said, “Let me see the hand.” So I showed the hand to him. You know what the response was a minute ago? “I love the smell of ripped flesh in the morning.” Ah, jeez. Wildcard line, you're on the air. Hello.
 

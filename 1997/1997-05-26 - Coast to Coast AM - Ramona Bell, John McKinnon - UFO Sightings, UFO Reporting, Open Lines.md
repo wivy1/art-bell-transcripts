@@ -581,7 +581,7 @@ I'm in Las Vegas, but we have friends in Pahrump.
 All right. What exactly did you see?
 
 [00:38:36] Caller 10:  
-Well, I'm a- I'm a person like to look up all time and watch aircraft, and I seen what appeared to me to be a military aircraft, just like you described.
+Well, I'm a person like to look up all time and watch aircraft, and I seen what appeared to me to be a military aircraft, just like you described.
 
 [00:38:45] Art Bell:  
 Right.

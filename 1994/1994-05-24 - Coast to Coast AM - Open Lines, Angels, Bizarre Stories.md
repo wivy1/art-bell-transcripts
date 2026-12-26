@@ -2346,7 +2346,7 @@ I think I caught the tail end of that show.
 It was right after you had Miss Thompson on.
 
 [02:14:53] Art Bell:  
-I had I had Agent X on, with Linda Thompson in debate. Did you hear that?
+I had Agent X on, with Linda Thompson in debate. Did you hear that?
 
 [02:14:59] Caller 27:  
 No, I didn't hear it. I heard it advertised. I was not able to hear it.

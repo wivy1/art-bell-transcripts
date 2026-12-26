@@ -825,7 +825,7 @@ Yes.
 At the risk of sounding Bible thumping ish, if you'll excuse that expression, not only does the Bible talk about in Daniel and in Revelations that during the end of the age a release of evil will be set upon the world as has never been seen before.
 
 [01:40:50] Art Bell:  
-I think we could we could say that's underway.
+I think we could say that's underway.
 
 [01:40:52] Caller 13 (Jose):  
 I see it as very clearly, and I in in Ephesians chapter 6, which talks about, and I don't think many people in the world actually believe this, but that we do not battle against flesh and blood, but against powers and principalities. I think if people would understand that scripture and understand the period of time that we're in, we could defeat evil more than not. I truly believe that, and your show allows people to expand their minds and think. Art, you and George, and this whole Coast to Coast thing is a wonderful worldwide blessing. And thank you.

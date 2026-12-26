@@ -464,7 +464,7 @@ Yes,
 Is it ahead of us? And if it is, how dangerous is it?
 
 [00:34:09] Elton Elliott:  
-I would, I would maintain that it's extremely dangerous, because anything that offers you these type of possibilities is going to have negative consequences that will be equally as large.
+I would maintain that it's extremely dangerous, because anything that offers you these type of possibilities is going to have negative consequences that will be equally as large.
 
 [00:34:26] Art Bell:  
 Do we have any way of knowing? is just a shot in the dark question, Elton. But do we have any way of knowing, really, what the state of the art is right now? In other words, I'm sure that if Elton Elliott can come on here and talk about it, our government, other governments, are way deep into it, far into it, and secretly so.

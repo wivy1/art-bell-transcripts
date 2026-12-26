@@ -371,7 +371,7 @@ All right, all right. We'll hold it there. I take it that part of your defense o
 I think that's ultimate clear. In fact, you predicted, I believe, before Timothy McVeigh even made it clear. Oh, and he didn't make it clear. I'm sorry.
 
 [00:26:00] Art Bell:  
-Well, there have been other witnesses who have said that was his motive. So yes, we're pretty sure at this point. But you would you would no doubt argue he was trying. He's a political- excuse me, a prisoner of war, and that he was trying to send a message, no more Wacos, or this shall not happen again, or this was the rough equivalent, you would argue, of throwing tea, right?
+Well, there have been other witnesses who have said that was his motive. So yes, we're pretty sure at this point. But you would no doubt argue he was trying. He's a political- excuse me, a prisoner of war, and that he was trying to send a message, no more Wacos, or this shall not happen again, or this was the rough equivalent, you would argue, of throwing tea, right?
 
 [00:26:23] Douglas Palaschak:  
 Yes.

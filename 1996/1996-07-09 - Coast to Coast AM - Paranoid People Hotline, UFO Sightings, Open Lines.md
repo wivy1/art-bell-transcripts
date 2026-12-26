@@ -591,7 +591,7 @@ Right.
 And I guess I'm on the path of finding out.
 
 [00:42:41] Caller 8 (Jeff):  
-Okay. Well, I appreciate I appreciate your time.
+Okay. Well, I appreciate your time.
 
 [00:42:44] Art Bell:  
 All right. I appreciate your call. Thank you very much. I love these spooky types, Mr. Bell. I've got to tell you something. They're around everywhere. They're at the hospital. They're at the gas station. They're moving in on you. Pretty soon they're going to be calling your double wide a compound, and that, Mr. Bell, will be the end. We know it's coming.

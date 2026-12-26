@@ -2371,7 +2371,7 @@ Jacob in Bakersfield, California asks if drugs are not food by definition. What 
 
 Art, did you hear the one about the good old boy, who asked the sheriff to go fishing. Well, when they get out on the lake, the good old boy opened up the tackle box, pulled out a stick of dynamite, lit it, and threw it in the water. The sheriff- sheriff responded, "You can't do that." Well, the good old boy lit yet another one, handed it to the sheriff, and said, "You're going to just sit there, or you go and fishing."  
 
-I just, I just heard the news, the Associated Press news at the top of the hour, and they're already talking about the hurricane headed toward North Carolina. It's still way out there, and you know they're giving out these big warnings about how you shouldn't go into the water now. But that's exactly the time. It's the most fun to go in, not when there's a full-blown hurricane there, but when the surf begins to really get going from a hurricane churning out somewhere. That's the most fun. That's the best time. I tell you, we're losing track of everything in this country. Now I'm not trying to say go out and go surfing in a hurricane, but when a hurricane is out there pushing the waves and you're really getting some real rip-snorters coming in, you know, waves about the size of a house. That's a lot of fun to go out in those. 
+I just heard the news, the Associated Press news at the top of the hour, and they're already talking about the hurricane headed toward North Carolina. It's still way out there, and you know they're giving out these big warnings about how you shouldn't go into the water now. But that's exactly the time. It's the most fun to go in, not when there's a full-blown hurricane there, but when the surf begins to really get going from a hurricane churning out somewhere. That's the most fun. That's the best time. I tell you, we're losing track of everything in this country. Now I'm not trying to say go out and go surfing in a hurricane, but when a hurricane is out there pushing the waves and you're really getting some real rip-snorters coming in, you know, waves about the size of a house. That's a lot of fun to go out in those. 
 
 Well, back on in Hawaii, you're on Hawaii. Actually, you're back on the air.
 
@@ -3094,7 +3094,7 @@ He saw. He saw.
 Wow.
 
 [02:38:44] Caller 42:  
-Now he's in his 90s, and I'm asking him about it with all the recent flap. Nobody was more pragmatic than my father. I mean, he was he was an agnostic. He was a scientist. He did not believe in little green men from Mars, quote, unquote. These beings were non-human. He said they were the size of 12-year-olds. He said they were asexual. He believed they were clones.
+Now he's in his 90s, and I'm asking him about it with all the recent flap. Nobody was more pragmatic than my father. I mean, he was an agnostic. He was a scientist. He did not believe in little green men from Mars, quote, unquote. These beings were non-human. He said they were the size of 12-year-olds. He said they were asexual. He believed they were clones.
 
 [02:39:14] Art Bell:  
 Boy, that's an awful lot like the photos we've got. I've got to run, ma'am. Thank you very much for the call.

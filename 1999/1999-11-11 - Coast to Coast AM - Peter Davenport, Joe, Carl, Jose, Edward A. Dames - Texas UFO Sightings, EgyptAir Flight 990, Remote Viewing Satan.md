@@ -1453,7 +1453,7 @@ If they were mounted on a missile, it would have just gone up and right back dow
 Well, in my own mind, I really have a difficult time delineating between what some people call a UFO or a glowing light, and what another person might call an angel or an entity. To me, it's a big blur together. So it could as easily be as an angel as it could be some sort of extraterrestrial craft, right?
 
 [01:55:11] Edward A. Dames:  
-As I've said, there is a technology involved. Now, the tech there appears to be a cooperation between whoever owns these technologies that are nominally millions of years ahead of anything that we have. In fact, I'm loath to even call them a technology, and the angelic agenda, but I will I will say this: even though there will in the future probably be a nuclear explosion, a nuclear weapon used in anger, I've talked about this. I think it will be on the part of the North Koreans. There will not be a nuclear war, and that is because, nor would there have ever been, because it's not allowed. You know, sterilized the garden.
+As I've said, there is a technology involved. Now, the tech there appears to be a cooperation between whoever owns these technologies that are nominally millions of years ahead of anything that we have. In fact, I'm loath to even call them a technology, and the angelic agenda, but I will say this: even though there will in the future probably be a nuclear explosion, a nuclear weapon used in anger, I've talked about this. I think it will be on the part of the North Koreans. There will not be a nuclear war, and that is because, nor would there have ever been, because it's not allowed. You know, sterilized the garden.
 
 [01:55:56] Art Bell:  
 Not allowed.

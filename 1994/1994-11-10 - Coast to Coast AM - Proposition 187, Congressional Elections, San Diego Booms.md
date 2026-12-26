@@ -4,7 +4,7 @@
 **Topics:** Proposition 187, Congressional Elections, San Diego Booms
 
 [00:00:31] Art Bell:  
-From the High Desert and the Great American Southwest. I bid you all good evening, good morning. Welcome to Coast to Coast AM, live talk radio throughout the nighttime on the CBC Radio Network. I'm Art Bell. Hi, everybody. It's good to be here. I'm barely here. My dentist did me some damage today. I don't I don't get numb that easily for dental work, and so it took about four shots in the gums. And I don't think it's the dental work that's hurting me. I think it's the shots gums. Oh, man. Anyway, that's out of my life for a couple more weeks, and then I'm back for part two. It's like a rematch or something. Anyway, hello.
+From the High Desert and the Great American Southwest. I bid you all good evening, good morning. Welcome to Coast to Coast AM, live talk radio throughout the nighttime on the CBC Radio Network. I'm Art Bell. Hi, everybody. It's good to be here. I'm barely here. My dentist did me some damage today. I don't get numb that easily for dental work, and so it took about four shots in the gums. And I don't think it's the dental work that's hurting me. I think it's the shots gums. Oh, man. Anyway, that's out of my life for a couple more weeks, and then I'm back for part two. It's like a rematch or something. Anyway, hello.
 
 We were going to have a guest this evening, but I think I got the date wrong. I called the hotel in Las Vegas where my guest was supposed to be, and my guest is not even due to check in for a couple of days, so I think my guest is on next week, and it's going to be an interesting appearance. It's on a virtual reality, perhaps even the darker aspect of virtual reality. My guest is going to be next week, I guess, from Penthouse magazine, and they're doing a really strange thing with virtual reality and computers, and so that'll be next week, next Thursday, I guess, not this Thursday.
 
@@ -1515,7 +1515,7 @@ That's right.
 So I was glad to see the Republicans come back into power a few days ago, but my biggest fear now is that they will start to push these right-wing issues at me again.
 
 [01:36:34] Art Bell:  
-Well, they are going to. As a matter of fact, earlier today I heard I heard them suggest Newt Gingrich will again bring up the prayer-in-school issue.
+Well, they are going to. As a matter of fact, earlier today I heard them suggest Newt Gingrich will again bring up the prayer-in-school issue.
 
 [01:36:43] Caller 26:  
 And I think if that happens, and if they make abortion outlawing abortion a priority and things of that sort,

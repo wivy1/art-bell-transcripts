@@ -496,7 +496,7 @@ And I just called to give you a hard time about your computer.
 Oh.
 
 [00:48:22] Caller 8 (James):  
-I want- I want to know how come someone as computer literate and technically savvy as you, and loves electronics, doesn't have a Macintosh?
+I want to know how come someone as computer literate and technically savvy as you, and loves electronics, doesn't have a Macintosh?
 
 [00:48:32] Art Bell:  
 Oh, that's your question. Mm-hmm. Well, I'm going to tell you what I told an audience here a few weeks ago about this whole Macintosh, IBM thing. The Macintosh, its users will say, has a far superior operating system, was a much faster computer first, and has superior graphics. Am I about right?

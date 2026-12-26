@@ -2858,7 +2858,7 @@ And I was watching a set of procedures on Nova, where they had the same thing wh
 In what crash is that, sir?
 
 [02:34:43] Caller 31 (Tim):  
-That was in a South America crash, where the pilot was adjusting through a computer animation. They were adjusting to the on the flight, the plane actually was in mid air, and of course, and it was dark, and he couldn't he didn't know where he was, so he tried he tried to adjust.
+That was in a South America crash, where the pilot was adjusting through a computer animation. They were adjusting to the on the flight, the plane actually was in mid air, and of course, and it was dark, and he couldn't he didn't know where he was, so he tried to adjust.
 
 [02:35:03] Art Bell:  
 Well, let me repeat: they have on a 757 aircraft redundant navigational systems.

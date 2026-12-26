@@ -226,7 +226,7 @@ Well, it's interesting that you mention that. I heard a report on Pacifica this 
 No. What is she protesting?
 
 [00:18:22] Caller 4:  
-She was she was in Guatemala and she was raped and tortured, or claims to have been raped and tortured by the Guatemalan military.
+She was in Guatemala and she was raped and tortured, or claims to have been raped and tortured by the Guatemalan military.
 
 [00:18:29] Art Bell:  
 Yes.

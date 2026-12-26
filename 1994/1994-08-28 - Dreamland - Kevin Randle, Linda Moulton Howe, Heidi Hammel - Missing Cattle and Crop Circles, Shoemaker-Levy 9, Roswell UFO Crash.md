@@ -276,7 +276,7 @@ Yes. All right. Let's back up a little bit and have you tell the story of the tr
 [00:23:19] Kevin Randle:  
 Interviews with the eyewitnesses, people who were there. No longer are we relegated to having to deal with this on the basis of "My father saw this and told me about it. My husband saw this and told me about it."
 
-We're now at the point where "This is what I saw." So we have, we have the first-hand witnesses, all of whom are named, or the majority of whom are named in the book.
+We're now at the point where "This is what I saw." So we have the first-hand witnesses, all of whom are named, or the majority of whom are named in the book.
 
 [00:23:39] Art Bell:  
 How many witnesses of that caliber were you able to find?

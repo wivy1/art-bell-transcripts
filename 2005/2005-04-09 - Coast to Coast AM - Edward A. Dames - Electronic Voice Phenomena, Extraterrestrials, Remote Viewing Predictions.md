@@ -577,7 +577,7 @@ Yeah, I'll give it some thought, but we are going to tag a date onto that, and I
 All right. Ed does do that, by the way. From time to time, he calls me personally with information. Very interesting stuff, and I appreciate those calls, Ed. All right. Last week, and for a long time now, I've done something that some people scoff at, and others are kind of with me, and they think the this electronic voice phenomena business is really interesting. I mean, you look at it; you can't find holes in it. You can't find any reason for it to be faked. It doesn't sound fake, frankly. It sounds like the real McCoy. I've looked very hard at it, Ed, and that's why I've had guests again and again and again with this electronic voice phenomena because, by God, I think there really is something to it. And I know, I guess, you've looked at EVP both in a specific and general way for us tonight is that correct?
 
 [01:03:03] Edward A. Dames:  
-I actually, I actually have some experience with it. We integrated it into. Actually, I integrated it tangentially into a very classified project during the Cold War in 1981. I can't talk about the project, but my experience with it, I can talk about.
+I actually have some experience with it. We integrated it into. Actually, I integrated it tangentially into a very classified project during the Cold War in 1981. I can't talk about the project, but my experience with it, I can talk about.
 
 [01:03:18] Art Bell:  
 Why? Oh, why? Why can't you talk about it? It's classified.

@@ -1397,7 +1397,7 @@ Well, it- for a long time it was just something that, you know, there was just a
 So I just sort of put it out of my mind and tried to get on with my life and live as normal a life as possible, not just constantly delve into it.
 
 [01:09:16] Art Bell:  
-You didn't, you didn't end up being consumed by it, wanting to go to a hypnotherapist and get regressed and all the rest of that sort of stuff.
+You didn't end up being consumed by it, wanting to go to a hypnotherapist and get regressed and all the rest of that sort of stuff.
 
 [01:09:22] Travis Walton:  
 You know, I was invited to go to a lot of gatherings and, you know, approached by people who had similar sightings. To the greatest extent, I've avoided that, you know, and just tried to get on with my life.

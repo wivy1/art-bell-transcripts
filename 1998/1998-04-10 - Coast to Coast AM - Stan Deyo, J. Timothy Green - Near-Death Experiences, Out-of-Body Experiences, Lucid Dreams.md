@@ -2723,7 +2723,7 @@ in the sense to actually destroy it so it cannot potentially continuously regene
 Yeah, literally blow up a soul. In other words, with a, for example, an atomic or hydrogen detonation that would disperse the energy. So disperse the energy that there would not be any consciousness left.
 
 [03:33:19] Caller 21 (Andrew):  
-I would, I would assume that that is quite possible.
+I would assume that that is quite possible.
 
 [03:33:22] Art Bell:  
 Uh huh. In that case, that's a good argument against nuclear war. What do you think? West of the Rockies, you're on the air. Hi.

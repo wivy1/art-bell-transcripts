@@ -1468,7 +1468,7 @@ Is the Big Fizzle?
 It's a Big Fizzle. This doesn't surprise me at all because, after all, a scientific establishment that dumps on cold fusion the way this one did, that buys fictions for over 80 years, such as special relativity, which has so many problems. In addition to the fact that it does have efficacy and goodness, in some of its formulas do do describe some things that are happening, but it's not the full picture.
 
 [02:43:06] George Noory:  
-Well, I've always I've always wondered, Doctor Mallove, about the Big Bang. They always say that something exploded.
+Well, I've always wondered, Doctor Mallove, about the Big Bang. They always say that something exploded.
 
 [02:43:16] Eugene Mallove:  
 Well, space space time they call it.

@@ -1816,7 +1816,7 @@ What choice does he have? We're about to have the hearings.
 [01:47:16] Caller 25:  
 He said, you know, there's people that want to keep this thing covered up, and then there's people that want to tell what really happened down there. So, and Brian Ross, who has lied about Waco in the past, is now they're doing a piece on a- on one of their shows on ABC. It was just really blowing the whole story backwards. But they're going to be doing a piece on the CS gas and how it's illegal and why they used it down there.
 
-So we're making, we're making strides, but the, the hearing, I mean, the hearings are not going to be live, Art. According to my sources, they're going to be tape delayed on C-SPAN where they can edit in and out what they want to, and the questions and so on. So and it's pretty much so far that I know of, it's stacked in the government's favor right now. So we need to call our congressman and C-SPAN.
+So we're making strides, but the, the hearing, I mean, the hearings are not going to be live, Art. According to my sources, they're going to be tape delayed on C-SPAN where they can edit in and out what they want to, and the questions and so on. So and it's pretty much so far that I know of, it's stacked in the government's favor right now. So we need to call our congressman and C-SPAN.
 
 But I wanted to talk about if you got the time about Buchanan and on, on Meet the Repressed.
 

@@ -2279,7 +2279,7 @@ Maybe the maybe maybe the desert of the sea is getting ready to sink.
 Well, I don't know about that, but good.
 
 [03:28:20] Art Bell:  
-All right. Anyway, I've got I've got you down. All right. All right. Number seventy-two is what it's going to be. East of the Rockies, you're on the air. Hi.
+All right. Anyway, I've got you down. All right. All right. Number seventy-two is what it's going to be. East of the Rockies, you're on the air. Hi.
 
 [03:28:29] Caller 13 (Jim):  
 Hi, Art. Hello. This is Jim. I'm also in Kansas City, Missouri.

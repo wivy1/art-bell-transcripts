@@ -1909,7 +1909,7 @@ I'll bet you.
 Okay, so how would we rate the L.A. prosecution team, as far as all together, are they?
 
 [02:13:37] Art Bell:  
-I rate, I rate them actually rather high. There's nothing wrong with the prosecution team. Okay. In my opinion, they've been ambushed. Yeah.
+I rate them actually rather high. There's nothing wrong with the prosecution team. Okay. In my opinion, they've been ambushed. Yeah.
 
 [02:13:46] Caller 26:  
 Yeah. Well, see, the way I was thinking was maybe they were poor, but you know, I'm looking at it from across the country, as far as on TV and everything, and.

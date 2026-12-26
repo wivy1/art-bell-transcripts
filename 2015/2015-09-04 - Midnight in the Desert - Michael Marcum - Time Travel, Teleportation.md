@@ -1830,7 +1830,7 @@ I mean, well, that's another thing. I mean, Hollywood basically, they'd have, th
 Did anybody from the government at all contact you?
 
 [01:56:54] Michael Marcum:  
-No. Basically, you would think they would. I'm sure they. I mean, they have spy satellites everywhere, so I'm sure they know about it. But no, nothing. They, I didn't hear a peep out of them. Nobody, no, nobody came knocking on my door, offering me money, saying, "Hey, come work for us." We'll basically we'll give all give you all the funding you need. I mean, that works. That happens in every Hollywood movie you ever you ever watch, but
+No. Basically, you would think they would. I'm sure they. I mean, they have spy satellites everywhere, so I'm sure they know about it. But no, nothing. They, I didn't hear a peep out of them. Nobody, no, nobody came knocking on my door, offering me money, saying, "Hey, come work for us." We'll basically we'll give all give you all the funding you need. I mean, that works. That happens in every Hollywood movie you ever watch, but
 
 [01:57:17] Art Bell:  
 Not real life.
@@ -1935,7 +1935,7 @@ So well, maybe you will. And again, what are you going to do with it? I mean, so
 Oh, of course, of course not.
 
 [02:05:24] Art Bell:  
-So you're gonna you're gonna build, aren't you?
+So you're gonna build, aren't you?
 
 [02:05:27] Michael Marcum:  
 Yeah, well, if I yeah, if I can, if I can, I will.

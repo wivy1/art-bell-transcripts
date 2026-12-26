@@ -972,7 +972,7 @@ Do. I mean, those
 Are things I quit. Okay, okay. This is something I've got a real problem with. Whether it's in your field, or if it's in ufology, or it's in parapsychology, or wherever it is, there's a lot of feuding going on out there, and a lot of jealousies, and a lot of people who are upset with each other and regard each other in ufology. For example, the ultimate smash is when you're finally unhappy with somebody. Well, he's a CIA agent. Yeah. Inevitably, people will say that. Right. So why is there so much feuding going on out there over this kind of thing?
 
 [01:22:27] Bruce Goldberg:  
-Well, it's a question of I don't remember. This is why. This is the answer I have you. I don't remember the quote because I get I get hundreds of calls.
+Well, it's a question of I don't remember. This is why. This is the answer I have you. I don't remember the quote because I get hundreds of calls.
 
 [01:22:34] Art Bell:  
 Well, it doesn't matter. It seems generally true based on what he said.

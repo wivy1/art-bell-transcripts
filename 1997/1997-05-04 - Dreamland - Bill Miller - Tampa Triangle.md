@@ -1243,7 +1243,7 @@ It is. We hear footsteps at night. We I've seen I've seen black like black shado
 That would do it.
 
 [01:17:26] Caller 11:  
-We hear we hear all kinds of things like doors opening. I mean, you know, it's really. I'd be more than happy to give you the key to the trailer. And you'd go out there and stay a week.
+We hear all kinds of things like doors opening. I mean, you know, it's really. I'd be more than happy to give you the key to the trailer. And you'd go out there and stay a week.
 
 [01:17:39] Art Bell:  
 All right, thank you. No, thank you. Actually, Captain Miller, I was once very close. I was very interested in investigating ghosts, and I actually had an open offer to my audience. You know, if somebody could actually invite me to a place where I could see a ghost, I was ready to go. I think that I've changed my mind about that. I might still do it, but you know, I really don't know if I would want to see something like that. Would you?

@@ -1912,7 +1912,7 @@ Well. If somehow we survive long enough without X coming by and mixing us up,
 Well, the Bible says one third of the people, one third of the fishes in the sea, and one third of the plants on land. That leaves two thirds of us. Art.
 
 [02:15:30] Art Bell:  
-Yes. What I'm trying to say, if somehow we survive long enough, and the 2003 earliest prediction is is incorrect, and we have long enough to have a manned mission to Mars, when we get there, we're gonna we're gonna really have some big big surprises if what you say is true.
+Yes. What I'm trying to say, if somehow we survive long enough, and the 2003 earliest prediction is is incorrect, and we have long enough to have a manned mission to Mars, when we get there, we're gonna really have some big big surprises if what you say is true.
 
 [02:15:52] Edward A. Dames:  
 We there yes, there'll be a lot of archaeological expeditions, and I want to point one other thing out too. That the military team in working targets like this noticed in terms of the future exploring the future, and on another show we'll talk about. We can dedicate an hour to actually the operations that the military team had on on looking at Mars problems that we had in terms of trying to understand remote viewing as well as trying to digest the data. There were a lot of Asian looking people out there in deep space, and there being and lots of Asians and Russians, and very few Americans, and that's disturbing.

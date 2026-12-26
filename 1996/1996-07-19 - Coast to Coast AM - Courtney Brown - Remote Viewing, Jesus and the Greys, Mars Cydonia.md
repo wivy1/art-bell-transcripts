@@ -1356,7 +1356,7 @@ We're probably talking enough to populate a reasonable city.
 That's a small number, really.
 
 [02:21:23] Courtney Brown:  
-We're talking, we're talking maybe a few million. We don't have hard numbers on this. But we're definitely not talking a billion.
+We're talking maybe a few million. We don't have hard numbers on this. But we're definitely not talking a billion.
 
 [02:21:31] Art Bell:  
 Alright.
@@ -1718,7 +1718,7 @@ And Doctor Brown, I'm a skeptic, but I'm an open minded skeptic, and I'm one of 
 That's healthy.
 
 [03:12:50] Caller 1:  
-I'm gonna I'm gonna get your book tomorrow, and I'm wondering if I'll be able to find information in that regarding your initial one-week seminar, there
+I'm gonna get your book tomorrow, and I'm wondering if I'll be able to find information in that regarding your initial one-week seminar, there
 
 [03:12:59] Courtney Brown:  
 Absolutely well actually in the back of the book there is a section for contacting the author at the Farsight Institute. So the P.O. box and everything the address is there in the book. I want to also say that on the web page people can contact us contact us on the web page and we're also in the phone book and so on like that. So information about us is easily accessible. We have information packets plus applications that we mail out. In addition, if you go onto the web page, you can not only find us find out about us, but you can also see some of the student results. We're trying to get them posted as fast as we can. By the end of the summer, we'll have a whole bunch of new stuff. But we've got 11 people's stuff posted now. Lots more is coming.

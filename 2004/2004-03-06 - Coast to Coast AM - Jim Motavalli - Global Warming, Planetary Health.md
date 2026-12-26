@@ -1875,7 +1875,7 @@ Well, one of them, I think, is people need to look at what they drive. I persona
 Well, if you're a Californian, Jim, to be honest with you, you almost have to own a car.
 
 [02:36:52] Jim Motavalli:  
-Right, and in many parts of the country, that is indeed true. We can't fault people for taking the only available transportation they can get to get to work. But as I said, you can you can look at what kind of car you drive, how much you drive, and whether you need to drive quite as much, whether you have to take that trip, is that trip really necessary, and look into whether there is public transit and certainly advocate for it.
+Right, and in many parts of the country, that is indeed true. We can't fault people for taking the only available transportation they can get to get to work. But as I said, you can look at what kind of car you drive, how much you drive, and whether you need to drive quite as much, whether you have to take that trip, is that trip really necessary, and look into whether there is public transit and certainly advocate for it.
 
 [02:37:18] Art Bell:  
 Well, even if the politicians don't want to change this now, the price of gasoline will change it, won't it?

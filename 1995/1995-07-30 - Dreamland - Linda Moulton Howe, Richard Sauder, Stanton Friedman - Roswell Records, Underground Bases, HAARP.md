@@ -744,7 +744,7 @@ Right.
 How far could you probably go? I mean, how deep do volcanoes go when they're inactive? What possibilities are there for descent? They had this little robot they tried to descend into one recently, and it tripped and fell, couldn't get up. They had to rescue it. But it's a good line of discussion. What about volcanoes?
 
 [01:13:29] Richard Sauder:  
-You know, you're asking the wrong man. As I said, I don't, I don't really have any substantial expertise in the earth sciences, and I don't have a formal academic background, so I'm afraid I'll have to pass on that one.
+You know, you're asking the wrong man. As I said, I don't really have any substantial expertise in the earth sciences, and I don't have a formal academic background, so I'm afraid I'll have to pass on that one.
 
 [01:13:41] Art Bell:  
 Okay. One would imagine them as possible ways, though, of reaching deep underground locations.

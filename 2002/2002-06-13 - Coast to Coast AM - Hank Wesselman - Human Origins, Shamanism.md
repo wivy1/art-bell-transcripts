@@ -2139,7 +2139,7 @@ No, sir.
 In Washington.
 
 [02:15:29] Caller 9:  
-I'm in I'm in Cincinnati.
+I'm in Cincinnati.
 
 [02:15:30] Hank Wesselman:  
 Oh, you're in Cincinnati.

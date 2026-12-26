@@ -1519,7 +1519,7 @@ Achilles' heel.
 Yeah. So slowly, in the mid '70s, early I'd say mid to late '70s, the phone company started to replace their old in-band signaling system to an out-of-band CCIS CCIS signaling system used a separate data path to actually send this information back.
 
 [01:10:38] Art Bell:  
-Well, you're talking you're talking over some heads. What that meant is, the
+Well, you're talking over some heads. What that meant is, the
 
 [01:10:43] John Draper:  
 Signaling information is the phone number that you're calling. Instead of being sent out to the distant end through tones, it's sent out digitally.

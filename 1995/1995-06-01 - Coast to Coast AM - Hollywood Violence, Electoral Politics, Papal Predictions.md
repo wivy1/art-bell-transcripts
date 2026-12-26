@@ -1534,7 +1534,7 @@ Oh, okay. That's what you're talking about.
 Yep.
 
 [02:06:08] Caller 28:  
-Okay. How? I heard I heard you talking about that earlier in the week. You got that on your computer line? You say?
+Okay. How? I heard you talking about that earlier in the week. You got that on your computer line? You say?
 
 [02:06:15] Art Bell:  
 Yes, we do. Yeah, so if you want to download it, you can do that if you have a computer. It's just a text file. It takes about two seconds flat to download at 14.4 something like that. Okay. Okay.

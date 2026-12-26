@@ -1634,7 +1634,7 @@ And Al, I've got to. I want to stop you for just a second because I want to ask 
 Sure.
 
 [02:05:08] Art Bell:  
-What do you say to people? I mean, you sound you sound lucid to me, Al, but there are people who will listen to this story and they will say, "You were really a candidate for the Philadelphia Loony Bin." And what do you say to these people?
+What do you say to people? I mean, you sound lucid to me, Al, but there are people who will listen to this story and they will say, "You were really a candidate for the Philadelphia Loony Bin." And what do you say to these people?
 
 [02:05:24] Al Bielek:  
 Well, I can say is do your own research. If you don't believe me, that's your choice. I mean, I can't force anyone to believe the story. I know it's certain aspects of it are very difficult to accept, but there are people who know of these aspects of the experiment, namely the age regression research that was done from 1947 approximately onward at a research institute in Miami, Florida, which Howard Hughes himself bought.

@@ -2035,7 +2035,7 @@ Well, there's no way in the world I could know that. I assume that that was done
 Total of four.
 
 [02:01:27] Bob Shell:  
-I would, I would suspect that large portions, if not whole bodies, are in cryogenic storage somewhere and have been used over the years a little bit at a time as our technology advanced so we could tell things about them. And I'm sure the DNA sequencing, once that became available, would have been applied to tissue samples.
+I would suspect that large portions, if not whole bodies, are in cryogenic storage somewhere and have been used over the years a little bit at a time as our technology advanced so we could tell things about them. And I'm sure the DNA sequencing, once that became available, would have been applied to tissue samples.
 
 [02:01:46] Art Bell:  
 All right. How about this one? With Mr. Shell's background in zoology, you do have one of those. That is part of your background, right?

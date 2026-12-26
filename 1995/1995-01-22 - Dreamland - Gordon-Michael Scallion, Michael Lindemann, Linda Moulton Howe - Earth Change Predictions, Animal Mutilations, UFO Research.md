@@ -1085,7 +1085,7 @@ Tacoma, Washington.
 Tacoma. Crop circles. I take it you looked into crop circles along with Linda, Michael.
 
 [01:47:13] Michael Lindemann:  
-Well, I must confess I haven't done anywhere near the work that she has done. So I key off people like Linda Moulton Howe in terms of trying to address the crop circle. But what we can say with certainty about the crop circles is some of them are not explained by any of the customary explanations. Starting with the explanation of hoax, and there have been a bloody lot of hoaxes. We have we have to acknowledge that right off the top. But some of them are not adequately explained by any known explanation to date. What they are remains to me a huge enigma. I am not going to comment beyond that. I do not know if they have anything to do with signals being sent to us by some alien intelligence. Some people think that's so. I'm not ready to say so.
+Well, I must confess I haven't done anywhere near the work that she has done. So I key off people like Linda Moulton Howe in terms of trying to address the crop circle. But what we can say with certainty about the crop circles is some of them are not explained by any of the customary explanations. Starting with the explanation of hoax, and there have been a bloody lot of hoaxes. We have to acknowledge that right off the top. But some of them are not adequately explained by any known explanation to date. What they are remains to me a huge enigma. I am not going to comment beyond that. I do not know if they have anything to do with signals being sent to us by some alien intelligence. Some people think that's so. I'm not ready to say so.
 
 [01:47:53] Art Bell:  
 All right, on the wild card line, you're on the air with Michael Lindemann. Hello.

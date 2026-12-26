@@ -902,7 +902,7 @@ Do you see numbers of dead? Do you know numbers of dead? Do you know what kind o
 [01:25:06] Gordon-Michael Scallion:  
 I do not know specific numbers, and and I think that there's so many variables. The only thing that keeps me going, doing what I'm doing, was that when I produced this map in '82 and it was rejected by by friends and peers and others, and then I reemerged it in '91 again because the visions were just so clear, and I knew initially that it would be a hard thing to present that that myself and my family would go through a lot of of negativity as a result of it.
 
-But I felt that here was a snapshot of at least what one person's visions were, and whether it was entirely accurate or not, I don't think it was as important. That even if a part of it was accurate, even if one, 1% of it was accurate, it could be valid and it could act as an early warning sign. And so I felt that that from that that point of view, it would be a valuable thing to create this Future Map of the United States, and to that end, I'm beginning to see those kind of things happening. I'm seeing I'm seeing more people who are willing to look at it and say, "Well, I could see this. This might possibly be."
+But I felt that here was a snapshot of at least what one person's visions were, and whether it was entirely accurate or not, I don't think it was as important. That even if a part of it was accurate, even if one, 1% of it was accurate, it could be valid and it could act as an early warning sign. And so I felt that that from that that point of view, it would be a valuable thing to create this Future Map of the United States, and to that end, I'm beginning to see those kind of things happening. I'm seeing more people who are willing to look at it and say, "Well, I could see this. This might possibly be."
 
 [01:26:19] Art Bell:  
 Yes. You also predict a 6.7 earthquake for Southwest Nevada. I mention that since I'm in Southwest Nevada, plus or minus 0.5, and then a big one on the New Madrid Fault somewhere between '95 and '96. In other words, a little bit later, possibly, but 9.0 earthquake.
@@ -932,7 +932,7 @@ Right. So there is no theoretical limit to the amount of release. As you increas
 Yes.
 
 [01:28:31] Gordon-Michael Scallion:  
-We're talking, we're talking things, I realize, that are totally unprecedented. You know, there's- we know in past history that we've had things like Krakatoa that created massive stuff. We know, we know with things that happened with Thera when that blew, and so we know that complete cultures were either submerged or buried under volcanic ash.
+We're talking things, I realize, that are totally unprecedented. You know, there's- we know in past history that we've had things like Krakatoa that created massive stuff. We know, we know with things that happened with Thera when that blew, and so we know that complete cultures were either submerged or buried under volcanic ash.
 
 So, and we know there was cataclysms that occurred 10,000 years ago. We know in history that that things in nature can happen very abruptly, but we tend to see things over periods of long time periods, thousands of years, hundreds of thousands of years, millions of years. But yet it can happen quickly, and my visions indicate that we are in that quickening time.
 
@@ -1617,7 +1617,7 @@ What we're seeing is that there are many people who are now receiving informatio
 And
 
 [02:29:55] Gordon-Michael Scallion:  
-There's correlations. I've had people send me. I currently have about ten different maps from ten different people who don't know each other, and I didn't know these people. But they're from around the world - Russia, New Zealand - and they've sent me copies of their work. And unbeknownst to me or each other, there's similarities. And what we see is that the cookie cutter is very similar. If we look at is it a cookie cutter, we're seeing similar events. We may vary where we see the exact lines go. And what I what I see is that it's the pattern that we're all seeing. We're all we're all kind of talking from the same script now.
+There's correlations. I've had people send me. I currently have about ten different maps from ten different people who don't know each other, and I didn't know these people. But they're from around the world - Russia, New Zealand - and they've sent me copies of their work. And unbeknownst to me or each other, there's similarities. And what we see is that the cookie cutter is very similar. If we look at is it a cookie cutter, we're seeing similar events. We may vary where we see the exact lines go. And what I what I see is that it's the pattern that we're all seeing. We're all kind of talking from the same script now.
 
 [02:30:35] Art Bell:  
 We really are. It's true. Yeah,

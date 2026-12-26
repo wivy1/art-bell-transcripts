@@ -2305,7 +2305,7 @@ Well, how come you don't tell people that they can scan, like, say, I'll scan th
 I know. It's- look, it's got a lot of- it's got a wonderful scan. It's got one of the best scans I've ever seen in it because it ignores some of the lower level stuff and picks out what you really want. It doesn't stop every couple of kilohertz. It's got a lot of features that I just don't have time in an ad to explain to people. That's all there is.
 
 [03:04:27] Caller 30:  
-That's the neat part about it. I mean, you know, I can scan and I hear, I hear William Cooper. I heard Bo Gritz.
+That's the neat part about it. I mean, you know, I can scan and I hear William Cooper. I heard Bo Gritz.
 
 [03:04:37] Art Bell:  
 Yep.

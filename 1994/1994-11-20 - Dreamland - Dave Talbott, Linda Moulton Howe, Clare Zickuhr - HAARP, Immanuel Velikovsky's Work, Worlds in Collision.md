@@ -632,7 +632,7 @@ Well, you know, if I were you, I would be very careful about slamming your local
 Well, none would be better than this.
 
 [01:07:53] Art Bell:  
-Sorry. Thank you, and again, I would, I would be very careful about doing that, or you can end up with no affiliate at all. On the toll-free line, you're on the air with Dave Talbott. Hi.
+Sorry. Thank you, and again, I would be very careful about doing that, or you can end up with no affiliate at all. On the toll-free line, you're on the air with Dave Talbott. Hi.
 
 [01:08:01] Caller 7 (Andrew):  
 Hi, I'm Andrew. I'm calling from Laguna Beach.

@@ -1899,7 +1899,7 @@ Oh yeah, that was basically my question. I didn't know if your beliefs followed 
 Well, it's been some time since I read The Andreasson Affair, but she did have a very interesting experience.
 
 [02:13:21] Caller 18:  
-Right? Yeah, I read I read the newest one, the Y. It's called Watchers by Ray Fowler, and it was pretty interesting. I'd recommend it to anybody out there.
+Right? Yeah, I read the newest one, the Y. It's called Watchers by Ray Fowler, and it was pretty interesting. I'd recommend it to anybody out there.
 
 [02:13:29] Art Bell:  
 We're going to be interviewing Ray Fowler again pretty soon on Dreamland. Incidentally, caller.

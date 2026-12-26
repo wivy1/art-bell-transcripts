@@ -319,7 +319,7 @@ Speculation had it that perhaps this was a Cuban jammer because there's a Spanis
 Right. No, that wouldn't make sense.
 
 [00:24:27] Harry Helms:  
-I use I use some very advanced listening equipment, and I was able to discover the signal was actually on eleven thirty six in between the channels on the AM band.
+I use some very advanced listening equipment, and I was able to discover the signal was actually on eleven thirty six in between the channels on the AM band.
 
 [00:24:38] Art Bell:  
 That might account for the whistling.
@@ -1412,7 +1412,7 @@ Now, do we have weapons like that? I'm not going to go into that because that's 
 You think that if we found out they killed our wheat, we'd respond with nuclear weapons?
 
 [01:42:30] Edward A. Dames:  
-Yes, I do, because I know what U.S. policy is. It's stated. Check. You can you can actually find that in policy. Any country that we use a weapon of mass destruction like that,
+Yes, I do, because I know what U.S. policy is. It's stated. Check. You can actually find that in policy. Any country that we use a weapon of mass destruction like that,
 
 [01:42:41] Art Bell:  
 And actually, what would happen? What would you project would occur if all the wheat across America died. The results of that would be

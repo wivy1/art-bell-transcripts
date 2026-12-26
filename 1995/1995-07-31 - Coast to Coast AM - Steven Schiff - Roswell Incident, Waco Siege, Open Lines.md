@@ -104,7 +104,7 @@ You expected an answer from that?
 [00:09:48] Steven Schiff:  
 An answer from the Department of Defense. Second of all, there's normally a certain protocol of offer to help when there's a congressional inquiry, and this one basically said, "You know, why is this on my desk? We sent it over the National Archives." And one column, columnist described me as offended by that. I wasn't offended; I was surprised. So I wrote again to the Secretary of Defense, and I said, "Is this the answer you really intend to stand from? You know, from the inquiry I made?"
 
-And I got back another letter from a special assistant to Secretary Aspin that you might say was written in more diplomatic language, but essentially said the same thing: "Go check with the National Archives." So okay, I can I can get a hint. So I contacted the National Archives. National Archives responded that they don't have any information about Roswell,
+And I got back another letter from a special assistant to Secretary Aspin that you might say was written in more diplomatic language, but essentially said the same thing: "Go check with the National Archives." So okay, I can get a hint. So I contacted the National Archives. National Archives responded that they don't have any information about Roswell,
 
 [00:10:37] Art Bell:  
 And

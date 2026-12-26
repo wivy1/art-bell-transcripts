@@ -139,7 +139,7 @@ Interesting.
 Ooh, yeah. Oh, yes, very interesting.
 
 [00:32:55] Caller 2:  
-I always, I always thought that it had something to do with centrifugal force and like the mass of different particles. Like if you figure that that Venus, if you took some of the carbon dioxide from Venus and put it on Mars, and some of the water from Mars and put it on Venus, and here we are smack dab in the middle with the perfect amount for life.
+I always thought that it had something to do with centrifugal force and like the mass of different particles. Like if you figure that that Venus, if you took some of the carbon dioxide from Venus and put it on Mars, and some of the water from Mars and put it on Venus, and here we are smack dab in the middle with the perfect amount for life.
 
 [00:33:15] Art Bell:  
 Well, for our life.

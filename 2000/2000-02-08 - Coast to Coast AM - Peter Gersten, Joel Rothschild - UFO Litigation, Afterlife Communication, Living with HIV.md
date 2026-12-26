@@ -1610,7 +1610,7 @@ And I don't know. You know, maybe that's just the fate that that was the timing 
 Have you done any research on NDEs, near death, and all the rest of that?
 
 [02:14:12] Joel Rothschild:  
-I read I read Ray Moody's book, Life After Life, and I spoke. I did a chat with Peggy Guggenheim. Do you know who she is?
+I read Ray Moody's book, Life After Life, and I spoke. I did a chat with Peggy Guggenheim. Do you know who she is?
 
 [02:14:19] Art Bell:  
 Yes.

@@ -398,7 +398,7 @@ Well, what you see, it was more than just Dish 500.
 Uh huh.
 
 [00:31:39] Art Bell:  
-I have, I have high-speed internet from satellite, two-way from satellite, huh. And that's why I was so hot for it.
+I have high-speed internet from satellite, two-way from satellite, huh. And that's why I was so hot for it.
 
 [00:31:47] Caller 5:  
 Right, right.
