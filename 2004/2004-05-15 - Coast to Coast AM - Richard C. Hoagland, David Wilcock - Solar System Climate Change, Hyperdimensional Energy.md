@@ -1958,7 +1958,19 @@ Yes. Richard.
 Now here's where it gets important.
 
 [02:40:25] Art Bell:  
-I know it. I know it works. Let me say that. I'm going to let you finish. I know it works.
+I know it.
+
+[02:40:26] Richard C. Hoagland:  
+Let me finish.
+
+[02:40:26] Art Bell:  
+I know it works.
+
+[02:40:27] Richard C. Hoagland:  
+Let me finish.
+
+[02:40:27] Art Bell:  
+I'm going to let you finish. I know it works.
 
 [02:40:28] Richard C. Hoagland:  
 Okay. So if it works and we're dealing with a ruffled physics, a out of tune, a dissonant, think of those fingers on the blackboard, everybody. That awful sound you used to hear in school that would make your teeth crawl and you jump out of your seat.

@@ -1148,7 +1148,13 @@ And I can- and I started as somebody who you know had popped the stuff to have t
 But if you have this common wonderful experience, then what difference does it make? I'm trying to-
 
 [01:58:07] Daniel Pinchbeck:  
-I don't think the DMT experience is frankly that wonderful. It scares the bejesus out of you. You know, I mean, I think that the okay the more guided tours, kind of, you know, I mean, what happens with a lot of people is they have one or two very violent and volatile psychedelic experiences, and then close the door on the whole subject because it's just something they don't want to deal with ever again, you know. Whereas if we integrated, you know, the subject better into our culture, or if people go and had, you know, experiences in these other traditions, it would be a much easier landing and a much safer ride. And the healing and the positive aspects might predominate over the kind of you know psychic bungee cord jumping kind of aspect, which I think is pretty trivial. You know, I mean,
+I don't think the DMT experience is frankly that wonderful. It scares the bejesus out of you. You know, I mean, I think that the-
+
+[01:58:16] Art Bell:  
+Okay.
+
+[01:58:17] Daniel Pinchbeck:  
+The more guided tours, kind of, you know, I mean, what happens with a lot of people is they have one or two very violent and volatile psychedelic experiences, and then close the door on the whole subject because it's just something they don't want to deal with ever again, you know. Whereas if we integrated, you know, the subject better into our culture, or if people go and had, you know, experiences in these other traditions, it would be a much easier landing and a much safer ride. And the healing and the positive aspects might predominate over the kind of you know psychic bungee cord jumping kind of aspect, which I think is pretty trivial. You know, I mean,
 
 [01:58:55] Art Bell:  
 I wonder how many people are doing the psychic bungee cording versus those who are getting the right set and setting, as it were.

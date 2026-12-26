@@ -5264,44 +5264,56 @@ First time callers, area 702-727-1222.
 [03:10:03] Art Bell:  
 No, wait, wait, wait, wait, wait, wait, wait. The one thing you're not allowed to do is give your last name on the air, sir.
 
-[03:10:09] Caller 42 (Mark):  
-No, I didn't give my last name on the air.
+[03:10:09] Caller 42 (Harrison):  
+No, I didn't give my last name, Art.
 
 [03:10:10] Art Bell:  
 Oh, you didn’t? I thought you did.
 
-[03:10:12] Caller 42 (Mark):  
+[03:10:12] Caller 42 (Harrison):  
 No, Harrison.
 
 [03:10:14] Art Bell:  
-Harrison, all right. And you’re where?
+Harrison, all right.
 
-[03:10:16] Caller 42 (Mark):  
-309\. Where is TAZ Country, Art?
+[03:10:15] Caller 42 (Harrison):  
+That's my first name.
+
+[03:10:15] Art Bell:  
+And you’re where?
+
+[03:10:16] Caller 42 (Harrison):  
+309\.
+
+[03:10:17] Art Bell:  
+Where is-
+
+[03:10:17] Caller 42 (Harrison):  
+TAZ Country, Art.
 
 [03:10:19] Art Bell:  
 Illinois.
 
-[03:10:19] Caller 42 (Mark):  
+[03:10:19] Caller 42 (Harrison):  
 You got it.
 
 [03:10:20] Art Bell:  
 All right.
 
-[03:10:21] Caller 42 (Mark):  
+[03:10:21] Caller 42 (Harrison):  
 Hey, just for the record, Art, your website drops cookies.
 
 [03:10:25] Art Bell:  
 It does not.
 
-[03:10:26] Caller 42 (Mark):  
-Well, it does.
+[03:10:26] Caller 42 (Harrison):  
+Well, the hell it does.
 
 [03:10:27] Art Bell:  
 No, it doesn't.
 
-[03:10:28] Caller 42 (Mark):  
-If you have Keith, I got a question for you.
+[03:10:28] Caller 42 (Harrison):  
+You ask Keith. I got a question for Captain.
 
 [03:10:30] Art Bell:  
 I did.
@@ -5309,19 +5321,25 @@ I did.
 [03:10:31] Art Bell:  
 I did ask Keith, and it was the browser that was falsely detecting cookies.
 
-[03:10:36] Caller 42 (Mark):  
+[03:10:36] Caller 42 (Harrison):  
 Well, I don't know, Art.
 
 [03:10:38] Art Bell:  
 I'm telling you.
 
-[03:10:39] Caller 42 (Mark):  
+[03:10:39] Caller 42 (Harrison):  
 Can I ask Captain a question?
 
 [03:10:41] Art Bell:  
+Yeah.
+
+[03:10:41] John Draper:  
 Yeah, go ahead.
 
-[03:10:42] Caller 42 (Mark):  
+[03:10:42] Art Bell:  
+Yeah.
+
+[03:10:42] Caller 42 (Harrison):  
 Captain, would you say that somebody that claims to be on the cutting edge of the internet and computers would be on AOL?
 
 [03:10:49] Art Bell:  

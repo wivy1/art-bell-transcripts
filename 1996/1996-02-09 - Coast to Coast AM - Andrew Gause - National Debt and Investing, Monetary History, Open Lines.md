@@ -1484,10 +1484,10 @@ I would like to run this by you. I have a little pet theory that I talk about al
 Very astute. Yeah, our, yes, very- the quickening. Mind if I use that?
 
 [01:36:13] Art Bell:  
-No, I don't mind a bit. No, that's
+No, I don't mind a bit. Everybody else seems to-
 
 [01:36:15] Andrew Gause:  
-Probably a good, a very apt description of what's happening, and it's happening so quickly that most people just aren't paying any attention.
+No, that's probably a good, a very apt description of what's happening, and it's happening so quickly that most people just aren't paying any attention.
 
 [01:36:22] Art Bell:  
 All right, let's go back to the phones. East of the Rockies, you're on the air with Andrew Gause. Hi.

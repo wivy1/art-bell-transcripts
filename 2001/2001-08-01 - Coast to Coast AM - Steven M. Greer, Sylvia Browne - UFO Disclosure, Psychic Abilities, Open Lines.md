@@ -1282,13 +1282,25 @@ Because I'm now emotionally involved, you see, I'm saying.
 So the best you could do would be perhaps to help a stranger get rich.
 
 [01:58:05] Sylvia Browne:  
-It probably well, I never will forget the time that I did, and one of the few times I helped this woman win $75,000, and it was really a fluke because I it just all of a sudden numbers came up for me, and I said, okay, for whatever this means, it must mean something. And I gave her the numbers, and she sent me in the mail a $5 bill. Now, this is this was the irony of it. I would so much rather she had sent me a thank you. I didn't want any money.
+It probably well, I never will forget the time that I did, and one of the few times I helped this woman win $75,000, and it was-
+
+[01:58:15] Art Bell:  
+Really?
+
+[01:58:15] Sylvia Browne:  
+Really a fluke because I it just all of a sudden numbers came up for me, and I said, okay, for whatever this means, it must mean something. And I gave her the numbers, and she sent me in the mail a $5 bill. Now, this is this was the irony of it. I would so much rather she had sent me a thank you. I didn't want any money.
 
 [01:58:37] Art Bell:  
-Wait, wait a minute. She won seventy grand, and then sent you a fiver,
+Wait, wait a minute. She won 70 grand? And then sent-
+
+[01:58:40] Sylvia Browne:  
+75\.
+
+[01:58:40] Art Bell:  
+And then sent you a fiver?
 
 [01:58:42] Sylvia Browne:  
-A $5 bill, which I would have so much preferred. She just said thank you very much.
+Uh-huh. $5 bill, which I would have so much preferred. She just said thank you very much.
 
 [01:58:48] Art Bell:  
 Well, I'm not sure that's wholly equitable anyway. I mean, you tip somebody who deals your cards more than that. Anyway, that issue aside, you did do that then.
