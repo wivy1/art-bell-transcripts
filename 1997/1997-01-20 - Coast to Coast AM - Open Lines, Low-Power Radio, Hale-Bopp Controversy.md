@@ -362,7 +362,13 @@ Still, in all, it sounds like a pain in the neck to have to do.
 I agree because I don't like math myself.
 
 [00:34:46] Art Bell:  
-All right, thanks very much. First-time callers, call area 702-727-1222. Now, Bill, you're not allowed to use your first name on the air or last name on the air.
+All right, thanks very much.
+
+[00:34:48] Unknown Speaker 1 (recording):  
+First-time callers, call area 702-727-1222.
+
+[00:34:54] Art Bell:  
+Now, Bill, you're not allowed to use your first name on the air or last name on the air.
 
 [00:34:58] Caller 6 (Bill):  
 Okay, I'm sorry.
@@ -1717,22 +1723,34 @@ Thank you, dear.
 Thank you.
 
 [01:42:38] Art Bell:  
-See you later, Hollywood. I didn't think it was that clear yet, nor that close. To be that shockingly bright, but do the wild thing at 702-727-1295. Well, no, Gene, you're not allowed to use your last name on the air, dear.
+See you later, Hollywood. I didn't think it was that clear yet, nor that close. To be that shockingly bright, but
+
+[01:42:51] Unknown Speaker 1 (recording):  
+Do the wild thing at 702-727-1295.
+
+[01:42:57] Art Bell:  
+Well, no, Gene, you're not allowed to use your last name on the air, dear.
 
 [01:43:01] Caller 23 (Gene):  
-Oh,
+Oh, I'm sorry.
 
 [01:43:01] Art Bell:  
-I'm sorry. I had to. I had to bleep that out. So let's begin again. You're Gene in Houston.
+I had to. I had to bleep that out. So let's begin again. You're Gene in Houston.
 
 [01:43:07] Caller 23 (Gene):  
-Yes, and I listen to KPRC-TV.
+Yes, and I listen to KPRK-TV.
 
 [01:43:10] Art Bell:  
 Oh yes, sir.
 
 [01:43:11] Caller 23 (Gene):  
-I mean, I listen to KTRH right here.
+I mean,
+
+[01:43:11] Art Bell:  
+Ma'am.
+
+[01:43:12] Caller 23 (Gene):  
+I listen to KTRH right here.
 
 [01:43:15] Art Bell:  
 Yes.

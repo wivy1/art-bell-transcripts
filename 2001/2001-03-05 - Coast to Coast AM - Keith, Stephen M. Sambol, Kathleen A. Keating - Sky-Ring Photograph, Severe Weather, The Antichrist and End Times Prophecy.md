@@ -830,12 +830,18 @@ Your phone has a little hum in it.
 That hum has been with me so long, I think I'm going to have to pay child support.
 
 [00:44:24] Art Bell:  
-It's terrible. All right, we've got a lot to talk about. Uh huh. The first thing I think that we ought to cover is there were a number of people, Kathleen, who ordered your book, and I've had emails from some of them, and they still have not received your book. So I guess what we ought to do is tell the book story. You're aware there are people out there who have not yet received it?
+It's terrible. All right, we've got a lot to talk about.
+
+[00:44:28] Kathleen A. Keating:  
+Uh-huh.
+
+[00:44:28] Art Bell:  
+The first thing I think that we ought to cover is there were a number of people, Kathleen, who ordered your book, and I've had emails from some of them, and they still have not received your book. So I guess what we ought to do is tell the book story. You're aware there are people out there who have not yet received it?
 
 [00:44:43] Kathleen A. Keating:  
 I am, and we are doing everything we can to make sure that they get a book. I've taken-
 
-[00:44:47] Art Bell:  
+[00:44:47] Unknown Speaker 1 (recording):  
 Do the wild thing at 775-727-1295.
 
 [00:44:53] Kathleen A. Keating:  
@@ -3392,15 +3398,30 @@ Well, I don't think we're going to. I hopefully not. I think that some things ar
 All right, wildcard line. You're on the air with Kathleen Keating. Good morning.
 
 [03:02:18] Caller 21:  
-Good morning, Art. Great program, Kathleen. Three questions. With the possibility of the church consecrating Russia to the Immaculate Heart of Mary, possibly delay the timetable you've put forth?
+Good morning, Art. Great program, Kathleen. Three questions.
+
+[03:02:23] Kathleen A. Keating:  
+Mm-hmm.
+
+[03:02:24] Caller 21:  
+Would the possibility of the church consecrating Russia to the Immaculate Heart of Mary possibly delay the timetable you've put forth? Number two,
 
 [03:02:37] Kathleen A. Keating:  
 Absolutely, absolutely, and that's our downfall, and we're paying for it.
 
 [03:02:41] Caller 21:  
-Number two, you mentioned the massacre of the church, except for a remnant. Could you possibly go into that? And third,
+Number two, you mentioned the massacre of the church, except for a remnant.
 
-[03:02:50] Art Bell:  
+[03:02:47] Kathleen A. Keating:  
+Mm-hmm.
+
+[03:02:47] Caller 21:  
+Could you possibly go into that? And third,
+
+[03:02:50] Unknown Speaker 1 (recording):  
+West of the Rockies, call toll-free 1-800-618-8255. The Rock-
+
+[03:02:57] Art Bell:  
 I'm not going to air that caller. It's too close. Too close, and it would identify. I'm just not going to do it. I'll tell you what. Just know that you were correct. All right.
 
 [03:03:05] Caller 21:  

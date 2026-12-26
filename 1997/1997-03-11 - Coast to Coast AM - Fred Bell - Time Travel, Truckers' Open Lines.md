@@ -2539,19 +2539,19 @@ I'm all right.
 I'm calling from my cellular phone. Am I coming in, okay?
 
 [02:20:47] Art Bell:  
-I hear you. Yeah.
+I hear you.
 
 [02:20:49] Caller 18:  
-We were talking about truckers going in their trucks and stuff like that,
+Yeah, we were talking about truckers going in their trucks and stuff like that, right?
 
 [02:20:54] Art Bell:  
-Right? Yes.
+Yes.
 
 [02:20:56] Caller 18:  
-Yeah, this video network and stuff. I'll be turning my car radio down. Coming up to our Seven
+Yeah, this video network and stuff. I'll be turning my car radio down. Coming up to a 7-Eleven.
 
-[02:21:04] Art Bell:  
-Eleven. Call the Wild Card Lines area 702-727-1295.
+[02:21:04] Unknown Speaker 1 (recording):  
+Call the Wild Card Lines area 702-727-1295.
 
 [02:21:09] Caller 18:  
 Just one question I want to ask.
@@ -3430,7 +3430,13 @@ Oh, sorry. Did you bleep me?
 Oh yes.
 
 [02:50:29] Caller 43 (Clay):  
-Oh good. Yes, yes. Glad to hear that. Listen, just going back to something the other night when Alan Bell or Alan Hale was on.
+Oh good.
+
+[02:50:30] Art Bell:  
+Yes, yes.
+
+[02:50:31] Caller 43 (Clay):  
+Glad to hear that. Listen, just going back to something the other night when Alan Bell or Alan Hale was on.
 
 [02:50:37] Art Bell:  
 Yes.

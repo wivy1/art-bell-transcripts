@@ -1554,8 +1554,8 @@ Thanks a lot.
 [02:16:26] Art Bell:  
 Thank you very much for calling and take care. Yeah, there's a lot of controversy about the Raelian announcement, of course. And I'm sure time will tell. They claim, by the way, they have more eggs ready to go. That was not the only clone. There will be, or could be more. We'll have-
 
-[02:16:49] Call-in liner (recording):  
-Area code 775-727-1222.
+[02:16:49] Unknown Speaker 1 (recording):  
+First-time callers, area code 775-727-1222.
 
 [02:16:53] Art Bell:  
 Yeah, that's okay. I bleeped that out.
@@ -1564,13 +1564,31 @@ Yeah, that's okay. I bleeped that out.
 Thank you.
 
 [02:16:56] Art Bell:  
-The only thing we don't allow, we don't allow last names. So old habit. Let's try it. Your name is?
+The only thing we don't allow,
+
+[02:16:57] Caller 26 (Karen):  
+I know.
+
+[02:16:57] Art Bell:  
+We don't allow last names. So
+
+[02:16:59] Caller 26 (Karen):  
+Old habit.
+
+[02:17:00] Art Bell:  
+Let's try it. From... Your name is?
 
 [02:17:03] Caller 26 (Karen):  
 Karen.
 
 [02:17:03] Art Bell:  
-Karen. Okay.
+Karen.
+
+[02:17:04] Caller 26 (Karen):  
+In Spokane.
+
+[02:17:04] Art Bell:  
+Okay.
 
 [02:17:04] Caller 26 (Karen):  
 I'd like to say thanks for the years.
@@ -1800,7 +1818,7 @@ Hello.
 [02:30:52] Art Bell:  
 Hi there. Where are you, dear?
 
-[02:30:55] Call-in liner (recording):  
+[02:30:55] Unknown Speaker 1 (recording):  
 First-time callers, area code 775-727-1222.
 
 [02:31:00] Art Bell:  
@@ -1894,12 +1912,18 @@ Well, you never know. Do you have a prediction?
 My prediction is that our civil liberties, our personal rights, are going to continue to be eroded based on fear of Islamic terrorism. And I think it's going to reach. I'll predict it will at some point reach very much a crisis state for everyone.
 
 [02:33:30] Art Bell:  
-Yeah, it doesn't have very far to go to do that, sir. Thank you very much. That our civil liberties will continue to be eroded. Unfortunately, I'm afraid that I agree with that prediction. Any additional terrorism will bring with it almost an immediate additional erosion, perhaps a very profound one, and we all have to be so careful that we do not safety ourselves in the name of safety erode everything that we are trying to preserve, you know, our freedoms, that sort of thing. We don't want to erode those, do we? Be right back. Well, all right, back to it. In 14 minutes, I will be retired from network radio. In 14 minutes, `artbell.com` will go down. In 14 minutes, your last opportunity to get the commemorative CD will expire. You're not going to be able to get it. The website, in fact, will not be there to get it from. So you better hurry now. All of that said, George Noory is about to take over this program. I wish him nothing but the very, very best. And for all of you, I would ask that you bear with George as he grows into the program. That's something that happens. You don't do this kind of program. You don't get comfortable doing this kind of program overnight. That doesn't happen. Even if you've been broadcasting for years and years and years, when you walk into something like this cold, you've got a pretty big learning curve ahead of you, and George is going to go through that, and so you will watch George grow, I am sure, with this radio program, and so I hope there will be forbearance out there, and all of you will continue to enjoy the radio program. The radio station that I have here, KNYE, will continue to carry Coast to Coast AM. I hope you all enjoy the new website, `coasttocoastam.com`, and in fact, after the 2 o'clock hour, in those few moments remaining, we will point our URL so that it bounces you to the new Coast to Coast AM website, and I hope you enjoy that. That also will be a work in progress. I mean everything is a work in progress. It's a little hard for me to imagine not being here on the radio with you on a nightly basis, but I do look forward to being with you occasionally when George needs a little bit of time off, or a special occasion arises, or whatever may be. I'm sure you will hear from me again. So this is not the long kiss goodnight. This is not the goodbye that so many of you are thinking that it is. And I guess in a sense it is, but it's not. It's not that you're not going to hear from me again because you will hear from me again. You're on the air at Coast to Coast AM. Hello there, where are you calling from, please? Hello?
+Yeah, it doesn't have very far to go to do that, sir. Thank you very much. That our civil liberties will continue to be eroded. Unfortunately, I'm afraid that I agree with that prediction. Any additional terrorism will bring with it almost an immediate additional erosion, perhaps a very profound one, and we all have to be so careful that we do not safety ourselves in the name of safety erode everything that we are trying to preserve, you know, our freedoms, that sort of thing. We don't want to erode those, do we? Be right back. Well, all right, back to it. In 14 minutes, I will be retired from network radio. In 14 minutes, `artbell.com` will go down. In 14 minutes, your last opportunity to get the commemorative CD will expire. You're not going to be able to get it. The website, in fact, will not be there to get it from. So you better hurry now. All of that said, George Noory is about to take over this program. I wish him nothing but the very, very best. And for all of you, I would ask that you bear with George as he grows into the program. That's something that happens. You don't do this kind of program. You don't get comfortable doing this kind of program overnight. That doesn't happen. Even if you've been broadcasting for years and years and years, when you walk into something like this cold, you've got a pretty big learning curve ahead of you, and George is going to go through that, and so you will watch George grow, I am sure, with this radio program, and so I hope there will be forbearance out there, and all of you will continue to enjoy the radio program. The radio station that I have here, KNYE, will continue to carry Coast to Coast AM. I hope you all enjoy the new website, `coasttocoastam.com`, and in fact, after the 2 o'clock hour, in those few moments remaining, we will point our URL so that it bounces you to the new Coast to Coast AM website, and I hope you enjoy that. That also will be a work in progress. I mean everything is a work in progress. It's a little hard for me to imagine not being here on the radio with you on a nightly basis, but I do look forward to being with you occasionally when George needs a little bit of time off, or a special occasion arises, or whatever may be. I'm sure you will hear from me again. So this is not the long kiss goodnight. This is not the goodbye that so many of you are thinking that it is. And I guess in a sense it is, but it's not. It's not that you're not going to hear from me again because you will hear from me again. You're on the air at Coast to Coast AM. Hello there, where are you calling from, please?
 
-[02:36:51] Unknown Speaker 1 (recording):  
-This is AT&T Message Delivery with a prepaid message from someone who tried to call you but couldn't reach you. You will be able to hear the message.
+[02:36:51] Unknown Speaker 2 (recording):  
+Hello. This is AT&T Message Delivery with a prepaid message from someone who tried to call you but couldn't reach you.
 
-[02:36:59] Call-in liner (recording):  
+[02:36:56] Art Bell:  
+Huh.
+
+[02:36:56] Unknown Speaker 2 (recording):  
+You will be able to hear the message.
+
+[02:36:59] Unknown Speaker 1 (recording):  
 Do the wild thing at 775-727-1295.
 
 [02:37:04] Caller 34 (recording):  
@@ -1950,7 +1974,7 @@ CQ CQ, Kingdom of Nye.
 [02:38:12] Art Bell:  
 Yes, sir.
 
-[02:38:14] Call-in liner (recording):  
+[02:38:14] Unknown Speaker 1 (recording):  
 West of the Rockies, call toll-free 1-800-618-8255.
 
 [02:38:20] Art Bell:  

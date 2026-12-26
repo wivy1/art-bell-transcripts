@@ -755,9 +755,6 @@ Oh yeah.
 [01:24:38] Art Bell:  
 No, it's a well made point, ma'am. Thank you very much. Let me think about that a little bit. Let's all think about that a little bit. If one of our intelligence agencies had received a written threat prior the just prior to the downing of this aircraft that said this could have been or could be Air Force One or may be Air Force One unless the following would such a threat be relayed to the general public? I would like to think that we have an open government that would would would tell us about such a thing, but frankly I don't believe that, and I'm not altogether sure that they should tell us about such a threat. Backed up with the obvious reality of the downing of Flight 800, if it was brought down by a missile, you can be damn sure there is more missiles. We injected, good proper word, a lot of missiles into Afghanistan, a lot of Stingers, which we then, in recent years, the last couple of years, we have been trying to buy back from the Mujahideen. Of course, many of these missiles, no doubt, made their way to Iran. No question about that. Now, I'm not accusing Iran of being behind the downing of Flight 800, but these missiles are definitely on the loose. They're out there, and I presume that if you've got the money, you can certainly get your hands on a missile. You've got enough money today in this world, you can buy just about anything, up to and possibly even including nuclear devices. So, to get a Stinger missile with enough money, I think is not a big problem, is it not? A wonderful world we live in today.
 
-[01:26:58] Unknown Speaker 2:  
-Me and you, and I think to myself. gold. She got.
-
 [01:28:42] Art Bell:  
 Good morning from the High Desert.
 
@@ -1988,6 +1985,9 @@ Oh well, under those circumstances, good for us. I appreciate your call, but the
 [02:27:59] Art Bell:  
 Simpler times in America. Today? Missiles. Bombs. Airplanes coming down. Creatures, E. coli, big debt. I call it the Quickening.
 
+[02:29:02] Ross Mitchell:  
+Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+
 [02:29:27] Art Bell:  
 West of the Rockies, you're on the air. Hello. Hello there? Going once. Going twice. Gone. East of the Rockies, you're on the air.
 
@@ -2066,7 +2066,7 @@ Okay.
 [02:32:54] Caller 25 (Ed):  
 Um, she—
 
-[02:32:56] Unknown Speaker 3 (recording):  
+[02:32:56] Unknown Speaker 2:  
 Do the wild thing at 702-727-1295.
 
 [02:33:02] Caller 25 (Ed):  
@@ -2467,7 +2467,7 @@ Okay, Art can do that.
 [02:52:58] Caller 29 (Sean):  
 Okay, that'd be great.
 
-[02:53:02] Unknown Speaker 4:  
+[02:53:02] Unknown Speaker 3:  
 Oh.
 
 [02:53:03] Caller 29 (Sean):  

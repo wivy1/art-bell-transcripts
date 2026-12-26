@@ -358,8 +358,11 @@ Yes, do you qualify?
 [00:40:28] Caller 6 (Jameson):  
 I have a story to tell you that I think you might be.
 
-[00:40:31] Art Bell:  
-First-time callers call area 702-727-1222. No, James, hold it. All right, now see, you already messed up. At least in this timeline, you messed up because you're not allowed to give your last name.
+[00:40:31] Unknown Speaker 1 (recording):  
+First-time callers call area 702-727-1222.
+
+[00:40:37] Art Bell:  
+No, James, no, hold it. All right, now see, you already messed up. At least in this timeline, you messed up because you're not allowed to give your last name.
 
 [00:40:47] Caller 6 (Jameson):  
 Oh, sir, I'm very sorry. I'm just very excited that I just discovered your phone number.
@@ -3173,7 +3176,13 @@ Yeah.
 Anyway, but so shortwave is like a really cool thing right now, but mainly radio is all digital satellite and then also you know home entertainment sort of thing.
 
 [03:02:52] Art Bell:  
-All right. Well, listen. Thank you. That makes sense to me. In the future, radio is definitely going to be delivered by satellite. There is no question about it. What will occur to terrestrial broadcasting? I don't know. But direct broadcast radio cannot. First-time callers, area 702-727-1222. You're just noisy. East of the Rockies, you're on the air. Hi.
+All right. Well, listen. Thank you. That makes sense to me. In the future, radio is definitely going to be delivered by satellite. There is no question about it. What will occur to terrestrial broadcasting? I don't know. But direct broadcast radio cannot
+
+[03:03:10] Unknown Speaker 1 (recording):  
+First-time callers, area 702-727-1222.
+
+[03:03:15] Art Bell:  
+You're just noisy. East of the Rockies, you're on the air. Hi.
 
 [03:03:20] Caller 32:  
 Oh hi.
