@@ -1265,10 +1265,16 @@ They're nowhere near that. They're in the hundred megawatt range. You know, down
 So now you're telling me we've got a energy source and a propulsion.
 
 [00:58:56] David B. Sereda:  
-That's what Dr. Van Landingham told me. So he said the studies were being done at the University of Wisconsin Madison into ion to antiproton propulsion systems, and based on the two criteria that NASA needed propulsion and an energy source, James Fletcher approaches Congress. This is late '80s. Ask for the funding to complete the reactor. They turn them down. Why? It's a really amazing story. But he ends up. I'm
+That's what Dr. Van Landingham told me. So he said the studies were being done at the University of Wisconsin Madison into ion to antiproton propulsion systems, and based on the two criteria that NASA needed propulsion and an energy source, James Fletcher approaches Congress. This is late '80s. Ask for the funding to complete the reactor. They turn them down. In ni-
+
+[00:59:24] Art Bell:  
+Why?
+
+[00:59:25] David B. Sereda:  
+It's a really amazing story. But he ends up- Maglich gets-
 
 [00:59:28] Art Bell:  
-Amazed me. I mean, if something is that good, why would you turn it down?
+Amaze me. I mean, if something is that good, why would you turn it down?
 
 [00:59:32] David B. Sereda:  
 It's amazing. And even at that time period, I believe in the last days of Howard Hughes's life, he was very close to signing the check himself. But in fact, he read it personally, but never got around to signing it before he died. Every investor, I had a company. Well, firstly, I in 1992 was appointed as director of the L.A. Tesla Foundation, and under that foundation, we were promoting scientific discoveries for a better environment. I was invited to speak in Congress in '93, which is you know Clinton Gore's reign, and we spoke in Congress with a handful of some of the most brilliant physicists in this country to a panel that was only 50% present. Harry Hamlin, the actor from L.A. Law, was there, and he personally was trying to get Gore to sit in on the hearings. Al Gore, and Al Gore didn't even want to come to the hearings. No one, hardly anyone showed up. We made our speech, and we were turned down again.
@@ -1850,10 +1856,22 @@ Well, if that's all we are, if we're nothing more than frogs to be cut open on t
 I mean, if you were a from a Buddhist perspective, you can't even cut the frog open on the table. You should love all beings equally. But you know, yes, I would agree. Yeah, that is not you know a friendly thing to do when you're looking halfway across the universe for intelligent life. But what would we do? Say you know the Mars lunar probe, you know the Mars probes actually found evidence of life. Would we take samples? Would we take one home and analyze it? I mean, what would we do? I don't necessarily. I'm not 100% convinced that abduction is necessarily from their intentions, you know, a malevolent act. But from our side, it's absolutely malevolent.
 
 [01:56:32] Art Bell:  
-Well, we have to look at things from our side. Our side. In other words, if they regard us as we would an ant farm or something awful like that, then we have a
+Well, we have to look at things from our side.
 
-[01:56:42] David B. Sereda:  
-Lot to fear.
+[01:56:34] David B. Sereda:  
+Our side, yeah.
+
+[01:56:35] Art Bell:  
+In other words, if they regard us as we would an ant farm or something awful like that, then-
+
+[01:56:40] David B. Sereda:  
+Yeah.
+
+[01:56:41] Art Bell:  
+Then-
+
+[01:56:41] David B. Sereda:  
+Then we have a lot to fear.
 
 [01:56:42] Art Bell:  
 We have a lot to fear, sure, and it would not be benign, not by our point of view,

@@ -527,10 +527,16 @@ Yeah, well, basically what you do is you smoke half a cigarette and you- and tha
 No, I see.
 
 [00:48:23] Caller 7 (Steve):  
-You save it for later. Oh, I see. You don't destroy it, sir. I
+You save it for later.
+
+[00:48:24] Art Bell:  
+Oh, I see.
+
+[00:48:25] Caller 7 (Steve):  
+You don't destroy it, sir.
 
 [00:48:26] Art Bell:  
-See.
+I see.
 
 [00:48:26] Caller 7 (Steve):  
 And you just, like I said, you slowly cut back and you just, you know, you smoke up. Who knows? Maybe by a couple in a couple months, you'd be depending how much you cut back, how fast you cut back, you'd be down to maybe a couple three cigarettes a day.
@@ -1035,19 +1041,31 @@ M-80s, they're great. I wish you could still get those, but I mean, why not go a
 Yeah, we used to build our own bombs out of gunpowder.
 
 [01:13:56] Art Bell:  
-Yeah,
+Yeah.
 
 [01:13:57] Caller 17:  
-But I've done that. I've
+But a stick of dynamite-
+
+[01:13:58] Art Bell:  
+I've done that.
+
+[01:13:59] Caller 17:  
+Good jolt.
 
 [01:13:59] Art Bell:  
-Done that.
+I've done that.
 
 [01:14:00] Caller 17:  
-That Steward Observatory comet image.
+That Steward Observatory
+
+[01:14:03] Art Bell:  
+Yes.
+
+[01:14:03] Caller 17:  
+Comet image.
 
 [01:14:04] Art Bell:  
-Yes,
+Yes.
 
 [01:14:04] Caller 17:  
 That must take nearly a half hour to download. That's a four-megapixel image, isn't it?
@@ -2246,10 +2264,10 @@ It's like a parent.
 He would know. Yeah, he would know.
 
 [02:02:09] Caller 32 (Brett):  
-Quickly on the Shannon Faulkner thing, I don't know why women feel the need to compete with men in men's institutions. It- I think a lot of the feminist movement has tried to make women feel inferior, and I think that's why a lot of this is happening. Women aren't inferior. They're
+Quickly on the Shannon Faulkner thing, I don't know why women feel the need to compete with men in men's institutions. It- I think a lot of the feminist movement has tried to make women feel inferior, and I think that's why a lot of this is happening. Women aren't inferior.
 
 [02:02:25] Art Bell:  
-Not. They're just different. Damn it!
+They're not. They're just different. Damn it!
 
 [02:02:28] Caller 32 (Brett):  
 And Clinton doesn't have a chance. He's got about the same chance as Dukakis has.
@@ -2508,10 +2526,10 @@ No, they're real fun.
 I live in Nevada where they've got fireworks, and we can't get those here.
 
 [02:17:47] Caller 36:  
-Well, I'm not going to tell you how you do it, but they're very, very beautiful people, and they know how how to have fun. And I have another thing. The
+Well, I'm not going to tell you how you do it, but they're very, very beautiful people, and they know how how to have fun. And I have another thing to-
 
 [02:17:56] Art Bell:  
-American Native, you mean?
+The American Native, you mean?
 
 [02:17:58] Caller 36:  
 Pardon?
@@ -2522,8 +2540,8 @@ You're talking about American natives?
 [02:18:01] Caller 36:  
 Yes.
 
-[02:18:01] Unknown Speaker 1:  
-Huh.
+[02:18:01] Art Bell:  
+Uh-huh.
 
 [02:18:02] Caller 36:  
 I have also one other thing to comment on. I saw an article that someone was coming up with wrapping radioactive barrels with glass to insulate them, and then they would bury them, and basically it would encase the radioactive material away from the environment, and you know, no water, no, they just don't leach.
@@ -2831,10 +2849,25 @@ Hi, Bill.
 [02:28:52] Caller 40 (Bill):  
 I was going to call you on Dreamland.
 
-[02:28:56] Caller 40 (Bill):  
-Huh. And there is something big that moves across the sky from east to west. Mm hmm. And at first, I thought, well, maybe it's a meteorite or something.
+[02:28:56] Art Bell:  
+Uh-huh.
 
-[02:29:10] Unknown Speaker 2:  
+[02:28:57] Caller 40 (Bill):  
+And there is something big that moves across the sky from east to west.
+
+[02:29:03] Art Bell:  
+Mm-hmm.
+
+[02:29:04] Caller 40 (Bill):  
+And at first, I thought, well, maybe it's a-
+
+[02:29:08] Art Bell:  
+The moon?
+
+[02:29:08] Caller 40 (Bill):  
+Meteorite or something.
+
+[02:29:10] Art Bell:  
 Oh.
 
 [02:29:11] Caller 40 (Bill):  
@@ -2848,9 +2881,6 @@ Yeah.
 
 [02:29:28] Art Bell:  
 All right, good. Because I've got a fax here that will interest you from Tacoma, David in Tacoma, about UFOs. Tell you all about it in a moment.
-
-[02:29:59] Unknown Speaker 3:  
-Ah.
 
 [02:31:01] Art Bell:  
 Good morning, everybody, and welcome back. Oh no! Somehow my new little cat Shadow has managed to sneak in here during my break. Great. Come here, Shadow. Come on, cats. Big one's angry at me. The little one, the little one just loves me to death, and the big one used to be the buddy of my life, and now not. Yep, here we go. West of the Rockies, you're back on the air. Thank you for waiting.
@@ -2959,10 +2989,10 @@ That there's a Supreme Court ruling that you must before you can be put to death
 Well, he knew that when he tried to commit suicide.
 
 [02:35:22] Caller 41 (Roger):  
-Well, I
+Well-
 
 [02:35:23] Art Bell:  
-Mean, come on, the guy's sitting there on death row; he knows why he's there.
+I mean, come on, the guy's sitting there on death row; he knows why he's there.
 
 [02:35:26] Caller 41 (Roger):  
 Well, but when the state puts him to death, he has to be aware of it. That's a Supreme Court ruling that makes about as much sense as some of the other things they do.

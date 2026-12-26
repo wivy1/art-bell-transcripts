@@ -536,13 +536,13 @@ Yeah, well, that's absolutely right. The there has been a lot of bragging. One o
 And Kobe was how big a quake?
 
 [00:48:33] Peter Hadfield:  
-That was a 7.2. 7.2,
+That was a 7.2.
 
 [00:48:35] Art Bell:  
-Slightly bigger
+7.2.
 
-[00:48:37] Peter Hadfield:  
-Than the one that you had in Nevada.
+[00:48:36] Peter Hadfield:  
+Slightly bigger than the one that you had in Nevada.
 
 [00:48:39] Art Bell:  
 So so so then, if we are to imagine an earthquake either west of Tokyo or beneath Tokyo, in the 8.1 range, that would be roughly 10 times. Is that correct? 10 times stronger.
@@ -1183,16 +1183,28 @@ I'm sure they probably got on a bullhorn and said, "This is not a legal assembly
 Well, see, the thing is, is that it was quite chaotic, to be honest with you. The very first little skirmishes,
 
 [02:16:04] Art Bell:  
-Sure. Because
+Sure.
 
 [02:16:05] Caller 5:  
-See, people were committing that. What's funny is, or what's bizarre is, the people that were committing the acts of breaking the windows, breaking into places, spray painting, and so forth,
+Because, see, people were committing that. What's funny is, or what's bizarre is, the people that were committing the acts of breaking the windows, breaking into places, spray painting, and so forth,
 
 [02:16:13] Art Bell:  
 Right.
 
 [02:16:14] Caller 5:  
-Were not arrested. For hours last night, they let 200 people run rampant in downtown. You know how you see the Starbucks windows being smashed in, and so on and so forth. Yeah. And they show it over and over again. Right. That was an act committed by 200 people, and the police were standing across the street watching.
+Were not arrested. For hours last night, they let 200 people run rampant in downtown. You know how you see the Starbucks windows being smashed in, and so on and so forth.
+
+[02:16:23] Art Bell:  
+Yeah. Mm-hmm.
+
+[02:16:24] Caller 5:  
+And they show it over and over again.
+
+[02:16:25] Art Bell:  
+Right.
+
+[02:16:25] Caller 5:  
+That was an act committed by 200 people, and the police were standing across the street watching.
 
 [02:16:30] Art Bell:  
 Well, you see, that's what I was complaining about, in essence, with regard to the coverage. Again and again, all they show is the violence, the tear gas, the looting, that whatever, the breaking, the vandalism, all of that. That's all they show, and they ignore the issues behind the gazillions of people who protested peacefully, who really want a voice in what's going on, and that's the real issue. And they're just sliding right by that, and they're feeding us this violence again and again and again.
@@ -2112,16 +2124,22 @@ I haven't heard anything from him in a while on your show, and I was just wonder
 Oh, Richard is fine.
 
 [03:09:35] Caller 21 (Anthony):  
-I'm
+I'm glad to hear.
 
 [03:09:36] Art Bell:  
-Glad. I spoke to him not more than about three days ago.
+I spoke to him not more than about three days ago.
 
 [03:09:39] Caller 21 (Anthony):  
 Okay.
 
 [03:09:40] Art Bell:  
-All right. So of course, yeah, he'll always be back on. Thank you. In fact, in conjunction, no doubt, with the Mars mission. What's really cool about this Mars mission, if it makes it, now I would be cautious out there, and not too surprised if something happens to this Mars probe. The batting record isn't too good, as you know. But if things go well and it does land on Mars, we will get stereo photographs. Really cool. We will also get audio from Mars. Now that's really neat. We've never done that before, and that's of course conducive to radio. And so, if there are any sounds on the planet, there is enough atmosphere, after all, to propagate them. We'll actually be able to listen. You know what if? What if all they hear is this giant crunching sound, like somebody eating potato chips? I can't quite get the stereo camera turned around on it. Anyway, we'll get to hear Mars east of the Rockies. You're on the air. Hi.
+All right. So-
+
+[03:09:41] Caller 21 (Anthony):  
+Yes, thank you.
+
+[03:09:41] Art Bell:  
+Of course, yeah, he'll always be back on. Thank you. In fact, in conjunction, no doubt, with the Mars mission. What's really cool about this Mars mission, if it makes it, now I would be cautious out there, and not too surprised if something happens to this Mars probe. The batting record isn't too good, as you know. But if things go well and it does land on Mars, we will get stereo photographs. Really cool. We will also get audio from Mars. Now that's really neat. We've never done that before, and that's of course conducive to radio. And so, if there are any sounds on the planet, there is enough atmosphere, after all, to propagate them. We'll actually be able to listen. You know what if? What if all they hear is this giant crunching sound, like somebody eating potato chips? I can't quite get the stereo camera turned around on it. Anyway, we'll get to hear Mars east of the Rockies. You're on the air. Hi.
 
 [03:10:55] Caller 22 (Bobby):  
 Hi Art.

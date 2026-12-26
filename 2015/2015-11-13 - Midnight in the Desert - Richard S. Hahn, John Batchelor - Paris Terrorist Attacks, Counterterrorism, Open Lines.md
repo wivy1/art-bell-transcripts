@@ -122,10 +122,10 @@ Specifically, what has changed is our methods of communication. The director of 
 So basically, your answer is social media. Yes. Okay, that's a pretty good area to explore social media. So should we go to the twitters of the world? There are now many of them like that, I suppose. And then there's even the dark net. I have no idea how we control that. That's probably where they're communicating. But I mean, should we go to these? The Twitters allow real distribution to the masses, and so should they responsibly stop this? In your
 
 [00:19:47] Richard S. Hahn:  
-Now that now we're getting into the area of that that Mr. Edward Snowden obviously took umbrage to, and that is you know at what point does the government intrude into these sorts of communications? At
+Now that now we're getting into the area of that that Mr. Edward Snowden obviously took umbrage to, and that is you know at what point does the government intrude into these sorts of communications?
 
 [00:20:02] Art Bell:  
-The moment, perhaps that national security is threatened.
+At the moment, perhaps that national security is threatened.
 
 [00:20:07] Richard S. Hahn:  
 No, at that point it may be too late. For example, if for example we did not have the infrastructure in the National Security Agency to do the things that that were going on when Edward Snowden outed the agency. After the fact, you can't go back and recapture those messages if they haven't been archived in some way. So, you know that's the other side of the coin. On the one hand, we all want to say, well, we're sure that the government isn't somehow surveilling us twenty four seven. And on the other hand, something like this happens in France, and you know France is a country the size of Texas, roughly. And the communications in and out of there, and I would suspect that much like Mumbai, that the actors, the terrorists that have been carrying out these actions in France have been in communication with some sort of leadership or with one another, and that sort of thing. If we haven't been capturing it as it goes along in terms of that communication, then we're not going to be able to figure out exactly who these people are. I mean, they throw away their you know when they're done, they throw away their weapons, they throw away their explosives, they change clothes, and they're just somebody else walking around somewhere in France.
@@ -218,13 +218,19 @@ I don't know, Art. The whole story has drifted away from New York City these las
 Right.
 
 [00:33:30] John Batchelor:  
-So I do believe that the enemy, and there are a number of groups. There's an alphabet soup of witchcraft out there. The enemy has a very small playbook, and it repeats and repeats. And New York City is page one, paragraph one, sentence one. Always of to be destroyed. Yes.
+So I do believe that the enemy, and there are a number of groups. There's an alphabet soup of witchcraft out there. The enemy has a very small playbook, and it repeats and repeats. And New York City is page one, paragraph one, sentence one.
+
+[00:33:49] Art Bell:  
+Always.
+
+[00:33:49] John Batchelor:  
+Of to be destroyed. Yes.
 
 [00:33:51] Art Bell:  
-Yeah. Of course, Paris was probably an easier reach, considering the refugees flooding out of Syria and Iraq. And I
+Yeah. Of course, Paris was probably an easier reach, considering the refugees flooding out of Syria and Iraq. And I-
 
 [00:34:04] John Batchelor:  
-Hope that's true. I hope that's true, Art. We can't be certain. This was a complex attack.
+I hope that's true. I hope that's true, Art. We can't be certain. This was a complex attack.
 
 [00:34:10] Art Bell:  
 It was.
@@ -407,22 +413,22 @@ So, so you're somewhat, for the moment, isolationist.
 No, no, no, no, no, no, because isolationism is-it's their problem, not ours. It's our problem. We're just not effective.
 
 [00:47:10] Art Bell:  
-We're
+We're not rea-
 
 [00:47:10] John Batchelor:  
-Not ready.
+In the world island.
 
 [00:47:11] Art Bell:  
-We're not ready.
+You mean we're not ready?
 
 [00:47:14] John Batchelor:  
-We're not. We're not. I'm measuring how we perform these last. Let's date it from the fall of the Soviet state in '89. We're not effective. We're fighting halfheartedly, or we're coming up with
+We're not. We're not. I'm measuring how we perform these last. Let's date it from the fall of the Soviet state in '89. We're not effective. We're fighting halfheartedly, or we're coming up with-
 
 [00:47:28] Art Bell:  
-That all
+That I'll give you.
 
 [00:47:29] John Batchelor:  
-With limited goals, and then we fail.
+With limited, limited goals, and then we fail.
 
 [00:47:32] Art Bell:  
 Yeah.

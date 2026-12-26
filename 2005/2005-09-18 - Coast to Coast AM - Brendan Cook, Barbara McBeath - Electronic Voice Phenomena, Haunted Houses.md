@@ -695,13 +695,22 @@ And then you hear a young girl. It's not quite a child, just a young girl that s
 Christian tore her clothes.
 
 [01:06:52] Brendan Cook:  
-And we've been trying to figure out if this girl is talking about another woman named Christian or a man named Christian that tore some girl's clothes, or perhaps a
+And we've been trying to figure out if this girl is talking about another woman named Christian
 
-[01:07:03] Barbara McBeath:  
-Christian.
+[01:06:59] Art Bell:  
+Or a-
+
+[01:06:59] Brendan Cook:  
+Or a man named Christian that tore some girl's clothes.
+
+[01:07:02] Art Bell:  
+Or perhaps-
+
+[01:07:02] Barbara McBeath:  
+Or a Christian.
 
 [01:07:03] Brendan Cook:  
-Yes.
+Yes, or-
 
 [01:07:04] Art Bell:  
 All right, let's rock. Here we go.
@@ -1943,10 +1952,16 @@ It's so cold. It's so cold. That's certainly inspiring. It's so cold. Why did yo
 You know, I think when you're doing this, it helps to get some kind of -
 
 [02:14:20] Art Bell:  
-Reference.
+Reference?
 
 [02:14:21] Brendan Cook:  
-Yeah, a context of what's going on. I mean, to play the voice by itself. Yes. Be anything. I mean, it could really be anything. So to include it with what's actually being said at the time, it makes more sense.
+Yeah, a context of what's going on. I mean, to play the voice by itself-
+
+[02:14:25] Art Bell:  
+Yes.
+
+[02:14:25] Brendan Cook:  
+Be anything. I mean, it could really be anything. So to include it with what's actually being said at the time, it makes more sense.
 
 [02:14:33] Art Bell:  
 Okay. All right. Number sixteen.

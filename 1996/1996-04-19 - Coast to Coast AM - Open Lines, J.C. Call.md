@@ -19,22 +19,22 @@ All right, I got a couple things to say for you. I need to have some clarificati
 No, I say that we are the government.
 
 [00:00:31] Caller 1:  
-Wait, what make of your mind? What do you mean we are the government? If we are the government, then why would they hide things from us? They are not hiding anything from us.
+Wait, make up your mind! What do you mean we are the government? If we are the government, then why would they hide things from us? They are not hiding anything from us.
 
 [00:00:39] Art Bell:  
-Even our founding fathers, sir, when they wrote that wonderful document we all live by. Yes.
+Even our founding fathers, sir, when they wrote that wonderful document we all live by,
 
 [00:00:44] Caller 1:  
-The
-
-[00:00:44] Art Bell:  
-Most wonderful
-
-[00:00:45] Caller 1:  
-Piece of paper in this entire planet.
+Yes, the most powerful piece of paper in this entire planet.
 
 [00:00:46] Art Bell:  
-Cautioned us to keep our eye on them and put in all kinds of protections because. Excuse me. Now let me finish, and then you can go. Okay.
+Cautioned us to keep our eye on them and put in all kinds of protections because-
+
+[00:00:50] Caller 1:  
+Well, I don't think-
+
+[00:00:51] Art Bell:  
+Excuse me. Now let me finish, and then you can go. Okay.
 
 [00:00:54] Caller 1:  
 All right.
@@ -142,10 +142,28 @@ I listen. You will listen. You will listen.
 Will you just cut it out and talk normal?
 
 [00:02:57] Art Bell:  
-You will listen to me. Every chance you get, every minute, you will keep your radio. You will turn the volume up even higher.
+You will listen to me.
+
+[00:02:58] Caller 1:  
+See, this is what I'm talking about.
+
+[00:02:59] Art Bell:  
+Every chance you get, every minute,
+
+[00:03:00] Caller 1:  
+You are- you think it's a big joke?
+
+[00:03:02] Art Bell:  
+You will keep your radio. You will turn the volume up even higher.
 
 [00:03:05] Caller 1:  
-You think it's a big joke? What you're tearing down the foundations of our nation?
+You think it's a big joke? What, you're tearing down the foundations of our nation?
 
 [00:03:08] Art Bell:  
-The entire foundation. Very funny. Around our ears. You will listen.
+The entire foundations
+
+[00:03:09] Caller 1:  
+Very funny. Very funny.
+
+[00:03:10] Art Bell:  
+Around our ears. You will listen.

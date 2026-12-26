@@ -329,13 +329,13 @@ That's just something to think about.
 Which do you think is the greater power?
 
 [00:34:35] Caller 3 (Dave):  
-Yeah, you make me think.
+Yeah, Art, you make me think.
 
-[00:34:39] Art Bell:  
-Listen, in
+[00:34:37] Art Bell:  
+Yeah, a little.
 
 [00:34:39] Caller 3 (Dave):  
-Reference to the bacterium falling from outer space.
+Listen, in reference to the bacterium falling from outer space.
 
 [00:34:45] Art Bell:  
 Oh yes, yes.
@@ -523,19 +523,19 @@ Yes.
 Robert said we were ordered off the moon.
 
 [00:41:13] Caller 5 (Charlie):  
-That's right. Okay,
+That's right.
 
 [00:41:14] Art Bell:  
-That's...
+No kidding.
 
 [00:41:14] Caller 5 (Charlie):  
-Very high official, which was Ed Mitchell.
+By a very high official, which was Ed Mitchell.
 
 [00:41:18] Art Bell:  
-Ed Mitchell, the astronaut.
+Ed Mitchell, the astronaut?
 
 [00:41:20] Caller 5 (Charlie):  
-Yes.
+Yes, uh-huh.
 
 [00:41:21] Art Bell:  
 How could Ed? That doesn't make sense.
@@ -1556,10 +1556,10 @@ Oh, you know, I mean, I think it's one of the psalms says that the heavens decla
 Oh, I bet they are, and I you know I bet they're looking for something that certainly has to do with God, or has to do with
 
 [01:41:19] Caller 17 (Joe):  
-No, it's
+No, it's really-
 
 [01:41:20] Art Bell:  
-Really the whole concept of a maker, the whole concept, or perhaps even the search for those that might have made us. I mean, no telling what the Catholics might see from Mount Graham.
+Our- the whole concept of a maker, the whole concept, or perhaps even the search for those that might have made us. I mean, no telling what the Catholics might see from Mount Graham.
 
 [01:41:31] Caller 17 (Joe):  
 It's fundamental research, fundamental research, basic research in science, and of course that gives insight, insight into the world, and insight into all of creation. That's really what they're up to. There's nothing hidden,
@@ -1583,7 +1583,13 @@ Have you heard of the catacombs?
 Of course,
 
 [01:41:52] Art Bell:  
-You have. You know, there are these great secret chambers that man that you talked about, Malachi Martin, mentioned, that are beneath. Secrets are held and kept for generation after generation after generation. Now, that doesn't sound too open to me.
+You have.
+
+[01:41:52] Caller 17 (Joe):  
+Yeah.
+
+[01:41:52] Art Bell:  
+You know, there are these great secret chambers that man that you talked about, Malachi Martin, mentioned, that are beneath. Secrets are held and kept for generation after generation after generation. Now, that doesn't sound too open to me.
 
 [01:42:07] Caller 17 (Joe):  
 Well,
@@ -2033,10 +2039,28 @@ Good morning, Art.
 Good morning.
 
 [02:05:12] Caller 21:  
-The Vatican is looking for wormwood, it's defined as a star in the Book of Revelation. It is one of the seven trumpets. It's the third one, and I'm
+The Vatican is looking for wormwood, it's defined as a star in the Book of Revelation. It is one of the seven trumpets. It's the third one, and-
 
 [02:05:22] Art Bell:  
-Very well aware of wormwood and what it will do, and the poisoning of our water is in our lands. Yes, well, you see now you're probably onto it. But the other fellow was kind of trying to sell us the story that you know the Vatican's no different than any other astronomer, and they're just sort of looking to see what's out there. Hogwash.
+I'm very well aware of wormwood
+
+[02:05:23] Caller 21:  
+Okay.
+
+[02:05:23] Art Bell:  
+And what it will do, and the poisoning of our waters
+
+[02:05:26] Caller 21:  
+Correct.
+
+[02:05:26] Art Bell:  
+And our lands. Yes.
+
+[02:05:27] Caller 21:  
+Correct.
+
+[02:05:27] Art Bell:  
+Well, you see now you're probably onto it. But the other fellow was kind of trying to sell us the story that you know the Vatican's no different than any other astronomer, and they're just sort of looking to see what's out there. Hogwash.
 
 [02:05:40] Caller 21:  
 No, not only that, but they have no nothing against aliens from other planets. They have no position on that one way or the other. They wouldn't have any reason to be afraid of that. If God could create this, He could create somebody else.
@@ -2321,10 +2345,10 @@ Well, no, not that I know of. And matter of fact, I inquired about it, and I sai
 Do you think he's really dead?
 
 [02:18:39] Caller 22:  
-I don't know. I just don't know. They had a a hearse did drive up, and you know I did see them, you know, putting, you know, a
+I don't know. I just don't know. They had a a hearse did drive up, and you know I did see them, you know, putting, you know, a-
 
 [02:18:51] Art Bell:  
-Body.
+A body.
 
 [02:18:52] Caller 22:  
 What appeared was a corpse into the car. But again, without revealing any names or anything.
@@ -2336,7 +2360,13 @@ Please don't.
 No, of course not.
 
 [02:19:01] Art Bell:  
-I wonder if you were Doctor Mengele's first experiment there, or, you know, first human guinea pig. Have you ever wondered about that? In other words, he did it with the animals, but maybe you know, in sort of a jocular, ha ha ha, we're at a party, you've had a few beers, step in here and let me show you something really cool type thing. Maybe might have been his first.
+I wonder if you were Doctor Mengele's first experiment there, or, you know, first human guinea pig. Have you ever wondered about that? In other words, he did it with the animals, but maybe you know, in sort of a jocular, ha ha ha, we're at a party, you've had a few beers, step in here and let me show you something really cool type thing.
+
+[02:19:22] Caller 22:  
+Well, maybe-
+
+[02:19:22] Art Bell:  
+You might have been his first.
 
 [02:19:24] Caller 22:  
 It's a possibility, but

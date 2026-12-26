@@ -1046,16 +1046,34 @@ Hi, Art. This is Ed in Reno.
 Hello, Ed.
 
 [01:52:45] Caller 19 (Ed):  
-I'm a geology grad student, and I was just wanted to comment on Gordon Michael
+I'm a geology grad student, and I was just wanted to comment on Gordon Michael-
 
 [01:52:50] Art Bell:  
-Scallion.
+Scallion?
 
 [01:52:51] Caller 19 (Ed):  
-Scallion. He's making some good guesses. Okay. And what he's done is just picked some large areas where earthquakes occur frequently of that magnitude, and probably just the statistics have worked out that he's lucked out so far.
+Scallion. He's making some good guesses.
+
+[01:52:53] Art Bell:  
+Okay.
+
+[01:52:54] Caller 19 (Ed):  
+And what he's done is just picked some large areas where earthquakes occur frequently of that magnitude, and probably just the statistics have worked out that he's lucked out so far.
 
 [01:53:06] Art Bell:  
-Well, that may be, but over a period of say 10 years, his accuracy rating is 86 or 7 percent, something like that. And I, you know, you can say good guesses, and I've thought about that. And sure, you can predict things are going to occur in the Ring of Fire, and they definitely will. Well, that presents a problem. But wait a minute, Al. Let me finish. Okay. Then you can go. When you predict the magnitude, the geographic location, and the time, and you do it again and again and again, well, I would think that if you were just making good guesses, you might do like you do in Las Vegas a little better than 50% if luck is on your side, but not up in the 80s.
+Well, that may be, but over a period of say 10 years, his accuracy rating is 86 or 7 percent, something like that. And I, you know, you can say good guesses, and I've thought about that. And sure, you can predict things are going to occur in the Ring of Fire, and they definitely will. But when-
+
+[01:53:23] Caller 19 (Ed):  
+Well, that's essentially what-
+
+[01:53:24] Art Bell:  
+But, but wait a minute, Al. Let me finish.
+
+[01:53:26] Caller 19 (Ed):  
+Okay.
+
+[01:53:27] Art Bell:  
+Then you can go. When you predict the magnitude, the geographic location, and the time, and you do it again and again and again, well, I would think that if you were just making good guesses, you might do like you do in Las Vegas a little better than 50% if luck is on your side, but not up in the 80s.
 
 [01:53:50] Caller 19 (Ed):  
 Okay. Yeah. Yeah. I mean, that's you know quite quite valid a valid point. But I the question is is you know whether a prediction in you know such a large area is you know really worth studying or is it valid?
@@ -2480,10 +2498,10 @@ It just takes a while for the bugs to work out after it's been released to open.
 Yeah, I I know I know, but I want to and I don't want to. It's that's why I have this line open. Anyway, you don't qualify. You don't have it yet.
 
 [03:03:08] Caller 41 (Jim):  
-Yes, sir. Oh, I
+That's true. Oh, I see.
 
 [03:03:09] Art Bell:  
-See. That's right. Thank you. That's right. I just broke my own rule. Supposed to be people only put Windows 95 in. Only if you ran out at midnight and got it, and you've loaded it in, and you're reacting now on my Windows 95 line, you're on the air.
+That's, that's right. Thank you. That's right. I just broke my own rule. Supposed to be people only put Windows 95 in. Only if you ran out at midnight and got it, and you've loaded it in, and you're reacting now on my Windows 95 line, you're on the air.
 
 [03:03:26] Caller 42 (Dave):  
 Thank you. I own a. I'm in Honolulu.

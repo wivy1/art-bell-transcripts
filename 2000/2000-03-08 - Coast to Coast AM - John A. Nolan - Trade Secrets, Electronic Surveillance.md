@@ -65,22 +65,28 @@ Right, and you know those commercials. It's way out of line. But that's just my 
 Actually, it's if you want to know the truth.
 
 [00:23:54] Caller 1:  
-Yes, I
+Yes, I really-
 
 [00:23:54] Art Bell:  
-Really. It is the industry standard. In other words, if you listen to Rush or Laura or any of the others, you'll find the same amount of. I understand
+It is the industry standard. In other words, if you listen to Rush or Laura
+
+[00:24:00] Caller 1:  
+Right.
+
+[00:24:01] Art Bell:  
+Or any of the others, you'll find the same amount of commercials.
 
 [00:24:04] Caller 1:  
-That,
+I understand that.
 
 [00:24:05] Art Bell:  
 But I hear you.
 
 [00:24:06] Caller 1:  
-It's disappointing. You know what? Because believe it or not, we are out out here, and we love you, and we like to hear more of you. I
+It's disappointing. You know what? Because believe it or not, we are out out here, and we love you, and we like to hear more of you, rather than-
 
 [00:24:17] Art Bell:  
-Appreciate the sentiment, and all I can say is, we'll say is that soon you'll have news on the subject. That's all I can say. Soon you'll have news on the subject. So, patience for not very much longer. East of the Rockies, you're on the air.
+I appreciate the sentiment, and all I can say is, we'll say is that soon you'll have news on the subject. That's all I can say. Soon you'll have news on the subject. So, patience for not very much longer. East of the Rockies, you're on the air.
 
 [00:24:36] Caller 2:  
 Hello. Hello.
@@ -101,10 +107,16 @@ I apologize for that. Also, I'm calling in regards to last night's show.
 Yes,
 
 [00:24:54] Caller 2:  
-With your gentleman, the the
+With your gentleman, the the Desert Chad, was that his name?
 
 [00:24:59] Art Bell:  
-Desert Chad was that his name? Desert Chad at the phone booth out in the middle of nowhere. Yes,
+Desert Chad.
+
+[00:25:00] Caller 2:  
+Yeah.
+
+[00:25:00] Art Bell:  
+At the phone booth out in the middle of nowhere. Yes,
 
 [00:25:04] Caller 2:  
 Right. I kind of found it hard to believe some of the things he was saying. I saw a thing on his on either like on a 2020 or a Dateline something like that, one of those type shows.
@@ -466,10 +478,10 @@ No, it's all right. I'd rather talk to Art.
 Proceed with your cat story.
 
 [00:35:38] Caller 6 (Bill):  
-I don't want to talk to a
+I don't want to talk to a robot.
 
 [00:35:39] Art Bell:  
-Rubber. Proceed with your cat story.
+Proceed with your cat story.
 
 [00:35:41] Caller 6 (Bill):  
 This is this isn't Art.
@@ -565,25 +577,31 @@ Thank you.
 Yeah, and you know that's not really altogether that remarkable. I can imagine somebody sitting down, doing his knob-twisting routine with his headphones on, and suddenly he comes across something that he recognizes as being reasonably interesting. It doesn't mean that he was looking for Strom Thurmond. It's just that he got Strom Thurmond, and it doesn't mean that he was spying on Strom Thurmond to see what kind of sexual appetite he has at the age of 96 or anything like that, marrying a much younger woman. But rather, it was simply a matter of hey, listen to this. Guess who this is? A pretty prominent guy at that time and still at this time. So that would be the kind of thing that would pique a young operator's interest as he's sitting at a console. And I can very easily see where he would wave to someone as your guest unloaded that as she walked by. He said, Hey, listen to this. Guess who I'm talking or guess who I'm listening and I mean when you're picking up literally millions of conversations a week or a month, and as you scan through them, because of whichever keywords the dictionary has caused to come up in the conversation, tag it to be listened to.
 
 [00:46:02] Art Bell:  
-There is a list of those words floating around. By the way, send me the official list.
+There is a list of those words floating around. By the way,
+
+[00:46:05] John A. Nolan:  
+Sure.
+
+[00:46:05] Art Bell:  
+Send me the official list.
 
 [00:46:07] John A. Nolan:  
-Officially starts off with.
+The official list starts off with-
 
 [00:46:09] Art Bell:  
 Have you seen it?
 
 [00:46:10] John A. Nolan:  
-Oh sure. The
+Oh sure. The first-
 
 [00:46:11] Art Bell:  
 Is it accurate?
 
 [00:46:12] John A. Nolan:  
-The first word on the list is art, and the second word on the list is bill. It's of course an alphabetical deal. I
+The first word on the list is Art, and the second word on the list is Bell. It's of course an alphabetical deal.
 
 [00:46:26] Art Bell:  
-Can see this is going to be fun tonight, John. You have seen that list though.
+I can see this is going to be fun tonight, John. You have seen that list though.
 
 [00:46:33] John A. Nolan:  
 In actuality, no, I have not. I do not know what the list
@@ -676,19 +694,13 @@ The jail.
 Yeah, under the jail.
 
 [00:49:43] John A. Nolan:  
-Yeah, and that's absolutely true. We have
-
-[00:49:45] Art Bell:  
-Far
-
-[00:49:46] John A. Nolan:  
-Greater rights, and the very fact that we're having these kinds of conversations.
+Yeah, and that's absolutely true. We have far greater rights, and the very fact that we're having these kinds of conversations-
 
 [00:49:51] Art Bell:  
-We think we have far greater rights. We
+We think we have far greater rights.
 
 [00:49:54] John A. Nolan:  
-Think we have. Well, every every freedom is an illusion of one sort or another. It's just kind of like one man's terrorist is another man's freedom fighter.
+We think we have. Well, every every freedom is an illusion of one sort or another. It's just kind of like one man's terrorist is another man's freedom fighter.
 
 [00:50:02] Art Bell:  
 Yeah, that's really something to think about. Freedom is. How did you put it again?
@@ -699,22 +711,10 @@ I think I said every man's freedom is his own illusion, or something. That's
 [00:50:13] Art Bell:  
 What you said. That like the Matrix itself.
 
-I mean, we're here. We are walking around thinking we're free and we're private, and you know, happy days are here again, or still here, or something. And the world is a pretty cool place, but the world is actually a pretty scary place. A
+I mean, we're here. We are walking around thinking we're free and we're private, and you know, happy days are here again, or still here, or something. And the world is a pretty cool place, but the world is actually a pretty scary place.
 
 [00:50:33] John A. Nolan:  
-Very dangerous
-
-[00:50:34] Art Bell:  
-Place.
-
-[00:50:34] John A. Nolan:  
-And
-
-[00:50:35] Art Bell:  
-So,
-
-[00:50:35] John A. Nolan:  
-I guess that one of the questions is: To what extent are you willing to give up a certain degree of your privacy, as long as it doesn't affect you directly? I mean, you know,
+A very dangerous place. And so, I guess that one of the questions is: To what extent are you willing to give up a certain degree of your privacy, as long as it doesn't affect you directly? I mean, you know,
 
 [00:50:47] Art Bell:  
 For for safety.
@@ -803,10 +803,13 @@ Yeah, if I were to want to trade my family's well-being, and ultimately comes do
 Oh, yeah, I think so.
 
 [00:54:06] Art Bell:  
-I mean, that's no small statement. It's an illusion. Things are no different here than they are in Britain. We are monitored as much as the British are monitored. It's just that we trade information back and forth because otherwise, for our agency to do it would be illegal for the British. I don't know about the British. They're probably spying on their own people. In
+I mean, that's no small statement. It's an illusion. Things are no different here than they are in Britain. We are monitored as much as the British are monitored. It's just that we trade information back and forth because otherwise, for our agency to do it would be illegal for the British. I don't know about the British. They're probably spying on their own people.
 
 [00:54:25] John A. Nolan:  
-Actuality, they're probably they've got more more individual freedoms from other people than we do. For example, but not from the government.
+Well, in actuality, they're probably they've got more more individual freedoms from other people than we do. For example-
+
+[00:54:37] Art Bell:  
+But not from the government.
 
 [00:54:38] John A. Nolan:  
 But not for the government. That's right. Their government is much more intrusive than ours, and yet at the same time. I, with a private investigator's license, can learn all manner of things about virtually any citizen.
@@ -929,13 +932,17 @@ You understand that? They're listening to me, and I wasn't asked.
 [01:04:02] John A. Nolan:  
 I understand.
 
+[01:04:03] Art Bell:  
+Well-
+
+[01:04:03] John A. Nolan:  
 And that's a really, and that's a real concern that a lot of people have justifiably got.
 
 [01:04:07] Art Bell:  
-Well. So I
+Well.
 
 [01:04:08] John A. Nolan:  
-Guess the question is, what do you do about it? And that, that's the next logical follow-on question. Is what do you do about it? And I think that there are some things that you can do about it.
+So I guess the question is, what do you do about it? And that, that's the next logical follow-on question. Is what do you do about it? And I think that there are some things that you can do about it.
 
 [01:04:18] Art Bell:  
 Yeah, you could try to have some law passed that the U.S. could not receive intelligence on any domestic electronic transmission from any other country, but I figure that's about one in a billion.
@@ -1139,13 +1146,19 @@ Absolutely. Today, we undertook two new projects in Eastern Europe. One in the C
 Really?
 
 [01:13:44] John A. Nolan:  
-Oh, absolutely. We have a group of folks that have offices in Kiev, and and Moscow who are former KGB and GRU guys, and we meet them now. We've got a kind
+Oh, absolutely. We have a group of folks that have offices in Kiev, and and Moscow who are former KGB and GRU guys, and we meet them now. We've got a kind of-
 
 [01:13:56] Art Bell:  
-Of so. In other words, we all know that Russia is falling apart, virtually, truly falling apart, basket case time. You got
+So, in other words, we all know that Russia is falling apart,
+
+[01:14:00] John A. Nolan:  
+Yep.
+
+[01:14:00] Art Bell:  
+Virtually, truly falling apart, basket case time.
 
 [01:14:03] John A. Nolan:  
-It right.
+You got it. Right.
 
 [01:14:04] Art Bell:  
 And so you're saying you have hired former KGB agents.
@@ -2178,13 +2191,19 @@ Yes.
 I don't know if you saw that.
 
 [02:01:08] Art Bell:  
-I don't need to have seen it. Call it. Oh yeah. No, I don't. I know. It is simply what the
+I don't need to have seen it, caller-
 
-[02:01:14] Caller 12:  
-Guys are talking about.
+[02:01:10] Caller 12:  
+Oh yeah.
 
-[02:01:16] Art Bell:  
-I know what's up there. What What is your question?
+[02:01:10] Art Bell:  
+To- no, I don't. I know-
+
+[02:01:13] Caller 12:  
+Well, it's similar to what you guys are talking about.
+
+[02:01:14] Art Bell:  
+I know what's up there. I know what's up there. What- what is your question?
 
 [02:01:18] Caller 12:  
 Well, my question is, well, actually, it's a situation that I was recently being watched by some helicopters flying around.
@@ -2319,16 +2338,46 @@ Take. I'll tell you one way. Taking let's set some up here.
 Okay.
 
 [02:09:33] Art Bell:  
-Let's say you want to email a friend and you want it to be secure. The urban legend is that if you use one of the early versions of PGP, right, pretty good privacy, Pretty
+Let's say you want to email a friend and you want it to be secure. The urban legend is that if you use one of the early versions of PGP,
+
+[02:09:44] John A. Nolan:  
+Right.
+
+[02:09:44] Art Bell:  
+Pretty good privacy,
 
 [02:09:45] John A. Nolan:  
-Good privacy, right?
+Pretty good privacy, right?
 
 [02:09:46] Art Bell:  
-That nobody is going to be able to read what you have sent. But the probable truth of the matter is that that's bull poop, and that if our agencies had the ability to decrypt PGP, we wouldn't know about it. They obviously wouldn't tell us. True. Because now we can sit here thinking that in safety we are encrypting what we're sending, nobody can read it. I don't believe that for a second, John.
+That nobody is going to be able to read what you have sent. But the probable truth of the matter is that that's bull poop, and that if our agencies had the ability to decrypt PGP, we wouldn't know about it.
+
+[02:10:06] John A. Nolan:  
+Right.
+
+[02:10:06] Art Bell:  
+They obviously wouldn't tell us.
+
+[02:10:09] John A. Nolan:  
+True.
+
+[02:10:10] Art Bell:  
+Because now we can sit here thinking that in safety we are encrypting what we're sending, nobody can read it. I don't believe that for a second, John.
 
 [02:10:21] John A. Nolan:  
-Well, you know, I agree with you. You do? Yes, because there isn't an encryption protocol that is not susceptible to being decrypted, except for what, of course, are known throughout the trade as one-time pads.
+Well, you know, I agree with you.
+
+[02:10:25] Art Bell:  
+You do?
+
+[02:10:25] John A. Nolan:  
+Yes, because
+
+[02:10:26] Art Bell:  
+See?
+
+[02:10:26] John A. Nolan:  
+There isn't an encryption protocol that is not susceptible to being decrypted, except for what, of course, are known throughout the trade as one-time pads.
 
 [02:10:41] Art Bell:  
 Yeah.
@@ -2340,16 +2389,22 @@ And one-time pads means that the sender and the receiver are the only ones who k
 But anything with a key, even even a
 
 [02:10:53] John A. Nolan:  
-Changing key. That's right. Even with a changing key, you have the opportunity to break it. And so, what it means is you have to have a terrifically powerful computer to be able to break something. And then you have to say to yourself, well, who is it who's sending it, and what is it that they're sending, and how much interest is there for us to do that if we know that this is a terrorist group, well then we're going to do everything that we can to decrypt that. If it is Art Bell and John Nolan sending traffic back and forth, and we're sending dirty jokes back and forth, and we're encrypting those just because we like to giggle a lot, then they're not going to waste their resources. I mean, bear in mind that not too
+Changing key. That's right. Even with a changing key, you have the opportunity to break it. And so, what it means is you have to have a terrifically powerful computer to be able to break something. And then you have to say to yourself, well, who is it who's sending it, and what is it that they're sending, and how much interest is there for us to do that if we know that this is a terrorist group, well then we're going to do everything that we can to decrypt that. If it is Art Bell and John Nolan sending traffic back and forth, and we're sending dirty jokes back and forth, and we're encrypting those just because we like to giggle a lot,
 
-[02:11:40] Art Bell:  
-Long
+[02:11:34] Art Bell:  
+Mm.
+
+[02:11:35] John A. Nolan:  
+Then they're not going to waste their resources. I mean, bear in mind
+
+[02:11:39] Art Bell:  
+Well, yeah, well now-
 
 [02:11:40] John A. Nolan:  
-Ago they shut down the system because it went into over.
+That not too long ago they shut down the system because it went into overload.
 
 [02:11:43] Art Bell:  
-Well, wait a minute here. If anything, you know the key words that we were talking about that'll get a conversation tripped, kicked out,
+Yeah, well, wait a minute here. If anything, you know the key words that we were talking about that'll get a conversation tripped, kicked out,
 
 [02:11:50] John A. Nolan:  
 Sure.

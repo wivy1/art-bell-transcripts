@@ -47,10 +47,16 @@ I didn't say that. They, I just read about it. That came from the Post. Just so 
 And I read the same article, and the whole thesis behind building a space elevator is not just about getting out there, but also harvesting solar energy. And while you were going through that news item, I'm thinking a partially completed Dyson sphere, or even a ring world, such as Jerry Pournelle and Larry Niven wrote about.
 
 [00:22:28] Art Bell:  
-Here,
+Hear, hear.
 
 [00:22:30] William R. Forstchen:  
-Many, about three, four decades ago. Yep. That could create that type of anomaly of the dimming of a sun, if you have a partially completed Dyson sphere that's slowly rotating. Sometimes, part of it that hasn't been completed yet, sunlight will be through, and I'm fascinated by this.
+Many, about three, four decades ago.
+
+[00:22:32] Art Bell:  
+Yep.
+
+[00:22:33] William R. Forstchen:  
+That could create that type of anomaly of the dimming of a sun, if you have a partially completed Dyson sphere that's slowly rotating. Sometimes, part of it that hasn't been completed yet, sunlight will be through, and I'm fascinated by this.
 
 [00:22:50] Art Bell:  
 So this would make it, Professor, what Kaku, Professor Kaku calls a type two civilization, able to harness, you know, the power of a sun, and so it begs so many questions. I mean, my God, it's I think almost just short of 1,500 light years away from us.
