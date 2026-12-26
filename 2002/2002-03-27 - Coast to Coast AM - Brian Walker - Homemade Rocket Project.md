@@ -2213,7 +2213,7 @@ And you know
 That's a real freefall.
 
 [02:30:06] Brian Walker:  
-That was a real freefall, and it was only he was he had only had thirty jumps. He was part of what was called Project Manhigh, which was the beginning of you know this started in the late '50s, and it was to determine the kinds of things that people would go through in space flights. And of course, in those days, they had no idea of what how the human was going to how the person.
+That was a real freefall, and it was only he was he had only had 30 jumps. He was part of what was called Project Manhigh, which was the beginning of you know this started in the late '50s, and it was to determine the kinds of things that people would go through in space flights. And of course, in those days, they had no idea of what how the human was going to how the person.
 
 [02:30:29] Art Bell:  
 So you go up to the edge of space and jump. Yep. Now that's got to be something to contemplate and then do. My God.

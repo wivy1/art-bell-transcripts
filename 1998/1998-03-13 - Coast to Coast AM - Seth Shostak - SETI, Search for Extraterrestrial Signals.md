@@ -512,7 +512,7 @@ All the time, simultaneously.
 Wow!
 
 [00:35:00] Seth Shostak:  
-And the reason you do that, by the way, I mean you could build this scanner, but if you're going to cover a couple of billion frequencies, and we do, we cover two billion channels for each star.
+And the reason you do that, by the way, I mean you could build this scanner, but if you're going to cover a couple of billion frequencies, and we do, we cover 2 billion channels for each star.
 
 [00:35:09] Art Bell:  
 Wow!
@@ -584,7 +584,7 @@ Yeah, that we do occasionally. We mostly comes the other way around. When we get
 Now there are two different sorts of satellites to worry about. One would be exemplified by the NOAA series. I monitor the NOAA satellites here. I've got an antenna and get the weather photographs. And there are polar satellites. They cover different territory all the time. They're all over the place. You can track them, but it takes a lot to track them, and they're constantly going to be changing. Then there are geosynchronous satellites that sit out there relative to Earth, stably at and above the equator. So you have to deal with both, right?
 
 [00:41:14] Seth Shostak:  
-You do. The geosynchronous ones aren't quite as much trouble because they're, to begin with, they're you know all along the equator as it were, you know they're all in one spot on the sky or you know big circle across the sky, so you know where they are. But they're also they're there all the time. They're like transmitters on giant phone poles, twenty-two thousand mile high phone poles. But because they're there all the time, you get the interference all the time. So you can just you know put that in the database and tell the computers that are scanning, you know, are scanning or listening to these twenty-eight million channels to say, hey, look, if you get a signal that's at this frequency, that's you know unknown source of interference, and just kick it out of the queue and
+You do. The geosynchronous ones aren't quite as much trouble because they're, to begin with, they're you know all along the equator as it were, you know they're all in one spot on the sky or you know big circle across the sky, so you know where they are. But they're also they're there all the time. They're like transmitters on giant phone poles, twenty-two thousand mile high phone poles. But because they're there all the time, you get the interference all the time. So you can just you know put that in the database and tell the computers that are scanning, you know, are scanning or listening to these 28 million channels to say, hey, look, if you get a signal that's at this frequency, that's you know unknown source of interference, and just kick it out of the queue and
 
 [00:41:52] Art Bell:  
 Almost like a lockout on a scanner, just locking that one out.

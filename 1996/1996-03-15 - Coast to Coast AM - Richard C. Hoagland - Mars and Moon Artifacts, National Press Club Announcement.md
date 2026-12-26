@@ -1077,7 +1077,7 @@ Good morning. First of all, thank you for the wonderful job you're doing on this
 Well, you're very welcome, sir.
 
 [01:22:03] Art Bell:  
-Keith, normally, as a matter of course, our webpage or my webpage takes on average about what fifty thousand hits a day.
+Keith, normally, as a matter of course, our webpage or my webpage takes on average about what 50,000 hits a day.
 
 [01:22:12] Keith Rowland:  
 Yeah, lately because of the RealAudio and the video and software, it's been very popular, and we've been hitting about 50,000 hits a day, and we're getting about 12,000 to 15,000 different users per week that visit the site.

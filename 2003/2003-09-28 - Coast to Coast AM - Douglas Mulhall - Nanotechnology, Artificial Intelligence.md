@@ -740,7 +740,7 @@ That's correct. But you do, of course, have atmospheric friction, And you've got
 They've got that trouble now.
 
 [01:14:23] Douglas Mulhall:  
-That's right. And and the interesting thing is that what this guy is proposing is putting the thing on a platform in the middle of the Eastern Pacific, where you don't have a lot of air traffic, so that they can actually move base around on a floating platform. And if that sounds unreasonable, just consider that today about thirty launches a year are being done from this space platform that moves around in the Pacific all the time.
+That's right. And and the interesting thing is that what this guy is proposing is putting the thing on a platform in the middle of the Eastern Pacific, where you don't have a lot of air traffic, so that they can actually move base around on a floating platform. And if that sounds unreasonable, just consider that today about 30 launches a year are being done from this space platform that moves around in the Pacific all the time.
 
 [01:14:50] Art Bell:  
 Right.

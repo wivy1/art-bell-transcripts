@@ -787,7 +787,7 @@ We'd like to talk to you all for a moment about, once again, the watch that you'
 Back now with you, John.
 
 [01:16:20] John Lear:  
-I wanted to correct a statement that I made that I think I inadvertently said the aliens created man. They didn't. They genetically altered a two-legged human form that was on the Earth at that time, and that's what the sixty-four corrections were made from. They didn't create him from the beginning.
+I wanted to correct a statement that I made that I think I inadvertently said the aliens created man. They didn't. They genetically altered a two-legged human form that was on the Earth at that time, and that's what the 64 corrections were made from. They didn't create him from the beginning.
 
 [01:16:40] Art Bell:  
 Then our ancestor ancestors are some other sort of space creature that was modified genetically into what whatever we are right now.

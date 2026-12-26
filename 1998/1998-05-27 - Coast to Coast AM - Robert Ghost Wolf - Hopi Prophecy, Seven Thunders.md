@@ -1676,7 +1676,7 @@ Well, we have "Last Cry" out right now. We have "Winds of Change" out right now.
 Yes.
 
 [02:33:08] Robert Ghost Wolf:  
-And there are again, there's over three hundred prophecies in these books.
+And there are again, there's over 300 prophecies in these books.
 
 [02:33:15] Art Bell:  
 I think you also are including some photographs, weren't you?

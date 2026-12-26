@@ -419,7 +419,7 @@ Well, I mean, I'm here doing that, and I realize it as common as commonly as my 
 Yes,
 
 [00:46:06] Dannion Brinkley:  
-And that spirit adds its magic, and then you breathe back into the world. So the way that spirit enters this world is through the breathing process. And each breath, they estimate you breathe about five hundred million breaths in a lifetime. Why suicide became such a condemnational psychology was because every breath, and literally the universe has to readjust itself when a person takes that breath away from themselves before that chosen time,
+And that spirit adds its magic, and then you breathe back into the world. So the way that spirit enters this world is through the breathing process. And each breath, they estimate you breathe about 500 million breaths in a lifetime. Why suicide became such a condemnational psychology was because every breath, and literally the universe has to readjust itself when a person takes that breath away from themselves before that chosen time,
 
 [00:46:32] Art Bell:  
 So the answer is don't do it.

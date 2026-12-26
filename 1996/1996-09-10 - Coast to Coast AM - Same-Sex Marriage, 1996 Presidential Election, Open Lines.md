@@ -220,7 +220,7 @@ Mm.
 You know, and it's a mess.
 
 [00:33:51] Art Bell:  
-I know they've got about fifty parties in Italy, actually.
+I know they've got about 50 parties in Italy, actually.
 
 [00:33:54] Caller 3:  
 In a debate down there, they break out into physical conflict, and that you know that's a concern. I think now these aren't original ideas, but I think

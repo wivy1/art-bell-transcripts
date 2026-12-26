@@ -1376,10 +1376,10 @@ Happy. They just stay. Yeah, they'll stay frozen. And that's what the German res
 So the chances this year of it going human to human are roughly one in three, and that would stand for next year and the year after that as well.
 
 [01:56:56] Gary C. Ridenour:  
-It is, and while we're waiting for someone to come up with a virus, but or a vaccine, then the vaccine will require 12 times the amount of vaccine that we currently can produce, and will have to be available in two shots, and we'll only have to order six billion doses.
+It is, and while we're waiting for someone to come up with a virus, but or a vaccine, then the vaccine will require 12 times the amount of vaccine that we currently can produce, and will have to be available in two shots, and we'll only have to order 6 billion doses.
 
 [01:57:16] Art Bell:  
-Six billion doses. Yeah. Yeah, that's about the population of the world right now.
+6 billion doses. Yeah. Yeah, that's about the population of the world right now.
 
 [01:57:21] Gary C. Ridenour:  
 It sure is.

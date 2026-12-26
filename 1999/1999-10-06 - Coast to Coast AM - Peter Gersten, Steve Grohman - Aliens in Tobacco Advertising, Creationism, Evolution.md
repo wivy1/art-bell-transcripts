@@ -632,7 +632,7 @@ I'm not sure I understand the question.
 Why do we? Why should we believe what's written in the Bible? Put simply.
 
 [00:46:59] Steve Grohman:  
-Well, the Bible. You know, it's funny. Just three days ago, I was at West Chester University in Pennsylvania, and this kind of question would come up. And you know, the Bible is I don't know. I've pretty well proven itself. I guess is one way to put it. Wow! You have just literally hundreds and hundreds and hundreds of prophecies that were certainly fulfilled. And in fact, take Jesus Christ Himself. I mean, there were over three hundred prophecies that were fulfilled. Well, that cannot be a coincidence. And when you take all of the total of the Bible from beginning to end, and you read it and study it and compare it and whatnot, it just it cannot have been a coincidence.
+Well, the Bible. You know, it's funny. Just three days ago, I was at West Chester University in Pennsylvania, and this kind of question would come up. And you know, the Bible is I don't know. I've pretty well proven itself. I guess is one way to put it. Wow! You have just literally hundreds and hundreds and hundreds of prophecies that were certainly fulfilled. And in fact, take Jesus Christ Himself. I mean, there were over 300 prophecies that were fulfilled. Well, that cannot be a coincidence. And when you take all of the total of the Bible from beginning to end, and you read it and study it and compare it and whatnot, it just it cannot have been a coincidence.
 
 [00:47:43] Art Bell:  
 And you don't think people, humans have messed with the Bible between then and now?

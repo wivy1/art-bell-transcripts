@@ -1087,10 +1087,10 @@ I'm Elizabeth, and I'm calling from Phoenix, Arizona.
 All right, Elizabeth.
 
 [01:07:05] Caller 10 (Elizabeth):  
-And oh, before I forget to tell you, if you're ever in Phoenix, there's a haunted restaurant you may be interested in. They have good food and about twenty ghosts.
+And oh, before I forget to tell you, if you're ever in Phoenix, there's a haunted restaurant you may be interested in. They have good food and about 20 ghosts.
 
 [01:07:13] Art Bell:  
-Good food and twenty ghosts.
+Good food and 20 ghosts.
 
 [01:07:14] Caller 10 (Elizabeth):  
 At least.

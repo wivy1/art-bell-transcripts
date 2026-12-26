@@ -1978,7 +1978,7 @@ To cover up this case, and people criticize me for not knowing all of the detail
 Well, under yes, I is it not possible, for example, to follow up on what authority would the autopsy not be released?
 
 [02:26:31] Peter Davenport:  
-Absolutely, it would be possible. If I were not receiving fifty reports a day, I would have been on this. And if it were not on the other side of the country, it was turned over to MUFON, and they had a new state director in Pennsylvania, an attorney, interestingly, and I don't know the details of to what degree he followed this one up, but to the best of my knowledge, no report was ever generated on this one. That is unfortunate because the details we have, the facts we have, on the face of them, are alarming.
+Absolutely, it would be possible. If I were not receiving 50 reports a day, I would have been on this. And if it were not on the other side of the country, it was turned over to MUFON, and they had a new state director in Pennsylvania, an attorney, interestingly, and I don't know the details of to what degree he followed this one up, but to the best of my knowledge, no report was ever generated on this one. That is unfortunate because the details we have, the facts we have, on the face of them, are alarming.
 
 [02:27:12] Art Bell:  
 Yes.

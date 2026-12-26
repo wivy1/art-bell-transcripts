@@ -698,7 +698,7 @@ But remember, Art, I am telling you, we do not want to have any rumors. Anyone w
 Is there, Doctor? Is there damage being done by so many people going in there every day? Just the breath, the breath of the people.
 
 [00:58:55] Zahi Hawass:  
-Humidity is 95%. Cracks inside the Great Pyramid. Over three hundred areas suffering from cracks.
+Humidity is 95%. Cracks inside the Great Pyramid. Over 300 areas suffering from cracks.
 
 [00:59:03] Art Bell:  
 Yes.

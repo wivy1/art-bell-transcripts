@@ -1260,7 +1260,7 @@ With a picture that I took from the street in Ellensburg.
 Yes,
 
 [01:10:54] Caller 18 (Aaron):  
-Was actually. Yeah, you posted it on the website. It got like six thousand views.
+Was actually. Yeah, you posted it on the website. It got like 6,000 views.
 
 [01:11:00] Art Bell:  
 Uh huh.

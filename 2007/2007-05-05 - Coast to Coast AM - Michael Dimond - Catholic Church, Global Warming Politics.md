@@ -1024,7 +1024,7 @@ And you, and Brother Dimond, you've talked about two covenants, is that correct?
 That's correct. Two major.
 
 [02:00:48] Caller 17 (Brent):  
-Here's the difference in Leviticus. Those laws were written by Moses and spoken by Moses, and they were they are of the Mosaic laws. And Moses wrote over six hundred laws in the Old Testament. It says in the New Testament, however, in Colossians, that that law was nailed to the cross by Jesus Christ. And so those laws that you're reading there actually have been abolished by Christ. Ephesians 2:15.
+Here's the difference in Leviticus. Those laws were written by Moses and spoken by Moses, and they were they are of the Mosaic laws. And Moses wrote over 600 laws in the Old Testament. It says in the New Testament, however, in Colossians, that that law was nailed to the cross by Jesus Christ. And so those laws that you're reading there actually have been abolished by Christ. Ephesians 2:15.
 
 [02:01:26] Art Bell:  
 That would that include the abomination of homosexuality?

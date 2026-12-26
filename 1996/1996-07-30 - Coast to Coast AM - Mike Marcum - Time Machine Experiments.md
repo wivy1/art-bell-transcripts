@@ -2395,7 +2395,7 @@ Good God. All right. And so there are several seven circles of these.
 Well, there's going to be. I haven't finished yet.
 
 [01:26:13] Art Bell:  
-Yeah. Right. But seven circles of twenty-four magnets each, and they will be rotating. And then there will be not exactly a Jacob's ladder, but a either a pole. You said,
+Yeah. Right. But seven circles of 24 magnets each, and they will be rotating. And then there will be not exactly a Jacob's ladder, but a either a pole. You said,
 
 [01:26:27] Mike Marcum:  
 Well, there's like a screen mesh.

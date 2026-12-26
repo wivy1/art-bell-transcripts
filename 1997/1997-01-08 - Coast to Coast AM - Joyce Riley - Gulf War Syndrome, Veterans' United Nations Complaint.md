@@ -358,7 +358,7 @@ Well, that could be a good reason, and there again we have the mental illness in
 I know.
 
 [00:57:28] Joyce Riley:  
-Six thousand two hundred rockets loaded with nerve agent. On and on.
+6,200 rockets loaded with nerve agent. On and on.
 
 [00:57:32] Art Bell:  
 Sarin.

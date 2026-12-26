@@ -1042,7 +1042,7 @@ Well, there are some scenarios that I don't think anybody wants to go to. You kn
 To imagine the worst,
 
 [01:01:40] Lia Marie Danks:  
-Right? And actually, the book I wrote was a semi-response to that because imagine what a widowed lady would do on the thirty-seventh floor of a high-rise in Chicago. You know, the windows are sealed. Even if she had a little stove, she couldn't burn it in there unless she broke a window. If they lose the water, if they lose the sewage, what's she going to do? Is she going to climb down thirty-seven floors and haul food and water up? She's got a serious problem.
+Right? And actually, the book I wrote was a semi-response to that because imagine what a widowed lady would do on the thirty-seventh floor of a high-rise in Chicago. You know, the windows are sealed. Even if she had a little stove, she couldn't burn it in there unless she broke a window. If they lose the water, if they lose the sewage, what's she going to do? Is she going to climb down 37 floors and haul food and water up? She's got a serious problem.
 
 [01:02:08] Art Bell:  
 All right, and let's talk about another serious problem, and that is for everybody, and that is: supposing you store food and you don't do it well, and you get sick, or supposing your food is just fine and you get sick anyway.

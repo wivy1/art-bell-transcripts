@@ -466,7 +466,7 @@ So here we are again. When we talk about these breakthroughs, they are coming le
 How about the number of abductions? You'd be the one to know, Budd. I'm sure you get reports. I've got them right.
 
 [00:46:16] Budd Hopkins:  
-I pick up at least two new cases every single day. And I would guess that we have in the United States. Well, it's many, many millions. We might be dealing with five million abductions.
+I pick up at least two new cases every single day. And I would guess that we have in the United States. Well, it's many, many millions. We might be dealing with 5 million abductions.
 
 If I can have a second, I'd like to read you something. I just read this letter today. I received from a woman, and this is just so typical. And I thought it would be interesting for people to understand what would suggest an abduction. This is a woman who's 35, describing about an event that happened when she was 11 or 12.
 

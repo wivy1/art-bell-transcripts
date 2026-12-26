@@ -133,7 +133,7 @@ Well, here's a few things that I don't understand. When we all get DSL or better
 It can go through the internet, and well, people will be able to access any form of media through their watch, through their glasses, through the wall screen in their house, and they'll be able to pick and choose what they want. And of course, on one hand, it means a democratic proliferation of channels. Instead of 500 channels, we'll have 5 billion channels. Every human will have a channel. You'll be able to bore millions of people with your baby pictures on the internet, and everyone will have their own channel in the future. But it also means, of course, you'll have big companies like AOL Time Warner,
 
 [00:16:08] Michio Kaku:  
-And they will have shows that are produced with high quality production values. And most people will watch the few shows produced by the big conglomerates. But everyone will have their own channel on the internet. Five billion channels in the future,
+And they will have shows that are produced with high quality production values. And most people will watch the few shows produced by the big conglomerates. But everyone will have their own channel on the internet. 5 billion channels in the future,
 
 [00:16:23] Art Bell:  
 Just like everybody can have a web page now.

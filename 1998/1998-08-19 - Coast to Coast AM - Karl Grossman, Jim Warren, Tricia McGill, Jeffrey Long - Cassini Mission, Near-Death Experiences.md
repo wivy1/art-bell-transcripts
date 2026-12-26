@@ -182,7 +182,7 @@ Yeah, and I think Jim is concerned about playing it. The mention of the machine 
 They might. Let's talk about that after we hear what's in the message, and then we'll talk about whether or not it should be released. Okay,
 
 [00:21:25] Karl Grossman:  
-It was left, and just I was mentioning there were probability NASA when we last spoke, or was saying, well, the launch will be fine because this Titan IV rocket is very reliable. Well, it turned out that there was a blow up on launch in '93 of a Titan rocket, just like Titan IV, just the kind of thing that lifted the Cassini probe and its plutonium. And then, just a couple of weeks ago now, on August 12th, a second launch explosion. Twenty-five launches of Titan IVs, two launch explosions, spectacular ones.
+It was left, and just I was mentioning there were probability NASA when we last spoke, or was saying, well, the launch will be fine because this Titan IV rocket is very reliable. Well, it turned out that there was a blow up on launch in '93 of a Titan rocket, just like Titan IV, just the kind of thing that lifted the Cassini probe and its plutonium. And then, just a couple of weeks ago now, on August 12th, a second launch explosion. 25 launches of Titan IVs, two launch explosions, spectacular ones.
 
 [00:21:56] Art Bell:  
 As a matter of fact, this last one was a damn expensive one. It had a secret military satellite on it. That's all we've been able to discern so far. Some kind of secret satellite. The Titan IV went kaboom. Roughly when?

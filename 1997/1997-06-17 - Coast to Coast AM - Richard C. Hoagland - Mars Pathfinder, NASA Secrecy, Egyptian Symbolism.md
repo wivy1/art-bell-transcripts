@@ -206,7 +206,7 @@ They didn't. Did not.
 And somehow it got broadcast.
 
 [00:23:15] Richard C. Hoagland:  
-Now, what's interesting, and I forget who did this number system for us, but if you count the interval plus the mission between STS-48 and STS-80, it's thirty-three missions.
+Now, what's interesting, and I forget who did this number system for us, but if you count the interval plus the mission between STS-48 and STS-80, it's 33 missions.
 
 [00:23:29] Art Bell:  
 Okay.

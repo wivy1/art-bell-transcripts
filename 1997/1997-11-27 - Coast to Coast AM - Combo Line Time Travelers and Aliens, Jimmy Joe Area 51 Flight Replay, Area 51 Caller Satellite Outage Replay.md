@@ -2494,7 +2494,7 @@ You got it, and then, as you know, we're on GE Americom GE-1 satellite,
 Right?
 
 [01:52:45] Art Bell:  
-And fifty channels, fully one quarter of the entire satellite went down at the end of that call, right? And I guess I would like to ask you, did they do that to us? I mean, I've been on the air, I've been on satellite now for years and years and years, and that has never, yeah, but yeah, but I'm talking about broadcast now. We're talking about commercial satellites, baby. They don't go down, especially one quarter of them like that, and especially not during a phone call like that. It's the only time it's happened in all the years I've been on the air, and I want to know if it was done to me.
+And 50 channels, fully one quarter of the entire satellite went down at the end of that call, right? And I guess I would like to ask you, did they do that to us? I mean, I've been on the air, I've been on satellite now for years and years and years, and that has never, yeah, but yeah, but I'm talking about broadcast now. We're talking about commercial satellites, baby. They don't go down, especially one quarter of them like that, and especially not during a phone call like that. It's the only time it's happened in all the years I've been on the air, and I want to know if it was done to me.
 
 [01:53:27] Caller 20:  
 I'm gonna be honest with you, Art.

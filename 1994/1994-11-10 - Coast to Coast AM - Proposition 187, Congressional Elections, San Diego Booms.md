@@ -1791,7 +1791,7 @@ This has got to be the best. I appreciate being able to talk with Mister Bell. B
 Not exactly.
 
 [01:49:48] Caller 30 (the Representative Republic):  
-Well, I said before the election that we would win forty-four seats in the House, and I said we'd take seven or better, seven or better in the Senate.
+Well, I said before the election that we would win 44 seats in the House, and I said we'd take seven or better, seven or better in the Senate.
 
 [01:49:57] Art Bell:  
 Well, we won more seats than that in the House, of course.

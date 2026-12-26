@@ -1676,7 +1676,7 @@ Oh, well, there's a lot of stuff there in terms of the Institute of Noetic Scien
 Really?
 
 [01:16:46] Marilyn Schlitz:  
-We've had millions of trials. By the end of this month, the experiment will be a year old, and we expect to have collected more than four million trials. And the results are showing some very interesting patterns about the role of belief. For example, people who believe more in psi or psychic abilities or telepathy or remote viewing do better in these kind of experiments than people who don't. So, you know, that makes sense, but it's really nice to see it empirically established, not only in laboratory studies, but now these online experiments.
+We've had millions of trials. By the end of this month, the experiment will be a year old, and we expect to have collected more than 4 million trials. And the results are showing some very interesting patterns about the role of belief. For example, people who believe more in psi or psychic abilities or telepathy or remote viewing do better in these kind of experiments than people who don't. So, you know, that makes sense, but it's really nice to see it empirically established, not only in laboratory studies, but now these online experiments.
 
 [01:17:23] Art Bell:  
 I have a program which I've had for some time called Shape Changer.

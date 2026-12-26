@@ -1028,7 +1028,7 @@ Hi, Linda. Hi, Linda.
 Hi. I was wondering, in your research, do people in their past lives do they have different genders or even like in Hinduism, are they different species? Is there any learning reason for that?
 
 [01:25:52] Bruce Goldberg:  
-Okay. I don't regress people to different species. Transmigration, if you're referring to the Tibetan and Hindu aspect, is never been confirmed by me. I've done over thirty thousand regressions in over 10,000 patients, and I've never regressed anyone to be a head of lettuce yet. Everybody's always human. Some people are more human than others, however.
+Okay. I don't regress people to different species. Transmigration, if you're referring to the Tibetan and Hindu aspect, is never been confirmed by me. I've done over 30,000 regressions in over 10,000 patients, and I've never regressed anyone to be a head of lettuce yet. Everybody's always human. Some people are more human than others, however.
 
 But what I'm saying is that so, but they do change sexes. You change races. You change socioeconomic status. You are - you reincarnate and choose the karmic sub-cycle, if you will, that will help you to manifest your own spiritual growth. That is the only point of being on the earth plane and being in a reincarnated body is spiritual growth. Everything else is secondary or tertiary.
 

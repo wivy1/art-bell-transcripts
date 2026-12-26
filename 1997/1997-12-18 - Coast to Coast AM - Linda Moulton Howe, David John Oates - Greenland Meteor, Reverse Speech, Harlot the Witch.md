@@ -776,7 +776,7 @@ Oh sure. Well then, this would sure be one to go to work on. If you get a chance
 And there are few guests that I have. I have a lot of scary guests, you know, I do. But very few of them scare the hell out of me. Harlot did. So David, what have we got on Harlot?
 
 [00:58:44] David John Oates:  
-Well, Harlot scared the hell out of me too, Art. As you know, I've been flip flopping on this one for a couple of weeks. I just really haven't known what to make out of it. And this afternoon, when I prepared my final transcripts for the air tonight, I it finally sunk home. And I got about thirty reversals to play on her, so I really like to play all of them. It communicates the whole point. Harlot is basically what she presents herself as being, quite frankly. Really, these reversals will literally chill you to your bones.
+Well, Harlot scared the hell out of me too, Art. As you know, I've been flip flopping on this one for a couple of weeks. I just really haven't known what to make out of it. And this afternoon, when I prepared my final transcripts for the air tonight, I it finally sunk home. And I got about 30 reversals to play on her, so I really like to play all of them. It communicates the whole point. Harlot is basically what she presents herself as being, quite frankly. Really, these reversals will literally chill you to your bones.
 
 [00:59:26] Art Bell:  
 Fire away.

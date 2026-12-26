@@ -839,7 +839,7 @@ So yeah, and that was the long commutes. I most of the time I just hung out. I j
 Right. Got it. Three million volts at an amp. So you've got these rotating magnetic fields, and then you've got you set a cylinder inside a cylinder.
 
 [00:50:14] Michael Marcum:  
-Yeah. Instead of just two metal rods, spark in between. Basically, well, at any one time, there's actually twenty three sparks because there it's actually each one of those 3 million volts.
+Yeah. Instead of just two metal rods, spark in between. Basically, well, at any one time, there's actually 23 sparks because there it's actually each one of those 3 million volts.
 
 [00:50:24] Art Bell:  
 Right.

@@ -1010,7 +1010,7 @@ Will happen.
 Yeah, I'm sure. What you know, all of this is so mind boggling. It really is, and it seems to be moving awfully fast. And again, I really have to ask: Are we prepared socially as has the human race evolved anywhere near far enough to begin dealing with the consequences of what's staring us in the face here. That's a really important question.
 
 [01:45:11] Bart Kosko:  
-All right, with the levels of crime and war, there's about thirty wars being fought on the planet as we speak, of one species or another, and just the inherent violent nature of man. We are hominids after all; we have hormonal systems and things like that. I think that part looks like Mr. Freud was right. There's a very dark side to mankind, and it gets to control the levers.
+All right, with the levels of crime and war, there's about 30 wars being fought on the planet as we speak, of one species or another, and just the inherent violent nature of man. We are hominids after all; we have hormonal systems and things like that. I think that part looks like Mr. Freud was right. There's a very dark side to mankind, and it gets to control the levers.
 
 [01:45:37] Art Bell:  
 So I guess that's a no.

@@ -699,7 +699,7 @@ They're wonderful places.
 Ah, let's see. Oh, there are so many. There's a million links here. Oh my gosh, gallery two is full of a million links.
 
 [01:05:28] Brendan Cook:  
-Yeah, actually, each gallery has, I believe, twenty five EVPs.
+Yeah, actually, each gallery has, I believe, 25 EVPs.
 
 [01:05:33] Art Bell:  
 Ah, right. How far down is this one? Do you know?

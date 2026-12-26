@@ -1363,7 +1363,7 @@ Well, they do. This we can agree on. But I'm saying that you're just the dogma j
 No, I wasn't.
 
 [02:14:44] John Hogue:  
-And you know it can very well be that let's say yes, that's all true. What happened? But I have seen with the frailties of human beings that let's I've seen living mystics in this time die and have their teachings immediately get altered and changed and politicized. Which was being stated that Buddha, when he died, that all his disciples split into thirty-two sects. There were thirty-one versions of the Koran around when Muhammad died. Which one was the right one, and which one did they burn?
+And you know it can very well be that let's say yes, that's all true. What happened? But I have seen with the frailties of human beings that let's I've seen living mystics in this time die and have their teachings immediately get altered and changed and politicized. Which was being stated that Buddha, when he died, that all his disciples split into 32 sects. There were 31 versions of the Koran around when Muhammad died. Which one was the right one, and which one did they burn?
 
 [02:15:18] Art Bell:  
 Caller, I've got a quick question for you.

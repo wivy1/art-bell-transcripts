@@ -284,7 +284,7 @@ We were the original
 Japanese.
 
 [00:27:00] David Adair:  
-That's right, and they, then they came over and mimicked us, but we still do that. There's been, to date, over seventy-five thousand transfers from the space technology programs into commercial applications. I could take you through a house and take us hours, and I could show you all the stuff.
+That's right, and they, then they came over and mimicked us, but we still do that. There's been, to date, over 75,000 transfers from the space technology programs into commercial applications. I could take you through a house and take us hours, and I could show you all the stuff.
 
 [00:27:17] Art Bell:  
 Well, you know, it's funny. I could use that because a lot of times people call up, and we have debates about whether the space program is worth anything at all.

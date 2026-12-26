@@ -347,7 +347,7 @@ Dr. Van Flandern, the first night we had the raw images of the face on Mars. Wha
 My very first thoughts were disappointment in the quality of the images. I did not appreciate how raw images meant. Yes.
 
 [01:03:19] Richard C. Hoagland:  
-And now, forty-two shades of gray is pretty raw.
+And now, 42 shades of gray is pretty raw.
 
 [01:03:21] Art Bell:  
 And you were, I suppose, privately concluding, "Oh God, it's nothing but rocks."

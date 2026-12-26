@@ -2290,7 +2290,7 @@ I'm leading up to where I'm going with this, sir. If you would just bear with me
 I'm trying. I'm trying. So go ahead and get to it.
 
 [02:16:15] Caller 33:  
-Okay, the gentleman. Anyway, the incident did happen, from what I found out, but it was covered up. Since then, all my mail has been opened up, all my UPS boxes, all my material. I have a website that receives three million hits a month. That's not. There's a man you had tonight that said he was schizophrenic, and both you and I, he did not sound schizophrenic. I have been abducted. I have been arrested six times since this happened.
+Okay, the gentleman. Anyway, the incident did happen, from what I found out, but it was covered up. Since then, all my mail has been opened up, all my UPS boxes, all my material. I have a website that receives 3 million hits a month. That's not. There's a man you had tonight that said he was schizophrenic, and both you and I, he did not sound schizophrenic. I have been abducted. I have been arrested six times since this happened.
 
 [02:16:46] Art Bell:  
 You're not confusing abduction with arrest, are you?

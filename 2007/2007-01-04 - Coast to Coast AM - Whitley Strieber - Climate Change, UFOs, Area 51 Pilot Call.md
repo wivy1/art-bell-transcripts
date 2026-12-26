@@ -488,7 +488,7 @@ Not at all.
 Yeah, that means there is warm air where it ought not be at this time of year.
 
 [00:54:42] Whitley Strieber:  
-That's right, and we have well, like you look around the world at Australia, right now in Australia, Western Australia, which is where Perth and so forth are, is enduring a spectacular storms from the remains of Typhoon Isabel that are just really hitting them hard. Meanwhile, Eastern Australia, Sydney and so forth, have got the worst drought they've maybe ever had, and those are the kinds of extremes that are just epidemic throughout the world. I mean, you saw when you were in Manila, you saw one of those typhoons coming. That's a country that takes twenty typhoons a year; they're used to it. But these were beyond. they were outside of the envelope, which is why. Widely,
+That's right, and we have well, like you look around the world at Australia, right now in Australia, Western Australia, which is where Perth and so forth are, is enduring a spectacular storms from the remains of Typhoon Isabel that are just really hitting them hard. Meanwhile, Eastern Australia, Sydney and so forth, have got the worst drought they've maybe ever had, and those are the kinds of extremes that are just epidemic throughout the world. I mean, you saw when you were in Manila, you saw one of those typhoons coming. That's a country that takes 20 typhoons a year; they're used to it. But these were beyond. they were outside of the envelope, which is why. Widely,
 
 [00:55:33] Art Bell:  
 I watch things happen. I watch typhoons that were tropical storms one day, and super typhoons the next day. No joke.

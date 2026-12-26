@@ -1717,7 +1717,7 @@ You know, at least I can bring back something.
 So how many pictures did you take of the obelisk and the alien?
 
 [02:23:45] Jonathan Reed:  
-At the site, at the actual site, I took four rolls of thirty-six exposures.
+At the site, at the actual site, I took four rolls of 36 exposures.
 
 [02:23:51] Art Bell:  
 Wow. How much of it came out?

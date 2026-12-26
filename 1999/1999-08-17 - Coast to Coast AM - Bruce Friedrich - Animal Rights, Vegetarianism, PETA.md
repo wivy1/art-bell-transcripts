@@ -2395,7 +2395,7 @@ He made two points, and the first one he made earlier had to do with the Earth's
 Yeah, yeah.
 
 [02:25:09] Bruce Friedrich:  
-I would just point out that we're factory farming more than eight billion animals every single year. Chickens live fewer than two months. Pigs live fewer than six. We've turned these animals into so many boxes in a warehouse. The violence perpetrated against these animals is so extreme, and the crap, the pesticides and herbicides dumped on their food, and also the.
+I would just point out that we're factory farming more than 8 billion animals every single year. Chickens live fewer than two months. Pigs live fewer than six. We've turned these animals into so many boxes in a warehouse. The violence perpetrated against these animals is so extreme, and the crap, the pesticides and herbicides dumped on their food, and also the.
 
 [02:25:31] Art Bell:  
 Nobody's in favor of that, Bruce. Did you hear the bumper music I was playing?

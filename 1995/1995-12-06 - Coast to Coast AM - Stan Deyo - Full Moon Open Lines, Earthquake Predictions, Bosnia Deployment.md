@@ -1090,7 +1090,7 @@ There is what they're thinking. They think they're coming out of the holes with 
 Not going to happen.
 
 [01:35:11] Art Bell:  
-No, it's not. We're walking into an entirely different situation in Bosnia. No, it's not at all. It's going to be cold. Entirely, it's going to be cold. There's dense cover. It's mountainous. It's going to be cold. And it's not going to be good duty. Cover. It's not going to be easy duty. It's going to be rough. It's going to be cold. It's going to be miserable. It's going to be hard to tell who your enemy is. And there's likely going to be terrorism. And there are six million mines buried in the ground. No, it's not. It's not going to be good at all. Wildcard line, you're on the air. Hi.
+No, it's not. We're walking into an entirely different situation in Bosnia. No, it's not at all. It's going to be cold. Entirely, it's going to be cold. There's dense cover. It's mountainous. It's going to be cold. And it's not going to be good duty. Cover. It's not going to be easy duty. It's going to be rough. It's going to be cold. It's going to be miserable. It's going to be hard to tell who your enemy is. And there's likely going to be terrorism. And there are 6 million mines buried in the ground. No, it's not. It's not going to be good at all. Wildcard line, you're on the air. Hi.
 
 [01:35:59] Caller 21 (Charlie Liberal):  
 Hey, this is Charlie, liberal in California.

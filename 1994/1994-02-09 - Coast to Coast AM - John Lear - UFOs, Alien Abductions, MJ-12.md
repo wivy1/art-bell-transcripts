@@ -1075,7 +1075,7 @@ I'm calling to ask Mr. Lear about the three different kinds of aliens. I get a s
 Well, there may be a lot more than that, John. How many are there?
 
 [01:28:45] John Lear:  
-Well, opinion, and this is only my opinion. There's about seventy types that are visiting Earth at one time or another, with various agendas.
+Well, opinion, and this is only my opinion. There's about 70 types that are visiting Earth at one time or another, with various agendas.
 
 Some of them don't have anything to do with what's going on here. They're just coming down to take a look, but they're all different types.
 

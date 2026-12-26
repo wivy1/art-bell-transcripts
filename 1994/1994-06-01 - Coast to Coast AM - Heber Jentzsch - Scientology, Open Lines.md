@@ -440,7 +440,7 @@ I don't apologize for affluence because what we've done is we've done so much to
 Yes.
 
 [00:53:39] Heber Jentzsch:  
-And he said, "You know, that's the average that I could see for addicts." Well, right or wrong, let's just say we take 1,000 people off of drugs, and we've taken hardened addicts off of drugs. That's five thousand crimes a day. That's thirty-five thousand crimes a week.
+And he said, "You know, that's the average that I could see for addicts." Well, right or wrong, let's just say we take 1,000 people off of drugs, and we've taken hardened addicts off of drugs. That's 5,000 crimes a day. That's 35,000 crimes a week.
 
 [00:53:56] Art Bell:  
 Sure is.

@@ -634,7 +634,7 @@ All right. Well,
 We are. See, I have been avoiding the web until we were ready for putting our own research on, and even as I speak tonight, we're moving much faster than we were before. Before our event in Washington, I would like to have our website up and active. And best way for you to do it, right?
 
 [01:36:14] Art Bell:  
-Look, Richard, my website's taken ten thousand hits a day. The best place you can be right now.
+Look, Richard, my website's taken 10,000 hits a day. The best place you can be right now.
 
 [01:36:22] Richard C. Hoagland:  
 I understand. I understand. We're in total agreement. But what we found though is that someone has not written codes to translate from a fax or even a document file into the language that the web uses. Okay. Well, we need a good typist. That's all. Someone has to physically type all this by hand.

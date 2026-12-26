@@ -2166,7 +2166,7 @@ Well, if we go to Mars with a manned mission,
 Big if. We're not even going back to the moon right now, much less Mars.
 
 [03:13:19] Don Ecker:  
-Let's not forget that between the United States and the former Soviet Union, there have been well over thirty attempts to reach the Red Planet. Out of all those attempts, only eight have actually gotten there.
+Let's not forget that between the United States and the former Soviet Union, there have been well over 30 attempts to reach the Red Planet. Out of all those attempts, only eight have actually gotten there.
 
 [03:13:33] Art Bell:  
 Right.
