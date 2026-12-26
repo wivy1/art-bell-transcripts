@@ -1050,7 +1050,7 @@ Been there, done that. I could go into great detail, but
 Please don't. Yes.
 
 [00:56:49] Caller 5:  
-Okay. It was a. It was a kind of an earlier model of a scout craft. The main craft crashed in Paradise Valley to the north of Phoenix, and that too was staged. It was all staged.
+Okay. It was a kind of an earlier model of a scout craft. The main craft crashed in Paradise Valley to the north of Phoenix, and that too was staged. It was all staged.
 
 [00:57:08] Art Bell:  
 Really.

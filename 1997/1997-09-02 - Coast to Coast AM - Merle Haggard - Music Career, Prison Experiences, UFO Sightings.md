@@ -668,7 +668,7 @@ I can't see how that it could be any other way. There must be a creator who has 
 Or Las Vegas, Merle. I was-I always figured San Francisco or Las Vegas. Yeah, most of the movies have Las Vegas getting bombed first. I'd always worry about it.
 
 [01:11:11] Merle Haggard:  
-It's made its way to the-it's made its way to the movie script, but it's never happened, and it's really an interesting question as to how and why that hasn't occurred. And you know, think what a valuable thing it would be if America could pull off the deal about going to the moon. We didn't go to the moon. Yeah, it would give us immediate. If we could convince China and the rest of the world that we went to the moon, they're going to throw down the wall, which they did.
+It's made its way to the movie script, but it's never happened, and it's really an interesting question as to how and why that hasn't occurred. And you know, think what a valuable thing it would be if America could pull off the deal about going to the moon. We didn't go to the moon. Yeah, it would give us immediate. If we could convince China and the rest of the world that we went to the moon, they're going to throw down the wall, which they did.
 
 [01:11:43] Art Bell:  
 I'll tell you, I interviewed Professor Michio Kaku a couple of weeks ago before I went on vacation. He's probably the next Carl Sagan. He's a brilliant, brilliant man, and he said we are a Type Zero planet civilization right now, and we will know that we have achieved Type One if we make it through the point where we might blow ourselves to bits, and we're not there yet. We still might do it, he said. But I believe he's right. Yeah, I think he is too.

@@ -2315,7 +2315,7 @@ Oh, I've got that photo.
 I sent that to you.
 
 [03:15:32] Art Bell:  
-It's on my. It's on my website.
+It's on my website.
 
 [03:15:34] Caller 20:  
 Okay, it is. Oh yes. It's the.

@@ -1379,7 +1379,7 @@ Also at the University of Hawaii. Now, Doctor Hainaut's colleague, Doctor Tholen
 Yes.
 
 [01:02:52] Whitley Strieber:  
-The thing is that it wasn't a. It wasn't a secret at first, in the sense that after we did our first show on this subject, I called a number of observatories. I honestly, I know that Greenwich was one of them. I don't remember the names of two or three others besides that. I remember, and everyone I talked to, and there was also another listener, I believe, who called and sent you some faxes.
+The thing is that it wasn't a secret at first, in the sense that after we did our first show on this subject, I called a number of observatories. I honestly, I know that Greenwich was one of them. I don't remember the names of two or three others besides that. I remember, and everyone I talked to, and there was also another listener, I believe, who called and sent you some faxes.
 
 [01:03:19] Art Bell:  
 Yes.

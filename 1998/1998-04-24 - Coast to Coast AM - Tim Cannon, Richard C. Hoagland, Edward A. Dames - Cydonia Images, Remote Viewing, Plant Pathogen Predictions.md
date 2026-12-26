@@ -1700,7 +1700,7 @@ No. Let's do them one at a time.
 Okay. Ed, a number of months ago on one of Art's shows, you mentioned that you had remote viewed the Tunguska explosion, which occurred in 1908, which there's no explanation for to this day. I was curious to find out what, how, and why on that is the first question.
 
 [02:50:51] Edward A. Dames:  
-The Tunguska event was the one of the most bizarre things that my team has ever remote viewed. In fact, was done as a contract for the Human Potential Foundation in Washington D.C., and it was briefed by. It was briefed by the head of that foundation to a Rocky Mountain UFO conference.
+The Tunguska event was the one of the most bizarre things that my team has ever remote viewed. In fact, was done as a contract for the Human Potential Foundation in Washington D.C., and it was briefed by the head of that foundation to a Rocky Mountain UFO conference.
 
 [02:51:14] Caller 8 (Pete):  
 You're saying that your viewing was done as a contract.

@@ -470,7 +470,7 @@ Well, I think it's. I mean, that is fair to say. Whether we would be, where we w
 Yeah, that's fair.
 
 [00:51:57] Charles Faddis:  
-That's. I mean, so that that Iraq, some. I mean, that Iraq somehow would, that the whole region would be in a better place, or there would not have been bad developments. I don't think this follows necessarily. We're talking about the. We're talking about the Middle East, and let's not forget that. And this is not intended as an excuse for the WMD issue or anything. But Saddam Hussein was a monster.
+That's. I mean, so that that Iraq, some. I mean, that Iraq somehow would, that the whole region would be in a better place, or there would not have been bad developments. I don't think this follows necessarily. We're talking about the Middle East, and let's not forget that. And this is not intended as an excuse for the WMD issue or anything. But Saddam Hussein was a monster.
 
 [00:52:20] Art Bell:  
 Okay. Yes, but is it fair to say Saddam bad, ISIS worse? Hold your thought on that. We've got to take a break. We'll be right back. Charles Faddis, CIA guy, now retired. We'll be back.

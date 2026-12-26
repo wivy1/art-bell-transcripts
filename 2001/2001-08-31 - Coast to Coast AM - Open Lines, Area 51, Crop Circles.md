@@ -3133,7 +3133,7 @@ Yes, ma'am. I heard that. I indeed, I've heard about that, and a lot of other th
 Yeah, awesome. I just couldn't believe when I tuned into you and found out what you're doing. I really, I commend you, but I feared for you too.
 
 [02:38:53] Art Bell:  
-Well, that's all right. Thank. I appreciate your fear for me, but I'll try and hold it together here. I'm getting these reports from all over the world. Animals are behaving in a very odd, strange, inexplicable manner all over the world right now, and it probably means something. I don't know what. I'm not a. I'm not a fortune teller. I don't even remote view. I just know that when I begin to get this many reports of odd behavior, something's going on. Simple as that. East of the Rockies, you're on the air. Hello.
+Well, that's all right. Thank. I appreciate your fear for me, but I'll try and hold it together here. I'm getting these reports from all over the world. Animals are behaving in a very odd, strange, inexplicable manner all over the world right now, and it probably means something. I don't know what. I'm not a fortune teller. I don't even remote view. I just know that when I begin to get this many reports of odd behavior, something's going on. Simple as that. East of the Rockies, you're on the air. Hello.
 
 [02:39:33] Caller 44 (Bond):  
 Yeah. Hi, Art.

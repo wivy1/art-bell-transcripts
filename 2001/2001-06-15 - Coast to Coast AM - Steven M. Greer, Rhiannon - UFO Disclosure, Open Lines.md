@@ -266,7 +266,7 @@ And this guy was sitting in on the meeting, and this is a man who is actually al
 Maybe it would be-maybe it would be easier, Doctor, to try and calculate the point in time at which oil would begin to be not so viable anymore. And that probably-well, you think so?
 
 [00:40:17] Steven M. Greer:  
-Yes, sir. We've already passed it. You see, it's like most things. It's like the-it's like the frog being boiled in a pot. Doesn't know he's cooked until it hits 212, and there it is.
+Yes, sir. We've already passed it. You see, it's like most things. It's like the frog being boiled in a pot. Doesn't know he's cooked until it hits 212, and there it is.
 
 [00:40:26] Art Bell:  
 Oh, I agree.

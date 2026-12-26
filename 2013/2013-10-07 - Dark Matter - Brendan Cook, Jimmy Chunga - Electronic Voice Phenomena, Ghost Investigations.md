@@ -2023,7 +2023,7 @@ It should. It should.
 Well, look, because I mean, it makes you think: Is this something I want to do? I mean, we again, this is show and tell. We're not proving anything to anybody. We just want to present what we have. If you question it, we say, "Go out and do it." But realize, if you go out and do it, I mean,
 
 [02:12:24] Art Bell:  
-You're inviting. It's like an. It's like an invitation.
+You're inviting. It's like an invitation.
 
 [02:12:27] Brendan Cook:  
 Exactly. It's - what is the consequence of doing this?

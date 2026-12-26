@@ -1055,7 +1055,7 @@ Well, he also did. I mean,
 Wait a minute. Wait a minute, doctor. Do you know what the actual exposure level was?
 
 [01:27:18] Edgar Mitchell:  
-I'd have to check it up. I. It's in the. It's in the literature. It's in all the reports. I just don't happen to have it off the top of my head.
+I'd have to check it up. I. It's in the literature. It's in all the reports. I just don't happen to have it off the top of my head.
 
 [01:27:26] Art Bell:  
 Not deadly, obviously.

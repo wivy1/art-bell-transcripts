@@ -1801,7 +1801,7 @@ All the way from the bottom, all the way at the top, and these are the large fou
 That's pretty serious. Was there any other physical evidence? Any changes to your body?
 
 [02:22:11] Caller 18:  
-Not at that point. What I did notice was, the police. I called the police. They came. They brought a. They brought a forensic unit over, which was very strange because.
+Not at that point. What I did notice was, the police. I called the police. They came. They brought a forensic unit over, which was very strange because.
 
 [02:22:23] Art Bell:  
 You called the cops.

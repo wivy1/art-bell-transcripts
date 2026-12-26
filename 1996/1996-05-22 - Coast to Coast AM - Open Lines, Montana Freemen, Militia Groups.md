@@ -822,7 +822,7 @@ Yeah, have at it.
 When you go pick up a form to fill out to register to vote, there's a question on there, and it says, "Are you a U.S. citizen?" And you check the box and you sign it down at the bottom, and it says that you swear to this under penalties of perjury. Well, you have just sworn that you are a citizen of Washington D.C. and then you become a federal citizen. Otherwise, you would be a citizen of whatever republic state you live in.
 
 [01:08:28] Caller 9 (Steve):  
-I don't think you can be a. I don't think you can be a citizen of any state in this country without being a federal citizen.
+I don't think you can be a citizen of any state in this country without being a federal citizen.
 
 [01:08:34] Caller 8 (Bob):  
 Oh, sure you can. You become a federal citizen citizen when you contract to be a federal citizen by getting a social security card.

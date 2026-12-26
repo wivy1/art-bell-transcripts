@@ -1582,7 +1582,7 @@ If the weapon used to kill the family members are sprinkled with pig's blood, th
 Yeah, that's pretty cold stuff.
 
 [01:21:51] Caller 24:  
-Well, it's-I mean, we're in a-we're in a cold war, and you know these guys are here. They're like the one guy said-they're in our backyards, and they want to come in our doors. You know.
+Well, it's-I mean, we're in a cold war, and you know these guys are here. They're like the one guy said-they're in our backyards, and they want to come in our doors. You know.
 
 [01:22:02] Art Bell:  
 I wonder how much pig's blood a cruise missile could carry.

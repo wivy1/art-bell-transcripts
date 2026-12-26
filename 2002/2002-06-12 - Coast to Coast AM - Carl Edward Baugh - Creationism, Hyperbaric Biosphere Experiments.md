@@ -178,7 +178,7 @@ I mean, for sure.
 That's a you know that's a tremendous point you're making. I'm not so sure that I'd do that though, but I'm sure there are a lot of people who will.
 
 [00:30:18] Caller 3 (Willie):  
-Oh, I certainly wouldn't. I mean, I'd love to ride on the-love to ride on the centrifuge, but not for 22 hours straight and have them poking and prodding on me.
+Oh, I certainly wouldn't. I mean, I'd love to ride on the centrifuge, but not for 22 hours straight and have them poking and prodding on me.
 
 [00:30:24] Art Bell:  
 Well, that's what I'm saying. You know, you're going to have a million things connected up to you. You know that,

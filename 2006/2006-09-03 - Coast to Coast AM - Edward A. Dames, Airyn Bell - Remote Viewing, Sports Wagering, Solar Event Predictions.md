@@ -365,7 +365,7 @@ Well, it certainly is becoming a small world. I mean, when I can do a major radi
 Remote viewing is a way to connect and hold the connection with one's unconscious. Actually, I prefer to call it one's superconscious, the superior mind, and an unconscious which has access to all the information throughout space and time, and to tune that unconscious into a specific idea pattern. And everything exists apparently in mind in this collective mind field as a pattern of information. All things, all people, all events. It's a way to turn your attention and hold it very, very focused and rigidly on a particular pattern for up to 45 minutes, and download information about something that is remote in space or time.
 
 [00:48:51] Art Bell:  
-It's kind of like a-it's kind of like a non-local internet of the ether.
+It's kind of like a non-local internet of the ether.
 
 [00:48:57] Edward A. Dames:  
 It's very much-it's in fact the way we cue unconscious as to what we want is very similar to an internet database search engine. The way that I teach it, and it's a very structured course, is very much akin to the to a Google search engine. We are the Google of the internet, the mind field.

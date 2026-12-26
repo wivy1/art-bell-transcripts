@@ -161,7 +161,7 @@ Over the hill.
 Yeah. From me, it's just over the hill.
 
 [00:29:00] Caller 4 (Dave):  
-What about it? Okay. Well, I have the. I have the cafeteria phone number. Want to have some fun?
+What about it? Okay. Well, I have the cafeteria phone number. Want to have some fun?
 
 [00:29:09] Art Bell:  
 Call the cafeteria at Nellis.

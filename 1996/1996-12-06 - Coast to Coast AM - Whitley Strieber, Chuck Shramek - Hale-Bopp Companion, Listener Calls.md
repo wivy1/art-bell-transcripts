@@ -1195,7 +1195,7 @@ Absolutely.
 All right, Whitley, you're a real trooper to be up this late. What is it about five o'clock?
 
 [01:18:44] Whitley Strieber:  
-About five o'clock here. I'm going to go take a. I'm going to go take a nap. That's going to last until noon.
+About five o'clock here. I'm going to go take a nap. That's going to last until noon.
 
 [01:18:50] Art Bell:  
 Whitley Strieber, thank you.

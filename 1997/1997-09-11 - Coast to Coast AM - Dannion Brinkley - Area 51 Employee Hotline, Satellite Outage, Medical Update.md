@@ -671,7 +671,7 @@ Ultimately,
 You bet.
 
 [00:50:15] Caller 1 (Steve):  
-Well, now that would take place on. See what date would that be? I got a. I got a book over here. It's got it all laid out. You don't mind me getting it here.
+Well, now that would take place on. See what date would that be? I got a book over here. It's got it all laid out. You don't mind me getting it here.
 
 [00:50:23] Art Bell:  
 I don't mind a bit. You go right ahead.

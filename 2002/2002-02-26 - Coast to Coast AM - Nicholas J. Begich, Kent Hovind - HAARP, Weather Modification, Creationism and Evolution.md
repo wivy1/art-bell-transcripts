@@ -2018,7 +2018,7 @@ Oh yeah.
 Hey, sounds good. So you're gonna be good. You'd be writing the check as this call begins, huh?
 
 [02:05:09] Caller 12:  
-I'd like to get a- I'd like to get a money order on that if I could.
+I'd like to get a money order on that if I could.
 
 [02:05:12] Art Bell:  
 All right. Well, anyway, let's hear it.
