@@ -279,7 +279,7 @@ I have never played polo in my life.
 Well, you're lucky then, because according to John Walsh, there's a man from the Philippines that has been enticing rich American polo players to come over to the Philippines and play polo with them, and then they disappear, and they finally did find one of the American men's body. So,
 
 [00:38:31] Art Bell:  
-Where was he buried in a polo field? Probably.
+Where was he buried? In a polo field, probably, right?
 
 [00:38:34] Caller 6 (Larry):  
 No, it was a small village. They the Manila police incidentally they had it written on the back of their uniforms, I guess, in Tagalog. It didn't say police, but it was far from Manila, and they believe that he was shot somewhere the American, and then his body was dumped there. But there's three accounted for right now.

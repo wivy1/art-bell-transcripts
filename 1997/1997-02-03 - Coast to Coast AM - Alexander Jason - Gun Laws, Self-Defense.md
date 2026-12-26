@@ -494,7 +494,7 @@ What What should he have done? He went out. He found the guy. What should he hav
 He should not have taken his gun with him to confront the shoplifter because there's no legal justification for using it. It could only get him into trouble. He might want to take the gun with him and go drive around looking for the guy just in case the fellow attacked him or something. But to confront him with a gun and force him into the car, he's now guilty of kidnapping. So he was tried for kidnapping and murder, and he was found. guilty of a manslaughter charge. I forget what what type, but he lost everything, and now he's being sued civilly by the family.
 
 [00:46:39] Art Bell:  
-Oh, brother! All right, here's another case, a very interesting case. Shop owners getting hit again and again and again and again, and he's getting real sick of it as they do. So he's constantly got these little thugs coming through a skylight into his shop. So he erects a little cage below the skylight where the bad guy jumps in. Sure enough, bad guy comes through the skylight, jumps down into the cage, and is promptly electrocuted. Traps are they legal?
+Oh, brother! All right, here's another case, a very interesting case. Shop owners getting hit again and again and again and again, and he's getting real sick of it as they do. So he's constantly got these little thugs coming through a skylight into his shop. So he erects a little cage below the skylight where the bad guy jumps in. Sure enough, bad guy comes through the skylight, jumps down into the cage, and is promptly electrocuted. Trap. Traps. Are they legal?
 
 [00:47:18] Alexander Jason:  
 No. If you design a trap that is designed to kill someone or inflict serious injury, that in many states is a felony in and of itself. The fact that you constructed one, whether or not it's used, you cannot do that. Now, if you, if if someone climbed in as many as many criminals do, they'll climb down a chimney or one of these ducts in a ceiling of a restaurant, for example, where the hot air comes out over the grill, and they get stuck in there and they die. Well, that that's a different thing. But if you design something intentionally to kill someone, it's a very bad idea. Not only because of the liability that you face, but also because firemen have to get in sometimes, or police, or other things can happen. So it's a very bad idea, and it'll get you into big trouble. Now there's been cases where people have got away with it, and so on. And you may get lucky if you do something like that, and someone will be sympathetic. But I wouldn't count on it.
@@ -1459,16 +1459,22 @@ Yeah, well, not just the back bathrooms, but anywhere. Luminol is very effective
 We've been warned by the DOJ to wear nitrile gloves when we're cleaning up on the crime sites because of the use of luminol.
 
 [02:04:26] Alexander Jason:  
-Well, not just because of luminol. Luminol is not the big problem, but just because of biohazards, you know, AIDS is well.
+Well, not just because of luminol. Luminol is not the big problem, but just because of biohazards, you know, AIDS is-
 
 [02:04:31] Caller 10 (Dave):  
-We used biohazard material in the gloves. But what I'm trying to get at too is that they're telling us that there's a reaction, any kind of reaction from even fingerprint powder is considered carcinogenic.
+Well, we used biohazard material in the gloves. But what I'm trying to get at too is that they're telling us that there's a reaction, any kind of reaction from even fingerprint powder is considered carcinogenic, right?
 
 [02:04:40] Alexander Jason:  
 Well, everything is carcinogenic now, and the state of California got sued about, so they're really crazy about it. But you better talk to somebody knows more about that than I do, as far as the health hazards.
 
 [02:04:49] Art Bell:  
-All right, Alex, you said you're frequently up until three, so how about one more hour?
+All right, Alex, you said you're frequently up until three, so-
+
+[02:04:53] Alexander Jason:  
+Yep.
+
+[02:04:54] Art Bell:  
+How about one more hour?
 
 [02:04:55] Alexander Jason:  
 Okay.

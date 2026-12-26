@@ -1608,13 +1608,25 @@ Hold. Hold on to those, and we'll come right back from the high desert. Good mor
 Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:35:15] Art Bell:  
-It's a strange and cautionary tale that Bill Sweet is telling-a tale of the Klingbeils, who experimented extensively with prayer, consciousness, directed thought, and ended up committing suicide in a bizarre and puzzling way. I want to get a plug in for the book, Bill. Your book, "A Journey into Prayer," is available. I assume `amazon.com`. Yeah, all the usuals, then, huh?
+It's a strange and cautionary tale that Bill Sweet is telling-a tale of the Klingbeils, who experimented extensively with prayer, consciousness, directed thought, and ended up committing suicide in a bizarre and puzzling way. I want to get a plug in for the book, Bill. Your book, "A Journey into Prayer," is available, I assume.
+
+[02:35:56] Bill Sweet:  
+`amazon.com`.
+
+[02:35:57] Art Bell:  
+Yeah, all the usuals, then, huh?
 
 [02:35:58] Bill Sweet:  
 All the usuals, huh?
 
 [02:36:00] Art Bell:  
-Really well, indeed, worth the read. I mean, just you say there's a whole chapter on their suicides and so forth in here.
+Really well, indeed, worth the read. I mean, just you say there's a whole chapter on their suicides and
+
+[02:36:08] Bill Sweet:  
+Yeah.
+
+[02:36:08] Art Bell:  
+So forth in here, right?
 
 [02:36:09] Bill Sweet:  
 It tells the whole Spindrift story, and they have explain experiments. And you mentioned agents of science or Satan earlier. Well, I have a whole chapter that is actually titled that, and it's the documented incidents where people came after Spindrift. I mean, I could have said more that I couldn't have documented, but those are all documented ones that would help show what actually happened, how people reacted to us.
@@ -1792,7 +1804,7 @@ Yeah, and I think the scariest thing about this whole thing is this is an applic
 Gaming?
 
 [02:45:19] Caller 17:  
-When you really think about it, in a way, that's kind of like a mind control application. And you know how you can talk about how the conscience and intent can be used outwardly to affect things.
+Now, when you really think about it, in a way, that's kind of like a mind control application. And you know how you can talk about how the conscience and intent can be used outwardly to affect things.
 
 [02:45:33] Art Bell:  
 Yes.

@@ -3694,7 +3694,7 @@ In remote viewing, yes. You are. You are correct.
 Okay. Now, I know- I realize I probably don't have a lot of time right now, and just cut me off whenever you feel that you should. But-
 
 [02:20:54] Art Bell:  
-All right, that'll do it right there. I'm just kidding. Go ahead. If you have something important, get it out.
+All right, that'll do it right there. No, I'm just kidding. Go ahead. If you have something important, get it out.
 
 [02:21:00] Caller 45 (Tony):  
 Right. Okay. Here's the most important thing. '97 is going to be the year that the large quakes begin in California.
@@ -4270,10 +4270,13 @@ I sent you an email with his mailing address, hoping you would do that.
 Ah, well, I did that, and I talked to him on the phone.
 
 [02:45:45] Caller 54:  
-Do you have any- you don't have a date yet, though?
+Great. Do you have any- you don't have a date yet, though?
 
 [02:45:47] Art Bell:  
 No. But now that you've jogged me, I think one of the greatest books ever written was *Speaker for the Dead*.
+
+[02:45:56] Caller 54:  
+Hmm. Have you read-
 
 [02:45:57] Art Bell:  
 You like the follow-up *Ender's Game*, huh?

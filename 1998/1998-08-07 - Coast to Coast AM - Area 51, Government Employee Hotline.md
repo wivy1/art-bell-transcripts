@@ -754,22 +754,34 @@ I beg your pardon.
 Do you hear high pitch whine on your end?
 
 [00:33:34] Art Bell:  
-I do hear a high pitch whine.
+I do hear a high pitch whine, yes.
 
 [00:33:36] Caller 6:  
-Yes. I think I'm being traced up now.
+I think I'm being traced up now, okay?
 
 [00:33:39] Art Bell:  
-Okay. Look, you've got to always assume it's possible. That it's possible that you're being traced.
+Look, you've got to always assume it's possible.
+
+[00:33:44] Caller 6:  
+What?
+
+[00:33:45] Art Bell:  
+That it's possible that you're being traced.
 
 [00:33:48] Caller 6:  
 I'm not transmitting anything on this end.
 
 [00:33:51] Art Bell:  
-Well, I'm certainly not on this end. So, anyway, say what you want to say, quick, so I
+Well, I'm certainly not on this end. So, anyway, say what you want to say, quick, so you can't get-
 
 [00:33:57] Caller 6:  
-Can't. All right, real quick, finish up me up, okay? The Grays' best theory is they originated here on Earth around the end of the Jurassic period. There's a fairly advanced civilization of humans, closer to humans to breed, but the offspring is usually sterile. And they was basically made to go out to planets, explore, and then come back, 'cause nobody wanted to take a thousand, two hundred thousand year trip. And at the end of Jurassic period, they started getting a little bit overpopulated. Yes. And started making some genetically engineering plants, specifically peanuts and other legumes. Begin like that, and it spread further, and they started taking nitrogen out of the air, decreasing the atmospheric pressure.
+All right, real quick before they shut me up, okay? The Grays' best theory is they originated here on Earth around the end of the Jurassic period. There's a fairly advanced civilization of humans, closer to humans to breed, but the offspring is usually sterile. And they was basically made to go out to planets, explore, and then come back, 'cause nobody wanted to take a thousand, two hundred thousand year trip. And at the end of Jurassic period, they started getting a little bit overpopulated.
+
+[00:34:28] Art Bell:  
+Yes.
+
+[00:34:28] Caller 6:  
+And started making some genetically engineering plants, specifically peanuts and other legumes. Begin like that, and it spread further, and they started taking nitrogen out of the air, decreasing the atmospheric pressure.
 
 [00:34:42] Art Bell:  
 Yes.
@@ -1207,19 +1219,25 @@ I can clearly see where security lights on the perimeters, and I could see what 
 Oh my! What was that?
 
 [00:54:39] Caller 9:  
-What I don't know as far. But I during the daytime now I got, like I said, a mile of the lake bed, and I was getting a little bit concerned there because I wasn't so concerned about ground security, but airborne would have found me in a heartbeat because, absolutely.
+What I don't know as far. But I during the daytime now I got, like I said, a mile of the lake bed, and I was getting a little bit concerned there because I wasn't so concerned about ground security, but airborne would have found me in a heartbeat because of vegetation.
 
-[00:54:57] Art Bell:  
-Absolutely.
+[00:54:56] Art Bell:  
+Absolutely. Absolutely.
 
 [00:54:58] Caller 9:  
-Yeah. Well, I was having my lunch, and this is the farthest north I intended to go. I wanted to backtrack in the canyon. I was having my lunch in a little well, a wadi, a little tiny wash, really. Apples and peanuts, and I felt vibration, and I could I knew I wasn't imagining it because there were rivulets of sand coming down just on the other side of this little wash, and I could see them coming.
+Yeah. Well, I was having my lunch, and this is the farthest north I intended to go. I wanted to backtrack in the canyon. I was having my lunch in a little well, a wadi, a little tiny wash, really. Apples and peanuts, and I felt vibration, and I could I knew I wasn't imagining it because there were rivulets of sand coming down just on the other side of this little wash, and I could see them coming down.
 
 [00:55:25] Art Bell:  
-Oh, you didn't imagine it,
+Oh, you didn't imagine it.
 
 [00:55:27] Caller 9:  
-And I thought, well, earthquake. Well, then I realized, no, this is not an earthquake. It continued and continued for maybe nearly two minutes. It's something they're testing, either directly underground, or I was feeling vibrations completely from Groom Lake. I don't know, but I mean, it was just a mind-boggling.
+And I thought, well, hey, an earthquake. Well, then I realized, no, this is not an earthquake. It continued and continued for maybe nearly two minutes.
+
+[00:55:36] Art Bell:  
+Mm.
+
+[00:55:37] Caller 9:  
+It's something they're testing, either directly underground, or I was feeling vibrations completely from Groom Lake. I don't know, but I mean, it was just a mind-boggling.
 
 [00:55:48] Art Bell:  
 Did you see any, particularly at night? Did you see any lights rising above the desert floor?

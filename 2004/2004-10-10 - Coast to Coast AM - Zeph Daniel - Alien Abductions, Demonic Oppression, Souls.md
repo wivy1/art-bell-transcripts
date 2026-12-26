@@ -238,10 +238,22 @@ I've got a prediction for Mount St. Helens,
 Really?
 
 [00:34:32] Caller 7:  
-It has been told to me intuitively that it's going to blow in the second week of November. And I've been told that there will be very little loss of life, maybe no more than forty to eighty people total. It's going to take away 22% of the ocean front in that state.
+It has been told to me intuitively that it's going to blow in the second week of November.
+
+[00:34:39] Art Bell:  
+Really?
+
+[00:34:40] Caller 7:  
+And I've been told that there will be very little loss of life, maybe no more than forty to eighty people total. It's going to take away 22% of the ocean front in that state.
 
 [00:34:57] Art Bell:  
-Really, yeah. So it's going to be a very large explosion.
+Really?
+
+[00:34:58] Caller 7:  
+Yeah.
+
+[00:34:59] Art Bell:  
+So it's going to be a very large explosion.
 
 [00:35:03] Caller 7:  
 Yeah, it's going to take 22% of the-

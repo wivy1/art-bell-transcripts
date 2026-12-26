@@ -230,7 +230,7 @@ So you began to get very interested, I presume, in, I mean, the word is hacking,
 Initially, when I first discovered it, when when the when the occurred to me, I just completely went off the wall. I was bouncing off the walls, real happy that I was able to do it. After about the first few calls, where I called a few of my buddies back in the Air Force that I knew, you know, it started getting old, and I just thought I just stopped making long distance calls. There's nobody to call. I mean, I have that many people that I do
 
 [00:29:39] Art Bell:  
-The long distance. Yeah, the fun the fun was going out of it because once you call anybody you know who's long distance, they get tired of hearing from you, and you get tired of calling.
+The long distance. Yeah, the fun the fun was going out of it because once you call anybody you know who's long distance, they get tired of hearing from you, and you get tired of calling them.
 
 [00:29:47] John Draper:  
 Correct. So after I've talked just about everything I needed to say to all my long distance friends, which really wasn't that much, I focused a lot of my efforts on understanding the internal codes used by the operators.
@@ -1453,7 +1453,13 @@ The phone
 Boxes. Now then, how long did the problem after you got out of jail? How long do you think the phone company was continuing to put up with massive intrusion?
 
 [01:09:46] John Draper:  
-Well, the phone company, of course, was using a flawed system to begin with, and their whole system was was using this in-band signaling technique. Back in the 50s, when they were bragging about how they were using the same wire pair for talking as signaling, they thought it was quite clever and economic.
+Well, the phone company, of course, was using a flawed system to begin with.
+
+[01:09:51] Art Bell:  
+Correct.
+
+[01:09:52] John Draper:  
+And their whole system was was using this in-band signaling technique. Back in the 50s, when they were bragging about how they were using the same wire pair for talking as signaling, they thought it was quite clever and economic.
 
 [01:10:06] Art Bell:  
 Yeah,
@@ -1495,16 +1501,22 @@ To some extent, yeah. I mean, my notoriety has certainly got quite a few people 
 Of course not. But it is, thank you, interesting to know, and I appreciate the information. Is there any law against people passing this kind of information on to each other?
 
 [01:11:51] John Draper:  
-Yeah, it's called conspiracy. Yes, it probably
+Yeah, I believe it's called conspiracy.
 
 [01:11:56] Art Bell:  
-Is.
+Yes, it probably is.
 
 [01:11:57] John Draper:  
-And so, it'd be surprised.
+And so, you'd be surprised.
 
 [01:11:59] Art Bell:  
-I'm sure I would. Now we don't want to be charged with conspiracy here, John. So be careful if you have any modern techniques. Let us let us not talk about those. Oh, of course. But suffice to say, without discussing them, it is still possible to play if one wants to.
+I'm sure I would. Now we don't want to be charged with conspiracy here, John. So be careful if you have any modern techniques. Let us let us not talk about those.
+
+[01:12:10] John Draper:  
+Oh, of course not.
+
+[01:12:11] Art Bell:  
+But suffice to say, without discussing them, it is still possible to play if one wants to.
 
 [01:12:18] John Draper:  
 I'm sure it is. I'm sure it's been done, and it's you know obviously different than the way it was then.
@@ -1672,15 +1684,21 @@ Oh, that's a really good question.
 Well, at the time, yes and no. Yes, in the sense of the knowledge that I gained, but no in the sense of all the harassment that I've had.
 
 [01:17:53] Art Bell:  
-Well, as you look back on it now, you can probably put a smile on your face and say, yes, those were wonderful adventurousome years. But I'm sure that at the time the FBI walked in, you were saying a very big no. It's not worth it at all. Oh yeah, of course. I'm sorry. I'll never do anything bad again in my whole life. Let me go, Mama. I want my Mama. That's the way I feel.
+Well, as you look back on it now, you can probably put a smile on your face and say, yes, those were wonderful adventurousome years. But I'm sure that at the time the FBI walked in, you were saying a very big no. It's not- wasn't worth it at all.
 
-[01:18:16] Caller 1:  
-Oh yeah, it's a natural reaction.
+[01:18:08] John Draper:  
+Oh yeah, of course.
+
+[01:18:09] Art Bell:  
+I'm sorry. I'll never do anything bad again in my whole life. Let me go, Mama. I want my Mama. That's the way I'd feel.
+
+[01:18:16] John Draper:  
+Oh yeah, it's a natural reaction, I'm sure.
 
 [01:18:19] Art Bell:  
-I'm sure. So there you are, Colin.
+So there you are, caller.
 
-[01:18:20] John Draper:  
+[01:18:20] Caller 1:  
 All right, thanks.
 
 [01:18:21] Art Bell:  
@@ -2206,7 +2224,10 @@ All right. Cool. It came right into break, so it was fine. I take it the emergen
 It sure did.
 
 [01:39:48] Art Bell:  
-All right, excellent. All parties are happy.
+All right, excellent.
+
+[01:39:49] John Draper:  
+All parties are happy.
 
 [01:39:50] Art Bell:  
 All the parties are happy.
@@ -4171,7 +4192,7 @@ On my website? I put on my website in hopes that somebody would go out there and
 All right.
 
 [02:44:32] John Draper:  
-My website's got got kind of like the outline of my story. I haven't gotten all my memos typed in yet. It's a long process. I've been working on my website now for a long time, and I'm constantly making changes and updates to it. I'm always adding new and existing stories to it, so it's like a never ending.
+My website's got got kind of like the outline of my story. I haven't gotten all my memos typed in yet. It's a long process. I've been working on my website now for a long time, and I'm constantly making changes and updates to it. I'm always adding new and interesting stories to it, so it's like a never ending.
 
 [02:44:49] Art Bell:  
 Well, I think what's happened is we have crashed the AOL and CompuServe connections to the website.

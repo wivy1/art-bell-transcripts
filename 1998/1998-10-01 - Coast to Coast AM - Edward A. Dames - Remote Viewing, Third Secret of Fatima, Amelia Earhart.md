@@ -251,7 +251,19 @@ That is a proprietary part. I would very much like to tell you right now, but I'
 Yes.
 
 [00:14:17] Edward A. Dames:  
-A crystal cut for 30 megahertz, a transmitter and a receiver, and they can transmit to each other, tuning forks. DNA is also symmetric, and DNA is unique. I'm going to take a piece of the transmitter's DNA, and I'm going to use that as part of my receiver.
+A crystal cut for 30 megahertz, a transmitter and a receiver, and they can transmit to each other, tuning forks.
+
+[00:14:37] Art Bell:  
+Yes.
+
+[00:14:38] Edward A. Dames:  
+DNA is also symmetric, and DNA is unique.
+
+[00:14:43] Art Bell:  
+Correct.
+
+[00:14:43] Edward A. Dames:  
+I'm going to take a piece of the transmitter's DNA, and I'm going to use that as part of my receiver.
 
 [00:14:53] Art Bell:  
 So your receiver is...
@@ -659,7 +671,7 @@ So that they would be able to make it to shore with their gear and a radio, or t
 How deep is the water there?
 
 [00:38:58] Edward A. Dames:  
-Not deep, and ocean currents and hurricane action over the years, even tsunamis, could theoretically have pushed the wreckage over the reef into the deep. We could still have gotten it, by the way. We could still go retrieve it, just be more expensive. But in this case, the lighter pieces of the aircraft having broken up over the years, and I don't know where the lighter pieces are right now. But we do know that the heavy engine. There were two engines on her Lockheed Electra 10E that was designed for her. There's a picture on our website, courtesy of Lockheed, with her sitting on the exact aircraft that crashed. That's there too. Those engines weigh about 1,100 pounds each. There's two of them, and we've got one. We've got the pinpoint location of one, and a wing. The rest of the aircraft is probably scattered about the reefs, and we're not going after those pieces. We're only going after the two major pieces.
+Not deep, and ocean currents and hurricane action over the years, even tsunamis, could theoretically have pushed the wreckage over the reef into the deep. We could still have gotten it, by the way. We could still go retrieve it, just be more expensive. But in this case, only the lighter pieces of the aircraft having broken up over the years, and I don't know where the lighter pieces are right now. But we do know that the heavy engine. There were two engines on her Lockheed Electra 10E that was designed for her. There's a picture on our website, courtesy of Lockheed, with her sitting on the exact aircraft that crashed. That's there too. Those engines weigh about 1,100 pounds each. There's two of them, and we've got one. We've got the pinpoint location of one, and a wing. The rest of the aircraft is probably scattered about the reefs, and we're not going after those pieces. We're only going after the two major pieces.
 
 [00:39:57] Art Bell:  
 If I were to guess, I'd say it looks a little over halfway from Hawaii toward Papua New Guinea.
@@ -1062,7 +1074,7 @@ Sun and the moon turning red or something like that.
 Let me tell you a very interesting brief story. This coming Dreamland Sunday, Linda Moulton Howe interviews, I think, an astronomer, a scientist, about this burst of radiation. And Linda was saying, "My God, at 22 billion light years out, for this kind of energy to reach the Earth in this kind of a wave, a blast, could that not have been what killed the dinosaurs or an event like it?" And the scientist said, "Well, yes, it could have been." Then Linda said, "Well, are there other stars like this that could be close?" To which he replied, "Yes." And she asked, "Well, what would occur if it was closer?" And the scientist's answer was an extinction level event or a semi extinction level event, a minor extinction level event. And I said, "A what?" A minor extinction level event. And that interview can be heard Sunday on Dreamland. But there you are. I mean, there is something new, pun intended, under the sun. Unfortunately, and so you're pretty sure this was what you saw?
 
 [01:30:00] Edward A. Dames:  
-This appears to be it. But the kill shot and subsequent events lead us to believe, based upon our technical remote viewing data, that the Earth is going back to primordial conditions. Now, I don't know how long that will take, but that is what we see in the end. It looks just like the textbook example of Earth in the beginning, when life was brewing in the soup with the lightning flashing and the Earth covered by water.
+Yes. This appears to be it. But the kill shot and subsequent events lead us to believe, based upon our technical remote viewing data, that the Earth is going back to primordial conditions. Now, I don't know how long that will take, but that is what we see in the end. It looks just like the textbook example of Earth in the beginning, when life was brewing in the soup with the lightning flashing and the Earth covered by water.
 
 [01:30:34] Art Bell:  
 So really, what we're saying here is that the scientists, the remote viewers, and the Bible scholars are all on the same page, and the page is about to turn.
@@ -1614,7 +1626,13 @@ Oh, is that right? No, I didn't know that.
 Yep. Surprise, surprise.
 
 [02:04:46] Caller 6 (Gary):  
-All right. Okay, yes, I have a question for the major. Okay, I consider my, you know, in terms of biblical prophecy, there's, you know, certain interpretations that are, you know, pretty commonly held. I'd say by spirit-filled believers, Penteco-, you know, Pentecostals, Charismatics. First seal represents, you know, false covenant entered into between the beast and Israel, giving a false sense of security. Second seal being the wars that engulf the earth. I mean, by this time we're well into the Great Tribulation. Third seal is the famines resulting from these wars. Fourth seal the deaths resulting from these wars and famines. Fifth seal the martyrdom of the saints, persecution of the saints, and we get the sixth seal. Yes, you're right. Cataclysmic events that's disrupting all human institutions, governments. There's a parallel verse in-
+All right. Okay, yes, I have a question for the major.
+
+[02:04:49] Edward A. Dames:  
+Shoot.
+
+[02:04:50] Caller 6 (Gary):  
+Okay, I consider my, you know, in terms of biblical prophecy, there's, you know, certain interpretations that are, you know, pretty commonly held. I'd say by spirit-filled believers, Penteco-, you know, Pentecostals, Charismatics. First seal represents, you know, false covenant entered into between the beast and Israel, giving a false sense of security. Second seal being the wars that engulf the earth. I mean, by this time we're well into the Great Tribulation. Third seal is the famines resulting from these wars. Fourth seal the deaths resulting from these wars and famines. Fifth seal the martyrdom of the saints, persecution of the saints, and we get the sixth seal. Yes, you're right. Cataclysmic events that's disrupting all human institutions, governments. There's a parallel verse in-
 
 [02:05:49] Art Bell:  
 I take it, caller. Your question is, what about the first five seals?
@@ -1638,10 +1656,10 @@ Sure.
 Listen for your answer. Ed?
 
 [02:06:09] Caller 6 (Gary):  
-Okay.
+Okay. Thank you.
 
 [02:06:10] Edward A. Dames:  
-The way that I understand that is that, and keep in mind that I'm matching the raw remote viewing data to biblical scripture, and the match is so close that I - again, if it walk- you know, looks like a duck and walks like a duck and quacks like a duck, it's a duck. That all of the seals are open, and they're all in the same arena. For instance, the idea the four horsemen of the Apocalypse that it isn't just that one comes and goes, and then the next horseman comes and goes. They each enter this world arena at separate times and operate independent of each other. And so the seals, as they're broken, allegorically, metaphorically speaking, they're broken and they each begin to operate. And they - one does not complete its events prior to the next one starting.
+Yeah, the way that I understand that is that, and keep in mind that I'm matching the raw remote viewing data to biblical scripture, and the match is so close that I - again, if it walk- you know, looks like a duck and walks like a duck and quacks like a duck, it's a duck. That all of the seals are open, and they're all in the same arena. For instance, the idea the four horsemen of the Apocalypse that it isn't just that one comes and goes, and then the next horseman comes and goes. They each enter this world arena at separate times and operate independent of each other. And so the seals, as they're broken, allegorically, metaphorically speaking, they're broken and they each begin to operate. And they - one does not complete its events prior to the next one starting.
 
 [02:07:11] Art Bell:  
 All right, so it's not a precisely sequential thing.

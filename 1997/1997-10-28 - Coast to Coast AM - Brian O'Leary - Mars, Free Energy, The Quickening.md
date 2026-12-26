@@ -71,7 +71,13 @@ Oil company money.
 Yeah. Exactly.
 
 [00:12:24] Art Bell:  
-Well, okay. Here's something that I don't understand, and I was talking about it the other day. Again, at present rates of usage, the experts say we've got 40, 45 years of oil left, usable, producible oil left for the world. That's not very long. Are we going to use up every last drop, more or less, before we-
+Well, okay. Here's something that I don't understand, and I was talking about it the other day. Again, at present rates of usage, the experts say we've got 40, 45 years of oil left, usable, producible oil left for the world. That's not very long.
+
+[00:12:45] Brian O'Leary:  
+Right.
+
+[00:12:45] Art Bell:  
+Are we going to use up every last drop, more or less, before we-
 
 [00:12:49] Brian O'Leary:  
 We're using oil like drunken sailors.
@@ -1829,7 +1835,7 @@ Sure.
 Okay, I'm going to go ahead and talk for just a minute because I can barely understand you. I've been trying to get into your show for quite some time to get a couple of things off my mind that I knew that possibly you or your viewers would understand when I talk to people around me that I'm around from day to day.
 
 [02:39:27] Art Bell:  
-Well, I'm on radio, so I don't have a lot of viewers. I have listeners.
+Yeah, well, I'm on radio, so I don't have a lot of viewers. I have listeners.
 
 [02:39:30] Caller 30:  
 That's okay. Well, okay. I've experienced in my life a couple of things I've seen that I couldn't understand. One, when I was in my younger days, I saw seven objects in the sky, and they were traveling from the north to the south. And I first noticed one of them, and you know, like an inquisitive young man, I thought it was a satellite. Told some of my friends about it, and some of their parents were out in the yard late in the evening, looked up in the sky, and they saw it. We got to looking, and right behind it was another one, and behind it was another one, and behind that was another, and they ended up being seven objects in a row, all spaced out the same, traveling at about the same speed, and they all looked just like, you know, satellites.

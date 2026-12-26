@@ -938,7 +938,19 @@ Go ahead. I've got a lot of people right there in Las Vegas waiting for that.
 All right. Well, here's their big chance. West of the Rockies, you're on the air with Stan Johnson. Where are you calling from, please?
 
 [00:42:59] Caller 1 (Fritz):  
-This is Fritz from Phoenix calling. Art, you got to admit this time, you took a bigger bite than you can chew, huh? Well, Stan, Stan, you're at it again. You're telling the whole nation about Bigfoot Daddy. Don't you know he has to move his family again and something else? Then I think you should get the Nobel Prize for telling us everything.
+This is Fritz from Phoenix calling.
+
+[00:43:01] Art Bell:  
+Yes.
+
+[00:43:01] Caller 1 (Fritz):  
+Art, you got to admit this time, you took a bigger bite than you can chew, huh? Well, Stan...
+
+[00:43:07] Stan Johnson:  
+Yeah?
+
+[00:43:08] Caller 1 (Fritz):  
+Stan, you're at it again. You're telling the whole nation about Bigfoot Daddy. Don't you know he has to move his family again and something else? Then I think you should get the Nobel Prize for telling us everything.
 
 [00:43:20] Stan Johnson:  
 I have to move what?

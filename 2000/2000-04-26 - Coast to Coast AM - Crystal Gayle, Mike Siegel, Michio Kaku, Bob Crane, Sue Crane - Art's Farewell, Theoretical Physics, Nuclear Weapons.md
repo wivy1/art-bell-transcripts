@@ -1051,7 +1051,13 @@ If we were the only ones in the universe, that would be quite scary. It'd be fri
 Well, let's stick with the depressing thought for a moment that we might be the only one. And looking at what we're doing, I have, I think most of the audience understands what you mean by a Type 0, Type 1, a Type 2, a Type 3, a Type 4. Maybe they don't, and maybe we should give them the 101 on that. But you know, as you look around, with 40% of the Arctic ice gone, with the global warming or the greenhouse effect or whatever it is that's going on, our weather certainly is in the midst of a big change. That's obvious. A lot of things are happening. Some of them not so good for Earth. You can calculate odds for just about everything else. Seems to me, you can calculate the odds of us becoming Type 1 and us remaining Type 0 and virtually eliminating ourselves. I'm sure they're depressing numbers. Do you have any idea what they're like?
 
 [01:52:47] Michio Kaku:  
-Well, it's hard to say. In my latest book, Visions, I tried to paint the world of 2100 and 2050 and 2020. You know, what will computers look like? What will we have robots? Will we cure cancer? Will we cure the aging process by 2050 or 2100? But then I also have to ask the question: Are we going to make it 2100? Will we mess up the atmosphere so much that, as you point out, will the poles begin to crack and thaw out? Will Alaska, already large parts of Alaska, are beginning to thaw out?
+Well, it's hard to say. In my latest book, Visions, I tried to paint the world of 2100 and 2050 and 2020. You know, what will computers look like? What will we have robots? Will we cure cancer? Will we cure the aging process by 2050 or 2100? But then I also have to ask the question: Are we going to make it 2100?
+
+[01:53:13] Art Bell:  
+Exactly.
+
+[01:53:14] Michio Kaku:  
+Will we mess up the atmosphere so much that, as you point out, will the poles begin to crack and thaw out? Will Alaska, already large parts of Alaska, are beginning to thaw out?
 
 [01:53:26] Art Bell:  
 The Antarctic giant hunks falling off?
@@ -1341,7 +1347,7 @@ And we could collide in 3 billion years. So even before our sun dies, we could c
 But still that's billions of years away.
 
 [02:22:40] Michio Kaku:  
-Billions of years away.
+Billions of years away, right.
 
 [02:22:41] Art Bell:  
 No problem there. But they found that even suns like ours that seem so normal and stable, suddenly erupt in some unimaginable way. Is that? Do you believe that to be true?
