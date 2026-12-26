@@ -89,16 +89,16 @@ I'm doing okay. Can you get good and close to your mic, please?
 Yeah, is that better?
 
 [00:29:29] Art Bell:  
-A little better. Yeah. Are you liking a laptop?
+A little better. Yeah. Are you, like, on a laptop?
 
 [00:29:33] John Liebert:  
 No. On my computer.
 
 [00:29:36] Art Bell:  
-Oh, on your
+Oh, on your computer.
 
 [00:29:37] John Liebert:  
-Computer? On Skype and listening to you on TuneIn.
+Well, I'm on Skype and listening to you on TuneIn.
 
 [00:29:41] Art Bell:  
 I see. All right. Well, that's the usual way, or the one way anyway. So, when you talk, are you talking into like a microphone of a, you know, like I don't know a
@@ -587,10 +587,10 @@ Yeah,
 And let's surround it with love.
 
 [01:01:00] Art Bell:  
-Surround it with love. Any
+Surround it with love.
 
 [01:01:01] Caller 7 (Roxanne):  
-Other way?
+I don't know any other way.
 
 [01:01:03] Art Bell:  
 Well, everybody else has been talking about guns.
@@ -605,10 +605,16 @@ I'm sorry, I didn't mean to do that. I mean, these people are calling on their o
 Well, you know, get your gun, but use your brain. Guns don't kill people; people kill people.
 
 [01:01:29] Art Bell:  
-Right. That's a little overused. The guy in
+Right.
+
+[01:01:30] Caller 7 (Roxanne):  
+You can use a knife.
+
+[01:01:30] Art Bell:  
+That's a little overused, but yes.
 
 [01:01:31] Caller 7 (Roxanne):  
-China, he was wonderful tonight. He made us laugh. That was the first laugh I had all day.
+The guy in China, he was wonderful tonight. He made us laugh. That was the first laugh I had all day.
 
 [01:01:37] Art Bell:  
 He did, and he's a pretty brave soul too. Because they don't like you anyway.
@@ -683,10 +689,10 @@ We have that. We have that as a base that they spin things the way they want the
 Yeah, true. So how can we trust them with Libya, with Syria? How can we trust the narrative? So sending troops in under lies, disingenuousness, and false narratives, we're never going to get the people behind the real problems in the Middle East. As long as it's knee jerk reaction to the battlefield in San Bernardino or the battlefield and wherever it is, is continues to happen in the United States, so the knee-jerk stuff is going to get us in trouble. It's not strategic thinking. It's not tactical thinking, right? It's knee-jerk stuff.
 
 [01:07:39] Art Bell:  
-All right. So give me never
+All right. So give me-
 
-[01:07:41] Caller 8 (Dutch):  
-Been good at
+[01:07:39] Caller 8 (Dutch):  
+America has never been good at that.
 
 [01:07:41] Art Bell:  
 Give me some strategic, tactical thinking.
@@ -914,10 +920,10 @@ I don't know that this is an accurate figure, but I heard on CNN earlier today t
 Yes, with the exception of nine one one, and the Boston bombings, right? Those I believe are a category unto themselves. The Fort Hood shootings, Major Hasan, and I would say that Dylann Roof down in South Carolina is a little bit off the meter too. Not sure about him, but the rest of them, for the most part, including this last guy in Colorado Springs, these people are diagnosable and. More likely than not, psychotic.
 
 [01:31:37] Art Bell:  
-So generally, a single crazy person. This was at least two, possibly three. I'm not up on the latest news, but I know that it's the
+So generally, a single crazy person. This was at least two, possibly three. I'm not up on the latest news, but I know that it's-
 
 [01:31:47] John Liebert:  
-Latest news is two.
+Two. The latest news is two.
 
 [01:31:49] Art Bell:  
 Two. Syed Farook, who is dead, and Tashfeen Malik, I believe it is, also dead.
@@ -1091,13 +1097,19 @@ That
 Why is it?
 
 [01:44:53] John Liebert:  
-Yeah, that's
+Yeah, that's-
 
 [01:44:54] Art Bell:  
-Why.
+Why?
 
 [01:44:54] John Liebert:  
-That's a very different issue. Why? Well, because public psychiatry, for a number of complex reasons, doesn't exist anymore. And we used to have state psychiatric institutions, some of which were, you know, better than anything we have now for the seriously mentally ill. And then we had some horrible places. But there was a movement a store to shut down the institutions because they were so horrible. Okay, so there were some activists, mostly psychiatrists, just a few, and then there was John Kennedy got into office and he had a great deal of concern and burden with his oldest sister Rosemary, who was mentally ill and institutionalized, had a frontal lobotomy, and he was easy. He was a very soft touch for this group that wanted to close the state institutions and replace it with you know a better system. And I mean the timing couldn't have been better or couldn't been worse. But
+That's a very different issue because-
+
+[01:44:55] Art Bell:  
+Why?
+
+[01:44:57] John Liebert:  
+Well, because public psychiatry, for a number of complex reasons, doesn't exist anymore. And we used to have state psychiatric institutions, some of which were, you know, better than anything we have now for the seriously mentally ill. And then we had some horrible places. But there was a movement a store to shut down the institutions because they were so horrible. Okay, so there were some activists, mostly psychiatrists, just a few, and then there was John Kennedy got into office and he had a great deal of concern and burden with his oldest sister Rosemary, who was mentally ill and institutionalized, had a frontal lobotomy, and he was easy. He was a very soft touch for this group that wanted to close the state institutions and replace it with you know a better system. And I mean the timing couldn't have been better or couldn't been worse. But
 
 [01:46:27] Art Bell:  
 Was that what we did? We replaced it with better.
@@ -1289,13 +1301,25 @@ I just wanted to bring a little bit of history on the subject surrounding ISIS.
 Yes,
 
 [01:59:38] Caller 13:  
-There's been like a lot of misconception, and you've been saying a lot that you know they're trying to bring about the end of the world. They are doom cult, and that's just not factually true. It's not what they're based around.
+There's been like a lot of misconception, and you've been saying a lot that you know they're trying to bring about the end of the world.
+
+[01:59:46] Art Bell:  
+They are.
+
+[01:59:46] Caller 13:  
+Sort of a doom cult, and that's just not factually true.
+
+[01:59:50] Art Bell:  
+Yes, it is.
+
+[01:59:50] Caller 13:  
+It's not what they're based around.
 
 [01:59:51] Art Bell:  
-It's
+Oh yeah, yeah, yeah, it is. It is true.
 
 [01:59:51] Caller 13:  
-Not what they're based around.
+It's not what they're based around, right?
 
 [01:59:54] Art Bell:  
 No, sir, it's true.
@@ -1433,10 +1457,10 @@ Understood, Art. I meant that I was responding to the man that you had on the do
 Yes,
 
 [02:11:06] Caller 15 (Bill):  
-Yeah, and he was kind of talking about that, and I kind of wanted to agree with him that it's a very strong. It's a very strong thing when people are desperate, especially single, you were talking about single men, and that he's kind of down on his luck, and you know, his marriage and all that kind of
+Yeah, and he was kind of talking about that, and I kind of wanted to agree with him that it's a very strong. It's a very strong thing when people are desperate, especially single, you were talking about single men, and that he's kind of down on his luck, and you know, his marriage and all that kind of stuff.
 
 [02:11:21] Art Bell:  
-Stuff. Oh yeah,
+Oh yeah.
 
 [02:11:23] Caller 15 (Bill):  
 Yeah. And we don't know what happened, of course, but I'm just kind of agreeing with him. Like I can see that the person that would have this position to do some crazy stuff that normally wouldn't be done, our society is kind of pushing people to be desperate, and especially men with no sort of outlet for the their feelings.

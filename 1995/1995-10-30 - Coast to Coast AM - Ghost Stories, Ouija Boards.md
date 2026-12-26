@@ -1335,10 +1335,10 @@ Okay.
 And then from here, get a load of this. I saw was like these people, like in a large or a fairly good-sized underground cavern or hallway or room.
 
 [01:37:17] Caller 14:  
-And it was this swathed or bathed in blue light. There was four of them. They were tall. They had like jeweled masks on and robes. And I had the feeling that the ones in the black were women, and their hair was like kind of longish and black, and then the men had gray robes and their skin was like white, white, white, like Mickey Mouse. And it lasted for about 30 seconds. And then from time to time, I think of it. Maybe it's symbolic of something or what. But I'll tell you, I was sure startled. But I think subsequently, I've told people about it, and they said, "Well, maybe there's a symbol there." What would you call that? A
+And it was this swathed or bathed in blue light. There was four of them. They were tall. They had like jeweled masks on and robes. And I had the feeling that the ones in the black were women, and their hair was like kind of longish and black, and then the men had gray robes and their skin was like white, white, white, like Mickey Mouse. And it lasted for about 30 seconds. And then from time to time, I think of it. Maybe it's symbolic of something or what. But I'll tell you, I was sure startled. But I think subsequently, I've told people about it, and they said, "Well, maybe there's a symbol there." Or-
 
-[01:37:55] Art Bell:  
-Vision?
+[01:37:54] Art Bell:  
+What would you call that? A vision?
 
 [01:37:56] Caller 14:  
 I don't know. But for a moment, I've since then I haven't had a something like this. But ironically, I've been thinking that before I went to sleep, how we can possibly communicate with our ancestors psychically, and I don't know if it's a.

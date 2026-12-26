@@ -415,10 +415,10 @@ Well, that's now he says. How do you spell the last name of this guy?
 A L E N E.
 
 [00:43:53] Marshall Barnes:  
-Yeah, I don't know about him at all. There was a guy that sounds awfully suspiciously like Carlos Allende was the guy to start the whole thing, but that guy never worked with Einstein. So, if this fact that you receive is correct and it's not some kind of goof up with the name, then you know I'd love to find out more about this gentleman because I don't know anything about
+Yeah, I don't know about him at all. There was a guy that sounds awfully suspiciously like Carlos Allende was the guy to start the whole thing, but that guy never worked with Einstein. So, if this fact that you receive is correct and it's not some kind of goof up with the name, then you know I'd love to find out more about this gentleman because I don't know anything about him.
 
 [00:44:13] Art Bell:  
-Him. All right. Good. Let's take a couple of questions from the audience and see how you feel. Those east of the Rockies, you're on the air with Marshall Barnes. Hello.
+All right. Good. Let's take a couple of questions from the audience and see how you feel. Those east of the Rockies, you're on the air with Marshall Barnes. Hello.
 
 [00:44:20] Caller 1 (Mike):  
 Hello, this is Mike from Detroit.
@@ -457,13 +457,25 @@ Well, I would imagine they work just fine.
 No, I mean, did you possibly tap into another planet's magnetic field and travel at the speed?
 
 [00:44:51] Marshall Barnes:  
-No, I don't believe that at all. Absolutely not. In fact, I don't believe in the space warping thing where you generate a gravitational field strong enough to like basically bend space time so that you know that the kind of the warped sheet of paper effect because what happens to all the other planets and all the other things that are in between points B and you know C or whatever. In
+No, I don't believe that at all. Absolutely not. In fact, I don't believe in the space warping thing where you generate a gravitational field strong enough to like basically bend space time so that you know that the kind of the warped sheet of paper effect because what happens to all the other planets and all the other things that are in between points B and you know C or whatever, you know.
 
 [00:45:14] Art Bell:  
-Other words, jumping you're talking about jumping across the bent piece of paper,
+In other words, jumping-
+
+[00:45:15] Marshall Barnes:  
+But-
+
+[00:45:16] Art Bell:  
+You're talking about jumping across the bent piece of paper-
 
 [00:45:18] Marshall Barnes:  
-Right? You know what happens to everything that's in the bend? It doesn't make any sense, you know.
+Right.
+
+[00:45:19] Art Bell:  
+Business.
+
+[00:45:19] Marshall Barnes:  
+You know what happens to everything that's in the bend? It doesn't make any sense, you know.
 
 [00:45:25] Art Bell:  
 All right,
@@ -574,10 +586,10 @@ Yeah. Okay. Now, the depression of water. Yes. In fact, all the witness accounts
 All right, thank you very much, Marshall. What do we know about the eyewitnesses? What is the best eyewitness testimony regarding Philadelphia?
 
 [00:50:31] Marshall Barnes:  
-Well, that's where things get really goofy, so to speak, and that's what the skeptics like to latch onto. The skeptic, all the skeptics have done has basically attacked the witnesses and indulged in character assassination. And basically, my whole thing though is that you know we're talking about a time in history where you didn't have Star Trek, you didn't have Star Wars, you didn't have all the kinds of sci-fi things that we have seen. How
+Well, that's where things get really goofy, so to speak, and that's what the skeptics like to latch onto. The skeptic, all the skeptics have done has basically attacked the witnesses and indulged in character assassination. And basically, my whole thing though is that you know we're talking about a time in history where you didn't have Star Trek, you didn't have Star Wars, you didn't have all the kinds of sci-fi things that we have seen.
 
 [00:50:56] Art Bell:  
-Many witnesses are there, Marshall?
+How many witnesses are there, Marshall?
 
 [00:50:57] Marshall Barnes:  
 I mean, you're talking about Carlos Allende, who was the main primary witness, he was only the main one. Unless you want to start include Al Bielek, you know. But Carlos Allende was the main one. But William Moore says that there was another. There's the other individuals, like this guy by name is Silverman, who was actually a sailor on the boat. There's the guy who he gave the pseudonym to of Reinhardt, Dr. Reinhardt, who supposedly actually was one the scientist that worked on part of the experiment. You have all these kind of people, which are impossible to track down, or they're already dead. For example, Carlos Allende, he died a couple years ago. But the thing about it is, Carlos Allende never never changed his story. Carlos Allende never tried to really make any money off his story. He never did a movie the week. He never did a book. He never did lecture tours. He didn't capitalize on any way. He was a recluse most of the time, and a lot of times he talked about he was afraid of what the Navy might do to him. Okay, so you've got a guy who's never seen any of the kind of things that we've seen in terms of optical effects, yet he describes accurately what kind of visual effects would happen if you try to do this experiment. To me, that's incredible. I mean, what are the odds that he's gonna if he was was a hoax that he's gonna make the stuff up and accurately describe exactly what would have happened if it would have worked?
@@ -1138,13 +1150,13 @@ I can believe it, Marshall. It has been a pleasure having you on, and I know you
 That's correct.
 
 [01:22:01] Art Bell:  
-Except they're going to have the visual aids as a
+Except they're going to have the visual aids, as it were.
 
 [01:22:05] Marshall Barnes:  
-Matter.
+Exactly.
 
 [01:22:05] Art Bell:  
-Exactly, Marshall. It has been a pleasure. I thank you. I'm in a continuing quest, so stay in touch.
+Marshall, it has been a pleasure. I thank you. I'm in a continuing quest, so stay in touch.
 
 [01:22:11] Marshall Barnes:  
 I will.
@@ -1402,10 +1414,22 @@ Yeah. Do you know what actually happened in 1943 in regards to radar invisibilit
 I was.
 
 [01:38:19] Caller 16:  
-The Germans developed a method of making a submarine invisible to radar. The
+The Germans developed a method of making a submarine invisible to radar.
+
+[01:38:25] Art Bell:  
+Well, don't-
+
+[01:38:25] Caller 16:  
+The Germans did.
 
 [01:38:26] Art Bell:  
-Germans did. Don't you think that would have intimidated the German people? What, using your own hypothesis on you, you're suggesting now the Germans became learned radar invisibility.
+Don't you think that would have intimidated the German people? What, using your own hypothesis on you-
+
+[01:38:35] Caller 16:  
+Yeah.
+
+[01:38:36] Art Bell:  
+You're suggesting now the Germans became- learned radar invisibility.
 
 [01:38:40] Caller 16:  
 They did. They used a paint. If you want to see proof of it, look in the MIT radar series. The Radiation Laboratory series published an entire volume.
@@ -2071,10 +2095,22 @@ Yes.
 And she would. She. The reason she came here is because she wanted to avoid being sold into slavery and partake in that Islamic ritual of clitoridectomy.
 
 [02:13:37] Art Bell:  
-Yeah. Mutilation, mutilation. I'm very well aware of it, and they're
+Yeah.
+
+[02:13:37] Caller 29 (Andreas):  
+So she's using that-
+
+[02:13:37] Art Bell:  
+Mutilation, mutilation. I'm very-
+
+[02:13:39] Caller 29 (Andreas):  
+Right.
+
+[02:13:39] Art Bell:  
+Well aware of it, and they're-
 
 [02:13:41] Caller 29 (Andreas):  
-as an excuse.
+As an excuse.
 
 [02:13:42] Art Bell:  
 They're calling. I don't. To me, that sounds like a valid reason.
@@ -2992,10 +3028,10 @@ I have called about seven times tonight. Got the sound.
 Kay, turn your radio off.
 
 [02:50:57] Caller 42 (Kay):  
-Okay. That's
+Okay.
 
 [02:50:58] Art Bell:  
-Number one.
+That's number one.
 
 [02:50:59] Caller 42 (Kay):  
 A few days ago, I sent you a picture of a circle around four corners. I don't know if you got it. I faxed it to you. I'm going to fax you another one today because the circle around four corners shows a zodiac on the earth, and you are Pahrump, Nevada, is right on the circle, and also Alamogordo, New Mexico, and Roswell, and the place in the desert in Arizona where we had a very important ritual this weekend to activate or stabilize the zodiac is on it.
@@ -3121,22 +3157,22 @@ I was calling because I just went to a movie. It's an animated movie called All 
 But probably any Gabriel's horn, and that would have barking dogs in it. I don't think that'd be appropriate.
 
 [02:55:35] Caller 45:  
-No, They did have a thing where they blew it to get back into heaven or whatever. And unless, like in animation, they used a cheap you know regular horn. But I
+No, They did have a thing where they blew it to get back into heaven or whatever. And unless, like in animation, they used a cheap you know regular horn. But the whole movie's about that.
 
 [02:55:46] Art Bell:  
-Think probably it's true that all dogs do go to heaven.
+I think probably it's true that all dogs do go to heaven.
 
 [02:55:48] Caller 45:  
-Well, the movie is about that. I'm not
+Well, the movie is about that.
 
 [02:55:51] Art Bell:  
-Sure about all cats.
+I'm not sure about all cats.
 
 [02:55:52] Caller 45:  
-Somebody has access to it.
+So somebody has access to it.
 
 [02:55:54] Art Bell:  
-All right. Well, we'll check that one out.
+Mm-hmm. All right. Well, we'll check that one out.
 
 [02:55:56] Caller 45:  
 Good luck.
@@ -3445,10 +3481,10 @@ Great. Are you still looking for the trumpet sound?
 Yes.
 
 [03:09:09] Caller 51 (Tom):  
-Okay, great. There's a movie with Christopher Walken. It's in video stores now. It's called. It's
+Okay, great. There's a movie with Christopher Walken. It's in video stores now. It's called Prophecy.
 
 [03:09:14] Art Bell:  
-Called Prophecy. I know. I've got it.
+It's called Prophecy. I know. I've got it.
 
 [03:09:16] Caller 51 (Tom):  
 Okay.
@@ -3730,10 +3766,16 @@ Oh, that's good.
 Sure. And do you see any other examples of that?
 
 [03:14:39] Art Bell:  
-No, you
+No, and I-
 
-[03:14:40] Caller 53:  
-Know, We are spiritual beings, and there is no limitation. And you know, if we care to go along with the crowd, things are getting worse. Things will get worse.
+[03:14:41] Caller 53:  
+I mean, it-
+
+[03:14:42] Art Bell:  
+You know, not knowing-
+
+[03:14:42] Caller 53:  
+You know, we are, we are spiritual beings, and there is no limitation. And you know, if we care to go along with the crowd, things are getting worse. Things will get worse.
 
 [03:14:56] Art Bell:  
 What have you done to make them better?

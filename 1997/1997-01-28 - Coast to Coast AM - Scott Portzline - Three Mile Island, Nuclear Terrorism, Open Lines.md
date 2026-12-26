@@ -38,10 +38,10 @@ Right. I'll give you the condensed version. At four o'clock in the morning, was 
 So in other words, if I've got this straight, a valve that should have closed instead remained open. The coolant escaped, and that caused the first trip. In other words, an automatic shutdown of the turbine. Is that correct?
 
 [00:11:39] Scott Portzline:  
-Well, the trip caused the pressure to go up in the reactor. The trip of the turbine and the trip of the reactor is the first events that
+Well, the trip caused the pressure to go up in the reactor. The trip of the turbine and the trip of the reactor is the first events that happened.
 
 [00:11:47] Art Bell:  
-Happened. What caused the turbine to trip?
+What caused the turbine to trip?
 
 [00:11:50] Scott Portzline:  
 The blockage of flow in a system called the condensate polisher system. It's a filter system, and they were having some trouble with that and trying to unclog it for the previous 12 hours.
@@ -143,10 +143,10 @@ That was discussed in a report by a man named Rasmussen, who, right before the a
 How close to that did we get?
 
 [00:22:10] Scott Portzline:  
-Within half an hour, according to the Rogovin Commission. Rogovin Commission was an independent NRC panel put together to analyze the accident. The
+Within half an hour, according to the Rogovin Commission. Rogovin Commission was an independent NRC panel put together to analyze the accident.
 
 [00:22:21] Art Bell:  
-American people, and I'm one of them, have always thought that unlike Chernobyl and the Russian reactors, with poor containment, that our containment facilities for nuclear reactors were-you know-I don't like to use the word fail-safe, but that we were protected, that nothing like that really could ever happen with an American nuclear reactor, and that just, I guess, is not true.
+The American people, and I'm one of them, have always thought that unlike Chernobyl and the Russian reactors, with poor containment, that our containment facilities for nuclear reactors were-you know-I don't like to use the word fail-safe, but that we were protected, that nothing like that really could ever happen with an American nuclear reactor, and that just, I guess, is not true.
 
 [00:22:51] Scott Portzline:  
 No, that's not true. It could happen, but not for the same reasons that it happened in Chernobyl. In fact, I just talked to a reactor engineer today, Dr. Richard Webb, who was telling me about experiments in the '60s where they deliberately overpressurized the containment building and blew the dome 1,400 feet into the air.
@@ -650,19 +650,25 @@ In other words, don't talk about it because what you're saying is is true, but t
 Yeah. What happens? The NRC loads the committees with favorable votes and favorable recommendations, and so you have good people at the NRC who are outnumbered by people who are willing to toe the company line.
 
 [01:06:54] Art Bell:  
-All right, west of the Rockies, you're on the air with Scott Portzline. Hi. Hi. Where are you, sir? Los Angeles.
+All right, west of the Rockies, you're on the air with Scott Portzline. Hi.
+
+[01:06:57] Caller 2:  
+Hi.
+
+[01:07:00] Art Bell:  
+Where are you, sir?
+
+[01:07:01] Caller 2:  
+Los Angeles.
+
+[01:07:02] Art Bell:  
+Okay.
 
 [01:07:03] Caller 2:  
-Okay. How can anybody who wants to be prepared for events like these disasters going to be able to make preparations? Does it mean that you have to find out where all the locations are, make sure that you're not downwind of something, and then move off the property?
+How can anybody who wants to be prepared for events like these disasters going to be able to make preparations? Does it mean that you have to find out where all the locations are, make sure that you're not downwind of something, and then move off the property?
 
 [01:07:22] Art Bell:  
-Well,
-
-[01:07:22] Caller 2:  
-That
-
-[01:07:22] Art Bell:  
-Kind of depends which way the wind's blowing at any given moment. But good question. How do you prepare, Scott? If you were going to advise somebody like this man individually. What do you say?
+Because now that kind of depends which way the wind's blowing at any given moment. But good question. How do you prepare, Scott? If you were going to advise somebody like this man individually. What do you say?
 
 [01:07:32] Scott Portzline:  
 Well, in actuality, we are all downwind of some hazard or another, whether it's a toxic waste site or a nuclear plant. The Nuclear Regulatory Commission, for years, has dismissed our need for potassium. I think it's called potassium iodide, and that would prohibit the uptake of radioactive iodine into our thyroid gland.
@@ -880,10 +886,10 @@ Here, I mean, I heard about this plot, you know,
 And a cult down the street. That's all bull. You haven't seen what I've seen. I've shown this to people at the NRC. I've shown this to newspaper editors. I've shown it to Dawson County detectives. They all are incredulous.
 
 [01:19:47] Caller 6 (Lenny):  
-I heard about it myself. But the simple fact is, if you met the Beverly Hillbilly and talked to him, you know, it's just a simple-he messed up. He
+I heard about it myself. But the simple fact is, if you met the Beverly Hillbilly and talked to him, you know, it's just a simple-he messed up. He didn't believe it when he should have.
 
 [01:19:57] Scott Portzline:  
-Didn't believe. So there are obviously human errors that happened during that accident, but no one knows how it started. No one can explain why emergency feedwater valve. No one can explain why the door stuck open. No one can explain why the hotwell line was broken. Now, does it sound like I don't know what I'm talking about? Just the of these items, we looked at over 30,000 pages of documents.
+So there were obviously human errors that happened during that accident, but no one knows how it started. No one can explain why emergency feedwater valve. No one can explain why the door stuck open. No one can explain why the hotwell line was broken. Now, does it sound like I don't know what I'm talking about? Just the of these items, we looked at over 30,000 pages of documents.
 
 [01:20:19] Art Bell:  
 All right, look.
@@ -904,19 +910,46 @@ Yes, that's point one. Sure. All right.
 Point two is Scott is saying that dry storage of spent fuel.
 
 [01:20:36] Caller 6 (Lenny):  
-They don't dry store spent fuel. Is always, always, and I am qualified, a new fuel inspector. You're not going to pick up any radiation from that. What he's talking about on the cast, they shipped nuclear fuel bundles and cast. Right. They tested these casks with plane wrecks, hit impact from a train, impact from a semi truck. Okay, that's new fuel. It's not radioactive until you put it in the reactor. Then it reacts with all the rest of it, and it gets hot. Yes, yes, yes.
+They don't dry store it. Spent fuel is always, always, and I am qualified, a new fuel inspector. You're not going to pick up any radiation from that. What he's talking about on the cask, they ship nuclear fuel bundles in casks.
 
-[01:21:08] Art Bell:  
-Okay, but what Scott was saying is that in an intentional act of terrorism, there is still terrible danger.
+[01:20:51] Art Bell:  
+Right.
+
+[01:20:51] Caller 6 (Lenny):  
+They tested these casks with plane wrecks, hit impact from a train, impact from a semi truck. Okay, that's new fuel. It's not radioactive until you put it in the reactor. Then it reacts with all the rest of it, and it gets hot.
+
+[01:21:07] Art Bell:  
+Yes, yes, yes. Okay, but what Scott was saying is that in an intentional act of terrorism, there is still terrible danger.
 
 [01:21:15] Caller 6 (Lenny):  
-Oh sure. Oh sure, no doubt about that. And spent
+Oh sure. Oh sure, no doubt about that. And spent fuel is the weak point.
 
 [01:21:18] Scott Portzline:  
-Fuel is the weak point. And these cans, by the way, have just been found to have faults, and they are no longer approved by the NRC. What's that now? The cans have just been found to have faults and are no longer approved. They're shipping. You're double checking that. You need to stay current. I have
+And these casks-
 
-[01:21:34] Art Bell:  
-Been stay current, man. All right. Well, to me, frankly, it doesn't sound like the two of you disagree very much at all. And on the most important point of all, frankly, and that is with respect to the possibility of terrorism and how open we are to the possibility of terrorism. Whatever occurred at Three Mile Island, we agree it occurred. And so, if you agree with Scott that we are open to the possibility of nuclear sabotage and a plant going up with 100,000 people dying, then that's what we're here to talk about. And there'll be more of it in a moment.
+[01:21:21] Caller 6 (Lenny):  
+I agree with that.
+
+[01:21:21] Scott Portzline:  
+And these casks, by the way, have just been-
+
+[01:21:22] Art Bell:  
+Okay.
+
+[01:21:23] Scott Portzline:  
+Found to have faults, and they are no longer approved by the NRC.
+
+[01:21:26] Caller 6 (Lenny):  
+What's that now?
+
+[01:21:27] Scott Portzline:  
+The casks have just been found to have faults and are no longer approved. They're shipping. You're double checking that. You need to stay current.
+
+[01:21:34] Caller 6 (Lenny):  
+I have been staying current, man.
+
+[01:21:37] Art Bell:  
+All right. Well, to me, frankly, it doesn't sound like the two of you disagree very much at all. And on the most important point of all, frankly, and that is with respect to the possibility of terrorism and how open we are to the possibility of terrorism. Whatever occurred at Three Mile Island, we agree it occurred. And so, if you agree with Scott that we are open to the possibility of nuclear sabotage and a plant going up with 100,000 people dying, then that's what we're here to talk about. And there'll be more of it in a moment.
 
 [01:22:35] Art Bell:  
 My guest is Scott Portzline. For 13 years, he has studied the Three Mile Island accident slash sabotage, whatever it was. That's controversial. Not controversial, apparently, is the threat to our nuclear facilities from those who would do us damage. And there are many of those people in the world. If you have questions for Scott on these subjects, we'll do another hour coming up. Right, back now to Scott Portzline. Scott knows about things nuclear. He's been looking into Three Mile Island for 13 years, covering more than 30,000 pages of documents, testimony, memorandums. He has testified to the U.S. Senate, Pennsylvania House of Representatives, the U.S. Nuclear Regulatory Commission, the Advisory Committee on Reactor Safeguards. Following a vehicle intrusion at Three Mile Island, he has his own website. We have a link to that website, and if you want to see something that will chill your bones, go on up to my website now, and link. You'll see the link to Scott's right there. In the meantime, back now to Scott. Are you there?
@@ -964,13 +997,13 @@ Really?
 Yes.
 
 [01:26:27] Art Bell:  
-Well, that certainly would make inverted sense, I'm
+Well, that certainly would make perverted sense, I'm afraid.
 
 [01:26:31] Scott Portzline:  
-Afraid. Yeah. Another interesting thing that just happened in Florida, August 14th last year, an insider, a worker at the St. Lucie plant, put some sort of glue-like substance into switches that you need to turn a key, a key lock switch, and then rendered that equipment disabled on a backup panel. If the plant had some sort of serious problem and they were losing control of the reactor and they needed to use the backup control panel; it was unavailable, and it could have had dire consequences. There's a $10,000 reward if anybody knows who did that. I
+Yeah. Another interesting thing that just happened in Florida, August 14th last year, an insider, a worker at the St. Lucie plant, put some sort of glue-like substance into switches that you need to turn a key, a key lock switch, and then rendered that equipment disabled on a backup panel. If the plant had some sort of serious problem and they were losing control of the reactor and they needed to use the backup control panel; it was unavailable, and it could have had dire consequences. There's a $10,000 reward if anybody knows who did that.
 
 [01:27:07] Art Bell:  
-Take it that you are far more concerned with the possibility of internal sabotage or external terrorism than you are about an accident.
+I take it that you are far more concerned with the possibility of internal sabotage or external terrorism than you are about an accident.
 
 [01:27:18] Scott Portzline:  
 Yes, that's my concern. I'm convinced there's going to be another accident too, but I can't think of anything more terrifying than one successful attack against a U.S. plant, because automatically you think, well, what about the plant I live near?
@@ -991,10 +1024,40 @@ And I have friends who have been there recently working at the Whoop's plant, an
 That's right, and he even had a deliberate release in the '40s.
 
 [01:27:57] Caller 9 (Jim):  
-Well, we had at the Whoop's plant, they released, excuse me, they had a runaway, and it only the first one only lasted about two and a half minutes. Slow down, a runaway. Watch. That means the reactor got away from them. It's called a power excursion. About four years ago. Oh. And the problem was the core that they loaded in there was an anomaly in it, and one gentleman had calculated for it and said, I can't prove it, but we shouldn't start up. They overrode him, and it got away from him for about two and a half minutes. And because it's only about oh, 4% nuclear fuel rich, instead of having a blowup, it petered out. They tried it a second time, and it got away from them again. And it took them. They canned the guy. It took them two and a half years to repeat his calculations. Say, well, he might have been right, but they went ahead and made this little jargony report, put it in, buried in a local paper, and the NRC approved it so that nobody except a nuclear engineer would understand what that really meant. Now, the reason why this is so dangerous is one of my friends discovered on a routine inspection that the fire doors, the big doors that slam shut when an event happens, are defective. They have not been corrected yet. But he was demoted and demoted and demoted. It would have been fired, except he got a lawyer. And then finally, he left and got a job in a computer chip industry. And another one of my friends, these are good Christian people. They worked in the nuclear industry for over 10 years each. He had found out that there's a little catalytic converter type thing that that if there's a release of tritium gas, you know, a nuclear radioactive gas, right? That it sucks that through this little catalytic converter and sequesters all of it. Well, he did the calculations on it and realized that just having one of them wasn't sufficient. If there was a big event, it could melt down and radiation would be released to the outside. He was canned. This
+Well, we had at the Whoop's plant, they released, excuse me, they had a runaway, and it only the first one-
+
+[01:28:07] Art Bell:  
+Oh, excuse me. Slow-
+
+[01:28:07] Caller 9 (Jim):  
+Only lasted for about two and a half minutes.
+
+[01:28:09] Art Bell:  
+Slow down. A runaway what?
+
+[01:28:11] Caller 9 (Jim):  
+That means the reactor got away from them.
+
+[01:28:14] Scott Portzline:  
+It's called a power excursion.
+
+[01:28:15] Caller 9 (Jim):  
+About four years ago.
+
+[01:28:17] Art Bell:  
+Oh.
+
+[01:28:18] Caller 9 (Jim):  
+And the problem was the core that they loaded in there was an anomaly in it, and one gentleman had calculated for it and said, I can't prove it, but we shouldn't start up. They overrode him, and it got away from him for about two and a half minutes. And because it's only about oh, 4% nuclear fuel rich, instead of having a blowup, it petered out. They tried it a second time, and it got away from them again. And it took them. They canned the guy. It took them two and a half years to repeat his calculations. Say, well, he might have been right, but they went ahead and made this little jargony report, put it in, buried in a local paper, and the NRC approved it so that nobody except a nuclear engineer would understand what that really meant. Now, the reason why this is so dangerous is one of my friends discovered on a routine inspection that the fire doors, the big doors that slam shut when an event happens, are defective. They have not been corrected yet. But he was demoted and demoted and demoted. It would have been fired, except he got a lawyer. And then finally, he left and got a job in a computer chip industry. And another one of my friends, these are good Christian people. They worked in the nuclear industry for over 10 years each. He had found out that there's a little catalytic converter type thing that that if there's a release of tritium gas, you know, a nuclear radioactive gas-
+
+[01:30:05] Scott Portzline:  
+Right.
+
+[01:30:06] Caller 9 (Jim):  
+That it sucks that through this little catalytic converter and sequesters all of it. Well, he did the calculations on it and realized that just having one of them wasn't sufficient. If there was a big event, it could melt down and radiation would be released to the outside. He was canned.
 
 [01:30:31] Scott Portzline:  
-Happens on a monthly basis, by the way, where engineers realize these things, and the most of the time, the utilities quiet them and demote them and punish them.
+This happens on a monthly basis, by the way, where engineers realize these things, and the most of the time, the utilities quiet them and demote them and punish them.
 
 [01:30:44] Art Bell:  
 East of the Rockies, you're on the air with Scott Portzline. Hello.
@@ -1750,16 +1813,10 @@ I really hated that. That's why I gave it up. Really? Well, you know, I kept fum
 Yeah, there's a lot of that that goes on. But there are also very satisfying moments.
 
 [02:16:58] Caller 29:  
-Well, I love looking at the moon, and that's the only thing I was looking at, and so I
+Well, I love looking at the moon, and that's the only thing I love looking at, and so I thought, binoculars.
 
 [02:17:03] Art Bell:  
-Bought binoculars.
-
-[02:17:03] Caller 29:  
-Well, I'll
-
-[02:17:04] Art Bell:  
-Tell you what, binoculars are good, and particularly for comet hunting, binoculars are actually better.
+Well, I'll tell you what, binoculars are good, and particularly for comet hunting, binoculars are actually better.
 
 [02:17:11] Caller 29:  
 Really?
