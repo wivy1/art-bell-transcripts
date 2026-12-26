@@ -2720,7 +2720,7 @@ I see. Well, she should be honored, not upset.
 I know it. The other question I have for you, real fast, is around the Louisville area, betwee-, before, uh, beside eight, eight four zero, is there any other station because they cut you off at five o'clock?
 
 [03:07:28] Art Bell:  
-Well, they have they have a morning show to do, right?
+Well, they have a morning show to do, right?
 
 [03:07:31] Caller 20 (Bernard):  
 Yeah.

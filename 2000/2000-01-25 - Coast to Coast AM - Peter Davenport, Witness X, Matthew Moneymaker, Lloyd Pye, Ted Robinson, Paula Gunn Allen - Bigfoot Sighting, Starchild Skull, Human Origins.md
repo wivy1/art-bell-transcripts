@@ -533,7 +533,7 @@ And that's pretty reliable, and that's what they're looking for. And if somethin
 Is it your feeling, Mister Moneymaker? I love that name. I love it. That that this is a real creature in our dimension, or that there is some paranormal, additional paranormal explanation for the comings and goings that seem so inexplicable otherwise.
 
 [00:36:43] Matthew Moneymaker:  
-That's also another frequent question, and it's one that we address this way. The BFRO gets hundreds of reports every year. As Peter Davenport probably has a similar experience, that most of them you can write off because a lot of them are pranks or hoaxes, and we have a pretty good system for screening those and figuring out which ones are apparently credible. Out of even even if we take the whole the whole bunch of them, even with the ones that we later determine are fake, we we have yet have have yet to receive one that talked about characteristics or behavior that would indicate any kind of you know paranormal abilities. There are these paranormal investigators, and of course I know a few of them who will talk about stories. They've heard this story and that story, the Indians, this and that. And you know we very aggressively, more aggressively than anyone, investigate reports that we think are credible, and not based on. In other words, if we hear reports where they're talking about that kind of phenomena, we still exercise due diligence and try and find out if there's something to those as well, holding open that possibility. But whenever we try and get to the bottom of these those rare ones that the paranormal investigators, you know, the paranormalists tend to hear about, you can never ever get back to the actual source of those reports. In other words, they're always second, third, fourth-hand reports. You go back; you will try and get back to that source. Some point along the line, you're going to get to somebody who say, "Well, you know, I heard it from a friend, and he moved out of the area, or you know, the guy isn't available." And you know,
+That's also another frequent question, and it's one that we address this way. The BFRO gets hundreds of reports every year. As Peter Davenport probably has a similar experience, that most of them you can write off because a lot of them are pranks or hoaxes, and we have a pretty good system for screening those and figuring out which ones are apparently credible. Out of even even if we take the whole bunch of them, even with the ones that we later determine are fake, we we have yet have have yet to receive one that talked about characteristics or behavior that would indicate any kind of you know paranormal abilities. There are these paranormal investigators, and of course I know a few of them who will talk about stories. They've heard this story and that story, the Indians, this and that. And you know we very aggressively, more aggressively than anyone, investigate reports that we think are credible, and not based on. In other words, if we hear reports where they're talking about that kind of phenomena, we still exercise due diligence and try and find out if there's something to those as well, holding open that possibility. But whenever we try and get to the bottom of these those rare ones that the paranormal investigators, you know, the paranormalists tend to hear about, you can never ever get back to the actual source of those reports. In other words, they're always second, third, fourth-hand reports. You go back; you will try and get back to that source. Some point along the line, you're going to get to somebody who say, "Well, you know, I heard it from a friend, and he moved out of the area, or you know, the guy isn't available." And you know,
 
 [00:38:29] Art Bell:  
 How many of them, percentage-wise, don't fall in those categories? How many of them fall into the "oh, god, this looks like the real thing" category?
@@ -584,7 +584,7 @@ He acted different.
 No, I understand. That's trauma.
 
 [00:40:35] Peter Davenport:  
-And yeah, some kind, some kind of trauma. And it's interesting. The witnesses' comments about how, for years and years, he had told himself if he ever saw one of these things, by golly, he wouldn't run, et cetera, et cetera. That's exactly what I've told myself for years.
+And yeah, some kind of trauma. And it's interesting. The witnesses' comments about how, for years and years, he had told himself if he ever saw one of these things, by golly, he wouldn't run, et cetera, et cetera. That's exactly what I've told myself for years.
 
 [00:40:51] Art Bell:  
 Right. Well, we all have those plans, you know. If a UFO hovers, we're going to immediately run and get the camera. Well, it doesn't work that way. You hang there with your mouth open.
@@ -737,7 +737,7 @@ So anyway, she she peels the dirt. She gathers her courage and she peels the dir
 So she got all, not just the skull,
 
 [00:56:21] Lloyd Pye:  
-But all the bones, put them in the basket. But she knew she had done something terribly wrong. But she felt compelled to keep them. So she hid them behind a tree near the near the home where she was staying, in the hopes that she'd figure out a way of what to do after she could get up the nerve to talk to somebody about it. A couple days later, a torrential rainstorm came and and just drowned everything. And a couple days later, she went back to see if anything was left, and nothing was. Everything had been washed away. She went down where the rain, the gully would have gone, and everything washed away.
+But all the bones, put them in the basket. But she knew she had done something terribly wrong. But she felt compelled to keep them. So she hid them behind a tree near the home where she was staying, in the hopes that she'd figure out a way of what to do after she could get up the nerve to talk to somebody about it. A couple days later, a torrential rainstorm came and and just drowned everything. And a couple days later, she went back to see if anything was left, and nothing was. Everything had been washed away. She went down where the rain, the gully would have gone, and everything washed away.
 
 [00:56:56] Art Bell:  
 You mean all the bones were washed away?
@@ -848,7 +848,7 @@ Well, we call it the Starchild because we think that it was a child number one. 
 Ready to come down.
 
 [01:00:40] Lloyd Pye:  
-So we have assumed that it was a child, and so we have we have called it the Starchild. We in looking at the shape of the head, it has all of the physical features one would imagine would go in a gray. Now, you you I'm sure are aware of all of the differing accounts that we have of greys. There are as many as four or five or six different types that seem to have come out of all of the gray stories.
+So we have assumed that it was a child, and so we have called it the Starchild. We in looking at the shape of the head, it has all of the physical features one would imagine would go in a gray. Now, you you I'm sure are aware of all of the differing accounts that we have of greys. There are as many as four or five or six different types that seem to have come out of all of the gray stories.
 
 [01:01:05] Art Bell:  
 Yeah, but common common almost all the greys are these slotted slitted eyes.
@@ -1085,7 +1085,7 @@ All right,
 We did it. We did the forensic, and it was about seven grand,
 
 [01:17:24] Art Bell:  
-Seven thousand dollars. What does what does forensic testing tell you?
+Seven thousand dollars. What does forensic testing tell you?
 
 [01:17:28] Lloyd Pye:  
 Well, what forensic testing can tell you is things like male, female, just general terms, nothing in great detail. But we were hoping that the forensic testing would give us enough of a lead so that we could then make a pitch for the money. As you know, we've got it this far. Go further, take it the rest of the way.
@@ -1355,7 +1355,7 @@ If I could interject, Art, the man who took the the CAT scans was the head of pe
 So, all right, all right. And what did Dr. Smith think?
 
 [01:44:56] Lloyd Pye:  
-Well, that he had he had never seen anything like it either. Same thing. Anyone that knows anything about it from a technical standpoint is going to have that reaction. They can't have any other reaction because there really is nothing like it. They really will never have seen anything like it before.
+Well, that he had never seen anything like it either. Same thing. Anyone that knows anything about it from a technical standpoint is going to have that reaction. They can't have any other reaction because there really is nothing like it. They really will never have seen anything like it before.
 
 [01:45:16] Art Bell:  
 Is it possible, Doctor? Since you're a plastic surgeon, to from that skull do a reconstruction of what the face would have looked like?
@@ -1868,7 +1868,7 @@ Well, because again, when you get up twenty grand, let's just say, let's for a m
 Yeah, but we're talking now about science. We're talking about repeatable, testable science. We're talking about an in-depth genetic examination.
 
 [02:28:01] Lloyd Pye:  
-Well, you're right, and the answer would be that the other the other side could just say somehow that everyone was bought off. It's all it's not true. We're going to get that no matter what. We need to cut down on the ability of the other side to make a case that will stick against us.
+Well, you're right, and the answer would be that the other side could just say somehow that everyone was bought off. It's all it's not true. We're going to get that no matter what. We need to cut down on the ability of the other side to make a case that will stick against us.
 
 You see what I mean?
 

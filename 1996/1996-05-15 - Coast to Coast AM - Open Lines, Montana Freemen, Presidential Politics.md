@@ -889,7 +889,7 @@ Why would they surrender?
 Yes.
 
 [01:10:05] Caller 16:  
-Because they know their life is in danger, and they know they want they want this thing to come to court. Well, if they think they're not going to be able to come to court because they've got papers and documents in that house that are going to turn this nation up on its end.
+Because they know their life is in danger, and they know they want this thing to come to court. Well, if they think they're not going to be able to come to court because they've got papers and documents in that house that are going to turn this nation up on its end.
 
 [01:10:18] Art Bell:  
 All right.
@@ -1444,7 +1444,7 @@ Have they ever found out why? I remember they said they were going to test it.
 No, I've heard no follow-up reports, but I do have a picture of the green cat. He's green.
 
 [01:36:14] Caller 25:  
-Okay, well let me let me just bring up one more thing, and I'll let you go.
+Okay, well let me just bring up one more thing, and I'll let you go.
 
 [01:36:17] Art Bell:  
 Okay.
@@ -1579,7 +1579,7 @@ You Know, but that's what Gandhi would have done, don't you think?
 Possibly that is what Gandhi would have done, but.
 
 [01:41:29] Caller 27 (Dan):  
-Well, I was just thinking the other the other end of the spectrum. We're talking about taking them by force, doing something with them, you know. But just wondering how it would work on the other way.
+Well, I was just thinking the other end of the spectrum. We're talking about taking them by force, doing something with them, you know. But just wondering how it would work on the other way.
 
 [01:41:40] Art Bell:  
 You know what I wonder, sir?
@@ -2020,7 +2020,7 @@ No, because using guns unlawfully-I'll say not illegally, but unlawfully-whateve
 Well, it's not. But it's damn sure not protected under the Second Amendment. That's the right to bear, not use.
 
 [02:05:39] Caller 35 (Gary):  
-Right, right. But the right to right to keep, which is to own, and to bear, which is to have with you. But we'll not get into that argument. I wanted to make another point, if I could. I'm not going to argue the common law with you, although I am up to a debate with even a lawyer or a congressman or anybody else that wants to, if you want to, but I don't understand one thing. You're an intelligent person. I consider you an intelligent person after listening to you these last several years. I don't understand how you how you can ridicule people about using common law when it's apparent that you yourself have not studied the subject. I don't understand that, but
+Right, right. But the right to right to keep, which is to own, and to bear, which is to have with you. But we'll not get into that argument. I wanted to make another point, if I could. I'm not going to argue the common law with you, although I am up to a debate with even a lawyer or a congressman or anybody else that wants to, if you want to, but I don't understand one thing. You're an intelligent person. I consider you an intelligent person after listening to you these last several years. I don't understand how you can ridicule people about using common law when it's apparent that you yourself have not studied the subject. I don't understand that, but
 
 [02:06:17] Art Bell:  
 I have, and I'm not ridiculing them. They the ones that aggravated me are the ones who called up and suggested that the freemen in Montana can do what they're doing because the Fed is doing what it's doing. Ludicrous.
@@ -3385,7 +3385,7 @@ It'd be tough, huh?
 Like stringy steak.
 
 [03:11:08] Caller 54 (Charles):  
-How about how about if we can make some shoes out of?
+How about if we can make some shoes out of?
 
 [03:11:12] Art Bell:  
 Now you're talking chupacabra shoes. Now there you'd have something.

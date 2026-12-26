@@ -1559,7 +1559,7 @@ One of them is that a tungsten titanium alloy saw blade was found buried under t
 Where is that now?
 
 [02:52:29] Caller 11 (Kevin):  
-It's either in the Museum of Cairo in a vault, or it's in a British Museum. That's one thing. The other thing is that the way the Great Pyramid was designed and built, when the first the first time it was ever entered was 820 by a Muslim caliph named Al Mamun, and he encountered as he bored into it, and they gave up, just about gave up, and they heard a stone drop above them in the masonry. So they came in from another way. They looked around and searched and dug through another way and came into these the descending and ascending passageways.
+It's either in the Museum of Cairo in a vault, or it's in a British Museum. That's one thing. The other thing is that the way the Great Pyramid was designed and built, when the first time it was ever entered was 820 by a Muslim caliph named Al Mamun, and he encountered as he bored into it, and they gave up, just about gave up, and they heard a stone drop above them in the masonry. So they came in from another way. They looked around and searched and dug through another way and came into these the descending and ascending passageways.
 
 [02:53:07] Art Bell:  
 Yes.

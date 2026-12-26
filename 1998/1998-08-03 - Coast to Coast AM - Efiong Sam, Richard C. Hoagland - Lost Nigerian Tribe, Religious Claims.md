@@ -1799,7 +1799,7 @@ on Cox Cable, and it's been going every Saturday. They were on at Thursday night
 There is something to this, then,
 
 [02:19:03] Caller 12:  
-right? And they, I mean, they talk about him the whole the whole hour. So yes, there is something to this.
+right? And they, I mean, they talk about him the whole hour. So yes, there is something to this.
 
 [02:19:10] Art Bell:  
 All right, well, if God turns out to be a black man in a tribe in southern Nigeria, it's going to upset a lot of people. I'll tell you right now.
@@ -1859,7 +1859,7 @@ Yes, and it's starting to dissipate now. And they're saying some water to some s
 Well, a funny thing happens when you get lied to. That's right. You tend to stop trusting people.
 
 [02:21:04] Caller 13 (Ross):  
-Yes. Now, incidentally, last night there were huge fireball went over the water regions of Sydney. Last night, it'd be interesting to note if all the all the bacteria no longer is a problem.
+Yes. Now, incidentally, last night there were huge fireball went over the water regions of Sydney. Last night, it'd be interesting to note if all the bacteria no longer is a problem.
 
 [02:21:18] Art Bell:  
 A huge fireball?

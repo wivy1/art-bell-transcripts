@@ -3020,7 +3020,7 @@ Okay, and we're out of there. Okay, the police. A big friend of mine. Let's go b
 Yeah.
 
 [02:32:31] Caller 33 (Pat):  
-Well, Art, I had I had never had anybody die around me, but sure enough, within that week, my best friend, not the man, not the guy I was with on the bike.
+Well, Art, I had never had anybody die around me, but sure enough, within that week, my best friend, not the man, not the guy I was with on the bike.
 
 [02:32:43] Art Bell:  
 Yeah.

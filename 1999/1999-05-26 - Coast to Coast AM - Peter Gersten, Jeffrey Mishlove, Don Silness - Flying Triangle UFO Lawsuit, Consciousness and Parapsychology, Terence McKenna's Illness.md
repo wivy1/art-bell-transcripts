@@ -2298,7 +2298,7 @@ That is, that's one side of the coin. In other words, that we are creating our o
 Yes,
 
 [03:07:00] Art Bell:  
-with our thoughts. I have I have sympathy with that point of view. The other side of the same coin, though, is that in fact all these feelings that people are having are real, and there it is in effect a warning to turn things around. Or here is what's going to happen.
+with our thoughts. I have sympathy with that point of view. The other side of the same coin, though, is that in fact all these feelings that people are having are real, and there it is in effect a warning to turn things around. Or here is what's going to happen.
 
 [03:07:19] Caller 11 (Joseph):  
 Well, yes, but at the same time, I think that if more people realize that the future is bright and cheery, and we're going to society and the planet's going to be around for quite a long, long, long, long time, that we might just get there instead of all these doomsayers preaching death and doom to us all and preparing for the end of the world.

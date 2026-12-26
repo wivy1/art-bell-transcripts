@@ -17,7 +17,7 @@ Thank you very much for having me, Art. I really appreciate it.
 Well, David, how in the world does somebody begin the study of something like reverse speech?
 
 [00:06:23] David John Oates:  
-Well, it was a series of coincidences, really, culminating in one single event. I was the director of a halfway house for street kids in Aus in Australia, and we had an evangelist from the United States traveling through, and he was claiming that rock and roll was the devil's music, and if you played recordings backwards, you could hear the voice of Satan. Being a typical Aussie, this was rather strange. I went home that night and I just happened to have a tape player that played in reverse. And so I took a couple of my favourite my favourite tapes and ran them back. And much to my surprise, I heard at the time what I thought were fairly clear and precise phrases. I've been in amateur radio for many years, and so I've got a fairly good ear tuned to sounds, and I know electronics fairly fairly well.
+Well, it was a series of coincidences, really, culminating in one single event. I was the director of a halfway house for street kids in Aus in Australia, and we had an evangelist from the United States traveling through, and he was claiming that rock and roll was the devil's music, and if you played recordings backwards, you could hear the voice of Satan. Being a typical Aussie, this was rather strange. I went home that night and I just happened to have a tape player that played in reverse. And so I took a couple of my favourite tapes and ran them back. And much to my surprise, I heard at the time what I thought were fairly clear and precise phrases. I've been in amateur radio for many years, and so I've got a fairly good ear tuned to sounds, and I know electronics fairly fairly well.
 
 [00:07:24] Art Bell:  
 Oh, you're a ham, are you?
@@ -53,7 +53,7 @@ Oh yeah. Well, I've been quiet now for several for several years. You know, I've
 Well, one of the days the sun cycle is going to improve, and it's going to be worth doing that.
 
 [00:08:06] David John Oates:  
-Yeah, I hope so. I've been I've been out of touch for quite some time. So you know, so I've got a fairly good ear tuned to sounds, and you know, and I've been pulling out faint sounds out of the static for many, many years. And when I started to hear these things in the verse, they had a real genuine ring to them. You know, I the first thing I looked for was superimposed soundtracks. I mean, that's obviously the first thing you're going to check.
+Yeah, I hope so. I've been out of touch for quite some time. So you know, so I've got a fairly good ear tuned to sounds, and you know, and I've been pulling out faint sounds out of the static for many, many years. And when I started to hear these things in the verse, they had a real genuine ring to them. You know, I the first thing I looked for was superimposed soundtracks. I mean, that's obviously the first thing you're going to check.
 
 [00:08:34] Art Bell:  
 Sure.
@@ -2417,7 +2417,7 @@ And that was the only sound we heard.
 So what do you make out of all that?
 
 [02:25:07] Caller 12:  
-I don't know. I've talked to a lot of different people, and they said that I'm a sensitive, that I that I may have seen something from the past.
+I don't know. I've talked to a lot of different people, and they said that I'm a sensitive, that I may have seen something from the past.
 
 [02:25:19] Art Bell:  
 You weren't pregnant, were you?

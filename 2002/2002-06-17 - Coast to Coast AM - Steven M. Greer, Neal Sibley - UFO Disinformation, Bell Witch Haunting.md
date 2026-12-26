@@ -379,7 +379,7 @@ And then it would just laugh. Okay, so it started, you know, laughing. Of course
 Yeah.
 
 [00:54:46] Neal Sibley:  
-And after a few nights, it actually developed a voice. And the first, the first actual thing that it spoke that you could actually understand what it was saying, it regurgitated the preacher's prayer in his voice. So accurate that you could not tell it was not the preacher.
+And after a few nights, it actually developed a voice. And the first actual thing that it spoke that you could actually understand what it was saying, it regurgitated the preacher's prayer in his voice. So accurate that you could not tell it was not the preacher.
 
 [00:55:02] Art Bell:  
 Oh my God! You see, I don't know about John Bell, and he may have been locked into the farm and couldn't leave, or you know, for

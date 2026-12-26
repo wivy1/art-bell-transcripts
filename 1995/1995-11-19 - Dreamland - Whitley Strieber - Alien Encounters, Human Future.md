@@ -179,7 +179,7 @@ First of all, the detonation will be totally unexpected. It'll happen all of a s
 Just
 
 [00:18:04] Whitley Strieber:  
-Like it, of course. By a device that's been that's been reassembled on site.
+Like it, of course. By a device that's been reassembled on site.
 
 [00:18:08] Art Bell:  
 Yes.
@@ -350,7 +350,7 @@ Other people in the encounter experience have had this. He talks about it as nin
 Same vision, different words.
 
 [00:35:23] Whitley Strieber:  
-Same vision, different words. We're coming. We're getting somewhere, and I am not at all pessimistic about the human race. I think that the old the old car is going to shake and rattle a lot in the next 25 or 30 years. But this is a case of someone being born here, not somebody dying.
+Same vision, different words. We're coming. We're getting somewhere, and I am not at all pessimistic about the human race. I think that the old car is going to shake and rattle a lot in the next 25 or 30 years. But this is a case of someone being born here, not somebody dying.
 
 [00:35:46] Art Bell:  
 Well, having said all that, there are people like Scallion, as you know, who predict earth changes that they too say could be very positive out on the other end. But along the way, all that shaking is going to cause a lot of human misery. So. Well,
@@ -385,7 +385,7 @@ Yeah, that's right. But I think that
 You sound just like him.
 
 [00:37:26] Whitley Strieber:  
-Well, yeah, I think I think that that you do get a little bit more fatalistic as time goes on in that sense because the you you begin to see the scale of what's happening here it's so huge that you know this giant beyond world historical events I mean world historical events are it's beyond it's events larger than history in a sense that that in a sense in a way that what we're looking at is mankind in the process of reaching a state that's kind of beyond history where where the mind of man has made an evolutionary leap so great that it is extraterrestrial and hyperphysical and this earth is simply a staging point
+Well, yeah, I think that that you do get a little bit more fatalistic as time goes on in that sense because the you you begin to see the scale of what's happening here it's so huge that you know this giant beyond world historical events I mean world historical events are it's beyond it's events larger than history in a sense that that in a sense in a way that what we're looking at is mankind in the process of reaching a state that's kind of beyond history where where the mind of man has made an evolutionary leap so great that it is extraterrestrial and hyperphysical and this earth is simply a staging point
 
 [00:38:17] Whitley Strieber:  
 For a.
@@ -440,7 +440,7 @@ What?
 Benign. In the sense,
 
 [00:43:07] Whitley Strieber:  
-I think it's a disaster. I think I think they are locked in a disastrous relationship that they can't get out of, and they have jumped to the conclusion that's going to be like that for everybody, when it actually isn't. When loads of people, well, not in just this country, but all over the world, are learning to really work with this, and that means not saying it's demons and not saying it's angels, but learning to work with it on their own terms, without regard. Who cares what the visitors are or aliens are or not doing? The point is, what do I get out of it?
+I think it's a disaster. I think they are locked in a disastrous relationship that they can't get out of, and they have jumped to the conclusion that's going to be like that for everybody, when it actually isn't. When loads of people, well, not in just this country, but all over the world, are learning to really work with this, and that means not saying it's demons and not saying it's angels, but learning to work with it on their own terms, without regard. Who cares what the visitors are or aliens are or not doing? The point is, what do I get out of it?
 
 [00:43:43] Art Bell:  
 Maybe when Eisenhower was warning about the military-industrial complex, he was talking about them.
@@ -610,7 +610,7 @@ Well, I will tell you this: that what my experience has led me to is the realiza
 Most of us feel it. It's yeah. It's hard to express. You just feel that relationship.
 
 [00:55:44] Whitley Strieber:  
-You sure do. And I mean, I think that this that this being has is is creating companions. I mean, it's alone, and it wants companionship, and that's what we're all about.
+You sure do. And I mean, I think that this being has is is creating companions. I mean, it's alone, and it wants companionship, and that's what we're all about.
 
 [00:55:56] Art Bell:  
 Huh. That is. I wonder when we graduate to companionship status.
@@ -622,7 +622,7 @@ I think I think we're we we've just started to take off finally, and and and or 
 Almost the almost the premise of 2001. Almost,
 
 [00:56:25] Whitley Strieber:  
-But even less mythological than that. I think it's going to be incredibly personal. That this that this relationship between the individual and God is going to be like the most like the deepest, oldest, most perfect, most difficult, most beautiful, most sentimental, most objective marriage that could ever exist. All right.
+But even less mythological than that. I think it's going to be incredibly personal. That this relationship between the individual and God is going to be like the most like the deepest, oldest, most perfect, most difficult, most beautiful, most sentimental, most objective marriage that could ever exist. All right.
 
 [00:56:42] Art Bell:  
 On that note, relax. You've got several minutes. Whitley Strieber is my guest. I'm well aware you're going to want a copy of this interview. If you do, you can get it by calling 1-800-917-4278. I'm going to repeat that number, and I will not repeat it again. So perhaps at the end of the show, take it down. I know you want a copy. It's 1-800-917-4278. This is CBC.

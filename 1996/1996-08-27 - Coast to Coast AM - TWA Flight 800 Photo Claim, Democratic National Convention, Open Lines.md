@@ -844,7 +844,7 @@ It might be true in a canopy in the rainforest, however, it's not economics. And
 I think that you and the man from Kansas City have been economic blood brothers forever.
 
 [01:22:30] Caller 18:  
-No, but these supply-siders, even Bob Dole, ridiculed them back in his administration. He's you know suddenly mocked them for all these all these years, and suddenly he's become one. I mean, doesn't that tell you smack of hypocrisy and lies?
+No, but these supply-siders, even Bob Dole, ridiculed them back in his administration. He's you know suddenly mocked them for all these years, and suddenly he's become one. I mean, doesn't that tell you smack of hypocrisy and lies?
 
 [01:22:45] Art Bell:  
 Well, no more than Mr. Clinton. I actually see both of them morphing as needed to run for the presidency.
@@ -2288,7 +2288,7 @@ Huh.
 So.
 
 [02:46:08] Caller 41 (Jeff):  
-It was arranged for, but is it? It is interesting that it that it happens now that he asked permission from the government after the downing.
+It was arranged for, but is it? It is interesting that it happens now that he asked permission from the government after the downing.
 
 [02:46:15] Art Bell:  
 Bring in the the $1 billion. Yeah.

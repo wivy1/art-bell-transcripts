@@ -1385,7 +1385,7 @@ Yeah. Oh, god, she was frightening, and as chilling as it gets. She said she was
 Yeah, she was dead serious, and she was going to do it, and could do it,
 
 [01:20:49] Art Bell:  
-And could do it. That's that was going to be my next question. How can how can somebody like yourself determine that a soul is going to go to hell, particularly that of a child. How could that be done? Or maybe I don't want to know.
+And could do it. That's that was going to be my next question. How can somebody like yourself determine that a soul is going to go to hell, particularly that of a child. How could that be done? Or maybe I don't want to know.
 
 [01:21:06] Evelyn Paglini:  
 It's not so much to determine. You have to find out who the practitioner is, what the sect they belong to, and have they made a commitment to the dark side and offered a child as part of the sacrifice for the power they are going to receive.

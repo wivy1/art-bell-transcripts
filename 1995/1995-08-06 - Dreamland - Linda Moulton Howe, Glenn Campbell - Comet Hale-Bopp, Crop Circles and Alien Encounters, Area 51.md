@@ -471,7 +471,7 @@ And so it doesn't exist.
 So you're not allowed to go to this particular viewing point anymore. And if you do, what happens?
 
 [00:44:57] Glenn Campbell:  
-Oh, you'd be arrested. I don't think you'd be shot, but you'd certainly get the full the full treatment. They would not be kind, and it results generally in a $600 fine.
+Oh, you'd be arrested. I don't think you'd be shot, but you'd certainly get the full treatment. They would not be kind, and it results generally in a $600 fine.
 
 [00:45:08] Art Bell:  
 Six hundred.
@@ -517,7 +517,7 @@ Now, as for whether the stuff has been moved, sure, you can move it. You can mov
 All right. For the less adventurous, I doubt I'd hike up for a couple of. There is the Black Mailbox, and where is that? And on what road? And if people wanted to find it, go to infamous Black Mailbox. You might tell him about that.
 
 [00:48:49] Glenn Campbell:  
-Well, this is yeah. I call it a sacred site, a religious site. There is a mailbox, a rancher's mailbox, on this lonely Highway 375. Where because this is the only landmark in a very long stretch of empty highway, this is where the UFO believers gather to look for UFOs. I personally try to stay away from that because it's become such a social a social center, and I believe that the government, if it is at all wise, would not put on a display for people who just happen to show up. But this is the place where the true believers go and to look for UFOs. And as I say, when they're looking for, they see them, because there's a lot of light in the sky that could be ambiguous.
+Well, this is yeah. I call it a sacred site, a religious site. There is a mailbox, a rancher's mailbox, on this lonely Highway 375. Where because this is the only landmark in a very long stretch of empty highway, this is where the UFO believers gather to look for UFOs. I personally try to stay away from that because it's become such a social center, and I believe that the government, if it is at all wise, would not put on a display for people who just happen to show up. But this is the place where the true believers go and to look for UFOs. And as I say, when they're looking for, they see them, because there's a lot of light in the sky that could be ambiguous.
 
 [00:49:36] Art Bell:  
 When is a good time to go? I'm sure you get that question all the time.
@@ -834,7 +834,7 @@ The question is, does the government have such a plane? And to this day, I do no
 Would you think it would represent the next logical generation?
 
 [01:08:05] Glenn Campbell:  
-It would, but what makes me skeptical of this is if we're talking about solely human technology, this is something that's incredibly expensive. Think of all the billions and billions that were poured into the stealth bomber, for example. A hypersonic aircraft is going to be just as just as expensive, and billions and billions that have to come out of a budget someplace.
+It would, but what makes me skeptical of this is if we're talking about solely human technology, this is something that's incredibly expensive. Think of all the billions and billions that were poured into the stealth bomber, for example. A hypersonic aircraft is going to be just as expensive, and billions and billions that have to come out of a budget someplace.
 
 [01:08:26] Art Bell:  
 While we're on the subject of budgets and very expensive aircraft, the report on the B-2 the other day was pretty pathetic from the GAO. It said the B-2 failed tests regarding whether it would be shot down, failed tests regarding whether it was even stealth. In other words, it can be seen on radar, and general generally failed most of its tests according to the GAO.

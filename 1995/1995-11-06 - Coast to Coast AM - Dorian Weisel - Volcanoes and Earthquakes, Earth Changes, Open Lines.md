@@ -718,7 +718,7 @@ Thirty four of our servicemen were killed and one hundred and seventy one wounde
 All right, yeah, I recall.
 
 [00:41:37] Caller 7:  
-And Robert Strange McNamara called the planes, made the planes go back from the aircraft carrier that was trying to trying to help the the Liberty, and then finally they went out again. And Johnson, President Johnson, called them back. And and said that Israel was too important an ally to us. And anyways, but apparently the orders came from Yitzhak Rabin.
+And Robert Strange McNamara called the planes, made the planes go back from the aircraft carrier that was trying to help the the Liberty, and then finally they went out again. And Johnson, President Johnson, called them back. And and said that Israel was too important an ally to us. And anyways, but apparently the orders came from Yitzhak Rabin.
 
 [00:42:01] Art Bell:  
 You're still dancing around here. So, really, what you're saying is you're glad Rabin is dead. You think he ordered the hit, in essence?
@@ -927,7 +927,7 @@ Hawaii is a shield volcano, and essentially the magma is coming from deep within
 All right, I've got you. Now we're very short on time. We're at the bottom of the hour here. Vesuvius, many many earthquakes under Vesuvius. I saw a CBS piece about Sunday a week ago that said, and they showed an Italian geologist who said she thinks Vesuvius is getting ready to blow. Now, when we come back, I want to ask you about that. Stay right there, Dorian.
 
 [01:06:25] Art Bell:  
-Here I am. My guest is Dorian Weisel, and he is about a quarter mile from the Kilauea crater, active crater on Kilauea on the Big Island in Hawaii, and he'll be back here in just one second. You know, he says he doesn't mind living a quarter mile from the crater, but somehow I don't think I could do it. I'd have dreams about waking up in the middle of the night to a sort of a sizzling sound, looking down and seeing hot lava all around my bed, filling up my house like water would fill a house during a during a rainstorm, slowly rising higher and higher. The bed catching flames. You get the picture. But I guess it's not that way. 
+Here I am. My guest is Dorian Weisel, and he is about a quarter mile from the Kilauea crater, active crater on Kilauea on the Big Island in Hawaii, and he'll be back here in just one second. You know, he says he doesn't mind living a quarter mile from the crater, but somehow I don't think I could do it. I'd have dreams about waking up in the middle of the night to a sort of a sizzling sound, looking down and seeing hot lava all around my bed, filling up my house like water would fill a house during a rainstorm, slowly rising higher and higher. The bed catching flames. You get the picture. But I guess it's not that way. 
 
 Just one little brief fax from Bryn Marie in San Francisco, who says, "If the picture-on-a-vase people can somehow glaze my ex-husband's picture onto the inside of a chamber pot, then sign me up." Good sense of humor, Bryn. All right, back now to within a quarter mile of the Kilauea spit point. This is Dorian Weisel. Dorian, all right, we were. I was asking you about Vesuvius. Now, Gordon Michael Scallion, warning severely about Vesuvius and Etna. Last time I had a message from him. He said, "Watch Vesuvius, watch Etna. If there's any activity, it's meaningful and it will mean the beginning of a cycle." What do you think?
 
@@ -1339,10 +1339,10 @@ Okay, well that's kind of what he just touched on, Dorian. You want to underscor
 Well, of course.
 
 [01:43:14] Dorian Weisel:  
-Well, the main the main component of ozone depletion is is chlorine, and it's a main component of the exhaust of the solid rocket boosters of the space shuttle. The there have been many groups outside of the United States who have begged our government through the auspices of the United Nations to stop the space shuttle program until we figure out another fuel.
+Well, the main component of ozone depletion is is chlorine, and it's a main component of the exhaust of the solid rocket boosters of the space shuttle. The there have been many groups outside of the United States who have begged our government through the auspices of the United Nations to stop the space shuttle program until we figure out another fuel.
 
 [01:43:37] Art Bell:  
-I thought I thought it was supposed to be CFCs from coolant.
+I thought it was supposed to be CFCs from coolant.
 
 [01:43:42] Dorian Weisel:  
 Yes, but those both what what what I understand to happen is those what you're referring to as CFCs migrate from the surface of the Earth through the ozone layer. They're very light. They go above the ozone layer and they are pounded. They are assaulted by excessive ultraviolet radiation that's on the other side of the ozone layer, and they are altered and turned to chlorine and become heavy and fall back down through the ozone layer. And at that time, they do the damage that they do. And so most of the human of our behavior that is is affecting that process is released here and takes a long time to migrate up to do the damage. Whereas the current space shuttle program is releasing these particles at the so at that point.

@@ -1120,7 +1120,7 @@ Yeah, SETI is gone. In fact, the news that that I hear is that the House and Sen
 Well, that and the super collider, which gets about 600- 670 or 80 million dollars to do the same thing, fill the hole back up and forget it.
 
 [01:34:26] George Knapp:  
-Exactly. You know, it's just it's politicians trying to throw the public a bone to show that they're cutting government waste when in essence they're spending so much money on other ridiculous projects, that throwing a little bit of money to answer the fundamental questions of where we are in the universe whether or not we're alone, I mean which even somebody like Carl Sagan would admit is the most fundamental question of our time and which would which would be the biggest scientific discovery in human history if contact were ever made, it's a small price to pay for such big possible returns and I'm really bothered by it.
+Exactly. You know, it's just it's politicians trying to throw the public a bone to show that they're cutting government waste when in essence they're spending so much money on other ridiculous projects, that throwing a little bit of money to answer the fundamental questions of where we are in the universe whether or not we're alone, I mean which even somebody like Carl Sagan would admit is the most fundamental question of our time and which would be the biggest scientific discovery in human history if contact were ever made, it's a small price to pay for such big possible returns and I'm really bothered by it.
 
 [01:35:05] Art Bell:  
 Well, if all this comes to be true and you're still part of it when it comes down, George, maybe that'll be worth some gigantic award and money.

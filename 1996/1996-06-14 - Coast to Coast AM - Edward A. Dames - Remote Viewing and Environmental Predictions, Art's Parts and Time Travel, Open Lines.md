@@ -1530,7 +1530,7 @@ Well, the Republicans are trying. You know, they're trying to find something, an
 The only cries I've been hearing, I mean, the White House audibly gasped yesterday, audibly.
 
 [02:17:30] Caller 3 (Charlie):  
-Yeah. Oh no. I think I think it comes down to who's going to be gasping last, and I guarantee you, I'm already making my celebration party for November 5th. You're invited because we're going to completely dominate this. Not only do we think we can beat Bob Dole, but we're going to take back the the House. I think it's very doable.
+Yeah. Oh no. I think it comes down to who's going to be gasping last, and I guarantee you, I'm already making my celebration party for November 5th. You're invited because we're going to completely dominate this. Not only do we think we can beat Bob Dole, but we're going to take back the the House. I think it's very doable.
 
 [02:17:52] Art Bell:  
 Well, I've been saying right along. I don't think Bob Dole can beat Bill Clinton, but one thing's for damn sure that Bill.
@@ -1566,7 +1566,7 @@ Yeah. Let me say lastly on the capture of these extreme morons. I am absolutely 
 Here, I agree with you. I agree with you.
 
 [02:18:59] Caller 3 (Charlie):  
-People are going to find out exactly what's going on in this country, and that's good. And as far as that guy who tried to tried to kill those Republicans, that extremist that tried to kill the Republicans, I am. I want you to know, Art, that I'm against killing Republicans. Beating beating Republicans, maybe, but I don't kill Republicans.
+People are going to find out exactly what's going on in this country, and that's good. And as far as that guy who tried to kill those Republicans, that extremist that tried to kill the Republicans, I am. I want you to know, Art, that I'm against killing Republicans. Beating beating Republicans, maybe, but I don't kill Republicans.
 
 [02:19:17] Art Bell:  
 A severe beating. Goodbye, Charlie. There is sort of a you can tell when he feels very seriously about something. He protesteth too much. Number one. Number two. His voice rises to a higher octave, whine. That's how you can know when Charles really cares about something. It goes up to it goes up to well, as a matter of fact, it goes from a voice about like this, and then it begins to get higher and higher and higher and higher until finally, totally whining on the radio. Oh, feel good. Into the self. Oh, no. ha ha! Yeah, I know. No shame, right? But his voice does get like that, doesn't it? Didn't that about nail it?
@@ -1777,7 +1777,7 @@ Couldn't hear the rest of the show, but I enjoyed the first few hours. It was gl
 You enjoyed.
 
 [02:29:18] Caller 6 (Dominic):  
-Yes, now I'd like to know when he gave his number there at the end of that three thousand. There was that some other some other number. I'd like to have that.
+Yes, now I'd like to know when he gave his number there at the end of that three thousand. There was that some other number. I'd like to have that.
 
 [02:29:25] Art Bell:  
 Yeah, you're right. I'll tell you what. I'll bet you now. Somebody can tell me, but I would say go up to my website. I'll bet you there's a link to his, and you know how to get to mine, right?

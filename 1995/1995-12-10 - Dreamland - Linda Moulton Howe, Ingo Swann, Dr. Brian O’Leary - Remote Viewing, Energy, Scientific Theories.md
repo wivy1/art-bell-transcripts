@@ -681,7 +681,7 @@ I have met Dennis a couple of times. Actually, I met him in Las Vegas, of all pl
 Have you seen any of his prototype? Have you seen?
 
 [01:12:15] Dr. Brian O'Leary:  
-No, I haven't personally visited him or seen his prototypes. No, I have visited Troy Reed in Oklahoma and a number of other American inventors. Some of some of whom did not want to be reported in my book at all, which which initially surprised me. But then I later discovered yes, if anybody wants to be discreet in this country, that's the way you have to be, and that's one of the reasons
+No, I haven't personally visited him or seen his prototypes. No, I have visited Troy Reed in Oklahoma and a number of other American inventors. Some of whom did not want to be reported in my book at all, which which initially surprised me. But then I later discovered yes, if anybody wants to be discreet in this country, that's the way you have to be, and that's one of the reasons
 
 [01:12:38] Caller 4:  
 Why Japan is moving ahead of us. Now I'm told that the government is very active in discouraging these free energy devices. I'm even told that people have been, been put in jail like Dennis Lee, and people have been sabotaged.

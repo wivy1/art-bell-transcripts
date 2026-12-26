@@ -196,7 +196,7 @@ I would have never made it back.
 Yeah, but I mean, no matter what happens to you, you begin to reflect on your life and the things that you've done that you're sorry for, and it's just a you know kind of a natural process, I guess, as you get older, you begin to do that. But in your case, you had a lot of help. All right, you had a massive, a massive NDE. Tell people when and how. Tell that story, please.
 
 [00:14:40] Dannion Brinkley:  
-Well, when it all began, you're talking about a Type A personality, tough guy. I mean, and built his whole life on how much, how much he thought he could intimidate people, and his religion was, you know, whatever anybody hired me to do at that particular time in my life.
+Well, when it all began, you're talking about a Type A personality, tough guy. I mean, and built his whole life on how much he thought he could intimidate people, and his religion was, you know, whatever anybody hired me to do at that particular time in my life.
 
 [00:14:56] Art Bell:  
 That's a religion for some people.

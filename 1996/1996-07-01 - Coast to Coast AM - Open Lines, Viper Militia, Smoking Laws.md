@@ -157,7 +157,7 @@ Yes,
 But he doesn't speak that way all the time. I don't understand it, and I think it's his political consultant.
 
 [00:31:02] Art Bell:  
-It may be. I appreciate your call, sir. And it it may be. He's going to have to get that kind of exposure, and I would be more than happy to provide it. I do that kind of interview, as you know. And I'm of the belief when you interview somebody, you don't. If you're going to come at them like a like a cement mixer in the night and run them over, you're not going to find out what they're all about. The only way you do that is to sort of meet them at the level they wish to be met, and try to find out about them. Then you get a good interview. At least that's my that's the way I like to do it. And so I think I'd be a good one to interview Bob Dole, and find out about the man, and about the core beliefs. With Ronald Reagan, that was always very obvious. And whether you liked or disliked Ronald Reagan, you knew what he believed, and you knew why he believed it. And so when he was going to make a decision, you could almost know exactly what it would be because you knew what he believed. And we need to find out what it is that Bob Dole believes, and that could be done in not a short interview, but an extended opportunity to just sit down and, in effect, talk with the American people. Does that make sense to you? It does to me. That is exactly what I told his headquarters. I faxed them things about the network and how many affiliates and how I felt about interviewing Bob Dole. And we'll see. We'll see. First-time caller line, you're on the air. Hello.
+It may be. I appreciate your call, sir. And it it may be. He's going to have to get that kind of exposure, and I would be more than happy to provide it. I do that kind of interview, as you know. And I'm of the belief when you interview somebody, you don't. If you're going to come at them like a cement mixer in the night and run them over, you're not going to find out what they're all about. The only way you do that is to sort of meet them at the level they wish to be met, and try to find out about them. Then you get a good interview. At least that's my that's the way I like to do it. And so I think I'd be a good one to interview Bob Dole, and find out about the man, and about the core beliefs. With Ronald Reagan, that was always very obvious. And whether you liked or disliked Ronald Reagan, you knew what he believed, and you knew why he believed it. And so when he was going to make a decision, you could almost know exactly what it would be because you knew what he believed. And we need to find out what it is that Bob Dole believes, and that could be done in not a short interview, but an extended opportunity to just sit down and, in effect, talk with the American people. Does that make sense to you? It does to me. That is exactly what I told his headquarters. I faxed them things about the network and how many affiliates and how I felt about interviewing Bob Dole. And we'll see. We'll see. First-time caller line, you're on the air. Hello.
 
 [00:32:48] Caller 3:  
 Hello.
@@ -214,7 +214,7 @@ Ah, Starr. I mean, I'm talking the the Whitewater Commission as being led by Al 
 Yes, that's
 
 [00:34:03] Caller 3:  
-True. And you know, he's not the cleanest politician around. And you know, Newt Gingrich has dirt in his record. So it seems like it seems that the Republican Party has a lot of dirt. And also the fact that Bob Dole himself was, you know, one of Nixon's greatest acolytes, and that seems to generate a lot of distrust in the American people. So I think I think those are issues that that are really tarnishing the Republican Party, and rightly so. And you know, so I think it says less about the American people, which was something you proposed last week, than it says about the Republican Party.
+True. And you know, he's not the cleanest politician around. And you know, Newt Gingrich has dirt in his record. So it seems like it seems that the Republican Party has a lot of dirt. And also the fact that Bob Dole himself was, you know, one of Nixon's greatest acolytes, and that seems to generate a lot of distrust in the American people. So I think those are issues that that are really tarnishing the Republican Party, and rightly so. And you know, so I think it says less about the American people, which was something you proposed last week, than it says about the Republican Party.
 
 [00:34:35] Art Bell:  
 All right, I appreciate the call. Well, it's both, but the American people are just - they have stopped listening. That's, I think, what's happened. There has been such a consistent pounding over things that over allegations and things that really ended up going nowhere that they've just stopped listening. That's all. Am I wrong?
@@ -1151,7 +1151,7 @@ Ugly little things, aren't they?
 Very ugly. Yes. Now, where did you see the photograph?
 
 [01:24:24] Caller 18 (Dan):  
-Friend of mine actually took a picture of the chupacabra right after he blew the blew the little bugger's head off.
+Friend of mine actually took a picture of the chupacabra right after he blew the little bugger's head off.
 
 [01:24:31] Art Bell:  
 So it's a two part picture?

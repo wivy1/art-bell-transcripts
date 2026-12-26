@@ -49,7 +49,7 @@ Well, now there's three. It's going to be three.
 Unfortunately, they only let me have one here. That's all that's allowed.
 
 [00:25:12] Art Bell:  
-I wouldn't necessarily want to have three. I thought I thought two was fine.
+I wouldn't necessarily want to have three. I thought two was fine.
 
 [00:25:18] Caller 1 (Tamara):  
 Well, you know what they say. They I know three is a perfect crowd, but you never know it can be really nice.

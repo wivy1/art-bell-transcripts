@@ -674,7 +674,7 @@ Well, yeah, I hate to give you an I don't know answer, but that is, I'm afraid, 
 No, no. It was something about horseshoes and atom bombs. You know, close counts. I think. Anyway, here's another question for you, and that is: we know in California they we are expecting the big one, and they say every so many years it probably is going to happen. With respect to the faults that we've been talking about near Tokyo, are they overdue? Is it a hundred years away that we should be worried? Is it any minute? Are we overdue? What's the situation?
 
 [01:07:52] Peter Hadfield:  
-Okay, let me let me start by saying we do hear this so often from you know geologists that oh an earthquake's overdue and people get very complacent because they think well they've been warning about this for years. So so let me just take a couple of minutes to explain the situation that I think people will get a much better understanding of why we know this is going to happen. If you take a ruler for example and you put the end of the ruler over the desk, and you put your hand on the ruler and bend it down. You can keep bending that ruler down until it's either going to snap or it's going to spring back up.
+Okay, let me start by saying we do hear this so often from you know geologists that oh an earthquake's overdue and people get very complacent because they think well they've been warning about this for years. So so let me just take a couple of minutes to explain the situation that I think people will get a much better understanding of why we know this is going to happen. If you take a ruler for example and you put the end of the ruler over the desk, and you put your hand on the ruler and bend it down. You can keep bending that ruler down until it's either going to snap or it's going to spring back up.
 
 [01:08:24] Art Bell:  
 That's right.
@@ -692,7 +692,7 @@ The plates are still moving, and according to the usual pattern, They are now ov
 So, in other words, it's a worn phrase, but they are, you are overdue.
 
 [01:10:45] Peter Hadfield:  
-We are overdue, and that has meaning to it. It's not an empty phrase. It could happen at any time. And I know that I hear this all the time. And and I, to be honest, I myself did not take much notice of all these warnings that New York's overdue for an earthquake, Los Angeles is overdue for an earthquake, you know, Tokyo is overdue for an earthquake, until I've actually seen this thing, you know, in seismometers and graphs and so on. And I know that it is happening. So you know, it has got to be taken seriously. I will add one other thing. Art, we were talking about the effect on Tokyo. Yes. Historically, and if you look at the historical record, which is the best reflection of how these earthquakes happen, when there has been a major earthquake at Suruga Bay, it is nearly always followed by a period of intense seismic activity underneath Tokyo itself. Because, as we've seen in Tokyo, one earthquake will shift the crust, and that begets another earthquake. And historically, when you do have the major earthquake at Suruga Bay, you tend to have about 20 years of earthquakes underneath Tokyo itself. And the last time this happened, there were 11 very large earthquakes under Tokyo, which shook parts of the city and caused a lot of damage. So, you know the worrying thing is that once this happens and people understand the pattern, just as they are doing now in Istanbul, they're very concerned now that this earthquake is going to hit. What will be the psychological impact on Tokyo? Are people going to start pulling their money out? They're going to be moving out. They're going to anticipate the financial consequences of this. The whole psychological game here of you know the way the bond markets and the stock markets work of you know how your neighbour is going to react to anything is as important to you know how earnings growth is and so on. So the kind of reaction, the psychological reaction, the psychological pressure will be very important once people really understand what's going what's going to happen here.
+We are overdue, and that has meaning to it. It's not an empty phrase. It could happen at any time. And I know that I hear this all the time. And and I, to be honest, I myself did not take much notice of all these warnings that New York's overdue for an earthquake, Los Angeles is overdue for an earthquake, you know, Tokyo is overdue for an earthquake, until I've actually seen this thing, you know, in seismometers and graphs and so on. And I know that it is happening. So you know, it has got to be taken seriously. I will add one other thing. Art, we were talking about the effect on Tokyo. Yes. Historically, and if you look at the historical record, which is the best reflection of how these earthquakes happen, when there has been a major earthquake at Suruga Bay, it is nearly always followed by a period of intense seismic activity underneath Tokyo itself. Because, as we've seen in Tokyo, one earthquake will shift the crust, and that begets another earthquake. And historically, when you do have the major earthquake at Suruga Bay, you tend to have about 20 years of earthquakes underneath Tokyo itself. And the last time this happened, there were 11 very large earthquakes under Tokyo, which shook parts of the city and caused a lot of damage. So, you know the worrying thing is that once this happens and people understand the pattern, just as they are doing now in Istanbul, they're very concerned now that this earthquake is going to hit. What will be the psychological impact on Tokyo? Are people going to start pulling their money out? They're going to be moving out. They're going to anticipate the financial consequences of this. The whole psychological game here of you know the way the bond markets and the stock markets work of you know how your neighbour is going to react to anything is as important to you know how earnings growth is and so on. So the kind of reaction, the psychological reaction, the psychological pressure will be very important once people really understand what's going to happen here.
 
 [01:12:42] Art Bell:  
 I take it that even if you were almost a hundred percent sure that something like this was about to occur. You would remain there in Tokyo, and you would report on this.
@@ -1962,7 +1962,7 @@ Earlier tonight. Earlier tonight.
 Yeah.
 
 [03:03:26] Art Bell:  
-I had, I had a guest, who was, in Tokyo, Japan, talked about the earthquake that might be coming.
+I had a guest, who was, in Tokyo, Japan, talked about the earthquake that might be coming.
 
 [03:03:33] Caller 18 (Brian):  
 Yeah.
@@ -2115,13 +2115,13 @@ And I had three quick questions.
 Okay.
 
 [03:08:57] Caller 21 (Anthony):  
-I haven't I haven't heard anybody talk about it, but have you been following the story of the Mars Polar Lander?
+I haven't heard anybody talk about it, but have you been following the story of the Mars Polar Lander?
 
 [03:09:02] Art Bell:  
 Oh yes, yes indeed. In fact, tomorrow night in the first hour, Linda Moulton Howe is going to be talking about that because it'll be happening.
 
 [03:09:10] Caller 21 (Anthony):  
-Oh okay. And then my second question was, you mentioned again that you that you were going to have a follow up from that doctor who had his dog killed by an alien.
+Oh okay. And then my second question was, you mentioned again that you were going to have a follow up from that doctor who had his dog killed by an alien.
 
 [03:09:20] Art Bell:  
 December ninth.

@@ -2822,7 +2822,7 @@ Okay. Pix with an X. Yes.
 Yes.
 
 [02:39:25] Caller 17:  
-Okay. Okay. I got that down, so I can do that. I can go to my local Kinko's or somewhere. Anyway, what I wanted to mention was the last the last recording that you had about it was saying, "Will you
+Okay. Okay. I got that down, so I can do that. I can go to my local Kinko's or somewhere. Anyway, what I wanted to mention was the last recording that you had about it was saying, "Will you
 
 [02:39:38] Brendan Cook:  
 talk with it?"

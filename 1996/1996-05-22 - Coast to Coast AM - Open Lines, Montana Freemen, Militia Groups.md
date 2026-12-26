@@ -945,7 +945,7 @@ Not for the last half hour. I've been kind of busy. I'm working.
 I see. What can we do for you?
 
 [01:14:39] Caller 10 (Charlie):  
-Oh, not too bad. Oh, not much. Hey Art, you know, I was wondering, what are the chances of you getting Bob Ballard on the show or something just for just for something different?
+Oh, not too bad. Oh, not much. Hey Art, you know, I was wondering, what are the chances of you getting Bob Ballard on the show or something just for something different?
 
 [01:14:47] Art Bell:  
 Who is Bob Ballard?
@@ -1660,7 +1660,7 @@ I'm in Bedding, New Mexico.
 All right.
 
 [01:52:57] Caller 23:  
-Art, I'm going to suggest something that's going to tail your chupacabra into insignificance. But you're going to going to have to be patient and wait for it. I think there's probably going to be a limited nuclear war in the Middle East.
+Art, I'm going to suggest something that's going to tail your chupacabra into insignificance. But you're going to have to be patient and wait for it. I think there's probably going to be a limited nuclear war in the Middle East.
 
 [01:53:12] Art Bell:  
 Oh. Oh
@@ -1793,7 +1793,7 @@ Okay, so.
 Yes, sir.
 
 [02:05:14] Caller 26 (John):  
-I wanted to make a couple of really quick points, and one of one of which is that the things that they're saying about the Freeman, the problem is that a lot of people are having with it. It's the exact same things they said about Randy Weaver and the Weaver family and Ruby Ridge, and about the Branch Davidians in Waco.
+I wanted to make a couple of really quick points, and one of which is that the things that they're saying about the Freeman, the problem is that a lot of people are having with it. It's the exact same things they said about Randy Weaver and the Weaver family and Ruby Ridge, and about the Branch Davidians in Waco.
 
 [02:05:37] Art Bell:  
 Those are they are not the same thing.
@@ -2050,7 +2050,7 @@ Dear Art, I can sympathize with Americans who are denied their freedom. I can sy
 You know how leery it is when I go to see the movie. Did you hear in Minnesota or Michigan or Wisconsin the other night, people were driving or watching that when a twister came through?
 
 [02:19:02] Art Bell:  
-And I've been I've been hearing these stories. Let me tell you what I've done. It might be of some interest to you. Friday night, Saturday morning. Assuming he's healthy because he's got a back like my back is a bad one. A good friend of mine from the past, Lynn Whitlake, who with me or leading me is more like it. Lynn and I chased tornadoes in a Volkswagen. Uh huh. Pretty dumb, huh? And took pictures of them and we were just we were storm chasers. So I'm dying to see that movie. And Friday night, Saturday morning, I'm going to have Lynn on the air and we're going to talk for about an hour about tornadoes.
+And I've been hearing these stories. Let me tell you what I've done. It might be of some interest to you. Friday night, Saturday morning. Assuming he's healthy because he's got a back like my back is a bad one. A good friend of mine from the past, Lynn Whitlake, who with me or leading me is more like it. Lynn and I chased tornadoes in a Volkswagen. Uh huh. Pretty dumb, huh? And took pictures of them and we were just we were storm chasers. So I'm dying to see that movie. And Friday night, Saturday morning, I'm going to have Lynn on the air and we're going to talk for about an hour about tornadoes.
 
 [02:19:40] Caller 31:  
 You should take Mike Murphy with you.
@@ -2128,7 +2128,7 @@ Right.
 Okay.
 
 [02:23:12] Art Bell:  
-All right. Well, the way the way to see to it that those rights are secured is within the system in the manner that Charles Duke and others now in other states have proceeded.
+All right. Well, the way to see to it that those rights are secured is within the system in the manner that Charles Duke and others now in other states have proceeded.
 
 [02:23:25] Caller 32 (Mark):  
 I agree. I'm not disputing that there are problems with the way that the freemen in Montana are operating. What I'm saying is that she was incorrect in maintaining that the federal government is the ultimate authority, at least on the local level.
@@ -2643,7 +2643,7 @@ Yes.
 And you essentially stated that you thought it was due to more or less of a blame-centered orientation and that kind of collective paranoia in society, which I thought was a very good point. I'm wondering, as to regress back even further, what you have in mind with regards to how you perceive this, as having gotten to the serious proportions that it has, what's engendered this?
 
 [02:47:10] Art Bell:  
-All right, I'll try and address that. Thank you. In a simple sentence, I think we've had it too easy too long. Okay. Now, what do I mean by that? Well, there was a day in America when everything was harder, when everything required more initiative, more work, more personal responsibility, more attentiveness to being responsible for your own situation. What has brought us to where we are? The ideology of liberalism, to a great degree. Its effect on the educational system, our technological revolution, our dependence on government, the gimme generation, the end of the war, and the forgetfulness of what it was like when times were hard. The expectation that you are owed things. These things have contributed to a sense that we're owed, you know, by virtue of the fact that we are born here, we are owed, and therefore we don't put forth the kind of effort we once did, and so fewer of us succeed. And when we fail, we blame it on the first available or most easily available group, whether it be the government, somebody who's got black skin or brown skin, or has a particular religion or worship. In other words, we begin infighting and like the rats chewing each other alive. That's what I think is feeding it. So that's the best answer to the question I can give you. Beyond that, I'm not sure. But I think that accounts for the increasing time spent hating, the increasing energy devoted to hating. I think I think all of that contributes to it. I'm not sure it's the totality of it, but that's the best I can do. First time caller line, you're on the air.
+All right, I'll try and address that. Thank you. In a simple sentence, I think we've had it too easy too long. Okay. Now, what do I mean by that? Well, there was a day in America when everything was harder, when everything required more initiative, more work, more personal responsibility, more attentiveness to being responsible for your own situation. What has brought us to where we are? The ideology of liberalism, to a great degree. Its effect on the educational system, our technological revolution, our dependence on government, the gimme generation, the end of the war, and the forgetfulness of what it was like when times were hard. The expectation that you are owed things. These things have contributed to a sense that we're owed, you know, by virtue of the fact that we are born here, we are owed, and therefore we don't put forth the kind of effort we once did, and so fewer of us succeed. And when we fail, we blame it on the first available or most easily available group, whether it be the government, somebody who's got black skin or brown skin, or has a particular religion or worship. In other words, we begin infighting and like the rats chewing each other alive. That's what I think is feeding it. So that's the best answer to the question I can give you. Beyond that, I'm not sure. But I think that accounts for the increasing time spent hating, the increasing energy devoted to hating. I think all of that contributes to it. I'm not sure it's the totality of it, but that's the best I can do. First time caller line, you're on the air.
 
 [02:49:49] Caller 40:  
 Hi, Art. Thank you very much for your show.
@@ -2706,7 +2706,7 @@ Well, you know, sometimes the thing is, is that if you're going to sacrifice liv
 Well, if you're talking about the relative, yeah, but if you're talking about the relative worth of lives, Charlie, what about the lives of the military personnel that would have to carry this out?
 
 [02:54:33] Caller 41:  
-Well, I think the military personnel would have the equipment to be a lot safer than than FBI agents who have who have decent equipment, but would be in a lot more danger. Well, why should we put their lives in danger?
+Well, I think the military personnel would have the equipment to be a lot safer than than FBI agents who have decent equipment, but would be in a lot more danger. Well, why should we put their lives in danger?
 
 [02:54:46] Art Bell:  
 Well, I'll tell you why, Charlie, because people right now who are running things, the man you admire so much back in Washington, is politically sensitive to the use of the military. And
@@ -2724,7 +2724,7 @@ Well, then you should give the FBI the military-type equipment. But see, my prob
 I know, I know, but a lot of it, a lot of it, is the government's own fault because of their conduct at Waco and Ruby Ridge.
 
 [02:55:53] Caller 41:  
-Well, the only the only thing they did wrong at Ruby Ridge is they is they miscalculated the fact that they were dealing with some extremist nuts. And in this case, they should forget about public opinion and think about the safety of these federal employees and do what they have to do. And if these guys, if these if these guys have to be killed, I'm sorry, their lives are not as significant as the federal employees. The federal employees are more important because they're the ones. These guys are the ones that the Freemen started this. They're not. They're not surrendering. It's their problem. If they want to die, that's up to them. But these federal agents should not have to die for this.
+Well, the only thing they did wrong at Ruby Ridge is they is they miscalculated the fact that they were dealing with some extremist nuts. And in this case, they should forget about public opinion and think about the safety of these federal employees and do what they have to do. And if these guys, if these if these guys have to be killed, I'm sorry, their lives are not as significant as the federal employees. The federal employees are more important because they're the ones. These guys are the ones that the Freemen started this. They're not. They're not surrendering. It's their problem. If they want to die, that's up to them. But these federal agents should not have to die for this.
 
 [02:56:35] Art Bell:  
 Well, well, I don't want any federal agents to have to die for this, Charles. But they are, I believe, in this case, the appropriate agency. Their presence prevented local people from going in and there being a sort of a war. And so, I completely disagree with you, and I don't think that the use of the military is justified legally or morally or any other way right now. So there you.
@@ -2808,7 +2808,7 @@ Well, he had a license to kill.
 A license to kill, 007. Yeah. My use of drugs, the way I use drugs, I don't think. I've you know I've never harmed anybody. I don't have a victim. Oh. I don't steal. I do go to work. I do pay taxes. I don't know. Like here, I'm in the KEX territory, and there used to be a park. It's called Washington Park, where people used to just go get stoned on pot. That's basically all that happened. They tried running everybody out, and the police even said that there's never been a, you know, a vicious type crime ever committed there. So they tried to tell all the people to go there and chase the drug users out. well. If there's never been a vicious type crime there, then why leave you know why not leave people alone?
 
 [03:06:12] Art Bell:  
-Let me let me ask you a quick question about about your license to use drugs. Huh. Who would have a record of that?
+Let me ask you a quick question about about your license to use drugs. Huh. Who would have a record of that?
 
 [03:06:19] Caller 42:  
 The state or county or whomever. To the federal government.

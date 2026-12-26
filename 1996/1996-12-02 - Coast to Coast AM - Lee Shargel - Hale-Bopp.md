@@ -65,7 +65,7 @@ Well, I'm sticking my neck out because I predicted this three years ago when I f
 And what what did you write about?
 
 [00:04:39] Lee Shargel:  
-I wrote about the an event that would take place very far from here, and just today in the news it was reported by several scientists who now who now are saying that the cause for the extinction of the dinosaurs was by a large radiation pulse from a neutron star that passed through our solar system. Let me explain.
+I wrote about the an event that would take place very far from here, and just today in the news it was reported by several scientists who now are saying that the cause for the extinction of the dinosaurs was by a large radiation pulse from a neutron star that passed through our solar system. Let me explain.
 
 [00:05:08] Art Bell:  
 All right, please.
@@ -787,7 +787,7 @@ Yes, it does have a noticeable pattern.
 Ah.
 
 [00:39:35] Lee Shargel:  
-Okay, and the way that it spreads out, it doesn't spread out like a like a cloud would spread. It spreads out more like the rings of Saturn would spread in a very flattened trajectory.
+Okay, and the way that it spreads out, it doesn't spread out like a cloud would spread. It spreads out more like the rings of Saturn would spread in a very flattened trajectory.
 
 [00:39:50] Art Bell:  
 All right,

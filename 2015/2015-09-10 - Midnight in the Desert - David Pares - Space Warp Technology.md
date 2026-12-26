@@ -927,7 +927,7 @@ Yeah, they want the whole damn thing.
 Yeah, I'm sure. I'm sure.
 
 [01:34:38] David Pares:  
-And you get nothing. And it's not a point of, you know, taking all the, all the money, and then hey, look at this, you know, that that's not the purpose of it. It's like, you know, I put 14 years of work into this thing, and three and a half years of working in an unheated garage with minimal amount of power, and every all the money has gone into this equipment, and that's just the way it's been. And so, you know, I'm gonna take care of my family, period.
+And you get nothing. And it's not a point of, you know, taking all the money, and then hey, look at this, you know, that that's not the purpose of it. It's like, you know, I put 14 years of work into this thing, and three and a half years of working in an unheated garage with minimal amount of power, and every all the money has gone into this equipment, and that's just the way it's been. And so, you know, I'm gonna take care of my family, period.
 
 [01:35:10] Art Bell:  
 All right. Well, how do you come out of this? Moving away from the technical aspect for a moment, how do you come out of this more than whole? How do you end up with a piece of it? You say you're not going to file a patent, all right?

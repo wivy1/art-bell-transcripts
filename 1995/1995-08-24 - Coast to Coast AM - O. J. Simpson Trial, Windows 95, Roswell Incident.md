@@ -1261,7 +1261,7 @@ Oh, come on.
 Yes, they are. Yes, they are. If you look at sure the worn out, unworkable ideas are those of people just like you, liberals, disproven, discredited.
 
 [01:44:36] Caller 17 (Charlie):  
-Let's look at what the Republicans have done. All they all they do is they are against stuff. They're not for anything. They are against environmental protection. They are against health care. They are against providing grants for kids.
+Let's look at what the Republicans have done. All they do is they are against stuff. They're not for anything. They are against environmental protection. They are against health care. They are against providing grants for kids.
 
 [01:44:50] Art Bell:  
 No, no, no, no, no, no, no. They're just against your concept of those things.
@@ -1426,7 +1426,7 @@ Right, and I want to tell you, those pictures did shock me. I get your newslette
 Ah,
 
 [01:51:38] Caller 19 (Ellen):  
-And I listen to all this all this talk, you know, about how they're going to look, but you're never prepared until you actually see them.
+And I listen to all this talk, you know, about how they're going to look, but you're never prepared until you actually see them.
 
 [01:51:44] Art Bell:  
 It's true.

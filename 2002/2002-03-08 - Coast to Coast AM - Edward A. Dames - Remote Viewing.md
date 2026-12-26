@@ -2087,7 +2087,7 @@ Shasta Dam.
 Right.
 
 [02:35:09] Edward A. Dames:  
-Let's say that the Federal Bureau of Investigation knows that already and and is watching them. Then I have just interfered with one of one of their operations, but I took the risk because I don't think that the FBI is on to it. Is on to it, yeah.
+Let's say that the Federal Bureau of Investigation knows that already and and is watching them. Then I have just interfered with one of their operations, but I took the risk because I don't think that the FBI is on to it. Is on to it, yeah.
 
 [02:35:22] Art Bell:  
 That may well be.

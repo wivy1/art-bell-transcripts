@@ -1989,7 +1989,7 @@ Okay, I see what you're saying.
 Do you?
 
 [02:05:32] Caller 22 (Tim):  
-I think so. Okay. So that's so if you want to resell it then, Boy, it would be hard for me to sell it. Then I'd have to sell it back to the company, or how would how would I sell it?
+I think so. Okay. So that's so if you want to resell it then, Boy, it would be hard for me to sell it. Then I'd have to sell it back to the company, or how would I sell it?
 
 [02:05:45] Art Bell:  
 There's there's they're very well established prices and grading systems,
@@ -2800,7 +2800,7 @@ He probably is. Yes.
 Of course he is.
 
 [02:49:37] Art Bell:  
-And I have I have North American Trading, which is my sponsor and sells gold.
+And I have North American Trading, which is my sponsor and sells gold.
 
 [02:49:41] Caller 34 (Jim):  
 I know they do.
@@ -3172,7 +3172,7 @@ Good. Something kind of weird, and then I got a question for you.
 All right.
 
 [03:00:11] Caller 40 (Debbie):  
-I had I had been trying to get KABC to come in all night long. I didn't even get your station until three o'clock.
+I had been trying to get KABC to come in all night long. I didn't even get your station until three o'clock.
 
 [03:00:20] Art Bell:  
 Yeah, I know. What happened is there's been a power problem in Los Angeles, and I've been getting a million faxes about it. Apparently, KABC was off the air for a time, and there was some kind of power surge or failure, and they had a problem with their transmitter.

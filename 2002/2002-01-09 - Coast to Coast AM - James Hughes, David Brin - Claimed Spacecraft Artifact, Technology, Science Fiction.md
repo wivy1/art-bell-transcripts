@@ -155,7 +155,7 @@ Yeah, not not an accurate pyramid like in Egypt, but very roughly.
 What about what about it makes you think that it has unusual properties? I mean, does it look like any sort of mechanism or machine, or is it smooth metal or what? We don't.
 
 [00:12:15] James Hughes:  
-It has. Yeah, the different sides of it have different properties. On one side, one side is smooth. Another side has a bubbly structure, and the bubbly structure apparently was melted. Another part has looks like a stone, and the most the most interesting and important part is that part of it has a layered structure. And I have a theory, my own theory of the universe, and in my theory, anti-gravity has a layered structure, and I was really startled to find that I had been looking all these years at this piece and didn't notice the layers.
+It has. Yeah, the different sides of it have different properties. On one side, one side is smooth. Another side has a bubbly structure, and the bubbly structure apparently was melted. Another part has looks like a stone, and the most interesting and important part is that part of it has a layered structure. And I have a theory, my own theory of the universe, and in my theory, anti-gravity has a layered structure, and I was really startled to find that I had been looking all these years at this piece and didn't notice the layers.
 
 [00:12:58] Art Bell:  
 Oh.
@@ -748,7 +748,7 @@ Now, if you put an electron near the sun, then the parts of the then the elect l
 Yes.
 
 [00:35:45] James Hughes:  
-But it's vibrating all in phase, and then you bring the electron up near the sun, and the sun is eating the MAS, so therefore it's depleting it, and if it depletes the MAS, its vibrations slow down. Now we have the obvious the obvious conversion of an in-phase sinusoidal vibration into a wave. A wave, and the wave is either moving toward the sun or away from the sun. Now, if you think about it, and I don't want to go. If you think about it, you probably be able to see this yourself. The wave is moving toward the sun, and that's gravity. And this took only three minutes.
+But it's vibrating all in phase, and then you bring the electron up near the sun, and the sun is eating the MAS, so therefore it's depleting it, and if it depletes the MAS, its vibrations slow down. Now we have the obvious conversion of an in-phase sinusoidal vibration into a wave. A wave, and the wave is either moving toward the sun or away from the sun. Now, if you think about it, and I don't want to go. If you think about it, you probably be able to see this yourself. The wave is moving toward the sun, and that's gravity. And this took only three minutes.
 
 [00:36:36] Art Bell:  
 Okay, listen. You gave out your phone number in the Florida Today ad, but you've got to realize now we're on national radio, with well over 500 affiliates listening. So, do you want to give out your phone number here?
@@ -925,7 +925,7 @@ Really?
 And he takes it with a lot more aplomb than one of Raymond Chandler's characters would.
 
 [00:48:39] David Brin:  
-I'm able I'm able to follow the conventions of the murder mystery a little more rigorously instead of instead of the character being beaten up several times, he's killed several times.
+I'm able I'm able to follow the conventions of the murder mystery a little more rigorously instead of the character being beaten up several times, he's killed several times.
 
 [00:48:52] Art Bell:  
 This is set then in a time where creating Kiln People is a regular thing.
@@ -1015,7 +1015,7 @@ Well, no, it shouldn't have been. I guess I was naive. But the thing is, you see
 What
 
 [00:52:13] David Brin:  
-Is not so much predicting stuff, although there are some pretty good things. You know, I'm on record back in back in about oh eighty four eighty five predicting the fall of the Berlin Wall. But what we're really good at is preventing futures. The self preventing prophecy is by far the most powerful form of science fiction. Take a look at
+Is not so much predicting stuff, although there are some pretty good things. You know, I'm on record back in about oh eighty four eighty five predicting the fall of the Berlin Wall. But what we're really good at is preventing futures. The self preventing prophecy is by far the most powerful form of science fiction. Take a look at
 
 [00:52:38] Art Bell:  
 Scaring scaring the hell out of people.
@@ -1162,7 +1162,7 @@ Mm-hmm. They take initiative.
 They sure do.
 
 [01:04:18] David Brin:  
-And that's what these people did. And the interesting thing is, you keep running into Luddites who say that these new technologies are threatening our freedom and threatening to bring us Big Brother, when every day the cell phones, the cameras, everything pervades more into the hands of the peoples than it is into the hands of corporations and government. Every day we become more agile with this technology, quicker than the government is getting. I mean, pretty soon all these all these airplanes that they're developing for the squad commanders and things like that, and platoon commanders, the little little little handhelds that'll go behind a bush and see where the sniper is. Well, that's going to be very valuable. But how many more years before that's in Radio Shack? And we're going to have to adjust as a people. But there ain't no way we're going to have a dictatorship under those circumstances, we may be slaughtering each other over over these spy planes. But there's no way that that Big Brother is going to have a monopoly a monopoly on seeing.
+And that's what these people did. And the interesting thing is, you keep running into Luddites who say that these new technologies are threatening our freedom and threatening to bring us Big Brother, when every day the cell phones, the cameras, everything pervades more into the hands of the peoples than it is into the hands of corporations and government. Every day we become more agile with this technology, quicker than the government is getting. I mean, pretty soon all these airplanes that they're developing for the squad commanders and things like that, and platoon commanders, the little little little handhelds that'll go behind a bush and see where the sniper is. Well, that's going to be very valuable. But how many more years before that's in Radio Shack? And we're going to have to adjust as a people. But there ain't no way we're going to have a dictatorship under those circumstances, we may be slaughtering each other over over these spy planes. But there's no way that that Big Brother is going to have a monopoly a monopoly on seeing.
 
 [01:05:25] Art Bell:  
 But you do understand the need, at least right now, for increased security at airports, that kind of thing.
@@ -1665,7 +1665,7 @@ Well, of course it was a UFO in the classic sense of being unidentified and bein
 Well, floating.
 
 [01:40:15] David Brin:  
-Floating. I am perfectly willing to concede that the government can keep some secrets temporarily. We saw this with stealth, with stealth fighters, with stealth bombers. But as I talk about in the transparent society, we're entering into a civilization in which it's going to be more and more difficult to keep secrets that anyone has a strong reason to blow the whistle on. One of the things that I predict in the next few years is, for instance, the henchmen's law that will draw henchmen from all over the world to blow the blow the whistle on their masters. Let me take the extreme example, and then we'll get to the business of governments keeping technology secret. The extreme example is UFOs, Roswell, in particular. Okay. Fifty years ago, a spacecraft crashed, and since then, at Wright-Patterson Air Force Base in Hangar 18, they have been analyzing this thing for, I guess now it is 52 years, 53 years.
+Floating. I am perfectly willing to concede that the government can keep some secrets temporarily. We saw this with stealth, with stealth fighters, with stealth bombers. But as I talk about in the transparent society, we're entering into a civilization in which it's going to be more and more difficult to keep secrets that anyone has a strong reason to blow the whistle on. One of the things that I predict in the next few years is, for instance, the henchmen's law that will draw henchmen from all over the world to blow the whistle on their masters. Let me take the extreme example, and then we'll get to the business of governments keeping technology secret. The extreme example is UFOs, Roswell, in particular. Okay. Fifty years ago, a spacecraft crashed, and since then, at Wright-Patterson Air Force Base in Hangar 18, they have been analyzing this thing for, I guess now it is 52 years, 53 years.
 
 [01:41:22] Art Bell:  
 Yeah, the story goes back engineering, technology, and it so forth.
@@ -1683,7 +1683,7 @@ Well, yeah, of course, but he stuck out his lower lip, and he said, "I thought I
 Well, okay. How far into it have you looked?
 
 [01:42:10] David Brin:  
-All right. Let me let me let me talk about the fundamental sense of this. Three generations of our very best people. Now, what happens when they turn sixty-five, seventy years old? They move to Arizona. They got a rifle on the back above the above the window behind their heads in their pickup truck. They are Americans. Do you know any scientists, any engineers? They are among the most libertarian people around.
+All right. Let me talk about the fundamental sense of this. Three generations of our very best people. Now, what happens when they turn sixty-five, seventy years old? They move to Arizona. They got a rifle on the back above the window behind their heads in their pickup truck. They are Americans. Do you know any scientists, any engineers? They are among the most libertarian people around.
 
 [01:42:38] Art Bell:  
 I do know some people that, at the end of their life, decided to tell the truth, like Colonel Corso. I interviewed him some number of times, David.
@@ -2408,7 +2408,7 @@ Well, yes. If I may ask one more question, it's regarding the I believe the mumm
 Herbie.
 
 [02:31:59] David Brin:  
-Herbie, yes. Yes. Well, you know, this is one of the problems with dealing with a guy who does not want to just write one series. Is that you have to wait for me to get around to telling some of the stories? There is an additional uplift story that I've given free on my website that you can download it's `davidbrin.com`. Right next to the stories about UFOs and some of the possibilities there, you can also download one called Temptation, which is an extension, sort of a freebie extension of my Uplift Universe. But my problem as an author is I get bored. Even something as interesting as Uplift and dolphins in space and things like that, I have to alternate. I have to do that far future stuff, then I have to do something very near term and realistic, like The Postman and Earth, and then I then I go to something intermediate, like like my new novel Kiln People. So you're just going to have to be patient and hope that we all live a real long time.
+Herbie, yes. Yes. Well, you know, this is one of the problems with dealing with a guy who does not want to just write one series. Is that you have to wait for me to get around to telling some of the stories? There is an additional uplift story that I've given free on my website that you can download it's `davidbrin.com`. Right next to the stories about UFOs and some of the possibilities there, you can also download one called Temptation, which is an extension, sort of a freebie extension of my Uplift Universe. But my problem as an author is I get bored. Even something as interesting as Uplift and dolphins in space and things like that, I have to alternate. I have to do that far future stuff, then I have to do something very near term and realistic, like The Postman and Earth, and then I go to something intermediate, like like my new novel Kiln People. So you're just going to have to be patient and hope that we all live a real long time.
 
 [02:32:57] Caller 5 (Steve):  
 Great, and thank you again. And Postman was also a good book, and the libertarian streak in me always comes out when reading something like that.
@@ -2489,7 +2489,7 @@ Well, of course, scientists would be. Will they be thrown? They would feel it in
 As a matter of curiosity, what percentage would you make that out to be?
 
 [02:37:03] David Brin:  
-Oh, you know, it's a sliding scale. One goes into the other. You know, I knew when I was at Caltech, I knew some of the best in the world, and they all had artistic hobbies. They were all irascibly independent. You read the stories of Richard Feynman, and during the during the Manhattan Project, he couldn't keep a secret. He broke into all the safes. They had to let him go because he was too valuable.
+Oh, you know, it's a sliding scale. One goes into the other. You know, I knew when I was at Caltech, I knew some of the best in the world, and they all had artistic hobbies. They were all irascibly independent. You read the stories of Richard Feynman, and during the Manhattan Project, he couldn't keep a secret. He broke into all the safes. They had to let him go because he was too valuable.
 
 [02:37:29] Art Bell:  
 Well, again, though the question was, what percentage would you guess would be in the thrilled category?

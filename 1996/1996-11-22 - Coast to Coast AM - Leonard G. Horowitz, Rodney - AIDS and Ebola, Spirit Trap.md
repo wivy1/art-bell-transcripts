@@ -885,7 +885,7 @@ Well, you know what you should do: go out. If you're in New York, you can go out
 What can you tell me about Hepatitis C? I have an acquaintance who just found out that she has Hepatitis C, and has apparently quite a bit of damage to her liver, and she believes that she acquired around 1970 before they, I guess, really had a good test for it, and it's spreading like crazy too, isn't it?
 
 [01:11:20] Leonard G. Horowitz:  
-Yes, yeah. All the hepatitis viruses are, are you know, coming about again. You know, here's the here's the story, history on hepatitis in the United States, hepatitis virus research, and this relates to the AIDS issue tremendously. And I'll now tell you how the vaccine that most plausibly brought AIDS to the world got contaminated.
+Yes, yeah. All the hepatitis viruses are, are you know, coming about again. You know, here's the story, history on hepatitis in the United States, hepatitis virus research, and this relates to the AIDS issue tremendously. And I'll now tell you how the vaccine that most plausibly brought AIDS to the world got contaminated.
 
 [01:11:39] Art Bell:  
 Okay.
@@ -1146,7 +1146,7 @@ What I'm wondering about, I'm I've called before. I have lupus, and I'm very int
 All right. Well, let's ask the doctor, Doctor. What is lupus?
 
 [01:29:11] Leonard G. Horowitz:  
-Well, I think I think the listener is definitely on the right track. I think that the situation is she may have been contaminated during a vaccine, and like John Martin says that all of the live viral vaccines are suspect. The condition that she specifically is suffering with, I'm not tremendously familiar with lupus. I know that neurological diseases. I know it to be a neurological disease, but I don't know a lot about it. I know that Martin talks about a host of neurological diseases being associated with vaccine contamination. I know that, for example, he talks about even attention deficit disorders and hyperactivity disorders in our children. Oh
+Well, I think the listener is definitely on the right track. I think that the situation is she may have been contaminated during a vaccine, and like John Martin says that all of the live viral vaccines are suspect. The condition that she specifically is suffering with, I'm not tremendously familiar with lupus. I know that neurological diseases. I know it to be a neurological disease, but I don't know a lot about it. I know that Martin talks about a host of neurological diseases being associated with vaccine contamination. I know that, for example, he talks about even attention deficit disorders and hyperactivity disorders in our children. Oh
 
 [01:29:56] Art Bell:  
 Yes,
@@ -1531,7 +1531,7 @@ Not even a little bit,
 Rodney. How did you? Well, I don't even know where to begin here. First of all, how did you decide to even begin trying to raise a spirit?
 
 [01:57:11] Rodney:  
-Okay, let me let me start by correcting what I told you last night. At later in the program, when I said bug zapper,
+Okay, let me start by correcting what I told you last night. At later in the program, when I said bug zapper,
 
 [01:57:20] Art Bell:  
 Yes,
@@ -1657,7 +1657,7 @@ So what we came up with was the casing to a drop light, like what you'd use to w
 Sure.
 
 [02:01:34] Rodney:  
-Okay, and we took the device out of its manufacturer's housing, put it in this, and just takes one of them to cover the cover the one wall of the room. The room is twelve by fourteen. The platform we have built is 5 foot by 4 foot, and that's where everything's trapped, right there. Actually, I mean.
+Okay, and we took the device out of its manufacturer's housing, put it in this, and just takes one of them to cover the one wall of the room. The room is twelve by fourteen. The platform we have built is 5 foot by 4 foot, and that's where everything's trapped, right there. Actually, I mean.
 
 [02:01:55] Art Bell:  
 So it's a relatively small area where you trap it,
@@ -2415,7 +2415,7 @@ She would tell you it's real. I mean, she's absolutely convinced that there's no
 And she's not at all worried about trucking off to Tulsa and leaving you holding the ghost.
 
 [02:24:34] Rodney:  
-Not a bit. She told me just not to get in there unless I unless I wanted to. into whatever she does, but I'm not sure that a person not wanting to could actually do that.
+Not a bit. She told me just not to get in there unless I wanted to. into whatever she does, but I'm not sure that a person not wanting to could actually do that.
 
 [02:24:46] Art Bell:  
 Mm-hmm. What can you tell us? What model? A lot of people will want to know what model ultrasonic thingamajigger you're using.
@@ -3179,7 +3179,7 @@ Let's ask him that. Rodney, have you been doing any controlled substances?
 I've not done any since last New Year's.
 
 [02:46:13] Art Bell:  
-Last New Year's. How about how about the bottle?
+Last New Year's. How about the bottle?
 
 [02:46:16] Rodney:  
 Not at all.
@@ -3686,7 +3686,7 @@ How you doing, Art? Calling from the other side of the Spring Mountains.
 All right.
 
 [03:03:12] Caller 30:  
-On a V-tac. I just want to let this Rodney know that you know this doesn't happen to everybody, and he really should hold on to it and speak to a professional or bring a professional on in there because you know you just don't let this thing go. I know eventually during his lifetime or during the next couple of weeks, if he wants to make himself feel a little better, he should let it let it go on his own, you know, because it's going to go sometime. Don't you agree? It will escape eventually.
+On a V-tac. I just want to let this Rodney know that you know this doesn't happen to everybody, and he really should hold on to it and speak to a professional or bring a professional on in there because you know you just don't let this thing go. I know eventually during his lifetime or during the next couple of weeks, if he wants to make himself feel a little better, he should let it go on his own, you know, because it's going to go sometime. Don't you agree? It will escape eventually.
 
 [03:03:41] Art Bell:  
 I don't know why. Why get? It depends on whether it's telling the truth about being there voluntarily, which I don't think it is. I think it's lying its little spirit butt off.

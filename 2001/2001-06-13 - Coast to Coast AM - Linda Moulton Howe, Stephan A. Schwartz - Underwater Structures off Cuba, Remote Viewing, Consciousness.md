@@ -1201,7 +1201,7 @@ Well, fortunately for me, I'm on the side of town that I really thought it was g
 Yes,
 
 [02:14:50] Caller 2 (John):  
-it actually act like a like a stopper in a drain, and that's actually what happened in Houston.
+it actually act like a stopper in a drain, and that's actually what happened in Houston.
 
 [02:14:56] Art Bell:  
 Well, it was sure a mess. God, I've seen the pictures. It's just been-it's been horrible.
@@ -1486,7 +1486,7 @@ Oh.
 And I discussed his case with the team and had them listen to your show on the internet. Yes. Because most of them have regular jobs; they're not up this late. And we'd be happy to go down there and do whatever we can for him. We feel pretty bad and about his situation, and this is the kind of stuff that we are much more interested in doing.
 
 [02:24:41] Art Bell:  
-All right. Well, contact me, and I'll see about passing it on. It's been some time. That was actually repeat, you know, but it's not beyond reason. I, by the way, would be interested in talking with anybody who thinks that they have trapped a spirit. If you think you have trapped a spirit, get hold of me in email or one way or the other, and I want I want to talk to you. I've often wondered if it would be possible to trap a spirit. You know, a la Ghostbusters or something. Nothing perhaps that serious, but just one spirit. West of the Rockies, you're on the air. Stupid button. West of the Rockies. Now you're on the air. Hello.
+All right. Well, contact me, and I'll see about passing it on. It's been some time. That was actually repeat, you know, but it's not beyond reason. I, by the way, would be interested in talking with anybody who thinks that they have trapped a spirit. If you think you have trapped a spirit, get hold of me in email or one way or the other, and I want to talk to you. I've often wondered if it would be possible to trap a spirit. You know, a la Ghostbusters or something. Nothing perhaps that serious, but just one spirit. West of the Rockies, you're on the air. Stupid button. West of the Rockies. Now you're on the air. Hello.
 
 [02:25:27] Caller 7 (Kevin):  
 Oh, Art.

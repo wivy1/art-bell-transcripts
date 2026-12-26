@@ -569,13 +569,13 @@ Wow, it's very significant. So, you established that there was such a person. Wo
 Oh yes.
 
 [01:11:43] Joseph McMoneagle:  
-I this is Joe. I would support what Lyn just said. I I have had the experience of, if you could call Jesus a target. Yeah. I have had the experience of doing some information in that regard, and likewise, I have also had the experience with the other great prophets as well, Muhammad, Buddha, some of the other great religious leaders, and there's a great deal of similarity in most of them, and a great deal of similarity in the original, the original constructs that they delivered. I do find that over history, however, my information has shown that mankind has altered considerably some of those messages.
+I this is Joe. I would support what Lyn just said. I I have had the experience of, if you could call Jesus a target. Yeah. I have had the experience of doing some information in that regard, and likewise, I have also had the experience with the other great prophets as well, Muhammad, Buddha, some of the other great religious leaders, and there's a great deal of similarity in most of them, and a great deal of similarity in the original constructs that they delivered. I do find that over history, however, my information has shown that mankind has altered considerably some of those messages.
 
 [01:12:32] Art Bell:  
 Do you see all of the ones that you mentioned as being from the same creative source?
 
 [01:12:38] Joseph McMoneagle:  
-Absolutely. This is Joe. I would say absolutely. There, if you could refer to refer to this being as being as an energy. You would have to say it all comes from the same source, the same as man comes from the same source.
+Absolutely. This is Joe. I would say absolutely. There, if you could refer to this being as being as an energy. You would have to say it all comes from the same source, the same as man comes from the same source.
 
 [01:12:54] Lyn Buchanan:  
 This is Lyn. People quite often ask me if, in doing the remote viewing, I have changed my, you know, have become disenchanted with religion. And my answer is always no. If anything, I have become more religious and more dedicated to the spiritual side. My views have changed against the church, about the church.
@@ -1334,7 +1334,7 @@ That's right.
 Now, I thought the whole point of controlled remote viewing, or technical remote viewing, or the original military protocol remote viewing, was to eliminate, to a great degree, your own imagination or your own wishes or wants or imagination from what you were receiving.
 
 [02:18:48] Lyn Buchanan:  
-That's absolutely true, and the protocols are designed to help you do that. You still remain a human being, and you still have these tendencies, even in even in your best sessions. You still have the tendency to jump to conclusions. the The term "strike hat"stands for the subliminal transfer of remembering, you know, recollections, anxieties, and yearnings to consciously accessible thought. That is when you get a perception in the session. By the time it gets to your conscious mind, memories have become attached, anxieties, yearnings, you know, what you want it to be, what you're afraid it is, and so forth.
+That's absolutely true, and the protocols are designed to help you do that. You still remain a human being, and you still have these tendencies, even in your best sessions. You still have the tendency to jump to conclusions. the The term "strike hat"stands for the subliminal transfer of remembering, you know, recollections, anxieties, and yearnings to consciously accessible thought. That is when you get a perception in the session. By the time it gets to your conscious mind, memories have become attached, anxieties, yearnings, you know, what you want it to be, what you're afraid it is, and so forth.
 
 [02:19:36] Art Bell:  
 Sure.
@@ -1940,7 +1940,7 @@ All right. Go ahead.
 Okay. I was wondering. Ah, during your research in the Stargate program, did you follow the work being done by Charles Honorton in the Ganzfeld experiment?
 
 [02:58:47] Lyn Buchanan:  
-The Ganzfeld, Ganzfeld experiments. Yeah. We had we had read about them. They didn't directly apply to us since we weren't a research side, I think that the people out at SRI would probably know a whole lot more about it and more of the inside work. We were mainly tasked with the use of whatever worked to collect information. Now we tried some Ganzfeld work, and and it worked about the same as as the ERV extended remote viewing that we were doing. It required a lot more equipment, and so basically we just went back to the ERV. Okay,
+The Ganzfeld, Ganzfeld experiments. Yeah. We had read about them. They didn't directly apply to us since we weren't a research side, I think that the people out at SRI would probably know a whole lot more about it and more of the inside work. We were mainly tasked with the use of whatever worked to collect information. Now we tried some Ganzfeld work, and and it worked about the same as as the ERV extended remote viewing that we were doing. It required a lot more equipment, and so basically we just went back to the ERV. Okay,
 
 [02:59:42] Caller 10 (Aaron):  
 Hyman. He was on the panel, the evaluation panel.

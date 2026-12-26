@@ -100,7 +100,7 @@ I'll leave open just for just because I'm curious. I'll leave open time travel. 
 What about Tesla? Was he involved?
 
 [00:09:45] Marshall Barnes:  
-Tesla could have been involved. It's circumstantial evidence on that because of two things. One, Tesla would have been really good to have figured out how to how to maximize the ability to generate all the power needed to do it, because he was a big electricity man. And second of all, there was a top secret. There were top secret plans that were taken from his safe when he died by the FBI.
+Tesla could have been involved. It's circumstantial evidence on that because of two things. One, Tesla would have been really good to have figured out how to maximize the ability to generate all the power needed to do it, because he was a big electricity man. And second of all, there was a top secret. There were top secret plans that were taken from his safe when he died by the FBI.
 
 [00:10:12] Unknown Speaker 2:  
 That's true.
@@ -277,7 +277,7 @@ Well this is what happened
 And so it must have continued and I wonder where we are today.
 
 [00:29:16] Marshall Barnes:  
-Well, okay, here to give you some insight on that. Basically, what we what we have is situation where the way the story goes, it went wrong. It said, "Forget it." We've got it. We've got. We have to concentrate on things that are going to work because we have to win this war. And so they went on that, and then like everyone's kind of pulled off the experiment, going to work on the atomic bomb, basically. So, but after the war, there was some review the way the way the stories go. There was some review of what could be done in terms of you know, is it possible to do anything with this stuff at all? In fact, there was rumors about various versions of this project being tested at different universities around the country. But this is what we can't know for sure. There is, for example, the coding for the Philadelphia experiment was Project Rainbow. Now, radar invisibility was supposed to be part of the project as well. In 1956, I believe it was, the CIA was running the U-2 spy plane program, and when they knew that the Soviets were getting close to being able to track the U-2 spy plane, they made a special effort to reduce the radar signature of the U-2 spy plane, and they called that project they called that Project Rainbow as well.
+Well, okay, here to give you some insight on that. Basically, what we have is situation where the way the story goes, it went wrong. It said, "Forget it." We've got it. We've got. We have to concentrate on things that are going to work because we have to win this war. And so they went on that, and then like everyone's kind of pulled off the experiment, going to work on the atomic bomb, basically. So, but after the war, there was some review the way the way the stories go. There was some review of what could be done in terms of you know, is it possible to do anything with this stuff at all? In fact, there was rumors about various versions of this project being tested at different universities around the country. But this is what we can't know for sure. There is, for example, the coding for the Philadelphia experiment was Project Rainbow. Now, radar invisibility was supposed to be part of the project as well. In 1956, I believe it was, the CIA was running the U-2 spy plane program, and when they knew that the Soviets were getting close to being able to track the U-2 spy plane, they made a special effort to reduce the radar signature of the U-2 spy plane, and they called that project they called that Project Rainbow as well.
 
 [00:30:27] Unknown Speaker 5:  
 Rainbow,
@@ -532,7 +532,7 @@ Yes, sir.
 Yes, you previously mentioned Dr. Hawking, in A Brief History of Time, he talks about no such thing as absolute space. So then, from that particular premise, we can conclude that if the ship disappears, that it is only relatively disappearing. That is to say, that it is still there, yet it is not there. You can't visually see it. Optic. Enhance the term optic as you've been using all night long. Now, knowing that all it is creating is an illusion, would it still create a depression in the water? Would it still be visible as an anomaly in the horizon?
 
 [00:49:33] Marshall Barnes:  
-Yeah. Okay. Now, the depression of water. Yes. In fact, all the all the witness accounts say that you could still see the outline of where the boat was in the water, but you couldn't see the boat. And in terms of like what you were talking about, like you know, disappearing but was still really there. That's what the optical invisibility thing was about. The teleportation aspect of it, which has been some people say it was a mistake, some people say it was done on purpose. That's a whole other part of the story where that's more extreme, where that something something happened and the ship actually teleported. In other words, it was no longer in the water at all, and it went to some other location and then came back again. That's another part of the story. But the initial invisibility factor-yeah, it was still in the water. You could see the depression in the water, but you couldn't see the boat. Excellent.
+Yeah. Okay. Now, the depression of water. Yes. In fact, all the witness accounts say that you could still see the outline of where the boat was in the water, but you couldn't see the boat. And in terms of like what you were talking about, like you know, disappearing but was still really there. That's what the optical invisibility thing was about. The teleportation aspect of it, which has been some people say it was a mistake, some people say it was done on purpose. That's a whole other part of the story where that's more extreme, where that something something happened and the ship actually teleported. In other words, it was no longer in the water at all, and it went to some other location and then came back again. That's another part of the story. But the initial invisibility factor-yeah, it was still in the water. You could see the depression in the water, but you couldn't see the boat. Excellent.
 
 [00:50:22] Art Bell:  
 All right, thank you very much, Marshall. What do we know about the eyewitnesses? What is the best eyewitness testimony regarding Philadelphia?
@@ -598,7 +598,7 @@ Hello, Marshall. My name is David. I want to make a comment and then ask you a q
 But not not with respect to UFOs. It did not. Well, it came up with respect to real research and real aircraft that exist now.
 
 [00:54:11] Caller 5 (David):  
-Right, and and that's what I'm talking about. When I was growing up, my father was a test pilot, and he worked on a lot of black projects, which I've only found out in later years. One one time, around 1973, we were on an air force base where there are a lot of those kind of projects going on, even now. And we were walking at night to the store, and we saw bright lights in the sky. A pattern of blue lights, and they seemed to hover for a while, and then took off instantaneously, out of sight. And as soon as we got to the store, my father used the payphone to place a call to report that sighting. And I know that if it had been any one of the black projects that were going on at that time in that area, that that wouldn't have happened. And that has that has always made me somewhat of a believer, although I'm skeptical about a lot of the reports. But anyway,
+Right, and and that's what I'm talking about. When I was growing up, my father was a test pilot, and he worked on a lot of black projects, which I've only found out in later years. One one time, around 1973, we were on an air force base where there are a lot of those kind of projects going on, even now. And we were walking at night to the store, and we saw bright lights in the sky. A pattern of blue lights, and they seemed to hover for a while, and then took off instantaneously, out of sight. And as soon as we got to the store, my father used the payphone to place a call to report that sighting. And I know that if it had been any one of the black projects that were going on at that time in that area, that that wouldn't have happened. And that has always made me somewhat of a believer, although I'm skeptical about a lot of the reports. But anyway,
 
 [00:55:28] Art Bell:  
 But a believer in what
@@ -1825,7 +1825,7 @@ Yeah, right. You guys need to open your eyes and understand that there is a cons
 Yes, we should. And if you did, you wouldn't be saying some of the things you're saying.
 
 [02:06:24] Caller 26 (Charlie Liberal):  
-No, what I'm what I'm saying is that if you capitalism is a sort of a necessary evil. It's like a lion in a cage. You know, greed is absolutely necessary to an extent in this society. However, being that greed is necessary, if you let it get out of control, it becomes not only counterproductive; it becomes an absolute threat.
+No, what I'm saying is that if you capitalism is a sort of a necessary evil. It's like a lion in a cage. You know, greed is absolutely necessary to an extent in this society. However, being that greed is necessary, if you let it get out of control, it becomes not only counterproductive; it becomes an absolute threat.
 
 [02:06:46] Art Bell:  
 Well, why, why do you automatically assume the search for profit and assign the word “greed”?
@@ -2482,7 +2482,7 @@ Ah.
 He runs up behind the drawer and gets in a drawer where he's made a little nest for himself, and that's where he hides. He feels safe. So we're working on it.
 
 [02:34:25] Caller 36 (Andy):  
-May I go back to the first thing I was talking about? And this is actually one of the things I wanted to include, and I forgot. There was a program on television was black and white, half hour, and it's been it's been years ago now, and I can't think the name of it. But going to people's perceptions of things. There's this very. I'll just. This is the storyline of the of the.
+May I go back to the first thing I was talking about? And this is actually one of the things I wanted to include, and I forgot. There was a program on television was black and white, half hour, and it's been years ago now, and I can't think the name of it. But going to people's perceptions of things. There's this very. I'll just. This is the storyline of the of the.
 
 [02:34:46] Art Bell:  
 Okay, we've got to hurry here.
@@ -2614,7 +2614,7 @@ Uh-huh,
 it makes a very unique. kind kind of sound like that. That's that's not quite it because I can't hit notes.
 
 [02:39:26] Caller 38 (Clay):  
-Oh, I understand. Well, I can't either, and I'm a singer. But I'm a movie a movie buff like you are, and I have seen so far the movies you've mentioned, and those are not shofars. And but they do. I'm sure these guys. What they do is they know what they sound like, and you know anyway, they know what they sound like, and they imitate them because these things are so hard to get a hold of.
+Oh, I understand. Well, I can't either, and I'm a singer. But I'm a movie buff like you are, and I have seen so far the movies you've mentioned, and those are not shofars. And but they do. I'm sure these guys. What they do is they know what they sound like, and you know anyway, they know what they sound like, and they imitate them because these things are so hard to get a hold of.
 
 [02:39:54] Art Bell:  
 Sure.

@@ -104,7 +104,7 @@ Let them go because that you'll be able to. So, so really, you help out therapis
 Yes, I. Yeah, I've been in therapy for 10 years. I'm a certified hypnotherapist. I'm also an NLP master practitioner. I there, yeah. So they're so they're the qualifications I run. I run by. I have a fairly large practice in San Diego. I was shocked. You read that letter. You really took me by surprise. I'll have to ring up Cassandra tomorrow and speak to her about that. But
 
 [00:14:09] Art Bell:  
-Well, I thought it was a nice, a nice testimonial for you.
+Well, I thought it was a nice testimonial for you.
 
 [00:14:13] David John Oates:  
 It was very nice, and in point of fact, my client files are full of testimonials very similar to that. Reverse speech is an extremely very powerful tool for accessing the unconscious mind. One of the problems facing traditional therapy is to actually get to the source of the problem. You can therapists can take years and years to reach that source, if they ever do. And reverse speech goes right to it in the first tape recording. You know, I will see a client. The very first thing I will do is is I will tape them, and in that one half an hour tape, I will get the precise reasons and causes for that person's psychosis or whatever issue they're working on. In addition to that, on the deepest level, reverse speech actually accesses what I call the core structures of the unconscious mind.

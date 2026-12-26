@@ -2565,7 +2565,7 @@ Yeah. Well, yeah, we got a map with two X's: one on the engine, one on the wing.
 So will he ever see such a headline?
 
 [03:17:33] Edward A. Dames:  
-I am not sure. There's no water on the islands anymore. In order to get it, the logistics are a nightmare. We have we have a sponsor, a large airline company that will sponsor us, but the logistics there on site, we need water, a lot of water, and there's no water left on the islands. All sources of water.
+I am not sure. There's no water on the islands anymore. In order to get it, the logistics are a nightmare. We have a sponsor, a large airline company that will sponsor us, but the logistics there on site, we need water, a lot of water, and there's no water left on the islands. All sources of water.
 
 [03:17:57] Art Bell:  
 Well, Ed, we've done it again. It's the end of the program and

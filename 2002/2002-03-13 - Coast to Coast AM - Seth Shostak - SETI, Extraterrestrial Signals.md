@@ -426,7 +426,7 @@ And and so they're
 Great hawk bait too.
 
 [00:40:07] Art Bell:  
-I wonder I wonder how much you would need to get to say that point where you could glide.
+I wonder how much you would need to get to say that point where you could glide.
 
 [00:40:14] Caller 7 (Monteen):  
 Well, if you had enough fat, you could just attach the fat from your tummy to your arms, and you know, and let's let's try it.
@@ -1227,7 +1227,7 @@ That's been a problem for us. We've had at least one signal where we move the te
 Right.
 
 [01:43:46] Seth Shostak:  
-And you know, you do that often enough, and if it works every time, then your blood pressure begins to begins to rise.
+And you know, you do that often enough, and if it works every time, then your blood pressure begins to rise.
 
 [01:43:55] Art Bell:  
 But without Jodrell Bank.
@@ -1578,7 +1578,7 @@ It's an excellent film. Sam Neill.
 Yeah.
 
 [02:07:55] Seth Shostak:  
-Anyhow, but that dish was in fact the one that we used. It's the biggest radio telescope in the southern hemisphere, and so you know we've covered the southern hemisphere too. We haven't we haven't neglected half the universe.
+Anyhow, but that dish was in fact the one that we used. It's the biggest radio telescope in the southern hemisphere, and so you know we've covered the southern hemisphere too. We haven't neglected half the universe.
 
 [02:08:07] Art Bell:  
 Okay. Jeff in Browning, Jeff Browning, rather in Houston, Texas, would like to know: Does the upgraded Hubble telescope, and it has just been upgraded, provide any improvements that might allow astronomers to identify planetary systems that could be the targets of SETI?

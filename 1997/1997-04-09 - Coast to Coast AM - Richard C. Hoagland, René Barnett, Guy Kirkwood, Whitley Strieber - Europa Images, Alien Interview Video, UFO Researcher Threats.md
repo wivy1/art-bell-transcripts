@@ -406,7 +406,7 @@ And that is that some months ago, the Jeff Broadstreet, I think his name is, fro
 I kind of remember you're telling me you were going to go to California to see this strange film
 
 [00:26:10] Whitley Strieber:  
-Video. Yes, and some others did, I believe, who are now going to be in the documentary that they that they have made. I followed their various attempts to, or heard stories of their various attempts to get a TV special organized around this film.
+Video. Yes, and some others did, I believe, who are now going to be in the documentary that they have made. I followed their various attempts to, or heard stories of their various attempts to get a TV special organized around this film.
 
 [00:26:29] Art Bell:  
 So, in other words, they went and shopped the networks and that sort of thing?
@@ -1042,7 +1042,7 @@ Yeah. It certainly it wasn't wouldn't have been they wouldn't have been treating
 Yeah.
 
 [01:10:44] Whitley Strieber:  
-And that the problem I have with that idea is, if that's the case, then and if they seem to be as they are apparently, if they're real in the possession of breathtakingly powerful technology, then why do they hold back? Why would why would one of them ever be in a situation of being captured? Because the extraordinary technology that we have video of in the skies,
+And that the problem I have with that idea is, if that's the case, then and if they seem to be as they are apparently, if they're real in the possession of breathtakingly powerful technology, then why do they hold back? Why would one of them ever be in a situation of being captured? Because the extraordinary technology that we have video of in the skies,
 
 [01:11:14] Art Bell:  
 Yes,
@@ -1162,7 +1162,7 @@ That is really the strangest thing in the whole video, and I didn't want to talk
 Oh, watch for it.
 
 [01:19:42] Whitley Strieber:  
-Yeah, watch for it, because this light has been described by occasional readers who have been very close in contact with the visitors in situations where there appeared to be some kind of thought transference going on, which is what it was said was attempting to happen here. And I was rather surprised to see that little light, because if it's a hoax, it's a hoax perpetrated by someone who knows this. This the the the the descriptions descriptions of the close encounter experience so intimately that that they that that it must be a hoax perpetrated by people who are who are very well aware of the of the of a lot of the hidden details of that experience.
+Yeah, watch for it, because this light has been described by occasional readers who have been very close in contact with the visitors in situations where there appeared to be some kind of thought transference going on, which is what it was said was attempting to happen here. And I was rather surprised to see that little light, because if it's a hoax, it's a hoax perpetrated by someone who knows this. This the the the the descriptions descriptions of the close encounter experience so intimately that that they that that it must be a hoax perpetrated by people who are very well aware of the of the of a lot of the hidden details of that experience.
 
 [01:20:31] Art Bell:  
 So in other words, boy, you see a lot of things on both sides confirming and denying. Yeah,

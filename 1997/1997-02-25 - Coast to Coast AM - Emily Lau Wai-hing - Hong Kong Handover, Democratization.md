@@ -869,7 +869,7 @@ And he mentioned that some people in the oil industry in the North Slope of Alas
 Yes.
 
 [01:51:24] Caller 9 (Steve):  
-They had a special apparatus that could pick up AM stations in the lower 48, and he was not sure what the name of it was. He thought the name of it was called the Eliminator, like you like you want to assassinate somebody.
+They had a special apparatus that could pick up AM stations in the lower 48, and he was not sure what the name of it was. He thought the name of it was called the Eliminator, like you want to assassinate somebody.
 
 [01:51:35] Art Bell:  
 Yeah, he was. Yeah, well, that's G. Gordon Liddy thinking for you. No, it's a Select-A-Tenna, I'm sure. And they also put up big sky hooks up there. They listen to us up there on the North Slope a lot.

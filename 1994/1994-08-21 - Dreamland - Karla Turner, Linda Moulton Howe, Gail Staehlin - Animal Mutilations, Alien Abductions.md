@@ -241,7 +241,7 @@ Well, actually, it began with an experience my husband had. As far as our coming
 This week's stuff's like that because it really wasn't part of the thing that was talked about or studied in any way.
 
 [00:15:27] Art Bell:  
-How much, how much of a description did he have of the object beyond spherical? In other words, how close was it?
+How much of a description did he have of the object beyond spherical? In other words, how close was it?
 
 [00:15:35] Karla Turner:  
 He was-he saw it while he was driving home from the grocery store, and he drove to our house and walked about half a block up a hill. From there, he had a vantage view of downtown where the courthouse was, where this object was, and it was less than 2 miles away, much less, probably.
@@ -1088,7 +1088,7 @@ Now, if we suddenly develop the the for instance, the visual ability to see the 
 Yeah,
 
 [01:17:45] Karla Turner:  
-You know that would be a change. That would be a transitional, a new phase or a new a new level of our perceptive ability. That's what I'm talking about.
+You know that would be a change. That would be a transitional, a new phase or a new level of our perceptive ability. That's what I'm talking about.
 
 [01:17:53] Art Bell:  
 All right, all right. Back to the phones. A lot of people want to talk to you on the wild card line. You're on the air with Dr. Turner. Where are you calling from, please?
@@ -1608,7 +1608,7 @@ Right.
 [01:49:30] Caller 16:  
 There was a phenomenon I heard of and related to. What was it called? Called geophysics or geophysical warfare was actually a whole scenario that was researched by the government.
 
-But they had found out there was a natural phenomenon in the south of Germany in late summertime. There was a type of field that kind of kind of inhabited an entire valley, and the whole valley kind of became lethargic and lazy. And it wasn't exactly they, you know, they would try to do things or something, but they just kind of became listless and kind of relaxed and couldn't really motivate themselves.
+But they had found out there was a natural phenomenon in the south of Germany in late summertime. There was a type of field that kind of inhabited an entire valley, and the whole valley kind of became lethargic and lazy. And it wasn't exactly they, you know, they would try to do things or something, but they just kind of became listless and kind of relaxed and couldn't really motivate themselves.
 
 So like, there's natural phenomena seeming to go on without any particular cause. But if someone is kind of research this type of thing, they might be able to manipulate it down to a level where, you know, they can just kind of tune into a certain frequency.
 

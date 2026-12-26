@@ -48,7 +48,7 @@ Well, I received - this goes back now to the end of 1993, and I started receivin
 
 And again, as you said, for listeners who might not be familiar with it, the Roswell incident was 1947, and there, there is, there are two things that are not in dispute about it. Maybe only two things. The first is something crashed in 1947 near Roswell, and Roswell is located in southeast New Mexico.
 
-The second thing that is not contested is that the Army Air Corps, from from obviously now the U.S. Air Force, from Roswell Army Air Field, put out a press release that day that called what crashed a flying disc. Those are their words, and flying disc we would say today flying saucer. That's exactly what they meant, an extraterrestrial visitation, and needless to say, that created quite a quite a commotion back in 1947, as it would at any time.
+The second thing that is not contested is that the Army Air Corps, from from obviously now the U.S. Air Force, from Roswell Army Air Field, put out a press release that day that called what crashed a flying disc. Those are their words, and flying disc we would say today flying saucer. That's exactly what they meant, an extraterrestrial visitation, and needless to say, that created quite a commotion back in 1947, as it would at any time.
 
 [00:06:04] Art Bell:  
 Sure.
@@ -124,10 +124,10 @@ Not happy at all. And, but the question is, what do you do about it? So
 A lot of us, by the way, that, that write to some of you, and this is certainly not a slam at you at all, Congressman, get very similar responses. I might add.
 
 [00:11:44] Steven Schiff:  
-Well, I hope we all of both parties try to try to serve our constituents as part of the obligation of the office. I think this this was all in about late 1993.
+Well, I hope we all of both parties try to serve our constituents as part of the obligation of the office. I think this this was all in about late 1993.
 
 [00:11:56] Art Bell:  
-One would imagine that a congressman, though, would get a, get a sort of a decent response of some kind.
+One would imagine that a congressman, though, would get a sort of a decent response of some kind.
 
 [00:12:02] Steven Schiff:  
 I mean, normally we do.
@@ -238,7 +238,7 @@ I wouldn't know, but I don't think you have the number of people who said securi
 
 What the Air Force said the crashed vehicle was was still a balloon, but a much different balloon than a weather balloon, as they describe it. They described it as a then classified military project to determine if the Soviets were exploding nuclear weapons in the atmosphere, and as they described it, this balloon is is greatly larger than a weather balloon because it's intended for high altitude flight, higher than weather balloons go, and it carried equipment different than a radar tracking device, simply which is what a weather balloon would carry.
 
-Again, as I understand it, and and in September of 1994, the Air Force said, you know, this is what it was. It was not a weather balloon, and and just to just to again briefly state this, because I know many of your listeners are not from New Mexico.
+Again, as I understand it, and and in September of 1994, the Air Force said, you know, this is what it was. It was not a weather balloon, and and just to again briefly state this, because I know many of your listeners are not from New Mexico.
 
 [00:19:06] Art Bell:  
 Right.
@@ -634,7 +634,7 @@ Hard to imagine he wouldn't be.
 [00:46:34] Steven Schiff:  
 I say, assuming this is true, I'm not sure what the what the exactly the why that's a negative, why that why that's an accusation. The White House has talked about, excuse me, not the White House, but the witnesses have been testifying about. The president has been asked to be kept continually informed, as if to say the president listened, or you know, the information got to the president, and he just stoically sat there, and said nothing at all about it.
 
-So the witnesses confirm that the White House made an individual request to people keep the president directly informed, and there are witnesses who did that without going through the attorney general. Webb Hubbell, who, who's of course a former person, was a personal associate of the president, and later became briefly, I think, the number three person at the Justice Department, said he would call the White House, not necessarily talk to the president directly, but call the White House and tell them what was what was going on. So I'm not altogether sure how different what Congressman Zeliff is saying is from what the White House is saying.
+So the witnesses confirm that the White House made an individual request to people keep the president directly informed, and there are witnesses who did that without going through the attorney general. Webb Hubbell, who, who's of course a former person, was a personal associate of the president, and later became briefly, I think, the number three person at the Justice Department, said he would call the White House, not necessarily talk to the president directly, but call the White House and tell them what was going on. So I'm not altogether sure how different what Congressman Zeliff is saying is from what the White House is saying.
 
 Now, the Attorney General will testify in person
 
@@ -650,13 +650,13 @@ Yes. Let me just interrupt and say that over the weekend, on one of the weekend 
 [00:48:17] Steven Schiff:  
 I think all of these are legitimate questions, and I think they've become the focus of where we are at the hearings at this point. And I assume, of course, I've heard the Attorney General in the past on this. Let me tell you where I think the crux is, as far as the Attorney General goes. The Attorney General will say that she believed that there was there was no chance that David Koresh and the people in the compound would come out voluntarily, and that she was informed that the FBI plan for a gradual insertion of this gas was the least menacing way to try to persuade people to come out of the compound. That's what the attorney general will say, I'm sure, because that's what she said in the past.
 
-I think the question there will be, what were you told on those subjects by the people who briefed you from the FBI? What were you told about the fact that no surrender was possible? What were you told about the possible use of this gas and effects of this gas on children and infants and so forth? And I think I think that's where the key questions will come there.
+I think the question there will be, what were you told on those subjects by the people who briefed you from the FBI? What were you told about the fact that no surrender was possible? What were you told about the possible use of this gas and effects of this gas on children and infants and so forth? And I think that's where the key questions will come there.
 
 [00:49:24] Art Bell:  
 Well, clearly there was a decision made at some point because the FBI was coming out almost on a daily basis, as you recall, in saying, "We have patience, we can wait till hell freezes over if we have to."
 
 [00:49:35] Steven Schiff:  
-Well, they said that during the hearing. A Mr. Jamar, who was in charge of the of the combined FBI operation, I say combined because they had negotiators and and action people, if you will, on the scene, said at one point, "I would have waited a year if I had something to to hang that on." So that's been their testimony all along that they that they went forward when they believed that there was no alternative and they felt that they needed to take action for a number of reasons and they felt that this was the the least the the most benign way under the circumstances of approaching it.
+Well, they said that during the hearing. A Mr. Jamar, who was in charge of the of the combined FBI operation, I say combined because they had negotiators and and action people, if you will, on the scene, said at one point, "I would have waited a year if I had something to to hang that on." So that's been their testimony all along that they went forward when they believed that there was no alternative and they felt that they needed to take action for a number of reasons and they felt that this was the the least the the most benign way under the circumstances of approaching it.
 
 They're going to say they believe that CS gas did not cause any permanent disabilities of any kind, and a gradual insertion would, would in their opinion, just kind of nudge people out. That was their plan. Their plan lasted four minutes, according to testimony.
 
@@ -706,7 +706,7 @@ Well, exactly. Virtually, I believe the wording was of actually ordering the gas
 [00:53:12] Steven Schiff:  
 Well, but the president. Excuse me. Once again, I misspoke. The witnesses have stated that the president wanted to be kept individually informed, which means that all of the president's briefings did not come from Attorney General Janet Reno.
 
-Webb Hubbell testified that he called the White House, not didn't talk to the president directly, but talked to White House staff to keep them advised of what was what was happening here.
+Webb Hubbell testified that he called the White House, not didn't talk to the president directly, but talked to White House staff to keep them advised of what was happening here.
 
 And the point is, we may all be talking about the same thing. And I don't find anything in the president asking to be kept informed - let's just start there - that by itself causes me any concern. And if the president was more involved, I don't know why that would be a negative in and of itself.
 
@@ -720,7 +720,7 @@ Might be negative the other way.
 It's almost like Roswell. It's the reaction that is, you know, making us all very curious, if not suspicious, from the White House, and they're just really, apparently, this morning, angry. Also, Altman, you might want to comment on this, apparently wrote a memo to Secretary Bentsen on 15 April, four days before all this, saying, "In four days, there's going to be a catastrophe," and nothing was done.
 
 [00:54:24] Steven Schiff:  
-Well, it's been it's been accused that nothing new has come out in the Waco hearings. I disagree with that entirely. I think a number of things have come out. I think some in the government's favor. I think some not in the government's favor. My view is the chips should fall where they may in that regard.
+Well, it's been accused that nothing new has come out in the Waco hearings. I disagree with that entirely. I think a number of things have come out. I think some in the government's favor. I think some not in the government's favor. My view is the chips should fall where they may in that regard.
 
 [00:54:40] Art Bell:  
 Are you satisfied, for example, that the fire was apparently started by the Davidians? It seems like there was quite a bit of weight of evidence to that effect.
@@ -810,7 +810,7 @@ It seems that way. But later this morning, we will hear the testimony. If I can 
 Well, do you care? Do you care to tell us what you-
 
 [01:02:45] Steven Schiff:  
-Well, I was going to share a couple. I think that I'm going to pick one of each, meaning one that favors what the government has explained and one that one that shows a serious problem.
+Well, I was going to share a couple. I think that I'm going to pick one of each, meaning one that favors what the government has explained and one that shows a serious problem.
 
 [01:02:57] Art Bell:  
 All right.

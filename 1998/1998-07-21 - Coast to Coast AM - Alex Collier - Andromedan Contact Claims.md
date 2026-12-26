@@ -70,7 +70,7 @@ Oh, I had hey, I have an idea, and I think I originally heard you or one of your
 Oh, people certainly have said that and more. Yes.
 
 [00:14:27] Caller 1 (Dan):  
-Yeah, yeah. Well, I had I had a funny idea. I was thinking about the night vision scope from C. Crane.
+Yeah, yeah. Well, I had a funny idea. I was thinking about the night vision scope from C. Crane.
 
 [00:14:34] Art Bell:  
 Yes. Well, there's another thing. If they take away our night, what the hell good is night vision?

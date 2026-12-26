@@ -947,7 +947,7 @@ Well, okay. I guess that'd be a great way to begin it. You know, start your adve
 That's the way to work.
 
 [00:52:57] Art Bell:  
-And then, as it balloons, why come to come to our network?
+And then, as it balloons, why come to our network?
 
 [00:53:01] Caller 12:  
 Hey, we got some good stuff
@@ -1202,7 +1202,7 @@ Do you know anything? I presume that you correspond with and talk to sightless p
 Not any different than I can recollect. There, there is a color is a concept, and so what you would consider red, and tell someone, you know, the grass is green or the sky is blue. Whatever their concept is, it is in their head. Just like you can't explain to me what the bluest blue is, and if you discuss that with your wife, you would have an argument about what the bluest blue is. Is it a sapphire or the Arizona sky?
 
 [01:01:23] Art Bell:  
-The only the only way I could describe blue to a sightless person would be to say it is a cool color.
+The only way I could describe blue to a sightless person would be to say it is a cool color.
 
 [01:01:30] Caller 15:  
 Right.
@@ -1432,7 +1432,7 @@ Yeah, on K House six oh three, and I really enjoy your show, and I really miss i
 Okay, well, you try and find us on the internet before you come home.
 
 [01:15:13] Caller 18 (Salim):  
-Okay, I have I have a question about the new La Chupacabra picture. I oh yes. Photograph you have
+Okay, I have a question about the new La Chupacabra picture. I oh yes. Photograph you have
 
 [01:15:19] Art Bell:  
 Yes.
@@ -4432,7 +4432,7 @@ Well, my dog, I thought he brought home a chupacabra. I was all excited. This th
 Chewed up cobra. All right, thank you. It's Fast Blast, is like everything else, I guess. Once you get it started, you can't get it stopped. East of the Rockies, you're on the air. Hello.
 
 [02:58:30] Caller 187 (Gene):  
-Yes. Hi, Art. I was wondering if you and Major Dames could come up with some kind of a test where we can see-not see, but hear on the radio-that what he says is actually true. Because what he says, I give it a confidence factor of about nine point five out of ten. I mean, when I hear it over the radio, However, I'd like to before I take his his put down $4,500 to take his course. I'd like to make sure that what he what he is saying is he can actually do.
+Yes. Hi, Art. I was wondering if you and Major Dames could come up with some kind of a test where we can see-not see, but hear on the radio-that what he says is actually true. Because what he says, I give it a confidence factor of about nine point five out of ten. I mean, when I hear it over the radio, However, I'd like to before I take his his put down $4,500 to take his course. I'd like to make sure that what he is saying is he can actually do.
 
 [02:58:58] Art Bell:  
 Well, I would think that he would be the one that you would want to talk to and require the proof of not not through me. I wouldn't know how to do that. But I'll tell you this: before I plunk down $4,500 for anything, I would do my own investigation. You're darn right.
@@ -4729,7 +4729,7 @@ That she never got one, and the reason she never got one is because the Republic
 Well, you know when you're going to know for sure, Doc, on Thursday when they make the criminal referrals.
 
 [03:06:14] Dr. Democrat:  
-Oh yeah, they're going to try. They're going to go after Maggie Williams. But let me tell you something. Maggie Williams passed two lie detector tests. One was administered by the FBI. One by an independent tester. So she's got she's got the lie detector results on her side. They have nothing on her. Just speculation and allegations. And I think. Well, now
+Oh yeah, they're going to try. They're going to go after Maggie Williams. But let me tell you something. Maggie Williams passed two lie detector tests. One was administered by the FBI. One by an independent tester. So she's got the lie detector results on her side. They have nothing on her. Just speculation and allegations. And I think. Well, now
 
 [03:06:35] Art Bell:  
 wait a minute. Now, now wait a minute. Now there was a guard. I recall the testimony of a guard who saw documents being removed from Vince Foster's office. Do you remember that?

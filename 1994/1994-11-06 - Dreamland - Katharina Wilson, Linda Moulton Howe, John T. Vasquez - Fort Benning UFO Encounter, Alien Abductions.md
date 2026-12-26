@@ -240,7 +240,7 @@ Although my mother, you know, made sure that all three of us went to Sunday scho
 Yes.
 
 [00:23:03] Katharina Wilson:  
-That's kind of how it started for me, and then I had throughout my childhood and adolescence, I had occurrences of missing time and unusual memories again, and I don't know. I guess you know you you just learn how to how to deal with that and adapt, and you put it on the back burner because you've got other things in life you need to deal with.
+That's kind of how it started for me, and then I had throughout my childhood and adolescence, I had occurrences of missing time and unusual memories again, and I don't know. I guess you know you you just learn how to deal with that and adapt, and you put it on the back burner because you've got other things in life you need to deal with.
 
 And I think for me, what happened was I had so many conscious memories that after a certain amount of time, there was nowhere else to go with it. I could, you know, you can only bury so much in your life, and pretty soon it just starts to bubble up, and that started happening.
 
@@ -1137,7 +1137,7 @@ And my mother just out of the blue blurted out, "Well, your father was an alien.
 You know,
 
 [01:31:54] Katharina Wilson:  
-Oh, I guess 30 seconds went by before either one of us said anything, and it was just like I was thinking, why the hell did you say alien? And alien is not in her vocabulary. I mean, she has never said that word in her life. And I don't know. I have, I have since that time wondered what on earth they could be interested in me for, and that's something you know when you're looking at genetics and the unusual pregnancy my mother had with me, and, you know, I wonder if-
+Oh, I guess 30 seconds went by before either one of us said anything, and it was just like I was thinking, why the hell did you say alien? And alien is not in her vocabulary. I mean, she has never said that word in her life. And I don't know. I have since that time wondered what on earth they could be interested in me for, and that's something you know when you're looking at genetics and the unusual pregnancy my mother had with me, and, you know, I wonder if-
 
 [01:32:26] Art Bell:  
 Unusual, Katharina, in what way?
@@ -1555,7 +1555,7 @@ During all of these examinations, probes, pregnancies, or or just removal of ovu
 [01:57:07] Katharina Wilson:  
 Physically, they hurt me physically, and they hurt me mentally. The physical pain, as any woman who's born a child will tell you, passes, and it does. You know, I don't enjoy physical pain. I have gotten out of bed and fallen to the floor because I couldn't walk. I've had blood on my sheet. I've had puncture wounds in my body. You know, that that doesn't feel good, but it heals.
 
-I think the hardest thing is the mental the mental wounds. You know, the anxiety, the constant anxiety of, "Okay, I know they're going to come back. When is it going to be?" And you, but you know, you cannot focus on that. You cannot keep focusing on the what-ifs. You know, "What if? What if? I'm scared. I'm frightened." Yeah, but you have to. You have to get beyond that, or you're never going to have a life. I mean, we have a life here. We have a right to live our life.
+I think the hardest thing is the mental wounds. You know, the anxiety, the constant anxiety of, "Okay, I know they're going to come back. When is it going to be?" And you, but you know, you cannot focus on that. You cannot keep focusing on the what-ifs. You know, "What if? What if? I'm scared. I'm frightened." Yeah, but you have to. You have to get beyond that, or you're never going to have a life. I mean, we have a life here. We have a right to live our life.
 
 [01:58:01] Art Bell:  
 Yes.

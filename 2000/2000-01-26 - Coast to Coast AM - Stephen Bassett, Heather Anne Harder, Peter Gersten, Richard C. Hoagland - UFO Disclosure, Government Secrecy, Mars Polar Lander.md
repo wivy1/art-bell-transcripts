@@ -164,7 +164,7 @@ Well, it's the concept that it's about money that causes the game to be continue
 But the American public fully believes that they would not, could not, possibly elect anybody other than Bush or Gore. I mean, that's a kind of a general perception. And so, instead of going out to quote waste their vote, they go and they vote traditionally for the lesser of what they consider to be the evils. Right. How do you change that?
 
 [00:22:16] Heather Anne Harder:  
-Again, through making them aware of what goes on behind the scenes. I spent one year going to campaign trainings in order to learn how to be quote unquote candidate. And in those trainings, they teach you how to do the mind control of the voters. Oh yeah, they teach you how to get people in fear, because when you get people in fear, you actually control their actions. And so yeah, all those things are going on. But they also teach you that half the people aren't going to register, so don't worry about them; they're not important. Of the half that does register to vote, half of those won't go to the polls, so don't worry about them; they're not important. Of the half, now we're at 25% of the half that do go to the polls and vote. A third are going to be Republicans, a third are going to be Democrats, and because they're predictable, they're not important. A third are going to be the swing voters. Those the people that candidates are taught how to identify, how to poll, how to how to politic with, how to sway, because those the people that determine the outcome of the election, and thus have the power.
+Again, through making them aware of what goes on behind the scenes. I spent one year going to campaign trainings in order to learn how to be quote unquote candidate. And in those trainings, they teach you how to do the mind control of the voters. Oh yeah, they teach you how to get people in fear, because when you get people in fear, you actually control their actions. And so yeah, all those things are going on. But they also teach you that half the people aren't going to register, so don't worry about them; they're not important. Of the half that does register to vote, half of those won't go to the polls, so don't worry about them; they're not important. Of the half, now we're at 25% of the half that do go to the polls and vote. A third are going to be Republicans, a third are going to be Democrats, and because they're predictable, they're not important. A third are going to be the swing voters. Those the people that candidates are taught how to identify, how to poll, how to politic with, how to sway, because those the people that determine the outcome of the election, and thus have the power.
 
 We know that 58% of those voters, those swing voters in this election, will be women. Thus, every candidate talking about soccer mom issues or women's issues.
 
@@ -783,7 +783,7 @@ Well, they talk about political questions the same as as suing the government an
 Well then, Peter, do you think your approach is going to continue to meet with brick walls? And the better idea right now is to try to inject this whole issue into the political campaign ongoing.
 
 [01:26:50] Peter Gersten:  
-Well, my position on disclosure has been consistent. It's a practical impossibility. It's never going to happen. If you step back and think about it for any length of time, you realize that it's not going to happen. No one in authority is going to going to admit that the American people have been lied to for 50 years, because if they did, it would create a media frenzy. It would make the OJ trial and the impeachment hearings look like a minor diversion.
+Well, my position on disclosure has been consistent. It's a practical impossibility. It's never going to happen. If you step back and think about it for any length of time, you realize that it's not going to happen. No one in authority is going to admit that the American people have been lied to for 50 years, because if they did, it would create a media frenzy. It would make the OJ trial and the impeachment hearings look like a minor diversion.
 
 [01:27:14] Art Bell:  
 Okay, then here is my question. Remember earlier, Stephen, you said that Monica Lewinsky came and everything else stopped. Maybe I could phrase that in a better way.
@@ -850,7 +850,7 @@ It's even entertaining, and they'll like that.
 Of course.
 
 [01:34:24] Richard C. Hoagland:  
-And I am sure there are very innovative people who are listening tonight who have their own experiences, who had their own experiences in the military where they were told to shut up, or who are airline pilots and were told you don't want to report that, et cetera, et cetera, et cetera. Let me let me turn the subject here a little bit differently. I want I want to ask Stephen a question. When you define disclosure, Stephen, you define it very carefully that the government officially admits the UFO presence in our midst right now.
+And I am sure there are very innovative people who are listening tonight who have their own experiences, who had their own experiences in the military where they were told to shut up, or who are airline pilots and were told you don't want to report that, et cetera, et cetera, et cetera. Let me turn the subject here a little bit differently. I want to ask Stephen a question. When you define disclosure, Stephen, you define it very carefully that the government officially admits the UFO presence in our midst right now.
 
 [01:34:53] Stephen Bassett:  
 Right.
@@ -874,7 +874,7 @@ And I'm speaking specifically to a major $120 million film, which is destined to
 Oh yes.
 
 [01:35:49] Richard C. Hoagland:  
-In a few minutes, I'm going to discuss the real mission, the Mars Polar Lander, but let me let me talk about the movie first. And this feeds back to your question to Peter about his plans to put NASA in the gun sight.
+In a few minutes, I'm going to discuss the real mission, the Mars Polar Lander, but let me talk about the movie first. And this feeds back to your question to Peter about his plans to put NASA in the gun sight.
 
 [01:36:01] Art Bell:  
 Let me quickly stop you, Richard, and just say that I have been contacted by the people who are producing this movie, and they want to have a guest on about the movie.
@@ -984,7 +984,7 @@ There's another point here, though, and that's that the word is that NASA did pr
 So NASA's problem, assuming it can actually get up, you know, another spacecraft up there that that that hangs around, is going to be the pressure on them is going to increase manyfold to take some real photos and stop playing footsie with the SPSR scientists. So all this is very interesting.
 
 [01:44:22] Richard C. Hoagland:  
-Sure. Now let me let me go back to one other point. When you say NASA, remember we have said from the beginning, there is not one NASA. There is a factionalized NASA. There are good guys and bad guys. You know, suppressors and leakers and people who want to see the truth come out and people who are afraid of their jobs, et cetera, et cetera. It looks as if in this year, it's not an accident. This is coming out this year. Based on our research, this has to be the year. And that future program I'm going to do in a few days will lay out exactly why we can make that claim. The good guys, the ones who have been waiting for the right time, they have now chosen this in the new millennium as the time to begin the inevitable process.
+Sure. Now let me go back to one other point. When you say NASA, remember we have said from the beginning, there is not one NASA. There is a factionalized NASA. There are good guys and bad guys. You know, suppressors and leakers and people who want to see the truth come out and people who are afraid of their jobs, et cetera, et cetera. It looks as if in this year, it's not an accident. This is coming out this year. Based on our research, this has to be the year. And that future program I'm going to do in a few days will lay out exactly why we can make that claim. The good guys, the ones who have been waiting for the right time, they have now chosen this in the new millennium as the time to begin the inevitable process.
 
 [01:45:04] Art Bell:  
 All right, so you believe it's about to happen. Stephen is lobbying for it to happen, but Peter Gersten, he's in court. Peter, the quiet one here, batting his head against the wall, and he actually doesn't think it's going to happen. So, an obvious question for Peter is: Peter, if you don't think disclosure is going to occur, why are you consistently going into court battles that you will not win?
@@ -1210,7 +1210,7 @@ And the frequency. So when you make adjustments for rotation of Mars, rotation o
 And they apparently did this, and it leaked out. It wasn't officially announced. It leaked out, and then JPL confirmed through Richard Cook, who was the project manager of Polar Lander. He said that yeah, we we kind of looked at this, and they set up a test for this week.
 
 [02:01:29] Art Bell:  
-Why does why does something like that have to leak out?
+Why does something like that have to leak out?
 
 [02:01:31] Richard C. Hoagland:  
 Isn't that interesting?
@@ -2298,7 +2298,7 @@ So so here's my scenario, and see what you think about it.
 Do you think it's possible that the Air Force is still trying to? And Jim Wilson commented on this in 1998, Popular Mechanics, with the the new Area 51 story, that the Air Force is trying to create its own space interceptor squadron, which may operate in polar regions as part of the ballistic missile defense program.
 
 [02:58:27] Richard C. Hoagland:  
-That's a plausible theory. That has that has legs that we can look at. That the other possibility, of course, is if you're coming back from Mars and you miss your reentry corridor and you want to get home safely, you'll take any place to land.
+That's a plausible theory. That has legs that we can look at. That the other possibility, of course, is if you're coming back from Mars and you miss your reentry corridor and you want to get home safely, you'll take any place to land.
 
 [02:58:40] Caller 6 (John Vincent Sanders):  
 That's true.

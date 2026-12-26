@@ -349,7 +349,7 @@ Because they will keep hammering on the man mission question, that's the key thi
 Well, I can imagine the president would want to be the one to announce that.
 
 [00:22:38] Richard C. Hoagland:  
-You know, as Kennedy was the one to announce the moon thing. Let me let me let me give you a parallel. You remember a couple three years ago? It was actually '96 when NASA held the press conference to announce the rock, the Martian meteorite that contained the little wiggly worms and fossilized
+You know, as Kennedy was the one to announce the moon thing. Let me give you a parallel. You remember a couple three years ago? It was actually '96 when NASA held the press conference to announce the rock, the Martian meteorite that contained the little wiggly worms and fossilized
 
 [00:22:54] Art Bell:  
 Forms. Yes, yes.
@@ -709,7 +709,7 @@ Just
 But but I won't hold my breath. I've had a fever lately and I can't do it.
 
 [00:37:20] Richard C. Hoagland:  
-No, don't do that anyway. Let me let me pick up on something that happened the other night. Remember how we ended the show the other night?
+No, don't do that anyway. Let me pick up on something that happened the other night. Remember how we ended the show the other night?
 
 [00:37:27] Art Bell:  
 Ah yes.
@@ -858,7 +858,7 @@ Yeah, well, you know, once they hit the ground, forget it, because then you have
 Is there any way? Is there any way you can tell us what that might mean for Americans if, if an all-out war, you know, if they threw everything they have essentially at each other, if it got that bad, and a nuclear war, I guess, gets bad like that. What really would it mean? Would it mean people here would get sick? Would it mean cancers would go up? Would it mean that some people might die? What? What
 
 [00:47:46] Harvey Wasserman:  
-Do you? All of the above. All of the above. I mean, if these bombs hit the ground and dirt and other and structure are turned into vaporized radioactive material that becomes particulate emissions. The entire planet will be not necessarily carpeted, but there will be a tremendous amount of radiation that we will ingest, and cancer rates will go up. Infant death rates will be the first thing you'll see. You'll see a very an immediate jump in mortality among newborns. You'll see smaller birth weights. You'll see premature births, spontaneous abortions, which are not generally recorded, but nonetheless will occur. Mutations, stillbirths-I mean, all the bad stuff that we saw after Hiroshima and Nagasaki will be worldwide. You got to remember the bombs that destroyed Hiroshima and Nagasaki are tiny. Even the even the bombs that India and Pakistan would have, which we would consider primitive compared to the U.S. and USSR arsenals, are still going to be much more, much larger than the ones that destroyed Hiroshima and Nagasaki. Those were 22 kilotons and less. That's you know that's a thimble compared to what is readily available to even countries like India and Pakistan now. And if those bombs hit the ground, you know, dirty bomb, clean bomb doesn't matter. Those particles will go everywhere. They will come here, and people will suffer. That's why Chernobyl was so devastating because it was it vaporized so much hard material into particulate emissions that went all over the planet. I mean, there are those who believe that there were substantial casualties in the United States from Chernobyl. Now it's a matter of debate, but there will not be a matter of debate if India and Pakistan have nuclear weapons that touch the ground and that stuff goes into the jet stream. I mean, forget it; it will go everywhere. There's nowhere to hide. I hate to be such a doomsayer, Art, but
+Do you? All of the above. All of the above. I mean, if these bombs hit the ground and dirt and other and structure are turned into vaporized radioactive material that becomes particulate emissions. The entire planet will be not necessarily carpeted, but there will be a tremendous amount of radiation that we will ingest, and cancer rates will go up. Infant death rates will be the first thing you'll see. You'll see a very an immediate jump in mortality among newborns. You'll see smaller birth weights. You'll see premature births, spontaneous abortions, which are not generally recorded, but nonetheless will occur. Mutations, stillbirths-I mean, all the bad stuff that we saw after Hiroshima and Nagasaki will be worldwide. You got to remember the bombs that destroyed Hiroshima and Nagasaki are tiny. Even the bombs that India and Pakistan would have, which we would consider primitive compared to the U.S. and USSR arsenals, are still going to be much more, much larger than the ones that destroyed Hiroshima and Nagasaki. Those were 22 kilotons and less. That's you know that's a thimble compared to what is readily available to even countries like India and Pakistan now. And if those bombs hit the ground, you know, dirty bomb, clean bomb doesn't matter. Those particles will go everywhere. They will come here, and people will suffer. That's why Chernobyl was so devastating because it was it vaporized so much hard material into particulate emissions that went all over the planet. I mean, there are those who believe that there were substantial casualties in the United States from Chernobyl. Now it's a matter of debate, but there will not be a matter of debate if India and Pakistan have nuclear weapons that touch the ground and that stuff goes into the jet stream. I mean, forget it; it will go everywhere. There's nowhere to hide. I hate to be such a doomsayer, Art, but
 
 [00:49:41] Art Bell:  
 And how about the immediate areas, the areas of warfare? For how long would I mean the millions we know we've got the death count here if it happens millions and millions and millions? But but what about the region itself? The region certainly is going to be more heavily affected than we are by what the jet stream carries. So,
@@ -882,7 +882,7 @@ You clean it up?
 Where do
 
 [00:50:13] Harvey Wasserman:  
-You move it to? Yeah, I mean you move it from one place to another. I don't know. Yeah, what do you do with the bulldozers after they bulldoze up all the all the dirty stuff? No, it's and who's going to do it? I mean,
+You move it to? Yeah, I mean you move it from one place to another. I don't know. Yeah, what do you do with the bulldozers after they bulldoze up all the dirty stuff? No, it's and who's going to do it? I mean,
 
 [00:50:25] Art Bell:  
 You know, it says in here we are. Yeah, I have a problem with that.
@@ -1233,7 +1233,7 @@ Right. There'll be dolphins and cockroaches left. But you know, the reality is t
 And that includes what we did in Japan, from your point of view.
 
 [01:12:56] Harvey Wasserman:  
-Well, I tend to be, you know, I wasn't born at the time, but in studying the history of it, I'm highly dubious about the use of the nuclear weapons in Hiroshima and Nagasaki. I don't think, in general, that it should have been done. But I'm not going to make a blanket statement that it absolutely absolutely shouldn't have been. And there were statements, by the way, from Dwight Eisenhower and others who felt that they shouldn't have been used and they opened the Pandora's box. But that's history. And what we what we should learn now is, especially from the test program, where the U.S. and the Soviets exploded so many weapons and killed so many people of their own population with fallout. That and now from Chernobyl and Three Mile Island, and from the danger that we under underwent on September 11th, when those jets, the first jet in particular, flew directly over two nuclear plants on the Hudson River. That what really is at stake here is fallout.
+Well, I tend to be, you know, I wasn't born at the time, but in studying the history of it, I'm highly dubious about the use of the nuclear weapons in Hiroshima and Nagasaki. I don't think, in general, that it should have been done. But I'm not going to make a blanket statement that it absolutely absolutely shouldn't have been. And there were statements, by the way, from Dwight Eisenhower and others who felt that they shouldn't have been used and they opened the Pandora's box. But that's history. And what we should learn now is, especially from the test program, where the U.S. and the Soviets exploded so many weapons and killed so many people of their own population with fallout. That and now from Chernobyl and Three Mile Island, and from the danger that we under underwent on September 11th, when those jets, the first jet in particular, flew directly over two nuclear plants on the Hudson River. That what really is at stake here is fallout.
 
 [01:13:55] Art Bell:  
 Well, I asked you then, and I seem to recall, and I will ask you again: If something the size of the jets that plowed into the World Trade Center were to hit a nuclear reactor, an American nuclear reactor with our double famous double shield compared to the Russians, or most of, or some of what the Russians have,
@@ -1491,7 +1491,7 @@ Yeah, but the reality is that this stuff has got to stay where it is. Art, you c
 I'm also, if you look at maps that indicate where wind power would work and solar power would be efficient and all the rest of it, I'm also in one of those areas. Yeah. And in fact, there was a proposed giant windmill farm here in from Nevada. Might still happen for all I know, but they were talking about these giant windmills, and Maybe I agree. We should be certainly moving quickly in that direction, and we are not.
 
 [01:33:07] Harvey Wasserman:  
-Well, I'll tell you, the wind maps show that 100% of the electricity used in the United States could be generated in the Dakotas and Minnesota alone. But you know, it's not practical. You wouldn't be able to move it from there. But the reality is that very clearly, in practical terms, 100% of the electricity used west of the Mississippi could very quickly be produced by wind power. You've got infinite wind between the Mississippi and the Rockies, and offshore, you know, along the California, Oregon, and Washington coast. There is absolutely no reason why every why every electron of electricity used west of the Mississippi could not be produced by wind power within a very short period of time.
+Well, I'll tell you, the wind maps show that 100% of the electricity used in the United States could be generated in the Dakotas and Minnesota alone. But you know, it's not practical. You wouldn't be able to move it from there. But the reality is that very clearly, in practical terms, 100% of the electricity used west of the Mississippi could very quickly be produced by wind power. You've got infinite wind between the Mississippi and the Rockies, and offshore, you know, along the California, Oregon, and Washington coast. There is absolutely no reason why every electron of electricity used west of the Mississippi could not be produced by wind power within a very short period of time.
 
 [01:33:50] Art Bell:  
 Could it be that constant supply? Have there been studies done that would show how many areas you would have to literally cover with windmills for it to be a constant supply? I mean, obviously you've got wind in some areas, not others, sometimes, and it changes around. Technically, it would all work.
@@ -1662,7 +1662,7 @@ War. Yeah, well, the war on drugs is-you know-don't get me going on that. It's j
 Of-I don't care-I'll get into anything. I don't.
 
 [01:46:45] Harvey Wasserman:  
-All right. Well, the three major recreational drugs we have in this country, which is alcohol, tobacco, and pot. Pot is by far the least lethal. You know, I have I have five children, and when they turn twenty-one and can make their own decisions on this, if they have to choose between the three of them, I'm telling them to smoke pot. I mean, tobacco kills a thousand people a day in this country. Alcohol kills fifty thousand a year, and there's never been a recorded dose of an over of a death from an overdose of a recorded case of a death from an overdose of marijuana.
+All right. Well, the three major recreational drugs we have in this country, which is alcohol, tobacco, and pot. Pot is by far the least lethal. You know, I have five children, and when they turn twenty-one and can make their own decisions on this, if they have to choose between the three of them, I'm telling them to smoke pot. I mean, tobacco kills a thousand people a day in this country. Alcohol kills fifty thousand a year, and there's never been a recorded dose of an over of a death from an overdose of a recorded case of a death from an overdose of marijuana.
 
 [01:47:17] Art Bell:  
 Yeah, I know.
@@ -1713,7 +1713,7 @@ Right, and others that were price fixing in the California deregulation crisis. 
 Absolutely correct. I mean, and you know, you didn't have to be a crystal ball gazer to see that. I mean, we didn't know the exact mechanisms that they used, but we knew that the California energy crisis was completely contrived. There was never any point in the entire so-called shortage situation out there where Californians were consuming more electricity than there was in-state capacity to produce electricity. What was happening was that these guys were shutting down the plants for so-called maintenance. They were shipping power out of state and then shipping it back in-state at ten times the price. They were playing all sorts of games. We knew they were doing it. We didn't have the smoking guns. Some of the stuff that they came up with that we found is stuff we couldn't have even dreamed up, like these dummy partnerships that they have. I mean, you really got to be out there to come up with this kind of stuff. But every conspiracy theory that we had about Enron and the manipulation of the California energy market, which has been used to justify the Bush energy plan was fake, false, fraudulent, illegal.
 
 [01:51:05] Art Bell:  
-I got I got a recent statement from my broker, and I didn't even know I had Enron stock. I lost thousands of dollars in Enron. I'd like to strangle somebody.
+I got a recent statement from my broker, and I didn't even know I had Enron stock. I lost thousands of dollars in Enron. I'd like to strangle somebody.
 
 [01:51:15] Harvey Wasserman:  
 Yeah, I'll go. Be my guest. You know, but the reality is that there was never an energy crisis in California that was real. But the good news is that in the wake of the disaster, the economic disaster that occurred in California, they are actually using 15%, one five percent less electricity than they did a couple years ago because they did go to conservation and efficiency, and they're doing great.
@@ -2423,7 +2423,7 @@ All right. My way of getting my way of getting ready for it is to shut the nucle
 But it could also be true, Harvey, that the sane, rational response to a mass attack on this country would be a mass attack on whoever attacks us.
 
 [02:35:35] Harvey Wasserman:  
-Well, but I don't think it's going to work that way, Art. I mean, that's a twentieth century model. The attacks that are going to come on us, and I don't think, are going to come from nations that we can easily re-attack or counter-attack. I mean, they're coming from these small groups, and God knows what to do with them. I don't have an answer. All I all I can say is remove some of the targets and shut the reactors and get rid of some of the other places that can.
+Well, but I don't think it's going to work that way, Art. I mean, that's a twentieth century model. The attacks that are going to come on us, and I don't think, are going to come from nations that we can easily re-attack or counter-attack. I mean, they're coming from these small groups, and God knows what to do with them. I don't have an answer. All I can say is remove some of the targets and shut the reactors and get rid of some of the other places that can.
 
 [02:35:59] Art Bell:  
 Yeah, that idea has has merit certainly with regard to the reactors. East of the Rockies, East of the Rockies. You're on the air with Harvey Wasserman. Hello.

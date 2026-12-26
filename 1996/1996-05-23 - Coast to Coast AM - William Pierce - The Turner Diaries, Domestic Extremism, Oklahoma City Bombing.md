@@ -633,7 +633,7 @@ Right. We had a a the white society was clearly dominant in our society. Say pri
 So then, that day, of course, is gone. We now have what we have. So, ideally, then, in this country, would you see it be separate but equal, with regard to rights, constitutional Bill of Rights, all the rest of it.
 
 [01:06:47] William Pierce:  
-Well, I think I think we need to have separate societies again. I doubt that those societies will be equal. They will be different societies. They will have different types of people in them.
+Well, I think we need to have separate societies again. I doubt that those societies will be equal. They will be different societies. They will have different types of people in them.
 
 [01:06:58] Art Bell:  
 Well, again, though, I refer to equality with regard to constitutional rights, civil rights,

@@ -3637,7 +3637,7 @@ right? And whenever there was a hurricane or a tornado,
 you would fire a missile at it.
 
 [02:55:30] Caller 31 (Peter):  
-I fire a missile at it. Now, in that missile would be negatively charged particles, and I'd fire the missile into one end, one side of the tornado, and the negative the negative particles would turn the wind in the other direction, and that would kind of stop the tornado.
+I fire a missile at it. Now, in that missile would be negatively charged particles, and I'd fire the missile into one end, one side of the tornado, and the negative particles would turn the wind in the other direction, and that would kind of stop the tornado.
 
 [02:55:54] Art Bell:  
 Ah. Well, maybe we could use you in conjunction with that other guy who creates tornadoes.

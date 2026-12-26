@@ -770,7 +770,7 @@ Well, it does make sense. I'm not convinced that that's a true doctrine.
 Yeah.
 
 [01:04:36] David Scott:  
-Then again, though, let me let me say this. I don't know everything there is to know. There's- I know a little bit of the truth, but there is a whole mess of truth out there to learn. Yeah. And anyone who says with finality that one thing or another is true or not true, well, then you know they're wrong since they say that. Well, they demonstrate a great deal of arrogance in thinking that there is- that they know everything.
+Then again, though, let me say this. I don't know everything there is to know. There's- I know a little bit of the truth, but there is a whole mess of truth out there to learn. Yeah. And anyone who says with finality that one thing or another is true or not true, well, then you know they're wrong since they say that. Well, they demonstrate a great deal of arrogance in thinking that there is- that they know everything.
 
 My father has a whole mess of mysteries out there for people to learn and understand, and this is one of them that I confess I'm in the dark on.
 

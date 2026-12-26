@@ -391,7 +391,7 @@ As far as I can tell, they still do that way.
 Well, some do. The smirks are becoming fewer. Anyway, so you had this encounter, this nighttime encounter, and now how in the world, how in heaven's name, did you get close enough to get a photograph like the one we've got up here?
 
 [00:13:46] Dan Doty:  
-Ace was able to do it. We both took our turns trying to trying to get close enough to this thing to get a picture of. Oh, these creatures! We knew there was more than one.
+Ace was able to do it. We both took our turns trying to get close enough to this thing to get a picture of. Oh, these creatures! We knew there was more than one.
 
 [00:13:56] Art Bell:  
 How many? How many do you think were there?

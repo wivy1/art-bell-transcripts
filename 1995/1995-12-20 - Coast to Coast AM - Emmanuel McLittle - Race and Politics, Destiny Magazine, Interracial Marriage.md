@@ -628,7 +628,7 @@ Because of what God instructs us. He says when He created man, He said He create
 I don't know anything. I don't know anything about all of that. A wise man, a wise man. But I think that it is quite natural for me to identify love and want to procreate.
 
 [01:02:41] Caller 1:  
-But you're not operating on a natural ability. You're operating on what you learned, learned behavior. And if you want to go back to something natural, seek what prophets had, seek what Moses taught, and you ain't going to be able to find it unless you unless you look at the Quran and you'll find human beings have not changed since the time of Adam, since the time of Noah, well, we
+But you're not operating on a natural ability. You're operating on what you learned, learned behavior. And if you want to go back to something natural, seek what prophets had, seek what Moses taught, and you ain't going to be able to find it unless you look at the Quran and you'll find human beings have not changed since the time of Adam, since the time of Noah, well, we
 
 [01:03:03] Emmanuel McLittle:  
 We definitely disagree on where we ought to look for truth. But we, you are from my old country, and I'm happy to talk to you. And I think that I'd like to get to some of the my enemies Art Bell is looking for in Detroit.
@@ -1111,7 +1111,7 @@ But I understand. But don't you feel? Let me tell you that that I have an 18-yea
 Yes,
 
 [01:24:07] Caller 4:  
-And you know, marriage in at its best is is work, and I think that's true regardless of races involved. What what I would like to say is that our marriage has brought a tremendous amount of diversity into my life and to my husband's life, and it has genuinely strengthened our marriage. The work we've had to do around people's personal opinions and you know how we've how we've dealt with that on a on an individual and together, you know, you know, our marriage has worked for going on 13 years now, and it's strengthened it. And the diversity that he's brought into my life, I am very very thankful for.
+And you know, marriage in at its best is is work, and I think that's true regardless of races involved. What what I would like to say is that our marriage has brought a tremendous amount of diversity into my life and to my husband's life, and it has genuinely strengthened our marriage. The work we've had to do around people's personal opinions and you know how we've dealt with that on a on an individual and together, you know, you know, our marriage has worked for going on 13 years now, and it's strengthened it. And the diversity that he's brought into my life, I am very very thankful for.
 
 [01:25:02] Emmanuel McLittle:  
 Yes.

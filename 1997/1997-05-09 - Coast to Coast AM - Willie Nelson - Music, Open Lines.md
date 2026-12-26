@@ -119,7 +119,7 @@ Yeah.
 There's a big land grab going on. That was that was what it was all about from the beginning, is to get the land. A lot of the farmers were talked into. A lot of the young, you know, farmers just getting into it, were talked into. At one point, a few years ago, and things were looking great overseas to plant from fence post to fence post, and they were encouraged to come in to the banker, the friendly banker who was going to loan them the money. They needed maybe five thousand. The banker would give them twenty thousand, right? So then, when he'd come due, and they didn't have the money to pay for it, it wasn't the same friendly banker. The land now belongs to the bank. It's not the way it used to be, where they'll give you more time. Now they want the land. The old friendly banker is gone.
 
 [00:09:48] Art Bell:  
-Yeah, you think you think that was a large orchestrated movement?
+Yeah, you think that was a large orchestrated movement?
 
 [00:09:53] Willie Nelson:  
 Yeah, and it's still going on. That's why we're still losing five hundred a week. That's why the farmer is not making enough money to make his payments. That's how you take something away from somebody is to cut their income where they you know where they can't make their payments.
@@ -364,7 +364,7 @@ Yeah, if if the government acted and worked the way that we all thought it was w
 Tell me something. This place you live in, this bus. Yeah. What's it like? I mean, it's home. It's home most of the year, right?
 
 [00:31:04] Willie Nelson:  
-Yeah, it's got it's got everything I need. We're parked outside the motel now, but I'm not going inside. I stay here. I live on the bus. I'll go in maybe.
+Yeah, it's got everything I need. We're parked outside the motel now, but I'm not going inside. I stay here. I live on the bus. I'll go in maybe.
 
 [00:31:15] Art Bell:  
 So your crew goes into the motel.
@@ -418,7 +418,7 @@ Yeah, you
 Are. Yeah. Ah, how does that work? I mean, two hundred days.
 
 [00:32:58] Willie Nelson:  
-Well, I've been I've been married four times now, so.
+Well, I've been married four times now, so.
 
 [00:33:01] Art Bell:  
 Why, man? How does it work this time?
@@ -760,7 +760,7 @@ We we we were so shook up. You know, all we could say is we love you, Willie. An
 All right, go ahead.
 
 [00:51:05] Caller 1:  
-I wanted to wanted to know when you have your next farm aid.
+I wanted to know when you have your next farm aid.
 
 [00:51:09] Willie Nelson:  
 Farm aid, farm aid will be October the fourth in Irving Stadium, right outside of Dallas, between Dallas and Fort Worth, where the Dallas Cowboys play. We had one farm aid there before, and it went well, and they invited us back, so we'll be back in there on October fourth.
@@ -1062,7 +1062,7 @@ And if you get a chance, I'd like you to take a look at those pictures on the in
 Be a lot of help.
 
 [01:02:41] Willie Nelson:  
-Well, I tell you for sure, you've got you've got my best wishes with you all the way, and my spirit is there. You know, no matter whether I get a message to you on the email or not. I mean, you know how I feel about the issue, and I'm with you all the way.
+Well, I tell you for sure, you've got my best wishes with you all the way, and my spirit is there. You know, no matter whether I get a message to you on the email or not. I mean, you know how I feel about the issue, and I'm with you all the way.
 
 [01:02:56] Caller 5 (Daryl):  
 Thank you so much, and Art Bell, yes, sir. Please, please get him on again and again and again. All right. And more Hempsters, please, too. Woody Harrelson, all the rest.
@@ -1524,7 +1524,7 @@ It's a very interesting book because it talks about the weather changes and why 
 Well, here's what I think. I we agree the change is going on, but I don't know if it's natural. I think you know whether it's like a creator, God, or nature, and they may be like one and the same. That this earth is beginning to react to what we're doing. So I'm.
 
 [01:17:27] Willie Nelson:  
-Well, I agree. I would agree with that a hundred percent. But I think what we were doing is a natural reaction. So the world, the earth itself, is taking a natural reaction to us. I think every few million years, the world has to, you know, to get rid of the folks and start all over again because we don't know how to handle it. Yeah. We haven't we haven't figured out how to treat the earth as a living entity, and we keep treating it like it was a you know piece of dead meat that you can do whatever you want to do to. And the earth is a big living thing, and all it has to do is belch a couple of times, and yeah, there's eight million people gone.
+Well, I agree. I would agree with that a hundred percent. But I think what we were doing is a natural reaction. So the world, the earth itself, is taking a natural reaction to us. I think every few million years, the world has to, you know, to get rid of the folks and start all over again because we don't know how to handle it. Yeah. We haven't figured out how to treat the earth as a living entity, and we keep treating it like it was a you know piece of dead meat that you can do whatever you want to do to. And the earth is a big living thing, and all it has to do is belch a couple of times, and yeah, there's eight million people gone.
 
 [01:18:06] Art Bell:  
 Yeah, and we're gone. That's right. No, that's exactly right. And I'm afraid some of it might come from organized religion, you know, because some people interpret the Bible to mean that we can do whatever we want, that we have dominion over everything, and if we feel like concreting over everything around, no problem. Go ahead and and concrete and do whatever you want to do, and that's our right somehow or another. And I think that's just a sort of a misinterpretation. So I think you're right. I think we've probably been around a few times before and booted away. Look, we're coming to the top of the hour, Willie. I got a five hour show, but it's four o'clock in the morning back there.

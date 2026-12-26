@@ -501,7 +501,7 @@ I do have my permission.
 By the way, I do not smoke.
 
 [00:32:18] Caller 7 (Michelle):  
-Oh, I don't even know where to go with that one. Gosh, so I guess my view is, you know, there's all this theory about how the universe changes itself based on our observations, and that it's us observing it that seems to keep it going. The consciousness seems to keep it going in a way. Right. Well, my question is, I mentioned that the beginning was if you killed off all the people, if you killed off all the consciousness, would the universe even keep going. How could the universe even sustain that? How could how could everything just die?
+Oh, I don't even know where to go with that one. Gosh, so I guess my view is, you know, there's all this theory about how the universe changes itself based on our observations, and that it's us observing it that seems to keep it going. The consciousness seems to keep it going in a way. Right. Well, my question is, I mentioned that the beginning was if you killed off all the people, if you killed off all the consciousness, would the universe even keep going. How could the universe even sustain that? How could everything just die?
 
 [00:32:52] Caller 5 (Ronald):  
 All of the consciousness will not be killed out because, like I said, there's those deep underground military bunkers that are controlled by the global military-industrial complex, and those bunkers are two and a half miles underneath the earth. They work on a mercury isotope for their nuclear generators, and I know that firsthand from one of the guys who built built the Denver International.
@@ -1421,7 +1421,7 @@ Well, when it actually comes right down to it, Nathan, that's about all they've 
 [01:11:20] Caller 19 (Nathan):  
 Right, right, running for running for who knows where up north.
 
-Well, I mean, you know, I kind of tend to think sometimes the benefit of all this apocalyptic obsession may make people actually live like a more a more focused life if they think that maybe they only have a week to live. Maybe they'll actually get up and do something.
+Well, I mean, you know, I kind of tend to think sometimes the benefit of all this apocalyptic obsession may make people actually live like a more focused life if they think that maybe they only have a week to live. Maybe they'll actually get up and do something.
 
 [01:11:43] Art Bell:  
 You know, that's a good point.
@@ -1519,7 +1519,7 @@ Terrifying. You know, yeah,
 That's right. But you could defend against those people, right?
 
 [01:18:51] Caller 19 (Nathan):  
-I yeah, I would hope so. You know, I do my damn best, and I got I got a crew, people ready to help me out if need be. You know.
+I yeah, I would hope so. You know, I do my damn best, and I got a crew, people ready to help me out if need be. You know.
 
 [01:18:58] Art Bell:  
 I think you're.
@@ -2419,7 +2419,7 @@ Yeah, it's an atheist hangout. It really is.
 Well, I mean, there are smart people there, and that is kind of a tech junky kind of place. I, I would assume that intellectuals and tech junkies would hang out there, and if they are atheists, well, hey, more power to them.
 
 [01:55:05] Caller 28 (Deku Tree):  
-But back to back to what I was saying, I consider myself an atheist, or maybe at the very least a Christian.
+But back to what I was saying, I consider myself an atheist, or maybe at the very least a Christian.
 
 [01:55:12] Art Bell:  
 Huh?
@@ -2551,7 +2551,7 @@ Pleasure by what, like such as a service to greater humanity or a greater goal, 
 If you listen, if you listen, I'm sorry, I don't mean to interrupt you, but if you listen to the prior calls of that, I said that I donated a year of my life to AmeriCorps, and I actually worked in providing for people, you know, who did that. If you want to get even deeper in my life, I used to be a union representative in the United Auto Workers, and I actually fought for those who couldn't fight for themselves. So I just think that you would take on these things just as a person, as a person that actually has compassion and sympathy, and that doesn't come from religion. That just comes from you would want the same to be done for you. I mean, if you're a person who's not a sociopath or really greedy, I mean, you don't have to necessarily be a sociopath. Just to be a real greedy jerk.
 
 [02:05:33] Caller 30:  
-Okay, I believe I believe that anyone can be moral. I don't believe that morality is particularly confined to a religious circle or a religious point of view. Anyone can be moral because it comes from the heart, and I believe that's a beautiful thing. If you've served and you've done these things, that's wonderful. So far as a goal, now what keeps you going day to day? Is it something inside? So far as serving others, or your job, or what's your deepest desire to you know going day to day? So far as that's not a religion or a god, but you know.
+Okay, I believe that anyone can be moral. I don't believe that morality is particularly confined to a religious circle or a religious point of view. Anyone can be moral because it comes from the heart, and I believe that's a beautiful thing. If you've served and you've done these things, that's wonderful. So far as a goal, now what keeps you going day to day? Is it something inside? So far as serving others, or your job, or what's your deepest desire to you know going day to day? So far as that's not a religion or a god, but you know.
 
 [02:06:09] Caller 15 (Matt):  
 Okay, well, I mean, if you want to get into it, I can blame Art Bell for his intriguing radio over the years that actually got me to get a degree in radio broadcasting. And yes, I do partake in working a steady job and such. And but I mean, it's not like I'm not after a lot of money. If you know anything about radio, you don't make a whole lot of money unless you're the top dog. Like you know what I mean? You get bounced from place to place. Yeah, I mean, I can speak. I can speak on this behalf. On that, if you search for radio as trying to make millions, man, you're SOL.

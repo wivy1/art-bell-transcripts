@@ -475,7 +475,7 @@ The question is, why don't you?
 They did not do it. Ron Phillips, Fuhrman's partner, told me he gave the file to the prosecutors. You know, they didn't do it. Now you can't. It's incompetence. It's unbelievable. It's almost criminal that they did not offer that evidence. Fuhrman used to be a racist. He does not appear to be a racist anymore. And you're talking about people's lives being ruined. Here's the guy that gets up in the middle of the night, goes to the crime scene, does nothing wrong at all, and his life is ruined.
 
 [00:58:49] Art Bell:  
-Ruined. Well, really, in a lot of ways, almost everybody's around the trial is ruined, one way or the other, or tarnished at the very least. Right. Listen, I want to switch gears on you because we've got such little time. I want I want you to hear something. I have always you wrote *Helter Skelter*, another absolute bestseller, number one bestseller. I've always thought Manson was the most evil thing I've ever seen or heard. I think it was 60 minutes did an interview that just sent a chill down my spine. Right. And I got this fax last night, and I'd like you to respond to it, dear Art. I just heard you say that you believe Charles Manson to be an evil person based on television appearances you might have seen. Try to consider that all televised interviews with Manson are carefully edited to make him appear to be crazy, evil, et cetera. I've spoken to Manson one-on-one for hours and hours, found him to be friendly, interesting, and even respectful. Vincent T. Bugliosi has a vested interest in supporting the idea that Manson is a man to be feared. He has a book to sell, Helter Skelter. Truth is, Manson is a human being, like any other, and the false idea of him as a crazy, evil monster is nothing more than a myth. This myth was largely created by Vincent Bugliosi and is perpetrated by the media, yourself included, you and Bugliosi have too much to lose by allowing the actual truth regarding Manson to be known. If the truth about him and his actual lack of participation in the infamous Tate-LaBianca murders became public knowledge, Bugliosi and countless media vampires would lose the best thing they've ever had-a symbol of evil-and you would be left unable to spend an evening evening of glad handing with Vincent Bugliosi. I expected more out of you. Blah blah blah. You want to respond to that?
+Ruined. Well, really, in a lot of ways, almost everybody's around the trial is ruined, one way or the other, or tarnished at the very least. Right. Listen, I want to switch gears on you because we've got such little time. I want you to hear something. I have always you wrote *Helter Skelter*, another absolute bestseller, number one bestseller. I've always thought Manson was the most evil thing I've ever seen or heard. I think it was 60 minutes did an interview that just sent a chill down my spine. Right. And I got this fax last night, and I'd like you to respond to it, dear Art. I just heard you say that you believe Charles Manson to be an evil person based on television appearances you might have seen. Try to consider that all televised interviews with Manson are carefully edited to make him appear to be crazy, evil, et cetera. I've spoken to Manson one-on-one for hours and hours, found him to be friendly, interesting, and even respectful. Vincent T. Bugliosi has a vested interest in supporting the idea that Manson is a man to be feared. He has a book to sell, Helter Skelter. Truth is, Manson is a human being, like any other, and the false idea of him as a crazy, evil monster is nothing more than a myth. This myth was largely created by Vincent Bugliosi and is perpetrated by the media, yourself included, you and Bugliosi have too much to lose by allowing the actual truth regarding Manson to be known. If the truth about him and his actual lack of participation in the infamous Tate-LaBianca murders became public knowledge, Bugliosi and countless media vampires would lose the best thing they've ever had-a symbol of evil-and you would be left unable to spend an evening evening of glad handing with Vincent Bugliosi. I expected more out of you. Blah blah blah. You want to respond to that?
 
 [01:00:31] Vincent Bugliosi:  
 Who's the guy that wrote you this letter?
@@ -625,7 +625,7 @@ Okay, I'm sorry. I have got the answer in a roundabout way, but I don't want to 
 Now, why are you saying ultralight?
 
 [01:16:21] Caller 3:  
-Well, because I was a pilot in 1947, and I've been flying ultralights the last few years because I lost my license. Ultralight is the only airframe that you can fire a shoulder-mounted Stinger missile from because of the exhaust system. If you tried to fire one from a conventional airplane, you would fill the cockpit or whatever you were in with complete. At this early start of this thing, there was a pilot, a policeman from New York, and his wife were flying just about dark over this beach area, and they had they had come back and landed, and they were being interviewed by CNN,
+Well, because I was a pilot in 1947, and I've been flying ultralights the last few years because I lost my license. Ultralight is the only airframe that you can fire a shoulder-mounted Stinger missile from because of the exhaust system. If you tried to fire one from a conventional airplane, you would fill the cockpit or whatever you were in with complete. At this early start of this thing, there was a pilot, a policeman from New York, and his wife were flying just about dark over this beach area, and they had come back and landed, and they were being interviewed by CNN,
 
 [01:17:01] Art Bell:  
 I believe,
@@ -1291,7 +1291,7 @@ Hey, your chupacabra that's on your web page. I had a question.
 Yes.
 
 [01:56:54] Caller 15:  
-Doesn't that a little bit to you look like a like a plastic mask, maybe?
+Doesn't that a little bit to you look like a plastic mask, maybe?
 
 [01:56:58] Art Bell:  
 Well, people have said that. I don't know. I don't know. It could be. It couldn't be. It. Or the only thing I've really the criticism I've heard of it is that anybody who would get that close to whatever in the hell that was would have to be out of their mind. Yeah, because that is a close-up photo.
@@ -1455,7 +1455,7 @@ For purposes of [unclear: Musak] training.
 Well, we know there were live fire exercises going on.
 
 [02:01:49] Caller 17:  
-Well, let me let me just say this: that anybody who's from Long Island will tell you that there's normally a large amount of black helicopters flying around the eastern tip.
+Well, let me just say this: that anybody who's from Long Island will tell you that there's normally a large amount of black helicopters flying around the eastern tip.
 
 [02:01:59] Art Bell:  
 Okay.
@@ -2474,7 +2474,7 @@ So you thought you thought you were talking to a call screener, didn't you?
 I'm sorry. Pardon me.
 
 [02:53:17] Art Bell:  
-You thought you were talking to a call a call screener, didn't you?
+You thought you were talking to a call screener, didn't you?
 
 [02:53:20] Caller 29 (Sean):  
 Actually, yeah. I'm sorry.
@@ -3065,7 +3065,7 @@ So
 So if the government and then it descrambles when it goes through the phone line.
 
 [03:23:16] Art Bell:  
-Well, yes, that's right. In other words, by the time it reaches your base unit, it's back into analog, and goes into the presumably, hopefully secure phone line. Ha ha ha! And there they once it's there, they could get it. The only the only thing the VTech assures you of is that your neighbor's not listening, somebody parked outside isn't listening, somebody on a baby monitor or even a television set is not listening. Gotcha. Okay. Gotcha.
+Well, yes, that's right. In other words, by the time it reaches your base unit, it's back into analog, and goes into the presumably, hopefully secure phone line. Ha ha ha! And there they once it's there, they could get it. The only thing the VTech assures you of is that your neighbor's not listening, somebody parked outside isn't listening, somebody on a baby monitor or even a television set is not listening. Gotcha. Okay. Gotcha.
 
 [03:23:45] Caller 39:  
 It's a great phone anyway.

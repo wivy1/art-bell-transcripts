@@ -1459,7 +1459,7 @@ Back now to Elaine Stevens. Are you there, Elaine?
 I'm right here with you.
 
 [01:38:46] Art Bell:  
-All right. Well, you've been you've been really good because I've been hitting you with some really hard stuff.
+All right. Well, you've been really good because I've been hitting you with some really hard stuff.
 
 [01:38:51] Elaine Stevens:  
 Well, thank you.

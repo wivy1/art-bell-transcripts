@@ -1324,7 +1324,7 @@ Hi, Tom from Kansas.
 Hi, Tom.
 
 [01:51:44] Caller 18 (Tom):  
-I just had a couple of couple of things. He brought up diesel generators and basically mentioned that you could disable a unit by taking out the diesel generators and the power coming into the plant. That's not true.
+I just had a couple of things. He brought up diesel generators and basically mentioned that you could disable a unit by taking out the diesel generators and the power coming into the plant. That's not true.
 
 [01:52:02] Scott Portzline:  
 That's not exactly what I meant to say. The plant would have to be in trouble to some degree, and they must not have any other source of power, which could be a second or third reactor at the plant.
@@ -1980,7 +1980,7 @@ Hi, Steve.
 Haven't talked to you for a couple of weeks.
 
 [02:28:54] Art Bell:  
-Yes. How are, how are you and your school getting along?
+Yes. How are you and your school getting along?
 
 [02:28:58] Caller 33 (Steve):  
 Very well. We're finally beginning to get some clear skies here. As a matter of fact, this morning may be my first big opportunity.

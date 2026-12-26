@@ -1367,7 +1367,7 @@ Oh, it's yeah, it's pretty high over the entire Valley of the Sun. There must be
 All right.
 
 [01:43:46] Bill Hamilton:  
-Okay, on that particular night, I received a telephone a telephone call to come check out a report of sightings over the Gila River Indian Reservation by a man named Steve, and he was seeing these intensely bright yellow orange globes or orbs, as I like to call them, just in front of the Estrella Mountain. Now I have now when I went down there, I went down there with Tom King, and Tom King has taken quite a bit of video footage of UFOs in this area, and it just so happens that on that particular night, my video cam battery failed, so it was a good thing that Tom King was ready with his video cam, and he got a little over four minutes of footage of these orbs as we watched them go on from left to right and extinguish in the reverse sequence.
+Okay, on that particular night, I received a telephone call to come check out a report of sightings over the Gila River Indian Reservation by a man named Steve, and he was seeing these intensely bright yellow orange globes or orbs, as I like to call them, just in front of the Estrella Mountain. Now I have now when I went down there, I went down there with Tom King, and Tom King has taken quite a bit of video footage of UFOs in this area, and it just so happens that on that particular night, my video cam battery failed, so it was a good thing that Tom King was ready with his video cam, and he got a little over four minutes of footage of these orbs as we watched them go on from left to right and extinguish in the reverse sequence.
 
 [01:44:47] Art Bell:  
 Okay, this was directly or over Phoenix or what?
@@ -1409,7 +1409,7 @@ Uh huh. One of these big black triangles, and one woman was so amazed and so exc
 What since March, since the beginning of the serious sightings, Bill? How would you characterize it? I mean, we're in some kind of gigantic flap right now.
 
 [01:49:37] Bill Hamilton:  
-Well, we started. Here's the here's the thing. We started putting this out over the net, and we started putting our email contact over the net, and we started getting a flood of email from all over the world. I got email from people living in Australia who said the orbs you describe are exactly what we're seeing. We got email from people in Ohio, Pennsylvania, and even Canada who said our description matched their description.
+Well, we started. Here's the thing. We started putting this out over the net, and we started putting our email contact over the net, and we started getting a flood of email from all over the world. I got email from people living in Australia who said the orbs you describe are exactly what we're seeing. We got email from people in Ohio, Pennsylvania, and even Canada who said our description matched their description.
 
 [01:50:10] Art Bell:  
 Where was your? I recall seeing the footage that you guys took of the objects over Phoenix.
@@ -1831,7 +1831,7 @@ That's the way to do a promo. Well,
 You bet. I'd like to also corroborate the woman's call from the Seattle area that I heard on the news too, that the military was fairly certain that they've located the wreckage. Then the last break, the ABC News said that the Air Force was virtually certain that the A10 crashed into the Colorado Mountains, and they also detected seismic activity in that region that would help pinpoint the exact time of the wreck. But
 
 [02:19:32] Art Bell:  
-Well, let me let me drop an idea on you. All right, let us, for the sake of pure conversation, say that you wanted to steal an A10, actually steal it.
+Well, let me drop an idea on you. All right, let us, for the sake of pure conversation, say that you wanted to steal an A10, actually steal it.
 
 [02:19:43] Caller 22 (Susan):  
 Okay.

@@ -491,7 +491,7 @@ Yeah, it works real well. I called a few weeks back and talked to Barbara Simpso
 How old are you now?
 
 [00:36:08] Caller 5 (Wally):  
-I'm forty three, and I'm married now, and I have I have two stepchildren. I have a full time job, and I'm celebrating four years sober in AA Sunday.
+I'm forty three, and I'm married now, and I have two stepchildren. I have a full time job, and I'm celebrating four years sober in AA Sunday.
 
 [00:36:20] Art Bell:  
 Well, congratulations! As I'll tell you, as difficult a time as modern medicine has with paranoid schizophrenia in terms of treating it, if you are doing anything at all that's working, then you're doing something that medical science is not having a lot of luck with otherwise.
@@ -596,7 +596,7 @@ I think we do, Art. You know, I was sort of wondering how you had done this, whe
 Yes, we're sending sending them to your URL so that we could watch you live.
 
 [00:48:07] Seth Shostak:  
-Well, I noticed that we have we have a system here monitoring SETI Cam as well, and it seems to be hung up with half a picture being displayed. So this has been a good test, and you know maybe maybe the rest of this conversation will be done blind on this side. I don't know.
+Well, I noticed that we have a system here monitoring SETI Cam as well, and it seems to be hung up with half a picture being displayed. So this has been a good test, and you know maybe maybe the rest of this conversation will be done blind on this side. I don't know.
 
 [00:48:23] Art Bell:  
 Well, listen, Seth, we've done that to a lot of sites in the past, including our own.

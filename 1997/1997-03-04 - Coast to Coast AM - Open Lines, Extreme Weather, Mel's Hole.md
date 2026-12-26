@@ -1731,7 +1731,7 @@ All right.
 One, get your thoughts on the Howard Stern movie. And
 
 [01:36:14] Art Bell:  
-Well, how can how can I give you my thoughts? I can tell you I've seen the trailers.
+Well, how can I give you my thoughts? I can tell you I've seen the trailers.
 
 [01:36:19] Caller 28 (Ken):  
 Huh.

@@ -473,7 +473,7 @@ I'll show you. Well, let me explain.
 Oh, John.
 
 [00:38:05] John Draper:  
-Now, about a couple of months ago, I was trying to apply for a job, and it turns out that that somebody turned me on to a hacking a hacking mailing list.
+Now, about a couple of months ago, I was trying to apply for a job, and it turns out that that somebody turned me on to a hacking mailing list.
 
 [00:38:16] Art Bell:  
 Oh no.
@@ -4219,7 +4219,7 @@ On, the phone just cut off. It did. Yeah, it's okay now. I didn't hear what he s
 No, he was just saying that as far as he was concerned, having no telephone, having no computer, having no electronics gives him peace of mind, and I understand that.
 
 [02:46:18] John Draper:  
-Well, let me tell you something about that. Just recently, I went to a rainbow gathering. I drove to drove to Missouri.
+Well, let me tell you something about that. Just recently, I went to a rainbow gathering. I drove to Missouri.
 
 [02:46:27] Art Bell:  
 Yes.
@@ -4264,7 +4264,7 @@ All right. have a couple of questions. One, a few years back, they had a crack o
 Yeah.
 
 [02:47:27] John Draper:  
-Yeah. They rebuilt. They had to rebuild all their master locks because somebody figured out how to crack that. I learned how to how to manipulate those locks in jail.
+Yeah. They rebuilt. They had to rebuild all their master locks because somebody figured out how to crack that. I learned how to manipulate those locks in jail.
 
 [02:47:38] Art Bell:  
 Right.
@@ -4617,7 +4617,7 @@ A good side of the breakup.
 Yeah.
 
 [03:02:07] John Draper:  
-There are a lot of long distance companies now. In fact, if you get onto my website, there there is a long distance company that I'm that I'm helping promote as well. I won't go into details. You just have to go there and look at it yourself.
+There are a lot of long distance companies now. In fact, if you get onto my website, there there is a long distance company that I'm helping promote as well. I won't go into details. You just have to go there and look at it yourself.
 
 [03:02:23] Art Bell:  
 All right. Listen, this is probably the longest phone call you've had.

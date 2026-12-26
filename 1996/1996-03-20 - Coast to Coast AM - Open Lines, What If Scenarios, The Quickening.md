@@ -255,7 +255,7 @@ Hi, this is Daryl in Seattle.
 Hi, Daryl.
 
 [00:37:11] Caller 4 (Daryl):  
-And the reason I'm calling is I've been I've been following this quickening thing for a long time, and I've been writing about this same kind of thing, and I'm glad that you finally have given me a really good name to call it. I think that all this crime that we see.
+And the reason I'm calling is I've been following this quickening thing for a long time, and I've been writing about this same kind of thing, and I'm glad that you finally have given me a really good name to call it. I think that all this crime that we see.
 
 [00:37:26] Art Bell:  
 Yes.
@@ -3135,7 +3135,7 @@ Yeah, that's correct. Okay. Don't start and try to build up slowly.
 All right. Well, I've started at thirteen.
 
 [03:06:10] Art Bell:  
-That's good. All right. Well, you'll get it. You know, one day it's like the light bulb will go on, and all of a sudden, you'll be you'll be getting what you weren't getting before. So hang in there.
+That's good. All right. Well, you'll get it. You know, one day it's like the light bulb will go on, and all of a sudden, you'll be getting what you weren't getting before. So hang in there.
 
 [03:06:23] Caller 44 (Dave):  
 All right. Thanks.

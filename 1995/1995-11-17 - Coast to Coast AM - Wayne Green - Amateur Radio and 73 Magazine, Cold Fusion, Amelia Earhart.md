@@ -1174,7 +1174,7 @@ Oh, good. I'm sorry. The good old fashioned phone company. Thank you very much.
 Indeed.
 
 [01:20:24] Art Bell:  
-They did us in. Well, that that's not the first time it's ever happened to me. Suddenly, it's a weird thing, Wayne. Have you ever noticed that lately something's been going on with the phone company, and I've been getting an awful lot of I'm sorry, all circuits are busy, type of thing. Very hard to dial out. Maybe it's just a local phenomenon. I don't know, but it's been deteriorating. What I what I was saying is I want to move through in this hour a bunch of quick questions. Somebody sent me an urgent fax to you. Did you mention the book Kinship with All Life when you were talking about communication with animals? This is something this poor person has been looking for all their life. Is that the title of your book?
+They did us in. Well, that that's not the first time it's ever happened to me. Suddenly, it's a weird thing, Wayne. Have you ever noticed that lately something's been going on with the phone company, and I've been getting an awful lot of I'm sorry, all circuits are busy, type of thing. Very hard to dial out. Maybe it's just a local phenomenon. I don't know, but it's been deteriorating. What I was saying is I want to move through in this hour a bunch of quick questions. Somebody sent me an urgent fax to you. Did you mention the book Kinship with All Life when you were talking about communication with animals? This is something this poor person has been looking for all their life. Is that the title of your book?
 
 [01:21:07] Caller 2 (John):  
 Art, I'd like to say something to you.
@@ -2029,7 +2029,7 @@ San Diego. Yes.
 Yeah, I was wondering what are the penalties for broadcasting without a license.
 
 [01:52:30] Wayne Green:  
-Well, that's a very a very complex situation. We've got a fellow out in California that has been broadcasting without a license and been fighting the FCC in court. They have a rule which says that it costs you $500, I believe, a day for doing that. But this fellow has been successfully fighting the FCC on that, so we'll see what happens.
+Well, that's a very complex situation. We've got a fellow out in California that has been broadcasting without a license and been fighting the FCC in court. They have a rule which says that it costs you $500, I believe, a day for doing that. But this fellow has been successfully fighting the FCC on that, so we'll see what happens.
 
 [01:52:59] Art Bell:  
 Well, wouldn't it lead if if he should win ultimately? And I know he's had some victories in lower courts. I know what you're talking about, and it would lead certainly to anarchy, wouldn't it, Wayne?

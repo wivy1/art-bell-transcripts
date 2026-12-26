@@ -232,7 +232,7 @@ The rancher Decided to contact his wife so that he could get another another opi
 Right.
 
 [00:27:05] Colm Kelleher:  
-So we stood up to go into the house to yell at her. Instantly, the thing shot right up into the air, almost quicker than his eye could follow it. It was just it went vertically right up above him. It reacted to his movement almost instantaneously, and it was gone within less than a second. It had it had moved out of his view. Now, the reason I'm talking about this is because one of the people at the SETI in the SETI group, a professor called Allen Tough, has proposed that if there was ever a civilization that was monitoring us, they would use what he would call small, smart probes. And this object, in our opinion,
+So we stood up to go into the house to yell at her. Instantly, the thing shot right up into the air, almost quicker than his eye could follow it. It was just it went vertically right up above him. It reacted to his movement almost instantaneously, and it was gone within less than a second. It had moved out of his view. Now, the reason I'm talking about this is because one of the people at the SETI in the SETI group, a professor called Allen Tough, has proposed that if there was ever a civilization that was monitoring us, they would use what he would call small, smart probes. And this object, in our opinion,
 
 [00:27:54] Art Bell:  
 Acted like a small, smart probe.
@@ -1080,7 +1080,7 @@ Well, he was no. He was actually he was an agnostic. He had no formed opinion in
 That's what I was about to say. Are you sure? Since I mean, wouldn't science demand that you go ahead and cross that threshold so that you can logically dissemble it and?
 
 [01:35:57] Matthew Alper:  
-Well, see, I mean, I had I had been there. I felt I felt this warm, like a being, like a basking in the sun.
+Well, see, I mean, I had been there. I felt I felt this warm, like a being, like a basking in the sun.
 
 [01:36:03] Art Bell:  
 Yeah, you felt you felt the beginning of it, but you said you pulled back from it.
@@ -1365,7 +1365,7 @@ Well, you know, I have to think about these things. They're very good questions.
 Number.
 
 [01:57:36] Matthew Alper:  
-And it wasn't because like I felt like well hey you know there's no God so why not blow him up, and I guess a because I've decided that it brings me the most joy as an individual to spread the least harm, I suppose. So, you know, you deal with your frustration and you try and adopt the philosophy, you know, thou shalt not blow up thy neighbor. And it's not because you think you'll be you'll be punished in the eternal afterlife, but just because it makes for a nicer place to live in when everyone's not blowing everyone up. And that's basically it. It's you could call it even selfish, but I know that if I acted on my primitive impulses and so did my neighbors, none of us would survive, and it would be a wicked and painful and insufferable world.
+And it wasn't because like I felt like well hey you know there's no God so why not blow him up, and I guess a because I've decided that it brings me the most joy as an individual to spread the least harm, I suppose. So, you know, you deal with your frustration and you try and adopt the philosophy, you know, thou shalt not blow up thy neighbor. And it's not because you think you'll be punished in the eternal afterlife, but just because it makes for a nicer place to live in when everyone's not blowing everyone up. And that's basically it. It's you could call it even selfish, but I know that if I acted on my primitive impulses and so did my neighbors, none of us would survive, and it would be a wicked and painful and insufferable world.
 
 [01:58:24] Art Bell:  
 So the tribal instinct, really, right?
@@ -1988,7 +1988,7 @@ Let
 Me tell you, it's everything according to that naturalistic metaphysic. Let
 
 [02:35:00] Matthew Alper:  
-Me tell you, it's that natural-it's that naturalistic metaphysics you speak of, which provided us with these telephones that are allowing us to communicate, and the light that's lighting your home right now and heating it, and the science that provides you with health care, and all of these things that you're calling this metaphysics is actually not even a metaphysics. It's a very tangible thing. And if you want to know what I have faith in, I have faith that when I flip my light switch, that the lights are going to go on. It's not a it's not a metaphysics. It's a physical reality. And the fact that the same methodology that brought me electricity and computers and space shuttles etc. Has provided me with brain scans that are showing that there are parts of the brain receptive to religious you know language, and that there are parts of the brain that, if stimulated, which will which will fill us with a sense of the presence of God. It's that same methodology, and it's not a metaphysic.
+Me tell you, it's that natural-it's that naturalistic metaphysics you speak of, which provided us with these telephones that are allowing us to communicate, and the light that's lighting your home right now and heating it, and the science that provides you with health care, and all of these things that you're calling this metaphysics is actually not even a metaphysics. It's a very tangible thing. And if you want to know what I have faith in, I have faith that when I flip my light switch, that the lights are going to go on. It's not a it's not a metaphysics. It's a physical reality. And the fact that the same methodology that brought me electricity and computers and space shuttles etc. Has provided me with brain scans that are showing that there are parts of the brain receptive to religious you know language, and that there are parts of the brain that, if stimulated, which will fill us with a sense of the presence of God. It's that same methodology, and it's not a metaphysic.
 
 [02:36:01] Art Bell:  
 And it's the same great unseen power that got us through Y2K. So when you throw your switch, it still goes on, Matthew.
@@ -2039,7 +2039,7 @@ Well, well. You don't have a metaphysical basis for ethics. How do you make sens
 Biologically?
 
 [02:39:05] Caller 6:  
-How does how does an ethic of value like don't kill your neighbor and don't steal from your neighbor and don't commit adultery with your neighbor's wife? How do you ground that in chemical surges and firing synapses? That doesn't make any sense whatsoever. Well, it hasn't
+How does an ethic of value like don't kill your neighbor and don't steal from your neighbor and don't commit adultery with your neighbor's wife? How do you ground that in chemical surges and firing synapses? That doesn't make any sense whatsoever. Well, it hasn't
 
 [02:39:23] Matthew Alper:  
 Made sense yet to you because you have not read the guilt and morality function in my book, in which I discuss how, as a social organism, it became necessary for our species to be able to identify those actions which were destructive to the group as a whole, and as well as to be able to identify and discern those actions which are destructive to the whole. Colm,

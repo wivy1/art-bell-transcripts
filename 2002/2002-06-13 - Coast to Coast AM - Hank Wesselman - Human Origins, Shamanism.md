@@ -150,7 +150,7 @@ All right,
 He wasn't really doing no movement at all.
 
 [00:24:54] Art Bell:  
-Well, all right. The way I'm going to rule this then is, and you've got to imagine. You say shadow people, maybe. You know, it's just a phrase. It's a word, and the paranormal encompasses so many things that he might have been seeing ghosts just as easily in a wreck yard. You'd have a lot of cars that were in accidents. You'd have you'd have a lot of people who would have died in those cars unexpectedly and with no notice whatsoever, who might not even know they're dead. So that that could as easily be what you saw, but either way, welcome to the club. You've had an experience that obviously you're not going to be able to explain. Wildcard line, you're on the air. Hello.
+Well, all right. The way I'm going to rule this then is, and you've got to imagine. You say shadow people, maybe. You know, it's just a phrase. It's a word, and the paranormal encompasses so many things that he might have been seeing ghosts just as easily in a wreck yard. You'd have a lot of cars that were in accidents. You'd have a lot of people who would have died in those cars unexpectedly and with no notice whatsoever, who might not even know they're dead. So that that could as easily be what you saw, but either way, welcome to the club. You've had an experience that obviously you're not going to be able to explain. Wildcard line, you're on the air. Hello.
 
 [00:25:41] Caller 2 (The Prophet):  
 Hello.
@@ -2100,7 +2100,7 @@ We've got much deeper range of time. See, the half-life of potassium-argon goes 
 [02:13:42] Caller 9:  
 But doctor, they're uncovering rocks right now known when they were created down in the land down under, down in New Guinea, Mount St. Helens, where they are already misdating them by millions of years. They've shown carbon, and all I'm saying is that potassium dating is just another package, and it's just you're trying to stay ahead, one step ahead of scientists who come out and show this to be inaccurate.
 
-It is absolutely inaccurate, doctor. And furthermore, Doctor Baugh last night pointed out that there's a fossilized tree, and this is not the only case. But this tree goes over 20 million years of layers of sediment. Okay, and that he it just totally disproves, in my opinion, that we even had a Jurassic period, Neolithic, and all of that. How can how can you explain that, Doctor?
+It is absolutely inaccurate, doctor. And furthermore, Doctor Baugh last night pointed out that there's a fossilized tree, and this is not the only case. But this tree goes over 20 million years of layers of sediment. Okay, and that he it just totally disproves, in my opinion, that we even had a Jurassic period, Neolithic, and all of that. How can you explain that, Doctor?
 
 [02:14:41] Hank Wesselman:  
 Well, do you think that all of the dinosaur fossils are fakes?

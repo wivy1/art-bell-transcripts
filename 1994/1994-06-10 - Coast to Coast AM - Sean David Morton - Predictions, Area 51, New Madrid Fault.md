@@ -22,7 +22,7 @@ Hello, Art. Gosh, what an honor it is to be on your program. I just, I just want
 Very, very kind of you, Sean. Boy, I tell you, you've got some background, my friend. Really, quite a background.
 
 [00:05:34] Sean David Morton:  
-Let me. I just have to just say, for the record, I was not the first person to interview Billy Meier. We were the first people to interview him in nearly five years when we interviewed him back in back in 1990.
+Let me. I just have to just say, for the record, I was not the first person to interview Billy Meier. We were the first people to interview him in nearly five years when we interviewed him back in 1990.
 
 [00:05:44] Art Bell:  
 And you did it for film, correct?
@@ -145,7 +145,7 @@ And all right, well you have got to get me a copy.
 I'll send you a copy of it because we went through this whole thing to try to find it out. Finally, I found Dean Alioto who produced the film. I think for about ten thousand dollars as a USC student project. And Dean and I have actually become pretty good friends after this whole thing.
 
 [00:15:12] Sean David Morton:  
-But you'll see pieces of it on Encounters because we're going to do that and say, well, this is kind of a UFO alien hoax. And then we're going to do another piece, hopefully, that's going to be an actual alien hunt. Now, here's a woman we feel is actually abducted and has the marks and has probes in her head and the whole thing. And you know, we're sort of sort of going to stake her out like a sacrificial lamb and put cameras all around her and see if we can actually get something actually happening.
+But you'll see pieces of it on Encounters because we're going to do that and say, well, this is kind of a UFO alien hoax. And then we're going to do another piece, hopefully, that's going to be an actual alien hunt. Now, here's a woman we feel is actually abducted and has the marks and has probes in her head and the whole thing. And you know, we're sort of going to stake her out like a sacrificial lamb and put cameras all around her and see if we can actually get something actually happening.
 
 [00:15:35] Art Bell:  
 I see. All right. Well, that's the negative side of it, and I'm glad you're doing that kind of work. But nevertheless, with all these things you've investigated, you still conclude with ninety percent reliability there is something going on.
@@ -254,7 +254,7 @@ No, I've just seen the. All we've seen is the discs or the brilliant balls of li
 Are you still coming over to Area 51, or is that segment of your life over?
 
 [00:23:28] Sean David Morton:  
-Well, it's not that it's over. There's just not. I mean, I'll explain to you what I think is going on there, and I'll just let you know some of the stuff that I'm that I'm working on that I just think is interesting. I it is my belief that a number of the that most of the saucer technology and a lot of the really weird stuff has been actually moved out of fifty one and was moved out probably around the beginning of this year.
+Well, it's not that it's over. There's just not. I mean, I'll explain to you what I think is going on there, and I'll just let you know some of the stuff that I'm working on that I just think is interesting. I it is my belief that a number of the that most of the saucer technology and a lot of the really weird stuff has been actually moved out of fifty one and was moved out probably around the beginning of this year.
 
 Just to let you know what I know, this is I have some very very high sources in the government. My dad used to be vice president of TRW, and he was a public relations director for NASA. And I've got two godfathers who walked on the moon, and my uncle Donnie was a was an admiral in the Office of Naval Intelligence. So I've got a lot of sources-guys who were ex-CIA and guys who were ex-ex-ONI-who basically, if I submit my questions to them in a certain way, they can find things out and give me yes or no's and let me know what's happening. And this is, to the best of my knowledge, what's going on over there right now.
 
@@ -279,7 +279,7 @@ How how good is your videotape?
 It's right up close. We've got a I've got video of the base. I'll send you some of the stuff if you want, Art.
 
 [00:27:21] Art Bell:  
-I would love it. What about what about video of craft? What have you got?
+I would love it. What about video of craft? What have you got?
 
 [00:27:25] Sean David Morton:  
 I've got a video that was taken with a twelve times lens from about in the middle of valley that was probably hovering seventy five to hundred feet off the ground. From about maybe four miles away.
@@ -537,7 +537,7 @@ So I managed to basically I just rented my house and sold a lot of stuff that I 
 And it was there that I traveled to India and I lived in India for a period of time, and I lived at the Dalai Lama's compound in Dharamsala, in northern India. And it was the Dalai Lama who told me to go to this monastery that I lived in called Tengboche, and Tengboche is at the foot of Ama Dablam. It's in Nepal, just about sixty miles or so from the border of Tibet.
 
 [00:54:35] Sean David Morton:  
-You could actually see if you climb up on one of the mountains, you can you could see on a good day Mount Everest down the valley there. And I lived at this monastery for eight months, and there I specifically trained in earth healing techniques, prayer, meditation, astral travel, a lot of the things, just basically the things that they taught, the basic the basic skills of learning how to control the mind, how to quiet the spirit, how to center oneself, and once you get to that point, you can then pick up the energy and pick up the feeling of the planet.
+You could actually see if you climb up on one of the mountains, you can you could see on a good day Mount Everest down the valley there. And I lived at this monastery for eight months, and there I specifically trained in earth healing techniques, prayer, meditation, astral travel, a lot of the things, just basically the things that they taught, the basic skills of learning how to control the mind, how to quiet the spirit, how to center oneself, and once you get to that point, you can then pick up the energy and pick up the feeling of the planet.
 
 [00:55:08] Art Bell:  
 Now I'm curious, did you get the answers that you wanted?
@@ -948,7 +948,7 @@ It's very much doing this kind of work when I get a vision or I where I see a pi
 Can you in some way describe to us who do not see what you see how you see it? Do you see it in kind of a physical sense?
 
 [01:31:15] Sean David Morton:  
-Well, the first the first thing I see is that I like for example I've got a big map right here in front of me and I and I'll close my eyes do a meditation technique and I can then run my hands over a map and I can actually feel energy coming up out of the earth as to where energy is coming to a point. I'll then place my hand over an area that I feel is hot on the map, and I'll actually take it day by day, where I'll say, okay, June 11th, June 12th, June 13th, and either go day by day or month by month, and then I will see windows as to when these things will actually occur, just by holding my hands over a map and then projecting myself forward first month by month, and then when I get a hit, I'll go day by day, and then I will actually begin to get images and actually heat coming from the map.
+Well, the first thing I see is that I like for example I've got a big map right here in front of me and I and I'll close my eyes do a meditation technique and I can then run my hands over a map and I can actually feel energy coming up out of the earth as to where energy is coming to a point. I'll then place my hand over an area that I feel is hot on the map, and I'll actually take it day by day, where I'll say, okay, June 11th, June 12th, June 13th, and either go day by day or month by month, and then I will see windows as to when these things will actually occur, just by holding my hands over a map and then projecting myself forward first month by month, and then when I get a hit, I'll go day by day, and then I will actually begin to get images and actually heat coming from the map.
 
 [01:32:02] Art Bell:  
 All right, well that that coincides with another fax I've got. I heard Sean say that Klamath Falls and Grants Pass are hot areas. What does he mean by hot areas?
@@ -1060,7 +1060,7 @@ All right,
 All right.
 
 [01:40:34] Sean David Morton:  
-Okay, I can I can comment on that. Let me take the Antichrist first. It is when you're talking about the eleventh the eleventh nation which joins the European Confederation. This goes back specifically to the prophecies of Daniel in the Old Testament, and when you're talking about the prophecies of Daniel, it is my belief, and this is my personal opinion based on study, that the prophecies of Daniel, in fact, played themselves out, and the 2,300 years of Daniel's prophecy did in fact expire between the years 1844 and 1848. The problem with the ten nation confederation in Europe is that there has been no eleventh nation that's actually joined. The there were 10 nations, and many people said, "Well, this is the formation of the Revised Roman Empire." Then two nations joined simultaneously, where, in other words, there wasn't an 11th nation. There was an 11th and 12th. Now there are 16 nations that are are belonging to it, and of course all Eastern Europe wants in. It is my opinion that the Revised Roman Empire that is spoken of in Daniel is in fact, and the Antichrist that is spoken of in Daniel was in fact the Catholic Church, and the Catholic Church coming up at a period of time where the back of the church would be broken according to the prophecies of Daniel in 1798, and this is exactly what happened when Napoleon invaded Italy. The next Antichrist I see is going to be a Persian. He is going to unite the Islamic Empire. He is going to. His greatest ally is going to be China. Exactly what that gentleman was saying about about Japan being broken in half by an earthquake, I believe, is absolutely correct.
+Okay, I can I can comment on that. Let me take the Antichrist first. It is when you're talking about the eleventh nation which joins the European Confederation. This goes back specifically to the prophecies of Daniel in the Old Testament, and when you're talking about the prophecies of Daniel, it is my belief, and this is my personal opinion based on study, that the prophecies of Daniel, in fact, played themselves out, and the 2,300 years of Daniel's prophecy did in fact expire between the years 1844 and 1848. The problem with the ten nation confederation in Europe is that there has been no eleventh nation that's actually joined. The there were 10 nations, and many people said, "Well, this is the formation of the Revised Roman Empire." Then two nations joined simultaneously, where, in other words, there wasn't an 11th nation. There was an 11th and 12th. Now there are 16 nations that are are belonging to it, and of course all Eastern Europe wants in. It is my opinion that the Revised Roman Empire that is spoken of in Daniel is in fact, and the Antichrist that is spoken of in Daniel was in fact the Catholic Church, and the Catholic Church coming up at a period of time where the back of the church would be broken according to the prophecies of Daniel in 1798, and this is exactly what happened when Napoleon invaded Italy. The next Antichrist I see is going to be a Persian. He is going to unite the Islamic Empire. He is going to. His greatest ally is going to be China. Exactly what that gentleman was saying about about Japan being broken in half by an earthquake, I believe, is absolutely correct.
 
 [01:42:14] Art Bell:  
 Is he alive now?
@@ -1750,7 +1750,7 @@ Well, my aspect. I mean, having having studied demonology. I mean, when you're t
 Nevertheless, with a lot of what you're saying, a hundred years ago, we'd have been building a fire under you.
 
 [02:16:03] Sean David Morton:  
-This is true. This is true because I also believe in reincarnation, and I also believe in certain spiritual concepts which are still found in the Great Pyramid, which are still found in the original text. And I believe that that much of modern Christianity was was corrupted by the Roman Catholic Church when many of the New Testament scriptures were rewritten. When anybody who disagreed with the church was killed for many thousands of years. Well, for the last two thousand year epic. We've been under a lot of imprisonment by a lot of theos, a lot of theology that simply just doesn't work because it's not in tune with the first five books of the Old Testament and the original initial Mosaic code. And I know exactly what that what that gentleman's saying.
+This is true. This is true because I also believe in reincarnation, and I also believe in certain spiritual concepts which are still found in the Great Pyramid, which are still found in the original text. And I believe that that much of modern Christianity was was corrupted by the Roman Catholic Church when many of the New Testament scriptures were rewritten. When anybody who disagreed with the church was killed for many thousands of years. Well, for the last two thousand year epic. We've been under a lot of imprisonment by a lot of theos, a lot of theology that simply just doesn't work because it's not in tune with the first five books of the Old Testament and the original initial Mosaic code. And I know exactly what that gentleman's saying.
 
 And I asked the exact same questions when I got interested in the Billy Meier case to begin with. I was the first one to notice that Semyaza was the leader of the fallen angels in the Book of Enoch, and it made me very suspicious of everything that was going on. Made me certainly want to double check what's happening. And I'm not saying that Billy Meier knows everything. I'm not saying the Pleiadians know everything. My biggest beef with that entire case is the fact the Pleiadian state they won't help us. They give Billy Meier future information and he locks it up at a vault in Switzerland. And then every time one of his predictions come through, he marches it out, saying, " Look, I locked it up on the vault on this day. See, I'm right, but I'm not going to tell you what's going to happen." And the Pleiadians have basically said, " Look, you guys are on your own. We're not going to, we won't. If this world gets destroyed, we're not going to lift a finger to help you one way or the other. So tough. You're you made your bed. Now you're going to have to lie in it."
 
@@ -1848,7 +1848,7 @@ The Great Pyramid of Giza talks about us entering into, I guess, what we would c
 Now, from 1985 to 1999, and it specifically points to February 21st of 1999. It says that the spiritual communities or communes of people coming out of the cities, beginning to live back in the land, back in harmony with the Earth, back in spirit with God and with each other, that the spiritual communities must be established, and that the final establishment of the Kingdom of the Spirit begins in February of 1999. In between, from 1985 and 1999, and the pyramid through most of it is actually rather chatty, where it talks about the sacred geology or the sacred, the sacred mathematics, talk about different events occurring in this phase, in that phase, and whatever. There's a blank slate, and that blank slate points to the fact that from 1985, when these influences begin to occur, to 1999, where we start going back to the personal responsibility, back to living in tune with the planet, back to living in tune with each other, it's basically saying, stating that you can do this the hard way or you can do this the easy way. You can do it the hard way by going through war, civil unrest, natural catastrophes, rioting, massive geological changes, which will spur many out of the cities or into these into now obeying the laws which they should have been obeying in the first place. Or you can do this the easy way. The way is primarily through one effect for others, starting with a strong, powerful family unit, loving your wife, loving your children, and then from there realizing that you're sovereign in your home and king of your castle, so to speak.
 
 [02:23:48] Art Bell:  
-All right, based on based on current trends, Sean, how are we doing?
+All right, based on current trends, Sean, how are we doing?
 
 [02:23:53] Sean David Morton:  
 Not very well. Based on current trends, what we're looking at is we're we are currently looking at the political breakup and collapse of the United States by late 1995 to early 1996. We are looking at massive natural catastrophes, specifically earthquakes, that will occur beginning in Washington and then begin to fracture the state of California, all the way down, so that California by 1997 loses anywhere from 10 to about 35 to 40 miles of coastline. You're seeing, and I have a map in my book, The Millennium Factor, of what I think happens.
@@ -2010,7 +2010,7 @@ Exactly. Than the old Richter scale was. The surface wave sensor put the quake a
 
 These volcanoes are important because they're linchpin points of certain prophecies. For example, when Mount Vesuvius blows in Rome, that is a the opening chime for many of the major wars that are going to happen in Europe.
 
-When Mount Pelée blows in Martinique, which is which is south of Cuba, that is a direct warning to the people in Florida that when that volcano begins to go, that within a year or so it is going to create massive tidal activity that is going to be begin to inundate the soft underbelly of the United States and the Gulf of Mexico, and also begin to flood large sections of Florida. So these volcanoes are very very important because they act as as warnings in the chain of the events that I see coming.
+When Mount Pelée blows in Martinique, which is south of Cuba, that is a direct warning to the people in Florida that when that volcano begins to go, that within a year or so it is going to create massive tidal activity that is going to be begin to inundate the soft underbelly of the United States and the Gulf of Mexico, and also begin to flood large sections of Florida. So these volcanoes are very very important because they act as as warnings in the chain of the events that I see coming.
 
 [02:41:23] Caller 15 (Carol):  
 Right. Also speaking of the things over in Italy, you know they've been also having earthquakes in the Straits of Gibraltar on a regular basis in the last couple of weeks. And you know that's the opening of the Mediterranean Sea over there, so that puts it right in the right in that area. The other thing I was wanted to ask you about, you were talking about Billy Meier has done another book, the third book of the messages.
@@ -2188,7 +2188,7 @@ All right. Here's a fax, Sean. Do you think that the interest in the Course in M
 [02:50:59] Sean David Morton:  
 I'm not really familiar with the Course in Miracles.
 
-What do we need to do? I've been talking about it for most of most of the evening, and you talk about it on your show all the time.
+What do we need to do? I've been talking about it for most of the evening, and you talk about it on your show all the time.
 
 [02:51:11] Art Bell:  
 Sure.
@@ -2224,7 +2224,7 @@ Yes.
 Just got to ask him, how are the Illuminati mixed up in all of this? Has he got any indication about them, or if that's just a story that people have told over the years?
 
 [02:53:01] Art Bell:  
-All right, conspiratorial lore, Sean, or the real thing? Sean, where'd he go, Sean? Oh, I think we lost what I'm going to do is to re-establish contact with Sean, and let me see exactly how can I do that. Well, I'll tell you what. This is live radio, folks. So let's just let's just try and do it right here. It says here in fine print. The trouble is every single line here is locked up. Here we go. Let me try this. Let's see. This happens every now and then. It is the nature of radio that, well, I guess of the telephone system that every now and then you frankly lose it. It happens. Sean, are you there? No, now his line is busy. Sean, if you're out there, please hang up your telephone. Repeat, hang up your telephone, and we'll try and get you back. The we didn't do that. The telephone company did it. I'm sorry to say. And so we're going to continue to try to reconnect with Sean. And I think that he's trying to reach me on another line. As you so once again we're going to try and re-establish communications, and we'll be right. The telephone system dumped us. It does that every now and then, particularly in the middle of the morning. And every line was so locked that I couldn't get an outgoing line. But I've done it. And once again, here is Sean Morton. Sean,
+All right, conspiratorial lore, Sean, or the real thing? Sean, where'd he go, Sean? Oh, I think we lost what I'm going to do is to re-establish contact with Sean, and let me see exactly how can I do that. Well, I'll tell you what. This is live radio, folks. So let's just try and do it right here. It says here in fine print. The trouble is every single line here is locked up. Here we go. Let me try this. Let's see. This happens every now and then. It is the nature of radio that, well, I guess of the telephone system that every now and then you frankly lose it. It happens. Sean, are you there? No, now his line is busy. Sean, if you're out there, please hang up your telephone. Repeat, hang up your telephone, and we'll try and get you back. The we didn't do that. The telephone company did it. I'm sorry to say. And so we're going to continue to try to reconnect with Sean. And I think that he's trying to reach me on another line. As you so once again we're going to try and re-establish communications, and we'll be right. The telephone system dumped us. It does that every now and then, particularly in the middle of the morning. And every line was so locked that I couldn't get an outgoing line. But I've done it. And once again, here is Sean Morton. Sean,
 
 [02:54:41] Sean David Morton:  
 We're back. They can't get rid of us that easy.
@@ -2308,7 +2308,7 @@ Yeah, here's a here's a number for people to call for information or leave a mes
 And he can also get hold of you at that number, right?
 
 [02:57:35] Sean David Morton:  
-Yes, I'm. I'm just hoping that you know I'll just keep trying because it's a voicemail and of course the mailbox gets jammed and you know I've got to clear it every day and so you know there'll be space available as soon as I clear the clear the box, and I'm sure it's already full now.
+Yes, I'm. I'm just hoping that you know I'll just keep trying because it's a voicemail and of course the mailbox gets jammed and you know I've got to clear it every day and so you know there'll be space available as soon as I clear the box, and I'm sure it's already full now.
 
 [02:57:50] Art Bell:  
 All right, caller.
@@ -2454,7 +2454,7 @@ Well, but I don't think the United States is going to be involved in it. I think
 I don't know. If they nuke New York City, I think we're probably going to be involved.
 
 [03:04:10] Sean David Morton:  
-Well, we'll be we'll be involved to an extent of where by that time it'll be a question of whether or not the entire United States actually wants to get involved in the affair, because it is my belief that the United States will not be the United States anymore. They will not be able, if anything, the rest of the country will be warring with the economic interest York and the political interest in Washington. It'll be very much a civil war situation.
+Well, we'll be involved to an extent of where by that time it'll be a question of whether or not the entire United States actually wants to get involved in the affair, because it is my belief that the United States will not be the United States anymore. They will not be able, if anything, the rest of the country will be warring with the economic interest York and the political interest in Washington. It'll be very much a civil war situation.
 
 [03:04:36] Art Bell:  
 Boy, it's all coming very quickly, isn't it?
@@ -2676,7 +2676,7 @@ I don't know if it's just late, but I'm not exactly sure. I understand.
 I'm not sure I do either. Try again, caller.
 
 [03:15:55] Caller 28 (Ed):  
-Well, religion to me, you know, I can go to go to a book, and it's been handed down for generations and generations,
+Well, religion to me, you know, I can go to a book, and it's been handed down for generations and generations,
 
 [03:16:04] Sean David Morton:  
 Right.
@@ -2732,7 +2732,7 @@ Hello.
 Now, Sean, you said that President Clinton is sending B-52 bombers and stealth fighters over to North Korea.
 
 [03:18:58] Sean David Morton:  
-Well, 72 hours ago, I got I got word that there were that that the green light was go and that some sort of attack was imminent.
+Well, 72 hours ago, I got word that there were that that the green light was go and that some sort of attack was imminent.
 
 [03:19:06] Caller 29 (Doc Demicrap):  
 Ah, now is the United States going to win this war?

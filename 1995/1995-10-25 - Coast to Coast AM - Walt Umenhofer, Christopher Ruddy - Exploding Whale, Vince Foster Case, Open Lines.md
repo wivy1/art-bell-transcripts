@@ -577,7 +577,7 @@ A brand new one, too.
 Yeah.
 
 [00:37:15] Caller 7:  
-A brand a brand new smelly Regency.
+A brand new smelly Regency.
 
 [00:37:17] Caller 7:  
 Okay, thank you.

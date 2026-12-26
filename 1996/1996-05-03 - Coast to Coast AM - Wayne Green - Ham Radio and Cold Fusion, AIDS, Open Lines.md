@@ -1175,7 +1175,7 @@ Right.
 What do we know about that?
 
 [01:18:40] Wayne Green:  
-Well, we know that that was what was used to cure an awful lot of illnesses up until the antibiotics came along, and then all of a sudden they just dropped it for the new the new fad, and it seems to have an awful lot of value. There's a book out on colloids, on the silver colloids that people should be looking at, and that'll be on my list of books. But one of the things that the commercial version of the Bob Beck device, and there's an outfit out in Colorado that is supplying these.
+Well, we know that that was what was used to cure an awful lot of illnesses up until the antibiotics came along, and then all of a sudden they just dropped it for the new fad, and it seems to have an awful lot of value. There's a book out on colloids, on the silver colloids that people should be looking at, and that'll be on my list of books. But one of the things that the commercial version of the Bob Beck device, and there's an outfit out in Colorado that is supplying these.
 
 [01:19:16] Art Bell:  
 Oh, really?
@@ -1877,7 +1877,7 @@ Yeah, I agree. If it's round, it's going to fill in.
 Okay, I see. But I just thought I'd say that you can put a fingerprint in a pile of, you know, cement powder or even like glass.
 
 [01:47:44] Wayne Green:  
-Yeah, but what is what is your humidity factor?
+Yeah, but what is your humidity factor?
 
 [01:47:47] Caller 2:  
 Well, you could. No, he's got

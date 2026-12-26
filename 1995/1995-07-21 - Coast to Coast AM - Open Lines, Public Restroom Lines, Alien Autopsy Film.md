@@ -1633,7 +1633,7 @@ What kind of cover you going to have?
 It is being specifically designed for the book by a man, a commercial artist who did live in Tennessee and now lives in Las Vegas. And he sent me a portrait character as a present. And the publishers who are publishing my book came to visit me about a month ago or more, and they saw this and they said, "My God, what a wonderful book cover!"
 
 [02:16:33] Caller 24 (Jim):  
-Yeah, listen, I had a kind of kind of an idea, like maybe you might be interested in putting on the cover. What about you and your wife and your cats?
+Yeah, listen, I had a kind of an idea, like maybe you might be interested in putting on the cover. What about you and your wife and your cats?
 
 [02:16:41] Art Bell:  
 Well,

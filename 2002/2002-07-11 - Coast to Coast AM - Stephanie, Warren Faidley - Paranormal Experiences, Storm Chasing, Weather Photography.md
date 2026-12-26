@@ -1666,7 +1666,7 @@ And yeah,
 Well, we heard the 90s in Minnesota. So in other words, all of that heat is about to meet up with something.
 
 [01:31:32] Warren Faidley:  
-Absolutely, the moisture up there and the heat and those of the winds are going to come together tomorrow. And if you live up in that portion of the country, you'll want to really watch the weather tomorrow. The forecasting again, that's very rare. They issue these, and I saw the red come up on the screen. Or, matter of fact, if you go to my, we were talking about the `stormchaser.com` on the left hand side. There's actually a little graphic there from the SPC, and you can click on there. It'll give you all the all the data.
+Absolutely, the moisture up there and the heat and those of the winds are going to come together tomorrow. And if you live up in that portion of the country, you'll want to really watch the weather tomorrow. The forecasting again, that's very rare. They issue these, and I saw the red come up on the screen. Or, matter of fact, if you go to my, we were talking about the `stormchaser.com` on the left hand side. There's actually a little graphic there from the SPC, and you can click on there. It'll give you all the data.
 
 [01:31:57] Art Bell:  
 Where is it? I'm on your page.
@@ -1756,7 +1756,7 @@ Now, pilots, public, look at these now weather people. It's great information. A
 All right, here's a question that everybody asks, and I've had people call me up and say, you know, there's got to be a way to stop a tornado. People have envisioned blowing, literally blowing them up, putting some sort of a very high explosive or maybe fuel-air explosive or you know something or another in a forming tornado that would cause it to disperse instead of to continue to form. In your opinion, is there any possibility that could work?
 
 [01:36:01] Warren Faidley:  
-Oh, I think someday you know you could have lasers or some type of energy that could be put into a storm. I mean, they've tried dropping chemicals into storms to try to change. As a matter of fact, I think they tried it a couple years ago on a hurricane to try to cool it. You know, once you once you cool a thunderstorm, the heat that has a tendency to diminish. It's
+Oh, I think someday you know you could have lasers or some type of energy that could be put into a storm. I mean, they've tried dropping chemicals into storms to try to change. As a matter of fact, I think they tried it a couple years ago on a hurricane to try to cool it. You know, once you cool a thunderstorm, the heat that has a tendency to diminish. It's
 
 [01:36:22] Art Bell:  
 Absolutely.

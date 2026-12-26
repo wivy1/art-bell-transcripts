@@ -129,7 +129,7 @@ Adak, yeah.
 Yeah, Adak. It's right there within the rupture zone.
 
 [00:09:52] Art Bell:  
-Uh huh. They'd be they'd be an interesting group to talk to right now, wouldn't they?
+Uh huh. They'd be an interesting group to talk to right now, wouldn't they?
 
 [00:09:56] Charles Watson:  
 Well, I doubt if you'd get anything. You know, you know, it's national security. They're going to say no damage.
@@ -156,7 +156,7 @@ I mean it's really coming unglued. April. Let me give you some numbers real quic
 Sure.
 
 [00:10:51] Charles Watson:  
-Okay. In January, there were ten quakes measuring six point zero or larger. Okay. In February, there were twenty. In March, there were fifteen. In April, there were seven. May there were seven, and already in the month of June there are eight in the first 10 days. So what it what it kind of says is that February and March were kind of a high cycle, you know. If you look at earthquake cycles, you don't want to look too closely at them. But you know, just kind of generally, you can kind of arm wave and say, "Well, gosh, February there was twenty, and March there were fifteen. That's that's pretty robust."
+Okay. In January, there were ten quakes measuring six point zero or larger. Okay. In February, there were twenty. In March, there were fifteen. In April, there were seven. May there were seven, and already in the month of June there are eight in the first 10 days. So what it kind of says is that February and March were kind of a high cycle, you know. If you look at earthquake cycles, you don't want to look too closely at them. But you know, just kind of generally, you can kind of arm wave and say, "Well, gosh, February there was twenty, and March there were fifteen. That's that's pretty robust."
 
 [00:11:27] Art Bell:  
 But when you track them this way, can you discern any pattern? Is there any pattern as far back as you can look? I don't know how far back you can you can look, but is there a discernible pattern?
@@ -183,7 +183,7 @@ And that's this moment. Ah, when will we get to the point? Do you think we'll ev
 I hope so. I'm looking for that. I think that there's a real good potential. There's some cutting edge scientists working on a lot of different avenues for doing this. I think that the larger database we can put together, the more frequency. I mean, people are right on my tails. I mean, I'm well.
 
 [00:13:33] Art Bell:  
-Let me let me compare it, Charles, to the weather. You know, when you watch the weather at night and they've got a tornado box, you know, they've computed where the hot and cold weather are going to clash, where conditions are going to be right, and they put a box in there and talk about violent weather, maybe with damaging hail, high winds, tornadoes. Couldn't we get to the point where a box like that could be drawn for earthquake probability?
+Let me compare it, Charles, to the weather. You know, when you watch the weather at night and they've got a tornado box, you know, they've computed where the hot and cold weather are going to clash, where conditions are going to be right, and they put a box in there and talk about violent weather, maybe with damaging hail, high winds, tornadoes. Couldn't we get to the point where a box like that could be drawn for earthquake probability?
 
 [00:13:57] Charles Watson:  
 I hope that sometime in the future we can get to that point. I really do. I think that you can see seismic gaps right now for certain areas, notably like the Hayward Fault. Oh
@@ -1747,7 +1747,7 @@ You bet.
 Take care.
 
 [01:40:07] Art Bell:  
-Have a nice day. All right. That is my advice. That's what I've done. Follow your own. You know, it sounds like something out of the Wizard of Oz or something, but follow your original founding principles. Television, radio, really with any endeavor, it doesn't have to be in the broadcast field. With any endeavor, if you form a company dedicated to quality, then no matter how you grow, you've got to find a way to continue that dedication to quality. And if you do, you will succeed. It is as simple as that. And generally, when people tell you that you can't do what you're doing, if you know they're wrong, then don't listen to them. One of the biggest mistakes you can make is begin to begin to listen to people who think they, now that you've achieved some level of success, they are sure they know what you should do. Well, they don't. You know what you should do. You've always known. So keep doing it. That is my advice. And we'll be right back.
+Have a nice day. All right. That is my advice. That's what I've done. Follow your own. You know, it sounds like something out of the Wizard of Oz or something, but follow your original founding principles. Television, radio, really with any endeavor, it doesn't have to be in the broadcast field. With any endeavor, if you form a company dedicated to quality, then no matter how you grow, you've got to find a way to continue that dedication to quality. And if you do, you will succeed. It is as simple as that. And generally, when people tell you that you can't do what you're doing, if you know they're wrong, then don't listen to them. One of the biggest mistakes you can make is begin to listen to people who think they, now that you've achieved some level of success, they are sure they know what you should do. Well, they don't. You know what you should do. You've always known. So keep doing it. That is my advice. And we'll be right back.
 
 [01:41:50] Unknown Speaker 5:  
 Only

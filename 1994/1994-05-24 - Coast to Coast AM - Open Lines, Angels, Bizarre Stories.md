@@ -963,7 +963,7 @@ And we're hurting ourselves.
 We do that. Yeah, in America, sir, we do that every time we get into a period of peace, or generally following a war. As soon as you can forget about what it was like, you begin cutting back, and it's always peace in our time. And I think that same thing is going on right now, and it's dangerous.
 
 [01:08:05] Caller 11:  
-It's extremely dangerous, and you have you have some fringes out here that want to take away all to me what appears to be all of our constitutional rights. Then you have other people who want to go so far as to take up arms and virtually destroy the Constitution by going to Washington. What was it you said the night in September?
+It's extremely dangerous, and you have some fringes out here that want to take away all to me what appears to be all of our constitutional rights. Then you have other people who want to go so far as to take up arms and virtually destroy the Constitution by going to Washington. What was it you said the night in September?
 
 [01:08:23] Art Bell:  
 All right,
@@ -978,7 +978,7 @@ Right,
 And it's kind of scary. You know, it's getting real scary, and you hear more and more people taking up this thought.
 
 [01:08:38] Art Bell:  
-And everybody who would who would fight our government one way or the other, and the government-in other words, every side in what would amount to a war-would claim they're doing it for the Constitution.
+And everybody who would fight our government one way or the other, and the government-in other words, every side in what would amount to a war-would claim they're doing it for the Constitution.
 
 [01:08:49] Caller 11:  
 Alan, you know you you once took an oath to uphold the Constitution.

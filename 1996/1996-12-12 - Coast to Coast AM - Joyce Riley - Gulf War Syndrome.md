@@ -567,7 +567,7 @@ Yes, sir. I've lost a lot of circulation in my lower extremities, and it seems t
 Well, the confusion, mental confusion, is one of them. The loss of memory is another one. Let me say that probably the most significant thing here is the loss of function or use of the lower extremities, because this is happening among many of the troops. And I would encourage you to number one, file a claim. And I'm not here to try and get people to file claims, but you need to protect yourself. Number two, you need to sign up with the Persian Gulf Registry. Although I disagree with their philosophical beliefs, we want the numbers in there to show the Gulf War veterans that are sick. Then get the information from me, and I will be glad to answer any questions after you look at it. The use, the loss of the use of the legs and the hands is very, very important, and it's happening. They have had over 700 cases at the LAVA of this very same thing. But every one of them that comes through, they say, "Gee, you're the first one we've ever seen." in your particular case, since you have not found any treatment, go ahead and start the paperwork and get the video first of all, and it'll explain a lot of this to you. It gives the documentation to support what I've been saying tonight. But you deserve treatment, and yes, the mental confusion is a real big problem. The biologicals and chemicals that were exposed to the troops over there have affected that sensitive brain tissue, and they're having terrible problems with memory.
 
 [01:14:00] Caller 2:  
-Yes, ma'am. I didn't. I didn't know exactly what the symptoms were, so I didn't want to file any file any false claims or trying to the government about something that may not have happened. All right. In particular.
+Yes, ma'am. I didn't. I didn't know exactly what the symptoms were, so I didn't want to file any false claims or trying to the government about something that may not have happened. All right. In particular.
 
 [01:14:12] Art Bell:  
 All right, sir. Follow her advice, and I'll tell you something, Joyce. I think that man represents a lot of men out there. You know, not mama's boys. These were guys who were in war. These are guys who volunteered, who joined the military service. These are not Mama's boys. I really, really object to anybody being painted that way. And if you listen to that man carefully, he didn't-he didn't want to file anything. He didn't want to claim something that-and I think a lot of them are that way, don't you, Joyce?
@@ -684,7 +684,7 @@ My name is Matt. I'm in the suburbs of Chicago.
 All right.
 
 [01:21:52] Caller 5 (Matt):  
-Yeah, I'm a Gulf War vet. I was assigned with the psychological operations unit. I don't have any symptoms, and I'm just wondering because our unit was kind of tasked out to other units. My myself, I was attached with the British armor division. And my question to Joyce, I guess, is what's the report with the other the other Allied force?
+Yeah, I'm a Gulf War vet. I was assigned with the psychological operations unit. I don't have any symptoms, and I'm just wondering because our unit was kind of tasked out to other units. My myself, I was attached with the British armor division. And my question to Joyce, I guess, is what's the report with the other Allied force?
 
 [01:22:22] Joyce Riley:  
 Okay, that's a good question.
@@ -1097,7 +1097,7 @@ Ah yes. Yeah. One thing I would like to say to Joyce, I am familiar with the inc
 Yes.
 
 [01:58:50] Caller 14 (Mike):  
-Yeah, I do believe that has been unclassified, but I am not sure about that. But yeah, I just have a few questions for you. Yeah, I was with a unit, four seven infantry, which was which was the advance guard for first armor.
+Yeah, I do believe that has been unclassified, but I am not sure about that. But yeah, I just have a few questions for you. Yeah, I was with a unit, four seven infantry, which was the advance guard for first armor.
 
 [01:59:05] Joyce Riley:  
 Which one? I'm sorry.
@@ -1682,7 +1682,7 @@ Okay, now you know.
 The other thing I wanted to ask: Have you ever heard of anyone that had successfully sued the United States government to have the money returned to them that they had paid into Social Security?
 
 [02:41:45] Art Bell:  
-No, I have not, sir. But that doesn't mean that it has not occurred. I think I think that there are people who have successfully withdrawn from the Social Security program. Now, I'm not sure that there are people who have recovered their money. I would tend to doubt that one, but who knows? Wildcard line, you're on the air.
+No, I have not, sir. But that doesn't mean that it has not occurred. I think that there are people who have successfully withdrawn from the Social Security program. Now, I'm not sure that there are people who have recovered their money. I would tend to doubt that one, but who knows? Wildcard line, you're on the air.
 
 [02:42:07] Caller 30:  
 Yes, hi, Art.
@@ -2582,7 +2582,7 @@ That happened again this November, last month, in Graves Harbor, I think that th
 Ah, which is what?
 
 [03:28:58] Caller 49:  
-Well, what it what it is is you get a severe, ah, chest cold that goes on and on and on. I mean, like several weeks. It never becomes nasal. It's not a cold.
+Well, what it is is you get a severe, ah, chest cold that goes on and on and on. I mean, like several weeks. It never becomes nasal. It's not a cold.
 
 [03:29:12] Art Bell:  
 Well, that is odd. That's more like an infection.

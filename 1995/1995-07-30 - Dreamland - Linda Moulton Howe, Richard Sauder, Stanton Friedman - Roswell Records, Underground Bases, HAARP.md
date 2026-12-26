@@ -307,7 +307,7 @@ Now I want to come back to that in a minute, but I want to touch on the third pu
 You're saying that you're really saying they're trying to repair something they essentially broke.
 
 [00:41:11] Richard Sauder:  
-I think so. I think I think this may be one of the unstated objectives. The other objectives, I believe, are real as well.
+I think so. I think this may be one of the unstated objectives. The other objectives, I believe, are real as well.
 
 [00:41:19] Art Bell:  
 Before we get to those, suppose this were to continue, and this layer that you're talking about, which I don't understand.

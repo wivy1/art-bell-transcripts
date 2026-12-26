@@ -907,7 +907,7 @@ But you know, these lie detector tests, it's not just like they ask you a series
 Oh boy!
 
 [00:45:45] Mike Rogers:  
-So, you know, you really get grilled, and so you don't just go through the thing one time. What happened is Allen had gone through like two run-throughs of this thing, and somewhere along the line, and more or less in the middle of the testing series, something happened between him and the examiner where Allen got mad, thought that indeed this guy was bought off by the government for some reason, and and that in combination, that feeling because of something that the examiner had said to him, and so he gets up and he pulls himself loose from the machine and he stomps out of the room and and came back and I think I think he was like the second one tested. There was one before him, and he had drawn the straw for second, I'd drawn straws for like fifth or something like that. So at that point, I volunteered to go in ahead of my schedule, fifth place in line and went next after Allen, because I figured that somebody needed to cool the situation down. I knew that we couldn't just all get up and walk out, but because of Allen's anger, because knowing Allen's personality, I figured that his reaction there was was more his personality than anything, and we didn't want to have this thing end that way.
+So, you know, you really get grilled, and so you don't just go through the thing one time. What happened is Allen had gone through like two run-throughs of this thing, and somewhere along the line, and more or less in the middle of the testing series, something happened between him and the examiner where Allen got mad, thought that indeed this guy was bought off by the government for some reason, and and that in combination, that feeling because of something that the examiner had said to him, and so he gets up and he pulls himself loose from the machine and he stomps out of the room and and came back and I think he was like the second one tested. There was one before him, and he had drawn the straw for second, I'd drawn straws for like fifth or something like that. So at that point, I volunteered to go in ahead of my schedule, fifth place in line and went next after Allen, because I figured that somebody needed to cool the situation down. I knew that we couldn't just all get up and walk out, but because of Allen's anger, because knowing Allen's personality, I figured that his reaction there was was more his personality than anything, and we didn't want to have this thing end that way.
 
 So I went in next, and the examiner kind of explained a little bit of what happened with Allen, but he wouldn't tell me a whole lot. He just he just said, well, you know, he thought I was the next one in. Only those guys knew who was in order because we'd drawn straws among us to go, you know, in order.
 
@@ -988,7 +988,7 @@ Well, yeah, and I think that that may have contributed to his anxiety and the te
 Sure!
 
 [00:50:04] Travis Walton:  
-he- you know, he'd be lying on the test, and that would show up, and if he admitted it, then they then they would just fuel the suspicions that were directed towards him, and so I think that kind of added to his anxiety.
+he- you know, he'd be lying on the test, and that would show up, and if he admitted it, then they would just fuel the suspicions that were directed towards him, and so I think that kind of added to his anxiety.
 
 [00:50:17] Art Bell:  
 All right, I'd kind of like to, Travis, try and ask you about what you can remember. The movie, the movie, Travis, showed, of course, very specific things. The movie showed that you were in a cocoon-like area, almost like a beehive or something. Did they take this from your description, Travis?
@@ -1824,7 +1824,7 @@ Well, I'm sorry. Are you still in touch with your children?
 Oh, yeah. As a matter of fact, eventually I got real close to my family. I've been close to my children, especially all all along. But it's not like my family was taken away from me. We've always lived in the same town.
 
 [01:33:24] Art Bell:  
-What do what do you both think now? Mike, do you think your family completely buys the story?
+What do you both think now? Mike, do you think your family completely buys the story?
 
 [01:33:30] Mike Rogers:  
 I don't know one that doesn't.

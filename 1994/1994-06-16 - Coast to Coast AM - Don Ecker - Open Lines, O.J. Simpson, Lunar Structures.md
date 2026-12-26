@@ -1729,7 +1729,7 @@ Bruce Cornet.
 That's right, and it's quite impressive.
 
 [01:29:34] Don Ecker:  
-Yeah, I have I have this also, but you have to remember that Cornet is once again working from these photographs that Hoagland himself digitally enhanced. And what I'm saying is that he is going to have to be willing to have independent sources verify this information.
+Yeah, I have this also, but you have to remember that Cornet is once again working from these photographs that Hoagland himself digitally enhanced. And what I'm saying is that he is going to have to be willing to have independent sources verify this information.
 
 [01:29:51] Art Bell:  
 I think that's a well deserved comment.
@@ -2383,7 +2383,7 @@ Yeah, they like Perot.
 They do, but you don't.
 
 [01:58:36] Caller 27 (Stephen):  
-No, I like Perot too. I thought I thought he should have been voted president out of everybody that was running for president.
+No, I like Perot too. I thought he should have been voted president out of everybody that was running for president.
 
 [01:58:44] Art Bell:  
 I appreciate your call. I've got to go. We've got a newscast coming up. Right. Take care. Another happy together family. All right, we're going to pause here at the top of the hour and do some news, and we'll be right back. This is Coast to Coast AM.

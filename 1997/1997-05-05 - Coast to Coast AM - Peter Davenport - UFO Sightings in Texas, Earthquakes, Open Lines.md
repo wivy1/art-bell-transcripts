@@ -742,7 +742,7 @@ Or, or wait for it to.
 I know. My moment of panic is usually when it's right at the very worst, and I'm ready. You know, you're sitting there trying to make up your mind whether to get out or not. That's right, to run or not. And I used to do a show on the island of Okinawa, where we would have frequent earthquakes, and sometimes very big earthquakes. And we had a radio station there. We had a microphone, an old the broadcast people will know, an old RCA ribbon microphone, and it was held right in front of the announcer by three wires that would go all the way up to the ceiling in a tripod kind of arrangement. And one day when I was on the air, we had an earthquake. I tell you, it was so bad, Cindy. That microphone went forward and hit the wall and came back toward me, and I had to duck, or I would have lost all my teeth. And that's how bad it was. And I went down to the floor and just sat there. And it was getting bigger and bigger and bigger and kept rolling and kept rolling. Things started to fall off all over the place. Scared the academy. Yeah.
 
 [00:56:28] Caller 14 (Cindy):  
-Well, I have I have a little parakeet, and he was or she was kind of acting weird. And she does this periodically anyway. But she was flying around the cage and smacking into the cage, and then all of a sudden just got real quiet. How and right right after that we had the earthquake.
+Well, I have a little parakeet, and he was or she was kind of acting weird. And she does this periodically anyway. But she was flying around the cage and smacking into the cage, and then all of a sudden just got real quiet. How and right right after that we had the earthquake.
 
 [00:56:43] Art Bell:  
 Yeah. How? Oh, I was going to say, how much warning did your parakeet give you?
@@ -3695,7 +3695,7 @@ Leave the vessels. Yeah, that's it. But the thing, in fact, it came up on your s
 The answer usually is that if that's the case, you didn't really want to do it.
 
 [03:12:03] Caller 64 (Tony):  
-Oh, I did, I did. The only the only thing that stopped me was the fact that someone found me. Had they not found me, I would have succeeded. And then they wanted to lock me up in a hospital and oh, 72 hours. Oh, sure, observation. And you tell them a simple lie and you walk out of the hospital like a happy John Doe, which I was able to do. And I've come close a couple of times since, but luckily I have not, and I say luckily because I know I don't want to.
+Oh, I did, I did. The only thing that stopped me was the fact that someone found me. Had they not found me, I would have succeeded. And then they wanted to lock me up in a hospital and oh, 72 hours. Oh, sure, observation. And you tell them a simple lie and you walk out of the hospital like a happy John Doe, which I was able to do. And I've come close a couple of times since, but luckily I have not, and I say luckily because I know I don't want to.
 
 [03:12:30] Art Bell:  
 Why not?
@@ -4217,7 +4217,7 @@ Yes, I know the jockey, Gary Stevens.
 Well, you sure were right.
 
 [03:28:21] Caller 73 (Carl):  
-He used to used to go up here all the time to Canterbury Downs.
+He used to go up here all the time to Canterbury Downs.
 
 [03:28:25] Art Bell:  
 So how much did you win?

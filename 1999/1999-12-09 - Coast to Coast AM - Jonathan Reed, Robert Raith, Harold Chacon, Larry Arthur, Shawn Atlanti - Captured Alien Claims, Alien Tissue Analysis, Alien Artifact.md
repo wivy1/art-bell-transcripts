@@ -733,7 +733,7 @@ Yes, yes, yes. This is the only data that we have resemble this type of chromoso
 Is there any way that you can imagine that any creature that we know of could carry such a chromosome structure?
 
 [01:13:01] Harold Chacon:  
-No, that is unique. We check catalogs in many many universities, and we went through a lot of data and trying to find some relationships between these scientific findings with any animal that we that we know that science actually knows in our planet, and we couldn't find any way to fit it. That was impossible to fit for us.
+No, that is unique. We check catalogs in many many universities, and we went through a lot of data and trying to find some relationships between these scientific findings with any animal that we know that science actually knows in our planet, and we couldn't find any way to fit it. That was impossible to fit for us.
 
 [01:13:31] Art Bell:  
 Those are astounding findings.
@@ -874,7 +874,7 @@ Right.
 And I kept going, and then later came back early, early in the morning to my house being just completely torn apart. It was just as if a cyclone had gone through there.
 
 [01:30:44] Art Bell:  
-Okay, this was in the Seattle area where you lived. All right. Okay, a lot of people found that hard to believe-a kind of a men in black type story, coming to you know take away all the all the evidence. But we now know that some of it, at least, was saved thanks to the doctor. In the last hour, we now have the line, Larry Arthur. Larry, how do you know Dr. Reed?
+Okay, this was in the Seattle area where you lived. All right. Okay, a lot of people found that hard to believe-a kind of a men in black type story, coming to you know take away all the evidence. But we now know that some of it, at least, was saved thanks to the doctor. In the last hour, we now have the line, Larry Arthur. Larry, how do you know Dr. Reed?
 
 [01:31:10] Larry Arthur:  
 Well, we met about 12 years ago through a mutual acquaintance, and had a common interest at the time-happened to be music-and you know just developed a friendship and a relationship, and I've been a landlord for about 15 years.
@@ -910,7 +910,7 @@ All right, so over you went, and what did you find?
 Well, I don't know how to describe it. It certainly wasn't vandalism, but it looked to me like somebody was looking for something. I do a lot of remodeling, and in fact, after the fact, after this happened, I had been considering selling the house. This clinched that decision for me. It took me a couple of months working, you know, in my spare time. But I put quite a few hours in the house, getting it ready for sale and cleaning up.
 
 [01:33:22] Art Bell:  
-Well, how would how would you describe the condition of the house? I mean, were drawers torn open and emptied? Were things smashed? Was it a search that had gone on in your opinion, or you know, what was the condition?
+Well, how would you describe the condition of the house? I mean, were drawers torn open and emptied? Were things smashed? Was it a search that had gone on in your opinion, or you know, what was the condition?
 
 [01:33:35] Larry Arthur:  
 Well, it was a mess inside. What was unusual to me was the house had access and it had a crawl space. Yet somebody had cut an access right through the floor. They had also cut an access through the ceiling in a couple of spots.
@@ -1513,7 +1513,7 @@ And at the same time, you know, before I ran forward and clubbed this. I yelled 
 And so, what did you do?
 
 [02:07:21] Jonathan Reed:  
-I jumped forward, took about two steps, and hit this thing and knocked it back about four and a half, five feet, and it fell dead to the ground, but letting out just a terrible sound, just a terrible, like a like a wail or a scream. And I think I screamed too, but I screamed because I was trying to stop this thing.
+I jumped forward, took about two steps, and hit this thing and knocked it back about four and a half, five feet, and it fell dead to the ground, but letting out just a terrible sound, just a terrible, like a wail or a scream. And I think I screamed too, but I screamed because I was trying to stop this thing.
 
 [02:07:49] Art Bell:  
 Oh, I can understand.
@@ -3080,7 +3080,7 @@ Well, we're working on that. We're going to work on getting them on audio casset
 Yeah.
 
 [03:28:17] Jonathan Reed:  
-You know this is a good a good point to say. The reason this hasn't come out sooner is because I've had tremendous problems. Robert's had tremendous problems getting a publisher to back us without backing out himself.
+You know this is a good point to say. The reason this hasn't come out sooner is because I've had tremendous problems. Robert's had tremendous problems getting a publisher to back us without backing out himself.
 
 [03:28:30] Robert Raith:  
 Yeah, yeah, they're fine with it in the beginning, and then all of a sudden there's some kind of problem. They're nervous. I mean, something's happened.

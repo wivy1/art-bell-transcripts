@@ -495,7 +495,7 @@ Good. Let's see. I guess everybody missed just a tiny bit of the show because of
 My personal opinion, it was CSICOP doing it.
 
 [00:42:00] Art Bell:  
-I do sometimes wonder, I admit, Kevin, whether there is tampering about with this kind of program when you're dealing with the kind of information you're dealing with. But who knows? At any rate, Kevin, if you would review for everybody just a little bit, I believe I believe that it occurred just prior to the hour, which would mean while you were detailing some of the events at Roswell, it went off. Of course,
+I do sometimes wonder, I admit, Kevin, whether there is tampering about with this kind of program when you're dealing with the kind of information you're dealing with. But who knows? At any rate, Kevin, if you would review for everybody just a little bit, I believe that it occurred just prior to the hour, which would mean while you were detailing some of the events at Roswell, it went off. Of course,
 
 [00:42:30] Kevin Randle:  
 Of course, naturally. As I say, the best evidence we have in its eyewitness testimony is that the crash took place between 11:17, 11:27 p.m. on July 4th.
@@ -1378,7 +1378,7 @@ Good evening, everybody. Talking about the truth with regard to the UFO crash at
 All right. Here's yet another fax from St. Louis County. I've wondered for some time about the involvement of Secretary James Forrestal in the Roswell crash and investigation. Of course, Mr. Forrestal was the one in the movie who received the mental message from the one living alien through the glass. I recall that he saw, according to the movie, that more were coming. Mr. Forrestal went from sanity to reportedly uncontrollably paranoid behavior. That somebody was out to get him. In the movie, the twelve men sitting around the table discussed the plans of whether or not to tell the people. Mr. Forrestal seemed to express the feeling that we should all be told the truth. Is that roughly accurate?
 
 [01:43:16] Kevin Randle:  
-What we know clearly is in July of 1947, the War Department and the Navy Department were combined into the Department of Defense, and Forrestal, who had been the Secretary of Navy, became the first Secretary of Defense. He was in a position to know everything. In 1947, he would have been told. We don't know how much how much LT may have known from that point.
+What we know clearly is in July of 1947, the War Department and the Navy Department were combined into the Department of Defense, and Forrestal, who had been the Secretary of Navy, became the first Secretary of Defense. He was in a position to know everything. In 1947, he would have been told. We don't know how much LT may have known from that point.
 
 So again, if you remember in the movie, this was Townsend telling Marcel what was going on, and then Townsend said to Marcel, "Well, then none of it's true. Well, maybe some of it's true." So what we're what we're getting there is the idea that the disinformation has been fed into the public. Remember the general sitting around saying, "Well, we can tell them the real story from less than credible sources. We can plant stories." So they're showing that that all of this is going on. So we just don't know exactly what Forrestal's involvement was or how much he knew. But clearly, he was one of the people at the top who should have known. And General Nixon, I think, even identified him as one of the people who knew.
 

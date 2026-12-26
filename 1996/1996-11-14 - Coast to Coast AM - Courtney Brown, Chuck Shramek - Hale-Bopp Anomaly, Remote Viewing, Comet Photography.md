@@ -365,7 +365,7 @@ All right. All right. And I guess we all knew that, but a lot of people have fel
 Well, I have too. There's been a real lack of pictures from the Hubble Space Telescope or any big observatories. And Art, I can tell you when they cut them off. It was about May, end of May '96. and so that got me all the more curious. I can smell when they're.
 
 [00:44:19] Art Bell:  
-Why would why would they do that?
+Why would they do that?
 
 [00:44:22] Chuck Shramek:  
 Perhaps they saw something they felt might disturb people.
@@ -683,7 +683,7 @@ But
 That the machine slash device is acting to awaken us to who we actually are. Most people don't even know they have a soul. They walk around in the street eating hamburgers and things like that, and they don't even know that they're more than physical bodies because the sounds, actually, the the five senses are so loud, like a boombox in their ear. They don't even know the residual flavor of the soul until they die, and then they pop out of the body and the sort of the Whoopi Goldberg sense of the ghost movie. Remember, remember, a ghost with Whoopi Goldberg and Patrick Swayze,
 
 [01:10:31] Courtney Brown:  
-Yes, of course, yes, yes. It takes the death experience to say, "Oh my lord, what was that? You mean I was a physical being for a while?" Our DNA is structured to dominate the five senses, so that we have we have to use specialized procedures like remote viewing, TM, the TM Cities program, stuff at the Monroe Institute, in order to gather information from the other side. And there's a purpose for that. But at some point in our evolution, we need to awaken, so that we can combine, recombine our two selves. And apparently, this machine has some purpose in recalibrating us, in awakening us of who we are. It's definitely not a weapon. Now, let me. Should I go on?
+Yes, of course, yes, yes. It takes the death experience to say, "Oh my lord, what was that? You mean I was a physical being for a while?" Our DNA is structured to dominate the five senses, so that we have to use specialized procedures like remote viewing, TM, the TM Cities program, stuff at the Monroe Institute, in order to gather information from the other side. And there's a purpose for that. But at some point in our evolution, we need to awaken, so that we can combine, recombine our two selves. And apparently, this machine has some purpose in recalibrating us, in awakening us of who we are. It's definitely not a weapon. Now, let me. Should I go on?
 
 [01:11:09] Art Bell:  
 Yes, by all means.
@@ -821,7 +821,7 @@ That's rough, but I would say that's real close. Yeah. All right. It appears on 
 Yeah,
 
 [01:26:19] Chuck Shramek:  
-Certainly. By the way, it doesn't show up in the picture art, but it is considerably brighter than the comet. That picture just sort of washes out, and everything becomes a white. But by manipulating the pixels and stretching it different ways, like I like I can do, it is considerably brighter than the comet.
+Certainly. By the way, it doesn't show up in the picture art, but it is considerably brighter than the comet. That picture just sort of washes out, and everything becomes a white. But by manipulating the pixels and stretching it different ways, like I can do, it is considerably brighter than the comet.
 
 [01:26:36] Art Bell:  
 All right, I've got Professor Brown, as you know, on the line. I'm sure you've been listening.
@@ -1004,7 +1004,7 @@ All right. The target, the object, the target object. When the viewer went on an
 Okay,
 
 [01:42:21] Courtney Brown:  
-They, meaning the government and astronomers and so on, have been given the thought balls of the matrix, but will not awaken and listen. Now the idea is that the object is both a subspace object and a physical object, and it is as deeply involved with the concept of thought, subspace life, which is which is as I described in the early part of the program. All all of that that is beyond the physical, from the realm of the spirit, planet. There are subspace planets, subspace everything. Everything that's in the physical is also in subspace, plus more, and including our own souls.
+They, meaning the government and astronomers and so on, have been given the thought balls of the matrix, but will not awaken and listen. Now the idea is that the object is both a subspace object and a physical object, and it is as deeply involved with the concept of thought, subspace life, which is as I described in the early part of the program. All all of that that is beyond the physical, from the realm of the spirit, planet. There are subspace planets, subspace everything. Everything that's in the physical is also in subspace, plus more, and including our own souls.
 
 [01:42:56] Art Bell:  
 And yet, this is a gigantic, humongous physical object, isn't it? And
@@ -1082,7 +1082,7 @@ What? Having said that, I think it's almost. I don't see how it's possible to av
 Spill the beans. What do you expect him to do?
 
 [01:50:39] Courtney Brown:  
-Well, what we're what we're seeing in our remote viewing, and this is assuming we're going to maintain it. We're assuming that this is sufficiently near term in the timeline that it's easier to predict the near term stuff because the timeline is closer to what we are on.
+Well, what we're seeing in our remote viewing, and this is assuming we're going to maintain it. We're assuming that this is sufficiently near term in the timeline that it's easier to predict the near term stuff because the timeline is closer to what we are on.
 
 [01:50:54] Art Bell:  
 Sure.
@@ -1112,7 +1112,7 @@ Press. But yeah, they just hired the wrong Madison Avenue ad firm. That's the on
 No, it'll be planetary involvement. or
 
 [01:54:00] Courtney Brown:  
-Yeah. Now those are the two announcements that we that we put up.
+Yeah. Now those are the two announcements that we put up.
 
 [01:54:03] Art Bell:  
 As a matter of fact, Doctor, it seems to me as though it all begins tonight.
@@ -1172,7 +1172,7 @@ That is why it's so important for us at the Farsight Institute, and I do not bel
 All right, we'll get to that in a second, Doctor. I was in the Air Force, and I know enough about the military to know how the Pentagon, how the intelligence agencies are going to look at this, and I know how you want them to look at it, and I know the educational process you want to foist upon them before it is too late. I fear, though, that they will look at things. The military looks at things from a national security point of view. They look at threat analysis. They look at capability. They look at a lot of things that are very much in the physical. Now that this incredible thing is in the physical, if it proves out, and you say you've talked to a major university and they agree it is there, they're going to look at this very much in the immediate, in the physical, and in the threat mode.
 
 [02:09:28] Courtney Brown:  
-Well, it's so mind-boggling to normal people that just look at it from a 3D perspective that they're going to have to start questioning. But the main the main ingredient that this is supposed to do is to stop the level of secrecy. I mean, you just can't walk away with a you just can't walk away from an object that's four times the size of the planet Earth. No,
+Well, it's so mind-boggling to normal people that just look at it from a 3D perspective that they're going to have to start questioning. But the main ingredient that this is supposed to do is to stop the level of secrecy. I mean, you just can't walk away with a you just can't walk away from an object that's four times the size of the planet Earth. No,
 
 [02:09:46] Art Bell:  
 You can't.
@@ -1481,7 +1481,7 @@ I understand. But now, Art, I want to say one thing. This is fun, isn't it, to b
 Yes.
 
 [02:40:53] Courtney Brown:  
-We are now able within a few hours to come back with complete descriptive information of what's going on out there. You see how valuable this technology is. Secondly, it's very important before, right before, moments before I get to the third viewer, which has information a lot of the physical nature of the thing. It's very important to understand the vision thing, where we are headed, where is the Farsight Institute headed? Look, right now, we have rented offices in you know one of the Holiday Inns here in Atlanta. We're very good. We've got stuff. We've got staff. We've got nine full teachers, fully professionalized. We've got a director of instruction, myself. We've got we've got full time secretarial staff. The whole thing, we're up and going in a place. But that's not the vision.
+We are now able within a few hours to come back with complete descriptive information of what's going on out there. You see how valuable this technology is. Secondly, it's very important before, right before, moments before I get to the third viewer, which has information a lot of the physical nature of the thing. It's very important to understand the vision thing, where we are headed, where is the Farsight Institute headed? Look, right now, we have rented offices in you know one of the Holiday Inns here in Atlanta. We're very good. We've got stuff. We've got staff. We've got nine full teachers, fully professionalized. We've got a director of instruction, myself. We've got full time secretarial staff. The whole thing, we're up and going in a place. But that's not the vision.
 
 [02:41:37] Art Bell:  
 I understand it's a serious operation.
@@ -1607,7 +1607,7 @@ And it's involved in the concept of traveling, communication. Also, this concept
 Well, I have reverence for any ship four times the size of Earth. That's reverence. I have reverence for that.
 
 [02:49:09] Courtney Brown:  
-Okay. All right. Now he's now he's moved to the significant people and describe. He's describing them as some significant people, and this looks like he's talking about the Earth.
+Okay. All right. Now he's moved to the significant people and describe. He's describing them as some significant people, and this looks like he's talking about the Earth.
 
 It's a homogeneous scientific experimentation, monitoring, watching, guiding, setting something rolling, getting something started, the catalyst, almost a scholarly project. Okay, moving to the target object and then describing it. It's at times it emits energy. It's hard and smooth and rounded. It's metallic, but also stone and upright. That would make sense given the fact that it's so large. You never know what materials it's actually made of. Then he has a spectacular picture of this thing that has a tail behind it. It's probably almost certainly the comet, and this triangular type of thing that looks like it has wings on either side. It's like right out of the photo.
 

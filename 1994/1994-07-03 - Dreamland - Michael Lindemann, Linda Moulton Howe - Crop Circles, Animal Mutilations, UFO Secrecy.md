@@ -384,7 +384,7 @@ Now-
 Which is what?
 
 [00:38:34] Michael Lindemann:  
-Which is the proposition that they've always been here, or they've been here one heck of a long time. And let me, let me back up on that a second and say that over time, the lunatic fringe of this research area has shifted a great deal. It was only about 15 years ago, Art, when the concept of abduction was right out at the lunatic fringe.
+Which is the proposition that they've always been here, or they've been here one heck of a long time. And let me back up on that a second and say that over time, the lunatic fringe of this research area has shifted a great deal. It was only about 15 years ago, Art, when the concept of abduction was right out at the lunatic fringe.
 
 [00:38:58] Art Bell:  
 Absolutely.
@@ -834,7 +834,7 @@ And on that, while we're on that subject, Michael, there's a little more breakin
 [01:15:31] Michael Lindemann:  
 Well, to be honest with you, I was not aware of the nuclear weapons issue, but I will say this. It is a truism in today's world that small, easily portable nuclear weapons would be probably the most valuable black market item imaginable, and that there are arsenals of such weapons in the former Soviet states which have not been guarded up to our specs, okay?
 
-And yes, the FBI is interested in this. We might even say desperately interested in this. And yes, our own intelligence agencies. And indeed, I think, in fairness, the governments of the former Soviet states are extremely concerned about this. But that the concern alone may not stem the stem the flood.
+And yes, the FBI is interested in this. We might even say desperately interested in this. And yes, our own intelligence agencies. And indeed, I think, in fairness, the governments of the former Soviet states are extremely concerned about this. But that the concern alone may not stem the flood.
 
 [01:16:22] Art Bell:  
 There's something I missed here, Michael. I thought the FBI was a domestic agency.
@@ -1060,7 +1060,7 @@ Well, I had the pleasure of seeing Richard's presentation in Los Angeles a few w
 Ah.
 
 [01:30:59] Michael Lindemann:  
-I've seen his photos. I want to say, first of all, I think, I think Richard is a real path, pathfinder, is a real groundbreaker. I don't agree with everything he says, but I have respect for the way, for his, his courage in bringing forward these ideas.
+I've seen his photos. I want to say, first of all, I think Richard is a real path, pathfinder, is a real groundbreaker. I don't agree with everything he says, but I have respect for the way, for his, his courage in bringing forward these ideas.
 
 I think his basic concepts about the face on Mars are pretty well established, and I was, I was slow to, to agree with that, but I will say there's a report that your listeners should read that really nails it down in a way that, to me, is indisputable, and that's a report called The McDaniel Report. It was published by North Atlantic Books out of Berkeley in 1993. It is very important, and your readers should read it because it establishes that NASA knows that there is something up on Mars, and that the high probability is that that is an artificial construct, which suggests the possibility that a humanoid type of life form - Richard Hoagland's analysis there, of course, is nowhere - I don't have the detail that some of the other photos have got, but there are some structures there that really oughtn't to be there, and it takes somebody like Richard to explain why they shouldn't be there, and that has to do with the way erosion occurs on the moon.
 

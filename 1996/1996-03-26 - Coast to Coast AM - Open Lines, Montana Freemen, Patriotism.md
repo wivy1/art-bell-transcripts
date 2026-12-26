@@ -896,7 +896,7 @@ What you're getting at.
 Yeah. What exactly is your take on what they're doing?
 
 [01:14:04] Caller 13:  
-Well, I really don't know what they're doing. I don't know if they know what they're doing. He, he, you know, he got he got in with some of the wrong people, and I think that he. he had an identity crisis, and he got mixed up with a bunch of people that he shouldn't have. I don't know what he's what he plans on, you know, starting a revolution or whatnot, or what he's got going on in his thick little skull. And I'm not too happy about anything that's going on up there.
+Well, I really don't know what they're doing. I don't know if they know what they're doing. He, he, you know, he got in with some of the wrong people, and I think that he. he had an identity crisis, and he got mixed up with a bunch of people that he shouldn't have. I don't know what he's what he plans on, you know, starting a revolution or whatnot, or what he's got going on in his thick little skull. And I'm not too happy about anything that's going on up there.
 
 [01:14:32] Art Bell:  
 How's your family trying to communicate to him? I'm sure you have.
@@ -1923,7 +1923,7 @@ In any event, though, I think right now, I think the guys up in Montana, if what
 Well,
 
 [02:12:46] Caller 25 (Jim):  
-And they got they got women and children up there. They're putting their lives at stake. I can't believe that the children.
+And they got women and children up there. They're putting their lives at stake. I can't believe that the children.
 
 [02:12:52] Caller 24 (Bob):  
 Let's put it this way: you say it's anarchy, correct?
@@ -2618,7 +2618,7 @@ I have read it.
 Well, then, on what basis are you suggesting the American people have rejected this?
 
 [02:36:31] Caller 27 (Kevin):  
-On the basis that that what you're what you're advocating is called is called a constitutional monarchy and democracy, because in this country, the people gather into convention and create enumerated powers for the government, and they are. We have elected delegates that go to convention, and then they come home and live with those laws that they passed. When we elected these legislative representatives, they go in and create rules and regulations underneath these enumerated powers, and that's what a republic is.
+On the basis that that what you're advocating is called is called a constitutional monarchy and democracy, because in this country, the people gather into convention and create enumerated powers for the government, and they are. We have elected delegates that go to convention, and then they come home and live with those laws that they passed. When we elected these legislative representatives, they go in and create rules and regulations underneath these enumerated powers, and that's what a republic is.
 
 [02:37:06] Art Bell:  
 Ah, sir. Well, then you could knock me over with a feather. Here, I thought Congress actually debated and passed laws that then went to the president and became signed and then became laws. You mean that's incorrect?

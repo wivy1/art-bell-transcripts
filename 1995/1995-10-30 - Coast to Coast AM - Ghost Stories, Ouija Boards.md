@@ -497,7 +497,7 @@ All right. Thank you. Yeah, good to be on the air there.
 
 Well, when I worked in Las Vegas, and for a number of years, I did the program in Las Vegas from the Union Plaza Hotel, it was called at that time. And one night, when I was doing a show, this very night, as a matter of fact, a lady called up and claimed to be a witch. She gave me some very, very disconcerting information, personal knowledge, which I actually bleeped off the air. It was so personal I couldn't believe that she could possibly, possibly, know these things about me. And toward the end of the call, she said she was going to come and leave something for me.
 
-Well, she left me a Ouija board, an ancient, ancient, ancient Ouija board. I have never, nor will I, to this day, tell you what has what has happened to that Ouija board.
+Well, she left me a Ouija board, an ancient, ancient, ancient Ouija board. I have never, nor will I, to this day, tell you what has happened to that Ouija board.
 
 But when you call upon spirits, when you call upon the dark side, and you do it with something, an instrument, it does not matter. You'd better be damn careful what you're doing. Ouija boards are an opening. They're an opening into a world where there are things that you may not really wish to meet. So my advice to you, without telling you the detailed story of this board, which is frightening, my advice to you is: do not play with Ouija boards. It's like opening a door, and you just don't know what's going to walk through.
 
@@ -791,7 +791,7 @@ Right.
 The room got real cold real fast. There was no bad smell or anything, but it was quite cold all of a sudden.
 
 [01:03:07] Art Bell:  
-That'd be that'd be enough for me. Now, what I want to know first of all before you continue is, I'd be out of there. I mean, in a flash, I'd be out of there. Light begins to form where there ought not be light. The room gets cold. That'd be all I'd need.
+That'd be enough for me. Now, what I want to know first of all before you continue is, I'd be out of there. I mean, in a flash, I'd be out of there. Light begins to form where there ought not be light. The room gets cold. That'd be all I'd need.
 
 [01:03:20] Caller 7 (Dennis):  
 Well, since my friend and I had been doing it for, you know, on a semi-regular basis for a couple years, you know, we were fairly fluent at least up to that point. We hadn't, you know, gotten anything that strong before, but you know, we pretty much knew how to, you know, deal with it once it got to that point. You know, my friend started getting sick to his stomach. I started, you know, getting a little bit of a headache. So we stopped, you know, with the board itself, and basically moved back away, relaxed ourselves, started saying some prayers, started at least I started imagining a golden light around myself, you know, which is what I consider a protective light, and you know, went from there.
@@ -1094,7 +1094,7 @@ Thanks.
 I'm listening to you.
 
 [01:25:36] Art Bell:  
-All right, I'm glad. Thank you. That's KTRH Houston. Now, I agree with that lady. There's good and there's evil. How many of you saw a movie called The Stand? Her bird story reminded me of this. In The Stand, The Stand was a wonderful movie. The first hour of it is possibly some of the best I've ever seen. It kind of kind of deteriorated in my view after that, the television version. But in The Stand, you may recall the large black evil bird.
+All right, I'm glad. Thank you. That's KTRH Houston. Now, I agree with that lady. There's good and there's evil. How many of you saw a movie called The Stand? Her bird story reminded me of this. In The Stand, The Stand was a wonderful movie. The first hour of it is possibly some of the best I've ever seen. It kind of deteriorated in my view after that, the television version. But in The Stand, you may recall the large black evil bird.
 
 Well, I broadcast for those of you who are just joining us from my home here in the middle of the desert, in the middle of nowhere, in a little town called Pahrump, Nevada. Laugh if you will. At any rate, our town is famous for many things, but one of them is big black birds. And the movie they used, the bird they used for the movie *The Stand*, came from right here in Pahrump. And those birds are all around me. So these are some of the biggest, but these birds are big enough to carry cats off. You don't mess with the birds out here. I don't know why they're so common to this area, but they're here. Big, big birds. Birds so big that if you can get near them, and they begin to take off, their wingspan, well, as they begin to beat their wings to get their big bodies in the air, you can feel the draft. They are that big.
 

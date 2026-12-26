@@ -2160,7 +2160,7 @@ Okay.
 Now, that much they confirmed.
 
 [02:30:40] Caller 22 (Gary):  
-Okay, if that identity has been established, then the then the point is moot.
+Okay, if that identity has been established, then the point is moot.
 
 [02:30:47] Art Bell:  
 Right.
@@ -2618,7 +2618,7 @@ This is Charlie, liberal in California.
 Yes.
 
 [02:57:51] Caller 31 (Charlie Liberal):  
-You know, so you know, I look at the Republican field and I get excited. It's, it's a- it is a- considering you guys think Bill Clinton so weak, it is an absolutely pathetic field, an absolute pathetic field. And then you've got somebody like Newt Gingrich who has, who has higher negatives, by the way, than Pat Buchanan.
+You know, so you know, I look at the Republican field and I get excited. It's, it's a- it is a- considering you guys think Bill Clinton so weak, it is an absolutely pathetic field, an absolute pathetic field. And then you've got somebody like Newt Gingrich who has higher negatives, by the way, than Pat Buchanan.
 
 [02:58:10] Art Bell:  
 Ah, you're absolutely correct.
@@ -2654,7 +2654,7 @@ So I don't know about that. But I'll tell you, I'll tell you this much: he has a
 Yeah, you know, I think that's one of the things that I admire about him is that he does say what he thinks.
 
 [02:58:51] Caller 31 (Charlie Liberal):  
-Yeah, which will get you- which in a political election is something you don't want to do. I think, I think that he, he would not match up well with Bill Clinton.
+Yeah, which will get you- which in a political election is something you don't want to do. I think that he, he would not match up well with Bill Clinton.
 
 [02:58:58] Art Bell:  
 And never really say what you think of political campaign. You must lie to win, right?
@@ -2766,7 +2766,7 @@ And he, he is a brilliant man.
 I know, sir. You're, you're absolute- Look, you're absolutely right. But do you doubt for one second that if Pat Buchanan, with political miracles on his side, caught fire, became- was nominated, became the nominee, they'd do a job on Pat Buchanan that would curl your hair.
 
 [03:03:53] Caller 32 (Mike):  
-I, I think, I think you're absolutely right on that. But, but what I, what I fear will happen is that as soon as Newt decides to run, Ross Perot is going to be able to get up on a stump and proclaim, "Look, all the things I said about- talked about in the last election have occurred. I'm right, and here we've got two internationalists running for president. The American people do not have a choice. They have no protection against this. This plan-"
+I, I think, I think you're absolutely right on that. But, but what I fear will happen is that as soon as Newt decides to run, Ross Perot is going to be able to get up on a stump and proclaim, "Look, all the things I said about- talked about in the last election have occurred. I'm right, and here we've got two internationalists running for president. The American people do not have a choice. They have no protection against this. This plan-"
 
 [03:04:24] Art Bell:  
 All right. Look- all right. Look, I've got to go. It's a very good call. You're absolutely correct. I'm sure that that would be Perot's reaction. The end result might be, we'd have three running, and another likely 43% victory. It could easily occur, sir. Could easily occur. God, what a nightmare, huh?

@@ -614,7 +614,7 @@ What they what they saw, what somebody told them. In some cases, what they handl
 Wow, that's what's always bothered me on the ranch. I never felt, although obviously I wasn't there and I didn't see how much debris there was, but you know they discussed the material that would bend but wouldn't burn or would couldn't be torn or couldn't couldn't be torn or whatever. And I always thought, well, that's interesting, but it's we're not talking about a craft here, and now we're talking about other crash sites. So in other words, only part of this came down on the farm, and the rest of it came down elsewhere. Yes,
 
 [01:10:25] Tom Carey:  
-Yes, exactly. And along the way, three occupants were blown out and landed two and a half miles from the original debris field site. So we have we're talking about seven occupants, one of one of which was alive at least for a period of time. A sheep pasture, maybe a mile long and a couple hundred feet wide, just covered with wreckage in small pieces, and an egg shaped pod or an escape capsule of some sort that continued on for another few miles and came to rest about 40 miles north of town.
+Yes, exactly. And along the way, three occupants were blown out and landed two and a half miles from the original debris field site. So we have we're talking about seven occupants, one of which was alive at least for a period of time. A sheep pasture, maybe a mile long and a couple hundred feet wide, just covered with wreckage in small pieces, and an egg shaped pod or an escape capsule of some sort that continued on for another few miles and came to rest about 40 miles north of town.
 
 [01:11:06] Art Bell:  
 Tom, how detailed a description of the occupants do we have? What what what is the best?
@@ -677,7 +677,7 @@ God. In other words, he knew he was going to die.
 Well, that he wouldn't get back to where he came from. That he was more or less stuck, and but that he accepted it and not to worry.
 
 [01:17:16] Art Bell:  
-How much, how much credence do you give to this report?
+How much credence do you give to this report?
 
 [01:17:22] Tom Carey:  
 Well, it was told by a public official in Roswell, who was at the site, and we got it. He was gone by the time that the investigators came around, and we got it from a family member, and whom we believe. So, we think the credibility of the story is high. He had no reason to make this up. He didn't make any money off of it, and it was told to the family at the time, not not after the books came out. But it was told in 1947. The family was severely threatened with their lives, never to speak of this. And we got the story in the 90s, few years ago.
@@ -851,7 +851,7 @@ Yeah, something like that.
 And you're not aware of anything like that, are you?
 
 [01:37:56] Tom Carey:  
-No, no. The only thing that we're aware of is what the one witness was able to convey about what he what he heard in his head. So,
+No, no. The only thing that we're aware of is what the one witness was able to convey about what he heard in his head. So,
 
 [01:38:07] Art Bell:  
 And that was it. That the creature was aware of its fate.
@@ -905,7 +905,7 @@ Yes. I can I just say something about to end at the story about the firemen.
 You certainly may.
 
 [01:41:36] Tom Carey:  
-The there was some when that story first came out. There was a controversy over whether fire trucks went out the outside the city limits of Roswell, and so about two years ago, I interviewed the sons of the former fire chief. Rue Chrisman was the fire chief. He had he had two sons that I interviewed, and what it was, they both said that it wasn't a full fledged fire wagon that went out. It was the what they call a tanker, which is basically a pickup with a large tank on the back filled with water.
+The there was some when that story first came out. There was a controversy over whether fire trucks went out the outside the city limits of Roswell, and so about two years ago, I interviewed the sons of the former fire chief. Rue Chrisman was the fire chief. He had two sons that I interviewed, and what it was, they both said that it wasn't a full fledged fire wagon that went out. It was the what they call a tanker, which is basically a pickup with a large tank on the back filled with water.
 
 [01:42:19] Art Bell:  
 Right,
@@ -1013,7 +1013,7 @@ That's according to the affidavit. There were pieces of that or something passed
 Yes, yes. We've spoken to a number of witnesses who have seen and held that sort of material, and the reason we call it the Holy Grail of Roswell is because you don't. If you have a piece of that, you go on camera and you don't have to send it away to be analyzed for isotopic constituents. You can just visually see that it's something truly alien, extraordinary. That you don't have to send it out, and certainly they had nothing like that in 1947. I don't think they have anything like that today, at least from the descriptions that we've heard. So,
 
 [01:48:16] Art Bell:  
-In your in your investigations, Tom, there obviously have been around the world. There have been many crashes and contact stories. I wonder if you've gone beyond Roswell. I mean, once you once you believe that this occurred in Roswell, then you have to begin wondering whether it's occurred legitimately elsewhere since.
+In your in your investigations, Tom, there obviously have been around the world. There have been many crashes and contact stories. I wonder if you've gone beyond Roswell. I mean, once you believe that this occurred in Roswell, then you have to begin wondering whether it's occurred legitimately elsewhere since.
 
 [01:48:46] Tom Carey:  
 Well, you know, Art, until this case is finished, you know, Don has Don works full time, and so do I, and so we have to focus our attention,

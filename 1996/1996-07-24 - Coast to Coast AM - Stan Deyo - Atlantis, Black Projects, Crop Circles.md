@@ -673,7 +673,7 @@ Yes.
 Yes?
 
 [00:56:31] Stan Deyo:  
-Yes. Yes. We've had we've had very unusual weather. We've just come through a bout of electric storms here in the West, where we hardly ever have this kind of stuff. The eastern states have had near flooding in Queensland and New South Wales; those are states. Tremendous rains over the last few months. We've had crop damage, and we've had drought-stricken areas. We've just had tremendous reversals of climate, and that's just our country. I mean, in India, they've had tremendous flooding and hurricanes this year. Where else? I haven't checked on Africa. I'm sure we've got problems over there. But it is-it is not just a U.S. phenomenon. It is widespread.
+Yes. Yes. We've had very unusual weather. We've just come through a bout of electric storms here in the West, where we hardly ever have this kind of stuff. The eastern states have had near flooding in Queensland and New South Wales; those are states. Tremendous rains over the last few months. We've had crop damage, and we've had drought-stricken areas. We've just had tremendous reversals of climate, and that's just our country. I mean, in India, they've had tremendous flooding and hurricanes this year. Where else? I haven't checked on Africa. I'm sure we've got problems over there. But it is-it is not just a U.S. phenomenon. It is widespread.
 
 [00:57:07] Art Bell:  
 Well, let me tell you how serious it is in the U.S. Through our farm belt, there were reports on our networks, here, Stan, that our farm belt is in the process-get this-of turning into a desert. Now, if the American farm belt turns into a desert, we've got problems.
@@ -1099,7 +1099,7 @@ Well, no, I missed it too. I'm sitting here. Yeah, I'm sure that there must be s
 In fact,
 
 [01:25:27] Stan Deyo:  
-I'm looking at the thermal map, and while she was talking, I just ran today's change map for that area, and it's cooling down from something kind of a of a of a C, like a the letter C shape that's run through that region with a temperature increase next to a temperature decrease in the Solomon's. I wouldn't have picked that area from what I see today as extremely prone to a quake or volcano, but again, I must stress that area is really quite interesting because the activity seems to be the seismic activity seems to be about 600 miles down on the average, which makes it hard for us to detect it the way we're doing it. But people using magnetic fields can probably detect it better. I'm going to have to contact some people in the states and see what they what they have for that area.
+I'm looking at the thermal map, and while she was talking, I just ran today's change map for that area, and it's cooling down from something kind of a of a of a C, like a the letter C shape that's run through that region with a temperature increase next to a temperature decrease in the Solomon's. I wouldn't have picked that area from what I see today as extremely prone to a quake or volcano, but again, I must stress that area is really quite interesting because the activity seems to be the seismic activity seems to be about 600 miles down on the average, which makes it hard for us to detect it the way we're doing it. But people using magnetic fields can probably detect it better. I'm going to have to contact some people in the states and see what they have for that area.
 
 [01:26:17] Art Bell:  
 All right. Well, thank you. And so there you are. Apparently, there was some thermal heating, but Stan did not call that one. And I'm sorry to hear this has happened to your islands. I am curious, Jan. Very curious. How you managed to find our program there?
@@ -1560,7 +1560,7 @@ All right. Well, now I called after that. I called the various government organi
 That's a big variation. Well,
 
 [01:47:11] Stan Deyo:  
-It is, but it's localized. It's not across the whole planet. It's just localized magnetic storms, and they are a nuisance, and they can cause plane wrecks and all kinds of stuff. If we do have the kind of behavior in the sun that that I suspect personally is going to happen shortly, look, we'll have we'll have a number of things happen, but I'm sure that it will affect our magnetic field to the point that we could see an axis shift. And I say soon, say in the next 10 years, maybe less.
+It is, but it's localized. It's not across the whole planet. It's just localized magnetic storms, and they are a nuisance, and they can cause plane wrecks and all kinds of stuff. If we do have the kind of behavior in the sun that that I suspect personally is going to happen shortly, look, we'll have a number of things happen, but I'm sure that it will affect our magnetic field to the point that we could see an axis shift. And I say soon, say in the next 10 years, maybe less.
 
 [01:47:36] Art Bell:  
 All right, we seem to be globetrotting, so let's go to Anchorage, Alaska, way up north. You're on the air, sir,
@@ -1794,7 +1794,7 @@ I'm looking at it now from the satellite imagery of that area and the earthquake
 Yeah, that's the area. It's
 
 [01:54:58] Stan Deyo:  
-I can see it looks like a like a volcano under the ocean there on the internet photo coming up here.
+I can see it looks like a volcano under the ocean there on the internet photo coming up here.
 
 [01:55:04] Caller 26:  
 Yeah, that's exactly what it is.
@@ -3639,7 +3639,7 @@ But still, as a general circumstance, if you make a comparison, standard of livi
 Yes. Yes, but the people in America, the way it breaks down, with wealth belonging to the few, and what's left belonging to the greater mass, it's really out of balance.
 
 [03:08:20] Art Bell:  
-It's out of balance a little bit, but well, all free all free societies are always going to be out of balance.
+It's out of balance a little bit, but well, all free societies are always going to be out of balance.
 
 [03:08:29] Caller 55:  
 I don't know that this is a rather free society.

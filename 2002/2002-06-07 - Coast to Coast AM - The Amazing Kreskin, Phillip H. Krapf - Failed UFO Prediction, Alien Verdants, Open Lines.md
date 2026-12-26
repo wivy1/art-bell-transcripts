@@ -436,7 +436,7 @@ We had we had discussions, and again, I don't remember if I put it in the book.
 That would be a big one to miss.
 
 [00:36:53] Phillip H. Krapf:  
-Ah, yeah. I know, and I'm trying to think. I have to go back. I know. I remember the conversation. Quite frankly, that was that time when I was in with these aliens, when I was not, when I was kind of frozen out of the dinner meeting with the humans who were up there who didn't want me to kind of you know associate with them, and and so we had we had these discussions where I discovered their sense of humor. We discussed we discussed invisibility and reincarnation. We discussed all kinds of stuff in this kind of informal little dinner we had, and we had we had a heck of a good time.
+Ah, yeah. I know, and I'm trying to think. I have to go back. I know. I remember the conversation. Quite frankly, that was that time when I was in with these aliens, when I was not, when I was kind of frozen out of the dinner meeting with the humans who were up there who didn't want me to kind of you know associate with them, and and so we had these discussions where I discovered their sense of humor. We discussed we discussed invisibility and reincarnation. We discussed all kinds of stuff in this kind of informal little dinner we had, and we had a heck of a good time.
 
 [00:37:31] Art Bell:  
 Well, gee, you don't get into much of a conversation about reincarnation without talking about souls and creators and the nature of the universe.
@@ -565,7 +565,7 @@ Not prophecy. They simply said, basically reaffirmed what they were implied befo
 Do you think that there is any chance that they would conclude that we are not indeed indeed not fit to be in space, deep space, and as we began as we would begin to take steps to go to deep space, after they've made their decision. They would have to physically, in some manner, prevent us from leaving our little contaminated island here.
 
 [00:46:42] Phillip H. Krapf:  
-Well, that's. I think they made that pretty clear. That's exactly what they do. They say if the species is going to pose a threat, if it's going to take weapons into space, if it's going to pose a threat to its interplanetary neighbors, it could pose a threat. That they simply don't allow it. Now they don't involve. They don't use weapons themselves, and they don't get involved in violence, and they don't hurt people. But they have ways of setting setting science back several hundred years if they have to. They they can do it. They've demonstrated it to me. Well, at least told me how they how they did it, and it sounded it sounded reasonable. Yeah, I don't. Yeah, quite frankly, I don't think we're going into deep space unless we pass muster and we do establish the diplomatic relations and we're accepted into the intergalactic community of enlightened beings. And even then, there's a probationary
+Well, that's. I think they made that pretty clear. That's exactly what they do. They say if the species is going to pose a threat, if it's going to take weapons into space, if it's going to pose a threat to its interplanetary neighbors, it could pose a threat. That they simply don't allow it. Now they don't involve. They don't use weapons themselves, and they don't get involved in violence, and they don't hurt people. But they have ways of setting setting science back several hundred years if they have to. They they can do it. They've demonstrated it to me. Well, at least told me how they did it, and it sounded it sounded reasonable. Yeah, I don't. Yeah, quite frankly, I don't think we're going into deep space unless we pass muster and we do establish the diplomatic relations and we're accepted into the intergalactic community of enlightened beings. And even then, there's a probationary
 
 [00:47:33] Art Bell:  
 Period. Did they suggest to you at any point how common life is everywhere? In other words, is is life all over the place? Is it a fairly rare thing? You know what?
@@ -685,7 +685,7 @@ Just no. I'm not sure they would. They would actually leave because I think they
 They'd make the executive.
 
 [00:55:50] Phillip H. Krapf:  
-I think they would stop. I would think they would stop any contact with us, and they would just give up on any any effort to establish diplomatic relations because they wouldn't want them at this point. Just like just like India and Pakistan, I don't know. I don't presume they have diplomatic relations. I'm just guessing. I don't remember reading about it in the paper, but I would just guess they're just at loggerheads and they simply are not talking.
+I think they would stop. I would think they would stop any contact with us, and they would just give up on any any effort to establish diplomatic relations because they wouldn't want them at this point. Just like India and Pakistan, I don't know. I don't presume they have diplomatic relations. I'm just guessing. I don't remember reading about it in the paper, but I would just guess they're just at loggerheads and they simply are not talking.
 
 [00:56:12] Art Bell:  
 Right.
@@ -760,7 +760,7 @@ That's right.
 I think it's getting more and more acceptance, but it's slow. It's slow. And oh, you asked me how long did I take to think about it? Well, once I got back, I already made up my mind. Yeah, I was going to go ahead and do it. I knew I was going to pay a price. There's no doubt about that. But I knew that I also was retired, so I didn't have to worry about the ridicule and the derision at work, and I didn't have to worry about you know getting knocked off my career track or anything like that.
 
 [01:00:29] Art Bell:  
-Yeah, but there's still 25 years of colleagues there that are going to be looking at your work. Half of them, by your own your own estimate, they’re probably going, “Poor Phil has cracked up on us.”
+Yeah, but there's still 25 years of colleagues there that are going to be looking at your work. Half of them, by your own estimate, they’re probably going, “Poor Phil has cracked up on us.”
 
 [01:00:40] Phillip H. Krapf:  
 Oh, absolutely. What's he smoking these days?
@@ -865,7 +865,7 @@ They'd get here pretty quick.
 Well, yeah, if they can exceed if they can go faster than the speed of light, like say maybe ten times faster, because I don't see how anybody could be in space traveling.
 
 [01:09:40] Art Bell:  
-The other the other thing is I don't know if you're a Star Trek devotee or not. Do you ever watch Star Trek?
+The other thing is I don't know if you're a Star Trek devotee or not. Do you ever watch Star Trek?
 
 [01:09:46] Caller 1:  
 Oh, I've watched it since its first come on since ' sixty-six.

@@ -297,7 +297,7 @@ As you mentioned, there's plenty evidence out there that the object exists-relia
 Sure.
 
 [00:26:57] Peter Gersten:  
-But that's not the issue. The issue is, separate and aside from whether the object exists, is whether a reasonable search. That's the law. All they have to do is a reasonable search, not an exhaustive search. A reasonable search. So the question is, and they have to accept. The judge has to accept the affidavits from the DOD in good at face value. In other words, unless I can raise an issue of bad faith, then they're presumed to have good faith, and the lawsuit's dismissed. So I'm hoping that that this SD Form 472, as well as the other arguments I made about the predisposition of the DOD prior to prior to any appeal on my part, they they they ignored my initial appeal. They saw Citizens Against UFO Secrecy, and that was enough to send me a denial without even doing a search. So hopefully my arguments were persuasive, and if they were, then the then the court can do several things. And it wasn't until I suggested that they not rule that the judge not rule on the motion until 90 days and allow me to assist the agency in trying to find the documents. And if I can't get any closer in 90 days, come in and dismiss it. What's the sense? They say they can't find it. I don't can't tell them where to look. Dismiss it. He started making notes. He started writing a little bit for the first time. So I don't know. I'm very hopeful. He was very receptive.
+But that's not the issue. The issue is, separate and aside from whether the object exists, is whether a reasonable search. That's the law. All they have to do is a reasonable search, not an exhaustive search. A reasonable search. So the question is, and they have to accept. The judge has to accept the affidavits from the DOD in good at face value. In other words, unless I can raise an issue of bad faith, then they're presumed to have good faith, and the lawsuit's dismissed. So I'm hoping that that this SD Form 472, as well as the other arguments I made about the predisposition of the DOD prior to any appeal on my part, they they they ignored my initial appeal. They saw Citizens Against UFO Secrecy, and that was enough to send me a denial without even doing a search. So hopefully my arguments were persuasive, and if they were, then the court can do several things. And it wasn't until I suggested that they not rule that the judge not rule on the motion until 90 days and allow me to assist the agency in trying to find the documents. And if I can't get any closer in 90 days, come in and dismiss it. What's the sense? They say they can't find it. I don't can't tell them where to look. Dismiss it. He started making notes. He started writing a little bit for the first time. So I don't know. I'm very hopeful. He was very receptive.
 
 [00:28:24] Art Bell:  
 So you gave him what you really did was give him an
@@ -405,7 +405,7 @@ Or email access,
 That's a lot of people.
 
 [00:33:31] Peter Gersten:  
-They can write to CAUS and sign up for the monthly newsletter, which is which is the highlights of the daily CAUS updates. Now that address is CAUS, C-A-U-S. 8624 San Bruno, S-A-N B-R-U-N-O, two words, Drive, Scottsdale, Arizona 85258. And it's we have to charge because there's printing and postage.
+They can write to CAUS and sign up for the monthly newsletter, which is the highlights of the daily CAUS updates. Now that address is CAUS, C-A-U-S. 8624 San Bruno, S-A-N B-R-U-N-O, two words, Drive, Scottsdale, Arizona 85258. And it's we have to charge because there's printing and postage.
 
 [00:33:59] Art Bell:  
 Obviously.
@@ -1107,7 +1107,7 @@ What?
 It's not killing you.
 
 [01:37:45] Joel Rothschild:  
-No, it's not killing me, and I haven't I haven't had a serious opportunistic infection in a number of years. So obviously there's a big shift, and I think I represent that shift.
+No, it's not killing me, and I haven't had a serious opportunistic infection in a number of years. So obviously there's a big shift, and I think I represent that shift.
 
 [01:37:56] Art Bell:  
 Well, then maybe Albert's message was specifically for you. Maybe he was looking down a timeline and saw that you could live a productive life. Bingo. And so, hence the words.
@@ -1909,7 +1909,7 @@ Yeah, it's everywhere.
 Is it everywhere? All right.
 
 [02:36:30] Caller 14:  
-I've been positive for 14 years. So reading your book, well, it was just helpful on all kinds of levels. And I listened to Art Bell. I've been listening to him for years because I like the. I like that he asks the tough questions and he and he takes a. A detached stance and allows us to come to our own conclusions, and I felt from reading your book, you wrote it in that sort of an intelligent way where you didn't say, "I know this for sure." This is just just-I'm putting this out there. You decide. And it was an amazing book to read. I've been giving it to my friends. We've sort of been talking about it and calling up other people and talking to them about it because it really transcends gayness or straightness. It's about love. The message was about love, you know, and that it that it lives on. And art's always talking about that. And I think it's true.
+I've been positive for 14 years. So reading your book, well, it was just helpful on all kinds of levels. And I listened to Art Bell. I've been listening to him for years because I like the. I like that he asks the tough questions and he and he takes a. A detached stance and allows us to come to our own conclusions, and I felt from reading your book, you wrote it in that sort of an intelligent way where you didn't say, "I know this for sure." This is just just-I'm putting this out there. You decide. And it was an amazing book to read. I've been giving it to my friends. We've sort of been talking about it and calling up other people and talking to them about it because it really transcends gayness or straightness. It's about love. The message was about love, you know, and that it lives on. And art's always talking about that. And I think it's true.
 
 [02:37:13] Joel Rothschild:  
 In writing it, it was that Viktor Frankl thing again. I just wanted to- I didn't want to be emotional about the experiences, and I didn't want to editorialize. I just wanted to present them as they happened.
@@ -2156,7 +2156,7 @@ Through her deceased husband, who was going, who was an investigator for the mil
 Yes.
 
 [02:55:40] Caller 19:  
-And they're quite startling, and I wanted, I wanted to show you a couple of them.
+And they're quite startling, and I wanted to show you a couple of them.
 
 [02:55:46] Art Bell:  
 All right.
@@ -2882,7 +2882,7 @@ No, I think I don't know about that. Not not not the not the brightest bulb. Lig
 Not the brightest bulb in the castle.
 
 [03:19:05] Caller 28:  
-Well, I think that I'm that I'm here because I do have a lot of light, just to kind of keep the balance here.
+Well, I think that I'm here because I do have a lot of light, just to kind of keep the balance here.
 
 [03:19:14] Art Bell:  
 Well, for a guy who said nothing happened, a lot happened to you.

@@ -1285,7 +1285,7 @@ Oh, yes.
 Yeah.
 
 [01:39:17] George Carlin:  
-And I don't know if it's a function of age or intellect. You know, all of our intellect it is to be hoped, sharpen a little bit with age, and we get our perceptions a little clearer and and what it is we need from the world clearer. But in my case, I can say it's happened that way, and I find that I'm in love now with a woman. I'm engaged to a woman, Sally, who—well, let me put it this way. Let me let me bring you back just a few years. I had a wonderful marriage with my wife Brenda for 35, 36 years. Well, we were together about 37 years, and and Brenda died about two years ago, and now I've fallen in love with Sally, and we are kind of separate from the world. We have our own little circle of—it's like about three people.
+And I don't know if it's a function of age or intellect. You know, all of our intellect it is to be hoped, sharpen a little bit with age, and we get our perceptions a little clearer and and what it is we need from the world clearer. But in my case, I can say it's happened that way, and I find that I'm in love now with a woman. I'm engaged to a woman, Sally, who—well, let me put it this way. Let me bring you back just a few years. I had a wonderful marriage with my wife Brenda for 35, 36 years. Well, we were together about 37 years, and and Brenda died about two years ago, and now I've fallen in love with Sally, and we are kind of separate from the world. We have our own little circle of—it's like about three people.
 
 [01:40:06] Art Bell:  
 Yeah.

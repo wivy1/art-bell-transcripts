@@ -3457,7 +3457,7 @@ Why not?
 But I don't believe Oswald had taken back his American citizenship when he went to Russia.
 
 [02:46:44] Caller 38 (Charlie, Big C):  
-Well, let me let me put it this way: Are gangbangers a part of the militia?
+Well, let me put it this way: Are gangbangers a part of the militia?
 
 [02:46:48] Caller 41:  
 What gangbangers are you talking about? The ones or the lady

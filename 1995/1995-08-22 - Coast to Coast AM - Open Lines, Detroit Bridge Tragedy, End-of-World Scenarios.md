@@ -777,7 +777,7 @@ Yeah, it's true. And we had a police officer killed here in Phoenix. I'm calling
 Yes.
 
 [01:03:00] Caller 10:  
-A few a few days ago, and a couple kids got hit by lightning Sunday night.
+A few days ago, and a couple kids got hit by lightning Sunday night.
 
 [01:03:06] Art Bell:  
 Lightning!

@@ -816,7 +816,7 @@ And practice, and at first you're hitting all the wrong notes, and then slowly y
 No, that's a very very good analogy. I just wonder if one who is particularly gifted or adept, one who could play in front of a gigantic audience in New York, you know, at a major something or another, if that level of player might be able to affect the thinking of another.
 
 [01:04:06] Caller 13:  
-I will tell you that I've that I've discussed it with people. I've heard that that has been tried and in some cases has been effective. I can't tell you from a personal experience that. I can tell you that from my experience, I was about as psychic as a stone before I tried this. But I'm a very curious person, and I'm just a normal person, you know.
+I will tell you that I've discussed it with people. I've heard that that has been tried and in some cases has been effective. I can't tell you from a personal experience that. I can tell you that from my experience, I was about as psychic as a stone before I tried this. But I'm a very curious person, and I'm just a normal person, you know.
 
 [01:04:30] Art Bell:  
 Sure.
@@ -1998,7 +1998,7 @@ Well, either that or Ross Perot got him, depending on how you look at it.
 Yeah. And that's my final comment tonight.
 
 [02:08:38] Art Bell:  
-All right, sir. Thank you very much for the call. You think you think if the little gray guys landed, they would be led to a committee? I mean, most people, of course, would say, " Well, Bill Clinton," but maybe not. Maybe they'd pass right through Bill Clinton as they went through three back rooms to get to the place where the real power resides. First-time caller line. You're on the air. Hello.
+All right, sir. Thank you very much for the call. You think if the little gray guys landed, they would be led to a committee? I mean, most people, of course, would say, " Well, Bill Clinton," but maybe not. Maybe they'd pass right through Bill Clinton as they went through three back rooms to get to the place where the real power resides. First-time caller line. You're on the air. Hello.
 
 [02:09:06] Caller 36:  
 Hi.
@@ -2334,7 +2334,7 @@ This is Roy from Salt Lake.
 Hi, Roy.
 
 [02:26:26] Caller 41 (Roy):  
-I was thinking that part part of the reason that reason that you're being called the antichrist is because there's a lot of opposition from the liberals, and they want to have a way to get at you because of the approaching campaign and because of the nature of the battle that it is. Do you think that they're coming at you that because of that, because you stand for the conservative viewpoint?
+I was thinking that part part of the reason that you're being called the antichrist is because there's a lot of opposition from the liberals, and they want to have a way to get at you because of the approaching campaign and because of the nature of the battle that it is. Do you think that they're coming at you that because of that, because you stand for the conservative viewpoint?
 
 [02:26:54] Art Bell:  
 Possibly. I mean, what do I know?
@@ -3078,7 +3078,7 @@ You might be able to get away with it then if you could watch it very carefully.
 Out.
 
 [03:05:51] Art Bell:  
-So it'd be it'd be very simple. We just well,
+So it'd be very simple. We just well,
 
 [03:05:53] Caller 53 (Brian):  
 It depends too on whether you're Canadians from Newfoundland, from Quebec, or from British Columbia, because a lot of people from British Columbia sound like people from Oregon or or Washington.
@@ -3210,7 +3210,7 @@ I'm just reaching out and telling you I'll have anybody on.
 And that's very sad to hear because you are willing to invite Morris Dees. You invited.
 
 [03:10:42] Art Bell:  
-Well, now why are why are why are you sad to hear it when I would have people that you would like on too?
+Well, now why are you sad to hear it when I would have people that you would like on too?
 
 [03:10:48] Caller 54:  
 Because Louis Farrakhan is enemy of the white people. David Duke is a racial patriot. He's a big defender of civilization, a big patriot.

@@ -125,7 +125,7 @@ Yes, I think what we we look at, and again we have to take a look at 1947. Nobod
 Were they trying to suggest that the more humid a location, the more likely sightings? Hence, swamp gas, I think, was the big one back then.
 
 [00:10:05] Kevin Randle:  
-I think what they what they attempted to do after the Roswell crash takes place. Suddenly they know what the answer is. They're presented with a technology that's far superior to ours. If we can crack the codes, we leap ahead of our enemies. We have the technology then that could rule the world if we can figure it out. And if we can convince our enemies that nothing happened at Roswell, then we don't have to worry about espionage.
+I think what they attempted to do after the Roswell crash takes place. Suddenly they know what the answer is. They're presented with a technology that's far superior to ours. If we can crack the codes, we leap ahead of our enemies. We have the technology then that could rule the world if we can figure it out. And if we can convince our enemies that nothing happened at Roswell, then we don't have to worry about espionage.
 
 [00:10:30] Art Bell:  
 Oh no, that makes sense. That's right,
@@ -272,7 +272,7 @@ To prove the case.
 That's true.
 
 [00:19:17] Kevin Randle:  
-There is no doubt in my mind that bodies were recovered at Roswell. Once we have that in our possession, once we know what's going on based on that, then then subsequent cases are not nearly as important, other than their corroborative value. I think this list is put together much in the same way I put together the chronology for a history of UFO crashes, in that I accepted all the information, looked at all the information, and put it put it in the book whether I believed it to be accurate or not, because I felt we ought to put that much information out. There's always a possibility I was I had made a mistake. I might think that a case is is a hoax or a misidentification, and in fact be wrong about that. So I thought it sort of using the the Len Stringfield idea that let's put as much information out there as we can, and maybe it'll key a memory or it'll key something from someone else, and we'll put the whole thing together for us.
+There is no doubt in my mind that bodies were recovered at Roswell. Once we have that in our possession, once we know what's going on based on that, then then subsequent cases are not nearly as important, other than their corroborative value. I think this list is put together much in the same way I put together the chronology for a history of UFO crashes, in that I accepted all the information, looked at all the information, and put it in the book whether I believed it to be accurate or not, because I felt we ought to put that much information out. There's always a possibility I was I had made a mistake. I might think that a case is is a hoax or a misidentification, and in fact be wrong about that. So I thought it sort of using the the Len Stringfield idea that let's put as much information out there as we can, and maybe it'll key a memory or it'll key something from someone else, and we'll put the whole thing together for us.
 
 [00:20:14] Art Bell:  
 All right. for us. All right. Well, there are two famous now pieces of video. One, the Roswell autopsy, supposed, and the latest being the supposed interrogation of an alien at Area 51, which, by the way, ran on Strange Universe as well. I'm not going to ask you, Renee, because it's just too tempting to try to get to the top ten, and I know you don't want to give them all away because you got a show to do tomorrow night.
@@ -287,7 +287,7 @@ But Kevin, is there any, in your opinion, legitimate footage of aliens?
 Oh, I think the alien autopsy film that Ray Santilli and the boys has probably a fake. They're operating as if they know something about the film and they don't want us to know, and and have do it done everything in their power to make sure that we don't get sufficient information about it to make any kind of a a pronouncement. We also have to take a look at it from the point of view: is it's not incumbent upon us to prove that film a fake, but Ray Santelli should provide us with the information so that it can be authenticated. He's failed to do so. But there are some interesting things out there, some interesting photographs, some interesting things out there for us to take a look at.
 
 [00:21:37] Art Bell:  
-Oh, that's a non-committal answer. It's fine. What about what about this latest footage of an ET supposedly being interviewed at Area 51, I'm sure you've seen that, or seconds of it, or portions of a second.
+Oh, that's a non-committal answer. It's fine. What about this latest footage of an ET supposedly being interviewed at Area 51, I'm sure you've seen that, or seconds of it, or portions of a second.
 
 [00:21:51] Kevin Randle:  
 Oh, that that aired on Strange Universe. Correct. And I think, again, I'm dubious of that sort of thing because once again, the provenance of it hasn't been effectively established. I think we need to take we we need to take a look at all aspects of the UFO phenomena. I think with a very skeptical eye that we're not going to allow our personal beliefs, in fact, how we view these cases, and let the evidence carry us to where it goes. And I don't think on the interrogation of the alien, all the evidence is in yet. We have to. We have to wait until we we can get some more information and some more evidence before we can make a positive call on that.
@@ -323,7 +323,7 @@ There are there's the Ubatuba sample object seen to explode near Ubatuba, Brazil
 René, in this piece coming up, do you deal at all with the hard physical evidence aspect of it, or are you more into the sightings aspect?
 
 [00:27:42] René Barnett:  
-I think we're into a little bit of both, and basically what it what it is is it's just what we're calling it. It's the Strange Universe Top Ten UFOs, Top Ten Greatest UFOs. So what it is is that we're just listing it, giving a little bit of background and a little bit of evidence from each case.
+I think we're into a little bit of both, and basically what it is is it's just what we're calling it. It's the Strange Universe Top Ten UFOs, Top Ten Greatest UFOs. So what it is is that we're just listing it, giving a little bit of background and a little bit of evidence from each case.
 
 [00:28:03] Art Bell:  
 Including a little bit of hard physical evidence?
@@ -383,7 +383,7 @@ Unfortunately, no. And and what happened there was I had made the call to him wh
 Well, a lot of people then took all this very seriously, René. I have a question for you. I have an opportunity to interview the famous, infamous, mysterious Victor. Victor is willing to come on my program for apparently about an hour. hour, with a voice changing apparatus, and be interviewed with regard to the tape that you ran and the follow up that you're about to do on Strange Universe. Now, that probably is going to occur in the next few days, René. If you would be interested in getting a list of questions to me that you think would be appropriate to follow with Victor, it would be very helpful.
 
 [00:34:13] René Barnett:  
-I would love that, and I appreciate the opportunity. I would certainly love to have the opportunity to interview Victor myself, and I envy you for being able to. This is a real coup, I think, that you're getting him. We were certainly not afforded that afforded that opportunity at Strange Universe. In the fact that he's going to be on for a full hour is really great.
+I would love that, and I appreciate the opportunity. I would certainly love to have the opportunity to interview Victor myself, and I envy you for being able to. This is a real coup, I think, that you're getting him. We were certainly not afforded that opportunity at Strange Universe. In the fact that he's going to be on for a full hour is really great.
 
 [00:34:35] Art Bell:  
 Yeah, it's a lot of time. Absolutely. I wonder if I were to say, well, I'd like to bring René Barnett from Strange Universe on and let her also ask some questions. Whether Victor would then sprint away.
@@ -532,7 +532,7 @@ That was what they always they always played off. Well, it's no threat to nation
 All right, I have interviewed officers who were in missile silos in this country who said that UFOs hovered over their installations. That UFOs, in fact, deactivated some intercontinental ballistic missiles. I've had other people tell me that story is absolutely accurate, but I actually talked to one of the officers. 2020, long time ago, I think it was, did a story on a UFO that hovered over a Russian similar installation and began activating an ICBM. Now, whatever UFOs are, it seems to me that if they're doing that kind of thing, if they're not a threat to national security, then the people in Washington have their heads in a very dark place indeed.
 
 [00:49:54] Kevin Randle:  
-Well, the other the other side of that coin, the Air Force says we don't investigate UFOs anymore.
+Well, the other side of that coin, the Air Force says we don't investigate UFOs anymore.
 
 [00:49:59] Art Bell:  
 Right.
@@ -580,7 +580,7 @@ Don't touch that dial.
 Eight two five five east of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:56:11] Art Bell:  
-It is, and we're about to open the lines and let you ask Randle if you would like. He's been investigating UFOs a long time, so if you have a question, come now. All right, back now to Kevin Randle. Let us talk for a second about Heaven's Gate and the thirty-nine suicides in Rancho Santa Fe. When that story broke, Kevin, most folks decided they were going to blame me because we had had Courtney Brown on and a series of photographs showing an apparent anomaly behind Hale-Bopp, which we of course proved to be a hoax long before the suicides. But never mind that. The press decided several things. They decided that they were going to make this story about UFOs, no matter what, despite the suicide note saying that whether or not there's a companion is irrelevant. Despite the fact that they've been going after it 22 years, despite all kinds of facts, like they said that the marker was the comet, all the rest of it. If you do just a little bit of due diligence and research into what was going on with that cult, you would have come up with a very different story. But that is not what the American press wanted. By God, they were going to have their UFO equals suicide story, no matter what. And I wonder, I wonder if you kind of had the same take on it.
+It is, and we're about to open the lines and let you ask Randle if you would like. He's been investigating UFOs a long time, so if you have a question, come now. All right, back now to Kevin Randle. Let us talk for a second about Heaven's Gate and the thirty-nine suicides in Rancho Santa Fe. When that story broke, Kevin, most folks decided they were going to blame me because we had had Courtney Brown on and a series of photographs showing an apparent anomaly behind Hale-Bopp, which we of course proved to be a hoax long before the suicides. But never mind that. The press decided several things. They decided that they were going to make this story about UFOs, no matter what, despite the suicide note saying that whether or not there's a companion is irrelevant. Despite the fact that they've been going after it 22 years, despite all kinds of facts, like they said that the marker was the comet, all the rest of it. If you do just a little bit of due diligence and research into what was going on with that cult, you would have come up with a very different story. But that is not what the American press wanted. By God, they were going to have their UFO equals suicide story, no matter what. And I wonder if you kind of had the same take on it.
 
 [00:57:47] Kevin Randle:  
 You know, in twenty years ago, Applewhite and the cult came by my house.
@@ -811,7 +811,7 @@ Well, it was actually Mac Brazel.
 Okay.
 
 [01:18:48] Kevin Randle:  
-But again, it is speculation, completely and totally speculative. My favorite theory is that they were attempting to alert us to their presence in the most non-threatening way they could come up with was a crash saucer and dead aliens. What they what they were attempting to tell us was they were fallible, they were not godlike, they were like the human race. They could make mistakes. the The problem with that theory is simply that if it didn't work in Roswell, why select Roswell first of all? Because it's such an out of the way place. Why not do it somewhere closer to a population center? And if it didn't work the first time, why not do it again to make sure that the message gets through? don't understand why they didn't try to recover their craft and the bodies, unless they figured the craft was destroyed and the and once their fellows were dead, there was no reason to risk additional life in an attempt to recover it. We just really don't know what the motivation of an alien race would be.
+But again, it is speculation, completely and totally speculative. My favorite theory is that they were attempting to alert us to their presence in the most non-threatening way they could come up with was a crash saucer and dead aliens. What they were attempting to tell us was they were fallible, they were not godlike, they were like the human race. They could make mistakes. the The problem with that theory is simply that if it didn't work in Roswell, why select Roswell first of all? Because it's such an out of the way place. Why not do it somewhere closer to a population center? And if it didn't work the first time, why not do it again to make sure that the message gets through? don't understand why they didn't try to recover their craft and the bodies, unless they figured the craft was destroyed and the and once their fellows were dead, there was no reason to risk additional life in an attempt to recover it. We just really don't know what the motivation of an alien race would be.
 
 [01:19:50] Art Bell:  
 All right, try this one out for size, Art. This suggestion may have already been tried, but I haven't heard of it. Why not have the top ufologists file a suit against the government in order to call witnesses to present the evidence? Short of that, why not get with some production company, broadcast a live trial with real attorneys and a real jury, and present the evidence live, not rehearsed. Get a real judge, present the evidence in a court setting. If the evidence is there, present it in a forum that will affect the most people. Broadcast the trial during the day, and I'll bet the press would love it. If you do that, you in effect take it away from the tabloids. Have it live, not scripted. Have it take time, like the OJ trial, so it can sink in. Kind of a good idea. I wonder if anybody's thought of it, and if they haven't, there is the idea. Would that be one approach?
@@ -823,7 +823,7 @@ It certainly would be one approach, but we have to remember that we're dealing w
 Me. Witness the outcome of the OJ trial.
 
 [01:21:13] Kevin Randle:  
-Yeah, absolutely. We've got we've got a real problem with trying to present the evidence for the UFOs, and I think our mistake as ufologists has been not presenting it in a proper scientific setting, not following the proper scientific protocols. And if we elevate our standards to the scientific standards, then we may make some progress. But that is something that we have not been able to do to this
+Yeah, absolutely. We've got a real problem with trying to present the evidence for the UFOs, and I think our mistake as ufologists has been not presenting it in a proper scientific setting, not following the proper scientific protocols. And if we elevate our standards to the scientific standards, then we may make some progress. But that is something that we have not been able to do to this
 
 [01:21:45] Art Bell:  
 Okay, let's go back to the phones. West of the Rockies, you're on the air with Kevin Randle. Hi. Hello there.
@@ -1219,7 +1219,7 @@ It's really true.
 What about Bentwaters?
 
 [01:47:05] Kevin Randle:  
-Bentwaters, I think, is a very very important case. We have we have an Air Force Lieutenant Colonel, for example, sending a letter to the Ministry of Defense in Great Britain talking about the events.
+Bentwaters, I think, is a very very important case. We have an Air Force Lieutenant Colonel, for example, sending a letter to the Ministry of Defense in Great Britain talking about the events.
 
 [01:47:17] Art Bell:  
 Right.
@@ -1374,7 +1374,7 @@ Well, yeah, but you know you know what I live in Pahrump, Nevada, and I tell thi
 [01:54:25] Kevin Randle:  
 There you go. Every every morning.
 
-I think I think we are developing the next generation of military aircraft, and I'm not sure exactly what the capabilities are, and if it's not Aurora, they changed the code name on it. It doesn't mean it doesn't exist. They merely changed the code name, and that's one of the things that the Air Force did with their UFO investigation. They said, well, we had Project Sign, we closed it down. It doesn't exist anymore. And all they did was change the name to Project Grudge. Then they announced that Project Grudge had been closed down, and all they'd done was change the name to Project Blue Book.
+I think we are developing the next generation of military aircraft, and I'm not sure exactly what the capabilities are, and if it's not Aurora, they changed the code name on it. It doesn't mean it doesn't exist. They merely changed the code name, and that's one of the things that the Air Force did with their UFO investigation. They said, well, we had Project Sign, we closed it down. It doesn't exist anymore. And all they did was change the name to Project Grudge. Then they announced that Project Grudge had been closed down, and all they'd done was change the name to Project Blue Book.
 
 [01:54:55] Art Bell:  
 I never liked that name Grudge.

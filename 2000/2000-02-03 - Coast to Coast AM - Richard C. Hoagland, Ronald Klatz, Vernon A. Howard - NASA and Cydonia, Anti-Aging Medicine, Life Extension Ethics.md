@@ -98,7 +98,7 @@ That's when it was published. I've been at this for 17 years, almost 20 years. I
 All the while, NASA hissing and holding their hands in front of their eyes and.
 
 [00:07:07] Richard C. Hoagland:  
-You know where that story came from? I mean, just in case people think that's apocryphal, that is an actual bona fide story. It came to me from Dr. David Webb, who was a friend and colleague and a member of President Reagan's Space Commission in the mid 1980s. He was at a meeting on the Hill for joint Mars missions at which Sagan, and Friedman and some others were going to be testifying in front of Senator Matsunaga at one of one of the committee sessions, and during the break, Tom Rutenberg, who was one of our colleagues from the University of California, had the pictures with him because you know we never went anywhere without these big eleven by fourteen glossies of the Cydonia imagery.
+You know where that story came from? I mean, just in case people think that's apocryphal, that is an actual bona fide story. It came to me from Dr. David Webb, who was a friend and colleague and a member of President Reagan's Space Commission in the mid 1980s. He was at a meeting on the Hill for joint Mars missions at which Sagan, and Friedman and some others were going to be testifying in front of Senator Matsunaga at one of the committee sessions, and during the break, Tom Rutenberg, who was one of our colleagues from the University of California, had the pictures with him because you know we never went anywhere without these big eleven by fourteen glossies of the Cydonia imagery.
 
 [00:07:50] Art Bell:  
 Sure.
@@ -209,7 +209,7 @@ Obviously there are. Of course there are. Whatever anybody may or may not think 
 Well, if this is an even-handed process, if this is strictly just a film designed to lay for people some interesting possibilities in an entertaining fashion and to, you know, involve the American people in basically buying tickets to go to a film, they'd be crazy not to include links to Enterprise because, frankly, we have a very large and very vocal constituency, and that constituency, through your program, was what got us the pictures of Cydonia after twenty some years, a couple years ago. But I don't think it's a level playing field. I think it will be a cold day on Mars before they link. And frankly, I don't care because we have some other interesting things planned, and there is some real news that may be eclipsing even the political momentum of this film in the next few days.
 
 [00:17:08] Art Bell:  
-Well, and yeah, and we'll get to that in a moment. I think I think that I know what you are referring to, but I'll tell you something that link ought to be up on that site. What is it? `missiontomars.com` or something like that. I bet.
+Well, and yeah, and we'll get to that in a moment. I think that I know what you are referring to, but I'll tell you something that link ought to be up on that site. What is it? `missiontomars.com` or something like that. I bet.
 
 [00:17:20] Richard C. Hoagland:  
 `missiontomars.com`.
@@ -680,7 +680,7 @@ That's absolutely correct, Art. As a matter of fact, there's every reason to bel
 You know, a lot of people think that doctors like yourself think of themselves as gods. Do you?
 
 [01:01:45] Ronald Klatz:  
-No, no, no. God's much brighter than we are. I know too many doctors. Let me tell you that they're not. We're not as bright as we'd like to think we are, and unfortunately, most of us know that that's that's quite the case. Most of us are pretty humble about what we do, but the exciting, the most exciting thing in medicine right now is not HMO medicine, is not all the problems with malpractice and how you know the legal profession has has in my at least in my humble opinion, you know, ruined the profession of medicine. The exciting thing is the future of medicine, which is anti-aging, which is the biomedical revolution, which is the potential for a cure for almost all degenerative diseases that we live with, and we they're so prevalent that we think of them as natural when in fact they are not natural. By the way, those five those five home runs that I that I talked about earlier that you know we didn't quite get to those five different ways, and one of which could you know achieve immortality. Yes, is genetic engineering, nanotechnology, stem cell transplants or micro cell transplants, hormone replacement therapy and advanced growth factors, cellular repair.
+No, no, no. God's much brighter than we are. I know too many doctors. Let me tell you that they're not. We're not as bright as we'd like to think we are, and unfortunately, most of us know that that's that's quite the case. Most of us are pretty humble about what we do, but the exciting, the most exciting thing in medicine right now is not HMO medicine, is not all the problems with malpractice and how you know the legal profession has has in my at least in my humble opinion, you know, ruined the profession of medicine. The exciting thing is the future of medicine, which is anti-aging, which is the biomedical revolution, which is the potential for a cure for almost all degenerative diseases that we live with, and we they're so prevalent that we think of them as natural when in fact they are not natural. By the way, those five those five home runs that I talked about earlier that you know we didn't quite get to those five different ways, and one of which could you know achieve immortality. Yes, is genetic engineering, nanotechnology, stem cell transplants or micro cell transplants, hormone replacement therapy and advanced growth factors, cellular repair.
 
 [01:03:04] Art Bell:  
 What? Wait a minute, stop. I'm sorry. What stem cell?
@@ -1920,7 +1920,7 @@ Well, I'll get that straightened out in the morning. So if the listeners will be
 It's 1-877-477-9577.
 
 [02:45:43] Ronald Klatz:  
-I'll get that fixed first thing in the morning. I suppose that there's just too much interest, which is which is a good thing.
+I'll get that fixed first thing in the morning. I suppose that there's just too much interest, which is a good thing.
 
 [02:45:51] Art Bell:  
 Well, it's a telling thing, isn't it? In other words, as much as we sit here and fret about the social consequences, individually offered the opportunity, people are going to take it every time. Every every time, right, Doctor Howard?
@@ -2263,7 +2263,7 @@ Yeah.
 All right.
 
 [03:11:28] Ronald Klatz:  
-Yeah, I'm here too. I'm just waiting. Okay. Well, the new thing is is GHB, which was banned for very spurious reasons. It was. This is the date rape drug that the media has been beating their beating their chest about over the last few months. And the interesting thing with GHB is GHB has been used by the bodybuilding community for years. Very safe substance when used appropriately.
+Yeah, I'm here too. I'm just waiting. Okay. Well, the new thing is is GHB, which was banned for very spurious reasons. It was. This is the date rape drug that the media has been beating their chest about over the last few months. And the interesting thing with GHB is GHB has been used by the bodybuilding community for years. Very safe substance when used appropriately.
 
 [03:11:54] Art Bell:  
 Why is it called the date rape drug? I mean, what does it do?

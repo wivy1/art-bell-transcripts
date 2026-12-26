@@ -406,7 +406,7 @@ How did I do that, sir?
 Well, I mean, your very words have told me that that you embrace what it is that you are telling us. You have researched that you believe it. In other words, and that is that's I guess a faith, isn't it? Or am I wrong?
 
 [00:49:25] Robert Morning Sky:  
-I'm not sure that I that I understand what I'm expressing as my faith. Well,
+I'm not sure that I understand what I'm expressing as my faith. Well,
 
 [00:49:30] Art Bell:  
 I think you are. In other words, let me try again.
@@ -718,7 +718,7 @@ Yes, hold on here while we get out the sharper instruments here.
 I am not persuaded that Jesus, the persona in the Bible or excuse me in the New Testament, existed. I do believe that there was an individual who the Athenians referred to as the teacher of righteousness. I do believe there was a figure at that time, but one of the the difficulties with contemporary scholars in their research is that they will often take a name as Mary or a name like Joshua or even Moses and consider it to be in fact a name when in fact it's a title. It is appropriate to a priestess or a priest or a teacher. And so I'm going to suggest that Joshua or the figure that we call Jesus that is in fact a title and not a name. It refers to a teacher.
 
 [01:11:05] Art Bell:  
-Robert, we're about bottom of the hour, but I want to try this one out. I had you on the rack right now, and I had a nice sharp instrument. I was beginning to slice open your belly and expose your innards so that you might see them yourself, and telling you, either you embrace Jesus now and renounce everything you have said that you believe you have discovered and apparently believe, or we're going to start pulling out the pieces here until you either decide or expire. One of the two. Would you be busily renouncing, or would you be busily holding on till the till the very end?
+Robert, we're about bottom of the hour, but I want to try this one out. I had you on the rack right now, and I had a nice sharp instrument. I was beginning to slice open your belly and expose your innards so that you might see them yourself, and telling you, either you embrace Jesus now and renounce everything you have said that you believe you have discovered and apparently believe, or we're going to start pulling out the pieces here until you either decide or expire. One of the two. Would you be busily renouncing, or would you be busily holding on till the very end?
 
 [01:11:51] Robert Morning Sky:  
 I suggest that my response would be that Jesus, the teacher, was righteous. Christianity sucks.
@@ -2029,7 +2029,7 @@ Sure.
 All right. Thank you very much. And Robert, what to say to you, my friend? You're embarking, obviously, on a new life. Your life is going to change. If you're careful, it will continue. Thank you.
 
 [02:41:35] Robert Morning Sky:  
-Yes, fine. That's the consideration again. My family, my daughter, and and of course others that I that I care about, and I will do what I can. This program has gone. I mean, it's played no small part in convincing me that you know my estimation of mankind is true. That that we really are a compassionate race. We really do want the truth, and we're tired of the garbage that we've been fed. And I thank you very, very much. You you really were the first phone call that I accepted this morning, and I'm so pleased to be able to talk with you and and to share with you. And you do the same. Take care and be very careful. Thank you very, very much from both me and my family.
+Yes, fine. That's the consideration again. My family, my daughter, and and of course others that I care about, and I will do what I can. This program has gone. I mean, it's played no small part in convincing me that you know my estimation of mankind is true. That that we really are a compassionate race. We really do want the truth, and we're tired of the garbage that we've been fed. And I thank you very, very much. You you really were the first phone call that I accepted this morning, and I'm so pleased to be able to talk with you and and to share with you. And you do the same. Take care and be very careful. Thank you very, very much from both me and my family.
 
 [02:42:13] Art Bell:  
 Take care, Robert, and all of you. Be safe. That's Robert Morning Sky, and that's a wrap for thirty or whatever it is you say.

@@ -250,7 +250,7 @@ Yes, ma'am.
 That's it.
 
 [00:25:30] Caller 1:  
-We you were talking last night and couple of couple of nights ago about the Linda Thompson.
+We you were talking last night and couple of nights ago about the Linda Thompson.
 
 [00:25:38] Art Bell:  
 Okay, but we're not talking about that tonight. We have a computer.
@@ -2510,7 +2510,7 @@ And then why don't you do it? Then why are you?
 Well, because, sir, because he's not a killer.
 
 [02:12:53] Caller 29:  
-Okay, that's fine. He's not a killer. He's got nothing to fear. So why is he going to need to be? Why does, why does he need that much ammo in one clip? Why can't he just reload it?
+Okay, that's fine. He's not a killer. He's got nothing to fear. So why is he going to need to be? Why does he need that much ammo in one clip? Why can't he just reload it?
 
 [02:13:06] Art Bell:  
 All right. Well, your argument's out. I've got to run on, but I appreciate your call, sir. Thank you. And I just, you know, there's no logic there. There really, honestly, is no logic, and there is no difference between the guns they want to ban and the guns they say are okay. On the wild card line, you're on the air.
@@ -2788,7 +2788,7 @@ Yeah, Art Bell?
 Yes, indeed.
 
 [02:24:29] Caller 36:  
-Yeah, I just like to make a make a point, and that's that most of the senators that I've seen that are voting for this gun bill are from places where you really would need assault rifle.
+Yeah, I just like to make a point, and that's that most of the senators that I've seen that are voting for this gun bill are from places where you really would need assault rifle.
 
 [02:24:47] Art Bell:  
 What places are those?
@@ -3603,7 +3603,7 @@ Let me tell you something. We had a police officer about two months ago killed b
 Hey, assault weapons are no different than many semi-automatic rifles or shotguns. And yesterday, there was somebody killed in New York by a single-shot rifle. Should we ban that?
 
 [03:00:27] Caller 51 (Charlie):  
-Well, again, you've got you've got bullets that can go through bulletproof vest. I consider that. Tell me this: if it's no big deal, why is it that almost that you that the white that the White House has been inundated by police chiefs and police and law enforcement backing this bill, it seems like the gun nuts are the ones who are anti-law enforcement because again they're bucking up against law enforcement once again, saying, "Oh, we support anybody's right to own these guns." Why is law enforcement backing it?
+Well, again, you've got bullets that can go through bulletproof vest. I consider that. Tell me this: if it's no big deal, why is it that almost that you that the white that the White House has been inundated by police chiefs and police and law enforcement backing this bill, it seems like the gun nuts are the ones who are anti-law enforcement because again they're bucking up against law enforcement once again, saying, "Oh, we support anybody's right to own these guns." Why is law enforcement backing it?
 
 [03:00:59] Caller 50 (Doctor Democrat):  
 You got mixed feelings on law enforcement. Some police chiefs back it, some don't.

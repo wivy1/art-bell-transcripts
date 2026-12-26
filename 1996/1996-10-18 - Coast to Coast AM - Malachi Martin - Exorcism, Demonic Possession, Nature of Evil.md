@@ -395,7 +395,7 @@ In other words, their pact, their deal, they are at peace with and comfortable w
 That's right. That's right. And they have passed through the usual satanist rituals too, the three satanist rituals: the power of inflicting pain, the power of hating, and the power of burning fire. Fire is a is is part of the satanist and the luciferian Development, and they've passed through all those with flying colors.
 
 [00:45:49] Art Bell:  
-Doctor, I want I want to circle back for a second. Sure. You scared me quite well. You said, and this was going to be a major question for you this morning. Yeah. I talked to you about the quickening.
+Doctor, I want to circle back for a second. Sure. You scared me quite well. You said, and this was going to be a major question for you this morning. Yeah. I talked to you about the quickening.
 
 [00:46:02] Malachi Martin:  
 Yeah.
@@ -446,7 +446,7 @@ That's right. They're punished, and that's why in the Gospels, for instance, you
 Yes.
 
 [00:49:41] Malachi Martin:  
-And he and they rushed over the precipice into the water and drowned themselves. They could possess something. There's a sort of relief, a temporary relief, in not being condemned purely and simply to suffer in hell. And therefore they want they want something to inhabit. And Christ himself said that, and Saint Paul says, and Saint Peter and a lot of things in the New Testament say that the devil goes around seeking whom he may devour, like a lion, whom he may possess. And I must tell you that the increase, the enormous increase, about 800% over what it used to be, in our small area, because it's only a small area we do, the northeast corner, and it is a huge increase. And here's one more thing to say, Art, which may sort of provoke a whole stream of questions. Possession of the real diabolic kind is generational.
+And he and they rushed over the precipice into the water and drowned themselves. They could possess something. There's a sort of relief, a temporary relief, in not being condemned purely and simply to suffer in hell. And therefore they want something to inhabit. And Christ himself said that, and Saint Paul says, and Saint Peter and a lot of things in the New Testament say that the devil goes around seeking whom he may devour, like a lion, whom he may possess. And I must tell you that the increase, the enormous increase, about 800% over what it used to be, in our small area, because it's only a small area we do, the northeast corner, and it is a huge increase. And here's one more thing to say, Art, which may sort of provoke a whole stream of questions. Possession of the real diabolic kind is generational.
 
 [00:50:40] Art Bell:  
 Generational.
@@ -994,7 +994,7 @@ What's that?
 Is it a straightforward deal?
 
 [02:10:06] Malachi Martin:  
-No, no, it's never straightforward. Never straightforward. No, it's never straightforward. You're always at the heel of the hunt in the matter, but you think you think it's straightforward, but it isn't.
+No, no, it's never straightforward. Never straightforward. No, it's never straightforward. You're always at the heel of the hunt in the matter, but you think it's straightforward, but it isn't.
 
 [02:10:17] Caller 1 (Eva):  
 Oh no, no, no! What I mean is is what what I'm trying to figure out.
@@ -2284,7 +2284,7 @@ That by my own hand I cut myself off from leading a life according to God's will
 I thereby enter the grey area where I can never see the light again. I can never be with God. I can never have happiness, and I suffer the torment of being separated from the one thing that would have made me happy, would have made me beatified me forever, God and His beauty and His truth and His heaven.
 
 [03:40:56] Art Bell:  
-What about what about those people that suffer physical maladies that are terminal and horrible and simply...
+What about those people that suffer physical maladies that are terminal and horrible and simply...
 
 [03:41:04] Malachi Martin:  
 I know, I know.

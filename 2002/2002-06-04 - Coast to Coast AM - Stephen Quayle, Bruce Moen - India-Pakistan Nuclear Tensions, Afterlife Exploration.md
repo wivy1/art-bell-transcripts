@@ -137,7 +137,7 @@ Probably in the density of population, the way it is, you know, either one's goi
 Wouldn't it be lower tech to have a surface burst? In other words, go off when you hit the ground.
 
 [00:15:26] Stephen Quayle:  
-Oh yeah, and also you could put that in the back of a pickup and get you know somebody to drive it into town. You know, see that's what people forget. The same the same thing with ships. You know, Pakistan's got seaports, so does India. And what most people don't realize is India's got about I think 42 ships, the fourth largest navy in the world.
+Oh yeah, and also you could put that in the back of a pickup and get you know somebody to drive it into town. You know, see that's what people forget. The same thing with ships. You know, Pakistan's got seaports, so does India. And what most people don't realize is India's got about I think 42 ships, the fourth largest navy in the world.
 
 [00:15:43] Art Bell:  
 No, then what about the old mutual assured destruction? And and indeed, a hundred million dead or better-that's mutual assured destruction, suicidal. They are no matter who launches first, they're not going to be able to win and decapitate the other side. The other side is going to be able to react. There's going to be an exchange, and it is utter, absolute suicide. And by the way, I've seen articles saying that after it's all over, the U.S. would have to go in and clean it all up.
@@ -386,7 +386,7 @@ I know. I ran into the same problem, so now I'm an exiled Lutheran. So so you're
 Yeah, that was certainly my purpose in exploring it. As as one of those critical minded engineer types, it would be it'd be pretty hard to swallow most of what most religions teach.
 
 [00:38:55] Art Bell:  
-Right. Well, I'm into a lot of that too. I mean, I'm I've been in electronics all my all my life since I was a child, and there are specific answers to specific questions and specific things that you can do, and everything follows, good solid scientific logic. And so, how does an engineer who practices the same sort of thing approach trying to prove the afterlife? How do you do that? How do you make that from an engineering point of view? I mean, you're into I do A and it and and B occurs, right?
+Right. Well, I'm into a lot of that too. I mean, I'm I've been in electronics all my life since I was a child, and there are specific answers to specific questions and specific things that you can do, and everything follows, good solid scientific logic. And so, how does an engineer who practices the same sort of thing approach trying to prove the afterlife? How do you do that? How do you make that from an engineering point of view? I mean, you're into I do A and it and and B occurs, right?
 
 [00:39:31] Bruce Moen:  
 Right.
@@ -1616,7 +1616,7 @@ Thank you, Art.
 Right, that was just chance. That wasn't set up or anything else. That's amazing. So there's somebody who did it, Bruce. Bruce, I understand that you would like to have people attend your seminars, but have you told us enough in the program tonight so that people can try this with some hope of success based on what you've told us?
 
 [02:10:24] Bruce Moen:  
-Well, Art, there there is quite a bit more to it. Certainly, as Jenny just described, she hadn't been to the seminar when she attempted this, and she got her verification right away, which is which is very good. But there are more things to know. Things like our beliefs can can affect how we perceive over there and what we perceive over there. There are a number of certainly in a two-day seminar. There's more than just a little bit of imagination. There are a number of concepts and ideas that that I've come to understand through the years of doing this, including things like beliefs, including things like the nature of the way we perceive in non-physical reality, can cause us to can cause a lot of inaccuracy to creep in in what we're doing. So, I would say yes, people could certainly use that method and and make contact
+Well, Art, there there is quite a bit more to it. Certainly, as Jenny just described, she hadn't been to the seminar when she attempted this, and she got her verification right away, which is very good. But there are more things to know. Things like our beliefs can can affect how we perceive over there and what we perceive over there. There are a number of certainly in a two-day seminar. There's more than just a little bit of imagination. There are a number of concepts and ideas that that I've come to understand through the years of doing this, including things like beliefs, including things like the nature of the way we perceive in non-physical reality, can cause us to can cause a lot of inaccuracy to creep in in what we're doing. So, I would say yes, people could certainly use that method and and make contact
 
 [02:11:29] Art Bell:  
 And go explore

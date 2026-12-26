@@ -2096,7 +2096,7 @@ But you ought to be. But wait a minute, Stan. In a way, you ought to be with him
 Most of it's very expensive, Art. Oh yeah, problem.
 
 [02:22:27] H. Paul Shuch:  
-Oh no, I understand. But well, where Dr. Greer and I part company is that he seems to attribute all of our advanced technology to extraterrestrial influences. And I don't. I think I think that's selling humankind short. I think we have tremendous ability to develop very good technology on our own. Witness our ability to destroy our planet should we choose to. We didn't get that from extraterrestrials. We did that ourselves.
+Oh no, I understand. But well, where Dr. Greer and I part company is that he seems to attribute all of our advanced technology to extraterrestrial influences. And I don't. I think that's selling humankind short. I think we have tremendous ability to develop very good technology on our own. Witness our ability to destroy our planet should we choose to. We didn't get that from extraterrestrials. We did that ourselves.
 
 [02:22:47] Art Bell:  
 Well, we got that from people like Stan.

@@ -268,7 +268,7 @@ Okay. Yes. So I believe that man has lost his, his cosmic consciousness since he
 All right. Again, I want to understand how serious these dates are. How much energy there is?
 
 [00:20:38] Louis Turi:  
-Okay. We have been since the beginning of time, including California, suffering earthquakes. Okay. Okay. So those energy coming down will be no more and no less. Okay. We had we had that terrible earthquake in Japan, of course.
+Okay. We have been since the beginning of time, including California, suffering earthquakes. Okay. Okay. So those energy coming down will be no more and no less. Okay. We had that terrible earthquake in Japan, of course.
 
 But you have to remember also that we kept record of these earthquakes for less than a hundred years. Millions of years have elapsed before then, and how many earthquakes that haven't been reported? So the energy will not be worse than what it is. It has always been always been from a 3.5 to 8.2 maximum. It's not going to go higher than that. And those dates I'm giving you have the potential of being from a 4.5 to obviously a 6.5 earthquake.
 
@@ -332,7 +332,7 @@ I want to show you what prediction is all about. You see.
 And how, how serious in May and June is?
 
 [00:25:20] Louis Turi:  
-There'll be there'll be much worse in May, the end of May and the beginning of June. There'll be much worse. That'll be that's where the maximum energy will be hitting us.
+There'll be much worse in May, the end of May and the beginning of June. There'll be much worse. That'll be that's where the maximum energy will be hitting us.
 
 [00:25:31] Art Bell:  
 Which could produce earthquakes.

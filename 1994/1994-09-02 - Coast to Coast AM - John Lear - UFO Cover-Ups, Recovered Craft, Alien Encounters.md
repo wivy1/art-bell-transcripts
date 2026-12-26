@@ -1956,7 +1956,7 @@ How you doing? I want to know if you could tell me anything more about the alien
 [02:16:01] Art Bell:  
 All right, I will. Thank you. Yeah, he's right, John. I have a young man who has what he believes is an alien creature, the body of an alien creature, which is now dried. It's pretty good size. It's very hard to describe, John. I've got very good 35-millimeter photographs of it, and I've got a videotape of it as well. I'm getting them scanned and put up on internet, probably by the middle of next week.
 
-The thing looks the closest I can come, John, is it almost looks bat-like, but it's not a bat. It's pretty good size. It's a couple of feet tall, two or three feet tall, and it is very, very weird. Now, without seeing it, it would be impossible for you to comment. But it supposedly came from Puerto Rico, where there's been quite a quite a bit of UFO activity, hasn't there?
+The thing looks the closest I can come, John, is it almost looks bat-like, but it's not a bat. It's pretty good size. It's a couple of feet tall, two or three feet tall, and it is very, very weird. Now, without seeing it, it would be impossible for you to comment. But it supposedly came from Puerto Rico, where there's been quite a bit of UFO activity, hasn't there?
 
 [02:16:57] John Lear:  
 Yeah.
@@ -2400,7 +2400,7 @@ Okay, hi, good morning. I'd like to say that just out of common sense, and it's 
 Yes.
 
 [02:35:11] Caller 29 (Juan):  
-Okay. Time travel. The way the way you're looking at it, I think time travel back in the past, there's no way you can see time from back in the past, but you'll never you'll never be able to travel it. You only see the light from it. And as far as in the future, that you might be able to do that too, but you'll never be able to come back to your own time. Just on, you know.
+Okay. Time travel. The way you're looking at it, I think time travel back in the past, there's no way you can see time from back in the past, but you'll never you'll never be able to travel it. You only see the light from it. And as far as in the future, that you might be able to do that too, but you'll never be able to come back to your own time. Just on, you know.
 
 [02:35:34] Art Bell:  
 All right, Juan, uh, Juan, what are you basing these comments?
@@ -2700,7 +2700,7 @@ Yeah, I'm calling from Medford, Oregon.
 Medford. Yes. What's your question?
 
 [02:50:00] Caller 34:  
-I know quite a bit about the UFO subject, and I take note of the fact that these beings seem to be quite interested in the human soul. I think Whitley Strieber said that he doesn't believe that any human being on Earth really knows what these what these beings are and what they really represent.
+I know quite a bit about the UFO subject, and I take note of the fact that these beings seem to be quite interested in the human soul. I think Whitley Strieber said that he doesn't believe that any human being on Earth really knows what these beings are and what they really represent.
 
 Also, for your information, you know when a moth goes to the light, you can grab it, and it makes it easier to grab and do whatever you want with it.
 

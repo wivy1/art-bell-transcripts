@@ -95,7 +95,7 @@ The I did one other check is I wanted to see if there were any known comets in t
 I bet.
 
 [00:09:16] Alan Hale:  
-I've got I've got an object. It doesn't seem to be anything listed at that position either-galaxies or comets or anything. I actually did send a tentative email to the Central Bureau telling them I had a possible comet at that point, and then I went outside and looked through the eyepiece of the telescope, and I saw beyond all doubt that the thing had moved. So I knew I had a comet at this point.
+I've got an object. It doesn't seem to be anything listed at that position either-galaxies or comets or anything. I actually did send a tentative email to the Central Bureau telling them I had a possible comet at that point, and then I went outside and looked through the eyepiece of the telescope, and I saw beyond all doubt that the thing had moved. So I knew I had a comet at this point.
 
 [00:09:36] Art Bell:  
 So now you know you've got a comet. At this point, one question would be: Why does Alan Hale get to discover a comet when there's all these great big university telescopes out there, I mean gigantic telescopes, and yet Alan Hale in his backyard is finding this comet, and they're not. How come?
@@ -550,7 +550,7 @@ Huh. I thought, well, I let me see what's going on here. So I was finally, throu
 And finally, I was able to track down a copy of that image, and I pretty much recognized immediately what it was. I could tell right away it was a bright star that was in the field. But to me, it's not enough just to say, "Well, it's a bright star," because I said so. I went and dug up some old photographs taken of that exact same part of the sky. Back in the early 1950s, there was an all-sky photographic survey conducted from Palomar Observatory in California. That over the past few years, that entire what's called the Palomar Sky Survey has been digitized and put on the World Wide Web. And I went ahead and got on the web, downloaded a Copy of that same part of the sky was able to match the stars in Mr. Shramek's image with the star field on the Palomar Sky Survey, and sure enough, there is a very bright star in the exact same position as his object.
 
 [00:44:28] Art Bell:  
-How did how did he manage to get that Saturn-like appearance or what appeared to be rings when other stars in the same image didn't have them? Why would that have occurred?
+How did he manage to get that Saturn-like appearance or what appeared to be rings when other stars in the same image didn't have them? Why would that have occurred?
 
 [00:44:42] Alan Hale:  
 Because it is by far the brightest star in that image. The other stars that are in his image are quite a bit dimmer than that. And essentially, once you start overexposing any stellar image on an astronomical photograph, you start to get what are called diffraction effects. If you look at that exact same field on the Palomar Sky Survey image that I was just referring to, you will also see diffraction spikes in the very same star. Again, because the star image is overexposed, and it's just a common effect. It's due to the optics inside the telescope itself.
@@ -622,7 +622,7 @@ Yes, he did.
 Yeah. Now the fact that he was ninety something may or may not have had anything to do with that. But
 
 [00:48:33] Art Bell:  
-That's right. Listen, we're heard all over the world, and I've got, I've got a fax here that says, " Hi, Art Mark from Sydney, Australia. Do you know, or could you please ask Alan whether I can see Comet Hale-Bopp in the southern skies. So, what about somebody way down in Australia?
+That's right. Listen, we're heard all over the world, and I've got a fax here that says, " Hi, Art Mark from Sydney, Australia. Do you know, or could you please ask Alan whether I can see Comet Hale-Bopp in the southern skies. So, what about somebody way down in Australia?
 
 [00:48:52] Alan Hale:  
 Okay, right now he is out of luck.

@@ -116,7 +116,7 @@ You said it took photographs right until it impacted, right?
 That's right, the very last one.
 
 [00:15:17] Art Bell:  
-You've got, you've got those on your website. People can see them. I guess it got really, really close. And they didn't see any, no rock bugs, right?
+You've got those on your website. People can see them. I guess it got really, really close. And they didn't see any, no rock bugs, right?
 
 [00:15:26] Linda Moulton Howe:  
 No, no.

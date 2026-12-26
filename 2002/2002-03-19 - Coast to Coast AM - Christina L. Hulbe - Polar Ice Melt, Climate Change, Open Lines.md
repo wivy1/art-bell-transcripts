@@ -810,7 +810,7 @@ Oh, yeah, certainly. So there's this long-term climate cooling that's been going
 Trivial, huh? Compared to that's amazing.
 
 [01:41:05] Christina L. Hulbe:  
-Compared to the yeah anthropogenic CO2 in the models, you know how that, how that all plays out. You know it depends on what we choose to do with our fossil fuel consumption. It depends on the quality of the models, and they're changing all the time. But they're really getting a lot better now, and they're, I think, getting to be more and more credible.
+Compared to the yeah anthropogenic CO2 in the models, you know how that all plays out. You know it depends on what we choose to do with our fossil fuel consumption. It depends on the quality of the models, and they're changing all the time. But they're really getting a lot better now, and they're, I think, getting to be more and more credible.
 
 [01:41:26] Art Bell:  
 Well, this Navy story struck me. I mean, up north again. If we go to the North Pole, what's happening up there is astounding. I mean, they're saying our submarines, which have been hiding under the ice traditionally for years, are not going to be hiding under the ice anymore because there isn't going to be any ice.
@@ -846,7 +846,7 @@ Yeah, and and something that folds into that is trying to make wise decisions. I
 Are you getting a lot of media contact about Larsen B?
 
 [01:43:39] Christina L. Hulbe:  
-Yeah, I certainly am. It's been it's been a pretty exciting day. I've talked a lot with local media, some national media. You know, it's a big event, and it's an event that we can look at the imagery, we can understand. You know, there's a perceptible, pretty dramatic change. It's a nice kind of story to make those connections. And for me, I mean, you know, the money that supports the science that I do, I get a lot of support from my university, from Portland State. That's important. But I also get support from the National Science Foundation and from NASA, so in some sense I'm a public employee. In many senses, I'm a public employee. So to me, it's important to be talking with you about this.
+Yeah, I certainly am. It's been a pretty exciting day. I've talked a lot with local media, some national media. You know, it's a big event, and it's an event that we can look at the imagery, we can understand. You know, there's a perceptible, pretty dramatic change. It's a nice kind of story to make those connections. And for me, I mean, you know, the money that supports the science that I do, I get a lot of support from my university, from Portland State. That's important. But I also get support from the National Science Foundation and from NASA, so in some sense I'm a public employee. In many senses, I'm a public employee. So to me, it's important to be talking with you about this.
 
 [01:44:22] Art Bell:  
 That funding is probably quite safe at the moment, isn't it?
@@ -1624,7 +1624,7 @@ Yeah.
 Right.
 
 [02:33:00] Caller 25:  
-Right, and I was wondering also with the Arctic melting, what's it what's it going to do to the whales that feed up there? Because they feed on the plankton and then go south to breed and then go. I know they don't eat in the meantime.
+Right, and I was wondering also with the Arctic melting, what's it going to do to the whales that feed up there? Because they feed on the plankton and then go south to breed and then go. I know they don't eat in the meantime.
 
 [02:33:13] Art Bell:  
 I know. Well, if you listen carefully to what she said, she is of course you know a very conservative scientist. But if you listen carefully, she said that migration patterns, insects, everything is going to be affected by the changes that are now.

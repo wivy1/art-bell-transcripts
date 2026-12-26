@@ -1072,7 +1072,7 @@ Rave. R A V E.
 What do they do at rave parties?
 
 [01:16:25] Caller 17 (Matt):  
-Well, they seems it's a band of individuals that go and they rent out certain spaces, and basically they play this type of music that's called techno music, and they do a lot of the the ecstasy kind of drugs there, a lot of acid, and what it comes down to is that there's a little problem that's happening, and it's a lot of these kids are starting to flip on some of the drugs that they're that they're serving here at the rave parties, and it seems like none of the authorities around here seem to catch on to a lot of this, and it's so highly publicized, I just don't understand why why it doesn't get busted. How how
+Well, they seems it's a band of individuals that go and they rent out certain spaces, and basically they play this type of music that's called techno music, and they do a lot of the the ecstasy kind of drugs there, a lot of acid, and what it comes down to is that there's a little problem that's happening, and it's a lot of these kids are starting to flip on some of the drugs that they're serving here at the rave parties, and it seems like none of the authorities around here seem to catch on to a lot of this, and it's so highly publicized, I just don't understand why why it doesn't get busted. How how
 
 [01:17:09] Art Bell:  
 Old are
@@ -1612,7 +1612,7 @@ Well, when I I too lived in Japan for a quite a while, and I was poor, and I'll 
 I've eaten plenty of that the last couple weeks.
 
 [01:50:13] Art Bell:  
-Yeah, there you go. Give us an idea. Typically, if you could give us a reference for an item that we know, what are what are prices like now?
+Yeah, there you go. Give us an idea. Typically, if you could give us a reference for an item that we know, what are prices like now?
 
 [01:50:23] Caller 25:  
 Okay. Well, just for an example, Coca-Cola. Everybody knows that a can of Coke is about $1.10 American money. And the thing is, if you buy six, you have to pay $6.60. You can't get a discount for buying six cans like you can in a normal supermarket in America.

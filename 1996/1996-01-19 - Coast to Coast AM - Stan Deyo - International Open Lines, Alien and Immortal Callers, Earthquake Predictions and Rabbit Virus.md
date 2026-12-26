@@ -800,7 +800,7 @@ It is embarrassing. Listen, then I have another question for you, there, Mister 
 Yeah.
 
 [01:06:55] Art Bell:  
-And I want to ask you about that, but first, Stan, there, there was something else recently about. Well, let me let me go ahead and ask you first about the. Oh, oh, I know your email messages to me. I got one in which you said, "Look out down in the in the near Indonesia," and and off New York, I think you said, and then you sent me a second fax, and so I decided not to read the first fax.
+And I want to ask you about that, but first, Stan, there, there was something else recently about. Well, let me go ahead and ask you first about the. Oh, oh, I know your email messages to me. I got one in which you said, "Look out down in the in the near Indonesia," and and off New York, I think you said, and then you sent me a second fax, and so I decided not to read the first fax.
 
 [01:07:23] Stan Deyo:  
 Yeah, I understand that for good reason. Just as we saw all this activity brewing in the north of us on our naval charts, the U.S. Navy that very day changed the color coding on the charts and screwed up the whole process, so we couldn't see it for two or three days.
@@ -1238,7 +1238,7 @@ And about the time that the array of transducers, transponders, I should say, pa
 Wow!
 
 [01:25:04] Caller 10 (John):  
-You know, like a like a bright white light shining in the sea.
+You know, like a bright white light shining in the sea.
 
 [01:25:09] Art Bell:  
 Yes, sir.

@@ -1591,7 +1591,7 @@ I think that they're not aware of the effect that they have on men, and that the
 Oh, I don't know about that. I think women are generally aware of the effect they have on men.
 
 [01:40:27] Caller 17 (Mary):  
-Well, in a general way, but not specifically. So I think that if men want their daughters to be safe, they ought to tell them how to how to protect themselves. I said they shouldn't shouldn't. But
+Well, in a general way, but not specifically. So I think that if men want their daughters to be safe, they ought to tell them how to protect themselves. I said they shouldn't shouldn't. But
 
 [01:40:41] Art Bell:  
 Generally, you think women? Expose themselves so much. Women? Oh, I've got it. All right, so women should women should cover up.
@@ -1816,7 +1816,7 @@ You've got the
 Wobbly effect was considered the only way physics can describe that.
 
 [01:54:28] Art Bell:  
-You've got you've got legitimate investigators on your case. Who?
+You've got legitimate investigators on your case. Who?
 
 [01:54:32] Caller 20 (Gary):  
 I have a Mister Jim Cross who was originally associated with MUFON and now is doing independent research.
@@ -2208,7 +2208,7 @@ Oh, it was a beautiful place. Green grass, like a lawn. Kind of a sloping hill, 
 Do you think these worlds really exist?
 
 [02:16:57] Caller 25 (Mike):  
-Well, I've seen them. I mean, I can't deny them. I've experienced them. You had a caller a number of years ago who said, and because of time constraints, he couldn't let her get into get into it. Who said that she experienced portals, and you'd be surprised as to the kinds of things that can be seen through them, or that could pass through them, and furthermore, there was a case where and I had friends who actually invited me over to their apartment, third floor apartment, that had a portal in their closet, and there was something that came through, and it was solid enough to nudge me in the ribs. It was like this big friendly dog. It wasn't a ghost.
+Well, I've seen them. I mean, I can't deny them. I've experienced them. You had a caller a number of years ago who said, and because of time constraints, he couldn't let her get into it. Who said that she experienced portals, and you'd be surprised as to the kinds of things that can be seen through them, or that could pass through them, and furthermore, there was a case where and I had friends who actually invited me over to their apartment, third floor apartment, that had a portal in their closet, and there was something that came through, and it was solid enough to nudge me in the ribs. It was like this big friendly dog. It wasn't a ghost.
 
 [02:17:35] Art Bell:  
 Oh,
@@ -2661,13 +2661,13 @@ Boy, I tell you, that's a scary sound. I tell you.
 It is, yes.
 
 [02:34:42] Caller 32 (Frank):  
-Well, I tell you, I got a story about I was I was visited by aliens. Last summer, I was out that in the backyard, and and I got there's just lights. It was late at night. There's lights going all around, and pretty soon, what happened is is they started to converge right in right in the middle, and they came down and it was like a ship, and landed right in my field. I got about 10 acres out there.
+Well, I tell you, I got a story about I was I was visited by aliens. Last summer, I was out that in the backyard, and and I got there's just lights. It was late at night. There's lights going all around, and pretty soon, what happened is is they started to converge right in the middle, and they came down and it was like a ship, and landed right in my field. I got about 10 acres out there.
 
 [02:35:11] Art Bell:  
 Yes, sir.
 
 [02:35:11] Caller 32 (Frank):  
-And and these guys came out and they were gray. They, I tell you, these were the grays, and they came out and they went up to me, and I swear to goodness, I was scared and I didn't know what to do. I thought they were going to hurt me or something, and take me away in their ship. And you know, I got I got things to do, you know. So so I mean so anyway, there they were and they were pointing at me, and they're talking amongst themselves in kind of a threatening manner, and I didn't know what to do. I didn't have no my shotgun with me, so I just pulled out eyes and pepper spray, you know. And they got them big old eyes.
+And and these guys came out and they were gray. They, I tell you, these were the grays, and they came out and they went up to me, and I swear to goodness, I was scared and I didn't know what to do. I thought they were going to hurt me or something, and take me away in their ship. And you know, I got things to do, you know. So so I mean so anyway, there they were and they were pointing at me, and they're talking amongst themselves in kind of a threatening manner, and I didn't know what to do. I didn't have no my shotgun with me, so I just pulled out eyes and pepper spray, you know. And they got them big old eyes.
 
 [02:35:51] Art Bell:  
 You pepper sprayed grays?

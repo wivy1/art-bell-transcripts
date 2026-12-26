@@ -380,7 +380,7 @@ Or do we just—
 We won't be hampered by these dark forces that we want to call them dark forces. It's all science, really, that are here to constantly cut us off at the pass all the time. We don't have a chance to advance, or we've seen this. We see we see the aliens coming in with very high technology, and they're not letting us have a bit of it. They're holding on to it like with white knuckles because it's a power thing; it's all part of the same great agenda, so to speak.
 
 [00:28:59] Art Bell:  
-You are as well a prophet. You have you have seen what is coming.
+You are as well a prophet. You have seen what is coming.
 
 [00:29:03] Wendy Lockwood:  
 I have.
@@ -389,7 +389,7 @@ I have.
 Can you give us kind of a word picture of what is coming and when?
 
 [00:29:11] Wendy Lockwood:  
-Well, we have we have about two years at the very very most before the great finale will happen. There's going to be the great clash between the two forces, and Mars is going to play a part in it. Mars does not like what we're doing up there. They're not our friends; they never have been. That's why Mars is the god of war. That's why he was referred to as the god of war. Right. War.
+Well, we have about two years at the very very most before the great finale will happen. There's going to be the great clash between the two forces, and Mars is going to play a part in it. Mars does not like what we're doing up there. They're not our friends; they never have been. That's why Mars is the god of war. That's why he was referred to as the god of war. Right. War.
 
 [00:29:45] Art Bell:  
 Right.
@@ -449,13 +449,13 @@ Have you ever heard of Richard S. Shaver?
 Ah, I'm sorry, I have not.
 
 [00:34:17] Wendy Lockwood:  
-Okay, he's one of the greatest of all science fiction writers. He's dead now, but Star Wars was patterned after him, and a lot of the Star Trek and so forth was patterned after a lot of what he wrote about. His experiences actually came from going into the caves himself. I was one of one of his three students. He was a very famous man, and he taught me many things. I have many of his letters still, and he taught me many things about the inner Earth. And once you learn enough about what he alone taught, you'll know that nobody could make that up. It's just-it's too wondrous for anybody to make up. But he was taken there, and then there's a lot of other people who had very similar experiences as him, who had gone into the inner earth and gone into the caverns. There's some degenerate races that are down there. A lot of the Lemurians are under America right now.
+Okay, he's one of the greatest of all science fiction writers. He's dead now, but Star Wars was patterned after him, and a lot of the Star Trek and so forth was patterned after a lot of what he wrote about. His experiences actually came from going into the caves himself. I was one of his three students. He was a very famous man, and he taught me many things. I have many of his letters still, and he taught me many things about the inner Earth. And once you learn enough about what he alone taught, you'll know that nobody could make that up. It's just-it's too wondrous for anybody to make up. But he was taken there, and then there's a lot of other people who had very similar experiences as him, who had gone into the inner earth and gone into the caverns. There's some degenerate races that are down there. A lot of the Lemurians are under America right now.
 
 [00:35:21] Art Bell:  
 Oh.
 
 [00:35:22] Wendy Lockwood:  
-Oh yes. The, of course, the reptoids, the draconians, are Lemurian, and then their little their little grays, their slaves, are also Lemurian, but then they don't originate from here. The reptoids came from the planet of Eros, which exploded. Presently, it is the asteroid belt out beyond Mars, and they had invaded Eros. And the Chinese people lived on Eros.
+Oh yes. The, of course, the reptoids, the draconians, are Lemurian, and then their little grays, their slaves, are also Lemurian, but then they don't originate from here. The reptoids came from the planet of Eros, which exploded. Presently, it is the asteroid belt out beyond Mars, and they had invaded Eros. And the Chinese people lived on Eros.
 
 [00:35:59] Art Bell:  
 You said a planet that exploded, didn't you?
@@ -467,7 +467,7 @@ Yes, the planet. Well, it actually was exploded through atomic power because the
 What do you know about those asteroids?
 
 [00:36:50] Wendy Lockwood:  
-They're coming from Eros, and they hibernate, and there these beings are wholly evil. They can live through anything and never eat for hundreds of years, thousands of years. They're cold-blooded. They took over Russia. This is what happened to Russia. Why Russia degenerated so badly? They were discovered and unearthed in Russia, in the great ice caves of Russia, during the early part of the century. And this is how they begin to come back and take over the world again, because they were frozen and they were out of touch with the world. But once they thawed them out, they came back to life. And some of them didn't, and some did. It was an underground city where there were thousands of people that they went in and they brought a lot of the frozen bodies back. Some just went ahead and decayed, but then those who were the serpents didn't. And that was at the time that communism took over, and Stalin was the first takeover of a serpent, because they can take over a body and give the hypnotic appearance of being human, and they but at the same time they're not, and it's a very horrible thing. They work through the governments of the world to control people. They work work through a form of hypnosis. They influence television. They influence the media, and you know yourself where television is gone these days. It's all the influence. It's all part. It's all all going to come down to the bottom line in a few years, and there's going to be a great war between the those who are living on the inner earth, the great giants who are living there. They are. We're going to go into battle with them, and there'll be sides taken. They will. There will be a shift of the Earth's axis again, due to due to the war. Part of the shift will be done deliberately. This great being who who will be what they call the Lord of the World, Maitreya. Some in the East they call him. In the East they also call him Rigden Jayapo. Or the White Buckram, the white rider on the white horse. Christians call him Jesus. It's not religion, please please believe me, it's not religion, but it's high ethics at the same time. All those great teachings were brought down into religion when civilizations fell and didn't understand them. So that's how they preserved some of them anyway, and that's the good side anyway.
+They're coming from Eros, and they hibernate, and there these beings are wholly evil. They can live through anything and never eat for hundreds of years, thousands of years. They're cold-blooded. They took over Russia. This is what happened to Russia. Why Russia degenerated so badly? They were discovered and unearthed in Russia, in the great ice caves of Russia, during the early part of the century. And this is how they begin to come back and take over the world again, because they were frozen and they were out of touch with the world. But once they thawed them out, they came back to life. And some of them didn't, and some did. It was an underground city where there were thousands of people that they went in and they brought a lot of the frozen bodies back. Some just went ahead and decayed, but then those who were the serpents didn't. And that was at the time that communism took over, and Stalin was the first takeover of a serpent, because they can take over a body and give the hypnotic appearance of being human, and they but at the same time they're not, and it's a very horrible thing. They work through the governments of the world to control people. They work work through a form of hypnosis. They influence television. They influence the media, and you know yourself where television is gone these days. It's all the influence. It's all part. It's all all going to come down to the bottom line in a few years, and there's going to be a great war between the those who are living on the inner earth, the great giants who are living there. They are. We're going to go into battle with them, and there'll be sides taken. They will. There will be a shift of the Earth's axis again, due to the war. Part of the shift will be done deliberately. This great being who who will be what they call the Lord of the World, Maitreya. Some in the East they call him. In the East they also call him Rigden Jayapo. Or the White Buckram, the white rider on the white horse. Christians call him Jesus. It's not religion, please please believe me, it's not religion, but it's high ethics at the same time. All those great teachings were brought down into religion when civilizations fell and didn't understand them. So that's how they preserved some of them anyway, and that's the good side anyway.
 
 [00:39:30] Art Bell:  
 All right. Listen, we're at the top of the hour, and so if you can stay, we'll break here, and I would like you, to talk to my audience.
@@ -623,7 +623,7 @@ Well, let me tell you what my philosophies are about religion. Religion is the b
 That's always bothered me as well.
 
 [00:48:05] Wendy Lockwood:  
-Yes, right. It kept them. It was a power tactic to keep people involved in religion and it drove religion into being more of a business than than what it was originally set up for, just to teach the great the great laws and rules of the cosmos and science. That's what religion is really about.
+Yes, right. It kept them. It was a power tactic to keep people involved in religion and it drove religion into being more of a business than than what it was originally set up for, just to teach the great laws and rules of the cosmos and science. That's what religion is really about.
 
 [00:48:28] Art Bell:  
 Yes, I've always struggled with that as well with regard to religion. No question about it.

@@ -73,7 +73,7 @@ Who said that, please?
 General Thomas J. DuBose.
 
 [00:07:48] Art Bell:  
-How do, how do we know he said that?
+How do we know he said that?
 
 [00:07:50] Kevin Randle:  
 We have him on videotape.
@@ -379,7 +379,7 @@ Well, as I said, one of the ways we get it open is is to convince the media to l
 But if we can convince people that the level of research is high enough and the documentation is good enough, then we can apply that pressure to the proper individuals in Congress. And and Congressman Schiff and the GAO investigation is certainly a step in the right direction. The work being done by Senator Jeff Bingaman and other senators to find out what's going on with Moon Dust is a step in the right direction.
 
 [00:33:42] Art Bell:  
-All right. What about what about Hazel O'Leary, who has released all this information in the administration about past atomic experiments, plutonium injections, and all the rest of the horrible stuff? They've released that. So then, why not this?
+All right. What about Hazel O'Leary, who has released all this information in the administration about past atomic experiments, plutonium injections, and all the rest of the horrible stuff? They've released that. So then, why not this?
 
 [00:33:57] Kevin Randle:  
 That's a very good question. We think that part of the problem may be they're still still concerned about a panic. And I say I don't see how that can be because if they told us tomorrow that that the flying saucers are real, they're extraterrestrial, and one crashed at Roswell, your immediate reaction might be to panic. But then you'll say, you know, this happened 47 years ago. How has it adversely affected my life? But if one lands at the Pentagon tomorrow, we're not going to have that nice cushion to fall back on.
@@ -1297,7 +1297,7 @@ The only thing I know is what the conventional wisdom is that it was supposedly 
 You know, but you know, when you have mass sightings and you write it off as war jitters, that's like talking about swamp gas.
 
 [01:23:54] Kevin Randle:  
-Oh, absolutely correct. And I haven't, I haven't really looked into that. I'm saying that's all I know about -
+Oh, absolutely correct. And I haven't really looked into that. I'm saying that's all I know about -
 
 [01:23:58] Art Bell:  
 I see.
@@ -2019,7 +2019,7 @@ Great. What else is new?
 Ah, what else is new? Isn't that isn't there enough going on right now with OJ for you? OJ Simpson, that whole mess, and the president on Rush Limbaugh, and all kinds of things from the Supreme Court about what we can and can't do with our land, and it just goes on and on and on and on.
 
 [02:20:25] Caller 28:  
-Oh, you ain't gonna own nothing. We got we got a congressman here by the name of Collin Peterson. He's a very strong Democrat, and he came right out and he says, " I don't want no part of Clinton coming in here trying to get me reelected."
+Oh, you ain't gonna own nothing. We got a congressman here by the name of Collin Peterson. He's a very strong Democrat, and he came right out and he says, " I don't want no part of Clinton coming in here trying to get me reelected."
 
 [02:20:38] Art Bell:  
 Well, there you are. Listen, I'm curious. What station do you manage to hear us on these days?
@@ -2043,7 +2043,7 @@ I have to respond to Charlie and Doc Democrat.
 Yes.
 
 [02:21:12] Caller 29 (Val):  
-I think the people that are brainwashed are the liberals who buy everything that the media has to tell them, everything their everything their president says. What I want to answer to is the charges about the so called religious right because Charlie accused the Christians and the religious people of trying to take over the Republican Party. Well, he didn't say the Republican, but you know, of taking over a political party. We couldn't do that if we didn't have the numbers. I mean, one person, one vote is what what they fought for in South Africa. People died for that. People died for that here too.
+I think the people that are brainwashed are the liberals who buy everything that the media has to tell them, everything their president says. What I want to answer to is the charges about the so called religious right because Charlie accused the Christians and the religious people of trying to take over the Republican Party. Well, he didn't say the Republican, but you know, of taking over a political party. We couldn't do that if we didn't have the numbers. I mean, one person, one vote is what what they fought for in South Africa. People died for that. People died for that here too.
 
 [02:21:41] Art Bell:  
 The religious right has every right to try and take over the Republican Party, and if it can do so, then it can have it.
@@ -2400,7 +2400,7 @@ Yeah, even
 the even.
 
 [02:36:34] Art Bell:  
-How about how about the Masons?
+How about the Masons?
 
 [02:36:36] Caller 33 (Monarchist):  
 Oh, I don't know. The Masons are charming. They have that sort of that that sort of peacock 18th, 17th century flair that I think is is rather amusing, especially in a monarchy.

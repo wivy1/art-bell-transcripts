@@ -1829,7 +1829,7 @@ Good, and—
 Oh, sure.
 
 [02:49:23] Gary E. Schwartz:  
-So we're literally looking forward to testing ideas that do not come from us, but potentially come from the other side. But the second thing is that we're very interested in also the question that you asked, which is, what is it like on the other side? And instead of asking people merely to in these brief encounters where you have grieving individuals who have who have moments where they can talk to a medium and receive confirmation of their loved one's existence,
+So we're literally looking forward to testing ideas that do not come from us, but potentially come from the other side. But the second thing is that we're very interested in also the question that you asked, which is, what is it like on the other side? And instead of asking people merely to in these brief encounters where you have grieving individuals who have moments where they can talk to a medium and receive confirmation of their loved one's existence,
 
 [02:49:53] Art Bell:  
 of course, that's what they want. Of course,
@@ -2177,7 +2177,7 @@ But I think it's a very great question.
 Well, it is.
 
 [03:12:03] Gary E. Schwartz:  
-Yes, the answer here's what we propose. We propose that a hundred years ago, there were no airplanes. Most people could not even imagine the possibility that there would be these huge machines that would be taking off virtually every minute on the on a planet that they'd be flying all over the world, so on and so forth. And today, a hundred years later, we take all of this for granted. What we propose is that the same thing exists for survival of consciousness. That right now most of us do not envision this as a possibility, but if the work condition continues in the future, what we what we call the connection between here and there will be as accepted as airplanes are today.
+Yes, the answer here's what we propose. We propose that a hundred years ago, there were no airplanes. Most people could not even imagine the possibility that there would be these huge machines that would be taking off virtually every minute on the on a planet that they'd be flying all over the world, so on and so forth. And today, a hundred years later, we take all of this for granted. What we propose is that the same thing exists for survival of consciousness. That right now most of us do not envision this as a possibility, but if the work condition continues in the future, what we call the connection between here and there will be as accepted as airplanes are today.
 
 [03:12:45] Art Bell:  
 Oh, I don't know. You know, I still I've flown all over the world, but when I'm waiting to get on an airplane and I look at a 747 that I'm about to take to South Africa, which is a 24-hour flight, I look at that thing and I say to myself, “I'm going to die. There is no way that that thing is going to fly. It's not going to get off the ground. It's too damn big and heavy.”

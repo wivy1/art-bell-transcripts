@@ -284,7 +284,7 @@ Right.
 The answer was takeoff weight, landing weight, fuel burn in pounds. Third question: Why no flight plans?
 
 [00:36:14] Art Bell:  
-Wait a minute. What was he saying there? In other words, he was comparing the takeoff weight to the fuel, and then whatever else, what other, what other substance he claimed was being carried was that the what he's saying there?
+Wait a minute. What was he saying there? In other words, he was comparing the takeoff weight to the fuel, and then whatever else, what other substance he claimed was being carried was that the what he's saying there?
 
 [00:36:29] David Peterson:  
 Yes, exactly.

@@ -61,7 +61,7 @@ It does sound nice.
 Yeah, was on the Gulf Coast of Florida, and everything about it was wonderful.
 
 [00:02:42] Art Bell:  
-And you were you were in business. I mean, you were a regular business. What kind what kind of work?
+And you were you were in business. I mean, you were a regular business. What kind of work?
 
 [00:02:46] Gordon-Michael Scallion:  
 The business was consulting, but my background is electronics, and so I acted in the sense of helping people design satellite uplink systems and video systems, educational applications. So most of it was technical in nature, and it was also showing people how they can use video, which was just starting to come in in a large way at that time. How they could use it for educational purposes. So it was it was perhaps 50% technical, and the other 50% was just finding applications for the technology.
@@ -275,7 +275,7 @@ But I had this calmness, and I saw a woman's face begin to appear in the sphere,
 Sure.
 
 [00:22:33] Gordon-Michael Scallion:  
-To this, and this is what it is. And then I became even calmer, and I said, "Wow, this is, this is an interesting trip." And I can remember actually just getting into it. Now, whether that was, you know, my subconscious mind way of dealing with shock of just trying to convince myself it was something else, I really don't know. I just know that that this image appeared and it became the sphere became a woman, just her head, and it was a woman who was I've never seen before, haven't seen since. Probably reminded me of what we see for a school teacher, you know, your kindergarten or first grade school teacher that might have been in the 40s or 50s. Reminding me of that, had the silver gray hair, and I remember the hazel colored eyes and higher cheekbones, and and she had this oh the kind of a face that was like a teacher, somebody who somebody who you would pay attention to, and and her lips were moving, and I could hear her in my head, but not with my ears. And it took me a few seconds to realize what that was going on, and then I would flash back between all these IVs, the drugs in here really really cause you to hallucinate, And, and then she proceeded to tell me that that there was going to be great changes in my, my life and in the world, and that I should remember the things that she was she was telling me, and proceeded to tell me about about some things that were going to happen regarding natural disasters. And in the process of that, she would show me. She would say, "Now look," and then, as I was looking at the sphere, I would all of a sudden I would be looking at at the world from a high altitude, looking down at the world. And she said, "I want you to watch these changes in the world," and I would watch the United States just landmass changing. And then she said, "Now I want you to, to watch this." And so there was a series of these images that lasted. I know exactly how long because this started a little after eleven, and I remember the image ended just as I heard Ed McMahon say, "And here's Johnny." So I knew that you know,
+To this, and this is what it is. And then I became even calmer, and I said, "Wow, this is, this is an interesting trip." And I can remember actually just getting into it. Now, whether that was, you know, my subconscious mind way of dealing with shock of just trying to convince myself it was something else, I really don't know. I just know that that this image appeared and it became the sphere became a woman, just her head, and it was a woman who was I've never seen before, haven't seen since. Probably reminded me of what we see for a school teacher, you know, your kindergarten or first grade school teacher that might have been in the 40s or 50s. Reminding me of that, had the silver gray hair, and I remember the hazel colored eyes and higher cheekbones, and and she had this oh the kind of a face that was like a teacher, somebody who you would pay attention to, and and her lips were moving, and I could hear her in my head, but not with my ears. And it took me a few seconds to realize what that was going on, and then I would flash back between all these IVs, the drugs in here really really cause you to hallucinate, And, and then she proceeded to tell me that that there was going to be great changes in my, my life and in the world, and that I should remember the things that she was she was telling me, and proceeded to tell me about about some things that were going to happen regarding natural disasters. And in the process of that, she would show me. She would say, "Now look," and then, as I was looking at the sphere, I would all of a sudden I would be looking at at the world from a high altitude, looking down at the world. And she said, "I want you to watch these changes in the world," and I would watch the United States just landmass changing. And then she said, "Now I want you to, to watch this." And so there was a series of these images that lasted. I know exactly how long because this started a little after eleven, and I remember the image ended just as I heard Ed McMahon say, "And here's Johnny." So I knew that you know,
 
 [00:24:53] Art Bell:  
 11:30.
@@ -584,7 +584,7 @@ And finally, in 1993, the visions there were three screens up up in the '80s. Wh
 Our fate is sealed.
 
 [00:52:26] Gordon-Michael Scallion:  
-That we're that we're we're fairly locked in in a in a broad sense, and broad sense because what I what I also see is around the country I'm seeing lots of what I call gold aura colors. You know, if I'm looking in space down at the earth, I can see these pockets of of- Now they're small pockets, but they're pockets of gold energy.
+That we're that we're we're fairly locked in in a in a broad sense, and broad sense because what I also see is around the country I'm seeing lots of what I call gold aura colors. You know, if I'm looking in space down at the earth, I can see these pockets of of- Now they're small pockets, but they're pockets of gold energy.
 
 And what I have learned is that it's community being reborn. It's people who through their rightful living who are getting back to the earth. They're cleaning up their environment. They're changing their lives. So there's a lot of positive lights that I'm seeing, and in those areas is where I see potential for some light modification of this pattern.
 
@@ -1044,7 +1044,7 @@ Well, we'll be- well, we'll be a much smaller country.
 Yeah.
 
 [01:39:31] Art Bell:  
-So that's really fascinating. So you can see that future America. How far how far ahead, Gordon, do you think that you have seen in any vision?
+So that's really fascinating. So you can see that future America. How far ahead, Gordon, do you think that you have seen in any vision?
 
 [01:39:43] Gordon-Michael Scallion:  
 I've seen it about 1,800 years out, and then it and then at that time it stopped. I don't see anything further. The Earth is still here, but
@@ -1177,7 +1177,7 @@ And so the variable that I see is even though these landmasses are occurring, th
 Gordon, you said that you see the future world as some sort of peaceful place. Assuming all this occurs, and I'm not here, and a lot of other people aren't going to be here, is it going to be a good world? This next world after all of this,
 
 [01:52:30] Gordon-Michael Scallion:  
-The one saving thing of- for me personally. Living with this every day is is difficult at best for anybody. And so when I when other people share their experiences with me, I really understand what they're going through. What I what I do see is that if we can imagine what we would want the world to be,
+The one saving thing of- for me personally. Living with this every day is is difficult at best for anybody. And so when I when other people share their experiences with me, I really understand what they're going through. What I do see is that if we can imagine what we would want the world to be,
 
 [01:52:51] Art Bell:  
 Yes,
@@ -1420,7 +1420,7 @@ Huh. And so then there is power in pyramids.
 There is power in specific pyramids. I, my experience, just my auric vision of looking at a pyramid hat and things of this nature, I have not seen the emanations of energy that I see when I look at a physical pyramid. That the physical pyramid shapes definitely emit all forms of energy inside and out.
 
 [02:12:42] Art Bell:  
-This may sound silly, but they recently built a casino in Las Vegas that is the biggest pyramid I've ever seen. Now I've not been to Egypt, but it is definitely pyramidal, and a lot of things occurred during its construction that were very odd. Quite a number of people died, and a lot of people had a lot of things to say about. I mean, what is what is the power of a pyramid?
+This may sound silly, but they recently built a casino in Las Vegas that is the biggest pyramid I've ever seen. Now I've not been to Egypt, but it is definitely pyramidal, and a lot of things occurred during its construction that were very odd. Quite a number of people died, and a lot of people had a lot of things to say about. I mean, what is the power of a pyramid?
 
 [02:13:11] Gordon-Michael Scallion:  
 I'm not sure. I'm not aware of what happened in Nevada, but I can only speak about what happened with my experience in Egypt at the Giza Plateau. The pyramid, the specific pyramid, the Giza pyramid, or also called Cheops, is 2,300,000 blocks, and each block weighing almost as much as an automobile, and and they're manufactured with the precision, jeweler's precision, incredible structure.
@@ -1470,7 +1470,7 @@ Unfortunately, the things that that we've done to the earth and the things that 
 Do you? Can you? Can excuse me. Can you tell us where?
 
 [02:18:44] Gordon-Michael Scallion:  
-I don't know. The only thing I saw in the vision is that I was on the other side of the Rockies. In fact, I was at the foothills of the Rockies, looking east. So the only thing that I that I knew from the vision was that it was somewhere east of the Rockies.
+I don't know. The only thing I saw in the vision is that I was on the other side of the Rockies. In fact, I was at the foothills of the Rockies, looking east. So the only thing that I knew from the vision was that it was somewhere east of the Rockies.
 
 [02:18:57] Art Bell:  
 Okay.
@@ -1688,7 +1688,7 @@ For the individual, just a couple of more words. One more moment. For some, anyb
 [02:35:31] Gordon-Michael Scallion:  
 The most important thing you can do today is really learn to trust within. You have to learn to trust the gut feeling. Business people will say, "I I bought that land because it was a gut feeling. I bought that stock because it was gut feeling. I moved out here on on a gut." That gut is is intuition.
 
-The two things that I that I see that are going to make a difference for people to get through these times is one is you are going to really have to start trusting your intuition. Absorb everything you get out there, and then in your quiet space, sort out based on your feelings of what's real and what's not real.
+The two things that I see that are going to make a difference for people to get through these times is one is you are going to really have to start trusting your intuition. Absorb everything you get out there, and then in your quiet space, sort out based on your feelings of what's real and what's not real.
 
 [02:36:08] Art Bell:  
 In other words, listen to yourself.

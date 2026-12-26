@@ -1682,7 +1682,7 @@ go ahead.
 Might be possible to get either a group of people with this ability or even a single person with this ability to slowly weaken a blood vessel in Saddam Hussein's head until he falls face forward on the table in front of his military flunkies. That's the question.
 
 [02:24:54] Dale Graff:  
-Okay. I know your question. Now, let me let me start off with a soft example. It's been proven through laboratory work there is a statistical correlation to when people intend to affect someone's physiology in a friendly way, like like think peace or think running down the road, something like that. There will be some correlations between the physiology parameters that are being measured, even though the individual doesn't is not aware that this is going on. So even healing, low level, these things happen. Even
+Okay. I know your question. Now, let me start off with a soft example. It's been proven through laboratory work there is a statistical correlation to when people intend to affect someone's physiology in a friendly way, like like think peace or think running down the road, something like that. There will be some correlations between the physiology parameters that are being measured, even though the individual doesn't is not aware that this is going on. So even healing, low level, these things happen. Even
 
 [02:25:25] Art Bell:  
 healing, healing.

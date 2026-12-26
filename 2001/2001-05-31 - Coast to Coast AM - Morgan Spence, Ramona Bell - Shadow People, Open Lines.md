@@ -2456,7 +2456,7 @@ You are our first caller from Spain.
 Wow.
 
 [03:09:22] Art Bell:  
-So we've got we've got two in a row here, firsts.
+So we've got two in a row here, firsts.
 
 [03:09:26] Caller 15:  
 That's great.
@@ -2498,7 +2498,7 @@ Oh God, did I have fun! Your country was so incredible for me. As you know, I we
 Up to Kruger.
 
 [03:10:33] Art Bell:  
-Yes, uh, yes, indeed, to Kruger, and I saw everything that everybody always wants to see when they come to Africa. But Cape Town was an amazing place, and I wonder, I wonder if Cape Town has changed a lot since I've been there.
+Yes, uh, yes, indeed, to Kruger, and I saw everything that everybody always wants to see when they come to Africa. But Cape Town was an amazing place, and I wonder if Cape Town has changed a lot since I've been there.
 
 [03:10:48] Caller 16 (Marius):  
 I think it's the infrastructure is getting better. You know, although in African terms, the infrastructure in Cape Town is awesome. It's you know almost Western. But yeah, there's a lot of sort of new influences that's starting to happen here. Like there's a lot of casinos happening and things like that, which is not necessarily a good thing. But you know, you've got to live with it.

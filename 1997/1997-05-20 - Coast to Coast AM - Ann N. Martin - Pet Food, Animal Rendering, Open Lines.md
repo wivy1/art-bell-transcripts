@@ -2167,7 +2167,7 @@ Well, I can understand that.
 As we eat a cow, I can understand that. But that's again one species eating another. It's not cannibalism.
 
 [02:21:02] Caller 23 (Dave):  
-I don't have a problem with that. You know, if your culture says you're going to going to eat a dog or a cat, then that's your culture, and that's what's going to have to be done. But you know, I don't have a problem with that unless they come after my pets.
+I don't have a problem with that. You know, if your culture says you're going to eat a dog or a cat, then that's your culture, and that's what's going to have to be done. But you know, I don't have a problem with that unless they come after my pets.
 
 [02:21:18] Art Bell:  
 But as a regular practice, eating dogs to dogs—bad idea. I know it in my heart and my mind, it's a bad idea.
@@ -2944,7 +2944,7 @@ You're gonna have. You say that you're to have another one?
 Ah, no, no. It's the second printing of the same book. What happened is we did the first printing of the book, and the doggone thing sold out in two weeks. I mean, it was gone in two weeks, and my publisher was not prepared for what happened, so they went to a second printing. That's now available. Still, first edition, exactly the same book you got.
 
 [03:00:21] Caller 33:  
-Okay, cool. The last the last item was you guys were talking yesterday, and there was kind of a religious thing, and I wanted to ask you if free will really meant free will, you know, for people because of the fact that God knows where you're going to go when you die. So, is that truly free will, even for mankind as a whole? Because the Bible says that it's all going to end in the rapture anyway.
+Okay, cool. The last item was you guys were talking yesterday, and there was kind of a religious thing, and I wanted to ask you if free will really meant free will, you know, for people because of the fact that God knows where you're going to go when you die. So, is that truly free will, even for mankind as a whole? Because the Bible says that it's all going to end in the rapture anyway.
 
 [03:00:48] Art Bell:  
 I see what you're saying. That God God knows you're going to be bad and go to hell.

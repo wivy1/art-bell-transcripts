@@ -1471,7 +1471,7 @@ Well, it's a town right across from the capital, Khartoum, and they had a museum
 That would do it.
 
 [01:35:01] Wayne Green:  
-And they wiped out over eleven thousand. So let's say that we have some visitors from other galaxies that have developed thousands of years before we did, or hundreds of thousands. We're going to be just as sitting ducks if there's any kind of a fight. So I view all of these space operas as just you know entertainment and having nothing to do with reality. The aliens have been here. I believe they are still here, and are kind of pulling the strings behind the behind the curtain.
+And they wiped out over eleven thousand. So let's say that we have some visitors from other galaxies that have developed thousands of years before we did, or hundreds of thousands. We're going to be just as sitting ducks if there's any kind of a fight. So I view all of these space operas as just you know entertainment and having nothing to do with reality. The aliens have been here. I believe they are still here, and are kind of pulling the strings behind the curtain.
 
 [01:35:47] Art Bell:  
 Well, that's where my question was headed. In other words, if they had in effect seeded life here, do you think they would be observing, you know, the Star Trek Prime Directive of not interfering, or that their interference would be invisible if it was there?

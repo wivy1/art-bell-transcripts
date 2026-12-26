@@ -427,7 +427,7 @@ I don't know. I don't know. We like them. We've had them for years.
 Yeah, I understand.
 
 [00:50:18] Caller 6 (Shannon):  
-But we have we have mice traps that work a lot like the traps that you had for your cat.
+But we have mice traps that work a lot like the traps that you had for your cat.
 
 [00:50:24] Art Bell:  
 Oh God, it was so satisfying.
@@ -1231,7 +1231,7 @@ Oh, I see.
 Not not really.
 
 [01:47:06] Art Bell:  
-Well, I thought I thought the parallel you were drawing was the trade war and the peace talks versus the current possible trade war and into a hot war?
+Well, I thought the parallel you were drawing was the trade war and the peace talks versus the current possible trade war and into a hot war?
 
 [01:47:16] Caller 18:  
 No, no, I don't think they want that. I think it'll be turning back back into a trade war. Is what I'm thinking.
@@ -1809,7 +1809,7 @@ Let me say lastly on this base closing thing, if it was up to you know, if it we
 Sure, you would.
 
 [02:48:17] Caller 25 (Charlie Liberal):  
-Yes, I think other than other than farm subsidies, it may be corporate welfare. I think military-industrial complex, now that you mentioned it, is one of the biggest welfare programs.
+Yes, I think other than farm subsidies, it may be corporate welfare. I think military-industrial complex, now that you mentioned it, is one of the biggest welfare programs.
 
 [02:48:30] Art Bell:  
 So tell me, Charlie, now the president is in a bit of a pickle here, and what do you think he ought to do? Should he go and close it, and just the consequences in California be damned?

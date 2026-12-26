@@ -230,7 +230,7 @@ Don't give up. No, you're right. And keep learning. Learn learn to love to learn
 While all of that is very sage advice, it is as my mom used to say, in one ear and out the other.
 
 [00:26:22] Caller 3:  
-It's universal. Well, you know, if it hits the right the right person at the right time, maybe they'll benefit from it. It's universally applicable. Yes. There's a little science note I had for you. I heard you say something a few weeks ago that caught my ear. You said something about there was a scientific study that shows that DNA only degrades and it never gets better.
+It's universal. Well, you know, if it hits the right person at the right time, maybe they'll benefit from it. It's universally applicable. Yes. There's a little science note I had for you. I heard you say something a few weeks ago that caught my ear. You said something about there was a scientific study that shows that DNA only degrades and it never gets better.
 
 [00:26:51] Art Bell:  
 That's right.
@@ -1015,7 +1015,7 @@ I kind of had a feeling that might be your reaction, but
 It is. Oh, sir, what is number two?
 
 [01:09:53] Caller 14:  
-Well, let me tell you about this number one. I mean, both of these airlines-the one down in Florida and then this one in New York-both of them were really getting into a spot where they were making extra money and cutting into the competition. So it just makes it kind of seem like there's something in common. And both of them had the flight recorders go silent. So anyway, the other the other theory is that it might be something to do with the Olympic Games because the Greeks were unhappy with us about the Olympics being here in America on the Millennium Games or something, and of course this plane was going to Athens.
+Well, let me tell you about this number one. I mean, both of these airlines-the one down in Florida and then this one in New York-both of them were really getting into a spot where they were making extra money and cutting into the competition. So it just makes it kind of seem like there's something in common. And both of them had the flight recorders go silent. So anyway, the other theory is that it might be something to do with the Olympic Games because the Greeks were unhappy with us about the Olympics being here in America on the Millennium Games or something, and of course this plane was going to Athens.
 
 [01:10:35] Art Bell:  
 Do you have a third possibility?

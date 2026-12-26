@@ -718,7 +718,7 @@ Yeah. Oh, oh, Ed, Edgar Mitchell and Richard Hoagland. Yes. Yeah. While they wer
 Well, I think that's what Created the magic was the contrast of Hoagland, who is rapid fire. Yeah, he's a he's a laser machine gun man. Yeah, that's right. And Mitchell, who is, as you point out, plotting and very scientific and very careful with his words. It's like the rabbit in the hare, almost something like that. And yet, there was a meeting, a slow meshing of the minds that was magical to listen to.
 
 [00:47:40] Caller 11 (Mitch):  
-Oh, it was, it was. There was something about that, though. It was almost frustrating to me. Let me let me see if you agree with my reading on this. I have a feeling that towards the end there, that Ed Mitchell was going towards spirits' action on matter. It wasn't actually said in those words. Yes, but I believe that that's where he was going with that.
+Oh, it was, it was. There was something about that, though. It was almost frustrating to me. Let me see if you agree with my reading on this. I have a feeling that towards the end there, that Ed Mitchell was going towards spirits' action on matter. It wasn't actually said in those words. Yes, but I believe that that's where he was going with that.
 
 [00:48:05] Art Bell:  
 Yes,
@@ -1809,7 +1809,7 @@ Chuck from San Diego.
 Hi, Chuck.
 
 [01:40:44] Caller 27 (Chuck):  
-Hey, I was trying to call last night. We were doing all the Freemen stuff. I had a really a really good conundrum posed to me, and let me pose it to you. Three questions. If we had to choose between life and death, by the way, there's no right answers here. You're not being trapped. Between life and death, what would we choose? What would you choose?
+Hey, I was trying to call last night. We were doing all the Freemen stuff. I had a really good conundrum posed to me, and let me pose it to you. Three questions. If we had to choose between life and death, by the way, there's no right answers here. You're not being trapped. Between life and death, what would we choose? What would you choose?
 
 [01:41:07] Art Bell:  
 I am not sure of the circumstance that that that.
@@ -1899,7 +1899,7 @@ The way, this is Mark from Missouri.
 Yes, Mark.
 
 [01:44:08] Caller 28 (Mark):  
-Oh man, now I forgot. First, I was well. Here's one of the things. You know like the the Freemen are talking about you know how they you know they think the Fed is doing you know something wrong. What is what is that exactly that the Fed is supposed to be doing?
+Oh man, now I forgot. First, I was well. Here's one of the things. You know like the the Freemen are talking about you know how they you know they think the Fed is doing you know something wrong. What is that exactly that the Fed is supposed to be doing?
 
 [01:44:29] Art Bell:  
 Well, they yes they yes sir they would take the position that constitutionally the Fed has no place printing money creating money without backing blah blah blah that the Constitution says that Congress shall be the only institution to coin money and that it shall be backed by gold and so forth and so on.
@@ -2274,7 +2274,7 @@ In other words, well, I recall when I was nineteen, and boy,
 Well, it's kind of hard because, I mean, it's you feel differently. You feel adult. You feel
 
 [02:01:56] Art Bell:  
-Well. I know, even though you're not. Let me let me probe a little here. What is it that stopped your aging process? Do you do you think?
+Well. I know, even though you're not. Let me probe a little here. What is it that stopped your aging process? Do you do you think?
 
 [02:02:07] Caller 34 (Chris, The Crow):  
 Actually, I was shot.

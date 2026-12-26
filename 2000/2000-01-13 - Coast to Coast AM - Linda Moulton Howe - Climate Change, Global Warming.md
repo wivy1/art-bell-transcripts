@@ -897,7 +897,7 @@ Yes, because we can be a force. I'm sure around the world we can communicate wit
 I agree with you. And Linda, do you think that the top U.S. meteorologists and the top
 
 [01:41:45] Art Bell:  
-U.K. meteorologists thought that they that they might cause people to overreact before they issued their letter?
+U.K. meteorologists thought that they might cause people to overreact before they issued their letter?
 
 [01:41:53] Linda Moulton Howe:  
 No, I think that they feel that it is time for everyone to start taking action from the smallest level of making decisions about what kind of car you buy to how you burn your electricity, these are all the areas that every single one of us can have some impact on.

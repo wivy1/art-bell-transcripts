@@ -1215,7 +1215,7 @@ How are you, Art?
 Just fine. Where are you?
 
 [01:51:43] Caller 4:  
-I'm calling from above the above the hills in Jacksonville.
+I'm calling from above the hills in Jacksonville.
 
 [01:51:47] Art Bell:  
 All right, on the mighty K O P E. Yes, sir.

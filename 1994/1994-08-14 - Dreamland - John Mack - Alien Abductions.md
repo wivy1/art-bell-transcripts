@@ -327,7 +327,7 @@ That's right, because a man has a kind of a control thing, doesn't he?
 [00:34:02] John Mack:  
 A little more, yeah. I mean, to be made helpless, have a cup put over the penis and and sperm taken.
 
-The first case in my book is a man who- when he was sixteen, he and his friend were in a Nash Rambler and they were sleeping and and the beings came and they took him into- a woman took him into- a female being took him into a pod, and he described some sort of- you know, in a somewhat macho way- a sexual encounter, and then the, then the information that was given to him about the state of the earth and so forth.
+The first case in my book is a man who- when he was sixteen, he and his friend were in a Nash Rambler and they were sleeping and and the beings came and they took him into- a woman took him into- a female being took him into a pod, and he described some sort of- you know, in a somewhat macho way- a sexual encounter, and then the information that was given to him about the state of the earth and so forth.
 
 Then, but under hypnosis, this turned out to be much more humiliating, as it was the more typical cup put over his penis, and the female being in charge sort of watched over this and said, you know, 'We're not here for sex, and we're here to take your sperm,' and, and he found it really quite quite humiliating.
 

@@ -374,7 +374,7 @@ Yep, kind of. We talk about women's intuition. Well, we really all have intuitio
 This, what, where, or what practical application do you think that this discovery or the validation of this model will lead to?
 
 [00:31:46] Edgar Mitchell:  
-Well, the way they have worked it in the laboratory right now is primarily with magnetic resonance imaging MRI facilities, and that's helping us map the brain in many clinics and many research laboratories. It's a very practical tool, but I am taking and extending it to my own studies in consciousness to say this model that we have previously thought to be the Cartesian or dark Descartian model Cartesian model, where mind and matter were considered to be totally separate. This is demonstrating that's simply not true. That we have to look at our mind and our body as interactive. In other words, all the psychic stuff is real, and these are the ways to show it. The, for example, the quantum holographic model. We talk about apparitions and some of some of the spook stories that we talk about.
+Well, the way they have worked it in the laboratory right now is primarily with magnetic resonance imaging MRI facilities, and that's helping us map the brain in many clinics and many research laboratories. It's a very practical tool, but I am taking and extending it to my own studies in consciousness to say this model that we have previously thought to be the Cartesian or dark Descartian model Cartesian model, where mind and matter were considered to be totally separate. This is demonstrating that's simply not true. That we have to look at our mind and our body as interactive. In other words, all the psychic stuff is real, and these are the ways to show it. The, for example, the quantum holographic model. We talk about apparitions and some of the spook stories that we talk about.
 
 [00:32:42] Art Bell:  
 Oh yes.
@@ -605,7 +605,7 @@ Well, we are in the U.S. a very small part of the world's population, and we con
 Well, we have to rethink this whole situation. Our consumption is part of what's eating us alive. Here, we're consuming the Earth at a very alarming rate. Now, certainly, does our technology help with this. Technology can help with this, but it's a two-edged sword. We tend to use our technology for our detriment as often as we do for our benefit.
 
 [00:54:54] Art Bell:  
-Precisely. Do you wonder where we are in that process? In other words, frequently, I remember the old the old movie, The High and the Mighty. It was a very interesting movie about an airplane going across the Pacific with John Wayne. You remember that movie?
+Precisely. Do you wonder where we are in that process? In other words, frequently, I remember the old movie, The High and the Mighty. It was a very interesting movie about an airplane going across the Pacific with John Wayne. You remember that movie?
 
 [00:55:11] Edgar Mitchell:  
 Right, sure do.
@@ -842,7 +842,7 @@ Yep. As a matter of fact, my colleague Hal Puthoff, when we were doing the work 
 And that is exactly-is it not-what you've been talking about tonight?
 
 [01:10:35] Edgar Mitchell:  
-Exactly. Yeah, we've been we've been working with these types of systems and models for over 25 years now, and now we think we're getting the sort of physical explanation within good physical science that helped us understand it in ways we've never understood it before, and explain it in ways we've never been able to explain it before.
+Exactly. Yeah, we've been working with these types of systems and models for over 25 years now, and now we think we're getting the sort of physical explanation within good physical science that helped us understand it in ways we've never understood it before, and explain it in ways we've never been able to explain it before.
 
 [01:10:59] Art Bell:  
 I take it that you buy the traditional scientific explanation of human evolution?
@@ -1490,7 +1490,7 @@ Earlier, when you were on an art show several months ago, you made a comment tha
 Yeah, I think we're probably talking about scale size. When I said that, I was talking about the next Five, ten, fifteen years-certainly in the next, in this coming century, which I consider peanuts as far as scale size is concerned-I'm sure we will. It's just a matter of the issues confronting us right at this very moment that are seem to be demanding the political and economic will of civilization just to stay alive.
 
 [01:55:07] Art Bell:  
-It is true. I worry, though, Doctor. In the years when we were doing the things that you did, our nation had goals. It had it had something that you know collectively we were all going for, and that seems gone. And the absence of that seems critical.
+It is true. I worry, though, Doctor. In the years when we were doing the things that you did, our nation had goals. It had something that you know collectively we were all going for, and that seems gone. And the absence of that seems critical.
 
 [01:55:26] Edgar Mitchell:  
 I agree with you, Art. Yes, we'd need something to pull us together. We need the political will. We need the insight. I was hoping that getting the crew of Spaceship Earth to work more harmoniously together might be that goal. But if that doesn't happen to be the one that pulled us together, maybe something else will, like going to Mars.
@@ -2462,7 +2462,7 @@ Mhm.
 Yeah, and so you're listening, and you listen to him talk, but at the same time they're like flashing little facts.
 
 [03:00:19] Art Bell:  
-Yeah, I've got I've got a television here, that I put specifically here, fed by satellite, and I put CNN on when something's going on, and I've got closed captioning on my TV on purpose, so I can sit here without the sound being up and tell what's going on with breaking news.
+Yeah, I've got a television here, that I put specifically here, fed by satellite, and I put CNN on when something's going on, and I've got closed captioning on my TV on purpose, so I can sit here without the sound being up and tell what's going on with breaking news.
 
 [03:00:39] Caller 24:  
 Yeah, well, yeah, it's pretty interesting. I'm surprised I could actually follow along with it's pretty fast actually.
@@ -2735,7 +2735,7 @@ Walking through the record store on Wednesday, and I seen a particular CD, and t
 You're kidding.
 
 [03:11:18] Caller 28 (George):  
-No, and it had a picture of a alien there and a UFO, and they had they had a listening station there where you could actually listen to the CD. And so, opening up the CD and reading the liner notes, and in the thank you section in the liner notes, who is in there but Art Bell?
+No, and it had a picture of a alien there and a UFO, and they had a listening station there where you could actually listen to the CD. And so, opening up the CD and reading the liner notes, and in the thank you section in the liner notes, who is in there but Art Bell?
 
 [03:11:32] Art Bell:  
 Really?
@@ -2765,7 +2765,7 @@ So your influence has reached a punk rock punk rock spectrum, Art.
 Well, we're near the top, then, huh?
 
 [03:11:58] Caller 28 (George):  
-That's it. I guess I guess we have to call your place there, pumpkin pumpkin Pahrump.
+That's it. I guess we have to call your place there, pumpkin pumpkin Pahrump.
 
 [03:12:04] Art Bell:  
 Oh, thank you very much.

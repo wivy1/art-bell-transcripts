@@ -1853,7 +1853,7 @@ Hmm. … I'm not familiar with that.
 Well, I will notify you the next time we have him on. I would like you to hear some of it.
 
 [02:36:52] John E. Haaland:  
-Yeah, in terms of this caller, though, the book that would "Nature's Mind" by Michael Gazzaniga has really he's done a great job of going into how the how the brain works in this regard.
+Yeah, in terms of this caller, though, the book that would "Nature's Mind" by Michael Gazzaniga has really he's done a great job of going into how the brain works in this regard.
 
 [02:37:05] Art Bell:  
 In other words, the brain, Mr. Oates suggests, is constantly sending out two signals, which may or may not be congruent with each other, but are always relevant. West of the Rockies, you're on the air with Dr. Haaland. Where are you, please?

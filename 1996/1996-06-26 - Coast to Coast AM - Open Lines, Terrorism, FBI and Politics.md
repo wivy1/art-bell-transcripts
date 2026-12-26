@@ -229,7 +229,7 @@ I think the American people realize too that the Republicans are just a bunch of
 I think if you were to ask the American people and poll them, they would say that the the Democrats are every bit as pathetic and worthless and corrupt as the Republicans. Now, what do you think about that?
 
 [00:29:58] Caller 3 (American Observer):  
-I think. Be honest now. I think you're correct, but you know the Republicans seem to seem to be be willing to go to any lengths, including this thing with Mrs. Clinton consulting a guru. They seem to be willing to go to any lengths to discredit this presidency. Now let
+I think. Be honest now. I think you're correct, but you know the Republicans seem to be be willing to go to any lengths, including this thing with Mrs. Clinton consulting a guru. They seem to be willing to go to any lengths to discredit this presidency. Now let
 
 [00:30:21] Art Bell:  
 Me let me try and remember back to the business about the astrologer and Nancy Reagan. There's something about that, wasn't there?
@@ -889,7 +889,7 @@ Hello, Art. How are you? Oh, I've been trying to get hold of you for a long time
 Sure.
 
 [01:08:46] Caller 15:  
-The other the other day, I think it was Monday or Tuesday, you had a fellow on air who was talking about confiscations.
+The other day, I think it was Monday or Tuesday, you had a fellow on air who was talking about confiscations.
 
 [01:08:56] Art Bell:  
 Yes. He was talking about- About, for example, an apartment building, a commercial building being confiscated because one tenant would have drugs, and I kind of poo-pooed that, and I said, "Show me an example." Show me an example, I said.

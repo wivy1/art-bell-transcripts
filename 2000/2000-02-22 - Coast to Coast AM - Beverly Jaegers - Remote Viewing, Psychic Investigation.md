@@ -373,7 +373,7 @@ He ran the Mobius Project. That was the only realistic.
 I know about the project.
 
 [00:18:13] Beverly Jaegers:  
-Okay, well that was Steve's project, and he sent Alan to me with a sealed envelope because he knew that I don't like to see my target, and I kept I got these outer space things, and I was a little aggravated with Alan because we were there to solve a crime, a terrible crime, and finally I was waiting for the sketch artist to be free, and I took the envelope and I'm seeing these outer space things, and then I got a picture of something I something I really didn't understand. What I called it was a wraparound ring, and it was around a booster rocket, and it wasn't seated properly, and it leaked, and then it exploded. The whole thing just came apart.
+Okay, well that was Steve's project, and he sent Alan to me with a sealed envelope because he knew that I don't like to see my target, and I kept I got these outer space things, and I was a little aggravated with Alan because we were there to solve a crime, a terrible crime, and finally I was waiting for the sketch artist to be free, and I took the envelope and I'm seeing these outer space things, and then I got a picture of something I really didn't understand. What I called it was a wraparound ring, and it was around a booster rocket, and it wasn't seated properly, and it leaked, and then it exploded. The whole thing just came apart.
 
 [00:19:02] Art Bell:  
 Of course, that's exactly what occurred. The O-ring seal was malfunctioned, and we were all able to see the ring of fire, and then the explosion. When did you get this information versus when it occurred?
@@ -832,7 +832,7 @@ And I gave it back to the officer, and he went back, was late in the evening whe
 Well, you know, Beverly, I guess once you're established, it's fine. But if I was a cop, if I was a homicide detective, and you were actually able to take a map and put an X where the body would be found the next day, I would consider you a prime suspect.
 
 [00:47:03] Beverly Jaegers:  
-Yeah, we've been we've been suspected a time or two.
+Yeah, we've been suspected a time or two.
 
 [00:47:07] Art Bell:  
 Have we? I mean, it would be a natural thing. It's a terrible thing to say, but it would be an automatic thing for any detective who would be, who would have, you know, some doubts about the ability of a sensitive like yourself, and yet when you called it and he saw it, the detective in him would say, "There's no way in hell she knew. Either she really is a sensitive as she claims, or she had something to do with this crime." That would be a detective.
@@ -1180,7 +1180,7 @@ So, what does that, you know, well,
 I guess that, yeah, that says you're not there.
 
 [01:10:50] Beverly Jaegers:  
-With that, in the quality, you can get a cup of coffee, but nevertheless, that really isn't part of what we're doing. I'm very much a theorist, but not in that particular area. That's one reason I write books and try to try to keep people's thoughts focused on what they have that they're not using.
+With that, in the quality, you can get a cup of coffee, but nevertheless, that really isn't part of what we're doing. I'm very much a theorist, but not in that particular area. That's one reason I write books and try to keep people's thoughts focused on what they have that they're not using.
 
 [01:11:15] Art Bell:  
 Would would you say that a person who is going to begin to learn to do what you do needs to be a stable, emotionally stable person?

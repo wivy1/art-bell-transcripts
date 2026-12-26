@@ -707,7 +707,7 @@ And was trying that, you know, and it's like Sherry's going, "This, she's pissin
 What was she doing?
 
 [00:40:02] Ken:  
-Religious sorts of things. We had we had done it. We had anointed the house. We'd you know prayed in every room. We commanded it by the name of Jesus Christ and God to vacate the premises, you know, and rebuked it. And whatever it was wasn't going to leave. And we found out later that some things take a whole congregation of people to get rid of.
+Religious sorts of things. We had done it. We had anointed the house. We'd you know prayed in every room. We commanded it by the name of Jesus Christ and God to vacate the premises, you know, and rebuked it. And whatever it was wasn't going to leave. And we found out later that some things take a whole congregation of people to get rid of.
 
 [00:40:22] Art Bell:  
 Huh.
@@ -1523,7 +1523,7 @@ It does. To be honest with you, Art.
 To be going out and digging. I mean, bones are one thing, but digging up essentially fresh meat from 20,000 years ago and sending it to a scientist in Massachusetts.
 
 [01:24:26] Caller 2 (Chuck):  
-I don't know. Yeah, I do. I do have some mixed feelings, but I think it's fascinating. And I believe in the creator, and I think that it's not going to go any is further than than he'll he'll put a stop to it. I think if it, I don't know, but yeah, we could talk all night. I had I had a real interesting experience. I'll tell you about here. Two weeks ago, well maybe a little longer now. We have a daughter who we adopted. Who she's seven, and this this really shook me up. But we came home from church. It was at night, and I ran across the road to check the mail. My wife was sitting in the van, and she started running. A car came flying by, and I screamed. And something that we couldn't see grabbed her by the neck and jerked her back.
+I don't know. Yeah, I do. I do have some mixed feelings, but I think it's fascinating. And I believe in the creator, and I think that it's not going to go any is further than than he'll he'll put a stop to it. I think if it, I don't know, but yeah, we could talk all night. I had a real interesting experience. I'll tell you about here. Two weeks ago, well maybe a little longer now. We have a daughter who we adopted. Who she's seven, and this this really shook me up. But we came home from church. It was at night, and I ran across the road to check the mail. My wife was sitting in the van, and she started running. A car came flying by, and I screamed. And something that we couldn't see grabbed her by the neck and jerked her back.
 
 [01:25:10] Art Bell:  
 You saw that, you saw that happen, sir?
@@ -2176,7 +2176,7 @@ Yeah, but the truck was still there. You know, the truck was sitting. Wait, I sa
 Yes.
 
 [01:54:04] Caller 8 (Jay):  
-So, about I don't know, about 10 minutes later, another car came down this, came down the road, and I waved them over. You know, I told them I ran off the road. I didn't tell them about the UFO or anything. Anything I hit, and he helped me get my car out of there. And the only the only other damage to my car was I had ripped a metal shield that's like it's like a heat shield off the top of my exhaust pipe. That was the only other damage to my car besides the crack in my windshield.
+So, about I don't know, about 10 minutes later, another car came down this, came down the road, and I waved them over. You know, I told them I ran off the road. I didn't tell them about the UFO or anything. Anything I hit, and he helped me get my car out of there. And the only other damage to my car was I had ripped a metal shield that's like it's like a heat shield off the top of my exhaust pipe. That was the only other damage to my car besides the crack in my windshield.
 
 [01:54:31] Art Bell:  
 Oh, that's odd. Yeah, the whole thing is odd. What do you think you hit? Do you?
@@ -2752,7 +2752,7 @@ Exactly, but the thing of it is, is I think that they feed on things. I think th
 That's an interesting analogy.
 
 [02:27:27] Caller 13 (Shane):  
-And I think that that what is what is happening is a lot of times when something like this comes into a home, it's looking for a free meal and it finds like strong emotion or
+And I think that that what is happening is a lot of times when something like this comes into a home, it's looking for a free meal and it finds like strong emotion or
 
 [02:27:36] Art Bell:  
 And it feeds.
@@ -2958,7 +2958,7 @@ And the funny thing is, when we were going, I mean, everything was still there. 
 Well, you see, people don't like buying houses where there's been a murder for this exact reason.
 
 [02:37:36] Caller 15:  
-And so the way the way it works is my staircase it goes it goes down it turns and then it goes down again.
+And so the way it works is my staircase it goes it goes down it turns and then it goes down again.
 
 [02:37:45] Art Bell:  
 Right.

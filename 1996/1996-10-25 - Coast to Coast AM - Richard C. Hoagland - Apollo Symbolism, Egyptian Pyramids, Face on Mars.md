@@ -836,7 +836,7 @@ And among the things he showed me was that patch you see on the website. I had i
 So it's real.
 
 [01:04:02] Richard C. Hoagland:  
-It is real. Now let me let me let me decode the patch for a second. Then I'll get to where I saw it again and how we happen to have it now.
+It is real. Now let me decode the patch for a second. Then I'll get to where I saw it again and how we happen to have it now.
 
 [01:04:08] Art Bell:  
 Sure. By now there's a lot of people looking right at it. So go ahead.

@@ -520,7 +520,7 @@ My brother was a programmer, and he advised me to you know prepare. Of course, a
 But you're still prepping?
 
 [00:44:05] Caller 7:  
-No, matter of fact, I've still got so much left of that that I purchased before. You know, I don't need anything else. I figure I'm ready for anything right now? I mean, I've been into the. I opened up a ten number ten can of that milk, and put it in the blender with some good water. Right, it's just like just like milk. It's great stuff. I you know, I figure you know you should be ready for anything. I mean, like EMP or if you needed it, if
+No, matter of fact, I've still got so much left of that that I purchased before. You know, I don't need anything else. I figure I'm ready for anything right now? I mean, I've been into the. I opened up a ten number ten can of that milk, and put it in the blender with some good water. Right, it's just like milk. It's great stuff. I you know, I figure you know you should be ready for anything. I mean, like EMP or if you needed it, if
 
 [00:44:42] Art Bell:  
 You needed it, nothing else would do.

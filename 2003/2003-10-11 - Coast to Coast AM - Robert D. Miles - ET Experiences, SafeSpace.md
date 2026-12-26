@@ -813,7 +813,7 @@ Of movement. That there, I knew that something had happened, but to describe tha
 Nothing like that.
 
 [01:10:05] Robert D. Miles:  
-But she had, she had also told me that when I got there, to go up to the counter and get a ticket on the Jupiter flight.
+But she had also told me that when I got there, to go up to the counter and get a ticket on the Jupiter flight.
 
 [01:10:14] Art Bell:  
 The Jupiter flight.
@@ -1551,7 +1551,7 @@ The possible future is airing on your program and on the web every day, and that
 Yeah, all of that describes it pretty well. All right.
 
 [01:51:09] Robert D. Miles:  
-And and you know you've had you've had a lot of guests and you'll have a lot more that'll talk about that future and that future is possible but not necessarily does that have to happen? We as
+And and you know you've had a lot of guests and you'll have a lot more that'll talk about that future and that future is possible but not necessarily does that have to happen? We as
 
 [01:51:23] Art Bell:  
 I thought you were describing the present state of the planet.
@@ -2452,7 +2452,7 @@ Well, only that during the time I was working on the motion picture,
 Yes,
 
 [02:44:03] Robert D. Miles:  
-I felt like it was it was not understandable to me why the script could not be developed, why the why the main characters and the driving force behind the movie, instead of being a story of hope, turned into be a story of control and the assassination of the leaders on the planet.
+I felt like it was it was not understandable to me why the script could not be developed, why the main characters and the driving force behind the movie, instead of being a story of hope, turned into be a story of control and the assassination of the leaders on the planet.
 
 [02:44:25] Art Bell:  
 Well, that's simple. That's because that's what Hollywood would want. That's what they would want. What do you think sells?

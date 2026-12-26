@@ -597,7 +597,7 @@ Ten years ago,
 About 10 years ago, and of course that kind of work had nothing to do with national defense issues. So we didn't spend a lot of time with it. We were looking at the Russians and the Chinese and other potential adversaries.
 
 [01:16:30] Art Bell:  
-So it was really then, when you moved into the civilian sector, that you begin to begin to concentrate on this.
+So it was really then, when you moved into the civilian sector, that you begin to concentrate on this.
 
 [01:16:36] Edward A. Dames:  
 That's correct. When I civilianized the military technology and founded PSI TECH, we began to look at this. This and another project that we call Project Starman, that we keep pretty close to our chest. These are our two in-house projects that are our initiative PSI TECH projects, where we essentially do the studies and provide the public with the outcome.
@@ -744,7 +744,7 @@ Yeah, right. Let me just say that I wanted to thank that black college for keepi
 We're talking about a Supreme Court Justice of the United States.
 
 [01:30:12] Caller 8 (Charlie Liberal):  
-Well, he's a lowlife. Anyway, but I think I think what what black people understand in this country is that just because you're a Supreme Court Justice and just because you're black, you do not stand up for the principles that black people stand up for. Then they then you shouldn't speak at any of their functions. And I think that's what those black individuals were saying. They understand that that black people have advanced to the middle class stage that they are not because of conservatism, but because of liberalism. Because liberalism has opened doors for this,
+Well, he's a lowlife. Anyway, but I think what what black people understand in this country is that just because you're a Supreme Court Justice and just because you're black, you do not stand up for the principles that black people stand up for. Then they then you shouldn't speak at any of their functions. And I think that's what those black individuals were saying. They understand that that black people have advanced to the middle class stage that they are not because of conservatism, but because of liberalism. Because liberalism has opened doors for this,
 
 [01:30:47] Art Bell:  
 Boy, are you wrong! Boy, is it the other way around! Boy, boy, are blacks across America beginning to realize what total damn frauds liberals are?

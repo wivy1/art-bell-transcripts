@@ -382,7 +382,7 @@ It's well, that too is a good point. I mean, once it's too late, it's too late. 
 Right. I mean, we were supposed to have won the war, or we're still in, we're still technically at war. But we left Saddam Hussein there. We backed out. We, you know, we went in there and then we backed out and we left him. One of the main things the the United States was saying is we're going to take Saddam out. We're going to take him out. We're going to take him out. You know, we were adamant about it.
 
 [00:38:37] Art Bell:  
-Well, look, let's use let's use a little logic here. We all know quite a bit about Saddam. You know, he has his relatives killed. That kind of he's that kind of guy, right? So we're in the middle of kicking his ass in the Gulf War, and we were really kicking.
+Well, look, let's use a little logic here. We all know quite a bit about Saddam. You know, he has his relatives killed. That kind of he's that kind of guy, right? So we're in the middle of kicking his ass in the Gulf War, and we were really kicking.
 
 [00:38:56] Caller 6 (Derek):  
 Yeah.
@@ -610,7 +610,7 @@ Ah, well, of course it did. So you're saying for sure there was nobody physicall
 No, there was no one there. Just, but I did hear this. I heard the door slam. I heard the footsteps.
 
 [01:00:32] Art Bell:  
-Well, I'd have I'd have a gun in my hand at that point. Oh, don't laugh. I'm not kidding. I'd have a gun in my hand.
+Well, I'd have a gun in my hand at that point. Oh, don't laugh. I'm not kidding. I'd have a gun in my hand.
 
 [01:00:37] Caller 9 (Bruce):  
 Well, you know it was broad daylight, and we're in a real quiet you know neighborhood, and so I didn't think too much of it, but I didn't know ghosts actually did say "boo." I mean, if it wasn't, I don't know what it was to tell you the truth.
@@ -1714,7 +1714,7 @@ Oh,
 I know. Because that's all that these people seem to understand is violence. Because I hear some of them calling at night and saying what all they would do to some people in a justice system who has proven it's not fair and it's so faulty. It's a shame that half of the people in there are probably in there on the false pretender.
 
 [01:50:39] Art Bell:  
-Well, there's a new a new line of thinking. Nuclear weapons not for a foreign use, but for domestic use. Nuclear weapons for domestic policy enforcement. That that really is new. I'm going to have think about that wild card line. You're on the air. Hello.
+Well, there's a new line of thinking. Nuclear weapons not for a foreign use, but for domestic use. Nuclear weapons for domestic policy enforcement. That that really is new. I'm going to have think about that wild card line. You're on the air. Hello.
 
 [01:51:02] Caller 36:  
 Hey, Art.
@@ -3962,7 +3962,7 @@ Quite a few.
 See, so that's the same with my program. When you hear something, you've got to make a decision in your own mind about the way you feel about it. And it was the way I feel about it doesn't matter.
 
 [03:16:39] Caller 83:  
-Oh no, I was just curious as to your personal your personal view.
+Oh no, I was just curious as to your personal view.
 
 [03:16:43] Art Bell:  
 Irrelevant.

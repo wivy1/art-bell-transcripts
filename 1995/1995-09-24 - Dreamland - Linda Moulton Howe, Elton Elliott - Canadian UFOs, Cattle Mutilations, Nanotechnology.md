@@ -452,7 +452,7 @@ Yes,
 Is it ahead of us? And if it is, how dangerous is it?
 
 [00:34:09] Elton Elliott:  
-I would, I would maintain that it's that it's extremely dangerous, because anything that offers you these type of possibilities is going to have negative consequences that will be equally as large.
+I would, I would maintain that it's extremely dangerous, because anything that offers you these type of possibilities is going to have negative consequences that will be equally as large.
 
 [00:34:26] Art Bell:  
 Do we have any way of knowing? is just a shot in the dark question, Elton. But do we have any way of knowing, really, what the state of the art is right now? In other words, I'm sure that if Elton Elliott can come on here and talk about it, our government, other governments, are way deep into it, far into it, and secretly so.
@@ -470,7 +470,7 @@ And to a certain extent, until recently, in the scientific community, it it rece
 Well, except that, of course, we have no way of knowing what's going on in secret underground labs and all this.
 
 [00:36:18] Elton Elliott:  
-That's true. That's true. We we can say certain things. We do know that there were. I mean, I know, for instance, the scientists at Boeing were considering stuff like this back in the early 1980s, which they called cellular automata. I know that I know that that the Japanese right now are spending $200 million a year on nanometer scale types of scientific efforts, and in the case of Germany in Europe, I've heard that it's around $100 million a year. Outside of Tokyo in Japan, there's a 40-foot, 40-story tall building that that is devoted to nothing but nanotech research. So I know foreign governments are doing it and doing it almost in a crash program. And as for the United States, it looks like in this case, I think we're behind the behind the curve.
+That's true. That's true. We we can say certain things. We do know that there were. I mean, I know, for instance, the scientists at Boeing were considering stuff like this back in the early 1980s, which they called cellular automata. I know that I know that that the Japanese right now are spending $200 million a year on nanometer scale types of scientific efforts, and in the case of Germany in Europe, I've heard that it's around $100 million a year. Outside of Tokyo in Japan, there's a 40-foot, 40-story tall building that that is devoted to nothing but nanotech research. So I know foreign governments are doing it and doing it almost in a crash program. And as for the United States, it looks like in this case, I think we're behind the curve.
 
 [00:37:20] Art Bell:  
 The nano curve,
@@ -539,7 +539,7 @@ This actually one that's being built. The government is paying Intel $25 million
 That will compute a trillion
 
 [00:43:42] Elton Elliott:  
-Operations per second. What it is actually is using the new the new Pentium Pro chip, and it's going to simply take and align around ten thousand of these chips in a parallel processing alignment.
+Operations per second. What it is actually is using the new Pentium Pro chip, and it's going to simply take and align around ten thousand of these chips in a parallel processing alignment.
 
 [00:44:00] Art Bell:  
 Elton, at some point there or in the future, do you consider it possible that we will, in effect, in effect, create a being, life?
@@ -773,7 +773,7 @@ All right. Well,
 Well, I, I'm, you know, I mean, I, I would say, I would say that, like I said, I've never been sanguine about the notion of just downloading somebody's mind into a machine. So I'd agree with the caller that there are probably concerns that he holds that are valid.
 
 [00:59:44] Art Bell:  
-Well, the only the only thing I would offer is that a lot of times the only thing that prevents up or downloading is the right interface.
+Well, the only thing I would offer is that a lot of times the only thing that prevents up or downloading is the right interface.
 
 [00:59:53] Elton Elliott:  
 Mm-hmm. Well, and that's a very that's also a very interesting point.
@@ -845,7 +845,7 @@ Right. Right. Exactly. A teraflop.
 And now, are we using this to cure cancer? Are we using it to better mankind? No. What you told me was we're using this to simulate nuclear explosions.
 
 [01:05:13] Elton Elliott:  
-Yes. Absolutely. According to according to articles in the New York Times and the Portland Oregonian, precisely because the computer is being designed at Intel's headquarters up here in Oregon, not too far from where I live. Yeah, I think that I think it's I think it's really fascinating that a company as wealthy as Intel. Well, you talk about corporate welfare.
+Yes. Absolutely. According to articles in the New York Times and the Portland Oregonian, precisely because the computer is being designed at Intel's headquarters up here in Oregon, not too far from where I live. Yeah, I think that I think it's I think it's really fascinating that a company as wealthy as Intel. Well, you talk about corporate welfare.
 
 [01:05:36] Art Bell:  
 I'm not blaming Intel.

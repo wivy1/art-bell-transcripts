@@ -1399,7 +1399,7 @@ I'm getting them scanned and put up on the internet. Probably by the middle of n
 
 The closest I can come, John, is it almost looks bat-like, but it's not a bat. It's pretty good size. It's a couple of feet tall, two or three feet tall, and it is very, very weird.
 
-Now without seeing it, it would be impossible for you to comment. But it supposedly came from Puerto Rico, where there's been quite a quite a bit of UFO activity, hasn't there?
+Now without seeing it, it would be impossible for you to comment. But it supposedly came from Puerto Rico, where there's been quite a bit of UFO activity, hasn't there?
 
 [01:42:53] John Lear:  
 Yeah.
@@ -1741,7 +1741,7 @@ And this is a concept that Thorne has been preaching for about 10 years, and I, 
 Supposedly every galaxy has its own black hole, and as far as wormholes, I don't think that's how it works. But go ahead.
 
 [01:55:16] Caller 24:  
-Well, it has to do with the space-time continuum. And listen to Thorne. Of course, Thorne's an old an old an old buddy of mine.
+Well, it has to do with the space-time continuum. And listen to Thorne. Of course, Thorne's an old buddy of mine.
 
 And at first, it's inconceivable. If you look at the spacetime continuum, it is a viable concept.
 

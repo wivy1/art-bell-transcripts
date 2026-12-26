@@ -322,7 +322,7 @@ You can make your judgment. This is just a thought. You know, people people read
 Right.
 
 [00:34:25] Caller 5 (James):  
-These aliens, you know, apparently have done a lot of research on human beings and know somewhat of how we how we tick and how we ingest information, I would assume. But these crop circles are humongous. You know, I don't know if you've ever have you ever been actually been to one and seen one.
+These aliens, you know, apparently have done a lot of research on human beings and know somewhat of how we tick and how we ingest information, I would assume. But these crop circles are humongous. You know, I don't know if you've ever have you ever been actually been to one and seen one.
 
 [00:34:46] Art Bell:  
 No, but I don't have to go to one, sir, to appreciate the dimensions of them. I've got photographs on my website, as you know.
@@ -433,7 +433,7 @@ All right, my friend.
 Thanks, Art. We enjoy it.
 
 [00:39:58] Art Bell:  
-Thank you very much. Take care. Oh, yes, I'm very pleased about that, and and I understand Fox has contacted us for advertising as well, so that's cool too. And by the way, for those of you down in down in Louisiana and down New Orleans, Louisiana, we now are talking to two stations, WTIX and WSMB. And the latest is WSMB, and now it's becoming kind of a bidding war for the show in New Orleans. So obviously, we're going to be back in New Orleans very quickly. If you get an opportunity, give WSMB a call and tell them you'd like to have the program, and we'll see which one gets it. And there may even be a third. So we're going to be in New Orleans in days. You figured, told you. You're listening to the best in late night live spontaneous talk.
+Thank you very much. Take care. Oh, yes, I'm very pleased about that, and and I understand Fox has contacted us for advertising as well, so that's cool too. And by the way, for those of you down in Louisiana and down New Orleans, Louisiana, we now are talking to two stations, WTIX and WSMB. And the latest is WSMB, and now it's becoming kind of a bidding war for the show in New Orleans. So obviously, we're going to be back in New Orleans very quickly. If you get an opportunity, give WSMB a call and tell them you'd like to have the program, and we'll see which one gets it. And there may even be a third. So we're going to be in New Orleans in days. You figured, told you. You're listening to the best in late night live spontaneous talk.
 
 [00:42:19] Art Bell:  
 So you might enjoy a little bit of the real thing. I don't know why. I guess I'm like everybody else. I kind of like this dumb song.
@@ -742,7 +742,7 @@ Well, I guess that's lucky for you.
 Actually, it scares me.
 
 [00:59:17] Art Bell:  
-How can how can you know that he won't go to the vampires and identify the werewolves?
+How can you know that he won't go to the vampires and identify the werewolves?
 
 [00:59:24] Caller 10 (Maja):  
 That's what scares me. This guy was not a vampire, but he he was able to pick us and some vampires, and it. Well,
@@ -1185,7 +1185,7 @@ Well, she looked a little like one in chains. Man, they had her all chained up e
 She was once a, you know, a particularly striking woman. She was a very beautiful woman. She's, you know, you tell she's a little older now, but you can tell by her features that she was once incredible.
 
 [01:15:13] Caller 15 (Antonio):  
-No, absolutely fine. Yeah. I think I think it's sad that our government takes a stance like this.
+No, absolutely fine. Yeah. I think it's sad that our government takes a stance like this.
 
 [01:15:18] Art Bell:  
 But see, she's the thing is, she says she doesn't know anything about the Clintons. Now, if she did, why not sing and get a, you know, get free?
@@ -1548,7 +1548,7 @@ Yeah, about Saddam Hussein.
 Yes, sir.
 
 [01:41:08] Caller 21:  
-Okay. You're saying we should dust him. I've got I've got my own theory about this.
+Okay. You're saying we should dust him. I've got my own theory about this.
 
 [01:41:12] Art Bell:  
 Okay.

@@ -158,7 +158,7 @@ And I got all kinds of equipment and stuff, and I'm always wanting something. We
 He thought it was. She thought it was a giant tube.
 
 [00:13:13] Caller 3:  
-Yeah, some for my radios. I understand. And when she opened it and saw the flowers, she was just flabbergasted, and so was I. When I got home, it was just the most wonderful display, and she was so grateful, and the anniversary was quite a quite a deal.
+Yeah, some for my radios. I understand. And when she opened it and saw the flowers, she was just flabbergasted, and so was I. When I got home, it was just the most wonderful display, and she was so grateful, and the anniversary was quite a deal.
 
 [00:13:30] Art Bell:  
 Well, I'm glad it is a good deal. It's everything we say it is.
@@ -208,7 +208,7 @@ I'm not only a first time caller, but a first time listener. I wanted to make a 
 The Prime Directive, yes.
 
 [00:17:37] Caller 4:  
-During college, I had a professor who believed that that was really a message directed at our actions in Vietnam, and that that was how that how that grew.
+During college, I had a professor who believed that that was really a message directed at our actions in Vietnam, and that that was how that grew.
 
 [00:17:47] Art Bell:  
 Well, then it ought to be directed at our actions in Bosnia.
@@ -849,7 +849,7 @@ Yeah. How you doing?
 Okay.
 
 [01:09:39] Caller 12:  
-I want to commend you. You got, you got to have a good sense of humor for the show you're doing, and some of the characters you get on there. Now, listen. I've heard a lot of comments made about the alien beatings here the other day.
+I want to commend you. You got to have a good sense of humor for the show you're doing, and some of the characters you get on there. Now, listen. I've heard a lot of comments made about the alien beatings here the other day.
 
 [01:09:55] Art Bell:  
 Yes.
@@ -867,7 +867,7 @@ And I live over. I live in Tennessee now. Now, people have said that the officer
 Yes.
 
 [01:10:13] Caller 12:  
-And which is all you know, all true and well as far as the training goes. But some of the two of the biggest fears a police officer has to face anytime that he's that he's working is a traffic stop or domestic dispute. That's right, and those are two two times that you don't know what to expect. And adrenaline does get going, and sometimes you know you get a little carried away, imagination carried away. You know, as far as what to expect. Now, I don't agree totally with what the officers did. However, that can be expected from quite a few police officers. With the job that they got is very stressful and very thankless. On top of that, I know. And comment I'd like to make about this border deal, you know, it can be stopped by putting up a wall. There's no doubt about that.
+And which is all you know, all true and well as far as the training goes. But some of the two of the biggest fears a police officer has to face anytime that he's working is a traffic stop or domestic dispute. That's right, and those are two two times that you don't know what to expect. And adrenaline does get going, and sometimes you know you get a little carried away, imagination carried away. You know, as far as what to expect. Now, I don't agree totally with what the officers did. However, that can be expected from quite a few police officers. With the job that they got is very stressful and very thankless. On top of that, I know. And comment I'd like to make about this border deal, you know, it can be stopped by putting up a wall. There's no doubt about that.
 
 [01:11:15] Art Bell:  
 I know there is. And somebody, I got a fax. While we're on the subject, before you leave that, somebody, faxed me here. Let me get to it. Yeah, here it is, quoting you: "Secure our borders. Federal effort should be used, and why not? Then, when confronted with a remedy of drying up jobs for illegals by jail or fines on employers, you stupidly and hypocritically explain how illegal immigration labor is needed in our economy." No, it is not hypocritical, and yes, we can have both a wall and people who come and do those kinds of jobs. There is there is not a hypocrisy here. We can let those people in. It's just that we have every right to know who they are, where they're going, where they're going to be working, and what they're going to be doing. I'm not saying don't let them in. I'm just saying know who's coming and going.
@@ -1194,7 +1194,7 @@ Why do you think talk radio does so well? They're all out there bored to death.
 I was pretty shocked by the statement.
 
 [01:34:55] Art Bell:  
-Actually, yeah. Well, there is a big thank you. There's a big controversy going on now in Hollywood about why there are not more Academy Awards given to black actors and actresses and producers. And Jesse Jackson, you'll you recall, conducted a protest. He really he kind of picked the wrong the wrong time. Obviously, with so many blacks involved in this last presentation, if not getting the award, certainly involved. Didn't come off too well. Kind of fizzled, like the Freemen rally, where hundreds were going to show up, and eight people showed up. Eight, in fact, in fact, it was hard to see the eight people for all the reporters. West of the Rockies, you're on the air. Hello, hello,
+Actually, yeah. Well, there is a big thank you. There's a big controversy going on now in Hollywood about why there are not more Academy Awards given to black actors and actresses and producers. And Jesse Jackson, you'll you recall, conducted a protest. He really he kind of picked the wrong time. Obviously, with so many blacks involved in this last presentation, if not getting the award, certainly involved. Didn't come off too well. Kind of fizzled, like the Freemen rally, where hundreds were going to show up, and eight people showed up. Eight, in fact, in fact, it was hard to see the eight people for all the reporters. West of the Rockies, you're on the air. Hello, hello,
 
 [01:35:52] Caller 19 (Scott):  
 Hello, Art?

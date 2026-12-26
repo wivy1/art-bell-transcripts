@@ -236,7 +236,7 @@ Like we're a smaller version of the sun, so we don't have enough mass to fire. B
 I think that in a way, our Earth is alive, and there there are frequencies there that are generated that resonate with our human brain. So I don't think that's so wild to believe that that Mother Earth is in a way alive, and that we are affected by things that happen on Earth.
 
 [00:19:08] Caller 2 (Matthew):  
-I mean, I've had I've had weird experiences. I might have been out of my body the other night.
+I mean, I've had weird experiences. I might have been out of my body the other night.
 
 [00:19:13] Art Bell:  
 You might be out right now, for all I know.
@@ -691,7 +691,7 @@ The negative intention is pretty powerful.
 Oh, okay, but you sort of did a it's negative but it's positive kind of thing. Like I'm going to shrink and kill my cancer cells. Let's really get off into the negative territory. Let's talk about, for example, a witch. Now there are women who claim that they can they can actually physically cause damage to a person. So instead of eating up the cancer cells, which is a sort of a negative thing, suppose somebody claims they can not only create but cause cancer to spread in a person. Let's really get negative here.
 
 [01:17:34] Lynne McTaggart:  
-Well, there's you know, Art. There's lots of evidence to show, as I say, with a lot of studies that sending a sending a negative thought is as powerful as sending a positive thought. And there's certainly been studies where they've measured with qigong masters. They've had them alternately send a positive thought and then send a negative thought, and it's just as powerful, so and there's that whole folklore about voodoo, showing that you know lots of times pointing the bone at somebody. There have been certainly documented cases where people die from that. So I think you know I think that there's something in this.
+Well, there's you know, Art. There's lots of evidence to show, as I say, with a lot of studies that sending a negative thought is as powerful as sending a positive thought. And there's certainly been studies where they've measured with qigong masters. They've had them alternately send a positive thought and then send a negative thought, and it's just as powerful, so and there's that whole folklore about voodoo, showing that you know lots of times pointing the bone at somebody. There have been certainly documented cases where people die from that. So I think you know I think that there's something in this.
 
 [01:18:18] Art Bell:  
 Here, here,

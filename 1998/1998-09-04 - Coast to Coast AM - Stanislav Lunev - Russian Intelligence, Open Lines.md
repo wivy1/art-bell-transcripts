@@ -2123,7 +2123,7 @@ You know, he could have said, he could have answered my question in the expected
 Right, right. That's but that I didn't. I didn't catch the part about the mass evacuation into the underground. That that changes the entire scope of.
 
 [03:07:56] Art Bell:  
-When was the last time, just out of curiosity, other than other than for storms or something like that, you ever heard one word on American television or radio about civil defense, possibility of war, where you would go, shelters? Oh,
+When was the last time, just out of curiosity, other than for storms or something like that, you ever heard one word on American television or radio about civil defense, possibility of war, where you would go, shelters? Oh,
 
 [03:08:11] Caller 16:  
 nowhere.

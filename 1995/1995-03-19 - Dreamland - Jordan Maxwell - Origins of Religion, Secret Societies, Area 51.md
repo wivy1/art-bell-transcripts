@@ -172,7 +172,7 @@ Okay. Very good. Now, back to what I was saying. Occult symbols and emblems and 
 All right, give us an example.
 
 [00:14:57] Jordan Maxwell:  
-Well, let me, let me explain how I got into this. My mother had an uncle. When I was a child, had an uncle who worked in the Vatican Secretary of State's office, and on occasions, every couple of years, he would come back to visit the family, and he would talk for hours with my father and friends about the intrigue going on throughout the world from the Vatican Secretary of State's office viewpoint.
+Well, let me explain how I got into this. My mother had an uncle. When I was a child, had an uncle who worked in the Vatican Secretary of State's office, and on occasions, every couple of years, he would come back to visit the family, and he would talk for hours with my father and friends about the intrigue going on throughout the world from the Vatican Secretary of State's office viewpoint.
 
 I had two uncles who are retired federal judges. My great-grandfather was a senator from the state of Florida, so Senator Claude Pepper was a good friend of our family.
 

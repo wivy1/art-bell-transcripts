@@ -203,7 +203,7 @@ Is
 Ease to the Rockies called toll free 1-800-825-5033.
 
 [00:27:39] Caller 3 (Towasi):  
-Boldface that he smoked marijuana. Now about the global superstorm, I really think that think that you were right on the money with that at the end of the book, where you talked about solutions for the problems we're facing. Yes,
+Boldface that he smoked marijuana. Now about the global superstorm, I really think that you were right on the money with that at the end of the book, where you talked about solutions for the problems we're facing. Yes,
 
 [00:27:55] Art Bell:  
 The one area, by the way, in which Whitley and I somewhat differ.
@@ -1391,7 +1391,7 @@ Naive. Right.
 A lot of other people, though, think that this is, in fact, the sign of the beast. Would you disabuse them of that thinking?
 
 [01:28:28] John A. Nolan:  
-Well, I guess that now you're now you're getting into my theology a little bit. A
+Well, I guess that now you're getting into my theology a little bit. A
 
 [01:28:33] Art Bell:  
 Little. I mean, would you disabuse that notion?
@@ -1622,7 +1622,7 @@ Right,
 Right, John.
 
 [01:41:10] John A. Nolan:  
-I would I would suggest that that there's a possibility of that. There's always a possibility that some guy sitting at a console is going to see that pop up. But in point of fact, the issue is that it's not for the purpose of identifying whether they are statements that support your constitutional right to bear arms, your appropriate personal right to bear arms, whether constitutionally guaranteed or not. But the simple fact of the matter is that you're that you're not saying anything that is inflammatory or or that is well maybe slightly inflammatory to some people's ears. It is nonetheless a legal expression. If you, however, were to be saying,
+I would I would suggest that that there's a possibility of that. There's always a possibility that some guy sitting at a console is going to see that pop up. But in point of fact, the issue is that it's not for the purpose of identifying whether they are statements that support your constitutional right to bear arms, your appropriate personal right to bear arms, whether constitutionally guaranteed or not. But the simple fact of the matter is that you're not saying anything that is inflammatory or or that is well maybe slightly inflammatory to some people's ears. It is nonetheless a legal expression. If you, however, were to be saying,
 
 [01:41:55] Art Bell:  
 First time callers, area code 775-727-1222. That you know what

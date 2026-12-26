@@ -119,7 +119,7 @@ Yeah, I can't. I'm not sure which. What do you think the government would think?
 Okay. The government would definitely not tell us. They would wait until there was actually something in the sky, something concrete. Of course, with the technology and the way our media these days is, we I'm sure we'd probably break it before before long, and they would come out with it.
 
 [00:29:39] Art Bell:  
-But the bottom line, sir, is this would be one they couldn't do anything about. I mean, if it really was a planet, we might break apart a little a little rock, you know, a mile or two, whatever. We might do that with the nukes, but something the size of a planet, we are utterly as a human race, we're absolutely helpless. There is nothing we could do that I'm aware of.
+But the bottom line, sir, is this would be one they couldn't do anything about. I mean, if it really was a planet, we might break apart a little rock, you know, a mile or two, whatever. We might do that with the nukes, but something the size of a planet, we are utterly as a human race, we're absolutely helpless. There is nothing we could do that I'm aware of.
 
 [00:29:58] Caller 2:  
 Well, you're very correct, sir. I'll end it by saying that as the bunker doors close, like the one caller said, I'm sure they'll wave at us, and those who will find God, perhaps maybe they will. You know, this will be the great, the end times, as they call it.

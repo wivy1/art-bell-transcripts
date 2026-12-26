@@ -2960,7 +2960,7 @@ Good.
 Well, in the story of Adam and Eve, when Cain slew Abel, and then he was banished from the garden, and went into a fireland, and there he knew his wife. So she must have been on Earth at least as old as he was. Doesn't that make sense?
 
 [02:55:03] Art Bell:  
-All right, sir. I guess that is not the spirit, though, of my question. The spirit of my question would relate to a more modern disaster-economic, social-who knows? Comet slamming in, Ebola decimation, whatever might occur to a industrialized, advanced society like ours-that would set it back. The way I'm sure the Unabomber wished it would be set back. What would what would be on the other side? In other words, would society form with a distaste for technological things, technological, kind of like the revolution in China, the Mao revolution, where people who wore glasses were getting slaughtered, that kind of deal. So, what would come out on the other side? What kind of society would come out on the other side? Would that society begin immediately rebuilding its technological base? East of the Rockies, you're on the air.
+All right, sir. I guess that is not the spirit, though, of my question. The spirit of my question would relate to a more modern disaster-economic, social-who knows? Comet slamming in, Ebola decimation, whatever might occur to a industrialized, advanced society like ours-that would set it back. The way I'm sure the Unabomber wished it would be set back. What would be on the other side? In other words, would society form with a distaste for technological things, technological, kind of like the revolution in China, the Mao revolution, where people who wore glasses were getting slaughtered, that kind of deal. So, what would come out on the other side? What kind of society would come out on the other side? Would that society begin immediately rebuilding its technological base? East of the Rockies, you're on the air.
 
 [02:56:10] Caller 46:  
 Yes, Mister Bell.
@@ -2990,7 +2990,7 @@ That's what he's offering.
 And that's all I can say about that. Prove it. Thank you, Mr. Bell.
 
 [02:56:37] Art Bell:  
-You're welcome, Mr. Caller. Have a good morning. That's what it sounded like to me. He's hoping to do, but I am not surprised that he would be concerned about the legal implications of it for himself. I would. So you'd be you'd be sitting there weighing the need to get this off your chest against the possible legal and real world effect that it would have on you and your family. Wouldn't you? Wildcard line, you're on the air. Hello.
+You're welcome, Mr. Caller. Have a good morning. That's what it sounded like to me. He's hoping to do, but I am not surprised that he would be concerned about the legal implications of it for himself. I would. So you'd be sitting there weighing the need to get this off your chest against the possible legal and real world effect that it would have on you and your family. Wouldn't you? Wildcard line, you're on the air. Hello.
 
 [02:57:14] Caller 47 (Robert):  
 Yes, Mr. Bell. This is Robert from Lincoln, Nebraska.
@@ -3193,7 +3193,7 @@ I think they were very patient.
 Do you think just your best guess? Do you think there'll be repercussions this April nineteenth, this Friday?
 
 [03:12:23] Caller 50 (Charlie Liberal):  
-Yes, and I think I think some people are going to blame. I don't think you'll have anything as big as as what happened in Oklahoma, but I think you'll have some small incidents, and I think it's terrible how how people blame that on the government. I'll tell you this though: if you have another Oklahoma, you are going to have a semi civil war in this country, and who you know who you have to blame it on? Blame it on the extremists because it's not the government's fault.
+Yes, and I think some people are going to blame. I don't think you'll have anything as big as as what happened in Oklahoma, but I think you'll have some small incidents, and I think it's terrible how how people blame that on the government. I'll tell you this though: if you have another Oklahoma, you are going to have a semi civil war in this country, and who you know who you have to blame it on? Blame it on the extremists because it's not the government's fault.
 
 [03:12:48] Art Bell:  
 All right, I agree with that last part. Another Oklahoma-sized incident, God help us, would bring about. He said a semi civil war. I don't know what it would bring. It would bring something awful. It would bring something awful. Is it possible? Yes. Oh, yeah. Is it probable? I don't know that I'd go that far. Possible, definitely. It's got to stop. The collision that I've been warning and talking about for so long is inevitable if we don't if we don't change our direction. I just see it coming, and I've described it as two freight trains coming at each other with unstoppable motion and inertia. And I've not yet seen anything that's going to get in the way or prevent the collision if we continue on this course.

@@ -482,7 +482,7 @@ Yep. And a good example of that is a material that is made, a stain resistant ma
 It literally will not allow a stain to take hold. That's hard to contemplate. In other words, you've got a material, whatever it happens to be made out of, but because of the presence of this, a stain won't.
 
 [00:51:55] Douglas Mulhall:  
-Well, here's a here's a here's a good example. A lot of people have seen it. You've seen a bug standing on water.
+Well, here's a good example. A lot of people have seen it. You've seen a bug standing on water.
 
 [00:52:01] Art Bell:  
 Yes,
@@ -764,7 +764,7 @@ Yes, indeed. And the interesting thing is, just getting back to this issue of ch
 Already,
 
 [01:18:47] Douglas Mulhall:  
-With a nanoscale pathogen that was actually discovered in the the early 1980s, and as you mentioned at the top of the show, is now been identified as being a trigger for heart disease and other types of diseases. And the way that this discovery came about is a real detective story. It's totally exciting because when one scientist who was working at Scripps in California was looking for it, he wasn't looking for heart disease or anything like that. He was trying to figure out why thousands of samples that scientists were using around the world called mammalian cell cultures that are used to develop vaccines and all kinds of biological products kept dying. All of these researchers around the world that develop these vaccines and biological products they have to throw out their cell samples that they experiment with every couple of generations because they die and nobody nobody knew why. You know, here you had these sterile serums. Why would why would these cells be dying in a sterile serum? But that's what happened. They were dropping off all over the place, and you know, people had to throw out their samples.
+With a nanoscale pathogen that was actually discovered in the the early 1980s, and as you mentioned at the top of the show, is now been identified as being a trigger for heart disease and other types of diseases. And the way that this discovery came about is a real detective story. It's totally exciting because when one scientist who was working at Scripps in California was looking for it, he wasn't looking for heart disease or anything like that. He was trying to figure out why thousands of samples that scientists were using around the world called mammalian cell cultures that are used to develop vaccines and all kinds of biological products kept dying. All of these researchers around the world that develop these vaccines and biological products they have to throw out their cell samples that they experiment with every couple of generations because they die and nobody nobody knew why. You know, here you had these sterile serums. Why would these cells be dying in a sterile serum? But that's what happened. They were dropping off all over the place, and you know, people had to throw out their samples.
 
 [01:20:00] Art Bell:  
 So why?

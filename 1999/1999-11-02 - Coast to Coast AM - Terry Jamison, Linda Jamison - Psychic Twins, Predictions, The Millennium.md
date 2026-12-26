@@ -1959,7 +1959,7 @@ Some people say New Madrid.
 Yeah.
 
 [02:01:01] Caller 24 (Mike):  
-And next, secondly, what I was concerned with is any tips on how to how to get into an astral travel state and to talk to my guides and higher ups.
+And next, secondly, what I was concerned with is any tips on how to get into an astral travel state and to talk to my guides and higher ups.
 
 [02:01:13] Unknown Speaker 57:  
 I'm not an astral travel person, but I know that there are books written on that. And yeah, I don't specifically teach you.

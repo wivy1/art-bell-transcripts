@@ -812,7 +812,7 @@ No no no no, rich or poor it doesn't matter. Doesn't matter. Between you and me 
 But that begins to suggest there is a profile. Or or does it mean that the poor cannot afford?
 
 [01:11:07] Malachi Martin:  
-No no. But then no. But then we have a whole a whole galaxy of ordinary people working clerical workers, blue collar workers, factory workers, road workers, construction workers, of all types, faiths, and description. No, there's no profile. We tried it. We tried every possible balancer, and we had a statistician working with us, and she was great. She knew exactly what to do with statistics and database facts. The the. That's the first thing. Why me? Is it's your particular fault? Because by the way, nobody is ever possessed or obsessed unless they say yes.
+No no. But then no. But then we have a whole galaxy of ordinary people working clerical workers, blue collar workers, factory workers, road workers, construction workers, of all types, faiths, and description. No, there's no profile. We tried it. We tried every possible balancer, and we had a statistician working with us, and she was great. She knew exactly what to do with statistics and database facts. The the. That's the first thing. Why me? Is it's your particular fault? Because by the way, nobody is ever possessed or obsessed unless they say yes.
 
 [01:11:47] Art Bell:  
 Well, that's what I was. That was where I was going to go next. No, no. Is is this most times invited or does it ever occur without invitation?
@@ -1103,7 +1103,7 @@ It's devilish. So, but there is there are psychiatrists, one of them in particul
 Clearly,
 
 [01:36:12] Malachi Martin:  
-Because it's based on fact. It's not a myth. In other words, I mean, I've had I've had somebody sit in my consulting room and say to me, Father, if that phone rings now and the voice mentions two words, and they wrote the words down for me, then I will go and do what I'm told to do according to my programming that I've been programmed. And they were programmed at the age of two. They were reinforced and programmed at the age of seven and fourteen, and finally, the entire programming was achieved at 21 age 21, and there are literally hundreds, probably thousands, who have been programmed.
+Because it's based on fact. It's not a myth. In other words, I mean, I've had somebody sit in my consulting room and say to me, Father, if that phone rings now and the voice mentions two words, and they wrote the words down for me, then I will go and do what I'm told to do according to my programming that I've been programmed. And they were programmed at the age of two. They were reinforced and programmed at the age of seven and fourteen, and finally, the entire programming was achieved at 21 age 21, and there are literally hundreds, probably thousands, who have been programmed.
 
 [01:36:57] Art Bell:  
 And that's the reference to the Green Bomb experiments. That's right. Father, what is? How does one delineate? Is there a delineation between the spirit and the soul? Are they one and the same? Are they separate?
@@ -1205,7 +1205,7 @@ Because they have failed to act spiritually. That's why, because they failed in 
 So the church then itself has become political.
 
 [01:42:44] Malachi Martin:  
-The churchmen have the churchmen, because I still believe that there is a mystical entity called the church, and it is what in Paul calls the body of Christ without spot or wrinkle, which he treats as his bride. It is served by men, men like me, men like you, and women like your like your wife. And but they are church people. We are church men. I think there's a failure of the organization of church men. There's the difficulty, and they have failed, and therefore they have resorted to other means, and it doesn't work because man is a free animal. And so I am with you there. I dislike any intrusion of the government in my private life,
+The churchmen have the churchmen, because I still believe that there is a mystical entity called the church, and it is what in Paul calls the body of Christ without spot or wrinkle, which he treats as his bride. It is served by men, men like me, men like you, and women like your wife. And but they are church people. We are church men. I think there's a failure of the organization of church men. There's the difficulty, and they have failed, and therefore they have resorted to other means, and it doesn't work because man is a free animal. And so I am with you there. I dislike any intrusion of the government in my private life,
 
 [01:43:30] Art Bell:  
 All right.

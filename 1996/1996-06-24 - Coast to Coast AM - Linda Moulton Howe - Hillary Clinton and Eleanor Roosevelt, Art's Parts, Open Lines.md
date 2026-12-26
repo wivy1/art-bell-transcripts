@@ -2599,7 +2599,7 @@ And I just want to say that the more I listen to you, the more respect I get, I 
 Well, that really is true in talk radio. You don't find that a lot in talk radio.
 
 [02:13:23] Caller 47:  
-And that one caller that there's been several topics that I'd like to discuss, but I'm going to take two. And one was you were talking about people not bashing other people for having different beliefs. I agree with that. The only the only problem I would have with that is as I don't mind people having different beliefs. That's what makes the world go around is people being different. But the only problem I have is when people force things on, force their beliefs on me, and try to get me to believe them. I respect.
+And that one caller that there's been several topics that I'd like to discuss, but I'm going to take two. And one was you were talking about people not bashing other people for having different beliefs. I agree with that. The only problem I would have with that is as I don't mind people having different beliefs. That's what makes the world go around is people being different. But the only problem I have is when people force things on, force their beliefs on me, and try to get me to believe them. I respect.
 
 [02:14:03] Art Bell:  
 It's different.

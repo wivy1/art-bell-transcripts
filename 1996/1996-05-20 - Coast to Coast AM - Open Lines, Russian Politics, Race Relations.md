@@ -1251,7 +1251,7 @@ No.
 All right. Let's find out why Douglas thinks they are. Douglas, you're on the air, and and what is our other caller's name? Curtis. Curtis. It's Curtis and Douglas. All right. Be my guest. The air is yours.
 
 [01:25:40] Caller 24 (Curtis):  
-Okay. What is what is your problem with the racial aspect that we're talking about here? From the There's
+Okay. What is your problem with the racial aspect that we're talking about here? From the There's
 
 [01:25:46] Caller 23 (Douglas):  
 No need to be antagonistic. It's not my problem. And if you're trying to cast aspersions upon me, make this an ad hominem argument.
@@ -1521,7 +1521,7 @@ That is the way you stop it, because people will know that if they are not as br
 Inferior race. So you really believe that?
 
 [01:36:31] Caller 24 (Curtis):  
-Yes. I think I think people that think the way this gentleman thinks are a very small percentage in this country. I think this man has too much time on his hands. I think you had to open up your eyes and take a good look around you at God's green earth. It was only when
+Yes. I think people that think the way this gentleman thinks are a very small percentage in this country. I think this man has too much time on his hands. I think you had to open up your eyes and take a good look around you at God's green earth. It was only when
 
 [01:36:47] Caller 23 (Douglas):  
 I opened up my eyes that I developed this theory. For most of my life, I didn't have this theory. So
@@ -1995,7 +1995,7 @@ I'm through.
 Yeah, I think we are. Okay. And so I thank you both. And I rather think that perhaps we all have a virus. And as you all know, not one virus has yet been cured. We'll be back.
 
 [01:59:39] Art Bell:  
-Good morning, everybody. I'm Art Bell. Have you had an Earful? Anyway, Good Morning. Whatever's on your mind is fair game. I'm getting a lot of faxes on that website. Art, I've just spent the last two hours wandering the Infor Mission page. All I can say is, wow. I really hope it is the genuine article, but I think it'd be very difficult to keep such a mission like this hush-hush as it seems to have been. It does sound quite sci-fi. To be fantastic to actually make contact with an alien race, couldn't help but think of the original War of the Worlds broadcast the whole time I was reading. I would like to know your opinion, Art. What do you think of it? Do you think it's real? Really, Bruce in Denver. Bruce, I have serious doubts. All I know is, when I ran into it, I was shocked. The slickness of it, the obvious size of it, the money that had to go behind it, all of it hit me, and I felt that that's why we put in the link. I wanted I wanted the audience to take a look at it. For all I know, it's some kind of oh I don't know, some kind of promo for a movie or something. But what if it's real? So what do I really think? I don't know. It was so slickly done that I just wanted you guys to take a look at it. And so far, what everybody who's looking is saying is, " Holy smokes!" and " Wow!" and things like that. So you take a look and let me know. There's a link from my page. You go to my web page. It's Eon dash four E O N dash four, and it is the damnedest thing you've ever seen. You can get to it from my web page. go to `www.artbell.com`, and from there you'll see a link. Jump over, take a look. It, I guarantee, will blow your mind. Wildcard line, you're on the air.
+Good morning, everybody. I'm Art Bell. Have you had an Earful? Anyway, Good Morning. Whatever's on your mind is fair game. I'm getting a lot of faxes on that website. Art, I've just spent the last two hours wandering the Infor Mission page. All I can say is, wow. I really hope it is the genuine article, but I think it'd be very difficult to keep such a mission like this hush-hush as it seems to have been. It does sound quite sci-fi. To be fantastic to actually make contact with an alien race, couldn't help but think of the original War of the Worlds broadcast the whole time I was reading. I would like to know your opinion, Art. What do you think of it? Do you think it's real? Really, Bruce in Denver. Bruce, I have serious doubts. All I know is, when I ran into it, I was shocked. The slickness of it, the obvious size of it, the money that had to go behind it, all of it hit me, and I felt that that's why we put in the link. I wanted the audience to take a look at it. For all I know, it's some kind of oh I don't know, some kind of promo for a movie or something. But what if it's real? So what do I really think? I don't know. It was so slickly done that I just wanted you guys to take a look at it. And so far, what everybody who's looking is saying is, " Holy smokes!" and " Wow!" and things like that. So you take a look and let me know. There's a link from my page. You go to my web page. It's Eon dash four E O N dash four, and it is the damnedest thing you've ever seen. You can get to it from my web page. go to `www.artbell.com`, and from there you'll see a link. Jump over, take a look. It, I guarantee, will blow your mind. Wildcard line, you're on the air.
 
 [02:02:05] Caller 30:  
 Yeah, the guy that was bringing up the subject about the Indians and how we pushed them around was a long overdue subject. It was kind of ironic how everything pretty well originated from Europe, but one time Alaska and Russia was connected.

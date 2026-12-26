@@ -462,7 +462,7 @@ They had the old Wimshurst machine, which was like two records. One record would
 Right.
 
 [00:27:58] Fred Bell:  
-Okay, that's what we would have around the time machine on the outside of it. We'd have we'd have a very sophisticated Wimshurst effect, and the reason that we would have that is because we have to do some electrostatic capacitor charging at a very high rate of speed. Okay.
+Okay, that's what we would have around the time machine on the outside of it. We'd have a very sophisticated Wimshurst effect, and the reason that we would have that is because we have to do some electrostatic capacitor charging at a very high rate of speed. Okay.
 
 [00:28:16] Art Bell:  
 What kind of voltages are you talking about?
@@ -1290,7 +1290,7 @@ I had always kind of understood too that that consciousness is created by the ma
 All right, or or how are they seeing it? Might be a better way to put it. Well,
 
 [01:15:01] Fred Bell:  
-There's a variety of ways it's done. You know, American Indians did it with ginseng weed. That's how they, you know, they could you could have like the Apaches because I used to work with the Apaches, especially at Dulce. You know, they had they had half of the Western United States covered, and then and what happened was the seer would go out after he went through this ginseng weed thing, and don't try this at home because it'll kill you. But they'd go out by a cactus plant basically, and they'd go out of body and they'd fly around like an eagle and actually see other tribes coming in hundreds of miles away, and then they could dispatch warriors. So they Indians had it down to a science how to how how it worked.
+There's a variety of ways it's done. You know, American Indians did it with ginseng weed. That's how they, you know, they could you could have like the Apaches because I used to work with the Apaches, especially at Dulce. You know, they had half of the Western United States covered, and then and what happened was the seer would go out after he went through this ginseng weed thing, and don't try this at home because it'll kill you. But they'd go out by a cactus plant basically, and they'd go out of body and they'd fly around like an eagle and actually see other tribes coming in hundreds of miles away, and then they could dispatch warriors. So they Indians had it down to a science how to how how it worked.
 
 [01:15:39] Art Bell:  
 Native American remote viewing for battle purposes.
@@ -1881,7 +1881,7 @@ I'm calling from Montgomery, Alabama.
 All right.
 
 [01:44:55] Caller 10:  
-You know, one thing you've got to say about people like him, those who are who are exceptionally genius do seem to be a little more on the eccentric side.
+You know, one thing you've got to say about people like him, those who are exceptionally genius do seem to be a little more on the eccentric side.
 
 [01:45:06] Art Bell:  
 Eccentric, yes. He's definitely eccentric.
@@ -3910,7 +3910,7 @@ No. Whenever she whenever she goes toward the ocean, she gets attacks. So in her
 I see. Well, I have a son that has quite a few allergies.
 
 [03:04:24] Art Bell:  
-Listen, I'm at the bottom of the hour, and I've got I've got to scoot.
+Listen, I'm at the bottom of the hour, and I've got to scoot.
 
 [03:04:27] Caller 51:  
 Tell her to drink coffee.

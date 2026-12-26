@@ -314,7 +314,7 @@ Well, we certainly are moving rapidly.
 Yes, we are.
 
 [00:34:01] Art Bell:  
-And I sometimes wonder if not too rapidly. For example, the recent the recent news that it at least is possible they think to clone a human being.
+And I sometimes wonder if not too rapidly. For example, the recent news that it at least is possible they think to clone a human being.
 
 [00:34:15] Elizabeth Clare Prophet:  
 Oh yes.
@@ -770,7 +770,7 @@ Younger souls.
 They haven't had as much time to make negative karma as people have been here longer.
 
 [01:14:42] Art Bell:  
-Right. My traditional understanding of reincarnation was that you get it better, or you're supposed to be trying to get it better each time. But the way you've explained it seems to suggest that the older souls are the more evil of the souls, they have had time to learn the evil the evil ways, or is it is there a great curve where a soul becomes more evil and then begins to correct for that with karma?
+Right. My traditional understanding of reincarnation was that you get it better, or you're supposed to be trying to get it better each time. But the way you've explained it seems to suggest that the older souls are the more evil of the souls, they have had time to learn the evil ways, or is it is there a great curve where a soul becomes more evil and then begins to correct for that with karma?
 
 [01:15:14] Elizabeth Clare Prophet:  
 I don't distinguish quantities of karma between those of who have been on the earth longer as opposed to those who have been on the earth at a lesser length of time. What I'm saying here is that if you come in as as a younger soul because you have reincarnated reincarnated for the first time in the Piscean age, that gives you two thousand years period of having been on Earth. If you were began to be born during this Piscean Age, so what we're saying here is souls are younger; they may have less experience, they may have less development in certain areas. It's not a question of good and bad so much as it is what is their momentum of service to God and what is their momentum to service to life. So,
@@ -818,7 +818,7 @@ And your reason for being here is not so much to refute that. You've stopped doi
 That's right. I have a message for those who want it. I'm not pushing it on anyone. But I have a wonderful message of the Holy Spirit and the Violet Flame, and I want to shout it from the housetops.
 
 [01:18:18] Art Bell:  
-You don't. Your group does not kidnap people. Does not brainwash people. Does not lead them down the path as we hear of cults like this one with Heaven's Gate and so forth. None of none of that goes on, does it?
+You don't. Your group does not kidnap people. Does not brainwash people. Does not lead them down the path as we hear of cults like this one with Heaven's Gate and so forth. None of that goes on, does it?
 
 [01:18:34] Elizabeth Clare Prophet:  
 Nothing of the kind. You're free to come here, enjoy our teachings, read our books, decide you don't want to stay, be on your way with our blessing and love. Come see us again. You know, we just want to help people who want to be helped.
@@ -1154,7 +1154,7 @@ How would you apply that? I sat trying to think of how that would apply to nucle
 Because when we put a shield of light around us, light of our hearts, the manifestation of the mind of Christ, and we call for the breaking down of all barriers. We call for the power of infinite love. That is energy. We have qualified that energy with a very specific code, and the code are the sequences of the words of the mantra itself. So every syllable of a mantra carries energy. So when you want to accomplish turning back nuclear war, you start with this nucleus of the light of the heart that comes from the I Am that I Am that God revealed to Moses. So we go back to our source. We call God to send down shafts of white light. Then we give a mantra that anchors it into the physical octave in our bodies and in the situation of your father's prostate.
 
 [01:40:38] Art Bell:  
-All right, you seem so positive on life, Elizabeth. You're obviously positive on life. It's a message that I think the masses have missed about you because the press never listens to that. They only seem to want to concentrate on trying to trying to portray you as a cult leader. They never seem to listen to what we're hearing tonight, and so I'm glad we've been able to hear it. What is your best assessment? You're certainly optimistic about what we can try and avoid, how we can try to avoid it. But does it seem increasingly inevitable to you?
+All right, you seem so positive on life, Elizabeth. You're obviously positive on life. It's a message that I think the masses have missed about you because the press never listens to that. They only seem to want to concentrate on trying to portray you as a cult leader. They never seem to listen to what we're hearing tonight, and so I'm glad we've been able to hear it. What is your best assessment? You're certainly optimistic about what we can try and avoid, how we can try to avoid it. But does it seem increasingly inevitable to you?
 
 [01:41:25] Elizabeth Clare Prophet:  
 I hate to hear the word inevitability because it almost becomes a prediction. You know, whatever we affirm, we become self-fulfilling. I'm one of this person that never says die. I'm going to work and work and try to help God and all of the people that I know to come into a higher alignment with the reality of the universe.

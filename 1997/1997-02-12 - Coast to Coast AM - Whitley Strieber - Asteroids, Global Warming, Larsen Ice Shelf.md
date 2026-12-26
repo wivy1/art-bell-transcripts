@@ -332,7 +332,7 @@ It's a good point.
 Yeah, absolutely. I don't think you'd see that. I don't think those institutions, like I don't think Las Vegas would continue because there'd be no dealers around. I mean, who would be working under those circumstances? Who would want?
 
 [00:30:02] Art Bell:  
-Well, you know, it's funny you say that, Whitley. But as a matter of fact, Las Vegas casinos with floods and earthquakes, and even civil disruption. When there was a giant crowd after the big riots in L.A., there were riots going on as well in Las Vegas. And as the crowds approached downtown Las Vegas, the rioting crowds-trust me, Whitley-people were in there pulling the pulling the handles on the machines, and everything went on roughly as normal. It's the one thing that seems to not be disturbed at all. It's strange. It's a strange psychology. At any rate, Whitley, I think it is important to understand. Have you personally come to the conclusion that we are coming into an area of space that is littered, if that's the right word, with more of these giant objects?
+Well, you know, it's funny you say that, Whitley. But as a matter of fact, Las Vegas casinos with floods and earthquakes, and even civil disruption. When there was a giant crowd after the big riots in L.A., there were riots going on as well in Las Vegas. And as the crowds approached downtown Las Vegas, the rioting crowds-trust me, Whitley-people were in there pulling the handles on the machines, and everything went on roughly as normal. It's the one thing that seems to not be disturbed at all. It's strange. It's a strange psychology. At any rate, Whitley, I think it is important to understand. Have you personally come to the conclusion that we are coming into an area of space that is littered, if that's the right word, with more of these giant objects?
 
 [00:30:59] Whitley Strieber:  
 Well, there's a possibility that that's the case, and I come at this from a totally different perspective. In the sense that the one of the things that I look at is the following: approximately 12,000 years ago, about halfway, exactly halfway around the zodiac from now, something happened to this planet. I don't say that there was an impact because I can't say that for certain. But something happened to this planet, something that changed things fundamentally, and they've stayed changed. I'll tell you what I mean. The northern Arctic, from Siberia through Alaska, for example, is full of the frozen remains of mammoths and other large animals, not particularly fast-moving animals, that got caught in some kind of very, very sudden change. These animals are found routinely with food still in their mouths, with grasses and things in their stomachs that have not grown in that area since the day they died. They find frozen trees. Like they found once in Alaska, in the North Slope of Alaska, an apple tree frozen in bloom.
@@ -2305,7 +2305,7 @@ He was on tonight?
 Yeah,
 
 [03:14:04] Caller 28 (Mitch):  
-That was just what I was about to say. Yeah, they had they had a cut there with the sheriff from Ohio. What's his name? Traficant.
+That was just what I was about to say. Yeah, they had a cut there with the sheriff from Ohio. What's his name? Traficant.
 
 [03:14:11] Art Bell:  
 Yep, well, not sheriff. You mean the?

@@ -80,7 +80,7 @@ So I turned with utter astonishment, rolled over, and as in that bumping against
 What an incredible experience! Now, you said that you were experimenting with some sounds or some audio in order to assist you with sleep. Can you amplify on that? What were you doing, and
 
 [00:09:01] Robert Monroe:  
-Well, this was a pattern that we had we had developed, but I hadn't I hadn't done anything with it for over a year, and nobody else had had anything remotely like this particular effect.
+Well, this was a pattern that we had we had developed, but I hadn't done anything with it for over a year, and nobody else had had anything remotely like this particular effect.
 
 [00:09:13] Art Bell:  
 Okay, so it was not due to that, and whatever was occurring to you was utterly spontaneous.
@@ -761,7 +761,7 @@ I have very much that. One of the things that I had it all the time and didn't r
 Yes.
 
 [01:07:14] Robert Monroe:  
-And then in working on this further, one of the things that was so utterly fascinating to me that there are portions of this Focus 27 beyond. This is beyond time and space. Believe me, it's the last vestige of human, active human thought. But there, there, I was astounded to discover that there is some type of energy field there that lets the human, the human mind, be a creator, and create carbon life. I was astounded to discover that.
+And then in working on this further, one of the things that was so utterly fascinating to me that there are portions of this Focus 27 beyond. This is beyond time and space. Believe me, it's the last vestige of human, active human thought. But there, there, I was astounded to discover that there is some type of energy field there that lets the human mind, be a creator, and create carbon life. I was astounded to discover that.
 
 Moreover, one of my, part of my contract, I guess it was, for the help that I have received, is the idea that going into, going back and looking at the source of this creative process, and I got as far as what is I called the emitter, for lack of making a common term, and the creator or creative process is behind that, and there is an aperture to which one can go, but not until they're complete, as the people waiting are people is not quite the word, the beings waiting to go through there, massive things.
 
@@ -788,7 +788,7 @@ Hello, this is Fritz calling.
 When Shirley MacLaine's five-hour television special Out on a Limb was aired way back in January of '87, some of her highlights was astral projection. It did make a lot of waves. Of course, her book with the same title did make the radio and television interview circuit years before that, and many many millions of people were exposed to the OBE subject. Now, Robert, we need another catalyst to push that subject to the people's attention. After all, they could join the Cosmic College for free.
 
 [01:10:18] Robert Monroe:  
-Yes, indeed. Well, we have not made a big point of being widely known yet. We did a slight study to indicate how many people users have been used as a method that we have we have available and put forth out of demand, but not out of advertising. And we figure that there have been a little over two and a half million users of these various types of exercises on tape that we that we put out through the years. And these are a means of beginning to do the very things that you're talking about,
+Yes, indeed. Well, we have not made a big point of being widely known yet. We did a slight study to indicate how many people users have been used as a method that we have available and put forth out of demand, but not out of advertising. And we figure that there have been a little over two and a half million users of these various types of exercises on tape that we put out through the years. And these are a means of beginning to do the very things that you're talking about,
 
 [01:11:08] Art Bell:  
 Mr. Monroe. I recall he mentioned Shirley MacLaine.

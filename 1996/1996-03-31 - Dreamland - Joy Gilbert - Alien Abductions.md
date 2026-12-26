@@ -530,7 +530,7 @@ Are both?
 Yeah. Oh. My genetic material has been used to manufacture other other bodies.
 
 [00:35:03] Art Bell:  
-Those that are not human, as you and I are, Joy, those children that you've had in that category. What was what was the manner of impregnation? Was it clinical?
+Those that are not human, as you and I are, Joy, those children that you've had in that category. What was the manner of impregnation? Was it clinical?
 
 [00:35:12] Joy Gilbert:  
 Yes, it was all clinical.
@@ -674,7 +674,7 @@ And I agree totally. I understand what Joy Gilbert's talking about, and I believ
 All right, you agree with that, Joy?
 
 [00:43:58] Joy Gilbert:  
-Oh, absolutely, absolutely. I think I think scientists run around in circles looking looking looking at the wrong thing.
+Oh, absolutely, absolutely. I think scientists run around in circles looking looking looking at the wrong thing.
 
 [00:44:05] Art Bell:  
 Do you think, Joy, that hard sciences are a waste of, waste of time?
@@ -1213,7 +1213,7 @@ Resonance field.
 He said there's a resonance field being made right now. What do you mean, caller?
 
 [01:08:11] Caller 8:  
-I see ships quite often circling the earth, giving the earth a kind, a kind of light.
+I see ships quite often circling the earth, giving the earth a kind of light.
 
 [01:08:18] Art Bell:  
 You do,

@@ -309,7 +309,7 @@ Echo. Wait a minute. Hold on. I always have to correct that. All right, now it's
 Okay.
 
 [00:32:14] Caller 4 (Eric):  
-I just wanted to comment on the EgyptAir disaster. It's quite interesting how the how the bureaucrats suddenly jumped to the sense of or complained about people who are making comments about you know speculation as to what happened. But
+I just wanted to comment on the EgyptAir disaster. It's quite interesting how the bureaucrats suddenly jumped to the sense of or complained about people who are making comments about you know speculation as to what happened. But
 
 [00:32:27] Art Bell:  
 Well, what happened, sir, is that our State Department all of a sudden said, "Oh my God, relations with the Egyptians are tanking. We can't let this happen. End of speculation. We're not going to talk about the relief pilot anymore. That's just speculation." And that all happened because of severe political pressure from the Egyptian government. And there's a lot of sensitive things going on over there in the Middle East, as you know. And we don't want to antagonize the Egyptians, so so we're soft pedaling everything.
@@ -435,7 +435,7 @@ I'm sorry.
 Sorry. Well, we're on a 6-second delay. It will confuse you and me.
 
 [00:36:00] Caller 5 (Roger):  
-Okay. Okay. I want to talk about an incident that happened to me at the beginning of this year. I was coming home from work one time, and this was in January. And as I'm coming home north on this pretty busy stretch of highway, I'm passing under this. It's an area where there's a there's like an off ramp, okay, that goes on to a major interstate, major route. And they got these really big, tall those those big street lights, like interstate lights that are kind of kind of a pinkish orange type deal.
+Okay. Okay. I want to talk about an incident that happened to me at the beginning of this year. I was coming home from work one time, and this was in January. And as I'm coming home north on this pretty busy stretch of highway, I'm passing under this. It's an area where there's a there's like an off ramp, okay, that goes on to a major interstate, major route. And they got these really big, tall those those big street lights, like interstate lights that are kind of a pinkish orange type deal.
 
 [00:36:40] Art Bell:  
 Oh yes.
@@ -915,7 +915,7 @@ All right. I've heard a lot of people talk about reincarnation, as you are now s
 Yeah, it seems like there's like a spiritual genetic code, and there's like a imprint or fingerprint that our spirits kind of have. And then when a spirit puts down another body, it has the same traits, and and actually and personality traits are the same too, you know, and it doesn't mean that you're always going to do the same thing and or do the same work. Though there is a tendency towards that, but the way that you approach things
 
 [01:21:14] Art Bell:  
-Yeah, but the physical the physical similarities that have caused you to become a believer beyond any question that to me is amazing. I mean, how did you, other than obviously the research on yourself, you began researching others?
+Yeah, but the physical similarities that have caused you to become a believer beyond any question that to me is amazing. I mean, how did you, other than obviously the research on yourself, you began researching others?
 
 [01:21:32] Walter Semkiw:  
 Yeah, oh well, no, it's a group of fifty that that I have, and I have portraits of these people from before and photographs of them now side by side, and the physical resemblances are amazing, and and the family groups. I have whole families that are back together again, and I have four or five families that are back together again. I'll give you one of the more spectacular examples. In the prior lifetime, I knew a fellow who was career military, and he married a widow, and they had a couple kids. Well, in this lifetime, he's career military again. He married his wife when she was young, you know, and so he married the same woman.
@@ -1912,7 +1912,7 @@ Yes.
 Her books are still out on the market, and you would find that very interesting reading about she channels energy through her called Seth and he.
 
 [02:36:10] Art Bell:  
-I'm gonna okay. Let me give you the standard art Bell on channeling. All right, I am suspicious of channeling and I understand my guest spoke of it and I'm not saying that. I always take a lot of heat for this. I'm not saying that channeling does not occur, but what I what I am saying is that there is so much room for fraud in channeling that I'm highly skeptical, and I think it's proper to be highly skeptical of channeling. I mean anybody can take their voice and lower it suddenly and suggest I am now Ramza, and I am here to pass information on to you about your life, your prior life, and the nature of the universe. Listen carefully to Ramza as he tells you. No, so if I can do that, anybody can do it, and there are a lot of people who can do it better than I can. A quick word about that which ticks.
+I'm gonna okay. Let me give you the standard art Bell on channeling. All right, I am suspicious of channeling and I understand my guest spoke of it and I'm not saying that. I always take a lot of heat for this. I'm not saying that channeling does not occur, but what I am saying is that there is so much room for fraud in channeling that I'm highly skeptical, and I think it's proper to be highly skeptical of channeling. I mean anybody can take their voice and lower it suddenly and suggest I am now Ramza, and I am here to pass information on to you about your life, your prior life, and the nature of the universe. Listen carefully to Ramza as he tells you. No, so if I can do that, anybody can do it, and there are a lot of people who can do it better than I can. A quick word about that which ticks.
 
 [02:37:44] Art Bell:  
 All right, back we go. West of the Rockies, you are on the air. Good morning.

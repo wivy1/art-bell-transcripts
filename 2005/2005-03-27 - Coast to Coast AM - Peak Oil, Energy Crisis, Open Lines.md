@@ -2750,7 +2750,7 @@ Yeah. Hi. I was just thinking that with this new LED technology, I think even wh
 Oh, absolutely.
 
 [02:48:21] Caller 34:  
-And I think I think conservation would be very helpful for a lot of folks. And President Eisenhower, I think, really shed a lot of light on what we're up against as far as the global military complex. I think 9/11 was contrived by them. And the
+And I think conservation would be very helpful for a lot of folks. And President Eisenhower, I think, really shed a lot of light on what we're up against as far as the global military complex. I think 9/11 was contrived by them. And the
 
 [02:48:35] Art Bell:  
 military-industrial complex was what he warned against.

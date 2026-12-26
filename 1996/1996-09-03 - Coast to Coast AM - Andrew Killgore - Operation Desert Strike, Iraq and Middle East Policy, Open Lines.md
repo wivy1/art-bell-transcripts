@@ -557,7 +557,7 @@ I think I agree with you, Art. As the caller said, they are a sort of a uniquely
 Well, I would say that the the Syrians will have had the Golan Heights back for years and years, if not generations, before the Kurds get their homeland.
 
 [00:58:19] Andrew Killgore:  
-Yes, I think that's right too. I think I think sort of a political settlement to the Arab-Israel issue is certainly forced. I think coming in the foreseeable future and and the Kurdish thing. No, I don't know. I just the caller. He is exactly as it is. It's a sad show.
+Yes, I think that's right too. I think sort of a political settlement to the Arab-Israel issue is certainly forced. I think coming in the foreseeable future and and the Kurdish thing. No, I don't know. I just the caller. He is exactly as it is. It's a sad show.
 
 [00:58:40] Art Bell:  
 All right. Listen, I we're coming to the end of the half hour, and you've done a yeoman's job of being up very late back there. You tell us about my audience. You know, they're like everybody else, Mister Ambassador. Do they like free offers? Your publication.
@@ -2102,7 +2102,7 @@ Does it?
 Well, there's nothing more to say, I guess, unless you want to talk about something else.
 
 [02:34:07] Art Bell:  
-Well, no, that's all right. I, based on based on that, I'll shuffle on off here. I mean, who knows what they are? Maybe they're of no faith at all. Maybe they think of themselves as gods, unto themselves. Maybe they are. Ponderous. West of the Rockies, you're on the air. Hello,
+Well, no, that's all right. I, based on that, I'll shuffle on off here. I mean, who knows what they are? Maybe they're of no faith at all. Maybe they think of themselves as gods, unto themselves. Maybe they are. Ponderous. West of the Rockies, you're on the air. Hello,
 
 [02:34:31] Caller 25 (Ed):  
 Art, Ed in L.A.
@@ -2225,7 +2225,7 @@ Then why did we stop them now, or why are we?
 Well, that's yeah, that's what I'm trying to figure out all night tonight. Not so much why he did it, because I think he had to do it, but where we go with it from here?
 
 [02:38:36] Caller 25 (Ed):  
-Well, I'm just saying that we're dealing with showbiz here, the whole the whole scheme. He's known about this. Let let me give you an example. Tonight here in California, the land of 54 electoral votes, Hard Copy came on at seven o'clock on Channel Two, which is our CBS outlet. They started showing the kissy face business out on the balcony with Mr. Morris, and all of a sudden, bulletin CBS had to report the second strike of those missiles over there in Iraq.
+Well, I'm just saying that we're dealing with showbiz here, the whole scheme. He's known about this. Let let me give you an example. Tonight here in California, the land of 54 electoral votes, Hard Copy came on at seven o'clock on Channel Two, which is our CBS outlet. They started showing the kissy face business out on the balcony with Mr. Morris, and all of a sudden, bulletin CBS had to report the second strike of those missiles over there in Iraq.
 
 [02:39:13] Art Bell:  
 All right. Well, so
@@ -2324,7 +2324,7 @@ I know. I know. That's because the they tried to deliver a diplomatic message an
 Do you think one day there'll be like an email in our national archive somewhere, next to the Constitution, possibility. And getting to Clinton, I think it's an awful political gamble to get involved in this when his he's he's in double digits. I mean, you don't go head first into something that could possibly destroy you, you know, in polls if if things did not work out when you're catching the lead. That's what his back was against the wall.
 
 [02:48:26] Art Bell:  
-I've been I've been looking at this all day. He had to do what he did, but it is incredibly risky because I think Saddam has got to respond, and we could be in a war before you know it.
+I've been looking at this all day. He had to do what he did, but it is incredibly risky because I think Saddam has got to respond, and we could be in a war before you know it.
 
 [02:48:40] Caller 28 (Tim):  
 Do you think anything could be tied with the results of the government coming up and saying, "Hey, yeah, there there possibly was chemical weapons, and we possibly did get a lot of our troops infected with it, and maybe we're going to be getting more news about that. That is not going to make us happy, and this might be a retaliatory thing for that also."

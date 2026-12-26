@@ -888,7 +888,7 @@ All right, my friend. It is recorded as number seventy-one.
 Thank you.
 
 [00:56:47] Art Bell:  
-Thank you, and have a good night. This is kind of a special time. It's not that often that you know regular people get. I mean, they bring plenty of psychics on the air. You're going to hear plenty of them in the next couple of weeks or so, predicting this and that. But I have faith in all of you. I have faith in this audience. So many of you are tuned in beyond the normal, the normal person. I mean, you have psychic abilities simply because you're interested in the sort of thing. So your mind is a little more open than the average. First time caller line, Matthew from Lexington, Kentucky. You're on the air.
+Thank you, and have a good night. This is kind of a special time. It's not that often that you know regular people get. I mean, they bring plenty of psychics on the air. You're going to hear plenty of them in the next couple of weeks or so, predicting this and that. But I have faith in all of you. I have faith in this audience. So many of you are tuned in beyond the normal person. I mean, you have psychic abilities simply because you're interested in the sort of thing. So your mind is a little more open than the average. First time caller line, Matthew from Lexington, Kentucky. You're on the air.
 
 [00:57:31] Caller 20 (Matthew):  
 Wonderful to speak with you, sir. Happy New Year.
@@ -1527,7 +1527,7 @@ Well, exactly. You know, and I think that's probably. I think with all his globa
 Right.
 
 [01:46:26] Caller 37 (John):  
-And so I think I think if anything's going to happen, that's where it's going to happen.
+And so I think if anything's going to happen, that's where it's going to happen.
 
 [01:46:30] Art Bell:  
 All right, I appreciate the.
@@ -1601,7 +1601,7 @@ And basically,
 Gad was the basically his son was Sunni, so the son.
 
 [01:48:34] Art Bell:  
-I've got I've got all that. All right, sir. I'm going to leave line and just leave it at famine. And let's see, we'll put bitter water as well. I really do take the time to record these, so you have to sort of bear with me as we move along. First-time caller line, Ryan in Minnesota, you're on the air.
+I've got all that. All right, sir. I'm going to leave line and just leave it at famine. And let's see, we'll put bitter water as well. I really do take the time to record these, so you have to sort of bear with me as we move along. First-time caller line, Ryan in Minnesota, you're on the air.
 
 [01:48:56] Caller 39 (Ryan):  
 Hi, Art. I'm a big fan of yours. Thank you for having me.
@@ -1616,7 +1616,7 @@ I was debating on calling, but I felt I had to. And my prediction is is that a j
 Ooh. Any idea how they'll accomplish that?
 
 [01:49:24] Caller 39 (Ryan):  
-That I don't know, but I think I think that with the callers and the guests that you're hitting too close.
+That I don't know, but I think that with the callers and the guests that you're hitting too close.
 
 [01:49:38] Caller 39 (Ryan):  
 Too much.
@@ -1667,7 +1667,7 @@ Good morning, Art Bell. Happy New Year to you.
 And to you, sir.
 
 [01:53:41] Caller 41 (Mike):  
-My prediction is there's going to be a lot of shark attacks this year in the in the mainly in the Pacific. I know that there's been there's been a few years lately that would have had a lot, but this year is going to be really bad.
+My prediction is there's going to be a lot of shark attacks this year in the in the mainly in the Pacific. I know that there's been a few years lately that would have had a lot, but this year is going to be really bad.
 
 [01:53:55] Art Bell:  
 Any idea why? Is it just a psychic feeling, or do you have any reason why it might occur?

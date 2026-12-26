@@ -739,7 +739,7 @@ Mm-hmm.
 But that clogs the arteries.
 
 [00:50:13] Caller 10 (Terrence):  
-Well, the research came out the last couple of couple of months that says really salt's good food. Salts benevolent, a necessary nutrient.
+Well, the research came out the last couple of months that says really salt's good food. Salts benevolent, a necessary nutrient.
 
 [00:50:20] Art Bell:  
 Right up there with ketchup.
@@ -2495,7 +2495,7 @@ That's true.
 So, why do you think that an alien would not necessarily think of us as a cow?
 
 [01:55:02] Caller 33 (Charlie Liberal):  
-Actually, you have you have a reasonable point there. I know a lot of the religious people might not like that, but what you're saying in that sense is true, and that and that humans may not, even though we are the highest life form on the planet right now, it doesn't necessarily mean that we're a very high life form.
+Actually, you have a reasonable point there. I know a lot of the religious people might not like that, but what you're saying in that sense is true, and that and that humans may not, even though we are the highest life form on the planet right now, it doesn't necessarily mean that we're a very high life form.
 
 [01:55:18] Art Bell:  
 To a fully evolved life form, we might be as the ants are to us.
@@ -3255,7 +3255,7 @@ Yeah, we'd love that.
 Okay.
 
 [02:18:32] Caller 41 (Greg):  
-That'd well, it'd help us all out, you know, to help you out, see where see where people on the internet are at, and help us out with you know, seeing where people are people are listening to us from as well.
+That'd well, it'd help us all out, you know, to help you out, see where people on the internet are at, and help us out with you know, seeing where people are people are listening to us from as well.
 
 [02:18:45] Art Bell:  
 I tell you what, I'll do it tomorrow night.

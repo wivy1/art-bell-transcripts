@@ -646,7 +646,7 @@ They can contact contact us through that number, and we would be happy to send t
 All right, is there a cost associated with it?
 
 [01:31:25] Robert Morning Sky:  
-We're asking the essentially our cost to get this out is $10 for the Terra Papers, and that's put into put into additional research. And we actually take people out into the field for them to see the glyphs, for them to see the circles, and we ask them simply to witness and then allow them to make a judgment call.
+We're asking the essentially our cost to get this out is $10 for the Terra Papers, and that's put into additional research. And we actually take people out into the field for them to see the glyphs, for them to see the circles, and we ask them simply to witness and then allow them to make a judgment call.
 
 [01:31:50] Art Bell:  
 All right, and that that number is area code 602-996-6324. Now, should they call during the day business hours or twenty four hours?
@@ -850,7 +850,7 @@ All right.
 Ah, I'd like to ask your guest if he made the comment that the creator of the universe is female because of the white buffalo that was born and it's born female, correct?
 
 [01:54:51] Robert Morning Sky:  
-Ah, no, not exactly. What I what I said was that in the Hopi way, the creator of Earth and man is a female. In fact, the creator of the universe is Taiowa. It has several different names, but is in fact a male essence. And so, just the slight distinguishing of what I said earlier.
+Ah, no, not exactly. What I said was that in the Hopi way, the creator of Earth and man is a female. In fact, the creator of the universe is Taiowa. It has several different names, but is in fact a male essence. And so, just the slight distinguishing of what I said earlier.
 
 [01:55:14] Art Bell:  
 Does that help you, caller?

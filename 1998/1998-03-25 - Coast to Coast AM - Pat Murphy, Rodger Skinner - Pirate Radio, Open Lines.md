@@ -1815,7 +1815,7 @@ And you had fun doing it too, didn't you?
 Oh God, I had a blast. I really had a blast. Unfortunately, I can't talk about it all because there there are some really good stories. And unfortunately, I had to hang up my pirate hat. I've got too many FCC licenses, and I've got too much to lose now, career-wise. You know, being a syndicated talk show host and all that.
 
 [01:27:42] Pat Murphy:  
-I think I think what the pirates have found the commercial broadcasters have lost is that they're having a lot of fun doing this, and I think it not only spreads over to the listeners. I enjoy listening to it.
+I think what the pirates have found the commercial broadcasters have lost is that they're having a lot of fun doing this, and I think it not only spreads over to the listeners. I enjoy listening to it.
 
 Now, there's other aspects. We're talking about the micro power FM broadcasters, but there are literally hundreds of short wave broadcasters who do probably some of the best production I have ever heard on radio, and they're on for thirty, forty, fifty minutes. They're off the air. They're gone. So there's there's not only the FM, but there's also the short wave group that are very very big. As you point out, there's some TV pirates, but they're very small and localized because TV signals don't get out as well as certainly shortwave or even at that.
 
@@ -3007,7 +3007,7 @@ Absolutely great.
 And so, in other words, you could go to this frequency 6955, and you might hear absolutely nothing. You would have to sit there kind of and monitor frequently on the weekends and special holidays, especially when people are off, that kind of thing.
 
 [02:28:55] Pat Murphy:  
-And by the way, I've heard that I have a portable. I have I have a Sangean. I also have a Yacht Boy 400.
+And by the way, I've heard that I have a portable. I have a Sangean. I also have a Yacht Boy 400.
 
 [02:29:01] Art Bell:  
 Right.

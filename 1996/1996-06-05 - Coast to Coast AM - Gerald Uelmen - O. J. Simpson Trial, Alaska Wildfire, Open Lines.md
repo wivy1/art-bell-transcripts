@@ -20,7 +20,7 @@ It's great to have you here. You're at the end of a long, grinding book tour, I 
 Yes. Today was the last day of the tour, so it's great to be home and kind of settle in to relax a while.
 
 [00:04:08] Art Bell:  
-How's your How's your hand? I assume you signed a lot of books.
+How's your hand? I assume you signed a lot of books.
 
 [00:04:10] Gerald Uelmen:  
 I did. We had a wonderful turnout for the book signings and met a lot of people who had a lot of questions about the trial.
@@ -509,7 +509,7 @@ So you've got a home in the area.
 Yes, I do. They're evacuating everybody. First, they moved everybody to Big Lake Elementary School and stuff there, which they didn't stay long because the wind changed. The wind keeps changing direction, right? And they had to move them out there. They're now in Wasilla, and if they don't get a control on it, they're going to be moving them out of Wasilla, Houston. Everybody, I mean, and now, now instead of it going to the south, it's now going to the north.
 
 [01:17:16] Art Bell:  
-All right. Well, listen. Thank you very much, and we'll take some more reports. I want to hold that line for Alaska for a bit here. I think I think we're having a change in weather, folks. I really do. And I had a report the other day, prior to the discussion with Major Dames, a USGS person suggested there that there really is a change in the weather that we are not experiencing just a cyclical upturn or downturn or however you want to look at it with the weather, that there really is a basic change. And I think each new season brings more credibility to that argument. I think we're having a weather change. Something is drastically changing.
+All right. Well, listen. Thank you very much, and we'll take some more reports. I want to hold that line for Alaska for a bit here. I think we're having a change in weather, folks. I really do. And I had a report the other day, prior to the discussion with Major Dames, a USGS person suggested there that there really is a change in the weather that we are not experiencing just a cyclical upturn or downturn or however you want to look at it with the weather, that there really is a basic change. And I think each new season brings more credibility to that argument. I think we're having a weather change. Something is drastically changing.
 
 [01:19:31] Art Bell:  
 East of the Rockies, you're on the air. Would have been, excuse me, a wildcard line. You're on the air.
@@ -1701,7 +1701,7 @@ No, not specifically.
 Okay. According to what I was taught when I was a child, I am not able to go now, of course, because I'm ill and I've been away from Wichita and to Oklahoma for so many years, and I would have to drive like over a hundred miles to get to church and back. But I'm disabled and can't do anything now. But anyway, I did not realize that the Mormon Church believed that they cannot ordain a black person. Is that true?
 
 [02:15:04] Art Bell:  
-Well, that was apparently true. That was about 20 years ago, and that's what led to the, I guess, the whole, the whole controversy that that you heard about last night. Yeah.
+Well, that was apparently true. That was about 20 years ago, and that's what led to the, I guess, the whole controversy that that you heard about last night. Yeah.
 
 [02:15:18] Caller 25:  
 Mhm. Well, now we claim Joseph Smith as our leader, not Brigham Young.
@@ -1785,7 +1785,7 @@ No, no, no, no! Don't give your call. Oh,
 Okay.
 
 [02:18:42] Art Bell:  
-All right, my friend. Thank you. That's Juneau, Alaska, and KINY in Juneau. As I say, we're covered right across the state of Alaska. Alaska itself is an interesting topic. And again, I say, if you get an opportunity, see a see a movie called Arctic Blue. There was a lot to that movie. It's a sleeper. It's running now on the pay services, and it tells you about the real Alaska, the Bush Alaska, way up outside Fairbanks. And it was really a good, thoughtful movie, and not at all what you would expect. So check it out. East of the Rockies, you're on the air. Good morning.
+All right, my friend. Thank you. That's Juneau, Alaska, and KINY in Juneau. As I say, we're covered right across the state of Alaska. Alaska itself is an interesting topic. And again, I say, if you get an opportunity, see a movie called Arctic Blue. There was a lot to that movie. It's a sleeper. It's running now on the pay services, and it tells you about the real Alaska, the Bush Alaska, way up outside Fairbanks. And it was really a good, thoughtful movie, and not at all what you would expect. So check it out. East of the Rockies, you're on the air. Good morning.
 
 [02:19:27] Caller 27 (Bob):  
 Good morning, Art. This is Bob from Nashville.
@@ -1797,7 +1797,7 @@ Hi, Bob.
 Hi. I heard you talking about a movie that you were recommending, and I was curious about one that you mentioned earlier. You had a script to. There's one out now called The Arrival. Is that the one you were mentioning, or is it a different one?
 
 [02:19:43] Art Bell:  
-No, I've got I've got the script to ID four.
+No, I've got the script to ID four.
 
 [02:19:46] Caller 27 (Bob):  
 ID four.

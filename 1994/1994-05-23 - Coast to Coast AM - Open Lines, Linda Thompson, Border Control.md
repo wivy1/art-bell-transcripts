@@ -2037,7 +2037,7 @@ Well, anyways, like when he said a billion years ago, and I said billion years, 
 All right.
 
 [01:31:11] Caller 27 (Jeremiah):  
-And another thing, if you ever could have another debate, please find someone who someone who isn't just driven by their own ideology like he is.
+And another thing, if you ever could have another debate, please find someone who isn't just driven by their own ideology like he is.
 
 [01:31:23] Art Bell:  
 Well, Jeremiah, you had your chance.

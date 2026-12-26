@@ -1350,7 +1350,7 @@ But what if we, after we developed the scanner that could scan all the elements,
 Now, but
 
 [01:17:16] Jan Newcombe Hodges:  
-When you get that level, you're not dealing with electronics anymore. You're dealing with biosystems. You're going to have a generator developed from a biomaterial because you have to be above to read below. All right. So we have our little our little gel cell or whatever. When we transport or make a copy, we could actually again. This is in the future, something to think about. We're here just to use our imagination a bit. But if we had a generator that could actually recreate, make a copy of, or actually modulate that life frequency, couldn't could not we actually could store it in a biological cell?
+When you get that level, you're not dealing with electronics anymore. You're dealing with biosystems. You're going to have a generator developed from a biomaterial because you have to be above to read below. All right. So we have our little gel cell or whatever. When we transport or make a copy, we could actually again. This is in the future, something to think about. We're here just to use our imagination a bit. But if we had a generator that could actually recreate, make a copy of, or actually modulate that life frequency, couldn't could not we actually could store it in a biological cell?
 
 [01:18:00] Art Bell:  
 So, how? What are you talking about when you say, "Can we store a soul?" I, in other words, even okay. Let's say that you could get to the right vibrational level, and how do you store a soul?

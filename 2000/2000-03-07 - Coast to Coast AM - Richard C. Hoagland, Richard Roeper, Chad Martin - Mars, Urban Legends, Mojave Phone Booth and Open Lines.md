@@ -449,7 +449,7 @@ And this has been done before. Remember, Art, I mentioned two thousand and one.
 Yes.
 
 [00:27:18] Richard C. Hoagland:  
-When Kubrick went, he had he had a screening in New York, and the critics really didn't like it. They didn't get it. They didn't understand it. So he on a train between New York and Los Angeles for the L.A. premiere, he re-edited the film.
+When Kubrick went, he had a screening in New York, and the critics really didn't like it. They didn't get it. They didn't understand it. So he on a train between New York and Los Angeles for the L.A. premiere, he re-edited the film.
 
 [00:27:33] Art Bell:  
 On the train.
@@ -2283,7 +2283,7 @@ You can't not answer.
 You just let there, let it ring. You would take it off the hook first.
 
 [02:18:06] Art Bell:  
-It drives me nuts hearing a hearing a phone ring that I don't pick up.
+It drives me nuts hearing a phone ring that I don't pick up.
 
 [02:18:09] Chad Martin:  
 I'll just picture it right now, Art. In the middle of the desert, it's night. There's no lights. There's no cars. There's no traffic, and there's a phone ringing right now.

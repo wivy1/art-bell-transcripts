@@ -403,7 +403,7 @@ Ah, I do, but I mean, I'm talking about her flip flop.
 Well, I don't think there's very many people left on the president's side. Frankly, I think if Dole gets it through, President vetoes it, which he'll do at his own political risk. It'll be overturned, and we're going to arm the Bosnians. Hell with the rest of the world. Time we did what we ought to do.
 
 [00:44:58] Caller 6 (Pete):  
-Hey, have you ever wondered why the why the sudden demonizing of tobacco products is going on now with this administration and all of the flood of stuff that's coming up now? Up here in the Silicon Forest, we also have the Bio Engineering Valley too.
+Hey, have you ever wondered why the sudden demonizing of tobacco products is going on now with this administration and all of the flood of stuff that's coming up now? Up here in the Silicon Forest, we also have the Bio Engineering Valley too.
 
 [00:45:18] Caller 6 (Pete):  
 And my friends up there say, " Hey, it's not really tobacco that they're going after to demonize; it's nicotine." I said, " Well, what what what's that got to do with anything?" He said, " Well, most of the most of the plants that we like to eat, such as potatoes and tomatoes and many others, have nicotine in them. It's a natural pesticide." I said, " Oh, really? Well, what happens if they ban tobacco?" He says, " It has nothing to do with banning tobacco. It has to do with banning nicotine."
@@ -974,7 +974,7 @@ Yeah,
 I would spend the next two weeks explaining what I didn't do wrong.
 
 [01:08:58] Art Bell:  
-I've mentioned that on the air. Oh, I you're absolutely right. Thank you very much for the call. I've mentioned that. Yeah, there was a guy, and I've said this many times. Just try it. Order your wife flowers for no reason. It's such a nice thing to do, you know, out of the blue, not because there is an anniversary or birthday or some. And he ordered them, and he spent the next couple of weeks trying to trying to explain to her that he really hadn't gone out on her, that he really wasn't guilty for something awful that he'd done. So I guess I would say to that, if your wife or your girlfriend is so non-used to your making some kind of nice romantic gesture, then you'd better change that anyway, at the risk even of her thinking you've done something wrong, do you follow me? I think you do. On the first-time caller line, you're on the air. Hi.
+I've mentioned that on the air. Oh, I you're absolutely right. Thank you very much for the call. I've mentioned that. Yeah, there was a guy, and I've said this many times. Just try it. Order your wife flowers for no reason. It's such a nice thing to do, you know, out of the blue, not because there is an anniversary or birthday or some. And he ordered them, and he spent the next couple of weeks trying to explain to her that he really hadn't gone out on her, that he really wasn't guilty for something awful that he'd done. So I guess I would say to that, if your wife or your girlfriend is so non-used to your making some kind of nice romantic gesture, then you'd better change that anyway, at the risk even of her thinking you've done something wrong, do you follow me? I think you do. On the first-time caller line, you're on the air. Hi.
 
 [01:09:56] Caller 15:  
 Hey, Art.
@@ -1788,7 +1788,7 @@ I didn't always agree with Buchanan. I had a funny reaction to it. I agreed some
 He looks like, you know, a sour prune.
 
 [01:48:44] Art Bell:  
-I don't know who he reminds me of, but somebody I don't like. There's something about something about Specter that I don't like. But I agreed with him somewhat. I'm not as much of, as you know, of an isolationist as Pat Buchanan, and we differ in a few of those areas. I don't necessarily think that we need constitutional amendments for everything we disagree with.
+I don't know who he reminds me of, but somebody I don't like. There's something about Specter that I don't like. But I agreed with him somewhat. I'm not as much of, as you know, of an isolationist as Pat Buchanan, and we differ in a few of those areas. I don't necessarily think that we need constitutional amendments for everything we disagree with.
 
 [01:49:10] Caller 25:  
 Right, I agree with that too.
@@ -2527,7 +2527,7 @@ You know, there was the thing. The things about this film that seems to have bot
 I wonder why.
 
 [02:27:44] Ray Santilli:  
-God knows. The other the other reason is that you know these creatures are quite muscly, and you know people have got this perceived idea of what an ET or an alien should look like, and you know this doesn't comply. Yes. And not only that, all the creatures that were recovered were female. You know, they were as I said before, they were quite muscly, and you know it's just a it's a it's a strange curiosity. I mean, that's the only way you can really describe the film.
+God knows. The other reason is that you know these creatures are quite muscly, and you know people have got this perceived idea of what an ET or an alien should look like, and you know this doesn't comply. Yes. And not only that, all the creatures that were recovered were female. You know, they were as I said before, they were quite muscly, and you know it's just a it's a it's a strange curiosity. I mean, that's the only way you can really describe the film.
 
 [02:28:11] Art Bell:  
 Well, let me tell you this, Ray, and maybe it hit you the same way. I guess you have not been you're not a ufologist. You've not been following this kind of thing at all.
@@ -2547,7 +2547,7 @@ All right, what about the clock in the film? There were questions, I believe, ab
 [02:29:33] Ray Santilli:  
 Yeah, I, you know, to be honest, I can't. I'm not an expert on clocks or telephones. The only thing I can tell you is that the, you know, the footage comes from 1947 as far as as far as we're aware, and therefore everything on it has to be 1947.
 
-You know, people say to say to me, well, you know, do we think the film is a hoax? And the only thing I can say is that when we first got this footage and first acquired it here in January of this year, you know we could have sold it a hundred times over, taken some money and walked away in January, and with no further commitment at all. The only reason that we still have the film and that we're working with the film is is just a show of our confidence in the fact that it's genuine, and you know we will work with it because hopefully we will have something that will last a good few years and that will be of benefit to everyone.
+You know, people say to me, well, you know, do we think the film is a hoax? And the only thing I can say is that when we first got this footage and first acquired it here in January of this year, you know we could have sold it a hundred times over, taken some money and walked away in January, and with no further commitment at all. The only reason that we still have the film and that we're working with the film is is just a show of our confidence in the fact that it's genuine, and you know we will work with it because hopefully we will have something that will last a good few years and that will be of benefit to everyone.
 
 [02:30:21] Unknown Speaker 5:  
 Well,

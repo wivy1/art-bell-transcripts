@@ -1025,7 +1025,7 @@ And they they had said, Mr. Hamblin had said that that when the divers had pulle
 Oh God.
 
 [01:12:15] Caller 16 (Raymond):  
-And I'll be I'll be perfectly honest with you. If they give her if if they give her the chair, it's just deserts. But if they give her life, I want to make sure that it's without parole.
+And I'll be perfectly honest with you. If they give her if if they give her the chair, it's just deserts. But if they give her life, I want to make sure that it's without parole.
 
 [01:12:25] Art Bell:  
 Thanks for the call. I again I read the Time article on Susan Smith yesterday, and whoever wrote the article, I can't recall who it was, began it by saying, "I can only hope that when those children hit the water, they had been asleep, that they did not feel that car going down the gravel road, approaching the lake, seeing their mother jump out, and feel themselves hit the water. We know they were alive when they hit the water. We don't know whether they were awake." And I, that was kind of an editorial comment, but universally felt, I'm sure. I hope that's true too. It's such an awful case. I actually can't think about it. It depresses me too much to think about this Smith thing. Nothing. But I'll tell you, in about nine years of doing this program, nothing ever hit me that hard, and it comes right back when I begin thinking about it.
@@ -3135,7 +3135,7 @@ All right,
 I would say we could spend a few dollars trying to get it turned around. What do you think?
 
 [02:54:57] Caller 52 (Roger):  
-Well, yes, I agree with that. Good. Just as long as we put a put a lot of money into it to try to get it to hold up.
+Well, yes, I agree with that. Good. Just as long as we put a lot of money into it to try to get it to hold up.
 
 And the other thing too was I had a question about the line item veto. Are you clear as to kind of how that would work? Would it allow?
 

@@ -787,7 +787,7 @@ Yeah, you can because your brain is is capacity constrained. If you think of a c
 All right. Now, with regard to your percentage of hits, this is to some degree controlled by the level of remote viewing. In other words, is it not? If you have several remote viewers independently assigned the same project and they come up with the same result, numerically at some point the same result from x number of people indicates a 100% probability of this being accurate. Is that correct?
 
 [00:55:08] Edward A. Dames:  
-Yeah, correct. A 100% likelihood. If two or more remote viewers, especially if you're using controls against blind targets, the way I use them and my teams, then the mutually corroborating data from remote viewers produce as independent, independent from each other. That's 100%. In other words, the narrative descriptions of a target or the sketches of a target. If they if they if they if they're mutually corroborating, that's that's 100. We know that empirically. Are are a really a really good example of what we what we can do. You know, I I do a lot of missing children work, especially in Japan, and we have a fugitive and a missing child in the mainland U.S. too. I say mainland because I'm in Polynesia right now.
+Yeah, correct. A 100% likelihood. If two or more remote viewers, especially if you're using controls against blind targets, the way I use them and my teams, then the mutually corroborating data from remote viewers produce as independent, independent from each other. That's 100%. In other words, the narrative descriptions of a target or the sketches of a target. If they if they if they if they're mutually corroborating, that's that's 100. We know that empirically. Are are a really a really good example of what we can do. You know, I I do a lot of missing children work, especially in Japan, and we have a fugitive and a missing child in the mainland U.S. too. I say mainland because I'm in Polynesia right now.
 
 [00:55:52] Art Bell:  
 Right.
@@ -837,7 +837,7 @@ Outside of the Pentagon. So there was plausible denial. He would pass me these e
 You mean like UFO photographs, that kind of thing?
 
 [00:58:37] Edward A. Dames:  
-Yes. Uh huh. Where the foreign country, for instance, let's say Brazil, something went down, and the Brazilian government and military had no idea what happened. They would approach the U.S. embassy and the military attaché in Brazil and say, "Can you help out here? Do you know anything about that?" That information would be passed through, and you know, Brazil never knew where it went, of course. And then it would end up in my hands, and because we and our work can provide pieces of the puzzle-not only a piece of the puzzle, but the first piece where there's no pieces at all. What the heck went down? What happened to this crew out in the middle of the Gulf? What happened to this person who said he was abducted, these kinds of things. And what is this glowing sphere above the submarine out here? All those all those things landed in my lap, and so I used them as targeting material. So some of them were actually tasked; they weren't just me.
+Yes. Uh huh. Where the foreign country, for instance, let's say Brazil, something went down, and the Brazilian government and military had no idea what happened. They would approach the U.S. embassy and the military attaché in Brazil and say, "Can you help out here? Do you know anything about that?" That information would be passed through, and you know, Brazil never knew where it went, of course. And then it would end up in my hands, and because we and our work can provide pieces of the puzzle-not only a piece of the puzzle, but the first piece where there's no pieces at all. What the heck went down? What happened to this crew out in the middle of the Gulf? What happened to this person who said he was abducted, these kinds of things. And what is this glowing sphere above the submarine out here? All those things landed in my lap, and so I used them as targeting material. So some of them were actually tasked; they weren't just me.
 
 [00:59:32] Art Bell:  
 I had no idea they were tasking you. This well, I don't know this exotic material to look at. I had no idea.
@@ -1146,7 +1146,7 @@ Subscribe to After Dark. Call toll free 1-888-727-5505. Art Bell in the Kingdom 
 So folks, if an extraterrestrial agency has been collecting key materials from Earth, we have to ask for what reason, for our salvation, or perhaps will it be our Waterloo? I rather think most of us can buy into the fact that we're being watched. Perhaps material is being gathered from Earth in investigation of us, or something is going on. Most people can buy into that, even according to the world proposals and all the rest of it. They sort of buy into that that something is in fact going on. This is a real phenomena. But I think the key question is: is it our ultimate salvation or Waterloo? And I guess you really can't answer that, Ed. But wouldn't that be a worthy target to address in some manner, a friend or foe? What are we facing?
 
 [01:28:39] Edward A. Dames:  
-I think we're facing something that we-it's just beyond us in terms. It's beyond our ken. I really think it's beyond our ken. I think these are our progenitors. They're also part of what we would like to think of as a federation. And if we can't, if we can't gain entry by waving at them and, and figuratively speaking, the kinds of things that I've done in the past, let's kick the door in and see what happens. Because life is short, and I think I think there's a sense of urgency here. I think this conundrum that they pose, and I believe that this nonsense that we see, is posed as a conundrum, a puzzle, a problem to be solved. If it's not solved quickly, I don't think we're ever going to become at least this generation members of what what might be a federation. And and when I talk, yes, they're collecting a lot of things, information and perhaps other things. But what I'm saying is, they have a logistics tail. They need raw material to make things with whatever those things are somewhere else, and they've been taking it from this neck of the woods in a primary collection and transfer point that's in North America, and we can find that pretty easily. So that's what I'm saying. This is their site. It's our turn to call the shots instead of them.
+I think we're facing something that we-it's just beyond us in terms. It's beyond our ken. I really think it's beyond our ken. I think these are our progenitors. They're also part of what we would like to think of as a federation. And if we can't, if we can't gain entry by waving at them and, and figuratively speaking, the kinds of things that I've done in the past, let's kick the door in and see what happens. Because life is short, and I think there's a sense of urgency here. I think this conundrum that they pose, and I believe that this nonsense that we see, is posed as a conundrum, a puzzle, a problem to be solved. If it's not solved quickly, I don't think we're ever going to become at least this generation members of what what might be a federation. And and when I talk, yes, they're collecting a lot of things, information and perhaps other things. But what I'm saying is, they have a logistics tail. They need raw material to make things with whatever those things are somewhere else, and they've been taking it from this neck of the woods in a primary collection and transfer point that's in North America, and we can find that pretty easily. So that's what I'm saying. This is their site. It's our turn to call the shots instead of them.
 
 [01:29:59] Art Bell:  
 That'd be nice for a change. All right, switching gears, the People's Republic of China's most secret weapons program. Well, hey, there's an interesting topic. Their most secret weapons program. What do you know about that? And why did you even look?
@@ -1319,7 +1319,7 @@ We all know that's been going on, sure.
 Right, and they know what's going on too more than the U.S. does. We used to joke around as intelligence officers. If you really wanted to know what's going on in Area 51, you call the Soviet embassy. They'll tell you because they have to know.
 
 [01:37:39] Art Bell:  
-Yeah, the first the first clear pictures of Area 51 came from guess where Russian satellites. Yeah,
+Yeah, the first clear pictures of Area 51 came from guess where Russian satellites. Yeah,
 
 [01:37:46] Edward A. Dames:  
 They have to be on their toes. We can do it as a
@@ -1773,7 +1773,7 @@ The number to register for " Danger Close," which is the title of my presentatio
 Danger close. That's a good title. I just wish we knew how close, Ed.
 
 [02:13:36] Edward A. Dames:  
-Well, we will. It just takes more work, or we'll be we'll be overcome by events one way or another.
+Well, we will. It just takes more work, or we'll be overcome by events one way or another.
 
 [02:13:41] Art Bell:  
 Because of the nature of the material that you talk about on this radio program, and I guess elsewhere in events like this, you really are. I billed you at the beginning of the program. I think is the most liked and hated guest that I have. You are that. You are the most liked and hated. Oh my goodness, Ed. People write some things about you, and I'm the recipient of those things. They either hate your guts, or just absolutely love you, or there's a certain group that finds a high entertainment value in you, and they just turn off a lot of what you have to say, which people tend to do. And a lot of people, you, as I'm sure you understand, if they don't turn it off, they get angry. Oh boy, did they get angry! So,
@@ -1881,7 +1881,7 @@ You kind of stole my thunder, Art. I was going to ask about Yellowstone, but I h
 Well, Ed said that that he was afraid to look at Yellowstone.
 
 [02:18:35] Caller 2:  
-How's that? I caught that. I was wondering, given that man has a time on Earth and a Time to be called up. What if what if a predominant figure were targeted for an assassination? And art if Ed visualized this concept is happening, what would he do if if it came to fruition?
+How's that? I caught that. I was wondering, given that man has a time on Earth and a Time to be called up. What if a predominant figure were targeted for an assassination? And art if Ed visualized this concept is happening, what would he do if if it came to fruition?
 
 [02:19:07] Art Bell:  
 Yeah. Well, there you know. Okay, I'll twist that a little bit. Is it possible to foresee something like the political assassination of a figure? Ed,
@@ -2090,7 +2090,7 @@ That's correct.
 I wonder if that's still a viable projection, and if there's any correlation between that pathogen and the pathogen he speaks of with the Chinese weapon. Ed,
 
 [02:38:32] Edward A. Dames:  
-No correlation with the Chinese weapon. The if I could, if I ever went back and could retract certain things I said, one would be that not because I don't think it's true, but because it's just too off the wall. What I what I said specifically was that something detached from Hale-Bopp or or near it entered the Earth's atmosphere. Something hard, like like a carbon piece of matter, and disintegrated in the Earth's atmosphere, but on that and embedded in it was a fungi like Claviceps purpurea, a fungi that that came down over Africa and infected some of the grasses in Africa, and that infection spread has already spread to Latin America and is moving up through Texas now. But that's the kind of thing I think I should have kept because that's what causes the baby to be thrown out with the bathwater, as far as I'm concerned.
+No correlation with the Chinese weapon. The if I could, if I ever went back and could retract certain things I said, one would be that not because I don't think it's true, but because it's just too off the wall. What I said specifically was that something detached from Hale-Bopp or or near it entered the Earth's atmosphere. Something hard, like like a carbon piece of matter, and disintegrated in the Earth's atmosphere, but on that and embedded in it was a fungi like Claviceps purpurea, a fungi that that came down over Africa and infected some of the grasses in Africa, and that infection spread has already spread to Latin America and is moving up through Texas now. But that's the kind of thing I think I should have kept because that's what causes the baby to be thrown out with the bathwater, as far as I'm concerned.
 
 [02:39:33] Art Bell:  
 Okay, onward. East of the Rockies. You're on the air with Major Ed Dames. Hi. Hello.

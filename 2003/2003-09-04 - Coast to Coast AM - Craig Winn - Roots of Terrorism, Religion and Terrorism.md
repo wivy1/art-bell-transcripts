@@ -1712,7 +1712,7 @@ Revolving around what you said, Craig. Most of it is true. There's a lot of half
 What what what did Craig say that you could just call a half truth? A lot of what he said was half truth. You said
 
 [02:26:23] Caller 11:  
-There are a lot of things he's saying about the jihad. They're fanatical. All they all they dream about is a paradise.
+There are a lot of things he's saying about the jihad. They're fanatical. All they dream about is a paradise.
 
 [02:26:33] Art Bell:  
 Yeah.

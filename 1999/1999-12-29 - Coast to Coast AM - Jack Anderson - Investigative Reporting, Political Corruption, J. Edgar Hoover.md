@@ -1362,7 +1362,7 @@ newspaper reporting.
 Yeah, but it sold.
 
 [01:57:14] Jack Anderson:  
-Oh yeah, it sold, but Drew, look, Drew, Drew would alter my story. I shouldn't tell you this, but I'm going to. Drew would alter my stories sometimes to make them come out more liberal, because he wanted he wanted the stories to conform with his belief. And he'd alter the facts. And I had battle after battle with Drew over that.
+Oh yeah, it sold, but Drew, look, Drew, Drew would alter my story. I shouldn't tell you this, but I'm going to. Drew would alter my stories sometimes to make them come out more liberal, because he wanted the stories to conform with his belief. And he'd alter the facts. And I had battle after battle with Drew over that.
 
 [01:57:46] Art Bell:  
 And it was all political slant.

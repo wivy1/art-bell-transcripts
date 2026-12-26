@@ -40,7 +40,7 @@ Well, I think.
 But I hear what you're saying, too.
 
 [00:22:31] Caller 1 (Harold):  
-I think, I think if we look at the larger scale of people with guns and getting what they want, I mean, governments on a global scale get what they want through guns.
+I think if we look at the larger scale of people with guns and getting what they want, I mean, governments on a global scale get what they want through guns.
 
 [00:22:44] Art Bell:  
 Yeah.

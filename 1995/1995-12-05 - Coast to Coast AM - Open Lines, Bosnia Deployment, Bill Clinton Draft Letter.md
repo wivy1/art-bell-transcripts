@@ -94,7 +94,7 @@ I wonder what lodge it belongs to.
 Belongs to.
 
 [00:30:46] Art Bell:  
-What lodge it belongs to, and what degree, what degree mason it might have been?
+What lodge it belongs to, and what degree mason it might have been?
 
 [00:30:50] Caller 2:  
 Well, it'd be first degree probably, being so young. But it's already gone through the resurrection.
@@ -1398,7 +1398,7 @@ I think they've got a good chance. Yes.
 I think so, too. Well, it was great talking to you.
 
 [01:42:14] Art Bell:  
-All right. Take care. The only the only gripe I have with the Chiefs is that they have always screwed me up. In other words, if I go bet on them because I think they're romping stomping, they screw me up and I lose my bet every time almost. And if I bet against them, they get a they have a good week and they absolutely tromp the team. So in other words, I have not had good betting luck with the Chiefs. But they're a great football team. There's no doubt about that. It's just they have they've let me down so many times. West of the Rockies, you're on the air. Hi.
+All right. Take care. The only gripe I have with the Chiefs is that they have always screwed me up. In other words, if I go bet on them because I think they're romping stomping, they screw me up and I lose my bet every time almost. And if I bet against them, they get a they have a good week and they absolutely tromp the team. So in other words, I have not had good betting luck with the Chiefs. But they're a great football team. There's no doubt about that. It's just they have they've let me down so many times. West of the Rockies, you're on the air. Hi.
 
 [01:42:54] Caller 22:  
 Hi. I'm confused. On one hand, you sort of say that in the past Clinton committed himself to politics, but then by sending the troops to Bosnia, you're also saying that it's no political advantage that he's not thinking of politics.
@@ -2142,7 +2142,7 @@ Yes, yes, yes.
 I remember that one scene in there where it was so such a streamlined operation, and it seemed to me to make a total, complete sense, logic. In other words, this is the way to do it because.
 
 [02:13:21] Art Bell:  
-So you think you think the government could make the death trains run on time?
+So you think the government could make the death trains run on time?
 
 [02:13:26] Caller 29 (Carl):  
 It's been done before, and since they're into every facet of our existence, anyway. I thought, why not enter this arena?
@@ -2496,7 +2496,7 @@ Well, I to to put things on a little happier note here. I really did have to gri
 The the Cavorkian chamber, memorial chambers.
 
 [02:25:16] Caller 34 (Mike):  
-Yeah, I had to kind of grit my teeth on that. I think I think there's a lot of people in the world that got it a lot worse than us.
+Yeah, I had to kind of grit my teeth on that. I think there's a lot of people in the world that got it a lot worse than us.
 
 [02:25:24] Art Bell:  
 You know, you got to ask yourself though, if they had such government sponsored Institutions of death. How many people do you think would walk through the door?

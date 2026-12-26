@@ -1556,7 +1556,7 @@ I understand now many others are listening to you and giving you a fair hearing.
 That is true. I've made quite an impact in the last year, and many people who were skept who were skeptical are now coming around and saying there really is something to this. I'm getting a lot of airplay both on radio and TV. My week we get well. Oh, we get thousands of phone calls a week into the office, and reverse speech is really making a major, significant impact, and I personally think we're just seeing the tip of the iceberg.
 
 [02:10:34] Art Bell:  
-My understanding is, and I know firsthand, you are being nominated for a Nobel Prize. I hope it comes to comes to pass.
+My understanding is, and I know firsthand, you are being nominated for a Nobel Prize. I hope it comes to pass.
 
 [02:10:43] David John Oates:  
 Well, I hope it comes to pass too. And maybe I should just clarify one issue. I've been recommended for nomination, so we've still got a few steps to go. But then the recommendation has been backed up by two or three others since it was first announced on your program. So I think we've got a good chance.

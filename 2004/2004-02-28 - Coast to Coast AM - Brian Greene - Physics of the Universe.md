@@ -393,7 +393,7 @@ Well, all right then. Think about this. I mean, I understand why the president d
 I think so. I think it takes too much from the people. I, as a Christian, I believe I believe because I believe. I don't. I don't believe we have the right to force that on to other people. I don't think it's going to do them any good.
 
 [00:38:54] Art Bell:  
-What you what you believe is very clear, sir. I and I have no argument with it. And you know what. I really believe it or not, didn't even think about that. I thought I'm not sure the president brought God into it when he spoke, and so I thought pretty much about you know a constitutional amendment, and I thought about the law, and I thought about myself, and whether it would harm me, and I thought about gee, would it harm the state or the federal government, and who would it harm? Well, I mean, obviously, taking the calls this evening, I have so far, you feel it would harm God. You know, it would be against God's will, and we would be no doubt struck down in some way. And there there is no argument for people's faith in what they believe. I was just thinking, on a very practical, from a very practical point of view, who would be harmed? So anyway, there you are. Wildcard line, you are on the air. Good morning.
+What you believe is very clear, sir. I and I have no argument with it. And you know what. I really believe it or not, didn't even think about that. I thought I'm not sure the president brought God into it when he spoke, and so I thought pretty much about you know a constitutional amendment, and I thought about the law, and I thought about myself, and whether it would harm me, and I thought about gee, would it harm the state or the federal government, and who would it harm? Well, I mean, obviously, taking the calls this evening, I have so far, you feel it would harm God. You know, it would be against God's will, and we would be no doubt struck down in some way. And there there is no argument for people's faith in what they believe. I was just thinking, on a very practical, from a very practical point of view, who would be harmed? So anyway, there you are. Wildcard line, you are on the air. Good morning.
 
 [00:39:53] Caller 9:  
 Hello. Good morning.
@@ -1239,7 +1239,7 @@ Yeah,
 Yeah. I mean, devil, definitely devil. So you know, they feel that any such attachment between humans and machines is the beginning of the sign of the beast. And.
 
 [01:38:14] Brian Greene:  
-It's unfortunate that some people think that way. My own feeling is that with better education in this country, and with more education that really describes what science does, what a computer does, how the human brain at the phenomenological level works, I think, I think that a lot of this mythology associated with the devil, or a lot of these thoughts that somehow the beast is rearing its head by virtue of our interfacing with mechanical devices, I think we go a long way to eradicating these unfortunate ideas.
+It's unfortunate that some people think that way. My own feeling is that with better education in this country, and with more education that really describes what science does, what a computer does, how the human brain at the phenomenological level works, I think that a lot of this mythology associated with the devil, or a lot of these thoughts that somehow the beast is rearing its head by virtue of our interfacing with mechanical devices, I think we go a long way to eradicating these unfortunate ideas.
 
 [01:38:51] Art Bell:  
 So, if it were a positive situation, you'd say, hook me up.
@@ -1538,7 +1538,7 @@ There is no information being transmitted from New York to California at greater
 Okay, fine. Then how how is the how's that occurring then?
 
 [02:01:44] Brian Greene:  
-Well, let me let me give you a cheap example, and then I'll tell you why it's cheap. But let me just give you the flavor of it.
+Well, let me give you a cheap example, and then I'll tell you why it's cheap. But let me just give you the flavor of it.
 
 Let's say I have a pair of gloves. I have a right-handed glove and I have a left-handed glove, and I put each one in a box. I don't tell you which is which. I give you one box. You go to New York. I give your friend another box. He goes to California. You open up your box and you see a right-handed glove. Immediately, you know that your friend is going to find a left-handed glove. Has any information been transmitted from New York to California? No. You've just made use of the knowledge that if the right-handed glove is in one box, there's a left-handed glove in the other. So the outcomes are correlated, but no information has gone faster than the speed of light. Nothing mysterious here whatsoever. Quantum mechanics takes that idea and definitely makes it a touch more mysterious, because the glove that you measure in New York could actually be both left or right, and when you measure it, it snaps to attention and picks one or the other, and similarly for the guy in California. But still, as an example, as I initially described it, no information has gone from New York to California or vice versa, and therefore nothing has exceeded light speed in the sense of no information has exceeded light speed.
 

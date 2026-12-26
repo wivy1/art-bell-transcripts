@@ -234,7 +234,7 @@ Yes,
 I was linked directly.
 
 [00:32:56] Richard C. Hoagland:  
-I know. And then AP is linking me directly. Now what I what I said about the whole Heaven's Gate incident was, if one in fact was trying to create a scenario where this comet and the questions around it would be submerged under noise, under distraction, you could not have done a better job. And that model is affirmed by what Mr. Rosenthal has done this week. We're not talking about the substance of Van Flandern or the observations, or is NASA taking data, or why don't we have other data on the web. We're talking about the political response to a set of accusations which are specious and creating nothing but noise. Let's
+I know. And then AP is linking me directly. Now what I said about the whole Heaven's Gate incident was, if one in fact was trying to create a scenario where this comet and the questions around it would be submerged under noise, under distraction, you could not have done a better job. And that model is affirmed by what Mr. Rosenthal has done this week. We're not talking about the substance of Van Flandern or the observations, or is NASA taking data, or why don't we have other data on the web. We're talking about the political response to a set of accusations which are specious and creating nothing but noise. Let's
 
 [00:33:39] Art Bell:  
 Talk for a second about facts. You did speak with Harry Rosenthal.
@@ -732,7 +732,7 @@ Well, I mentioned his experiences and and and I said, well and and this is where
 Yes.
 
 [01:12:02] Lindsey Tackett:  
-Right, about the UN and about his sightings over at an air force base, supposed UFO landing and all that business. And and he said no. And and I said well obviously I'm not going to say that you're not doing your homework because that would be rude of me. And I'm not a rude person. I'm just here. I'm acting on my own to get to the bottom of it. And he said well you're right. It would not only be rude, but it would be wrong of you to say that I wasn't doing my homework. And then I just kind of didn't say anything and I just let him let him dig his own grave. But he said his exact words were, I don't know anything about it. And and until I do, I think you're just making it all up. Now now art, I may be a lot of things, but well if I were to say you can you can have my word of honor, it wouldn't on it; wouldn't matter because you don't know me. Well, Richard knows me, but I'm not going to lie. I'm not a liar. Now that's one thing that I am not. And at that point, I was beginning to get angry because not for. And this, we still have 20 minutes to go. I mean, he was just the things he was just saying. He was singing like a canary.
+Right, about the UN and about his sightings over at an air force base, supposed UFO landing and all that business. And and he said no. And and I said well obviously I'm not going to say that you're not doing your homework because that would be rude of me. And I'm not a rude person. I'm just here. I'm acting on my own to get to the bottom of it. And he said well you're right. It would not only be rude, but it would be wrong of you to say that I wasn't doing my homework. And then I just kind of didn't say anything and I just let him dig his own grave. But he said his exact words were, I don't know anything about it. And and until I do, I think you're just making it all up. Now now art, I may be a lot of things, but well if I were to say you can you can have my word of honor, it wouldn't on it; wouldn't matter because you don't know me. Well, Richard knows me, but I'm not going to lie. I'm not a liar. Now that's one thing that I am not. And at that point, I was beginning to get angry because not for. And this, we still have 20 minutes to go. I mean, he was just the things he was just saying. He was singing like a canary.
 
 [01:13:04] Art Bell:  
 Well, instead of continuing to say that, Lindsey, do try and give us what he actually said, if you can recall precise words. Okay. We already know that he requested of NASA the very worst tirades that NASA could provide.
@@ -837,7 +837,7 @@ No, sir.
 Or is is there any integrity all at all in requesting the very worst so you can write an article that takes a specific agenda slant. Oh,
 
 [01:21:49] Lindsey Tackett:  
-That's called yellow press, and I used those exact words on him, and that's when he just he quivered because he didn't know what the heck to say. I said, Mr. Rosenthal, is that not yellow press journalism? Now I now I was an anchor for NTV when I was in high school, and I had a great teacher. Her name was Mrs. Briard. This is where I was living in Monroe, Louisiana.
+That's called yellow press, and I used those exact words on him, and that's when he just he quivered because he didn't know what the heck to say. I said, Mr. Rosenthal, is that not yellow press journalism? Now I was an anchor for NTV when I was in high school, and I had a great teacher. Her name was Mrs. Briard. This is where I was living in Monroe, Louisiana.
 
 [01:22:12] Art Bell:  
 Yes.
@@ -870,7 +870,7 @@ Well, there's Reuters, UPI, there's a lot. Right, UPI,
 UPI.
 
 [01:23:18] Art Bell:  
-Lindsey, we've got to leave you at this moment. All right. I think I think you have told us most of the essence of the conversation you had with Mr. Rosenthal, and I really appreciate your coming on.
+Lindsey, we've got to leave you at this moment. All right. I think you have told us most of the essence of the conversation you had with Mr. Rosenthal, and I really appreciate your coming on.
 
 [01:23:29] Richard C. Hoagland:  
 Before we let Lindsey go, Lindsey, you were able to get Mr. Rosenthal's fax number.
@@ -1373,7 +1373,7 @@ Sure.
 All right.
 
 [02:07:32] Caller 5:  
-Oh, glad. Oh, I'd like to do that. But let me let me get a pencil here, so I can get your fax number down.
+Oh, glad. Oh, I'd like to do that. But let me get a pencil here, so I can get your fax number down.
 
 [02:07:36] Art Bell:  
 All right. Sure.
@@ -1804,7 +1804,7 @@ Again, I have not done my homework on this. I have not investigated the Martin L
 Nor have I. I'm simply astounded that they are just now getting around to testing.
 
 [02:36:07] Richard C. Hoagland:  
-Well, no, no, no. What I what I recall is that the claim at the time was because the bullets were so shattered that they could not do meaningful ballistics on the bullets that came out of King's body. They could not compare them against bullets fired from this gun. And the claim now from Ray's attorney, again this is second hand, is that the science of ballistic forensics has come that far has come far enough that we're now able to, like with these images from NASA, pull information and data out of the noise that was unavailable to technology.
+Well, no, no, no. What I recall is that the claim at the time was because the bullets were so shattered that they could not do meaningful ballistics on the bullets that came out of King's body. They could not compare them against bullets fired from this gun. And the claim now from Ray's attorney, again this is second hand, is that the science of ballistic forensics has come that far has come far enough that we're now able to, like with these images from NASA, pull information and data out of the noise that was unavailable to technology.
 
 [02:36:45] Art Bell:  
 Well, it certainly it is certainly true in other areas. There are rapists convicted in jail that are now on a regular basis getting set free because of DNA analysis that we can now do. First time caller line, you're on the air with Richard C. Hoagland.

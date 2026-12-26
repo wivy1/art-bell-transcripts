@@ -173,7 +173,7 @@ They would. And mind you, I have. Let me give you an example that we can put our
 Yes.
 
 [00:17:42] Michael Newton:  
-An awful lot of people died in Europe at the hands of the guards at places like Dachau and Auschwitz and so forth Now, I've had a chance to interview those that that were interned and those who escaped and those who avoided detection and didn't go in the camps when all their relatives did there were karmic reasons why they were not supposed to die in that camp that the rest of their relatives went to, or that they that they were supposed to survive in the camp when the others died. So, you know, we have free will and self determination, but there is a general plan for us. And I don't, you know, I don't want our listeners to think that there is not a general plan of destiny. There is, but our free will, you know, we're caught in the stream of cause and effects and events in our lives.
+An awful lot of people died in Europe at the hands of the guards at places like Dachau and Auschwitz and so forth Now, I've had a chance to interview those that that were interned and those who escaped and those who avoided detection and didn't go in the camps when all their relatives did there were karmic reasons why they were not supposed to die in that camp that the rest of their relatives went to, or that they were supposed to survive in the camp when the others died. So, you know, we have free will and self determination, but there is a general plan for us. And I don't, you know, I don't want our listeners to think that there is not a general plan of destiny. There is, but our free will, you know, we're caught in the stream of cause and effects and events in our lives.
 
 [00:18:29] Art Bell:  
 You talked about the Holocaust.
@@ -928,7 +928,7 @@ Oh, I'm sorry. My name is Ron. I live in Murfreesboro, Tennessee.
 Okay.
 
 [01:16:23] Caller 7 (Ron):  
-I had one question with the fact that you might be able to see certain people throughout various lives. I was just curious how you how you deal with perception, how you perceive these people, how you actually visually perceive them.
+I had one question with the fact that you might be able to see certain people throughout various lives. I was just curious how you deal with perception, how you perceive these people, how you actually visually perceive them.
 
 [01:16:40] Michael Newton:  
 In other words, are you asking me, Ron, if, for example, you meet somebody for the first time, are you wondering if there is some clue that you may have known them before in other lives, or they may be your a spiritual soulmate?

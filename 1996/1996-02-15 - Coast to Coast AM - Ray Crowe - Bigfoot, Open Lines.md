@@ -216,7 +216,7 @@ Well, I think he can put a suit on him probably, and he would probably get by as
 Well, it does.
 
 [00:25:26] Ray Crowe:  
-But I was just trying to find out. Yeah, like for instance, you know, I say they're a man, but that's like a deer and elk are in the same family of animals, right? But they're completely different. They have different habits, and they do different things, and they have different languages between them, whatever. The same is like with early humans and ourselves. You know, we're not. We couldn't. I don't think we could breed. That's not for sure yet. But and what I'm what I'm trying to make you see is there is a big distinction. And the thing I'd mentioned to you before about what I was talking about was in Skamania County in the state of Washington, it's against the law to kill a Bigfoot. And the reason they enacted that law was to keep people from running up all around in the woods with guns and so forth, but it's sort of been picked up as something that should be applied everywhere in the country. But to put this to a test once, we thought it'd be fun. We went to Carson, Washington, to the Bigfoot Campground, and we had a meeting. This is last August, and our meeting was a mock trial. And actual brunt of the whole thing was that the law reads that if the thing is an ape, and you convince the coroner that it's an ape, then it's only a gross misdemeanor to kill one. But if it is indeed proved to be human, then you're going to be bound over for murder. And so we had one of our members, Mr. Larry Lund, who's probably listening in. volunteered to be the killer, and we got a stuffed gorilla costume and put it in the costume, and a bagpiper piped it in, and the police brought him in in handcuffs. We had a local sheriff was in on it, and we had, as a matter of fact, we had three judges show up.
+But I was just trying to find out. Yeah, like for instance, you know, I say they're a man, but that's like a deer and elk are in the same family of animals, right? But they're completely different. They have different habits, and they do different things, and they have different languages between them, whatever. The same is like with early humans and ourselves. You know, we're not. We couldn't. I don't think we could breed. That's not for sure yet. But and what I'm trying to make you see is there is a big distinction. And the thing I'd mentioned to you before about what I was talking about was in Skamania County in the state of Washington, it's against the law to kill a Bigfoot. And the reason they enacted that law was to keep people from running up all around in the woods with guns and so forth, but it's sort of been picked up as something that should be applied everywhere in the country. But to put this to a test once, we thought it'd be fun. We went to Carson, Washington, to the Bigfoot Campground, and we had a meeting. This is last August, and our meeting was a mock trial. And actual brunt of the whole thing was that the law reads that if the thing is an ape, and you convince the coroner that it's an ape, then it's only a gross misdemeanor to kill one. But if it is indeed proved to be human, then you're going to be bound over for murder. And so we had one of our members, Mr. Larry Lund, who's probably listening in. volunteered to be the killer, and we got a stuffed gorilla costume and put it in the costume, and a bagpiper piped it in, and the police brought him in in handcuffs. We had a local sheriff was in on it, and we had, as a matter of fact, we had three judges show up.
 
 [00:27:20] Art Bell:  
 Wow, that's kind of like a. It's kind of like the modern version of the Scopes trial, almost, isn't it?
@@ -270,7 +270,7 @@ Yes, I have a tremendous amount of reports come in, and they're scattered all ov
 This is one of you know. Being a skeptic, this is one of the reports I report them faithfully, but I always have a lot of doubts about them.
 
 [00:30:22] Art Bell:  
-All right. Well, I've got I've got one for you, Ray. Stand by just a second. I want you to listen to this, Ray. Of somebody that I respect very very much, Linda Moulton Howe, who appears on my Sunday show, Dreamland, got what seems to be a very very credible tape of an alleged Bigfoot scream or yell, actually recorded in the forest, and it was quite a long story that I'm not going to burden you with, right now, Ray. But here is that sound. Now I'd be very much disinclined to run up and grab a hunk of hair of that thing.
+All right. Well, I've got one for you, Ray. Stand by just a second. I want you to listen to this, Ray. Of somebody that I respect very very much, Linda Moulton Howe, who appears on my Sunday show, Dreamland, got what seems to be a very very credible tape of an alleged Bigfoot scream or yell, actually recorded in the forest, and it was quite a long story that I'm not going to burden you with, right now, Ray. But here is that sound. Now I'd be very much disinclined to run up and grab a hunk of hair of that thing.
 
 [00:31:26] Ray Crowe:  
 You know, as a matter of fact, I know the fellow who took that tape originally.
@@ -414,7 +414,7 @@ Hurt him. Okay what advice would you give somebody if you actually in the woods 
 Any other wild animal especially a bear but don't run away study it like even if you run from a bear or any wild animal there's a good chance they'll chase you whereas if you just stand still and ignore them or look the other way don't stare them in the eyes but take in all the detail you can This is. It'll be a unique experience if you run across one of these creatures.
 
 [00:41:19] Art Bell:  
-And try to try to remember what you can as a good witness.
+And try to remember what you can as a good witness.
 
 [00:41:21] Ray Crowe:  
 Yes, exactly. Uh huh. And make some notes. Time of day. What the weather was. How long the creature's hair was. The shape of its head. Of its eyes. Things like that.
@@ -562,7 +562,7 @@ No, Ronald Reagan. I think was. I put him in as being a conservative Republican,
 Who?
 
 [01:17:05] Caller 2 (Charlie Liberal):  
-You look at these old news shows. You have Newt Gingrich, who basically said Pat Buchanan is no conservative. He's an extremist. You have Bennett, who I know is a conservative. If Bennett's not a conservative, there's no such thing as a conservative. And Bennett said his immigration policies are basically fascist. And that's Bennett. And then you've got you've got the other Republicans, such as Alexander, saying the guy's too extreme. Dole saying the guy's too extreme.
+You look at these old news shows. You have Newt Gingrich, who basically said Pat Buchanan is no conservative. He's an extremist. You have Bennett, who I know is a conservative. If Bennett's not a conservative, there's no such thing as a conservative. And Bennett said his immigration policies are basically fascist. And that's Bennett. And then you've got the other Republicans, such as Alexander, saying the guy's too extreme. Dole saying the guy's too extreme.
 
 [01:17:31] Art Bell:  
 I know.
@@ -1296,7 +1296,7 @@ Oh, I do too. I'm with you.
 Then I think then Pat Buchanan has no chance because they are going to show other associations.
 
 [02:09:30] Caller 13 (Mark):  
-All right, but but let me put this plug in for Pat though. On that note, the fact that that Pratt came to came to Buchanan and asked for relief from his position only for a period of time so he could straighten this out and then come back. I heard other people say, "Hey, Pat should have just fired the guy out of hand right now. Get rid of him. It's over with. Let's move on." But see, this is one thing about Pat. I think that I think one of the strongest things he has going for him is that he is an honest guy. And he said tonight, or he said it
+All right, but but let me put this plug in for Pat though. On that note, the fact that that Pratt came to Buchanan and asked for relief from his position only for a period of time so he could straighten this out and then come back. I heard other people say, "Hey, Pat should have just fired the guy out of hand right now. Get rid of him. It's over with. Let's move on." But see, this is one thing about Pat. I think that I think one of the strongest things he has going for him is that he is an honest guy. And he said tonight, or he said it
 
 [02:10:00] Art Bell:  
 Was, sir. He said it was lies. Pat said what was said about Pratt was lies. And if Pat really felt that, then Pat shouldn't have let Pratt go. Pat should have stood by what he said yesterday. He believes and kept him right there and fought for him.

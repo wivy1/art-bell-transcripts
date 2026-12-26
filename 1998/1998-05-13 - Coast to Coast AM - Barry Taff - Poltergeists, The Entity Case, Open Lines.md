@@ -1928,7 +1928,7 @@ Yeah,
 You mean you can't tell us?
 
 [03:02:42] Caller 18 (John):  
-Well, basically, I think you'll probably remember if I tell you. I was asleep, and then something told me to look down, and I did, and I was there. I was sitting up, but my body was also asleep, right next right next to where I was sitting.
+Well, basically, I think you'll probably remember if I tell you. I was asleep, and then something told me to look down, and I did, and I was there. I was sitting up, but my body was also asleep, right next to where I was sitting.
 
 [03:03:03] Art Bell:  
 You were out of body.

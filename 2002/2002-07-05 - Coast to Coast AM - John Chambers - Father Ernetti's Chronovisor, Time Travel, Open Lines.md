@@ -1371,7 +1371,7 @@ Anyway, okay, so.
 But anyway, you know, want to prefix it about you know just the born again aspect about my honesty and the belief in honesty, but what would happen, and things would speed up, and that's the best way I can describe it. And I used to, my father used to very early on. He was into weights and measures and time, and he trained me how to be able to count very specifically, seconds to the minute, to where I could do it. I would practice it on a stopwatch or a second hand, and and be very accurate to the minute, you know, and to where if I didn't look out when I flipped the watch at sixty seconds, I'd be right at the minute. And things would start speeding up. Now this was I'm forty two now. This was in nineteen sixty seven, sixty eight, sixty nine, seventy, seventy one, seventy two, something like that. About four to five years, and things would speed up. And at first, I thought I tell you, I thought I was losing my mind or something, and I didn't know what was going on.
 
 [01:46:32] Art Bell:  
-Well, I haven't, I haven't figured out yet what you mean by speeding up. Speeding up. Okay,
+Well, I haven't figured out yet what you mean by speeding up. Speeding up. Okay,
 
 [01:46:37] Caller 12 (Gilbert):  
 To this point, I don't know how fast a video recorder per se, when you speed it up, is played on fast forward, and you watch a video on fast forward, pertain to watching it regularly.

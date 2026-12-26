@@ -555,7 +555,7 @@ Standing San Diego.
 San Diego. All right.
 
 [01:01:44] Caller 5:  
-Yes, Reverend. Really, it seems like quite an attack on this gentleman from est. That I have no particular attachment or or feelings. It just seems like a great ad hominem attack. But my question is this: You seem to follow great causes, sort of sort of an all around church. You rally on causes that most people could get attached to, the anti AMA kind of a thing, and the government chemical kind of a thing. Would you discuss any affiliation, present or past, and how you may have been affiliated or worked with Reverend Sun Myung Moon's Unification Church, known as the Moonies, and any charges of fraud that were charged against you for mind manipulation of people? Thank you. I'll take the answer.
+Yes, Reverend. Really, it seems like quite an attack on this gentleman from est. That I have no particular attachment or or feelings. It just seems like a great ad hominem attack. But my question is this: You seem to follow great causes, sort of an all around church. You rally on causes that most people could get attached to, the anti AMA kind of a thing, and the government chemical kind of a thing. Would you discuss any affiliation, present or past, and how you may have been affiliated or worked with Reverend Sun Myung Moon's Unification Church, known as the Moonies, and any charges of fraud that were charged against you for mind manipulation of people? Thank you. I'll take the answer.
 
 [01:02:32] Art Bell:  
 All right. All right. Thank you. Affiliations with Reverend Moon. Yes.
@@ -3141,7 +3141,7 @@ Well, you know that doesn't surprise me.
 Somebody has been dropping the ball and either insulating him on purpose or just plain dropping the ball and not giving him the message.
 
 [03:04:48] Art Bell:  
-Oh, I think I think there are some people under Wayne LaPierre who are angry with me because I refuse to accept anybody but Wayne LaPierre, and so they've got a kind of a vendetta going.
+Oh, I think there are some people under Wayne LaPierre who are angry with me because I refuse to accept anybody but Wayne LaPierre, and so they've got a kind of a vendetta going.
 
 And listen, I'm coming up on a break. Can you hold on?
 
@@ -3336,7 +3336,7 @@ I've been around for a while, and I've not heard about any disease that eats awa
 [03:14:34] Caller 42:  
 There's a lot of diseases that you know a lot of people don't necessarily hear about every year. There's a lot more horrible diseases floating around than this staphylococcus infection, and we don't necessarily hear about them.
 
-And especially when they're in third world countries and stuff like that, it's just that up until now, until the abuse of antibiotics, usually it's caught in time because one of the first signs is the same the same sign that there is when you have blood poisoning.
+And especially when they're in third world countries and stuff like that, it's just that up until now, until the abuse of antibiotics, usually it's caught in time because one of the first signs is the same sign that there is when you have blood poisoning.
 
 [03:15:03] Art Bell:  
 Yeah, and that is how that is the traditional treatment, isn't it? Yeah, large doses of antibiotics and in radical cases surgery.

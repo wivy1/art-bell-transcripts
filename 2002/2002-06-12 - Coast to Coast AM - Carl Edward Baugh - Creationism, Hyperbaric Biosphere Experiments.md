@@ -1062,7 +1062,7 @@ Much closer together because with the dilation, with the expansion of the space 
 All right.
 
 [01:31:55] Carl Edward Baugh:  
-So what we what we see today is chaos. If we reverse the order, everything is running away from us. It is expanding from us in every direction.
+So what we see today is chaos. If we reverse the order, everything is running away from us. It is expanding from us in every direction.
 
 [01:32:08] Art Bell:  
 Right. Well, that's consistent with Big Bang too.

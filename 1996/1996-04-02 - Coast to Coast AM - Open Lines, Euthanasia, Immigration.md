@@ -1725,7 +1725,7 @@ Being prosecuted for murder every time he turns around.
 He will be found guilty of it, and these other cases are pending, and he continues to go on this way of aiding people in their death.
 
 [01:59:08] Caller 23 (John):  
-Well, he's a man who certainly who certainly is true to his beliefs.
+Well, he's a man who certainly is true to his beliefs.
 
 [01:59:13] Caller 22 (Dave):  
 Well, when he executes people, he doesn't execute as a people sitting on death row or in any other situation like that. So I'd say that Kevorkian is nothing more than a murderer. Anybody that takes their own life and or aids in someone else's life is nothing but a murderer, and there's no other facts about it. That's just a plain fact.
@@ -2212,7 +2212,7 @@ I said no.
 Another thing, Art. Let me just make three points.
 
 [02:30:45] Art Bell:  
-Well, what before you finish, let's do them one at a time. What was what was the purpose of your first point?
+Well, what before you finish, let's do them one at a time. What was the purpose of your first point?
 
 [02:30:52] Caller 27:  
 Number one is it's not going to change your religion. That's a very number one honors type of thing. Any human being.

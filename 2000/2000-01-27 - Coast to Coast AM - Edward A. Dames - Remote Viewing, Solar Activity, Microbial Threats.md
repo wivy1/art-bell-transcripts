@@ -833,7 +833,7 @@ Is there? And everybody would ask this: Is there anything that will prevent or, 
 I have looked and I have explored this using the best of my skills, and I cannot find anything that will mitigate or ameliorate the effects of this two pronged attack. My guess, though, is prayer. That's my only guess. And you know that miracles are an adjunct to prayer. So that would be that's what I'm going to do. I don't know about anybody else.
 
 [01:13:26] Edward A. Dames:  
-I'm praying my head off. So that that's all I all I know.
+I'm praying my head off. So that that's all I know.
 
 [01:13:31] Art Bell:  
 Well, that would be prayer for divine intervention, and again, we would be praying for the ability to give some of the keys back. And I wonder how many human beings really would be willing to give that up, Ed, to give up their, you know, their free will to do bad if they want to, or their free will to do whatever. I mean, their freedom. It's so cherished. It's at the very center of even what our whole country is about.
@@ -996,7 +996,7 @@ Why
 I bet. The TRV is a skill, and and watched what was happening. And what was happening was the individual himself, who was praying for this little girl, had no effect. There was no connection directly to the little girl, but at the little girl and inside of her was an angel working on this tumor. This light being that was working on this tumor each night as this little girl slept. So as as if the person who is praying facilitates or flips a switch somewhere if they're connected, and and facilitates this healing where angels become the engineers of the prayer, the effectors.
 
 [01:28:09] Art Bell:  
-Oh, that's really interesting. The only the only thing it brings up is really where you were a little while ago, and that is why one little girl's tumor would be taken by an angel, and so many other innocents, prayers, intense prayers of relatives, so many innocents die unaccountably.
+Oh, that's really interesting. The only thing it brings up is really where you were a little while ago, and that is why one little girl's tumor would be taken by an angel, and so many other innocents, prayers, intense prayers of relatives, so many innocents die unaccountably.
 
 [01:28:37] Edward A. Dames:  
 Well, by deduction, it looks like it's the degree of connectedness that is the key here. How connected is the person who is praying, who is asking for intercession? Is it Mother Teresa, or is it the person that walks into the Catholic Church in New York and pays a dime for every Hail Mary?
@@ -1130,7 +1130,7 @@ And would land separately.
 In the last week, they're saying they might be detecting an extremely weak signal, maybe from the spacecraft.
 
 [01:35:37] Edward A. Dames:  
-I saw that report and began to work it. It appears that that signal, for instance, the Stanford, this signal was detected by Stanford University's 45 meter antenna. So the way the way we work this in technical remote viewing, if we have a histogram, if we have an actual picture of the signal on a graph,
+I saw that report and began to work it. It appears that that signal, for instance, the Stanford, this signal was detected by Stanford University's 45 meter antenna. So the way we work this in technical remote viewing, if we have a histogram, if we have an actual picture of the signal on a graph,
 
 [01:35:57] Art Bell:  
 Right,
@@ -1445,7 +1445,7 @@ That's the magnetic field.
 It's right through the roof.
 
 [01:59:54] Edward A. Dames:  
-Yeah, it's they need they need to expand they need some new parameters on their charts because the sun is going to going to do that more often.
+Yeah, it's they need they need to expand they need some new parameters on their charts because the sun is going to do that more often.
 
 [02:00:05] Art Bell:  
 Well, I would hold this up, but somebody can go and get it. I guess there's a website for this if you want to see it, folks. It's unbelievable. You it really is actually off the chart.
@@ -1504,7 +1504,7 @@ That's right. The source.
 Yes, I believe in Brad Steiger's book, "Returning from the Light," which is one of his great many books. He talks about this whole section very simply in showing that Sa Dash Tan is really an ancient Chaldean word that came into the Hebrew language around 800 BC, and it actually means the opposers. And when Christ turned to Peter in the garden and said, "Get thee behind me, Satan," that is really an interpolation. He's really saying, "Get thee behind me," a person who opposes or disagrees with me, that word has been misconstrued into the idea that it means a single deity in the last two to three centuries, when it is it absolutely does not mean that.
 
 [02:04:42] Edward A. Dames:  
-Well, let let me elaborate upon this a little bit in terms of information science, and and let's use contemporary examples. And the internet, you can you you can develop a pointer that points to another internet site. Well, this is a good analogy for what happens in language, in terms of how the collective unconscious references data. If a pointer can be directed from a term, right or wrong, Satan, to a to this entity, a pointer can be developed that goes to this new pattern of information, and and that that is more recent than the these older ideas. The language evolves, and so does the pointers. The pointers switch around and start looking in other directions. If I were to remote, here's a good example. The in basic remote viewing training, the city of Athens, we would always get for a city a right angled ideogram in stage one. Stage one is where we draw these little ideographic symbols that we decode. They represent a gestalt of information. But for Athens, you do not get the remote viewer. Does not get a right angle curve at first. They get what it what it amounts to a hill, because Athens is still referred to in the collective unconscious, the matrix, as the city on a hill, and that hasn't changed. But this pointer to Satan appears to have changed. If what you're saying is correct,
+Well, let let me elaborate upon this a little bit in terms of information science, and and let's use contemporary examples. And the internet, you can you you can develop a pointer that points to another internet site. Well, this is a good analogy for what happens in language, in terms of how the collective unconscious references data. If a pointer can be directed from a term, right or wrong, Satan, to a to this entity, a pointer can be developed that goes to this new pattern of information, and and that that is more recent than the these older ideas. The language evolves, and so does the pointers. The pointers switch around and start looking in other directions. If I were to remote, here's a good example. The in basic remote viewing training, the city of Athens, we would always get for a city a right angled ideogram in stage one. Stage one is where we draw these little ideographic symbols that we decode. They represent a gestalt of information. But for Athens, you do not get the remote viewer. Does not get a right angle curve at first. They get what it amounts to a hill, because Athens is still referred to in the collective unconscious, the matrix, as the city on a hill, and that hasn't changed. But this pointer to Satan appears to have changed. If what you're saying is correct,
 
 [02:06:22] Caller 7 (Gordon):  
 I have done a number of years in research into this, and I'll let you gentlemen go. One last thing I wanted to also say, Major Dames, was remember that angels are they have blossomed into this idea of these angelic beings, but angels stems from the Greek angelos, which simply means celestial messenger.

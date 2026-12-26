@@ -2281,7 +2281,7 @@ Well, now see, I'm sorry. I don't know if it's correct or not because I've got
 the one eight hundred number.
 
 [02:34:51] Art Bell:  
-Yeah, I know, but I've lost the paper now. See, I've got I've got a stack of papers here you can't believe. Whatever it was I gave was the right number.
+Yeah, I know, but I've lost the paper now. See, I've got a stack of papers here you can't believe. Whatever it was I gave was the right number.
 
 [02:34:59] Caller 39:  
 Okay. I just hope I was awake enough to write it down.
@@ -3007,7 +3007,7 @@ Yeah, I worked for a cable company by the name of Cable Plus.
 I was a what's called a headend tech.
 
 [03:06:57] Caller 50 (Ken):  
-Yeah, I worked for Cable Plus. That's established out here. Its home office is in Bellevue, Washington. We do have quite a few apartment complexes that we that we service down there in Las Vegas. Second question I have for you is, what does your education consist of? Just out of curiosity.
+Yeah, I worked for Cable Plus. That's established out here. Its home office is in Bellevue, Washington. We do have quite a few apartment complexes that we service down there in Las Vegas. Second question I have for you is, what does your education consist of? Just out of curiosity.
 
 [03:07:17] Art Bell:  
 My education consists of high school and a couple of years of college.

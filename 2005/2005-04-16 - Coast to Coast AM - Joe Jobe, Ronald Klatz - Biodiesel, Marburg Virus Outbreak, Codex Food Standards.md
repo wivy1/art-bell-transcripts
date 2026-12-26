@@ -700,7 +700,7 @@ You're in Chicago, right?
 Yeah.
 
 [01:14:04] Art Bell:  
-So I made Chicago the target. Now here's a here's a whopper of a question for you. If you woke up tomorrow morning,
+So I made Chicago the target. Now here's a whopper of a question for you. If you woke up tomorrow morning,
 
 [01:14:11] Ronald Klatz:  
 Yes,
@@ -852,7 +852,7 @@ Because the news is so heavily controlled. Why did this thing even come out in t
 No, wait a minute. Let me get this straight. The investigators are getting the response that all the people who had to do with releasing this are on vacation.
 
 [01:25:52] Ronald Klatz:  
-The people who are who are responsible for the laboratory that produced this material and sent it out-they're
+The people who are responsible for the laboratory that produced this material and sent it out-they're
 
 [01:25:57] Art Bell:  
 All on vacation. That
@@ -1029,7 +1029,7 @@ Well, I was in Africa. I went to a the Kruger Animal Preserve in Africa, and if 
 Well, in this particular area of Africa, I won't mention where. My my my friends tell me that that the penetration of malaria is almost 100%, and so if they're not on anti-malarial medication, they will certainly succumb to malaria. And this particular area of Africa has a 20% fatality rate among newborns.
 
 [01:40:11] Art Bell:  
-Well, even the even the supposedly relatively safe part of Africa I was in required that I take anti-malarial medicine while before I got there, and while I was there, and for I think five days after I left.
+Well, even the supposedly relatively safe part of Africa I was in required that I take anti-malarial medicine while before I got there, and while I was there, and for I think five days after I left.
 
 [01:40:24] Ronald Klatz:  
 That's right. There's over ten million deaths a year, and I think that's a low number. Maybe twenty million deaths a year due to mosquito-borne illnesses, mostly malaria. I mean, that's a huge number. I mean, think of that. That makes the mosquito the most deadly animal on planet Earth.
@@ -1092,7 +1092,7 @@ Yeah. You see, stem cells can rebuild the immune system of the body. Stem cells 
 Are you referring, just for the record, to fetal stem cells in this case, or are you referring to mature stem stem cells?
 
 [01:43:26] Ronald Klatz:  
-Really, when I talk about stem cells, I'm talking about the whole the whole spectrum, but the argument between fetal stem cells and non-fetal stem cells, I believe, is a is is a non-issue because almost everything that you can do with fetal stem cells, you can do with adult stem cells if you modify the cells properly, or you can certainly do with placental stem cells, which are just as good as fetal stem cells for almost all applications. So you don't have to ever touch a fetus. You don't ever have to destroy a human being.
+Really, when I talk about stem cells, I'm talking about the whole spectrum, but the argument between fetal stem cells and non-fetal stem cells, I believe, is a is is a non-issue because almost everything that you can do with fetal stem cells, you can do with adult stem cells if you modify the cells properly, or you can certainly do with placental stem cells, which are just as good as fetal stem cells for almost all applications. So you don't have to ever touch a fetus. You don't ever have to destroy a human being.
 
 [01:43:59] Art Bell:  
 Well, if I had a fatal leukemia, could I go and get that treatment as a last resort?
@@ -1200,7 +1200,7 @@ Yes, you would. You'd actually be able to bridge nerve damage in the case of str
 Wow!
 
 [01:48:14] Ronald Klatz:  
-And this is what's going on right now. There's a neurosurgeon in China, in Beijing, who has reported, and this has been reported on BBC and in other news services, that he has he has had people who've had transected spinal cords, who these people have some degree of motion and quite a bit of sensation now because of this. He also reports he's treated strokes successfully, and he's treated other neurological disorders. He's now doing a series of people with ALS,
+And this is what's going on right now. There's a neurosurgeon in China, in Beijing, who has reported, and this has been reported on BBC and in other news services, that he has had people who've had transected spinal cords, who these people have some degree of motion and quite a bit of sensation now because of this. He also reports he's treated strokes successfully, and he's treated other neurological disorders. He's now doing a series of people with ALS,
 
 [01:48:47] Art Bell:  
 But in China. All right, doctor, hold tight. We're here at the bottom of the hour. Fact of the matter is, there's very great deal more of this kind of experimentation going on in China, because here, of course, we have laws against some of it. So China is racing right ahead. They don't have those laws.
@@ -1299,7 +1299,7 @@ It's a paint-on
 Solar cell. You can paint the whole building.
 
 [01:55:50] Art Bell:  
-Paint-on solar cell. There's clothing already available, nanotechnology clothing that adjusts to all sorts of things. It's amazing where it's going. But, but the world of nano. I just read *Prey*. I don't know if that's a book you've read yet. If you haven't, you should. No. it's about a designer little piece of nanotechnology that started out to be a defense project. In other words, defense needed a camera. You know, a camera. They needed to be able to get a camera that could be airborne and couldn't be shot down. So what they came up with was a swarm of these little nanobots, each one of them being part of a camera, taking a picture. And the swarm, of course, you can't shoot a swarm. No, you might get some of them, but you're not going to get them all. Not a swarm of little teeny cameras. And something, of course, inevitably went wrong. It's a novel; things always go wrong. And these little things had power supplies, so during the day they took energy from the sun. They began to learn themselves, evolve, if you will. And they were designed, software-wise, with a sort of sort of predator-prey mentality. And that's exactly, of course, what happened. It was a frightening, frightening, but wonderful book called Prey. Crichton wrote it, and that's sort of the downside of nanotechnology as it merges into the biological world.
+Paint-on solar cell. There's clothing already available, nanotechnology clothing that adjusts to all sorts of things. It's amazing where it's going. But, but the world of nano. I just read *Prey*. I don't know if that's a book you've read yet. If you haven't, you should. No. it's about a designer little piece of nanotechnology that started out to be a defense project. In other words, defense needed a camera. You know, a camera. They needed to be able to get a camera that could be airborne and couldn't be shot down. So what they came up with was a swarm of these little nanobots, each one of them being part of a camera, taking a picture. And the swarm, of course, you can't shoot a swarm. No, you might get some of them, but you're not going to get them all. Not a swarm of little teeny cameras. And something, of course, inevitably went wrong. It's a novel; things always go wrong. And these little things had power supplies, so during the day they took energy from the sun. They began to learn themselves, evolve, if you will. And they were designed, software-wise, with a sort of predator-prey mentality. And that's exactly, of course, what happened. It was a frightening, frightening, but wonderful book called Prey. Crichton wrote it, and that's sort of the downside of nanotechnology as it merges into the biological world.
 
 [01:57:28] Ronald Klatz:  
 Well, that's the real problem with biologicals, and why they're so horrible. You know, why these are such horrible weapons because they do have a life of their own, and they do tend to mutate, and they can go in different directions than you intend them to, and as nanotechnology becomes more and more lifelike, and robotics becomes more and more lifelike, I mean, after all, we now have, you know, we started with robotic drones, airplanes, and as soon as we got airplanes that were autonomous, what's the first thing we did? We put we we put missiles on them.

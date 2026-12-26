@@ -791,7 +791,7 @@ As far as nitrate, the information that Kodak did make nitrate 16 millimeter fil
 Good point.
 
 [00:45:52] Bob Shell:  
-And they have, they have on a number of occasions said that the film that they made in '27, 16 millimeter and 35 would have been on nitrate base.
+And they have on a number of occasions said that the film that they made in '27, 16 millimeter and 35 would have been on nitrate base.
 
 [00:46:00] Art Bell:  
 All right.
@@ -1745,7 +1745,7 @@ We can't do anything about- They like control. Bob, hold on, we'll be right back
 [01:44:43] Art Bell:  
 Good morning, everybody. I'm Art Bell. My guest is Bob Shell. This is the final half hour, and I'm going to devote it as much as possible to your calls. Bob Shell is a photo analyst. Has done consulting work for the, the FBI and many other government agencies. Has been in the CIA. Did a short stint, though, not connected to any of this, and has examined the Roswell. Now there I go again. The film, that shows an autopsy, that may have been either Roswell or a crash that occurred near Socorro, New Mexico.
 
-Now, with regard to the last very angry caller, I've got, I've got a pretty good answer, I think, that comes from Grants Pass, Oregon, and we'll get to that in just a second. Right now, let me take care of business, and then we'll fly through the final half hour of what has been three hours of very highly packed information about what I consider to be a darn important topic. We'll be right back.
+Now, with regard to the last very angry caller, I've got a pretty good answer, I think, that comes from Grants Pass, Oregon, and we'll get to that in just a second. Right now, let me take care of business, and then we'll fly through the final half hour of what has been three hours of very highly packed information about what I consider to be a darn important topic. We'll be right back.
 
 I really want to thank the angry caller here a while ago, and here is a response. "Art, here is a concept. I think the reason that many of the naysayers simply refuse to even consider that the film is real is because they are scared. It's a frightening concept to the fragile mind, but I've got news for them. If the unseen footage does indeed contain the images of crash debris, another autopsy, and Truman, then that's it, game over. The film is authentic. This is getting too big to be a hoax. The sheer amount of dollars needed to pull off one autopsy is one thing, but two autopsies, crash debris, and Truman makeup? Come on! If these other images are indeed available to be authenticated, then our lives are in for a big, big change." And I think the angry caller we had, Bob, was frightened of any such even possibility.
 
@@ -3542,7 +3542,7 @@ Okay.
 All right.
 
 [03:15:12] Caller 29 (Ed):  
-The book that I'm that I'm reading is called At Work in the Fields of the Bomb, photographs and text by Robert Del Tredici, spelled T-R-E.
+The book that I'm reading is called At Work in the Fields of the Bomb, photographs and text by Robert Del Tredici, spelled T-R-E.
 
 [03:15:24] Art Bell:  
 All right. Give all this to me online, please. Thank you. And I'll pursue it. I'm glad to pursue it. The only thing is, people are suggesting, well, I was a radiation victim. As far as I know, there is no in present generation terms there is no radiation that would affect the growing of additional digits on fingers and feet. So. I understand your reference, but I don't connect it in my mind to radiation. That would be a generation or two down line. You might get that kind of an effect. Who knows? I'm no expert, but not not you might even get damage of that kind. But I assure you, it would not cause the growth of extra digits. East of the Rockies, you're on the air. Hello.
@@ -3622,7 +3622,7 @@ All right, go ahead quickly.
 [03:17:34] Caller 30:  
 Okay, there is a passage in the Bible that incidentally is the one that, in my opinion, does rule out reincarnation. It's a passage where Jesus says, "It is appointed for each man to die but once." Now you can see a connection with reincarnation there.
 
-I asked the minister how that, how that connected to aliens, and he said, "Well, if God created life somewhere else, that would mean that Jesus would have to go there, become mortal, and die on the cross the same as he did here, and then he would have to die more than once," and that, as far as he said, is the scriptural basis for it. I don't know if I agree with that or not.
+I asked the minister how that connected to aliens, and he said, "Well, if God created life somewhere else, that would mean that Jesus would have to go there, become mortal, and die on the cross the same as he did here, and then he would have to die more than once," and that, as far as he said, is the scriptural basis for it. I don't know if I agree with that or not.
 
 [03:18:11] Art Bell:  
 But, well, I appreciate your open-minded attitude at any rate. And look, we're out of show, we're out of time, we're out of everything. So you're the guy from Florida that gets to tell everybody good night, America.

@@ -317,7 +317,7 @@ Exactly. Well, could you do one thing for us tomorrow night when Dannion's on?
 What?
 
 [00:31:47] Caller 4 (Gail):  
-Tell him we love him. Try and get the get the first love you in there before him.
+Tell him we love him. Try and get the first love you in there before him.
 
 [00:31:51] Art Bell:  
 Before before he does.

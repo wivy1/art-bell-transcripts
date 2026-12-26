@@ -177,7 +177,7 @@ Well, the mind, as far as we know, seems to operate outside of time and space. I
 So it's not consciously directed. In other words, it's just something some ability the mind has.
 
 [00:15:26] Linda Moulton Howe:  
-Well, it's a receiving stimulus of some sort, and I really because I'm not a remote viewer, and I'm not you know when you try to describe something you haven't experienced is difficult. I can only report what another remote viewer has said to me. But the whole the whole idea of how do you access that which is in the unseen. Well, that's what.
+Well, it's a receiving stimulus of some sort, and I really because I'm not a remote viewer, and I'm not you know when you try to describe something you haven't experienced is difficult. I can only report what another remote viewer has said to me. But the whole idea of how do you access that which is in the unseen. Well, that's what.
 
 [00:15:47] Art Bell:  
 That's one way.
@@ -368,7 +368,7 @@ Well, where to start with you? I guess perhaps you might want to comment on Lind
 [00:31:21] Michael Lindemann:  
 Well, I haven't seen the final copy, but I have had the pleasure of reading it through. In fact, I've read it through twice because Linda asked for comments from me, as she did from some other people. So I have had the great pleasure of, of at least examining the text, and I can echo very strongly the sentiment that you've expressed that it is it is absolutely a magnificent book.
 
-And although the pictures are wonderfully illustrative of the strangeness and just a kind of scope of this whole phenomenon, I really do think the book as a whole breaks new ground. I think I think it's going to stand as a real a real basic contribution to understanding. And I think I just feel very proud of Linda and very glad to have played even a very small part in seeing this thing through because it's a magnificent piece of work.
+And although the pictures are wonderfully illustrative of the strangeness and just a kind of scope of this whole phenomenon, I really do think the book as a whole breaks new ground. I think it's going to stand as a real basic contribution to understanding. And I think I just feel very proud of Linda and very glad to have played even a very small part in seeing this thing through because it's a magnificent piece of work.
 
 [00:32:25] Art Bell:  
 Well, look, Linda's still here in the studio. So after that rave review, I thought I'd let her say at least hello to you. And here she is, Linda.
@@ -417,7 +417,7 @@ We live in a paradigm of social agreements. A paradigm is a large framework of b
 Right.
 
 [00:35:08] Michael Lindemann:  
-And within a consensus reality, there are certain things which are which are true by general agreement, and certain things which are impossible by general agreement, and a kind of a gray zone where science and religion and psychology operate.
+And within a consensus reality, there are certain things which are true by general agreement, and certain things which are impossible by general agreement, and a kind of a gray zone where science and religion and psychology operate.
 
 But the gray zone is actually not terribly risky. The risks people take in science tend, frankly, to be very unrisky in terms of the structure of the paradigm.
 
@@ -491,7 +491,7 @@ It's as though every day the news tops itself with some spectacular I call them 
 In other words, the news we're almost numb, and if it were to suddenly come over the radio that the aliens have landed, I think that people would be able to take that sort of news delivered in that manner, but not not the kind of thing that you just set up, not the scenario you set up. If a gray walks through the wall, I think I'd react just the way you suggested you would.
 
 [00:42:44] Michael Lindemann:  
-Yeah, and I think, I think you're right. If it came across on the radio or the television as news, if a person were looking around and their immediate reality were unchanged, but the news was saying we got aliens on the White House lawn or whatever nonsense they came up with, I think there would be. I think the initial reaction would be a lot of curiosity, a lot of wonder, a lot of.
+Yeah, and I think you're right. If it came across on the radio or the television as news, if a person were looking around and their immediate reality were unchanged, but the news was saying we got aliens on the White House lawn or whatever nonsense they came up with, I think there would be. I think the initial reaction would be a lot of curiosity, a lot of wonder, a lot of.
 
 [00:43:09] Art Bell:  
 Everybody'd run, turn on CNN to see it.
@@ -586,7 +586,7 @@ Well,
 Or nearly a complete breakdown. It would challenge every religious person out there.
 
 [00:50:40] Michael Lindemann:  
-I think the genetic the genetic connection or the possibility that we are actually related to these guys is is actually becoming one of the central issues of this whole business.
+I think the genetic connection or the possibility that we are actually related to these guys is is actually becoming one of the central issues of this whole business.
 
 [00:50:52] Art Bell:  
 That'd bring the house down.
@@ -602,7 +602,7 @@ Oh, look, I can tell you this: if little guys landed and they claim to be our ge
 [00:51:49] Michael Lindemann:  
 That's right, and I think the all indications are that the aliens are in no hurry to reveal themselves, and that that has been the only saving grace in our government's position, that it happens that there is a synchronicity. I dare say not an agreement. Some people say, oh, they're in cahoots. Well, I'm not at all sure about that.
 
-But let's say that there is a similarity of objective or a similarity of position in this one instance. The aliens see that they're that they're much better off not revealing themselves overtly, at least not in an organized way, and the government is in no hurry to bring this out as long as the aliens don't push the envelope.
+But let's say that there is a similarity of objective or a similarity of position in this one instance. The aliens see that they're much better off not revealing themselves overtly, at least not in an organized way, and the government is in no hurry to bring this out as long as the aliens don't push the envelope.
 
 I really do think that the timetable is in the aliens' hands.
 
@@ -704,7 +704,7 @@ We instituted in the wake of World War II a new kind of institutional secrecy: t
 And even if you held the highest top secret clearance that we have, there would be many secrets to which you were simply not allowed.
 
 [00:59:47] Art Bell:  
-Well, the big the big war cry, Michael, has always been, look, our government is lousy at keeping secrets. But I think the recent revelations about the plutonium and all the rest of that put that one in the dirt because in fact they did keep that horrible little secret for until they decided to release it.
+Well, the big war cry, Michael, has always been, look, our government is lousy at keeping secrets. But I think the recent revelations about the plutonium and all the rest of that put that one in the dirt because in fact they did keep that horrible little secret for until they decided to release it.
 
 [01:00:07] Michael Lindemann:  
 Quite frankly, one of the best pieces of disinformation they ever put out was that the government can't keep a secret. That's just one of the wonderful ways the public is persuaded
@@ -820,7 +820,7 @@ I really do believe that education is the answer. Thomas Jefferson said exactly 
 Well, this is a little off topic, but not far, because it relates to where we're headed, Michael. A lot of people think we're headed for a police state, virtually a police state, and the indications are that we have gun control bearing down hard on us at the moment. We have crime that's so far out of control that the government just about must respond. Where is this going? If you look down the road with present trends continuing unabated, where are we going, Michael?
 
 [01:09:28] Michael Lindemann:  
-Well, I happen to feel that most of most of the efforts of our government are genuinely well meant, and though I don't want to sound too partisan, I actually have high hopes that President Clinton will continue along the path of demonstrating that he is actually a man of genuine intelligence and goodwill. He's by no means a perfect politician. I don't think such a thing exists.
+Well, I happen to feel that most of the efforts of our government are genuinely well meant, and though I don't want to sound too partisan, I actually have high hopes that President Clinton will continue along the path of demonstrating that he is actually a man of genuine intelligence and goodwill. He's by no means a perfect politician. I don't think such a thing exists.
 
 But I think we do have a chance of doing better than we've been doing. I do not, frankly, subscribe to the notion that we're headed for a police state.
 
@@ -882,7 +882,7 @@ He did say that. In fact, I think he said it at least five times in various publ
 
 Well, maybe it is. Maybe it is not. It might have just been a figure of speech. The fact is, we don't know if there was any grand design behind this. But I think the sentiment does speak to a probable reality.
 
-We are in this position where, if we remain as divided as we are, we are going to slowly self destruct, and there are many people who know that, and there are some people who think that the real interest of the aliens in this planet is to see what the silly old humans are going to do. That maybe this is just a fascinating little corner of the universe right now, because these humans with really great capability and great promise are right on the edge of not being able to make up their mind whether they want to live or die. I really do think that that's one way of typifying the condition on this planet, and maybe there are aliens who are just here to see to you know get their get their licks while the getting's good.
+We are in this position where, if we remain as divided as we are, we are going to slowly self destruct, and there are many people who know that, and there are some people who think that the real interest of the aliens in this planet is to see what the silly old humans are going to do. That maybe this is just a fascinating little corner of the universe right now, because these humans with really great capability and great promise are right on the edge of not being able to make up their mind whether they want to live or die. I really do think that that's one way of typifying the condition on this planet, and maybe there are aliens who are just here to see to you know get their licks while the getting's good.
 
 Maybe there are some who are standing by to see if they can lend a hand or step in if it gets absolutely you know catastrophic.
 
@@ -954,7 +954,7 @@ But what I think we must recognize is the amount of destruction that can come fr
 Would you like to see a great public uprising demanding to know the answer on UFOs? If that could be generated, would you think a good idea?
 
 [01:20:49] Michael Lindemann:  
-Yes, I would. I think I think symbolically it's extremely important, and I think it can actually happen. In a certain sense, it is occurring, and it's occurring at a very small scale now, but it's beginning to build.
+Yes, I would. I think symbolically it's extremely important, and I think it can actually happen. In a certain sense, it is occurring, and it's occurring at a very small scale now, but it's beginning to build.
 
 But I think it goes further than that. I think that the idea of revealing the truth about the alien presence is extremely important. But I think too we have to reveal the truth about a great many other things. And our government has become so used to operating in a caretaker and kind of paternalistic capacity that they have forgotten how to actually follow the lead of the people.
 
@@ -978,7 +978,7 @@ Yes, yes, I agree with you, and I agree that's the direction it would go. So the
 [01:23:27] Michael Lindemann:  
 That is right, and that is exactly what has been done. What I think there has been, however, forward movement in the fact that human beings can be gradually acclimatized to practically anything, and I think that that is the state we are currently in.
 
-Although, if you threw it at us right away, like a like a like a live grenade, you know, there'd be there'd be violence in every direction. As it is coming out step by step, little by little, we are laying the groundwork for more complete revelations in the future, and that is why I, who speak, you know, with a certain amount of criticism about the government and about the government handling of things, regard myself as loyal opposition. I believe I am serving a function which is in a certain relationship to the government's function of resisting revelations. I'm saying, look, we must reveal. We must reveal. This is real, and what we get is a dynamic tension which moves the social conversation forward. And I do believe that that is happening all over the country.
+Although, if you threw it at us right away, like a live grenade, you know, there'd be violence in every direction. As it is coming out step by step, little by little, we are laying the groundwork for more complete revelations in the future, and that is why I, who speak, you know, with a certain amount of criticism about the government and about the government handling of things, regard myself as loyal opposition. I believe I am serving a function which is in a certain relationship to the government's function of resisting revelations. I'm saying, look, we must reveal. We must reveal. This is real, and what we get is a dynamic tension which moves the social conversation forward. And I do believe that that is happening all over the country.
 
 But what we must do to make it work is to uplevel the credibility of the UFO argument itself, so that we have more people of the quality of a Linda Moulton Howe, for example, who does the extraordinary field work and brings a very high degree of integrity and rational effort to the subject.
 
@@ -1309,7 +1309,7 @@ Well, we're going to have to contend with a variety of prophecies of that sort. 
 
 I have no opinion on the ultimate truth of Revelations. What I do know is that many people are likely to see it in the way you have described it.
 
-However, if I had to make a guess of my own, I would say let us not assume that this is a sign of the end time. It is. I rather suspect it is not a sign of the end time, but rather a sign that we humans are, as we have done many times in the past, we are looking at a new, a new take on reality.
+However, if I had to make a guess of my own, I would say let us not assume that this is a sign of the end time. It is. I rather suspect it is not a sign of the end time, but rather a sign that we humans are, as we have done many times in the past, we are looking at a new take on reality.
 
 Now, this has happened before, and we've survived it before, and it has always had religious implications.
 

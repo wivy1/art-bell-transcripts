@@ -1398,7 +1398,7 @@ That's the only way it's supposed to happen.
 How could a coup happen?
 
 [01:25:49] Kathleen A. Keating:  
-They are trying to force the Holy Father out, either through retirement because of his incapacitation, that he supposedly can't do his job. And you can see by his health and how he how he comes across that he looks like a feather to blow him over.
+They are trying to force the Holy Father out, either through retirement because of his incapacitation, that he supposedly can't do his job. And you can see by his health and how he comes across that he looks like a feather to blow him over.
 
 [01:26:07] Art Bell:  
 Yeah.
@@ -2410,7 +2410,7 @@ Well, he's saying that if we can either bring it on or forestall it, then we are
 Well, we've promoted ourselves as God, surely.
 
 [02:25:41] Caller 8:  
-We are not God. We are not God. We are part of a larger organism. That's I see it more of a scientific type thing. I believe we're all interconnected. Like, I mean, how many how many Catholic priests have said, you know, I I was out in the forest and I heard it speak to me, as compared to say a Native American shaman. I mean, I believe we got to get more spiritual and less less idolization. I mean, we're worshiping idols, and if personally the way I see it, if there truly was a God, he wouldn't care how we worshiped. He wouldn't care that we went to church every Sunday. I think he'd be more concerned with how we lead our lives and how we try and contribute to a greater good. I I just
+We are not God. We are not God. We are part of a larger organism. That's I see it more of a scientific type thing. I believe we're all interconnected. Like, I mean, how many Catholic priests have said, you know, I I was out in the forest and I heard it speak to me, as compared to say a Native American shaman. I mean, I believe we got to get more spiritual and less less idolization. I mean, we're worshiping idols, and if personally the way I see it, if there truly was a God, he wouldn't care how we worshiped. He wouldn't care that we went to church every Sunday. I think he'd be more concerned with how we lead our lives and how we try and contribute to a greater good. I I just
 
 [02:26:28] Art Bell:  
 I I do agree with that. But I mean, very strict dogma says all kinds of things about what will happen to you if you're not baptized. What will happen to you if you don't believe specifically and you know accept Christ and all the rest of it? You know, you're not going there. You're going there.
@@ -3325,7 +3325,7 @@ Okay, I can't see you, so maybe you can win on this one.
 I'm hoping I can. Okay. I'm sure you've heard the phrase "History is written by the victors." how do we know God was the good guy in the war between Lucifer and God? All we have is his side of the story.
 
 [03:05:21] Kathleen A. Keating:  
-You have Lucifer's side of the story. You've got you've got Lucifer's side here on Earth. You can see the way it's going.
+You have Lucifer's side of the story. You've got Lucifer's side here on Earth. You can see the way it's going.
 
 [03:05:32] Caller 19:  
 Okay, I can sort of see where you're going with that, but that sort of goes towards what people will often say when they're trying to dismiss that. When someone says, " Well, wait a minute, we don't know if he really was have our best does have our best interests in heart. How do we know that the person who won, who we know is God, is the one who was truly looking for our best interests in that?

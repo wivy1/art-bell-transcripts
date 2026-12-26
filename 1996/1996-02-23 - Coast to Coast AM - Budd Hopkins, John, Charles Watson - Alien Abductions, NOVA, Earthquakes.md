@@ -1350,7 +1350,7 @@ No,
 No. I've given you enough facts already. Look, here's one for you. Does Charles have an opinion about the French bomb tests and quakes? There's a lot of people that talk about French. You know, they were testing like crazy, and
 
 [02:10:04] Charles Watson:  
-Right. And actually, we were having a lot of earthquakes when they were doing that. Well, what we do is those do generate earthquakes. Okay. And excuse me, they do. Yeah, yeah. It's a blast. It's a high high energy blast, and so it will be recorded as a quake. And so we list the magnitude that that that detonation generated. And so I think the think the largest one they generated was a five six, relatively a firecracker compared to what the Chinese do on a routine basis.
+Right. And actually, we were having a lot of earthquakes when they were doing that. Well, what we do is those do generate earthquakes. Okay. And excuse me, they do. Yeah, yeah. It's a blast. It's a high high energy blast, and so it will be recorded as a quake. And so we list the magnitude that that that detonation generated. And so I think the largest one they generated was a five six, relatively a firecracker compared to what the Chinese do on a routine basis.
 
 [02:10:37] Art Bell:  
 Except, what about this question? Now that five six is a little firecracker, but can one event trigger another event? If
@@ -1611,7 +1611,7 @@ He's become very personal.
 Yeah, he's talked about seeing water flow in underground, seeing ground shaking violently, seeing different colors, seeing newspaper blow by and grabbing it, trying to grab it, trying to look for signs of date, time.
 
 [02:23:22] Charles Watson:  
-That's right. Geologic or geographic regions. He's done a lot of work on how to how to channel this, and so that he's actually a participant in the vision, and that he can see what's going on and try. But sometimes, like one of the times he called me, it was really taking him over. I mean, it was really causing him some physical distress.
+That's right. Geologic or geographic regions. He's done a lot of work on how to channel this, and so that he's actually a participant in the vision, and that he can see what's going on and try. But sometimes, like one of the times he called me, it was really taking him over. I mean, it was really causing him some physical distress.
 
 [02:23:49] Art Bell:  
 Yes. Oh, yes.

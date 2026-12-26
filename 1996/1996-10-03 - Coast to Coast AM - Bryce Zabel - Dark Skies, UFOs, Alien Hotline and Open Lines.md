@@ -398,7 +398,7 @@ That's.
 And then the other thing for the '60s-it's just one of the more colorful. It is the most colorful time frame of recent American history, so that's why we picked all that. Although your question goes to the nature of Roswell, which we did make a very big deal about in our first standalone episode called "Moving Targets," that aired last Saturday. Mm-hmm.
 
 [00:35:49] Art Bell:  
-What about what about the president who was seen in the second episode? Is there any basis in fact or
+What about the president who was seen in the second episode? Is there any basis in fact or
 
 [00:35:58] Bryce Zabel:  
 On the fact that the president,
@@ -611,7 +611,7 @@ Okay, so basically just watch trailers and that kind of thing at the end of the 
 Yeah, you know, yeah, you we do something in the TV business at the beginning of an episode called a saga sell, which is to sort of bring you up to date on what's happened in the series. So when you see the next episode of Dark Skies, you'll see one of those 45-second blurbs previously on Dark Skies, and they'll kind of bring you up to date. So yeah, it's a very user friendly show. If you miss an episode, don't feel shut out. You can always come back.
 
 [00:48:44] Caller 2:  
-Yeah, we I think we pretty much got up to speed on the second episode, but nonetheless, if you ever want to have a good a good time with somebody, when you're explaining how your show operates, especially with the ganglion,
+Yeah, we I think we pretty much got up to speed on the second episode, but nonetheless, if you ever want to have a good time with somebody, when you're explaining how your show operates, especially with the ganglion,
 
 [00:48:54] Bryce Zabel:  
 Yeah,
@@ -1169,7 +1169,7 @@ Did you maintain a chain of, you know, of possession on these things? That
 Very careful one. Yes. Oh, a very careful one, Bryce.
 
 [01:21:15] Bryce Zabel:  
-Well, you're doing very important work. If you're, if if you're able to, I mean, let's face it, that's the thing we've all been waiting for is somebody to have something that is irrefutable. And if that day can come sooner than later, I'd be, I'd be happy for it.
+Well, you're doing very important work. If you're, if if you're able to, I mean, let's face it, that's the thing we've all been waiting for is somebody to have something that is irrefutable. And if that day can come sooner than later, I'd be happy for it.
 
 [01:21:30] Art Bell:  
 There are a few things right now, even I can't talk about that relate to this of late. And there's some big stuff coming. That's all I can say. And that's a little bit of a teaser. Listen, Bryce, we're at the end of the hour. Do you want to do one more?
@@ -1655,7 +1655,7 @@ Yeah, it was like a piece of gold.
 Oh right, yes, he found he literally found a gold plate in the crop circle that had the hive glyph. That is what we call it, which was also the the that is the symbol of what will come to be known as singularity, and we'll explain that in future episodes.
 
 [01:48:35] Caller 15 (Al):  
-Oh okay, and the two comments were well. I don't mean to sound like a bad guy here, but in the second episode, I believe it was when the when when the military parade was supposed to be taking place during Kennedy's funeral? I guess I guess part of the parade was some military planes flying overhead, and then the Air Force one, and I guess it showed that it was a seven forty-seven.
+Oh okay, and the two comments were well. I don't mean to sound like a bad guy here, but in the second episode, I believe it was when the when when the military parade was supposed to be taking place during Kennedy's funeral? I guess part of the parade was some military planes flying overhead, and then the Air Force one, and I guess it showed that it was a seven forty-seven.
 
 [01:49:03] Bryce Zabel:  
 I believe we said it was a seven zero seven.
@@ -2246,7 +2246,7 @@ Yeah, I'm in Sherman Oaks, California. I was looking out my bedroom. I'm up on t
 Huh.
 
 [02:15:31] Caller 23:  
-And at the tail end of it, it did turn green, like you've been saying. But I've seen on our news report that it looked like it was close to a lot of people, and they had dots on the map that showed that it was near Las Vegas, that it was near Napa. So I tend to believe that it was a space a space satellite that broke up into various pieces, and I think several people saw what seems to be the same thing.
+And at the tail end of it, it did turn green, like you've been saying. But I've seen on our news report that it looked like it was close to a lot of people, and they had dots on the map that showed that it was near Las Vegas, that it was near Napa. So I tend to believe that it was a space satellite that broke up into various pieces, and I think several people saw what seems to be the same thing.
 
 [02:16:03] Art Bell:  
 All right, I I that's also very good observation, sir. And I've not heard anybody say that it was seen anywhere near as far north as Alaska. But I try and imagine if this came down and exploded, or burned out as you suggested, ten to fifteen miles from you, then truly it would not have been seen as far north as Fairbanks, and I've got reports it was seen in Fairbanks. As a matter of fact, I guess what I ought to do is open the lines for those who have seen it and try and outline where it has been seen, because I don't think the Associated Press people completely know where. West of the Rockies, you're on the air. Hello.

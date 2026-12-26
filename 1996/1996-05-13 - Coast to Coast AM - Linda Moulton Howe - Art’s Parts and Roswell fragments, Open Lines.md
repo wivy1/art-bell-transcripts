@@ -503,7 +503,7 @@ Hello, calling from Anchorage.
 Yes, sir.
 
 [00:50:23] Caller 12:  
-Art, how much how much lead do you think the astronauts took with them when they went to the moon to shield himself from the rays of the sun?
+Art, how much lead do you think the astronauts took with them when they went to the moon to shield himself from the rays of the sun?
 
 [00:50:32] Art Bell:  
 I don't know.
@@ -1681,7 +1681,7 @@ Yeah.
 Oh yeah.
 
 [01:59:50] Caller 37 (Rittmeister Gerhard):  
-I think a more pertinent and more realistic topic would be how the blood is being sucked out of the American Constitution by these socialist one-worlders and gun grabbers who happen to be in the White House right now. Bill Clinton thinks it's more important to send American troops to die in Bosnia and Haiti and Somalia than he does to think it is to guard our own borders. You know, I say U.S. out of Haiti, U.S. out of Bosnia, and smash the U.N. Smash it totally and completely. It has no right to exist. We have no need of the United Nations. All it is is a big welfare handout to the mud hut countries of the world who expect American soldiers to come to their countries in silly little blue helmets to put out their little atrocity wars. No, we have got to. Oh, you know, Art. Hey, I can't wait until Paula Jones gives her testimony. That is going to be just absolutely juicy. Wait until you see what happens to Bill Clinton's so-called poll ratings when that happens. We believe you, Paula Jones. Just like the bumper stickers for Anita that we see in all the all the Nazi cards. You know what I mean?
+I think a more pertinent and more realistic topic would be how the blood is being sucked out of the American Constitution by these socialist one-worlders and gun grabbers who happen to be in the White House right now. Bill Clinton thinks it's more important to send American troops to die in Bosnia and Haiti and Somalia than he does to think it is to guard our own borders. You know, I say U.S. out of Haiti, U.S. out of Bosnia, and smash the U.N. Smash it totally and completely. It has no right to exist. We have no need of the United Nations. All it is is a big welfare handout to the mud hut countries of the world who expect American soldiers to come to their countries in silly little blue helmets to put out their little atrocity wars. No, we have got to. Oh, you know, Art. Hey, I can't wait until Paula Jones gives her testimony. That is going to be just absolutely juicy. Wait until you see what happens to Bill Clinton's so-called poll ratings when that happens. We believe you, Paula Jones. Just like the bumper stickers for Anita that we see in all the Nazi cards. You know what I mean?
 
 [02:01:24] Art Bell:  
 All right. Well, I guess I would have to conclude from that that that is not a Bill Clinton voter you just listened to. On that note, we'll break here at the top of the hour.

@@ -1379,7 +1379,7 @@ Okay, go ahead.
 Ah, let's see here. I'd like to make a few statements. Doc mentioned a few intriguing things about a device which will stop most electromechanical devices that rely on magnetism. And by the way, diesel engines don't really rely on an electrical ignition system.
 
 [02:36:13] Art Bell:  
-No, I think I think he mentioned that as a problem.
+No, I think he mentioned that as a problem.
 
 [02:36:15] John B. Alexander:  
 Right.
@@ -2183,7 +2183,7 @@ Okay, because you can't find it here in the United States. It's kind of it's it'
 Are you aware of this man's disappearance?
 
 [03:16:52] Caller 23 (Sandy):  
-No, no. I just heard you tonight talking about it, and I had I had read the English book Alternative Three, and then when I went to England, I was looking for it because you can't find it here in the United States, and I didn't find it. It was out of print, and so then when I was in Spain, I picked up a Spanish copy, and I've been trying to. I was thinking I would just translate it, you know, because it's really interesting, and it talks about the people who disappear, especially scientists. It's talking about the whole reason that it was written is because this show in England was doing a documentary on the what they call the escape of the mind.
+No, no. I just heard you tonight talking about it, and I had read the English book Alternative Three, and then when I went to England, I was looking for it because you can't find it here in the United States, and I didn't find it. It was out of print, and so then when I was in Spain, I picked up a Spanish copy, and I've been trying to. I was thinking I would just translate it, you know, because it's really interesting, and it talks about the people who disappear, especially scientists. It's talking about the whole reason that it was written is because this show in England was doing a documentary on the what they call the escape of the mind.
 
 [03:17:35] Art Bell:  
 There are a lot of scientists that have disappeared, and this is under very unusual conditions. huh. Have you? How old are you?

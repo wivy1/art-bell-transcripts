@@ -350,7 +350,7 @@ Thank you very much, Art. Thank you for having me. It's a pleasure.
 It is a pleasure. It is. It is indeed. And you did say, did you not, doctor, that remote viewing you thought was nitroglycerin for the soul?
 
 [00:37:50] Malachi Martin:  
-Yes, understood in that sense. Yes, I did regard as nitroglycerin for the soul in the sense that it has it has the potential for a path of explosion in the human
+Yes, understood in that sense. Yes, I did regard as nitroglycerin for the soul in the sense that it has the potential for a path of explosion in the human
 
 [00:38:02] Art Bell:  
 Soul.
@@ -1192,7 +1192,7 @@ Population. Much, much less. What is mounting is this idea that it's a human rig
 That was going to be my next question: a net loss for all of those in the church.
 
 [01:49:30] Malachi Martin:  
-Yes, because I know it's anecdotal to tell you about it, but I was a U.S. chaplain for the U.S. Air Force and with paratroopers in Turkey for a period of my life, and I used to used to go on long trips to the radar domes that the USA maintained around the Black Sea, listening to the Soviet broadcasts. And it was the time when there was great competition about space and missile development. And I remember there were long trips, and the men, the officers who drove me, always called it an 18 beer trip or a 30 beer 30 beer trip. We had 30 cans of beer because Turkey was terribly hot in summer. Oh yes.
+Yes, because I know it's anecdotal to tell you about it, but I was a U.S. chaplain for the U.S. Air Force and with paratroopers in Turkey for a period of my life, and I used to go on long trips to the radar domes that the USA maintained around the Black Sea, listening to the Soviet broadcasts. And it was the time when there was great competition about space and missile development. And I remember there were long trips, and the men, the officers who drove me, always called it an 18 beer trip or a 30 beer 30 beer trip. We had 30 cans of beer because Turkey was terribly hot in summer. Oh yes.
 
 [01:50:09] Malachi Martin:  
 And but I remember talking to them and the chief chaplain with us in Incirlik. We were stationed in Incirlik at the base there in southern Turkey, southeastern Turkey. They, they, the chief chaplain was a Woody. He was a Protestant chaplain, a very decent fellow, married with children, and a very decent man, and very good to me. I was a minor chaplain, and I was a temporary chaplain, by the way. But I remember the men used to say to me, you know, they say, Father, look, having made a confession to me, made the made the confessions in the car, travelling around. If if you were like Woody, if you had a wife and went home at night to your wife and children, we wouldn't tell you all these stupid things. We couldn't, we wouldn't, we wouldn't trust you in the same way. It's not that we distrust Woody. We think he's a great guy, but and some of his own people, the Protestants in the forest here, have a great love for him, but they haven't got the same approach, the same intimacy with him as we have with you, because we know that you are ours, you belong to us in a special way. And I was only a parish priest temporarily and in various parts of my life, because I was generally in scholarly work or diplomatic work or something like that or teaching. But the times I was, the close, the close, the degree of closeness between a pastor and his people, behaving himself, hearing their confessions, serving them, baptizing them, and shaming them when they're sinful or say they're sinful, and helping them to die in God, the closeness is something unbelievable, Arch. It really is, and it's all, I think, influenced by the fact that you are totally at their disposal.
@@ -3001,7 +3001,7 @@ Yes, yes. I don't. I don't believe that God is going to destroy it with a comet 
 Okay. My question is in Revelations it states that the earth would be impacted by a star and that a mountain would fall into the sea. I was wondering what your belief on those might be and what they might be associated with.
 
 [02:58:41] Malachi Martin:  
-That could happen. It wouldn't necessarily destroy the destroy the earth as as we know it. I think that several predictions which I trust, who am I? Several predictions I trust speak about a part of the continent being washed away by the sea, by a tsunami.
+That could happen. It wouldn't necessarily destroy the earth as as we know it. I think that several predictions which I trust, who am I? Several predictions I trust speak about a part of the continent being washed away by the sea, by a tsunami.
 
 [02:59:01] Art Bell:  
 Uh-huh.

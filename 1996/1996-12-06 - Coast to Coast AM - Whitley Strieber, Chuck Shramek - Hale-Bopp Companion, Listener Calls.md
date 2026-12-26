@@ -112,7 +112,7 @@ Yes,
 With the length of exposure. And and another thing I noticed, this is it's really something to see my to see, NASA and JPL actually go out of their way to debunk an amateur astronomer in Houston, Texas. I mean,
 
 [00:05:34] Whitley Strieber:  
-Yeah. To me, that was incidentally when NASA and JPL got in on it. That was the tip off that I saw the the old the old cover up. We must not let the public know there's anything unusual in the universe coming into play because as soon as I thought to myself, my lord, how must he feel? I mean, here's an here's an amateur astronomer with a very legitimate and straightforward discovery who finds instead that the whole that that that that he's he's they're they're all throwing dynamite at him for no apparent reason? It must be a very weird experience.
+Yeah. To me, that was incidentally when NASA and JPL got in on it. That was the tip off that I saw the the old the old cover up. We must not let the public know there's anything unusual in the universe coming into play because as soon as I thought to myself, my lord, how must he feel? I mean, here's an amateur astronomer with a very legitimate and straightforward discovery who finds instead that the whole that that that that he's he's they're they're all throwing dynamite at him for no apparent reason? It must be a very weird experience.
 
 [00:06:08] Chuck Shramek:  
 It is. I'm to the point now where I'm just kind of sitting back and enjoying it. At first, I was trying to answer every email, and I was answering maybe up to twenty or thirty an hour.
@@ -274,7 +274,7 @@ Actually, I think nothing since what October, Chuck.
 Well, they have put up some new ones, but they've obviously jacked down the resolution, zoomed out on them. They hurriedly put up some later ones, and it's interesting. The
 
 [00:14:08] Whitley Strieber:  
-Sixth one was put up, and I was sent a very a very condescending piece of email that I should take a look at it immediately, which I did, and I was struck by the fact that it was so poor compared to the usual Hubble imagery.
+Sixth one was put up, and I was sent a very condescending piece of email that I should take a look at it immediately, which I did, and I was struck by the fact that it was so poor compared to the usual Hubble imagery.
 
 [00:14:22] Chuck Shramek:  
 Right, they must have blown it down considerably. Or that was my initial impression when I saw it, I hate to make assumptions about their work like they have about mine.
@@ -286,7 +286,7 @@ Well, from a layman's point of view, it doesn't look like a Hubble image at all.
 How are you holding up, Chuck? A lot of people don't know it, but even your career was in some jeopardy.
 
 [00:14:46] Chuck Shramek:  
-Well, that was the rumors, but the truth when I got back and talked to all the all the parties involved face to face is no, I'm fine.
+Well, that was the rumors, but the truth when I got back and talked to all the parties involved face to face is no, I'm fine.
 
 [00:14:54] Art Bell:  
 It's okay.
@@ -520,7 +520,7 @@ Well, I believe Mr. Okay. Well, that's about the time of the that's a time frame
 An older author who wrote some extraordinary books.
 
 [00:32:48] Caller 4 (Mark):  
-Yeah, well, the last the last best one was 1950 Worlds in Collision.
+Yeah, well, the last best one was 1950 Worlds in Collision.
 
 [00:32:52] Whitley Strieber:  
 Yes,

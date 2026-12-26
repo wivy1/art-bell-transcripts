@@ -535,7 +535,7 @@ Yes,
 You know that, you know. And number three, when you have major publications like the Wall Street Journal, the New York Times written an article, Reader's Digest wrote two articles on finally after all these years voter fraud. I mean, they encourage that. The media, unfortunately, and you know.
 
 [00:50:52] Art Bell:  
-I am. Let me let me expand on that a little bit. I watched, as I said, the press conference on Flight 800 earlier today, which of course said nothing and violated their own they would not come to say nothing, but they did. What what really surprises me, and if you have been watching the press conferences, maybe you've noticed the same thing. Our press used to be very inquisitive, very forceful, and very persistent in their questions. Until some way or another, we would get an answer. These days, when you have when you watch this press conference with the FBI, NTSB, and so forth and so on, the press will ask a question. They will say we're not going to comment on that, and the press will at that let it drop whatever it is. They let it drop. They don't even press. I mean, nobody's saying you're going to get an answer. But the press, I think, is getting lazier. I really do. There was a day when people would press to the wall to try to get to whatever it was. These days, a government official says that's it. We're not going to comment, or no comment, or with regard, for example, to the photograph. They asked them about that. They just said, well, we're not going to comment on that. No comment. That photograph that we've got up on the website. No comment. And the press just let it drop easily, without coming back to it or trying to come back to it. It's kind of a lazy press out there now. I think. East of the Rockies, you're on the air. Hi.
+I am. Let me expand on that a little bit. I watched, as I said, the press conference on Flight 800 earlier today, which of course said nothing and violated their own they would not come to say nothing, but they did. What what really surprises me, and if you have been watching the press conferences, maybe you've noticed the same thing. Our press used to be very inquisitive, very forceful, and very persistent in their questions. Until some way or another, we would get an answer. These days, when you have when you watch this press conference with the FBI, NTSB, and so forth and so on, the press will ask a question. They will say we're not going to comment on that, and the press will at that let it drop whatever it is. They let it drop. They don't even press. I mean, nobody's saying you're going to get an answer. But the press, I think, is getting lazier. I really do. There was a day when people would press to the wall to try to get to whatever it was. These days, a government official says that's it. We're not going to comment, or no comment, or with regard, for example, to the photograph. They asked them about that. They just said, well, we're not going to comment on that. No comment. That photograph that we've got up on the website. No comment. And the press just let it drop easily, without coming back to it or trying to come back to it. It's kind of a lazy press out there now. I think. East of the Rockies, you're on the air. Hi.
 
 [00:52:31] Caller 14:  
 Hi.
@@ -1047,7 +1047,7 @@ And the other night, I think it was Tuesday night, you said that it was full moo
 Really?
 
 [01:17:15] Caller 24 (Andrew):  
-Yep. But managed to see the guys. He was taken off, and called the police, and they showed up. And I gave the idea on the guy, and they picked him up. So, cool. So I've been I've been sitting around. I'm sitting around. I'm scared as hell on Tuesday night, but Wednesday morning woke up, decided I wasn't going to let him be scared like scare me. I'm going to change my habits. You know, like you know, I'm aware that it happens now, but I'm not going to let him like make me change my life. So I've been feeling pretty good.
+Yep. But managed to see the guys. He was taken off, and called the police, and they showed up. And I gave the idea on the guy, and they picked him up. So, cool. So I've been sitting around. I'm sitting around. I'm scared as hell on Tuesday night, but Wednesday morning woke up, decided I wasn't going to let him be scared like scare me. I'm going to change my habits. You know, like you know, I'm aware that it happens now, but I'm not going to let him like make me change my life. So I've been feeling pretty good.
 
 [01:17:45] Art Bell:  
 Well, what did you do? Did you sort of hang in the shadows and identify him and the vehicle he was in, or how did you you know how did you handle it?
@@ -2587,7 +2587,7 @@ Man, I went through Dawson Creek several times when I drove the Alcan.
 Right. Right. Now my grandfather was part of the one of the loggers that was clearing right away for that.
 
 [02:54:22] Art Bell:  
-No kidding. I drove the Alcan. Went about fifteen hundred of the miles were gravel. Yeah. And the only the only really cool time to drive that road was winter when it was covered with snow.
+No kidding. I drove the Alcan. Went about fifteen hundred of the miles were gravel. Yeah. And the only really cool time to drive that road was winter when it was covered with snow.
 
 [02:54:33] Caller 52 (Earl):  
 Uh huh. Smoother road, so.

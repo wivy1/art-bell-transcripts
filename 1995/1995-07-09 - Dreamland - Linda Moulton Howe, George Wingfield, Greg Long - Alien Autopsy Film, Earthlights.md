@@ -338,7 +338,7 @@ All right, so from the original forty-seven sightings to the Indian reservation 
 [00:44:07] Greg Long:  
 Well, the activity on the reservation that was recorded by Bill Vogel and his fire lookout and others was very very intense during the 1970s, starting in late 1960s and picking up and increasing through 1972, 1975, 76. UFOs became almost a nightly affair on the reservation.
 
-The-the amount of documentation that Bill Vogel has, which was substantial, doesn't come to reflect the number of sightings that were there. When I went up to the reservation studying this year after year, I had so many leads to follow I could never possibly pursue all of them. In fact, I once thought what I really needed was about a half a dozen researchers and a few a few full time secretaries to keep track of it.
+The-the amount of documentation that Bill Vogel has, which was substantial, doesn't come to reflect the number of sightings that were there. When I went up to the reservation studying this year after year, I had so many leads to follow I could never possibly pursue all of them. In fact, I once thought what I really needed was about a half a dozen researchers and a few full time secretaries to keep track of it.
 
 There's something very unique, something very special about this place in Washington State, the connection between Arnold's sighting and these sightings, I'm not certain what it is beyond the fact that they were both very close in geographic space, but where we are today is activity still continues to go on there. I'm in contact with an investigator there now who's looking into some current sightings, but it's not as intense as it was. Now the question is why was it so intense and why has it tapered off?
 
@@ -442,7 +442,7 @@ And as they were driving away, they heard a beeping sound, which seemed to be co
 You've given us a lot of evidence suggesting both natural and unnatural. You're the guy who has studied this for so long. What is your best guess?
 
 [00:57:34] Greg Long:  
-Well, my best guess is that we that we really don't have an answer. And I mean, I think that it's worth testing testing the tectonic strain theory of UFOs further. That's my specific goal. I now have amassed thousands of reports from newspaper sources and from investigators' files and articles. There's enough data now that we can look at these cluster areas and look at the seismic records and see if we can see a direct correlation in time with objects and with earthquakes. Michael Persinger's work is very, very compelling and very interesting.
+Well, my best guess is that we really don't have an answer. And I mean, I think that it's worth testing testing the tectonic strain theory of UFOs further. That's my specific goal. I now have amassed thousands of reports from newspaper sources and from investigators' files and articles. There's enough data now that we can look at these cluster areas and look at the seismic records and see if we can see a direct correlation in time with objects and with earthquakes. Michael Persinger's work is very, very compelling and very interesting.
 
 The problem is with Yakima, he never really showed any direct correspondence in time between an earthquake and a ball of light. That is, when an earthquake occurs, there should be a ball of light. Well, he never found that. He's found an interesting pattern in which balls of light would appear about six months after a low-level earthquake. They never could match the two together.
 
@@ -482,7 +482,7 @@ All right, thank you. All right, we're on Bigfoot, so let's stay there for a mom
 [01:00:59] Greg Long:  
 Well, that's beyond me. I'm not. I'm not an anthropologist. You know, Bigfoot up here in the Pacific Northwest, it has been observed Bigfoot in areas where UFOs have been seen. You know, at Yakima, for example. I know Estacada, Oregon, which is east of Portland. There have been sightings of UFOs as well as Bigfoot sightings too.
 
-Bigfoot was also heavily reported in Pennsylvania in the 1970s, and that Bigfoot though is a much different variety. It had fangs and glowing red eyes and extremely vicious and a very violent creature. And it was observed in Rome, Ohio, for example, in Dennis Pilichis, who I'm not sure if he's active in the field anymore, but he had he had documented right in his hometown sightings of this Bigfoot creature and UFOs that were operating over a farmer's farmer's property there.
+Bigfoot was also heavily reported in Pennsylvania in the 1970s, and that Bigfoot though is a much different variety. It had fangs and glowing red eyes and extremely vicious and a very violent creature. And it was observed in Rome, Ohio, for example, in Dennis Pilichis, who I'm not sure if he's active in the field anymore, but he had documented right in his hometown sightings of this Bigfoot creature and UFOs that were operating over a farmer's farmer's property there.
 
 [01:01:57] Art Bell:  
 You like sounds, Greg? I'll tell you, Linda Moulton Howe. Did you happen to hear? I think it was two weeks ago. She had the sound of something that sounded horrible. I mean, it raised the hair on the back of your neck. We're gonna we're gonna hear it again next week, and it it was-it certainly could have been like the creature you just described. It sounded awful.
@@ -862,7 +862,7 @@ No, no, it would tend to explain some of these that that tend to to hover always
 Question. If you were to compile and look at your database, how what percentage of the reports would you classify as resolvable by natural phenomenon?
 
 [01:34:00] Greg Long:  
-Well, you know, Art, the problem with that is not being able to do the seismic the seismic correlations yet. There is a, I guess, a fairly significant number of these objects that are reported that suggest to me something natural in respect that they are very short lived. They tend to move up from the ground. For example, they look like they're coming up from behind the tree or or a promontory or ridge or something. They hover for a period of time and they go out. They aren't doing anything that you would associate with intelligent maneuver or surveillance or moving toward people or that kind of thing.
+Well, you know, Art, the problem with that is not being able to do the seismic correlations yet. There is a, I guess, a fairly significant number of these objects that are reported that suggest to me something natural in respect that they are very short lived. They tend to move up from the ground. For example, they look like they're coming up from behind the tree or or a promontory or ridge or something. They hover for a period of time and they go out. They aren't doing anything that you would associate with intelligent maneuver or surveillance or moving toward people or that kind of thing.
 
 The ones that follow automobiles for a period of time, the ones that are dividing and merging together and entering other objects. I have some cases where where balls of light are ejected from other objects,
 

@@ -373,7 +373,7 @@ You
 Know it occurs.
 
 [00:38:20] Art Bell:  
-Oh, I would think that Michael Crichton's model could occur significantly before the dangers that you're talking about. When you really get this this this surrendering of one's belief system, then at that point you have more than Michael Crichton was talking about. You have you have the beginning of the board,
+Oh, I would think that Michael Crichton's model could occur significantly before the dangers that you're talking about. When you really get this this this surrendering of one's belief system, then at that point you have more than Michael Crichton was talking about. You have the beginning of the board,
 
 [00:38:45] Charles Ostman:  
 Possibly. But this is an evolutionary test. The fact that these things will collate together into a common fabric of functionality is unavoidable. How the fabric is woven, I think, this has been played out, like I said, in many different worlds out there in the universe.
@@ -427,7 +427,7 @@ We now have top of the line, pretty much for IBM right now, is a 200 megahertz c
 That's about right.
 
 [00:45:21] Art Bell:  
-What is what is technically feasible using current engineering paradigms? What what speed can be reasonably expected before we go biological?
+What is technically feasible using current engineering paradigms? What what speed can be reasonably expected before we go biological?
 
 [00:45:34] Charles Ostman:  
 Okay, and actually you define that quite well because it's not going to be making more or faster the same. It's going to a different, entirely different process altogether. But in our current modality, you start to approach a gigahertz. Let's say then things get very funny indeed, because everything looks like an antenna. You have RF signatures which simply pollute everything and begin to distort it. I mean, people can do gallium arsenide and other specialized materials at two and plus gigahertz now, but those require very unusual packaging and routing techniques and the whole engineering subscience of that, which is not ever going to really get into
@@ -1435,7 +1435,7 @@ It
 Wasn't G with we discovered some new protein or something. No, it was what are the implications? We are about to rewrite every conceivable aspect of history that's ever been understood to be, and all rules are going to be inverted. What do we do with this? And these are the guys who were in the lab and many of the stuff. So the fact that they would be at least trying to negotiate these kinds of complicated.
 
 [01:51:50] Art Bell:  
-I'm not. I'm not sure that you guys are the right ones to answer that question. I mean, in a sense, I might look at you as the military of science, and I might suggest that there needs to be a civilian, ethical, moral control over you. How do, how do you respond to that? That that you are not the right ones to be the judge of the ethical.
+I'm not. I'm not sure that you guys are the right ones to answer that question. I mean, in a sense, I might look at you as the military of science, and I might suggest that there needs to be a civilian, ethical, moral control over you. How do you respond to that? That that you are not the right ones to be the judge of the ethical.
 
 [01:52:14] Charles Ostman:  
 Yeah. No, I understand. As a matter of fact, the course I'm teaching at SF State, which starts in about a month, or in a couple months, actually. It sort of looks at this. It as I said before, I'm writing this book called Age of Convergence, and this is part of that whole scenario. In other words, if we do not match a social, philosophical, and even spiritual growth and empowerment grid, if you want to call it, or fabric that matches the rate at which the technology is growing, then yes, that represents in and of itself a failure point of this evolutionary test.
@@ -2323,7 +2323,7 @@ Hi. Hi, Art. This is Don in Austin, Texas.
 Hi, Don.
 
 [02:49:18] Caller 20 (Don):  
-And I've noticed the last few months that ever since I first heard the term the Quickening, I guess I guess my first thought was that it was something out of Highlander the movie or something, but once I mean since the months have passed on, I do definitely see what you're talking about. First with the discovery, well I won't call it a discovery, but the whole deal with cloning and everything, and the whole ethical issue behind cloning.
+And I've noticed the last few months that ever since I first heard the term the Quickening, I guess my first thought was that it was something out of Highlander the movie or something, but once I mean since the months have passed on, I do definitely see what you're talking about. First with the discovery, well I won't call it a discovery, but the whole deal with cloning and everything, and the whole ethical issue behind cloning.
 
 [02:49:49] Art Bell:  
 Oh my yes.

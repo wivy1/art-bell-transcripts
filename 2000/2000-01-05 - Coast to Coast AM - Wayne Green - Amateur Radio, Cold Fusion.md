@@ -2867,7 +2867,7 @@ In all cancers. The definition of cancer by the National Institutes of Health. T
 Yeah, that's cancer.
 
 [02:49:55] Caller 20 (Darden):  
-Right. And so the attention needs to be centered on an analysis of uncontrolled multiplication and growth. But before you can do that, you have to analyze the fundamental physical forces underlying normal morphology and growth in an organism. Which means that if you can discover the actual, the actual controlling forces. Then we're at a starting point here as far as understanding what's actually causing the cancer.
+Right. And so the attention needs to be centered on an analysis of uncontrolled multiplication and growth. But before you can do that, you have to analyze the fundamental physical forces underlying normal morphology and growth in an organism. Which means that if you can discover the actual controlling forces. Then we're at a starting point here as far as understanding what's actually causing the cancer.
 
 [02:50:30] Art Bell:  
 All right, all right, but scientists know the way cancer multiplies. I mean, they can observe that, and we have blunderbuss treatments of chemicals and radiation and so forth to try and kill the cancerous cells before you kill the patient. What have you discovered that would change that treatment?

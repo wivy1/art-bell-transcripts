@@ -106,7 +106,7 @@ Okay. I've got. They gave me a mailing address here. If people wanted to make a 
 Sure. We would have to direct the money actually to the Fish and Wildlife Foundation in Washington D.C. If you sent it to the Department of Interior, would go there and would would get to us eventually. We just can't take it directly.
 
 [00:07:22] Art Bell:  
-Oh, in that case, I can't give out. Somebody from your agency sent me an address in Eagle Point, Oregon. And I guess I guess maybe that is not not the right one, huh?
+Oh, in that case, I can't give out. Somebody from your agency sent me an address in Eagle Point, Oregon. And I guess maybe that is not not the right one, huh?
 
 [00:07:35] Ken Goddard:  
 No, we the only people we could take the money from would be the Fish and Wildlife Foundation in Washington.
@@ -325,7 +325,7 @@ Really?
 Yeah, I'm not sure that we want to do that.
 
 [00:15:10] Art Bell:  
-I'm not sure we want to do that either. Kind of like you go down to a place, down to a sitting room outside a lab, and there's a little a little catalog, and you just sort of check off each thing. Well, blue eyes,
+I'm not sure we want to do that either. Kind of like you go down to a place, down to a sitting room outside a lab, and there's a little catalog, and you just sort of check off each thing. Well, blue eyes,
 
 [00:15:22] Ken Goddard:  
 And I think maybe this goes back to Christmas present stuff. My granddaughter, I've got a picture of her. She's an absolutely gorgeous little child, but she and she, but she was a surprise how she turned out. Or you know, and that was wonderful that she was. I don't know. I certainly, if I had a choice, I wouldn't want her to have any diseases. I mean, I'd be what greedy in that sense that I want to protect her from everything.
@@ -1420,7 +1420,7 @@ Well, it was sort of a strange deal. I was sent there to help evaluate whether C
 I too was in China last year. Went up into Communist China, and the density of the population there-sure, unbelievable. Yeah, unbelievable. And if something were to ever become loose there, that certainly could be generated there. It could certainly move very quickly through an awful lot of people in that country. Absolutely.
 
 [01:20:02] Ken Goddard:  
-And I mean, you-you as you indicated, you have Hong Kong, Singapore, major airline contact points. We just-you know-as people, we move about. It's hard to contain something that would be contagious, you know, like a like a flu virus. I don't know how you do it. You see the face masks in Asia a lot. You know, that's certainly a reasonable attempt. We don't do that much here.
+And I mean, you-you as you indicated, you have Hong Kong, Singapore, major airline contact points. We just-you know-as people, we move about. It's hard to contain something that would be contagious, you know, like a flu virus. I don't know how you do it. You see the face masks in Asia a lot. You know, that's certainly a reasonable attempt. We don't do that much here.
 
 [01:20:29] Art Bell:  
 You're doggone right, and I'll tell you a story in a moment. East of the Rockies, you're on the air with Ken Goddard. Where are you calling from, please?

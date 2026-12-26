@@ -369,7 +369,7 @@ That's right, and it was the most highly documented UFO activity ever in history
 I know, I've seen it.
 
 [00:32:48] Krsanna Duran:  
-And they got hundreds of videos of it, and they got they got a shot of a hyper leap on that day.
+And they got hundreds of videos of it, and they got a shot of a hyper leap on that day.
 
 [00:32:54] Art Bell:  
 I saw that as well.
@@ -807,7 +807,7 @@ And you're saying you're saying that under the circumstances, there are some saf
 Absolutely.
 
 [00:58:21] Art Bell:  
-How about how about the Great Salt Lake in Utah?
+How about the Great Salt Lake in Utah?
 
 [00:58:24] Krsanna Duran:  
 Well, I would say that that would be an ideal place to go, except I think that the nuclear testing has really shattered the mantle up there.
@@ -2551,7 +2551,7 @@ When did some- when did, uh, when did he first start showing signs of being cons
 Oh, that's a good question, actually, from a moron.
 
 [02:27:20] Jane Bell:  
-I really think he could answer that better. You know, I haven't, I haven't seen as much of him since he's been grown up as I would like.
+I really think he could answer that better. You know, I haven't seen as much of him since he's been grown up as I would like.
 
 [02:27:26] Art Bell:  
 Right. This is actually a reunion of what?

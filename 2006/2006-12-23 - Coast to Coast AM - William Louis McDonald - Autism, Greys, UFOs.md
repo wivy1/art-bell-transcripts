@@ -879,7 +879,7 @@ Yeah, Kevin from Tempe. I'm just in Phoenix right now. Merry Christmas, guys.
 Hey, thanks.
 
 [02:15:22] Caller 9 (Kevin):  
-My question or my comment, actually, and to have you remark on it, is that just like what the last gentleman said, that you know, I heard about genetic engineering in food, and we're playing with DNA like it's like it's a toy. I mean, I think we're doing a number on ourselves. We're leveling out our own species.
+My question or my comment, actually, and to have you remark on it, is that just like what the last gentleman said, that you know, I heard about genetic engineering in food, and we're playing with DNA like it's a toy. I mean, I think we're doing a number on ourselves. We're leveling out our own species.
 
 [02:15:47] William Louis McDonald:  
 Well, that doesn't apply to my son, though, because nobody in my family is eating genetically altered foods, nor did we volunteer for any genetic manipulation.

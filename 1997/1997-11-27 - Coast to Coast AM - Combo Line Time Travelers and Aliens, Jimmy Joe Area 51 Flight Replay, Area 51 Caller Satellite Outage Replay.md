@@ -2293,7 +2293,7 @@ All right. So you're not full of crap.
 Well, I that's what I do for a living. I don't know. I mean, that's what I get. That's what I get paid to do.
 
 [01:47:29] Art Bell:  
-What is what is it that we would find very interesting?
+What is it that we would find very interesting?
 
 [01:47:33] Caller 20:  
 Well, the whole Area 51, the gentleman that the whole videotape is completely for real. The videotape that you're advertising, and there's a lot of skepticism out there. It's

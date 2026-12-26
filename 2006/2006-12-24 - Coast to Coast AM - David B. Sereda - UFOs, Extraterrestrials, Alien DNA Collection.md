@@ -44,7 +44,7 @@ All right.
 Hey, Merry Christmas.
 
 [00:18:34] Art Bell:  
-How's the How's the road out there? I hear the northern part of the U.S. is pretty well socked in and cold and snowy.
+How's the road out there? I hear the northern part of the U.S. is pretty well socked in and cold and snowy.
 
 [00:18:43] Caller 2 (Roger):  
 Well, anything west of Ogallala, Nebraska, or out there North Platte, pretty much got snowed in. I'm over here by about Lincoln, Nebraska. All they got here was a little bit of rain and freezing rain, but we're doing okay here.
@@ -473,7 +473,7 @@ All this is very interesting, but I don't see how it connects.
 Well, you'll see how it connects. Now, okay, remember the triangular UFO, the massive triangle, stops at Astraeus, the Estrella Mountain Range, which in Latin or Spanish means star mountain. So, but it goes further back in history to the Greek, which means Astraeus or star child. Now, there there is kind of a loose connection between the name of that mountain and why they stopped there, going all the way back to the story of Pythagoras. Well, you think, what is Pythagoras famous for? He's famous for the Pythagorean theorem and trigonometry. That if you know the a, a squared plus b squared equals c squared. That's how we find out how to you know measure the pitch of a roof, how to how to find you know how to do trigonometry, how to build triangles. And where Pythagoras learns all about these, all this trigonometry is back in ancient Egypt when he studied there, the builders of the pyramids. Well, what are the shapes of the UFOs over Phoenix? Giant triangles.
 
 [01:10:26] David B. Sereda:  
-You see what I'm where I'm getting at here, and then the other photographs that that came in later from the Phoenix Lights case were actually six pointed. There are six actual points of light that may be a Pythagorean, you know, hexagram. So I think I mean I know this is kind of extrapolating a little bit, but why is why is there a connection? Why did they stop in front of Astreio, the Estrella Mountain Range? Why does that name resonate all the way back to the Greeks and back to Pythagoras? And why are we seeing triangular UFOs when that is precisely what Pythagoras is famous for? And then when you go when again you follow the road back from Pythagoras, where did he learn this? You go all the way back to the pyramids once again, back to ancient Egypt. So I'm saying that they are sending us a very clear signal of who they are. It just has to be decoded.
+You see what I'm where I'm getting at here, and then the other photographs that that came in later from the Phoenix Lights case were actually six pointed. There are six actual points of light that may be a Pythagorean, you know, hexagram. So I think I mean I know this is kind of extrapolating a little bit, but why is there a connection? Why did they stop in front of Astreio, the Estrella Mountain Range? Why does that name resonate all the way back to the Greeks and back to Pythagoras? And why are we seeing triangular UFOs when that is precisely what Pythagoras is famous for? And then when you go when again you follow the road back from Pythagoras, where did he learn this? You go all the way back to the pyramids once again, back to ancient Egypt. So I'm saying that they are sending us a very clear signal of who they are. It just has to be decoded.
 
 [01:11:21] Art Bell:  
 But it's not a clear signal. That's my problem.
@@ -637,7 +637,7 @@ I don't necessarily believe. I actually believe that what they're using are inte
 But if we have anti-gravity, then we have this power source.
 
 [01:30:09] David B. Sereda:  
-Well, we have nuclear power sources that are radioactive that are powering some of these anti-gravity technologies. I mean, you look at the Betty Cash case. You look at Betty and Barney Hill. You see evidence of radiation burns. If an extraterrestrial was flying from another star system using an extra a radioactive power source, they would never get here. I mean, they would be mutated long before they arrived here. And if and I think there is evidence that we that we are using radioactive nuclear sources to power some of these experimental craft. But pure zero point energy with no harmful radiation that would be something that I don't think we have that yet. Not ourselves,
+Well, we have nuclear power sources that are radioactive that are powering some of these anti-gravity technologies. I mean, you look at the Betty Cash case. You look at Betty and Barney Hill. You see evidence of radiation burns. If an extraterrestrial was flying from another star system using an extra a radioactive power source, they would never get here. I mean, they would be mutated long before they arrived here. And if and I think there is evidence that we are using radioactive nuclear sources to power some of these experimental craft. But pure zero point energy with no harmful radiation that would be something that I don't think we have that yet. Not ourselves,
 
 [01:30:47] Art Bell:  
 David. Moving back for a second to NASA's search, I understand why NASA is looking outward. It's their job. That's what they're

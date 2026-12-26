@@ -173,7 +173,7 @@ Oh, no kidding.
 Yeah.
 
 [00:20:28] Caller 2 (Jeff):  
-Okay, excellent. What I what I called to say was, I would I went to first elementary school and middle school in Stone Mountain, which is pretty much in the city of Atlanta, by all rights. So I got the big school or the big city schooling that in that way. I then went to a more rural area, where I went through middle school and my freshman year, and then I went to the ultimate of conservatism in military school.
+Okay, excellent. What I called to say was, I would I went to first elementary school and middle school in Stone Mountain, which is pretty much in the city of Atlanta, by all rights. So I got the big school or the big city schooling that in that way. I then went to a more rural area, where I went through middle school and my freshman year, and then I went to the ultimate of conservatism in military school.
 
 [00:21:05] Art Bell:  
 Ah,
@@ -990,7 +990,7 @@ All right, I think that's right. As a matter of fact, it's right. And then they 
 That's right. After the war.
 
 [01:11:04] Art Bell:  
-All right, so you've got you've got radio frequency at 160 megahertz. Do you know what mode of transmission it was? AM, FM, pulse?
+All right, so you've got radio frequency at 160 megahertz. Do you know what mode of transmission it was? AM, FM, pulse?
 
 [01:11:14] Al Bielek:  
 It was AM in the first system, pulsed in the second system developed by John von Neumann. I'll have to go into the history of that, how that came about.

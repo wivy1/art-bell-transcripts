@@ -363,7 +363,7 @@ I've got a bulletin board system, by the way, where we do that. We take special 
 Boy, that's fascinating. I, I don't know if I could have overcome my fear, and I sure don't know that I could crawl through a space just barely big enough for me to crawl through. I wouldn't like that at all. Earth above, Earth below, Earth to each side. There's something about that that would be very claustrophobic.
 
 [00:32:18] John Rhodes:  
-It is a little bit of something to overcome. But one thing is, I've realized through doing all the research that I have is that the old, the old phrase from I think it's out of the Bible that says, "As above, so below." It really does encounter pretty much the question of the UFO, the UFO phenomenon.
+It is a little bit of something to overcome. But one thing is, I've realized through doing all the research that I have is that the old phrase from I think it's out of the Bible that says, "As above, so below." It really does encounter pretty much the question of the UFO, the UFO phenomenon.
 
 [00:32:37] Art Bell:  
 All right, what, what is it that you believe is down there, John?

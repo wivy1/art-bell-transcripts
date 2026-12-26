@@ -2426,7 +2426,7 @@ No, as a matter of fact, the thesis here is that we're in a natural universe, an
 You seem to be very much in sympathy with those who suggest that if the space program is moving slower right now, that's no big deal. Let's get it together here and then worry about space later. Is that about right?
 
 [03:16:38] Edgar Mitchell:  
-Yeah, we've got lots of time. We've got about five billion years, as long as this sun is still burning out there, which is about its lifespan. And right now, we've got some major problems here on Earth. We will eventually go on back to back to the moon. We will go on to Mars. We will go on. Our destiny, I believe, is to explore this universe, and we'll do that in due course. Right now, we better get our act together.
+Yeah, we've got lots of time. We've got about five billion years, as long as this sun is still burning out there, which is about its lifespan. And right now, we've got some major problems here on Earth. We will eventually go on back to the moon. We will go on to Mars. We will go on. Our destiny, I believe, is to explore this universe, and we'll do that in due course. Right now, we better get our act together.
 
 [03:17:06] Art Bell:  
 How worried was NASA that you might bring? I know there was a period of isolation when you came back. Were they concerned that you might bring back a little bug or a virus or something that you would step on and cling to you on the moon? How long were you isolated when you came back?
@@ -2474,7 +2474,7 @@ Well, I was doing exactly, if you saw Apollo 13, I was doing exactly in the luna
 Was it as frantic as depicted in Apollo 13?
 
 [03:19:28] Edgar Mitchell:  
-Well, I'm not sure " frantic" is the right word. It was high pressure, intense, and very, very methodical. As we tested everything, we knew how to test. We used creativity to to the ultimate extent, because that particular failure, we practiced that failure, and when they gave it to us, we said, " Hey guys, you just killed us. We don't need to practice getting killed." So we never really practiced it, but we knew such a such a thing could happen. But when it really happened, then we had to go to work and figure out what do about it.
+Well, I'm not sure " frantic" is the right word. It was high pressure, intense, and very, very methodical. As we tested everything, we knew how to test. We used creativity to to the ultimate extent, because that particular failure, we practiced that failure, and when they gave it to us, we said, " Hey guys, you just killed us. We don't need to practice getting killed." So we never really practiced it, but we knew such a thing could happen. But when it really happened, then we had to go to work and figure out what do about it.
 
 So we were just hours ahead of death all the time. These guys could have expired any time the next two or three hours. We were solving problems that were just just warding off the ultimate destiny by hours.
 
@@ -2673,7 +2673,7 @@ No, it was pretty fitful sleeping. It was what? It was fitful sleeping because w
 When you leave the Earth, doctor, and you you leave the Earth's gravitational effect, and you're suddenly weightless, can you explain to people who have probably always wondered what that feels like?
 
 [03:32:50] Edgar Mitchell:  
-The best the best simulation of it is underwater. If you're a scuba diver, go underwater, ballast weightless, close your eyes so you don't see which way the bubbles go, and remain motionless. That's the way it feels. Or if you happen to be a pilot, you can go up into a ballistic trajectory, and let it kind of float like a rock floating through the sky, and you'll get the same feeling.
+The best simulation of it is underwater. If you're a scuba diver, go underwater, ballast weightless, close your eyes so you don't see which way the bubbles go, and remain motionless. That's the way it feels. Or if you happen to be a pilot, you can go up into a ballistic trajectory, and let it kind of float like a rock floating through the sky, and you'll get the same feeling.
 
 [03:33:18] Art Bell:  
 I've heard it described as one falling too.

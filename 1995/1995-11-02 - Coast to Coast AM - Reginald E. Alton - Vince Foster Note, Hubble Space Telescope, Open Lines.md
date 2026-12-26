@@ -801,7 +801,7 @@ Right.
 The race is going to be Bill Clinton, Bob Dole, and probably Colin Powell as an independent, or it's going to be Powell Clinton. That's what's really going to happen. So we can talk about these other candidates, but I'm very pragmatic, and I know there's a core of really strong, strong support for people like Buchanan and Keyes, but it's very small, sir. And so I'm sorry. I, I believe that what I just said to you is accurate. It's going to be Dole. It's going to be obviously the president and maybe Colin Powell.
 
 [00:59:12] Caller 9:  
-Well, you're probably, you're probably right. I know. I just think that the issues that they, that they talk about and that he's bringing forward are not overlookable if we're going to try and solve some of the problems.
+Well, you're probably, you're probably right. I know. I just think that the issues that they talk about and that he's bringing forward are not overlookable if we're going to try and solve some of the problems.
 
 [00:59:25] Art Bell:  
 What they're doing, sir, is not trivial. Pat Buchanan, Alan Keyes, and others will push some issues into the campaign as it takes shape that need to be talked about. And so that's, I guess, how I view their function, and they will do it very admirably. Great. In other words, in other words, they will shape, to some degree, the debate and make the other candidates talk about things they otherwise wouldn't touch with a ten-foot pole.
@@ -1789,7 +1789,7 @@ Yeah, that'd be my guess.
 Yeah.
 
 [01:54:54] Art Bell:  
-And then we've got, we've got stations up in Alaska, for example, KFAR in Fairbanks.
+And then we've got stations up in Alaska, for example, KFAR in Fairbanks.
 
 [01:54:59] Caller 19:  
 Yes.
@@ -2609,7 +2609,7 @@ When you, yeah, when you looked at it, and when you sit there and look at it, wh
 A sheer awesome and power. That's the best way to describe it. And to be honest, I'm not a real religious person, but when I did see that, it did kind of like it looks like almost the hand of God or something like that. That's what I thought. I saw the three fingers, almost like the hand of God, you know, encompassing a star or something. It is a pretty amazing sight. And I can't even believe how big this is. I mean, they, they said on the news that this thing-the Earth is one little dot on this page.
 
 [02:50:15] Art Bell:  
-Sir, it seems illogical to me that there, that there is not a higher force behind it.
+Sir, it seems illogical to me that there is not a higher force behind it.
 
 [02:50:22] Caller 28 (Nick):  
 Yeah, it's incredible. It's just amazing. This actual seven thousand years ago. You know, where are we, where are we 7,000 years from now? So
@@ -2954,7 +2954,7 @@ Well, I would say that grand juror might have been out of line. Without... I
 don't... he says in the article, I'm reading it here, it says, I don't... he says...
 
 [03:08:03] Art Bell:  
-I didn't want to prove it. Yeah, but it is not for an individual grand juror to get up proclaiming conspiracies and blah, blah, blah. It is for the grand juror to sit there and receive evidence and decide whether indictments are justified based on, based on that evidence.
+I didn't want to prove it. Yeah, but it is not for an individual grand juror to get up proclaiming conspiracies and blah, blah, blah. It is for the grand juror to sit there and receive evidence and decide whether indictments are justified based on that evidence.
 
 [03:08:19] Caller 32:  
 They refuse to show the evidence. He says there's considerable, considerable evidence that there were more than two people involved, and that should have been presented. And the the families of the
@@ -2963,7 +2963,7 @@ They refuse to show the evidence. He says there's considerable, considerable evi
 Well, if the evidence was so strong, then why didn't the rest of the grand jury walk out?
 
 [03:08:33] Caller 32:  
-Well, I'm sure that they're considering that. I certainly would. I have, I have more evidence than the government cares to talk about. I'm one of those people that have nothing better to do with my life than to dig around and sneak around and try to figure things out. You know, the
+Well, I'm sure that they're considering that. I certainly would. I have more evidence than the government cares to talk about. I'm one of those people that have nothing better to do with my life than to dig around and sneak around and try to figure things out. You know, the
 
 [03:08:49] Art Bell:  
 Trouble the trouble the trouble with that is, you listen on the air. The trouble with that is, and I think that's what happened to Linda. The trouble with that is, you can become involved in this so-called, I'll put it in quotes, patriot movement, and there is so much disinformation, misinformation, downright paranoia-that if you've got, as you just said, too much time on your hands, you can begin to get to be affected by it. And I'm telling you, because I receive daily doses of it by fax, to the degree that I had to threaten to sue some people to stop them from sending me faxes, and I would have too. I was all prepared. I don't want to see that tripe. There are proper venues for investigation, and a lot of what's going on out there-and again, this so-called " quote" patriot community is downright dangerous paranoia, and it's going to lead to more anti-government bombings. It's going to lead to eventually, unchecked, a clash between the militias and the government, and maybe more. It's dangerous. We still have a system that allows proper investigation of apparent wrongdoing or alleged wrongdoing, and we better stay within those guidelines. And when we leave them, we do so at the peril of all we have built. Wildcard line, you're on the air.

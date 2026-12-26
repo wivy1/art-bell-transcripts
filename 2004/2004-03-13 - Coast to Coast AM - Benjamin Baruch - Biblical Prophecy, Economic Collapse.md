@@ -1610,7 +1610,7 @@ That is a pretty good list, actually. You know,
 I think it would be basically the communist and Muslim Arab lines, and unfortunately, we're being painted as the bad guys in many corners of the world today.
 
 [01:40:41] Art Bell:  
-Yeah, and actually, one can understand a case for how we are painted to be the bad guys of colonialists, the you know the big bullies on the block, and all the rest of that. And so you can sort of try and see it from their point of view, but even if even if you struggle to try to be fair like that, we still have to go kill these radicals before they kill us, and they have every intent to try and kill us. I mean, they're proving that again and again. They're just going to kill people until they are killed. So end of that discussion. Well,
+Yeah, and actually, one can understand a case for how we are painted to be the bad guys of colonialists, the you know the big bullies on the block, and all the rest of that. And so you can sort of try and see it from their point of view, but even if you struggle to try to be fair like that, we still have to go kill these radicals before they kill us, and they have every intent to try and kill us. I mean, they're proving that again and again. They're just going to kill people until they are killed. So end of that discussion. Well,
 
 [01:41:14] Benjamin Baruch:  
 Yeah, we have to stop them because they're not going to stop, and there is not a negotiated outcome with the terrorist. It's just not going to happen.

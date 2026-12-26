@@ -248,7 +248,7 @@ Floating in a river, actually. I'm sorry. And it was like all bloated and gross 
 Yes, please call them floaters. Yes.
 
 [00:19:09] Caller 3:  
-Yes. And like the next day, I was listening to the radio and they said that they had just pulled a body from a river, like in the same location that I that I was dreaming.
+Yes. And like the next day, I was listening to the radio and they said that they had just pulled a body from a river, like in the same location that I was dreaming.
 
 [00:19:23] Art Bell:  
 How do you know it was not a coincidence? Simple coincidence. Because
@@ -788,7 +788,7 @@ I know, and I cannot sleep in my house, so I have to leave a light on. I can't s
 Well, once again, conventional thought knows that monsters don't like light.
 
 [00:39:43] Caller 11:  
-I know, and my my dog my dog, will stay up all night just barking at the same the same bedroom door, and my bathroom too. Whenever I'm taking a shower, like I keep having to move the shower curtain and look out. And I also have a large mirror in my home, and there's just I just get this bad feeling about it.
+I know, and my my dog my dog, will stay up all night just barking at the same bedroom door, and my bathroom too. Whenever I'm taking a shower, like I keep having to move the shower curtain and look out. And I also have a large mirror in my home, and there's just I just get this bad feeling about it.
 
 [00:40:05] Art Bell:  
 Well, I'll tell you, I'm getting I'm getting calls from the haunted and the possessed tonight.
@@ -944,7 +944,7 @@ I think of it more as a worm, Clif.
 Okay, our program is the is is rather instead of being a database where it stores the information. Once it's found the pages it's looking for, it merely takes, if you will, a sample, a small biopsy of that page. Biopsy. Discards the rest of the page and throws back that information to us.
 
 [00:50:28] Art Bell:  
-Well, all right. Specifically, when you've got your little worm in there doing its thing, I guess " worm" is an unfair term to use, but it seems like it's kind of like a worm, sort of. And for you, it's spiders, and for George, bot. but I want I want to know what it's really looking for when it goes out there.
+Well, all right. Specifically, when you've got your little worm in there doing its thing, I guess " worm" is an unfair term to use, but it seems like it's kind of like a worm, sort of. And for you, it's spiders, and for George, bot. but I want to know what it's really looking for when it goes out there.
 
 [00:50:50] Clif High:  
 Well, it's actually it's very complex, and and I don't really need to get into the details and throw everybody off into the programming. But basically, what happens is we have a series of set URLs to go to,
@@ -989,7 +989,7 @@ Correct.
 We'll call it, and it would do a lot of searching on the web and come to conclusions, Clif.
 
 [00:52:33] Clif High:  
-No, it's more of a data gatherer at that stage. Then our then once the data comes back here in vast quantities, all of which is text, by the way, because we don't care about images, because what we're really after is an emotional quantity here to be able to quantify the emotions with which people might be dealing with a particular subject. And so once that brings back all that that information, then I have all these prolog programs that go through and compare it. That is, compare the words that have been brought back with a much augmented version of the Oxford English Dictionary. I went through a number of years ago for another software project and obtained a copy of 110,000. English word lexicon from Oxford, and I've supplemented that by putting emotional values to the words. Then we then we make these little matrices and make some decisions, and populate it in a sort of a CAD program, and then we make conclusions.
+No, it's more of a data gatherer at that stage. Then our then once the data comes back here in vast quantities, all of which is text, by the way, because we don't care about images, because what we're really after is an emotional quantity here to be able to quantify the emotions with which people might be dealing with a particular subject. And so once that brings back all that that information, then I have all these prolog programs that go through and compare it. That is, compare the words that have been brought back with a much augmented version of the Oxford English Dictionary. I went through a number of years ago for another software project and obtained a copy of 110,000. English word lexicon from Oxford, and I've supplemented that by putting emotional values to the words. Then we make these little matrices and make some decisions, and populate it in a sort of a CAD program, and then we make conclusions.
 
 [00:53:35] George Ure:  
 Yeah, let me explain so I can and listeners can visualize it a little bit. What ends up happening is after after Clif deploys the webbots, they send back this huge pile of information, and then what Clif does is he goes through based on timestamps and all the other things involved in this, and builds in three-dimensional model space. If you picture a loaf of bread, each slice of bread becomes a layer in what we call model space, and it's actually fairly large. It's what thirty feet or so square. Clif, sixty, sixty. Okay, so so so this model space gives you a way of looking at collections of dots, and as the collections of dots change over time, you see entities. An entity is a collection of dots. Where as you look through this loaf of bread, you'll see maybe halfway down the loaf, all of the dots coalesce into a single area of the slice of bread, and over time you can see shifts of language this way.
@@ -1187,7 +1187,7 @@ Absolutely, yes.
 So my conclusion at the time was that well, there appears that we're going to have a military accident involving the money center of the United States. Because bear in mind, at the time, we were not modeling terrorism; I didn't even have the word included.
 
 [01:12:32] George Ure:  
-Yeah, in in fact, initially when I read the first web bot output, and and the paper is still up on my site, the conclusion that I drew was that something would go terribly wrong with the U.S. abrogating the anti-ballistic missile test treaty, because one of one of the things that that became clear in hindsight was when we put up the original web bot forecast in late June or or and and then updated it July second of two thousand one, we had no idea that this stuff we were picking off the internet would take so long to materialize.
+Yeah, in in fact, initially when I read the first web bot output, and and the paper is still up on my site, the conclusion that I drew was that something would go terribly wrong with the U.S. abrogating the anti-ballistic missile test treaty, because one of the things that that became clear in hindsight was when we put up the original web bot forecast in late June or or and and then updated it July second of two thousand one, we had no idea that this stuff we were picking off the internet would take so long to materialize.
 
 [01:13:13] Art Bell:  
 I'm still not clear though, in simple language, how you came to either of the two conclusions that you just discussed based on the data that you described. To me, that's where the leap is, and I can't figure out how you made it. So how do you make it?
@@ -1235,7 +1235,7 @@ I'm so sorry, but how? And
 I wish I'd known, you know. But of course, would anybody have done anything if someone wild-eyed showed up and said, "Hey, look at this."
 
 [01:16:12] Art Bell:  
-Okay, how much how much information did you have about the incident itself?
+Okay, how much information did you have about the incident itself?
 
 [01:16:19] Clif High:  
 We had a great deal of information that was meaningless at the time because, for instance, you can turn these dots and you can say to the program, "Show me the geographic layer," and as George said, we saw clouds over Washington, largest cloud over Washington, New York area, and another one over Vegas. Or you could turn it. You could say, show me this particular layer and this kind of layer. We had many details that indicated something was up, and we interpreted them.
@@ -2138,7 +2138,7 @@ Better, well, right. No major incidents. So maybe, maybe they're doing okay. Tha
 That's inevitable, though. When one looks at things rationally, we're in a very unfortunate position as the receiving end of asymmetric warfare. We simply have to stand there and be ready 100 of the time, 24 by seven, three sixty five. So it is inevitable that that our readiness will be found a hole will be found in it, and something will occur.
 
 [02:20:29] George Ure:  
-The interesting distinction art is how our technology works versus some of the technology that's being pursued publicly by the government. I think I think everyone's probably heard about Poindexter's you know great marrying of all databases into a single massive lookup, and and that's that's worthwhile technology, but it's very Focused drill down technology. In other words, Art Bell goes out to the airport, and people can see that Art Bell had a speeding ticket in 1903, or you know, whatever. This technology doesn't doesn't give you that kind of drill down. Rather, it it says, surveying all the people going to McCarran Airport, look for somebody who smokes cigarettes once in a while, and has a good voice and is about this tall. So, so you know, there are several ways to approach the problem of intelligence, and and Clif characterizes this as really a a fourth order thinking approach versus a a third order thinking approach, which which marrying of databases is
+The interesting distinction art is how our technology works versus some of the technology that's being pursued publicly by the government. I think everyone's probably heard about Poindexter's you know great marrying of all databases into a single massive lookup, and and that's that's worthwhile technology, but it's very Focused drill down technology. In other words, Art Bell goes out to the airport, and people can see that Art Bell had a speeding ticket in 1903, or you know, whatever. This technology doesn't doesn't give you that kind of drill down. Rather, it it says, surveying all the people going to McCarran Airport, look for somebody who smokes cigarettes once in a while, and has a good voice and is about this tall. So, so you know, there are several ways to approach the problem of intelligence, and and Clif characterizes this as really a a fourth order thinking approach versus a a third order thinking approach, which which marrying of databases is
 
 [02:21:49] Art Bell:  
 Fascinating. You can't smoke in McCarran, save these stupid little rooms where you all choke to death. But aside from that, no, I understand. They do seem to be operating, you know, with that kind of level of data based on their actions. I mean, that's pretty loose, I admit. But after all, we're stopping airliners. We don't know why. We don't know what they're doing.
@@ -2264,7 +2264,7 @@ Yep.
 But is it refined enough? And that's probably why the CIA only put you in the " Let's keep watching these guys" kind of this is interesting scenario, but we don't know yet type place.
 
 [02:35:04] George Ure:  
-Yeah, I think I think we're at the point where we've had a lot of intellectual gain from the project. We've had. like playing with radios is fun, playing with webbots is is fun, but we don't know if we can really push the technology any further until somebody with very deep pockets steps up. The reason for it is that you know I'm just wrapped up one job assignment in South Florida, and I'm moving to my ranch in Texas on Tuesday, and and Clif is you know what do what do you do after you invent super speed reading and webbots and you're the Prince of SQL.
+Yeah, I think we're at the point where we've had a lot of intellectual gain from the project. We've had. like playing with radios is fun, playing with webbots is is fun, but we don't know if we can really push the technology any further until somebody with very deep pockets steps up. The reason for it is that you know I'm just wrapped up one job assignment in South Florida, and I'm moving to my ranch in Texas on Tuesday, and and Clif is you know what do what do you do after you invent super speed reading and webbots and you're the Prince of SQL.
 
 [02:35:52] Art Bell:  
 Your look your best route to money is the route you were on originally. Your original motivation was to predict the market. If you can make this a usable tool in the market, what problem?

@@ -2094,7 +2094,7 @@ Well, you know, though, if you see today, the world is fed. We're talking about 
 Well, that's probably true. However, when you grow all one type of thing, one.
 
 [02:40:31] Art Bell:  
-In other words, let me let me further qualify that. In other words, quickly enough to prevent the starvation of literally billions of people.
+In other words, let me further qualify that. In other words, quickly enough to prevent the starvation of literally billions of people.
 
 [02:40:40] Caller 24 (Jennifer):  
 Mm-hmm.

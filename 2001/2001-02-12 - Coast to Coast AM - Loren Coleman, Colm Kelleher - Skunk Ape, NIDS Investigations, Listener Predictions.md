@@ -1850,7 +1850,7 @@ You know what I think? I think you're dead wrong. Now I've put down your predict
 Right. Yeah.
 
 [03:14:43] Art Bell:  
-Well, they don't need to do that. That's too confusing. Too much going on. They can eliminate the radio transmission and keep the quarterback saying the stuff in the huddle. I think the XFL is cool. Of course, we have a championship. Well, not yet a championship team here in Las Vegas, but one that one that obviously may be on the way.
+Well, they don't need to do that. That's too confusing. Too much going on. They can eliminate the radio transmission and keep the quarterback saying the stuff in the huddle. I think the XFL is cool. Of course, we have a championship. Well, not yet a championship team here in Las Vegas, but one that obviously may be on the way.
 
 [03:15:02] Caller 8 (Bruce):  
 Well, yeah, but I just think that it probably will go that because people will get tired of it.
@@ -2435,7 +2435,7 @@ Have you ever seen a signal that got you jumping up and down while you were watc
 Yeah, sure have. quite a few times when I used to run the graphic version. I run the command line now since it's a little faster.
 
 [03:34:27] Art Bell:  
-Right. Well, I guess I guess that's what you get caught up in-is fast, huh?
+Right. Well, I guess that's what you get caught up in-is fast, huh?
 
 [03:34:33] Caller 15 (John):  
 Well, now, yeah. Just trying to get as many crunched as possible.

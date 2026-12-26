@@ -633,7 +633,7 @@ But no, what it said was simply, “Neale, do you really want answers to all of 
 You know what? And the voice couldn't have said it any poignantly. Perfect, right on the spot.
 
 [01:12:51] Neale Donald Walsch:  
-Yeah, it was. It was very human, very direct, and very real. And after I got over my first one quarter second of fear and moved into that place of calm calmness that I spoke of, I remember answering in my mind. I remember thinking to myself, you know, I don't know, I am venting, but I would like answers, and if you got them, I'd sure as hell like to like to know what they are.
+Yeah, it was. It was very human, very direct, and very real. And after I got over my first one quarter second of fear and moved into that place of calm calmness that I spoke of, I remember answering in my mind. I remember thinking to myself, you know, I don't know, I am venting, but I would like answers, and if you got them, I'd sure as hell like to know what they are.
 
 [01:13:16] George Noory:  
 Right.
@@ -699,7 +699,7 @@ What kind of a night did he have? Look at all this stuff.
 [01:20:50] Neale Donald Walsch:  
 Yeah, but I'll tell you something that struck me right then. I thought, you know what? This is an interesting way to test the veracity of what I'm experiencing. I've been given a direct statement, a prediction, if you will. This will one day become a book. As unlikely as that would be, that someone would take the middle of the night mental meanderings of some weird guy in Oregon and publish them, as unlikely as that is, what a great way to test whether what I'm experiencing here has any veracity, any validity at all.
 
-So, because it was one of the few objective statements, I should say it was one of the few statements in the book that was measurable. Most of what I was receiving, most of the data that I was getting by this process, was not measurable data. It was conceptual data that you don't put a put a yardstick to. Sure, here was a statement that one could measure because I either well, it either became a book or it didn't become a book.
+So, because it was one of the few objective statements, I should say it was one of the few statements in the book that was measurable. Most of what I was receiving, most of the data that I was getting by this process, was not measurable data. It was conceptual data that you don't put a yardstick to. Sure, here was a statement that one could measure because I either well, it either became a book or it didn't become a book.
 
 No ways about that.
 
@@ -963,7 +963,7 @@ Yeah. Well, the degree to which one's personal life is screwed up, as it relates
 
 He was just the victim of a whole huge species wide dysfunction with regard to the expression of our sexual energy, which conversation with God spends considerable time about, by the way. But his sexual experiences, notwithstanding, and the appropriateness or lack of appropriateness thereof, notwithstanding, there are few people who would seriously argue that Bill Clinton was not an intellect of the first rank. He has had and has an extraordinary mind.
 
-He was a Rhodes Scholar. He is extremely well read, and he is a very, very deep thinker. He does not he's not a surface thinker at all, and he has a memory like a like a steel trap. I mean, if he if he's read something or heard something or something's captured his imagination in the moment, he keeps that in his memory bank. I know this personally as a result of having spoken with him, and he's just a first class thinker.
+He was a Rhodes Scholar. He is extremely well read, and he is a very, very deep thinker. He does not he's not a surface thinker at all, and he has a memory like a steel trap. I mean, if he if he's read something or heard something or something's captured his imagination in the moment, he keeps that in his memory bank. I know this personally as a result of having spoken with him, and he's just a first class thinker.
 
 He's he's a very an extraordinary human being in that regard. Now, I happen to also know some people who have had some contact with him. People like Michael Lerner, people like Jean Houston, that both of whom I happen to know very well, not casually, and others as well who have described him. Marianne Williamson is another who's known Bill Clinton for quite some time, and every person who knows Bill Clinton personally, with whom I've had contact, has come back independent of each other at different times and places, and reported essentially the same thing to me.
 
@@ -1304,7 +1304,7 @@ It's like the old saying, Neale: "Go with the flow."
 That's it.
 
 [03:22:08] George Noory:  
-Simple as that. You just do that and don't push. Yet, I think there are times when you have to position yourself for things that you might want in life, whatever they may be. But generally, I have also found, like you believe, you just set your own your own faith in something and just let it happen. Most of the time, it will if you believe in it. Stay with us. More your phone calls. I'm George Noory with my guest Neale Donald Walsch on Coast to Coast AM.
+Simple as that. You just do that and don't push. Yet, I think there are times when you have to position yourself for things that you might want in life, whatever they may be. But generally, I have also found, like you believe, you just set your own faith in something and just let it happen. Most of the time, it will if you believe in it. Stay with us. More your phone calls. I'm George Noory with my guest Neale Donald Walsch on Coast to Coast AM.
 
 [03:28:28] Ross Mitchell (recording):  
 From somewhere out there, this is Coast to Coast AM with George Noory on Premiere Radio Networks. To talk with George from east of the Rockies, dial 1-800-825-5033. West of the Rockies, 1-800-618-8255. First-time callers may talk with George at area code 541-665-0520, and the wildcard line is open at area code 541-665-0521. Now, here again, George Noory.

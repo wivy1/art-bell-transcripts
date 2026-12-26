@@ -238,7 +238,7 @@ And I was allowed to make a phone call to my ex-wife. I spoke to her briefly for
 All right. Well, when some negotiators went in, namely Bo Gritz, he came out very discouraged, thinking it was probably going to end violently, and base and basically saying that he also had the impression that there were some, at least ten or possibly ten, inside that compound slash farmhouse, whatever it is, who were being held against their will. Do you have anything on that?
 
 [00:32:14] Caller 3 (Steve):  
-When you say against your will, I think it's more through they're being more intimidated to stay in, more than physically held in. I think I read where O'Grady said that at one point my ex-wife said that she thought maybe she ought to come out, and then she was immediately surrounded by several, all and a few the others, and reminding her of the oath she. Of the oath and stuff like that. Yeah. And I think I think when they're saying they're in there against their will, I believe it's through more through intimidation than than actually being physically forced to stay in there.
+When you say against your will, I think it's more through they're being more intimidated to stay in, more than physically held in. I think I read where O'Grady said that at one point my ex-wife said that she thought maybe she ought to come out, and then she was immediately surrounded by several, all and a few the others, and reminding her of the oath she. Of the oath and stuff like that. Yeah. And I think when they're saying they're in there against their will, I believe it's through more through intimidation than than actually being physically forced to stay in there.
 
 [00:32:54] Art Bell:  
 Okay. Well, the late news is the FBI has generators on the premises. They're all hooked up. They're ready to cut off power, which will cut off running water and a lot of other things, satellite and the rest of it. Do you think? I mean, what's your view? You're closer to this than I am. Is this going to end peacefully? Do you think? Are they going to finally come out if the FBI waits long enough, or is it going to end violently?
@@ -2214,7 +2214,7 @@ Hey, Art. Listen, I'm fed up with politics too. I am totally disgusted with the 
 I know.
 
 [02:00:13] Caller 36 (Art):  
-We have we have totally annihilated our own beliefs and our values and and the way that we should be coming off on the American public. What what happened to values? What happened to American ethics? You know, we should be supporting ourselves. We should be behind each other. We should be behind American. dignity.
+We have totally annihilated our own beliefs and our values and and the way that we should be coming off on the American public. What what happened to values? What happened to American ethics? You know, we should be supporting ourselves. We should be behind each other. We should be behind American. dignity.
 
 [02:00:48] Art Bell:  
 All right, where are you calling from, sir?
@@ -3936,7 +3936,7 @@ It's got a tail on it that's got to be, oh, miles and miles long. It is gorgeous
 That's the color. It is all right.
 
 [03:18:04] Caller 62:  
-And it's leaving like a, like a blue trail.
+And it's leaving like a blue trail.
 
 [03:18:08] Art Bell:  
 Like a blue trail?
@@ -3990,7 +3990,7 @@ Hey, I saw it. I saw it. I saw it. Ha ha ha ha ha! It was about three quarters o
 Well, I bet you got to see. That's great. Thanks for joining the air.
 
 [03:20:14] Art Bell:  
-I had I had to pick just the right moment, you know, to run out. Yes, I saw it.
+I had to pick just the right moment, you know, to run out. Yes, I saw it.
 
 [03:20:20] Caller 63:  
 Yeah, is Gordon Michael Scallion coming back on? And have you had any more information about another debate with Mitchell and Hoagland?

@@ -446,7 +446,7 @@ Well, I'm telling you, but that's my mind. So I look at him. Oh, boy! I always t
 That would be exactly right. Yes.
 
 [00:46:18] Dannion Brinkley:  
-And then this then this tunnel, I began to pull away from this whole event. They keep rushing onto the hospital.
+And then this tunnel, I began to pull away from this whole event. They keep rushing onto the hospital.
 
 [00:46:24] Art Bell:  
 Yeah.

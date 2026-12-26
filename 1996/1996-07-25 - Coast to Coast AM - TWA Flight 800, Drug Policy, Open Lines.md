@@ -1071,7 +1071,7 @@ Risk! What a risk! I mean, you're really willing to roll the dice like that?
 Well, I think it's something that our founding fathers knew, built into the Constitution, that the people have the right to choose.
 
 [01:12:04] Art Bell:  
-Let me let me suggest something. All right, I thought of this before, and I'm willing to talk about it now.
+Let me suggest something. All right, I thought of this before, and I'm willing to talk about it now.
 
 [01:12:10] Caller 15 (Doug):  
 Okay.
@@ -1327,7 +1327,7 @@ Okay.
 Have a good morning. All right.
 
 [01:23:26] Art Bell:  
-It will, in fact, be one of the programs that will repeat when I go on vacation. Only the gems will repeat. It's going to be quite a quite a couple of weeks for you. We'll be right back.
+It will, in fact, be one of the programs that will repeat when I go on vacation. Only the gems will repeat. It's going to be quite a couple of weeks for you. We'll be right back.
 
 [01:24:06] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -1770,13 +1770,13 @@ Let me give you more. Yeah. Actually, dissected-maybe would be partially dissect
 Yes, sir.
 
 [01:46:13] Caller 24:  
-Very little blood spillage, and then there was maybe some white residue, like a, like a septic pencil that you'd use, you know, if you cut yourself and you're shaving.
+Very little blood spillage, and then there was maybe some white residue, like a septic pencil that you'd use, you know, if you cut yourself and you're shaving.
 
 [01:46:22] Art Bell:  
 Check.
 
 [01:46:22] Caller 24:  
-And the only other thing that I that I recall from this, I never never nobody ever came up with an answer, but one farmer said like two days before they discovered that some of their cattle had been killed, saw a and this is not a black helicopter story. They saw a shiny dark blue helicopter flying over with men and and like they saw were able to see two men in like a gray uniform. Okay. Doesn't doesn't match any kind of military.
+And the only other thing that I recall from this, I never never nobody ever came up with an answer, but one farmer said like two days before they discovered that some of their cattle had been killed, saw a and this is not a black helicopter story. They saw a shiny dark blue helicopter flying over with men and and like they saw were able to see two men in like a gray uniform. Okay. Doesn't doesn't match any kind of military.
 
 [01:46:48] Art Bell:  
 All right, I'm very well familiar with these stories, sir.

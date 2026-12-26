@@ -281,7 +281,7 @@ And at any time, that guy could take the gun from you, and he probably wouldn't 
 Right.
 
 [00:26:08] Alexander Jason:  
-So it's a big liability. So if you're going to attack this bank robber or some other criminal like that, what are you going to do when you catch him? When you grab him, or if he says, "Hey, go ahead and shoot me," what are you going to do? Shoot me? And he walks over to you. You're going to shoot me? I haven't done anything. These are very difficult situations, and you don't want to get into them. The only time you might take your gun out if you think the guy's coming towards you or threatening someone. If he had a gun in his hand. But another thing to consider: you don't always know what's happening. You may think you know what's happening, but you may not know who the who the bad guy is and who the good guy is. It happens to the police all the time. And when the police arrive because of the bank holdup alarm, they don't know who you are, buddy, and you're a citizen with a gun.
+So it's a big liability. So if you're going to attack this bank robber or some other criminal like that, what are you going to do when you catch him? When you grab him, or if he says, "Hey, go ahead and shoot me," what are you going to do? Shoot me? And he walks over to you. You're going to shoot me? I haven't done anything. These are very difficult situations, and you don't want to get into them. The only time you might take your gun out if you think the guy's coming towards you or threatening someone. If he had a gun in his hand. But another thing to consider: you don't always know what's happening. You may think you know what's happening, but you may not know who the bad guy is and who the good guy is. It happens to the police all the time. And when the police arrive because of the bank holdup alarm, they don't know who you are, buddy, and you're a citizen with a gun.
 
 [00:26:53] Art Bell:  
 That's true.
@@ -1061,7 +1061,7 @@ Sunk his case.
 So that's the kind of thing you want to avoid. And if you shoot somebody in a situation where you you had to, you don't discuss the stuff about the. You know, there was a guy last week at a bar, and he said he'd get me, and and I said, " I if he ever did anything to me, I'd get him. I knew where he lived, and this is I thought it was him. And you make you get always involved stories, and you start thinking, oh, this is some kind of a feud going on. And if the guy laying on your kitchen floor is a criminal, was known to be a criminal, or just not known to anybody, that's one thing. If he's your brother-in-law, or he's a next-door neighbor, or he's your your wife's ex-boyfriend, there's a whole different story here going on. Whole different criteria going to be used.
 
 [01:34:56] Art Bell:  
-So what you what you say when the police arrive really is of prime importance.
+So what you say when the police arrive really is of prime importance.
 
 [01:35:01] Alexander Jason:  
 Just keep it to the minimum. Don't don't tell him what kind of ammunition you have. Oh, I only use Black Talons because I know they're the better. I only use this, and I have my super duper night sights here. And I had I I saw him when he was coming in the window. I waited just till I got a good shot. You just I. You tell the truth, which is if you're going to shoot somebody, it's because your life is threatened.
@@ -1324,7 +1324,7 @@ Would be a head
 Shot.
 
 [01:55:44] Alexander Jason:  
-Listen, the pelvic girdle is nonsense. Thing. Some people are going around saying if you shoot someone the pelvic girdle, the whole body will collapse. If you ever seen a bone, you shoot through a bone when you're hunting an animal. The bone is very resilient. They're like plasticized. It does not fracture and crumble apart like a like a like a piece of glass. That's complete nonsense. You should do. You just keep shooting at somebody until they're no longer a threat. Generally, that means when they've fallen over. And the two shots may not be enough. I wouldn't. I just say you continue to shoot until the person is not doing. We teach them that, but initially the two-round tap, and then.
+Listen, the pelvic girdle is nonsense. Thing. Some people are going around saying if you shoot someone the pelvic girdle, the whole body will collapse. If you ever seen a bone, you shoot through a bone when you're hunting an animal. The bone is very resilient. They're like plasticized. It does not fracture and crumble apart like a piece of glass. That's complete nonsense. You should do. You just keep shooting at somebody until they're no longer a threat. Generally, that means when they've fallen over. And the two shots may not be enough. I wouldn't. I just say you continue to shoot until the person is not doing. We teach them that, but initially the two-round tap, and then.
 
 [01:56:21] Art Bell:  
 All right, so no hard and fast rule. Keep shooting until they're down. That
@@ -1357,7 +1357,7 @@ I guess just a comment and maybe a question. Two years ago, almost to the day, w
 Right, and make a good point. And I see you're very somber about this thing because you really know how it works, and that's what I'm trying to educate people that you're not going to shoot somebody and get carried away in a parade as a hero today. You may, but you may not. Those days are over.
 
 [01:58:01] Caller 9 (Paul):  
-Right. Think John. Think the John Wayne mentality. I think people think, well, I have a gun, and somebody does something to me, I'm going to take them. Well, when it's all said and done, you don't feel fantastic about it. You go through a lot of lot of mental stress, and it's not the happy thing. Okay, that's a good point.
+Right. Think John. Think the John Wayne mentality. I think people think, well, I have a gun, and somebody does something to me, I'm going to take them. Well, when it's all said and done, you don't feel fantastic about it. You go through a lot of mental stress, and it's not the happy thing. Okay, that's a good point.
 
 [01:58:21] Art Bell:  
 All right, thank you very much.
@@ -2109,7 +2109,7 @@ Okay.
 All right. Well, she's going to say, I thought he was he was going to grab me, jump me, whatever.
 
 [02:44:25] Alexander Jason:  
-Okay. Then they're going to look at him and let's say if he's still alive, and I said, Well, what were you doing? He said, I went to help with the groceries. And then you're going to be in big trouble. And if he has a record of being a rapist and stuff, that's something else. But let's say he's dead. They're going to have a real hard look at this. A guy in broad daylight comes out, and she shoots him. And if you say he didn't say anything to me, do you say he was going to kill you, he wanted to rob you, or something? You say no, he just came after me. They're going to say, Why didn't you back up and scream? So it's a real that's a real touchy area. If you can justify it, if you can explain it in terms that another person in a similar situation would feel the way you did, then generally that's justifiable. But that would be a hard one to justify, just on that basis. If it's at night, you're all alone, that sort of thing, that'll be that'll be more in your favor.
+Okay. Then they're going to look at him and let's say if he's still alive, and I said, Well, what were you doing? He said, I went to help with the groceries. And then you're going to be in big trouble. And if he has a record of being a rapist and stuff, that's something else. But let's say he's dead. They're going to have a real hard look at this. A guy in broad daylight comes out, and she shoots him. And if you say he didn't say anything to me, do you say he was going to kill you, he wanted to rob you, or something? You say no, he just came after me. They're going to say, Why didn't you back up and scream? So it's a real that's a real touchy area. If you can justify it, if you can explain it in terms that another person in a similar situation would feel the way you did, then generally that's justifiable. But that would be a hard one to justify, just on that basis. If it's at night, you're all alone, that sort of thing, that'll be more in your favor.
 
 [02:45:10] Caller 20 (Tina):  
 So it's different at night.

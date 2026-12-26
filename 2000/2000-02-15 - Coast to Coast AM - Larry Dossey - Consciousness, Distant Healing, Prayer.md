@@ -546,7 +546,7 @@ Yes, my experience is exactly the same. That's one reason why I think that we ne
 All right. Suppose you were the medical czar in America. We like to have czars, you know, drug czars and stuff. So if you were the medical czar, and you could dictate how much alternative medicine, traditional medicine, would have to begin to embrace to properly treat patients, how much would it be?
 
 [01:02:07] Larry Dossey:  
-Well, it would be the vast majority, because I think that much alternative medicine is based upon good preventive principles. We don't usually call that alternative medicine, but that really is a solid piece of the alternative medicine puzzle. And because I think most disease can be prevented, I would say that the vast majority of medicine ought to ought to take that approach.
+Well, it would be the vast majority, because I think that much alternative medicine is based upon good preventive principles. We don't usually call that alternative medicine, but that really is a solid piece of the alternative medicine puzzle. And because I think most disease can be prevented, I would say that the vast majority of medicine ought to take that approach.
 
 [01:02:33] Art Bell:  
 There are people, individuals, who claim to have greater power than others. I hesitate to use the word power or ability to heal. That one person has the ability to heal another, and there are people who make these claims. Do you think some of them are valid?

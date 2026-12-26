@@ -113,7 +113,7 @@ I was wanted to ask you a question about you use the term free radicals. What do
 Free radicals are agents, toxins, poisons to you as a human being that come into your body through just about everything that you take into your body: the air you breathe, water, food, toxins generally in the environment.
 
 [00:29:06] Caller 2:  
-Let me let me ask you: what is what is some of the most powerful free radicals, or maybe even the most powerful free radical.
+Let me ask you: what is what is some of the most powerful free radicals, or maybe even the most powerful free radical.
 
 [00:29:18] Art Bell:  
 The most powerful free radical. What do you think, sir?
@@ -306,7 +306,7 @@ Well, you're absolutely correct. I mean, there's no arguing with that. If it wor
 All right, I'll tell you what I would like to do now. During this coming newscast, at the top of the hour, I would like to solicit some calls from the U.S. Virgin Islands. We're heard in the U.S. Virgin Islands, thankfully, and we now have two reports. One a newspaper report, and the second a hurried call I got before the program tonight, about a Caribbean island, about an eruption of a volcano in the Caribbean. So, what I would ask you to do in the U.S. Virgin Islands is to begin to ring my first-time caller line, and just keep dialing until you get through. Dial like mad, and if you have any information at all about what's going on out there in the Caribbean, I may be moved to replay the latest Gordon Michael Scallion interview because it is so relevant to recent earth movement and, of course, relevant with regard to what he had to say about the any possible volcanic action in the Caribbean. So some of this is beginning to hit pretty close to home. That is this living organism we tromp about on. Well, there's another argument. We'll be right back.
 
 [00:45:07] Art Bell:  
-And we've got a lot of information coming in right now about Earth activity. I got I got a call just prior to the show about a possible eruption in the Caribbean, Montserrat, I believe it is. And I thought I would invite my listeners in the Caribbean, in the U.S. Virgin Islands, to try and get through. So I'm going to hold the line open now for the U.S. Virgin Islands only. Only. Let's see if we can do that. Everybody else, hold off. Let's see if we can hear from the Caribbean, the U.S. Virgin Islands only, asking about possible volcanic activity. Not in the Virgins, but in the Caribbean, and I would imagine there'd be a lot of news of it there.
+And we've got a lot of information coming in right now about Earth activity. I got a call just prior to the show about a possible eruption in the Caribbean, Montserrat, I believe it is. And I thought I would invite my listeners in the Caribbean, in the U.S. Virgin Islands, to try and get through. So I'm going to hold the line open now for the U.S. Virgin Islands only. Only. Let's see if we can do that. Everybody else, hold off. Let's see if we can hear from the Caribbean, the U.S. Virgin Islands only, asking about possible volcanic activity. Not in the Virgins, but in the Caribbean, and I would imagine there'd be a lot of news of it there.
 
 [00:48:45] Art Bell:  
 All right, I guess, ask and ye shall receive. On our first time caller line, actually our Virgin Islands line. You're on the air. How you doing?
@@ -761,7 +761,7 @@ That is sort of a little little mystery.
 I you know I watch the trial daily. I think the prosecution is in gigantic trouble. I think they're in perhaps an unrecoverable situation. And if these tapes are played, and then Mark Fuhrman gets on the stand and takes the Fifth Amendment, I think that is the ball game. I mean that's it. I he it's not going to be a hung jury. I think he's going to walk.
 
 [01:23:58] Caller 14:  
-Well, I've been I've been paying a lot of attention to it, and I just don't think that the prosecution did the homework very well on this thing. It I think they've blown it. I think it's their own fault.
+Well, I've been paying a lot of attention to it, and I just don't think that the prosecution did the homework very well on this thing. It I think they've blown it. I think it's their own fault.
 
 [01:24:10] Art Bell:  
 You know what? I really don't. I lay the blame more on the LAPD than I do on the talent or the lack of it of the prosecution. Marcia Clark, much as I bitch about her, is actually a damn effective prosecutor. She's very very good at what she does. It's just that she's been ambushed in some cases by her own witnesses. Mark Fuhrman being the latest.
@@ -2210,7 +2210,7 @@ Yeah, those polls. Yeah, they're polling America. Anyway, on the ark, you had a 
 I do conclude that.
 
 [02:51:27] Caller 37:  
-And it's what's really amazing. And another lady called in. It was about the cubits, which they're not precisely sure about. And she could actually be correct with her measurements on that. A lot of people say you know 450 feet long, but it might be longer. They're not sure about that. So this is really a fascinating story. Art, I wanted to ask you, what was the date that they that they said that that showed up on the satellite?
+And it's what's really amazing. And another lady called in. It was about the cubits, which they're not precisely sure about. And she could actually be correct with her measurements on that. A lot of people say you know 450 feet long, but it might be longer. They're not sure about that. So this is really a fascinating story. Art, I wanted to ask you, what was the date that they said that that showed up on the satellite?
 
 [02:51:57] Art Bell:  
 Well, people are confusing that. the the actual The way I understand the story is the very day of the creation of Israel, 1948. There was an earthquake.
@@ -2654,7 +2654,7 @@ I didn't mean to bait you, but I mean it. Just it just surprised me because when
 Yes.
 
 [03:09:50] Caller 44:  
-And the whole the whole way it's all set up is the way Macintosh has been doing it for years.
+And the whole way it's all set up is the way Macintosh has been doing it for years.
 
 [03:09:56] Art Bell:  
 All right now now you're beginning you're beginning

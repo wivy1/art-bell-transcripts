@@ -2852,7 +2852,7 @@ Believe it or not, and the reason is there's more people seeing them.
 Oh, oh, so there's not really more tornadoes, more people to see them.
 
 [03:46:54] Warren Faidley:  
-No, there's you know usually that country has about between 1,000, 1,200. Of course, this year you know we're down, which is which is good news. And the fatalities are down, which is absolutely wonderful news. But the you know you have people moving into these regions where before you know 100 years ago no one would have noticed the tornado. Now you have more, you know know more and more construction going on in these areas, so more people are reporting them, and of course, more tornadoes are actually striking some type of
+No, there's you know usually that country has about between 1,000, 1,200. Of course, this year you know we're down, which is good news. And the fatalities are down, which is absolutely wonderful news. But the you know you have people moving into these regions where before you know 100 years ago no one would have noticed the tornado. Now you have more, you know know more and more construction going on in these areas, so more people are reporting them, and of course, more tornadoes are actually striking some type of
 
 [03:47:22] Art Bell:  
 Because there's more to strike.

@@ -412,7 +412,7 @@ Actually, that that could be true. I can only say that there is an accord, a con
 Now it's significant that that mythical theme does not stand alone. It stands right beside the theme of the former universal monarch, the sun god, who ruled the world while standing in one place.
 
 [00:54:12] Art Bell:  
-Well, how does, Dave? How does that stand up with the biblical, the biblical paradise on earth that at once we had? Is there a connection there?
+Well, how does, Dave? How does that stand up with the biblical paradise on earth that at once we had? Is there a connection there?
 
 [00:54:21] Dave Talbott:  
 Oh, absolutely. I think the Eden paradise is an expression of that same collective recollection, and the paradise theme will be found, as I said, among all of the ancient cultures. But it does not generally stand alone. There usually is a central luminary presiding over that paradise, and it turns out to be the very figure standing at the head of the line of kings, who is the universal monarch, who is the ancient sun god, which rules the sky.
@@ -1081,7 +1081,7 @@ Well, I'm very interested in pyramids as a global phenomenon because the pyramid
 So it didn't- didn't you- didn't actually cover a lot of maybe what the universe used to look like, and and the pyramid somehow tied into that.
 
 [01:41:40] Dave Talbott:  
-The pyramid does tie in very directly with what I believe that the solar system once looked like. We experienced the cosmic mountain, even Mount Olympus and Mount Zion, but every cosmic mountain of every ancient culture was a phenomenon experienced. It was seen. It was a visible stream of literal material stretching between the earth and a body in the polar sky. So it rises along the world axis. It appears as the axle of the turning sky. It's very literal. It's very visible, and I think it's an inescapable concept once you once you see the concurrence of the myths around the world.
+The pyramid does tie in very directly with what I believe that the solar system once looked like. We experienced the cosmic mountain, even Mount Olympus and Mount Zion, but every cosmic mountain of every ancient culture was a phenomenon experienced. It was seen. It was a visible stream of literal material stretching between the earth and a body in the polar sky. So it rises along the world axis. It appears as the axle of the turning sky. It's very literal. It's very visible, and I think it's an inescapable concept once you see the concurrence of the myths around the world.
 
 You can explore that myth in great detail and see that it was not just regarded as a mountain, but as a stream of life, a river of a luminous river of fire, the north wind or south wind welling up beneath the land of the gods, which was the entire preoccupation of ancient man, and then that's why the words for mountain will merge with the words for north wind or south wind. It just depends on the nature of the respective languages, which means below, and and it will mean also pillar, wind and water basically are the concepts, and it's the it's the wind, river, mountain, pillar.
 

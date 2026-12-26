@@ -920,7 +920,7 @@ So, yeah. Think about in America. Like, why would you want to bother yourself ha
 Fascinating. All right, we should be on some sort of track here, and I want to talk a little bit social engineering. I know you do anyway. What do you mean by what? Explain your definition of social engineering.
 
 [01:20:06] Kevin Mitnick:  
-Well, with social engineering, the best the best definitions or the best information can be found in the the old Art of Deception book. But real quickly, it's basically where the bad guy uses manipulation, deception, and influence tactics. I'm talking about the same influence tactics that sales and marketing people use
+Well, with social engineering, the best definitions or the best information can be found in the the old Art of Deception book. But real quickly, it's basically where the bad guy uses manipulation, deception, and influence tactics. I'm talking about the same influence tactics that sales and marketing people use
 
 [01:20:25] Art Bell:  
 To
@@ -2153,7 +2153,7 @@ No, you're absolutely correct.
 Okay.
 
 [02:26:52] Kevin Mitnick:  
-Because you know you could have someone that skims it at a restaurant and using it over or using now. Of course, the vulnerability is that a lot of these e-commerce sites store, especially if they're doing any type of reoccurring billing, they'll store your credit card in their database, and if their system is compromised by a group of Russian hackers and they steal the database, they have they have your number.
+Because you know you could have someone that skims it at a restaurant and using it over or using now. Of course, the vulnerability is that a lot of these e-commerce sites store, especially if they're doing any type of reoccurring billing, they'll store your credit card in their database, and if their system is compromised by a group of Russian hackers and they steal the database, they have your number.
 
 [02:27:16] Art Bell:  
 Yeah, yeah, yeah. But that, but what I'm trying to point out is that would happen anyway. I mean-
@@ -2303,7 +2303,7 @@ I'm not saying.
 Hey, you know what? It's quite quite funny. I was also in a conference in New York a couple days ago, and I turned on my Nokia, and I just scanned to see, you know, who had Bluetooth enabled in the room. There were like three or four people, you know, and you completely when people don't realize the vulnerability of having Bluetooth on, because you could basically snag somebody's address book, you know, through Bluetooth. So, but with the your, what was your question on the wireless network again?
 
 [02:32:26] Art Bell:  
-I don't even want to re ask it because we're rolling in music here to the bottom of the hour. So hold tight, we'll be right back with Kevin Mitnick. Is a guy who worries me. The whole the whole thing worries me. How much reality can the American people take? We're finding out tonight, and believe me, we'll find out tomorrow night.
+I don't even want to re ask it because we're rolling in music here to the bottom of the hour. So hold tight, we'll be right back with Kevin Mitnick. Is a guy who worries me. The whole thing worries me. How much reality can the American people take? We're finding out tonight, and believe me, we'll find out tomorrow night.
 
 [02:34:09] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -2501,7 +2501,7 @@ And that's a way to do. It's a little. There's some more detail to this, but tha
 Okay. Again, so that people aren't unnecessarily frightened, is it generally true that if you take precautions, just general precautions, making sure you're on a secured server when you're ordering something, as long as you go that far, you're basically as safe doing this on your home home computer as you are taking a card to a store somewhere and having them swipe it to buy something.
 
 [02:45:58] Kevin Mitnick:  
-Yeah, I think it's the same. You know, it's there's there's different risks for those transactions, but I think about it equals out. I mean, I look at I always look at at the end of the day, am I going to have to pay money in either transaction? And at the end of the day, the answer is no, because the bank takes the takes the risk of any type of fraud, not you.
+Yeah, I think it's the same. You know, it's there's there's different risks for those transactions, but I think about it equals out. I mean, I look at I always look at at the end of the day, am I going to have to pay money in either transaction? And at the end of the day, the answer is no, because the bank takes the risk of any type of fraud, not you.
 
 [02:46:20] Art Bell:  
 How do you, how do you see the future of the internet? Period, Kevin.

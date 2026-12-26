@@ -1842,7 +1842,7 @@ No, no, no, no. He, in other words, he actually had an actual modulator. In othe
 Well, look, Sunday on Dreamland. huh. I kidded around with him a little bit, but after the show with Victor Whitley was besieged with emails saying, " Come on, fess up! It was you." Right. So Whitley called me, and in fact, at the time that I was doing the interview with Victor, Whitley was at a party, a late party in South Carolina with John Mack and Edgar Mitchell and about twelve or thirteen other people. So he's got an ironclad alibi.
 
 [01:53:58] Caller 27 (Floyd):  
-Yeah, it was just the point. I guess I was trying to make was apparently for when a person uses one of these masters to mask their voice, it can be pretty easily unmasked, and we could tell pretty much. You know, we got it to where when the man spoke on the, in other words, we had we had a video cassette, our audio cassette of your show. huh. We they ran it through their device, and instead of going for low pitch, they went for high to bring that low up to a normal.
+Yeah, it was just the point. I guess I was trying to make was apparently for when a person uses one of these masters to mask their voice, it can be pretty easily unmasked, and we could tell pretty much. You know, we got it to where when the man spoke on the, in other words, we had a video cassette, our audio cassette of your show. huh. We they ran it through their device, and instead of going for low pitch, they went for high to bring that low up to a normal.
 
 [01:54:28] Art Bell:  
 I understand, and

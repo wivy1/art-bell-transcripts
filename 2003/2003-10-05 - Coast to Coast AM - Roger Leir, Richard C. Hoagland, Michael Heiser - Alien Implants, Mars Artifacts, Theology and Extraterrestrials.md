@@ -1586,7 +1586,7 @@ Can I restart for a sec?
 Well, you may hold on one second, Richard. With what you know about religion, you've studied it, you write, you translate. You must know, Mike, the deep, deep, deep trouble that religion would be in if if ET presence was a reality. Don't you? Do you agree with that or not?
 
 [01:33:38] Michael Heiser:  
-Well, I think it depends on a couple things. I think it depends. I don't want this to sound superficial, but it might. But that's not the intention. I think it depends on how it's packaged and what the claims actually are. I mean, to me, theologically, and you know, this isn't new with me. I mean, this goes all the way back into the Middle Ages. The idea that there could be other worlds and other inhabitants of those worlds is an old question that you know the church was divided on. But the mere the mere fact that it was divided means that a lot of people within the church had no problem with it. And there have been some significant theologians along the way that said, "Wow, this would be neat. You know, this this is this would be great."
+Well, I think it depends on a couple things. I think it depends. I don't want this to sound superficial, but it might. But that's not the intention. I think it depends on how it's packaged and what the claims actually are. I mean, to me, theologically, and you know, this isn't new with me. I mean, this goes all the way back into the Middle Ages. The idea that there could be other worlds and other inhabitants of those worlds is an old question that you know the church was divided on. But the mere fact that it was divided means that a lot of people within the church had no problem with it. And there have been some significant theologians along the way that said, "Wow, this would be neat. You know, this this is this would be great."
 
 [01:34:20] Art Bell:  
 Well, I don't know a lot of them that say it would be neat, but I do know a lot of them who get really angry. They send me emails, and oh boy, I'm telling you, we are toying with concepts given directly by Lucifer.
@@ -2290,7 +2290,7 @@ What they were worried about was political activism.
 Yeah. Okay. Well,
 
 [02:15:44] Richard C. Hoagland:  
-Well, they were most concerned not about domestic American fundamental political activism, but in this context of '59, they were worried about Buddhists as an example of a coherent religious political response in the international community. Now, let me let me leapfrog here. When they wrote this, remember how they said that the these missions overseas were the centers of education, publications, literacy, etc.
+Well, they were most concerned not about domestic American fundamental political activism, but in this context of '59, they were worried about Buddhists as an example of a coherent religious political response in the international community. Now, let me leapfrog here. When they wrote this, remember how they said that the these missions overseas were the centers of education, publications, literacy, etc.
 
 [02:16:13] Art Bell:  
 Yes, yes.
@@ -2347,7 +2347,7 @@ Well, I'm quite confident in that. I mean, that is the environment I initially, 
 Well, a lot of this, though, gentlemen, is going to depend on how this occurs. And many qualified guests have said to me, " Okay, Art, fine. If we get a signal from 10,000 light years away, and that's announced to the the world, the world will handle that reasonably well. Yes, there'll be a lot of speculation and nervousness and all that, but it'll be handled pretty well because it's 10,000 light years away, and we'll just have lots of questions about it, like we do about religion anyway. Now, however, if there is something really traumatic, like a real-time landing in Atlanta, for example, I mean, you know, something really serious, and we're presented with the fact, for example, that we've been authored and tampered with for some time now, and that our genetic fathers just walked down that corrugated, unknown metallic thing there from the saucer, and these are our fathers, these are our creators. That would not be handled so well.
 
 [02:20:51] Michael Heiser:  
-Well, the first, the first question of thinking Christian is going to ask is, how do we know that? How do you prove that? And what I usually get is, oh, well, there's the genetic similarity. Oh well, there's a visual similarity. Oh well, there's this. Oh well, there's well. Hey, we got that on the planet Earth. And again, there's a logical disconnect to it. So even if there's a genetic similarity, that doesn't mean that that one species created another.
+Well, the first question of thinking Christian is going to ask is, how do we know that? How do you prove that? And what I usually get is, oh, well, there's the genetic similarity. Oh well, there's a visual similarity. Oh well, there's this. Oh well, there's well. Hey, we got that on the planet Earth. And again, there's a logical disconnect to it. So even if there's a genetic similarity, that doesn't mean that that one species created another.
 
 [02:21:17] Unknown Speaker 6:  
 Let me read.
@@ -2740,7 +2740,7 @@ They were incredibly, shall we say, put off by Mr. Clinton. Part of the backlash
 So you're going to try and demonstrate this, in essence, to the political powers that be that they need not be afraid of this. It's going to be your goal, right?
 
 [02:43:06] Richard C. Hoagland:  
-That's our goal, and what will what will be the criteria of success will be if other universities pick up on this conference, if they invite us to take this show on the road to Georgetown, to UCLA, to Podunk U in Iowa, wherever. We will know we've got something by the tail that the interest of the body politic is bigger than the fear.
+That's our goal, and what will be the criteria of success will be if other universities pick up on this conference, if they invite us to take this show on the road to Georgetown, to UCLA, to Podunk U in Iowa, wherever. We will know we've got something by the tail that the interest of the body politic is bigger than the fear.
 
 [02:43:29] Art Bell:  
 Well, I certainly agree that is your goal. I'm just thinking though that you're going to run into a brick wall, and you know I could be wrong. It I could be, but I don't think I.

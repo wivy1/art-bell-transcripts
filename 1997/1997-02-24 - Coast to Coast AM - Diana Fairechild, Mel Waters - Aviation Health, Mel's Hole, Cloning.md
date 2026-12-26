@@ -1965,7 +1965,7 @@ Yeah, so I, you know, I got some, you know, got some sleep, you know, and I went
 Now yesterday, I guess really,
 
 [02:03:24] Mel Waters:  
-Yeah, yeah, yeah. That that I lost a day in here, right? But yeah, what they what they saw is actually some mobile buildings being moved onto the property. Apparently, some generators there. Again, I have no power or phone on the property. There, you know, we use cell phone if we need to make call, and we use to use solar out there too.
+Yeah, yeah, yeah. That that I lost a day in here, right? But yeah, what they saw is actually some mobile buildings being moved onto the property. Apparently, some generators there. Again, I have no power or phone on the property. There, you know, we use cell phone if we need to make call, and we use to use solar out there too.
 
 [02:03:45] Art Bell:  
 Well, I feel in a way guilty, Mel, but your original fax got me going, and there was no way not to follow up on that, and I guess once we aired that, it was too late. It was a done deal.
@@ -3096,7 +3096,7 @@ Well, no, I don't think so. I think I, I, I mean, I, I would rather be overly pa
 Yeah.
 
 [03:03:37] Caller 30:  
-You know, I I just think I think being informed and having the knowledge is not a harmful thing. You know, everybody says a lot of stuff that's going on on your show, a lot of stuff that you bring on your show is information that humans just shouldn't have. Well, I disagree with that. You know, I think I think the information is out there, and it's just a matter of how hungry you are for the knowledge.
+You know, I I just think I think being informed and having the knowledge is not a harmful thing. You know, everybody says a lot of stuff that's going on on your show, a lot of stuff that you bring on your show is information that humans just shouldn't have. Well, I disagree with that. You know, I think the information is out there, and it's just a matter of how hungry you are for the knowledge.
 
 [03:03:58] Art Bell:  
 Well, you're sure right about that, and I'm sure hungry for it. Yeah, he's dead right about that. So again, we will continue to investigate these kinds of things. Now, tomorrow night, at the beginning of the program, we're going to have Emily Lau on. I'm going to call Hong Kong. Emily Lau is China's Iron Lady? She's an elected legislator in Hong Kong. I was in Hong Kong. It's a beautiful city. It's a gem, and I'm so sad for what's about to occur to Hong Kong. Emily Lau is. She was on CBS News this last Sunday, and she's standing between the Communist Chinese and the people of Hong Kong, and holding the banner of their rights up. And she's probably going to end up in jail or worse. So we'll call Hong Kong and have Emily Lau on tomorrow night. Wildcard line, you're on the air. Hi,

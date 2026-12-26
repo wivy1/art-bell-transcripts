@@ -402,7 +402,7 @@ I don't think there is any more news. I have not heard anything either, other th
 Well, I think it's interesting that Richard C. Hoagland has said that he thought it was the government's way of breaking the news. I-that's you know-I've been listening to those reports and actually just started listening to the show right around that time and have listened to it faithfully since and haven't heard any more, which is why I called. But I have no idea what's going on. It all sounds amazing to me.
 
 [00:37:58] George Noory:  
-I talked with an astronomer. He's been on our show before, Seth Shostak, and he is part of the SETI tracking, and he sometimes goes down to Arecibo where they've got the big radio telescope, and that apparently is where some of this occurred, and he did say, though he though he is a skeptic of crop circles, he did say it was unusual that the crop circles in question were the same patterns of a signal that they had sent out a long, long time ago. Now he did admit he said, you know, he did say, hey, this is entirely possible that somebody got the signal here and they know how to decode it and stuff like that. But even he admitted, though he doesn't believe, admitted that it was a little bizarre, a little bizarre indeed.
+I talked with an astronomer. He's been on our show before, Seth Shostak, and he is part of the SETI tracking, and he sometimes goes down to Arecibo where they've got the big radio telescope, and that apparently is where some of this occurred, and he did say, though he is a skeptic of crop circles, he did say it was unusual that the crop circles in question were the same patterns of a signal that they had sent out a long, long time ago. Now he did admit he said, you know, he did say, hey, this is entirely possible that somebody got the signal here and they know how to decode it and stuff like that. But even he admitted, though he doesn't believe, admitted that it was a little bizarre, a little bizarre indeed.
 
 Let's go out to Arkansas, east of the Rockies, in Van Buren, Arkansas. Marcia, welcome to Coast to Coast. Hi, Marcia.
 
@@ -512,7 +512,7 @@ We sure are. Thanks for having me on your show this evening.
 Oh, it's my pleasure, my pleasure. You know, a lot of people have talked about cold fusion over the years, and back in 1989, there were some announcements about cold fusion, and I think a lot of people, including myself, thought this is the energy source of the future. This is exciting. What happened to it? Where did it go?
 
 [00:54:06] Eugene Mallove:  
-Well, it was quite a quite a story. We could spend a lot of time telling all the details of it, but in essence, there was a claim made at the University of Utah on March 23rd, 1989. Turned out it was by coincidence only 12 hours before the Exxon Valdez ran aground. That's cosmic coincidence for you.
+Well, it was quite a story. We could spend a lot of time telling all the details of it, but in essence, there was a claim made at the University of Utah on March 23rd, 1989. Turned out it was by coincidence only 12 hours before the Exxon Valdez ran aground. That's cosmic coincidence for you.
 
 [00:54:28] George Noory:  
 Everything is ironic these days, isn't it?
@@ -544,7 +544,7 @@ That was wasn't anything but radioactive. But going back to the original story, 
 Well, I was going to say they were not sure what they had there.
 
 [00:57:12] Eugene Mallove:  
-They weren't absolutely sure, and they made that clear in their paper that came out. It was a complicated story how this all came about. There was another university, Brigham Young, that was 45 miles away, and due to some unfortunate aspects of how they when they sought some funding from the Department of Energy, there was a review process, and the two groups got to know each other. There was jealousy involved, and there were suspicions involved. Professor Stephen Jones at Brigham Young University wanted to go out and disclose this whole discovery and his work, which was similar but not related to the heat that they were getting out, and it was a bad a bad scene.
+They weren't absolutely sure, and they made that clear in their paper that came out. It was a complicated story how this all came about. There was another university, Brigham Young, that was 45 miles away, and due to some unfortunate aspects of how they when they sought some funding from the Department of Energy, there was a review process, and the two groups got to know each other. There was jealousy involved, and there were suspicions involved. Professor Stephen Jones at Brigham Young University wanted to go out and disclose this whole discovery and his work, which was similar but not related to the heat that they were getting out, and it was a bad scene.
 
 So this forced the public disclosure about 18 months before doctors Pons and Fleischmann really wanted to go public. So in other words, it was indeed a premature discovery because a premature announcement because they really didn't want to announce it. They felt it was nuclear. Jones felt his setup, his cell was was a nuclear kind of thing, producing only neutrons, no heat.
 

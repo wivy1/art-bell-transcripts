@@ -914,7 +914,7 @@ Basically, theoretically, you can form a hole in the fabric of the universe, and
 I understand.
 
 [00:31:21] Mike Marcum:  
-Now, in my original experiment where I used the laser, I think the way that way that happened was that laser was pretty hot, and I never really realized this till about three months ago. It was like the laser was really hot, but and it was this was on my back porch, and this was like in the dead of winter in December.
+Now, in my original experiment where I used the laser, I think the way that happened was that laser was pretty hot, and I never really realized this till about three months ago. It was like the laser was really hot, but and it was this was on my back porch, and this was like in the dead of winter in December.
 
 [00:31:39] Art Bell:  
 Yeah.
@@ -2524,7 +2524,7 @@ Have you explored any other possibilities? So maybe the bending of light waves o
 Well, yeah, that's the last thing I can too. I mean, like similar to what the double slit experiment people set out to do, but they turned it turned up they ended up messing up time. That's why I was concerned that possibility too. Like I like like I said last time I was on the show, maybe I made it really intense, made it feel intense enough
 
 [01:32:24] Art Bell:  
-To be alive. Now I know. Let me ask this, Madman. Are you not at all concerned that, like in the Philadelphia experiment? Yeah, sure. You'll go through something, all right. But what is what is the garage floor made out of?
+To be alive. Now I know. Let me ask this, Madman. Are you not at all concerned that, like in the Philadelphia experiment? Yeah, sure. You'll go through something, all right. But what is the garage floor made out of?
 
 [01:32:39] Mike Marcum:  
 Concrete.

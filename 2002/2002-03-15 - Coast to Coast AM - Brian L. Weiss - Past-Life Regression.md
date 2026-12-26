@@ -454,7 +454,7 @@ This has happened to me, and there's a physician in Sweden who has three dozen c
 Of course, yes.
 
 [00:55:28] Brian L. Weiss:  
-I've had a few cases of that in my practice. It's fascinating. One that really blew me away was, and I'm a very left-brain scientific type. As you remember, Columbia, chemistry major, Yale, all the old, the old academic ways.
+I've had a few cases of that in my practice. It's fascinating. One that really blew me away was, and I'm a very left-brain scientific type. As you remember, Columbia, chemistry major, Yale, all the old academic ways.
 
 [00:55:45] Art Bell:  
 Yes.
@@ -1586,7 +1586,7 @@ This is John in Wisconsin. I'm probably like a million other souls out there tha
 Yes.
 
 [02:22:50] Caller 7 (John):  
-Well, the thing that kind of kind of scares me is I've had general anesthesia twice for some surgery.
+Well, the thing that kind of scares me is I've had general anesthesia twice for some surgery.
 
 [02:22:57] Art Bell:  
 Sure.

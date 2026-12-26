@@ -124,7 +124,7 @@ Well, well, I have a hope. I have a hope for the future, and it kind of goes wit
 All of a sudden I'm tired. Tired. Yeah, I'm tired of it.
 
 [00:26:20] Caller 2:  
-Well, you know, I have I want to cast a positive reinforcement for Steve Forbes. He's you know he started off low and now he's big. But I've always been a follower of Forbes, and I'm 25. And I mean, what he's what he's wanting to do with Social Security and what he's wanting to do with I mean, he's an outsider, and he makes me excited. I'm scared of Buchanan. I don't want.
+Well, you know, I have I want to cast a positive reinforcement for Steve Forbes. He's you know he started off low and now he's big. But I've always been a follower of Forbes, and I'm 25. And I mean, what he's wanting to do with Social Security and what he's wanting to do with I mean, he's an outsider, and he makes me excited. I'm scared of Buchanan. I don't want.
 
 [00:26:45] Art Bell:  
 You know, the only thing. Let me. You're right. I mean, Forbes does talk about Social Security, changing the system, all the rest of it. But I feel when I listen to Mr. Forbes that I'm listening to such a packaged presentation. Do you know what? I beg your pardon.
@@ -1778,7 +1778,7 @@ Maybe he'll send Jimmy Carter down there.
 Well, I'll tell you this: Jimmy Carter has been the most active, the most successful ex-president this country has had probably this century. I can't think of one.
 
 [01:57:03] Art Bell:  
-That actually is true, and he has been very active. He has been very successful. There's no doubting it. The only the only question is, what good is our Secretary of State?
+That actually is true, and he has been very active. He has been very successful. There's no doubting it. The only question is, what good is our Secretary of State?
 
 [01:57:16] Caller 25 (Charlie):  
 Well, Warren Christopher, I think, has been a very good Secretary of State. I think he did a hell of a job getting those two countries in Bosnia together. Like one one of the things that impresses me about Clinton on foreign policy is the fact that the man is very very cautious, and I think that's something that you need in a president. Like he's very cautious.

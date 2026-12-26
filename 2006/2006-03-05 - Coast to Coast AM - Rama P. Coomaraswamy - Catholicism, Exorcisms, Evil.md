@@ -1649,7 +1649,7 @@ Yeah, he did. He did that that experiment with monkeys for about 20 or 30 years.
 And
 
 [01:49:31] Caller 15 (Michael):  
-Somebody who is dead from the neck down, who's paralyzed, like Christopher Reeve, and you know his goal in science is to do. You know it sounds so radical and horrible, but it's sort of like an organ transplant, but with the head. And so he got into a discussion, my uncle, with the Pope about where the soul resides, and it was my uncle's opinion that the soul is in the brain, and the Pope kind of kind of looked at him and and you know kind of just gave him a look to my uncle and.
+Somebody who is dead from the neck down, who's paralyzed, like Christopher Reeve, and you know his goal in science is to do. You know it sounds so radical and horrible, but it's sort of like an organ transplant, but with the head. And so he got into a discussion, my uncle, with the Pope about where the soul resides, and it was my uncle's opinion that the soul is in the brain, and the Pope kind of looked at him and and you know kind of just gave him a look to my uncle and.
 
 [01:50:03] Art Bell:  
 Which Pope?
@@ -2329,7 +2329,7 @@ Hello.
 Hi.
 
 [02:22:12] Caller 28:  
-Hi. I have a question for both of you. Maybe you both can help me. This tends to run on the women's side of the family. We tend to see spirits and stuff like that. I am a paper a paper route carrier. I do deliver door to door. Now, there is this one particular street that I deliver on, and I almost want to say it's the Grim Reaper. I don't know what it is, but it's like it torments me on this particular street. This thing has grabbed my shoulder one night as I was trying to get into my truck, and I dodged it. It made the whole left side of my body tingle for about a half hour after that, and I still see him from time to time. I don't know what it is, but I've seen him. He doesn't run; he leaps.
+Hi. I have a question for both of you. Maybe you both can help me. This tends to run on the women's side of the family. We tend to see spirits and stuff like that. I am a paper route carrier. I do deliver door to door. Now, there is this one particular street that I deliver on, and I almost want to say it's the Grim Reaper. I don't know what it is, but it's like it torments me on this particular street. This thing has grabbed my shoulder one night as I was trying to get into my truck, and I dodged it. It made the whole left side of my body tingle for about a half hour after that, and I still see him from time to time. I don't know what it is, but I've seen him. He doesn't run; he leaps.
 
 [02:23:07] Art Bell:  
 All right, Father, are there demons that conduct the kind of attacks this lady is talking about?

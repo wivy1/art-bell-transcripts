@@ -89,7 +89,7 @@ Well, it's 20,000 volts at about 100 milliamps. So, probably at the at the longe
 All right. Now, with that early experiment, Mike, was there that little thing appearing above the the Jacob's ladder?
 
 [00:13:13] Michael Marcum:  
-Yeah, it didn't exactly work as I expected it would. Basically, what happened was when I fired the laser, the spark stuck where the laser was, and right above it there was like a little shimmering, like shimmering mirage effect, like anything, like a like a road in the desert, I guess you could say.
+Yeah, it didn't exactly work as I expected it would. Basically, what happened was when I fired the laser, the spark stuck where the laser was, and right above it there was like a little shimmering, like shimmering mirage effect, like anything, like a road in the desert, I guess you could say.
 
 [00:13:32] Art Bell:  
 Sure.
@@ -197,7 +197,7 @@ Yep. And well, long story short, maybe the transformer I used for this, I wound 
 Yeah, winding yourself is problematic at the very least.
 
 [00:18:42] Michael Marcum:  
-Yeah, I mean, well, these these days I have internet access. See, I mean the basic the basic formulas to build a transformer have been around since the 1840s. But in 1995, with no internet access, I didn't know about the universal EMF equation. So that's basically where you start.
+Yeah, I mean, well, these these days I have internet access. See, I mean the basic formulas to build a transformer have been around since the 1840s. But in 1995, with no internet access, I didn't know about the universal EMF equation. So that's basically where you start.
 
 [00:18:58] Art Bell:  
 Right.
@@ -2241,7 +2241,7 @@ Yeah, yeah, that was going to be my question because you guys went to break, and
 So your whole call is now useless. Or do you have a do you have another question?
 
 [02:26:33] Caller 12 (Kenny):  
-I have a request. I do definitely have a request. Okay. Is there a way that you can come up with a compilation of all the all the times JC called you and put it on as a tribute? Because that guy was was awesome. I
+I have a request. I do definitely have a request. Okay. Is there a way that you can come up with a compilation of all the times JC called you and put it on as a tribute? Because that guy was was awesome. I
 
 [02:26:47] Art Bell:  
 Mean, okay. Well, maybe like a thank you, like a memorial, because I think he's well. You know, I shouldn't say it because JC. I don't know where JC is. He may be.

@@ -2680,7 +2680,7 @@ We are infinite.
 But you know, the man is right. When you take a camera and you get close to a monitor, especially a high definition monitor, I've done it, and you you get close enough, you zoom all the way in. Then you're looking down this long, incredible tunnel. Now, obviously, with today's technology, we can't get to infinity. In other words, we get down to the smallest pixels, and then to our eyes, it disappears. But in fact, it keeps going. It really is infinite. So, the higher resolution we get, the further down the road of infinity we can go.
 
 [02:43:56] Caller 30:  
-Well, I've been, I've been leaving my body and traveling, and these voices inside the people have been talking about. This has been like the time I've been a child. It's been a very familiar thing, and I've learned over time that it can be a protective mechanism. It's some, it's something that I controls me rather than me controlling it, but
+Well, I've been leaving my body and traveling, and these voices inside the people have been talking about. This has been like the time I've been a child. It's been a very familiar thing, and I've learned over time that it can be a protective mechanism. It's some, it's something that I controls me rather than me controlling it, but
 
 [02:44:16] Art Bell:  
 Well, that's what everybody's. That's what everybody. But I

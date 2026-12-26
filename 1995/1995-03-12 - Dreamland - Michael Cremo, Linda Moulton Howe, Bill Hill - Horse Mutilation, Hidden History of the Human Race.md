@@ -472,7 +472,7 @@ Now, children, they can't go to the library and make up a very elaborate past li
 I, too, find children to be very credible in these areas. All right, I hate to rush you, but we've got to do that. Here's another one: Is it possible that life has been brought to this planet numerous times, and [unclear: like plants, hot] we keep dying as a species? Our sponsors, the ETs, I guess, may not want to waste a perfectly good planet and have continued to recycle this place for millions of years. Good theory.
 
 [00:43:04] Michael Cremo:  
-Well, the part- I don't know that I could agree with every detail of it, but the part, the first part that was mentioned-that we've got multiple origins on this planet, we didn't come just once. It's an ongoing process. That is something that I fully agree with, and I think the evidence supports it. Especially if you look down through history at what different peoples have reported, you get a lot of evidence of different extraterrestrial contacts, different descents of human species on this planet, and I think I think that's very well supported by the evidence.
+Well, the part- I don't know that I could agree with every detail of it, but the part, the first part that was mentioned-that we've got multiple origins on this planet, we didn't come just once. It's an ongoing process. That is something that I fully agree with, and I think the evidence supports it. Especially if you look down through history at what different peoples have reported, you get a lot of evidence of different extraterrestrial contacts, different descents of human species on this planet, and I think that's very well supported by the evidence.
 
 [00:43:46] Art Bell:  
 Uh-huh. And that's a good place to break into evidence. If I were to ask you, Michael, what is your best evidence? What is the evidence that supports your theory that man, along with other creatures on the planet, have been around so long? Give me the best stuff you've got. What would you give me?
@@ -678,7 +678,7 @@ Now, Michael Cremo, Michael, here is yet another fax: "Your guest's theory on th
 I'm not familiar with all the details of his idea. What I will say is, I think one of the characteristics of what I'm presenting is that it is not unique. You know, I- as I've said, it's something that you will find mentioned in channeled communications. You will find it mentioned in, you know, this idea of the cosmic hierarchy. Of- and as I said, practically every cultural and spiritual tradition that's ever existed.
 
 [00:59:53] Art Bell:  
-How much, how much credibility do you give to channelers, Michael?
+How much credibility do you give to channelers, Michael?
 
 [00:59:58] Michael Cremo:  
 Well, it all depends. Practically every communication that we have from higher dimensions, you could say, is in one way or other channeled. Now, you may call it divine inspiration or the, the Holy Spirit speaking through someone, but I think channeling as a phenomenon, as a way of getting information from the higher levels in the hierarchy, is a very well-established fact.
@@ -842,7 +842,7 @@ Yes, sure. And you have the Institute of Noetic Sciences. You have many individu
 Well, I thought so too. But hearing about Professor Mack makes me wonder, and maybe you're underestimating the resistance that the traditional scientific community will put up. It will be stiff, it will be strong, and it will virtually ridicule people like yourself and, and John Mack and others.
 
 [01:09:14] Michael Cremo:  
-Well, these are the standard tactics. The first, the first line of defense is to try to ignore something. When you can no longer try to ignore something, then you ridicule it.
+Well, these are the standard tactics. The first line of defense is to try to ignore something. When you can no longer try to ignore something, then you ridicule it.
 
 [01:09:26] Art Bell:  
 Ah, that's right.
@@ -1113,7 +1113,7 @@ Okay, and, and those technologies, would you know if they were more tied in with
 All right, that's good. In other words, were they in tune with the planet in some way that we were not, or presently are not, Michael?
 
 [01:25:28] Michael Cremo:  
-Yes. Even if, even if you go back a little bit in recorded history to the times of the, the Greeks and the Romans and personalities like that, you'll find that many times they got their technologies from higher beings. They didn't build factories on this planet to build them, but they would communicate with higher beings and receive technologies, more advanced technologies from them. So that kind of technology exchange has a long history on our planet, and may still be going on today, for all we know.
+Yes. Even if you go back a little bit in recorded history to the times of the, the Greeks and the Romans and personalities like that, you'll find that many times they got their technologies from higher beings. They didn't build factories on this planet to build them, but they would communicate with higher beings and receive technologies, more advanced technologies from them. So that kind of technology exchange has a long history on our planet, and may still be going on today, for all we know.
 
 [01:26:06] Art Bell:  
 Faxed question for you, Michael. Do you think there's any indication that these extraterrestrial intelligences have guided or interfered with human history? Are you familiar with the book called The Gods of Eden by William Bramley?

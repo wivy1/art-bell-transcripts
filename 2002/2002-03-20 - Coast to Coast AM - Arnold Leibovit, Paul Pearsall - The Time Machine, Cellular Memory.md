@@ -140,7 +140,7 @@ And and then it happened, and it happened in a way which was so wonderful. And S
 Actually, almost only Steven Spielberg could do justice. It's sort of an honor to get to remake such a film, and you know he's the one person who can sit in that seat.
 
 [00:16:37] Arnold Leibovit:  
-He really is. I mean, he's the only one that could really do it this way. When you see the picture, and hopefully you will, the machine itself is a work of art. I mean, that machine is as intricate and designed like a like a scientific instrument. It is amazing, and the budget alone for that machine is more than the whole budget for George Pal's movie.
+He really is. I mean, he's the only one that could really do it this way. When you see the picture, and hopefully you will, the machine itself is a work of art. I mean, that machine is as intricate and designed like a scientific instrument. It is amazing, and the budget alone for that machine is more than the whole budget for George Pal's movie.
 
 [00:17:00] Art Bell:  
 How much?

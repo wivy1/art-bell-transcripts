@@ -549,7 +549,7 @@ Yeah.
 Yeah. So what did you discover?
 
 [00:35:04] James R. Lewis:  
-Well, I have I have talked to a number of Catholic priests who have actually done exorcisms, and also- least one conservative Christian minister who feels like he's done, who he's done an exorcism, and I believe that what happens in those cases is that a disembodied spirit of some sort comes in and tries to get back into the physical by controlling another person.
+Well, I have talked to a number of Catholic priests who have actually done exorcisms, and also- least one conservative Christian minister who feels like he's done, who he's done an exorcism, and I believe that what happens in those cases is that a disembodied spirit of some sort comes in and tries to get back into the physical by controlling another person.
 
 [00:35:38] Art Bell:  
 Do you think this is a spirit of one who has been in the physical world, or do you believe this to be a spirit, the devil?
@@ -561,7 +561,7 @@ Well.
 I mean, so many exorcisms seem to involve the removal of a spirit that is, to our eyes, creating evil.
 
 [00:36:03] James R. Lewis:  
-Yeah. Well, I think that even if even if we say that in all those cases it's a case of a soul who was human trying to get back, that if that soul is willing to dominate another person to override their will to take over possession of their body, yes, we're talking about a soul that that's not very ethical.
+Yeah. Well, I think that even if we say that in all those cases it's a case of a soul who was human trying to get back, that if that soul is willing to dominate another person to override their will to take over possession of their body, yes, we're talking about a soul that that's not very ethical.
 
 So that whether whether one whether one wants to believe in a devil doing that or not, interesting question.
 
@@ -601,7 +601,7 @@ That's exactly what it is. Sunday evening Dreamland underway. My guest is Doctor
 That is examined evidence that would lead one to believe there is or is not afterlife. He firmly believes there is, and we were about well, sort of in the middle of a bit of a discussion of exorcism, and we'll get back to that just a moment. Right, exorcisms. Did you study any particular exorcism? And everybody remembers the movie The Exorcist and all the things that went on-the head twisting and turning, and the green pea soup, and all the rest of it. What what generally is an exorcism really like, and what what symptoms would a typically afflicted person or possessed person demonstrate?
 
 [00:39:49] James R. Lewis:  
-Well, well, the interesting thing about exorcism is that you have the phenomenon of possession, exorcism across the globe. It's not just something that confined to the West. And yeah, that's very interesting, and I really hadn't had a awareness of that until I until I really looked into it. And there's frequently some kind of struggle between the person doing the exorcism and the spirit who's doing the possession.
+Well, well, the interesting thing about exorcism is that you have the phenomenon of possession, exorcism across the globe. It's not just something that confined to the West. And yeah, that's very interesting, and I really hadn't had a awareness of that until I really looked into it. And there's frequently some kind of struggle between the person doing the exorcism and the spirit who's doing the possession.
 
 [00:40:29] Art Bell:  
 Well, we all know what it would be like in our culture, say with a Catholic priest, and I know the church is very carefully investigates, very carefully investigates any case before they okay an extreme measure like an exorcism.
@@ -855,7 +855,7 @@ New kind of law.
 I do want you to promote your books. Now, you have just written a book on angels, and I here's a kind of a weird thing, doctor, that I'll pass on to you. A lot of people that have been researching UFOs, researching the spirit world, suddenly for some reason have turned angels, and angels are suddenly all the rage. Yeah, all the rage. What's going on with angels?
 
 [01:03:11] James R. Lewis:  
-Well, it depends on the perspective you want you want to take on that. I mean, I think that most religious people have always believed that there were angels, but they haven't they hadn't really stressed them. I mean, if you look through through the Bible, there are constant references to angels.
+Well, it depends on the perspective you want to take on that. I mean, I think that most religious people have always believed that there were angels, but they haven't they hadn't really stressed them. I mean, if you look through through the Bible, there are constant references to angels.
 
 [01:03:31] Art Bell:  
 Oh, yes.
@@ -1122,7 +1122,7 @@ Uh-huh. I'll be darned.
 So let's throw that out just for information.
 
 [01:22:53] Art Bell:  
-Where would one look up look up the particulars on that? Is there like a book?
+Where would one look up the particulars on that? Is there like a book?
 
 [01:22:56] Caller 4:  
 Well, I'll tell you what. I thought I'm one of the afternoon tabloid shows. Oh, copy or one of those deals. But St. Louis University has a well-respected Catholic theology seminary there, so I might just go to the theology department and ask around about it.
@@ -1227,7 +1227,7 @@ Something real. I mean, that's again talking about my personal belief system ton
 Well, that's fine because you're a guy who's studied all this more than we have.
 
 [01:28:33] James R. Lewis:  
-And, and I think that, you know, the- what you were saying is that when you see something that doesn't meet your expectations, it reinforces the sense that it that it may actually be a real experience.
+And, and I think that, you know, the- what you were saying is that when you see something that doesn't meet your expectations, it reinforces the sense that it may actually be a real experience.
 
 [01:28:49] Art Bell:  
 You're darn right.

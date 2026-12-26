@@ -1568,7 +1568,7 @@ Lunar domes?
 Yeah,
 
 [02:30:03] Don Ecker:  
-Yeah, sure. As a matter of fact, in some of the photographs that I that I gave Art to put up on his website, show lunar domes, although they're kind of hard to see. What book is that you have? Is that by Fred Steckling?
+Yeah, sure. As a matter of fact, in some of the photographs that I gave Art to put up on his website, show lunar domes, although they're kind of hard to see. What book is that you have? Is that by Fred Steckling?
 
 [02:30:18] Caller 5:  
 I yeah, it is. Yeah,

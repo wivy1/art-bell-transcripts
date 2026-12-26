@@ -2332,7 +2332,7 @@ What it was trying to do was they were trying to with the Einstein-Rosen bridges
 A wormhole,
 
 [02:20:06] Caller 2:  
-Yes, and what they what they were trying to do was create a wormhole, and what John's describing and his his works were anomalies that were involved in such a project,
+Yes, and what they were trying to do was create a wormhole, and what John's describing and his his works were anomalies that were involved in such a project,
 
 [02:20:20] Art Bell:  
 And

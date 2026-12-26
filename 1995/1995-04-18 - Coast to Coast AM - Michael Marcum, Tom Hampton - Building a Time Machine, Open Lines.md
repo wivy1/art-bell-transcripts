@@ -229,7 +229,7 @@ A CD laser. So you tore apart a CD player.
 Yeah.
 
 [00:10:19] Art Bell:  
-And, and so then you got, you got the laser. Did it do what you wanted it to do? You know, start the spark.
+And, and so then you got the laser. Did it do what you wanted it to do? You know, start the spark.
 
 [00:10:30] Michael Marcum:  
 Yeah, it's, it's like, had some other effects I didn't expect.
@@ -3407,7 +3407,7 @@ But I guess it's all the same to a feminazi. Do you think the feminazis would be
 
 Well, you know, basically, Jim, I really do agree with you, and I'm sorry about what's happening between men and women in this country. I know it makes me sound like an old fogey, but I surely do miss the good old days when man could look at a woman and maybe even, you know, if he's out there on a construction site or something, give a big wolf whistle at her without her going to court and taking everything he has, or without him getting into great trouble.
 
-I mean, is that so bad? I guess I guess the women would say yes. Yes, it's horrible being regarded this way. Well, I just don't. I guess I'm too old. I'm never going to change. I'm never going to regard it as horrible. And I, frankly, at the risk of ending up in court or something, will probably keep looking until the day I die.
+I mean, is that so bad? I guess the women would say yes. Yes, it's horrible being regarded this way. Well, I just don't. I guess I'm too old. I'm never going to change. I'm never going to regard it as horrible. And I, frankly, at the risk of ending up in court or something, will probably keep looking until the day I die.
 
 First-time caller line, you're on the air.
 
@@ -4268,7 +4268,7 @@ Hey, I'd like to commend you on your program tonight. It was very beautiful.
 Glad you enjoyed it.
 
 [03:07:20] Caller 39 (Nan):  
-I got a couple of quick questions for you, then a then a short black helicopter story.
+I got a couple of quick questions for you, then a short black helicopter story.
 
 [03:07:26] Art Bell:  
 Oh, I like those.

@@ -927,7 +927,7 @@ I'll tell you how I feel about that. When was the last time you heard of somebod
 It's not a problem. It's an invented problem, so that these people can have jobs, just like the drug war is an invented war because we don't have enough real bad guys anymore. Fortunately, society is evolving into a better society, so the people in the police and the war industry have to make up an enemy. We no longer have the Russians to push around, so let's get the drug dealers.
 
 [00:54:44] Caller 12:  
-Well, I disagree. I think that a lot of these laws that we have are are to protect the general the general population.
+Well, I disagree. I think that a lot of these laws that we have are are to protect the general population.
 
 [00:54:52] Douglas Palaschak:  
 So you think that Janet Reno was protecting us when she went in there and destroyed those people at Waco because they had semi-automatic weapons?
@@ -2053,7 +2053,7 @@ I don't want to talk to you. You mean you you you don't have a clue, man? You're
 All right, more pie. You want to respond to what substance there was there?
 
 [01:53:50] Douglas Palaschak:  
-Yes, his question was - oh, yes, I, I wouldn't just take any case, and I told him. I told you earlier. I took this took this case because I think I agree with his views more than obviously the lawyers that are representing him now. And I feel quite strongly about that same thing that motivated him to do what he did.
+Yes, his question was - oh, yes, I, I wouldn't just take any case, and I told him. I told you earlier. I took this case because I think I agree with his views more than obviously the lawyers that are representing him now. And I feel quite strongly about that same thing that motivated him to do what he did.
 
 [01:54:14] Art Bell:  
 Well, I think that's really sick that you agree with him. However, maybe that would qualify you as an attorney, better qualified to defend him if there is such a possible thing against this than the ones that are presently being assigned to the case. West of the Rockies, you're on the air with Douglas.
@@ -2602,7 +2602,7 @@ I don't agree with the government. I don't agree with Dole. I think Dole, Dole r
 [02:35:44] Art Bell:  
 All right, I've got to leave you at that point. I don't know about Bob Dole selling his soul, but it is true. I mean, you look in Bob Dole's eyes, and you see a little White House there, a shimmery little White House in each eyeball, almost any time now. I believe he did come out, by the way, and call for an investigation into Waco, which was a turnaround because he had previously stated, "Why, we've got a lot of other agenda items we've got to get to first." Kind of like it's on the back burner. Don't talk to me. Then all of a sudden he's out for an investigation of Waco.
 
-Bob Dole is not my favorite candidate of all of them running out there right now. Pat Buchanan is. I could even go for Perot again. You know what I want? I want somebody in there who's going to go into the office of the presidency and try to kick ass. You know, and really try to change things. Whether or not he succeeds, I don't know. You know. Who knows whether anybody can? I don't think Bob Dole is that person. I don't think Bill Clinton is that person, or at least if he's kicking ass, it's the wrong ass. So who do I see out there who would who would really go in and have principles and do something? Buchanan, Perot, although I became dis- disillusioned with even Mr. Perot. He was doing so well, and then he backed away, broke my heart.
+Bob Dole is not my favorite candidate of all of them running out there right now. Pat Buchanan is. I could even go for Perot again. You know what I want? I want somebody in there who's going to go into the office of the presidency and try to kick ass. You know, and really try to change things. Whether or not he succeeds, I don't know. You know. Who knows whether anybody can? I don't think Bob Dole is that person. I don't think Bill Clinton is that person, or at least if he's kicking ass, it's the wrong ass. So who do I see out there who would really go in and have principles and do something? Buchanan, Perot, although I became dis- disillusioned with even Mr. Perot. He was doing so well, and then he backed away, broke my heart.
 
 So who have we got out there, huh? Do you want to go cruising along like we are now? Well, I'm sorry, but I look at a Bob Dole administration, yes, differently than I look at a Bill Clinton administration. But I've got to be honest with you, ladies and gentlemen. It's not that much different, and I want real different. And I think America needs it needs a good shot, is what it needs, because we are traveling down a bad road. Who knows whether it's the people of this country, a misbehaving, becoming immoral, becoming unlawful, becoming unmanageable, becoming uncivilized, or it's the government, beginning to take over and just wanting to repress the people. The government response right now seems reasonable to the lawlessness that is going on. I'm sorry, but that's the way I look at
 
@@ -3054,7 +3054,7 @@ If just one-tenth, one-tenth of 1% of that number felt the government was behind
 Well, I think that part of the reason that so many people are in militias at the point that you're talking about in the first place, and excuse my partisanship, but it's the bozo we have in the White House, and I believe that it's true because the policies or the lack of policies and the lack of direction of this administration displays weakness, and it's not just to our foreign neighbors; it's to the people inside as well.
 
 [03:09:06] Art Bell:  
-Oh, you're dead right. So weak, it's pathetic. The change on the policy about the Cubans - that was actually enough to make me want to throw up earlier today. Absolutely. And now the appointment of the man as assistant FBI head, who arguably is not going to be favorably disposed toward militias at all, because of Ruby Ridge, because of Waco, because of the current bombing investigation, is sending the wrong- exact- a very dangerous message out to these militia groups who are who are just about ready for trouble anyway?
+Oh, you're dead right. So weak, it's pathetic. The change on the policy about the Cubans - that was actually enough to make me want to throw up earlier today. Absolutely. And now the appointment of the man as assistant FBI head, who arguably is not going to be favorably disposed toward militias at all, because of Ruby Ridge, because of Waco, because of the current bombing investigation, is sending the wrong- exact- a very dangerous message out to these militia groups who are just about ready for trouble anyway?
 
 [03:09:46] Caller 52 (Brian):  
 God, I think that that message of weakness. Sometimes people think that it only gets sent to other nations, but you know, it's eventually people inside the country start to notice.

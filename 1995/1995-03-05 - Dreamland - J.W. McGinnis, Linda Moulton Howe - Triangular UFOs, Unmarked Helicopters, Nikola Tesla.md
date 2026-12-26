@@ -291,7 +291,7 @@ In a narrow beam. In a narrow beam. From what?
 From the Earth ionosphere itself. The Earth ionosphere.
 
 [00:28:50] Art Bell:  
-Okay, how do how do you do that? I've got to understand one before I can understand the other.
+Okay, how do you do that? I've got to understand one before I can understand the other.
 
 [00:28:54] J.W. McGinnis:  
 Okay, well, “how did he do it?” is still a mystery to all of us because this is one of the items that was seized by the FBI in 1943, and we haven't seen it since.
@@ -906,7 +906,7 @@ You bet.
 All right.
 
 [01:11:17] Caller 3 (Ray):  
-It's been a while, Mr. McGinnis. In the area of energy and production of energy by the Earth, I was wondering if you've been following any of any of the research that's being done that they talk about. When I was living in Alaska, apparently two years ago, Senator Stevens got a large appropriation for about $25 million to buy a Cray supercomputer for the University of Fairbanks, and they were studying. There's an Asian professor up there by the name of Doctor Naguchi or something like that that's been studying the possibility of extracting energy from the aurora borealis. Have you been following that at all?
+It's been a while, Mr. McGinnis. In the area of energy and production of energy by the Earth, I was wondering if you've been following any of the research that's being done that they talk about. When I was living in Alaska, apparently two years ago, Senator Stevens got a large appropriation for about $25 million to buy a Cray supercomputer for the University of Fairbanks, and they were studying. There's an Asian professor up there by the name of Doctor Naguchi or something like that that's been studying the possibility of extracting energy from the aurora borealis. Have you been following that at all?
 
 [01:11:59] J.W. McGinnis:  
 Well, I have been in that particular subject. covers a lot of area. goes right into HAARP. But basically, what the what they're talking about here, when you're seeing those northern lights, this is all cosmic energy that is coming into the Earth. You see what happens when the sun is radiating all of this energy. Much of it is being obfuscated by the magnetic field of the Earth itself. But when we get to those areas where the poles are, that's where this cosmic energy can then enter into, which it does, and then it is swept up. Now, what these are are electrons with no nucleus, so they're very free flowing. And when you look at those aurora boreal, pardon the word-

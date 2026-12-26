@@ -1255,7 +1255,7 @@ Give it away?
 That's correct.
 
 [01:45:51] Art Bell:  
-I said, give it, Lindsey. Lindsey, Lindsey. Well, we need to talk about this for a second. There are more people out there than you know of that you know, Lindsey. And you better be very careful about what you what you offer here. Are you sure you want to do that?
+I said, give it, Lindsey. Lindsey, Lindsey. Well, we need to talk about this for a second. There are more people out there than you know of that you know, Lindsey. And you better be very careful about what you offer here. Are you sure you want to do that?
 
 [01:46:07] Lindsey Williams:  
 When a person buys the videotape, okay. I would like to make a gift. Now, this is not a pocket-sized book. This is a library shelf-size, full-length book of two hundred something pages. It's quite interesting. A moment ago, my wife walked in and she said, "Boy," she said, "this is really getting heavy tonight." She said, "Can't you tell something jovial?" Well, I know we we don't usually tell jokes on the air, but this is not a joke. I would like to give you a copy of my book, "You Can Live," because I feel such. Okay, let me go a step further.

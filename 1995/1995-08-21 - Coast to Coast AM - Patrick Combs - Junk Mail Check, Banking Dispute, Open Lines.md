@@ -164,7 +164,7 @@ I would say pretty pathetic on First Interstate's part, wouldn't you?
 Yes.
 
 [00:38:08] Art Bell:  
-I mean, forget for. I mean, what happened to the teller who deposited this check? I'll tell you. I put my own valid checks in for deposit, but forgot to sign them, and they catch it every time. And wouldn't you think you'd look hard if you're a teller? I mean, how many how many days does a teller see a $95,000 check in an ATM period?
+I mean, forget for. I mean, what happened to the teller who deposited this check? I'll tell you. I put my own valid checks in for deposit, but forgot to sign them, and they catch it every time. And wouldn't you think you'd look hard if you're a teller? I mean, how many days does a teller see a $95,000 check in an ATM period?
 
 [00:38:31] Caller 4 (John):  
 I would imagine not too often. Yeah. The other thing is, they also said that the law is on his side because the bank waited too long; they didn't catch the mistake in time.
@@ -738,7 +738,7 @@ I would love a brand new color PowerBook, you know, or a brand new Mustang. Exac
 Yeah, you don't happen to know who the teller was, do you? I don't want to name, but I mean, have you had any discussions with the bank about the fate of the teller?
 
 [01:09:41] Patrick Combs:  
-Let me let me tell you this. I worry that a teller will lose their job over this because the bank made a mistake and people realize that. But but everybody think about this. The tellers get paid $5 an hour and they're part time trained. You know if they make mistakes, it's because they're not being trained the right way. But but I view it differently when a VP makes a makes a customer service mistake because VPs are paid a lot of money and they're supposed to be they're supposed to have excellent social skills and customer service skills. If I wouldn't want anybody to lose their job over it, but if someone had to reevaluate the way they were treating their customers or doing their banking business, I would hope that it would be somebody high up in the company.
+Let me let me tell you this. I worry that a teller will lose their job over this because the bank made a mistake and people realize that. But but everybody think about this. The tellers get paid $5 an hour and they're part time trained. You know if they make mistakes, it's because they're not being trained the right way. But but I view it differently when a VP makes a customer service mistake because VPs are paid a lot of money and they're supposed to be they're supposed to have excellent social skills and customer service skills. If I wouldn't want anybody to lose their job over it, but if someone had to reevaluate the way they were treating their customers or doing their banking business, I would hope that it would be somebody high up in the company.
 
 [01:10:31] Art Bell:  
 Sure. All right. Mike in Portland says the fraud occurred when he punched the numbers into the machine with his card and pin number, and then manually entered the check amount into the machine. How do you respond to that?
@@ -1393,7 +1393,7 @@ Exactly, but don't you want your country to have a moral character?
 No matter what the law states, I believe that your moral character is first and foremost. And for you to compromise your own moral character with some kind of appeasement and rationalization just diminishes your own character.
 
 [01:45:52] Patrick Combs:  
-The first thing I'd like to say is that I agree with this man wholeheartedly, because what he's saying is I have no ethical or moral claim to that money whatsoever. And if I've been misheard on this radio to say that I believe I have an ethical moral claim or that I am trying to keep the money, I have I have been misheard because in every step through on every interview I've done, I have said I want to give the money back.
+The first thing I'd like to say is that I agree with this man wholeheartedly, because what he's saying is I have no ethical or moral claim to that money whatsoever. And if I've been misheard on this radio to say that I believe I have an ethical moral claim or that I am trying to keep the money, I have been misheard because in every step through on every interview I've done, I have said I want to give the money back.
 
 [01:46:24] Art Bell:  
 But
@@ -1499,7 +1499,7 @@ I just want to tell Patrick, hats off to him. I think banks, as well as many oth
 Well, I don't either.
 
 [01:53:36] Caller 14 (Scott):  
-The personal the personal feel from it just isn't there anymore. And I think companies tend to act like we need them rather than they need us. And they're they're they are there for our service.
+The personal feel from it just isn't there anymore. And I think companies tend to act like we need them rather than they need us. And they're they're they are there for our service.
 
 [01:53:49] Art Bell:  
 It is a good point. And there was a day when you went to a gas station, Patrick, and they used to wipe your windows and say hi to you and check your oil and stuff. And banks have kind of gone the same way. There's not very much personal attention anymore. And you would think, when $95,000 is involved, you know, they wouldn't be so adverse to giving you a little personal attention.
@@ -1808,7 +1808,7 @@ People read the whole thing, and it only takes a couple hours. But at the end, t
 All right. So how do they get your book? Where is it?
 
 [02:08:52] Patrick Combs:  
-It's in bookstores. It's in all major bookstores. All right. I have had the finest time on your show, and I want to compliment you from the bottom of my heart that I wanted, I wanted serious treatment of this subject, exactly the way you made it happen. I wanted people to get to exercise their right to morals and values about this.
+It's in bookstores. It's in all major bookstores. All right. I have had the finest time on your show, and I want to compliment you from the bottom of my heart that I wanted serious treatment of this subject, exactly the way you made it happen. I wanted people to get to exercise their right to morals and values about this.
 
 [02:09:18] Art Bell:  
 And you have them. Those who have accused you of not having them, I think, have been unfair to you. It is the way people are, though, and you have acknowledged you have no moral right nor claim on the money. However, there are some principles, and it just seems to me that what you're asking is not unreasonable. That they deal with you on a human basis, that they restore your account. That's it. You don't want part of the money, you don't want a pound of flesh. You just want reasonable treatment, and I'll bet you that you'll get it. I'll bet you, perhaps as a result of this show. I mean, I'm sure there's a bunch of bank people listening to this right now, and listening to you. And my guess is that's what they'll do when you get back. When do you go back to San Francisco?

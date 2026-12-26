@@ -177,7 +177,7 @@ We're going to move quickly into earth changes. Do you still retain the ability 
 [00:18:05] Gordon-Michael Scallion:  
 It was it was diagnostics. I was kind of like a giant X-ray machine. I could diagnose what was going on and give corrective remedies for it.
 
-So some part of my super consciousness had this knowledge from some place. And but as far as the actual healing, that that's not something that I that I've ever done or that I'm aware of. Many people have said to me, and and I literally had hundreds of letters of people saying that you know I had I had shook their hand or something. But that is not something that that I consciously am aware of.
+So some part of my super consciousness had this knowledge from some place. And but as far as the actual healing, that that's not something that I that I've ever done or that I'm aware of. Many people have said to me, and and I literally had hundreds of letters of people saying that you know I had shook their hand or something. But that is not something that that I consciously am aware of.
 
 [00:18:41] Art Bell:  
 Yes. So you don't claim it?
@@ -402,7 +402,7 @@ There's triggers that that there's like three triggers, and the triggers that I 
 Gordon, what's the range of damage? Can you tell us about that at all? The extent range.
 
 [00:38:43] Gordon-Michael Scallion:  
-I'm not sure that I even understand what I see. I can only describe what the what the what the vision that's indelibly marked in my brain because this particular quake of the prophecy in 1989 that was given to me was that there would be three quakes in California before even larger things happen. The first one, they said it would be, you know, about a six, and it would occur, you know, in the LA area, and I defined where it was, the magnitude and the epicenter. Then it said it would it would follow by a quake that would be larger in the seven range, and that would occur a few months later. And then the third one would be larger, which would be in the eight range, 8.3 range. Now that has not occurred yet. The first the first two quakes have occurred.
+I'm not sure that I even understand what I see. I can only describe what the what the what the vision that's indelibly marked in my brain because this particular quake of the prophecy in 1989 that was given to me was that there would be three quakes in California before even larger things happen. The first one, they said it would be, you know, about a six, and it would occur, you know, in the LA area, and I defined where it was, the magnitude and the epicenter. Then it said it would it would follow by a quake that would be larger in the seven range, and that would occur a few months later. And then the third one would be larger, which would be in the eight range, 8.3 range. Now that has not occurred yet. The first two quakes have occurred.
 
 So the the one that I've been watching, or this this Palm Springs area quake, rips all the way to Bakersfield, so it goes from Palm Springs to Bakersfield. If you get your map out and draw a line between those two, you'll have a pretty good idea of the terror that I'm seeing. What I saw was that it was clearly Los Angeles, and I've been there a couple of times, and so I'm familiar with the city. And the thing that disturbed me was that when I saw the vision, all I could see was this glitter everywhere, and I thought it was water at first. I thought water had come in.
 
@@ -525,7 +525,7 @@ Yes,
 That's what this is, Gordon?
 
 [00:51:34] Gordon-Michael Scallion:  
-No, it begins at Armageddon. You know, it's from the biblical text and from the from from both testaments, but most of most of the biblical work or or the Koran for that matter or any text is is open to interpretation. We really scholars really aren't sure that it was written in such a way as to force you to really think about what's being said. And I can only share what what my understanding is is based on my visions, because many times I see visions of the past. I don't see it just of the future. I see it of the past, and sometimes these visions can last for an hour. It's like me attending a lecture, and so I've learned an awful lot about about ancient cultures.
+No, it begins at Armageddon. You know, it's from the biblical text and from the from from both testaments, but most of the biblical work or or the Koran for that matter or any text is is open to interpretation. We really scholars really aren't sure that it was written in such a way as to force you to really think about what's being said. And I can only share what what my understanding is is based on my visions, because many times I see visions of the past. I don't see it just of the future. I see it of the past, and sometimes these visions can last for an hour. It's like me attending a lecture, and so I've learned an awful lot about about ancient cultures.
 
 I just got back from Egypt, where I learned all about the Great Pyramid of the Sphinx, what's going on, and why that's probably the most important thing in 1995 that's about to happen.
 
@@ -567,7 +567,7 @@ I guess I'm asking, representing that group, and asking.
 [00:56:42] Gordon-Michael Scallion:  
 I think that the most important thing that people can do is is pretty much what your show is about. It's learning to trust that inner part of us that has answers for all these things that is able to sort out truth from fiction and right from wrong and just guidance and direction, and I'm convinced that the only thing that I can really tell people and to encourage them to do, is to begin to really trust your intuition and begin to listen within.
 
-I can tell you things like get get an emergency preparedness kit, which I think everybody should do anyways. Our family, all of our family here, we have one in each of our cars, so we have enough for three days if we got ourselves isolated. We have a lot of things put away, emergency rations, generators. You can do all of that stuff, and I've done it, and then I then I forgot about it.
+I can tell you things like get get an emergency preparedness kit, which I think everybody should do anyways. Our family, all of our family here, we have one in each of our cars, so we have enough for three days if we got ourselves isolated. We have a lot of things put away, emergency rations, generators. You can do all of that stuff, and I've done it, and then I forgot about it.
 
 I did what I could do, but I know that that the possibilities are that when something happens, I might not be in my car, or I might not be in my house where I can have access to this. I might be on the road someplace, and so I know that in the end, it's going to have to be some form of inner spiritual guidance that's going to allow me to get through these times.
 
@@ -616,7 +616,7 @@ Parts of it are the fifty miles from where I am would not be towards the coast. 
 Well, you mentioned Florida just before we go. You predict hundred mile an hour winds hitting the south, hitting Florida. I guess the Florida Keys, Georgia, the southeast.
 
 [01:01:59] Gordon-Michael Scallion:  
-Yeah, that that has occurred since I published that back in early December. But there's more. I see a lot more wind coming, and it's not just in the hurricane season, but I see it occurring in the spring, and continuing like I said, ninety-five is going to be, you know, the year of the strong winds, and you're going to see that everywhere, not just just in Florida, but you're going to going to be across the country.
+Yeah, that that has occurred since I published that back in early December. But there's more. I see a lot more wind coming, and it's not just in the hurricane season, but I see it occurring in the spring, and continuing like I said, ninety-five is going to be, you know, the year of the strong winds, and you're going to see that everywhere, not just just in Florida, but you're going to be across the country.
 
 [01:02:27] Art Bell:  
 Gordon, it's an incredible immediate future you have drawn for us. Very sobering. I want to thank you for being here. You've agreed to come on perhaps later in the year. We desperately want to have you on again. Sorry, this is all the time we have. But boy, what a pleasure!
@@ -780,7 +780,7 @@ Absolutely. In fact, you know there are days, and you know I've had this convers
 That's right.
 
 [01:20:19] Michael Lindemann:  
-These are people who didn't need UFOs to feel complete or special. They were already accomplished. They were already they already had the recognition. They already had the job. They didn't need UFOs. So to me, one of the most impressive things going in was the quality of the people who have who have made it their business to look into this. One of the most impressive things about it. People have a very wrong idea that most of the people associated with this subject or who are taken in by this subject are you know airheads, weird beings, and stuff. Nothing could be further from the truth. These are among the most capable people.
+These are people who didn't need UFOs to feel complete or special. They were already accomplished. They were already they already had the recognition. They already had the job. They didn't need UFOs. So to me, one of the most impressive things going in was the quality of the people who have made it their business to look into this. One of the most impressive things about it. People have a very wrong idea that most of the people associated with this subject or who are taken in by this subject are you know airheads, weird beings, and stuff. Nothing could be further from the truth. These are among the most capable people.
 
 [01:20:56] Art Bell:  
 Well, even even in my career field, Michael, I do a regular weekday show, as you know, that deals mostly with very terrestrial topics.
@@ -1147,7 +1147,7 @@ To what effect would Pennsylvania be affected by all these abnormalities?
 All right. Thank you.
 
 [01:49:58] Michael Lindemann:  
-Okay. Pennsylvania is, I think, in a rather a rather good position, actually. Pennsylvania is made primarily out of solid granite, as far as I know. It is not - it, it, it remains, as far as I know, on all of the maps that have been redrawn after the disaster. That doesn't mean you're not going to feel the effects. Because I don't think anyone is going to escape feeling the effects. But even in the worst case scenario, as far as I know, most of Pennsylvania rides it out pretty well. Congratulations.
+Okay. Pennsylvania is, I think, in a rather good position, actually. Pennsylvania is made primarily out of solid granite, as far as I know. It is not - it, it, it remains, as far as I know, on all of the maps that have been redrawn after the disaster. That doesn't mean you're not going to feel the effects. Because I don't think anyone is going to escape feeling the effects. But even in the worst case scenario, as far as I know, most of Pennsylvania rides it out pretty well. Congratulations.
 
 [01:50:26] Art Bell:  
 Sounds like yeah, sounds like a good place to be.

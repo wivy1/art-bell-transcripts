@@ -190,7 +190,7 @@ We really live in a big brother world now, don't we?
 Yeah, in the UK, they've even had a situation where it's a bit of a stink because people have been photographed while taking the things off the shelf, just normal purchases. They've been claiming it's an anti-shoplifting measure, but these are completely innocent people being put on videotape.
 
 [00:34:33] Art Bell:  
-And what about what about after they get home?
+And what about after they get home?
 
 [00:34:36] Caller 3 (Jeff):  
 Well, yeah, you can imagine you go anywhere where there's one of these scanners, and you've got your whole history.
@@ -372,7 +372,7 @@ Oh wait a minute though. If the jet stream were powered by the Earth's magnetic 
 It's part of it.
 
 [00:47:21] Art Bell:  
-Okay, well then the jet stream is constantly like a like a snake moving. I mean, it's all curling and moving and dips down into the Southwest U.S. and way back up north again. It's all over the place. It's not at all consistent. Why?
+Okay, well then the jet stream is constantly like a snake moving. I mean, it's all curling and moving and dips down into the Southwest U.S. and way back up north again. It's all over the place. It's not at all consistent. Why?
 
 [00:47:36] James McCanney:  
 Well, the the actually the western flowing electron stream is very consistent. It's the northern and southerly one, which are dealing with all kinds of other situations like low fronts and high fronts and many things mixed in there. In fact, they weave around the low and high fronts.
@@ -554,7 +554,7 @@ Yes,
 And I mean, it took probably forty-five minutes to an hour to two hours, possibly, of this alternating to actually drill through the atmosphere.
 
 [00:58:23] Art Bell:  
-And then once they once they got through.
+And then once they got through.
 
 [00:58:25] James McCanney:  
 Once they got through, they had no control electronics to control the surge that came down, and and it poof they drained the ionosphere. Down the grid system, it came.
@@ -2111,7 +2111,7 @@ Wait a minute. I have a mathematical model.
 All right, listen, sir. Do you have a question for my guest?
 
 [02:47:02] Caller 13 (Jim):  
-Well, I would just ask him what would what would happen if you could put a black hole inside of a tornado or a hurricane?
+Well, I would just ask him what would happen if you could put a black hole inside of a tornado or a hurricane?
 
 [02:47:08] Art Bell:  
 All right. Well, James, you want to try and tackle that one?

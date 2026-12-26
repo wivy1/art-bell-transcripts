@@ -1332,7 +1332,7 @@ It's a mixed martial art. It involves boxing, kickboxing, and judo, and like wre
 No, she's asking what kind of focus you offensive
 
 [02:07:29] Caller 11 (Sam):  
-Mindset. An offensive mindset is like to where you're really pumping yourself up to bring your mental skills right up to where your athletic skills are within your within your sport itself.
+Mindset. An offensive mindset is like to where you're really pumping yourself up to bring your mental skills right up to where your athletic skills are within your sport itself.
 
 [02:07:43] Art Bell:  
 Right.

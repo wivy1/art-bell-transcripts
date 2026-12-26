@@ -215,7 +215,7 @@ Well, I think they rely upon the Earth magnetic field for navigation, and that's
 Right, that's true.
 
 [00:15:59] Jim Berkland:  
-Yeah, we had we had Humphrey in the bay. The last time he came into San Francisco Bay was in October of 1990, and he got stuck on the mud at Candlestick Park, and they spent a couple of days keeping him wet and throwing lines around, and finally towed him off. And the beautiful picture of him waving his flukes goodbye to San Francisco, going up the Golden Gate.
+Yeah, we had Humphrey in the bay. The last time he came into San Francisco Bay was in October of 1990, and he got stuck on the mud at Candlestick Park, and they spent a couple of days keeping him wet and throwing lines around, and finally towed him off. And the beautiful picture of him waving his flukes goodbye to San Francisco, going up the Golden Gate.
 
 [00:16:18] Art Bell:  
 Yeah.
@@ -323,7 +323,7 @@ Absolutely.
 That's one of some fifty clues that have been used at various times by various people.
 
 [00:22:56] Art Bell:  
-All right. Well, I've I've never done it, but in one way, Jim, I'm a ham radio operator. I've been I've been a ham since I was twelve, and so I have monitored very carefully for many years the National Bureau of Standards, WWV in Boulder, Colorado, and their report at 18 minutes after the every hour when they talk about the A index, the K index, and the solar conditions. Yes, and I have related high solar activity, solar storm activity, and sunspot activity, and I found a correlation to earthquakes.
+All right. Well, I've I've never done it, but in one way, Jim, I'm a ham radio operator. I've been a ham since I was twelve, and so I have monitored very carefully for many years the National Bureau of Standards, WWV in Boulder, Colorado, and their report at 18 minutes after the every hour when they talk about the A index, the K index, and the solar conditions. Yes, and I have related high solar activity, solar storm activity, and sunspot activity, and I found a correlation to earthquakes.
 
 [00:23:29] Jim Berkland:  
 Yes,
@@ -3376,7 +3376,7 @@ All right. If there were a quake in L.A., how would it affect San Diego, dependi
 Yeah, you're a hundred miles away from downtown Los Angeles, and so the quake would have to be about a five before you even feel it. And the farther you are away from the epicenter, the more of the energy goes into these long-period waves, a slow roller. You don't get the real sharp jostling and everything that you do when you're up close. So it's more of a entertainment.
 
 [03:17:51] Art Bell:  
-You Know, at the expense of the people to the north. All right, Jim. We've done it. I'm afraid we're about out of time, Jim. And I don't know what to say except, wow! What a program! It's been it's been a real pleasure.
+You Know, at the expense of the people to the north. All right, Jim. We've done it. I'm afraid we're about out of time, Jim. And I don't know what to say except, wow! What a program! It's been a real pleasure.
 
 [03:18:46] Jim Berkland:  
 Well, I'll be a little bit disappointed with this exposure if we don't get some kind of jolts where I expect them.

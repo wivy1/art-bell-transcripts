@@ -523,7 +523,7 @@ What about illegal aliens and mandates in that area with regard to welfare and e
 Well, I believe it would. What this resolution is designed to do is to restore, or let's say, redistribute some of the powers that have been granted to American citizens. It's not claiming anything more or less than we have always had. But certainly, the programs that have been mandated concerning welfare, Illegal aliens, a number of others, are open to review once a state has reclaimed its sovereignty.
 
 [00:50:23] Art Bell:  
-What about what about federal lands? Would there be any effect there? I know that here in Nevada, which is where I am, a great deal of our state, most of our state, is owned by the federal government. What about Colorado? And would your measure touch on any of that?
+What about federal lands? Would there be any effect there? I know that here in Nevada, which is where I am, a great deal of our state, most of our state, is owned by the federal government. What about Colorado? And would your measure touch on any of that?
 
 [00:50:40] Charles Duke:  
 Well, we have a similar situation to Nevada, although I don't think it's quite as pronounced as Nevada. We have a number of wilderness areas, as you know, and they the the feds want to meddle in. They're trying to establish something at this point known as federal water rights, I would think we need to fight that tooth and nail. There is no such thing as federal water rights, just as there's no such thing as federal money. And so, you know, I'm trying to find a way.
@@ -1210,7 +1210,7 @@ That's true.
 To those gambling operators from other states, and so you know it really isn't the Indians running it for themselves. It is a business opportunity, and I think we would probably want to look at that at some point. But
 
 [01:41:23] Art Bell:  
-All right, another subject, and that is federal gun control. As you know, there's been a whole lot of it lately, and I wonder, I wonder how you think Colorado would would treat some of those new federal laws, the Brady law, and more, under your resolution.
+All right, another subject, and that is federal gun control. As you know, there's been a whole lot of it lately, and I wonder how you think Colorado would would treat some of those new federal laws, the Brady law, and more, under your resolution.
 
 [01:41:39] Charles Duke:  
 Well, my guess is that if we are going to get the ability to carry concealed or anything like that, it'll have to come from the people. I don't know of very many legislatures that are going to actually pass those kind of bills. So, but you would be in effect exempt from that if your state should choose to claim that exemption, you would have that power.
@@ -2544,7 +2544,7 @@ Okay, Representative Duke was was here with us earlier. Did a two hour interview
 No, you know what I'm saying is, if they come up with all these health alliances, what's going to happen if if swing states like California, Texas, or New Jersey say, "Yeah, sorry, we're out."
 
 [02:49:23] Art Bell:  
-Well, then I guess I guess then we all hang separately. I don't know,
+Well, then I guess then we all hang separately. I don't know,
 
 [02:49:29] Caller 35:  
 Mr. Bell, it's my pleasure.

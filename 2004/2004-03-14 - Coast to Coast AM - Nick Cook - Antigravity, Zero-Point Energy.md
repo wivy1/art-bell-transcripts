@@ -860,7 +860,7 @@ What the data continued to take me back to was the Second World War, and I did f
 Well, that's a long way from a V-2.
 
 [01:25:30] Nick Cook:  
-Certainly is, but what it what it showed me in looking at the data from a different angle was that there was a whole history of the Second World War, a whole history of what the Germans had been doing, which was not reported in the regular mainstream history history books.
+Certainly is, but what it showed me in looking at the data from a different angle was that there was a whole history of the Second World War, a whole history of what the Germans had been doing, which was not reported in the regular mainstream history history books.
 
 [01:25:47] Art Bell:  
 All right, well then, after this break, we're at the top of the hour. We'll come back and find out exactly what the Germans were doing, the Nazis, zero point, anti gravity, and all of that. Wow, I'm Art Bell. This is Coast to Coast AM.

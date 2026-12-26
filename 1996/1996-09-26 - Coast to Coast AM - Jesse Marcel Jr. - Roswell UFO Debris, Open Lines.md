@@ -1897,7 +1897,7 @@ Well, in that case, I would imagine the people up further north, in Canada,
 Right.
 
 [01:44:59] Art Bell:  
-And then maybe even in Alaska got quite a quite a show. It probably came right up above them.
+And then maybe even in Alaska got quite a show. It probably came right up above them.
 
 [01:45:05] Caller 15 (Jonathan):  
 Right, it was my time. It was 4:42, and then I followed the CNN report from NASA, and it landed exactly 35 minutes later in Florida.
@@ -2793,7 +2793,7 @@ Well, I mean,
 Period.
 
 [02:25:10] Caller 28:  
-I think, I think you get a lot of hysteria, like you know, when you know someone talks about a goat sucker, and then suddenly every attack is associated with the chupacabra, and-
+I think you get a lot of hysteria, like you know, when you know someone talks about a goat sucker, and then suddenly every attack is associated with the chupacabra, and-
 
 [02:25:19] Art Bell:  
 Oh, sure.

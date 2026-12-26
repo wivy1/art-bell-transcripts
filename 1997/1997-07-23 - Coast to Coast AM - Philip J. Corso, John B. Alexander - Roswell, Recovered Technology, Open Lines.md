@@ -2425,7 +2425,7 @@ It's a very interesting show with the Colonel coming on.
 Yes.
 
 [02:57:29] Caller 15 (Jim):  
-And he raised a lot of things when he mentioned engines. It brought up something, and an acquaintance of mine just attended an air show in Mississippi, and they were told to the hour and minute that a B two bomber was going to be doing a flyover with the air show. They were told to the hour and minute that it would appear, and to the very minute he said it, there was something strange coming flying to say. He said he doesn't see yet how that thing flies. You know, it just astounded him, and he said it circled, it it did a low a low pass, did a right bank, turned around, came back, and did a low pass, and then it was gone.
+And he raised a lot of things when he mentioned engines. It brought up something, and an acquaintance of mine just attended an air show in Mississippi, and they were told to the hour and minute that a B two bomber was going to be doing a flyover with the air show. They were told to the hour and minute that it would appear, and to the very minute he said it, there was something strange coming flying to say. He said he doesn't see yet how that thing flies. You know, it just astounded him, and he said it circled, it it did a low pass, did a right bank, turned around, came back, and did a low pass, and then it was gone.
 
 [02:58:13] Art Bell:  
 I've heard this.
@@ -2509,7 +2509,7 @@ Hello, Art. This Richard in Kelso, Washington. I was just. Well, first of all, i
 No.
 
 [03:00:41] Caller 16 (Richard):  
-Her name was Patty. I can't remember the last name. Was like McEwen or something, and she told a fascinating story about in 1962, her father sat her down with her five daughters and told her that he had he had been a doctor in the Navy, and he had been friends with the base commander at Roswell, and he was a urologist and he had treated this base commander and they'd become friends, and he said one day in 1947, this base commander said, "I got something to show you," and he took him out to a hangar and they opened a freezer, and here were two bodies of what he obviously recognized as aliens, and he described them as very small and frail and had large heads and big round dark eyes.
+Her name was Patty. I can't remember the last name. Was like McEwen or something, and she told a fascinating story about in 1962, her father sat her down with her five daughters and told her that he had been a doctor in the Navy, and he had been friends with the base commander at Roswell, and he was a urologist and he had treated this base commander and they'd become friends, and he said one day in 1947, this base commander said, "I got something to show you," and he took him out to a hangar and they opened a freezer, and here were two bodies of what he obviously recognized as aliens, and he described them as very small and frail and had large heads and big round dark eyes.
 
 [03:01:35] Art Bell:  
 Well, that sounds very much like what the colonel just described. The only difference, though, is there are many witnesses surrounding Roswell that have said the kind of thing that you just heard. Nobody of the colonel's stature has ever come forward before, ever, and we know, and we have researched very carefully where the colonel has been, and he was, folks, just where he said he was.

@@ -1921,13 +1921,13 @@ No
 No. And wait a minute. Let me finish. I gave you I gave you your shot, and I hear what you want to happen, and I want these things to happen too. And you imagine there's a tiger in his tank that I don't see. I'm sorry.
 
 [02:41:25] Caller 30:  
-It's going to happen, and also there's one other thing that's going to change the whole the whole political process. There's one word. Yes. It's got three syllables. Yes. Indictment.
+It's going to happen, and also there's one other thing that's going to change the whole political process. There's one word. Yes. It's got three syllables. Yes. Indictment.
 
 [02:41:37] Art Bell:  
 Well, that would be now. There, I agree with you. I have said right along. The only way that Bill Clinton is going to be whooped is if Bill Clinton whoops Bill Clinton, and that could happen.
 
 [02:41:50] Caller 30:  
-It's already happening, including with the FBI files, with Whitewater, with what Hillary's been doing, with everybody who's been connected with Bill Clinton and all his all his close cronies, the only the only people who have been close to Bill Clinton that hasn't left.
+It's already happening, including with the FBI files, with Whitewater, with what Hillary's been doing, with everybody who's been connected with Bill Clinton and all his close cronies, the only the only people who have been close to Bill Clinton that hasn't left.
 
 [02:42:09] Art Bell:  
 Yeah, you know what you got to worry about here, though. It's the timing of it. That's what that's what he's waiting for. But if all of that comes down heavily, which it may, because it's beginning to speed up substantially before the election, then you've got a Bill Clinton who is not going to run for re-election, and you've got

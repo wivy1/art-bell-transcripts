@@ -2892,7 +2892,7 @@ Right, I carried class one clearance.
 So tell me some real dark secret.
 
 [02:33:38] Caller 40 (Bill):  
-Well, we've got we've got a ship that's being worked on right now that will take off normally aspirated from any airport, it'll go into the ionosphere, refuel itself in the ionosphere
+Well, we've got a ship that's being worked on right now that will take off normally aspirated from any airport, it'll go into the ionosphere, refuel itself in the ionosphere
 
 [02:33:54] Art Bell:  
 With what?

@@ -329,7 +329,7 @@ But the point is that the public is extremely interested in this because I think
 All right, I'd like to understand, Budd, what you can tell us about your own success. In other words, you are regarded so well regarded throughout the mainstream media, and why is that compared to others who are ridiculed, frankly, and laughed at times? Why?
 
 [00:26:47] Budd Hopkins:  
-Well, I don't think maybe you should ask the press to answer that question instead of instead of me. I can just tell you what I try to do, and that is I try to never make any assertions beyond those that I feel the evidence can really support in a very clear-cut way. I tend to sit on aspects of the phenomenon which are more outre, more peculiar, which I cannot really support so well by clear-cut evidence. A lot of people want to go with the most most dramatic story they can find, which of course then makes it sound as if, even though they may be very sincere and actually have some evidence for it, but it make it makes them sound a little bit more like the supermarket dreadfuls those little papers than you know serious individuals.
+Well, I don't think maybe you should ask the press to answer that question instead of me. I can just tell you what I try to do, and that is I try to never make any assertions beyond those that I feel the evidence can really support in a very clear-cut way. I tend to sit on aspects of the phenomenon which are more outre, more peculiar, which I cannot really support so well by clear-cut evidence. A lot of people want to go with the most most dramatic story they can find, which of course then makes it sound as if, even though they may be very sincere and actually have some evidence for it, but it make it makes them sound a little bit more like the supermarket dreadfuls those little papers than you know serious individuals.
 
 And I think that I can say I haven't really had to retract anything that I've written the years, simply because I've been very careful, and I think that that carefulness comes out because in people's response, and they feel that well, here's somebody who doesn't sound wild and crazy, and does marshal his evidence, and perhaps he should be attended to or listened to. I think that's perhaps I hope that's the reason why I have received more attention on some of these subjects from mainstream people.
 
@@ -821,7 +821,7 @@ Right.
 All right. Thank you. We're way short on time. It's almost mythology.
 
 [01:05:25] Budd Hopkins:  
-Essentially, I just hesitate to ever speculate on ancient astronaut issues. There's so much going on. I've had two two people call me not too long ago in the past month. Two people call me after they had been returned from an abduction that had that had ended within about a minute or two from their phone call to me.
+Essentially, I just hesitate to ever speculate on ancient astronaut issues. There's so much going on. I've had two two people call me not too long ago in the past month. Two people call me after they had been returned from an abduction that had ended within about a minute or two from their phone call to me.
 
 And to worry about the Sumerians at this point in my life seems a long way away. I'll leave that to the historians.
 
@@ -1191,7 +1191,7 @@ And he told her, when she was, of course, horrified, he said, "That's what the m
 Naturally
 
 [01:26:40] Budd Hopkins:  
-Sexual abuse on the part of her husband, who vehemently denied it. But she went to court and got a court order barring her husband permanently any visiting rights whatsoever with the child. And the husband moves away, and of course, within a couple of months, the child was again talking, and he had he had some some damage to the tissues, rectal tissues. said. "The men had come in again, and they had big black eyes, and they were. He was frightened, and they had used some instrument there, and plus a whole other range of things. He was describing.
+Sexual abuse on the part of her husband, who vehemently denied it. But she went to court and got a court order barring her husband permanently any visiting rights whatsoever with the child. And the husband moves away, and of course, within a couple of months, the child was again talking, and he had some some damage to the tissues, rectal tissues. said. "The men had come in again, and they had big black eyes, and they were. He was frightened, and they had used some instrument there, and plus a whole other range of things. He was describing.
 
 [01:27:11] Art Bell:  
 I wonder how many times Uncle Sid is in jail because of an abduction.

@@ -597,7 +597,7 @@ There you go. That's what I said. It's happening now. But let's back up, Charles
 That's fine. No, no, I'm happy to do it. So this is my version of how I see nanotechnology to be, the simplest possible sort of Occam's razor approach would be: it's the precise manipulation of matter at the molecular scale of interaction. And what that means is, our attempt or our hope is to be able to get molecules, individual molecules, to sort of move about and assemble themselves in some kind of useful way. And in fact, nature has been doing this for billions of years. We're just trying to, in a sense, copy a little bit from what nature has been doing all along and see if we can do a.
 
 [00:50:42] Art Bell:  
-How does how does man move a molecule?
+How does man move a molecule?
 
 [00:50:45] Charles Ostman:  
 Okay, that's a good question. Well, let me explain how nature does, and that might be helpful. If when we're to say open up a living cell, most cells at least, anyway, what you'll find inside those cells are these little machine-like objects called organelles. And the organelles come in many different types and flavors. And I won't go into all the detail, but there's generally ribosomes and you know mitochondria and proteasomes and a bunch of other devices, if you will, and their purpose is to, in a sense, build molecules as the cell's physiology needs them, and they get the instructions from this from what are called messenger proteins, and these proteins come you know in many different types as well, but the basic idea is it's kind of like a software routine that then instructs these little assembly units how to build molecules as they're needed. So, in a very rough analogy, kind of way, we're hoping to either instigate controlled assembly by using organic means, and that can explain a lot about that, and there are other material systems which are just beginning to be developed where molecules can be sort of instigated to cooperate based on some kind of combination of chemistry, physics, a bit of material science, but the general idea is you can attract molecules or repel molecules either with electrical charge, water, different compounds, or a series of different stimulus events. You might say the end result being some kind of a structure that comes from the molecules having been told what to do.
@@ -858,7 +858,7 @@ Yes, cars utilizing this kind of a material, then all of a sudden you have a muc
 Lighter, stronger, then much more efficient. Correct. Less fuel to make it go from A to B.
 
 [01:10:37] Charles Ostman:  
-That's exactly right. And let me let me walk down the path a little further, since we did ask the question. Another concept is lubrication. The less friction you have, the more you gain. And there's a tremendous amount of opportunity in nanoscale materials that can be used as replacements for current lubricants.
+That's exactly right. And let me walk down the path a little further, since we did ask the question. Another concept is lubrication. The less friction you have, the more you gain. And there's a tremendous amount of opportunity in nanoscale materials that can be used as replacements for current lubricants.
 
 [01:10:55] Art Bell:  
 As a replacement for lubricants? Well, now we use oil now.
@@ -1847,7 +1847,7 @@ So that's a yes, ma'am.
 So scary, but amazing.
 
 [02:09:06] Charles Ostman:  
-Well, let me try a different a different approach. One of the areas that I think really is fascinating is in neural interface. That is the ability to interface with the circuitry within the brain and amplify its function. And this is being done. I mean, in fact, an article just came out a couple of days ago about this fellow who was severely injured in a knife fight. Now he has a chip in his brain, so he can think commands to his computer and so forth.
+Well, let me try a different approach. One of the areas that I think really is fascinating is in neural interface. That is the ability to interface with the circuitry within the brain and amplify its function. And this is being done. I mean, in fact, an article just came out a couple of days ago about this fellow who was severely injured in a knife fight. Now he has a chip in his brain, so he can think commands to his computer and so forth.
 
 [02:09:28] Art Bell:  
 Wait, back up.

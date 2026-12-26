@@ -2066,7 +2066,7 @@ And he made a pretty convincing case for at least his viewpoint that there's the
 I understand that there is a case to be made. I disagree with it.
 
 [03:05:47] Caller 18 (Pete):  
-Yeah, and she had the contrasting view by satellite from some mathematician who was who was disputing this, and it was a very interesting discussion. If anyone if anyone caught it, but
+Yeah, and she had the contrasting view by satellite from some mathematician who was disputing this, and it was a very interesting discussion. If anyone if anyone caught it, but
 
 [03:06:03] Art Bell:  
 A lot of people caught it. I simply think, and I'll say this again, Pete, that if there is a code in the Bible, and I think there is very little dispute about that, I believe there is a code there. I think it would be nothing so simplistic as an Edgar Cayce-like prediction of things to come. It would be far more profound,

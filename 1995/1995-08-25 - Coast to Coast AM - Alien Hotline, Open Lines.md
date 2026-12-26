@@ -327,7 +327,7 @@ Not on this show. I haven't heard him in. What would you guess? Well,
 Three or four months, maybe.
 
 [00:31:21] Caller 4:  
-Maybe he just get got disgusted trying to get the get the word of the law out, and he didn't seem to be doing pretty well. But all I got to say, Leonard, if you're out there, I enjoyed listening to you, and I'd sure like to hear from you again.
+Maybe he just get got disgusted trying to get the word of the law out, and he didn't seem to be doing pretty well. But all I got to say, Leonard, if you're out there, I enjoyed listening to you, and I'd sure like to hear from you again.
 
 [00:31:33] Art Bell:  
 There you go. Well, he's welcome to spread the word as long as it's not scripture quoting, as you know, that is the rule on the program. East of the Rockies, you're on the air. Hi.
@@ -570,7 +570,7 @@ It was a national goal. We had something to work for. What do we have these days
 It's the new coin, the new dollar coin. That's our national-
 
 [00:39:07] Art Bell:  
-Now the biggest the biggest goal for most people is making it to Friday. Thank you. You know, getting through the week. In other words, the high point of their life is getting to the point where they don't have to go to work for a couple days. Getting to Friday, and individually and as a nation, we lack goals, and that's one of the things that's wrong.
+Now the biggest goal for most people is making it to Friday. Thank you. You know, getting through the week. In other words, the high point of their life is getting to the point where they don't have to go to work for a couple days. Getting to Friday, and individually and as a nation, we lack goals, and that's one of the things that's wrong.
 
 You've got to have goals in life. I have personal ones. I drive myself. I set goals, and I get there by hook or crook, and I don't let very much get in my way. And there are a lot of people who would call me a brutal, ambitious, dictatorial, maniacal, egotistical. And then they would add several other words that I wouldn't be able to broadcast. And you know, to some degree, a little bit of that's true. That is me. We'll be right back.
 

@@ -446,7 +446,7 @@ Mm-hmm.
 And it's not because if the book had no validity, it would die a boring. But it has it because people say, look, just what we found when we and these are intelligent men and women investigated themselves and have sued, gone to court. And wait till I tell you about the primaries. I mean, hang in there, guys. These last primaries, as far as I could determine, were all rigged, and I wrote an article for Media Bypass magazine saying so.
 
 [00:29:18] Art Bell:  
-I've got I've got that article. Okay. Anyway,
+I've got that article. Okay. Anyway,
 
 [00:29:22] James Collier:  
 Yeah, yeah, the people are doing it. They're mad as hell all over this country. I just got back from Florida, and believe me, I was talking to the Republicans of Palm Beach. These are not poor people.
@@ -527,7 +527,7 @@ If people are investigating in their area, you go to your elections division and
 You've got this on tape.
 
 [00:35:12] James Collier:  
-On tape, yeah. Wait, I got I got a punchline on it. That's why I say there's so many hangers in this book that for the people who want to buy it and read it, I hate to give away some of these. But anyway,
+On tape, yeah. Wait, I got a punchline on it. That's why I say there's so many hangers in this book that for the people who want to buy it and read it, I hate to give away some of these. But anyway,
 
 [00:35:21] Art Bell:  
 On you know, here's a question for you: On whose behalf are they doing this? Generally, the incumbents' behalf, I would presume.
@@ -1621,7 +1621,7 @@ Aha, good question. That is, that's a very good question.
 Well, I hope to make the program as interesting as I can.
 
 [01:25:27] Art Bell:  
-All right. Well, let's let's dig into that one. Then it's a good point. How did how did we get those freshmen?
+All right. Well, let's let's dig into that one. Then it's a good point. How did we get those freshmen?
 
 [01:25:33] James Collier:  
 The day after they got elected, it was harder to answer than it is now because I didn't have an answer. But now,
@@ -2099,7 +2099,7 @@ And you'll find that out soon as you start to check.
 All right. On behalf of the broadcast and news media, James, I've got to tell you this. You think a lot of them are in on it. I think that a lot of them are lazy, and I I think that accounts for more of the go along to get along than does
 
 [01:48:13] James Collier:  
-Conspiracy. No, the upper the upper level knows absolutely knows. I mean, the reporter, like the guy from Nashville, he isn't assigned to it. If he was, he'd find out, and he would get fired if he tried to.
+Conspiracy. No, the upper level knows absolutely knows. I mean, the reporter, like the guy from Nashville, he isn't assigned to it. If he was, he'd find out, and he would get fired if he tried to.
 
 [01:48:25] Art Bell:  
 Yeah, I'm not calling him lazy. I'm just calling most election reporters. You know, they sit there and read the numbers off. Yeah, that's
@@ -3037,7 +3037,7 @@ To this very day.
 Yes, certainly is.
 
 [02:38:32] Art Bell:  
-I'm not all right. Well, I appreciate the call, but I'm not sure that I would that I would hunt hunt down specifically. I was never a really big Engelbert Humperdinck fan. You could say that. Actually, I would say that I was as much of a fan of Engelbert Humperdinck as I am of modern opera, which grates on my ear like somebody Running their fingernails down a down a blackboard, you know that sound, right? It's the way opera gets me, and Engelbert affected me the same way. This is CBC.
+I'm not all right. Well, I appreciate the call, but I'm not sure that I would that I would hunt hunt down specifically. I was never a really big Engelbert Humperdinck fan. You could say that. Actually, I would say that I was as much of a fan of Engelbert Humperdinck as I am of modern opera, which grates on my ear like somebody Running their fingernails down a blackboard, you know that sound, right? It's the way opera gets me, and Engelbert affected me the same way. This is CBC.
 
 [02:39:40] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
@@ -3136,7 +3136,7 @@ The same time of the at the same time the critics are watching them because they
 Well, that's true. You mean the premieres,
 
 [02:43:25] Caller 34:  
-Right? How do how do I get to see these premieres?
+Right? How do I get to see these premieres?
 
 [02:43:28] Art Bell:  
 You sneak in.
@@ -3558,7 +3558,7 @@ Morning, everybody. This is my mental get it back together song.
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [02:58:54] Art Bell:  
-You're not going to believe this one. I've got, I've got a fax from Bugs. Man, it's been a long time, dear Art. Remote view two dead Bigfoots. He says feet. I'm not sure which is right. Code word Bugs, and I recognize the handwriting. This indeed is from Bugs. Oh Bugs, where have you been? Wonder if he's about ready to resurface.
+You're not going to believe this one. I've got a fax from Bugs. Man, it's been a long time, dear Art. Remote view two dead Bigfoots. He says feet. I'm not sure which is right. Code word Bugs, and I recognize the handwriting. This indeed is from Bugs. Oh Bugs, where have you been? Wonder if he's about ready to resurface.
 
 And then I've got another one here. Art, hi. Phil here in Reno. I just got some good news today from Dan Mason, the program director of 780 KKOH here in Reno. As of Monday, I will start training to be a board op for KKOH. A dream come true. For I've been wanting to break into radio, and Mister Mason is going to give me the chance. I'd like to ask you some advice, as you are also a board operator. What can I read or study so I can be the best board op I can be? Any help you can offer would be greatly appreciated. Thanks, Phil, in Reno, listening, of course, to KKOH. Well, that's the first good thing you do: listen to your radio station. Then you have to learn certain phrases like, " It was the network, sir." That's always you keep that one to the side. It was the network. Things like that. I don't know, Phil. I don't know what to tell you. Pay attention. Probably one of the, you know, we'll do a board op night again. I did that one night. I had a board op night, and we'll do it again. There are so many people behind the scenes out there, that run the board, run the commercials, run the breaks, and so forth and so on. It's just a zillions of people. Actually, 276 of them in this case, or some some fraction of that. Some of them are run by automation, of course, but there are people out there that do the duty and they read news frequently and the breaks, they take care of the commercial break. They've really got a very big job, so concentrate, keep your wits about you, and practice. Every chance you get, practice. That's the only word I would have for you. It is true, I guess, in a way. I'm a board op. I run my own board. West of the Rockies, you're on the air. Hello.
 
@@ -4007,7 +4007,7 @@ Really?
 Yes, the cutest little thing.
 
 [03:13:40] Art Bell:  
-How did, how did this cat come to you?
+How did this cat come to you?
 
 [03:13:43] Caller 47:  
 I was sitting in the living room dubbing a tape that I want to send to you.

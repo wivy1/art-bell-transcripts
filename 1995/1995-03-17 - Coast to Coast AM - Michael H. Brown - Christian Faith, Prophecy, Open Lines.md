@@ -1446,7 +1446,7 @@ Did it help?
 Let me tell you something. You listen to some of these Bible thumpers. On the Christian side, those are the ones that really make me sick. What does this guy talk about? He talks about some Antichrist coming, and the weird thing is that these guys always want to think somebody's going to come and cause them some trouble. And what's going to happen is that sometime down the line, some Christian nut's going to think, " Oh, well, maybe the Antichrist is coming from the Egyptians or the Muslims or something." So you wind up with twenty thousand Muslims getting killed, wiped out, because some Christian nut thinks the Antichrist is coming from there. If you look throughout history, you look at all the violent stuff that's occurred. It's because some Christian nut has thought that maybe if we wipe out a group of people, we could stop some violence occurring.
 
 [02:21:07] Art Bell:  
-What about what about radical Muslim nuts?
+What about radical Muslim nuts?
 
 [02:21:11] Caller 13 (Charlie):  
 That's what I'm saying. Well, radical radicalism, whether it comes from religion or anything else, is dangerous.

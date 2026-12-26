@@ -49,7 +49,7 @@ You say here I was not at Roswell. I've never seen an alien, to my knowledge. No
 Let me divide it this way. Before 1952, I don't believe that any of the sightings or contacts were ours or were man-made. After that, yes, a great deal of them. But in 1958, worldwide research in over 100 companies and universities across the planet, working in those propulsion systems and publishing, I might add, in the trade journals, the electronics journals, and aerodynamics journals, stopped. Stop publishing in the same month all across the world as though some invisible hand had put a muzzle on them. Not just the U.S. government; it went across national boundaries. And after that, public information was about zilch on electrogravitic propulsion or anti-gravity.
 
 [00:15:41] Art Bell:  
-All right, is that what it is, Stan? Is it actually anti gravity? And I guess I've got to have you explain it again. If it's anti gravity, can you explain how it how it works? Can you again? Remember, we're just poor lay people.
+All right, is that what it is, Stan? Is it actually anti gravity? And I guess I've got to have you explain it again. If it's anti gravity, can you explain how it works? Can you again? Remember, we're just poor lay people.
 
 [00:15:56] Stan Deyo:  
 All right. Two things. When I first started this, I was designing an aircraft which used air that had been slightly heated in temperature, well heated a lot, and had electric current running through it over the top of the saucer shape, and this caused the air to move in a tight pattern around the craft and up to the core and swirl like a bumblebee. It's like instead of having a propeller, you have electrons moving the air around the craft. Now that's an aircraft. Later developments, or in fact the earlier developments, I didn't know about the time in the U.S. research had developed some very complex toroidal coils, ring-shaped, smoke ring-shaped, flat coils. They look somewhat like the Pharaoh's headband, if you can remember that way. They've got the little stripes running around the headband of the Pharaoh's little ring that he used to wear on his head.
@@ -220,7 +220,7 @@ Do you know how that? Can you comment on how that relates to Scallion's latest p
 Well, I got to confess something. I have so much to read that I glance at these newsletters, hit the high points, and put it in the stack with all the rest, and they kind of run together. Can you remind me of what what particular?
 
 [00:32:48] Art Bell:  
-All right. Well, he has predicted a series of four earthquakes that will occur before the end of the year, culminating in a very large earthquake in California. And if this series of quakes completes in the year 1995, he then predicts there will be a major, catastrophic, earth movement that will literally change the western the western map and do a lot more. So when you say that you know things that would cause people to hoard or to drop out, I doubt that you could say anything that would be more shocking or cause people to go in that direction more than he has.
+All right. Well, he has predicted a series of four earthquakes that will occur before the end of the year, culminating in a very large earthquake in California. And if this series of quakes completes in the year 1995, he then predicts there will be a major, catastrophic, earth movement that will literally change the western map and do a lot more. So when you say that you know things that would cause people to hoard or to drop out, I doubt that you could say anything that would be more shocking or cause people to go in that direction more than he has.
 
 [00:33:28] Unknown Speaker 1:  
 So. All
@@ -364,7 +364,7 @@ My question was, it was it a a bending of space, or is that the way you would de
 Yeah, as far as I can understand, it's in line with Einstein was postulating that we can have mass operating in the same area but at different frequencies. Certainly, light can be bent using these pulsed overlapping fields. I've seen that myself in the lab. Beyond that, I can only guess that it's something like the hyperspace jump that you see in the Sci-Fi channels or you know Star Trek or something like that, like a warp of space. If that is the case, theoretically, even light is not a limit velocity.
 
 [00:49:17] Art Bell:  
-Now, here's a good question for you, also by fax. If we have the kind of technology that you are talking about, then and we've been developing it generally since about the 50s, which is what I believe you said, why in the world did we engage in such an expensive, stupid space race to go to the moon and all the all the rest of that? I mean, was it all a charade?
+Now, here's a good question for you, also by fax. If we have the kind of technology that you are talking about, then and we've been developing it generally since about the 50s, which is what I believe you said, why in the world did we engage in such an expensive, stupid space race to go to the moon and all the rest of that? I mean, was it all a charade?
 
 [00:49:44] Stan Deyo:  
 No, not entirely. Understand, you have to justify or explain R&D in a lot of areas that we needed for our own technology. If you have a bona fide space research program, what what you do is you go out to various contractors and say to them, " Will you make this part or this box to do such and such? You have these kind of feeds coming in, and we want these kind of feeds coming out. Here's the parameters. Go build it and send it to us at this place.” And so contractors can make things that can be used in both programs or in space research in general, never knowing what the final product looks like when they put it all together. So it allows you to get a government or public budget for something that is really not in the open arena. It's a black budget legally.
@@ -406,7 +406,7 @@ Are are you there?
 Yeah. Sorry, we just had a glitch on the line.
 
 [00:54:06] Art Bell:  
-All right. All right. So you consider it possible there are others here, and yet at the same time you're telling us straight out that we have this technology, we have these craft, we've had them for some time, and if not all, then a good a good bunch of the ones that people see fly, and I'm pretty well believing that people see these things because I've seen one myself. Yes, I'm sorry to say I have. I was almost afraid to admit it publicly, Stan, but I have seen it. I saw a triangular craft that floated just above my head, and there's no mistaking. It was close. It sure
+All right. All right. So you consider it possible there are others here, and yet at the same time you're telling us straight out that we have this technology, we have these craft, we've had them for some time, and if not all, then a good bunch of the ones that people see fly, and I'm pretty well believing that people see these things because I've seen one myself. Yes, I'm sorry to say I have. I was almost afraid to admit it publicly, Stan, but I have seen it. I saw a triangular craft that floated just above my head, and there's no mistaking. It was close. It sure
 
 [00:54:48] Stan Deyo:  
 Wasn't Venus or the Moon or Swamp Gas.
@@ -700,7 +700,7 @@ And I want to ask Stan if he. I know Lear has some feelings about a demonic aspe
 Yes, I agree with Norio.
 
 [01:15:05] Caller 6 (Dan):  
-Huh. And I wanted, I wanted you to address specifically the relationship of the government's involvement with what might be that particular aspect first, and then second, whether there is a dual aspect to the otherworldliness of the situation. And I'll just listen to it on the phone. Thanks. On the radio.
+Huh. And I wanted you to address specifically the relationship of the government's involvement with what might be that particular aspect first, and then second, whether there is a dual aspect to the otherworldliness of the situation. And I'll just listen to it on the phone. Thanks. On the radio.
 
 [01:15:30] Stan Deyo:  
 Okay, thank you. If I understand correctly what you said, the government's participation in this is a very confusing one at the moment. It is comprised of a lot of people of differing philosophies from the biblical aspect. There are a lot of us, including Norio, I think, that are seeing that the prophecies which speak of Babylon, the new Babylon of this age, does include the United States, if not particularly target the United States as the Babylon of this age, which is not a good thing because it tells people who are members of that community of Babylon to get out of it so they are not afflicted by the same judgments that are going to strike that land. Now, again, this is interpreting prophecy and code from a long time ago. We may be wrong, but that is where we're heading. That government, our government, U.S. government, may actually be in charge of the new Babylon, the confusion of this age. So, the second question, Art, can you remember the second question?
@@ -1331,7 +1331,7 @@ Well, let me take all that back. Let me just say that these guys who constantly 
 We can, Charlie. We can deal with what we can control.
 
 [02:10:31] Caller 17 (Charlie):  
-That's absolutely true, but there are no there are no environmental problems that are going to cause mass extinction, massive loss of life. I don't believe that. And for people who people who come on the radio and say that thing, they're absolutely absurd. And I'll tell you something.
+That's absolutely true, but there are no there are no environmental problems that are going to cause mass extinction, massive loss of life. I don't believe that. And for people who come on the radio and say that thing, they're absolutely absurd. And I'll tell you something.
 
 [02:10:47] Art Bell:  
 Well, it is anybody who does not believe that massive earth movement is possible.
@@ -1409,7 +1409,7 @@ Yeah, if you put in your newsletter, I mean,
 Like a B fifty-two, you know.
 
 [02:15:04] Caller 18 (Bob):  
-And I don't know if it's a Pinocchio theory, or maybe he's a chronic alkie because that booze is the only thing he hasn't he hasn't downed since he's been in there. You know, everything else he has, maybe not booze.
+And I don't know if it's a Pinocchio theory, or maybe he's a chronic alkie because that booze is the only thing he hasn't downed since he's been in there. You know, everything else he has, maybe not booze.
 
 [02:15:20] Art Bell:  
 I wouldn't know that.
@@ -2063,7 +2063,7 @@ So far,
 So far, yeah.
 
 [02:48:43] Caller 28:  
-But there has just been millions who have, who have died in this century from natural disasters. I just happen to pick out some of the big ones.
+But there has just been millions who have died in this century from natural disasters. I just happen to pick out some of the big ones.
 
 [02:48:51] Art Bell:  
 You did very well.

@@ -280,7 +280,7 @@ Oh God.
 Anyway, yeah. I'm sorry. Go ahead.
 
 [00:26:24] Caller 2 (Russ):  
-All right. So I ran up. I ran up the embankment there because a little something. I ran up to the top, and there was the old lady and the old man. They stopped. Their car stopped right where I went in because they saw the whole thing. So and then I saw the truck. He you know he was all the way down the road. He stopped. So I go across the street and I talk to the old the old lady and man, and they go, "Geez, we saw that whole thing. You were right under that truck." I said, "I know." I says, "I said that was so damn scary. I thought I was dead for sure."
+All right. So I ran up. I ran up the embankment there because a little something. I ran up to the top, and there was the old lady and the old man. They stopped. Their car stopped right where I went in because they saw the whole thing. So and then I saw the truck. He you know he was all the way down the road. He stopped. So I go across the street and I talk to the old lady and man, and they go, "Geez, we saw that whole thing. You were right under that truck." I said, "I know." I says, "I said that was so damn scary. I thought I was dead for sure."
 
 So then I look over at the truck and I see the truck driver get out, and I see feet on the other side. Somebody else was in the truck with him driving, and he looks immediately. He gets out of his truck and he's looking under his truck. So I'm, I whistle. I'm going, you know, whistle really loud.
 
@@ -1401,7 +1401,7 @@ What this suggests to me is that for about two weeks before 9/11, that a lot of 
 Yes.
 
 [01:35:15] Dean Radin:  
-And when we get unconscious bad feelings, the first thing that most normal people do is repress it, because who wants to think about bad news all the all the time?
+And when we get unconscious bad feelings, the first thing that most normal people do is repress it, because who wants to think about bad news all the time?
 
 [01:35:24] Art Bell:  
 That's right. Yes.
@@ -2147,7 +2147,7 @@ And I remember when I first started working at SRI, and I had the briefings, the
 Well, I mean, there is, and if there wasn't before, there certainly is now. I mean, the government is being raked over the coals for intelligence failures with respect to 9/11. So I would think that somebody somewhere is getting very desperate with regard to intelligence, and this would be somewhere on the list.
 
 [02:25:48] Dean Radin:  
-Well, one of the things is that it is not anywhere near as reliable as some people would have you believe. You know, we're dealing with subtle human abilities here, even among talented people, and sometimes it is absolutely spectacular with what you can get. But it's a little bit like a like a really good spy satellite with a kind of a smudgy lens every so often. You know, people occasionally will get hits that are veridical, the perfect description of something, but then the next day they won't. And so far, we still do not know.
+Well, one of the things is that it is not anywhere near as reliable as some people would have you believe. You know, we're dealing with subtle human abilities here, even among talented people, and sometimes it is absolutely spectacular with what you can get. But it's a little bit like a really good spy satellite with a kind of a smudgy lens every so often. You know, people occasionally will get hits that are veridical, the perfect description of something, but then the next day they won't. And so far, we still do not know.
 
 [02:26:24] Art Bell:  
 That's right. I mean, but you did talk about briefly, or at least you touched on drugs. And I know it's a sort of verboten subject, but I really am curious how much of an increase in psi ability has been demonstrated under the influence of any sort of psychedelic, any sort of drug that has been tested.
@@ -2484,7 +2484,7 @@ When somebody is under crisis, the amount of information that transfers is incre
 Yes, but if you could produce, as is being done now at I guess quantum level, if you could really produce entangled brains, boy, talk about tickling the tail. I yeah yeah. Well, that's incredible to think about.
 
 [02:48:07] Dean Radin:  
-Yeah, I think I think it is not only going to happen. I think it's inevitable, and there will be a whole new set of questions that arise. But no different than I mean, there are questions now about should we use stem cells?
+Yeah, I think it is not only going to happen. I think it's inevitable, and there will be a whole new set of questions that arise. But no different than I mean, there are questions now about should we use stem cells?
 
 [02:48:20] Art Bell:  
 Oh yes.

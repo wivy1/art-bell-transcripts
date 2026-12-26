@@ -521,7 +521,7 @@ Yes. I have a question. What are the cars like there? Are there Chevys, Fords? D
 Really good questions. Yeah.
 
 [00:21:57] Caller 2 (Robert):  
-Basically, we have we have what's called in Atlanta, which is our equivalent of Detroit, is what's called Trafalgar Ironworks, and they have a variety of different models and makes.
+Basically, we have what's called in Atlanta, which is our equivalent of Detroit, is what's called Trafalgar Ironworks, and they have a variety of different models and makes.
 
 [00:22:14] Art Bell:  
 So, in other words, that is your Detroit?
@@ -694,7 +694,7 @@ Yeah, I realize the canaries are dropping like flies. I realize that we've got g
 Right. So so so then, when does it get better?
 
 [00:26:51] Caller 4:  
-The better part is around the corner, and I would say maybe in ten years. What I what I saw was something that flashed upon me.
+The better part is around the corner, and I would say maybe in ten years. What I saw was something that flashed upon me.
 
 [00:26:58] Art Bell:  
 So you didn't actually then you didn't really travel in time. You saw ahead in time, is what you did.
@@ -931,7 +931,7 @@ How did you recognize yourself? How did you know it was you?
 Good question. I think I recognized my teeth because I've got these very distinct bicuspid teeth that stick out, and I never had orthodontics, and I guess I had my permanent teeth by that age.
 
 [00:33:39] Art Bell:  
-A sort a sort of a Bugs Bunnyism.
+A sort of a Bugs Bunnyism.
 
 [00:33:42] Caller 6 (Bob):  
 Yeah, well, it's pretty bad. It's pretty bad,
@@ -1054,7 +1054,7 @@ Well, you know, you know what's interesting. The only way I can answer that ques
 That was a good answer. That was almost like the guy from NASA. All right, you know, Doctor, there is probably nothing I'm more interested in, and I'm not even sure why, than time travel. It has always been a core, a really, really core fascination for me. If we could travel in time, you know, you know, I had a remote viewer on the other night, Ed Dames, who suggested that there has been intervention here on this planet. That the intervention has been done by those things that we know as UFOs, but not manned by aliens. He said, interestingly, rather manned by men, not exactly humans as we know them now, but humans from the future who have reached back to try and fix the balance of power by sabotaging a couple of programs that would have upset the balance of power and keeping us from destroying ourselves, if time travel ever does become a reality, and I know probably you can argue, gosh, it already is, Art, and we'll get to that part. But would something like that-that kind of manipulation-do you think the nature of time would allow that sort of manipulation?
 
 [00:42:22] David Anderson:  
-I think the answer is is it absolutely yes. I mean, there there is nothing within our first, with nothing within our laws of mathematics and physics that would preclude that from being a possibility. And also, you look at look at the evidence in not only our legend but our legends and folklore are filled with stories about UFO sightings and contacts with aliens from other worlds.
+I think the answer is is it absolutely yes. I mean, there there is nothing within our first, with nothing within our laws of mathematics and physics that would preclude that from being a possibility. And also, you look at the evidence in not only our legend but our legends and folklore are filled with stories about UFO sightings and contacts with aliens from other worlds.
 
 [00:42:41] Art Bell:  
 Yes,
@@ -1246,7 +1246,7 @@ It wasn't even a structure of their language.
 No, but you're absolutely right. I mean, now we even have this atomic clock in Boulder that helps all our other clocks stay dead on time. But what are we measuring? What are we really measuring? We've successfully invented this method, this clock. We look at it; it ticks. It's right or wrong, accurate or not, measured against something. But it is it not really all our own invention?
 
 [01:00:39] David Anderson:  
-You're absolutely right. It's probably you know in that case there there is a mechanical aspect to time. We like to be able to measure things, but what really is it that clocks are measuring? You know, in some ways, time is a label we put on something we don't understand, much like gravity. You know, we could sit here and we could talk for hours about all the equations of gravity and in the forces and all the formulas we have, but what they are representations of something we observe. It's not a definition of why is why is there gravity? Why did two objects? Why are two objects attracted and pull towards each other? We don't know the answer why. And time, in the way, is the same thing. It's a label we put on something to help make our lives a little bit easier.
+You're absolutely right. It's probably you know in that case there there is a mechanical aspect to time. We like to be able to measure things, but what really is it that clocks are measuring? You know, in some ways, time is a label we put on something we don't understand, much like gravity. You know, we could sit here and we could talk for hours about all the equations of gravity and in the forces and all the formulas we have, but what they are representations of something we observe. It's not a definition of why is there gravity? Why did two objects? Why are two objects attracted and pull towards each other? We don't know the answer why. And time, in the way, is the same thing. It's a label we put on something to help make our lives a little bit easier.
 
 [01:01:18] Art Bell:  
 Well, with respect to gravity, I always thought we were held on the planet because of its mass only, but I'm told by people like Professor Kaku that no, we're actually here more because we're being pressed down on than we are held by the mass of Earth. So, you know, the experts are a little confused over this whole issue. They can't really. I've heard gravity defined in an awful lot of different ways by very knowledgeable people.
@@ -1711,13 +1711,13 @@ It was nice speaking with you.
 All right. Well, so some of that does kind of sound like some of what you have done, although using a different plan.
 
 [01:41:00] David Anderson:  
-Yeah. What's interesting to me is I'm more, in some ways, I show my conservativeism more from the classical physics world. But what always amazes me in the former Soviet Union, many facilities, many research centers were doing work with mechanical systems to accomplish time dilation, and I got to admit that I'm not an expert on the mechanical, the mechanical end of systems. Like I can talk more about classical physics from the electromagnetic relativistic.
+Yeah. What's interesting to me is I'm more, in some ways, I show my conservativeism more from the classical physics world. But what always amazes me in the former Soviet Union, many facilities, many research centers were doing work with mechanical systems to accomplish time dilation, and I got to admit that I'm not an expert on the mechanical end of systems. Like I can talk more about classical physics from the electromagnetic relativistic.
 
 [01:41:28] Art Bell:  
 All right. Again, your first experiment involved clocks, and that was very dramatic. The second one involving seeds and plants, very dramatic. And what was the third and the latest?
 
 [01:41:40] David Anderson:  
-The third, we've been we've been working with different strains of bacteria, trying to. We've demonstrated on a living plant organism that our field, other than the 90% kill rate, can actually accelerate a living a process in a living plant organism. Now we're moving on into a single single-celled organisms and different types of bacteria, we have not made a very controversial point. Without surrounding us, we have not made, nor do we intend very soon to make a step to vertebrate animal testing, which is is a is a big move. That's something that's not on the horizon probably for at least a year or two.
+The third, we've been working with different strains of bacteria, trying to. We've demonstrated on a living plant organism that our field, other than the 90% kill rate, can actually accelerate a living a process in a living plant organism. Now we're moving on into a single single-celled organisms and different types of bacteria, we have not made a very controversial point. Without surrounding us, we have not made, nor do we intend very soon to make a step to vertebrate animal testing, which is is a is a big move. That's something that's not on the horizon probably for at least a year or two.
 
 [01:42:19] Art Bell:  
 You know that's really interesting. Most there's a great deal. It's very controversial of of animal experimentation that goes on. Why are you hesitant yet to give it a try? I mean, after all, just an animal. I'm taking a position I don't believe, and I'm just throwing it at you. Why is it not irresistible for you.
@@ -1765,7 +1765,7 @@ What would what would be seen in the chair after you left? At that rate, when yo
 So I would now, for all intents and purposes, not exist in this timeline.
 
 [01:46:35] David Anderson:  
-I think I think physically you exist in this time rate, time timeline. But essentially, you move forward three years. But maybe you move forward in the three years outside of the field. Maybe only in two days inside the field. So in your time, you pass two days, and then you come out on the other end three years later.
+I think physically you exist in this time rate, time timeline. But essentially, you move forward three years. But maybe you move forward in the three years outside of the field. Maybe only in two days inside the field. So in your time, you pass two days, and then you come out on the other end three years later.
 
 [01:46:54] Art Bell:  
 Would I? Where would I land in three years, assuming that you still had? Assuming you still had the seat there, I guess I'd land in the seat.
@@ -1777,7 +1777,7 @@ Yeah.
 But if your lab got in financial trouble and they put a shopping center in, what would happen to me?
 
 [01:47:13] David Anderson:  
-Well, well, being that you're still in the same physical universe. You're just inside a field that is blocking the optical the optical path because of the Dopplering. If if I'll make you a promise, Art, if you jump in the field and we have to sell the lab, we'll make sure we turn the field off and let you step out before we just.
+Well, well, being that you're still in the same physical universe. You're just inside a field that is blocking the optical path because of the Dopplering. If if I'll make you a promise, Art, if you jump in the field and we have to sell the lab, we'll make sure we turn the field off and let you step out before we just.
 
 [01:47:30] Art Bell:  
 I know, but still, in all, if the field were to stop, I would be instantly back, or or could I go to the future and stay there?

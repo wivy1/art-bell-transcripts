@@ -2081,7 +2081,7 @@ Oh. Is that a Wayne Green pronouncement or?
 No, no, that. But I keep reading about that in from a number of different approaches.
 
 [02:01:02] Art Bell:  
-Uh huh. We'll talk about that in a moment. I'd be, I'd be curious to get your opinion on that. 2012, an interesting year. The Mayans think it's very interesting. A lot of my guests think it's very interesting. We'll find out what Wayne Green thinks when we get back from the high desert. I'm Art Bell, and this is CBC.
+Uh huh. We'll talk about that in a moment. I'd be curious to get your opinion on that. 2012, an interesting year. The Mayans think it's very interesting. A lot of my guests think it's very interesting. We'll find out what Wayne Green thinks when we get back from the high desert. I'm Art Bell, and this is CBC.
 
 [02:02:30] Unknown Speaker 1 (recording):  
 Now, here again, Art Bell.
@@ -2510,7 +2510,7 @@ Right.
 Ah, it's hard.
 
 [02:18:14] Wayne Green:  
-We have we have a lot of problems with our government, and you know we're suckers.
+We have a lot of problems with our government, and you know we're suckers.
 
 [02:18:21] Art Bell:  
 Yeah, but we were given this Constitution, Wayne, that says
@@ -2852,7 +2852,7 @@ I believe it's renal though because it's. But.
 Well, the common cold virus is a rhinovirus, I believe.
 
 [02:30:48] Caller 7 (Will):  
-That's right. Anyway, those viruses don't live once temperatures get above, say, 108, sustained for about 20 minutes, and so the idea that I've that I've seen that people have had is that if you could use a type of vapor, you know, like a vapor not hot enough to sear your cilia or anything like that, say, 125 degrees, and go through sessions of breathing that air enough so that the blood that's circulating through your lungs that's being purified by breathing has the opportunity to heat to artificially raise the.
+That's right. Anyway, those viruses don't live once temperatures get above, say, 108, sustained for about 20 minutes, and so the idea that I've seen that people have had is that if you could use a type of vapor, you know, like a vapor not hot enough to sear your cilia or anything like that, say, 125 degrees, and go through sessions of breathing that air enough so that the blood that's circulating through your lungs that's being purified by breathing has the opportunity to heat to artificially raise the.
 
 [02:31:30] Wayne Green:  
 Well, you're all set out there in the desert.

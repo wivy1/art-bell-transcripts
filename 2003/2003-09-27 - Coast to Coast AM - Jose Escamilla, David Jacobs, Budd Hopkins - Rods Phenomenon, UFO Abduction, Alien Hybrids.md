@@ -350,7 +350,7 @@ We have in high shutter setting doing the same thing. So what do we have here?
 Well,
 
 [00:30:33] Jose Escamilla:  
-And we have we have footage of rods in high shutter settings with insects and dragonflies and birds. So what are we dealing with here? So you know, if it's a camera CCD artifact, then you know Sony and a lot of other camera people have to recall their cameras because there's a defect. They're not giving us true.
+And we have footage of rods in high shutter settings with insects and dragonflies and birds. So what are we dealing with here? So you know, if it's a camera CCD artifact, then you know Sony and a lot of other camera people have to recall their cameras because there's a defect. They're not giving us true.
 
 [00:30:50] Art Bell:  
 Well, I'm not sure. This is something that bothers the average person taking you know pictures of a family picnic. So I'm.
@@ -602,7 +602,7 @@ Well, this goes right back to what Budd was talking about as one of the aspects 
 Yeah, that's a good point.
 
 [01:12:04] David Jacobs:  
-What was what was extraordinary about the Linda case was that she was seen being abducted. There, people, all sorts of people on the outside watched her floating through the window. Now,
+What was extraordinary about the Linda case was that she was seen being abducted. There, people, all sorts of people on the outside watched her floating through the window. Now,
 
 [01:12:14] Art Bell:  
 I think what there was a car from the UN or something, wasn't there?
@@ -1183,7 +1183,7 @@ Yes. And then she removed it, and then when she was abducted again, all she reme
 Oh my! So she was actually able to effect an apparent, I say apparent concession from her.
 
 [02:06:31] David Jacobs:  
-Well, the concession was that she would stop doing it, and then they didn't live up to their bargain, and that was. But you see, the problem is that you can't live your life like that. You can't do this every night. She's got a life to live, and there's other ways where people have found where they can kind of stop it a little bit, but but it, but they all intrude so much on a person's life that that your life effectively stops. So, but but it gives us hope. That on an individual basis, this might be stopped in other ways, and which is why I say what we need is people who can who can think seriously about this subject.
+Well, the concession was that she would stop doing it, and then they didn't live up to their bargain, and that was. But you see, the problem is that you can't live your life like that. You can't do this every night. She's got a life to live, and there's other ways where people have found where they can kind of stop it a little bit, but but it, but they all intrude so much on a person's life that that your life effectively stops. So, but but it gives us hope. That on an individual basis, this might be stopped in other ways, and which is why I say what we need is people who can think seriously about this subject.
 
 [02:07:02] Art Bell:  
 Okay, we're barely into it. We've got one more hour. Are you are you good to go?
@@ -1309,7 +1309,7 @@ Well, I, to tell you the truth, I think it is, and it's the reason is I think it
 Oh, I'm so glad you said that because another person fast blasted: "Look, Art, as these hybrids get older, as they mature, some of them are going to get ill. Some of them, for various reasons, are going to go to a doctor. Aren't doctors going to begin to notice a physical change that they can't explain?"
 
 [02:21:25] David Jacobs:  
-Well, that that would happen if they're here on a fairly large scale, and I don't think that anybody would say that quite yet. The most of the time when I've seen hybrids in my own research, it's been as sort of as Budd has indicated a little bit, although he has other cases that indicate differently. But it's been primarily to abduct people, and and I've had, I've had fairly complex hybrid activity here, but still surrounding the abduction of a person, taking a person from her car, having having them, having her follow them, taking them to an abandoned base outside of a military base, for example, outside Washington D.C. Yes. And and and with another hybrid and and and taking a couple of people and and abducting them there and so forth, and and I've had these things, and I've had more complex events happen with hybrids as well, but but I have yet to have a case. Well, I've yet to have more than one case. Let's put it this way: of a person who is obviously living here and working here. But we should have, if there were, if there were the case, we should have like many, many, many, many of these cases already, and and they're still relatively rare, rare enough so that I don't run across them so much, although Budd might. But that's still a rare event.
+Well, that that would happen if they're here on a fairly large scale, and I don't think that anybody would say that quite yet. The most of the time when I've seen hybrids in my own research, it's been as sort of as Budd has indicated a little bit, although he has other cases that indicate differently. But it's been primarily to abduct people, and and I've had fairly complex hybrid activity here, but still surrounding the abduction of a person, taking a person from her car, having having them, having her follow them, taking them to an abandoned base outside of a military base, for example, outside Washington D.C. Yes. And and and with another hybrid and and and taking a couple of people and and abducting them there and so forth, and and I've had these things, and I've had more complex events happen with hybrids as well, but but I have yet to have a case. Well, I've yet to have more than one case. Let's put it this way: of a person who is obviously living here and working here. But we should have, if there were, if there were the case, we should have like many, many, many, many of these cases already, and and they're still relatively rare, rare enough so that I don't run across them so much, although Budd might. But that's still a rare event.
 
 [02:22:55] Art Bell:  
 I wonder if there's any kind of difference or development in the medical community that's been observed, but not necessarily reported on, or anything like that.
@@ -1321,13 +1321,13 @@ Right, and that's an excellent question. And what you're dealing with here prima
 But trained trained trained very carefully to think in a certain way, they would dismiss any oddity of the pattern. They wouldn't be concerned with that. They'd be concerned with patching it up. I mean,
 
 [02:24:02] David Jacobs:  
-They're patching it up, but they'd also be concerned with look at this. This is the weirdest thing I've never seen anything like this. And they might even call in some associates to take a look at it. It's just the weirdest thing. But what they don't know is that other doctors have seen the same thing and have not written it up. And and so they're unaware that what they what they're looking at in fact is a pattern of scarring or a pattern of and just sort of fill in the blank here you know for what ectopias present with, but a pattern of this kind of anomaly that other doctors are seeing too, and they don't realize it's a pattern. They just think it's unique. That's what we see in physicians, for example, anomalous ovarian scarring, which is which is very common with abductees, because sometimes they'll use instruments to go directly into the ovary and take out follicles, and this causes scarring, and it can lead to sterility, because one of the ovaries might might be too encrusted with scar scar tissue to release the an egg, and and this causes obviously awful problems in a person's life, and and doctors will say, you know, I've never seen scarring like this before. It's just amazing, not knowing that many other doctors have all seen the same scarring and all do the same thing.
+They're patching it up, but they'd also be concerned with look at this. This is the weirdest thing I've never seen anything like this. And they might even call in some associates to take a look at it. It's just the weirdest thing. But what they don't know is that other doctors have seen the same thing and have not written it up. And and so they're unaware that what they what they're looking at in fact is a pattern of scarring or a pattern of and just sort of fill in the blank here you know for what ectopias present with, but a pattern of this kind of anomaly that other doctors are seeing too, and they don't realize it's a pattern. They just think it's unique. That's what we see in physicians, for example, anomalous ovarian scarring, which is very common with abductees, because sometimes they'll use instruments to go directly into the ovary and take out follicles, and this causes scarring, and it can lead to sterility, because one of the ovaries might might be too encrusted with scar scar tissue to release the an egg, and and this causes obviously awful problems in a person's life, and and doctors will say, you know, I've never seen scarring like this before. It's just amazing, not knowing that many other doctors have all seen the same scarring and all do the same thing.
 
 [02:25:15] Art Bell:  
 Another thing with medical professionals, they know, and so do police departments, that rapes are incredibly underreported. They they more of them occur than they even hear about. I refer now to the police, for example, medical professionals. People just don't report rapes. Do you think that abductions probably fall into the same category that an awful lot of time somebody is either going to doubt their own sanity or their the social pressure is going to keep them from reporting it that they're incredibly underreported.
 
 [02:25:53] David Jacobs:  
-Absolutely, and people learn in grammar school to keep their mouths shut because if they open their mouths and say, well, these little people have been coming in my room and taking me up to their spaceship and so forth, the teasing starts and it never stops, and they become ostracized from their friends and they learn early on this is something you just don't talk about, and they just prefer to put it in the back of their minds and not even think about it. And I've had many, many, many people who have who have been through this route.
+Absolutely, and people learn in grammar school to keep their mouths shut because if they open their mouths and say, well, these little people have been coming in my room and taking me up to their spaceship and so forth, the teasing starts and it never stops, and they become ostracized from their friends and they learn early on this is something you just don't talk about, and they just prefer to put it in the back of their minds and not even think about it. And I've had many, many, many people who have been through this route.
 
 [02:26:26] Art Bell:  
 Then, when we're looking at the number of abductions that are occurring, how do we factor that in and come up with a number that might be so?
@@ -1363,7 +1363,7 @@ With 5 or 6% was just was crazy.
 You're kidding. You actually had to cook the figures the other way because they were much higher than you thought.
 
 [02:28:08] David Jacobs:  
-That is exactly right. I actually I talked a little bit about this in *The Threat* where where we we decide we we broke the poll in half. We decided we were only going to accept yes answers to what we call higher indicator questions, which which were sort of higher indicator but not quite. And then we refused to accept any people who had who had answered less than four or all five of the questions positively, and you could have answered eight out of the ten questions positively in that poll and not made it to the final statistics.
+That is exactly right. I actually I talked a little bit about this in *The Threat* where where we we decide we we broke the poll in half. We decided we were only going to accept yes answers to what we call higher indicator questions, which which were sort of higher indicator but not quite. And then we refused to accept any people who had answered less than four or all five of the questions positively, and you could have answered eight out of the ten questions positively in that poll and not made it to the final statistics.
 
 [02:28:40] Art Bell:  
 Doctor, our time is up. Your book, *UFOs and Abductions: Challenging the Borders of Knowledge*, sounds like some book that somebody had to run right out and get if they want to know more about what we've been talking about. I thank you for being here.
@@ -1633,7 +1633,7 @@ And the abduction-the last abduction that I remembered was two days after the fi
 Tell me any of the specifics of any of the abductions that you remember. Tell me what you remember about them.
 
 [02:40:23] Caller 2 (Mary):  
-The most vivid abduction experience that I that I feel comfortable sharing in the public.
+The most vivid abduction experience that I feel comfortable sharing in the public.
 
 [02:40:28] Art Bell:  
 Yes.
@@ -1705,7 +1705,7 @@ But you're sure there's not some transference that takes place. For example, fro
 Yes, sir. I have thought about that, and I drove to San Antonio on a regular basis to see Constance Clear, who is considered to be one of the best therapists on abduction issues.
 
 [02:43:41] Art Bell:  
-So you're trying to get help, and and why did why did you do that? What did you hope to get from her? An understanding of what happened to you? Did you want to be regressed? What?
+So you're trying to get help, and and why did you do that? What did you hope to get from her? An understanding of what happened to you? Did you want to be regressed? What?
 
 [02:43:53] Caller 2 (Mary):  
 I wanted to get them to stop abducting me. I I wanted I wanted to get them to stop abducting members of my family.

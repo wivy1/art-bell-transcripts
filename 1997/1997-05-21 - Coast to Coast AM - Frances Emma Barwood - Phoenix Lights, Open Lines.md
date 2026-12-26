@@ -326,7 +326,7 @@ Did Benson do a cartoon on you?
 Uh, as a matter of fact—
 
 [00:26:07] Art Bell:  
-Well, we share that in common then. I've been I've been down the Benson Road a few times myself.
+Well, we share that in common then. I've been down the Benson Road a few times myself.
 
 [00:26:11] Frances Emma Barwood:  
 But I don't have a problem with that because I you know that's what I believe in and I feel, you know, that I was right, and that's that. The other thing was, there's we have a National Memorial Veterans Cemetery here, and some developers tried to put a road right through the middle of it, and kind of underhandedly, they went and did a court suit. They didn't put in the fact that that was a cemetery there, and they brought the plans from 1965, and the judge gave them the right to put this road through this what looked like state land, but it wasn't. It was our national veterans memorial cemetery. So another woman and I went out there and blocked the bulldozers, and you know the veterans were definitely great. I mean they came out there en masse. Unfortunately, the city was very upset with me. But the city was the one that gave them the permit to go through there, and they they knew. I mean, they knew that that was a cemetery. Well, some of those people from this development group have joined on this recall also. So it's been kind of real interesting.
@@ -404,7 +404,7 @@ All right. So you went in and you requested they investigate publicly. Requested
 Well, you know, little odds and ends, little snickers and stuff like that. Which I, you know, that I understand that. But you know, it came out that I asked about UFOs, and I never ever said that. What I said was there were these lights that were over Phoenix and traveling very slow. And you know, they're not investigating. We should look into it. Now, I would think, you know, being the city, that at least there would be some concern as to if okay if this was an airplane and it was you know in our airspace over populated area where it shouldn't be something's wrong here we have to look into it.
 
 [00:30:59] Art Bell:  
-I couldn't agree more. Now did they look into it? What did what did the air force base say? They said is is the article correct? They said we just don't know anything about it. We're not investigating or what?
+I couldn't agree more. Now did they look into it? What did the air force base say? They said is is the article correct? They said we just don't know anything about it. We're not investigating or what?
 
 [00:31:14] Frances Emma Barwood:  
 That's true. They issued a press release and said it wasn't anything we had anything to do with and we're not investigating. And you know every department that they called to find out the news media called to find out you know it was the same thing and including the city of Phoenix. But I didn't know that at the time, and I just couldn't understand it because I'm kind of inquisitive by nature.
@@ -1808,7 +1808,7 @@ Now, here again, Art Bell.
 Well, once again I do seem to be here. “Hi, Art. There was no UCMJ in 1944. It came after or during the Korean War. Women then were not in the armed forces in the sense they are now. They were auxiliaries. There were probably fraternization rules, though. Keep up the good work. Steve, 12:10 a.m. in Philadelphia.” Well, my mom was a drill instructor, so she was, in fact, in the armed services in a very real way. I mean, she was a DI at Camp Lejeune, where I was born. That's a that's a serious, you know. She was one of the first women Marines. Serious women Marines. In fact, you can see a photograph of her on my website. And. I never did like DIs. Mom, fans, of course. I love you, but DIs were never my favorite thing in all the world. I remember San Antonio. DIs were mean as hell. Mine, particularly. Who was he mean? So she was very seriously in the military. Make no mistake about that. My mom was not a secretary to somebody or an aide or something or another. She was a drill instructor, one of the first women Marines, real women Marines, in the Corps. And my dad was an officer. There's no question about that either. Fought on Guadalcanal and so forth and so on. So you know, I've got to consider the remark I made last night. I was wrong. Toward the end of the program, somebody said, "Well, were both your parents commissioned?" And I said, not thinking, "Yes." And of course, that's not true. So, so I don't know. I don't know what the rules were then. I just don't know. I wasn't born yet, and so I'm relying on some of you out there. And here's something from Joseph. Let's see. “I was in the Navy during World War II. The rules then were, in quotes, ‘An officer could date either enlisted or commissioned officer, but not both.’” Well, that muddies the water a little bit. That's interesting. That is interesting, isn't it? And here's.
 
 [02:06:42] Art Bell:  
-And this from Alabama: “Art. I do not believe that we can blame the press for focusing on Lieutenant Flinn and the charge of adultery while leaving the man innocent under the UCMJ, which is the system of law she is subject to. Adultery is defined and is a punishable crime. The man in question, although married to an enlisted woman, is a civilian, so he is subject to civilian law. And I don't know if adultery is a crime under North Dakota law. I know it is in some states.” Well, look, I don't blame the press for focusing on Lieutenant Flinn because that is, in fact, the story. The story, but there is apparently now more to the story, and the focus is clearly remaining on her. And perhaps it should not. Perhaps we should know the whole story. I don't know. I have I have such mixed feelings about it because now I'm beginning to get signs and signals that she lied. And if she lied to investigators once they opened this investigation, then that is a problem that is perhaps even deeper than the adultery business. Do you follow me? Even deeper. It really is. If she lied to investigators, then they may have reason to proceed with a court martial. In my opinion, in its original context, I thought she was getting persecuted mainly because, frankly, she is a woman. East of the Rockies, you're on the air. Hi.
+And this from Alabama: “Art. I do not believe that we can blame the press for focusing on Lieutenant Flinn and the charge of adultery while leaving the man innocent under the UCMJ, which is the system of law she is subject to. Adultery is defined and is a punishable crime. The man in question, although married to an enlisted woman, is a civilian, so he is subject to civilian law. And I don't know if adultery is a crime under North Dakota law. I know it is in some states.” Well, look, I don't blame the press for focusing on Lieutenant Flinn because that is, in fact, the story. The story, but there is apparently now more to the story, and the focus is clearly remaining on her. And perhaps it should not. Perhaps we should know the whole story. I don't know. I have such mixed feelings about it because now I'm beginning to get signs and signals that she lied. And if she lied to investigators once they opened this investigation, then that is a problem that is perhaps even deeper than the adultery business. Do you follow me? Even deeper. It really is. If she lied to investigators, then they may have reason to proceed with a court martial. In my opinion, in its original context, I thought she was getting persecuted mainly because, frankly, she is a woman. East of the Rockies, you're on the air. Hi.
 
 [02:08:33] Caller 16 (John):  
 Hi, Art. This is John. I'm calling from Racine.
@@ -2234,7 +2234,7 @@ I think it's next Saturday.
 Next Saturday, Silver Charm, huh? By now, the odds are pretty pretty slim, I imagine.
 
 [02:25:26] Caller 21 (Carl):  
-Well, right, but like I like I did last time, I picked the first three horses and I got them right in order, and I won.
+Well, right, but like I did last time, I picked the first three horses and I got them right in order, and I won.
 
 [02:25:31] Art Bell:  
 Yeah, I know.
@@ -2285,13 +2285,13 @@ Yeah, well.
 There's some indication she lied to investigators. That that would bring a charge, or could bring a charge.
 
 [02:28:00] Caller 22:  
-Yeah, I'm just getting a little bit tired here of all the media coverage that she's ending up getting, and how they're managing through her attorney to go ahead and get all the free publicity for the upcoming book and movie to be made. But more importantly, I think everybody's missing a number of issues. Number one, we have we have military justice versus civilian justice.
+Yeah, I'm just getting a little bit tired here of all the media coverage that she's ending up getting, and how they're managing through her attorney to go ahead and get all the free publicity for the upcoming book and movie to be made. But more importantly, I think everybody's missing a number of issues. Number one, we have military justice versus civilian justice.
 
 [02:28:23] Art Bell:  
 We also have disobeying an order. That's a you know you cannot disobey a direct order.
 
 [02:28:27] Caller 22:  
-And well, what's very interesting about this is that prior to this one, she had she had another affair with an enlisted male.
+And well, what's very interesting about this is that prior to this one, she had another affair with an enlisted male.
 
 [02:28:36] Art Bell:  
 Okay, Well, I don't know about that one.
@@ -2648,7 +2648,7 @@ That was fun.
 I think you held your own very well.
 
 [02:45:23] Art Bell:  
-I thought I thought John was going to try and get me because I, you know, I had that fax.
+I thought John was going to try and get me because I, you know, I had that fax.
 
 [02:45:27] Caller 26 (Don):  
 Yes,

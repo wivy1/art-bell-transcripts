@@ -2138,7 +2138,7 @@ Well, I definitely agreed in listening to what Doctor Daryl had to say.
 Oh yes. Getting the hell out of there, getting a nice little condo.
 
 [02:12:08] Caller 1 (Denise):  
-Either that, or you know, the person that said the shaman that was a definite a definite good thing to say. You know, a little sage is definitely helpful.
+Either that, or you know, the person that said the shaman that was a definite good thing to say. You know, a little sage is definitely helpful.
 
 [02:12:20] Art Bell:  
 Wasn't that you, Doctor Katia?
@@ -2810,7 +2810,7 @@ First group had a very easy goal. It was plus just below zero during the day. Bu
 Well, they got more severe training.
 
 [02:55:50] Caller 8 (Missing Learjet Tim):  
-Yeah, yeah. This third group comes in in March, and by then it should be maybe the grass will be growing. Who knows? But you know, your favorite movie, one of one of your best movies, is the Seventh Sign with Demi Moore.
+Yeah, yeah. This third group comes in in March, and by then it should be maybe the grass will be growing. Who knows? But you know, your favorite movie, one of your best movies, is the Seventh Sign with Demi Moore.
 
 [02:56:01] Art Bell:  
 That's right.

@@ -423,7 +423,7 @@ All right, I want to go now to something that, again, Tom, you would be the the 
 [00:43:01] Tom Van Flandern:  
 More the latter. I've never really understood the policy. The reward, the incentive for these people to apply for the grants and to build the instruments and design the experiments is that they get a very comfortable salary from the grant and years of work and in a field doing something that they. And of course, since they're the instrument designers and designers and builders, they net, they have a already a very natural leg up on everybody else. On software to analyze the data, they know the behavior of the instrument. They basically know everything they need to know right at the outset when the data starts pouring in, and they would, in the natural course of events, be way ahead of everyone else in analyzing and understanding that data. 
 
-But the six-month proprietary period gives them an advantage, which is which is just insurmountable, and it's a disincentive for other people to attempt to analyze the same data. And more than that, it's a policy that's become abused. I think.
+But the six-month proprietary period gives them an advantage, which is just insurmountable, and it's a disincentive for other people to attempt to analyze the same data. And more than that, it's a policy that's become abused. I think.
 
 [00:44:11] Art Bell:  
 Well, disincentive. They can't examine the data because they don't have access to it.
@@ -555,7 +555,7 @@ And some of those occasions, I thought he was probably he didn't know, and the o
 Sorry, you have not yet even sent me the LCS tape, so I'm standing against Richard.
 
 [01:00:21] Richard C. Hoagland:  
-Well, let me let me tell you what we're doing, and then I'll back up and tell you what's in it. So what I've had a duplicate set of this original data on high quality broadcast version beta sent to a team of orbital dynamicists, celestial mechanics experts, kind of like Tom.
+Well, let me tell you what we're doing, and then I'll back up and tell you what's in it. So what I've had a duplicate set of this original data on high quality broadcast version beta sent to a team of orbital dynamicists, celestial mechanics experts, kind of like Tom.
 
 [01:00:39] Art Bell:  
 I was going to say Tom is in that category.
@@ -874,7 +874,7 @@ And what he you know he made it sound like the Europa stuff came in out of someb
 To go. They didn't tell us what it was, or even that JPL proposed. Now, if you know what it is, tell us. What did JPL propose to do?
 
 [01:20:07] Richard C. Hoagland:  
-The same mission they're going to send to the moons of Mars. The idea was this proposal. I forget the name of the scientist, but he's one of one of the in crowd, you know. Remember, we've been doing this now for thirty some years, right? As a culture, there has developed a whole subculture. And Tom, please break in at any moment. The aerospace community, where everybody scratches everybody's back. You talk about the old boy network. I mean, this is really the old boy network. And there's only a small group of people who who know how to do this, and they all talk to each other, and they all work on each other's projects. And so when NASA puts out these requests, it isn't Joe Blow down the street proposing to go off to look at life on Europa. It's members of the club.
+The same mission they're going to send to the moons of Mars. The idea was this proposal. I forget the name of the scientist, but he's one of the in crowd, you know. Remember, we've been doing this now for thirty some years, right? As a culture, there has developed a whole subculture. And Tom, please break in at any moment. The aerospace community, where everybody scratches everybody's back. You talk about the old boy network. I mean, this is really the old boy network. And there's only a small group of people who who know how to do this, and they all talk to each other, and they all work on each other's projects. And so when NASA puts out these requests, it isn't Joe Blow down the street proposing to go off to look at life on Europa. It's members of the club.
 
 [01:20:52] Art Bell:  
 I understand.
@@ -1087,7 +1087,7 @@ No, I was thinking the orbit. But you go on to rotation. Well,
 Yeah, the period of rotation, the several different numbers arise from the analysis, and they're talking about all kinds of chaotic motion and precessions and so on. What they're actually seeing, of course, is is a mix of the actual spin of the nucleus and the orbiting of various objects around the nucleus.
 
 [01:39:26] Richard C. Hoagland:  
-The other problem is that with a short period comet, and people probably think the 75 years is a long time. Well, it is for a human lifetime, but for celestial events, it's just an eye blink. All right. That meant that comet Halley, and we know that it that it has been changed in terms of its orbit, had to have interacted at least once with one of the major planets of the solar system, right, Tom? If it did a Shoemaker-Levy nine, if it came close to Jupiter or Saturn on its way in the first time or the second time or the ten thousandth time, then that close approach could have stripped off most, if not all, of the satellites, leaving just one object. In other words, Halley is not a good example, and it's the only one we went to because of the historical politics of the missions, not the true science of the missions.
+The other problem is that with a short period comet, and people probably think the 75 years is a long time. Well, it is for a human lifetime, but for celestial events, it's just an eye blink. All right. That meant that comet Halley, and we know that it has been changed in terms of its orbit, had to have interacted at least once with one of the major planets of the solar system, right, Tom? If it did a Shoemaker-Levy nine, if it came close to Jupiter or Saturn on its way in the first time or the second time or the ten thousandth time, then that close approach could have stripped off most, if not all, of the satellites, leaving just one object. In other words, Halley is not a good example, and it's the only one we went to because of the historical politics of the missions, not the true science of the missions.
 
 [01:40:23] Art Bell:  
 All right. One of the questions that I asked the two NASA gentlemen last night was if the equivalent of Shoemaker-Levy nine were coming toward Earth. Could we have done anything about it? And they paused and they thought and they basically said, Nope. You know, we might have done something to a piece of it or pieces of it, but basically we would have been impacted. And if we'd been hit by pieces like that, it would have ended all life. You gentlemen agree?
@@ -1233,7 +1233,7 @@ No, no, no, no, no, no, no. It was the length.
 Yeah, that's what I'm saying. In other words, it was not repeatable. It was a very short duration.
 
 [01:46:42] Richard C. Hoagland:  
-Well, I mean, you could look at an occultation. No, 10 seconds is a huge duration. Tom, tell him what we're what we're going for here.
+Well, I mean, you could look at an occultation. No, 10 seconds is a huge duration. Tom, tell him what we're going for here.
 
 [01:46:48] Tom Van Flandern:  
 Yeah, that implies something much, much larger than any possible single nucleus of the comet.
@@ -1430,7 +1430,7 @@ Uh huh.
 Okay, which is half the size of the Earth, but it has no oceans at present. Which means if you do a calculation for the total land area, Tom, help me on this, okay? It's equivalent to the total land area on Earth. That's a huge amount of real estate to get high res-that is, 2 or 3 meter data, which is 6 or 8 feet data. All right, for the smallest thing you can see, of more than 1 or 2% is going to be pushing it in the two-year life of the expected mission. Just because of computer time and bandwidth and pointing and all those things.
 
 [01:59:42] Tom Van Flandern:  
-Well, just to just to fill in the details a little bit more, the spacecraft will be in an orbit that takes it over both Martian poles every time around, and every two hours roughly. Every two hours, and it will always be flying relative to day and night on Mars, such that the during the during the daytime passes, it'll always be two in the afternoon Mars time. 
+Well, just to fill in the details a little bit more, the spacecraft will be in an orbit that takes it over both Martian poles every time around, and every two hours roughly. Every two hours, and it will always be flying relative to day and night on Mars, such that the during the during the daytime passes, it'll always be two in the afternoon Mars time. 
 
 As it flies over during the course of the two-year mission, it will probably have of the order of six to twelve overflights of the somewhere in the Cydonia region. But the high-res camera is only able to take a strip maybe a kilometer to a kilometer and a half wide, so it could easily fly over, say, the pyramid there, but miss the face or one of the other artifacts. But flying over them and the images going into the camera doesn't get the images to Earth at all ever because the high-resolution data is so many bits, so many pixels. It uses up so much memory.
 
@@ -2086,7 +2086,7 @@ Go ahead.
 Even though it's an unproven method, has anybody thought of the utilization of Kirlian photography in trying to locate the possible energy residue in the asteroid belt of the planet that merits demise?
 
 [02:40:11] Art Bell:  
-Let me let me convert that question. Kirlian photography is interesting. I wonder if it might have any any any application, Richard, toward looking toward the energy that you talk about. this this energy that you speak of.
+Let me convert that question. Kirlian photography is interesting. I wonder if it might have any any any application, Richard, toward looking toward the energy that you talk about. this this energy that you speak of.
 
 [02:40:29] Richard C. Hoagland:  
 You mean the hyperdimensional physics.

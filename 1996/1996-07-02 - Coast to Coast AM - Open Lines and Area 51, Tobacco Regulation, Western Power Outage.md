@@ -200,7 +200,7 @@ I think there's something wrong with that.
 Is that not how you think of Republicans, Charles?
 
 [00:27:09] Caller 3 (Charlie Liberal):  
-Well, Republicans have that record. Let me tell you about why is you know something. Here's what here's what Bob Dole is bucking against. No president this century, and I heard this on a TV show today. I won't mention the name, but it mentioned that no president this century has ever been booted out of office who had a reasonably good, reasonably good economy,
+Well, Republicans have that record. Let me tell you about why is you know something. Here's what Bob Dole is bucking against. No president this century, and I heard this on a TV show today. I won't mention the name, but it mentioned that no president this century has ever been booted out of office who had a reasonably good, reasonably good economy,
 
 [00:27:28] Art Bell:  
 Yeah,

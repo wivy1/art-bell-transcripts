@@ -1051,7 +1051,7 @@ Okay, I'll give it to you. The guy was an absolute genius. He was ingenious. He 
 Yes.
 
 [01:22:54] Edward A. Dames:  
-They're electric pumps. He used water as counterweights. He had oh. He used hydraulics and he used water. So when the block and tackle that he had and all of the gear but there are gearboxes and electric pumps. Yes. Pump water up into holding tanks to use as counterweights until he until he could lift no matter how heavy a block was until he had enough water just to move this thing. Then he positioned it, locked it, and braked it using fulcrums and locking devices to align and position it. And then he just let the water out slowly till it was in place, the place that he wanted. And he released, and then let the rest of the water go. So those are electric pumps that you see in gearboxes.
+They're electric pumps. He used water as counterweights. He had oh. He used hydraulics and he used water. So when the block and tackle that he had and all of the gear but there are gearboxes and electric pumps. Yes. Pump water up into holding tanks to use as counterweights until he could lift no matter how heavy a block was until he had enough water just to move this thing. Then he positioned it, locked it, and braked it using fulcrums and locking devices to align and position it. And then he just let the water out slowly till it was in place, the place that he wanted. And he released, and then let the rest of the water go. So those are electric pumps that you see in gearboxes.
 
 [01:23:46] Art Bell:  
 That's amazing. It is amazing. How do you think that relates to the way the possibility of the way the pyramids were constructed?
@@ -1393,7 +1393,7 @@ Well, that's going to make some talk radio, Ed. Not three months.
 Yeah, it's going to make a lot. It's dicey. It's dicey because you know lots of people are going to start wondering, well, how close is this coming? You know, what are the effects going to be, and all that. Well, as remote viewers, we see the effects. The one good thing
 
 [01:46:43] Art Bell:  
-Here's the one good thing. I mean, if something as horrible as this happened, and our atmosphere would survive, and we could survive by being underground, and we had we had three months, a warning, we could dig lots of holes.
+Here's the one good thing. I mean, if something as horrible as this happened, and our atmosphere would survive, and we could survive by being underground, and we had three months, a warning, we could dig lots of holes.
 
 [01:47:00] Edward A. Dames:  
 Yeah, you could, but remember, it's going to take a while to rebuild infrastructure, and a lot of the places that are are hit by those kinds of winds, and you've got a Mad Max scenario in a lot of spots. So it's important to have a lot of fresh water.
@@ -1723,7 +1723,7 @@ Yeah, I do not know him. But isn't I was going to ask you just a couple quick qu
 We can't do it. We can't do it, Don. It's just something. Our mind is outside of time, and we don't have any any scale, any way of registering the time. We can do it indirectly, but it's a lot of work.
 
 [02:05:45] Caller 9 (Don):  
-Yeah, you kind of kind of chase it around, right?
+Yeah, you kind of chase it around, right?
 
 [02:05:47] Art Bell:  
 There must be something though that made you say it could be as early as two thousand three.

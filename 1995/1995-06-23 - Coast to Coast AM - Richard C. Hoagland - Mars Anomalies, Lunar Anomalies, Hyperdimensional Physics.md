@@ -76,7 +76,7 @@ You mean the Johnson Space Center in Houston?
 Yeah, that's right. Okay.
 
 [00:06:51] Richard C. Hoagland:  
-Well, NASA, when I say NASA, let me let me hurry to make the distinction. There are about 28,000 current employees of NASA. Unfortunately, if this administration has its way, at the end of the next couple of years, there will be maybe 5,000 left because he wants to eliminate something like 20,000 NASA employees. That's one thing.
+Well, NASA, when I say NASA, let me hurry to make the distinction. There are about 28,000 current employees of NASA. Unfortunately, if this administration has its way, at the end of the next couple of years, there will be maybe 5,000 left because he wants to eliminate something like 20,000 NASA employees. That's one thing.
 
 [00:07:10] Art Bell:  
 I've got a little release here. It says the following statement from NASA Administrator Daniel Goldin on the proposed cuts to the agency's Mission to Planet Earth program, released today through the President's Office of Science and Technology. It's a $2.7 billion reduction on how they look even back at Earth,
@@ -98,7 +98,7 @@ Most of those people deserve medals because of the long hours, the dedication, t
 All right, tell me this. Having said that about the employees, how could it really be that nobody at NASA knows essentially what you know, or has concluded what you have concluded, or can you not say that?
 
 [00:09:14] Richard C. Hoagland:  
-It's an excellent question, Art, and because I try to stick with evidence and data, let me let me give you some evidence. And we're really starting at the back end of the story now because we have much more evidence now that data on the moon, on the structures on the moon, has been withheld than we do on Mars. Mars is still a kind of open question. It's like, did anybody really know, except long after the fact? In terms of the moon, it is clear now, from our three years of inquiry, which we laid out at Ohio State last year, that someone, based on the unmanned robotic probes that were sent to the moon in the early and mid-'60s, before the astronauts went, had to have looked at and analyzed and discovered what was on those pictures, and then directed the specific Apollo missions to acquire key data in such a way that a) there would be new information, and b) the astronauts would not kill themselves.
+It's an excellent question, Art, and because I try to stick with evidence and data, let me give you some evidence. And we're really starting at the back end of the story now because we have much more evidence now that data on the moon, on the structures on the moon, has been withheld than we do on Mars. Mars is still a kind of open question. It's like, did anybody really know, except long after the fact? In terms of the moon, it is clear now, from our three years of inquiry, which we laid out at Ohio State last year, that someone, based on the unmanned robotic probes that were sent to the moon in the early and mid-'60s, before the astronauts went, had to have looked at and analyzed and discovered what was on those pictures, and then directed the specific Apollo missions to acquire key data in such a way that a) there would be new information, and b) the astronauts would not kill themselves.
 
 [00:10:07] Art Bell:  
 Okay, well,
@@ -1391,7 +1391,7 @@ So the long and the short of it is, if there was something not wrong with Hubble
 And so why do you think?
 
 [01:25:20] Richard C. Hoagland:  
-Well, let me let me track a little further on this.
+Well, let me track a little further on this.
 
 [01:25:22] Art Bell:  
 Right.
@@ -2073,7 +2073,7 @@ Yes.
 [01:53:11] Richard C. Hoagland:  
 And found stunning things there, you and I, Art, and a few of our friends, can ante up the money, and we can go to the moon day after tomorrow.
 
-Now we can't physically go with our bodies, but we can send our robots. We can basically create what I'm calling the Radio Shack mission, and go to, go to the moon.
+Now we can't physically go with our bodies, but we can send our robots. We can basically create what I'm calling the Radio Shack mission, and go to the moon.
 
 [01:53:28] Art Bell:  
 You know, I got a-
@@ -2361,7 +2361,7 @@ And I am determined we're all going to get to the bottom of it and put this to u
 All right, we've got to do it. Let's get to the moon. The moon is close. The moon can be examined. The moon has been examined. You've got some new stuff. First, let's cover the old stuff. What I say, old stuff. I know you're talking about giant crystalline or glass structures that you believe you found on the moon.
 
 [02:08:35] Richard C. Hoagland:  
-Let me let me give a synopsis again of the history. The easiest way into this is to track the history.
+Let me give a synopsis again of the history. The easiest way into this is to track the history.
 
 [02:08:40] Art Bell:  
 All right, good.
@@ -2866,7 +2866,7 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 Normally this program is very caller intensive. Obviously this morning it has not been, and my antenna has just been to get a very great deal of information out, and we certainly have accomplished that. And there is more, some critical information yet to come. A couple of quick announcements. One, if you want a copy of this program, I can understand that you would. You can get one now by calling 1-800-917-4278. Let me repeat that number: 1-800-917-4278. That line is open twenty-four hours a day, and you're going to want to request the Richard C. Hoagland program. Richard, all right. Let us try and begin moving quickly to cover information we've covered in previous shows. You have found large crystalline glass structures. I don't know whether you want to call them apartment buildings or office buildings or structures of some kind.
 
 [02:34:28] Richard C. Hoagland:  
-Well, let me let me let me give a generic characterization.
+Well, let me give a generic characterization.
 
 [02:34:30] Art Bell:  
 Yeah, please. Okay.

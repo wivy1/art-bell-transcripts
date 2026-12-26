@@ -86,7 +86,7 @@ Yeah, we know about some of the discoveries. There was a Fox had a show on this 
 Right?
 
 [00:17:59] Gordon-Michael Scallion:  
-They showed a few scenes of it, a few clips of it. That's only the beginning of it. In my book, I describe that somewhere around '95, they would find some hidden chambers beneath the Sphinx, right, and then that would lead to further discoveries, and eventually those discoveries would come to light, probably in the year 2000 or 2001. And so we're now in that window, that cycle where these discoveries are going to come out, and it's going to change the world. I guess the only way I can describe it would be like, you know, when when they released the stealth fighter, the one seventeen, and they rolled it out and let the let the film crews take pictures of it. Everybody was amazed. They said, you know, "Is this wonderful?"
+They showed a few scenes of it, a few clips of it. That's only the beginning of it. In my book, I describe that somewhere around '95, they would find some hidden chambers beneath the Sphinx, right, and then that would lead to further discoveries, and eventually those discoveries would come to light, probably in the year 2000 or 2001. And so we're now in that window, that cycle where these discoveries are going to come out, and it's going to change the world. I guess the only way I can describe it would be like, you know, when when they released the stealth fighter, the one seventeen, and they rolled it out and let the film crews take pictures of it. Everybody was amazed. They said, you know, "Is this wonderful?"
 
 [00:19:09] Art Bell:  
 I remember.
@@ -308,7 +308,7 @@ Below the ground, several hundred feet below the ground. And so, while the Great
 I know you do.
 
 [00:41:02] Gordon-Michael Scallion:  
-And and so you know when I look at you know things, I look at from an engineering point of view to see how. And when you go in there and you look at it, I think I think even if you were a layperson, you would realize that it would be physically impossible for us to build that structure today. It'd be-it's just a physical impossibility.
+And and so you know when I look at you know things, I look at from an engineering point of view to see how. And when you go in there and you look at it, I think even if you were a layperson, you would realize that it would be physically impossible for us to build that structure today. It'd be-it's just a physical impossibility.
 
 [00:41:21] Art Bell:  
 It is.
@@ -436,7 +436,7 @@ It is part of it. It's according to the American Red Cross. This is the 1999 was
 They've had a lot of work lately.
 
 [01:03:35] Gordon-Michael Scallion:  
-Well, I mean, look at the you know we've got we've got the unbelievable floods that just occurred Venezuela. And and we have a count of you know twenty thirty thousand souls, and then if we look back, shortly after the time of the eclipse, we see the Turkey quake and and cyclones, and you know, and then the floods we had in North Carolina, and and even in your state. One of the things that I said last time I was on your show is that we would see water in Nevada, and and so you had you had those conditions in North Carolina. So we're seeing all of this. The and of course if you look if you look at you know what the media would tend to say is that well it was an El Nino and then it was a La Nina.
+Well, I mean, look at the you know we've got we've got the unbelievable floods that just occurred Venezuela. And and we have a count of you know twenty thirty thousand souls, and then if we look back, shortly after the time of the eclipse, we see the Turkey quake and and cyclones, and you know, and then the floods we had in North Carolina, and and even in your state. One of the things that I said last time I was on your show is that we would see water in Nevada, and and so you had those conditions in North Carolina. So we're seeing all of this. The and of course if you look if you look at you know what the media would tend to say is that well it was an El Nino and then it was a La Nina.
 
 [01:04:30] Art Bell:  
 I know,
@@ -535,7 +535,7 @@ Well, that is not caused by global warming. I mean, I mean, it's just-it's just 
 Well, now you're right about that because they said the thickness of the ice at the Arctic is 40% less than two decades ago. Now, that-that's incredible. That's an incredible amount of fresh water suddenly going into the the Arctic Ocean. That's just incredible amount. And
 
 [01:12:38] Gordon-Michael Scallion:  
-That should continue to increase until until there's a until the Earth stabilizes itself again, and the stability would be that, just like a gyroscope, you know, it finds a new, a new balancing point. Once it finds that balancing point, you know, it's okay. So, is it the end of the world? I don't think so, but I do believe that that the weather patterns that we have seen this year, which are off the charts, will will continue next year and and more so. We we've got a we've got a phenomena coming up here, which I'm sure you must have talked about on your show at one time, which is this planetary alignment that's coming up this spring,
+That should continue to increase until until there's a until the Earth stabilizes itself again, and the stability would be that, just like a gyroscope, you know, it finds a new balancing point. Once it finds that balancing point, you know, it's okay. So, is it the end of the world? I don't think so, but I do believe that that the weather patterns that we have seen this year, which are off the charts, will will continue next year and and more so. We we've got a we've got a phenomena coming up here, which I'm sure you must have talked about on your show at one time, which is this planetary alignment that's coming up this spring,
 
 [01:13:28] Art Bell:  
 May fifth, two thousand.
@@ -652,7 +652,7 @@ Well, it depends on what what scientific group is studying it. There is no conse
 Well, except that it's not all that stable right now. And as you look at the current signs that we know about and can document, what's your feeling with regard to where we are? I mean, here we are moving along with all these signs we all can see. Where are we with respect to the shift?
 
 [01:27:11] Gordon-Michael Scallion:  
-Well, the window that I that I published in ninety one and wrote about it extensively in my book was that there would be two time periods where we really had to watch out for the triggers. A visionary or a futurist can see can see things very clearly, but to put a date on things becomes very difficult for any intuitive. You have to either have a dream where you actually see a newspaper that gives you a date, or you have to study the signs that you're seeing. You know, is it spring? Is it summer? Is it snow in the ground? Can you see license plates? You know, you have to look for things that give you a clue.
+Well, the window that I published in ninety one and wrote about it extensively in my book was that there would be two time periods where we really had to watch out for the triggers. A visionary or a futurist can see can see things very clearly, but to put a date on things becomes very difficult for any intuitive. You have to either have a dream where you actually see a newspaper that gives you a date, or you have to study the signs that you're seeing. You know, is it spring? Is it summer? Is it snow in the ground? Can you see license plates? You know, you have to look for things that give you a clue.
 
 [01:27:56] Art Bell:  
 Sure.
@@ -900,7 +900,7 @@ I was one of those who felt that the market would would do a correction near the
 But it didn't.
 
 [01:56:57] Gordon-Michael Scallion:  
-It didn't, and it's defying things, but if you follow any cycle, I mean there will be a correction. What's driving the market, which is becoming an international thing, of course, is the technology stocks, and you know you've got a few stocks that are heavily weighted. You know the the the Qualcomm's and the Microsofts. I mean you've got these few stocks here who are who are moving so fast, and yet there's nothing solid. I mean if you ask, if they had to liquidate, the value is not there. It's so overinflated. It's all based on potential. But I see I see the technical market continuing to race ahead. I do see the Fed stepping in next year a couple times.
+It didn't, and it's defying things, but if you follow any cycle, I mean there will be a correction. What's driving the market, which is becoming an international thing, of course, is the technology stocks, and you know you've got a few stocks that are heavily weighted. You know the the the Qualcomm's and the Microsofts. I mean you've got these few stocks here who are moving so fast, and yet there's nothing solid. I mean if you ask, if they had to liquidate, the value is not there. It's so overinflated. It's all based on potential. But I see I see the technical market continuing to race ahead. I do see the Fed stepping in next year a couple times.
 
 [01:57:46] Art Bell:  
 So in other words, the interest rates probably will bump a couple of times to try.
@@ -978,7 +978,7 @@ I heard that the A.R.E. had proposed it. I didn't know that it had.
 The FCC just came out with a rulemaking.
 
 [02:02:57] Gordon-Michael Scallion:  
-I know had gone down and I had an advanced class, and I had I had taken the code at back in the days when you could go down to an FCC station and take it.
+I know had gone down and I had an advanced class, and I had taken the code at back in the days when you could go down to an FCC station and take it.
 
 [02:03:10] Art Bell:  
 Same here.
@@ -1070,7 +1070,7 @@ The changes I've seen in people in 1988, I did a paper and distributed it, and a
 You're talking about an evolutionary change.
 
 [02:13:33] Gordon-Michael Scallion:  
-It is. It's another sub race of a people, and the changes of the race are due to the changes in our solar activity, position of our Earth relative to the Sun, the axis angle is going to change, and all that is going to create, bring about changes, just like a tree will go through changes, or an animal, for example, in the winter will get thicker fur as part of its natural cycle. If it's warm all the time, then the animal will change. It'll adapt, just as we will. And so these children, these these Blu-ray children, are are what I saw occurring in the the 90s, and then as we get into the year 2012, 2015, we see these the people who were born, not the people who are born now, but the people who are born at those years. If you looked at them, they would look different. That the the almost the pigmentation is is different in their skin. Whether whether you were you know black or white or red makes no difference. The pigmentation of the skin would give it almost a cast of a very very you know very ever so faint blue. But that but this is like the new generations, if you will, the new the new millennium children.
+It is. It's another sub race of a people, and the changes of the race are due to the changes in our solar activity, position of our Earth relative to the Sun, the axis angle is going to change, and all that is going to create, bring about changes, just like a tree will go through changes, or an animal, for example, in the winter will get thicker fur as part of its natural cycle. If it's warm all the time, then the animal will change. It'll adapt, just as we will. And so these children, these these Blu-ray children, are are what I saw occurring in the the 90s, and then as we get into the year 2012, 2015, we see these the people who were born, not the people who are born now, but the people who are born at those years. If you looked at them, they would look different. That the the almost the pigmentation is is different in their skin. Whether whether you were you know black or white or red makes no difference. The pigmentation of the skin would give it almost a cast of a very very you know very ever so faint blue. But that but this is like the new generations, if you will, the new millennium children.
 
 [02:14:53] Art Bell:  
 Well, we already have children in Australia who are required to wear headgear when they're outside going to school, whatever, because of the thinning of the ozone. And is that the kind of thing that produces an evolutionary change?
@@ -1097,7 +1097,7 @@ Hi, Karen.
 I'm so glad you're on. Thank you. I really am. In a nutshell, you're putting so much together, but my question is, how do we pack our nutshell? I mean, all of this that you're telling us. How do we draw it all together, and kind of you know put together what we had before, what you said about the pyramid, in material, technology, spirit. How can we, in baby steps, like one, two, three, keep this going? Now that we have an understanding of it, we need to apply whatever we're made of to make this come about, and it may be baby steps, but we can kind of lay a better path for those children you're talking about. And I have witnessed some of these children that you're talking about. That's why I'm asking: How do we assist our future generations? So that nothing fizzes. We don't want to go backwards.
 
 [02:16:42] Gordon-Michael Scallion:  
-I don't think we will go backwards. I think it's a natural process. One of the things that I that I hear parents telling me is that that their children, ages you know three years old, four years old, are are really becoming the parents. Yeah. I hear this over and over again of how parents are learning from their children.
+I don't think we will go backwards. I think it's a natural process. One of the things that I hear parents telling me is that that their children, ages you know three years old, four years old, are are really becoming the parents. Yeah. I hear this over and over again of how parents are learning from their children.
 
 [02:17:01] Unknown Speaker 13:  
 Yes.
@@ -1760,7 +1760,7 @@ Well, among other things, but also to cover up the fact that the calendar was of
 Right.
 
 [03:08:09] Richard C. Hoagland:  
-Well, but suppose there is a bigger clock. Suppose there is an absolute clock. Suppose there's a fundamental clock like the like the atomic clock at Boulder, to use an analogy.
+Well, but suppose there is a bigger clock. Suppose there is an absolute clock. Suppose there's a fundamental clock like the atomic clock at Boulder, to use an analogy.
 
 [03:08:20] Art Bell:  
 The new one. They've got-
@@ -4425,7 +4425,7 @@ That's it.
 Ah! I got a prediction for you too.
 
 [04:41:53] Art Bell:  
-All right, it'll be it'll be number sixty-four.
+All right, it'll be number sixty-four.
 
 [04:41:56] Caller 36:  
 I say that this year you're going to become the king of the herb-infused, flavored oil pizza sauce empire, and you're going to market and make a million.

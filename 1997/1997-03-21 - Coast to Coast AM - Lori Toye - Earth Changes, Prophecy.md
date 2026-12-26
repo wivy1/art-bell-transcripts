@@ -161,7 +161,7 @@ Do too.
 What is okay? What is the process then that removes one eventually from the cycle? If you can lay it out in layman's words, what kind of growth has to occur?
 
 [00:21:38] Lori Toye:  
-Well, the way that I understand it is, it's spiritual growth that we learn to grow in love and compassion, and I think I think we're pretty low on the level there. But to learn to live with peace and respect for one another, that's what I understand, at least from the teachings that I've been given.
+Well, the way that I understand it is, it's spiritual growth that we learn to grow in love and compassion, and I think we're pretty low on the level there. But to learn to live with peace and respect for one another, that's what I understand, at least from the teachings that I've been given.
 
 [00:22:01] Art Bell:  
 Well, that okay, that sounds right. And but you chuckled, and you said we're pretty far from that. I just have written a book myself after about 13 years of doing this program, Lori. It's called The Quickening, and in a very brief moment, I will explain to you what I have observed, just you know, watching the news every day, day in and day out, socially, economically, politically, with respect to earth changes, the weather that we're having right now-it's intense.
@@ -209,7 +209,7 @@ How could we not?
 Okay, you're one who does know what's coming. Yes. So I, I guess you know the really important question is, what what is coming?
 
 [00:23:52] Lori Toye:  
-Well, the prophecies that we were shown, you know, getting back to the story when when I saw the saw the map again, it's not going to be an easy time. The first event that the masters spoke about was meteor asteroid that was coming towards a planet. They referred. I've come to understand now from updated work with the master teachers. They taught. There's two prophecies. They talk about the blue star, which we are experiencing right now.
+Well, the prophecies that we were shown, you know, getting back to the story when when I saw the map again, it's not going to be an easy time. The first event that the masters spoke about was meteor asteroid that was coming towards a planet. They referred. I've come to understand now from updated work with the master teachers. They taught. There's two prophecies. They talk about the blue star, which we are experiencing right now.
 
 [00:24:29] Art Bell:  
 That's the one in our sky now.
@@ -1247,7 +1247,7 @@ Ted Daniels is doing that work.
 Really?
 
 [01:36:02] Lori Toye:  
-Yes. Very interesting, man. Met him at our prophecy conference in Philadelphia in 1995. New Age Journal did a very interesting article about his work. He does keep track of as much information as possible. I think I think that you're speaking about something that is is needed. Though I think we need more than one person doing that because we almost need to have someone who's creating a clearinghouse for this type of information.
+Yes. Very interesting, man. Met him at our prophecy conference in Philadelphia in 1995. New Age Journal did a very interesting article about his work. He does keep track of as much information as possible. I think that you're speaking about something that is is needed. Though I think we need more than one person doing that because we almost need to have someone who's creating a clearinghouse for this type of information.
 
 [01:36:33] Art Bell:  
 That's what I would like.

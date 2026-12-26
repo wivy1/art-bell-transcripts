@@ -3608,7 +3608,7 @@ That is true.
 Oh, actually, same place, different time.
 
 [02:56:41] Caller 34:  
-The reason I say that, though, is just the idea that goes along with that storyline. But that is, I think, that if I was to say, okay, there is time travel, that is how it's done, because you have you have to have that added perspective, which is kind of the psychological perspective. Sure. You know, mind has a lot of power, so I was kind of curious about that, and I think it's out there. I think it's been out there for a long time. I wonder, though, how many people actually know know that they are time travelers. Do you think they know?
+The reason I say that, though, is just the idea that goes along with that storyline. But that is, I think, that if I was to say, okay, there is time travel, that is how it's done, because you have to have that added perspective, which is kind of the psychological perspective. Sure. You know, mind has a lot of power, so I was kind of curious about that, and I think it's out there. I think it's been out there for a long time. I wonder, though, how many people actually know know that they are time travelers. Do you think they know?
 
 [02:57:18] Art Bell:  
 Well, I can guarantee you this: if I woke up in 1700s, I'd definitely know. I'm not sure I'd open my mouth and tell anybody.
@@ -4085,13 +4085,13 @@ We ate it a lot. My children were young, and we were used to it because we came 
 You mean actually no meat at all?
 
 [03:20:07] Caller 39:  
-No meat at all in some markets. Even the even the chicken has disappeared. But I have a private farm. The woman's relative is a butcher in a small town from here, and so I buy two lamb at a time, slaughtered and cut the way I want it, and freeze it. So I've got probably about four freezers here full of that. Plus I have spam.
+No meat at all in some markets. Even the chicken has disappeared. But I have a private farm. The woman's relative is a butcher in a small town from here, and so I buy two lamb at a time, slaughtered and cut the way I want it, and freeze it. So I've got probably about four freezers here full of that. Plus I have spam.
 
 [03:20:32] Art Bell:  
 Well, I sure hope that's not the future for us.
 
 [03:20:35] Caller 39:  
-If it's over there, the best thing they can do is see. I live on in the middle of a farm, but it's not an animal arboretum at all. It's a it grows grain. We rent this farmhouse, and the what everyone around here. But there's a dairy herd across the across the road from us. What everyone does is they put down straw across their driveways, and they put a disinfectant on it. Now I also live on a public footpath that goes down the lane and then crosses the fields because over here public footpaths are all over the country. I mean, you can walk through somebody's backyard if it's a designated public footpath. So they have closed.
+If it's over there, the best thing they can do is see. I live on in the middle of a farm, but it's not an animal arboretum at all. It's a it grows grain. We rent this farmhouse, and the what everyone around here. But there's a dairy herd across the road from us. What everyone does is they put down straw across their driveways, and they put a disinfectant on it. Now I also live on a public footpath that goes down the lane and then crosses the fields because over here public footpaths are all over the country. I mean, you can walk through somebody's backyard if it's a designated public footpath. So they have closed.
 
 [03:21:18] Art Bell:  
 Boy, I'll tell you what. If you try that in Texas, you get shot.

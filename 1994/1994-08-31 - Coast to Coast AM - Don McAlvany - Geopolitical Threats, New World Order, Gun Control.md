@@ -174,7 +174,7 @@ Indeed, indeed. And so people still insure it. By the way, I'll make a predictio
 I agree with you.
 
 [00:20:55] Don McAlvany:  
-But let me tell you something. Don't ever underestimate Bill Clinton. They've been they've been telling him telling us he was down and out ever since the primaries in 1992, and this guy, this guy is, you know, he, he is a real rebounder.
+But let me tell you something. Don't ever underestimate Bill Clinton. They've been telling him telling us he was down and out ever since the primaries in 1992, and this guy, this guy is, you know, he, he is a real rebounder.
 
 But in answer to your question, it's accelerating dramatically under Bill Clinton. They are rapidly dismantling our defense industry. They are closing down our production lines all over the country. We are closing down our military bases. We are closing down bases all over the world, and so we are rapidly downsizing the U.S. military, and that's part of it. The downsizing of the military, the closing of our defense industry, but then even equally ominous, we are moving what's going to be left of the military under the command of the United Nations.
 
@@ -277,7 +277,7 @@ Jack McLamb, a highly decorated police officer from Arizona, will be one of the 
 I'll be speaking about you know, eight is the. I'll be speaking about the coming depression, what you do to get out of harm's way. That way, the new world order, the Russians, and so forth. So there's a bunch of good speakers. It's they're really good meetings, but they're for constitutionalists, traditionalists, patriotic type people who are thinkers who are really concerned about the country.
 
 [00:36:27] Art Bell:  
-A lot of lot of people in this audience very much like that. Look, it's going to be the Preparedness Expo '94, September 9, 10, and 11 at the Seattle Center. Correct?
+A lot of people in this audience very much like that. Look, it's going to be the Preparedness Expo '94, September 9, 10, and 11 at the Seattle Center. Correct?
 
 [00:36:36] Don McAlvany:  
 Yeah, it starts, I think, noon on Friday. That's next Friday. Goes to about eight o'clock on Sunday night. I mean the price is right. I mean you can get out of the meeting like for a few bucks, and I mean, you can come hear me speak for, like, $5, which is fairly inexpensive.
@@ -402,7 +402,7 @@ Yeah, I've got the pictures.
 [00:49:34] Don McAlvany:  
 You and I've got probably a lot of the same pictures. The fact that Russian troops are now to be brought onto U.S. soil to be trained - it's actually been going on for a couple of years, but they've now publicly acknowledged that they're doing the same. U.N. troops being trained in this country. I think we are moving towards some sort of a crisis.
 
-In my new newsletter that we mentioned in the last hour, America at the Crossroads: Freedom or Slavery, we talk about the fact that what they what they can't get done with through the Congress, and you can get some things through the Congress because I do believe it's the greatest group of idiots ever assembled under one roof in the history of the world. And so you get a lot lot of stuff through these idiots. By the way, the Republicans are no better than the Democrats. Everything Clinton gets, he ultimately gets with the help of the Republicans.
+In my new newsletter that we mentioned in the last hour, America at the Crossroads: Freedom or Slavery, we talk about the fact that what they can't get done with through the Congress, and you can get some things through the Congress because I do believe it's the greatest group of idiots ever assembled under one roof in the history of the world. And so you get a lot lot of stuff through these idiots. By the way, the Republicans are no better than the Democrats. Everything Clinton gets, he ultimately gets with the help of the Republicans.
 
 [00:50:20] Art Bell:  
 It's the truth.
@@ -464,7 +464,7 @@ To what they're trying to do.
 That's right, and -
 
 [00:54:26] Don McAlvany:  
-So people are waking up across the hinterland. And let me let me tell you, there is some good news out there. Let's talk about the good news for just a minute.
+So people are waking up across the hinterland. And let me tell you, there is some good news out there. Let's talk about the good news for just a minute.
 
 When when Hitler installed his dictatorship, and Lenin in Russia, Mao in China, Castro in Cuba, and so forth, they had a lot going for them. But one of the things that they didn't have going against them is they didn't have radio talk shows like yours. And I don't, there's, I have major problems with Russell involved, but some of what he says is good. But you know, there's hundreds and hundreds and hundreds of radio talk shows around the country that are reaching tens of millions of Americans every single day, and they're telling them what they don't want to know. There's a, there are major holes that have been punched in their information monopoly, and it's really hurting them bad. That's why they pushed the fairness doctrine last year, and they'll keep trying to push it to try to put guys like you off the radio.
 
@@ -694,7 +694,7 @@ Yeah, the American people slept through that one, but that's the bad news. And o
 Yes.
 
 [01:22:25] Don McAlvany:  
-The point is, Waco did was a wake-up call to a lot of people in the remnant. Okay, that 5 or 10% on our side-the traditionalists, the conservatives, the Christians-there, there, there have been a lot of people woken up as a result of Waco. Yes, they whitewashed it. Yes, they covered up, just like they're doing Whitewater and the Vince Foster murder and all of all of the stuff the mendacity the Clintistas are doing. They're covering those things up, and and expect them to. They control the levers of power in this country, so don't be surprised. But I think they've gone so far on some things, and because of our information network that we've now got in this country, Waco did wake up a lot of people, and I think in that respect, those people may not have totally died in vain.
+The point is, Waco did was a wake-up call to a lot of people in the remnant. Okay, that 5 or 10% on our side-the traditionalists, the conservatives, the Christians-there, there, there have been a lot of people woken up as a result of Waco. Yes, they whitewashed it. Yes, they covered up, just like they're doing Whitewater and the Vince Foster murder and all of the stuff the mendacity the Clintistas are doing. They're covering those things up, and and expect them to. They control the levers of power in this country, so don't be surprised. But I think they've gone so far on some things, and because of our information network that we've now got in this country, Waco did wake up a lot of people, and I think in that respect, those people may not have totally died in vain.
 
 They were murdered. It was something on the level of that the Nazis would do, and I write, by the way, and I've written a number of newsletters in recent months about the parallels between the United States and Nazi Germany today. And so, but the great number of sheep will be 80 to 90% in the middle, the dumb ones, the ones that get all their information from television and think they know everything and know nothing. Those people didn't wake up, but there is more people on our side beginning to wake up, and so they aren't. There is a polarization that's going on, and and sure, expect them to be able to cover up.
 
@@ -782,7 +782,7 @@ People from
 Getting out.
 
 [01:31:42] Don McAlvany:  
-That's right. Understand, we have been helping and working with and collaborating with communist dictators. I mean, you go back to 1917 when our powerful folks helped put the put the Russian government in power. I mean, look at what we're doing with Red China right now. We just helped put the communists in power in South Africa. So watch out.
+That's right. Understand, we have been helping and working with and collaborating with communist dictators. I mean, you go back to 1917 when our powerful folks helped put the Russian government in power. I mean, look at what we're doing with Red China right now. We just helped put the communists in power in South Africa. So watch out.
 
 Out of this whole thing is going to be a breaking. I think I predict it will be a breaking of the logjam between America and Cuba, and out of it will come some kind of normalization of relations with Cuba. It doesn't look like that right now, but you watch and see how it evolves over the next few months.
 
@@ -834,7 +834,7 @@ That's exactly what I've heard. Yes.
 [01:37:41] Don McAlvany:  
 Yeah, but, but on the other hand, Navy SEALs all over the country. Larry Pratt, head of Gun Owners of America, has talked with a number of Navy SEALs, not all together in different different situations, especially in SEAL Team Six, who have talked about being asked the same question.
 
-So I think I think we know that the between the National Guard and various areas of the U.S. military, they are preparing preparing to use them in the coming gun confiscation. Obviously, 2,500 ATF agents and even 10,000 FBI agents can't confiscate 200 million firearms from 75 million Americans. So the military, whether it's U.S., UN, National Guard, or some combination of all the above, has to be used. So that communiqué you just got, whether we can confirm it, whether you or you'll know, you'll know in a few weeks if it's true. All right, they're working on that all over the country. All right,
+So I think we know that the between the National Guard and various areas of the U.S. military, they are preparing preparing to use them in the coming gun confiscation. Obviously, 2,500 ATF agents and even 10,000 FBI agents can't confiscate 200 million firearms from 75 million Americans. So the military, whether it's U.S., UN, National Guard, or some combination of all the above, has to be used. So that communiqué you just got, whether we can confirm it, whether you or you'll know, you'll know in a few weeks if it's true. All right, they're working on that all over the country. All right,
 
 [01:38:32] Art Bell:  
 Here's a good follow-up question. Or after all this, to ask you this question is good. Would your guest advise faxes somebody staying in the United States or moving offshore somewhere?
