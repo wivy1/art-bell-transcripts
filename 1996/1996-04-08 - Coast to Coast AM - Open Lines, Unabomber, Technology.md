@@ -1789,7 +1789,7 @@ Have some reservations. I'm one of them.
 Well, not only that, but they have reservations because number one, technology can be so easily abused, and it is some of the time. But it's so. It sometimes seems so vast, and
 
 [01:57:05] Art Bell:  
-You'll find. It is. I mean, look. Take you know this incredible technology that we have developed called Vidian. You know the two way phone.
+You'll find. It is. I mean, look. Take you know this incredible technology that we have developed called Vidian. You know the two-way phone.
 
 [01:57:15] Caller 22 (D):  
 Huh.

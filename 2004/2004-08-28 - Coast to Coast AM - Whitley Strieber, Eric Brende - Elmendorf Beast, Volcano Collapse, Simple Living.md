@@ -82,7 +82,7 @@ He did not see any, and he thought that was quite unusual because he's a he was 
 Well, this is right down her alley.
 
 [00:10:08] Whitley Strieber:  
-It's right down her alley. So, guess who finds out who he is and calls him up and does all of her usual great stuff? Linda does, and sure enough, we have on August the 31st. I mean, on July the 31st, a report on Dreamland from Linda in her regular segment at the end of the show. And incidentally, if you want to listen to that report at some point, you can go to Unknown Country. Click on Dreamland on the upper right hand side. It's the very last program. There are five programs. There, the fifth program is just this report.
+It's right down her alley. So, guess who finds out who he is and calls him up and does all of her usual great stuff? Linda does, and sure enough, we have on August the 31st. I mean, on July the 31st, a report on Dreamland from Linda in her regular segment at the end of the show. And incidentally, if you want to listen to that report at some point, you can go to Unknown Country. Click on Dreamland on the upper right-hand side. It's the very last program. There are five programs. There, the fifth program is just this report.
 
 [00:10:44] Art Bell:  
 Right. I have a question already. I'm on your page and I'm looking at a picture of the skull. Right. This creature obviously is very decomposed. How long ago did the?

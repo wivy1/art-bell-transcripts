@@ -56,7 +56,7 @@ Yes.
 You did say that at the UN, didn't you?
 
 [00:10:47] Richard C. Hoagland:  
-On the right hand side, in front of about 200 people in two packed auditoriums during a grueling multi-afternoon session, I laid out. You know, it's available on the UN video that we offer at the Enterprise Mission. I laid out the model that, unlike everybody else who had been looking at this since DiPietro and Molenaar started looking back in the late '70s, where everyone assumed that this would be a symmetrical statue. That if we only got good pictures of the other side, it would look like Paul Newman or Marilyn Monroe or you know.
+On the right-hand side, in front of about 200 people in two packed auditoriums during a grueling multi-afternoon session, I laid out. You know, it's available on the UN video that we offer at the Enterprise Mission. I laid out the model that, unlike everybody else who had been looking at this since DiPietro and Molenaar started looking back in the late '70s, where everyone assumed that this would be a symmetrical statue. That if we only got good pictures of the other side, it would look like Paul Newman or Marilyn Monroe or you know.
 
 [00:11:25] Art Bell:  
 At least be symmetrical.
@@ -308,7 +308,7 @@ You click on that, and we have a few examples. This was literally coming up righ
 I'm there.
 
 [00:34:11] Richard C. Hoagland:  
-Okay. Look at the examples. At the top you will see on the left hand side a double face image, and the two halves are totally asymmetrical. And what the Maya intended us to do is to slice them down the middle and fold them over like mirror images, like we've done with the face on Mars, and lo and behold, you get two separate and exquisitely meaningful representations in the Mayan cultural idiom. You can do it with their statuary. You can do it with the glyphs. In the center of the page, we have one of the glyphs, and George has separated it below into two halves.
+Okay. Look at the examples. At the top you will see on the left-hand side a double face image, and the two halves are totally asymmetrical. And what the Maya intended us to do is to slice them down the middle and fold them over like mirror images, like we've done with the face on Mars, and lo and behold, you get two separate and exquisitely meaningful representations in the Mayan cultural idiom. You can do it with their statuary. You can do it with the glyphs. In the center of the page, we have one of the glyphs, and George has separated it below into two halves.
 
 [00:34:51] Art Bell:  
 Right.
@@ -320,19 +320,19 @@ And you can see the interpret. These are all Mayan interpretations. These are im
 Okay.
 
 [00:35:09] Richard C. Hoagland:  
-We found that it goes all the way back to the Olmec. He said to me tonight, when I was talking to him just before the show, that he's got examples from the American Northwest, from California Native Americans who did this, and we'll have more examples up in the next few days. All right. On the right hand side.
+We found that it goes all the way back to the Olmec. He said to me tonight, when I was talking to him just before the show, that he's got examples from the American Northwest, from California Native Americans who did this, and we'll have more examples up in the next few days. All right. On the right-hand side.
 
 [00:35:25] Art Bell:  
 This is sufficient, so I understand what you're talking about.
 
 [00:35:27] Richard C. Hoagland:  
-Look at the right hand side. Look at the sculpture sitting on the purple background. You see it.
+Look at the right-hand side. Look at the sculpture sitting on the purple background. You see it.
 
 [00:35:32] Art Bell:  
 The purple background.
 
 [00:35:33] Richard C. Hoagland:  
-Yeah, at the very top, on the right hand side of that page.
+Yeah, at the very top, on the right-hand side of that page.
 
 [00:35:38] Art Bell:  
 Okay. Oh, got it. I've got it. Okay.
@@ -506,7 +506,7 @@ Then 35 days later, NASA, for some reason, still not properly explained, because
 Right.
 
 [00:46:22] Richard C. Hoagland:  
-Which got me suspicious when I got into this, and that picture was taken at about let's see, 4 o'clock in the afternoon, a couple hours earlier local time, with the sun about 30 degrees above the horizon, still above the northwest horizon, but high enough so we could peek over the nose ridge and see, lit by both low angle sun and scattered skylight, what was on the right hand side.
+Which got me suspicious when I got into this, and that picture was taken at about let's see, 4 o'clock in the afternoon, a couple hours earlier local time, with the sun about 30 degrees above the horizon, still above the northwest horizon, but high enough so we could peek over the nose ridge and see, lit by both low angle sun and scattered skylight, what was on the right-hand side.
 
 [00:46:48] Art Bell:  
 That's what gave you the feline impression.

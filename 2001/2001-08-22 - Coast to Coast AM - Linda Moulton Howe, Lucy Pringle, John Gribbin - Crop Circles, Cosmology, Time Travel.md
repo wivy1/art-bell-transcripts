@@ -351,7 +351,7 @@ Well, this is something I haven't looked at for a long time. It's an area that I
 If things don't go so well and we get a five degree Celsius change, people say, Wow, it's not much. So so.
 
 [00:52:00] John Gribbin:  
-No, it's not much if you compare you know summer to winter and even you know day to day. You can get changes that sort of size. But what you have to do is to look at this as a long term change in that the average over the whole year, every year, and compare it with things like the changes that warmed the world out of an ice age about 10,000 years ago, and just I can't quite remember. I think the figure is about three degrees, the average rise in temperature worldwide that made the world change from an ice age to the conditions we live in now is certainly less than what we're talking about. So it's a very big change in terms of the world's natural processes, the ecology, the plants and animals, and so on.
+No, it's not much if you compare you know summer to winter and even you know day to day. You can get changes that sort of size. But what you have to do is to look at this as a long-term change in that the average over the whole year, every year, and compare it with things like the changes that warmed the world out of an ice age about 10,000 years ago, and just I can't quite remember. I think the figure is about three degrees, the average rise in temperature worldwide that made the world change from an ice age to the conditions we live in now is certainly less than what we're talking about. So it's a very big change in terms of the world's natural processes, the ecology, the plants and animals, and so on.
 
 [00:52:43] Art Bell:  
 What is the likely practical result? In other words, what could the world expect if it experienced a five degree Celsius change?
@@ -2346,16 +2346,16 @@ It's an ingenious bit of work. If it was faked, I mean, it's incredible. It has 
 Another victim of the Rorschach test. We're all going to think it looks like something or somebody or something like that that we know. So, a rock singer?
 
 [03:04:39] Caller 23:  
-Female actress. Oh, actress! I think it's kind of a spooky face because the eyes are so dark. But it's got you know, there's even a shadow from the nose. It looks like you know on the right hand side of the nose.
+Female actress. Oh, actress! I think it's kind of a spooky face because the eyes are so dark. But it's got you know, there's even a shadow from the nose. It looks like you know on the right-hand side of the nose.
 
 [03:04:53] Art Bell:  
 Yes.
 
 [03:04:54] Caller 23:  
-Oh, and even the right hand side of the chin.
+Oh, and even the right-hand side of the chin.
 
 [03:04:56] Art Bell:  
-There, as a matter of fact, if you look at the right hand side in general, and you just wait and see if Richard Hoagland doesn't jump on this one, the face on Mars. When you look at it, the left hand side is clear, right? The right hand side, at least as I have seen it, has erosion, geologic damage, and this that we're seeing is so incredibly symmetrical. But if you look off to the right side of the nose and the right side of the eye, there would be what we could imagine to be erosion, couldn't there?
+There, as a matter of fact, if you look at the right-hand side in general, and you just wait and see if Richard Hoagland doesn't jump on this one, the face on Mars. When you look at it, the left-hand side is clear, right? The right-hand side, at least as I have seen it, has erosion, geologic damage, and this that we're seeing is so incredibly symmetrical. But if you look off to the right side of the nose and the right side of the eye, there would be what we could imagine to be erosion, couldn't there?
 
 [03:05:30] Caller 23:  
 Yeah, there's a possibility. Sure, I see it as shadows in this small thumbnail. You know, it kind of gives it. You know, what's all the dots kind of come together like? You know,

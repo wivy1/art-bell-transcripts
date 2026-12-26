@@ -1549,7 +1549,7 @@ Yeah, that's amazing, absolutely amazing. And I'm not sure whether I want to bel
 Right, and we have been, you know, ever since we actually posted all those recordings on the website. We have been contacted by numerous people who are trying to build or rebuild the machine now, and they've promised as soon as they do and start trying to make contact, they'll send us the recording. So I'm really looking forward to hearing that.
 
 [01:29:44] Art Bell:  
-How would you feel if you were able to actually get into a real time, responsive, long term conversation with somebody on the other side? How would you feel about that?
+How would you feel if you were able to actually get into a real time, responsive, long-term conversation with somebody on the other side? How would you feel about that?
 
 [01:29:59] Barbara McBeath:  
 I would probably be ecstatic.

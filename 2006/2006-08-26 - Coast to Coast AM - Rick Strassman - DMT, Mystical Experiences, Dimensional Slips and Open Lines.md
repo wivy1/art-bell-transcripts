@@ -1574,7 +1574,7 @@ Oh my gosh, I am so excited to be able to get through to you. I couldn't tell yo
 Okay.
 
 [02:31:51] Caller 32 (Nancy):  
-I've had experiences, you know, in the '70s that were drug-induced. I've had many, many, many out of body experiences throughout my life, and I have had, I'd say, probably five experiences that where I actually stepped into that other realm, and if I go back and kind of look at things from the beginning, it's almost as if, at least for me, but I think it might be true for a lot of people. Yeah, you have to, in order to, forget those mortgage payments and all those other things, so that you can open your mind and your body to the experience that's about to happen. That's why I think some people use the drugs, and I think out of body can get you there. But what you don't have is you don't have the physicality, of the experience.
+I've had experiences, you know, in the '70s that were drug-induced. I've had many, many, many out-of-body experiences throughout my life, and I have had, I'd say, probably five experiences that where I actually stepped into that other realm, and if I go back and kind of look at things from the beginning, it's almost as if, at least for me, but I think it might be true for a lot of people. Yeah, you have to, in order to, forget those mortgage payments and all those other things, so that you can open your mind and your body to the experience that's about to happen. That's why I think some people use the drugs, and I think out of body can get you there. But what you don't have is you don't have the physicality, of the experience.
 
 [02:32:45] Art Bell:  
 Right.

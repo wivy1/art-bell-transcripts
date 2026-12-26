@@ -256,7 +256,7 @@ All right. So that's good.
 But okay. So we're not.
 
 [00:36:54] Jay Weidner:  
-Let me point out something. Let me point out something that's very important here that I haven't ever really said in public before. If you take a long term film production, like say Lord of the Rings, you'll notice if you're an astute film watcher, you'll notice that the production values get better with each film. By the time the third film comes out, everybody who's been working together for like three or four years is all humming together, the well oiled machine, and the production values are by the third film are skyrocketed. Actually, over the first film.
+Let me point out something. Let me point out something that's very important here that I haven't ever really said in public before. If you take a long-term film production, like say Lord of the Rings, you'll notice if you're an astute film watcher, you'll notice that the production values get better with each film. By the time the third film comes out, everybody who's been working together for like three or four years is all humming together, the well oiled machine, and the production values are by the third film are skyrocketed. Actually, over the first film.
 
 [00:37:27] Art Bell:  
 Okay.

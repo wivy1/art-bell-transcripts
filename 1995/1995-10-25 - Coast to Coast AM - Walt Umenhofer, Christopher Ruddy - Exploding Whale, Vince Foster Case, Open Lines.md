@@ -1911,7 +1911,7 @@ Doc Democrat. He's just he's hilarious sometimes. I'll tell you.
 I mean, this was this a reach beyond the pale. Well,
 
 [02:25:33] Caller 22 (Kiwi):  
-On his taxes thing and how Clinton's reduced deficit, albeit he may have reduced the deficit, but like you stated, he did raise taxes. And the way he's financing the deficit right now is through short term bonds, and that's going to change here in the next couple years.
+On his taxes thing and how Clinton's reduced deficit, albeit he may have reduced the deficit, but like you stated, he did raise taxes. And the way he's financing the deficit right now is through short-term bonds, and that's going to change here in the next couple years.
 
 [02:25:50] Art Bell:  
 Oh, well, yes, that will change very quickly. There's going to be... You're quite correct. There's going to be a near-term crisis.

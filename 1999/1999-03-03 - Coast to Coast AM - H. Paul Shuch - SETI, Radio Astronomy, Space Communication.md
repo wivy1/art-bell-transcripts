@@ -1033,7 +1033,7 @@ And the hydroxyl radical transmits a very distinct signal at 1667 MHz, plus or m
 Sixty-seven. All right.
 
 [01:41:54] H. Paul Shuch:  
-And that's just up the band a little bit from the hydrogen line. So you've got the hydrogen line down on the left hand side and the hydroxyl line on the right-hand side, in the two loudest signals in the quietest part of the spectrum.
+And that's just up the band a little bit from the hydrogen line. So you've got the hydrogen line down on the left-hand side and the hydroxyl line on the right-hand side, in the two loudest signals in the quietest part of the spectrum.
 
 [01:42:06] Art Bell:  
 So, in other words, as we're putting our system together, we can use these to know when we've got it together.

@@ -2634,7 +2634,7 @@ And I'm very thankful for the technology. I just went through a procedure at the
 Oh yes.
 
 [02:27:38] Caller 45:  
-Yes, and I have a mass on the right hand side of my brain, and they used a thing called the Gamma Knife, and it's non-intrusive. The other alternatives were open brain surgery.
+Yes, and I have a mass on the right-hand side of my brain, and they used a thing called the Gamma Knife, and it's non-intrusive. The other alternatives were open brain surgery.
 
 [02:27:51] Art Bell:  
 Well, what was the malady that caused all this? What did you have?

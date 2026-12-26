@@ -2304,13 +2304,13 @@ And he said, "Oh, I got it. Where it was shipped to your house."
 Uh huh. Well, what you just heard is true. There are companies, satellite companies, that are sending people letters, Roger. This is true, virtually accusing them of having a device capable of duplicating one of these satellite cards, and then sort of, I guess, making the assumption that they must have used the device for that, and offering them ways out. You know, to pay their way out of the thing. It's kind of strange. I don't know whether you've heard about it, but it is in fact going on, Roger. Little out of your field, but yeah,
 
 [02:42:50] Roger Tolces:  
-I don't know anything about it. I'm just wondering how you would on a data link basis try to determine theft of service. But I guess if you've got two way data flow, you could probably figure it out.
+I don't know anything about it. I'm just wondering how you would on a data link basis try to determine theft of service. But I guess if you've got two-way data flow, you could probably figure it out.
 
 [02:43:01] Art Bell:  
 Oh no, these are people who buy devices capable of duplicating the cards.
 
 [02:43:07] Roger Tolces:  
-But that means that there's a two way transmission, isn't it?
+But that means that there's a two-way transmission, isn't it?
 
 [02:43:11] Art Bell:  
 Well, let's see.

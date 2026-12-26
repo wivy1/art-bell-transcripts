@@ -838,7 +838,7 @@ Click onto there, and you'll see the Big Kahuna in there.
 All right, which one's a Big Kahuna? I see from left to right, purple, sort of reddish, something or another, red. Then it's blue and yellow.
 
 [01:07:48] Ky Michaelson:  
-If you click on if on the left hand side, you go in. There's the hybrid dart, DR Hero, Firefly,
+If you click on if on the left-hand side, you go in. There's the hybrid dart, DR Hero, Firefly,
 
 [01:07:57] Art Bell:  
 Skyhog. Enter of elephant. Let's see. I'm kind of where do I actually click on these? I see all these different rockets here.

@@ -646,7 +646,7 @@ I think that there's no question that the supply of fossil fuels is going to get
 Mm-hmm. And our power plants, and on and on and on. Are we moving quick enough in that direction right now, or does the present administration have sort of a blind eye about oil?
 
 [01:01:28] Stanley Alpert:  
-The present administration is very open eyed because they were put into office by the oil interests. You don't have to look very far to see that Dick Cheney worked for Halliburton, and so their interest is in maximizing short term profits for the companies that either gave them political donations or that they literally worked for, and then will go back to work for when they get out, as opposed to doing what's in the best interest of the American people, which would be creating some incentives for a more diverse energy portfolio.
+The present administration is very open eyed because they were put into office by the oil interests. You don't have to look very far to see that Dick Cheney worked for Halliburton, and so their interest is in maximizing short-term profits for the companies that either gave them political donations or that they literally worked for, and then will go back to work for when they get out, as opposed to doing what's in the best interest of the American people, which would be creating some incentives for a more diverse energy portfolio.
 
 [01:02:03] Art Bell:  
 Is that something that's going to happen soon, or are you discouraged?

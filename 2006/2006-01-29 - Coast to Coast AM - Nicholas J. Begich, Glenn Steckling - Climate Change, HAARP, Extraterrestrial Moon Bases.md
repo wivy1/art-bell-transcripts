@@ -870,7 +870,7 @@ Is this one clear enough for you?
 It, you know, actually it does look like a cloud hanging over a crater. There is not supposed to be atmosphere on the moon. That's all there is to that. There's not supposed to be any atmosphere there. Now, if that's not a cloud, let's think. What the hell is it?
 
 [01:25:53] Glenn Steckling:  
-When you look at the picture, you can see there on the left hand side, you can see very clearly as you follow the rim of this crater as you come up to this obscuration. The rim stops and then continues on from underneath it, from below. But also, it casts a bit of a triangular shadow underneath the obscuration that hangs over the rim.
+When you look at the picture, you can see there on the left-hand side, you can see very clearly as you follow the rim of this crater as you come up to this obscuration. The rim stops and then continues on from underneath it, from below. But also, it casts a bit of a triangular shadow underneath the obscuration that hangs over the rim.
 
 [01:26:17] Art Bell:  
 It does, doesn't it?

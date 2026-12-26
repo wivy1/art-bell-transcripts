@@ -1208,7 +1208,7 @@ Oh, absolutely, absolutely. For us, it's kind of interesting. Our biggest from o
 Well, of course it would be. It would be. You know, Mr. Anderson's one step for mankind. Neil Armstrong's one step, your Anderson for mankind. A giant leap for mankind is what it would be, to be able to preserve organs with actual time. Time travel might not be the right phrase for it, huh?
 
 [00:55:10] David Anderson:  
-That's why I carefully use the word time control technology. Like I said, we all here have a passion that someday we might be able to build that great machine of fiction. But for now, we see the short term applications being very very different.
+That's why I carefully use the word time control technology. Like I said, we all here have a passion that someday we might be able to build that great machine of fiction. But for now, we see the short-term applications being very very different.
 
 [00:55:27] Art Bell:  
 If you look fifty years, a hundred years ahead. If you project your research out 100 years, would there be, could there be, a time machine?

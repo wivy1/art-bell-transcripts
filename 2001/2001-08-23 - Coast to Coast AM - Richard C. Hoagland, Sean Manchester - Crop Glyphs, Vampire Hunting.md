@@ -389,7 +389,7 @@ Yes,
 The intelligence of your aliens is measured by the size of their heads.
 
 [00:18:55] Art Bell:  
-All right, listen, hold it, hold it right there, Richard. We'll come back and talk about the size of heads in a moment. Richard C. Hoagland is my guest. Good morning, everybody. Image 4 will cause little tingly feelings to go down your spine. The right hand image is the one we sent. The message we sent from Arecibo. The left hand, whatever it is, appeared in a crop circle a few days ago in England. It would be an answer, wouldn't it?
+All right, listen, hold it, hold it right there, Richard. We'll come back and talk about the size of heads in a moment. Richard C. Hoagland is my guest. Good morning, everybody. Image 4 will cause little tingly feelings to go down your spine. The right-hand image is the one we sent. The message we sent from Arecibo. The left hand, whatever it is, appeared in a crop circle a few days ago in England. It would be an answer, wouldn't it?
 
 [00:19:39] Art Bell:  
 Once again, Richard C. Hoagland. Richard, welcome back.

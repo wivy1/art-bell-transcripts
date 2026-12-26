@@ -900,7 +900,7 @@ All right.
 I am 68 years old now. When I was 29, I first started to leave my body, and nothing was ever written about it. And I tell my husband about it, and he'd say, "Keep your mouth shut. People think you're crazy." And then over the years, finally things was written about it. And one time, when my son-in-law was out at Lamor, he worked out there. He's in the Navy. He come in at night. That morning, I'd been out of my body that night, and I told him about the huge underground complex out there, and the silos and missiles. He looked at me, turned around, walked away, and never said a word. But I got confirmation of it about eight years ago.
 
 [00:54:59] Bruce Goldberg:  
-You were doing remote viewing, and actually in the old days, in those days, there was books written by Robert Crookall and several others, but they were pretty technical and pretty heavy. But you're right; most of the books weren't out until the '70s or so on out of body experiences.
+You were doing remote viewing, and actually in the old days, in those days, there was books written by Robert Crookall and several others, but they were pretty technical and pretty heavy. But you're right; most of the books weren't out until the '70s or so on out-of-body experiences.
 
 [00:55:12] Art Bell:  
 Oh.

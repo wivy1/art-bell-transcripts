@@ -538,7 +538,7 @@ Exactly.
 Ah.
 
 [00:58:42] Don Ecker:  
-Now, when you click on that and open it up, look over on the left hand side, right at the line of light between the wall in the rear.
+Now, when you click on that and open it up, look over on the left-hand side, right at the line of light between the wall in the rear.
 
 [00:58:53] Art Bell:  
 Oh wait, wait a minute! I do see what you're talking about. What is that?

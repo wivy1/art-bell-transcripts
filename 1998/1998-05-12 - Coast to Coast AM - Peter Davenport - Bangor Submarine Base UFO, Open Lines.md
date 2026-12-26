@@ -374,7 +374,7 @@ Yeah, I'd be happy to do that. Why don't we give our listeners a minute or two t
 I'm looking at the image right now, and for those who don't, we've got to remember a lot of people don't have computers. It shows what appear to be these trees. I would say, yeah,
 
 [00:44:31] Peter Davenport:  
-He has trees down in the left hand corner.
+He has trees down in the left-hand corner.
 
 [00:44:34] Art Bell:  
 All right,

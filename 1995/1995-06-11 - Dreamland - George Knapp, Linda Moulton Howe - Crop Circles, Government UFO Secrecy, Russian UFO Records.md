@@ -664,7 +664,7 @@ My name is Wilma.
 Yes. Go ahead.
 
 [01:01:27] Caller 3 (Wilma):  
-And in 1970, February 7, we was going to Nevada to celebrate our anniversary, and on the way out in the desert, nothing was ever- it wasn't built up then, and on the way, it was on the left hand side. It was two o'clock in the morning. I told my husband, "What in the devil is the water tower doing out here? There's nothing around." It was shaped like a bullet, four legs. Four legs, and we come back two days later. It wasn't there.
+And in 1970, February 7, we was going to Nevada to celebrate our anniversary, and on the way out in the desert, nothing was ever- it wasn't built up then, and on the way, it was on the left-hand side. It was two o'clock in the morning. I told my husband, "What in the devil is the water tower doing out here? There's nothing around." It was shaped like a bullet, four legs. Four legs, and we come back two days later. It wasn't there.
 
 And then about five years ago, here my son called me out, "Mom, come look," and going over was what I seen, what you seen, Art.
 

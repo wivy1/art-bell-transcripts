@@ -977,7 +977,7 @@ You do, right, and you can pull down two pictures. One of white noise, which ess
 Uh huh.
 
 [01:13:17] Art Bell:  
-And you could put that on the right hand side. On the left hand side, you could put a picture of a castle, and you start out, and the two pictures will start to sort of interweave with each other, and your job is to try and cause one to resolve over the other. In other words, to completely clear up the picture and cause the castle to be clear, or to completely turn it all into white noise.
+And you could put that on the right-hand side. On the left-hand side, you could put a picture of a castle, and you start out, and the two pictures will start to sort of interweave with each other, and your job is to try and cause one to resolve over the other. In other words, to completely clear up the picture and cause the castle to be clear, or to completely turn it all into white noise.
 
 [01:13:43] Neil Slade:  
 Yeah.
@@ -1892,7 +1892,7 @@ And when you arrive at that event, you say, "Oh, I've already been here because 
 Excellent, Neil. Excellent. All right. Does that answer your question, caller?
 
 [02:10:17] Caller 3 (Steve):  
-Well, no, my, I'm sorry. Okay. I thought it was excellent myself, but my take on that is something along the lines of your left hemisphere and your right hemisphere each other through those electrical neurons that you were talking about, and occasionally, like a car, you might misfire, a spark. So the left hand, say you're coming up on a town you've no you know you've never been in, and as you go through the town, the right hand part of your brain sees something and shoots it over to the left hand side of the brain, but it misfires right then. And so on the next time that it shoots across the neurons, the left side gets the information and it says it was and it got the information a nanosecond late that time. So it's like, oh, I had this thought before. Now I'm having it again.
+Well, no, my, I'm sorry. Okay. I thought it was excellent myself, but my take on that is something along the lines of your left hemisphere and your right hemisphere each other through those electrical neurons that you were talking about, and occasionally, like a car, you might misfire, a spark. So the left hand, say you're coming up on a town you've no you know you've never been in, and as you go through the town, the right-hand part of your brain sees something and shoots it over to the left-hand side of the brain, but it misfires right then. And so on the next time that it shoots across the neurons, the left side gets the information and it says it was and it got the information a nanosecond late that time. So it's like, oh, I had this thought before. Now I'm having it again.
 
 [02:11:18] Art Bell:  
 All right, caller, I appreciate that, but I consider Neil's explanation to be far more elegant and consistent with what he's been saying all evening long. I appreciate your call. Listen, we've got a break here at the bottom of the hour. Neil, hang tight. We'll be right back. Neil Slade is my guest. I'm Art Bell, and this is Coast to Coast AM.

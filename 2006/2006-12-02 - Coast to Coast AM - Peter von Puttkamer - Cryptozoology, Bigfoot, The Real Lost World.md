@@ -999,7 +999,7 @@ Hi there. I'm from Wisconsin. Here, I'm a truck driver.
 Oh yes.
 
 [02:08:52] Caller 5:  
-Okay, my question. This goes on my calendar. I can tell my grandchildren. I actually talked to Art Bell. I want to know if they took precautions before going into the cave of contamination, and if they decontaminated after coming out. I'm thinking fibers from clothing and things like this that these organisms have never had a chance to feed on before. And if they're wondering if there are going to be any long term consequences of having gone down, the indigenous people stay in that area, but he's traveled around the world with all this camera equipment and stuff. And I'm really wondering if any thought has been given to contamination in both directions.
+Okay, my question. This goes on my calendar. I can tell my grandchildren. I actually talked to Art Bell. I want to know if they took precautions before going into the cave of contamination, and if they decontaminated after coming out. I'm thinking fibers from clothing and things like this that these organisms have never had a chance to feed on before. And if they're wondering if there are going to be any long-term consequences of having gone down, the indigenous people stay in that area, but he's traveled around the world with all this camera equipment and stuff. And I'm really wondering if any thought has been given to contamination in both directions.
 
 [02:09:36] Art Bell:  
 It's a very yeah, it's a very very good question. You always think of it the other way around, I suppose, Peter. What are we going to run into? What's going to make us sick? But the other way around. What about contaminating the environment you went into?

@@ -324,7 +324,7 @@ You were wondering something that you now can't recall.
 Yeah. Well, now that I just looked at it, you have a really pretty cat.
 
 [00:35:13] Art Bell:  
-Thank you. That's Yeti. Thank you very much. That's on that's my webcam. You can get there by going `coasttocoastam.com`, upper left hand corner, Art's webcam. You'll see Yeti snoozing away. He's an extremely long cat, but he can curl up into this little ball. He's obviously a multiple jointed cat. West of the Rockies, you're on the air. Good morning.
+Thank you. That's Yeti. Thank you very much. That's on that's my webcam. You can get there by going `coasttocoastam.com`, upper left-hand corner, Art's webcam. You'll see Yeti snoozing away. He's an extremely long cat, but he can curl up into this little ball. He's obviously a multiple jointed cat. West of the Rockies, you're on the air. Good morning.
 
 [00:35:38] Caller 7:  
 Well, hi, Art.

@@ -218,7 +218,7 @@ Here in L.A., we're utterly dependent on it.
 Well, we are the best. I mean, Americans perhaps cannot claim in as many categories as they used to that we're the best. But baby, in motion pictures, we clean up. There is nobody even close to America. So to see that industry wounded, perhaps you know, mortally, is an awful thought.
 
 [00:16:54] Lauren Weinstein:  
-I agree, and it's really a situation where I wish we could get people together. One of the groups that I'm involved in is trying to bring together people from the entertainment industry and from the computer industry to actually meet and talk and try to reach a middle ground on this, and it's very difficult because everyone is looking not only at the short term situation but also you know what's going to happen in the long term, and as usual it can be very hard to get people to kind of come together for their common interest. That's my EEPI project.
+I agree, and it's really a situation where I wish we could get people together. One of the groups that I'm involved in is trying to bring together people from the entertainment industry and from the computer industry to actually meet and talk and try to reach a middle ground on this, and it's very difficult because everyone is looking not only at the short-term situation but also you know what's going to happen in the long term, and as usual it can be very hard to get people to kind of come together for their common interest. That's my EEPI project.
 
 [00:17:37] Art Bell:  
 And what are you referring to here? The hardware people and the motion picture studios are getting who to come together?
@@ -926,7 +926,7 @@ It's because I haven't had one.
 And when didn't you? Didn't you say at the very beginning of the interview you've had an NDE?
 
 [01:07:32] Dianne Arcangel:  
-I have, but and during my near death experience, I did see apparitions. I talked with God, but I mean, in my waking state, in my life here, in my normal life, I have not had an afterlife encounter. So yeah, I turn. In fact, we're talking about why I wrote the book. I wrote the book because I wanted to change world view. I had these 90 people saying, "Let's go for it. Let's do it. Let's all take a stand together. We've got to stop the cycle." My colleagues, let's go. Let's go. Let's do it. But I had just lost my husband.
+I have, but and during my near-death experience, I did see apparitions. I talked with God, but I mean, in my waking state, in my life here, in my normal life, I have not had an afterlife encounter. So yeah, I turn. In fact, we're talking about why I wrote the book. I wrote the book because I wanted to change world view. I had these 90 people saying, "Let's go for it. Let's do it. Let's all take a stand together. We've got to stop the cycle." My colleagues, let's go. Let's go. Let's do it. But I had just lost my husband.
 
 [01:08:14] Art Bell:  
 Yes.

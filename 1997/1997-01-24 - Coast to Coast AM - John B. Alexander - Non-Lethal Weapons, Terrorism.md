@@ -118,7 +118,7 @@ They would say, "I want more steel on target, now just blow the hell out of them
 Right.
 
 [00:13:12] John B. Alexander:  
-If you talk to the very senior people, people who have responsibility for lives, who look at the long term influence of application of force, they were the ones that said, "I really want alternatives." I had talked to the vice chairman of the Joint Chiefs just before we were going into Somalia, and this was you know our first major humanitarian operation, and he was saying you know the last thing I want to do is to go in and kill people that were there to feed. Although that's exactly what we ended up doing.
+If you talk to the very senior people, people who have responsibility for lives, who look at the long-term influence of application of force, they were the ones that said, "I really want alternatives." I had talked to the vice chairman of the Joint Chiefs just before we were going into Somalia, and this was you know our first major humanitarian operation, and he was saying you know the last thing I want to do is to go in and kill people that were there to feed. Although that's exactly what we ended up doing.
 
 [00:13:48] Art Bell:  
 Right. If you if your technology or what you have developed could have been used in Somalia, would it have been great assistance? Somalia is not exactly an information rich or technologically rich nation. Would it have been applicable there?

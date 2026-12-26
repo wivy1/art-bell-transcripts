@@ -500,7 +500,7 @@ That dove into the Pacific just off Chile.
 All right. I'm finally on your page. Where do you want me to go?
 
 [00:25:47] Richard C. Hoagland:  
-Okay, go scroll down on the left hand side of the main page. By the way, this is our new look for Enterprise
+Okay, go scroll down on the left-hand side of the main page. By the way, this is our new look for Enterprise
 
 [00:25:54] Richard C. Hoagland:  
 UVA

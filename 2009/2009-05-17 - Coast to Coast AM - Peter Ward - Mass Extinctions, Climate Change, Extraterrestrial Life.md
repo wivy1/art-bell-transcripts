@@ -1210,7 +1210,7 @@ Yes, sir, Professor Ward. Many fine things this evening, and I thank you.
 Thank you.
 
 [02:31:14] Caller 17 (Thomas):  
-My best thought would be death, and all of us as human beings on this planet will ultimately have to deal with that. In the short term basis that we live with, and the long term basis that you talk of, what comfort can you give us as far as faith or reason? And you are a reasonable person, and you're thinking the short-term analysis is that you have to have some kind of a faith and a superior, ultimate thinking of the realm of humanity and the heart of men to know better.
+My best thought would be death, and all of us as human beings on this planet will ultimately have to deal with that. In the short-term basis that we live with, and the long-term basis that you talk of, what comfort can you give us as far as faith or reason? And you are a reasonable person, and you're thinking the short-term analysis is that you have to have some kind of a faith and a superior, ultimate thinking of the realm of humanity and the heart of men to know better.
 
 [02:31:59] Art Bell:  
 I don't know that he's here to give us that kind of comfort, nor that he will, even though he can. But you're welcome to try if you can instill faith, Professor. Be my guest.

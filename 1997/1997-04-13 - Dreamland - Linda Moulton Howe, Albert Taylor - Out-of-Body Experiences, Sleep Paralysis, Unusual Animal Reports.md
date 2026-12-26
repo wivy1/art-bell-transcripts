@@ -1795,7 +1795,7 @@ And and LSD will put you on any drug will put you in an altered state. Some will
 So you don't dismiss it?
 
 [02:17:23] Albert Taylor:  
-No, not at all, not at all. Because, like I said, it all we sometimes a nudge, and it could be a chemical nudge can push you into a spontaneous out of body experience. That wishing he describes sounds exactly like a spontaneous...
+No, not at all, not at all. Because, like I said, it all we sometimes a nudge, and it could be a chemical nudge can push you into a spontaneous out-of-body experience. That wishing he describes sounds exactly like a spontaneous...
 
 [02:17:37] Art Bell:  
 Right.

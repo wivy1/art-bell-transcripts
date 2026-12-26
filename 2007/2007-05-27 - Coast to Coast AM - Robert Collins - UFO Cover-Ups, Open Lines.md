@@ -1566,7 +1566,7 @@ That's for sure.
 And it seemed like that kind of a strong police force might do it because it'd be less resentment, especially if they hired Arabs, than there is for us being in there, which just irritates them.
 
 [01:46:12] Art Bell:  
-Yeah, it certainly does. Thank you very much. I, you know, it's a good thought, but I think that our objective, in fact, that's a question worth asking. What do you think our objective is now with Iraq? Huh? What do you think our long term objective is with Iraq? I believe it's to have military bases there, to have a geopolitical presence in the Middle East, to have bases from which we can launch attacks if we have to against Iran or Syria. And I believe that's the big picture. Is oil part of it? Sure. Are we close to stabilizing our objective? Not at the moment. East of the Rockies, you're on the air. Going once.
+Yeah, it certainly does. Thank you very much. I, you know, it's a good thought, but I think that our objective, in fact, that's a question worth asking. What do you think our objective is now with Iraq? Huh? What do you think our long-term objective is with Iraq? I believe it's to have military bases there, to have a geopolitical presence in the Middle East, to have bases from which we can launch attacks if we have to against Iran or Syria. And I believe that's the big picture. Is oil part of it? Sure. Are we close to stabilizing our objective? Not at the moment. East of the Rockies, you're on the air. Going once.
 
 [01:47:01] Caller 19:  
 Okay.

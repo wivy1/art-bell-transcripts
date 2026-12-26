@@ -392,7 +392,7 @@ And that happens to be the truth. And we kept him in the dark on a lot of things
 Yeah, I don't disagree with that. I think that the powers that be, whether they be NSA or whoever's running the show overall, would regard this president as transient and not friendly to national security matters, and they might not have told him squat.
 
 [00:26:57] Ed Dames:  
-Well, they told him some things. They told him they provided him information that enough to give him what he wants. But there are long term projects in this government that span many different presidencies and they continue. And those kinds of projects are usually pretty close hold, even you know even in this country's military.
+Well, they told him some things. They told him they provided him information that enough to give him what he wants. But there are long-term projects in this government that span many different presidencies and they continue. And those kinds of projects are usually pretty close hold, even you know even in this country's military.
 
 [00:27:31] Art Bell:  
 So you believe then that what Korea did earlier was indeed a two-stage test.
@@ -1651,7 +1651,7 @@ But it was a seizure. There was no conspiracy, nothing else. It was a seizure.
 Not suicide, though.
 
 [01:53:23] Ed Dames:  
-No, it was not suicide by any means. In fact, he was very, he was a very happy man. We have some background on him wanted to take a look at him, put this thing in context and perspective. And he was a fairly happy individual. He was not depressed. I mean, I don't know what drove him to this long term habit, but at the time and in days prior to this accident, it does not appear that he was depressed at all. In fact, he was fairly elated and happy.
+No, it was not suicide by any means. In fact, he was very, he was a very happy man. We have some background on him wanted to take a look at him, put this thing in context and perspective. And he was a fairly happy individual. He was not depressed. I mean, I don't know what drove him to this long-term habit, but at the time and in days prior to this accident, it does not appear that he was depressed at all. In fact, he was fairly elated and happy.
 
 [01:53:55] Art Bell:  
 That is also the take I had on my own cousin that he was elated, happy, successful, all of those things. There were many rumors of substance abuse. No question about that.

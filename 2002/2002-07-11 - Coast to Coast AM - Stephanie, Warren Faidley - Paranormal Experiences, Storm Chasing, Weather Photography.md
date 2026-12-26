@@ -1103,7 +1103,7 @@ Well, there are systems occasionally. April 26, 1991, I believe that was the yea
 How many times have you come close to dying?
 
 [00:50:54] Warren Faidley:  
-Well, my first storm chase, believe it or not, at age 12, I got the wacky idea here in the desert to go out, and as you know, there when it rains, being flat out here, the little washes, as we call them, fill up with water. And I got the bright idea to go out and have my first storm chase. Well, unfortunately, a part of the bank gave way, and I was swept down this flooded ravine. Went through the you know the near death experience and little movie what movie there was at age 12 flashed before me.
+Well, my first storm chase, believe it or not, at age 12, I got the wacky idea here in the desert to go out, and as you know, there when it rains, being flat out here, the little washes, as we call them, fill up with water. And I got the bright idea to go out and have my first storm chase. Well, unfortunately, a part of the bank gave way, and I was swept down this flooded ravine. Went through the you know the near-death experience and little movie what movie there was at age 12 flashed before me.
 
 [00:51:25] Art Bell:  
 Oh, really?
@@ -1688,7 +1688,7 @@ And-
 Yeah, well, we heard the 90s in Minnesota. So in other words, all of that heat is about to meet up with something.
 
 [01:31:32] Warren Faidley:  
-Absolutely, the moisture up there and the heat and those of the winds are going to come together tomorrow. And if you live up in that portion of the country, you'll want to really watch the weather tomorrow. The forecasting again, that's very rare. They issue these, and I saw the red come up on the screen. Or, matter of fact, if you go to my, we were talking about the `stormchaser.com` on the left hand side. There's actually a little graphic there from the SPC, and you can click on there. It'll give you all the data.
+Absolutely, the moisture up there and the heat and those of the winds are going to come together tomorrow. And if you live up in that portion of the country, you'll want to really watch the weather tomorrow. The forecasting again, that's very rare. They issue these, and I saw the red come up on the screen. Or, matter of fact, if you go to my, we were talking about the `stormchaser.com` on the left-hand side. There's actually a little graphic there from the SPC, and you can click on there. It'll give you all the data.
 
 [01:31:57] Art Bell:  
 Where is it? I'm on your page.

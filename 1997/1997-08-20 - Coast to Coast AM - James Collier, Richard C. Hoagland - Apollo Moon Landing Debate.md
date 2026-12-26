@@ -1974,7 +1974,7 @@ Well, I don't know it offhand either. But here's how we can test this model. The
 Right.
 
 [02:17:11] Richard C. Hoagland:  
-Which means if it didn't kill them outright, if they had some kind of drugs, and we can discuss that because I happen to know there was a very active program. And Ken Johnston, Art, was a part of that program in Oklahoma, which you might want to ask him sometime. A very intensive medical program to develop, among other things, anti radiation drug therapy to keep them from being killed. That was part of the NASA that we've only just found out about. But assuming that that only forestalled immediate death, the long term problem is cancer, is it not?
+Which means if it didn't kill them outright, if they had some kind of drugs, and we can discuss that because I happen to know there was a very active program. And Ken Johnston, Art, was a part of that program in Oklahoma, which you might want to ask him sometime. A very intensive medical program to develop, among other things, anti radiation drug therapy to keep them from being killed. That was part of the NASA that we've only just found out about. But assuming that that only forestalled immediate death, the long-term problem is cancer, is it not?
 
 [02:17:45] James Collier:  
 Correct, sir.
@@ -2172,7 +2172,7 @@ Problem, Jim, is you didn't do what I did when I put on the UN tape the 30-minut
 Uh huh.
 
 [02:29:02] Richard C. Hoagland:  
-Side by side, I put the anomalous object seen from the shuttle in September of 1991. I saw that on the right hand side. I put the ice crystals floating between the S-IVB and the Apollo Command Service Module enroute to the Moon, and showed how the motions were totally dissimilar. In other words, a visual comparison for television. Twice now, I've asked you, have you done that visual comparison on your tape to prove your point? And you said you couldn't afford it.
+Side by side, I put the anomalous object seen from the shuttle in September of 1991. I saw that on the right-hand side. I put the ice crystals floating between the S-IVB and the Apollo Command Service Module enroute to the Moon, and showed how the motions were totally dissimilar. In other words, a visual comparison for television. Twice now, I've asked you, have you done that visual comparison on your tape to prove your point? And you said you couldn't afford it.
 
 [02:29:34] James Collier:  
 I know,

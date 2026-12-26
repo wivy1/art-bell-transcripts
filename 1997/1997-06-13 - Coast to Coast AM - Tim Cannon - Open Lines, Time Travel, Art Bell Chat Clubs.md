@@ -657,7 +657,7 @@ And I think he knew what was coming, and he's going to take his punishment and s
 No, I actually agree with you. I think he took it in that way, didn't flinch, knew it was coming, knew he did it, is ready to stand and pay for his crime. I would bet almost that he's the kind of guy who might even not allow his attorneys to appeal, so that the death sentence might be carried out sooner.
 
 [00:56:46] Caller 6 (Herb):  
-Yeah, I think that's true, and I think also that that the government might want to look out because if they do make him a martyr, it could be could make for long term consequences.
+Yeah, I think that's true, and I think also that that the government might want to look out because if they do make him a martyr, it could be could make for long-term consequences.
 
 [00:56:57] Art Bell:  
 I don't think he's going to be martyr. I appreciate your call, and I agree with you to a point. I've heard this martyr talk, and I think it's bull. I think there are only a small, select group of fringy militia-type people who will regard Tim McVeigh as a martyr. Everybody else knows him for what he really is, and it's not that M word. It's the other M word, murderer. East of the Rockies, you're on the air. Hi.

@@ -374,7 +374,7 @@ We're talking about the photo on page 144.
 That's the second photo. Yeah.
 
 [00:37:54] Art Bell:  
-Yeah. Okay. And that that shows a disc against some clouds with what appears to be a truck or something in the lower right hand corner.
+Yeah. Okay. And that that shows a disc against some clouds with what appears to be a truck or something in the lower right-hand corner.
 
 [00:38:00] Kal Korff:  
 Right. And if you look at the illustrations on 145, it shows how the UFO is in much sharper focus, is in actually very good focus, much to Meier's credit, and you can see the edges of the large Mercedes truck in the background and you can see how it is, you know, out of focus. And if it weren't for a background point of reference, if you will, this indicates that the Meier camera was focused for an object close to the camera. Because if it had been jammed at infinity, like he says, the truck is so far away it should be in focus along with the UFO. If it really is a large object far away from the camera.

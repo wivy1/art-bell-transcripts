@@ -2380,7 +2380,7 @@ Well, everybody's situation is personal, so there's no blanket answer. But this 
 Yeah, I got all that. You gave us all that earlier.
 
 [02:24:10] Benjamin Baruch:  
-So, you know, that being the case, I would suggest that you move to a more defensive position, and you should allocate some of your money in your 401(k) to more conservative fund options, either short term bonds, perhaps some precious metal mining, gold stocks would be appropriate. I would not have 100 of my retirement funds allocated to equities at this time. I think that would be a serious mistake.
+So, you know, that being the case, I would suggest that you move to a more defensive position, and you should allocate some of your money in your 401(k) to more conservative fund options, either short-term bonds, perhaps some precious metal mining, gold stocks would be appropriate. I would not have 100 of my retirement funds allocated to equities at this time. I think that would be a serious mistake.
 
 [02:24:40] Caller 16:  
 Would you say just get out of it?

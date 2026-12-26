@@ -1517,7 +1517,7 @@ Hi.
 Hi there.
 
 [02:07:36] Caller 25 (Mark):  
-I guess my question is about the long term viability of carbon sequestration on a really large scale. Seems like there would be some potential problems with mobilization of a lot of different kinds of things, and you know we've had things in the past. You know, there's been deep well injection of toxics and the attendant problems with that. So I'd like your comments on that. And I guess another comment would be, you know, we had the X Prize for space flight, and it would seem like there it'd be great if there was an X Prize for some of the, you know, I guess you would call it maverick approaches to energy. And I think that would be, you know, a pretty good thing if there was such a thing.
+I guess my question is about the long-term viability of carbon sequestration on a really large scale. Seems like there would be some potential problems with mobilization of a lot of different kinds of things, and you know we've had things in the past. You know, there's been deep well injection of toxics and the attendant problems with that. So I'd like your comments on that. And I guess another comment would be, you know, we had the X Prize for space flight, and it would seem like there it'd be great if there was an X Prize for some of the, you know, I guess you would call it maverick approaches to energy. And I think that would be, you know, a pretty good thing if there was such a thing.
 
 [02:08:28] Art Bell:  
 Is there something like that, Doctor?

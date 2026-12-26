@@ -62,7 +62,7 @@ Meaning that if a human eats the fish that it might even be ingested into the hu
 That's correct. They have not done the tests to say that the seafood is safe. It is true that people are not keeling over dying, people are not suffering from food poisoning immediately but that is not the only way toxins can affect people. I mean there is some concern about bioaccumulation of toxins up in the food chain, so that is the third route of exposure that is a possibility, that is an unknown now. The fourth possibility is aerophilisation, this toxin, this organism, releases this toxin directly towards fish, and it becomes airborne and it can also cause human health problems and has been proven to cause them, in the laboratory.
 
 [00:08:43] Linda Moulton Howe:  
-And one of the main characteristics, as I understand, was the lose of short term memory in people.
+And one of the main characteristics, as I understand, was the lose of short-term memory in people.
 
 [00:08:50] Rodney Barker:  
 Yes. So we are talking about radical mood swings. We are talking about personality changes. We are talking about intellectual deficits that are never completely restored.

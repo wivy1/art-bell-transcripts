@@ -1960,7 +1960,7 @@ As a matter of fact, we just took a picture together.
 Did you?
 
 [01:26:49] Art Bell:  
-Yeah, we did. So just around midnight. So if you go up to `coasttocoastam.com`, up in the upper right hand side, and click on my webcam, it's over on the right instead of the left tonight. You'll see it. It's a pretty good picture, I think.
+Yeah, we did. So just around midnight. So if you go up to `coasttocoastam.com`, up in the upper right-hand side, and click on my webcam, it's over on the right instead of the left tonight. You'll see it. It's a pretty good picture, I think.
 
 [01:27:03] Caller 29 (Jude):  
 You know, you are so in love with your wife.

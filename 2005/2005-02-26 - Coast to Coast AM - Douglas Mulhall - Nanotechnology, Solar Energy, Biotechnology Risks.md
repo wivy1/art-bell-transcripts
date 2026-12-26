@@ -1418,7 +1418,7 @@ Well, I think actually that's not the short-term risk. The short-term risk is th
 I understand that you are a cheerleader and you're going to come back to the positive side every time you can do it. But I'm really wanting to hold you on line here.
 
 [01:57:28] Douglas Mulhall:  
-Oh no, I'm agreeing with you here, Art. I'm just saying the problem is we have these nanoparticles out there in the environment, but we have not determined their medical impacts, and that's why, for example, the EPA put a huge amount of $9 million, yippee do, into examining the potential medical impacts. Well, it was clear from the conference that I attended last year at the invitation of the Institute of Medicine at the Academy of Sciences that we are way behind on examining the short term medical risks that are posed by nanoparticles, engineered nanoparticles.
+Oh no, I'm agreeing with you here, Art. I'm just saying the problem is we have these nanoparticles out there in the environment, but we have not determined their medical impacts, and that's why, for example, the EPA put a huge amount of $9 million, yippee do, into examining the potential medical impacts. Well, it was clear from the conference that I attended last year at the invitation of the Institute of Medicine at the Academy of Sciences that we are way behind on examining the short-term medical risks that are posed by nanoparticles, engineered nanoparticles.
 
 [01:58:11] Art Bell:  
 Well, Douglas, isn't the EPA going to get into the same kind of trouble as the Patent Office?

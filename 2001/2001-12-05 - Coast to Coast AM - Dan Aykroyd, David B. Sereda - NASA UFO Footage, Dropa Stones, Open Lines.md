@@ -266,7 +266,7 @@ You and your wife and Whitley, and it was just great. I got a couple books signe
 Thank you.
 
 [00:29:00] Caller 5:  
-You're very welcome. I had a couple interesting experiences. I've had a lot of them. I'm a registered nurse. I work at night, long term care, helping people at the end of their life.
+You're very welcome. I had a couple interesting experiences. I've had a lot of them. I'm a registered nurse. I work at night, long-term care, helping people at the end of their life.
 
 [00:29:10] Art Bell:  
 I remember you.

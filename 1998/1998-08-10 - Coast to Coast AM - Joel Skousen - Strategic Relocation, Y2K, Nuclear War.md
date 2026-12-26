@@ -1865,7 +1865,7 @@ Well, actually, it loses its radioactivity within a couple of weeks.
 Couple of weeks.
 
 [02:18:54] Joel Skousen:  
-Yeah. Yeah. And so it the half life of particles that are made radioactive. It's the long term, strontium 90 and other types of heavy particles that are much, much fewer. I mean, those are very, very minuscule in terms of quantity in comparison to your radioactive dust that loses its reactivity. Those do present some long term health problems, but they can be overcome through some means that I cover in my book.
+Yeah. Yeah. And so it the half life of particles that are made radioactive. It's the long term, strontium 90 and other types of heavy particles that are much, much fewer. I mean, those are very, very minuscule in terms of quantity in comparison to your radioactive dust that loses its reactivity. Those do present some long-term health problems, but they can be overcome through some means that I cover in my book.
 
 [02:19:21] Art Bell:  
 All right. West of the Rockies. You're on the air with Joel Skousen.

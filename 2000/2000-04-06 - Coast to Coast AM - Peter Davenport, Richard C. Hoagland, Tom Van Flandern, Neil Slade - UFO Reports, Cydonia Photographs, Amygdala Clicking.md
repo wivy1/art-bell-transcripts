@@ -683,7 +683,7 @@ It had a circular shape.
 Circular.
 
 [00:27:07] Caller 9 (Bosco):  
-It had a circular shape, and but what caught my attention was it started moving, towards on my right hand side.
+It had a circular shape, and but what caught my attention was it started moving, towards on my right-hand side.
 
 [00:27:17] Art Bell:  
 Yes.

@@ -524,7 +524,7 @@ And looking for the sacred and trying to find meaning. You, we seem to have this
 Are we too wealthy? I mean, America right now is in the middle of boom times. The stock market's over 9,000, 9,100, I think today. A lot of the baby boomers are near millionaires. They're going to be retiring very well. There's a lot of money out there. There's a lot of materialism out there. Are we simply too damn rich?
 
 [00:44:01] James Redfield:  
-Yeah, I think that we're. I think that we hold the status that comes from money too highly. You know, I think that there's nothing wrong with money. You know, I think that the world's really designed for there to be great abundance, but there can't be abundance that's not environmentally compatible, and I think that's our problem. I think that so many of our corporations, for instance, are going in the direction of short term profits and not looking ahead and not estimating environmental costs and that sort of thing, and that's you know I think that's what the Native Americans mean when they say we're corrupted in terms of our
+Yeah, I think that we're. I think that we hold the status that comes from money too highly. You know, I think that there's nothing wrong with money. You know, I think that the world's really designed for there to be great abundance, but there can't be abundance that's not environmentally compatible, and I think that's our problem. I think that so many of our corporations, for instance, are going in the direction of short-term profits and not looking ahead and not estimating environmental costs and that sort of thing, and that's you know I think that's what the Native Americans mean when they say we're corrupted in terms of our
 
 [00:44:48] Art Bell:  
 Corrupted is right

@@ -469,7 +469,7 @@ Yeah, they guard the whole thing coming in, and they're pointing towards specifi
 All right, with regard to the griffins, how do you make that judgment?
 
 [00:54:07] Robert Ghost Wolf:  
-Well, when we're looking, we can see a very clear bird head that goes down to wings. And if we look at the wings, we'll notice that in the left hand side. Do you have the pictures on your up on your?
+Well, when we're looking, we can see a very clear bird head that goes down to wings. And if we look at the wings, we'll notice that in the left-hand side. Do you have the pictures on your up on your?
 
 [00:54:24] Art Bell:  
 I do. I do. But again, I want to try and describe this for those who don't have computers.

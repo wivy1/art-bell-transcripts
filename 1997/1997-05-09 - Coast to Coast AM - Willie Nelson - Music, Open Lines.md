@@ -1728,7 +1728,7 @@ The first farm aid was what?
 Eighty five.
 
 [01:24:54] Caller 12:  
-Oh wow! Well, it sounds like my short term memory is going.
+Oh wow! Well, it sounds like my short-term memory is going.
 
 [01:24:58] Willie Nelson:  
 Well,

@@ -1037,7 +1037,7 @@ So this isn't science fiction, folks. I mean, we had this magnitude of flare. Th
 That, in conjunction with this passing space body, let's call it Planet X, for lack of a for hypothetically, actually not hypothetically. It looks like it is Planet X. The two working together, those two effects seem to be synergistic. One triggers the other, and that is what produces this the finally the rapid melting of polar ice caps, the wobble of the earth, and finally these very large waves.
 
 [01:38:43] Art Bell:  
-Yeah, you've mentioned having to live underground for years now, Ed. You've mentioned chlorella as something that would be a long term way to stay alive. Substance. You still stick by all of that. I mean, when this begins, that will be the way to survive.
+Yeah, you've mentioned having to live underground for years now, Ed. You've mentioned chlorella as something that would be a long-term way to stay alive. Substance. You still stick by all of that. I mean, when this begins, that will be the way to survive.
 
 [01:39:02] Edward A. Dames:  
 Well, the underground part is because of the high winds. That doesn't mean that it's a permanent position, but the winds will be so high

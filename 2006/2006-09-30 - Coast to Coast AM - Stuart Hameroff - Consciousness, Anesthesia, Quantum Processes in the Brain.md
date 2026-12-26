@@ -139,7 +139,7 @@ Ha! The Road to Hell.
 All right, very trippy music, and it will be a surprise. For instance, he does a song called "You Must Be Evil." Well, he's talking about the news stations because they're playing news that isn't fit for children, and his daughter is sitting crying on the floor.
 
 [00:30:14] Art Bell:  
-Well, listen, buddy, that's a fact. The news is not fit. Heck, a lot of it's not fit for adults. It's not good news. What's going on in the world right now is not good. We're obviously more than not, and there are exceptions, of course, to this, but more than not, we're not on the right track. Humanity is not on the right track, and we're still kind of a warrior species, inclined to be more warrior like than not, and I don't think that bodes well for a very long term existence for all of us. On the international line, you're on the air. Hello.
+Well, listen, buddy, that's a fact. The news is not fit. Heck, a lot of it's not fit for adults. It's not good news. What's going on in the world right now is not good. We're obviously more than not, and there are exceptions, of course, to this, but more than not, we're not on the right track. Humanity is not on the right track, and we're still kind of a warrior species, inclined to be more warrior like than not, and I don't think that bodes well for a very long-term existence for all of us. On the international line, you're on the air. Hello.
 
 [00:30:48] Caller 5 (Nena):  
 Hi, Art.

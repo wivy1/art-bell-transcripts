@@ -2240,7 +2240,7 @@ Oh, it's starting to leave, but yeah, I mean I'm like 10 weeks.
 10 weeks. So you've probably been up chucking on a pretty regular basis.
 
 [02:13:36] Caller 11 (Maya):  
-That's true. My question is to you. I mean I've been like reading about out of body experiences, and I've had some pretty trippy dreams, you know, about like traveling through the United States and stuff. And I was wondering if it would be safe for me to do something like that while I'm pregnant. You know, because...
+That's true. My question is to you. I mean I've been like reading about out-of-body experiences, and I've had some pretty trippy dreams, you know, about like traveling through the United States and stuff. And I was wondering if it would be safe for me to do something like that while I'm pregnant. You know, because...
 
 [02:14:00] Art Bell:  
 Of all the questions that I have asked of my various guests who are experts in this area, you just hit me with one that I have never asked. Would it be safe for you to travel out of body?

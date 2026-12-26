@@ -751,7 +751,7 @@ I put everybody back on salt. Everyone responds well.
 Really?
 
 [00:50:26] Caller 10 (Terrence):  
-You have the stuff in your family. Some long term chronic ailment in your family.
+You have the stuff in your family. Some long-term chronic ailment in your family.
 
 [00:50:30] Art Bell:  
 Well, I've always enjoyed salt myself, and people warn me about it. You know.

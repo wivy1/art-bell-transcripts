@@ -1811,7 +1811,7 @@ The bone loss itself is no longer an issue.
 Okay, it's just space travel. All right.
 
 [02:04:55] Robert Zimmerman:  
-I mean, what you have now? See, that's the interesting thing about Bush's proposal because he's talking about setting up moon bases and he's talking about using the space station to learn about long term weightlessness. And you see, there's two components. If you're going to go to Mars and set up bases on Mars, you have to learn two things. You have to learn how to travel to Mars. That's one problem. Sure. And you have to learn how to live on Mars, and that's another problem.
+I mean, what you have now? See, that's the interesting thing about Bush's proposal because he's talking about setting up moon bases and he's talking about using the space station to learn about long-term weightlessness. And you see, there's two components. If you're going to go to Mars and set up bases on Mars, you have to learn two things. You have to learn how to travel to Mars. That's one problem. Sure. And you have to learn how to live on Mars, and that's another problem.
 
 [02:05:18] Art Bell:  
 Big one.
@@ -2231,7 +2231,7 @@ How much was it? And it was not dangerous. That's all there is to it. It's a hig
 It wouldn't be something you could pass through frequently.
 
 [02:34:06] Robert Zimmerman:  
-There is an issue you have to deal with, but it's not. In fact, truth of the matter is, a long term mission to Mars, you have to deal with making sure you have certain shielding. And actually, that problem was solved by the Russians as well, because if you're going to have batteries to store your power from the solar panels, and you're going to have water tanks to store your water that you're recycling, yes, and those two units block radiation. And actually, Polyakov, what he would do is he would sleep in the module where most of the batteries and the water tanks were, and he had he got no. What happens to all astronauts? They get what they call cosmic ray flashes in their eyes. Your eyes open or closed doesn't matter. A cosmic ray comes through, it causes a flash in your eyes. Yes, those get to you in space. Well, he didn't get that when he was sleeping there because he's protected.
+There is an issue you have to deal with, but it's not. In fact, truth of the matter is, a long-term mission to Mars, you have to deal with making sure you have certain shielding. And actually, that problem was solved by the Russians as well, because if you're going to have batteries to store your power from the solar panels, and you're going to have water tanks to store your water that you're recycling, yes, and those two units block radiation. And actually, Polyakov, what he would do is he would sleep in the module where most of the batteries and the water tanks were, and he had he got no. What happens to all astronauts? They get what they call cosmic ray flashes in their eyes. Your eyes open or closed doesn't matter. A cosmic ray comes through, it causes a flash in your eyes. Yes, those get to you in space. Well, he didn't get that when he was sleeping there because he's protected.
 
 [02:34:52] Art Bell:  
 Would you have to launch a mission to Mars during a solar minimum? Could you not risk launching near a solar maximum?

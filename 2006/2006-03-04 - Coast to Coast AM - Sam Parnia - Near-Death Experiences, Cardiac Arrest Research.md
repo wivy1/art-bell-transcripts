@@ -626,7 +626,7 @@ And maybe even at worst people are fabricating these cases. Perhaps people are j
 Really?
 
 [00:52:14] Sam Parnia:  
-Yeah, which goes back obviously thousands of years. There's a very interesting painting by Hieronymus Bosch, the famous Dutch painter from the 14th 15th century, and he's essentially drawn a typical near death experience with a tunnel with a very bright light at the end of it, and people being accompanied by angels going towards that, and that's very interesting because if you think about it, this idea of having a that when we die we see a tunnel with a bright light, isn't a prevalent Christian or really any other religious
+Yeah, which goes back obviously thousands of years. There's a very interesting painting by Hieronymus Bosch, the famous Dutch painter from the 14th 15th century, and he's essentially drawn a typical near-death experience with a tunnel with a very bright light at the end of it, and people being accompanied by angels going towards that, and that's very interesting because if you think about it, this idea of having a that when we die we see a tunnel with a bright light, isn't a prevalent Christian or really any other religious
 
 [00:52:44] Art Bell:  
 That's true

@@ -2197,7 +2197,7 @@ We just have to sit on the edge of our chair and just wait till they lob one a f
 Well, I don't know about us, but I would say if I were in Seoul, I'd be worried. Thank you very much for the. I'm very worried about this Korean thing. I've known all along that they weren't reaching any accommodation. I knew they weren't, and it was all sort of hopeful PR spin from the White House. And this situation in Korea is indeed very solemn, and something's going to happen. This is Coast to Coast AM. I'm Art Bell.
 
 [01:49:13] Art Bell:  
-Good morning, everybody. It's good to be here. I wanted to get a couple of hours of talk radio in this morning, two way talk, and that's what we're now doing. Lots to talk about. Grab a telephone. Feel free to join us.
+Good morning, everybody. It's good to be here. I wanted to get a couple of hours of talk radio in this morning, two-way talk, and that's what we're now doing. Lots to talk about. Grab a telephone. Feel free to join us.
 
 There is a large, suspicious full moon out there this evening, and that is usually meaningful in the world of talk radio. I cannot tell you at any given moment what it means. I can simply tell you something meaningful will happen. I know not what. Full moons do that. They affect us all. I have for years been convinced of that. Doing talk radio, trust me, I know. There's a certain edge that people have when the moon is full, and I don't really exactly know why or what it is. I just know that it is true.
 

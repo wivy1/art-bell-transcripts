@@ -1355,7 +1355,7 @@ Oh, it's that that's exactly right.
 And the United States is asleep. People are, you know, it's like the seven out of ten people that are concerned about assault weapons when our country financially is in enormous trouble.
 
 [01:25:05] Art Bell:  
-There's no question about it, and the short term financing tells you how much trouble we're in.
+There's no question about it, and the short-term financing tells you how much trouble we're in.
 
 [01:25:12] Caller 15:  
 That's right.

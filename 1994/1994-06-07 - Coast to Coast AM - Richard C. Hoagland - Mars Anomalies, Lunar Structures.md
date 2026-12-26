@@ -1624,13 +1624,13 @@ As it cools, it forms these little wrinkle ridges. Well, these papers were decry
 And so instead, you're beginning to conclude it may be the remnants of a city.
 
 [01:27:07] Richard C. Hoagland:  
-There, well, there may be these regional areas that were the remains of cities with domes over them, and that's what the maria are. Just in two areas we found strong evidence now. That's where these structures are located. One is Sinus Medii, which is the maria in the middle of the moon, the central bay, the middle bay. Sinus Medii means middle bay in Latin. And then in the upper right hand corner, there's Mare Crisium, you know, the Sea of Crises.
+There, well, there may be these regional areas that were the remains of cities with domes over them, and that's what the maria are. Just in two areas we found strong evidence now. That's where these structures are located. One is Sinus Medii, which is the maria in the middle of the moon, the central bay, the middle bay. Sinus Medii means middle bay in Latin. And then in the upper right-hand corner, there's Mare Crisium, you know, the Sea of Crises.
 
 [01:27:31] Art Bell:  
 Yes.
 
 [01:27:32] Richard C. Hoagland:  
-Kind of metaphorical for NASA. Anyway, on the left hand side of the full moon, when you look at the moon on a full moon night, on the upper left hand side, there's this huge circular basin called Mare Imbrium. Okay, that does appear to have been filled with lava. It's the only mare on the moon that these guys, this paper, found that had actual wrinkle ridges and lava flows and all that. And as a byproduct of doing the work on the artifacts, guess what we discovered in these papers is the upwelling point for the lava that flowed to fill Mare Imbrium. 19.5 north.
+Kind of metaphorical for NASA. Anyway, on the left-hand side of the full moon, when you look at the moon on a full moon night, on the upper left-hand side, there's this huge circular basin called Mare Imbrium. Okay, that does appear to have been filled with lava. It's the only mare on the moon that these guys, this paper, found that had actual wrinkle ridges and lava flows and all that. And as a byproduct of doing the work on the artifacts, guess what we discovered in these papers is the upwelling point for the lava that flowed to fill Mare Imbrium. 19.5 north.
 
 [01:28:12] Richard C. Hoagland:  
 Which is the geometry of the circumscribed tetrahedron. The way the planetary physics works.

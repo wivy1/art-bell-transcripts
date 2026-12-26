@@ -40,7 +40,7 @@ The Fox Network plans to-not plans-has made an acquisition that will allow it to
 
 All right, well that's a couple of pieces of food for thought, and I thought we would go ahead and get started again. Coming up this Friday night, Saturday morning, it'll be Preston Nichols, co-author of the Montauk Project, and he'll tell us about the Montauk Project and kind of pick up where Al Bielek left off.
 
-So that should be a fascinating, truly a fascinating program. I don't want you to miss it. Make a note of it. Do whatever you have to do. But as they say in the car racing world, be here. Be there. Whatever it is. I never am. I don't attend automobile racing. But I remember the commercials vividly from years and years and years of rock and roll radio. Here we break. Back will come with two way talk radio from the high desert. This is Coast to Coast AM.
+So that should be a fascinating, truly a fascinating program. I don't want you to miss it. Make a note of it. Do whatever you have to do. But as they say in the car racing world, be here. Be there. Whatever it is. I never am. I don't attend automobile racing. But I remember the commercials vividly from years and years and years of rock and roll radio. Here we break. Back will come with two-way talk radio from the high desert. This is Coast to Coast AM.
 
 [00:20:17] Art Bell:  
 And good morning, all. It should be an interesting morning. Lots and lots to talk about, as I think I just documented. It's a wild world out there, isn't it? And it seems to be getting wilder by the day. But that's all right. Makes talk radio all the more interesting. Telephone lines are open, and I'm ready. You're on the air on the wildcard line. Good morning.

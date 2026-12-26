@@ -908,7 +908,7 @@ No, no. We had to squeeze them up so you could see the relative size.
 Okay. Well, anyway, and then you can see the Earth, and you'll see a little arrow pointing to the Earth, folks. It's pretty. It's. I'm not sure what the right word is. Daunting, I suppose, to look at this. It's on my studio cam right now.
 
 [01:31:15] Stan Deyo:  
-Or you could imagine if you had it on a piece of paper, letter size paper in front of you. The whole, if you drew a diagonal line from the upper right corner to the lower left corner, that whole left side would be just the southern corner of the sun. And then there's a thing about what would you say a fifth the size of that in between that side of the paper and the lower right hand corner where that corner would be the Earth, the little tiny dot down there.
+Or you could imagine if you had it on a piece of paper, letter size paper in front of you. The whole, if you drew a diagonal line from the upper right corner to the lower left corner, that whole left side would be just the southern corner of the sun. And then there's a thing about what would you say a fifth the size of that in between that side of the paper and the lower right-hand corner where that corner would be the Earth, the little tiny dot down there.
 
 [01:31:39] Art Bell:  
 Right.

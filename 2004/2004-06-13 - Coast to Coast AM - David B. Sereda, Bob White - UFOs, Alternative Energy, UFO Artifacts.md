@@ -44,7 +44,7 @@ East of Grand Junction,
 Right.
 
 [00:06:59] Bob White:  
-And she asked me what this light was up ahead. Well, there was a railroad track on the right hand side of the road, and when I saw the first saw the light, it was small.
+And she asked me what this light was up ahead. Well, there was a railroad track on the right-hand side of the road, and when I saw the first saw the light, it was small.
 
 [00:07:08] Art Bell:  
 This would be about what time of morning?
@@ -86,7 +86,7 @@ And I said, "Yeah, you're right."
 So about the size of the sun. Yes. Okay.
 
 [00:07:54] Bob White:  
-And I said, "I'll stay awake and watch this thing." Well, as we got closer, we rounded a curve in the highway, and the lights turned out to be on the left hand side. And as we got closer, he got huge.
+And I said, "I'll stay awake and watch this thing." Well, as we got closer, we rounded a curve in the highway, and the lights turned out to be on the left-hand side. And as we got closer, he got huge.
 
 [00:08:04] Art Bell:  
 Uh huh.

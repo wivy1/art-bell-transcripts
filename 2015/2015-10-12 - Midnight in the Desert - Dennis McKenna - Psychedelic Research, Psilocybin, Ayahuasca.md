@@ -353,7 +353,7 @@ Yeah, I would actually. I think it probably does, and in fact, in the case of ay
 Sure.
 
 [00:42:37] Dennis McKenna:  
-And they were trying to, they wanted to be sure it was safe, and they also wanted to persuade the Brazilian government that it was safe and it was okay and not a drug abuse problem and all that so they asked us to do this investigation. One of the interesting things we found from that was that in long term users of ayahuasca, there was an elevation in the brain, a long term elevation of a very important key protein in the neurotransmitters. I mentioned that psychedelics work on serotonin. Well, the another important serotonin thing is so called the serotonin transporters. Those are the molecules that, or the proteins that SSRIs work on, right? And they block the reuptake, the SSRI selective serotonin reuptake inhibitors. Right, that tells us what they do. They suck the serotonin back up.
+And they were trying to, they wanted to be sure it was safe, and they also wanted to persuade the Brazilian government that it was safe and it was okay and not a drug abuse problem and all that so they asked us to do this investigation. One of the interesting things we found from that was that in long-term users of ayahuasca, there was an elevation in the brain, a long-term elevation of a very important key protein in the neurotransmitters. I mentioned that psychedelics work on serotonin. Well, the another important serotonin thing is so called the serotonin transporters. Those are the molecules that, or the proteins that SSRIs work on, right? And they block the reuptake, the SSRI selective serotonin reuptake inhibitors. Right, that tells us what they do. They suck the serotonin back up.
 
 [00:43:42] Art Bell:  
 Okay, so that's getting a little technical for me. Would it be fair? Would it be fair to say that it's like the train that takes the good stuff to its destination?
@@ -1229,7 +1229,7 @@ It's all about your sensitivity to these things.
 I guess so.
 
 [01:58:15] Dennis McKenna:  
-Right. Like I was a long term smoker for a long time. I smoked a pipe, so maybe I wasn't so prone to it, but one day I just basically quit, and I never really smoked it regularly. But the thing is, for me, when I get into a situation where people are smoking, you know, I'll bum a cigarette, I'll smoke cigarettes. But when I walk away from that, I don't have any cravings. So I'm one of these people that I can do it, but i don't get hooked. You know, knock on wood, right? I mean, hopefully this will continue. But I seem to be not really. I can enjoy it, and yet I'm not dependent on it.
+Right. Like I was a long-term smoker for a long time. I smoked a pipe, so maybe I wasn't so prone to it, but one day I just basically quit, and I never really smoked it regularly. But the thing is, for me, when I get into a situation where people are smoking, you know, I'll bum a cigarette, I'll smoke cigarettes. But when I walk away from that, I don't have any cravings. So I'm one of these people that I can do it, but i don't get hooked. You know, knock on wood, right? I mean, hopefully this will continue. But I seem to be not really. I can enjoy it, and yet I'm not dependent on it.
 
 [01:58:53] Art Bell:  
 To me, that just describes how different we really are.

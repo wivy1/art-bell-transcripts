@@ -425,7 +425,7 @@ Well, it was actually a very, very momentous occasion because I could definitely
 And there would be ten of these, and you would have to manipulate finally each one by clicking on it, or coming in harmony with it, or however you want to put it.
 
 [00:33:16] Dan Sherman:  
-Exactly. And then we went from clicking on each one of them, and I had to not only click on it, but then I had to flatten it. I call it flatten my lines. I had to flatten my lines and flatten it to zero degrees. And there was a little degree readout up in the right hand corner that told me how flat it was getting in degrees.
+Exactly. And then we went from clicking on each one of them, and I had to not only click on it, but then I had to flatten it. I call it flatten my lines. I had to flatten my lines and flatten it to zero degrees. And there was a little degree readout up in the right-hand corner that told me how flat it was getting in degrees.
 
 [00:33:38] Art Bell:  
 Would you actually bring the sine wave down to the baseline?

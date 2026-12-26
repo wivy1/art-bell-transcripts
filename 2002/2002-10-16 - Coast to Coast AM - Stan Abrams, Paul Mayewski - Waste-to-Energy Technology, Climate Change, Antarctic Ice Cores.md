@@ -1061,7 +1061,7 @@ Oh yes.
 If you haven't been fortunate enough to go to a place like that, or live in the rural environment that you do, where the air quality is better, one just doesn't realize what you give up day to day as the air quality changes.
 
 [01:40:40] Art Bell:  
-Uh-huh. And I don't know that we fully measured, nor do we fully understand the long term effects of such air breathing in and out every day, every day, every day. Right.
+Uh-huh. And I don't know that we fully measured, nor do we fully understand the long-term effects of such air breathing in and out every day, every day, every day. Right.
 
 [01:40:51] Paul Mayewski:  
 Well, without a doubt, I think that there is certainly clear evidence that changes in air quality have had a dramatic effect on human health, and that's in some cases it's air quality that we trap ourselves in within buildings, and but it's also air quality right outdoors, and it's not just in cities; it's downwind from industrial sources, downwind from large population areas, and in some cases, the chemicals are things that we understand fairly well, like nitric and acid and sulfuric acids that are part of acid rain. But some of these chemicals are also things which we don't understand, haven't even really started to measure as well yet. Things like lead in the atmosphere, which many people, well, which the medical field has demonstrated, have a dramatic effect on our nervous system.
@@ -1394,7 +1394,7 @@ Yeah, it's hard to convince people like that, but you're absolutely right, and t
 When I was growing up, I grew up when I was young on the East Coast, and I remember Manhattan and New York and the boroughs were just horrible. I mean, my dad would take me on train rides through, and I'd go, "Oh my God, how can people live here?" I mean, it was pretty horrible. And yet, and but they then I went back to Manhattan a few years ago, and I was so shocked. God, they cleaned that city up. It's just incredible what they've done in New York. Absolutely incredible. But I'm sorry to say, so many other well, in Pittsburgh they cleaned up Pittsburgh. There's another example. I went through Pittsburgh as I was very young. Oh God, it was awful. The coal and all the rest of it, the burning and the factories and all that, and that's all changed now, and it's really cleaned up. But there are small examples compared to all the cities.
 
 [02:26:26] Paul Mayewski:  
-And one can debate the quality of life. Perhaps to some people, having trash around is not so as offensive it is as it is to the rest of us. You can even debate the long term effects of that on the environment. But one thing you can't debate is the fact that it has it's a serious health hazard having a lot of garbage around. And in that way, it's it affects even the person who dumps the garbage.
+And one can debate the quality of life. Perhaps to some people, having trash around is not so as offensive it is as it is to the rest of us. You can even debate the long-term effects of that on the environment. But one thing you can't debate is the fact that it has it's a serious health hazard having a lot of garbage around. And in that way, it's it affects even the person who dumps the garbage.
 
 [02:26:51] Art Bell:  
 There even are religious some religious people would cite the Bible that basically the resources of Earth are here for us to use as we wish. I mean, they may get it slightly wrong, but that's basically how it's interpreted. And so they're not particularly environmentally conscious because their belief system embraces the fact that we ought to be just using what's here. That's what it's meant for.
@@ -1418,7 +1418,7 @@ I wouldn't be surprised if there is. I can't say that I know a lot about it. The
 Well, for example, if I were to be able to seed clouds and make it rain here in Nevada, where we have almost no rain because it's desert, wouldn't I be taking that moisture away from somebody else somewhere, in other words, moisture that would have built into a front that would have moved east, as most weather does, west to east, and been responsible for storm or rain or some weather action that should have occurred somewhere else, and now will not because of what I've done.
 
 [02:31:03] Paul Mayewski:  
-Yeah, one could certainly have that debate. In some cases, it might be good; some cases, it wouldn't. But the bottom line is that even the cloud seeding tends to operate over very small regions, and it's not always guaranteed. It's not something that will change our long term weather patterns.
+Yeah, one could certainly have that debate. In some cases, it might be good; some cases, it wouldn't. But the bottom line is that even the cloud seeding tends to operate over very small regions, and it's not always guaranteed. It's not something that will change our long-term weather patterns.
 
 [02:31:22] Art Bell:  
 So then, if you were brought in front of say some Senate committee and you were asked about the advisability of some massive climate change project. I take it that you would be very cautionary with such a group.

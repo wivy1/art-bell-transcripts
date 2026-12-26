@@ -2321,7 +2321,7 @@ You do.
 All sorts of possibilities.
 
 [02:26:42] Art Bell:  
-I mean, once you can download memory into something and have the conscious, self aware being, then you don't have to limit limit it to a you know a short term volatile memory.
+I mean, once you can download memory into something and have the conscious, self aware being, then you don't have to limit limit it to a you know a short-term volatile memory.
 
 [02:26:55] David Brin:  
 Well, for one thing, what about being able to download your mind into different kinds of bodies, animal bodies, dolphin bodies, dolphin bodies, the opposite sex. Boy, would we have more empathy with each other?

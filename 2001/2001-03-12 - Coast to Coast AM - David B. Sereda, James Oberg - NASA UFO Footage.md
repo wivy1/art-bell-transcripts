@@ -1490,7 +1490,7 @@ The notches on the pictures of these objects. I think that the good explanation 
 No, they're not. I've got to see if they're all in different directions.
 
 [02:02:32] James Oberg:  
-Depending on where they are on the screen, David, shut up, David. Depending on where they are on the screen, they have the same orientation. As things move across the screen, the orientation of the notch changes. But if you were to take a look at a whole bunch of these and map each one, you'd see that in the lower left hand corner of the screen, the notch is in one quadrant, in the upper left hand corner, the notch points another way, and that clearly shows the notches are some kind of camera artifact. And you also can show that because a few hours later, there's a nice shot of a whole field of disks with notches in them, and you watch it for a few minutes, and suddenly it focuses, and you see it's a constellation of some stars.
+Depending on where they are on the screen, David, shut up, David. Depending on where they are on the screen, they have the same orientation. As things move across the screen, the orientation of the notch changes. But if you were to take a look at a whole bunch of these and map each one, you'd see that in the lower left-hand corner of the screen, the notch is in one quadrant, in the upper left-hand corner, the notch points another way, and that clearly shows the notches are some kind of camera artifact. And you also can show that because a few hours later, there's a nice shot of a whole field of disks with notches in them, and you watch it for a few minutes, and suddenly it focuses, and you see it's a constellation of some stars.
 
 [02:03:08] Art Bell:  
 All right, gentlemen.

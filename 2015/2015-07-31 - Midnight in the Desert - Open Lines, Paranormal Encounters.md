@@ -1013,7 +1013,7 @@ Right.
 Okinawa, yes.
 
 [00:59:23] Caller 11 (James):  
-Towards Naha on Highway 58, there was a base on the right hand side that was called Camp Kinser. You remember that Marine Corps base?
+Towards Naha on Highway 58, there was a base on the right-hand side that was called Camp Kinser. You remember that Marine Corps base?
 
 [00:59:33] Art Bell:  
 I absolutely do. I spent almost a decade there, buddy.
@@ -1736,7 +1736,7 @@ Yeah, I had never seen her before. Nobody in the company had ever seen her befor
 Or maybe just abnormal.
 
 [01:33:09] Caller 15:  
-Yeah, and afterwards you can ask my wife. I have absolutely no memory of my childhood or any long term memory since that day.
+Yeah, and afterwards you can ask my wife. I have absolutely no memory of my childhood or any long-term memory since that day.
 
 [01:33:19] Art Bell:  
 Now it sounds like a crime. I mean, she wiped you.

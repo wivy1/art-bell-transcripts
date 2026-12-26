@@ -290,7 +290,7 @@ Well, the reason I'm into this field, I should. Well, actually, my background is
 Now that's one I didn't know about.
 
 [00:34:57] Barry Taff:  
-Right. It was called *A Laboratory Investigation of Telepathy: The Study of a Psychic*. That's what got me into all this. When I was growing up as a child, I was having a profound number of what called telepathic, clairvoyant, precognitive experiences, out of body experiences.
+Right. It was called *A Laboratory Investigation of Telepathy: The Study of a Psychic*. That's what got me into all this. When I was growing up as a child, I was having a profound number of what called telepathic, clairvoyant, precognitive experiences, out-of-body experiences.
 
 [00:35:13] Art Bell:  
 Can you? That's really interesting, and this is a side of you I had no idea about. Can you describe what happened to you as a child?

@@ -596,7 +596,7 @@ Well, you see this in a number of countries these days. You know, the Balkans ar
 No, it's true. You made that prediction how long ago?
 
 [01:09:59] Edward A. Dames:  
-That was about six months. That's right. The prediction we've had some long term predictions. The jet stream dropping down to the ground was two years old.
+That was about six months. That's right. The prediction we've had some long-term predictions. The jet stream dropping down to the ground was two years old.
 
 [01:10:07] Art Bell:  
 I'm going to get to that one. I've got that one here.

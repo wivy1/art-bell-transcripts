@@ -1006,7 +1006,7 @@ You know, I'm not afraid of death, so that really doesn't bother me. I just don'
 Naturally,
 
 [01:36:16] Albert Taylor:  
-No, but it doesn't. It doesn't scare me at all. As a matter of fact, I was sitting in an IANDS meeting recently, and there were a bunch of you know these people who've had near death experience who are psychic, and they were saying there's going to be volcanic eruptions, there's going to be tidal waves, earthquakes, and all that. And I raised my hand and I said, "Excuse me, can I say something?" And they said, "Sure, Al." And I said, "You know, the worst thing that could possibly ever happen to us is that we all end up in a permanent out of body state, and that's not really that bad. So that's how I look at it.
+No, but it doesn't. It doesn't scare me at all. As a matter of fact, I was sitting in an IANDS meeting recently, and there were a bunch of you know these people who've had near-death experience who are psychic, and they were saying there's going to be volcanic eruptions, there's going to be tidal waves, earthquakes, and all that. And I raised my hand and I said, "Excuse me, can I say something?" And they said, "Sure, Al." And I said, "You know, the worst thing that could possibly ever happen to us is that we all end up in a permanent out of body state, and that's not really that bad. So that's how I look at it.
 
 [01:36:49] Albert Taylor:  
 Doesn't matter what happens, you're still going to survive.

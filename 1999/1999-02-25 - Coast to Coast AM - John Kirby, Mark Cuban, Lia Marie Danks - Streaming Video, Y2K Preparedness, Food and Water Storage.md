@@ -2079,7 +2079,7 @@ Yeah,
 No problem there. But I think it's important we get this phone number out. Your book, so that everybody knows, is specific advice to getting through the year Y2000 crisis or any other crisis that might come along?
 
 [01:47:25] Lia Marie Danks:  
-It's the only one I know right now of that is specifically geared to the Y2K, and there are some really good books out there about emergency survival, but a lot of them advise that you buy a lot of equipment that you may never need, and that could really deplete your finances because the Y2K we know when it's going to happen, and long term preparation for possible disasters like weather disasters and so forth is a little bit different, and so we have some specific parameters here that we're working with, and so this gives you specifically a forty-page checklist in the back.
+It's the only one I know right now of that is specifically geared to the Y2K, and there are some really good books out there about emergency survival, but a lot of them advise that you buy a lot of equipment that you may never need, and that could really deplete your finances because the Y2K we know when it's going to happen, and long-term preparation for possible disasters like weather disasters and so forth is a little bit different, and so we have some specific parameters here that we're working with, and so this gives you specifically a forty-page checklist in the back.
 
 [01:48:03] Art Bell:  
 A forty-page checklist.

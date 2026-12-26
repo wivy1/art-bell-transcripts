@@ -560,7 +560,7 @@ Publication of Communion. Yeah, when we were still in paper letters, we still ge
 Sure. I have heard through the grapevine that you have had, after a very long period of a drought, if you will, that you've had another contact. Is it true?
 
 [00:49:42] Whitley Strieber:  
-Oh yeah, it's. If listeners go to my journal on my website, what you do is you go to `unknowncountry.com` and you look on the left hand column and down the middle of that column, you will see Whitley's journal and click on it, and you will see a journal called A Most Complex Encounter, and it happened on December the 7th.
+Oh yeah, it's. If listeners go to my journal on my website, what you do is you go to `unknowncountry.com` and you look on the left-hand column and down the middle of that column, you will see Whitley's journal and click on it, and you will see a journal called A Most Complex Encounter, and it happened on December the 7th.
 
 [00:50:04] Art Bell:  
 All right. Well, for those who aren't going to be able to do that, this is radio. Just tell me what happened.
@@ -1347,7 +1347,7 @@ Right?
 Because they were just-they're so detailed and so physical, and so-and in that sense, it's the exact opposite. It's just as far from energetic beings as you could get,
 
 [02:12:26] Caller 9 (Becky):  
-Right? Well, I had been shooting orbs for over a year in my own backyard, and we have literally hundreds of pictures of these different types of orbs, and I've done many times where I've actually called them into the picture, and they are sentient. They do have a conscience. And the UFO that I got in the picture the one time was a pure accident. I didn't see it. I normally would take my final pictures off my porch as I went in, but this particular time I came out and I could see the orbs off in the distance. So I stuck the camera way up above my head and just took the shot because that was the only chance of getting the ones I was looking at. I had only seen the three, but there were dozens. And later, when we looked at the picture in the bottom right hand corner, was the most brightly yellow colored, most awesome looking, interesting craft I've ever seen in any of the UFOs. And it's already been sent to Coast. So-
+Right? Well, I had been shooting orbs for over a year in my own backyard, and we have literally hundreds of pictures of these different types of orbs, and I've done many times where I've actually called them into the picture, and they are sentient. They do have a conscience. And the UFO that I got in the picture the one time was a pure accident. I didn't see it. I normally would take my final pictures off my porch as I went in, but this particular time I came out and I could see the orbs off in the distance. So I stuck the camera way up above my head and just took the shot because that was the only chance of getting the ones I was looking at. I had only seen the three, but there were dozens. And later, when we looked at the picture in the bottom right-hand corner, was the most brightly yellow colored, most awesome looking, interesting craft I've ever seen in any of the UFOs. And it's already been sent to Coast. So-
 
 [02:13:31] Art Bell:  
 Okay, they have not yet published the photos.

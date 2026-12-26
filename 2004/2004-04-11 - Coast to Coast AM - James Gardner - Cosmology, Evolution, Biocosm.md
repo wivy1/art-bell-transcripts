@@ -1862,7 +1862,7 @@ Well, safe in the sense
 That in terms of when that first button gets pushed.
 
 [02:27:08] James Gardner:  
-Well, safe in the limited sense that you can reliably, for instance, edit out the gene that might predispose you to Alzheimer's, or edit in the gene that might you know tend to give your progeny greater intellectual capability. I don't think that's safe at all, necessarily in a long term sense, in a more basic sense. But I mean, safe simply in the limited sense of having a predictable outcome in terms of the kid.
+Well, safe in the limited sense that you can reliably, for instance, edit out the gene that might predispose you to Alzheimer's, or edit in the gene that might you know tend to give your progeny greater intellectual capability. I don't think that's safe at all, necessarily in a long-term sense, in a more basic sense. But I mean, safe simply in the limited sense of having a predictable outcome in terms of the kid.
 
 [02:27:40] Art Bell:  
 Well, once the real manipulation begins, the span of time between curing some early diseases and doing godlike things, oh, that's going to be small. Relatively, very small. Once we're on board, oh boy.

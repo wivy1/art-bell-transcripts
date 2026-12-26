@@ -261,7 +261,7 @@ Oh, no kidding! All right.
 [00:32:36] Whitley Strieber:  
 Oh yeah.
 
-We in fact, if listeners want to listen to this recording, you can click on the Dreamland tab on `unknowncountry.com` on the right hand side of the homepage masthead
+We in fact, if listeners want to listen to this recording, you can click on the Dreamland tab on `unknowncountry.com` on the right-hand side of the homepage masthead
 
 [00:32:49] Art Bell:  
 And hear it.

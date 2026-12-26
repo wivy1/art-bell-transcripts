@@ -1520,7 +1520,7 @@ So there's two effects that affect the red shift and blue shift. One is the over
 Right.
 
 [02:23:19] Paul J. Steinhardt:  
-That produces a redshift. Then there's a second effect, which is objects can actually move through space. So instead of sitting on the rubber sheet, they can move, as galaxies do. So when you talk about the nearest galaxies to us, like Andromeda, that galaxy is actually being pulled back from the expansion of the universe by the gravity of our own galaxy, or actually the two- the gal- the gravity that connects Andromeda to the Milky Way. So in fact, although the distant galaxies are expanding away from us, Andromeda is actually beginning to orbit us, and will eventually we will the two galaxies will collide in the long term future.
+That produces a redshift. Then there's a second effect, which is objects can actually move through space. So instead of sitting on the rubber sheet, they can move, as galaxies do. So when you talk about the nearest galaxies to us, like Andromeda, that galaxy is actually being pulled back from the expansion of the universe by the gravity of our own galaxy, or actually the two- the gal- the gravity that connects Andromeda to the Milky Way. So in fact, although the distant galaxies are expanding away from us, Andromeda is actually beginning to orbit us, and will eventually we will the two galaxies will collide in the long-term future.
 
 [02:23:59] Art Bell:  
 Oh my!

@@ -1861,7 +1861,7 @@ I heard Mr. Clinton say that he's going to do everything in his power to continu
 That's correct.
 
 [01:52:59] Caller 31:  
-Now, I wonder if you heard this. I heard Rush Limbaugh talking about this the other day. On your $20 bills, nineteen and ninety one sequence, there is down in the lower right hand corner a little international code. It's between the layers, and he said that that they took one apart, yeah, and found that if you go on a plane with money, and you've got one of those bills in your pocket, they can run you through the scanner and find out exactly how much money you're taking out of the country. Had you heard that?
+Now, I wonder if you heard this. I heard Rush Limbaugh talking about this the other day. On your $20 bills, nineteen and ninety one sequence, there is down in the lower right-hand corner a little international code. It's between the layers, and he said that that they took one apart, yeah, and found that if you go on a plane with money, and you've got one of those bills in your pocket, they can run you through the scanner and find out exactly how much money you're taking out of the country. Had you heard that?
 
 [01:53:38] Art Bell:  
 No, but I have heard there's a new currency about to dawn, and I wouldn't be surprised, but that they might have that ability with this new currency. We don't know what the makeup of it is yet.
@@ -1873,7 +1873,7 @@ Well, that's the currency that we now have.
 Yeah, I I don't I don't.
 
 [01:53:57] Caller 31:  
-Well, if you've got one, just look at it and see. It's a little international code down in the lower right hand corner.
+Well, if you've got one, just look at it and see. It's a little international code down in the lower right-hand corner.
 
 [01:54:03] Art Bell:  
 Well, I'll save up and take a look. Sorry, I had not heard that. From Arkansas, I got a pretty neat letter from Arkansas yesterday, and I meant to bring that out here. I think I've got it in the other room. I'll go and fetch it here in the next break. But it is a pretty neat letter from somebody in Arkansas who was has just was absolutely amazed that nobody ever bothered to ask him or anybody else seemingly in Arkansas about Bill Clinton before we took him on nationally. You're on the air, Coast to Coast AM with Art Bell. Where are you calling from, please?

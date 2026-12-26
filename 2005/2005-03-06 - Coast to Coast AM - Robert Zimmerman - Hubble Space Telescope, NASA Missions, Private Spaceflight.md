@@ -227,7 +227,7 @@ All right, all right. I already got that. Thank you very much. I'm going to show
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:55] Art Bell:  
-It is indeed, and there I've got it up on my webcam right now. You go to `coasttocoastam.com` and click in the upper left hand corner. You'll see our webcam. And I want to tell you, I could not be prouder to not be associated with anybody who would print anything like you see right there. We'll be right back. Well, all right, back to the phones we go. Wildcard line, you're on the air. Good morning.
+It is indeed, and there I've got it up on my webcam right now. You go to `coasttocoastam.com` and click in the upper left-hand corner. You'll see our webcam. And I want to tell you, I could not be prouder to not be associated with anybody who would print anything like you see right there. We'll be right back. Well, all right, back to the phones we go. Wildcard line, you're on the air. Good morning.
 
 [00:24:38] Caller 6:  
 Good morning, Mister Bell.
@@ -986,7 +986,7 @@ No, actually not. Congress will be NASA will be paying them money periodically a
 I see.
 
 [01:11:39] Robert Zimmerman:  
-But this way, because it's competitive and they both want to get the full or long term contract, NASA is more likely to get a successful vehicle flown in '08 rather than something like the X-33, where NASA spent more than $1 billion and giving it to Lockheed Martin.
+But this way, because it's competitive and they both want to get the full or long-term contract, NASA is more likely to get a successful vehicle flown in '08 rather than something like the X-33, where NASA spent more than $1 billion and giving it to Lockheed Martin.
 
 [01:11:54] Art Bell:  
 Okay.
@@ -1580,7 +1580,7 @@ You're talking about a much more challenging mission out to Jupiter or Saturn. W
 Right.
 
 [02:01:08] Robert Zimmerman:  
-And Jupiter and Saturn are far beyond. It's going to be a while. Mars though is beginning to gear up to much more realistic because we're now beginning to get an armada of satellites in orbit and on the ground studying the planet, and so we have a much better, fuller understanding of the whole planet, and that puts us in a better position to go there. And so once again, to get there, once what a lot of people don't understand is that there are two things you need to learn how to do to be able to go to Mars and land on it. You first need to learn how to build the vessel to get there, and that's what I talk about in Leaving Earth. It's you need to understand how to build those long term interplanetary spaceships.
+And Jupiter and Saturn are far beyond. It's going to be a while. Mars though is beginning to gear up to much more realistic because we're now beginning to get an armada of satellites in orbit and on the ground studying the planet, and so we have a much better, fuller understanding of the whole planet, and that puts us in a better position to go there. And so once again, to get there, once what a lot of people don't understand is that there are two things you need to learn how to do to be able to go to Mars and land on it. You first need to learn how to build the vessel to get there, and that's what I talk about in Leaving Earth. It's you need to understand how to build those long-term interplanetary spaceships.
 
 [02:01:47] Art Bell:  
 Yes.

@@ -657,7 +657,7 @@ Ah yes, Saurus Berkeley Edu. Right.
 That is a paper by a bunch of lunar specialists published in a peer-reviewed journal in 2009, where I got this image from.
 
 [00:39:47] Art Bell:  
-All right, if you're just tuning in, we're looking at these photographs on `artbell.com`. Look on the right hand side, and it says what, Richard? Richard C. Hoagland photographs or something?
+All right, if you're just tuning in, we're looking at these photographs on `artbell.com`. Look on the right-hand side, and it says what, Richard? Richard C. Hoagland photographs or something?
 
 [00:40:00] Richard C. Hoagland:  
 Yeah, Hoagland images for tonight.
@@ -3329,7 +3329,7 @@ Let me say two things. One is, do you know that cats are the closest non-primate
 Ah, no, I actually did not know that.
 
 [03:24:01] Richard C. Hoagland:  
-That's part. It's Google. You use your friend. It's part of the data I'm going to put in Dark Mission because I discovered back oh, must have been what 20 years ago that the right hand side of the face is a feline image, a lion-esque image, married to the left hand side, which is a hominid anthropoid image, which always said to me when I figured that out that this was some meta message about genetic engineering on a mega scale.
+That's part. It's Google. You use your friend. It's part of the data I'm going to put in Dark Mission because I discovered back oh, must have been what 20 years ago that the right-hand side of the face is a feline image, a lion-esque image, married to the left-hand side, which is a hominid anthropoid image, which always said to me when I figured that out that this was some meta message about genetic engineering on a mega scale.
 
 [03:24:33] Art Bell:  
 Well, perhaps so. We have very little time left in the show. We have a little bit, but here, take it, Richard, and say whatever else you would like to say?

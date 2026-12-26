@@ -1181,7 +1181,7 @@ Right. And at that time, I we hadn't been in the house. When you enter this hous
 All right, but at some point,
 
 [01:11:35] Mary Pascarella:  
-When I went upstairs to the first thing that we did when we went in is there's a dining room to the right hand side, and that had a table that had dishes and things. Later we cleared some of that. When you go, there's a stairwell as you enter, and then when you go down, there's another stairwell that goes down to a basement area. When you get into the basement area, there's a little laundry room off to your right hand side stairs. And then I looked to the left, and there was this large game room. And the game room had a pool table and family things where a family would enjoy themselves.
+When I went upstairs to the first thing that we did when we went in is there's a dining room to the right-hand side, and that had a table that had dishes and things. Later we cleared some of that. When you go, there's a stairwell as you enter, and then when you go down, there's another stairwell that goes down to a basement area. When you get into the basement area, there's a little laundry room off to your right hand side stairs. And then I looked to the left, and there was this large game room. And the game room had a pool table and family things where a family would enjoy themselves.
 
 [01:12:22] Art Bell:  
 Sure.
@@ -1223,7 +1223,7 @@ Okay, when you go up the stairs from the first stair to the seventh stair, there
 But there was evil, real evil, in that house.
 
 [01:16:53] Mary Pascarella:  
-Absolutely, absolutely. After the investigation, there was. I could never go to the third floor. When you walk down the hall on the right hand side, there's a stairwell. Well, I'm not allowed sometimes to do things because I'm one of these people that still believe in Bambi and the Tooth Fairy and things like that and so I'm not good with evil or bad things.
+Absolutely, absolutely. After the investigation, there was. I could never go to the third floor. When you walk down the hall on the right-hand side, there's a stairwell. Well, I'm not allowed sometimes to do things because I'm one of these people that still believe in Bambi and the Tooth Fairy and things like that and so I'm not good with evil or bad things.
 
 [01:17:23] Art Bell:  
 I don't think many of us have confronted pure evil directly. Father Malachi Martin spoke of it many times and I still I even the concept of evil as an entity as a pure thing is it will stand the hair on the back of my neck straight up and I have a sense but that's all. I've never confronted it directly and nor do I wish to.

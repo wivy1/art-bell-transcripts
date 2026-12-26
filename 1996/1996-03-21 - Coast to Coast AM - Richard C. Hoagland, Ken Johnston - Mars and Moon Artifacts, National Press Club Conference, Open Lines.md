@@ -142,7 +142,7 @@ All right. Well, you're the photographic person, so I'll ask you a hard question
 I think I probably ought to defer that one to Richard since they've analyzed it, and mostly I just wind up the person that had a little foresight to think that we shouldn't throw all of the stuff away.
 
 [00:12:58] Richard C. Hoagland:  
-Okay, here is a very critical political question art because when we got Ken's data and there's a massive amount, it's voluminous, and you know we have only really intensively looked at you know a tiny portion of a large collection of prints and other material that he has you know bequeathed to us on this long term loan arrangement.
+Okay, here is a very critical political question art because when we got Ken's data and there's a massive amount, it's voluminous, and you know we have only really intensively looked at you know a tiny portion of a large collection of prints and other material that he has you know bequeathed to us on this long-term loan arrangement.
 
 [00:13:20] Art Bell:  
 Yes.

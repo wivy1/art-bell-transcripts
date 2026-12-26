@@ -2764,7 +2764,7 @@ I really appreciate the call.
 Okay.
 
 [02:17:04] Art Bell:  
-You take care. All right, from Taipei to on. That's neat. You can call toll free. It's completely free. Tell you again how to do it wherever you are in the world. You can go to our website. Let me see here if I can get us to the website. Yes, go down to you go to `artbell.com`. See if I can follow it. You go down to interact on the left hand side. Just hold your cursor over interact and then go to call in phone numbers. And you will find a list of country codes, USA AT&T access codes. You dial that number, whatever number is for your country. Then you dial the 800 number. You dial 800-893-0903. That's 800-893-0903, and it will be toll free from wherever in the world you are to us. On my Area 51 line, you're on the air. Hello.
+You take care. All right, from Taipei to on. That's neat. You can call toll free. It's completely free. Tell you again how to do it wherever you are in the world. You can go to our website. Let me see here if I can get us to the website. Yes, go down to you go to `artbell.com`. See if I can follow it. You go down to interact on the left-hand side. Just hold your cursor over interact and then go to call in phone numbers. And you will find a list of country codes, USA AT&T access codes. You dial that number, whatever number is for your country. Then you dial the 800 number. You dial 800-893-0903. That's 800-893-0903, and it will be toll free from wherever in the world you are to us. On my Area 51 line, you're on the air. Hello.
 
 [02:18:06] Caller 40:  
 Hello, Art.

@@ -98,7 +98,7 @@ Some of us are probably far more hardheaded than others.
 And apparently with good stiff spines as well.
 
 [00:10:17] Dannion Brinkley:  
-Well, you know, it happens to us all. But the whole key to it, Art, is what happens in the course of this. When you take a guy who doesn't believe any of it, nothing. You know, he was born and grew up in the rural South. Fundamentalism ruled. He grows up in the '60s. He finds himself in the Vietnam era, and then he finds himself in a place where his religion is really who lived and who died. And then one day, he finds himself and faces himself, and in the course of going through a near death experience, I mean, floating out of my body, going through a tunnel, coming to a place of light, having what is really the most important part of the whole experience, the panoramic life review, where he faces himself.
+Well, you know, it happens to us all. But the whole key to it, Art, is what happens in the course of this. When you take a guy who doesn't believe any of it, nothing. You know, he was born and grew up in the rural South. Fundamentalism ruled. He grows up in the '60s. He finds himself in the Vietnam era, and then he finds himself in a place where his religion is really who lived and who died. And then one day, he finds himself and faces himself, and in the course of going through a near-death experience, I mean, floating out of my body, going through a tunnel, coming to a place of light, having what is really the most important part of the whole experience, the panoramic life review, where he faces himself.
 
 [00:11:07] Art Bell:  
 Dannion, 18 minutes the first time you were gone. 28. 28 minutes?
@@ -1875,7 +1875,7 @@ Hi, Liza.
 How you doing? I was listening to and taking some notes onto the actual when you were speaking in terms of the Egypt, China, the Yucatan, Peru, and also you mentioned on the other side you saw the different religions. You mentioned Buddhism, Judaism, and Christianity, but you didn't mention Hinduism. Was there a specific reason for that?
 
 [02:41:44] Dannion Brinkley:  
-Well, no. I mean, Hinduism. What I was describing was is that as each person deals with the beings of light or that that first encounter that they have in the near death experience, it's what they name it. okay? There could be Krishna. I have no problem about everyone in each different cultural, social, sociological order or religious perspective gives the gives that name to the being of light. I didn't have a name. My Christian my growing up and education didn't give me a way to name it. So I call it beings of light.
+Well, no. I mean, Hinduism. What I was describing was is that as each person deals with the beings of light or that that first encounter that they have in the near-death experience, it's what they name it. okay? There could be Krishna. I have no problem about everyone in each different cultural, social, sociological order or religious perspective gives the gives that name to the being of light. I didn't have a name. My Christian my growing up and education didn't give me a way to name it. So I call it beings of light.
 
 [02:42:21] Art Bell:  
 I'm not sure it needs a name, Dannion. Hold on just a moment. There's a spirit up there. I think we all know that. Something up there. I'm not sure a name is required. Now that'll get me in trouble. I'm Art Bell and this is CBC.

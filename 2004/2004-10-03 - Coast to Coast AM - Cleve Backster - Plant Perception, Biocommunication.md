@@ -1361,7 +1361,7 @@ The yogurt bacteria I found sort of accidentally back in New York when I worked 
 Yes.
 
 [01:36:53] Cleve Backster:  
-And this particular time, when I had a tone generator hooked to a plant, just doing long term monitoring,
+And this particular time, when I had a tone generator hooked to a plant, just doing long-term monitoring,
 
 [01:36:59] Art Bell:  
 Right?

@@ -1055,7 +1055,7 @@ I believe that you will see more of that, Diana. From looking at the map, the th
 So we're going to see perhaps a lot of rain, or do you think it might be in the form of snow?
 
 [02:00:34] Stan Deyo:  
-It's hard to say because the it is is horribly unpredictable because there may be factors from the jet stream that will suddenly dive down and reverse everything. I think the long term prognosis from NOAA is that they will that up where you are will certainly have increased wetness for a short period of time, a couple months. But then there will be tremendous heating starting from south of you near Washington State and moving across the United States for nearly 12 months, like almost to produce drought.
+It's hard to say because the it is is horribly unpredictable because there may be factors from the jet stream that will suddenly dive down and reverse everything. I think the long-term prognosis from NOAA is that they will that up where you are will certainly have increased wetness for a short period of time, a couple months. But then there will be tremendous heating starting from south of you near Washington State and moving across the United States for nearly 12 months, like almost to produce drought.
 
 [02:01:09] Art Bell:  
 Okay, Stan, I've got a question. If these temperatures in the ocean, which are tremendously how much warmer now is it in the Pacific than it ought to be? How many degrees?

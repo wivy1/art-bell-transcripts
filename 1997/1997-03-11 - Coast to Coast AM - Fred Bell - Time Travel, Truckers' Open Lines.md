@@ -669,7 +669,7 @@ You know, after those experiences, you know, first of all, during this time, we 
 I remember
 
 [00:37:52] Fred Bell:  
-This was during that time. Those three months of solid rain was when we were doing all this, and I remember when we stopped doing it, I was very disoriented. I mean, it was very disorienting for me. My intuition seemed to work backwards, and I could drive down the hill knowing that I got to make a left hand turn to go to the grocery store, and I would turn right every time and get about a block and realize what done, so it really caused me to space out and behave in a strange way for a while.
+This was during that time. Those three months of solid rain was when we were doing all this, and I remember when we stopped doing it, I was very disoriented. I mean, it was very disorienting for me. My intuition seemed to work backwards, and I could drive down the hill knowing that I got to make a left-hand turn to go to the grocery store, and I would turn right every time and get about a block and realize what done, so it really caused me to space out and behave in a strange way for a while.
 
 [00:38:20] Art Bell:  
 Well, now as you know, in the Philadelphia experiment,

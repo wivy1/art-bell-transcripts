@@ -461,7 +461,7 @@ Right.
 Yes.
 
 [00:34:58] Caller 8:  
-When they opened the tomb, and got through that first door and put the camera through, and then we saw the it looked like maybe another door with the you know crack marks and everything, but yeah, I definitely noticed on the right hand side of the screen on the bottom there was definitely a black line running up to that wall, where supposedly nothing had been yet already.
+When they opened the tomb, and got through that first door and put the camera through, and then we saw the it looked like maybe another door with the you know crack marks and everything, but yeah, I definitely noticed on the right-hand side of the screen on the bottom there was definitely a black line running up to that wall, where supposedly nothing had been yet already.
 
 [00:35:22] Art Bell:  
 So you think they've already been there?

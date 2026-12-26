@@ -634,7 +634,7 @@ You know why? I'll tell you why. Because it's all tied together.
 Exactly.
 
 [00:34:29] Art Bell:  
-That's the book I just wrote with Brad called The Source. I think that out-of-body experiences, the realm that you travel in, near death experiences, ghosts, goblins, poltergeists, all these different, even Bigfoot and all the rest of these things that seem to be visible and invisible and here and gone and barely at the edge of sight, things we can see, you know, like I say in Dreamland, out of the corner of our eyes.
+That's the book I just wrote with Brad called The Source. I think that out-of-body experiences, the realm that you travel in, near-death experiences, ghosts, goblins, poltergeists, all these different, even Bigfoot and all the rest of these things that seem to be visible and invisible and here and gone and barely at the edge of sight, things we can see, you know, like I say in Dreamland, out of the corner of our eyes.
 
 [00:34:57] Albert Taylor:  
 Right.

@@ -704,7 +704,7 @@ You know, that's a great question, Art. As a doctor that treats cancer, I'm well
 Yeah.
 
 [00:50:50] Jeffrey Long:  
-And yet, when I was looking up an article pertinent to treating cancer patients in the Journal of the American Medical Association, one of the world's most prestigious medical journals, I found to my amazement one day an article entitled "Near Death Experiences," and I was immediately taken aback. I said, "I've never heard about this in my residency training in medical school. What's this all about?" So I read the article, and it was regarding near death experiences and some of the early research that had gone on in the 1980s. And I was immediately amazed. I said, "This is absolutely incredible. If this really happens, knowing what I know about medicine, there's absolutely no way that this could happen."
+And yet, when I was looking up an article pertinent to treating cancer patients in the Journal of the American Medical Association, one of the world's most prestigious medical journals, I found to my amazement one day an article entitled "Near Death Experiences," and I was immediately taken aback. I said, "I've never heard about this in my residency training in medical school. What's this all about?" So I read the article, and it was regarding near-death experiences and some of the early research that had gone on in the 1980s. And I was immediately amazed. I said, "This is absolutely incredible. If this really happens, knowing what I know about medicine, there's absolutely no way that this could happen."
 
 [00:51:28] Art Bell:  
 Doctor Long, was there a medical explanation proffered for you know the stories that were chronicled there? In other words, a hard nosed medical? I mean, I've seen people on 20/20 get up and doctors explain, "Look, it's the brain dying from the outside going in. Of course, they see a light, and at the end of what appears to be a tunnel, and that sort of thing, because the brain tissues are dying." That's what I heard.
@@ -1133,7 +1133,7 @@ And so this wasn't really talked about that much. But one nurse said, "Oh, you m
 Uh huh. Doctor, did Vicki code?
 
 [01:20:14] Jeffrey Long:  
-Yes, Vicki. It's my understanding you had an arrest. By the way, I might add for your listeners' sake, this happened in 1973. Near death experience was first described by Dr. Raymond Moody in his book Life After Life in 1975.
+Yes, Vicki. It's my understanding you had an arrest. By the way, I might add for your listeners' sake, this happened in 1973. Near-death experience was first described by Dr. Raymond Moody in his book Life After Life in 1975.
 
 [01:20:28] Art Bell:  
 That is right.
@@ -1724,7 +1724,7 @@ Atheists have about an equal probability. What's really interesting, even are on
 It is
 
 [02:08:22] Jeffrey Long:  
-The Jesus, and again, we're talking about this telepathic or non physical communication communicated back a sense to the effect of, "I know, but I believe in you, and it's okay." And so, atheists, it's very, very hard for atheists to remain atheists after they've had a near death experience like this.
+The Jesus, and again, we're talking about this telepathic or non physical communication communicated back a sense to the effect of, "I know, but I believe in you, and it's okay." And so, atheists, it's very, very hard for atheists to remain atheists after they've had a near-death experience like this.
 
 [02:08:40] Art Bell:  
 But Jesus then allegedly says back, "But it's okay"?
@@ -2105,7 +2105,7 @@ Okay,
 Turn your radio off. That's number one. Okay, and I'm going to tell the audience your name is Sharon, and not your last name. Okay, what's up, Sharon?
 
 [02:39:24] Caller 14 (Sharon):  
-Hi, I was calling because of the near death experience I had in 1974.
+Hi, I was calling because of the near-death experience I had in 1974.
 
 [02:39:30] Art Bell:  
 Okay.

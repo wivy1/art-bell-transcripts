@@ -1594,7 +1594,7 @@ Well, I would agree with you, though. I think that as a young man, I did quite a
 Well, that's one explanation. Another is, sir, that as you get older, your wings ain't what they used to be.
 
 [02:18:42] Caller 23 (Perry):  
-Okay, so my libido is as well. Okay, you nailed me there. But the point I want to make is that I think that when we encourage people towards having long term loving relationships with a significant other, I think we can't help but help our society. I think most of the feelings, and I admire you for admitting your prejudice. By the way, I think that's very admirable.
+Okay, so my libido is as well. Okay, you nailed me there. But the point I want to make is that I think that when we encourage people towards having long-term loving relationships with a significant other, I think we can't help but help our society. I think most of the feelings, and I admire you for admitting your prejudice. By the way, I think that's very admirable.
 
 [02:19:08] Art Bell:  
 It's just honest. I don't know if it's admirable.

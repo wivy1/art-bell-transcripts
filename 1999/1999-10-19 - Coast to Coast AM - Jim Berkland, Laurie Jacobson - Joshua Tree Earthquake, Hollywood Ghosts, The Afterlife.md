@@ -816,7 +816,7 @@ Yes. Why can I, you know, why can I still hear and see and not be seen? It can b
 Yeah, I was going to say, what about the children that hadn't, and we were beginning to touch on them, hadn't even experienced life yet? The ones who haven't even talked yet. What can possibly occur to them?
 
 [01:06:16] Laurie Jacobson:  
-Well, you know, I heard a story. A woman had a near death experience. I think she died on the operating table and she was brought back to life. But while she was "quote dead" end quote, she saw her mother, she saw her grandmother, she saw all these people who had passed on, and there was this adolescent who looked at her and said, "What are you doing here?" And instinctively, she knew it was a child she hadn't had yet.
+Well, you know, I heard a story. A woman had a near-death experience. I think she died on the operating table and she was brought back to life. But while she was "quote dead" end quote, she saw her mother, she saw her grandmother, she saw all these people who had passed on, and there was this adolescent who looked at her and said, "What are you doing here?" And instinctively, she knew it was a child she hadn't had yet.
 
 [01:06:52] Art Bell:  
 Ooh!

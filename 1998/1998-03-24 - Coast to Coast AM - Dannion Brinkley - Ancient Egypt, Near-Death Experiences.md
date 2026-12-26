@@ -931,7 +931,7 @@ You're welcome. And thanks for having me on, Art.
 Sure.
 
 [01:12:38] Caller 8 (Gary):  
-I was wondering your book and Betty Eadie's book were so similar in certain ways with the beings of light and the box of knowledge and stuff, how many other people do you know through you know association that have the near death experiences that seen that same stuff?
+I was wondering your book and Betty Eadie's book were so similar in certain ways with the beings of light and the box of knowledge and stuff, how many other people do you know through you know association that have the near-death experiences that seen that same stuff?
 
 [01:12:58] Dannion Brinkley:  
 Yes, impression. Hundreds, hundreds.

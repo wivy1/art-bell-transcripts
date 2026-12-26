@@ -659,7 +659,7 @@ And make forthright statements. I got a. I interviewed Paul last week, which is 
 Yeah, I forgot to add by the way, Whitley continues Dreamland. Remember Dreamland, folks? Some of you. Well, it's still there. It's streaming every week on the internet through Whitley's site, `unknowncountry.com`.
 
 [00:51:44] Whitley Strieber:  
-Right. You click on Listen Now on the upper right hand side of the site, and you'd get Dreamland. I never would stop Dreamland. Dreamland was a wonderful, fun program, and it still is.
+Right. You click on Listen Now on the upper right-hand side of the site, and you'd get Dreamland. I never would stop Dreamland. Dreamland was a wonderful, fun program, and it still is.
 
 [00:51:55] Art Bell:  
 Dreamland should continue, and I'm glad it is, Whitley. I'm glad you're doing it, man.

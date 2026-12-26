@@ -1552,7 +1552,7 @@ And I jogged it, I jogged it back across the screen, frame by frame,
 Right,
 
 [02:33:10] Caller 26 (James):  
-And I was able to see in front of the streak a white light, and it went all the way across the screen down behind his head, and then went out of the focus, went out of the picture, but I continued to watch, and as you look, they kind of panned back with the movie, that they were taking, and the boat was just bobbing in the water, and if you look over to the left, you can see, which I think it came back around and went into the clouds up on the left hand side. Okay,
+And I was able to see in front of the streak a white light, and it went all the way across the screen down behind his head, and then went out of the focus, went out of the picture, but I continued to watch, and as you look, they kind of panned back with the movie, that they were taking, and the boat was just bobbing in the water, and if you look over to the left, you can see, which I think it came back around and went into the clouds up on the left-hand side. Okay,
 
 [02:33:45] Art Bell:  
 Okay, how far into the movie is that?

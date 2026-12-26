@@ -821,7 +821,7 @@ Yes.
 Okay, that concerns the origins of evil, right?
 
 [00:59:30] Tess Gerritsen:  
-Yeah, and well, I have had a long term interest in this topic because of something that happened in my childhood. Now, I told you that I had a lovely childhood with a mother who was a parapsychologist. But what also happened was that I was exposed to a homicide when I was, you know, a child or a young adult. We had a beloved beloved family friend. You know, I won't even tell you his name. I can just say that he was kind. He was sweet. I adored him. He was a father figure for me because my dad was always working, and I completely trusted him. And when I turned 18, he was arrested for murdering a member of his family.
+Yeah, and well, I have had a long-term interest in this topic because of something that happened in my childhood. Now, I told you that I had a lovely childhood with a mother who was a parapsychologist. But what also happened was that I was exposed to a homicide when I was, you know, a child or a young adult. We had a beloved beloved family friend. You know, I won't even tell you his name. I can just say that he was kind. He was sweet. I adored him. He was a father figure for me because my dad was always working, and I completely trusted him. And when I turned 18, he was arrested for murdering a member of his family.
 
 [01:00:19] Art Bell:  
 My God,
@@ -941,7 +941,7 @@ I know it. It's just sort of falls into this whole question of evil, which I thi
 Sure.
 
 [01:08:53] Tess Gerritsen:  
-Pay attention. So anyway, the story about Mephisto Club came about because I have this long term question about what makes somebody do terrible things, and I happened to be browsing in a bookshop in Oxford, England, when I came across a copy of the Book of Enoch.
+Pay attention. So anyway, the story about Mephisto Club came about because I have this long-term question about what makes somebody do terrible things, and I happened to be browsing in a bookshop in Oxford, England, when I came across a copy of the Book of Enoch.
 
 [01:09:13] Art Bell:  
 Right.

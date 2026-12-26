@@ -668,7 +668,7 @@ Okay, as you, again, there's a tremendous amount of documentation, U.S. governme
 If it's true, we do. Yes.
 
 [01:19:37] Leonard Horowitz:  
-Well, you know what? Then if it's really true, then why would the GAO have just committed scientific fraud? That's another. On the `healingcelebrations.com` website, the last article that's on the right hand side is US GAO commits scientific fraud in the AIDS inquiry. We're about to launch a lawsuit against the United States General Accounting Office for taking my testimony and totally distorting it, editing it, and I've got it recorded. And they then lied about the scientific researchers from the Aaron Diamond Institute that cited, as I have, that the vaccines are the most likely cause of the spread of HIV/AIDS.
+Well, you know what? Then if it's really true, then why would the GAO have just committed scientific fraud? That's another. On the `healingcelebrations.com` website, the last article that's on the right-hand side is US GAO commits scientific fraud in the AIDS inquiry. We're about to launch a lawsuit against the United States General Accounting Office for taking my testimony and totally distorting it, editing it, and I've got it recorded. And they then lied about the scientific researchers from the Aaron Diamond Institute that cited, as I have, that the vaccines are the most likely cause of the spread of HIV/AIDS.
 
 [01:20:15] Art Bell:  
 I don't doubt that vaccines have their risks, but what they would argue is, yes, there are risks attendant to the distribution of vaccines, but the pluses outweigh the risks, and that again, for example, with polio,

@@ -1629,7 +1629,7 @@ I'm like, okay. I mean, that's actually what they came back with. That yes, yeah
 I believe it's happening. My doctor said I believe it's happening, and I'm coming home with stuff and never getting caught. So you never know. I could be lifting people's wallets.
 
 [01:47:22] Art Bell:  
-What? Well, have you done anything other than short term profit with it?
+What? Well, have you done anything other than short-term profit with it?
 
 [01:47:30] Caller 21:  
 Oh yeah. Back when I was in school, I used to look under girls' dresses and stuff. You know, little harmless things. It's happened all my life. You know, bad stuff. That's why it's

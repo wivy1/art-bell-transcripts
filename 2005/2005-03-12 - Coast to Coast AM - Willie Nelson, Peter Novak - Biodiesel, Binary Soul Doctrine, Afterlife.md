@@ -1456,7 +1456,7 @@ See this ghost, and he's doing whatever it is he's doing. He's doing it again an
 Right.
 
 [02:04:55] Peter Novak:  
-Within his own mind, he could be experiencing that he's in hell. It's very interesting if you look at different reports of hell from near death experiences. There are two different kinds of reports about this. One in which people, during a near death experience, they discover, oh, I am in hell, or it feels like I'm in hell, and they would describe a scene of extreme agony and torture. You know, it's very, very horrible to even read these reports. But then you also hear a different kind of reports about people who go to heaven and then they get to look into hell, and what they see there is a very different kind of thing. They see these creatures that are walking around and they're just kind of aimless and they're just kind of having internal surges of anxiety and distress.
+Within his own mind, he could be experiencing that he's in hell. It's very interesting if you look at different reports of hell from near-death experiences. There are two different kinds of reports about this. One in which people, during a near-death experience, they discover, oh, I am in hell, or it feels like I'm in hell, and they would describe a scene of extreme agony and torture. You know, it's very, very horrible to even read these reports. But then you also hear a different kind of reports about people who go to heaven and then they get to look into hell, and what they see there is a very different kind of thing. They see these creatures that are walking around and they're just kind of aimless and they're just kind of having internal surges of anxiety and distress.
 
 [02:05:46] Art Bell:  
 You're right.

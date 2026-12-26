@@ -725,7 +725,7 @@ I was cleaning house, which was a very rare phenomenon for me. Anyway, I always 
 Leaded glass is really heavy.
 
 [01:06:15] Joyce Hawkes:  
-It's really heavy. And that thing just vaulted off and whacked me on the head. I remember seeing it fall, and I didn't bump the mantle. There's no reason for it to fall. It had been there for several years and never budged. So that's always puzzled me. And when it, I had never heard of near death experiences. I was. This was in the late '70s, and there were a rash of them then. It was just about the time Ray Moody put his first book out. But I was a scientist. I was working hours and hours in the lab. I had no interest in spirituality. I had no belief in an afterlife. That was all blanco stuff out there somewhere else.
+It's really heavy. And that thing just vaulted off and whacked me on the head. I remember seeing it fall, and I didn't bump the mantle. There's no reason for it to fall. It had been there for several years and never budged. So that's always puzzled me. And when it, I had never heard of near-death experiences. I was. This was in the late '70s, and there were a rash of them then. It was just about the time Ray Moody put his first book out. But I was a scientist. I was working hours and hours in the lab. I had no interest in spirituality. I had no belief in an afterlife. That was all blanco stuff out there somewhere else.
 
 [01:07:01] Art Bell:  
 Yeah, I understand. So as best you're able, describe. You remember actually seeing this thing coming at you?
@@ -965,7 +965,7 @@ Yeah.
 Rewired.
 
 [01:15:35] Joyce Hawkes:  
-Yeah, because it, what developed out of it, which happens to, as I understand, about a third of the people who have near death experiences is I truly came back with a gift for healing. I had no knowledge of it at the time when I was laying there, going, "Oh my goodness, my head hurts." But understanding that unfolded and developed over a number of years.
+Yeah, because it, what developed out of it, which happens to, as I understand, about a third of the people who have near-death experiences is I truly came back with a gift for healing. I had no knowledge of it at the time when I was laying there, going, "Oh my goodness, my head hurts." But understanding that unfolded and developed over a number of years.
 
 [01:15:59] Art Bell:  
 All right. Well, skipping ahead then to past recovery and all of that. Right. When what was the first indication you had? How did you begin to realize that you were now different?

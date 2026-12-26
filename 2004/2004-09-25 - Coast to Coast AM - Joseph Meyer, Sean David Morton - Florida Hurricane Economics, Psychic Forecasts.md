@@ -997,7 +997,7 @@ Did you see how weird the way it got to Jamaica?
 Yeah,
 
 [01:10:48] Art Bell:  
-And then made an immediate left hand turn and went all the way across Jamaica before it turned. It was almost like magic.
+And then made an immediate left-hand turn and went all the way across Jamaica before it turned. It was almost like magic.
 
 [01:10:59] Sean David Morton:  
 Well, if you look at once again the Jamaicans themselves claiming that it was because of their spiritual practices and their prayers and the I mean you can't go fifty yards in Jamaica without hitting some kind of church there.

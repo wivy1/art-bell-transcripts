@@ -353,7 +353,7 @@ Boy, I, you know, I don't have a clue personally. But one of the things that rea
 Well, you wouldn't think they would blindly be digging. So they're digging as a result of somebody's technical information that they see something.
 
 [00:35:15] Richard C. Hoagland:  
-That's what I believe, and I think that they are trying to find an access route to what I call this Isis chamber, which is the chamber proposed to be behind the Gantenbrink door. Now, if you look at a side view of the pyramid, and you look at the way the known rooms are spaced in it, yes, kind of a plan view looking from east to west. You've got down below the Queen's chamber, up above that the King's chamber, on the left hand side of the diagram to the south you've got this sloping shaft at 40 degrees that goes 188 feet up, and then there's this little door, and the shaft is what eight inches wide, right, Tom?
+That's what I believe, and I think that they are trying to find an access route to what I call this Isis chamber, which is the chamber proposed to be behind the Gantenbrink door. Now, if you look at a side view of the pyramid, and you look at the way the known rooms are spaced in it, yes, kind of a plan view looking from east to west. You've got down below the Queen's chamber, up above that the King's chamber, on the left-hand side of the diagram to the south you've got this sloping shaft at 40 degrees that goes 188 feet up, and then there's this little door, and the shaft is what eight inches wide, right, Tom?
 
 [00:35:54] Tom Danley:  
 Right.
@@ -1082,7 +1082,7 @@ Looks like NASA's actually gone and done it.
 All right. Well, actually, I really did read that story. But even if that is the case, the suggestion here is that the rover has a far greater capability in movement than they are telling us it has.
 
 [01:40:56] Richard C. Hoagland:  
-Well, see, here's the key thing: you don't have to get to the pyramid itself. You don't have to get to the peak to get into interesting debris. Because if this right hand peak was torn apart and the cover smashed and the inner guts of the rooms and the debris and God knows what would be in there, flow down with the water. It basically has clustered as a debris apron that you can see in the Viking shots around the base, and that debris apron extends almost to the lander site itself. If you look carefully at the photos.
+Well, see, here's the key thing: you don't have to get to the pyramid itself. You don't have to get to the peak to get into interesting debris. Because if this right-hand peak was torn apart and the cover smashed and the inner guts of the rooms and the debris and God knows what would be in there, flow down with the water. It basically has clustered as a debris apron that you can see in the Viking shots around the base, and that debris apron extends almost to the lander site itself. If you look carefully at the photos.
 
 [01:41:31] Art Bell:  
 All right, we're going to have to move on, and then Ken Johnston and Marv Czarnik. I want to thank you both for being here and supplying that piece of the puzzle.
@@ -1625,7 +1625,7 @@ Yep. All right. Second site at AT&T. Let me give you that one. `http://nasa.att.
 All right. Let's now turn to Ron. Ron, if we have confirmed the validity of these high resolution photographs, then I think we can now begin talking about them as though they are the real thing, right? And not somebody's fud photos. That's right. It seems to me we've got enough evidence. So, Ron, what do you see in these high res photos?
 
 [02:11:56] Ron Nicks:  
-Well, in a nutshell, what we just finished in the last segment was the fact that, yes, there is clearly evidence of the catastrophic flooding that took place, and in those two, well, in the high resolution photos, I concentrated on the large color photo. To me, the most interesting thing about the high resolution photo was it didn't take a picture of the area that I'd like to look at. What they did was they took the very top of the right hand peak.
+Well, in a nutshell, what we just finished in the last segment was the fact that, yes, there is clearly evidence of the catastrophic flooding that took place, and in those two, well, in the high resolution photos, I concentrated on the large color photo. To me, the most interesting thing about the high resolution photo was it didn't take a picture of the area that I'd like to look at. What they did was they took the very top of the right-hand peak.
 
 [02:12:24] Art Bell:  
 Yes.
@@ -1712,13 +1712,13 @@ Remember Ballard's exploration of the Titanic. Remember how the Titanic, when it
 Right.
 
 [02:19:46] Richard C. Hoagland:  
-And there's this vast debris field between the two sections. Art. We're talking the equivalent on Mars of a debris field of the stuff from inside the right hand peak, i.e. maybe pyramids, strewn out by the water, wrenched and mangled and torn, and everything from computers to lawn furniture to paintings to God knows what could be in there. And this little rover could wander up to the debris within a few hundred feet of this lander. It could then put its little X-ray gadget on this debris and give us the first reading of extraterrestrial manufactured material.
+And there's this vast debris field between the two sections. Art. We're talking the equivalent on Mars of a debris field of the stuff from inside the right-hand peak, i.e. maybe pyramids, strewn out by the water, wrenched and mangled and torn, and everything from computers to lawn furniture to paintings to God knows what could be in there. And this little rover could wander up to the debris within a few hundred feet of this lander. It could then put its little X-ray gadget on this debris and give us the first reading of extraterrestrial manufactured material.
 
 [02:20:29] Ron Nicks:  
-In fact, if you ask Art, what can we see? I wish I had the picture in front of me, but I don't. But I believe you'll see it. Look at the color panorama again. And Richard, you might be able to guide him more directly to it. There are rocks very close in to the near field, close to the lander, on the left hand side.
+In fact, if you ask Art, what can we see? I wish I had the picture in front of me, but I don't. But I believe you'll see it. Look at the color panorama again. And Richard, you might be able to guide him more directly to it. There are rocks very close in to the near field, close to the lander, on the left-hand side.
 
 [02:20:49] Richard C. Hoagland:  
-Right. They look on the left hand side just above the corner of the frame on the first picture.
+Right. They look on the left-hand side just above the corner of the frame on the first picture.
 
 [02:20:55] Art Bell:  
 Yes, sir.

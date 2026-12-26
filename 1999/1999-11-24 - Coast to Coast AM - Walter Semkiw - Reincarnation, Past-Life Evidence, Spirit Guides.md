@@ -439,7 +439,7 @@ Okay. Okay. I want to talk about an incident that happened to me at the beginnin
 Oh yes.
 
 [00:36:41] Caller 5 (Roger):  
-Okay. And as I'm going down the highway on going north in the right hand lane, just before I approach this light, this light burns out as I approach it.
+Okay. And as I'm going down the highway on going north in the right-hand lane, just before I approach this light, this light burns out as I approach it.
 
 [00:36:52] Art Bell:  
 Yeah.

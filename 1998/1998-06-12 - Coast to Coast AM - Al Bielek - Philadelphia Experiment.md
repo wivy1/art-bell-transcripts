@@ -1217,7 +1217,7 @@ In body. Yeah. Did you have any experiences like these near-death experiences wh
 I have not had any near-death experiences. No. The business of the tunnel, however, has come up at least once. I have not achieved any good answers to what that was in relation to.
 
 [01:31:18] Caller 7:  
-Well, in the movie, it seemed like the whole ship and the whole group did sort of like a group, you know, a near death experience.
+Well, in the movie, it seemed like the whole ship and the whole group did sort of like a group, you know, a near-death experience.
 
 [01:31:29] Art Bell:  
 Well, that you look. You were looking at in the movie. You were looking at the end of it, the experiment. And if you recall, I think Al did describe pretty well what he saw and sensed as he fell through what was kind of a blackness. Oh. Okay. So that's not the white light, not the typical NDE experience. This was physical time travel. East of the Rockies, you're on the air with Al Bielek. Hi.

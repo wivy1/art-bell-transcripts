@@ -509,7 +509,7 @@ Well, there are, of course, as you can imagine, many, many scientists who are wo
 Pretty soon.
 
 [00:53:08] Richard Heinberg:  
-Yeah. Oh, definitely within the short term planning parameters of all of us who are alive right now,
+Yeah. Oh, definitely within the short-term planning parameters of all of us who are alive right now,
 
 [00:53:18] Art Bell:  
 As much as we groan about the price of gasoline in America right now, certainly Europe, Canada, other parts of the world have it. Most of them much worse than we do. Absolutely, much more expensive, and so I'm not certain why ours is so inexpensive relatively. I guess we don't tax it as heavily as other countries do, or would that be the main reason?

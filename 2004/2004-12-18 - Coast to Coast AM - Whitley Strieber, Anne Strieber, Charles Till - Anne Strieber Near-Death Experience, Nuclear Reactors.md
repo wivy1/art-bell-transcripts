@@ -1586,7 +1586,7 @@ And when the you know with the best will in the world, when the Clinton administ
 Yes,
 
 [02:21:00] Charles Till:  
-Fighting it, and the IFR obviously is aimed at a long term nuclear energy source, and that's exactly what they did not want. And so, you know, it's a case of saying, well, what was wrong with the technology?
+Fighting it, and the IFR obviously is aimed at a long-term nuclear energy source, and that's exactly what they did not want. And so, you know, it's a case of saying, well, what was wrong with the technology?
 
 [02:21:19] Art Bell:  
 Well, I was about to ask that. What did I? What did the anti-nuclear people say was the hole in IFR?

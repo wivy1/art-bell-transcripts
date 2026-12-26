@@ -726,7 +726,7 @@ Oh no, I just meant that our traditions of heaven and hell go back farther. Our 
 So then, your studies would lead you to conclude there is, in fact, a heaven and hell.
 
 [01:11:42] Peter Novak:  
-I would conclude my studies would conclude that people do experience heavens and hells. I don't know that there is a single one of each. I think there may be an infinite variety of experiences. But what's interesting about the near death experiences is that if okay, when people first leave their bodies in a near-death experience,
+I would conclude my studies would conclude that people do experience heavens and hells. I don't know that there is a single one of each. I think there may be an infinite variety of experiences. But what's interesting about the near-death experiences is that if okay, when people first leave their bodies in a near-death experience,
 
 [01:12:09] Art Bell:  
 Yes,
@@ -1110,7 +1110,7 @@ I'd like to pose a question to Mister Novak.
 Yes.
 
 [01:40:44] Caller 7 (Sunny):  
-Is it possible, or did which side of the brain do you think, if it's possible, formed first, the right or the left? I would say it would be the right formed first because it found that it couldn't survive without the left. You couldn't wrestle a rhino to the ground with feelings. You have to have some logic on the left hand side. And if my theory is true, would the two sides now be working and evolving toward a third? Let's say a third of a brain instead of just two halves.
+Is it possible, or did which side of the brain do you think, if it's possible, formed first, the right or the left? I would say it would be the right formed first because it found that it couldn't survive without the left. You couldn't wrestle a rhino to the ground with feelings. You have to have some logic on the left-hand side. And if my theory is true, would the two sides now be working and evolving toward a third? Let's say a third of a brain instead of just two halves.
 
 [01:41:11] Art Bell:  
 Peter,

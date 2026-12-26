@@ -778,7 +778,7 @@ Yes.
 Okay. Any idea where in California?
 
 [01:01:10] Caller 12:  
-Actually, northern California is going to be the odd spot for it, and it's going to hit, and it's going to cause a concussion going down the lower right hand side of the state, in a very unusual geologic pattern. It's going to be following part of the Ring of Fire that goes underneath the continent.
+Actually, northern California is going to be the odd spot for it, and it's going to hit, and it's going to cause a concussion going down the lower right-hand side of the state, in a very unusual geologic pattern. It's going to be following part of the Ring of Fire that goes underneath the continent.
 
 [01:01:27] Art Bell:  
 This is beginning to sound like that movie they just had.
@@ -1492,7 +1492,7 @@ Well, it comes up to the 11:11.
 There's eleven minutes left in the eleventh hour of the sixth day of the Lord. Six days meaning one thousand years as a day, and
 
 [01:38:00] Art Bell:  
-Okay. So I'm sorry, but your short term prediction is what?
+Okay. So I'm sorry, but your short-term prediction is what?
 
 [01:38:04] Caller 20:  
 Well, in the end, the 2005 is the beginning of the end, and it's going to be marked by, I believe, a terrorist attack in the United States, which is going to postpone the election and

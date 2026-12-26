@@ -458,7 +458,7 @@ Oh, the devil's in the details, or whatever.
 All right, listen. Under your name, Doctor, there are about a million links here on my website.
 
 [00:26:52] Bruce Goldberg:  
-If you go down on the right hand side, just scroll down, you'll see where it says. There's a picture of a guy who looks like a surfing dude.
+If you go down on the right-hand side, just scroll down, you'll see where it says. There's a picture of a guy who looks like a surfing dude.
 
 [00:26:58] Art Bell:  
 Well, what I'm wondering is which should I- Past Lives, Future Lives, books? Let's see, book, book, book, book. Where do I want to go?

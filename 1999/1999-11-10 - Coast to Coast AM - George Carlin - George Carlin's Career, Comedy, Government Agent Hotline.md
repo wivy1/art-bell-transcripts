@@ -1510,7 +1510,7 @@ That's not bad.
 No,
 
 [01:50:32] George Carlin:  
-I just think it's stimulating to entertain these possibilities, and I really don't understand people who run around wringing their hands and saying, oh, wouldn't it be awful? Oh, this is terrible. I think, hey, you're here for the ride. This is an adventure. I call it my entertainment. The file in my computer on all of this stuff is called my entertainment. Philosophers have said for I don't know millennia they've said why are we here? And I'll tell you why I'm here. I'm here for the show. I want to see a good show while I'm here, and if it includes giving my life for the sake of entertainment, I'll go. I'll go. This is such you know it's such a short term deal.
+I just think it's stimulating to entertain these possibilities, and I really don't understand people who run around wringing their hands and saying, oh, wouldn't it be awful? Oh, this is terrible. I think, hey, you're here for the ride. This is an adventure. I call it my entertainment. The file in my computer on all of this stuff is called my entertainment. Philosophers have said for I don't know millennia they've said why are we here? And I'll tell you why I'm here. I'm here for the show. I want to see a good show while I'm here, and if it includes giving my life for the sake of entertainment, I'll go. I'll go. This is such you know it's such a short-term deal.
 
 [01:51:11] Art Bell:  
 Well, then you're about to be really happy, a happy camper, because I think between now and the spring of 2000,

@@ -908,7 +908,7 @@ And most of the time, we just make educated guesses that you know. So if you tel
 All right, what about psychologists, doctor, who make up these battery of tests that determine the state of your mind? Does that render up any anything about consciousness at all?
 
 [01:25:33] Charles T. Tart:  
-Well, actually, most of those tests are not about the state of your mind at any one time, but sort of about your long term average characteristics. So they might say, you know, on the average you're an easy going person. On the average, you're somewhat neurotic, or something like that. But most of those don't really say anything about what's happening now. If you want to know what's happening now in somebody else's mind, the best thing is to ask them, and then to not assume you know the answer. I find sometimes that when I talk to somebody, they'll say, "Well, I feel depressed," and I start to assume that I know what depression is like.
+Well, actually, most of those tests are not about the state of your mind at any one time, but sort of about your long-term average characteristics. So they might say, you know, on the average you're an easy going person. On the average, you're somewhat neurotic, or something like that. But most of those don't really say anything about what's happening now. If you want to know what's happening now in somebody else's mind, the best thing is to ask them, and then to not assume you know the answer. I find sometimes that when I talk to somebody, they'll say, "Well, I feel depressed," and I start to assume that I know what depression is like.
 
 [01:26:06] Art Bell:  
 Yes.

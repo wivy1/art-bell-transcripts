@@ -722,7 +722,7 @@ My technical background and then you know then it really started at about 11:30 
 Which was?
 
 [00:52:48] Gordon-Michael Scallion:  
-I was watching the news local news waiting for Johnny Carson to come on and just as that man got out and said here's Johnny at that moment the room itself kind of lit up there were sparks and glows of light I describe it in some great detail in my book but as a capsule of it was more of seeing lights, and these were purplish in color coming out of the doorway. So in the room, on the right hand side, there's a glass door where the nurses and doctors enter and exit, and guests. And so I assumed that there was some kind of equipment out in the hall that was showing this light in.
+I was watching the news local news waiting for Johnny Carson to come on and just as that man got out and said here's Johnny at that moment the room itself kind of lit up there were sparks and glows of light I describe it in some great detail in my book but as a capsule of it was more of seeing lights, and these were purplish in color coming out of the doorway. So in the room, on the right-hand side, there's a glass door where the nurses and doctors enter and exit, and guests. And so I assumed that there was some kind of equipment out in the hall that was showing this light in.
 
 [00:53:39] Art Bell:  
 Sure.

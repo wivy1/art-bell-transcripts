@@ -1545,7 +1545,7 @@ And once in a while, I'm able to pick up your program, and I enjoy it very much.
 Cosmic Voyage. Cosmic Voyage. I'm probably going to have Courtney Brown on because Major Dames said a few things about Courtney, not not awful, but not totally favorable, and so I thought I'd give Courtney an opportunity to respond. But you know, it'd really be cool to have Courtney Brown and Ed Dames on together. Now, would that be cool or what? Yes, it would. Probably won't happen though.
 
 [01:38:28] Caller 20:  
-One of the big reasons that I enjoy your the things that you're talking about is 12 years ago I had a couple heart attacks and followed by bypass surgery, and I had I've had out of body experiences, near death experiences, and then recently in the last last six months I got interested in reading the Celestine Prophecy and the 10th Insight by Redfield.
+One of the big reasons that I enjoy your the things that you're talking about is 12 years ago I had a couple heart attacks and followed by bypass surgery, and I had I've had out-of-body experiences, near-death experiences, and then recently in the last last six months I got interested in reading the Celestine Prophecy and the 10th Insight by Redfield.
 
 [01:38:58] Art Bell:  
 Yes.

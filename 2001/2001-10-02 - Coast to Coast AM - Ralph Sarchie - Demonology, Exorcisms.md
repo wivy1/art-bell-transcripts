@@ -332,7 +332,7 @@ I have friends that are commercial pilots, and in their mind, they know when the
 That's right.
 
 [00:26:48] Caller 7:  
-So their consensus, along with carrying arms, I mean carrying arms is one thing, but their consensus is make the cockpit a tight, secure area with a vault type door. That's what I think. Because there's nobody that needs to get in there, besides you know, two way radio use from the steward or ground crew or whatever.
+So their consensus, along with carrying arms, I mean carrying arms is one thing, but their consensus is make the cockpit a tight, secure area with a vault type door. That's what I think. Because there's nobody that needs to get in there, besides you know, two-way radio use from the steward or ground crew or whatever.
 
 [00:27:08] Art Bell:  
 They need a dumbwaiter or something for coffee.

@@ -77,7 +77,7 @@ Light regions in the near equator contain slightly enhanced near surface hydroge
 Yes,
 
 [00:02:33] Richard C. Hoagland:  
-They're claiming it's some kind of weird chemistry, as opposed to water under the soil. And the reason they're claiming that is because if you look at the long term models of Mars, you know millions and billions of years,
+They're claiming it's some kind of weird chemistry, as opposed to water under the soil. And the reason they're claiming that is because if you look at the long-term models of Mars, you know millions and billions of years,
 
 [00:02:45] Art Bell:  
 Yes,

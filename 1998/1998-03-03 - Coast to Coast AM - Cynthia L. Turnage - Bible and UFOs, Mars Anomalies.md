@@ -68,7 +68,7 @@ Did he have hair on his head?
 Yeah. Well, let's see. Her and I said, no, I don't think so. He certainly had green scales, so he was pretty lizard-like.
 
 [00:02:30] Cynthia L. Turnage:  
-The guy that, well, the alien that there was this lady that a truck stop waitress here in Texas, and she also had a long term affair with the reptilian that lasted about 18 months. My husband actually interviewed her, and she said that he was looked like a human man, except for his skin was green and kind of scaly. But he had hair on his head. It kind of struck me like he was like a hybrid between, you know, the two.
+The guy that, well, the alien that there was this lady that a truck stop waitress here in Texas, and she also had a long-term affair with the reptilian that lasted about 18 months. My husband actually interviewed her, and she said that he was looked like a human man, except for his skin was green and kind of scaly. But he had hair on his head. It kind of struck me like he was like a hybrid between, you know, the two.
 
 [00:02:58] Art Bell:  
 Well, you wrote-I mean, you wrote a whole book on the topic, so what did you conclude from the study you must have had to have done to write on this topic in the first place?
@@ -530,7 +530,7 @@ Well, I did add an appendix to my book because people kept asking me about that,
 Maybe that's what the Catholics refer to as purgatory.
 
 [00:27:05] Cynthia L. Turnage:  
-That part of you that is the spirit that has the spirit the Nibirian DNA or whatever that part of you goes back to where it came from to begin with which would be Nibiru their planet and people that have the near death experience they talk about going through this long dark tunnel rushing towards this light
+That part of you that is the spirit that has the spirit the Nibirian DNA or whatever that part of you goes back to where it came from to begin with which would be Nibiru their planet and people that have the near-death experience they talk about going through this long dark tunnel rushing towards this light
 
 [00:27:23] Art Bell:  
 Indeed.

@@ -1056,7 +1056,7 @@ Well, the temporary evacuation of the soul from the body, out-of-body experience
 That's very interesting, Maurice, because those who travel out of body claim that it cannot break; that no matter how far one might travel, it will simply stretch on forever, and they say it's safe. There are no concerns, and you're saying not so.
 
 [02:22:13] Maurice Cotterell:  
-The book of Ecclesiastes in the Bible says, "If ever the silver cord be loosened or the golden bowl be broken, then death will ensue." In other words, if ever the cable tow breaks while you're having an out of body experience, then you'll not be able to return to the body. And it's interesting to note that in the Viracocha tombs, Viracocha is also depicted as a spider that spins a silver thread, and the silver thread again represents the cable-tow-the silver mythical thread that comes from the navel.
+The book of Ecclesiastes in the Bible says, "If ever the silver cord be loosened or the golden bowl be broken, then death will ensue." In other words, if ever the cable tow breaks while you're having an out-of-body experience, then you'll not be able to return to the body. And it's interesting to note that in the Viracocha tombs, Viracocha is also depicted as a spider that spins a silver thread, and the silver thread again represents the cable-tow-the silver mythical thread that comes from the navel.
 
 [02:22:43] Art Bell:  
 Well, as they said in the old West, dead men tell no tales. So-

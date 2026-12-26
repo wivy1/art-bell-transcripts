@@ -2788,7 +2788,7 @@ Yeah, but it would reappear.
 So anyway, we're almost out of time here. So the car stopped?
 
 [03:10:31] Caller 17 (Chris):  
-Yeah, and I was. That was the first UFO I ever saw. So, but it would like reappear, like a couple thousand feet, like on the left hand side or the right hand side. You know what I'm saying?
+Yeah, and I was. That was the first UFO I ever saw. So, but it would like reappear, like a couple thousand feet, like on the left-hand side or the right-hand side. You know what I'm saying?
 
 [03:10:46] Art Bell:  
 Yes. And so, so that was it.

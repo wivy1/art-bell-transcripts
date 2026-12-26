@@ -661,7 +661,7 @@ I've talked to Satanists Zeph who say, look, I don't know how to put this except
 Absolutely, and you know, we're always. That's how I feel. I feel a lot of compassion for people who've gone to that side, and I understand it perfectly. At the same time, a lot of people, once they're in and they want to get out, they're afraid. I remember praying with one young man that, and he was afraid to pray because they would hear him. And I said, "How can they hear you if we're if it's just you and me praying for you to get free of this bondage and to walk out of that Satanism and just accept God and go that straight and narrow and just stay on that path. Why so afraid to pray?
 
 [00:58:40] Art Bell:  
-Well, we're a very short term kind of society, Zeph. We want instant gratification, you know, instant results and nice cars, nice homes, lots of nice things, and maybe people have come to believe that, and maybe there is an example that Satan can provide. That of course you know it's pay later, right? On the pay later plan, but still
+Well, we're a very short-term kind of society, Zeph. We want instant gratification, you know, instant results and nice cars, nice homes, lots of nice things, and maybe people have come to believe that, and maybe there is an example that Satan can provide. That of course you know it's pay later, right? On the pay later plan, but still
 
 [00:59:04] Zeph Daniel:  
 Pay later, and you do pay with you know your soul. But the thing is, is for every one that has all those things, there are many who are poor and are wanting and they're waiting and they're doing favors for the group, for the coven, for however they're affiliated with Satan.

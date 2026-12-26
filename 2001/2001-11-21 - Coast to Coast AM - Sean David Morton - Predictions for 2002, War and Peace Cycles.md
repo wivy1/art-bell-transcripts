@@ -1313,7 +1313,7 @@ So that it reflects sunlight, so that we can continue to use petroleum products 
 That would be an attempt to lessen the effects of global warming.
 
 [01:34:30] Sean David Morton:  
-Lessen the effects of global warming, basically reflect sunlight back into the atmosphere, and at the same time allow us to extend the petroleum economy for maybe another 20 years. We know that aluminum sulfides cause, when they're in detergents and deodorants, cause Alzheimer's disease. We also know that concentrations of this stuff that have been sprayed in towns in Canada cause short term memory loss on a massive scale. The whole towns of people walk outside and you know can't remember where they parked their car in the morning, and it's a you know it's a big joke up there. But there's a you know the mother of all lawsuits is waiting to spring here. The other thing is that this is some kind of vaporized anthrax vaccine that they knew that these attacks were coming.
+Lessen the effects of global warming, basically reflect sunlight back into the atmosphere, and at the same time allow us to extend the petroleum economy for maybe another 20 years. We know that aluminum sulfides cause, when they're in detergents and deodorants, cause Alzheimer's disease. We also know that concentrations of this stuff that have been sprayed in towns in Canada cause short-term memory loss on a massive scale. The whole towns of people walk outside and you know can't remember where they parked their car in the morning, and it's a you know it's a big joke up there. But there's a you know the mother of all lawsuits is waiting to spring here. The other thing is that this is some kind of vaporized anthrax vaccine that they knew that these attacks were coming.
 
 [01:35:12] Art Bell:  
 I've thought of that as well.
@@ -1475,7 +1475,7 @@ With new technology, right? And the biggest things are going to be for example, 
 The lower mind, Sean.
 
 [01:47:07] Sean David Morton:  
-Well, that's right. Because we're talking about the left hand side of the brain, which represents the masculine dominant, aggressive, analytical qualities of Gemini. In other words, measurement.
+Well, that's right. Because we're talking about the left-hand side of the brain, which represents the masculine dominant, aggressive, analytical qualities of Gemini. In other words, measurement.
 
 [01:47:19] Art Bell:  
 I'm a Gemini. Be careful.

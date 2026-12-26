@@ -1687,7 +1687,7 @@ But I don't think so. I don't think that's the case. I don't think they're reall
 Well, maybe you don't. But if that person believes that, then they go away comforted.
 
 [02:07:05] Michael Shermer:  
-So maybe for a while. I don't know that that really has long term healing effects.
+So maybe for a while. I don't know that that really has long-term healing effects.
 
 [02:07:12] Art Bell:  
 Well, probably not on you.

@@ -734,7 +734,7 @@ Yes.
 And there's debris there. In other words, and that has been proven to be blood. Well, now we're looking over an image area, and you see no debris at all. Right. Agree.
 
 [01:55:07] Art Bell:  
-Yes, I do. Well, I see some shadowing, and I wouldn't know what that is in the upper left hand corner.
+Yes, I do. Well, I see some shadowing, and I wouldn't know what that is in the upper left-hand corner.
 
 [01:55:13] Gilbert Lavoie:  
 Other than that, you're just seeing some right shadowing at that level, but you're not seeing actual debris. And what's happening is that you know what you're seeing is those are threads, large threads, and each one of those threads you can see is made up of tiny fibers. Can you see the fibers there?

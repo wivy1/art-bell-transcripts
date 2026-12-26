@@ -593,7 +593,7 @@ I think that we foresaw and were told, and actually saw certain actions going on
 I know, I know. I will understand what fascism is. But what specific things did you see or know that would have caused them to drop this whole thing? What?
 
 [00:29:35] Vance Davis:  
-I think that we were given, and it's a long story. Art, we were given the whole icon of event through our security accesses, through other avenues of information and of intelligence, and you learned through other officers that there was a whole distinct long term plan to set into motion, starting in 1990, to bring about a new power into this world, if it could be done, and the one sticking point was that the United States was blocking that move, and they had to move to knock down the United States from within. And they give us on, and then we. Some of the things have occurred to point to the economic, the political, the social, and among other things, even the Earth changes.
+I think that we were given, and it's a long story. Art, we were given the whole icon of event through our security accesses, through other avenues of information and of intelligence, and you learned through other officers that there was a whole distinct long-term plan to set into motion, starting in 1990, to bring about a new power into this world, if it could be done, and the one sticking point was that the United States was blocking that move, and they had to move to knock down the United States from within. And they give us on, and then we. Some of the things have occurred to point to the economic, the political, the social, and among other things, even the Earth changes.
 
 [00:30:33] Art Bell:  
 Did you have? Are you suggesting that you had information about a virtual coup d'état in the United States?

@@ -2528,7 +2528,7 @@ Victoria, B.C.
 Victoria, B.C. Alright. Are — so there you are on 5.
 
 [03:42:21] Caller 17:  
-Yeah. And that's in the interior. Just as you've taken off from Highway 16 out of Jasper and you branch off onto Highway 5. And I was traveling alone. It was around midnight. It was a wintery night, the end of December of 1981. And — traveling by myself — very little traffic around. I was practically the only one on the highway. And I was traveling over quite a long bridge which had a slight little turn in it at the end. And before I reached the end of the bridge I would be about two-thirds way over the bridge now — quite a long bridge. And I could see on my left hand side something dark moving towards me. And so I brought my car to a stop right on the bridge and I didn't dare approach any closer to it because it was coming in my direction.
+Yeah. And that's in the interior. Just as you've taken off from Highway 16 out of Jasper and you branch off onto Highway 5. And I was traveling alone. It was around midnight. It was a wintery night, the end of December of 1981. And — traveling by myself — very little traffic around. I was practically the only one on the highway. And I was traveling over quite a long bridge which had a slight little turn in it at the end. And before I reached the end of the bridge I would be about two-thirds way over the bridge now — quite a long bridge. And I could see on my left-hand side something dark moving towards me. And so I brought my car to a stop right on the bridge and I didn't dare approach any closer to it because it was coming in my direction.
 
 [03:43:20] Art Bell:  
 Well what did it look like? Did it look like a car? A mass of —
@@ -2606,7 +2606,7 @@ Exactly. So I stayed where I was and I — I believe I even turned my lights off
 In other words, why call attention to yourself, right?
 
 [03:45:38] Caller 17:  
-Yes. So they certainly knew that I was there but I wanted them to know that I — I had no ill will towards them and whatever their business was I was certainly not going to interfere. And as they approached the bridge — I'd say about 50 feet before they got to the bridge they made a sharp right hand turn — there were great big tall snow banks on either side. They went immediately, turned right and went up over the snowbank and up the hill. And the young little one had a problem getting up over the snowbank and the parent, the father, just reached his hand below the little bum of this little one, the young one, and gave him a little boost up over the snow bank.
+Yes. So they certainly knew that I was there but I wanted them to know that I — I had no ill will towards them and whatever their business was I was certainly not going to interfere. And as they approached the bridge — I'd say about 50 feet before they got to the bridge they made a sharp right-hand turn — there were great big tall snow banks on either side. They went immediately, turned right and went up over the snowbank and up the hill. And the young little one had a problem getting up over the snowbank and the parent, the father, just reached his hand below the little bum of this little one, the young one, and gave him a little boost up over the snow bank.
 
 [03:46:29] Art Bell:  
 Wow.

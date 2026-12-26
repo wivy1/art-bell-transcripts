@@ -2666,7 +2666,7 @@ This was back when I was a teenager. You know how teenagers love to cruise. Well
 Right.
 
 [02:15:10] Caller 33 (Millie):  
-And we were cruising down the road, and this was daylight, and all of a sudden this truck comes out from a parking lot, and he's going to make a left, and it's a divided road, so it has an island in the middle, and he stops, and his rear end is right in our lane, and there's a car on our right hand side, so we couldn't swerve over. I wasn't driving; I was in the back seat. There's about six of us in this car, and so we just-I mean, we all saw it coming. We knew we were going to hit that truck.
+And we were cruising down the road, and this was daylight, and all of a sudden this truck comes out from a parking lot, and he's going to make a left, and it's a divided road, so it has an island in the middle, and he stops, and his rear end is right in our lane, and there's a car on our right-hand side, so we couldn't swerve over. I wasn't driving; I was in the back seat. There's about six of us in this car, and so we just-I mean, we all saw it coming. We knew we were going to hit that truck.
 
 [02:15:44] Art Bell:  
 Sure.

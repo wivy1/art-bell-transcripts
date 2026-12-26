@@ -1045,7 +1045,7 @@ The one that was the official daytime Cydonia infrared, and what I've done is cl
 I can see it does. Yeah.
 
 [01:07:59] Richard C. Hoagland:  
-Which is the image that's on the left hand side of the one I showed you a couple of minutes ago, that was released on October 31.
+Which is the image that's on the left-hand side of the one I showed you a couple of minutes ago, that was released on October 31.
 
 [01:08:06] Art Bell:  
 Okay.
@@ -2869,7 +2869,7 @@ It looks like what it might be if this was another eroded arcology, Art, with wa
 Right.
 
 [02:18:50] Richard C. Hoagland:  
-They're not facing west. That means that whatever it is that that stuff is made of is holding and radiating a lot of heat from the dawn, which is on the right hand side.
+They're not facing west. That means that whatever it is that that stuff is made of is holding and radiating a lot of heat from the dawn, which is on the right-hand side.
 
 [02:19:02] Art Bell:  
 Yeah, would seem so.

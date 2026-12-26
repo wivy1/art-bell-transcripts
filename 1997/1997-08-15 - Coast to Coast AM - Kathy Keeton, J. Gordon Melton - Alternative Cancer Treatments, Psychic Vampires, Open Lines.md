@@ -2875,7 +2875,7 @@ So let's see. Then you could get to be 600 years old. Perhaps. Do you really wan
 It has provided great wealth for others in this lifestyle. It has provided great power.
 
 [02:25:01] Art Bell:  
-Well, with 600 years, I might be able to accept the argument of my financial advisor about the long term thing. Anyway, you really are what you say you are. You're not just putting this on for the audience. You really are what you say you are.
+Well, with 600 years, I might be able to accept the argument of my financial advisor about the long-term thing. Anyway, you really are what you say you are. You're not just putting this on for the audience. You really are what you say you are.
 
 [02:25:14] Caller 26 (Benito):  
 No, Artel. I've told you about this at times when this wasn't the topic.

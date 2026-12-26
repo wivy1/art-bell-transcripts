@@ -263,7 +263,7 @@ We're- we, we are- I, I would- I- I'm not going to prevaricate. I will always te
 I see.
 
 [00:25:05] Edward A. Dames:  
-So why don't we do this kind of a project instead of others? Well, simply because what we're seeing on Mars eclipses the short term effects of something like this. There's going to be many, many terrorist attacks in the future. We're looking at a the movie Brazil type of an environment soon enough, and this is just going to be yet one of many such events, Art, and it doesn't behoove us, or or what what my company's mission is, to concentrate on terrorist acts that can be solved by the FBI or the Department of Defense in the end anyway.
+So why don't we do this kind of a project instead of others? Well, simply because what we're seeing on Mars eclipses the short-term effects of something like this. There's going to be many, many terrorist attacks in the future. We're looking at a the movie Brazil type of an environment soon enough, and this is just going to be yet one of many such events, Art, and it doesn't behoove us, or or what what my company's mission is, to concentrate on terrorist acts that can be solved by the FBI or the Department of Defense in the end anyway.
 
 [00:25:40] Art Bell:  
 All right, we clearly seem to be headed towards some sort of revelation, further revelation about Mars. How far down line do you think that will come, Major?
@@ -806,7 +806,7 @@ To the weather for a moment. The hurricanes right now are lined up like so many 
 Well, as I mentioned before, the first major earth changes are happening now, and that is weather. What will that result in in terms of ecological and economic damage, food supplies, mentioned before, there is just we're just not going to be able to grow food crops the way we've done before, and we're going to feel the effects of that post haste. The next thing that will follow on the heels of the weather changes and be concomitant with it will be these microbiological mutations, and we're going to be ravaged, particularly the lesser developed country, by pandemics, not viral but bacteriological in nature, bacteriological toxins. So, and we have other things to come.
 
 [01:12:37] Art Bell:  
-If you were giving out advice to people, would you say store food, or is that just a useless short term thing to do in the larger scheme?
+If you were giving out advice to people, would you say store food, or is that just a useless short-term thing to do in the larger scheme?
 
 [01:12:48] Edward A. Dames:  
 I think in the long term, storing food may not be the way to go. Although that certainly has survival value in terms of waiting out the storm until you can procure some more food, but rather finding ways to grow it oneself and in artificial conditions, privatized.
