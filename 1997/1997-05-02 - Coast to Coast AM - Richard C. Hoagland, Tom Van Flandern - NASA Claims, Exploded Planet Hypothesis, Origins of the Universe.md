@@ -685,7 +685,16 @@ Well, I really need to see the video to make it. Just just letting my imaginatio
 Shouldn't there any way, Richard, to either rule that in or out?
 
 [01:08:26] Richard C. Hoagland:  
-Well, see, this is what science is. It's a matter under models, trying to think of all possible explanations, and ultimately zeroing in on the only explanation that fits all the observations. Thomas at an enormous disadvantage here because I've seen this video and he hasn't. Right, I agree with that. Very valid first attempt. It would be valid except for other observations of the stuff that's going on in the video.
+Well, see, this is what science is. It's a matter under models, trying to think of all possible explanations, and ultimately zeroing in on the only explanation that fits all the observations. Tom is at an inordinate disadvantage here because I've seen this video and he hasn't.
+
+[01:08:40] Art Bell:  
+Right.
+
+[01:08:41] Tom Van Flandern:  
+I agree with that.
+
+[01:08:41] Richard C. Hoagland:  
+That was a very valid first attempt. It would be valid except for other observations of the stuff that's going on in the video.
 
 [01:08:48] Art Bell:  
 All right.

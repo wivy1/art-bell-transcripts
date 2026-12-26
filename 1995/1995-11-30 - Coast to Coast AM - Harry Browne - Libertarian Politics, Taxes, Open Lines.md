@@ -1798,10 +1798,28 @@ I mean, yes, I heard that, but I mean, I disagree with him on that point.
 Me too.
 
 [02:49:13] Caller 20:  
-Now, the heroin addicts, let them sign up with a doctor. Let's see their work record.
+Now, the heroin addicts, let them sign up with a doctor. Let's see their work record. Let's see how they act.
 
 [02:49:17] Art Bell:  
-Well, that's that's not going to work. Well, if the object in decriminalizing drugs or deregulating, getting rid of the laws, is to stop the violence, right?
+Well, that's- that's not going to work.
+
+[02:49:20] Caller 20:  
+Mm. Well-
+
+[02:49:20] Art Bell:  
+If- if the object in decriminalizing drugs
+
+[02:49:25] Caller 20:  
+Uh-huh.
+
+[02:49:25] Art Bell:  
+Or deregulating, de- getting rid of the laws, is to stop the violence,
+
+[02:49:31] Caller 20:  
+Yeah.
+
+[02:49:31] Art Bell:  
+Right?
 
 [02:49:31] Caller 20:  
 Right.
