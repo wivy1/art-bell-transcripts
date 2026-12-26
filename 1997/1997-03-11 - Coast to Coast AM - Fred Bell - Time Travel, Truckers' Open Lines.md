@@ -1503,7 +1503,7 @@ Okay, it's 1-800-729-2603
 Two six zero three.
 
 [01:20:38] Fred Bell:  
-And then we and then we have a seven one four number. If that number is busy, which is 714-499-2603. So the last digits are two six zero three.
+And then we have a seven one four number. If that number is busy, which is 714-499-2603. So the last digits are two six zero three.
 
 [01:20:50] Art Bell:  
 In both cases, so 714-499-2603 or 1-800-729-2603.

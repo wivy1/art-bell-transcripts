@@ -2939,7 +2939,7 @@ Yes, I will pick a night, an open line night, and I will do it
 because that was completely amazing.
 
 [02:44:52] Art Bell:  
-I know, I know. I yes, I promise I will pick an open line night pretty soon and do it. Okay. All right. All right. Thank you very much. Sure, I'll do it. That is an amazing, amazing tape. Sure. In fact, I had promised to do it and I had not yet followed up. Sorry about that. East of the East of the Rockies, you're on the air. Hi.
+I know, I know. I yes, I promise I will pick an open line night pretty soon and do it. Okay. All right. All right. Thank you very much. Sure, I'll do it. That is an amazing, amazing tape. Sure. In fact, I had promised to do it and I had not yet followed up. Sorry about that. East of the Rockies, you're on the air. Hi.
 
 [02:45:10] Caller 29 (Chris):  
 Hi, Art. How you doing?

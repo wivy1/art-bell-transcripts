@@ -610,7 +610,7 @@ And up above the engine in the pylon is a pump, a hydraulic pump, not a fuel pum
 Of course.
 
 [01:08:31] Edward A. Dames:  
-Our military team determined that two individuals were responsible for placing a bomb on board the aircraft. That was a very difficult operation because we had to we had to track down using in those days it was called coordinate remote viewing. Now in its evolved form, site specific remote viewing is far faster and more efficient. We had to track down the in this case the terrorist and walk the FBI into their locations, and that was a lot of work.
+Our military team determined that two individuals were responsible for placing a bomb on board the aircraft. That was a very difficult operation because we had to track down using in those days it was called coordinate remote viewing. Now in its evolved form, site specific remote viewing is far faster and more efficient. We had to track down the in this case the terrorist and walk the FBI into their locations, and that was a lot of work.
 
 [01:09:03] Art Bell:  
 When did you first make public the results of the TWA investigation?

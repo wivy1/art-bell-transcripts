@@ -1818,7 +1818,7 @@ Yes.
 To get my access code here, like I've been fortunate to have gotten through a couple of times, but it was quite a time to get that access code, and so I encourage everyone to keep trying. And especially countries like New Zealand and Australia, it'd be interesting to hear more often from them.
 
 [02:21:31] Art Bell:  
-So you've got to you've got to call, the operator, and she'll get the access code for you before you can. Or actually, though, you can call the operator. I think request an AT&T operator.
+So you've got to call, the operator, and she'll get the access code for you before you can. Or actually, though, you can call the operator. I think request an AT&T operator.
 
 [02:21:42] Caller 19 (Arnie):  
 Yeah, and I eventually got this access code, so now I can just dial it straight through to get to your international line, and then I dial.

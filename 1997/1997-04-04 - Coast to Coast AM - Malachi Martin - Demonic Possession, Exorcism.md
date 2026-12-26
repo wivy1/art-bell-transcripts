@@ -2714,7 +2714,7 @@ All right. So, I just everyone out there listening, I don't want anybody to lose
 Well, there, well, look, there's no question about it. A quickening is a speeding up, but another definition for it is a birth, and whatever is coming, there'll be something on the other side. Of course, of course. A quickening, of course, is also referred to as, you know, the first signs of life that a woman would feel.
 
 [03:11:29] Malachi Martin:  
-That's right. In her womb. The it's not a it's not a negative thing, Dan. It's an observational thing, a phenomenal observation that things are gathering speed. To a certain point, we of course we're not at the point, so therefore we don't know what's going to happen. But it's not doomsday. It's not death and destruction. No, no, no, no, no. But it is different.
+That's right. In her womb. The it's not a negative thing, Dan. It's an observational thing, a phenomenal observation that things are gathering speed. To a certain point, we of course we're not at the point, so therefore we don't know what's going to happen. But it's not doomsday. It's not death and destruction. No, no, no, no, no. But it is different.
 
 [03:11:55] Art Bell:  
 It certainly is.

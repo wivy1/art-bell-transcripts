@@ -2282,7 +2282,7 @@ Sort of working with your scenario there.
 Yes, of course.
 
 [03:15:15] Art Bell:  
-Fascinating. And I'll think that one over. And then the brilliant people-they have more access. All right, let's see if Kathy's got her act together. You got your act together. All right, this is from this is from WABC, right?
+Fascinating. And I'll think that one over. And then the brilliant people-they have more access. All right, let's see if Kathy's got her act together. You got your act together. All right, this is from WABC, right?
 
 [03:15:27] Caller 24 (Kathy):  
 Yes.

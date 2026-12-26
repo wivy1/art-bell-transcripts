@@ -3267,7 +3267,7 @@ Well, I have an idea for you on that time compression. They use those units in r
 That's true.
 
 [03:15:43] Caller 49 (Keith):  
-Keep it at keep it at the same pitch. Maybe that's what he was talking about.
+Keep it at the same pitch. Maybe that's what he was talking about.
 
 [03:15:47] Art Bell:  
 Ah, maybe it is. They actually are able to remove spaces between words and phrases and compress time or music.

@@ -1540,7 +1540,7 @@ Hey, I had a what if for you.
 All right, I love them.
 
 [01:39:36] Caller 27 (Dan):  
-Well, what if those those chupacabras? You know, what if they what if they weren't fighting? What if they were like you know reproducing?
+Well, what if those those chupacabras? You know, what if they weren't fighting? What if they were like you know reproducing?
 
 [01:39:45] Art Bell:  
 It could be that chupacabra love looks like a fight.

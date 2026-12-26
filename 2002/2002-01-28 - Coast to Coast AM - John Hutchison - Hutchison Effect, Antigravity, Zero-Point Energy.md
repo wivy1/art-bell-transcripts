@@ -1127,7 +1127,7 @@ So how do you speculate that could have happened?
 Well, a massive distortion of the atomic structure. Again, feeling that it deals with time and gravity,
 
 [00:57:48] John Hutchison:  
-I feel that I feel that everything has a gravity field around it, and that these gravity fields is produced by some kind of subatomic reaction.
+I feel that everything has a gravity field around it, and that these gravity fields is produced by some kind of subatomic reaction.
 
 [00:58:00] Art Bell:  
 Have you ever put any timekeeping device in the field?

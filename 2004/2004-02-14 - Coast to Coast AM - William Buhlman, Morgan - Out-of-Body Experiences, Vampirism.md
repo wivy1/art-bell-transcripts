@@ -2025,7 +2025,7 @@ So then, what we call the dead are all around us. They really are.
 Oh, they are. Everything is here and now. Everything. We just can't perceive it with our crude vision and our crude instruments.
 
 [01:25:07] Art Bell:  
-Well, that's certainly something to think about. And if that veil was ever removed, then there would be perhaps something as described in the Bible when the dead would rise or something. I don't know, William. Hold on, we're at the we're at the top of the hour here. This certainly is fascinating stuff, isn't it? William Buhlman is my guest. We're talking about OBEs or out-of-body experiences, and obviously, it's sort of it's leading into some other areas here. Fascinating though. We'll be right back.
+Well, that's certainly something to think about. And if that veil was ever removed, then there would be perhaps something as described in the Bible when the dead would rise or something. I don't know, William. Hold on, we're at the top of the hour here. This certainly is fascinating stuff, isn't it? William Buhlman is my guest. We're talking about OBEs or out-of-body experiences, and obviously, it's sort of it's leading into some other areas here. Fascinating though. We'll be right back.
 
 [01:25:57] Ross Mitchell (recording):  
 Get it in writing with the After Dark newsletter. Subscribe by calling 1-888-727-5505.

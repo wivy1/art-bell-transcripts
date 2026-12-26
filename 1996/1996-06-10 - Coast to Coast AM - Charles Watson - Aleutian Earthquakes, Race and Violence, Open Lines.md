@@ -1254,7 +1254,7 @@ Well, I don't know. I spent, I lived about three years in California, and you kn
 Uh huh.
 
 [01:17:59] Caller 10:  
-And so I, you know, I know what I know what that's like, and I felt it, believe it or not. I was one of the few people around here. Did I mean I? I did. I jumped up. I told my wife that was an earthquake.
+And so I, you know, I know what that's like, and I felt it, believe it or not. I was one of the few people around here. Did I mean I? I did. I jumped up. I told my wife that was an earthquake.
 
 [01:18:10] Art Bell:  
 Well, I know

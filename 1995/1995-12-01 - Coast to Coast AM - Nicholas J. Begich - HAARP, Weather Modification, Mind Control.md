@@ -259,7 +259,7 @@ Let's talk about that because that's one of the additional applications that HAA
 Is this technology from Tesla?
 
 [00:34:52] Nicholas J. Begich:  
-It's you know it it is and here's how it here's how it chases back when we when I first researched this subject again it wasn't my area but it kind of dropped in my lap and sure it was an important enough area for me to drop my work for a year and my other research and just follow this project and what we found first was these original patents by Bernard Eastlund who was hired by ARCO, Atlantic Richfield Company which is one of the biggest oil companies in the world. Oh yes. He was hired to find a way to burn natural gas on the North Slope and when he developed this series of patents for this focused ionospheric heater and that's how he got the patent was that that very little bitty distinguishing characteristic but what was so profound was being able to focus that energy. On that basis, he was granted the patent, and which was assigned immediately to ARCO.
+It's you know it it is and here's how it chases back when we when I first researched this subject again it wasn't my area but it kind of dropped in my lap and sure it was an important enough area for me to drop my work for a year and my other research and just follow this project and what we found first was these original patents by Bernard Eastlund who was hired by ARCO, Atlantic Richfield Company which is one of the biggest oil companies in the world. Oh yes. He was hired to find a way to burn natural gas on the North Slope and when he developed this series of patents for this focused ionospheric heater and that's how he got the patent was that that very little bitty distinguishing characteristic but what was so profound was being able to focus that energy. On that basis, he was granted the patent, and which was assigned immediately to ARCO.
 
 [00:35:43] Art Bell:  
 Can you tell us how that occurs? In other words, normally, from a dipole radiator, as you pointed out earlier, the radiation starts with a narrow beam, and as it goes out, further it goes out, it spreads out. How do you technically reverse that process?
@@ -1205,7 +1205,7 @@ Exactly.
 Uh-huh.
 
 [02:10:42] Nicholas J. Begich:  
-So there are other radio frequency transmitters, and and you know, and I think there's you know there's probably it would be it would be more unbelievable to suspect that they didn't have smaller units in battlefield use at this particular juncture. And there's a lot of speculation that they utilized smaller systems for the Gulf War and some of these larger systems for other experimentation.
+So there are other radio frequency transmitters, and and you know, and I think there's you know there's probably it would be more unbelievable to suspect that they didn't have smaller units in battlefield use at this particular juncture. And there's a lot of speculation that they utilized smaller systems for the Gulf War and some of these larger systems for other experimentation.
 
 [02:11:06] Art Bell:  
 Battle- battlefield HAARP, so to speak, huh?

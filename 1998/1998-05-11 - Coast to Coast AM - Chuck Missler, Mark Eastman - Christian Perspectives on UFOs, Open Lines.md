@@ -2062,7 +2062,7 @@ Billy Meier.
 Oh, yeah, that's the book, I believe so. What I found interesting was that sometime after that, I was reading in the Pseudepigrapha the names of several of the fallen angels in Enoch's time, and I compared them with some of the people this guy was claiming to be meeting with, and I was struck by the similarity of several of those names.
 
 [02:40:25] Mark Eastman:  
-You're exactly right. There was one of the one of the fallen angels is named Semyaz. Yeah, that's one of the names of the beings that appeared supposedly to Billy Meier. And
+You're exactly right. There was one of the fallen angels is named Semyaz. Yeah, that's one of the names of the beings that appeared supposedly to Billy Meier. And
 
 [02:40:34] Caller 12:  
 That's the one name I remembered.

@@ -1433,7 +1433,7 @@ Yes, it is.
 All right. Here's the deal, folks. As I understand it, that videotape is available to Gulf War vets free of charge. You can also get that videotape for what, Joyce? A donation, a specific amount? What's the deal?
 
 [01:53:14] Joyce Riley:  
-Well, we'd like to get $20 to pay for all the shipping and everything of the video. If you would if you would care to donate $20, like I said, it's free to Gulf War veterans. So you can write that address: Gulf War thirty five oh six Highway six South number one one seven Sugar Land, Texas seven seven four seven eight dash four four zero one.
+Well, we'd like to get $20 to pay for all the shipping and everything of the video. If you would care to donate $20, like I said, it's free to Gulf War veterans. So you can write that address: Gulf War thirty five oh six Highway six South number one one seven Sugar Land, Texas seven seven four seven eight dash four four zero one.
 
 [01:53:40] Art Bell:  
 One more one more time, please. Experience tells me do it

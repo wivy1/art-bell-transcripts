@@ -330,7 +330,7 @@ Or that could be too. But again, how does that lead to an asteroid or meteor, or
 Based on the research that I've been looking at, is that a large? There's a lot of people out there who really believe that it is an asteroid, especially since there's been two asteroid impacts very recently, and that this is just a little bit incoming debris from the larger asteroid. So, okay, not being hit.
 
 [00:19:38] Caller 7 (Michelle):  
-So, okay, so let me then go on to this question. Then, I guess, is what is the what is the damage? I mean, you said something about America being split in half. Is there any casualty estimates here? Are they saying you know millions and millions, or everyone on Earth is going to die, or what?
+So, okay, so let me then go on to this question. Then, I guess, is what is the damage? I mean, you said something about America being split in half. Is there any casualty estimates here? Are they saying you know millions and millions, or everyone on Earth is going to die, or what?
 
 [00:19:56] Caller 5 (Ronald):  
 Well, this could be an extinction level event if it kicks up enough dust into the air to cloud out the sun for to put us into a mini ice age, it could last up to two years, where we would have to go underground. The only people that are going to survive would be those in the deep underground military bunkers, like at Denver International Airport or Iron Mountain or Mount Weather, places like that. So I think that we are, and the government and military has been preparing for it for a while now. In fact, they just reopened NORAD, I think, and there are a lot of, and now Jade Helm is going on in the United States, and that's not due to end until September 15th. So I think.

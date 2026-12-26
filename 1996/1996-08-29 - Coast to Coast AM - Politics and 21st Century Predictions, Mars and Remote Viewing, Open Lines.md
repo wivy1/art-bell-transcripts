@@ -3155,7 +3155,7 @@ Figures.
 I wondered if he saw any relationship between it.
 
 [03:03:34] Art Bell:  
-I don't know. Ask him that question in a fax. Yeah, that's his number. One, uh, area code 201, 271-1703. Boy, that better be right. Listen, when I get off the air here, I'm going to I'm going to go check. I'm not going to guarantee I'll get on short wave, but I'm going to go check 3890 three point eight nine zero. If 3890, if 75 meters sounds like it's alive, and conditions are half decent. I'm going to get on 38.90 now. If conditions sound lousy, I won't. So we'll see. If conditions sound lousy, I'll put it off. I'll do it tomorrow morning. Tomorrow morning really would be a better morning to do it, wouldn't it? Well, I'll check it. But if it sounds lousy, it'll be tomorrow morning. Saturday morning's a better time to do something like that. East of the Rockies, you're on the air. Hi.
+I don't know. Ask him that question in a fax. Yeah, that's his number. One, uh, area code 201, 271-1703. Boy, that better be right. Listen, when I get off the air here, I'm going to go check. I'm not going to guarantee I'll get on short wave, but I'm going to go check 3890 three point eight nine zero. If 3890, if 75 meters sounds like it's alive, and conditions are half decent. I'm going to get on 38.90 now. If conditions sound lousy, I won't. So we'll see. If conditions sound lousy, I'll put it off. I'll do it tomorrow morning. Tomorrow morning really would be a better morning to do it, wouldn't it? Well, I'll check it. But if it sounds lousy, it'll be tomorrow morning. Saturday morning's a better time to do something like that. East of the Rockies, you're on the air. Hi.
 
 [03:04:28] Caller 56 (Keith):  
 Good Morning, Art.

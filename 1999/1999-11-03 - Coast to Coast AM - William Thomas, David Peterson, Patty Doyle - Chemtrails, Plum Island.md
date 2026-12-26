@@ -261,7 +261,7 @@ Ah, all right. Are you there, Dave?
 Yes, I am.
 
 [00:33:20] Art Bell:  
-Dave, welcome to the program. Okay, we're going to we're going to go ahead and read this fax first, and then we're going to come to you since you had an interview with the person. So, William, go ahead. What? Read it.
+Dave, welcome to the program. Okay, we're going to go ahead and read this fax first, and then we're going to come to you since you had an interview with the person. So, William, go ahead. What? Read it.
 
 [00:33:33] William Thomas:  
 Okay, this fax was sent in mid-August from a flight operations center in Colorado. Only pilots would have access to such a fax machine. It says a pilot's side, our mission was clear: atmospheric studies, meteorological trend information gathering. We as government employees were not allowed to question the changes in equipment and personnel when it became obvious that our aircraft were now dispensing something. No flight plans were filed. Aircraft and crews were changed at remote airbases. No aircraft returned to originating airbases. The concentration of flights over certain population centers provides only a hint of what we might have been doing. Signed, a former NOAA pilot using an email address that identified himself as a pilot,

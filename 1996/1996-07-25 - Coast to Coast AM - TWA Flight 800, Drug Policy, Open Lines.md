@@ -2323,7 +2323,7 @@ And-
 Yeah, I said, how many appeals? None.
 
 [02:04:12] Caller 30 (Chris):  
-Well, you know, okay. Now, I worked at a maximum-security prison for about six years as a correctional officer. So I got to see a lot of it on the inside, and I'm all for you know, I'm all for capital punishment. I'm all for, you know, those getting for what they deserve. But a lot of people don't understand that there are a lot of a lot of people inside the system that are just caught up in the system that don't need to be there.
+Well, you know, okay. Now, I worked at a maximum-security prison for about six years as a correctional officer. So I got to see a lot of it on the inside, and I'm all for you know, I'm all for capital punishment. I'm all for, you know, those getting for what they deserve. But a lot of people don't understand that there are a lot of people inside the system that are just caught up in the system that don't need to be there.
 
 [02:04:39] Art Bell:  
 That may well be so. Yes.

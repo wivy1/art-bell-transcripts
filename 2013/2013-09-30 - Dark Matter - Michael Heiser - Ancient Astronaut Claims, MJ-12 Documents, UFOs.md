@@ -1085,7 +1085,7 @@ Can I raise my two other points?
 Go ahead.
 
 [02:39:21] Caller 9 (Billy):  
-Then I'll leave you alone here. Okay, with the with the the African American that was talking earlier. Now, if you're reading the Bible, then when it had when it had Cain and Abel, and and Cain killed Abel, right? Well, the Lord came to Cain, and he put a mark on his body, and he said that that he will be recognized from now on with this mark. Now, did you believe that's where black people came from? But also, no. When they sent them out in different tribes, remember when you had the land of Babel, okay? They sent the, they sent them all out in different tribes. Now, that's how we get the separation of races, of races, not races, but races.
+Then I'll leave you alone here. Okay, with the with the the African American that was talking earlier. Now, if you're reading the Bible, then when it had Cain and Abel, and and Cain killed Abel, right? Well, the Lord came to Cain, and he put a mark on his body, and he said that that he will be recognized from now on with this mark. Now, did you believe that's where black people came from? But also, no. When they sent them out in different tribes, remember when you had the land of Babel, okay? They sent the, they sent them all out in different tribes. Now, that's how we get the separation of races, of races, not races, but races.
 
 [02:40:08] Michael Heiser:  
 All right, can I interject there?

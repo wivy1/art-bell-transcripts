@@ -472,7 +472,7 @@ To reach out for some sort of justice.
 I do agree. Certainly, the man has a right to a fair trial.
 
 [00:30:00] Caller 5:  
-Yes, and by what and by what our people in high government come off with, and the crap that they're pulling, it is triggering people out here. People are fed up and they're tired. And Janet Reno can share the blood of those children. We can all share the blood of those children because we don't stand up and fight for the right of our own country.
+Yes, and by what our people in high government come off with, and the crap that they're pulling, it is triggering people out here. People are fed up and they're tired. And Janet Reno can share the blood of those children. We can all share the blood of those children because we don't stand up and fight for the right of our own country.
 
 [00:30:21] Art Bell:  
 All right, ma'am, I appreciate your call.

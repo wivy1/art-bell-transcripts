@@ -2447,7 +2447,7 @@ I think maybe that might be something worth investigating as to whether this is 
 Yeah, it's fifty USC S fifteen twenty.
 
 [03:19:53] Caller 42 (Josie):  
-Yeah, and I I'm going to I'm going to follow up on that. But in the meantime, I would suggest that it's true about what that lady said about the FDA rating offices of anyone using holistic methods.
+Yeah, and I I'm going to follow up on that. But in the meantime, I would suggest that it's true about what that lady said about the FDA rating offices of anyone using holistic methods.
 
 [03:20:07] Art Bell:  
 I know. I know.
