@@ -1238,7 +1238,7 @@ Our current policy position would be to fight a war and win with the lowest numb
 Good.
 
 [01:55:30] Charles R. Smith:  
-Now there is a reason why we can mass seven carrier battle groups. That reason is Iraq. Prior to the Iraqi war, we had three carrier battle groups tied down in the Middle East all the time, and some 600 to 700 air force combat aircraft in Turkey and Saudi Arabia doing the northern and southern watch thing. Now that Iraq is gone, we no longer have the requirement to carry these large battle group operations in the Persian Gulf and in the eastern portion of the Mediterranean.
+Now there is a reason why we can mass seven carrier battle groups. That reason is Iraq. Prior to the Iraqi war, we had three carrier battle groups tied down in the Middle East all the time, and some 600 to 700 Air Force combat aircraft in Turkey and Saudi Arabia doing the northern and southern watch thing. Now that Iraq is gone, we no longer have the requirement to carry these large battle group operations in the Persian Gulf and in the eastern portion of the Mediterranean.
 
 [01:56:13] Art Bell:  
 Okay, I can buy that. Sure.

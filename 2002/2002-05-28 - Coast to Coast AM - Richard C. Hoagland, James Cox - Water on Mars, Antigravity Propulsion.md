@@ -2219,7 +2219,7 @@ Yeah. It would be a totally electrically propelled craft, a delta wing type thin
 Oh yes,
 
 [01:52:49] James Cox:  
-Millions and millions of watts in a very compact system. It's kind of like cold fusion. It's the promise of cold fusion, and this is available technology, and so we could launch very. We'd start out with a subscale system and just launch small satellites into orbit, maybe a couple kilograms, you know, nanotechnology kind of stuff, and then we'd use the air force, local air force base, to help us track it, make sure it got into orbit.
+Millions and millions of watts in a very compact system. It's kind of like cold fusion. It's the promise of cold fusion, and this is available technology, and so we could launch very. We'd start out with a subscale system and just launch small satellites into orbit, maybe a couple kilograms, you know, nanotechnology kind of stuff, and then we'd use the Air Force, local Air Force base, to help us track it, make sure it got into orbit.
 
 [01:53:21] Art Bell:  
 That would make.

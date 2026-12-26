@@ -30,7 +30,7 @@ No idea.
 Okay, I love to ask people this. I'm going to ask you how and why you got into ufology.
 
 [00:09:10] Butch Witkowski:  
-After seeing a sighting in Tucson with some other folks, it was pretty nasty. We all stood there and stared at it and made some calls to the local police department, sheriff's department, local air force base, and everybody kind of thought we were crazy. And they had no reports, and we knew what we saw. We all saw the same thing at the same time, and
+After seeing a sighting in Tucson with some other folks, it was pretty nasty. We all stood there and stared at it and made some calls to the local police department, sheriff's department, local Air Force base, and everybody kind of thought we were crazy. And they had no reports, and we knew what we saw. We all saw the same thing at the same time, and
 
 [00:09:37] Art Bell:  
 I just- What did you- What did you see, Butch? What did you see exactly?

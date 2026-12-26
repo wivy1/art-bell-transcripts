@@ -2137,7 +2137,7 @@ You mean I followed the plan?
 Yeah. In other words, did you become a disc jockey?
 
 [02:33:00] George Carlin:  
-Yes. I got into disc jockeying when I was nineteen. I was in the air force down in Shreveport, Louisiana. I was on the number one station in a nine station market. I had a fifty two share, Art.
+Yes. I got into disc jockeying when I was nineteen. I was in the Air Force down in Shreveport, Louisiana. I was on the number one station in a nine station market. I had a fifty two share, Art.
 
 [02:33:11] Art Bell:  
 Fifty two share?

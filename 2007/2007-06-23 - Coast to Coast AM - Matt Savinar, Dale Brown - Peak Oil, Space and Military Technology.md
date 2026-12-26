@@ -575,7 +575,7 @@ I have years ago. I visited Turkey. I visited Israel. It was. It's a when you vi
 I have.
 
 [00:58:39] Dale Brown:  
-It's a that when you realize you realize. I looked at from the eyes of an ex air force officer, the defense of Israel. When you could be on the upper upper floor of the Hyatt in Tel Aviv, and you can see the enemy, you can see the Mediterranean Sea, and you can see the West Bank from the upper floor of a hotel. You realize how how absolutely indefensible that that nation is when you stand at the Capitol and you realize an aircraft with a nuclear bomb on it can fly within radar coverage to your location in five or six seconds, that's just mind boggling.
+It's a that when you realize you realize. I looked at from the eyes of an ex Air Force officer, the defense of Israel. When you could be on the upper upper floor of the Hyatt in Tel Aviv, and you can see the enemy, you can see the Mediterranean Sea, and you can see the West Bank from the upper floor of a hotel. You realize how how absolutely indefensible that that nation is when you stand at the Capitol and you realize an aircraft with a nuclear bomb on it can fly within radar coverage to your location in five or six seconds, that's just mind boggling.
 
 [00:59:29] Art Bell:  
 That's right. And and and also in the United States.

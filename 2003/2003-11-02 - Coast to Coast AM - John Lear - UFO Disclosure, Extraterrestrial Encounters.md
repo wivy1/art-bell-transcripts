@@ -80,7 +80,7 @@ Well, because there was parts found 5 miles away, because there was eyewitnesses
 So you're saying definitely you feel it was shot down?
 
 [00:16:50] John Lear:  
-No doubt about it. But you have to understand the government's position. Number one, they couldn't possibly reveal this information because it was to you know something they had to do. The problem was that once we the passengers got control of the airplane, there was no way to communicate with air traffic control and communicate with who was ever was directing the attack for the air force.
+No doubt about it. But you have to understand the government's position. Number one, they couldn't possibly reveal this information because it was to you know something they had to do. The problem was that once we the passengers got control of the airplane, there was no way to communicate with air traffic control and communicate with who was ever was directing the attack for the Air Force.
 
 [00:17:12] Art Bell:  
 Now you say Osama bin Laden wasn't responsible, but there are videotapes showing Osama with his lieutenant, sort of laughing and joking. They didn't expect such a grand result and all that baloney. What about that?

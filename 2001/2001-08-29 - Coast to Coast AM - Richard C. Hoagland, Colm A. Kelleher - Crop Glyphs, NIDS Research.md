@@ -876,7 +876,7 @@ Yeah, it is a good question because it really certainly not the first time that 
 Certainly, would be nice to have one of those pilots call your hotline number, wouldn't it?
 
 [01:32:04] Colm Kelleher:  
-Yes, that would be really good. 702-798-1700. Because we actually had a testimony from a sheriff who got in his car and followed the helicopter after it took up took off from beside the mutilated animal, followed it all the way to one of the air force bases in Colorado, knocked on the door and demanded to know what was going on because a lot of his constituents were extremely concerned about the mutilations, and essentially was told to go away.
+Yes, that would be really good. 702-798-1700. Because we actually had a testimony from a sheriff who got in his car and followed the helicopter after it took up took off from beside the mutilated animal, followed it all the way to one of the Air Force bases in Colorado, knocked on the door and demanded to know what was going on because a lot of his constituents were extremely concerned about the mutilations, and essentially was told to go away.
 
 [01:32:41] Art Bell:  
 Really?

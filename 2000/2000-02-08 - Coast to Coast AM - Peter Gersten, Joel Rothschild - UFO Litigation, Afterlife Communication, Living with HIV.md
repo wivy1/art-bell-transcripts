@@ -2127,7 +2127,7 @@ All the news broadcasts had it on and everything like that. And two days later, 
 yes, and to continue that story, then about two months, I think two or three months went by, and you heard nothing at all. Then all of a sudden, one night, all three networks had the story full tilt boogie on the evening news.
 
 [02:53:38] Caller 18 (Richard):  
-Right, right. They didn't say anything else about that, and you know we have two major military bases, air force bases here in Tucson. We have Davis-Monthan Air Force Base, and then there's a Luke Air Force Base in Phoenix. And to me, it just seems odd that the fact that they had this huge thing in the sky, it was on all the radio stations, and yet there was no possible way that any of the military could have known anything about it. I mean, there's got to be something going on there.
+Right, right. They didn't say anything else about that, and you know we have two major military bases, Air Force bases here in Tucson. We have Davis-Monthan Air Force Base, and then there's a Luke Air Force Base in Phoenix. And to me, it just seems odd that the fact that they had this huge thing in the sky, it was on all the radio stations, and yet there was no possible way that any of the military could have known anything about it. I mean, there's got to be something going on there.
 
 [02:54:04] Art Bell:  
 Well, that's what Peter's trying to find out. Thank you very much. Not just the triangle in Phoenix, the massive thing over the city of Phoenix, one of the nation's larger cities, but thousands, if not more, of these triangles that have been seen by citizens, including myself, across the country and beyond, wildcard line. You're on the air. Hi,

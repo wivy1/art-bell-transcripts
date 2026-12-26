@@ -1061,7 +1061,7 @@ Oh my!
 Special, but I think the one thing that Presley did for all of us was he made it safe for us to say it's all right to feel good. It's all right to feel sexual. You know, it's all right to feel groovy.
 
 [01:07:08] Art Bell:  
-What was it? You know, during a lot of the years that you were doing that, I was Top 40 disc jockey. I was in the air force. I was overseas. I was a disc jockey. I played that music when you were making it, and I remember the women really well, Eric. And I was just a disc jockey, and I remember the women, and I can I can't even imagine what it must have been like for you.
+What was it? You know, during a lot of the years that you were doing that, I was Top 40 disc jockey. I was in the Air Force. I was overseas. I was a disc jockey. I played that music when you were making it, and I remember the women really well, Eric. And I was just a disc jockey, and I remember the women, and I can I can't even imagine what it must have been like for you.
 
 [01:07:37] Eric Burdon:  
 Well, basically, that's why guys got in bands and groups. The quickest way to the girls. Just you'd go to a rehearsal room and plug up the amplifiers and crack up a couple of tunes, and you know girls would wander in off the street just with their mouths dropped in.

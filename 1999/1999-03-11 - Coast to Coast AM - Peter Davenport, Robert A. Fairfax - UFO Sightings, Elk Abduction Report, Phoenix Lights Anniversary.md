@@ -1411,7 +1411,7 @@ I hear you.
 And we hear that all the time. In fact, it's reminiscent of a report from the 2nd of February that I think I played on an earlier program, an earlier program of Coast from Sicklerville, New Jersey. It's about fifteen twenty miles southeast of Philadelphia. That's exactly what the woman reported she allegedly had seen on the 2nd of February this year. So there's consistency between these reports.
 
 [01:35:14] Art Bell:  
-But I mean, even our own government, our own air force, we've got stealth fighters, we've got stealth bombers, we've got black helicopters, and if we don't want them seen, at night, they don't get seen.
+But I mean, even our own government, our own Air Force, we've got stealth fighters, we've got stealth bombers, we've got black helicopters, and if we don't want them seen, at night, they don't get seen.
 
 [01:35:28] Peter Davenport:  
 Yeah. Imagine a technology that might be thousands, millions, or billions of years older than ours. When we encounter it, it will probably look like magic to us.

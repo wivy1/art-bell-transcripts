@@ -245,13 +245,13 @@ What?
 A weather balloon.
 
 [00:40:32] Art Bell:  
-You in the air force?
+You in the Air Force?
 
 [00:40:34] Caller 3:  
 No, sir. I was a soldier.
 
 [00:40:35] Art Bell:  
-Well, then you ought to be in the air force. Public relations.
+Well, then you ought to be in the Air Force. Public relations.
 
 [00:40:40] Caller 3:  
 That's right. But that's going to come out. It's going to be weather balloon.

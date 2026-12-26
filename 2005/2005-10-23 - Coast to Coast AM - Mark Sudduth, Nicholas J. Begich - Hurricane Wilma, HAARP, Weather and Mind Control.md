@@ -1434,7 +1434,7 @@ No kidding
 Launch magnetically.
 
 [02:31:29] Art Bell:  
-Now let me get this straight. It's on an air force base in Missouri.
+Now let me get this straight. It's on an Air Force base in Missouri.
 
 [02:31:34] Caller 7 (Steve):  
 Yes, in Illinois, right across the border.

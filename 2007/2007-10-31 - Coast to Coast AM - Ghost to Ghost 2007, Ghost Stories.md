@@ -112,7 +112,7 @@ This is why I believe in ghosts. For 10 years, I was stationed at F. E. Warren A
 Yes, sir.
 
 [00:12:14] Caller 3:  
-I was a security policeman, and we did maintenance. We did security for all the missiles that were in the missile field. There were thousands of people that have been through this air force base, and all of them, I bet, can repeat this story. All right. The story goes: one day, a missile maintenance crew was out in the field while they were working on the missile. A set of arms. Clamped a man. If you can imagine sticking up your finger in the air and grabbing it with a pair of pliers, that's what these arms are like. Because.
+I was a security policeman, and we did maintenance. We did security for all the missiles that were in the missile field. There were thousands of people that have been through this Air Force base, and all of them, I bet, can repeat this story. All right. The story goes: one day, a missile maintenance crew was out in the field while they were working on the missile. A set of arms. Clamped a man. If you can imagine sticking up your finger in the air and grabbing it with a pair of pliers, that's what these arms are like. Because.
 
 [00:12:57] Art Bell:  
 No, wait a minute. Why would everybody know about this story?
