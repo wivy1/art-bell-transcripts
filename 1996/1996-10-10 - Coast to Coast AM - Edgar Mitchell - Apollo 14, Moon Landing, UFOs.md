@@ -533,10 +533,10 @@ Well, is this where it began? You said on, and I'm quoting here: on the return t
 Exactly where it began. Exactly where I started to put it on the front burner and start to think about these issues very strongly. You just can't look at Earth from space in the midst of the cosmos and recognize what we are from that perspective without asking some pretty deep questions. That's what I've been doing for 25 years.
 
 [00:47:25] Art Bell:  
-So that journey, like the journey near death for many people, changed you. Mm-hmm.
+So that journey, like the journey near death for many people, changed you.
 
 [00:47:31] Edgar Mitchell:  
-Yeah, it's very similar. As a matter of fact, there's a lot of similarities between what we call the near-death experience and what I later learned to call my own experience, which is called a samadhi experience in the mystical literature and the of the Eastern philosophic traditions.
+Mm-hmm. Yeah, it's very similar. As a matter of fact, there's a lot of similarities between what we call the near-death experience and what I later learned to call my own experience, which is called a samadhi experience in the mystical literature and the of the Eastern philosophic traditions.
 
 [00:47:51] Art Bell:  
 Mm-hmm. That happened to you. What do you know of the other astronauts who made, or even today's modern astronauts, but Neil Armstrong and others have made many interesting statements that seem to suggest Neil Armstrong in the White House, for example, that there are and I don't have the exact quote in front of me, but it's quite famous by now about lifting veils of from truth and or falsehood and realizing truths and we have places to go that you can barely imagine. In other words, the astronauts who went to the moon as you did, what do you know about their experiences?

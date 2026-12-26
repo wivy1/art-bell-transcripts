@@ -1401,7 +1401,13 @@ No, I knew what was going on. I recognized it as a meteor storm. I didn't realiz
 Since we are on the subject of meteor showers, there was quite a controversy about the last big one, whether last year was going to be the big show or whether this year is going to be the big show. What do you think?
 
 [01:32:18] Roy A. Tucker:  
-Well, I hope so. Again, this is the Leonid shower.
+Well, I hope so.
+
+[01:32:21] Art Bell:  
+You mean-
+
+[01:32:21] Roy A. Tucker:  
+Again, this is the Leonid shower.
 
 [01:32:22] Art Bell:  
 Leonids, yes, uh-huh.

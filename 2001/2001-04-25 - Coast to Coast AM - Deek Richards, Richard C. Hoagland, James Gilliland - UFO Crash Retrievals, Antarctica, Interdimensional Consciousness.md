@@ -3362,10 +3362,16 @@ Yeah, there's a cosmic pulse or like a heartbeat that goes throughout the univer
 Yeah, I just immediately like relax. You could feel it in your chest. It was just very calming.
 
 [02:51:26] Art Bell:  
-Yeah, I agree with that. Mm-hmm.
+Yeah, I agree with that.
+
+[02:51:27] James Gilliland:  
+Mm-hmm.
+
+[02:51:28] Caller 9 (Kanan):  
+Yeah. Well-
 
 [02:51:29] James Gilliland:  
-Well, it does trigger some very ancient knowledge, too, it seems, because I've seen people listen to that pulse and just go into trance and come back and go, "What happened? Where'd I go?" And they went into some old memories and started remembering all kinds of things.
+It does trigger some very ancient knowledge, too, it seems, because I've seen people listen to that pulse and just go into trance and come back and go, "What happened? Where'd I go?" And they went into some old memories and started remembering all kinds of things.
 
 [02:51:50] Art Bell:  
 All right, caller?

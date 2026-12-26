@@ -956,16 +956,31 @@ Aha! So as a 29th-degree Scorpio with Taurus on the horizon at birth, you know, 
 Mm-hmm. Mm-hmm.
 
 [01:28:20] Caller 5:  
-Interesting. Mm-hmm. All right.
+Interesting.
+
+[01:28:21] Kevin Ryerson:  
+Mm-hmm.
+
+[01:28:22] Art Bell:  
+All right.
 
 [01:28:22] Kevin Ryerson:  
 Your North Node is supposed to be part of your exit strategy too.
 
 [01:28:25] Caller 5:  
-Well, I'll- we'll take another look at that. Great. Thank you.
+Well, I'll- we'll take another look at that.
+
+[01:28:27] Kevin Ryerson:  
+Great.
+
+[01:28:28] Caller 5:  
+Thank you.
+
+[01:28:29] Kevin Ryerson:  
+Okay.
 
 [01:28:29] Art Bell:  
-Okay. Take care. Speaking of exit strategies, I wish we had one from Yugoslavia right now.
+All right. Take care. Speaking of exit strategies, I wish we had one from Yugoslavia right now.
 
 [01:28:35] Kevin Ryerson:  
 Yes, that would be nice.

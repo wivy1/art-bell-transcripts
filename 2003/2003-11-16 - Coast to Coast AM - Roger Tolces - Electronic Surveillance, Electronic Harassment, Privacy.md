@@ -191,13 +191,19 @@ Yes, I have. Looks excellent.
 It looks pretty awesome, doesn't it?
 
 [00:26:44] Caller 3 (Rob):  
-It sure does. Mm-hmm.
+It sure does.
 
 [00:26:46] Art Bell:  
-Yeah, it's it was extremely exciting. I received, I guess that that broke about a week or a week and a half ago, and I of course saw it right away, and I went, Wow! And I had Ramona come in and take a look, and she went, "Wow!" And so we're hoping to go soon to be able to see it.
+Mm-hmm. Yeah, it's it was extremely exciting. I received, I guess that that broke about a week or a week and a half ago, and I of course saw it right away, and I went, "Wow!"
+
+[00:26:58] Caller 3 (Rob):  
+Mm-hmm.
+
+[00:26:59] Art Bell:  
+And I had Ramona come in and take a look, and she went, "Wow!" And so we're hoping to go soon to be able to see it, actually.
 
 [00:27:06] Caller 3 (Rob):  
-Actually, well, your book was very good, and hey, the movie looks very good too. So I appreciate it.
+Well, your book was very good, and hey, the movie looks very good too. So I appreciate it.
 
 [00:27:11] Art Bell:  
 Yes, the only problem is, I wish it was only a book and a movie. Unfortunately, the reality of our weather changes seem to be well underway right now.

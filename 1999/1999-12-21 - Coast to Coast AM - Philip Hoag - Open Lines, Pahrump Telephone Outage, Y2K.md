@@ -632,10 +632,16 @@ So yeah, I'm. You know, it sounds like there's been some kind of you know major 
 You're not going to.
 
 [00:33:55] Caller 7 (Roger):  
-Yeah. Well, sometimes you can get it one way. You know, you'll have transmission one direction and not the other. Oh. So you could be receiving calls from out of town, but then isolated getting dialing your calls long distance. Mm-hmm.
+Yeah. Well, sometimes you can get it one way. You know, you'll have transmission one direction and not the other.
 
-[00:34:09] Art Bell:  
-Well, I sure appreciate the information, and I guess we can all take this as a little taste for of Y2K. That's the other thing, of course. I'm wondering about you. Don't suppose, do you?
+[00:34:01] Art Bell:  
+Uh-oh.
+
+[00:34:02] Caller 7 (Roger):  
+So you could be receiving calls from out of town, but then isolated getting dialing your calls long distance.
+
+[00:34:08] Art Bell:  
+Mm-hmm. Well, I sure appreciate the information, and I guess we can all take this as a little taste for of Y2K. That's the other thing, of course. I'm wondering about you. Don't suppose, do you?
 
 [00:34:20] Caller 7 (Roger):  
 Well, no, we've had a program going on since 1986 where we've been upgrading all the systems throughout the nation, and I don't know of anyone other than maybe some very small independent telephone operators now?

@@ -3180,7 +3180,13 @@ Right.
 And last year at this time, Bill Clinton was in third place.
 
 [02:33:35] Art Bell:  
-However, if you look at that history more carefully, sir, you will find that at this point in the In in in the process of the campaign, it was getting more narrow. The points were narrowing; they were not expanding. Mm-hmm.
+However, if you look at that history more carefully, sir, you will find that at this point in the In in in the process of the campaign, it was getting more narrow. The points were narrowing; they were not expanding.
+
+[02:33:54] Caller 44 (Joe):  
+Hmm.
+
+[02:33:55] Art Bell:  
+Mm-hmm.
 
 [02:33:56] Caller 44 (Joe):  
 Yeah, that is an interesting widening of the fact, but it just it caught me by surprise actually, because being I'm 23 now and just really myself getting into politics, and I I didn't I wasn't aware of the the.

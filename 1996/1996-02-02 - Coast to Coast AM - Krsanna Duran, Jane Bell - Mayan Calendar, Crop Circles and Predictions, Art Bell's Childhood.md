@@ -2257,13 +2257,16 @@ Plus, we're about to come on in Hamden. We're on WAVZ and we're coming on WELI s
 [02:17:41] Jane Bell:  
 Right across the sound from Connecticut.
 
+[02:17:43] Art Bell:  
+So there-
+
 [02:17:43] Caller 22 (Trish):  
 W-E-L-I?
 
 [02:17:45] Art Bell:  
 Yes. Uh huh.
 
-[02:17:45] Jane Bell:  
+[02:17:45] Caller 22 (Trish):  
 And what else?
 
 [02:17:46] Art Bell:  

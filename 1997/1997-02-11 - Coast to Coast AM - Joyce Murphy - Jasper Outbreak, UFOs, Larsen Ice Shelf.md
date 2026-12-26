@@ -3869,10 +3869,10 @@ April, May, or June, actually.
 April, May, or June. In the spring, sometime.
 
 [03:15:18] Caller 47:  
-Right. Uh huh.
+Right.
 
-[03:15:20] Art Bell:  
-Well, that probably is when the guff is going to run out of new souls. And then, of course, all the tribulation will begin. Frogs will rain from the sky, many-legged, many-legged frogs, followed by the end of everything.
+[03:15:19] Art Bell:  
+Uh huh. Well, that probably is when the guff is going to run out of new souls. And then, of course, all the tribulation will begin. Frogs will rain from the sky, many-legged, many-legged frogs, followed by the end of everything.
 
 [03:15:35] Caller 47:  
 Well, maybe, maybe not.

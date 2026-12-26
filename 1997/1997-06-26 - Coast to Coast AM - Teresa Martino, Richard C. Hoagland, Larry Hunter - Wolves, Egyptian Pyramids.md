@@ -449,10 +449,10 @@ Really?
 Well, he recognized that we were very little threat to him. You know, she was half grown and I was a human being with nothing. You know, unarmed. And so I started stalking him, and that created enough in McKenzie to get her to chase him, which is what I really wanted her to do is to chase, but in the beginning, you know, she didn't take deer. She took small animals. You know, she took, you know, little animals, rabbits and things.
 
 [00:31:41] Art Bell:  
-Yeah. So finally, McKenzie took after this buck. Mm-hmm.
+Yeah. So finally, McKenzie took after this buck.
 
 [00:31:44] Teresa Martino:  
-And she chased him, and that was the beginning of her realizing that the animals that I was bringing back to her were the proper food for her to eat. These deer.
+Mm-hmm. And she chased him, and that was the beginning of her realizing that the animals that I was bringing back to her were the proper food for her to eat. These deer.
 
 [00:31:57] Art Bell:  
 Mm-hmm. Did you feel McKenzie begin to pull away from you as the process continued, or did that bond remain as the wildness returned?

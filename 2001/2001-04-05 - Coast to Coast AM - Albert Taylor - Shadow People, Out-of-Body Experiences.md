@@ -2624,25 +2624,43 @@ And well, the one thing you can always do if the situation turns out to be more 
 Okay. East of the Rockies, you're on the air with Doctor Taylor. Hello.
 
 [02:30:17] Caller 19:  
-Hi. Hi. Yes, Doctor Taylor, I purchased your book about a year ago, Soul Traveler, and thoroughly enjoyed it. Okay. And I am a second initiate in Eckankar. Okay. So I enjoyed your references to going to the Los Angeles seminar some time ago and making the reference that the people in Eckankar did not say they had a soul, but said they were soul.
+Hi.
+
+[02:30:18] Art Bell:  
+Hi.
+
+[02:30:19] Caller 19:  
+Yes, Doctor Taylor, I purchased your book about a year ago, Soul Traveler, and thoroughly enjoyed it. Okay. And I am a second initiate in Eckankar. Okay. So I enjoyed your references to going to the Los Angeles seminar some time ago and making the reference that the people in Eckankar did not say they had a soul, but said they were soul.
 
 [02:30:38] Albert Taylor:  
 Mm-hmm.
 
 [02:30:38] Caller 19:  
-I found difficulty as to why that's so hard to understand. It's just a simple measure of believing that you're a soul that inhabits a body instead of a body that has a soul, like to go into the store and get a piece of lawn furniture or something. It's a viewpoint. But what I wanted to mention, excuse me, was in reference to people who are worried about demons. You mentioned earlier about thought forms. Whenever you transcend to a higher state of consciousness, for instance, going from the physical to the astral to the mental, the causal, the etheric, each one just a more refined state of vibrations. So thus the thought forms manifest more easily. So if I use the excuse me the analogy when you're a kid and you see you're worried about the boogeyman in your dreams, that when you wake up, you-I mean, when you grow older and you're an adult, you find out that the evil that exists is in the minds of men. Use the pronoun consolidation. In other words, the analogy is that the evil comes from the thought forms that the demon self-made. Mm-hmm.
+I found difficulty as to why that's so hard to understand. It's just a simple measure of believing that you're a soul that inhabits a body instead of a body that has a soul, like to go into the store and get a piece of lawn furniture or something. It's a viewpoint. But what I wanted to mention, excuse me, was in reference to people who are worried about demons. You mentioned earlier about thought forms. Whenever you transcend to a higher state of consciousness, for instance, going from the physical to the astral to the mental, the causal, the etheric, each one just a more refined state of vibrations. So thus the thought forms manifest more easily. So if I use the excuse me the analogy when you're a kid and you see you're worried about the boogeyman in your dreams, that when you wake up, you-I mean, when you grow older and you're an adult, you find out that the evil that exists is in the minds of men.
 
-[02:31:48] Albert Taylor:  
+[02:31:39] Albert Taylor:  
 Mm-hmm.
 
-[02:31:49] Caller 19:  
-And they- I totally agree with it. I find it difficult to believe that if we are transcending to a higher state of consciousness, that we have to worry about demons and evil if we're not thinking of it to begin with.
+[02:31:39] Caller 19:  
+Use the pronoun consolidation. In other words, the analogy is that the evil comes from the thought forms that the demon self-made.
+
+[02:31:48] Albert Taylor:  
+Mm-hmm. Mm-hmm. That makes per- I totally agree with you.
+
+[02:31:52] Caller 19:  
+I find it difficult to believe that if we are transcending to a higher state of consciousness, that we have to worry about demons and evil if we're not thinking of it to begin with.
 
 [02:32:05] Albert Taylor:  
 I totally agree. I think you only experience what you take into it, and now that I don't take those things into the experience, I don't have those. I don't have any demons in my head.
 
 [02:32:15] Caller 19:  
-Yeah, and one other thing you had. I agree. Terrill Willson's book, How I Learned Soul Travel because you made reference to that in your book.
+Yeah, and one other thing. You had read
+
+[02:32:17] Albert Taylor:  
+I agree.
+
+[02:32:18] Caller 19:  
+Terrill Willson's book, How I Learned Soul Travel because you made reference to that in your book.
 
 [02:32:21] Albert Taylor:  
 Mm-hmm.

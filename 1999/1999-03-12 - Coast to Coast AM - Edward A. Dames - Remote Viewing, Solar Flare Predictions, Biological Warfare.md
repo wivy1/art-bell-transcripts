@@ -1297,8 +1297,14 @@ Gotcha.
 [01:39:45] Edward A. Dames:  
 My business is remote viewing. This is remote sensing. It measures the water vapor content in the air and other things too. We used it in the Department of Defense to look for poisonous gases in the air, nerve agents, things like that, right? Or to microorganisms or viruses or things that don't belong in the air, large quantities that may tip us off to a biological attack.
 
+[01:40:11] Art Bell:  
+Mm-hmm.
+
+[01:40:12] Edward A. Dames:  
+Okay?
+
 [01:40:12] Art Bell:  
-Okay. Mm-hmm.
+Mm-hmm.
 
 [01:40:13] Edward A. Dames:  
 But in order to use something like that, a lidar, you have to calibrate it. So, for instance, if you had a battlefield laser-
