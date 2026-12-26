@@ -1045,7 +1045,7 @@ All right, or perhaps even a better example would be Bangladesh or one of those 
 I lived it. We go, we go running over there and feed them, and we feed them to the point that they're ready to multiply. They have very little else to do other than sex. It's a great enjoyment. They do lots of that, and so in the end, our action, really, if you get down and dirty about it, causes the extended suffering of many more.
 
 [01:40:20] John Hogue:  
-Yes, you see, it's like we do things halfway, and it's very much a symptom of unconscious reactions to things. Even even when people in their hearts and in their sincerity reach out to help, it's like we have there's because we are not fully conscious of the consequences of our responsibilities. It seems that we, in our good, there's a hidden curse, and sometimes in our evil actions there may be a hidden virtue.
+Yes, you see, it's like we do things halfway, and it's very much a symptom of unconscious reactions to things. Even when people in their hearts and in their sincerity reach out to help, it's like we have there's because we are not fully conscious of the consequences of our responsibilities. It seems that we, in our good, there's a hidden curse, and sometimes in our evil actions there may be a hidden virtue.
 
 It's, it's- I guess I've lived too long in the East, and I basically have lived quite a lot of my time in India in the last decade, and Thailand and other places in the East, and I feel when living with the people in the East that they have a very different way of looking at things. More, I wouldn't say amoral because we've attributed that word to be negative. I would say more transmoral. There's certain where you kind of the watcher of good and evil, but not the good and evil.
 

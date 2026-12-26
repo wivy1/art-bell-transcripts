@@ -851,7 +851,7 @@ All right, Ed, do you want to hang on a little bit longer?
 It's I'm digging in to Father Martin's time and I can hang in for another 30 minutes.
 
 [01:15:05] Art Bell:  
-All right, why don't we do another another 30 minutes, Father? Is that all right with you?
+All right, why don't we do another 30 minutes, Father? Is that all right with you?
 
 [01:15:09] Malachi Martin:  
 That's lovely.

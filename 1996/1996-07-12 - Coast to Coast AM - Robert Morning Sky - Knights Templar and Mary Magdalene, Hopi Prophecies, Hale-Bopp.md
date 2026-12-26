@@ -457,7 +457,7 @@ Oh, it is unfair.
 I think so because I suppose
 
 [00:50:24] Robert Morning Sky:  
-The the question then is very philosophical. If if you if you drink some water, you know, did you drink it? Is it water? Is it real? I have faith that it's water and it's going to be healthy for me. All all I'm trying to say is that our research, my research, has shown this evidence. Now, whether one chooses to accept it or reject it...
+The the question then is very philosophical. If if you if you drink some water, you know, did you drink it? Is it water? Is it real? I have faith that it's water and it's going to be healthy for me. All I'm trying to say is that our research, my research, has shown this evidence. Now, whether one chooses to accept it or reject it...
 
 [00:50:49] Art Bell:  
 Well, that's up to the audience. But I'm not asking about the audience. I'm asking I'm asking you.
@@ -1833,7 +1833,7 @@ Well, that's obvious. He has not read him. He admitted that. So,
 Well, a lot of people out there with a lot of questions. I think that if they do want to find out the answers to their questions, a lot of questions that I've heard asked are answered in his books.
 
 [02:28:13] Art Bell:  
-All right. Well, there's another another reference for everybody then. First-time caller line. You're on the air with Robert Morning Sky.
+All right. Well, there's another reference for everybody then. First-time caller line. You're on the air with Robert Morning Sky.
 
 [02:28:21] Art Bell:  
 Hi.

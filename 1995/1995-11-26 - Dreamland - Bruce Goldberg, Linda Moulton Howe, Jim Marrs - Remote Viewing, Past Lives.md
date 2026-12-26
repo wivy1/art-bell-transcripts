@@ -95,7 +95,7 @@ I am in Woodland Hills, California, a suburb of Los Angeles, which has not yet f
 And so we're all glad to hear. We're trying to track this. Not that it is your field, but well,
 
 [00:11:09] Bruce Goldberg:  
-Actually, actually, this does fit in, and I'll show you how we can do this. We can all do a remote viewing last Friday night and see what happened. The I don't know what's going on with that either, because you told me that earlier this evening. I hadn't heard of it, but then again, I'm not a news hound. But maybe maybe you could do a new book and call it The Art of Expose.
+Actually, actually, this does fit in, and I'll show you how we can do this. We can all do a remote viewing last Friday night and see what happened. The I don't know what's going on with that either, because you told me that earlier this evening. I hadn't heard of it, but then again, I'm not a news hound. But maybe you could do a new book and call it The Art of Expose.
 
 [00:11:25] Art Bell:  
 Yeah, no kidding.

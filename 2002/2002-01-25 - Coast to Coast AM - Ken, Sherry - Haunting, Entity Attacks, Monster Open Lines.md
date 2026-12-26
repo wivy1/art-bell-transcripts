@@ -2260,7 +2260,7 @@ Finally, I spent a lot of evening hours inside that shed, and you know, nothing 
 Crunching.
 
 [01:56:58] Caller 9 (Albert):  
-Yes. Like like somebody really heavy weight walking on top of the roof.
+Yes. Like somebody really heavy weight walking on top of the roof.
 
 [01:57:03] Art Bell:  
 Uh huh.

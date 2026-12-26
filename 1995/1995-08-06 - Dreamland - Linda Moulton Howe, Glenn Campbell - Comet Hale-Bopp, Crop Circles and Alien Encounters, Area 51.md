@@ -971,7 +971,7 @@ There's sightings everywhere in the West. The whole question is, how do you dist
 Yeah. Well, just you know, similar to what Area 51, you know, people are seeing there.
 
 [01:17:10] Glenn Campbell:  
-Well, like Art Bell's sighting, you see, hear that popping up every every now and then a triangular craft like like in Belgium. Tonopah, I've not heard of anything specifically recently.
+Well, like Art Bell's sighting, you see, hear that popping up every now and then a triangular craft like in Belgium. Tonopah, I've not heard of anything specifically recently.
 
 Okay. Now the Tonopah the town and Tonopah the base are two different things. There is another semi-secret base, not not much unlike Groom Lake, near the town of Tonopah. It's called the Tonopah Test Range, and that's also been a place for the testing of top secret aircraft. There's speculation about what must be going on there. Many of the same aircraft that would be tested at Groom would also be tested there. Plenty of rumors, but no substantial facts.
 

@@ -467,7 +467,7 @@ Jim, I would like to ask how you even kept your sanity, and the reason I ask tha
 Hate and anger, and and I think it's what kept ninety at that point 90%. It got up to 90% of retaining everything in my face that went on. Total hate, and well, I should say total anger and total hate, intense hate and intense anger. I screamed, you know. Well, some of the words I use, naturally, I can't use on the air. Where the am I and who are you and why am I here? And and I had couldn't even figure out for a second what this why. But I
 
 [00:55:02] Art Bell:  
-Were you able to vocalize all all of this? In other words, if you shouted invectives or whatever, you could actually make a sound, and you could hear that you were making a sound.
+Were you able to vocalize all of this? In other words, if you shouted invectives or whatever, you could actually make a sound, and you could hear that you were making a sound.
 
 [00:55:13] Jim Sparks:  
 Yes, and then you know my tormentors at the time, I guess you could call them that, would paralyze my vocal cords too. If oh, if in their whatever view enough was enough, but odd they were really odd. Again, it was no they have no social skills, at least at that time. And now I know they're greys. I couldn't even see what my captors were at the time. It took a few months before I can catch them in my peripheral vision, and they were these. Well, what I now know there's what I call the true greys, which are biological beings, and then there's the worker beings, which I think a lot of people talk about, and they're half biological and they're half robotic. And those are the short ones with the big heads and the giant eyes. I think the eyes are used primarily to soak in any kind of energy source for them to move around, almost kind of like solar panels, so to speak. They take.
@@ -1143,7 +1143,7 @@ Well, they got another plan for them too.
 Oh.
 
 [02:34:24] Jim Sparks:  
-Which is and you and and there's others who've mentioned this and I think tried to do it, which is well. I probably should tell you how it went in sequence if you'd like like to hear it with them because it'll answer.
+Which is and you and and there's others who've mentioned this and I think tried to do it, which is well. I probably should tell you how it went in sequence if you'd like to hear it with them because it'll answer.
 
 [02:34:35] Art Bell:  
 I would, yes.

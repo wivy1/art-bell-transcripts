@@ -1696,7 +1696,7 @@ Well, maybe you can have some apocalyptic inspiration, and who knows?
 You know what? What I don't have any of these you know, feelings that this is something that I've known or anything, and that's a little shocking to me because it's sort of just like right out of left field for me. And the guy sounded really serious and like he knows what he's talking about. But one thought that I had was I'm wondering all that the quickening, these children killing each other and stuff. If people do have a sense that this is coming and don't have any way to express it, could it be that it's sort of a subconscious or subconscious way of expressing this kind of doom that people seem to be aware of.
 
 [02:41:21] Art Bell:  
-Yes, but my reaction to it, even even assuming that I believe everything I heard, and I'm sorry to say I do, is not to go mad and put a gun to somebody's head or anything else. It's quite the opposite. No,
+Yes, but my reaction to it, even assuming that I believe everything I heard, and I'm sorry to say I do, is not to go mad and put a gun to somebody's head or anything else. It's quite the opposite. No,
 
 [02:41:35] Caller 24:  
 But these are little kids that maybe don't really know how to process it and aren't really aware of why they're doing what they're doing.
