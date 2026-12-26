@@ -200,7 +200,7 @@ My guess is yes. My guess is yes.
 That's my guess, too.
 
 [01:24:09] Edward A. Dames:  
-By the way, Art, that UPN session is posted on our website in it's entirety.
+By the way, Art, that UPN session is posted on our website in its entirety.
 
 [01:24:20] Art Bell:  
 As an AVI file, really?
@@ -1223,10 +1223,10 @@ Once again, Major Ed Dames. Major Dames, a light from Earth?
 Did you want to address the gold question, first?
 
 [04:00:17] Art Bell:  
-Okay, ya sure. There really is something about gold, Ed, that goes beyond it's apparent worth. What is it?
+Okay, ya sure. There really is something about gold, Ed, that goes beyond its apparent worth. What is it?
 
 [04:00:34] Edward A. Dames:  
-I'm not sure. I thought you were referring mostly to it's trajectory, in terms of state space analysis and what the price of gold is going to do.
+I'm not sure. I thought you were referring mostly to its trajectory, in terms of state space analysis and what the price of gold is going to do.
 
 [04:00:58] Art Bell:  
 Well, my guess is it's going to go up.
@@ -1262,7 +1262,7 @@ It is more fun, actually, and it's much more valuable, to me but you can't make 
 Sure.
 
 [04:05:05] Edward A. Dames:  
-One of those things is, we can look back at people. We can kind of just pull back the curtain and look at the Earth, for instance, from a very high perspective and we can see these glowing. We perceive the Earth as a sphere, the Earth, itself. The Gaia spirit has a life of it's own. Some scientists would still argue with that but we don't.
+One of those things is, we can look back at people. We can kind of just pull back the curtain and look at the Earth, for instance, from a very high perspective and we can see these glowing. We perceive the Earth as a sphere, the Earth, itself. The Gaia spirit has a life of its own. Some scientists would still argue with that but we don't.
 
 [04:06:01] Art Bell:  
 Oh, many would, yes.

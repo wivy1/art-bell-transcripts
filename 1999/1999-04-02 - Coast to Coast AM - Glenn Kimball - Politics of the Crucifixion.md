@@ -209,7 +209,7 @@ Yes, I think it's for general audiences.
 That's excellent. You know there just aren't that many movies made for general audiences anymore. In fact, many of them that otherwise would have been, throw in a scene to make sure they get bumped up.
 
 [00:19:07] Jon Voight:  
-Maybe so. I think that it's a complicated thing. I made a movie that was X-rated which was, 'Midnight Cowboy', but the power of it's statement in terms of compassion and the expression of truth, and standing in people's shoes who are needy and without certain equipment to face life was a statement that was very high-minded, a highly moral statement. I'm a person who wants to express things in an authentic and true fashion, and if I'm made a mistake by getting too graphic at certain times, well maybe I have, but it's always been in the pursuit of some deeper truth.
+Maybe so. I think that it's a complicated thing. I made a movie that was X-rated which was, 'Midnight Cowboy', but the power of its statement in terms of compassion and the expression of truth, and standing in people's shoes who are needy and without certain equipment to face life was a statement that was very high-minded, a highly moral statement. I'm a person who wants to express things in an authentic and true fashion, and if I'm made a mistake by getting too graphic at certain times, well maybe I have, but it's always been in the pursuit of some deeper truth.
 
 [00:19:49] Art Bell:  
 Well there was 'Coming Home', that was certainly very high-minded.
