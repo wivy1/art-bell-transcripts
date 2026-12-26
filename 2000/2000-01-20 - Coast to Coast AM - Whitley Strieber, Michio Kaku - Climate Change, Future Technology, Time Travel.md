@@ -426,7 +426,7 @@ So that's why I think the United States will continue the lead in computer power
 We are importing a lot of brain power, aren't we?
 
 [00:33:19] Michio Kaku:  
-Silicon Valley, believe it or not, is 50 foreign born. 50 of the engineers are from Taiwan, India, and places around there, and they flock to Silicon Valley because this is where the riches are, and they're highly educated. You know, India and Taiwan have highly educated elites, but they leave. They leave because of this brain drain.
+Silicon Valley, believe it or not, is 50% foreign born. 50% of the engineers are from Taiwan, India, and places around there, and they flock to Silicon Valley because this is where the riches are, and they're highly educated. You know, India and Taiwan have highly educated elites, but they leave. They leave because of this brain drain.
 
 [00:33:41] Art Bell:  
 Do you think in this future that you describe, there will be more happy people or more unhappy people?

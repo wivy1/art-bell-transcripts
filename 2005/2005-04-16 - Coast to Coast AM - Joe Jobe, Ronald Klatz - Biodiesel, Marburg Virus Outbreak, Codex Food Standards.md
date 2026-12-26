@@ -1664,16 +1664,28 @@ Well, you have to talk to the right people that that know the inside story. What
 Well, there are of course some people who believe Dr. Klatz that Alzheimer's is really BSE, you know, mad cow.
 
 [02:23:01] Ronald Klatz:  
-Well, there is an awful lot to be concerned about with mad cow disease, prion disease, and the prion particles suspiciously like the neurotangles that can occur, that that that do occur, and are pathognomonic of the lesions for Alzheimer's disease. And that connection has not been disproven as of yet. And so there are people who are concerned about that, and there are people who are concerned that the United States is not really testing its cattle for prion disease. In the only the only beef that I would eat today would be beef from Japan because 100 of their cattle is tested for prion disease.
+Well, there is an awful lot to be concerned about with mad cow disease, prion disease, and the prion particles suspiciously like the neurotangles that can occur, that that that do occur, and are pathognomonic of the lesions for Alzheimer's disease. And that connection has not been disproven as of yet. And so there are people who are concerned about that, and there are people who are concerned that the United States is not really testing its cattle for prion disease. The only beef that I would eat today would be beef from Japan because 100% of their cattle is tested for prion disease.
 
 [02:23:46] Art Bell:  
-You don't eat beef,
+You don't eat beef?
 
 [02:23:48] Ronald Klatz:  
-Not anymore. And boy, I loved my McDonald's burgers. Oh man, me too. Those steaks. Oh, and I've given them up because I just I can't take the risk,
+Not anymore. And boy, I loved my McDonald's burgers.
+
+[02:23:52] Art Bell:  
+Oh man, me too.
+
+[02:23:53] Ronald Klatz:  
+I used to love those steaks.
+
+[02:23:55] Art Bell:  
+Oh.
+
+[02:23:55] Ronald Klatz:  
+And I've given them up because I just- I can't take the risk.
 
 [02:23:58] Art Bell:  
-Ma'am. There you are.
+Ma'am, there you are.
 
 [02:23:59] Caller 1:  
 Thank you, Art. And I think the guy that left you that note is just a very unevolved, probably a teenager. That's

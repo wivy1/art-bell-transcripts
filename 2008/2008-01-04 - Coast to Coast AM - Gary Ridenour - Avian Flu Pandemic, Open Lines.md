@@ -1718,7 +1718,7 @@ Oh, hey, Art and Doctor Gary, how are you?
 Good. How are you?
 
 [02:21:23] Caller 24:  
-I'm real sick. I'm a Vietnam veteran. I don't know if you're aware of this, but there's 26 million vets. 10 of the vets have hepatitis C, and of the 10, that's 2.6 million. 70 of Vietnam vets in the age range most affected is 50 to 59, and it's the leading cause of a liver transplant. And last 11 years, I've woken up every day like with the flu and a hangover, and I guess the next step is going to be a liver transplant, and that doesn't really look appealing. And you know, the AIDS people are trying to keep hepatitis C as a STD where it's really not, and they're trying to take the funding away. And there's been no effort. Hepatitis C became hepatitis C in 19.
+I'm real sick. I'm a Vietnam veteran. I don't know if you're aware of this, but there's 26 million vets. 10% of the vets have hepatitis C, and of the 10%, that's 2.6 million. 70% are Vietnam vets, and the age range most affected is 50 to 59, and it's the leading cause of a liver transplant. And last 11 years, I've woken up every day like with the flu and a hangover, and I guess the next step is going to be a liver transplant, and that doesn't really look appealing. And you know, the AIDS people are trying to keep hepatitis C as a STD where it's really not, and they're trying to take the funding away. And there's been no effort. Hepatitis C became hepatitis C in 19.
 
 [02:22:11] Art Bell:  
 Okay, sir, do you have a question about bird flu?

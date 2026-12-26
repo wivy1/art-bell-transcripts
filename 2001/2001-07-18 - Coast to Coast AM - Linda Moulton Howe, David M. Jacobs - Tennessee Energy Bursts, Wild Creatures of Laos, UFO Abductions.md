@@ -241,16 +241,22 @@ Well, if the climatologists, Linda, say that it's been untouched for all this ti
 [00:33:08] Linda Moulton Howe:  
 Exactly, and the bombing and the UXO, depending upon the intelligence of these creatures, might affect the fact that people are not going into the wrong areas. But these creatures, with sensibilities of their own, maybe different kinds of eyesight and hearing, they may be able to work around some of the stuff that was dropped there. And I think it would be very interesting.
 
-It's short. I've taken just a short air from a very long conversation with this demolition expert from Australia who was based in Sepon and here are two big ironies. One, thirty years ago, he was working in the Australian Air Force loading bombs to be dropped on the very area of Laos in Vietnam in the Ho Chi Minh Trail, and now he's back 30 years later working for a group to help a corporation that wants to open up a copper mine in Laos where there is the purest copper they say that they've ever found, and so for money as a motive, he is back digging up bombs. As he said, maybe some of these are ones that I loaded in a plane 30 years ago, and the second thing about this irony, that if we had met him before we got into that Soviet truck and took off for this nine-hour unbelievable trip on Route 9 going up toward the Vietnam border, and having to come back the next day when we finally met him, we might not. We said to ourselves, if we had heard what we listened to that night over drinks and dinner, we might never have made the Route 9 trip. But it was extremely worthwhile. And this fall, when we I know the broadcast date, everybody is going to be amazingly entertained by this trip. We did find some hard evidence. We are working on scientific areas, and all of this has to be saved for the actual broadcast in the fall. That I'd like to just share brief excerpt from a man who has lived around bombs and demolition issues. His entire-
+It's short. I've taken just a short air from a very long conversation with this demolition expert from Australia who was based in Sepon and here are two big ironies. One, thirty years ago, he was working in the Australian Air Force loading bombs to be dropped on the very area of Laos in Vietnam in the Ho Chi Minh Trail, and now he's back 30 years later working for a group to help a corporation that wants to open up a copper mine in Laos where there is the purest copper they say that they've ever found, and so for money as a motive, he is back digging up bombs. As he said, maybe some of these are ones that I loaded in a plane 30 years ago, and the second thing about this irony, that if we had met him before we got into that Soviet truck and took off for this nine-hour unbelievable trip on Route 9 going up toward the Vietnam border, and having to come back the next day when we finally met him, we might not. We said to ourselves, if we had heard what we listened to that night over drinks and dinner, we might never have made the Route 9 trip. But it was extremely worthwhile. And this fall, when we I know the broadcast date, everybody is going to be amazingly entertained by this trip. We did find some hard evidence. We are working on scientific areas, and all of this has to be saved for the actual broadcast in the fall. That I'd like to just share brief excerpt from a man who has lived around bombs and-
+
+[00:35:25] Art Bell:  
+Linda, we're-
+
+[00:35:25] Linda Moulton Howe:  
+Demolition issues his entire professional life.
 
 [00:35:27] Art Bell:  
-Very short, very short on time, Linda.
+We're very short, very short on time, Linda.
 
 [00:35:29] Linda Moulton Howe:  
 Yes, and this is his answering me. What are the bombies? Those big open clam shells that drop 200 to 250 of these things in the air, where they would explode into shrapnel. And here is Tom Roberts from Australia working right now in Laos.
 
-[00:35:49] Tom Roberts:  
-Bombies is a sort of a French derivative, French word that Laos use for a BLU-26s. About 200 to 270 come in a CBU, a cluster bomb unit container, like two big clamshells. When it comes off the aircraft, the clamshells are blown apart, and all these little bomblets are thrown through the air, all in a great big patch of the ground. They air arm. When they hit the ground, they're supposed to go off. Except some of them are designed to go off maybe an hour later or a couple of hours later. And on top of that, there was a very high failure rate, probably up to about 20 of all the ones that were ever dropped. So there is a hell of a lot of them still lying around the place in the areas that they bombed. In about nine months, we've found about a thousand.
+[00:35:49] Tom Roberts (recording):  
+Bombies is a sort of a French derivative, French word that Laos use for a BLU-26s. About 200 to 270 come in a CBU, a cluster bomb unit container, like two big clamshells. When it comes off the aircraft, the clamshells are blown apart, and all these little bomblets are thrown through the air, all in a great big patch of the ground. They air arm. When they hit the ground, they're supposed to go off. Except some of them are designed to go off maybe an hour later or a couple of hours later. And on top of that, there was a very high failure rate, probably up to about 20% of all the ones that were ever dropped. So there is a hell of a lot of them still lying around the place in the areas that they bombed. In about nine months, we've found about a thousand plus, in about 46 hectares, I think we cleared, something like that.
 
-[00:36:42] Art Bell:  
-In about- Sorry, folks, we're a-
+[00:36:49] Art Bell:  
+Sorry, folks, we're ou- time.

@@ -203,7 +203,13 @@ That's correct.
 So, you're saying people could live indefinitely.
 
 [00:17:57] Leonard G. Horowitz:  
-That's correct. I mean, there's right now there's about 13 of the gay community in San Francisco that have lived for more than 16, 17 years with the infect with the virus, with the infection, without having any symptoms. Likewise, there's about 8 of the hemophiliac population that get pumped full of a ton of viruses in the contaminated blood and blood clotting factors, and they still have been maintaining their health. See, it really depends on cofactors like lifestyle risks, like nutrition, like exercise, like emotional stability, like relationships, like your spirituality. If you believe in God and you have faith that the Lord is with you and that you will be healthy and you have a purpose in life, and you have meaning in your life, and you're involved in helping others. Those are the major factors that boost the immune system, which is, you know, countered by the AIDS virus.
+That's correct. I mean, there's right now there's about 13% of the gay community in San Francisco that have lived for more than 16, 17 years with the infect- with the virus, with the infection,
+
+[00:18:09] Art Bell:  
+Wow.
+
+[00:18:09] Leonard G. Horowitz:  
+Without having any symptoms. Likewise, there's about 8% of the hemophiliac population that get pumped full of a ton of viruses in the contaminated blood and blood clotting factors, and they still have been maintaining their health. See, it really depends on cofactors like lifestyle risks, like nutrition, like exercise, like emotional stability, like relationships, like your spirituality. If you believe in God and you have faith that the Lord is with you and that you will be healthy and you have a purpose in life, and you have meaning in your life, and you're involved in helping others. Those are the major factors that boost the immune system, which is, you know, countered by the AIDS virus.
 
 [00:18:53] Art Bell:  
 Fascinating. How many people in America, for example, do you think now carry the AIDS virus and have no idea?

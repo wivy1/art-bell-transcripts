@@ -230,10 +230,22 @@ Yes, and in this case, we don't know that's a fact. I mean, this case is like on
 Okay, let me take you in another direction for a second. I want to know in the United States or in the world, if you have the figures, I know that thousands and tens of thousands of people, I guess, disappear every year. They just disappear. Now, obviously, some run away to South America or some island or something in the Pacific or whatever. Obviously, even perhaps a large percentage, but lot of people just disappear and they're never ever heard from again. What kind of numbers are we talking about?
 
 [00:34:39] Butch Witkowski:  
-The last check I did with the National Crime Reporting System, which is where all police departments report to the FBI every year on all the cases that everything from bicycle theft to you know murder, slaughters of any type, accidents, missing persons. When I did the research on that, about 95% of the people that go missing are found, and that those are your runaways, mostly teenagers. They compose the biggest number. Then you have the you know the spousal abuse, and you have drug abuse. You have old age folks just walking off into the woods and down into the valleys, and you know there's a whole number. But there's like 95 of that number of about a quarter of a million are found. Those are cases that are closed as
+The last check I did with the National Crime Reporting System, which is where all police departments report to the FBI every year on all the cases that everything from bicycle theft to you know murder, slaughters of any type, accidents, missing persons. When I did the research on that, about 95% of the people that go missing are found, and that those are your runaways, mostly teenagers. They compose the biggest number. Then you have the you know the spousal abuse, and you have drug abuse. You have old age folks just walking off into the woods and down into-
+
+[00:35:23] Art Bell:  
+Sure.
+
+[00:35:23] Butch Witkowski:  
+The valleys, and-
+
+[00:35:24] Art Bell:  
+Sure.
+
+[00:35:24] Butch Witkowski:  
+You know there's a whole number. But there's like 95% of that number of about a quarter of a million are found. Those are cases that are closed as found.
 
 [00:35:34] Art Bell:  
-250,000 a year. That's in the U.S.
+Wow. 250,000 a year. That's in the U.S.?
 
 [00:35:38] Butch Witkowski:  
 Yeah, only in the U.S. We couldn't get any numbers outside the U.S. Because most of the countries don't keep any numbers. You know, if 50 people walk off in Africa, that's 50 people that just walked off.

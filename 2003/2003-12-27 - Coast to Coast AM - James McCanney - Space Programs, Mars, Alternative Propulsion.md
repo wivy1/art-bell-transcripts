@@ -1427,22 +1427,46 @@ Oh yes, absolutely right. So you would design a launch system that just carried 
 So you're saying that this kind of doing this sort of thing in space is indeed possible, and you believe the Chinese are in the process of being on the way to doing it.
 
 [01:54:56] James McCanney:  
-They're going to learn very quickly how to do all of these things that, for some reason, in this country, have been bypassed. For example, our shuttle system. The Russians had that design also early in the say the '60s, like that picture on my homepage, which shows the very first picture, and they nixed the idea. They said no, it's not viable, and they used all the reasons that we're finding out the hard way, and they said they went to a heavy launch system because most of the launches that you put up there really don't have people on them, it has equipment. So why launch people, which are really unnecessary when you're just trying to get equipment up there? So there's a certain rationale for that. But the Chinese are going to learn the principle and now take for example, let's just talk about the private space programs for a second. What Burt Rutan is doing, what a lot of other people are doing, they're going from a runway up to 5 miles. The people don't understand that when you see that big tank on the shuttle or on the Saturn V booster back in the Apollo program, 95 of that fuel was spent in getting up to 5 miles at a low speed. Up, you know, up to maybe
+They're going to learn very quickly how to do all of these things that, for some reason, in this country, have been bypassed. For example, our shuttle system. The Russians had that design also early in the say the '60s, like that picture on my homepage, which shows the very first picture, and they nixed the idea. They said no, it's not viable, and they used all the reasons that we're finding out the hard way, and they said they went to a heavy launch system because most of the launches that you put up there really don't have people on them, it has equipment. So why launch people, which are really unnecessary when you're just trying to get equipment up there? So there's a certain rationale for that. But the Chinese are going to learn the principle and now take for example, let's just talk about the private space programs for a second. What Burt Rutan is doing, what a lot of other people are doing, they're going from a runway up to 5 miles. The people don't understand that when you see that big tank on the shuttle or on the Saturn V booster back in the Apollo program, 95% of that fuel was spent in getting up to 5 miles at a low speed. Up, you know, up to maybe
 
 [01:56:21] Art Bell:  
 Gotcha.
 
 [01:56:22] James McCanney:  
-500 miles an hour because that's the thick part of the atmosphere.
+500 miles an hour-
+
+[01:56:23] Art Bell:  
+Right.
+
+[01:56:23] James McCanney:  
+Because that's the thick part of the atmosphere.
 
 [01:56:25] Art Bell:  
-I am aware of that.
+I am aware of that. Costly.
 
 [01:56:26] James McCanney:  
-Then you unload that, and then the next stage is to move sideways because you're really at that point out of the atmosphere. 95% of it, and so now your goal is to get up to orbital speed, which is about 17,000 miles an hour.
+Then you unload that-
+
+[01:56:27] Art Bell:  
+Yes.
+
+[01:56:27] James McCanney:  
+And then the next stage is to move sideways because you're really at that point out of the atmosphere.
+
+[01:56:33] Art Bell:  
+Mm-hmm.
+
+[01:56:34] James McCanney:  
+95% of it, and so now your goal is to get up to orbital speed, which is about 17,000 miles an hour.
 
 [01:56:43] Art Bell:  
-Well, I, you know, okay, I don't understand how all of this, how this story comes out. On the one hand, we have all kinds of secret technology. We are to imagine that there are many secrets in space that, for whatever reason, we don't want the world to know about. But gee, we've got the Chinese, we've got private industry people, we've got the Japanese are getting space happy. I mean, the Europeans are launching quite a bit. More and more, the world is getting set to go into space. So, are we just? Have we found out something so dire that the United States just said we pass, we're not going? You know, and maybe we can't stop the Chinese, but once they get out up there and figure out what it is, they won't want to tell their people either. Or what?
+Well,
+
+[01:56:43] James McCanney:  
+But-
+
+[01:56:44] Art Bell:  
+I, you know, okay, I don't understand how all of this, how this story comes out. On the one hand, we have all kinds of secret technology. We are to imagine that there are many secrets in space that, for whatever reason, we don't want the world to know about. But gee, we've got the Chinese, we've got private industry people, we've got the Japanese are getting space happy. I mean, the Europeans are launching quite a bit. More and more, the world is getting set to go into space. So, are we just? Have we found out something so dire that the United States just said we pass, we're not going? You know, and maybe we can't stop the Chinese, but once they get out up there and figure out what it is, they won't want to tell their people either. Or what?
 
 [01:57:39] James McCanney:  
 No, I think the Chinese have a whole different national directive, and I think it comes back to, I don't really understand the rationale. If I would have been in charge of the space program, things would be a lot different.
