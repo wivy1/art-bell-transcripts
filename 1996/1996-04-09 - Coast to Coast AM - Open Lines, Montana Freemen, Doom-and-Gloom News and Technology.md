@@ -2080,16 +2080,22 @@ Good morning, Art. Gerhart in Oakland, California. I'm one of these people who I
 Well, there is doubt.
 
 [02:12:43] Caller 34 (Gerhart):  
-Not not really. Well, really,
+Not- not really. Well-
 
 [02:12:46] Art Bell:  
-There is. And I regard, I regard you, based on what you just said, as extreme on one side as Leonard is apparently on the other.
+Really, there is.
+
+[02:12:47] Caller 34 (Gerhart):  
+In- in some people, yeah.
+
+[02:12:47] Art Bell:  
+And- and I- I regard, I regard you, based on what you just said, as extreme on one side as Leonard is apparently on the other.
 
 [02:12:54] Caller 34 (Gerhart):  
-Now I
+Now I have-
 
 [02:12:55] Art Bell:  
-Have. Why would you regard animals above people? Why would you step over a human homeless person without a thought, not considering the individual plight, and feed stray animals and dogs? I mean, cats and dogs. That just, you know, it's as extreme in one direction as he is in the other.
+Why- why would you regard animals above people? Why would you step over a human homeless person without a thought, not considering the individual plight, and feed stray animals and dogs? I mean, cats and dogs. That just, you know, it's as extreme in one direction as he is in the other.
 
 [02:13:11] Caller 34 (Gerhart):  
 Well, because the people will stab you in the back as soon as you go across the corner.

@@ -1370,19 +1370,43 @@ Oh, Howard.
 Oh, for—
 
 [02:17:47] Art Bell:  
-Howard, you're not allowed to give your last name on the air, so I had I had to bleep that out. So I'm sorry. It's all right. Let's begin again. You're you're Howard. Where are
+Howard, you're not allowed to give your last name on the air, so I had-
+
+[02:17:50] Caller 10 (Howard):  
+Sorry.
+
+[02:17:51] Art Bell:  
+I had to bleep that out, so-
+
+[02:17:52] Caller 10 (Howard):  
+I'm sorry.
+
+[02:17:53] Art Bell:  
+It's all right. Let's begin again.
+
+[02:17:54] Caller 10 (Howard):  
+Oh.
+
+[02:17:54] Art Bell:  
+You're-
+
+[02:17:55] Caller 10 (Howard):  
+Oh.
+
+[02:17:55] Art Bell:  
+You're Howard. Where are you?
 
 [02:17:56] Caller 10 (Howard):  
-Howard? Howard from Los Angeles, KFI listener, and I discovered you when you came back these past two months. Thanks so much.
+Howard. Howard from Los Angeles, KFI listener, and I discovered you when you came back these past two months. Thanks so much.
 
 [02:18:04] Art Bell:  
 Yes, sir. Thank you.
 
 [02:18:05] Caller 10 (Howard):  
-Well, I listened to the Sarah story, and this one tonight is incredible, and it's far more reaching than my simple story. But I had the hell experience of about five times in the past 10 years.
+Well, I listened to the Sarah story, and this one tonight is incredible, and it's far more reaching than my simple story. But I had the hell experience of about five times in the past 10 years, and-
 
 [02:18:19] Art Bell:  
-Most people who five times.
+Most people who- Five times?
 
 [02:18:22] Caller 10 (Howard):  
 Well, it's a very
