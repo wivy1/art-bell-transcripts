@@ -112,7 +112,7 @@ Right.
 But that's about it.
 
 [00:12:03] Caller 2 (Rocky):  
-That's about it. Unfortunately, we didn't have much food in the fridge.
+That's about it. No, fortunately, we didn't have much food in the fridge.
 
 [00:12:08] Art Bell:  
 I see. I guess in this case, it's good.
@@ -133,7 +133,7 @@ Really?
 Yes, sir. And-
 
 [00:12:42] Art Bell:  
-Did you ask them about it?
+And did you ask them about it?
 
 [00:12:44] Caller 2 (Rocky):  
 I have not. I-
@@ -175,7 +175,7 @@ So somebody may have to thrash that one out in court. Meanwhile, it sounds like 
 They are.
 
 [00:13:47] Art Bell:  
-Thank you very much for the call. East of the Rockies, you're on the air. Hi.
+All right. Thank you very much for the call. East of the Rockies, you're on the air. Hi.
 
 [00:13:51] Caller 3 (Sean):  
 Hi.
@@ -184,7 +184,7 @@ Hi.
 Turn your radio off.
 
 [00:13:54] Caller 3 (Sean):  
-Okay.
+Okie doke.
 
 [00:13:54] Art Bell:  
 Number one.
@@ -415,7 +415,13 @@ But tonight we could not see the moon until a quarter of twelve.
 Well, I'm not sure whether that's normal or abnormal.
 
 [00:20:13] Caller 6 (Jeanette):  
-I've never not been. I mean, it's a half moon. It's huge, and we couldn't see it.
+I've never not been. I mean, it's a half moon. It's huge.
+
+[00:20:17] Art Bell:  
+Yeah. Huge, yeah.
+
+[00:20:18] Caller 6 (Jeanette):  
+And we couldn't see it.
 
 [00:20:20] Art Bell:  
 You think that's something? You ought to see it out here, where we've got all this smoke from these terrible wildfires going on.
@@ -559,7 +565,7 @@ Yeah, it'll go east, but I've seen them circle around there. I've seen them go o
 Well, it may yet.
 
 [00:23:46] Caller 8:  
-Well, I appreciate talking to you.
+Well, I appreciate talking to you, and-
 
 [00:23:48] Art Bell:  
 All right, hang in there and keep your eyes on the Weather Channel. Although they didn't get it right, I mean, they were talking about how many computer models they had that said that it was going to go north and east and more easterly, and then once it began that track, why it would go way off to the east, and then the next time I look at the Weather Channel, the damn thing is moving back west again slowly. I don't know. Does not seem like we've perfected this weather forecasting stuff yet, does it? A wildcard line, you're on the air. Hi.
@@ -595,7 +601,7 @@ The two are right next to each other.
 Yeah, and that's right. And then it will kind of coalesce into a light cloud bank or what looks like a light cloud bank over time. Did that happen?
 
 [00:25:18] Caller 9 (Jean):  
-Right. Exactly. I just noticed that, and if there's anyone in our area, the Rock Island, Illinois area-
+Right. Exactly. I just noticed that, and if there's anyone in our area, the Rock Island, Moline, Illinois area-
 
 [00:25:27] Art Bell:  
 Can I ask you a question?
@@ -610,7 +616,7 @@ Does your liver feel any smaller right now?
 Not yet. I've been inside though.
 
 [00:25:36] Art Bell:  
-I see.
+I see. All right.
 
 [00:25:36] Caller 9 (Jean):  
 I keep my grandson. I'm right busy sitting and keeping him inside, away from that crap.
@@ -661,7 +667,13 @@ They were supposed to have a thing on. They were supposed to be- You had a guest
 Well.
 
 [00:26:14] Caller 10:  
-And, well, they blacked it out on our radio. I'm calling from Duluth, Minnesota, on WEBC.
+And, well, they blacked it out on our radio. I'm calling from Duluth, Minnesota.
+
+[00:26:18] Art Bell:  
+Uh-huh.
+
+[00:26:19] Caller 10:  
+On WEBC.
 
 [00:26:20] Art Bell:  
 Right.
@@ -673,7 +685,7 @@ And they blacked it out, and I was, and you know, throughout the whole time.
 How did they black it out?
 
 [00:26:25] Caller 10:  
-Well, they just didn't have nothing on. But during commercials, you know, it came on. You know, WEBC, you know, and the weather report.
+Well, they just didn't have nothing on. But during commercials, you know, it came on. You know, WEBC, you know, and the weather report, and that was it.
 
 [00:26:32] Art Bell:  
 In other words, all right, the commercials came on, but the main content of the show did not.
@@ -799,7 +811,13 @@ And you know what? It reminds me. Remember when that island? I think it was a ye
 No, but again, my guest coming up, I believe does.
 
 [00:30:29] Caller 12:  
-Okay. All right. I'll be on waiting for him.
+Okay.
+
+[00:30:30] Art Bell:  
+All right?
+
+[00:30:31] Caller 12:  
+I'll be on waiting for him.
 
 [00:30:33] Art Bell:  
 All right.
@@ -820,7 +838,13 @@ Yes, it is. Where are you?
 I'm calling from Vancouver, British Columbia.
 
 [00:30:46] Art Bell:  
-Vancouver. All right. Well, go ahead. You're on the air. Sir?
+Vancouver. All right.
+
+[00:30:47] Caller 13 (Sunny):  
+Yeah.
+
+[00:30:49] Art Bell:  
+Well, go ahead. You're on the air. Sir?
 
 [00:30:54] Caller 13 (Sunny):  
 Yeah. Hi. This is Sunny calling from Vancouver.

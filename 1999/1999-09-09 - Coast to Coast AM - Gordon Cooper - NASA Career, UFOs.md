@@ -372,7 +372,7 @@ Ah, well, that's exactly what I meant when I asked you that question about NASA 
 Well, they get beat up pretty bad by the politicians too. You know, Congress beats the heck out of NASA all the time, and I'm sure they get kind of beat down, you know, from time to time.
 
 [00:29:40] Art Bell:  
-NASA, when they are asked about the possibility of extraterrestrial life, or even more directly to the point, the possibility that there are things in our skies that cannot be explained, NASA does get a bit defensive on the issue, don't like talking about that sort of thing. We had a great big investigation in this country called Project Blue Book, as you well know, that ended with the statement that whatever these are, and they certainly could not explain everything they investigated, they are not a threat to national security. Can you buy that statement?
+NASA, when they are asked about the possibility of extraterrestrial life, or even more directly to the point, the possibility that there are things in our skies that cannot be explained, NASA does get a bit defensive on the issue, Gordon. They don't like talking about that sort of thing. We had a great big investigation in this country called Project Blue Book, as you well know, that ended with the statement that whatever these are, and they certainly could not explain everything they investigated, they are not a threat to national security. Can you buy that statement?
 
 [00:30:23] Gordon Cooper:  
 No. Of course, Blue Book was done by the Air Force, not by NASA.
@@ -687,7 +687,7 @@ I think we are. Right.
 You are in the middle of apparently this Galaxy Group, which is producing, among many other things, something called the Fantex 2000, a vertical-lift craft with saucer-shaped wings. Why do you think- it says here that you think the saucer shape is the way we should have been going with aircraft design for a long time? Why?
 
 [00:49:05] Gordon Cooper:  
-Well, one of the reasons we did not years back is we had no artificial stability system, and a saucer is inherently neutrally or slightly unstable, and with the old advent of manual mechanical control systems, you perhaps could have some trouble controlling it. But now with stability, there's no reason why you can't take advantage of all the aerodynamics that you get off a saucer, and a saucer certainly has very interesting aerodynamics compared to a wing.
+Well, one of the reasons we did not years back is we had no artificial stability system, and a saucer is inherently neutrally or slightly unstable, and with the old advent of manual mechanical control systems, you perhaps could have some trouble controlling it. But now with artificial stability, there's no reason why you can't take advantage of all the aerodynamics that you get off a saucer, and a saucer certainly has very interesting aerodynamics compared to a wing.
 
 [00:49:42] Art Bell:  
 Actually, I don't even understand the aerodynamics of a saucer. I understand a wing, and I understand lift, and I understand aerodynamic flight, and I don't understand how to relate that to something in a saucer shape.
@@ -728,8 +728,8 @@ Okay. Anyway, I listen to your show almost every night, and you've got a great s
 [00:51:02] Art Bell:  
 Thank you. Do you have a question for Gordon?
 
-[00:51:04] Caller 1 (Space Mummy):  
-Yes, this is a question for Gordon. Gordon, I believe it was Neil Armstrong who made a report or a remark, excuse me, while walking on the moon. This was during the live actual broadcast when he said that he saw what looked like footprints on the moon. Do you- Do either one of you remember Mr. Armstrong making that statement?
+[00:51:03] Caller 1 (Space Mummy):  
+Okay. Yes, this is a question for Gordon. Gordon, I believe it was Neil Armstrong who made a report or a remark, excuse me, while walking on the moon. This was during the live actual broadcast when he said that he saw what looked like footprints on the moon. Do you- Do either one of you remember Mr. Armstrong making that statement?
 
 [00:51:24] Art Bell:  
 I do not. Gordon, do you?
