@@ -512,7 +512,7 @@ All right. Well, here's a hard one for you, and it's the one that goes to all th
 Mm-hmm.
 
 [01:06:47] Art Bell:  
-Which which camp are you in?
+Which camp are you in?
 
 [01:06:50] Linda S. Godfrey:  
 Yeah, this is a really controversial thing going on right now, and I have to say, first of all, I am not a vegetarian. I eat meat. I come from a long line of hunters. My dad was an avid deer hunter. My husband's an avid deer hunter.

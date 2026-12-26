@@ -2182,7 +2182,7 @@ No,
 No. Is this the law you're talking about?
 
 [01:47:26] Art Bell:  
-It is, I guess. I mean, what what what does the law or the proposed law say, or what effect would it have, Willie?
+It is, I guess. I mean, what does the law or the proposed law say, or what effect would it have, Willie?
 
 [01:47:31] Willie Nelson:  
 Well, first of all, let me see if this is the one this gentleman is talking about.
@@ -2434,7 +2434,7 @@ Well, I don't know about that, but there's been a lot of people who've been behi
 Well, I don't know about those people. The way I feel about it personally is that I've always felt like that if I made enough money, I didn't mind paying taxes. I think we're being overtaxed a lot now, but as long as I'm making enough money to pay my taxes, then I didn't bitch about it too much, you know.
 
 [01:55:29] Art Bell:  
-It hurts a little bit when when when you look at what they take because it is a lot. I you know it's a lot. There's no question about it. If you
+It hurts a little bit when you look at what they take because it is a lot. I you know it's a lot. There's no question about it. If you
 
 [01:55:36] Willie Nelson:  
 Look at it like well it's a it's a you know a pretty good price you know to pay to live in America and if you look at it that way it is.

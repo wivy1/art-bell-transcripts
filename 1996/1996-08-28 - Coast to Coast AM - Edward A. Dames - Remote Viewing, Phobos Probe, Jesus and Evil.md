@@ -332,7 +332,7 @@ Are there advanced or specialized courses that can or should be taken after the 
 This is a professional development course. We only teach a professional development course. It is 10 days with a one-day break. It's very intensive. It is very intensive indeed. There's a lot to be learned, and there are no postgraduate courses. However, we want. we want graduates for the next year to fax us copies of their work to make sure that they are not going off course and to make sure that the rigorous protocols, the controls that are installed to make this work correctly, are not are not being violated. And we do that by having the home office monitor the work of the chosen work that our graduates do.
 
 [00:31:16] Art Bell:  
-What what criterion do you use for choosing those who then go on to become, in effect, residents or employees of PSI TECH?
+What criterion do you use for choosing those who then go on to become, in effect, residents or employees of PSI TECH?
 
 [00:31:22] Edward A. Dames:  
 We pick the best viewers,
@@ -371,7 +371,7 @@ Can you get? Extreme detail, depending upon the length of the project, particula
 Yes.
 
 [00:34:41] Edward A. Dames:  
-We can we can sketch the actual particular part that's leaking. How how fast it is leaking? We can sketch the assemblies and sub assemblies that are associated with it. We could go into we could actually describe what a person's mind state or modus operandi is. In fact, as as military intelligence officers and remote viewers, we used to do this when we assessed potential spies for recruitment. We would go into their minds first to see if they were recruitable. We would vet them remotely using these mind techniques that we discovered. Any other examples I could give you?
+We can we can sketch the actual particular part that's leaking. How fast it is leaking? We can sketch the assemblies and sub assemblies that are associated with it. We could go into we could actually describe what a person's mind state or modus operandi is. In fact, as as military intelligence officers and remote viewers, we used to do this when we assessed potential spies for recruitment. We would go into their minds first to see if they were recruitable. We would vet them remotely using these mind techniques that we discovered. Any other examples I could give you?
 
 [00:35:18] Art Bell:  
 Can it be so detailed, for example, as you can read a billboard, a street sign, fine print in a newspaper being held by a target?

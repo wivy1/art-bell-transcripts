@@ -285,7 +285,7 @@ Yeah.
 As a matter of fact, the beginning of your book really addresses that. The UFO community imagines or believes there to be a connection. How do you address that?
 
 [00:36:22] Richard Sauder:  
-Well, I address it in the only way I know, which is to say that I don't know, and I can't prove the question one way or the other. What I can demonstrate and what I have demonstrated at length and in great detail is that there are many underground installations, including from what my research has been able to divulge, a good number of them secret or classified. Their locations unknown. The agencies that operate them are unknown. How how they were built, and to what purpose exactly they're put also remain unknown.
+Well, I address it in the only way I know, which is to say that I don't know, and I can't prove the question one way or the other. What I can demonstrate and what I have demonstrated at length and in great detail is that there are many underground installations, including from what my research has been able to divulge, a good number of them secret or classified. Their locations unknown. The agencies that operate them are unknown. How they were built, and to what purpose exactly they're put also remain unknown.
 
 So I'm willing to entertain the possibility that some of these more unusual stories that you will hear when you read the UFO literature, and God knows I've read my own fair amount of it. Some of these stories may have a kernel of truth in them. On the other hand, not knowing more about what goes on underground, it's hard to say one way or the other.
 

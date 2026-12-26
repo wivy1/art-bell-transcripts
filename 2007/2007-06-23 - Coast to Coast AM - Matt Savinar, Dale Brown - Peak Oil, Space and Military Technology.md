@@ -326,7 +326,7 @@ The war in Iraq. We all know the information that took us to war with Iraq was b
 Right.
 
 [00:35:14] Art Bell:  
-So, what, what I haven't heard stated other than Saddam Hussein was a bad guy mistreating his people, other than that I haven't heard any reason for that war unless you want to talk about oil.
+So, what I haven't heard stated other than Saddam Hussein was a bad guy mistreating his people, other than that I haven't heard any reason for that war unless you want to talk about oil.
 
 [00:35:29] Matt Savinar:  
 Yeah, no that the only way the large oil companies can stay large oil companies is if they grab what's left and what most of what's left is in the Middle East.
@@ -623,7 +623,7 @@ And and maybe ultimately that's what it's going to be. Dale, is that your view?
 That's what it is. That's exactly what it is. It's the same thing that that we were when we're fighting communism during the Cold War. It's the same thing we're fighting Nazism during during World War II. It's the very same thing, and for some reason, people are afraid to categorize it because we're talking about a religion and the idea that the United States would go to war against a religion is just offensive to a lot of Americans. But it's not a religion. It's a bastardization of a religion that that that goes beyond religious tenets.
 
 [01:10:24] Art Bell:  
-How how much of Islam, in your opinion, Dale, is radicalized? I mean, that's a very, very important question.
+How much of Islam, in your opinion, Dale, is radicalized? I mean, that's a very, very important question.
 
 [01:10:31] Dale Brown:  
 It's the basis of the radicalism. It's the basis. It exists and it's there, and that's what that's what initially motivates a lot of the fighters. But it's what they morph the religion into that we're really fighting. But whatever it is, we have to acknowledge that the evil exists, and we have to have the will. We have to have the national will and the national resolve to go against it, and that means putting putting troops on the ground in harm's way on patrol. My youngest brother is out there right now. I thought my brother Jim being to being a lieutenant colonel in the U.S. Army would be free from that. I just got a picture of him at on the ground in Baqubah on patrol with a rifle in his hand, with all the battle rattle on. He's lieutenant colonel doing a patrol through the streets of Baqubah during during the during the current operation. During it's it was amazing to me. I thought I thought I mean secretly, personally myself, I thought maybe my youngest brother was safe because he's a light colonel. He's an operations officer. He should be in he should be in the rear. He should be in headquarters. He's the second in command of the brigade. He'll be safe. This is his sixth time in the Middle East, his second time in Iraq, in the past four years. It I thought maybe he would be safe from all this stuff, and sure enough, just two nights ago, I get a you know I get an email photograph of him on patrol in the streets of Baqubah during the current operation. But but but but as sad as the fearful I am of him being out there, him and his his brigade his brigade has lost seven seven men in the past three months. His base has lost fourteen in the past three months since their current deployment.

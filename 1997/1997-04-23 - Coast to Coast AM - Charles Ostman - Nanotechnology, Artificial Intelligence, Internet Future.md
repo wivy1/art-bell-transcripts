@@ -427,7 +427,7 @@ We now have top of the line, pretty much for IBM right now, is a 200 megahertz c
 That's about right.
 
 [00:45:21] Art Bell:  
-What is technically feasible using current engineering paradigms? What what speed can be reasonably expected before we go biological?
+What is technically feasible using current engineering paradigms? What speed can be reasonably expected before we go biological?
 
 [00:45:34] Charles Ostman:  
 Okay, and actually you define that quite well because it's not going to be making more or faster the same. It's going to a different, entirely different process altogether. But in our current modality, you start to approach a gigahertz. Let's say then things get very funny indeed, because everything looks like an antenna. You have RF signatures which simply pollute everything and begin to distort it. I mean, people can do gallium arsenide and other specialized materials at two and plus gigahertz now, but those require very unusual packaging and routing techniques and the whole engineering subscience of that, which is not ever going to really get into

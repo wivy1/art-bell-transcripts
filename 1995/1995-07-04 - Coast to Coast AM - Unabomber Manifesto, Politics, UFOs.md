@@ -2149,7 +2149,7 @@ Well, I guess they never read the Federalist Papers, have they?
 Well, probably not.
 
 [03:15:44] Caller 28:  
-Yeah, you know it's amazing. All these federal agents taking oath to uphold the Constitution first and foremost, and they have - haven't the faintest, foggiest idea what, what lies within.
+Yeah, you know it's amazing. All these federal agents taking oath to uphold the Constitution first and foremost, and they have - haven't the faintest, foggiest idea what lies within.
 
 [03:15:53] Art Bell:  
 Listen, you know the terrible predicament our president is in. What do you think he will do?

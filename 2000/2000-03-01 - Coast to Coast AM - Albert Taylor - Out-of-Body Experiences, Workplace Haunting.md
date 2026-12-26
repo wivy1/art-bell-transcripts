@@ -1707,7 +1707,7 @@ And then things do begin to get better, which they did. They begun-they're getti
 Right. Yes.
 
 [01:41:35] Art Bell:  
-How how can you be absolutely sure that you have not signed a piece of paper, in essence, saying-
+How can you be absolutely sure that you have not signed a piece of paper, in essence, saying-
 
 [01:41:47] Albert Taylor:  
 With Beelzebub?
@@ -2256,7 +2256,7 @@ Okay,
 So there's a reason why we're here. Okay, everyone can change. Everyone can contribute. There's truly a reason why we are here, and I would come back if nothing else to assist as many people as I possibly can to try to discover their own self-awareness or their own consciousness.
 
 [02:20:03] Caller 5:  
-Okay, now let me make an observation, if I can. Sure. My background is from a born-again belief, and I've seen enough people who are possessed with the devil to know that what what what you see is nothing more than the spiritual actuality of demon dealing with demons, and one day, believe me, you will find that out. Have a good day.
+Okay, now let me make an observation, if I can. Sure. My background is from a born-again belief, and I've seen enough people who are possessed with the devil to know that what you see is nothing more than the spiritual actuality of demon dealing with demons, and one day, believe me, you will find that out. Have a good day.
 
 [02:20:27] Art Bell:  
 Well, see, he didn't want to debate that. So one of these days, what you've been seeing as this friendly little Casper guy is going to look more like something that was in Alien with the jaws and the dripping stuff.

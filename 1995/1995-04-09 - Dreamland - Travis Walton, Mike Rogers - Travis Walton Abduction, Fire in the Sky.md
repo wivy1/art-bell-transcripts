@@ -482,7 +482,7 @@ Yeah.
 Okay, Mike. So here you are, I guess, headed back up the hill with everybody in the truck. You're going to find Travis, and I take it you go up a little slower than you came down.
 
 [00:22:21] Mike Rogers:  
-A lot slower. Yeah, we headed back up there and very, very slowly, very cautiously. We were still in a mild state of panic. I mean, wouldn't have taken much to cause us to turn around and run, but we were headed that way, and we did get back to the site where, where this had happened.
+A lot slower. Yeah, we headed back up there and very, very slowly, very cautiously. We were still in a mild state of panic. I mean, wouldn't have taken much to cause us to turn around and run, but we were headed that way, and we did get back to the site where this had happened.
 
 Upon doing so, since the thing was gone and there was no trace of it, it took a little bit of time to actually make certain that we had the right clearing. But once we had done that and were certain we had the right place, and were sure that we were in the right spot, we took a flashlight out of the glove box and shone it around there while we were still in the truck, not seeing anything, shone the flashlight into the clearing where Travis had fallen, and he wasn't there either.
 
@@ -650,7 +650,7 @@ I know. I'm curious, Travis. I don't mean to leave you out, but this is the part
 [00:32:09] Travis Walton:  
 Well, you know, I felt less resentment than than Mike might have believed for a while. I mean, you know, back when this happened, Mike, every time he was interviewed, you know, the the somebody would ask him, "How could you go off and leave your friend like this?" You know.
 
-So they were really dumping this load of guilt on him, which, which really added to the sort of feelings that he was getting from my family. You know, during the search and things.
+So they were really dumping this load of guilt on him, which really added to the sort of feelings that he was getting from my family. You know, during the search and things.
 
 [00:32:37] Art Bell:  
 Sure.

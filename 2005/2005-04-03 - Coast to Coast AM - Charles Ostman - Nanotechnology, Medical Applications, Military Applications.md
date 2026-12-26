@@ -1653,7 +1653,7 @@ What is-
 Water table.
 
 [01:57:09] Art Bell:  
-What is the truth of how how how it's going at Chernobyl? I mean, I've seen specials, I've heard rumors, I've heard reports, but I've heard that the sarcophagus is disintegrating. I've heard there could be an explosion. I've heard all kinds of awful stuff.
+What is the truth of how it's going at Chernobyl? I mean, I've seen specials, I've heard rumors, I've heard reports, but I've heard that the sarcophagus is disintegrating. I've heard there could be an explosion. I've heard all kinds of awful stuff.
 
 [01:57:25] Charles Ostman:  
 Yeah, I don't know about an explosion, but yeah, the concrete has a lifetime of X, and under radiation, it falls apart, as most materials do, by the way.

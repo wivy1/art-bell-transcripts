@@ -2658,7 +2658,7 @@ Well, yeah, sail. We put a big old sock like up. Yeah.
 Mm-hmm.
 
 [01:56:06] Art Bell:  
-Well, that's- it's quite a leap from a sock going across Vega Six's aquatic opportunities to getting to Earth. I mean, how, how do you make that jump?
+Well, that's- it's quite a leap from a sock going across Vega Six's aquatic opportunities to getting to Earth. I mean, how do you make that jump?
 
 [01:56:17] Caller 28:  
 To get to Earth? Oh, well, we got a- there's a thing called the corridor network, and you just ride along that.

@@ -1492,7 +1492,7 @@ You-you believe? Let me get this straight. Stop. Stop. Stop for a second, sir. Y
 Yes, it is. It's created for-it's the child of science. Is
 
 [01:41:59] Art Bell:  
-May I understand from you? May I understand from you where that began? In other words, technology began with fire or the wheel, or in other words, where did the devil begin to enter the picture when, when man first discovered fire or the wheel? Was that the devil's work?
+May I understand from you? May I understand from you where that began? In other words, technology began with fire or the wheel, or in other words, where did the devil begin to enter the picture when man first discovered fire or the wheel? Was that the devil's work?
 
 [01:42:17] Caller 20:  
 Well, it's all a lie, Mr. Bell.

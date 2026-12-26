@@ -1622,7 +1622,7 @@ Hello. Hi. Oh, hi. I'm in Indiana.
 Indiana. Okay.
 
 [02:20:13] Caller 9:  
-I'm listening to this program. There are, I don't know if you're aware of these things, but there are other organizations or groups that have that sprang up in the '70s that are doing things similar to remote viewing. Have done them, but it's called cases where they find out what's wrong with someone if they're ill, and they're able to go inside of them and see what what is wrong.
+I'm listening to this program. There are, I don't know if you're aware of these things, but there are other organizations or groups that have that sprang up in the '70s that are doing things similar to remote viewing. Have done them, but it's called cases where they find out what's wrong with someone if they're ill, and they're able to go inside of them and see what is wrong.
 
 [02:20:36] Art Bell:  
 As did Edgar Cayce.

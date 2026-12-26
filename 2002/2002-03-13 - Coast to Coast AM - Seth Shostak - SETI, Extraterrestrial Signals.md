@@ -1254,7 +1254,7 @@ Yeah.
 What you do is you get on the horn and you'll start calling up people at other observatories and say, "Look, sorry to interrupt your observing there, but would you be willing to look at this star system with your receiver and check it out?"
 
 [01:44:14] Art Bell:  
-How willing if you make that kind of a call, which you don't do frequently, because you obviously can't cry wolf in the observatory world, or they won't go look. How how often have you come to that point?
+How willing if you make that kind of a call, which you don't do frequently, because you obviously can't cry wolf in the observatory world, or they won't go look. How often have you come to that point?
 
 [01:44:28] Seth Shostak:  
 I think the answer is never.

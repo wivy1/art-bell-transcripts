@@ -1396,7 +1396,7 @@ Did that just come in, Art?
 Yes, ma'am.
 
 [01:59:17] Caller 9 (Susan):  
-Oh, want to talk about The Celestine Prophecy? Talking about things and coincidental things. That's a little more than a gut feeling. Just, just real quick here too. How, how is your cat doing? Is he adjusting any better?
+Oh, want to talk about The Celestine Prophecy? Talking about things and coincidental things. That's a little more than a gut feeling. Just, just real quick here too. How is your cat doing? Is he adjusting any better?
 
 [01:59:30] Art Bell:  
 Oh.
@@ -1789,7 +1789,7 @@ Well, what can we expect then? The average person that sits back and you know ju
 Yeah, yeah. I think that America's institutions, all of them, are facing a crisis of credibility, a very, very serious one. The American people, by the day and by the incident, are becoming more cynical, and I'm telling you, sir, it's really dangerous.
 
 [02:21:13] Caller 16:  
-What, what would be something that we could do to remedy this?
+What would be something that we could do to remedy this?
 
 [02:21:17] Art Bell:  
 Well, the truth would go a long way toward that. If somehow, out of the hearings, whichever ones you want to talk about, Whitewater, if the truth came out, I mean, we were talking about this earlier. Safire was saying over the weekend, this is really serious. The president of the U.S. may have taken a bribe. That's the allegation. He may have covered it up, but if the Republicans find out that's true, they won't use it because they want him to be there so they can beat him in the elections.

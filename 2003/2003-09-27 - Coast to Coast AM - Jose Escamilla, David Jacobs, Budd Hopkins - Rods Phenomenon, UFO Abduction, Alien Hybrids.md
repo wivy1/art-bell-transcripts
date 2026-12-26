@@ -874,7 +874,7 @@ Do you think for the simple traditional reason? I mean, humans have always thoug
 There probably isn't actually. But but you've come to a that's also another can of worms question because you know how much are these babies fed? And the question is which ones are actually fed or not? And because as as you as as Bill Hamilton mentioned, then as I talked about in in Secret Life and in *The Threat*, aliens do not ingest food through their mouth, and late stage hybrids, ones who look really human, will ingest food through their mouth. Early stage hybrids, ones who look primarily alien but somewhat human, don't. And so the question then is: is what kind of babies is she feeding, and how much milk do they actually need, and how do they get nutrients other than than the milk? And is this woman who is feeding the baby the only woman who will feed that particular baby, or are there is there a succession of women who are feeding the baby?
 
 [01:36:38] Art Bell:  
-How how frequently in abduction stories have you even run into that?
+How frequently in abduction stories have you even run into that?
 
 [01:36:43] David Jacobs:  
 Oh, all the time.
@@ -1297,7 +1297,7 @@ Everything. Everything comes crashing down. It's, it's not good.
 If it's set up that well, so that people at the university level, for example, can't do this without threat to their life, their career, livelihood, well, then they've got us, but good, don't they?
 
 [02:16:41] David Jacobs:  
-Right. It's not going to happen unless there's money involved. With money involved, when when a person gets a grant to a university, the university takes part of that money and uses it for quote overhead, and they use it to help pay the person's salary, and it relieves the money pressure on a lot of different levels on the university. So so everybody wants grants, and it makes them look good, and it makes the universities look good, and even a subject like this with enough money will look good, and suddenly the ridicule over it would stop, and all the negative aspects of it in terms of the society, all the way the society of academics treats it, would stop once the money is there. I don't want to be cynical about this, but I've been in academics virtually all my life, and that's the way it works.
+Right. It's not going to happen unless there's money involved. With money involved, when a person gets a grant to a university, the university takes part of that money and uses it for quote overhead, and they use it to help pay the person's salary, and it relieves the money pressure on a lot of different levels on the university. So so everybody wants grants, and it makes them look good, and it makes the universities look good, and even a subject like this with enough money will look good, and suddenly the ridicule over it would stop, and all the negative aspects of it in terms of the society, all the way the society of academics treats it, would stop once the money is there. I don't want to be cynical about this, but I've been in academics virtually all my life, and that's the way it works.
 
 [02:17:30] Art Bell:  
 So you can be cynical if you want to. That's fine. I, you know, I the invasion word is a very strong word. But when I consider everything Budd said, every oh, and what he said over the years, and same with you, you know, that's what it adds up to. I mean, ultimately, if what you're saying is so, it's a done deal. It's just over with, and we didn't even notice.

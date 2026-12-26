@@ -2027,7 +2027,7 @@ No, no kidding.
 [02:53:02] John Hogue:  
 So she still got it. Sometimes she still got it, but yeah, it's. I just simply, I haven't had time in the publicity to actually look and see if there's any correlation. I mean, I will look. I look at anything crazy or not, and see if it has some application.
 
-Certainly, my own rules of interpreting Nostradamus, because the trial has become such a public, collective thing, I will have to take a more serious examination of the quatrains, see if there's anything that indicates O.J. Simpson or what, what have you.
+Certainly, my own rules of interpreting Nostradamus, because the trial has become such a public, collective thing, I will have to take a more serious examination of the quatrains, see if there's anything that indicates O.J. Simpson or what have you.
 
 [02:53:37] Art Bell:  
 Now one has to wonder if you actually go looking for something like that with the volume of the quatrains, if you're not almost sure to find something.

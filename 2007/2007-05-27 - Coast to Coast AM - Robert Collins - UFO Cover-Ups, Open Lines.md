@@ -804,7 +804,7 @@ Well, it goes back to the the civil what I call my civil engineering person, wit
 Right.
 
 [01:01:11] Robert Collins:  
-He and I started working together about 1993. It was about it was over a 10-year effort on our parts, and then we took information from the sources. Like Ernie provided a lot of information, and Rick Doty provided a lot of information, and we took their information plus what, what we got out of the drawings, and we were able to fit that fit all that source information with what was in the drawings, and so we could match up with what they were saying with what we found.
+He and I started working together about 1993. It was about it was over a 10-year effort on our parts, and then we took information from the sources. Like Ernie provided a lot of information, and Rick Doty provided a lot of information, and we took their information plus what we got out of the drawings, and we were able to fit that fit all that source information with what was in the drawings, and so we could match up with what they were saying with what we found.
 
 [01:01:46] Art Bell:  
 And was he still active duty?

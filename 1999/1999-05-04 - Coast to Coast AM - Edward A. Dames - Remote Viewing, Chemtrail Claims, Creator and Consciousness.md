@@ -234,7 +234,7 @@ Yeah.
 Somewhere in the atmosphere.
 
 [00:29:29] Art Bell:  
-In the atmosphere. Well, probably not. The only way plutonium would make it up there is if it was in a dust form, and it's not. So where, where could 2 tons of plutonium be? What sort of names can you imagine? You know, people out there that might have possession of some of this 2 tons of plutonium. And what the hell are they going to do with it? First-time caller line, you're on the air. Cheerio.
+In the atmosphere. Well, probably not. The only way plutonium would make it up there is if it was in a dust form, and it's not. So where could 2 tons of plutonium be? What sort of names can you imagine? You know, people out there that might have possession of some of this 2 tons of plutonium. And what the hell are they going to do with it? First-time caller line, you're on the air. Cheerio.
 
 [00:30:00] Caller 5:  
 Oh wow.

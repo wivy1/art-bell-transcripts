@@ -1491,7 +1491,7 @@ Think, huh?
 Why wouldn't it be a constant? Whether you die at ten or eighty, what's the difference? The process ought to be the same.
 
 [02:14:39] Caller 11:  
-What what my opinion is on that is that I think that that you hang around, you know, you're still a spirit, right? And you hang around and you help the people that you loved that are still alive get through their lives until they get to where you're at, you know, on the other side.
+What my opinion is on that is that I think that that you hang around, you know, you're still a spirit, right? And you hang around and you help the people that you loved that are still alive get through their lives until they get to where you're at, you know, on the other side.
 
 [02:14:58] Art Bell:  
 Well, that's as good a guess I guess as anybody else's guess. The fact of the matter is, we don't know what happens when you die, and that's what Alcor Life Extension Foundation is all about. We don't know. We don't really know. All we have is like this last caller, lots of opinions. Some of us have faith. Some of us have religion. Some of us have doubts, but nobody really knows for sure because nobody has yet come back to tell us. So, that's I guess the basic premise of Alcor, isn't it?
@@ -2021,7 +2021,7 @@ I'll take the younger.
 You'll take the younger. All right. So your personal interest might be in finishing out a normal lifespan, or what in the future might even be greater than that. That might be your interest.
 
 [02:42:56] Caller 20 (Chris):  
-Okay, and how could that be offered to me? What what guarantee would I have?
+Okay, and how could that be offered to me? What guarantee would I have?
 
 [02:43:03] Art Bell:  
 None. What guar… What guarantees do you have that if you die of that brain tumor, you're going to go up there and fly around with angels and play harps and stuff?

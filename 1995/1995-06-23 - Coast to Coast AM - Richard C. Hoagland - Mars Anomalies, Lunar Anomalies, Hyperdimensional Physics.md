@@ -1605,7 +1605,7 @@ Now there's a lot of scientists, and I've got them on tape, who are absolutely s
 Now remember, the only data they had to go on was coming down by computer. Now I don't care how good they are to make little tiny corrective lenses to be put on that gadget they put in and in place of the photometer that will correct out the flaw and make the optics better.
 
 [01:35:53] Art Bell:  
-So then, what do you do? You go in and look at the computer, computer memory and look for maybe a hole where, where the program was.
+So then, what do you do? You go in and look at the computer, computer memory and look for maybe a hole where the program was.
 
 [01:36:01] Richard C. Hoagland:  
 It's even more interesting.

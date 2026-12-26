@@ -2763,7 +2763,7 @@ Right.
 But a lot of activity down at aircraft. You know, you get surfers, swimmers, lost in currents. But the background I was trying to get to is is the friendship I made later came back that I was assigned or requested to join this DSRV unit and did, and was reassigned to Virginia. And basically, what we did was deep sea rescue and recovery. If we had a downed aircraft, we would go and try to rig the craft to get it back. Anything, any anomaly that we wanted to look at. Basically, we were sent. There were several teams that did the same thing we did.
 
 [02:47:27] Art Bell:  
-How how deep did you go?
+How deep did you go?
 
 [02:47:31] Caller 31 (Mark):  
 We could go two miles, excess miles. You're pretty much pushing it. This particular instant, I wanted to tell you about was about a mile.

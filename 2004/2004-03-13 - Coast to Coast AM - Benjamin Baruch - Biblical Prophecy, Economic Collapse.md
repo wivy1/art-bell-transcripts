@@ -2083,7 +2083,7 @@ And the reason for that, Art, is that people began to use debt to try to replace
 Yes.
 
 [02:08:18] Benjamin Baruch:  
-And we became a nation of people who, who were comfortable, mortgaging our future, and we have mortgaged it to levels undreamed of. But the day of paying the piper is indeed coming, for America.
+And we became a nation of people who were comfortable, mortgaging our future, and we have mortgaged it to levels undreamed of. But the day of paying the piper is indeed coming, for America.
 
 [02:08:35] Art Bell:  
 Well, you know that that old question about: ask yourself, are you better off than you were 4 years ago?

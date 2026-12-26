@@ -979,7 +979,7 @@ So, what sort of things were rattling about in your head as you saw another big 
 We were not at that point afraid of the consequences. We figured it was an engineering solution. But when we were hit with this drop dead date, then we did become concerned. In fact, I can say conclusively that three days before the final test of the twelfth, well, wasn't the final test, but the test of the 12th August, that many of the crew members had this gut feeling that something was drastically wrong. I did, Duncan did, and one of the other crew members, who, believe it or not, in a later incarnation wound up as my roommate in Atlanta, who's now dead also. But he, under a certain sort of peculiar circumstances, always revisiting the scene of the crime, so to speak, recalled the night of 9 August 1943 in a diner in Philadelphia where we happened to stop. This was about two years ago. The whole sequence, how terribly worried he was that night, and I was there with him.
 
 [01:08:59] Art Bell:  
-Well, as you were approaching this second, this final test, what what what changes were made from the first test?
+Well, as you were approaching this second, this final test, what changes were made from the first test?
 
 [01:09:11] Al Bielek:  
 The only real change was made from the first test was that the Navy said we don't need optical invisibility. In fact, we don't even want it because in those days there were no computers, there was no LORAN, no SHORAN, there were no satellites, and if the ship was optically invisible, it was possible at night for one ship to ram another if you couldn't see where it was. Right. They were only concerned about blocking out the enemy radar.

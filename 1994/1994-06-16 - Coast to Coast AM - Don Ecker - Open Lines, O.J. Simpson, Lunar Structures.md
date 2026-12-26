@@ -1250,7 +1250,7 @@ Long time no talk to.
 It has been a while, hasn't it?
 
 [01:10:56] Caller 17 (Coyote):  
-Yeah, well, you know, it's one of those things when, when they shut you down, you're shut down for a while, and then you just kind of light back up and go.
+Yeah, well, you know, it's one of those things when they shut you down, you're shut down for a while, and then you just kind of light back up and go.
 
 [01:11:04] Art Bell:  
 Well, how did they shut- What do you mean shut down?

@@ -404,7 +404,7 @@ So, Major, you this this idea was birthed from your brain, then. In other words,
 That was not my primary job. I put together an effective operating force, but the unit, in fact, in its original primal form, was already operating in the late 1970s using naturals. There was it evolved into something much more powerful later. We can talk about that.
 
 [00:46:27] Art Bell:  
-All right. What what disinformation was most apparent to you in the Nightline program? In other words, it I said earlier in the introduction, seemed very odd they did a show on this right in the middle of the Bosnian thing. Very odd. I mean, it popped out of nowhere.
+All right. What disinformation was most apparent to you in the Nightline program? In other words, it I said earlier in the introduction, seemed very odd they did a show on this right in the middle of the Bosnian thing. Very odd. I mean, it popped out of nowhere.
 
 [00:46:45] Edward A. Dames:  
 I think it's a really damage control. There's there are elements of Congress, certain Congress congressmen who were involved in supporting the project, and the CIA itself to avoid embarrassment, wanted to do some damage control. I think that was one element. I am not sure about that about their agenda. What I am sure about are two points that were erroneous. The Ted Koppel stated that or attempted to ascertain that the CIA statement spending 11 to 20 million on the program was real. That is not, in fact, correct.

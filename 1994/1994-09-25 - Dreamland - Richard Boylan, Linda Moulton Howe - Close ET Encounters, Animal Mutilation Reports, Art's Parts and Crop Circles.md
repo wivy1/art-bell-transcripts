@@ -773,7 +773,7 @@ They do indeed exactly that. That is quite clear that the National Security Agen
 Well, when they closed Project Blue Book, I believe the statement was, these, whatever they are, pose no threat to national security.
 
 [01:17:18] Richard Boylan:  
-Well, they pose no threat to the well-being of the United States in the sense that these are not hostile invaders. When, when we talk about national security, I was using it in the sense of the military and intelligence establishment, which is used to being in charge of- of, in the running of the affairs of the United States and of the world, being bested by a higher culture and technology that can run circles around them.
+Well, they pose no threat to the well-being of the United States in the sense that these are not hostile invaders. When we talk about national security, I was using it in the sense of the military and intelligence establishment, which is used to being in charge of- of, in the running of the affairs of the United States and of the world, being bested by a higher culture and technology that can run circles around them.
 
 [01:17:49] Art Bell:  
 Well, then, do you think their statement then meant no threat to the security of the social structure of the United States or the people of the United States?

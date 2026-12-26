@@ -1483,7 +1483,7 @@ Yes, it is, and it's been underway for a while. I spoke with Linda Moulton Howe 
 Well, this stuff is no no doubt. This as opposed to the aluminum pieces, which is another matter entirely. This stuff is undoubtedly curiouser and curiouser. It's weird. It's strange. It's different. That doesn't yet make it extraterrestrial, but certainly puts it at center stage to say what in the world is this? In other words, nobody running to the junkyard could come up with this, as far as I know.
 
 [02:26:02] Art Bell:  
-All right. What what application can you imagine if you were to conjecture a bismuth magnesium layered substance? And there are many, many layers. Have you seen the electron scanning-
+All right. What application can you imagine if you were to conjecture a bismuth magnesium layered substance? And there are many, many layers. Have you seen the electron scanning-
 
 [02:26:15] Stanton Friedman:  
 No.

@@ -1956,7 +1956,7 @@ Well, they don't admit it.
 Well, my son worked on that, and I also have a book right here, a Canadian Forces CP 140 Aurora, and it's nine by thirteen, and it has thirty-some pages of all the things in it. You believe that?
 
 [01:41:42] Art Bell:  
-Ah, well, I mean, I believe you have it. Now, who who can know if it's genuine?
+Ah, well, I mean, I believe you have it. Now, who can know if it's genuine?
 
 [01:41:50] Caller 30:  
 My son, but it says here it was printed by Lockheed, Lockheed California. California Company, a division of Lockheed Aircraft Corporation, Burbank, California.

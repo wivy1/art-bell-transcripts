@@ -1544,7 +1544,7 @@ Oh yeah, yeah. She actually at the time thought she was going crazy because she 
 I'm curious. Let's say this particular instance, they invite, they think it's haunted. They invite you. You get these EVPs. No doubt, you go back as a courtesy and you play the EVPs for these people. How do they react?
 
 [01:31:11] Brendan Cook:  
-Well, in this case, this was actually kind of a unique case because the EVP, the last EVP we're going to play from this building, was actually the first EVP that was recorded in this building, and that was the first thing that we played for her, and she was disturbed, really disturbed by it, and she actually spent, well, as a lot of other people, the next year trying to disprove the EVP and figure out how, how it could have happened, you know, could have been faked, you know, everything.
+Well, in this case, this was actually kind of a unique case because the EVP, the last EVP we're going to play from this building, was actually the first EVP that was recorded in this building, and that was the first thing that we played for her, and she was disturbed, really disturbed by it, and she actually spent, well, as a lot of other people, the next year trying to disprove the EVP and figure out how it could have happened, you know, could have been faked, you know, everything.
 
 [01:31:45] Art Bell:  
 Because she was so disturbed by it.

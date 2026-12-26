@@ -1415,7 +1415,7 @@ Exactly. It's one of my favorite quotes.
 How is it? Well, so we have this thing, but you're suggesting you really believe, as they do, it's kind of an illusion.
 
 [01:03:07] David Anderson:  
-I think I stick to the ground that that that time is really still a place where our rational minds bump into their own limitation. It's a concept that's difficult for us to understand. You know, again, it's amazing to me. We've known since the 1920s the first scientific proof came in that time was not a constant. In the 1940s, it was proven over again, 20, 30, 40 ways that yes, time is changeable. You look at what happened, what's happened in the last 20 years. You look at Dr. Wang at the NEC who who who was able to inject a pulse into a cesium block and actually have it leave before it finished entering-absolutely amazing. But how many people are walking down the street today, fascinating with you know what is time?
+I think I stick to the ground that that that time is really still a place where our rational minds bump into their own limitation. It's a concept that's difficult for us to understand. You know, again, it's amazing to me. We've known since the 1920s the first scientific proof came in that time was not a constant. In the 1940s, it was proven over again, 20, 30, 40 ways that yes, time is changeable. You look at what happened, what's happened in the last 20 years. You look at Dr. Wang at the NEC who was able to inject a pulse into a cesium block and actually have it leave before it finished entering-absolutely amazing. But how many people are walking down the street today, fascinating with you know what is time?
 
 [01:03:58] Art Bell:  
 Not enough. Not enough.
@@ -2710,7 +2710,7 @@ Well, actually, we've released some information to the public. Like I mentioned,
 So, so the answer to your question, caller, is some of the information is out there if you know where to look. And he just told you. I listen, caller. Thank you. You're right. We don't have a lot of time, but I want to ask this, doctor. How much? you know that you can't tell me? Proprietary information. How much information is there that you can't discuss on the radio?
 
 [02:31:42] David Anderson:  
-Well, there's certain things. Obviously, we have clients who who who fund some of our research, and we do research for them, and we have confidentiality agreements. That's straightforward. I assume more you'd be talking about what aspects of the technology and performance we can't talk about.
+Well, there's certain things. Obviously, we have clients who fund some of our research, and we do research for them, and we have confidentiality agreements. That's straightforward. I assume more you'd be talking about what aspects of the technology and performance we can't talk about.
 
 [02:32:04] Art Bell:  
 No, no, because that would you couldn't answer that. Are there aspects of it that you can't talk about?

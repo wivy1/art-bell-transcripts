@@ -523,7 +523,7 @@ What do you think all this is headed toward? This increased awareness, even this
 [00:38:13] Karla Turner:  
 Well, again, I'm having to speak from a fairly educated opinion, but certainly no one in this field can claim to have any hard and fast answers from which to work. So we're all making guesses.
 
-But I think that if you look at studies that show species, species societies or groups, in intense stress situations, go through a metamorphosis. Often, physically, they'll sicken and die. If they don't, they have physical, I mean, mental adaptation processes. They get pushed to react and respond in ways that haven't been, been forced to before simply because there was no need for it. And we may well be going through what, what is normal as far as evolutionary processes are occurred and just gaining these perceptive abilities that are now allowing us to see interactions and activity of a certain dimensional nature we weren't able to perceive before.
+But I think that if you look at studies that show species, species societies or groups, in intense stress situations, go through a metamorphosis. Often, physically, they'll sicken and die. If they don't, they have physical, I mean, mental adaptation processes. They get pushed to react and respond in ways that haven't been, been forced to before simply because there was no need for it. And we may well be going through what is normal as far as evolutionary processes are occurred and just gaining these perceptive abilities that are now allowing us to see interactions and activity of a certain dimensional nature we weren't able to perceive before.
 
 [00:39:08] Art Bell:  
 I guess what I was asking is, at some point, do you perceive that there may be a kind of a critical mass of awareness?

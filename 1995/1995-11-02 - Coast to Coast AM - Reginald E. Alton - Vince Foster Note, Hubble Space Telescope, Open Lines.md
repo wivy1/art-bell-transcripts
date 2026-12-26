@@ -55,7 +55,7 @@ It is true, and I'm going to blow a secret out here, all right?
 All right.
 
 [00:27:42] Art Bell:  
-Let me, let me, before I blow any secrets here, let me ask you what, what word you got and how you got it.
+Let me, let me, before I blow any secrets here, let me ask you what word you got and how you got it.
 
 [00:27:50] Caller 1 (George):  
 Well, it was just I'm at work this evening and we tune in Roger Fredinburg at midnight and you at one o'clock right our time and they just said that the request was made by your company that they no longer broadcast the programs.

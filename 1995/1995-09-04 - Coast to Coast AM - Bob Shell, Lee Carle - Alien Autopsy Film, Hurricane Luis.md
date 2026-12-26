@@ -1579,7 +1579,7 @@ Not, not in connection with any of the government agencies. I have done this sor
 I see.
 
 [01:34:37] Bob Shell:  
-And I'm pretty familiar with what the internal organs of people are. I did all of the photography for a college-level manual on anatomy and physiology, which is a dissection manual. And in the process of doing the photography, had to spend quite a lot of time in some very unpleasant places to take the pictures. And so I pretty much know what, what comes out of a body when you cut it open and start pulling things out.
+And I'm pretty familiar with what the internal organs of people are. I did all of the photography for a college-level manual on anatomy and physiology, which is a dissection manual. And in the process of doing the photography, had to spend quite a lot of time in some very unpleasant places to take the pictures. And so I pretty much know what comes out of a body when you cut it open and start pulling things out.
 
 [01:35:06] Art Bell:  
 Okay, you obviously have contacts with government agencies. You probably have friends who are in the FBI. And if you don't want to answer this, don't. But I assume that you've had some private conversations with them about this.

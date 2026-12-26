@@ -704,7 +704,7 @@ Right, that's the common defense.
 And every government official has sworn an oath to uphold the U.S. Constitution. So you can interpret that as you wish.
 
 [01:06:38] Art Bell:  
-How how accurate do you think the Russian weapons really are?
+How accurate do you think the Russian weapons really are?
 
 [01:06:45] Philip Hoag:  
 They're very accurate. From all the intelligence people that I've talked to, you know, in the old days in the '50s, they were very inaccurate, and that's part of the reason for the larger megaton weapons. But the Soviets have their own GPS system. The technology is out there for very accurate weapon delivery systems. But it's not limited to the Soviets. You have to understand that the Red Chinese now have their own mobile launch system. The United States doesn't even have a mobile launch system for its intercontinental ballistic missiles. The Soviets have got them. You can't track them. They run around like cockroaches all over the countryside, so you can't target them and take them out. And now the Red Chinese have developed a mobile launch system. They are putting an unprecedented amount of their national resource into upgrading their military with the vocal intent of world domination.

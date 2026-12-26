@@ -606,7 +606,7 @@ All right, thank you. The pyramids - have you looked into that at all, Kevin?
 [00:49:27] Kevin Randle:  
 Not, not really. No, my undergraduate degree was in anthropology, but my area of emphasis was Mesoamerica and the Central Andes, as opposed to Egyptology.
 
-But I know that I have seen the theories that have been presented lately about how the pyramids were constructed in Egypt, and the theories that they're being presented seem to make some sense about how, how they did it. And I know that they just uncovered not too long ago the remains of the city at the base of one of the major pyramids, that suggest that it was not the slave labor we've been led to believe, but actually a public works project, if you will.
+But I know that I have seen the theories that have been presented lately about how the pyramids were constructed in Egypt, and the theories that they're being presented seem to make some sense about how they did it. And I know that they just uncovered not too long ago the remains of the city at the base of one of the major pyramids, that suggest that it was not the slave labor we've been led to believe, but actually a public works project, if you will.
 
 So there's evidence that needs to be looked at and examined, and I think that we need to take a skeptical eye to all the evidence and look at it rationally and try to determine whether or not the explanations being offered make sense to us, rather than reject them out of hand.
 

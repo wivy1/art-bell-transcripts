@@ -1338,7 +1338,7 @@ The I-beam. Yes, and he described the hieroglyph. He described them actually as 
 Yes, I have seen the - I've seen the representation of that, but I'm afraid I can't recall the details well enough to say how much it has in common.
 
 [01:19:49] Art Bell:  
-How specifically are what's on the side of the craft there in Great Britain? The one you're talking about. How how specifically accurate are the representations we have of what was on written on that craft?
+How specifically are what's on the side of the craft there in Great Britain? The one you're talking about. How specifically accurate are the representations we have of what was on written on that craft?
 
 [01:20:04] Nick Pope:  
 I believe they're accurate because Jim Penniston had his police notebook with him at the time.

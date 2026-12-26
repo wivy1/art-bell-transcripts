@@ -1921,7 +1921,7 @@ How you doing?
 Oh, pretty good. I was just wanting to say that the only way I would vote for Clinton is if he divorced Hillary, because you know, either one of them, but both together, they're sickening. Really, and I'm hoping that the you know Congress will stay Republican.
 
 [02:02:22] Art Bell:  
-Let's say he divorced Hillary. Who who would you think would be a proper mate for Mr. Clinton?
+Let's say he divorced Hillary. Who would you think would be a proper mate for Mr. Clinton?
 
 [02:02:28] Caller 35 (Ann):  
 Oh, I don't know, just somebody who's you know a little less intense than her.

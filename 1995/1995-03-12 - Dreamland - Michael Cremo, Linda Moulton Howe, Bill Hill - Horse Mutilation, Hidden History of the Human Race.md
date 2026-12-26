@@ -514,7 +514,7 @@ A lot of power, a lot of prestige, a lot of money is involved in all this. There
 So you're saying governments are involved in this?
 
 [00:49:05] Michael Cremo:  
-We see that basically this idea of Darwinian evolution is being enforced on the American education system by the full power of the United States government through its judicial system. In other words, the scientists have got the United States government suppressing this evidence. Now, this is- and preventing it from being taught in the schools, so to me, it's not at all surprising how, how, how a very powerful elite group of people making use of every every resource that they have can keep this evidence suppressed. And I could give you some very good examples of that that are going on even today.
+We see that basically this idea of Darwinian evolution is being enforced on the American education system by the full power of the United States government through its judicial system. In other words, the scientists have got the United States government suppressing this evidence. Now, this is- and preventing it from being taught in the schools, so to me, it's not at all surprising how a very powerful elite group of people making use of every every resource that they have can keep this evidence suppressed. And I could give you some very good examples of that that are going on even today.
 
 [00:49:52] Art Bell:  
 Well, still, it's incredible, Michael. When-

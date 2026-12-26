@@ -1317,7 +1317,7 @@ Well, I think one other time I did sleep with my drapes closed, and I saw a ghos
 Any idea where these drapes came from?
 
 [01:13:24] Caller 1 (Doug):  
-From the apartment. They were left here, and they are freaky looking. They. don't think it's the drapes, but I mean, it just it freaks me out to this day what what it meant.
+From the apartment. They were left here, and they are freaky looking. They. don't think it's the drapes, but I mean, it just it freaks me out to this day what it meant.
 
 [01:13:37] Art Bell:  
 I do. You have any thoughts on what it all meant?

@@ -488,7 +488,7 @@ This technology should be developed out in the open, and we should have free inf
 But it's not going to happen. I mean, that ignores all of human history, including the atomic bomb.
 
 [00:37:46] Elton Elliott:  
-Oh, absolutely, absolutely, it does. Although there are some things that are out in the open. When when Drexler and the people that first talked about nanotechnology chatted about it, they presumed that we would manipulate natural atoms. Well, engineers at AT&T have developed artificial atoms. Just recently, just recently, major mathematical, major breakthroughs have been made in certain types of mathematical puzzles using DNA computers. You simply assign certain numbers to strands of DNA and run it through a DNA synthesizer and sequencer, and come out with the answer.
+Oh, absolutely, absolutely, it does. Although there are some things that are out in the open. When Drexler and the people that first talked about nanotechnology chatted about it, they presumed that we would manipulate natural atoms. Well, engineers at AT&T have developed artificial atoms. Just recently, just recently, major mathematical, major breakthroughs have been made in certain types of mathematical puzzles using DNA computers. You simply assign certain numbers to strands of DNA and run it through a DNA synthesizer and sequencer, and come out with the answer.
 
 [00:38:23] Art Bell:  
 Todd, that's frightening.
@@ -1000,7 +1000,7 @@ That's involved with protein folding in chemistry, in physics of further miniatu
 Elton, I'd almost be willing to bet, Back in the horse and buggy days, they said a machine that works as well as a horse.
 
 [01:13:11] Elton Elliott:  
-Yep. Well, exactly. And the fact of the matter is, is that for all these people who, who you know are basically critics of this, all I can say is that because nanotechnology mimics nature, there is a certain inevitability to it, and and
+Yep. Well, exactly. And the fact of the matter is, is that for all these people who you know are basically critics of this, all I can say is that because nanotechnology mimics nature, there is a certain inevitability to it, and and
 
 [01:13:33] Art Bell:  
 I know,

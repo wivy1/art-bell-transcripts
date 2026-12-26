@@ -274,7 +274,7 @@ It produced a perfect circle around the point of impact and the hole that create
 Yes, and it is analogous.
 
 [00:17:28] Art Bell:  
-Is anybody going to go diving down to see if they can find what what what it is?
+Is anybody going to go diving down to see if they can find what it is?
 
 [00:17:32] Peter Davenport:  
 You know, I don't know. Nobody's addressed that, but they have marked the hole very accurately. There's been a warming trend in Missouri, and the ring may have disappeared or is in the process of.

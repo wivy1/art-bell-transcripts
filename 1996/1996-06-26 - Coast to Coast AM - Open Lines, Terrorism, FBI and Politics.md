@@ -1477,7 +1477,7 @@ Once again, here I am, and here's the man who's seen Independence Day back on th
 Absolutely not. The characterizations were just fabulous. Will Smith, known to most of your audience as the Fresh Prince of Bel-Air, does a star turn as a Marine Corps fighter pilot who is one of the heroes in the story. Jeff Goldblum, right? Another one of the main characters and a hero in the story.
 
 [01:45:25] Art Bell:  
-I've got to ask you this: How how satisfying is it seeing the White House blown into little matchstick-sized pieces on the big screen?
+I've got to ask you this: How satisfying is it seeing the White House blown into little matchstick-sized pieces on the big screen?
 
 [01:45:32] Caller 22 (Joe):  
 Okay, this is amazing because Bill Pullman is the actor who portrays the president, and he has a very Clintonesque quality to him as portrayed in this movie. He's described as idealistic, and he's got a female chief of staff. So automatically, you get the impression this is a Democrat.

@@ -296,7 +296,7 @@ That always runs through your mind, especially when you begin to get to the stor
 That's right.
 
 [00:24:58] Kevin Randle:  
-Or are they telling us what they actually observed, and how can we corroborate this? And what, what it turns out is, we kept a lot of the information to ourselves before the publication of the book for that very reason.
+Or are they telling us what they actually observed, and how can we corroborate this? And what it turns out is, we kept a lot of the information to ourselves before the publication of the book for that very reason.
 
 One of the first-hand witnesses we identified was Steve MacKenzie in the book, because he asked us not to use his real name because he valued his privacy. But he led us down a number of roads that we had not gone before.
 
@@ -1166,7 +1166,7 @@ But the idea that McKenzie wasn't, in fact, a radar operator is something that o
 All right, good. McKenzie said the military was monitoring strange objects on radar just prior to the crash, and he was ordered to watch the radar at all times. He said that even he had to rig a set of mirrors to watch the radar screen when he went to the bathroom. Seems to me like it would be really hard to see any detail on the radar screen from a distance through mirrors.
 
 [01:26:43] Kevin Randle:  
-Again, that's my fault. When, when McKenzie told me the story, what popped into my mind was the system of mirrors that was used in the movie Real Genius when they were trying to get the laser to bounce outside the house.
+Again, that's my fault. When McKenzie told me the story, what popped into my mind was the system of mirrors that was used in the movie Real Genius when they were trying to get the laser to bounce outside the house.
 
 [01:26:53] Art Bell:  
 Right.

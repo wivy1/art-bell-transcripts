@@ -221,7 +221,7 @@ I think it can safely be said that during the period following World War II, rig
 Now, of course, that has changed dramatically, and I was asking, what's next? But at the same time, I was saying, why do we continue to build extremely arcane new weapon systems? And so I put that, you know, question out to a bunch of people, and I said, okay, if there isn't, if the Soviet Union is no longer the big enemy... In fact, at that time, the Soviet Union was fast becoming a non-entity. If there is no other entity of that magnitude, which could threaten us, who then would be the rationale, the target, as it were, for all these new weapons?
 
 [00:18:54] Art Bell:  
-Well, Michael, it's an awfully good question, particularly in view of the fact that if you look at our current defense budget, while there are cuts, there's still a lot of money going into weapons development. And who, who are we fighting potentially?
+Well, Michael, it's an awfully good question, particularly in view of the fact that if you look at our current defense budget, while there are cuts, there's still a lot of money going into weapons development. And who are we fighting potentially?
 
 [00:19:09] Michael Lindemann:  
 Exactly. "Who are we fighting potentially?" is a very important question. Not only do we have a fairly large, very large defense budget out in the open, Art, the money that people all know about in the federal budget, but there is also, much more importantly, even the black budget about which very few people know.
@@ -1807,7 +1807,7 @@ The remnants of it.
 Yes. Good question.
 
 [02:13:24] Caller 22:  
-And of course, you know, what, what sort of activity may we expect to see from here on Earth or up in the sky?
+And of course, you know, what sort of activity may we expect to see from here on Earth or up in the sky?
 
 [02:13:30] Art Bell:  
 All right, thank, thank you. We're gonna have to hold it there. We're so short on time. Shoemaker-Levy 9, the impact of the pieces.

@@ -2102,7 +2102,7 @@ I'm curious. I know you dabbled a little bit in Eastern religions. I'm not sure.
 Yes, I dabbled.
 
 [02:50:17] Caller 26:  
-But I'm just kind of curious about their outlook in the not-so-immediate future, and what, what does the future hold? You know, from that perspective, the Eastern perspective. Maybe when you come back, you can tell it. You know, but- how do you feel about that?
+But I'm just kind of curious about their outlook in the not-so-immediate future, and what does the future hold? You know, from that perspective, the Eastern perspective. Maybe when you come back, you can tell it. You know, but- how do you feel about that?
 
 [02:50:37] Art Bell:  
 You want me to ask some Chinese what they think?

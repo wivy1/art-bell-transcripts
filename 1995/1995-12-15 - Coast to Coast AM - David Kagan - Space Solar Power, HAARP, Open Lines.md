@@ -1142,7 +1142,7 @@ St. Louis, yes, sir.
 Mm-hmm. Yeah, you did get a little bit of one of my questions answered too, because I was wondering if you had some sort of a steered feedback to overload the system. Of course, I do believe you have a possibility of defeating it temporarily with something like a chaff field, like we used against the Germans, and maybe you know some sort of a reflector to help shield you if you're beneath it. But I was thinking, with something as powerful as this, you could defocus it as much as maybe even 100 times, and still have enough radiation there to be fatal to people on the ground. In other words, you could probably cover better than 250 miles square, you know, like something the size of Kansas, maybe. And another thing I was thinking that the way he was talking, maybe we ought to have a 30,000 foot tall antenna because we'd more than double our efficiency. It's
 
 [01:33:47] Art Bell:  
-An interesting point. It's an interesting point. Thank you, David. How how well are they going to be able to focus this beam on the ground? And is he correct when he suggests that the higher the antenna, the less the loss?
+An interesting point. It's an interesting point. Thank you, David. How well are they going to be able to focus this beam on the ground? And is he correct when he suggests that the higher the antenna, the less the loss?
 
 [01:34:04] David Kagan:  
 To a certain extent, in regards to the second question, the higher the antenna, the less the loss. The however, what we're talking about initially is the solar satellite being used to generate electricity. Now, in our scenario, and in the Defense Department scenario, that yes, the solar satellite would be used most of the time to generate efficient electricity from space.

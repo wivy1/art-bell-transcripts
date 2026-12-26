@@ -450,7 +450,7 @@ Yeah, we could be the lost civilization of the future. First of all, could we be
 I saw a Discovery special, and they showed what would happen if a big rock hit, and what would happen is, it would literally spread fire around the entire planet to the point that it would kill everything, right down to microorganisms. There would be nothing left at all on the surface of the planet, and I mean, nothing. And the only survival of any microorganisms would be somewhere underground, somewhere between the horrible surface temperatures that that would exist and the horrible surface temperature, or excuse me, interior temperatures that exist inside the planet. So there would be this small area where it would be just cool enough for microorganisms, they said, to exist, and then someday, some way, make it to a cooler surface, maybe hundreds of thousands of years later, and repopulate the Earth with life.
 
 [00:58:52] Graham Hancock:  
-Process process of evolution would begin would begin all over again. I mean, life life life bounces back, but but we and all our works would be gone. And it is a scary prospect how how easily that could happen. But you know, I think I need to emphasize again the greatest threat to our future comes from ourselves, and we need to deal with that first. We need to deal with our own backyard, and then start looking at other ways to make the Earth a safe place.
+Process process of evolution would begin would begin all over again. I mean, life life life bounces back, but but we and all our works would be gone. And it is a scary prospect how easily that could happen. But you know, I think I need to emphasize again the greatest threat to our future comes from ourselves, and we need to deal with that first. We need to deal with our own backyard, and then start looking at other ways to make the Earth a safe place.
 
 [00:59:29] Art Bell:  
 Graham, we appear to be destroying the Earth right now.
@@ -1007,7 +1007,7 @@ Yes, quickly, I think we're almost out of time. Beth in Deer Park, Washington, y
 Art, I am so excited you're back in the states. I just when I was driving home from work tonight, I just was I was elated. And then Graham came on, and I read Fingerprints of the Gods years ago, and I'm just so excited to listen to you, Graham. Thank you. You've been so happy, and I wanted to ask, have you seen the Flower of Life tapes?
 
 [02:37:24] Graham Hancock:  
-No, I'm afraid that's another thing I haven't seen, but I have, I have indeed heard of them and had some contact with people who who have.
+No, I'm afraid that's another thing I haven't seen, but I have, I have indeed heard of them and had some contact with people who have.
 
 [02:37:31] Caller 20 (Beth):  
 Well, it seems like you're right in the same vein as Melchizedek there with his tapes.

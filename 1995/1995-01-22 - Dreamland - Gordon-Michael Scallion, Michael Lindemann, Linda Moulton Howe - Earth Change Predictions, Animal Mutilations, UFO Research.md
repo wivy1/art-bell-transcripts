@@ -89,7 +89,7 @@ So I went through that test, and then I said, "Well, why don't you look at these
 Well, that's odd, isn't it? Because you would think that he would imagine there would be a clue there to the origins.
 
 [00:08:36] Gordon-Michael Scallion:  
-Yeah. So I dismissed him, and I had a friend I used to go sailing with who, who was also a Gestalt therapist, and so I called him up and I told him what had happened, and he would-he just loved to sail, so he-anything for an excuse to go sailing for him and get out of his practice.
+Yeah. So I dismissed him, and I had a friend I used to go sailing with who was also a Gestalt therapist, and so I called him up and I told him what had happened, and he would-he just loved to sail, so he-anything for an excuse to go sailing for him and get out of his practice.
 
 [00:08:54] Art Bell:  
 Sure.
@@ -556,7 +556,7 @@ So we go through that, but I don't see it as a nuclear winter. But we do change 
 The one that I've been predicting for two years to watch for to signal this beginning of this was a volcano in Mexico called Popocatépetl, and that began to be active, seriously active, and they actually evacuated about 75,000 people there in the past month. So that's getting ready to go off, and that that will signal the start of this.
 
 [00:56:00] Art Bell:  
-What, what advice would you have for people? And there are massive numbers of people affected by your immediate predictions. Really, all of us, but in the most affected areas, Gordon. What advice would you give them? They're listening.
+What advice would you have for people? And there are massive numbers of people affected by your immediate predictions. Really, all of us, but in the most affected areas, Gordon. What advice would you give them? They're listening.
 
 [00:56:16] Gordon-Michael Scallion:  
 The some of the things that that I'm saying are, you know, people will hear this one of two ways. They'll either hear it and immediately go into a denial, and other people will hear it and panic, and then another group will hear it and want to know what we can do. Should I pull up my stakes and move? Should I do this and that?
@@ -1085,7 +1085,7 @@ Tacoma, Washington.
 Tacoma. Crop circles. I take it you looked into crop circles along with Linda, Michael.
 
 [01:47:13] Michael Lindemann:  
-Well, I must confess I haven't done anywhere near the work that she has done. So I key off people like Linda Moulton Howe in terms of trying to address the crop circle. But what, what we can say with certainty about the crop circles is some of them are not explained by any of the customary explanations. Starting with the explanation of hoax, and there have been a bloody lot of hoaxes. We have we have to acknowledge that right off the top. But some of them are not adequately explained by any known explanation to date. What they are remains to me a huge enigma. I am not going to comment beyond that. I do not know if they have anything to do with signals being sent to us by some alien intelligence. Some people think that's so. I'm not ready to say so.
+Well, I must confess I haven't done anywhere near the work that she has done. So I key off people like Linda Moulton Howe in terms of trying to address the crop circle. But what we can say with certainty about the crop circles is some of them are not explained by any of the customary explanations. Starting with the explanation of hoax, and there have been a bloody lot of hoaxes. We have we have to acknowledge that right off the top. But some of them are not adequately explained by any known explanation to date. What they are remains to me a huge enigma. I am not going to comment beyond that. I do not know if they have anything to do with signals being sent to us by some alien intelligence. Some people think that's so. I'm not ready to say so.
 
 [01:47:53] Art Bell:  
 All right, on the wild card line, you're on the air with Michael Lindemann. Hello.

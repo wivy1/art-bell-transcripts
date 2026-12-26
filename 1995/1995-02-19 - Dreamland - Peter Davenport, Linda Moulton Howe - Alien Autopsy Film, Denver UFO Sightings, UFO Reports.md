@@ -1521,7 +1521,7 @@ When I took it over in August of '94, I was expecting one, two, or three calls p
 But why I was chosen, divine intervention or not, I don't know. Going back to a comment earlier, this as- this whole last six months on the hotline has evoked in me a tremendous interest in religion. It happens to be Christianity in my case, although I have a profound respect for all religions. But I don't know why I was chosen to do this. But it is a job that I rise to, a challenge that I rise to. I feel imbued with a special responsibility to my fellow American citizens. I always have. I think that's the most direct answer to the question.
 
 [01:42:22] Art Bell:  
-Okay, so how, how can they help?
+Okay, so how can they help?
 
 [01:42:25] Peter Davenport:  
 Well, I'm going to within the next month going to start a monthly newsletter, which I announced earlier. If people would like to send a check for $50 to the National UFO Reporting Center in Seattle, that will give them the last six months of very informal sighting reports that I have prepared principally for MUFON meetings up here in Seattle. We have a monthly meeting in the state of Washington in MUFON. It will give them a year's subscription to our newsletter, which again will start in the next month. We have some software engineers giving me a great deal of help in getting this going.

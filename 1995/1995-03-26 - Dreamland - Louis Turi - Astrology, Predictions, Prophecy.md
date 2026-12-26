@@ -256,7 +256,7 @@ There was a story about three weeks or a month ago from some scientists, I belie
 [00:19:31] Louis Turi:  
 All right, this is again, you know, something that people are-they are trying to sell their books and their knowledge and so forth. The point is, when you look at your horoscope, twelve sign of the zodiac, and you realize you have twelve months, you don't have thirteen months. You have twelve sign of the zodiac, twelve months and twelve hours. Your watch has the twelve energy, and this is the twelve energy that comes down the universe.
 
-Now, scientists say what they want to say. Remember, astrology is an art first, and you don't deal with the art with numbers and irrational thought. You use intuition and you use metaphysical knowledge. Anything else belongs to astronomy, which is a more practical approach to the stars. Which again, they will tell you how far a planet is, what's the density, what's the distance of the Earth. However, when, when astronomer is looking at the stars, he does not know what constellation of Sagittarius on the spiritual level means.
+Now, scientists say what they want to say. Remember, astrology is an art first, and you don't deal with the art with numbers and irrational thought. You use intuition and you use metaphysical knowledge. Anything else belongs to astronomy, which is a more practical approach to the stars. Which again, they will tell you how far a planet is, what's the density, what's the distance of the Earth. However, when astronomer is looking at the stars, he does not know what constellation of Sagittarius on the spiritual level means.
 
 [00:20:21] Art Bell:  
 Yes.

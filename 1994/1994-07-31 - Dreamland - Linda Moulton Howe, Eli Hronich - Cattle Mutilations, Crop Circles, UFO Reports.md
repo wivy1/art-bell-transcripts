@@ -1215,7 +1215,7 @@ So the Northwest - Seattle, Spokane, Tacoma, Vancouver - those are all areas ove
 Well, see, the thing about this is this wasn't at night. This was in broad daylight, and it was a huge flaming object.
 
 [01:54:35] Art Bell:  
-All right. Well, that, that is, in fact, the way objects re-enter. What, what reason do you have to believe that it was not a meteor?
+All right. Well, that, that is, in fact, the way objects re-enter. What reason do you have to believe that it was not a meteor?
 
 [01:54:42] Caller 16 (Carl):  
 Well, I was just - I, I didn't really. I was just wondering if she'd heard about it.

@@ -738,7 +738,7 @@ With remote viewing, you can know, and so we set about to attempt to discern usi
 Yes.
 
 [01:03:47] Edward A. Dames:  
-Okay. What what went down that particular morning? And I mentioned on your show once, although I don't think I told you that Dr. Kelleher tasked us with this particular case.
+Okay. What went down that particular morning? And I mentioned on your show once, although I don't think I told you that Dr. Kelleher tasked us with this particular case.
 
 [01:03:58] Art Bell:  
 No, you didn't.

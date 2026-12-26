@@ -1108,7 +1108,7 @@ I think that is a very complex arena. I do not have that answer. My naive, spont
 Do you think there is a possibility that science will eventually begin to approach an understanding of the Creator?
 
 [01:56:26] T. Lee Baumann:  
-I hope so, and I hope my work may be, you know, a seed which, which opens that flower that someday we will have a much greater understanding of the works of our Creator.
+I hope so, and I hope my work may be, you know, a seed which opens that flower that someday we will have a much greater understanding of the works of our Creator.
 
 [01:56:43] Art Bell:  
 And again, your colleagues, you say, have greeted this quite well. I would not have expected that. I mean, the average scientist and doctor just simply doesn't have time for all of this. They believe in what they can prove and what they can lay their hands on, and that's about it. You press them, and they simply don't believe in God.

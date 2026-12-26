@@ -572,7 +572,7 @@ And while he was away on business in February of this year. They - it was freezi
 Sure.
 
 [00:43:37] Dave Oester:  
-And the little girl just vanished. Oh. And she, this woman who, who contacted us, said that she you know thought maybe she was losing a little bit, or maybe just having a hard day.
+And the little girl just vanished. Oh. And she, this woman who contacted us, said that she you know thought maybe she was losing a little bit, or maybe just having a hard day.
 
 And then a little while later, she was in the bedroom doing some work, and she heard this little girl crying again. So she ran back out to the banister, the stairs, and looked down, and there was a little girl. This time, she walked down the stairs, walked up to the girl, and she put her hands out to give her a hug. But she was crying, and her hands went right to her, and she vanished instantly.
 
@@ -625,7 +625,7 @@ Definitely.
 Emotions, consciousness.
 
 [00:47:29] Dave Oester:  
-And you know, they - there are times when, when if you offend them, that the pranks become more severe than if you don't. If you're respectful for them, it seems that they're just the pranks are like what you'd have from a seven or ten year old. Just little mischief things, nothing of damaging of any kind. Just things that are annoying.
+And you know, they - there are times when if you offend them, that the pranks become more severe than if you don't. If you're respectful for them, it seems that they're just the pranks are like what you'd have from a seven or ten year old. Just little mischief things, nothing of damaging of any kind. Just things that are annoying.
 
 [00:47:54] Sharon Gill:  
 Liberty Theatre is a real good example of what David was expressing.
@@ -675,7 +675,7 @@ Right.
 Or you're sick. You know something obviously that may be induced because of, of health or medication. But those stories that where the individuals were not on medication, they were not ill, they were sane, started to repeat themselves over and over again. So you got develop a point of a common thread started running through all the stories, and that common thread kept saying, they're real.
 
 [00:51:47] Art Bell:  
-All right. You mentioned a pimp and a couple of prostitutes. Here in the state of Nevada, where I live, prostitution is a legal business in many counties. My county happens to be one of them. My county, Nye County, and there are two houses here which I won't even bother to name, but they have been haunted for many years by a ghost named Harold. And why? Why do you suppose either one of you who wants to answer this that this kind of business? I hope, I hope that isn't coming toward you. That this kind of business seems to draw that kind of entity to it. What, what is it about that business? Any ideas?
+All right. You mentioned a pimp and a couple of prostitutes. Here in the state of Nevada, where I live, prostitution is a legal business in many counties. My county happens to be one of them. My county, Nye County, and there are two houses here which I won't even bother to name, but they have been haunted for many years by a ghost named Harold. And why? Why do you suppose either one of you who wants to answer this that this kind of business? I hope, I hope that isn't coming toward you. That this kind of business seems to draw that kind of entity to it. What is it about that business? Any ideas?
 
 [00:52:34] Dave Oester:  
 Maybe it's not so much the business, Art, as it is the energy that they feel there. It's been our experience that if you have a household with a lot of turmoil and distress or anger, resentments, you're going to draw in a ghost that feeds on that, and the repercussions that you get back are the more violent ones. If you have a family that, that's I won't say normal, but has positive energy flow coming from it, where they control their feelings, their emotions, they tend to draw in the entities that are that feed on that type of positiveness, and perhaps in those establishments you have there, there's some type of an energy feel that that Harold enjoys being around. He feeds upon.

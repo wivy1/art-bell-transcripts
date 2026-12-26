@@ -1359,7 +1359,7 @@ Fire away.
 Okay, I predict that you are going to have completely quit smoking by the time the baby gets here.
 
 [01:34:49] Art Bell:  
-Oh, that's going to be a safe bet. I'm really struggling. I'm going to look into this new drug they have. The heck is it called? I actually downloaded a page on it. It's Chantix or something like that. C H A N T I X is a new drug that apparently, or claims, to affect the brain's receptors, not allowing nicotine to attach to the receptors, which, which I guess really does do the job. I'm told by many people, so I'm going to go get some from my doctor, and we'll see if we can complete the task here. I'm close.
+Oh, that's going to be a safe bet. I'm really struggling. I'm going to look into this new drug they have. The heck is it called? I actually downloaded a page on it. It's Chantix or something like that. C H A N T I X is a new drug that apparently, or claims, to affect the brain's receptors, not allowing nicotine to attach to the receptors, which I guess really does do the job. I'm told by many people, so I'm going to go get some from my doctor, and we'll see if we can complete the task here. I'm close.
 
 [01:35:34] Caller 33 (Lewis):  
 Well, you're going to be inspired by your surroundings, and this is going to be the real cause for you to quit.

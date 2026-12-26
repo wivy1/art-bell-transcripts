@@ -916,7 +916,7 @@ Is that it is record sized, the ozone hole, rather. It's about twice the size of
 Whoa.
 
 [01:15:01] Art Bell:  
-Yeah. Now, I'm not saying that the ozone is what's doing this to the frogs, but I think there's a good possibility. And when when when you start understanding that these deformed frogs are from Vermont to Montreal in Canada to Wisconsin, South Dakota, blah blah blah. I mean, they're all over the place. Something is very seriously, very seriously wrong.
+Yeah. Now, I'm not saying that the ozone is what's doing this to the frogs, but I think there's a good possibility. And when you start understanding that these deformed frogs are from Vermont to Montreal in Canada to Wisconsin, South Dakota, blah blah blah. I mean, they're all over the place. Something is very seriously, very seriously wrong.
 
 [01:15:30] Caller 13 (Scott):  
 Well, definitely, and that's what they were talking about. And another thing, I lived in kind of a brushy area, and every year when I mow my lawn, I always run into like hundreds of garter snakes.

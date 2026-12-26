@@ -1162,7 +1162,7 @@ Well, okay. When I remote viewed Hale-Bopp and his companion, I came in from the
 All right, us meeting us. Does that make any sense to you, Prudence?
 
 [01:40:11] Prudence Calabrese:  
-It actually does follow along with some of the remote viewing data seems to suggest. What what what some of these remote viewers are walking away from this session is with the feeling that this object is very much involved in some type of consciousness in that, in that its expressed purpose is to have some kind of interaction with humanity on Earth, with the intention of helping us achieve some kind of higher level, and so, those things kind of go along with.
+It actually does follow along with some of the remote viewing data seems to suggest. What some of these remote viewers are walking away from this session is with the feeling that this object is very much involved in some type of consciousness in that, in that its expressed purpose is to have some kind of interaction with humanity on Earth, with the intention of helping us achieve some kind of higher level, and so, those things kind of go along with.
 
 [01:40:48] Art Bell:  
 All right. In the last program with Professor Brown, he suggested this object is sending us a very definitive signal. Now he wasn't then talking about a radio signal that we now have information about.

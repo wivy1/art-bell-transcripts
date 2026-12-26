@@ -2209,7 +2209,7 @@ You know, I'm not really sure. It started with this astral projection stuff that
 And then you were actually physically in a different time, in a different place.
 
 [02:37:19] Caller 46:  
-In this astral projection thing, it talks to you about, you know, what, you know, how do you want, how do you want to feel about yourself, and where do you see yourself in the future? And that's kind of where, where I started getting into it as well. Where do I see myself down the road? And this is, yeah, I mean, it was so bizarre and yet it's so exciting. The reason I know quite a bit of information is because they had like a little tell. These guys are obviously businessmen, but they had like a little monitor, and you know, the best I could correlate it to is you know they have the like the Fox Business News in the morning,
+In this astral projection thing, it talks to you about, you know, what, you know, how do you want, how do you want to feel about yourself, and where do you see yourself in the future? And that's kind of where I started getting into it as well. Where do I see myself down the road? And this is, yeah, I mean, it was so bizarre and yet it's so exciting. The reason I know quite a bit of information is because they had like a little tell. These guys are obviously businessmen, but they had like a little monitor, and you know, the best I could correlate it to is you know they have the like the Fox Business News in the morning,
 
 [02:38:03] Art Bell:  
 Uh huh,

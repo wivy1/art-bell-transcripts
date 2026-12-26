@@ -252,7 +252,7 @@ Well, he didn't. He demonstrated it here in Colorado Springs way back in 1900. A
 You're talking about very high voltage at at low current.
 
 [00:26:18] J.W. McGinnis:  
-At low current. And what, what Tesla did here is, after he had prepared his experiment and he was ready to show the world that he could transmit this electricity using the wires, he called in the public. He called in the reporters, and he stationed them at his laboratory located here in Colorado Springs.
+At low current. And what Tesla did here is, after he had prepared his experiment and he was ready to show the world that he could transmit this electricity using the wires, he called in the public. He called in the reporters, and he stationed them at his laboratory located here in Colorado Springs.
 
 [00:26:39] Art Bell:  
 Yes.

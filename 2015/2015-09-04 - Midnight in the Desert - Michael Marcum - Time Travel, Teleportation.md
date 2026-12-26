@@ -1007,7 +1007,7 @@ So you have that video.
 Well, that's well, that's what sucks. We'll get to that part eventually, but.
 
 [00:55:39] Art Bell:  
-All right. Anyway, you were getting video of it, and you were tossing these animals through. How how big was this thing at this point?
+All right. Anyway, you were getting video of it, and you were tossing these animals through. How big was this thing at this point?
 
 [00:55:50] Michael Marcum:  
 Oh, it was basically, going from memory, I would say about the outer diameter of it was about 17 feet, maybe 15 feet tall.

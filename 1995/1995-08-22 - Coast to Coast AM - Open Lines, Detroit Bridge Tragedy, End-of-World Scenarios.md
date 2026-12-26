@@ -66,7 +66,7 @@ Yeah. Okay. I don't care. Yeah. That's big news, of course.
 Well, one of the big jokes or something I was told years ago that the people that are most vehemently anti-gun are really the biggest crooks on earth, and they sort of use gun control as a smokescreen to mask their own illegal activities, what do you think of that?
 
 [00:26:09] Art Bell:  
-I'm trying to think of how, how it is you're connecting that to the conviction.
+I'm trying to think of how it is you're connecting that to the conviction.
 
 [00:26:14] Caller 1:  
 Well, just look at some of the most vehemently anti-gun people in the past.
@@ -2511,7 +2511,7 @@ Yep.
 I think that's ridiculous. I think everybody's blowing that part way out of proportion.
 
 [02:39:52] Art Bell:  
-Well, then you don't properly understand the religious beliefs of people and what, what would happen when they're challenged. I mean, look at the wars around the world, dear lady. They're fought over differences in religious views.
+Well, then you don't properly understand the religious beliefs of people and what would happen when they're challenged. I mean, look at the wars around the world, dear lady. They're fought over differences in religious views.
 
 [02:40:05] Caller 35:  
 Well, then maybe it would be a good thing.
@@ -2591,7 +2591,7 @@ You've got to remember, other than say my newsletter, which you know got permiss
 Well, you're yeah, you're right there. I mean, I'm a nethead, so I'm on the World Wide Web all the time, and I've seen it for weeks. So yeah, I guess that they haven't been widely distributed.
 
 [02:44:12] Art Bell:  
-How do you think the American public will absorb this information? It's a hell of a question. I mean, when they show it, if they just show it, what, what do you think will be the result?
+How do you think the American public will absorb this information? It's a hell of a question. I mean, when they show it, if they just show it, what do you think will be the result?
 
 [02:44:24] Caller 36 (Dick):  
 Well, I don't know because I'm I consider myself a reasonably intelligent human being, and for years the subject of UFOs was something that I never really thought about. You know, I thought, well, yeah, there probably are aliens. I don't know if they're coming or not. I saw so much of the tabloid stuff, and one night driving home from work, I happened upon your show, Dreamland.

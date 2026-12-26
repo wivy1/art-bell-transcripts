@@ -573,7 +573,7 @@ And what is this all related? Now you talked about babies dying, immunological c
 It. I'm not certain. I'm not certain if the two are correlated. All I'm saying is that when we work the way that we work, we see this parallel. These parallel tracks: the degradation of the atmosphere in conjunction with very rapid mutations and extremely serious epidemics and pandemics, mostly bacteriological, to the point where the Center for Disease Control, along with many laboratories, will not be able to keep up with vaccines. The bacteriologic mutations and their subsequent epidemics, epidemiologically speaking, will run ahead of our ability to counter them, producing very serious epidemics, particularly third world countries, Africa, and even even the developed countries like China.
 
 [01:11:43] Art Bell:  
-Major, what what probability do you assign to this all occurring, as you have suggested it will occur? In other words, is there some probability that a different path can be?
+Major, what probability do you assign to this all occurring, as you have suggested it will occur? In other words, is there some probability that a different path can be?
 
 [01:11:56] Edward A. Dames:  
 No, no. The answer is no. I wouldn't be talking to you on the phone. When I speak about PSI TECH studies, I put my company's reputation on the line. Here we just have general and cursory results, and there's no. My signature is not on a report to the public yet, but it's the confidence factors are high enough to tell you that this is what is going to occur. As far as we're concerned in the company, the timelines have not been established. But as far as we're concerned, and we have double checked this, it's too late. There's there is no remedial action.

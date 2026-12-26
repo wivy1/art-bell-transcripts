@@ -698,7 +698,7 @@ Yes, sir.
 I just had a question. You've been talking about your smoking. You might know the answer, or maybe know a way to find it out. I read a book one time from the library. It was called Sugar Blues. Have you ever heard of it?
 
 [00:54:25] Art Bell:  
-Well, I can imagine what what it's about.
+Well, I can imagine what it's about.
 
 [00:54:28] Caller 11 (Digger):  
 Well, they- the author really stated that in certain countries in Europe where they do not use sugar to cure their tobacco, that there's absolutely no correlation between heart trouble and cancer and smoking. Now, I'd be very curious if that's true. Maybe it's only necessary to change your brand instead of to give it up.

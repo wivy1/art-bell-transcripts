@@ -969,7 +969,7 @@ But we're not making very good progress right now.
 No, we're not making good progress at all.
 
 [01:14:50] Art Bell:  
-Does that worry you? I mean, when when when you address the larger picture, shouldn't we be moving toward the warp drives you're talking about, toward all kinds of things that would take us off this planet, and we're going in reverse at the moment.
+Does that worry you? I mean, when you address the larger picture, shouldn't we be moving toward the warp drives you're talking about, toward all kinds of things that would take us off this planet, and we're going in reverse at the moment.
 
 [01:15:04] Michio Kaku:  
 Yeah, in fact, we're messing up this planet. You know, the atmosphere is going berserk, as you know.

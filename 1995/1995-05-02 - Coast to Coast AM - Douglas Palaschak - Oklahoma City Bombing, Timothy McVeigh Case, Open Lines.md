@@ -180,7 +180,7 @@ Why do you think that his current attorneys are begging to get off the case?
 Well, I think if I had a friend who had been blown up in the building, I probably would not want to be in the case either.
 
 [00:15:42] Art Bell:  
-Either, yeah. Well, I guess that makes sense. Do you think there might be motives beyond that? In other words, I don't know how attorneys think. Frankly, maybe you can help me out, Douglas. I mean, when, when you represent somebody like that, oftentimes, if you do a good job and you come to their defense zealously, people treat you as their proxy.
+Either, yeah. Well, I guess that makes sense. Do you think there might be motives beyond that? In other words, I don't know how attorneys think. Frankly, maybe you can help me out, Douglas. I mean, when you represent somebody like that, oftentimes, if you do a good job and you come to their defense zealously, people treat you as their proxy.
 
 [00:16:06] Douglas Palaschak:  
 That's right.

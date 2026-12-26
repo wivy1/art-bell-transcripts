@@ -611,7 +611,7 @@ Scratching the bed you're on.
 Yeah, scratching it and scratching the wall beside it. That's usually I got pretty good nerves around it, but that frightens me.
 
 [00:29:58] Art Bell:  
-Yeah, have they ever left physical evidence of what they've done, other than what you have on videotape, which is really something? You're to be commended for doing. What what drove you, by the way, to finally do that to set up videotape?
+Yeah, have they ever left physical evidence of what they've done, other than what you have on videotape, which is really something? You're to be commended for doing. What drove you, by the way, to finally do that to set up videotape?
 
 [00:30:12] Lawrence Notts:  
 Well, everyone, everyone that talked to around, not everyone, but the majority of people I talked to thought I was losing my mind. I was losing. I needed my medicine changed.

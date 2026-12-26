@@ -1797,7 +1797,7 @@ Yes, I know.
 I can tell by the movement of the pendulums, but otherwise I wouldn't even notice them.
 
 [01:46:30] Art Bell:  
-Okay, thank you. Yeah, that man made, made an earthquake detector, which you can do electrically. In other words, you just hang something from the ceiling with some weight to it, and put it, put a circle around it, and make it a conductive circuit so that when, when it moves and touches the ring, it sets off an alarm. So you can make yourself a cute little earthquake detector that way if you really want to know. Now I'm not sure how that would react for a pure upward thrust, but for most earthquakes, I think it would register.
+Okay, thank you. Yeah, that man made, made an earthquake detector, which you can do electrically. In other words, you just hang something from the ceiling with some weight to it, and put it, put a circle around it, and make it a conductive circuit so that when it moves and touches the ring, it sets off an alarm. So you can make yourself a cute little earthquake detector that way if you really want to know. Now I'm not sure how that would react for a pure upward thrust, but for most earthquakes, I think it would register.
 
 Wildcard line, you're on the air. Hello,
 

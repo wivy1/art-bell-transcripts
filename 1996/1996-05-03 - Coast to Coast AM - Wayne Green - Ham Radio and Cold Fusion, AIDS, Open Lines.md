@@ -4189,7 +4189,7 @@ You are?
 Oh, sure.
 
 [03:04:30] Caller 33 (Mike):  
-Okay, is there any channel? You have any idea where where you'll be?
+Okay, is there any channel? You have any idea where you'll be?
 
 [03:04:35] Art Bell:  
 I do, but I can't say.

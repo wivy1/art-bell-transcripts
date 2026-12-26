@@ -1201,7 +1201,7 @@ And I'm just wondering, as a physician and as a novelist, you probably are going
 I'm not sure. I don't. You know what? I'm a skeptic. I'll tell you right now. I am very much a skeptic. With my background in science, I have to have something proven to me before I will think about the possibility of it. However, I also have an open mind. My theory right now about near-death experiences is that it's hypoxia, it's a hallucination that the brain experiences because of low oxygen levels.
 
 [01:35:33] Art Bell:  
-When when when scientists do experiments and deprive people of oxygen, do they report these experiences at some great percentage?
+When scientists do experiments and deprive people of oxygen, do they report these experiences at some great percentage?
 
 [01:35:42] Tess Gerritsen:  
 Well, we don't do that because that is dangerous.

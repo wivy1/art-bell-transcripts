@@ -1481,7 +1481,7 @@ In the courtroom,
 Yes, sir.
 
 [01:46:13] Art Bell:  
-What what cause for this beating was there? I mean, they just suddenly walked over to him and began to club him.
+What cause for this beating was there? I mean, they just suddenly walked over to him and began to club him.
 
 [01:46:21] Caller 19:  
 From what I understand, is they grabbed him and there's a little room somewhere adjacent to the court, the actual courtroom, and they took him in there, and that's where they beat him up.

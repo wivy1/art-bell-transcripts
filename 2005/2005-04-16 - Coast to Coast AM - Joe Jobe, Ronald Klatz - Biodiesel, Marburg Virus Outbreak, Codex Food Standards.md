@@ -739,7 +739,7 @@ Well, I would certainly, I would strongly consider. I would either consider hunk
 If there was a deliberate spread of Marburg in Chicago, or for that matter, any major U.S. city, you know, with a very dense central population, as our cities have, and it was intentionally spread in places like subways.
 
 [01:15:12] Art Bell:  
-And I don't know. You can just imagine how horrible it really could be. I, I, for example, here's a question: How long? You might not know the answer to this. How, how long might Marburg virus last on a surface? Typically,
+And I don't know. You can just imagine how horrible it really could be. I, I, for example, here's a question: How long? You might not know the answer to this. How long might Marburg virus last on a surface? Typically,
 
 [01:15:26] Ronald Klatz:  
 I have no idea what the latency of it, what what its capacity is for maintaining viability on a on a you know on a on a non bio on a non living surface.

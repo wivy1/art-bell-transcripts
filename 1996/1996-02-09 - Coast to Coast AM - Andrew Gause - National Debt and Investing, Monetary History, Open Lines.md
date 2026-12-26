@@ -59,7 +59,7 @@ Well, they're talking to the wrong guy. See, because as the secretary of his of 
 I suppose you could argue his larger responsibility was to see to it that it didn't default, go into default, for as long as he could. Still, I guess he's in trouble either way.
 
 [00:06:14] Andrew Gause:  
-Oh, he absolutely is. What what most people don't realize is that the majority of the money in this nation is not in the form of cash or in the form of demand deposits at the bank, but it's in the form of long-term treasury obligations
+Oh, he absolutely is. What most people don't realize is that the majority of the money in this nation is not in the form of cash or in the form of demand deposits at the bank, but it's in the form of long-term treasury obligations
 
 [00:06:30] Art Bell:  
 Mm-hmm.

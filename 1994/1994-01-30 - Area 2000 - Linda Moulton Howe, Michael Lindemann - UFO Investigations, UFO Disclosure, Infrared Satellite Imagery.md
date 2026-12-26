@@ -1109,7 +1109,7 @@ And once you start talking about that, you get into a realm where the language o
 
 We have only lately begun to become familiar and comfortable with the concept of parallel universes and other dimensions.
 
-But one thing's for sure: when when Linda Moulton Howe says other realities, she is opening up the door to all of that, and we are, I think, looking at more than a 3D event here, an event that is simply physical, like ourselves.
+But one thing's for sure: when Linda Moulton Howe says other realities, she is opening up the door to all of that, and we are, I think, looking at more than a 3D event here, an event that is simply physical, like ourselves.
 
 No, we're really dealing at a realm where the human mind is challenged to rethink itself entirely, and all bets are off as to just exactly what the limits of reality may be. This is the thing that's the hardest of all. We're very used to, you know, thinking in terms of physical stuff.
 

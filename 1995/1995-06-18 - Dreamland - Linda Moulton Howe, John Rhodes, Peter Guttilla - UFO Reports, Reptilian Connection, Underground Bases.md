@@ -366,7 +366,7 @@ Boy, that's fascinating. I, I don't know if I could have overcome my fear, and I
 It is a little bit of something to overcome. But one thing is, I've realized through doing all the research that I have is that the old phrase from I think it's out of the Bible that says, "As above, so below." It really does encounter pretty much the question of the UFO, the UFO phenomenon.
 
 [00:32:37] Art Bell:  
-All right, what, what is it that you believe is down there, John?
+All right, what is it that you believe is down there, John?
 
 [00:32:41] John Rhodes:  
 Well, when I started thinking about the one question that really started narrowing me into my field of research was which was primarily getting into the reptilian area, which is I started questioning as to why is it that the majority of contactees who meet the Nords and who meet these other wonderful beings from Craft are told that they have a they have some sort of a non-interference clause where they're not allowed to interfere with us. Yet at the same time, through that contact, there was a form of interference, but not on the scale of which the grays. What you see now is the grays, the four-foot, four-and-a-half-foot-tall, you know, standard gray, which is the alien with the large black eyes and the thin extremities and the large head.

@@ -393,7 +393,7 @@ I know.
 And they're serious, and they're real. They're as real as anything you can imagine, and that would seem to indicate that's one area of investigation that you can make that would seem to indicate that there is some sort of survival after physical death.
 
 [00:46:41] Larry Dossey:  
-And I would emphasize also, Art, that people who see ghosts aren't mentally imbalanced. I've made quite a study of the data on what what we call visitations following the death of a spouse.
+And I would emphasize also, Art, that people who see ghosts aren't mentally imbalanced. I've made quite a study of the data on what we call visitations following the death of a spouse.
 
 [00:46:55] Art Bell:  
 That's right.

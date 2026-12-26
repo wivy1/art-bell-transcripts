@@ -2918,7 +2918,7 @@ Yeah, they actually have that power now. If there were not a giant tax attached 
 Oh, I got a lot of buddies that had their trucks repossessed and everything. You know, it's a couple more months, and this crap is going to hit the fan. You know.
 
 [02:30:38] Art Bell:  
-I know. Well, they've got no idea what what what is looming if trucking were to come to a screeching halt in America. America America would come to a screeching halt.
+I know. Well, they've got no idea what is looming if trucking were to come to a screeching halt in America. America America would come to a screeching halt.
 
 [02:30:46] Caller 19 (Mark):  
 Oh, you bet!
