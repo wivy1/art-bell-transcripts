@@ -2106,7 +2106,7 @@ Sure. And look at for both of you. Let me add something. I've got a fax here tha
 No. No. None of those true. Part the studies Dr. Lane originally had done in Puerto Rico because it was the only place he could find where the doctors were willing to actually do the studies. In fact, I have the study. And what he did was he took the sickest people that were the closest to death. That those were the only people that the Cuban government would allow them to work with. They gave them 30 to 60 grams a day of shark cartilage, and several recovered completely. A couple did die, but the majority of them did recover and show no signs of. right,
 
 [02:10:30] Art Bell:  
-So you you both agree then that there is benefit?
+So you both agree then that there is benefit?
 
 [02:10:33] Caller 9:  
 Yeah, that's documented in the book quite well.

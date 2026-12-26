@@ -1403,7 +1403,7 @@ Well, it wasn't a prolonged experience like like the last story, but
 just a little bit of hell.
 
 [02:19:25] Caller 10 (Howard):  
-Yeah, I couldn't make it. I—after the first time, it it happened without me wanting it.
+Yeah, I couldn't make it. I—after the first time, it happened without me wanting it.
 
 [02:19:31] Art Bell:  
 Anything like what he talked about?
@@ -1739,7 +1739,7 @@ I do.
 Well, look at the May issue, and you'll find a super article on supercavitation. Have you read it yet?
 
 [02:37:48] Art Bell:  
-No, but as in cavitation, you you mean like a submarine cavitating or a?
+No, but as in cavitation, you mean like a submarine cavitating or a?
 
 [02:37:54] Caller 16 (Geology John):  
 We're not talking about the the kind of cavitation from a screw that you want to avoid. Listen to this: the world's major navies are developing arsenals of innovative high-speed undersea weapons and vessels based on the phenomenon of supercavitation, which allows them to reduce hydrodynamic drag by traveling inside a self-generated bubble of water vapor and gas. The Russians have already deployed a rocket-powered super cavitating torpedo, the Shkval, which means squall in English, that is said to travel 230 miles per hour.

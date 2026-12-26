@@ -332,7 +332,7 @@ Sometime in the late '80s. I think. I think it did too. I think you're absolutel
 We're going to whatever is next.
 
 [00:33:28] Whitley Strieber:  
-But here's the thing about time, and about it becoming hyperconscious and getting to the point where human the human mind exits time. Does that mean that we then go back across time and rebuild ourselves, and we learn how to shift between parallel universes into the one where we want to center our attention into the one that's the most acceptable for us. Exactly what happens, I don't know, but I do know this: that the changes that are going to take place are far more fundamental than just Earth changes. I am talking about a change of mind so great that it it becomes possible for human beings to gain control over the physical environment with the mind. That the mind is about to make a gigantic evolutionary leap.
+But here's the thing about time, and about it becoming hyperconscious and getting to the point where human the human mind exits time. Does that mean that we then go back across time and rebuild ourselves, and we learn how to shift between parallel universes into the one where we want to center our attention into the one that's the most acceptable for us. Exactly what happens, I don't know, but I do know this: that the changes that are going to take place are far more fundamental than just Earth changes. I am talking about a change of mind so great that it becomes possible for human beings to gain control over the physical environment with the mind. That the mind is about to make a gigantic evolutionary leap.
 
 [00:34:29] Art Bell:  
 I was going to say evolutionary leap.
@@ -731,7 +731,7 @@ Yes
 Suggests that there can be warping of space time connected with that. However, what is strange about the Philadelphia experiment is that the intensity of the fields that we are that that that I'm talking about is far greater than anything that we can achieve now. So whether or not they could have actually gotten a magnetic field going that was that powerful, then I don't know. However, you then get immediately into the hidden or the suppressed work of Nikola Tesla, and once you start to talk about Tesla, then you get into a whole different ball of wax with regard to things like that, and the answer then becomes a lot of... ...full of the disclosure. Full of the disclosure. Simply because there's no way to tell what the significance of Project HAARP, HAARP would be to the natural environment and to the ionosphere. And they they say, well, the actual amount of energy involved is so insignificant compared to the amount of energy in the earth. But who knows?
 
 [01:07:10] Art Bell:  
-Yeah, who knows? That's right. I feel the same way. Yeah, who knows? And so you you think they may be tampering with forces that they have no moral, ethical right to be tampering with without our permission.
+Yeah, who knows? That's right. I feel the same way. Yeah, who knows? And so you think they may be tampering with forces that they have no moral, ethical right to be tampering with without our permission.
 
 [01:07:22] Whitley Strieber:  
 Without our permission, spending our money on this without this whole secret, this whole black budget, the whole thing, which is a it's a cancer that's grown up on the body of the of this American Republic, and it should be exorcised. We should we should have only a line item budget. Things that some of it can be classified, but it should be line item by line item. No more great big black hole to drop $50 billion a year into.

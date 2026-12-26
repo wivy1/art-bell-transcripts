@@ -2442,7 +2442,7 @@ Well, you know how because I've been doing it for years, and I couldn't let anyb
 Well, they have one gentleman over there, Mr. Grady, who does it by himself. But I'm sure others that do. But it just looks almost impossible.
 
 [01:46:51] Art Bell:  
-I've always resisted it. Listen, thank you. I've got to run. Thank you. That was very nice. Glad I didn't make the brain gas joke just prior to your visit. Or it might have not turned out same way at all, huh? Anyway, it is true. I run my own board. It's what we call it, a board, and do my own things. And I wouldn't know how to do anything else. To be just put in a room with a microphone, having somebody else doing the engineering, I would be so uncomfortable. It probably wouldn't work at all. Well, I think I've got some good news. If Doc Barry knows what he's talking about, sent me fax and said, "Hey, Art, KFYI will be synchronized with your 11:00 p.m. Pacific time opening starting next Monday, April 24th, first hour live. Signed, Doc Barry." Well, Doc Barry watches my program, listens to it very closely. He's one of my greatest critics. He has sent me faxes that would would would curl the hair of a street gang member, and he's been a lot of fun. So, Doc, I suspect you probably know what you're talking about. I too had had word that twenty third or fourth or fifth or something they were going to get it all synchronized. So, I I suspect that he's probably right, and that's good news. On the first-time caller line, you are on the air.
+I've always resisted it. Listen, thank you. I've got to run. Thank you. That was very nice. Glad I didn't make the brain gas joke just prior to your visit. Or it might have not turned out same way at all, huh? Anyway, it is true. I run my own board. It's what we call it, a board, and do my own things. And I wouldn't know how to do anything else. To be just put in a room with a microphone, having somebody else doing the engineering, I would be so uncomfortable. It probably wouldn't work at all. Well, I think I've got some good news. If Doc Barry knows what he's talking about, sent me fax and said, "Hey, Art, KFYI will be synchronized with your 11:00 p.m. Pacific time opening starting next Monday, April 24th, first hour live. Signed, Doc Barry." Well, Doc Barry watches my program, listens to it very closely. He's one of my greatest critics. He has sent me faxes that would would would curl the hair of a street gang member, and he's been a lot of fun. So, Doc, I suspect you probably know what you're talking about. I too had had word that twenty third or fourth or fifth or something they were going to get it all synchronized. So, I suspect that he's probably right, and that's good news. On the first-time caller line, you are on the air.
 
 [01:48:22] Caller 18:  
 Hi, I'm an air traffic controller out of Salt Lake City.
@@ -3604,7 +3604,7 @@ Yes, sir.
 Ah, about these earthquakes, we've been- well, my hair is standing up on the back of my neck, too, for a long time, and I've been- I worked from 8 to 4 in the morning, and I got you all night long every night, and this is my night off, so I got up to see if I could call you.
 
 [02:40:56] Art Bell:  
-Well, you you did it.
+Well, you did it.
 
 [02:40:57] Caller 32 (John):  
 And I wanna- I want you to first understand, I'm not trying to kid you or nothing, but I had a little experience here Saturday night or early Sunday morning.
@@ -3631,7 +3631,7 @@ And was looking at me. Well, I'm working on the assumption that these wild anima
 Yes, sir.
 
 [02:41:38] Caller 32 (John):  
-And and here I'm looking at this thing, just scared the daylights out of me. So I had my motor running, I had the radio playing, and it was unconcerned. So I just put my car in gear and I took off down the road. And here this old bird was flying out in front of me and off to the side and back and forth. And and I went up to the end of the road. There's a cul-de-sac there, and I turned around and it it flew around me and went down into the canyon into the valley.
+And and here I'm looking at this thing, just scared the daylights out of me. So I had my motor running, I had the radio playing, and it was unconcerned. So I just put my car in gear and I took off down the road. And here this old bird was flying out in front of me and off to the side and back and forth. And and I went up to the end of the road. There's a cul-de-sac there, and I turned around and it flew around me and went down into the canyon into the valley.
 
 So I drove back around the residential area a little bit, trying to figure it out. And I drove back to where I was sitting before, and I sit there in the dark. And darn if he didn't come back again.
 
@@ -3666,7 +3666,7 @@ A security guard. So you're close.
 Yeah.
 
 [02:42:41] Art Bell:  
-And you you would swear on your security guard manual this is true.
+And you would swear on your security guard manual this is true.
 
 [02:42:44] Caller 32 (John):  
 Well, this isn't the end of the story yet.
@@ -3742,7 +3742,7 @@ Oh, no kidding!
 So I was curious. It sounded like he used a laser beam.
 
 [02:46:57] Art Bell:  
-He he did. He used a laser souped up from a CD player
+He did. He used a laser souped up from a CD player
 
 [02:47:01] Caller 33 (Todd):  
 To trigger the Jacob's ladder?

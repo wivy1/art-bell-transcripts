@@ -1800,7 +1800,7 @@ Right.
 One of our members brought some advanced audio processing equipment, and we attempted to remove the electronic distortion from the tapes of the show with Victor. Although we could not clear up all of it, we were able to very clearly determine that Victor is definitely not Whitley Strieber. While on first hearing, it bears some similarity to Whitley's speech pattern, the cadence, idiomatic usage, word usage, choice, regional inflections, and other factors lead us to believe the speaker was not Whitley.
 
 [01:51:57] Caller 27 (Floyd):  
-Well, you you take the words right from my mouth.
+Well, you take the words right from my mouth.
 
 [01:52:00] Art Bell:  
 Okay,
@@ -2073,7 +2073,7 @@ Now, do you think that the Creator, whoever He is, and by whatever name He is kn
 no art, his name is Jesus, but he says, " Come, let us reason together."
 
 [01:59:33] Art Bell:  
-Well, then, then, when will that part start to come true? You see, we're killing each other over that kind of thing, and that's one of the problems that I've got with quote organized religion unquote is that is they call him whatever he is, she is whatever by a different name, and by God, if your if your God's name isn't the same as my God's name, then you better get ready for a bullet or a bomb. And I I find that very confusing, as I consider what a creator would intend. Used to the Rockies, you're on the air. Hello,
+Well, then, then, when will that part start to come true? You see, we're killing each other over that kind of thing, and that's one of the problems that I've got with quote organized religion unquote is that is they call him whatever he is, she is whatever by a different name, and by God, if your if your God's name isn't the same as my God's name, then you better get ready for a bullet or a bomb. And I find that very confusing, as I consider what a creator would intend. Used to the Rockies, you're on the air. Hello,
 
 [02:00:12] Caller 30:  
 hello, Is this Art Bell?
@@ -2286,7 +2286,7 @@ How you doing?
 I'm doing just fine, and I was just going to call you to tell you one time the most strangest thing happened. My husband and I had ordered a pizza, and it came to us wrong. And I drove back to take the pizza back, and I saw these objects up in the sky, and they kind of like just shimmered there. And I said, " Oh my God, look at that!" To a friend of mine, we kept looking, kept looking, and suddenly they ducked down, like they had fallen to the ground. I ran to the phone booth and I called my husband. I'm all excited. He goes, " Oh, come on, come on! You're just making this up." I said, " No, no, I'm not." Got the pizzas, went home, called all the airports around because we live close to the McChord Air Force Base. And they said, " No, we haven't heard of anything going down." And I'm going, " Oh my goodness! You know what did I see?" And it's like everybody says, " No, you know, there's just nothing like that." And I'm going, " You had to listen to Art Bell."
 
 [02:12:01] Art Bell:  
-Well, thank you, dear. Yeah, and I want to be very careful here. I it was a misnomer. I misspoke when I said cylindrical. I shouldn't have said that. It was round. it was a it was saucer shaped. It did not take on a defined shape of a saucer. This object was brilliantly emitting light, a glow, an extremely bright glow. But it was discernible as a circle. There is no question about it. Was discernible as a circle. Certainly was not a flare. I'm familiar with what a flare would be. It was my error to use the word cylindrical. It certainly was not. And I I understand the difference between that and a circle. And so to be clear, it was a circle. East of the Rockies, you're on the air. Good morning.
+Well, thank you, dear. Yeah, and I want to be very careful here. I it was a misnomer. I misspoke when I said cylindrical. I shouldn't have said that. It was round. it was a it was saucer shaped. It did not take on a defined shape of a saucer. This object was brilliantly emitting light, a glow, an extremely bright glow. But it was discernible as a circle. There is no question about it. Was discernible as a circle. Certainly was not a flare. I'm familiar with what a flare would be. It was my error to use the word cylindrical. It certainly was not. And I understand the difference between that and a circle. And so to be clear, it was a circle. East of the Rockies, you're on the air. Good morning.
 
 [02:12:55] Caller 33 (Doug):  
 Okay. Good morning, Mr. Bell. It's first time I had first time I've got to through. Call you. I'm calling you. I'm Doug. I'm calling you from Georgia.

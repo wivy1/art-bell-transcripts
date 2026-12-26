@@ -1654,7 +1654,7 @@ Yeah.
 From an unseen force?
 
 [01:56:43] Caller 24 (Aaron):  
-From un- nothing was there. The door was shut to the room, and and we both looked at each other and got- went to bed. And you know, I still remember like it was yesterday.
+From un- nothing was there. The door was shut to the room, and we both looked at each other and got- went to bed. And you know, I still remember like it was yesterday.
 
 [01:56:57] Art Bell:  
 Well, I mean, what happened? Did somebody turn you over and spank you, or-

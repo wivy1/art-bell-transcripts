@@ -2286,7 +2286,7 @@ Yeah, and then I said to myself, "I'm going to catch this sucker because I'm not
 With my antennas.
 
 [01:58:31] Caller 9 (Albert):  
-Exactly. So, you know, I it stood there for a moment and it was stunned and it was just staring back at me, and then it turned towards the left and walked towards the edge of the roof, hopped off with, and this, it's not an easy jump, you know, but it it hopped off and I could hear it hit the ground, and I went out towards the front of the garage and by the time I made it to the front, it was gone, nowhere to be found.
+Exactly. So, you know, I it stood there for a moment and it was stunned and it was just staring back at me, and then it turned towards the left and walked towards the edge of the roof, hopped off with, and this, it's not an easy jump, you know, but it hopped off and I could hear it hit the ground, and I went out towards the front of the garage and by the time I made it to the front, it was gone, nowhere to be found.
 
 [01:58:59] Art Bell:  
 What about foot? What about footprints?
@@ -2579,7 +2579,7 @@ Yeah, I've been, I've been in the, I've gone right through that countryside actu
 You probably have passed our old house in. It's next to Tsuchiura. And
 
 [02:19:49] Art Bell:  
-Yeah, as you as you move out of Tokyo by train, you you do that. You pass right through rice paddies.
+Yeah, as you as you move out of Tokyo by train, you do that. You pass right through rice paddies.
 
 [02:19:54] Caller 12 (Dave):  
 Yes, yes, and and nobody walks the train tracks because those were those. So so this guy, I've never seen him since. But this guy was a ghost. This guy was a ghost, and he saved my life. To this day, I'm 50 years old. I look back and I think about that experience all the time.

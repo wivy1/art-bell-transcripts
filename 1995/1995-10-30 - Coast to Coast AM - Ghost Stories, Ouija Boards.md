@@ -873,13 +873,13 @@ Sure.
 And then he jumped up again and did the same thing again and went down like someone hit him in the head with a ball bat. And it was frightening. The hair on my head went up. His eyes were rolling back. He was foaming at the mouth.
 
 [01:08:08] Art Bell:  
-You're saying it was like he he was in combat with a with some force.
+You're saying it was like he was in combat with a with some force.
 
 [01:08:11] Caller 8 (Jeff):  
 I don't know what was going on, but what I can say that really frightened me was he was speaking out of his own mouth and cursing me and doing all this, but there were multiple voices coming out. Sometimes there were one, sometimes it sounded like two or three or five or six.
 
 [01:08:32] Caller 8 (Jeff):  
-And then he he stopped breathing, and the guy was foaming at the mouth. And that... I went down, I checked his pulse and all that. I had to give him CPR, get him breathing again, and I had to run over. He pulled the phone out of the wall. I had to run over to the neighbors and ask them to call the cops, and then the cops, the fire department, the EMTs, all of them came over. They took him off to ER, and I thought, well, you know, when he was talking to me, it just, it was, it was horrible. It was something I can't even explain.
+And then he stopped breathing, and the guy was foaming at the mouth. And that... I went down, I checked his pulse and all that. I had to give him CPR, get him breathing again, and I had to run over. He pulled the phone out of the wall. I had to run over to the neighbors and ask them to call the cops, and then the cops, the fire department, the EMTs, all of them came over. They took him off to ER, and I thought, well, you know, when he was talking to me, it just, it was, it was horrible. It was something I can't even explain.
 
 [01:09:15] Art Bell:  
 What would you say? Would you think he was possessed, or was he being beaten by some outside force?
@@ -2629,7 +2629,7 @@ Huh.
 [02:39:28] Caller 26:  
 And well, let's see. The first time I was sent to NASA Bay there, and got to talk with some of the Air Force's people and some of the government's people, and they'd tell us, "Oh, well, you know, what you seen was an electrical phenomenon that was caused by, you know different types of gravity and all you know, just a bunch of junk." The second time I was told it was some sort of fluorescent stuff caused by the ocean.
 
-But personally, I mean, believe me, I've jumped out of too many helicopters and hit that water and some cold stuff and some warm stuff, and that there was a cold that you would never forget. And it it was just that real.
+But personally, I mean, believe me, I've jumped out of too many helicopters and hit that water and some cold stuff and some warm stuff, and that there was a cold that you would never forget. And it was just that real.
 
 [02:40:11] Art Bell:  
 I hear you, sir, and I believe you.

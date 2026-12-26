@@ -55,7 +55,7 @@ Well, the coverage is very intriguing because you're getting a lot of conflictin
 All right. Well, I was getting all kinds of reports about C-SPAN. C-SPAN said, "Well, we didn't cover it." Then they said, "We did cover it, but we're not going to broadcast it." This is what they were telling people.
 
 [00:06:24] Richard C. Hoagland:  
-Well, what I find bizarre is if if they're not going to broadcast it, why bother to show up? That's why. And why show up? You know, we we started at nine a.m. They didn't show up till ten thirty. We went to eleven fifteen, actually eleven twenty, and then the press club had to, you know, ask us to close down because they had another event happening in 40 minutes. There was a major banquet taking place, and this was at the grand ballroom. This was the center stage of the press club, where lots of other events are scheduled. So they were very kind to us to give us another twenty minutes over the time that we had reserved. But why show up if you're not going to put it on the air?
+Well, what I find bizarre is if if they're not going to broadcast it, why bother to show up? That's why. And why show up? You know, we started at nine a.m. They didn't show up till ten thirty. We went to eleven fifteen, actually eleven twenty, and then the press club had to, you know, ask us to close down because they had another event happening in 40 minutes. There was a major banquet taking place, and this was at the grand ballroom. This was the center stage of the press club, where lots of other events are scheduled. So they were very kind to us to give us another twenty minutes over the time that we had reserved. But why show up if you're not going to put it on the air?
 
 [00:06:58] Art Bell:  
 I agree. I agree. And there were thousands of angry phone calls to C-SPAN. I know a few things. C-SPAN put in a special telephone response thing just for you. And so there was a very great deal going on. Did anybody tape that?
@@ -388,7 +388,7 @@ That was one of the questions a lot of people asked when they look at the pictur
 f-stop,
 
 [00:37:09] Ken Johnston:  
-Yeah, the f-stop to the point to where it it caused the sky and everything to be totally black. That's the story we were given. That's the explanation I gave up until just recently.
+Yeah, the f-stop to the point to where it caused the sky and everything to be totally black. That's the story we were given. That's the explanation I gave up until just recently.
 
 [00:37:19] Art Bell:  
 And what is your more recent explanation?
@@ -841,7 +841,7 @@ There has been, and what I'm going to ask her to do is to basically, at the next
 You bet.
 
 [01:13:10] Richard C. Hoagland:  
-But you, with executive order, can give everyone clemency, no blame. Nobody's sitting in front of Senate hearings. Let's just find out what we really have, and let's move on. And Sarah McClendon is the person I'm going to ask to do this, and with more, you know, education here in what she's seeing, I know that she's going to agree to do that. So we are making progress now. There's something else I got to tell Ken because we're on two different floors of this hotel overlooking the Capitol, and this happened before you know that we went on the air. So he he does not know this. We have a date, Ken, tomorrow afternoon between four and seven to meet with a major, the executive producer of one of the major television network news shows here in Washington, to discuss your being interviewed by a major network anchor regarding what we are talking about this evening.
+But you, with executive order, can give everyone clemency, no blame. Nobody's sitting in front of Senate hearings. Let's just find out what we really have, and let's move on. And Sarah McClendon is the person I'm going to ask to do this, and with more, you know, education here in what she's seeing, I know that she's going to agree to do that. So we are making progress now. There's something else I got to tell Ken because we're on two different floors of this hotel overlooking the Capitol, and this happened before you know that we went on the air. So he does not know this. We have a date, Ken, tomorrow afternoon between four and seven to meet with a major, the executive producer of one of the major television network news shows here in Washington, to discuss your being interviewed by a major network anchor regarding what we are talking about this evening.
 
 [01:14:06] Ken Johnston:  
 Does that mean I'm going out on that limb a little further?
@@ -2375,7 +2375,7 @@ Oh come on!
 And if you if you are, I want to bid for your thumb as a relic. I'm, you know, you're not using it any longer. So
 
 [02:58:45] Art Bell:  
-A pickled thumb. All right, sir. Yeah, thank you. That's great. Canonized, pickled thumb, put on display somewhere. I have not had luck with this hand. I have just not had luck with this hand. But it figures. I mean, it's my right hand. It's the one I use. And if it's not a thumb, then it's a cat. This cat really got me. I mean, you you guys have no idea. It's like I I'll count them for you. One, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen total puncture marks. Punctures, serious, deep punctures. Thirteen of them. Now you would think that I would be willing to quit after half that number, but it happened in a flash. It's like I grabbed the cat. He turned around and sunk his teeth in. And how stupid is it? Three seconds later, you know, I realized I had been bitten. But three seconds later, he's trying to get away because of course I dropped him when he bit me. Normal human reaction. I grabbed him again. He bit me again. Now that's stupid. First time caller line. You're on the air. Hi.
+A pickled thumb. All right, sir. Yeah, thank you. That's great. Canonized, pickled thumb, put on display somewhere. I have not had luck with this hand. I have just not had luck with this hand. But it figures. I mean, it's my right hand. It's the one I use. And if it's not a thumb, then it's a cat. This cat really got me. I mean, you guys have no idea. It's like I I'll count them for you. One, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen total puncture marks. Punctures, serious, deep punctures. Thirteen of them. Now you would think that I would be willing to quit after half that number, but it happened in a flash. It's like I grabbed the cat. He turned around and sunk his teeth in. And how stupid is it? Three seconds later, you know, I realized I had been bitten. But three seconds later, he's trying to get away because of course I dropped him when he bit me. Normal human reaction. I grabbed him again. He bit me again. Now that's stupid. First time caller line. You're on the air. Hi.
 
 [03:00:04] Caller 24:  
 Hi, Art.
@@ -2423,7 +2423,7 @@ I would imagine there is. Yes, that that does not translate to they have been he
 Yeah,
 
 [03:01:12] Art Bell:  
-All right. Well, thank you very much. You know, people misinterpret a lot of what I say and do, and they they generally translate a lot of the material that I have on the air into my belief system. Well, just isn't necessarily so. I am a person who searches for truth, wherever it may lead, and I have not found the end of the path with regard to aliens. I have no idea whether there are aliens. I have no absolute proof there are, or that they've ever been here, or are here now. I don't. I present people who talk about it, who deliver evidence, who deliver artifacts, who deliver testimony, but until I lay my hands on a gray, or I get to run my hand over their rugged little reptilian skin, I'm not going to know for sure. And that applies to just about everything I go after on this program. Just because I investigate it does not, and should not, in your mind or anybody else's, translate to I believe in the following. I'll tell you when I believe in something. Wildcard line, you're on the air. Hello.
+All right. Well, thank you very much. You know, people misinterpret a lot of what I say and do, and they generally translate a lot of the material that I have on the air into my belief system. Well, just isn't necessarily so. I am a person who searches for truth, wherever it may lead, and I have not found the end of the path with regard to aliens. I have no idea whether there are aliens. I have no absolute proof there are, or that they've ever been here, or are here now. I don't. I present people who talk about it, who deliver evidence, who deliver artifacts, who deliver testimony, but until I lay my hands on a gray, or I get to run my hand over their rugged little reptilian skin, I'm not going to know for sure. And that applies to just about everything I go after on this program. Just because I investigate it does not, and should not, in your mind or anybody else's, translate to I believe in the following. I'll tell you when I believe in something. Wildcard line, you're on the air. Hello.
 
 [03:02:30] Caller 25 (Charlie Liberal):  
 Ah, Charlie, liberal in California.
@@ -2573,7 +2573,7 @@ Ah, yes.
 I was thinking she has a Galwan, a Perno, and she just laughs at bad news.
 
 [03:10:14] Art Bell:  
-Ah, it it really is true, and probably at at the both of us, Elizabeth.
+Ah, it really is true, and probably at at the both of us, Elizabeth.
 
 [03:10:20] Caller 27 (Elizabeth):  
 Well, you know, there are solutions or at least mitigations. You know, I'm fairly well-read. For every single thing that has been brought up on this show, and many of these solutions are synchronistic, but we're not just not thinking about it. For example, if we implemented the hemp plan, we would solve the biomass problem, save the old growth, raise the sperm count, close the ozone hole, because there wouldn't be any more chlorinated hydrocarbons or xenoestrogens, and we put a half a trillion a year into the economy. But we can't grow hemp, and we can't save the forest, and we can't save the sperm, and we can't make farmers rich, and we can't save ourselves because the Christians are politically organized to stop us. You know, they're afraid we'll smoke that bale of hemp it would take to have a mild high.

@@ -176,7 +176,7 @@ This is before the Big Bang. We all believe in our own God. I call I call him th
 Yes.
 
 [00:13:52] Caller 2 (Russ):  
-When the Creator, when the Creator started, he had a thought to create everything from nothing. Now you have to realize in the existence of the Creator, the Creator is surrounded by energy. So when he created, he started with a sphere, an empty sphere, which is our universe, but it was completely empty. The only thing that penetrated that sphere, that bubble, was the energy that surrounded the creator. This energy was a frequency. The frequency, because of the mass of the bubble, compressed, and it compressed and compressed into matter. The matter started to pull towards each other and compress. As the matter started getting more and more dense, it it started to create an energy within, and because there was nowhere for the energy to go, it exploded into the Big Bang, and if you think about it, that free energy that you're talking about-if you can compress that matter and get it to the point of explosion, just before the point of explosion, that's where your energy is. Anyway, the big explosion happens. The molting matter blows up and starts in this molting state of, you know, molting matter is blown out into into the bubble, and in its in its molting state, it's like a blob of jello. Finally, it it starts to starts to
+When the Creator, when the Creator started, he had a thought to create everything from nothing. Now you have to realize in the existence of the Creator, the Creator is surrounded by energy. So when he created, he started with a sphere, an empty sphere, which is our universe, but it was completely empty. The only thing that penetrated that sphere, that bubble, was the energy that surrounded the creator. This energy was a frequency. The frequency, because of the mass of the bubble, compressed, and it compressed and compressed into matter. The matter started to pull towards each other and compress. As the matter started getting more and more dense, it started to create an energy within, and because there was nowhere for the energy to go, it exploded into the Big Bang, and if you think about it, that free energy that you're talking about-if you can compress that matter and get it to the point of explosion, just before the point of explosion, that's where your energy is. Anyway, the big explosion happens. The molting matter blows up and starts in this molting state of, you know, molting matter is blown out into into the bubble, and in its in its molting state, it's like a blob of jello. Finally, it it starts to starts to
 
 [00:15:47] Art Bell:  
 Break up.
@@ -287,7 +287,7 @@ Hey, I had a quick little story about something that happened to me about 10 to 
 Demons. All right. Demons. What happened?
 
 [00:23:07] Caller 4 (Mike):  
-Well, this was like some some time ago. Me and my sister was present. She was well above age, so I know this wasn't something I was just imagining. I'm going to tell it to you just how it happened, and let you take it from there. Well, basically, we were in the room discussing things in one of the back bedrooms, and we had three dogs in the house. All three dogs scattered towards the room, went under the bed, and in the other room, and then this red light appeared underneath the door. And as I was pushing the door, trying to close it, something was pushing back towards me. Back. That's really about all I I can remember about it because it was such a long time ago. Other than the fact that it was scary, and when I rebuked it with the Bible, it went away.
+Well, this was like some some time ago. Me and my sister was present. She was well above age, so I know this wasn't something I was just imagining. I'm going to tell it to you just how it happened, and let you take it from there. Well, basically, we were in the room discussing things in one of the back bedrooms, and we had three dogs in the house. All three dogs scattered towards the room, went under the bed, and in the other room, and then this red light appeared underneath the door. And as I was pushing the door, trying to close it, something was pushing back towards me. Back. That's really about all I can remember about it because it was such a long time ago. Other than the fact that it was scary, and when I rebuked it with the Bible, it went away.
 
 [00:24:08] Art Bell:  
 Well, what? Oh, I see. So it never got you.
@@ -320,7 +320,7 @@ Like little Damien,
 Since I've moved away,
 
 [00:25:00] Art Bell:  
-Well, that wouldn't matter once it's in you, brother. It's there. So you you check that mirror and you let me know.
+Well, that wouldn't matter once it's in you, brother. It's there. So you check that mirror and you let me know.
 
 [00:25:09] Caller 4 (Mike):  
 Okay.
@@ -992,7 +992,7 @@ We'll call it, and it would do a lot of searching on the web and come to conclus
 No, it's more of a data gatherer at that stage. Then our then once the data comes back here in vast quantities, all of which is text, by the way, because we don't care about images, because what we're really after is an emotional quantity here to be able to quantify the emotions with which people might be dealing with a particular subject. And so once that brings back all that that information, then I have all these prolog programs that go through and compare it. That is, compare the words that have been brought back with a much augmented version of the Oxford English Dictionary. I went through a number of years ago for another software project and obtained a copy of 110,000. English word lexicon from Oxford, and I've supplemented that by putting emotional values to the words. Then we then we make these little matrices and make some decisions, and populate it in a sort of a CAD program, and then we make conclusions.
 
 [00:53:35] George Ure:  
-Yeah, let me explain so I can and listeners can visualize it a little bit. What ends up happening is after after Clif deploys the webbots, they send back this huge pile of information, and then what Clif does is he goes through based on timestamps and all the other things involved in this, and builds in three-dimensional model space. If you if you picture a loaf of bread, each slice of bread becomes a layer in what we call model space, and it's actually fairly large. It's what thirty feet or so square. Clif, sixty, sixty. Okay, so so so this model space gives you a way of looking at collections of dots, and as the collections of dots change over time, you you see entities. An entity is a collection of dots. Where as you look through this loaf of bread, you'll see maybe halfway down the loaf, all of the dots coalesce into a single area of the of the slice of bread, and over time you can see shifts of language this way.
+Yeah, let me explain so I can and listeners can visualize it a little bit. What ends up happening is after after Clif deploys the webbots, they send back this huge pile of information, and then what Clif does is he goes through based on timestamps and all the other things involved in this, and builds in three-dimensional model space. If you if you picture a loaf of bread, each slice of bread becomes a layer in what we call model space, and it's actually fairly large. It's what thirty feet or so square. Clif, sixty, sixty. Okay, so so so this model space gives you a way of looking at collections of dots, and as the collections of dots change over time, you see entities. An entity is a collection of dots. Where as you look through this loaf of bread, you'll see maybe halfway down the loaf, all of the dots coalesce into a single area of the of the slice of bread, and over time you can see shifts of language this way.
 
 [00:54:55] Art Bell:  
 Shifts of language.
@@ -1091,13 +1091,13 @@ Berg as an
 Oh, Berg, the debt Berg. Yes.
 
 [01:00:03] George Ure:  
-Yeah. In long wave economics, this is kind of a weird one. I'm sure to listen to tonight. In long wave economics, you you can look at accumulated debt over a long wave period.
+Yeah. In long wave economics, this is kind of a weird one. I'm sure to listen to tonight. In long wave economics, you can look at accumulated debt over a long wave period.
 
 [01:00:16] Art Bell:  
 Right.
 
 [01:00:17] George Ure:  
-When you have a big depression like the 30s, you you repudiate a lot of debt, and since the 30s we've been compounding debt, and at some point debt has to roll over.
+When you have a big depression like the 30s, you repudiate a lot of debt, and since the 30s we've been compounding debt, and at some point debt has to roll over.
 
 [01:00:28] Art Bell:  
 Yes.
@@ -1286,7 +1286,7 @@ Yes,
 That's where you've got pieces of information.
 
 [01:19:10] Art Bell:  
-That is a very good analogy. Spread spectrum is transmitting, perhaps sequentially, on many, many, many, many frequencies at once. So there's just a sort of a general rise in the noise floor if you can measure anything at all. If you happen to be listening on a scanner or something like that, I mean spread spectrum to the individual frequency is almost transparent. You you just don't even know it's there.
+That is a very good analogy. Spread spectrum is transmitting, perhaps sequentially, on many, many, many, many frequencies at once. So there's just a sort of a general rise in the noise floor if you can measure anything at all. If you happen to be listening on a scanner or something like that, I mean spread spectrum to the individual frequency is almost transparent. You just don't even know it's there.
 
 [01:19:34] George Ure:  
 Exactly, and and that's really what in a sense what Princeton's doing. They're picking up the change in the noise as as a burst of spread goes by.
@@ -1373,7 +1373,7 @@ Oh,
 And and I I forwarded to you a timestamp copy of of which which was sent back to me at my request by some friends in the military, and I forwarded that to you. Please don't use their name or or which unit and and so forth. But it documents that we forecast what seemed like well appears to have been the northeast power outage 45 days before it took place. The timestamp that you have is July two at 1:50 p.m.
 
 [01:27:41] Art Bell:  
-What did you at that time say was going to happen. You you looked at all the information and concluded that there was going to be a power outage.
+What did you at that time say was going to happen. You looked at all the information and concluded that there was going to be a power outage.
 
 [01:27:50] George Ure:  
 Well, not exactly. Clif had in late June done a scaled down run of the web bots looking for the next terrorist attack.
@@ -1931,7 +1931,7 @@ I'm just just noticing, you know, you you had the thing from that gold group. We
 Wow.
 
 [02:01:10] George Ure:  
-And so one of the one of the real questions is, gosh, we here we've got this really cool technology, and the threats to it are one we could be right, and and the Fed could become irrelevant along with the U.S. standing as the global reserve currency. Then there's the dropping number of what was the dropping number of servers. I think we've seen it stabilize, and I think we'll see growth resume. But then there's the issue of taxation. When something gets successful enough,
+And so one of the one of the real questions is, gosh, we here we've got this really cool technology, and the threats to it are one we could be right, and the Fed could become irrelevant along with the U.S. standing as the global reserve currency. Then there's the dropping number of what was the dropping number of servers. I think we've seen it stabilize, and I think we'll see growth resume. But then there's the issue of taxation. When something gets successful enough,
 
 [02:01:44] Art Bell:  
 That's right.
@@ -2288,7 +2288,7 @@ No, but a person has to maintain their own integrity and morality, regardless of
 Ooh, well, that's right. I don't mean to be. No, I look. I have no problem with such a stand. But after all, you guys did approach this from an economic point of view when you started, and before you ran into the larger picture, this was about making money. Now,
 
 [02:37:29] Clif High:  
-Correct, and to that extent it it still is but there was always that that level of emotional or intellectual curiosity about it and I was never going to use it in any immoral way to make money.
+Correct, and to that extent it still is but there was always that that level of emotional or intellectual curiosity about it and I was never going to use it in any immoral way to make money.
 
 [02:37:41] George Ure:  
 On the other hand, Art, I've actually tried.

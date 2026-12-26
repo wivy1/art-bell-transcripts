@@ -2355,7 +2355,7 @@ Is that I don't I am not certain that he understands the intensity of the fire t
 Well, he seems pretty isolated in his own world, like writers tend to be, which is good as far as I'm concerned.
 
 [03:19:39] Art Bell:  
-Yeah, but see, he's a pilot. Thank you. He's a pilot for a major airline. You know, he flies the big planes. To use his words, seven thirty sevens and bigger. Okay, we'll leave it at that. That's a very serious career, and I'm not sure that he understands the intensity of the light he has lit. There are a lot of people out there, strange universe, and all the rest of them that are going to now beat a path to his door. And there's going to be video requested and taken, and his publicity profile is going to go through the roof. And when it does, I fear his career might be at risk. So I hope he's okay. However, you know what? I agree with him. The information that he imparted was so important that really everything else pales by comparison, and he says he's working for a good company that will understand. I I hope that is so. West of the Rockies, you're on the air. Hi.
+Yeah, but see, he's a pilot. Thank you. He's a pilot for a major airline. You know, he flies the big planes. To use his words, seven thirty sevens and bigger. Okay, we'll leave it at that. That's a very serious career, and I'm not sure that he understands the intensity of the light he has lit. There are a lot of people out there, strange universe, and all the rest of them that are going to now beat a path to his door. And there's going to be video requested and taken, and his publicity profile is going to go through the roof. And when it does, I fear his career might be at risk. So I hope he's okay. However, you know what? I agree with him. The information that he imparted was so important that really everything else pales by comparison, and he says he's working for a good company that will understand. I hope that is so. West of the Rockies, you're on the air. Hi.
 
 [03:20:56] Caller 25:  
 Hi. How's it going, Art?
@@ -2442,7 +2442,7 @@ You know those airplanes? You kind of like put the rubber band through and wind 
 Oh yeah.
 
 [03:22:50] Caller 26 (Bill):  
-Okay. Now you you take a clothes hanger, you build it into like a horseshoe, put a rubber band on each end with a paper clip in the middle, wind that up, stick it in an envelope.
+Okay. Now you take a clothes hanger, you build it into like a horseshoe, put a rubber band on each end with a paper clip in the middle, wind that up, stick it in an envelope.
 
 [03:23:00] Art Bell:  
 Yes.
@@ -2538,7 +2538,7 @@ Right.
 I appreciate your call, sir. Thank you. East of the Rockies, you're on the air. Good morning.
 
 [03:26:47] Caller 29:  
-Good morning. Last night you had a woman on who was talking about your guest the other night, Stan, and you said that theomatics was the same thing as what he was talking about, and it's not. I don't know if I have time to explicate the distinction between them, but he was talking about the what these researchers at the University of Haifa have come up with all the coded messages. In other words, you you go like every forty nine spaces and take a Hebrew letter and you'll come up with the word Hitler or cannibal or
+Good morning. Last night you had a woman on who was talking about your guest the other night, Stan, and you said that theomatics was the same thing as what he was talking about, and it's not. I don't know if I have time to explicate the distinction between them, but he was talking about the what these researchers at the University of Haifa have come up with all the coded messages. In other words, you go like every forty nine spaces and take a Hebrew letter and you'll come up with the word Hitler or cannibal or
 
 [03:27:23] Art Bell:  
 Right.

@@ -1294,7 +1294,7 @@ Yes.
 But anyway, the government doesn't know what these are. But we had to try. The psi-spy unit had to had to try its best when we were approached by our oversight committee to gain some insight into these things, as we've talked about many times on your show. Where were we?
 
 [02:01:26] Art Bell:  
-A mind is a terrible. Well, I I mean, basically, we were with fast walkers, we were with contact coming in August in North America, or you know, a CE3. Oh no,
+A mind is a terrible. Well, I mean, basically, we were with fast walkers, we were with contact coming in August in North America, or you know, a CE3. Oh no,
 
 [02:01:38] Edward A. Dames:  
 No! I now I remember. You wanted to know why some of these hot zones? That's right. Hot zones. Okay.

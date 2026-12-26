@@ -176,7 +176,7 @@ I remember that. What a flop!
 Yeah, for a six magnitude or better to hit by the end of 1992, and it still has not happened. And that almost was the end of the USGS. They almost lost their funding a couple of years ago with this, what I call the contraction of America.
 
 [00:13:10] Art Bell:  
-Well, so you you either would go to the press, the press would more likely come to you,
+Well, so you either would go to the press, the press would more likely come to you,
 
 [00:13:15] Jim Berkland:  
 Yeah,
@@ -587,7 +587,7 @@ Well, for Northern California, I think we're 20 or 30 years away. The last major
 Wow.
 
 [00:36:18] Jim Berkland:  
-And it it was slightly larger than the 1906 earthquake, probably an 8.4.
+And it was slightly larger than the 1906 earthquake, probably an 8.4.
 
 [00:36:27] Art Bell:  
 So so what would you say when it does come in Southern California? Gordon Scallion has talked about a gigantic magnitude quake,
@@ -1047,7 +1047,7 @@ And that's within the next well, through July six,
 Eight days. Yes. For example, the highest tidal force in the history of the world since 1600 to the year 2200. It's in a book by Dr. Fergus Wood, a former leader with the they used to call it U.S. Coast and Geodetic Survey, and then became the National Oceanic and Atmospheric Administration. Anyway, is a genius and a master meteorologist, oceanographer, and geophysicist. Anyway, this book shows all of my seismic windows, and I didn't run across it until about 1979 after I've been doing it for 5 years. So, in that book, he described the strongest tidal force that in this 600-year period, has occurred on January 4, 1912. So as soon as I saw that date, guess what the first thing I did? Went to the earthquake records. And in the U.S. earthquake book, published every few years by the Department of Interior, they had listed for 1912, 1913 only two quakes for California, Nevada. One was in December of 1912, down near Oxnard, about a 5. But the stronger quake, the strongest in two years in two states, was near Bishop, about a 5.5. It was felt strongly in Fresno and Bakersfield, and that was on January 4, 1912, the day of the maximum tidal force in 600 years. And so I brought this information to my friends at the USGS, and they said, Jim, haven't you heard of coincidence? And I said, yes, I've also heard of corroborative evidence.
 
 [01:11:55] Art Bell:  
-And yes, I mean, after all, Jim, you've been doing this so long now, so long now that it it is science. I mean, how can they deny that it's science?
+And yes, I mean, after all, Jim, you've been doing this so long now, so long now that it is science. I mean, how can they deny that it's science?
 
 [01:12:05] Jim Berkland:  
 Well, when they say I'm lucky, then I say, well, isn't lucky rather a mystical concept?
@@ -1106,7 +1106,7 @@ Huh. Well, also I wanted to ask Art if he was that on Okinawa. Trying to remembe
 Yeah, I went through some whiz bangers there, sir. Yeah, you bet. I was working, Jim, at a radio station KSBK in Naha, Okinawa. You know where Okinawa is. And we had a big, we had a microphone. You know, one of those old RCA ribbon microphones. It's a big mic, and it was hung from the ceiling by a tripod. In other words, three wires that came down from the ceiling. Yeah. And held held the mic right in front of us, and I'll tell you, you get some big earthquakes over there. Loose teeth. And I was oh, that's right I was on the air and I watched this microphone take off toward the wall which was about four or five feet away and head back toward me and I screamed and ducked and I would have knocked my teeth out yeah you know I just got down on the floor and rode that one out so I've been through some pretty big ones
 
 [01:16:40] Jim Berkland:  
-Well when a 6.2 Morgan Hill quake hit my plumb bob began to sort of box the compass it swung further and further towards the window and it actually began to touch the window and so I shouldn't have gotten next to the plate glass but I did and I cushioned it and brought it back to a resting point and and it continued to then build up the swing again but never got as far as the window but Mike my colleague said well I'm sure glad you took it so easy because I'd have been scared if we hadn't been next to you. All
+Well when a 6.2 Morgan Hill quake hit my plumb bob began to sort of box the compass it swung further and further towards the window and it actually began to touch the window and so I shouldn't have gotten next to the plate glass but I did and I cushioned it and brought it back to a resting point and it continued to then build up the swing again but never got as far as the window but Mike my colleague said well I'm sure glad you took it so easy because I'd have been scared if we hadn't been next to you. All
 
 [01:17:08] Art Bell:  
 Right, here we go again. West of the Rockies, you're on the air with Jim Berkland. Hi.
@@ -1358,7 +1358,7 @@ And as soon as he published on it, he was attacked rather viciously by his colle
 Sure,
 
 [01:32:39] Jim Berkland:  
-But the attack time is what was critical, and they were analyzing the wrong end of the situation. And he had a chapter there about the Earth and the geophysical environment. Some articles about the quakes. Here's something that relates directly to the Moon. When the astronauts landed on the Moon, about the first three times, they put seismographs there, and we established without any question there are lunar quakes. There are moon quakes, and they occur almost all at the time of the monthly perigee, when the Earth gravity is strongest because you're closest to the Moon. And when I went, say, when I first heard about that, about 1976, and I'd only been at my studies for 2 years. At that point, after I get here's great corroboration. Again, I hear, well, come on. The the Earth is 81 times as massive as the Moon, so it's easy to see how the Earth gravity could trigger moonquakes. But you couldn't turn that around. I said, come on. Now the Moon doesn't have a liquid core. It doesn't have moving plates. It doesn't have active volcanoes that we know about. The Earth has all of those. So if you had a the Earth the Earth is like a growing baby and the Moon is like an old man. If you had this baby and an old man lying on a cot side by side, and you you stroked each of their soles of their feet with a feather, where would you going to get the reaction?
+But the attack time is what was critical, and they were analyzing the wrong end of the situation. And he had a chapter there about the Earth and the geophysical environment. Some articles about the quakes. Here's something that relates directly to the Moon. When the astronauts landed on the Moon, about the first three times, they put seismographs there, and we established without any question there are lunar quakes. There are moon quakes, and they occur almost all at the time of the monthly perigee, when the Earth gravity is strongest because you're closest to the Moon. And when I went, say, when I first heard about that, about 1976, and I'd only been at my studies for 2 years. At that point, after I get here's great corroboration. Again, I hear, well, come on. The the Earth is 81 times as massive as the Moon, so it's easy to see how the Earth gravity could trigger moonquakes. But you couldn't turn that around. I said, come on. Now the Moon doesn't have a liquid core. It doesn't have moving plates. It doesn't have active volcanoes that we know about. The Earth has all of those. So if you had a the Earth the Earth is like a growing baby and the Moon is like an old man. If you had this baby and an old man lying on a cot side by side, and you stroked each of their soles of their feet with a feather, where would you going to get the reaction?
 
 [01:33:57] Art Bell:  
 Yes, exactly. All right, wildcard line. You're on the air with Jim Berkland. Hello.
@@ -1399,7 +1399,7 @@ So if you don't want to have the federal government pay over an eight point oh f
 [01:36:34] Art Bell:  
 All right. We get it. Well, that sounds like a conspiracy theory regarding insurance companies.
 
-Yeah, it it really does, doesn't it? But but there have not been. What would happen, Jim, if an eight point? I mean, she was wielding numbers around there.
+Yeah, it really does, doesn't it? But but there have not been. What would happen, Jim, if an eight point? I mean, she was wielding numbers around there.
 
 [01:36:48] Jim Berkland:  
 Yeah.
@@ -1630,7 +1630,7 @@ But not along the fault. Yeah. It's like like a landslide.
 Yeah.
 
 [01:51:41] Jim Berkland:  
-This kind of thing. Yeah, you can slip in and it can move and and crush you. And and the houses were built pretty good on pretty well on Turnagain Heights. They just moved around like little toys. And that whole thing moves towards the Knik Arm. And then did you hear what happened about 10 years ago? They decided instead of keeping that a park, they were going to go back and develop it again.
+This kind of thing. Yeah, you can slip in and it can move and crush you. And and the houses were built pretty good on pretty well on Turnagain Heights. They just moved around like little toys. And that whole thing moves towards the Knik Arm. And then did you hear what happened about 10 years ago? They decided instead of keeping that a park, they were going to go back and develop it again.
 
 [01:52:01] Art Bell:  
 Well,
@@ -2009,7 +2009,7 @@ Right.
 But anyway, to my friends and the people that I could talk to and explain the background, everything, and they just wouldn't read it as an article in the newspaper. I told them I expected a six and a half to seven, but you can imagine the criticism I've taken from some of my critics, saying you didn't predict the World Series quake because you only said it'd be up to a six, and it was a seven.
 
 [02:11:24] Art Bell:  
-So you you were thinking about that?
+So you were thinking about that?
 
 [02:11:25] Jim Berkland:  
 Oh yes, definitely. You have to be. In fact, there was a lady here after the quake. USA Today came out to interview me, and they said, "Well, what good does it really do to predict earthquakes?" And I said, "Well, talk to this lady over in Campbell about four days before the quake." She said, "Well, should I take down my china?" And I said, "Well, if you've ever really seriously considered it, now's the time."

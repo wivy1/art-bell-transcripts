@@ -131,7 +131,7 @@ And so I will frequently say to my network, you know, people, news magazines, an
 Well, I completely understand what you're saying there. It was interesting. The first couple of times, you know, I would have a hard time going into the deeper meditative states, and but finally it seemed like it started to work. We developed sort of a rhythm, and it was as if, too, Art, that I felt Master Saint Germain with me. You know, guiding me in a sense, saying like, you know, just hold on, you know, we'll get you there. This this will work out.
 
 [00:18:46] Art Bell:  
-Obviously, he wanted the information out, so he he made you comfortable. I bet you, that's how it worked.
+Obviously, he wanted the information out, so he made you comfortable. I bet you, that's how it worked.
 
 [00:18:53] Lori Toye:  
 I think so.
@@ -383,7 +383,7 @@ Get out a pencil or a paper, and paper if you would please. Her website is so to
 Hi, Art.
 
 [00:42:07] Art Bell:  
-Basically, everybody, Lori was shown what a future North America will look like years ago. It came to her in dreams. It was taught to her by ascended masters. She finally ended up, and we really didn't tell this story, Lori. You you were so committed to wanting to get this information out that you sold your house, didn't you?
+Basically, everybody, Lori was shown what a future North America will look like years ago. It came to her in dreams. It was taught to her by ascended masters. She finally ended up, and we really didn't tell this story, Lori. You were so committed to wanting to get this information out that you sold your house, didn't you?
 
 [00:42:34] Lori Toye:  
 Yeah, I did. And I spent about three days alone thinking that over if I wanted to do that or not.
@@ -452,7 +452,7 @@ It feels like we're walking on a precipice.
 I believe we are.
 
 [00:45:15] Lori Toye:  
-I believe we are too. I, the masters, continue to say that our choices will make all the difference right now. Maybe in how we walk, if we walk with grace do not walk with grace, it it will be a very interesting time.
+I believe we are too. I, the masters, continue to say that our choices will make all the difference right now. Maybe in how we walk, if we walk with grace do not walk with grace, it will be a very interesting time.
 
 [00:45:31] Art Bell:  
 All right, I think without putting honey over it, I'd like to hear what's coming and your best guess about when.
@@ -503,7 +503,7 @@ I don't know, Art, and and the masters never spoke about that in the prophecies.
 Ed Dames, you didn't hear Ed Dames' program. It's obvious. He suggests about 15% may be left.
 
 [00:49:22] Lori Toye:  
-That sounds about right. I I would suspect around 10, 10 to 20%.
+That sounds about right. I would suspect around 10, 10 to 20%.
 
 [00:49:28] Art Bell:  
 All right. Here's somebody with just a kind of a casual but interesting question, Lori. It might sound strange, but I'd sure like to know your birth date. Only the month and day. I'm studying the lives of prophets, and I'm trying to find similarity between them. And they're thinking the most important part, or a important part, might be your horoscope. It's worth a shot.
@@ -815,7 +815,7 @@ Well, it's difficult. I mean, what what can you say if a person's not prepared t
 Sure.
 
 [01:15:41] Lori Toye:  
-You know, in fact, now you know they make it well known that they live in some of of some of the more harsher lands. But the reason why they live where they live is because that would keep them in touch with their creator. That would keep them in touch with their power within, and and I think that that is something that is sadly missing in our culture. You know, we go and live, you know, where it's convenient for us.
+You know, in fact, now you know they make it well known that they live in some of of some of the more harsher lands. But the reason why they live where they live is because that would keep them in touch with their creator. That would keep them in touch with their power within, and I think that that is something that is sadly missing in our culture. You know, we go and live, you know, where it's convenient for us.
 
 [01:16:04] Art Bell:  
 Okay. Well, you're in a place where I guess you will survive. Correct.
@@ -842,7 +842,7 @@ To physically prepare?
 Yep.
 
 [01:16:29] Lori Toye:  
-Right now it it was literally our move to Arizona. That was a lot for us to take on at the time.
+Right now it was literally our move to Arizona. That was a lot for us to take on at the time.
 
 [01:16:36] Art Bell:  
 All right, Lori. But if your power goes out, your water stops, food production grinds to a halt, the stores would empty within days. What have you done?
@@ -1118,7 +1118,7 @@ You'll see the northern slope gone. Oh, gosh. at least one eighth of it is gone.
 One eighth gone.
 
 [01:29:01] Lori Toye:  
-Oh, I. You you can see in the I AM America Map. You get a really clear idea, or or go to my website. I have a map downloaded there. You'll be able to see quite clearly how how that is depleted.
+Oh, I. You can see in the I AM America Map. You get a really clear idea, or or go to my website. I have a map downloaded there. You'll be able to see quite clearly how how that is depleted.
 
 [01:29:13] Art Bell:  
 God, you know you're giving it all away. You've got a map up up there. It's
@@ -1301,7 +1301,7 @@ Pardon me.
 I saw these maps today, but could you tell where is the safe safe areas areas in that?
 
 [01:37:53] Lori Toye:  
-Well, there is there is an area outlined, and it's north of what after after the times of changes is known as Unity Lake, because all of the lakes sort of flood together and form one huge lake. I'm talking about the Great Lakes. It's quite interesting. There is another protected area that is going to exist after the time that during and after the time of changes. That's in British Columbia, and looks like a part of it is in Alberta. But it's best, really, if you you know to observe the changes for Canada. If if you want to get up on my website, I've outlined them all under the Canadian prophecies and described them very thoroughly there.
+Well, there is there is an area outlined, and it's north of what after after the times of changes is known as Unity Lake, because all of the lakes sort of flood together and form one huge lake. I'm talking about the Great Lakes. It's quite interesting. There is another protected area that is going to exist after the time that during and after the time of changes. That's in British Columbia, and looks like a part of it is in Alberta. But it's best, really, if you know to observe the changes for Canada. If if you want to get up on my website, I've outlined them all under the Canadian prophecies and described them very thoroughly there.
 
 [01:38:40] Art Bell:  
 Well, let me tell you, and let's advise the people again. I'm trying to get back into your website, and I can't make it.
@@ -1370,7 +1370,7 @@ Well, the I AM America Map is roughly 3 feet by 2 feet. It's full color. It's pr
 Right.
 
 [01:45:24] Lori Toye:  
-It's a beautiful map. I think people will not be disappointed. I I agree. People like to frame their maps.
+It's a beautiful map. I think people will not be disappointed. I agree. People like to frame their maps.
 
 [01:45:29] Art Bell:  
 Actually, a good friend of mine who passed away who introduced me to you through that map brought it over, and that's when I contacted you. It was awesome.
@@ -1463,7 +1463,7 @@ No, you're not weird. You're not weird, and you're
 Awake.
 
 [01:49:52] Art Bell:  
-Yeah, you're awake. I I agree. And years ago, people just a few years ago, people would have said he was very weird, Lori. They would have said you're very weird.
+Yeah, you're awake. I agree. And years ago, people just a few years ago, people would have said he was very weird, Lori. They would have said you're very weird.
 
 [01:50:02] Lori Toye:  
 They probably still do.
@@ -1625,7 +1625,7 @@ For some people it is. I mean, they'll say, Oh my God, I've got to get to some p
 Of course, of course. But also, also, it speaks to, you know, to the spiritual nature too, and you got to take it all together, all at once, in order to really comprehend it. That's not to sugarcoat the prophecies.
 
 [01:57:04] Art Bell:  
-I'm really quite serious, Lori, When I tell you, and I've joked about this on the air for a few years now, but it's not really a joke. If if an asteroid were to be coming my way, and I were to be able to get a good look at it, I'd go on. I'd go on the air. I'd talk that baby in until it landed.
+I'm really quite serious, Lori, When I tell you, and I've joked about this on the air for a few years now, but it's not really a joke. If an asteroid were to be coming my way, and I were to be able to get a good look at it, I'd go on. I'd go on the air. I'd talk that baby in until it landed.
 
 [01:57:24] Art Bell:  
 Yeah, until it landed. I mean, it's like it's my job. That's what I would do.
@@ -1661,7 +1661,7 @@ Well, I know about 20 years ago, I started going to church. I'm not going to get
 All right, my friend. Thank you so very much. Yeah, it's kind of odd, and in a way, you forced me to think about it for the first time, Lori. I've heard so many prophecies that are very much like yours, knowing what's going to occur here, and yet I'm comfortable-even comfortable. I can use that word. staying where I am, knowing it's going to happen.
 
 [01:59:24] Lori Toye:  
-Yeah, because when you begin to understand the other side of the prophecy, you see how it works together. That ultimately it it will be for a greater good, and you know, as we discussed prior before, you know, about our spiritual immortality, and the fact that you know we we could possibly be reborn again on a new earth.
+Yeah, because when you begin to understand the other side of the prophecy, you see how it works together. That ultimately it will be for a greater good, and you know, as we discussed prior before, you know, about our spiritual immortality, and the fact that you know we we could possibly be reborn again on a new earth.
 
 [01:59:46] Art Bell:  
 Yeah, I can consider myself part of the solution. West of the Rockies, you're on the air with Lori Toye. Where are you calling from, please?
@@ -1775,7 +1775,7 @@ Yeah, you would think that there'd be sinking land everywhere, but that is not n
 I know Chet.
 
 [02:07:34] Lori Toye:  
-Yeah, Chet's Chet's work is incredible. He he showed an Australian Aborigine prophecy that totally correlated the Freedom Star prophecy, the world prophecy. I thought that was a good idea.
+Yeah, Chet's Chet's work is incredible. He showed an Australian Aborigine prophecy that totally correlated the Freedom Star prophecy, the world prophecy. I thought that was a good idea.
 
 [02:07:48] Art Bell:  
 I've heard others say that Stan Deyo and others. And here's another one from way out, Cornelia, in I believe it's pronounced Luzern, Switzerland. Would like to know what is likely to occur there.
@@ -1799,7 +1799,7 @@ That was a name that was chosen by the Master Teachers. In fact, they they have 
 Well, it works.
 
 [02:10:22] Lori Toye:  
-Yeah, the same with the Freedom Star map. They they chose that name as well.
+Yeah, the same with the Freedom Star map. They chose that name as well.
 
 [02:10:26] Art Bell:  
 All right, first time caller line. You're on the air with Lori Toye. Good morning.
@@ -2009,7 +2009,7 @@ Always, as in these prophecies, the spiritual teachers have always said that we 
 And you don't have specific that you use, especially or have. Oh,
 
 [02:24:14] Lori Toye:  
-For the spiritual preparation. Yeah. Well, it's interesting. On the Freedom Star map, I printed up nine ideas, of spiritual insights on or changes to consider. And and these are just different perspectives or ideas. And I'll name a few of these.
+For the spiritual preparation. Yeah. Well, it's interesting. On the Freedom Star map, I printed up nine ideas, of spiritual insights on or changes to consider. And these are just different perspectives or ideas. And I'll name a few of these.
 
 [02:24:36] Art Bell:  
 Yeah, go ahead.
@@ -2312,7 +2312,7 @@ We're in the time that changes now. The time is now.
 So, what do you say to people then?
 
 [02:37:40] Lori Toye:  
-To live with love. Of all things, you know, contained within these times, that we must learn how to just walk gracefully during these times, and and to essentially, you know, live with love.
+To live with love. Of all things, you know, contained within these times, that we must learn how to just walk gracefully during these times, and to essentially, you know, live with love.
 
 [02:37:53] Art Bell:  
 That says it well, Lori. Thank you.

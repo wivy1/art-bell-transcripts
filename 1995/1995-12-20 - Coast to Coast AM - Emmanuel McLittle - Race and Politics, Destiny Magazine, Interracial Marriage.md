@@ -191,7 +191,7 @@ Yes.
 What is the message of Destiny?
 
 [00:25:06] Emmanuel McLittle:  
-The message of Destiny is that it it actually provided a little relief for me in the beginning of my sort of journey to what I believed to be was a sort of reality that I discovered later on had been talking to me inside my head since the day I decided that the Bonneville had to go and that there was no other money for which me to escape where I was, the place that I was.
+The message of Destiny is that it actually provided a little relief for me in the beginning of my sort of journey to what I believed to be was a sort of reality that I discovered later on had been talking to me inside my head since the day I decided that the Bonneville had to go and that there was no other money for which me to escape where I was, the place that I was.
 
 [00:25:35] Art Bell:  
 I mean, Emanuel, is this your way of trying to tell other people how to do what you did?
@@ -353,7 +353,7 @@ Yes, because to black women, it represents abandonment. If that man and I disagr
 Now you think that was a big part of the huge
 
 [00:39:49] Emmanuel McLittle:  
-Factor. In other words, she should have never been with him. And nobody knows how O.J. Simpson and his wife got together. But the story is, she chased him. She demanded to have him. She took him away from his beautiful black wife and family. You see, and this is the kind of thing that you you cannot get an individual to speak about in an honest sense.
+Factor. In other words, she should have never been with him. And nobody knows how O.J. Simpson and his wife got together. But the story is, she chased him. She demanded to have him. She took him away from his beautiful black wife and family. You see, and this is the kind of thing that you cannot get an individual to speak about in an honest sense.
 
 [00:40:16] Art Bell:  
 Well, I would say okay, but that happens in the white community. I mean, a lot of wives out there who have had their husbands taken away by members of the same sex.
@@ -1321,7 +1321,7 @@ You know, we're not Burmia. Anything like that. We do have enough wealth in this
 Good question for you, Emanuel. Why are there cultural differences between blacks and whites?
 
 [01:42:45] Emmanuel McLittle:  
-That there are huge cultural differences. I think that we all live in a culture called American culture, and that blacks have been encouraged to reject it, and we've been encouraged to reject it, not because we genuinely hate it, but because this is another point that I've listened to you and I know that you disagree with. But I must say that I learned the lesson as early as 10 years old, living on a block where I didn't have the money to buy a bike. Never had a bike until I got to be an adult. But there was a kid on the same block who had a beautiful ten-speed. I mean, I hadn't heard anything about a three-speed, but this guy had a ten-speed, beautiful red. I wanted it. And the inference that we sometimes hear that there is no one that wants to control the wealthiest, the most powerful, the most obviously gifted nation in the world is a fallacy. There are people who want to change us. There are people who want to manipulate, to deal with us, to put us down. And I say, part of my reasons for being and doing what I do is I want to see large numbers of my kind, racially, on the right side of a great struggle that I believe is coming to this country. I don't want us to be on the side of those people that I intuitively know hate our guts, and we we misconstrue who those people are. We traditionally think that the haters of blacks are conservatives, but the true haters are very very Marxist in their thinking.
+That there are huge cultural differences. I think that we all live in a culture called American culture, and that blacks have been encouraged to reject it, and we've been encouraged to reject it, not because we genuinely hate it, but because this is another point that I've listened to you and I know that you disagree with. But I must say that I learned the lesson as early as 10 years old, living on a block where I didn't have the money to buy a bike. Never had a bike until I got to be an adult. But there was a kid on the same block who had a beautiful ten-speed. I mean, I hadn't heard anything about a three-speed, but this guy had a ten-speed, beautiful red. I wanted it. And the inference that we sometimes hear that there is no one that wants to control the wealthiest, the most powerful, the most obviously gifted nation in the world is a fallacy. There are people who want to change us. There are people who want to manipulate, to deal with us, to put us down. And I say, part of my reasons for being and doing what I do is I want to see large numbers of my kind, racially, on the right side of a great struggle that I believe is coming to this country. I don't want us to be on the side of those people that I intuitively know hate our guts, and we misconstrue who those people are. We traditionally think that the haters of blacks are conservatives, but the true haters are very very Marxist in their thinking.
 
 [01:44:36] Art Bell:  
 All right. Let's go to Florida. You're on the air with Emmanuel McLittle. Hello. Hello. Hello. Where are you, sir?
@@ -1711,7 +1711,7 @@ Yeah, and this is where I think you're dead wrong, Emanuel. There are some marri
 Let me ask you this, Mr. McLittle. Do you think that over the course of time that we should, I guess, evolve away from individual races or like races and be as one as a human race? I mean, I had someone ask me when I was applying for college what race I categorized myself under, and I looked at the man honestly said human, and he told me not to get smart with him. I was very offended, and yes, it is a smart comment, but it is also a very true comment. And I don't categorize myself as being black or white.
 
 [02:07:07] Emmanuel McLittle:  
-Yes, you you make a good point, and I can't tell you what my view would be in a world where we have transcended. God hope that we do transcend because we are much more than our skin colors, but we are not in that world now.
+Yes, you make a good point, and I can't tell you what my view would be in a world where we have transcended. God hope that we do transcend because we are much more than our skin colors, but we are not in that world now.
 
 [02:07:24] Art Bell:  
 You see, but if we remain separate, Emanuel, we'll never be in any other world.
@@ -1959,7 +1959,7 @@ I wanted to ask your guest first again, how old is he?
 Forty-seven.
 
 [02:23:17] Caller 14:  
-How? Forty-seven. Forty-seven. The woman from Loveland, I I really agreed with.
+How? Forty-seven. Forty-seven. The woman from Loveland, I really agreed with.
 
 [02:23:25] Emmanuel McLittle:  
 Yeah.
@@ -2340,7 +2340,7 @@ I don't put a whole lot of stock in marching. I'm an individualist. If your live
 Do you think it's the double standard?
 
 [02:45:52] Emmanuel McLittle:  
-Yes, and it is a double standard that has so angered whites. I'll tell you, when I was a psychologist, hostility was my specialty. And you know what happens to a hostility that you forbid a whole race of people from expressing? Do you know how angry whites are, and particularly white men? Liberals have got that right, but but part of the reason is that they're never allowed to vent it. They're never allowed to say that they're angry about what has gone on in the black community, and they're angry that such a 12% of the people has tilted the country on one side to the point where we're taking in water in our bowels, so to speak. The whites are angry, and they have a right to be angry.
+Yes, and it is a double standard that has so angered whites. I'll tell you, when I was a psychologist, hostility was my specialty. And you know what happens to a hostility that you forbid a whole race of people from expressing? Do you know how angry whites are, and particularly white men? Liberals have got that right, but part of the reason is that they're never allowed to vent it. They're never allowed to say that they're angry about what has gone on in the black community, and they're angry that such a 12% of the people has tilted the country on one side to the point where we're taking in water in our bowels, so to speak. The whites are angry, and they have a right to be angry.
 
 [02:46:37] Caller 19 (Roxanne):  
 Well, I'm not white, you know. What What would you think if Indians, you know, had a million man march? You know, I mean, you know.

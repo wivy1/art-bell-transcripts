@@ -2060,7 +2060,7 @@ I have a conscious memory, and so does he. And my parents could verify it for yo
 Look, this is where you can do that kind of thing. Go ahead.
 
 [03:03:01] Caller 12:  
-Sure, I'm a Christian, so I so I have no issues with that. But anyway, I have this very distinct memory of being of wanting to go fishing, and fishing. That's right. So I approached his crib, and I tried to say to him, but I couldn't talk. But I was trying to project to him, “let's go fishing.” And he stirred, and he sat up, and I and I don't want to use the term heard. I felt in my mind, “nah.” And then I really wanted to go, so I projected to him, “come on.” And then the next thing I it literally was more like a feeling than than than than something I heard. Oh okay. And anyway, I'll cut that story short because basically that was the gist of the of what I considered telepathy. It was the only time it it happened. So I do believe that I believe obviously obviously in spiritual matters and that we're spiritual beings. So there's a huge universe, so to speak.
+Sure, I'm a Christian, so I so I have no issues with that. But anyway, I have this very distinct memory of being of wanting to go fishing, and fishing. That's right. So I approached his crib, and I tried to say to him, but I couldn't talk. But I was trying to project to him, “let's go fishing.” And he stirred, and he sat up, and I and I don't want to use the term heard. I felt in my mind, “nah.” And then I really wanted to go, so I projected to him, “come on.” And then the next thing I it literally was more like a feeling than than than than something I heard. Oh okay. And anyway, I'll cut that story short because basically that was the gist of the of what I considered telepathy. It was the only time it happened. So I do believe that I believe obviously obviously in spiritual matters and that we're spiritual beings. So there's a huge universe, so to speak.
 
 [03:04:00] Art Bell:  
 I was waiting for you to tell me that two diaper-laden little runts went tromping off to the nearest lake and went. Well,
@@ -2117,7 +2117,7 @@ Yes.
 Okay, and I have it. I've had experiences where if I wanted to, I'd you know fall asleep, dream, whatnot, but like in the future, if I wanted and see the future within, I don't know who knows. Yes,
 
 [03:05:47] Art Bell:  
-but what what you also said is that more times than not, or as many times as it does come true, it doesn't come true. In other words, it it might be a dire prediction of some sort that doesn't come true. You you there?
+but what what you also said is that more times than not, or as many times as it does come true, it doesn't come true. In other words, it might be a dire prediction of some sort that doesn't come true. You you there?
 
 [03:06:02] Caller 13 (Joe):  
 Yeah.

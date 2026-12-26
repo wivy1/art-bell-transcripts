@@ -10,7 +10,7 @@ Lots of news to talk about. Bob Dole goes to Hollywood. Well, Bob Dole blasts Ho
 
 So that's pretty rough stuff. And I guess point one is: Is it fair criticism? Now, Bob Dole has never had word one to say about Hollywood before. This is new for Bob Dole. But you know, whenever you see Bob Dole, as I've said many times in the past, if you look very carefully, you know they don't do close-ups these days. But when they do a close-up of Bob Dole, you can actually see little tiny white houses with the pillars and everything sort of shimmering in each one of his eyes. So it's a natural question to ask whether, since he's not come out with this kind of a blast against Hollywood before, whether this is a political tip o' the hat to the religious right. In other words, is it just political? And, and where does it lead? I mean, do you want? What do people want? Censorship or what?
 
-Now, interestingly, I've seen Natural Born Killers, and I think I said this over the last couple of nights because it was there were indications he was going to name this movie, and he has. And I think it's a very poor example. There's a lot of violence in Natural Born Killers. Ooh, it's a very violent movie, but it's violent with. In other words, it had it had I thought great production value. It it was violent in the genre Clockwork Orange. That kind of a presentation. There was talent involved in the way that the story was woven, and I don't think it was a good example. I mean, I've seen a lot of movies with gratuitous violence that I would have listed before Natural Born Killers. Now, Natural Born Killers sounds good because it's got a title; sounds like it's just nothing but violence. Norman Lear said the following: Hollywood, in its presentation of violence, and this is really- I guess I should preface this statement. Dan Rather read it, but it's a pretty good blast back at Dole. And I-and so while I ask you whether Dole's statement is fair and right, I want to ask you to respond to the one that Norman Lear now makes too. Norman Lear said, "Hollywood, in its presentation of violence and sex, has no more to answer for than the Congress of the United States. The name of the game in the entertainment business is short-term profit. This is exactly what Congress is all about: how you can get elected in the short term, and every other value be damned." End quote. Now, do you do you agree more with the Bob Dole statement or the Norman Lear statement or both? Do both have value, or do both of them lack value and scream politics? You decide.
+Now, interestingly, I've seen Natural Born Killers, and I think I said this over the last couple of nights because it was there were indications he was going to name this movie, and he has. And I think it's a very poor example. There's a lot of violence in Natural Born Killers. Ooh, it's a very violent movie, but it's violent with. In other words, it had it had I thought great production value. It was violent in the genre Clockwork Orange. That kind of a presentation. There was talent involved in the way that the story was woven, and I don't think it was a good example. I mean, I've seen a lot of movies with gratuitous violence that I would have listed before Natural Born Killers. Now, Natural Born Killers sounds good because it's got a title; sounds like it's just nothing but violence. Norman Lear said the following: Hollywood, in its presentation of violence, and this is really- I guess I should preface this statement. Dan Rather read it, but it's a pretty good blast back at Dole. And I-and so while I ask you whether Dole's statement is fair and right, I want to ask you to respond to the one that Norman Lear now makes too. Norman Lear said, "Hollywood, in its presentation of violence and sex, has no more to answer for than the Congress of the United States. The name of the game in the entertainment business is short-term profit. This is exactly what Congress is all about: how you can get elected in the short term, and every other value be damned." End quote. Now, do you do you agree more with the Bob Dole statement or the Norman Lear statement or both? Do both have value, or do both of them lack value and scream politics? You decide.
 
 And here from the the governor of California, Governor Wilson, I've got a very unusually I don't usually do sound bites, but as you know, Governor Wilson yesterday ended in California affirmative action, and here's what he said. All I've got to say is, boy, a few more sound bites like that, and I might have to vote for the guy myself. It was it was impressive. I shake up the board ops out there with the stroke of a pen, and with the stroke of the angry white male voter, Pete Wilson, California's governor, outlawed all California state affirmative action programs, actually only affecting at most really a few hundred state jobs. He also endorsed the California Civil Rights Initiative, expected to be on the '96 ballot. Big question is whether this kind of action on the governor's part, we'll get him on the '96 ballot. I think not. I think not. I would not describe Pete Wilson as my guy. He's just-he's got-he's for too many things that I am not for. Gun control is right at the top of the list. He's pro-abortion. He breaks promises. He's just done a lot of things that.
 
@@ -652,7 +652,7 @@ Time
 Warner. And all he could do was label the thing some kind of ad hominem attack, which is not the case at all. It was a very detailed attack.
 
 [00:54:39] Art Bell:  
-No, it it was. And
+No, it was. And
 
 [00:54:40] Caller 11 (Bill):  
 I tend to agree with it, and I don't care whether Bob Dole means it or not. He's playing politics with this.
@@ -670,7 +670,7 @@ Yeah.
 What he says reflects my feelings. And if I got out in front of my house and yelled it at the top of my lungs, no one would hear it. But Bob Dole just happens to be a candidate for the presidency of the United States, might even become it, and so the press makes note of what he says. So I'm glad he said it.
 
 [00:55:09] Art Bell:  
-Well, okay, sir. I'm not. Look, I am not going to take issue with what Bob Dole said because basically, with the exception of Natural Born Killers, which I bet he hasn't seen, I I agree. And the values of Hollywood are very troublesome.
+Well, okay, sir. I'm not. Look, I am not going to take issue with what Bob Dole said because basically, with the exception of Natural Born Killers, which I bet he hasn't seen, I agree. And the values of Hollywood are very troublesome.
 
 However, there is this thing about the First Amendment. I delineate between adults and children. I think most of you adults, you can. I said this last hour. I've seen Natural Born Killers. It had production value. It it there was lots of killing in it, but it was not gratuitous without a redeeming value or a dramatic value or story value. All of that was there. So. I wouldn't have picked that movie. There's plenty of other ones out there with true gratuitous violence and no production value that I could discern at all.
 
@@ -825,7 +825,7 @@ Okay, well, basically, what I was calling about was that I consider myself prett
 Well, so what's going on? Here I am with that view, and you with that view. You've just described yourself about the way I describe myself, and yet all the polls show Bob Dole. I mean, is so far out in front. It's not even funny. So we are not typical.
 
 [01:05:58] Caller 14:  
-Well, if I can use the sports analogy, baseball. You you start off kind of at one angle, and you end up going to the right, and you come all the way around. You end up coming to home. It ends up being the middle. Now, baseball, or I mean, basketball and football, they end up switching sides at the half, so you can't really use that. So let's say the Republicans end up going to, you know, lead off, and they to end up towards first base. So I guess that means Democrats run the bases backwards, as far as I'm concerned. But what I'm saying is that it's everything's geared towards the people that vote.
+Well, if I can use the sports analogy, baseball. You start off kind of at one angle, and you end up going to the right, and you come all the way around. You end up coming to home. It ends up being the middle. Now, baseball, or I mean, basketball and football, they end up switching sides at the half, so you can't really use that. So let's say the Republicans end up going to, you know, lead off, and they to end up towards first base. So I guess that means Democrats run the bases backwards, as far as I'm concerned. But what I'm saying is that it's everything's geared towards the people that vote.
 
 [01:06:30] Art Bell:  
 I hate baseball. You shouldn't use baseball analogies.
@@ -1359,7 +1359,7 @@ I think Newt's going to run. I'm almost sure of it now.
 You know, I would think that a Newt Gingrich fan in San Francisco would be in danger of being lynched at the very least.
 
 [01:58:26] Caller 25 (Joe):  
-Well, yes, you you might say that.
+Well, yes, you might say that.
 
 [01:58:28] Art Bell:  
 I mean, would you, for example, go down the street shouting "Newt, Newt, I love Newt"?
@@ -2065,7 +2065,7 @@ Well, in that case, we you know the market was up 86 points day before yesterday
 Yeah. He predicted the next one for about 2005.
 
 [02:23:21] Art Bell:  
-Okay. Thank you very much for the call. I I don't know how you can refer to what appear to be prognostications as science fact, but okay. Wildcard line, you're on the air.
+Okay. Thank you very much for the call. I don't know how you can refer to what appear to be prognostications as science fact, but okay. Wildcard line, you're on the air.
 
 [02:23:32] Caller 35:  
 Let me turn off the video here.
@@ -2161,7 +2161,7 @@ Newt Gingrich.
 Newt Gingrich. I would really like to see James Baker, the former Secretary of State. He's the smartest man in the country. He's better at economics than.
 
 [02:27:42] Art Bell:  
-He's another George. He's another George Bush. He's squarely an internationalist. James Baker is a brilliant man, but and he does generally say what he means. But he is an internationalist, sir. And a lot of people call him saying, " Well, so is Newt Gingrich." But Baker really is an internationalist. Plus, there was always something, and still is, about James Baker that I'm not comfortable with. There's something about him; he doesn't let you quite look past what you know. You you can't look into the man's face and know anything about him.
+He's another George. He's another George Bush. He's squarely an internationalist. James Baker is a brilliant man, but and he does generally say what he means. But he is an internationalist, sir. And a lot of people call him saying, " Well, so is Newt Gingrich." But Baker really is an internationalist. Plus, there was always something, and still is, about James Baker that I'm not comfortable with. There's something about him; he doesn't let you quite look past what you know. You can't look into the man's face and know anything about him.
 
 [02:28:13] Caller 36 (Big Al):  
 I know he is hard to read, but he is a statesman, and we are mighty short on statesmen these days. And I don't like the idea of everybody making the presidential race into some kind of a beauty contest or a or a contest.
@@ -2928,7 +2928,7 @@ Is it?
 Sort of.
 
 [03:03:58] Art Bell:  
-You you know it's better than an abortion, huh? Isn't it?
+You know it's better than an abortion, huh? Isn't it?
 
 [03:04:02] Caller 49:  
 Well, I had an abortion once, like 20 years ago. It's not something I'm real proud of.
@@ -3219,7 +3219,7 @@ Very suspicious, sir.
 Yes.
 
 [03:17:41] Art Bell:  
-All right. Well, I I thank you for that observation, and I'll have to review some videotape. West of the Rockies, you're on the air very quickly here.
+All right. Well, I thank you for that observation, and I'll have to review some videotape. West of the Rockies, you're on the air very quickly here.
 
 [03:17:50] Caller 55 (Carol):  
 Okay.

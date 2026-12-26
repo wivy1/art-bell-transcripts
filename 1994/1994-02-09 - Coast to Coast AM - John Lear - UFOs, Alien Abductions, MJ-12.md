@@ -1947,7 +1947,7 @@ You want to talk about that?
 Sure. What what's there to talk about?
 
 [02:02:33] Art Bell:  
-Ah, you you transported or were about to transport some material to Iran.
+Ah, you transported or were about to transport some material to Iran.
 
 [02:02:43] John Lear:  
 Yes. Arms and ammunition from Israel to Iran, right?

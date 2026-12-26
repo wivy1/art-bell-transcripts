@@ -274,7 +274,7 @@ You know, it's strange. You should ask. We did. I, I, I don't think that I would
 Yeah.
 
 [00:35:52] Art Bell:  
-I felt a very distinct, and so did she, uncomfortable feeling of intrusion. Now, it was eerie. You know, it's like you you could feel a million eyes looking at you and the things around you, and it was not a comfortable feeling.
+I felt a very distinct, and so did she, uncomfortable feeling of intrusion. Now, it was eerie. You know, it's like you could feel a million eyes looking at you and the things around you, and it was not a comfortable feeling.
 
 [00:36:12] Caller 8 (Tim):  
 I'm glad you brought that up. I've heard you mention that several times, and I was going to ask, do you think that has any bearing on the lifestyle that you have? Basically, that you're you know kind of secluded out and don't have a whole gang of people around you all the time.
@@ -769,7 +769,7 @@ Really.
 Yep.
 
 [01:05:01] Caller 17 (Clark):  
-It it goes on to saying that he's not an agent of God, or he's an agent of God, and if the government requests that I should register as an agent of God, I will be happy to do so.
+It goes on to saying that he's not an agent of God, or he's an agent of God, and if the government requests that I should register as an agent of God, I will be happy to do so.
 
 [01:05:13] Art Bell:  
 Well, I think the question was more about registering as an agent of the Libyan government.
@@ -1614,7 +1614,7 @@ No, wait a minute, wait a minute, wait wait a minute. It was NASA that said ther
 That's right, and they're being controlled by forces from within the Soviet Union, where I feel what Soviet Union you have gone back to get your orders from the Kremlin. You are basically just the way you try to tear down Mr. Bob Dole, and and to say that that he cannot win against this this this liberal that is in our White House, who is basically a communist, you told yourself.
 
 [01:57:12] Art Bell:  
-You you can't even imagine what they told me in the Kremlin.
+You can't even imagine what they told me in the Kremlin.
 
 [01:57:14] Caller 37:  
 See now, you are trying to speak to me in a rational way because every time I shut down and make you look a fool, every time.
@@ -1623,7 +1623,7 @@ See now, you are trying to speak to me in a rational way because every time I sh
 I have secrets that you can't imagine in your worst nightmare.
 
 [01:57:26] Caller 37:  
-You you have to resort to that because you are afraid. My arguments are like like razors; they cut your arguments apart.
+You have to resort to that because you are afraid. My arguments are like like razors; they cut your arguments apart.
 
 [01:57:34] Art Bell:  
 Slither me, cut me. You

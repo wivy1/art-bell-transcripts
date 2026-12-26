@@ -332,7 +332,7 @@ It's just-
 All right. She said-
 
 [00:31:40] Caller 3 (Joe):  
-She came out and said, "It was nice to see a successful motorcade in Dallas for a change." And she she honestly said it, and I don't know if she had been thinking it up for a while or or if it was just like a spur of the thing that she thought would be funny, but it it was really hilarious. I'll try and get a copy of the tape. And
+She came out and said, "It was nice to see a successful motorcade in Dallas for a change." And she she honestly said it, and I don't know if she had been thinking it up for a while or or if it was just like a spur of the thing that she thought would be funny, but it was really hilarious. I'll try and get a copy of the tape. And
 
 [00:32:01] Art Bell:  
 Well, there are hilarious things that occur on a live radio and television, and that's why I like this program.
@@ -344,7 +344,7 @@ Yeah,
 Because it's live. You know, it's not a tape repeat and it's not screened, and so you never quite know what to expect. Now, every now and then, that results in absolute unmitigated disaster. But that too is entertaining in its own perverted way.
 
 [00:32:27] Caller 3 (Joe):  
-Yeah, well, yeah. The other thing, I'll just leave it up to you. I was wondering if you you saw the Nightline on Hillary Clinton the other night?
+Yeah, well, yeah. The other thing, I'll just leave it up to you. I was wondering if you saw the Nightline on Hillary Clinton the other night?
 
 [00:32:35] Art Bell:  
 No, Nightline airs here, unfortunately, after I go on the air.
@@ -612,7 +612,7 @@ They don't have to be happy about it, but they follow it.
 God bless Steve Forbes. Let's hope he makes it.
 
 [00:43:30] Art Bell:  
-I thank you for the call. Yeah, that's the big news, boy. Steve Forbes is just going nuts, and it's-I guess it's karma for Bob Dole. Poor Bob Dole. George Bush did it to him in '92, and now it looks like Forbes is going to do it to him this year. And and while I don't want him as the nominee, I feel sorry for him. Isn't that weird? I mean, I've been, in a way, not blasting Dole, but right along, I've been saying that I don't think he's the right man, and I still feel that. I nevertheless feel empathy for him. He has worked so hard. If there was such a thing as ascendancy by tenure, then then Bob Dole certainly has earned it. Unfortunately, or fortunately, I guess we don't have ascendancy by tenure to the presidency, and we shouldn't have. And but but it still it doesn't stop me from feeling kind of sorry for him. Wildcard line, you're on the air. Good morning.
+I thank you for the call. Yeah, that's the big news, boy. Steve Forbes is just going nuts, and it's-I guess it's karma for Bob Dole. Poor Bob Dole. George Bush did it to him in '92, and now it looks like Forbes is going to do it to him this year. And while I don't want him as the nominee, I feel sorry for him. Isn't that weird? I mean, I've been, in a way, not blasting Dole, but right along, I've been saying that I don't think he's the right man, and I still feel that. I nevertheless feel empathy for him. He has worked so hard. If there was such a thing as ascendancy by tenure, then then Bob Dole certainly has earned it. Unfortunately, or fortunately, I guess we don't have ascendancy by tenure to the presidency, and we shouldn't have. And but but it still it doesn't stop me from feeling kind of sorry for him. Wildcard line, you're on the air. Good morning.
 
 [00:44:41] Caller 6:  
 Good morning, Art.
@@ -3316,7 +3316,7 @@ Right.
 There was no need to have mechanisms mechanisms in it to censor, and now the technology isn't there yet. And I am in a position now of either having to.
 
 [02:44:56] Art Bell:  
-All right. Then they will not be able to enforce it. Now, let let us assume let us assume let us assume that you as a provider, all right, that somebody passes pornography through your server, all right. I don't think the feds are going to come knocking down your door. Well, they're going to come to you and they're going to try to find out the identification of the person who sent the pornography to the minor, and and you may be responsible for providing that.
+All right. Then they will not be able to enforce it. Now, let let us assume let us assume let us assume that you as a provider, all right, that somebody passes pornography through your server, all right. I don't think the feds are going to come knocking down your door. Well, they're going to come to you and they're going to try to find out the identification of the person who sent the pornography to the minor, and you may be responsible for providing that.
 
 [02:45:24] Caller 35:  
 If the bill was written such that it was just the provider of information, then I wouldn't have a problem with it. But in fact, it's not. It very specifically puts the burden of censoring on the carrier. And there's things like IRC, Internet Relay Chat. You're aware of that. They have a channel dedicated to you.
@@ -3530,7 +3530,7 @@ it's-I believe that's a lot harder to prove and a lot less cleaner of a situatio
 [02:53:57] Art Bell:  
 All right. All right. Thank you. We've got to leave it there. I sympathize with your position, but I don't agree with you. I think that in America we do have certain moral standards, and one of them happens to be that we do not pass child pornography. It is against the law to do so through the mails, and should be against the law to do so over the internet. We do not pass pornography to children, and I think it ought to be against the law to do so. I don't have a problem with it.
 
-Now I realize a lot of people on the internet are very libertarian-minded. All of the surveys that are done show Harry Browne to be the favorite candidate of those on the internet, he is a an aspiring libertarian, a presidential nominee, and that's fine. But I I disagree, and there is some regulation that is needed. I don't want to pass around child porn, and I don't want it passed to children, and I am adamant about that.
+Now I realize a lot of people on the internet are very libertarian-minded. All of the surveys that are done show Harry Browne to be the favorite candidate of those on the internet, he is a an aspiring libertarian, a presidential nominee, and that's fine. But I disagree, and there is some regulation that is needed. I don't want to pass around child porn, and I don't want it passed to children, and I am adamant about that.
 
 And as we regulate the mails, as we regulate amateur radio, as we regulate broadcasting in the mass media, so then we should regulate the internet, and laws should apply there just as they do everywhere else. I don't have a problem with it, and I think you're overreacting.
 

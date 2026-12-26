@@ -1449,7 +1449,7 @@ First of all, you're an adult. You know from right from wrong.
 What?
 
 [01:31:47] Caller 24 (Curtis):  
-You heard me. You know from right from wrong. You're not better than me or anybody else. Your blood is red. You you breathe air. How the hell are you better than anybody else? Oh,
+You heard me. You know from right from wrong. You're not better than me or anybody else. Your blood is red. You breathe air. How the hell are you better than anybody else? Oh,
 
 [01:31:55] Caller 23 (Douglas):  
 I'm
@@ -1647,7 +1647,7 @@ I'm not trying to tell people how to run the country either. I'm trying to say g
 First of all, God created everybody. He did create everybody equal. Okay, so here we are equal.
 
 [01:43:40] Caller 25 (Jim):  
-I agree with that, and I I do not want to have a repeat of the conversation that we just heard,
+I agree with that, and I do not want to have a repeat of the conversation that we just heard,
 
 [01:43:45] Caller 26 (Paul):  
 Right?
@@ -1830,7 +1830,7 @@ You agree?
 Yes, I do.
 
 [01:50:47] Art Bell:  
-You you agree that blacks should leave America?
+You agree that blacks should leave America?
 
 [01:50:51] Caller 28 (Dale):  
 That's right.
@@ -2184,7 +2184,7 @@ Love your show.
 Thank you. You're welcome. See you later. East of the Rockies, you're on the air. Hello.
 
 [02:09:31] Caller 34 (Mike):  
-Well, Art, I've been listening and and I am shaking my head.
+Well, Art, I've been listening and I am shaking my head.
 
 [02:09:35] Art Bell:  
 Yeah, you should be.

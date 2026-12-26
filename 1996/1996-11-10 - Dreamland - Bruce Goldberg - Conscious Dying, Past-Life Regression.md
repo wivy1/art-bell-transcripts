@@ -237,7 +237,7 @@ Well, because in this particular case, this is interesting. She actually gave so
 Well, now that is interesting.
 
 [00:18:54] Bruce Goldberg:  
-And and that is to be expected because let's call her on the astral plane, which is most likely where she was. You know, there aren't any signposts up there, but most likely she was on the astral plane. And the astral plane, as you know about near-death experience and out-of-body experience research, there is no time concept, as you know. There is the space-time continuum, and as you know, Ray Moody's work and Kenneth Ring and Michael Sabom and many others and Melvin Morse, etc., have shown that they actually do read into the future and and perceive events like the Three Mile Island incident, the Mount St. Helens eruption, were all perceived before they occurred, documented by people with who had near-death experience.
+And and that is to be expected because let's call her on the astral plane, which is most likely where she was. You know, there aren't any signposts up there, but most likely she was on the astral plane. And the astral plane, as you know about near-death experience and out-of-body experience research, there is no time concept, as you know. There is the space-time continuum, and as you know, Ray Moody's work and Kenneth Ring and Michael Sabom and many others and Melvin Morse, etc., have shown that they actually do read into the future and perceive events like the Three Mile Island incident, the Mount St. Helens eruption, were all perceived before they occurred, documented by people with who had near-death experience.
 
 [00:19:30] Art Bell:  
 Hold it right there, Doctor. We're at the top of the hour, and we'll be right back to you. Flatline, or the benefits of flatliners-that is, dying or the near-death experience without actually going through the physical event itself. Very interesting. Precognition, precognitive events as well. Also very interesting. We'll be right back.
@@ -480,7 +480,7 @@ Of problems spiritually.
 I agree with you. I agree with you, doctor. And I too want to know how to do it. I said at the beginning the half hour. I don't have the proper body parts to do it because I just refuse to let go. But let's say that somebody wants to do it. They want to let go. What is the process they use to very simply?
 
 [00:34:08] Bruce Goldberg:  
-I developed a very simple self hypnotic technique which I call the conscious out of body experience, which is a marrying of two major techniques that I use. One is the super conscious mind tap, which is a way of accessing the higher self, and the other is a standard out of body experience. If you grasp the two together, two thirds super conscious, one third out of body experience, you get what I call the C O B E or conscious out of body experience. Now let me just go over this system just for a moment, and then this will really give you a much better understanding. Normally, when you when you die, whether it's a near death experience leading to death, which is the usual pattern, sometimes you don't necessarily have to have that, or do I? I do feel you do. You you die, and then because you haven't consciously died, which is 99.99% of the population, what you do is enter what we call unconscious dying. Near death experiences are examples of unconscious dying. This is not what you want to do. What you do then is go to what we call the you experience the disorienting forces of the karmic cycle, which is very very confusing to say the least.
+I developed a very simple self hypnotic technique which I call the conscious out of body experience, which is a marrying of two major techniques that I use. One is the super conscious mind tap, which is a way of accessing the higher self, and the other is a standard out of body experience. If you grasp the two together, two thirds super conscious, one third out of body experience, you get what I call the C O B E or conscious out of body experience. Now let me just go over this system just for a moment, and then this will really give you a much better understanding. Normally, when you when you die, whether it's a near death experience leading to death, which is the usual pattern, sometimes you don't necessarily have to have that, or do I? I do feel you do. You die, and then because you haven't consciously died, which is 99.99% of the population, what you do is enter what we call unconscious dying. Near death experiences are examples of unconscious dying. This is not what you want to do. What you do then is go to what we call the you experience the disorienting forces of the karmic cycle, which is very very confusing to say the least.
 
 [00:35:11] Art Bell:  
 Yes, sir. Can I just one second stop you? Is among that group of people, is that how we end up with what we call ghosts?
@@ -498,7 +498,7 @@ They're un. That's correct. They're unconsciously died. They've unconsciously di
 You see,
 
 [00:35:37] Bruce Goldberg:  
-And sort of like they don't know who's got the keys. You know, but basically, so let's go back to the system. So you you die unconsciously, which is the uncomfortable way of doing it. You go to the disorienting forces of the karmic cycle. Now all of your memories of your past life are going to be wiped as you do that. Right, you're gonna have a clean slate. You will go to the soul plane eventually, with your higher self as your guide, as you're shall we say holding your hand, and then you'll review the past life information instead, and choose your next life. When you when you unconsciously get reborn, you again go through the disorienting force of the karmic cycle, and then get born into a body with no memories of past lives, which is why most people don't have any idea of who they were before unless they go to someone like me. All right, now if you do the opposite, now if you maintain the connection with the higher self, the conscious out of body experience, you now skip the life fantastic and ignore totally all disorienting forces of the karmic cycle. You now immediately take the express train to the soul plane. You now most likely are going to perfect yourself, which means that you're going to have the right to ascend to the higher planes or to stay on as a guide and help others. If you have so much karma that you can't wipe it off, you will then go through the process of choosing a very highly spiritually empowered new life, being consciously reborn, therefore not going through the disorienting process of the karmic cycle. Having memories now, when you are born, of your previous lives, being very spiritually evolved and being very psychic. And one good example to illustrate this, I actually have a documented case of this now.
+And sort of like they don't know who's got the keys. You know, but basically, so let's go back to the system. So you die unconsciously, which is the uncomfortable way of doing it. You go to the disorienting forces of the karmic cycle. Now all of your memories of your past life are going to be wiped as you do that. Right, you're gonna have a clean slate. You will go to the soul plane eventually, with your higher self as your guide, as you're shall we say holding your hand, and then you'll review the past life information instead, and choose your next life. When you when you unconsciously get reborn, you again go through the disorienting force of the karmic cycle, and then get born into a body with no memories of past lives, which is why most people don't have any idea of who they were before unless they go to someone like me. All right, now if you do the opposite, now if you maintain the connection with the higher self, the conscious out of body experience, you now skip the life fantastic and ignore totally all disorienting forces of the karmic cycle. You now immediately take the express train to the soul plane. You now most likely are going to perfect yourself, which means that you're going to have the right to ascend to the higher planes or to stay on as a guide and help others. If you have so much karma that you can't wipe it off, you will then go through the process of choosing a very highly spiritually empowered new life, being consciously reborn, therefore not going through the disorienting process of the karmic cycle. Having memories now, when you are born, of your previous lives, being very spiritually evolved and being very psychic. And one good example to illustrate this, I actually have a documented case of this now.
 
 [00:37:11] Art Bell:  
 All right,
@@ -789,7 +789,7 @@ Oh, but that's not. But that's not my question. My question was, did you feel yo
 Uncomfortable in the sense that it. I was afraid that I was doing something dangerous, and that was. Let me give you a snapshot.
 
 [00:52:22] Bruce Goldberg:  
-Very, I'm very. It's a very good question, too. I'm really glad you you brought this up. If you are in the presence of a higher self, your higher self, which by the way, blue or white-you know-it doesn't really make a difference. Very often, it's blue, yellow, or gold, but it doesn't make a difference. You will never feel anything but absolutely immersed in a feeling of love and peace and harmony, and you name it. If you are surrounded by an angel, a spirit guide, or whatever you want to call that, the equal the equal effect will occur. If somebody, no spirit guide, no higher self, will ever say, "Don't do this." If anything, they will encourage you to do that. So my guess is you had one of two things: either you had a poltergeist, disoriented entity who is just not in a very good mood, or you may have even had, possibly although unlikely, a minor demonic entity. This was not a positive entity who was with you. Never do that.
+Very, I'm very. It's a very good question, too. I'm really glad you brought this up. If you are in the presence of a higher self, your higher self, which by the way, blue or white-you know-it doesn't really make a difference. Very often, it's blue, yellow, or gold, but it doesn't make a difference. You will never feel anything but absolutely immersed in a feeling of love and peace and harmony, and you name it. If you are surrounded by an angel, a spirit guide, or whatever you want to call that, the equal the equal effect will occur. If somebody, no spirit guide, no higher self, will ever say, "Don't do this." If anything, they will encourage you to do that. So my guess is you had one of two things: either you had a poltergeist, disoriented entity who is just not in a very good mood, or you may have even had, possibly although unlikely, a minor demonic entity. This was not a positive entity who was with you. Never do that.
 
 [00:53:09] Art Bell:  
 All right, ma'am. Thank you very much. It was such a good question. I look. Why? why would you say that it could not have been, in effect, a guardian angel, the guides, whoever you want to, whatever you want to call it, whatever entity, saying, no, wait a minute, this is dangerous. You're not headed for a good place. Whoa, protecting.
@@ -1058,7 +1058,7 @@ Ah, sorry.
 And I remember nothing of the accident, not even in dreams, nothing at all. I consulted with a psychic who was pretty reputable.
 
 [01:05:11] Bruce Goldberg:  
-Right. You you were in the car when they died too? Yes, I
+Right. You were in the car when they died too? Yes, I
 
 [01:05:13] Caller 4 (Maria):  
 Was the driver
@@ -1112,7 +1112,7 @@ When that happened, this is what I was discussing earlier. I don't know if you h
 No, I didn't.
 
 [01:06:04] Bruce Goldberg:  
-When your bereavement or grief really, basically for the most part, stops, your the souls of your parents enter the white light, and they will now be going on to what we call the soul plane to reincarnate. Right. So if you're concerned about them being a troubled spirit because they they died, let's say, reasonably, traumatically in a car accident, their souls are now at peace now. Right.
+When your bereavement or grief really, basically for the most part, stops, your the souls of your parents enter the white light, and they will now be going on to what we call the soul plane to reincarnate. Right. So if you're concerned about them being a troubled spirit because they died, let's say, reasonably, traumatically in a car accident, their souls are now at peace now. Right.
 
 [01:06:22] Caller 4 (Maria):  
 No, that's why I'm comfortable with that.
@@ -1316,7 +1316,7 @@ Who just released on his website, available through ours, a big announcement tha
 Yeah,
 
 [01:15:30] Art Bell:  
-And and very soon. I mean, within weeks or months, shortly. And I'll let you chew that one over while we take a break here. I just thought I'd mention that because you you thought nothing spectacular is coming very soon, or maybe I misinterpreted that. We'll find out right after the break. By the way, Doctor Courtney Brown on my program into the week.
+And and very soon. I mean, within weeks or months, shortly. And I'll let you chew that one over while we take a break here. I just thought I'd mention that because you thought nothing spectacular is coming very soon, or maybe I misinterpreted that. We'll find out right after the break. By the way, Doctor Courtney Brown on my program into the week.
 
 [01:15:58] Bruce Goldberg:  
 Avoiding any kind of harm. Going back to the conscious out of body experience, where of course you're totally protected by an intense bright white light. Anyway, as part of the technique.
@@ -1379,7 +1379,7 @@ All right, wait a minute, wait a minute. He's hold it, caller. He's stopping you
 Well, it just didn't seem right.
 
 [01:18:23] Bruce Goldberg:  
-Well, that doesn't to me sound like negative. You said that you you alluded to a demonic entity. Could you explain that, then?
+Well, that doesn't to me sound like negative. You said that you alluded to a demonic entity. Could you explain that, then?
 
 [01:18:31] Caller 7:  
 Well, I felt the presence, felt the evil.

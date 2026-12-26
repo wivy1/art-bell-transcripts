@@ -77,7 +77,7 @@ Sure,
 Sure.
 
 [00:03:25] Robert Salas:  
-But back then, the Minuteman One missile system was an intercontinental ballistic missile, of course, nuclear warhead, and it it could have reached targets that you know were. know, again, I don't want to even talk about the range of the missiles.
+But back then, the Minuteman One missile system was an intercontinental ballistic missile, of course, nuclear warhead, and it could have reached targets that you know were. know, again, I don't want to even talk about the range of the missiles.
 
 [00:03:51] Art Bell:  
 All right, to say ICBM, right? To say ICBM is right. To say ICBM is to say that it could reach another continent. Intercontinental ballistic missile. So
@@ -92,7 +92,7 @@ Could have made it to the other side. These are the big bad ones.
 Yes.
 
 [00:04:07] Art Bell:  
-And you you were stationed. What do you call the area down below ground? Is it a bunker?
+And you were stationed. What do you call the area down below ground? Is it a bunker?
 
 [00:04:15] Robert Salas:  
 Yeah, it's called the launch control. Well, the launch control center is the capsule that you were referring to that was located in it, and it's about 60 to 80 feet underground.
@@ -242,7 +242,7 @@ They were seeing some very strange lights, and they didn't believe they were air
 That would get your attention.
 
 [00:10:53] Robert Salas:  
-Yes, it was hovering there. It was glowing red. He later told me it was somewhat disc shaped, but he had a hard time getting a definite outline of the of the object. But it it was very frightening. One of the guards either an approach approaching it or trying to get away from it, was injured.
+Yes, it was hovering there. It was glowing red. He later told me it was somewhat disc shaped, but he had a hard time getting a definite outline of the of the object. But it was very frightening. One of the guards either an approach approaching it or trying to get away from it, was injured.
 
 [00:11:19] Art Bell:  
 Oh.
@@ -272,7 +272,7 @@ No, I. It's kind of strange when when we were relieved later that morning, and I
 All right. So anyway, somebody was injured. The object was there hovering.
 
 [00:12:24] Robert Salas:  
-Somebody was injured. The object was up there hovering, and the guard that had called me had to hang up and tend to this man that had been injured. So when he hung up, I I woke up my commander. I was the deputy, and woke him up and started talking about these phone calls. And all of a sudden, our missiles started shutting down.
+Somebody was injured. The object was up there hovering, and the guard that had called me had to hang up and tend to this man that had been injured. So when he hung up, I woke up my commander. I was the deputy, and woke him up and started talking about these phone calls. And all of a sudden, our missiles started shutting down.
 
 [00:12:47] Art Bell:  
 Your missiles started shutting down.
@@ -284,7 +284,7 @@ That's right. In other words, they went no go or off alert, and they could not b
 And what does that mean? Does that mean that the system has detected that there is some sort of malfunction in the missile or in the mechanism that would launch it? Something faulty, and so it begins an auto shutdown.
 
 [00:13:14] Robert Salas:  
-That's correct. That's basically it. There's there was some problem within the system, so that the missile could not be properly launched. And so the system warned us and. that the vessel had gone off alert and not launchable, and this happened to at least. My original recollection was that we lost just about all of them. But I I recently contacted my commander, the fellow that was in command with me down there in the capsule, and he seemed to think we had lost five or so, and I seem to remember it was more than that. So we're both.
+That's correct. That's basically it. There's there was some problem within the system, so that the missile could not be properly launched. And so the system warned us and. that the vessel had gone off alert and not launchable, and this happened to at least. My original recollection was that we lost just about all of them. But I recently contacted my commander, the fellow that was in command with me down there in the capsule, and he seemed to think we had lost five or so, and I seem to remember it was more than that. So we're both.
 
 [00:14:02] Art Bell:  
 Did
@@ -358,7 +358,7 @@ Wait a minute. This was at another launch site?
 [00:19:30] Robert Salas:  
 Well, I'll get to that, but this was within our own launch complex. Like I said, we we dispatched a team, a security team, to go out to the sites. And while one of them was out there, and we got a report back from them that they had observed a a UFO over one of our launch facilities. Now, again, soon after our missiles shut down, we we received a call from another launch facility, launch control facility, and this was Echo Flight. I was in, believe it was November flight.
 
-The Echo Flight crew called, and or we called them. I I don't remember which, but they told us that the same thing happened at their flight. In other words, except they they did lose all ten of their missiles. Now we've got this confirmed. We've got this in writing from the Air Force. We under Freedom of Information Act request that we processed. We were able to retrieve a what's called a unit history, which outlined the the loss of ten missiles at Echo Flight.
+The Echo Flight crew called, and or we called them. I don't remember which, but they told us that the same thing happened at their flight. In other words, except they they did lose all ten of their missiles. Now we've got this confirmed. We've got this in writing from the Air Force. We under Freedom of Information Act request that we processed. We were able to retrieve a what's called a unit history, which outlined the the loss of ten missiles at Echo Flight.
 
 [00:20:56] Art Bell:  
 Robert, who who filed this?

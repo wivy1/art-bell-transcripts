@@ -574,7 +574,7 @@ Yes, sir.
 All right. This fax very interesting. "Dear Art, Gordon Michael Scallion, has stated in one of his newsletters, quote: 'Shortly in 1996 or seven, a great gathering of elders and young heart-centered warriors shall convene in the Southwest. Here, prophecies of old and new shall be revealed, brought forth by both women and men.' Please ask your guest if he knows of any plans, when, where."
 
 [01:22:24] Robert Morning Sky:  
-Again, hesitantly, yes, I am aware. It is not appropriate for me to, and I believe most of your listeners will understand. This is their place. This is their circle, and it would certainly not be my place to announce or or say where this would occur. This properly belongs to the elders who are holding the circle. So I can only say, yes, I do. I am aware, but it is not my place to speak of those things.
+Again, hesitantly, yes, I am aware. It is not appropriate for me to, and I believe most of your listeners will understand. This is their place. This is their circle, and it would certainly not be my place to announce or say where this would occur. This properly belongs to the elders who are holding the circle. So I can only say, yes, I do. I am aware, but it is not my place to speak of those things.
 
 [01:22:59] Art Bell:  
 All right. The man who wrote the early fax, who you've mentioned now several times, Steve in Santa Barbara, the man who believes the earth Earth is but an inert rock. I just happened to be able to get him on the line. Steve, you're on the air with Robert Morning Sky.

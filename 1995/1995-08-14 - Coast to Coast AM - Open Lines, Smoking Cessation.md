@@ -2823,7 +2823,7 @@ What was the fax you were going to read?
 Oh, that's right. Check this out, sir. Dear Art, just a quick note of interest for your information. UFOs are being sighted all up and down the Washington coast tonight. I and five others saw one tonight. Source of info about coastal sightings is the National UFO Reporting Agency, David in Tacoma. So a lot of sightings.
 
 [02:32:13] Caller 40 (Bill):  
-What are they? Is it something more like a presence that is there that you you feel it more than you see it? And I done some checking on this. I used to be in missiles and stuff in the service.
+What are they? Is it something more like a presence that is there that you feel it more than you see it? And I done some checking on this. I used to be in missiles and stuff in the service.
 
 [02:32:31] Art Bell:  
 Yeah, well, these are ones that people saw, sir.
@@ -3320,7 +3320,7 @@ Well, all it does is just tell you what the keys are. You don't know what the ac
 Well, then I do not understand how you could operate it.
 
 [02:49:11] Caller 47 (Marty):  
-Well, you you still have to have help, but you know you know what the keys are. But that- it's- I told the bank when I had a mishap with the one of the new ATMs last week. I said, you know, the only problem with the Braille on the ATMs is that you know what the keys are, but what good does that do you if you can't know what the keys are?
+Well, you still have to have help, but you know you know what the keys are. But that- it's- I told the bank when I had a mishap with the one of the new ATMs last week. I said, you know, the only problem with the Braille on the ATMs is that you know what the keys are, but what good does that do you if you can't know what the keys are?
 
 [02:49:33] Art Bell:  
 Exactly. And what was their answer?

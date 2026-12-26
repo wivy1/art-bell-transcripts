@@ -1055,7 +1055,7 @@ Well, such changes would provoke any number of things, Peter. I mean, possibilit
 Exactly.
 
 [01:15:35] Art Bell:  
-Right. Exactly. That's going to be a war, and and you know, if you get the wrong parties involved in a war, then you've got a nuclear exchange, and then who knows, Peter?
+Right. Exactly. That's going to be a war, and you know, if you get the wrong parties involved in a war, then you've got a nuclear exchange, and then who knows, Peter?
 
 [01:15:45] Peter Ward:  
 Well, that's the horrifying point of view, and again, it was always the Cold War and just ideology that put us at risk between we and the Russians, which you and I suffered through all those forty, fifty years of Cold War. And it's funny now that it might be climate that puts us in the same sort of danger.

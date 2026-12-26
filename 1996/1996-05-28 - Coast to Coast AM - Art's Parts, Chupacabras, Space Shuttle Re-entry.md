@@ -202,7 +202,7 @@ Well, I can't speak for the freemen themselves, but I know that my ex-wife and h
 LDS. Yes,
 
 [00:29:37] Caller 3 (Steve):  
-They will come right out and tell you that they are LDS. I don't see how, but they they do.
+They will come right out and tell you that they are LDS. I don't see how, but they do.
 
 [00:29:46] Art Bell:  
 Well, and you know, this is the first time that I've heard that they claim to be LDS. Do they claim to be the same brand of LDS that you all have there in Utah, or is this a kind of a splinter?
@@ -1185,7 +1185,7 @@ I see.
 X-rays.
 
 [01:18:47] Art Bell:  
-All right. Well, that's very interesting, and we follow Bigfoot as well. Done a number of shows on Bigfoot, and I'll tell you, we had this incredible guy on the air who told us a story. I I interviewed him for an hour about shooting some Bigfoot, or is it? Would the plural be big feet? I don't know. Anyway, he shot them and buried them, and was willing to show us where they were buried, dig them up. but his name was Bugs. Unfortunately, the audience scared the hell out of him. He was convinced he was going to be convicted of murder, and we have not heard from him since. and I was honor bound, not to replay that interview on the air unless he gave me permission, and he didn't. West of the Rockies, you're on the air. Hello. Hello.
+All right. Well, that's very interesting, and we follow Bigfoot as well. Done a number of shows on Bigfoot, and I'll tell you, we had this incredible guy on the air who told us a story. I interviewed him for an hour about shooting some Bigfoot, or is it? Would the plural be big feet? I don't know. Anyway, he shot them and buried them, and was willing to show us where they were buried, dig them up. but his name was Bugs. Unfortunately, the audience scared the hell out of him. He was convinced he was going to be convicted of murder, and we have not heard from him since. and I was honor bound, not to replay that interview on the air unless he gave me permission, and he didn't. West of the Rockies, you're on the air. Hello. Hello.
 
 [01:19:42] Caller 21:  
 How you doing?
@@ -1281,7 +1281,7 @@ She became a nurse, and she still is, and she worked from seven in the evening t
 Right.
 
 [01:23:48] Caller 22 (Kansas Corn Conservative):  
-And after a few months of that, she became a raging bitch, and that's the sweetest thing I can say about her. So it it just doesn't work out. Hey, one thing I want to hit on real quick: when you had Dr. Mitchell the other night, yes, and you were talking about Bucky Fuller,
+And after a few months of that, she became a raging bitch, and that's the sweetest thing I can say about her. So it just doesn't work out. Hey, one thing I want to hit on real quick: when you had Dr. Mitchell the other night, yes, and you were talking about Bucky Fuller,
 
 [01:24:02] Art Bell:  
 Yes.
@@ -1765,7 +1765,7 @@ Oh, that's even worse.
 You know. I mean, I can, or sometimes it's like 16 hours.
 
 [01:40:34] Art Bell:  
-You know, in other words, you you go from swing shift to graveyard to swing shift.
+You know, in other words, you go from swing shift to graveyard to swing shift.
 
 [01:40:38] Caller 29:  
 Yeah.
@@ -2445,7 +2445,7 @@ Well, you know, I don't
 Said it was a fair trial.
 
 [02:08:47] Caller 39 (Charlie Liberal):  
-I don't have any problems with this conviction, but it it strikes me as absolutely ridiculous that the Republicans again and again want to tie Bill Clinton into this because they they, I don't know why they don't want a campaign.
+I don't have any problems with this conviction, but it strikes me as absolutely ridiculous that the Republicans again and again want to tie Bill Clinton into this because they they, I don't know why they don't want a campaign.
 
 [02:09:05] Art Bell:  
 Now wait a minute. Now I remember when some of Ronald Reagan's acquaintances got in trouble, and you liberals tied everything and everybody and anybody's trouble, anybody who went to jail or got in trouble, all of it was tied to Ronald Reagan.
@@ -2946,7 +2946,7 @@ What militia secrets did you discern?
 Well, you know you have to be a little careful about these things. I'm in a small town here, but I mean they're really serious, and I can I can see where they would be if they believe some you know some of these videos that are out there.
 
 [02:33:23] Caller 46 (Mark):  
-But you're absolutely right that if there's a confrontation, it it won't be a good thing at all.
+But you're absolutely right that if there's a confrontation, it won't be a good thing at all.
 
 [02:33:30] Art Bell:  
 No.
@@ -3003,7 +3003,7 @@ Thank you.
 Have a good evening.
 
 [02:36:33] Art Bell:  
-Take care. Yes, I've thought for a long time it's going to, if anywhere, Mrs. Clinton's doorstep. And I've always wondered if that occurs, what will the president do? Will he stand by his woman, or will he cast off Hillary, like yesterday's newspaper? What do you think? Hey, you know something else I heard. Mrs. Clinton wants to have a baby. She is either, I guess, going to get pregnant. No, no further comment there. Or she is going to adopt. She's also talking about adopting a child. Now, one could be cynical and wonder about the timing of this. Surely we wouldn't want to chase down a new mother, would we? Either of an adopted or natural child, and should Mrs. Clinton get pregnant, can you imagine the calls out there to not upset the first lady in her delicate condition by pursuing whitewater leads that might go right up to the White House steps and beyond? I know it's pretty cynical, but I I do have to wonder about this. Mrs. Clinton just somehow does not strike me as having really, really strong maternal instincts. I've always thought her instincts are more more those of an attorney. So I guess I'm just getting cynical, huh? West of the Rockies, you're on the air. Hi.
+Take care. Yes, I've thought for a long time it's going to, if anywhere, Mrs. Clinton's doorstep. And I've always wondered if that occurs, what will the president do? Will he stand by his woman, or will he cast off Hillary, like yesterday's newspaper? What do you think? Hey, you know something else I heard. Mrs. Clinton wants to have a baby. She is either, I guess, going to get pregnant. No, no further comment there. Or she is going to adopt. She's also talking about adopting a child. Now, one could be cynical and wonder about the timing of this. Surely we wouldn't want to chase down a new mother, would we? Either of an adopted or natural child, and should Mrs. Clinton get pregnant, can you imagine the calls out there to not upset the first lady in her delicate condition by pursuing whitewater leads that might go right up to the White House steps and beyond? I know it's pretty cynical, but I do have to wonder about this. Mrs. Clinton just somehow does not strike me as having really, really strong maternal instincts. I've always thought her instincts are more more those of an attorney. So I guess I'm just getting cynical, huh? West of the Rockies, you're on the air. Hi.
 
 [02:38:16] Caller 48:  
 Hi, Mr. Bell.
@@ -3087,7 +3087,7 @@ Yeah.
 And Mister Bell, I'll debate that issue with anybody. Because I've been there, done it. People lead a sheltered life in their home. They don't know what the homeless really go through to actually get any help from a church. Whether it's a Catholic church, a Christian church, I don't care.
 
 [02:41:01] Art Bell:  
-So you you got one out of a phone book and call them. So you got no help at all.
+So you got one out of a phone book and call them. So you got no help at all.
 
 [02:41:04] Caller 48:  
 No, I didn't. You know how I finally got help?
@@ -3512,7 +3512,7 @@ Well, there are yes, you know, it can't be endless, and there are a lot of churc
 Yes, right, huh?
 
 [02:59:10] Art Bell:  
-Not all churches endlessly help everybody, and and you know, put on food for everybody to eat who needs it. They can't do it.
+Not all churches endlessly help everybody, and you know, put on food for everybody to eat who needs it. They can't do it.
 
 [02:59:19] Caller 54:  
 Well, I just.
@@ -3632,7 +3632,7 @@ In Norman, Oklahoma, listening on WKY, the first radio station west of the Missi
 You you betcha.
 
 [03:07:20] Caller 57 (Steve):  
-I was wanting to comment to our first lady that if she wished to get pregnant and have another child, it would behoove her to do that while her active duty husband was still in office. That way, they could have the child on a military military base for a yard. I'm really concerned about these the slur against the militia movement. I'm a historian by nature and and thought, and I have studied the Confederate Constitution and the things which it offered up for you know the political spectrum debate and the states' rights, free determinism, the intense limitations it placed upon elected officials. I think, really, despite the Confederacy's obvious, you know, racial discrimination and and other bad points, it may have been a better choice for us. And the militia movement, I think, in some circumstances and instances, tends to be reliving some of those points. And it disturbs me to see the media collectively kind of paint the broad brush of white separatist supremacist Christian identity, what have you, brush, on the whole militia movement?
+I was wanting to comment to our first lady that if she wished to get pregnant and have another child, it would behoove her to do that while her active duty husband was still in office. That way, they could have the child on a military military base for a yard. I'm really concerned about these the slur against the militia movement. I'm a historian by nature and and thought, and I have studied the Confederate Constitution and the things which it offered up for you know the political spectrum debate and the states' rights, free determinism, the intense limitations it placed upon elected officials. I think, really, despite the Confederacy's obvious, you know, racial discrimination and other bad points, it may have been a better choice for us. And the militia movement, I think, in some circumstances and instances, tends to be reliving some of those points. And it disturbs me to see the media collectively kind of paint the broad brush of white separatist supremacist Christian identity, what have you, brush, on the whole militia movement?
 
 [03:09:03] Art Bell:  
 Well, I
@@ -3641,7 +3641,7 @@ Well, I
 And I think it's further delineated by the fact that you know the militia movement is is distancing itself from you know the the Justus Township people.
 
 [03:09:15] Art Bell:  
-Well, it seems to be now, but it it certainly was not in the beginning. I appreciate your comments, and to some degree, you're correct. And I am glad that the militia movement is waking up, and I think the longer this goes on, the more facts that are known about the Freeman, the less danger there is. So I think the FBI, in a way, is right to have waited, and to have allowed the news and the media to catch up with what these freemen really are all, what they're all about. How it occurred: had the FBI moved quickly, there would not have been an education out there, and there would have been a lot of militia movements. It would have, sort of, as a reactionary thing, responded and gone to the rescue of the freemen, and there would have been real trouble. So, time is on the side of peace, in my opinion. On my shuttle reporting line, you're on the air.
+Well, it seems to be now, but it certainly was not in the beginning. I appreciate your comments, and to some degree, you're correct. And I am glad that the militia movement is waking up, and I think the longer this goes on, the more facts that are known about the Freeman, the less danger there is. So I think the FBI, in a way, is right to have waited, and to have allowed the news and the media to catch up with what these freemen really are all, what they're all about. How it occurred: had the FBI moved quickly, there would not have been an education out there, and there would have been a lot of militia movements. It would have, sort of, as a reactionary thing, responded and gone to the rescue of the freemen, and there would have been real trouble. So, time is on the side of peace, in my opinion. On my shuttle reporting line, you're on the air.
 
 [03:10:20] Caller 58:  
 Hi, Art. How are you?
@@ -3849,7 +3849,7 @@ Yeah, I know. I saw that story too.
 Yeah,
 
 [03:14:08] Art Bell:  
-But but I I don't believe it.
+But but I don't believe it.
 
 [03:14:10] Caller 60 (Lance):  
 Yeah, and

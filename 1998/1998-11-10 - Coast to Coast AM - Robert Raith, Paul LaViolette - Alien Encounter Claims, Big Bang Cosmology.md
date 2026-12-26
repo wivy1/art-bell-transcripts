@@ -1602,7 +1602,7 @@ Okay. Well, you're jumping around. Let's stop for a second with Matthew Alper's 
 No, could you say a little more on it?
 
 [02:44:19] Art Bell:  
-Oh, I sure could. It it it is following hypothesis that, simply said, that in the ongoing process of evolution, as traditionally thought of process of evolution, mortal human beings have one greatest fear, and that greatest fear is of death, the cessation of all that is that we understand consciousness, the cessation, boom, you're dead. It is the greatest fear we all have, and that in evolution, our brains, in a self-protective manner, have concocted what Mr. Alper calls the God part of the brain, which essentially demands that we worship something that allows us to believe in a continuation of our lives. Because to not to to not have that belief would not make life as we understand it
+Oh, I sure could. It is following hypothesis that, simply said, that in the ongoing process of evolution, as traditionally thought of process of evolution, mortal human beings have one greatest fear, and that greatest fear is of death, the cessation of all that is that we understand consciousness, the cessation, boom, you're dead. It is the greatest fear we all have, and that in evolution, our brains, in a self-protective manner, have concocted what Mr. Alper calls the God part of the brain, which essentially demands that we worship something that allows us to believe in a continuation of our lives. Because to not to to not have that belief would not make life as we understand it
 
 [02:45:27] Paul LaViolette:  
 well

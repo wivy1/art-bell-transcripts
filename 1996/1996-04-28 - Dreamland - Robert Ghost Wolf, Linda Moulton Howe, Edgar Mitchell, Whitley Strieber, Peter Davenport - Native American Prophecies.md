@@ -349,7 +349,7 @@ So, so people again are are releasing their their frustration to through through
 A warrior society.
 
 [00:39:01] Robert Ghost Wolf:  
-Yes, we basically have a warrior society, which is alien to the Earth. This is not the way things are here in a natural state. If you you follow the Native American way or read it to any degree, you'll understand that number one, everything was a matriarchy and not a patriarchy. Everything came through the mother. Everything and the family was held together by the mother. The Iroquois people based their whole cultural understanding and their whole history and the teachings of their prophet, Deganawida, based on the family fire, and it all comes from the feminine. And we're living in a world where the feminine and the male are totally out of balance.
+Yes, we basically have a warrior society, which is alien to the Earth. This is not the way things are here in a natural state. If you follow the Native American way or read it to any degree, you'll understand that number one, everything was a matriarchy and not a patriarchy. Everything came through the mother. Everything and the family was held together by the mother. The Iroquois people based their whole cultural understanding and their whole history and the teachings of their prophet, Deganawida, based on the family fire, and it all comes from the feminine. And we're living in a world where the feminine and the male are totally out of balance.
 
 [00:39:47] Art Bell:  
 Do you view, as many Native Americans do, the Earth to be a living organism?
@@ -587,7 +587,7 @@ That's true, and
 And yet yet there was hardly any mention of it at all. Except for a few seconds here and there, and probably only on the Art Bell show.
 
 [01:05:32] Art Bell:  
-Well, as a matter of fact, Robert, it's ongoing. People are still seeing these craft in Mexico City, and it it goes on so frequently, it's not even reported on anymore. It just goes on and on and on. And I'm told the people in Mexico City are so used to seeing these craft now that it's just nothing special to them.
+Well, as a matter of fact, Robert, it's ongoing. People are still seeing these craft in Mexico City, and it goes on so frequently, it's not even reported on anymore. It just goes on and on and on. And I'm told the people in Mexico City are so used to seeing these craft now that it's just nothing special to them.
 
 [01:05:50] Robert Ghost Wolf:  
 No, it's not. They don't even react to it anymore.
@@ -602,7 +602,7 @@ But if if he wants something heavy, I could I could give you something heavy.
 Go out right ahead.
 
 [01:05:57] Robert Ghost Wolf:  
-How's this for heavy? You have a situation that's about to flare up in the Middle East again. You know the Desert Storm that was over, and we played with our war toys, and we we won.
+How's this for heavy? You have a situation that's about to flare up in the Middle East again. You know the Desert Storm that was over, and we played with our war toys, and we won.
 
 [01:06:07] Art Bell:  
 Yes,
@@ -614,7 +614,7 @@ And we got to exercise everything and find out what we could do and couldn't do,
 You know, Robert, it's funny you said that. It feels, it kind of feels like a blank page. You know it.
 
 [01:07:59] Robert Ghost Wolf:  
-It is. It is. It's total choice. It's total freedom, which is the one thing that's totally essential to all human beings everywhere is freedom of expression. If we don't have that, you know, the most sacred thing to all Native Americans was free choice. We we all we all that's why we don't have a religion. We call it a way. We could all see and talk and work with spirit and creator in the manner in which our hearts directed us. We all understood that way, but we we would never take away someone's personal choice to express it how they saw it. Choice was worth more than anything.
+It is. It is. It's total choice. It's total freedom, which is the one thing that's totally essential to all human beings everywhere is freedom of expression. If we don't have that, you know, the most sacred thing to all Native Americans was free choice. We we all we all that's why we don't have a religion. We call it a way. We could all see and talk and work with spirit and creator in the manner in which our hearts directed us. We all understood that way, but we would never take away someone's personal choice to express it how they saw it. Choice was worth more than anything.
 
 [01:08:33] Art Bell:  
 All right. East of the Rockies, you're on the air with Robert Ghost Wolf. Hi.

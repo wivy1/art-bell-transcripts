@@ -162,7 +162,7 @@ But I think there's a distinct possibility that there's life in Mars. You know t
 Yeah.
 
 [00:30:01] Caller 2 (Jack):  
-Have you you ever heard a complete self-sustained underground city?
+Have you ever heard a complete self-sustained underground city?
 
 [00:30:07] Art Bell:  
 I've heard of it.
@@ -555,7 +555,7 @@ I'd like to hear what your listeners have to say about that.
 [00:56:23] Art Bell:  
 All right, all right, listeners, thank you. Do you fear the Yellow Army, the great masses from the east? I do not. The nature of warfare now is not such that you would talk, particularly when you're talking of China, of great masses coming forth across the Pacific or through any other land mass movement toward us. Now, I don't fear that.
 
-But communist China, and I was there, and I can tell you, is still communist China. In other words, despite the economic incredible economic activity in communist China, now they are still communist China. They're still communists. They're not nice communists. They're not reformed communists. They're communists who want money, but they're communists, and we better not forget it. That's what I would say. You could feel the chill when you you went across the border. I mean, there was no question about it.
+But communist China, and I was there, and I can tell you, is still communist China. In other words, despite the economic incredible economic activity in communist China, now they are still communist China. They're still communists. They're not nice communists. They're not reformed communists. They're communists who want money, but they're communists, and we better not forget it. That's what I would say. You could feel the chill when you went across the border. I mean, there was no question about it.
 
 First-time caller line, you're on the air. Hi.
 
@@ -796,7 +796,7 @@ Or it might take over completely.
 Yeah, I don't want to see that day actually.
 
 [01:05:00] Art Bell:  
-I do understand. Thank you very much. Boy, that's weird. My sister was a sleepwalker, and it it is eerie. I mean, she would get up in the middle of the night and just wander off, or wander around the house like like a ghost in the night. Maybe go into a closet and just stand there. It's really weird, really freaky. And what he just described is also very weird. Time to get the priest.
+I do understand. Thank you very much. Boy, that's weird. My sister was a sleepwalker, and it is eerie. I mean, she would get up in the middle of the night and just wander off, or wander around the house like like a ghost in the night. Maybe go into a closet and just stand there. It's really weird, really freaky. And what he just described is also very weird. Time to get the priest.
 
 East of the Rockies, you're on the air. Hello.
 
@@ -2459,7 +2459,7 @@ No, I don't think he really cares too much about the story. I mean, we found him
 I heard you were originally after some Elvis Presley early footage or something, and then stumbled into this. Is that what you're saying?
 
 [02:25:27] Ray Santilli:  
-Yeah. Well, firstly, I mean, what happened was that we were doing a documentary based on you know the early movement of rock and roll and the influences that it had and on society and what concern there was in America about rock and the damage rock and roll was was doing to the to the youth of the day. And we purchased some footage from a guy that was a freelance cameraman in '55, and you know he shot some relevant footage. And you know when we bought the footage from him, he he then explained that prior to '52 he worked in the military, and then he relayed the story of Roswell. I mean, at the time we didn't have a clue what Roswell was all about, but you know when someone says to you that they've got an alien autopsy even if you think it's ridiculous, you you know want to go and have a look at it, which is what we did.
+Yeah. Well, firstly, I mean, what happened was that we were doing a documentary based on you know the early movement of rock and roll and the influences that it had and on society and what concern there was in America about rock and the damage rock and roll was was doing to the to the youth of the day. And we purchased some footage from a guy that was a freelance cameraman in '55, and you know he shot some relevant footage. And you know when we bought the footage from him, he then explained that prior to '52 he worked in the military, and then he relayed the story of Roswell. I mean, at the time we didn't have a clue what Roswell was all about, but you know when someone says to you that they've got an alien autopsy even if you think it's ridiculous, you you know want to go and have a look at it, which is what we did.
 
 [02:26:11] Art Bell:  
 You bet.
@@ -2541,7 +2541,7 @@ That's right. So there there are many things about the creature that are strange
 Yes,
 
 [02:32:15] Ray Santilli:  
-And it doesn't help, you know, because what's been happening in each instance, every time, you know, we bring in these professionals to look at it, and they'll give their best opinion. They're generally driven mad by some of the UFO community afterwards, and they find themselves having to step backwards from you know what the position they would probably like to take. But you know, I understand that you know it's a heated subject. It is highly controversial, but you know, Kodak have come back to us and they've said that as far as they're concerned, the film is manufactured in 1927, 47, or 67. Unfortunately, they they repeated the code cycles every 20 years, but you know that's as close as they can get. And you know we're doing a chemical analysis on on one frame to you know to pinpoint the year. But
+And it doesn't help, you know, because what's been happening in each instance, every time, you know, we bring in these professionals to look at it, and they'll give their best opinion. They're generally driven mad by some of the UFO community afterwards, and they find themselves having to step backwards from you know what the position they would probably like to take. But you know, I understand that you know it's a heated subject. It is highly controversial, but you know, Kodak have come back to us and they've said that as far as they're concerned, the film is manufactured in 1927, 47, or 67. Unfortunately, they repeated the code cycles every 20 years, but you know that's as close as they can get. And you know we're doing a chemical analysis on on one frame to you know to pinpoint the year. But
 
 [02:32:58] Art Bell:  
 Okay, okay, that's very important. Now I had not heard that before. Kodak has now come back and said the film was manufactured in 27, 47, or 60. Yeah,
@@ -2881,7 +2881,7 @@ Oh,
 Somewhere here. I said I may replay the interview somewhere in the first three hours of the program tomorrow night.
 
 [02:50:02] Caller 39 (Sue):  
-And you know I couldn't get number two on the photo. I tried that twice and it it cut out. And then on number five we we downloaded it two times and it was each time you know it said that it wouldn't - "not readable file". It just was all mumble-jumble. It was all the letters of the picture, but it didn't come out in the picture.
+And you know I couldn't get number two on the photo. I tried that twice and it cut out. And then on number five we downloaded it two times and it was each time you know it said that it wouldn't - "not readable file". It just was all mumble-jumble. It was all the letters of the picture, but it didn't come out in the picture.
 
 [02:50:25] Art Bell:  
 Well. That right. That means - what protocol were you using?

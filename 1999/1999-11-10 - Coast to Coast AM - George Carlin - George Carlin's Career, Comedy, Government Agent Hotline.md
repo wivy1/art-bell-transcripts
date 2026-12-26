@@ -646,7 +646,7 @@ Yeah, or us?
 Well, unless there's a specialized head count, there's probably Sog teams out running around.
 
 [00:57:33] Art Bell:  
-Well, when I was in the Air Force, you counted the days until you were going to be out or reenlisted, whatever the case would be. I mean, you you actually did a day countdown. So I think these guys would be really bitching, unhappy.
+Well, when I was in the Air Force, you counted the days until you were going to be out or reenlisted, whatever the case would be. I mean, you actually did a day countdown. So I think these guys would be really bitching, unhappy.
 
 [00:57:49] Caller 6:  
 Not necessarily. They're looking at they're looking at mission requirements. It's a way to hide them.
@@ -1381,7 +1381,7 @@ In the meantime, there's plenty of negative things we can cover.
 Absolutely, but but I think let me just try and make a pass at the positive things. I want to say this much: I don't believe very much in groups. I don't like what I call the clotting of human beings. I really love individuals. As I meet them one at a time, even a kind of an inane person or someone who's kind of goofy or is even kind of bad news. There's something interesting. Like a guy who just raped his dog is at least interesting. You look in his eyes and you kind of see something there. But it's the groups. It's when they begin to surrender the beauty of the human individual mind to a group mind and group thought. Suddenly they start having little hats and little sayings, and express you know passwords, and they have a list of things they're going to do, and they have fight songs and teen jackets and things. And I think they lose the beauty of individual humanity, which I believe in. I think we're a magnificent species.
 
 [01:46:33] Art Bell:  
-Are you not though somewhat in contradiction with yourself though? Because you you earlier said that until we erase the borders, the nationalism, all the rest of it. Well, once you've done all that, you've got a bunch of people that are holding hands and you know talking about love, and that's it.
+Are you not though somewhat in contradiction with yourself though? Because you earlier said that until we erase the borders, the nationalism, all the rest of it. Well, once you've done all that, you've got a bunch of people that are holding hands and you know talking about love, and that's it.
 
 [01:46:47] George Carlin:  
 Well, maybe not. And maybe we're destined to do that. I mean, I can't sketch out the exact outcome that I would like. What I would love to see is that we get beyond these things that limit the human mind. Now, I think we put we put restrictions on ourselves with these boundaries, not just political boundaries, but intellectual boundaries. I would love to see a completely anarchistic human race where everybody really gets to pursue everything they would like to. I don't know how that would ever work. We might need 10 million years. I don't think it's in the cards. I think we're a cursed species. I think we're a we're a chemical accident, and I don't think there's any hope for us. The other thing, the other part of me is just a wish part. That's just oh, wouldn't it be nice? Wouldn't it be great? I don't believe it really can happen.
@@ -1690,7 +1690,7 @@ Well, there's a there's a caveat there.
 Oh, really?
 
 [02:02:57] George Carlin:  
-Well, I spent 20 years with the IRS trying to recover from a bad old tax bill that I had that got worse and worse with penalties and interest, and a little bit worse at the beginning of this cycle with adding. They they disallowed a few other things that I had tried to claim, which weren't horrendously, you know, they weren't really out of line. They were they were invested.
+Well, I spent 20 years with the IRS trying to recover from a bad old tax bill that I had that got worse and worse with penalties and interest, and a little bit worse at the beginning of this cycle with adding. They disallowed a few other things that I had tried to claim, which weren't horrendously, you know, they weren't really out of line. They were they were invested.
 
 [02:03:22] Art Bell:  
 Millions and millions, huh?
@@ -1759,7 +1759,7 @@ Well, okay, fine. Now that I agree to, I agree with. Let me let me point somethi
 All right.
 
 [02:11:13] George Carlin:  
-I have often confronted. Well, originally I confronted it for myself, but I've been confronted with the idea of you know when does one sell out? When have you sold out? Yeah. And I have a problem with people who try to make that a black or white issue. To me, the idea of compromise or adjustment is is on a scale. It's on a continuum. The most the purest person in the world would have to live in the woods and eat bark and make his own clothing to be truly pure. I mean, even Ted Kaczynski, who hated technology, used a typewriter to type his manifesto. Absolutely. And he rode buses, the interstate bus system, to go to a post office to mail the United States government to mail his bombs, which were also a form of crude technology. And certainly, no one would say, "Well, Ted's a sellout." So these things exist on a scale, a sliding scale, and each person must decide how much of an adjustment or compromise, if you will, they are going to make in order to do the thing that's important to them, in order to continue to be the person they they want to be. And I have to sell tickets. I have to sell CDs. I have to be in the commercial world. I talked about my IRS problem. That's only because I earned big, so I'm not pure. I don't, you know, I don't say that that's my scene. My scene is that I try to keep as much of my values intact as I can and still exist in this world and not be some sort of a martyr when everyone else is running around taking care of their selves.
+I have often confronted. Well, originally I confronted it for myself, but I've been confronted with the idea of you know when does one sell out? When have you sold out? Yeah. And I have a problem with people who try to make that a black or white issue. To me, the idea of compromise or adjustment is is on a scale. It's on a continuum. The most the purest person in the world would have to live in the woods and eat bark and make his own clothing to be truly pure. I mean, even Ted Kaczynski, who hated technology, used a typewriter to type his manifesto. Absolutely. And he rode buses, the interstate bus system, to go to a post office to mail the United States government to mail his bombs, which were also a form of crude technology. And certainly, no one would say, "Well, Ted's a sellout." So these things exist on a scale, a sliding scale, and each person must decide how much of an adjustment or compromise, if you will, they are going to make in order to do the thing that's important to them, in order to continue to be the person they want to be. And I have to sell tickets. I have to sell CDs. I have to be in the commercial world. I talked about my IRS problem. That's only because I earned big, so I'm not pure. I don't, you know, I don't say that that's my scene. My scene is that I try to keep as much of my values intact as I can and still exist in this world and not be some sort of a martyr when everyone else is running around taking care of their selves.
 
 [02:12:58] Art Bell:  
 Did you read? Did you ever read Kaczynski's manifesto?
@@ -2113,7 +2113,7 @@ Something that takes you over and says, This is it, buddy.
 It actually, it's almost like it's a drive that's almost more than drive. It's madness almost.
 
 [02:34:24] George Carlin:  
-Yeah, I think it I think it has a lot to do with genetics. I mean, I honestly think they're finding out. Of course, the more they they map this human genome and start to isolate some of these genes, and some of it's oversimplified, I know, but I think they're finding. And I've always said that it's mostly genetic. There's a good amount of environmental. I mean, there's a lot of nurture, but boy, nature is really in charge.
+Yeah, I think it I think it has a lot to do with genetics. I mean, I honestly think they're finding out. Of course, the more they map this human genome and start to isolate some of these genes, and some of it's oversimplified, I know, but I think they're finding. And I've always said that it's mostly genetic. There's a good amount of environmental. I mean, there's a lot of nurture, but boy, nature is really in charge.
 
 [02:34:47] Art Bell:  
 How how old do you say you were?
@@ -2665,7 +2665,7 @@ What'd you do with it?
 Well, we went to a fourth level security code. The base was shut down. The the black Blackhawks came in and I was surrounded by probably about ten Humvees, and that's when I had to go into debriefing. And they pulled me they pulled me in and they sat me down with a team of people. They probed me and they really wanted to know what was going on. They had some artist render sketches, and they became very concerned. And evidently, there is a race of alien species that that maybe is from another planet, but they definitely are are involved in the politics of mankind on an international scale. Apparently, that's one of the the dual purposes of NATO is is also for some of these you know some of these things that happen, and it's pretty scary to see how advanced we are as a culture technically already, and some things that we don't do for the inhabitants of the planet. I just began to become upset thinking that you know I didn't have the IQ some of these people had, and they knew all these things. And see, I have a degree. I'm educated.
 
 [03:04:03] Art Bell:  
-Okay, so we've got to get down to it. So you you left the organization with the purple crystal in tow, I take it, and so that's what got you threatened.
+Okay, so we've got to get down to it. So you left the organization with the purple crystal in tow, I take it, and so that's what got you threatened.
 
 [03:04:11] Caller 14:  
 Yeah.

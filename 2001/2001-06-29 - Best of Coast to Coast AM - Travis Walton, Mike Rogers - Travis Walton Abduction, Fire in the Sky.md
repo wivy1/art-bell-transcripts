@@ -646,7 +646,7 @@ Not every single hour of it. Yep. Almost.
 All right. Meanwhile, back in town at this point, how many people started thinking that you had you or the wild one? They called him. I think Allen Dalis had dispatched Travis.
 
 [00:38:21] Mike Rogers:  
-Well, there were people who thought that almost immediately. In fact, you know, in the movie they they have the Travis's brother called Dan.
+Well, there were people who thought that almost immediately. In fact, you know, in the movie they have the Travis's brother called Dan.
 
 [00:38:29] Art Bell:  
 Right.
@@ -760,7 +760,7 @@ Yeah.
 That about right?
 
 [00:46:32] Mike Rogers:  
-Well, no, we weren't worried. You know, we knew we were telling the truth. I had no idea how how polygraph machines worked. You know, we just were basing our feelings entirely on his attitude. He was a very stern guy, and very experienced, obviously. And it was just the way we felt because of the way he was acting. It made us feel very intimidated, and we felt like he he was being too skeptical. He was acting extremely skeptical, and he'd pop me on the back of the arm with his with the back of his fingers. You know, on my arm with the back of his fingers, and he'd say, "You're not lying, are you?" And pop me on the shoulder. You know,
+Well, no, we weren't worried. You know, we knew we were telling the truth. I had no idea how how polygraph machines worked. You know, we just were basing our feelings entirely on his attitude. He was a very stern guy, and very experienced, obviously. And it was just the way we felt because of the way he was acting. It made us feel very intimidated, and we felt like he was being too skeptical. He was acting extremely skeptical, and he'd pop me on the back of the arm with his with the back of his fingers. You know, on my arm with the back of his fingers, and he'd say, "You're not lying, are you?" And pop me on the shoulder. You know,
 
 [00:47:13] Art Bell:  
 Boy, boy. you know, I'd be thinking he's trying to get the graph to spike.
@@ -835,7 +835,7 @@ Oh, really? Now, see, that had I been you, Travis, or or you, Mike, I'd have bee
 Yeah, well, you know that was the reason they threw that in there was to add suspicion, and the and the movie, you know, ignored a lot of you know corroborating evidence and and threw in a lot of suspicious things that never really even happened.
 
 [00:52:01] Art Bell:  
-Yeah, but that one would have made me angry. Would have made me angry because it it cast doubt on all of your characters.
+Yeah, but that one would have made me angry. Would have made me angry because it cast doubt on all of your characters.
 
 [00:52:07] Mike Rogers:  
 Well, there is one thing Travis passed over there between him and Allen. Allen did nearly hit him with a tree that day.
@@ -895,7 +895,7 @@ Yeah, I was lying on my back, and there was a light above me. And
 I know what you mean. You're kind of half conscious, in and out, in and out. I've been there myself. So you slowly, slowly came toward consciousness.
 
 [00:55:15] Travis Walton:  
-Yeah, and there was this thing lying across my chest. It was kind of like holding me down. I wasn't moving too much because it it hurt, and I was felt really, really weak. But when I finally got where I could focus my eyes and made out these you know these faces that were standing over me, you know they were not doctors. This was this was something that just totally blew me away. Is the appearance of these creatures?
+Yeah, and there was this thing lying across my chest. It was kind of like holding me down. I wasn't moving too much because it hurt, and I was felt really, really weak. But when I finally got where I could focus my eyes and made out these you know these faces that were standing over me, you know they were not doctors. This was this was something that just totally blew me away. Is the appearance of these creatures?
 
 [00:55:42] Art Bell:  
 Can you describe them? Can you remember generally how they looked?
@@ -1017,7 +1017,7 @@ I don't know whether there was some sort of time dilation or contraction effect 
 Maybe, maybe it was your last. It was the last hour before you were actually returned. Maybe you were unconscious for a very long time. I know that in the movie they had they examined you when you got back, and they said you had not eaten or had anything to drink in five days. Is that is that accurate?
 
 [01:00:35] Travis Walton:  
-Well, the medical tests are kind of. I don't know. I need to look into this, perhaps. But they they say that if you haven't eaten for five days, that you'll have certain chemicals in your urine that will, you know,
+Well, the medical tests are kind of. I don't know. I need to look into this, perhaps. But they say that if you haven't eaten for five days, that you'll have certain chemicals in your urine that will, you know,
 
 [01:00:51] Art Bell:  
 It'll begin to show up in your urine. Yeah,
@@ -1238,7 +1238,7 @@ Yeah.
 Here and there.
 
 [01:13:03] Art Bell:  
-If you were to guess, and I know it is just speculation, but again, you you think it was just all sort of happenstance? Do you have any guesses about what they did with you for that time?
+If you were to guess, and I know it is just speculation, but again, you think it was just all sort of happenstance? Do you have any guesses about what they did with you for that time?
 
 [01:13:17] Travis Walton:  
 Well, it it for a long time it was just something that you know there was just a it was like there was just a fragments of things and and you couldn't didn't really have enough information to go on and it was just something that would have just driven me nuts, you know, to try to piece something together from what I remembered at the time. So I just sort of put it out of my mind and tried to get on with my life and and live as normal a life as possible, not just constantly delve into it.
@@ -1271,7 +1271,7 @@ Even even though you know I'm still there to a certain extent, I do you know fee
 All right. right at the end of the movie, Mike, this is for you. They rolled something that said, and I think this audience ought to know, that another lie detector test was administered, and every single one of you passed.
 
 [01:15:16] Mike Rogers:  
-Well, there were only three of us that took this new series of tests. What happened was there was a fellow by the name of Jerry Black who caught wind of the movie being made, just just as the movie was beginning to be filmed, yeah, back in the summer of 1992. And Jerry Black approached the screenwriter Tracy Tormé on the phone at first, and he was trying to get Tracy to cease the movie, to chop it off, because he said that you know this whole thing is a hoax. Jerry Black was a personal friend of some major skeptics, although he himself is a believer in the UFO phenomena, and that was his first initial approach to this thing. And then after launching eventually a whole new investigation into the thing, because Jerry Black, the UFO investigator, he came to the point where he thought, well, what we need now is is some new tests because the first tests everybody took them, everybody passed. Even Allen Dalis, of course, according to the police report that was finally came through after all these years, showed that Allen passed the part of the test that he took, but what Jerry Black wanted for his own personal conclusion to his investigation was a new lie detector test for me and Travis and Allen Dalis, who he considered to be the lead characters of the thing. Allen, because Allen was not only a lead character but was the one who had an inconclusive test in 1975. So in February, first week of February 1993, just a month and a half before the movie came out, we all submitted to a new lie detector test, and Jerry Black chose the same state police polygraph examiner examiner Cyrus Gilson, who then had you know 20 years experience, something like that. He had been in it all these years since then, and he was a very experienced examiner at the time in 1975. And by this time, Cyrus Gilson had worked to develop equipment and machinery that is unbeatable and is computer assisted in analysis. And Jerry Black was very convinced that that the last niche in this investigation was these new polygraph tests. It would you know just polish it off. So we we finally, reluctantly, but finally agreed to the to these tests and took them, and Travis, as a matter of fact, took two. He was in there all day long.
+Well, there were only three of us that took this new series of tests. What happened was there was a fellow by the name of Jerry Black who caught wind of the movie being made, just just as the movie was beginning to be filmed, yeah, back in the summer of 1992. And Jerry Black approached the screenwriter Tracy Tormé on the phone at first, and he was trying to get Tracy to cease the movie, to chop it off, because he said that you know this whole thing is a hoax. Jerry Black was a personal friend of some major skeptics, although he himself is a believer in the UFO phenomena, and that was his first initial approach to this thing. And then after launching eventually a whole new investigation into the thing, because Jerry Black, the UFO investigator, he came to the point where he thought, well, what we need now is is some new tests because the first tests everybody took them, everybody passed. Even Allen Dalis, of course, according to the police report that was finally came through after all these years, showed that Allen passed the part of the test that he took, but what Jerry Black wanted for his own personal conclusion to his investigation was a new lie detector test for me and Travis and Allen Dalis, who he considered to be the lead characters of the thing. Allen, because Allen was not only a lead character but was the one who had an inconclusive test in 1975. So in February, first week of February 1993, just a month and a half before the movie came out, we all submitted to a new lie detector test, and Jerry Black chose the same state police polygraph examiner examiner Cyrus Gilson, who then had you know 20 years experience, something like that. He had been in it all these years since then, and he was a very experienced examiner at the time in 1975. And by this time, Cyrus Gilson had worked to develop equipment and machinery that is unbeatable and is computer assisted in analysis. And Jerry Black was very convinced that that the last niche in this investigation was these new polygraph tests. It would you know just polish it off. So we finally, reluctantly, but finally agreed to the to these tests and took them, and Travis, as a matter of fact, took two. He was in there all day long.
 
 [01:18:05] Art Bell:  
 Wow!
@@ -1430,7 +1430,7 @@ Yeah. There was also the possibility it was just an injury that I'd received at 
 Okay. How has this experience affected your life? In other words, spiritually, emotionally, psychologically, is it is it a major trauma to your life, or is it?
 
 [01:27:02] Travis Walton:  
-You know, it's just like my life ended at that point, and a new life started. I mean, I, you know, kind of like, you know, a measured time in terms of this thing happening. It's just, it just changed everything. It's just one of those things, like when you you come to a fork in the road and you and you take this path, and you know that this is a very different thing that you've gone off on. You you have no way of knowing what it would been like to have gone down the other road.
+You know, it's just like my life ended at that point, and a new life started. I mean, I, you know, kind of like, you know, a measured time in terms of this thing happening. It's just, it just changed everything. It's just one of those things, like when you come to a fork in the road and you and you take this path, and you know that this is a very different thing that you've gone off on. You have no way of knowing what it would been like to have gone down the other road.
 
 [01:27:33] Art Bell:  
 Would you say the same thing, Mike? In other words, did did your life from that moment on change forever?
@@ -1861,7 +1861,7 @@ What kind of sound was it?
 Well, it was a really strange kind of a sound. You know, the closer I got to it, the more I became aware of it. First, you know, it was such a low sound that I didn't notice it. But then, when I got up close to it, it rose up and started to move, and there was this powerful swell in the sound and the volume.
 
 [01:51:31] Art Bell:  
-You you were close enough to it that you should have been able to see. I really shouldn't say that. Oh, was it just a light glow, or could you perceive substance of a craft?
+You were close enough to it that you should have been able to see. I really shouldn't say that. Oh, was it just a light glow, or could you perceive substance of a craft?
 
 [01:51:42] Travis Walton:  
 I could. You know, I it was not so. It was not like this blinding light that you couldn't look into. I could see the surface of the object. I could see that it was giving off light. But you know how you can look at a light bulb and you can still see the surface of it. It wasn't even that bright as far as looking directly into it. It didn't it didn't hurt my eyes to look at it, and I could see the surface of it was was very shiny and very very smooth, and you know there was there was no mistaking this for some glowing ball of gas. This was not what I was looking at, and you know all of us saw the same thing, and we you know we described the same object. But when it when it moved like that, I I was really scared, and you know I jumped for cover right right when that happened. I got down behind a log that was sticking up there, and those guys were still yelling at me to get away from there, and you know tension was really building. I was pretty scared. I'd made up my mind to make a run for it, and when I when I raised up, I just felt this shock go through my body, just kind of a like a tingling sort of a feeling.
@@ -1996,7 +1996,7 @@ Yeah, I'd like to say I was the first one to bring that up, but I think it proba
 All right, and everybody saw that because everybody was there.
 
 [02:02:02] Mike Rogers:  
-Well, not everybody saw it. Oh, okay. Not all of the guys, but it it did make it easier to go back because we knew, at least I knew for certain, a couple of other guys knew that this thing must be gone. So, you know, even though we'd already made the decision to go back, seeing it leave made it a little easier.
+Well, not everybody saw it. Oh, okay. Not all of the guys, but it did make it easier to go back because we knew, at least I knew for certain, a couple of other guys knew that this thing must be gone. So, you know, even though we'd already made the decision to go back, seeing it leave made it a little easier.
 
 [02:02:19] Art Bell:  
 All right. How much time do you think elapsed from when you left till when you got back?
@@ -2667,7 +2667,7 @@ Let me let me find this. Yeah. Did you did you? did you see the UFO? Did you con
 And my questions were a little different. They asked me the first couple. They asked me, for instance, after after seeing the bright flash of light that hit Travis, did I see Travis Walton propelled backwards through the air between November 5th and 10th of 1975, and Travis Walton was reported missing? Did you have any verbal or personal contact with him, and did you conspire with the Walton brothers or anyone else to perpetrate hopes about that UFO sighting in 1975?
 
 [02:53:25] Art Bell:  
-All right, those are the straight-on questions, and you you all passed with flying colors to say the least.
+All right, those are the straight-on questions, and you all passed with flying colors to say the least.
 
 [02:53:31] Travis Walton:  
 Yeah. Yeah.
@@ -2796,7 +2796,7 @@ Oh yeah. As a matter of fact, are you talking about the newly discovered physica
 Sure.
 
 [02:58:02] Mike Rogers:  
-Yeah, in in '93, right before the movie came out, the the Paramount sent a bunch of film crews, various people, hard copy, Entertainment Tonight, and the like. One of which went out on snowcats in the middle of the winter. There's two and a half foot of snow, or so. And I think it was Entertainment Tonight. And and when we got to the site, it didn't look like the site. I mean, this was a clearing. By clearing, it was specifically it was a clearing in large timber, that had a few small trees, you know, very short and like jack pines, scattered throughout the opening. But basically, it was a clearing except for that. When we went back there, you know, we we recognized the road. I mean, the road's even labeled, and and it was very recognizable. We'd been there many times, especially way back many many years ago. I hadn't been there in several years until then, and this clearing no longer existed due to the fact that these small trees that were in the middle of the opening had had grown tremendously, almost to the size of the larger trees around it.
+Yeah, in in '93, right before the movie came out, the the Paramount sent a bunch of film crews, various people, hard copy, Entertainment Tonight, and the like. One of which went out on snowcats in the middle of the winter. There's two and a half foot of snow, or so. And I think it was Entertainment Tonight. And and when we got to the site, it didn't look like the site. I mean, this was a clearing. By clearing, it was specifically it was a clearing in large timber, that had a few small trees, you know, very short and like jack pines, scattered throughout the opening. But basically, it was a clearing except for that. When we went back there, you know, we recognized the road. I mean, the road's even labeled, and and it was very recognizable. We'd been there many times, especially way back many many years ago. I hadn't been there in several years until then, and this clearing no longer existed due to the fact that these small trees that were in the middle of the opening had had grown tremendously, almost to the size of the larger trees around it.
 
 [02:59:04] Art Bell:  
 Wow.
@@ -2826,7 +2826,7 @@ Oh, anywhere from 200 to 400 years.
 200 to 400.
 
 [02:59:54] Mike Rogers:  
-Pine trees grow extremely slow. To give you an example of that, see, I went back to the site just as soon as the snow had melted down to where I could get in there with my four-wheel drive, right right after that, and and I went in and I took a sample. In fact, I cut one of those trees down, one of the ones closest to the center of the opening. And this tree was almost 40 feet tall. And when I cut it down, I could immediately see very something very unusual there. And so I took some slabs like that, and I took them home and I polished them and whatnot and made some samples out of it. But what we have there is a tree that in 1975, at the time of the incident, was you know, and you you know this by counting the growth rings. You got a dark ring for winter and a white ring for the growing season, you know, summer growing season.
+Pine trees grow extremely slow. To give you an example of that, see, I went back to the site just as soon as the snow had melted down to where I could get in there with my four-wheel drive, right right after that, and and I went in and I took a sample. In fact, I cut one of those trees down, one of the ones closest to the center of the opening. And this tree was almost 40 feet tall. And when I cut it down, I could immediately see very something very unusual there. And so I took some slabs like that, and I took them home and I polished them and whatnot and made some samples out of it. But what we have there is a tree that in 1975, at the time of the incident, was you know, and you know this by counting the growth rings. You got a dark ring for winter and a white ring for the growing season, you know, summer growing season.
 
 [03:00:39] Art Bell:  
 Sure.

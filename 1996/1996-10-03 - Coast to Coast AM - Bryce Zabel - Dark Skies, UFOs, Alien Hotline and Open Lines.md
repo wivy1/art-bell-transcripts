@@ -761,7 +761,7 @@ Terrific. Well, and I know unfortunately ratings has a great deal to do with the
 That's a very good, very good point. And while we're on the subject of ratings, how's it doing?
 
 [00:57:52] Bryce Zabel:  
-I think very, very well. I think NBC is as happy as they they could be. You know, and the numbers that the ratings that you know, right now, the entire American public is involved in the ratings game. They print it every week, and everybody follows it like they follow the stock market. And if you look at the overall ratings, you'll see that Dark Skies, I think, was sixtieth on its out of 118 shows, something like that.
+I think very, very well. I think NBC is as happy as they could be. You know, and the numbers that the ratings that you know, right now, the entire American public is involved in the ratings game. They print it every week, and everybody follows it like they follow the stock market. And if you look at the overall ratings, you'll see that Dark Skies, I think, was sixtieth on its out of 118 shows, something like that.
 
 [00:58:14] Art Bell:  
 And in its timeslot?
@@ -824,7 +824,7 @@ Tally ho! Top of the morning to you. My guest is Bryce Zabel. He's executive pro
 I'm here.
 
 [01:02:39] Art Bell:  
-All right, good. A lot of people want to talk to you. Listen, you you didn't mind connecting yourself to the many conspiracies surrounding JFK. When you get to the Watergate years, I presume you are not going to be able to resist a bit of Richard Nixon. Am I correct?
+All right, good. A lot of people want to talk to you. Listen, you didn't mind connecting yourself to the many conspiracies surrounding JFK. When you get to the Watergate years, I presume you are not going to be able to resist a bit of Richard Nixon. Am I correct?
 
 [01:02:58] Bryce Zabel:  
 We're going to definitely get involved in the whole Watergate affair.
@@ -905,7 +905,7 @@ I guess we just hadn't gotten around to it. I don't claim to have invented Super
 Bryce, with your experience in network television, how many shows are proposed to the major networks versus how many eventually get on the air?
 
 [01:07:14] Bryce Zabel:  
-It's a it's a shocking amount that they develop every every year. First of all, you know there's 10,000 members of the Writers Guild for just for an example, and and a lot of them are TV writers and trying to pitch shows to the network. the network, you know, hears thousands of pitches. There's no single network, but all the networks hear thousands of pitches out of which they may decide to, you know, develop scripts for several hundred. Out of which they may, you know, well, they actually they might develop more scripts than that. But I mean, it's a winnowing process, and it's one hoop after another. And to actually get a show on the air is very very difficult. And and so you know, when once you you get one on, you want to do everything you can to keep it on. That's for sure.
+It's a it's a shocking amount that they develop every every year. First of all, you know there's 10,000 members of the Writers Guild for just for an example, and and a lot of them are TV writers and trying to pitch shows to the network. the network, you know, hears thousands of pitches. There's no single network, but all the networks hear thousands of pitches out of which they may decide to, you know, develop scripts for several hundred. Out of which they may, you know, well, they actually they might develop more scripts than that. But I mean, it's a winnowing process, and it's one hoop after another. And to actually get a show on the air is very very difficult. And and so you know, when once you get one on, you want to do everything you can to keep it on. That's for sure.
 
 [01:08:01] Art Bell:  
 See, that's good. You just stopped a bunch of 18-year-olds from packing from your earlier statement.
@@ -1124,7 +1124,7 @@ California.
 California, all right. Bryce, what about God? You know, she mentioned God. Will the series, in any way, touch on a creative force?
 
 [01:18:28] Bryce Zabel:  
-I think you can't do a series about another life form that is perceived as a hostile one to ours, and not get involved with what is God and is God God to everybody, and I think these are all issues. And in fact, I must tell you, we're doing an episode that takes place during the Alaska earthquake, where it's about it's about faith and whether you you know what you believe in and so forth, and is quite interesting. The issue you raise, listen, I don't have any great answers to the ultimate mystery of the universe, but I think that you cannot do a show of this level without looking square in the eye of the idea of a creator and coming up with at least some take on it. So we'll give it a shot.
+I think you can't do a series about another life form that is perceived as a hostile one to ours, and not get involved with what is God and is God God to everybody, and I think these are all issues. And in fact, I must tell you, we're doing an episode that takes place during the Alaska earthquake, where it's about it's about faith and whether you know what you believe in and so forth, and is quite interesting. The issue you raise, listen, I don't have any great answers to the ultimate mystery of the universe, but I think that you cannot do a show of this level without looking square in the eye of the idea of a creator and coming up with at least some take on it. So we'll give it a shot.
 
 [01:19:17] Art Bell:  
 Will you play with the concept that those aliens created us?
@@ -2231,7 +2231,7 @@ Yeah, I'm in Sherman Oaks, California. I was looking out my bedroom. I'm up on t
 Huh.
 
 [02:15:31] Caller 23:  
-And at the tail end of it, it did turn green, like you've been saying. But I've seen on our news report that it it looked like it was close to a lot of people, and they had dots on the map that showed that it was near Las Vegas, that it was near Napa. So I tend to believe that it was a space a space satellite that broke up into various pieces, and I think several people saw what seems to be the same thing.
+And at the tail end of it, it did turn green, like you've been saying. But I've seen on our news report that it looked like it was close to a lot of people, and they had dots on the map that showed that it was near Las Vegas, that it was near Napa. So I tend to believe that it was a space a space satellite that broke up into various pieces, and I think several people saw what seems to be the same thing.
 
 [02:16:03] Art Bell:  
 All right, I I that's also very good observation, sir. And I've not heard anybody say that it was seen anywhere near as far north as Alaska. But I try and imagine if this came down and exploded, or burned out as you suggested, ten to fifteen miles from you, then truly it would not have been seen as far north as Fairbanks, and I've got reports it was seen in Fairbanks. As a matter of fact, I guess what I ought to do is open the lines for those who have seen it and try and outline where it has been seen, because I don't think the Associated Press people completely know where. West of the Rockies, you're on the air. Hello.
@@ -2249,7 +2249,7 @@ Well, this is Mike from Aurora, Oregon.
 Yes, sir.
 
 [02:16:58] Caller 24 (Mike):  
-I have a comment. I'm reverse speech. I know that it it works in Spanish, and I did on my tape. Well,
+I have a comment. I'm reverse speech. I know that it works in Spanish, and I did on my tape. Well,
 
 [02:17:09] Art Bell:  
 Sir, if it works, it should work in every language.
@@ -3971,7 +3971,7 @@ Did you did you say warships?
 Yes.
 
 [03:16:23] Art Bell:  
-All right. Well, see, that's where you you leave me cold. You're an alien. You're talking about warships, warships of all things. Would anybody from a galactic federation use the phrase warships? I don't think so. Wildcard line, you're on the air.
+All right. Well, see, that's where you leave me cold. You're an alien. You're talking about warships, warships of all things. Would anybody from a galactic federation use the phrase warships? I don't think so. Wildcard line, you're on the air.
 
 [03:16:42] Caller 52 (Nisa):  
 Hello, this is Nisa, awake in Las Vegas.
@@ -4139,7 +4139,7 @@ And in what form do they give you this information?
 In the form of mind implants.
 
 [03:20:45] Art Bell:  
-So you you have implants in your mind.
+So you have implants in your mind.
 
 [03:20:48] Caller 54:  
 Implants of knowledge and information.

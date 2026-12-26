@@ -3221,7 +3221,7 @@ I'm Bob from KEX, Portland, Oregon.
 Yes, good, Bob.
 
 [03:12:03] Caller 43 (Bob):  
-I got a couple questions for John. One is: Is he familiar with Bill Meier, Billy Meier, over in Switzerland? Right. Yeah. Sure. Well, he talks in some of his contact papers about the Pleiadians being the oldest group of visitors on the Earth, and they're actually from the same ancestors as we are. The question I have is: They also believe in reincarnation, and and they don't really believe in religion as such, but more as as creation. And they believe in the good and man and whatnot. The question I have is, they don't like us dealing with the Grays because they seem to think that they are a negative life force.
+I got a couple questions for John. One is: Is he familiar with Bill Meier, Billy Meier, over in Switzerland? Right. Yeah. Sure. Well, he talks in some of his contact papers about the Pleiadians being the oldest group of visitors on the Earth, and they're actually from the same ancestors as we are. The question I have is: They also believe in reincarnation, and they don't really believe in religion as such, but more as as creation. And they believe in the good and man and whatnot. The question I have is, they don't like us dealing with the Grays because they seem to think that they are a negative life force.
 
 [03:12:53] John Lear:  
 Yeah, I heard that.

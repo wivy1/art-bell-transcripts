@@ -710,7 +710,7 @@ In the Senate, we have eight sponsors going in, and all of those sponsors are in
 What kind of behind-the-scenes pressure have you been getting from the governor or from the federal government? Has there been any at all?
 
 [01:09:46] Charles Duke:  
-None at all. The governor knows that he's not in this loop. We are the Colorado legislature expressing the will of our people through their representatives. It's sort of representative government at its at its most primal level, and I can tell you the feelings that I've had in this thing are very primal feelings. It's hard to describe, and I hope that some of your listeners share that feeling. But I haven't seen any resistance, whatever. I think there's an advantage in that many of the bureaucrats they they think it's sort of a flea, and they just don't think it's worthy of their time.
+None at all. The governor knows that he's not in this loop. We are the Colorado legislature expressing the will of our people through their representatives. It's sort of representative government at its at its most primal level, and I can tell you the feelings that I've had in this thing are very primal feelings. It's hard to describe, and I hope that some of your listeners share that feeling. But I haven't seen any resistance, whatever. I think there's an advantage in that many of the bureaucrats they think it's sort of a flea, and they just don't think it's worthy of their time.
 
 [01:10:27] Art Bell:  
 A flea, but
@@ -1262,7 +1262,7 @@ And I wanted to make a suggestion.
 Sure.
 
 [01:43:21] Caller 15:  
-I think that the Tenth Amendment is certainly a very important one in the Constitution because it does reserve powers left left over to the states, and and really the federal government, by theory, is supposed to be a limited government, which which operates by consent of the states.
+I think that the Tenth Amendment is certainly a very important one in the Constitution because it does reserve powers left left over to the states, and really the federal government, by theory, is supposed to be a limited government, which which operates by consent of the states.
 
 [01:43:39] Charles Duke:  
 Right.
@@ -1744,7 +1744,7 @@ I'm in Campbell, California.
 [02:13:55] Art Bell:  
 Okay. Listen on the air. Then I'll give it one more time. It is the Tenth Amendment Committee of Colorado, Post Office Box One, Zero Zero One, Wheat Ridge. That's W H E A T R I D G E, Wheat Ridge, Colorado, zip code eight zero zero three three, and the telephone number is area code 303-620-7100. So that's it. I hope you got it.
 
-On the toll free line, you're on the air. Good morning. Call us toll free at 1-800-618-8255. Okay, I'm glad to have you with us, sir. But we we don't use last names on the air, so just give us your first name if you wouldn't tell us again where you're calling from.
+On the toll free line, you're on the air. Good morning. Call us toll free at 1-800-618-8255. Okay, I'm glad to have you with us, sir. But we don't use last names on the air, so just give us your first name if you wouldn't tell us again where you're calling from.
 
 [02:14:50] Caller 25 (Dean):  
 Okay, my first name is Dean. I'm calling from Saline, Utah.
@@ -2471,7 +2471,7 @@ Yeah, yes, but he has the right idea. Instead of people, I notice some people ca
 I know, I know.
 
 [02:43:41] Caller 34:  
-I don't agree with that. I I think the American system is as sound as it ever was. I think that politicians listen to the American voters because they like votes.
+I don't agree with that. I think the American system is as sound as it ever was. I think that politicians listen to the American voters because they like votes.
 
 [02:43:52] Art Bell:  
 Well, that's why I had him on the air because I can sense the frustration and anger out there, and I know that it's building to dangerous levels, and so we need to move with something like this.
@@ -2808,7 +2808,7 @@ Yes.
 Do you think? Do you think it was because of? Do you think it's success? In other words, what? It's such an ultimate move to make. I love my wife, he said in the note. I love my child. Right. What in God's name? Somebody who's got that much money, that much influence, that much fame, that much going for him. Twenty-seven years old.
 
 [02:58:48] Caller 41 (Judd):  
-Yeah. Well, that's really funny because in fact, me and my friends were talking about that tonight. I'm 25 years old, and we were laughing like, why at the pinnacle of your career would you want to do something such as you know as as drastic as that? And I think he he really he he is really against the idea of selling out, meaning being very popular and whatnot. And I think that tonight he he probably sold out the worst in the worst way that he ever could, and that's by taking his own life. And I don't think that that was the right decision. I mean, as much money as he made, and as how popular he was with everybody, and he really is a voice of a generation, so to speak, to many people. That I think he copped out in the worst way, and I'm really saddened by that. But at the same time, you know, that's the way it goes, I guess.
+Yeah. Well, that's really funny because in fact, me and my friends were talking about that tonight. I'm 25 years old, and we were laughing like, why at the pinnacle of your career would you want to do something such as you know as as drastic as that? And I think he he really he he is really against the idea of selling out, meaning being very popular and whatnot. And I think that tonight he probably sold out the worst in the worst way that he ever could, and that's by taking his own life. And I don't think that that was the right decision. I mean, as much money as he made, and as how popular he was with everybody, and he really is a voice of a generation, so to speak, to many people. That I think he copped out in the worst way, and I'm really saddened by that. But at the same time, you know, that's the way it goes, I guess.
 
 [02:59:37] Art Bell:  
 I appreciate your call, sir. Thank you. And anybody else wishing to comment on that is welcome to. I guess it's always a headshaker when people take their own life, or usually it is anyway. And on our wild card line, you're on the air. Good morning.
@@ -3023,7 +3023,7 @@ Keep it up, and I'm going to get suicidal.
 Well, you know, and it is. It's depressing. I don't personally can't stand listening to it. The young gentleman who committed suicide was just a reflection of this. I mean, if you sit there and think those thoughts all day long, you sing those songs all day long. Eventually, you're going to become like that, and it's a sad, I guess, sad sign of what the times are coming to.
 
 [03:09:40] Art Bell:  
-Well, music is a big influence. It it has been in my life, at least until recent years, I've done so much talk. I haven't had that much time for music, but I love it.
+Well, music is a big influence. It has been in my life, at least until recent years, I've done so much talk. I haven't had that much time for music, but I love it.
 
 [03:09:50] Caller 44 (Sir Charles):  
 Well, especially in our younger years.
@@ -3197,7 +3197,7 @@ Now, if we allow this to happen, as I mentioned, I don't know. No one would hear
 [03:18:37] Art Bell:  
 All right, sir. We've got to hold it there. We're out of time. But listen to me. I. It's not that people don't care, and I think it's in a lot of ways wrong for you to make that accusation. people do care. People care about strife and hunger, and war around the world where it's occurring. I think it's just that a lot of Americans feel that it is not our position, as in ordering our youth, our young people, to shed their blood for somebody else's civil war, and that's exactly what it is-somebody else's civil war.
 
-I'm not even sure that the intervention in Sarajevo was proper, and what's going on in Gorazde right now and some other areas is awful. It's terrible. I admit that, but at the end of the day, after I've sat down and I've thought about it very carefully, it's not worth sending our young people to die for, and I I have not yet heard you ever make that case.
+I'm not even sure that the intervention in Sarajevo was proper, and what's going on in Gorazde right now and some other areas is awful. It's terrible. I admit that, but at the end of the day, after I've sat down and I've thought about it very carefully, it's not worth sending our young people to die for, and I have not yet heard you ever make that case.
 
 On our toll-free line, you're on the air. Good morning. Where are you calling from, please?
 

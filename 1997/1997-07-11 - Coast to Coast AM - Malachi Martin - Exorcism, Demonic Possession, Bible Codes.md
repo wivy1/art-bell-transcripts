@@ -797,7 +797,7 @@ And you know that person when you're in their presence.
 Exactly. They don't make you horse laugh every moment of the day. Sure. They do give you this, and when they leave, it goes with them, and you don't want them to go. It's a it's you know you can see and it's the simplest people have it.
 
 [01:18:30] Art Bell:  
-And the opposite is true as well. When you are in the presence of a perfectly possessed person, you you know it. You don't wonder about it. You know it.
+And the opposite is true as well. When you are in the presence of a perfectly possessed person, you know it. You don't wonder about it. You know it.
 
 [01:18:40] Malachi Martin:  
 You know, and then a lot of people see who are not acquainted with the phenomenon itself. And

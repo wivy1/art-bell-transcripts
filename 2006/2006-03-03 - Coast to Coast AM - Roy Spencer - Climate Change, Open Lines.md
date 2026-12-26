@@ -701,7 +701,7 @@ Yeah, I mean, so in a sense, I guess I'm agreeing with you.
 All right. On the culture, the climate at NASA, you know,
 
 [01:03:34] Roy Spencer:  
-For the most part, NASA is a very open organization. Okay they they want to foster knowledge. They want to fund you know, the finding, the discovery of knowledge. Yes, they're probably a little more in the direction of we need to save the earth, but at the same time we need to save our jobs. So let's keep doing climate research. But for the most part, you know, they're very open, and I never had any overt pressure when I was at NASA about what I could and couldn't do. About the most it went was when I would testify in Congress. They would just remind me that I'm there to give my expert testimony and what I'm expert in. Because when you testify in Congress on global warming, inevitably a congressman or a senator is going to ask you, "What would you do if you were me about policy change?" You know, because they're you know they don't know what to do, and I don't blame them. I'm glad I'm not in their position and trying to decide what to do.
+For the most part, NASA is a very open organization. Okay they want to foster knowledge. They want to fund you know, the finding, the discovery of knowledge. Yes, they're probably a little more in the direction of we need to save the earth, but at the same time we need to save our jobs. So let's keep doing climate research. But for the most part, you know, they're very open, and I never had any overt pressure when I was at NASA about what I could and couldn't do. About the most it went was when I would testify in Congress. They would just remind me that I'm there to give my expert testimony and what I'm expert in. Because when you testify in Congress on global warming, inevitably a congressman or a senator is going to ask you, "What would you do if you were me about policy change?" You know, because they're you know they don't know what to do, and I don't blame them. I'm glad I'm not in their position and trying to decide what to do.
 
 [01:04:43] Art Bell:  
 And so NASA would advise you to say, "I'm sorry, Senator, policy is not my field."
@@ -773,7 +773,7 @@ Well, isn't that true of most of these? In other words, even even solar panels, 
 Well, now, not for solar panels. I mean, not it's all virtually all the energy you're getting. You know, you're not having to put energy into the system, whereas hydrogen, you know, you have to put for all the energy that you're going to get out of the hydrogen, you have to put in to create it in the first place.
 
 [01:10:11] Art Bell:  
-Hear, hear, the president was touting for a time, and I guess still is the hydrogen economy. He calls it. You you feel it's not in the short term anyway.
+Hear, hear, the president was touting for a time, and I guess still is the hydrogen economy. He calls it. You feel it's not in the short term anyway.
 
 [01:10:23] Roy Spencer:  
 No, I don't think it is. I'm not sure what the president's motivation and all this. I what I fear is that he's trying to placate too many constituencies at one time, because I feel like some of the stuff he's saying said lately about future energy is exaggerated or overly optimistic.
@@ -1480,7 +1480,7 @@ I agree with you. It's a hell of an end game,
 And there's it's really time for us to start finding ways to protect ourselves. And it's really sad when you consider that most of the research institutions and a lot of the scientists they're having to skew the results in the favor of those who actually pay their bills, the corporations, and so they're having to put out false data. There's a lot of propaganda going back and forth about this, and I really think it's time for the communities to step up and really decide to take the initiative. Take things back.
 
 [01:54:01] Art Bell:  
-And sir, for the same reason, they will not speak out. They can't speak out. There are certain guidelines, and they just can't speak out. I mean, look. You know, you've got to think of this as men with well-established careers and families and children, probably in college, and expenses. And hey, look, I I understand. Don't you?
+And sir, for the same reason, they will not speak out. They can't speak out. There are certain guidelines, and they just can't speak out. I mean, look. You know, you've got to think of this as men with well-established careers and families and children, probably in college, and expenses. And hey, look, I understand. Don't you?
 
 [01:54:30] Caller 12:  
 I absolutely understand. There are noble virtues in taking care of your family, feeding your family. But again, if you have something to say, something that the American people and the people of the world need to know about, you have that responsibility, not just to yourself and to your ability to sleep at night, but to your species. When we're talking about things so fundamentally important to the existence of human species, it's.
@@ -1570,7 +1570,7 @@ And the other warning. And the other warning, sir.
 Another one is we need to be enlightened and stop killing our own race. We are humans, and regardless of what country you come from or what color your skin is, we live on the same planet, and it'd be really wise for us not to destroy ourselves. Which is kind of simplistic, but for some reason we have a hard time doing it.
 
 [01:58:03] Art Bell:  
-That's true, isn't it? All right, all right. Thank you very much. He really is right about that, isn't he? It seems very simplistic and duh, right? Don't destroy yourself, and yet we have constructed weapons fully capable of doing the job. It's my understanding many, many times over. So you you know you'd be bombing the ashes, which means we absolutely have the ability to destroy ourselves, and he's right. It seems basic, doesn't it? To intelligent life in the universe, don't kill each other. Don't kill each other. But I believe the United States leads the pack of arms manufacturers and sellers. Right? Aren't we about head of that list? East of the Rockies, you're on the air.
+That's true, isn't it? All right, all right. Thank you very much. He really is right about that, isn't he? It seems very simplistic and duh, right? Don't destroy yourself, and yet we have constructed weapons fully capable of doing the job. It's my understanding many, many times over. So you know you'd be bombing the ashes, which means we absolutely have the ability to destroy ourselves, and he's right. It seems basic, doesn't it? To intelligent life in the universe, don't kill each other. Don't kill each other. But I believe the United States leads the pack of arms manufacturers and sellers. Right? Aren't we about head of that list? East of the Rockies, you're on the air.
 
 [01:58:53] Caller 14:  
 The light of the body is the eye.
@@ -1660,7 +1660,7 @@ I just, first of all, I've been listening to you for quite a long time, and real
 Thank you.
 
 [02:03:01] Caller 15 (Tom):  
-But I wanted to say, you know, I was raised a Christian and everything, and and I think us as humans are arrogant to believe that we have any effect on this planet whatsoever. I'm sure this planet has turned over and over and over so many times without us even being here. And at the same time, I also say that I believe that we're caretakers of this planet and that we should take care of it. But I don't think that us.
+But I wanted to say, you know, I was raised a Christian and everything, and I think us as humans are arrogant to believe that we have any effect on this planet whatsoever. I'm sure this planet has turned over and over and over so many times without us even being here. And at the same time, I also say that I believe that we're caretakers of this planet and that we should take care of it. But I don't think that us.
 
 [02:03:39] Art Bell:  
 Sir, sir, many many Christians have the view that everything here is for our use, that God put everything here for our use. Don't worry about it. There'll be plenty of oil. Don't worry about it. There'll be plenty of species of this and that, and that all of all of
@@ -2184,7 +2184,7 @@ Proudly, never. Yeah, soy. I've had soy, and it's I don't know, at best, gritty 
 Oh, then you haven't had somebody cook it up right for you.
 
 [02:22:23] Art Bell:  
-Well, I I guess.
+Well, I guess.
 
 [02:22:25] Caller 23:  
 Yeah. Well, anyway, I just I just a lot of people, you know, calling in with their Christian aspect, and it just seems like when I look around, so much of what is going on now seems to be definitely has a religious aspect to it.

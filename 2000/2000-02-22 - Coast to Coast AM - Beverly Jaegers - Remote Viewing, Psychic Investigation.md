@@ -82,7 +82,7 @@ What is it with women and their age, anyway?
 I have no idea.
 
 [00:05:55] Art Bell:  
-Yes, you do. You you know you should know about these things. So tell me, what is it about women and their age? They won't tell their age.
+Yes, you do. You know you should know about these things. So tell me, what is it about women and their age? They won't tell their age.
 
 [00:06:03] Art Bell:  
 Either that, or they don't tell the right age.
@@ -415,7 +415,7 @@ And this individual called, and he said he had a business question. He didn't sa
 Yes.
 
 [00:21:38] Beverly Jaegers:  
-And when I took it, I started seeing these weird bushes with red berries and people picking them, and there weren't too many, and they were all dried up, and I didn't know what I was seeing. So I looked at him, and he was grinning from ear to ear. And he said, "Just go right on." He was a Texan, and so I I did that. And when I got finished, I said, "Well, it looks like a crop's going to fail." I don't know what that could have to do with business. Then he told me that he was a futures investor.
+And when I took it, I started seeing these weird bushes with red berries and people picking them, and there weren't too many, and they were all dried up, and I didn't know what I was seeing. So I looked at him, and he was grinning from ear to ear. And he said, "Just go right on." He was a Texan, and so I did that. And when I got finished, I said, "Well, it looks like a crop's going to fail." I don't know what that could have to do with business. Then he told me that he was a futures investor.
 
 [00:22:06] Beverly Jaegers:  
 Huh. And I didn't know futures from futons at the time, but I understood that if he bought them at today's price, that if the crop failed, then he should make some money. Big time. So he bought two hundred contracts,
@@ -724,7 +724,7 @@ Because the emotions are still there. The emotion is what we get hold of.
 I've
 
 [00:35:45] Art Bell:  
-Got you. All right, Beverly, hold on. We're at the top of the hour. So in other words, when the emotions are strong and they they apparently fade after the event to some degree, when they're stronger, then the information gleaned is stronger.
+Got you. All right, Beverly, hold on. We're at the top of the hour. So in other words, when the emotions are strong and they apparently fade after the event to some degree, when they're stronger, then the information gleaned is stronger.
 
 [00:37:21] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
@@ -880,7 +880,7 @@ You have to learn to shut it off when you're not using it. Mm-hmm. It's like you
 I've never been good at shutting things off. That's why I did not stay a dispatcher in Monterey County, because I kept taking it home with me. I couldn't stop thinking about it. If it, you know, if somebody was killed, no matter how good a job you do in getting the response there and the rest of it, it weighs so heavily on you, and you you sit and you dissect whether you did the right thing, whether if you'd done something else you could have saved somebody's life. Too much responsibility, way too much responsibility, Beverly. That's how I reacted to it.
 
 [00:49:44] Beverly Jaegers:  
-Well, it does happen to people that would like to be part of the group, and for that very reason, they may drop out because they can't handle that kind of. There is an adrenaline rush when you're working a case, especially a big case, and it it carries you. You don't sleep, you don't eat until you've got something you can give them.
+Well, it does happen to people that would like to be part of the group, and for that very reason, they may drop out because they can't handle that kind of. There is an adrenaline rush when you're working a case, especially a big case, and it carries you. You don't sleep, you don't eat until you've got something you can give them.
 
 [00:50:08] Art Bell:  
 Yeah, yeah. Well, I guess that's what I mean. That's a pretty heavy endeavor to begin, and and once you have acquired that ability. Now, let's talk about. I guess you're saying that everybody has the ability.
@@ -1426,7 +1426,7 @@ He is directed to do so. If there's a question, yes. There has to be some spark 
 I see.
 
 [01:24:03] Beverly Jaegers:  
-When we heard when Harold Sherman let us know that he had done a Mars scan before the Marslander went off, we repeated it here and coordinated. We were working on the same project in two different places because he was in Arkansas, and we did our own scan. And they they were so similar, you'd almost think the same person had written them.
+When we heard when Harold Sherman let us know that he had done a Mars scan before the Marslander went off, we repeated it here and coordinated. We were working on the same project in two different places because he was in Arkansas, and we did our own scan. And they were so similar, you'd almost think the same person had written them.
 
 [01:24:23] Art Bell:  
 Well, a lot of people would sure like to know what's happening to our Mars probes and the Russians' Mars probes. There's something about Mars that just is not friendly to probes.
@@ -2172,7 +2172,7 @@ I think five or six of them, maybe maybe a few more. Barnes and Noble, most book
 Wow.
 
 [01:56:50] Beverly Jaegers:  
-Carry them, and a couple of them are are very hard to get right now because they they don't have any, but they will come back hopefully. and they have the address I gave you this mail.
+Carry them, and a couple of them are are very hard to get right now because they don't have any, but they will come back hopefully. and they have the address I gave you this mail.
 
 [01:57:04] Art Bell:  
 Yes.

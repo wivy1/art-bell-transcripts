@@ -74,7 +74,7 @@ Yes,
 Describe a little bit of your history. I obviously you've been doing exorcisms for 30 years. I know you've advised two popes. Yes, but your history in the church generally.
 
 [00:08:56] Malachi Martin:  
-Well, my history in the church generally was that I became at 18. I entered a religious order called the Jesuits in Ireland. The war had just broken out. It was 8th of September 1939, and I went through the basic training of two years. And believe me, it was a basic training. They shaved your head, and took away your nice clean clothes, and gave you old patched clean clothes, and took away your oil cream, and you were old to Kilkenny, and they put you to bed at about a quarter to ten, and got you up at a quarter to five, and fed you like a gamecock, and you didn't study one book for two years. They concentrated on training your will and analysing it, and they cut your will down. They they they dissected it into its component parts and examined it, and found out if they could live with it, and could you conform to the rules, and if so, then they sort of fused those parts together with an ideology and then shot you out like a missile to study and to labor and to work.
+Well, my history in the church generally was that I became at 18. I entered a religious order called the Jesuits in Ireland. The war had just broken out. It was 8th of September 1939, and I went through the basic training of two years. And believe me, it was a basic training. They shaved your head, and took away your nice clean clothes, and gave you old patched clean clothes, and took away your oil cream, and you were old to Kilkenny, and they put you to bed at about a quarter to ten, and got you up at a quarter to five, and fed you like a gamecock, and you didn't study one book for two years. They concentrated on training your will and analysing it, and they cut your will down. They dissected it into its component parts and examined it, and found out if they could live with it, and could you conform to the rules, and if so, then they sort of fused those parts together with an ideology and then shot you out like a missile to study and to labor and to work.
 
 [00:10:00] Art Bell:  
 Father, that's very interesting. What you have just described, I'm sure, is was even tougher than certainly what I went through. I was in the air force and I went through basic training at Lackland, and their job was to almost try and break you. Maybe that's the wrong way to put it. In other words, they would instill in you discipline, and if you could not conform, you were out of there.
@@ -164,7 +164,7 @@ Yes, you see, every month in the old system, it's changed now at the Jesuits, bu
 Yes.
 
 [00:18:34] Malachi Martin:  
-So they they graded you according to your talents, and they found I had a capacious memory. I was hardly the hair, no problems with help ever. I could sleep on the floor. I could labor all day. I could live a little sleep. I didn't require much more than the normal intake of food, and I was dead keen on my work. And they could use those talents.
+So they graded you according to your talents, and they found I had a capacious memory. I was hardly the hair, no problems with help ever. I could sleep on the floor. I could labor all day. I could live a little sleep. I didn't require much more than the normal intake of food, and I was dead keen on my work. And they could use those talents.
 
 [00:18:58] Art Bell:  
 But somebody had to see that.
@@ -521,7 +521,7 @@ A year and a half in relays, we did it.
 Where is the subject during this year and a half? I mean,
 
 [00:49:10] Malachi Martin:  
-Well, normally this particular young man, the family was sufficiently well off to let him give up his. He was a broker. He was in brokerage, and he could they could take the time off, and it it was session after session, and then he would relapse into normalcy and say, "What? What have I been doing to you, people?" And we just say, "Well, this is what's happening." And his mother and father and his brother would explain to him. But the terrible thing was that his the demon possessing him. Demons, by the way, are vary. They vary in quality and they vary in function. And by the way, the only the only way you have of identifying the only way you have of identifying demons is by their function.
+Well, normally this particular young man, the family was sufficiently well off to let him give up his. He was a broker. He was in brokerage, and he could they could take the time off, and it was session after session, and then he would relapse into normalcy and say, "What? What have I been doing to you, people?" And we just say, "Well, this is what's happening." And his mother and father and his brother would explain to him. But the terrible thing was that his the demon possessing him. Demons, by the way, are vary. They vary in quality and they vary in function. And by the way, the only the only way you have of identifying the only way you have of identifying demons is by their function.
 
 [00:50:00] Art Bell:  
 Their function.
@@ -668,7 +668,7 @@ Oh yes, very quickly after the third or fourth session, you knew that you were u
 Yes.
 
 [00:58:03] Malachi Martin:  
-And the sounds enter in, and they convey the concepts to me. And we we talk, we exchange, okay, verbally, we're exchanging.
+And the sounds enter in, and they convey the concepts to me. And we talk, we exchange, okay, verbally, we're exchanging.
 
 [00:58:11] Art Bell:  
 Sure.
@@ -716,7 +716,7 @@ That's right, but then you see habits habits form, and it gradually became appar
 Ah ha!
 
 [01:01:44] Malachi Martin:  
-It it was a funny thing, and we had one psychologist with us right through all that, and he's still practicing psychiatry, but he has modified his entire process. He no longer he he works pro bono now completely, because he went through such a searing experience with the whole thing. But he was right through it all, and he performed the post operative, as it were, therapy to the person because once they come out of that, and once they don't know what happened, usually they don't know what happened.
+It was a funny thing, and we had one psychologist with us right through all that, and he's still practicing psychiatry, but he has modified his entire process. He no longer he he works pro bono now completely, because he went through such a searing experience with the whole thing. But he was right through it all, and he performed the post operative, as it were, therapy to the person because once they come out of that, and once they don't know what happened, usually they don't know what happened.
 
 [01:02:19] Art Bell:  
 It's just sort of like the last year and a half was a big blank.
@@ -824,7 +824,7 @@ It always occurs through invitation. Now, by the way, Art, there's more than one
 You were a smoker.
 
 [01:12:35] Malachi Martin:  
-I was a smoker, and I was addicted, and I said yes to it. It's like I had a marriage case a few years ago where they were breaking up, but they were engaged and were supposed to get married, and they came to me because they they were breaking up, and I knew them, I knew both their families, and the confrontation went something like this. He said, "Well, I didn't ask to fall in love with you," and she said, "No, John, I'm sorry. You did, you did everything. You carried me on my first date, and you kissed me on the cheek, and you held my hand, and you went to bed with me. You did everything to fall in love with me."
+I was a smoker, and I was addicted, and I said yes to it. It's like I had a marriage case a few years ago where they were breaking up, but they were engaged and were supposed to get married, and they came to me because they were breaking up, and I knew them, I knew both their families, and the confrontation went something like this. He said, "Well, I didn't ask to fall in love with you," and she said, "No, John, I'm sorry. You did, you did everything. You carried me on my first date, and you kissed me on the cheek, and you held my hand, and you went to bed with me. You did everything to fall in love with me."
 
 [01:13:17] Art Bell:  
 Huh?
@@ -920,7 +920,7 @@ Sure, they know it. Then you see, odd, the terrible thing about it, that if you 
 Well, Father, there's a lot of people out there right now who are probably quaking as they listen to this because they're doing well one way or the other, and I'm sure at some point in their life they've said to themselves they thought, you know, I'd just about do anything to have the following.
 
 [01:20:30] Malachi Martin:  
-That's right, that's right, and they did, and they got it, and now they are. And by the way, there are degrees of that too, but we call that perfect possession. You see, the normal person that comes to us, or the person that comes to us normally, is somebody tortured, and his psychologist or his psychiatrist or his parents or somebody says, look, you better go and consult a priest about this because it's something to do with medicine, and he does, and he is imperfectly possessed. He or she is imperfectly possessed, but the perfectly possessed person is utterly calm. they are very confident. They eschew all reference to being helped. They don't want help. They're quite happy. And you you learn to recognize them, and when you recognize them, you run like a rabbit.
+That's right, that's right, and they did, and they got it, and now they are. And by the way, there are degrees of that too, but we call that perfect possession. You see, the normal person that comes to us, or the person that comes to us normally, is somebody tortured, and his psychologist or his psychiatrist or his parents or somebody says, look, you better go and consult a priest about this because it's something to do with medicine, and he does, and he is imperfectly possessed. He or she is imperfectly possessed, but the perfectly possessed person is utterly calm. they are very confident. They eschew all reference to being helped. They don't want help. They're quite happy. And you learn to recognize them, and when you recognize them, you run like a rabbit.
 
 [01:21:16] Art Bell:  
 You see, I take it you see them in Manhattan all the time.
@@ -1148,7 +1148,7 @@ My wife, at times, has been gravely ill, father, with asthma.
 Yes.
 
 [01:39:14] Art Bell:  
-Where she she couldn't breathe-that kind of thing.
+Where she couldn't breathe-that kind of thing.
 
 [01:39:17] Malachi Martin:  
 A terrible thing.

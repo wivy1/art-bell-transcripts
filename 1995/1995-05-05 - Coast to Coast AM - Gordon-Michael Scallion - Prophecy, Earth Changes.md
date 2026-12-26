@@ -364,7 +364,7 @@ Okay, the progression then was to healing, and if you would again tell that stor
 Yeah, for for the the very next day was probably my first experience with healing, though I didn't know it for several months, and that's when I left the hospital. I saw a man who was going into the hospital, obviously for some kind of treatment, and and a man was was standing outside who had a a dog. I remember was an Irish setter dog, and I remember seeing colors around the man that that were very muted colors, very very muted, and not a lot of life around these guys. And yet the dog was full of bright colors, and his owner, I remember, was full of bright colors. And I said, "My God, I lost my voice. Now I'm losing my vision."
 
 [00:30:33] Gordon-Michael Scallion:  
-So that was the first first kind of you know thing that indicated to me that there was something else. And I learned a couple years later that when that that ability was was there all the time, it wasn't there now and then. Like the visions would come and go, but the but the ability to see auras happened at that time and just stayed. And after a period of time, I I learned what that was about, and and that my very first experience with all of the phenomena that was going on was with healing.
+So that was the first first kind of you know thing that indicated to me that there was something else. And I learned a couple years later that when that that ability was was there all the time, it wasn't there now and then. Like the visions would come and go, but the but the ability to see auras happened at that time and just stayed. And after a period of time, I I learned what that was about, and that my very first experience with all of the phenomena that was going on was with healing.
 
 [00:31:03] Art Bell:  
 How did you begin to relate auras that you would see or things that you were able to diagnose? In other words, that ability that now apparently existed in you. How other than what you know at the hospital? How did you start to put it all together?
@@ -462,7 +462,7 @@ I'm not sure I ever had the power to heal, but I did have the power to
 Diagnose.
 
 [00:41:53] Gordon-Michael Scallion:  
-And to give alternative, you know, remedies for treatment. That went away, and when that went away, it was replaced by some new things, and and that was that the visions in '91. Instead of seeing people and the auras around people or animals, I began to see the aura on the Earth. Sometimes it was a vision looking down at the Earth. If I was taking a flight anywhere, and I could look down, as I I could see it from above. When I got closer, I would see different energy patterns on the Earth, different colors.
+And to give alternative, you know, remedies for treatment. That went away, and when that went away, it was replaced by some new things, and and that was that the visions in '91. Instead of seeing people and the auras around people or animals, I began to see the aura on the Earth. Sometimes it was a vision looking down at the Earth. If I was taking a flight anywhere, and I could look down, as I could see it from above. When I got closer, I would see different energy patterns on the Earth, different colors.
 
 [00:42:33] Art Bell:  
 Wow.
@@ -511,7 +511,7 @@ And and then in '91, when the visions really began to focus exclusively on the E
 And-
 
 [00:45:43] Gordon-Michael Scallion:  
-And then I learned that if visions repeated themselves, it was it was because that I I hadn't gotten it yet. In other words, the messages were coming through, but I wasn't getting it. So the vision would repeat itself until I clearly got it.
+And then I learned that if visions repeated themselves, it was it was because that I hadn't gotten it yet. In other words, the messages were coming through, but I wasn't getting it. So the vision would repeat itself until I clearly got it.
 
 [00:45:56] Art Bell:  
 Until you got it. You once described to me, I think in the last interview, that your visions are you could almost describe it as three video presentations at one time, with one of the video presentations being more clearly defined than the others. Is that use your words?
@@ -760,7 +760,7 @@ And that we ought to spend a second with that. It's true. You sent me a story, a
 [01:10:30] Gordon-Michael Scallion:  
 Yeah, it's a rarity because the conventional methodology for geology to forecast quakes is is it's not that's not their forte. Their forte is to study it, to understand it, and to give very wide berth. You know, twenty, thirty years, something may happen because we tend to think of things over over a long time period.
 
-But there are there are some geologists who are concerned now by the patterns because we're seeing they're seeing their data indicating that something is happening, and and more recently, geologist Charles Sammis is the one who is forecasting that a quake in the magnitude of 6, 6.5 would occur in central California, and it's interesting that his window, based on his data, corresponds to the windows of my earthquake scenario. And that was between February and I believe it was July ninth, is when he he forecasted this quake would occur.
+But there are there are some geologists who are concerned now by the patterns because we're seeing they're seeing their data indicating that something is happening, and and more recently, geologist Charles Sammis is the one who is forecasting that a quake in the magnitude of 6, 6.5 would occur in central California, and it's interesting that his window, based on his data, corresponds to the windows of my earthquake scenario. And that was between February and I believe it was July ninth, is when he forecasted this quake would occur.
 
 [01:11:29] Art Bell:  
 Again, and that's
@@ -772,7 +772,7 @@ Based on his own data, which which we really don't know what his data is.
 And I take it they talk with you privately, even more openly?
 
 [01:11:38] Gordon-Michael Scallion:  
-There are in 1991, no one would talk to me after we made some forecasts that did occur a few, and now there are there are many, literally, literally hundreds of them who I who I've spoken with. A lot of them are retired, who you know, who no longer are dependent upon their jobs or or their grants, and they can speak more freely.
+There are in 1991, no one would talk to me after we made some forecasts that did occur a few, and now there are there are many, literally, literally hundreds of them who I who I've spoken with. A lot of them are retired, who you know, who no longer are dependent upon their jobs or their grants, and they can speak more freely.
 
 [01:12:01] Art Bell:  
 I've been trying to. I've talked to the USGS, and I've noticed the same thing. You can find retired geologists who will talk. The ones still involved in some way are very closed-mouth, and and that I guess is understandable.
@@ -796,7 +796,7 @@ In fact, in the my next issue, the June issue of our monthly newsletter, I'm goi
 All right.
 
 [01:12:43] Gordon-Michael Scallion:  
-The first thing, first thing that I see that happens is that it's a vertical thrust quake, very similar to Northridge. It it runs or it tears the land for miles, miles and miles.
+The first thing, first thing that I see that happens is that it's a vertical thrust quake, very similar to Northridge. It runs or it tears the land for miles, miles and miles.
 
 The first impact that I that I I can actually hear and see in the vision is that I saw a shuddering. It was almost like a shuddering, a calmness, and then I noticed that there was glitter in the streets, and I realized that it was glass that was totally covering automobiles that were parked in the city of Los Angeles. And we realized what had happened is that the glass windows had popped out of the skyscrapers and came crashing down, and it literally filled the street.
 
@@ -1096,7 +1096,7 @@ You've seen it happen. What I've-
 [01:44:25] Gordon-Michael Scallion:  
 Actually, not only did I see it in a vision, but I actually heard it. I heard the cracking sound. I actually saw the sound waves being emanated, traveling across the country.
 
-The Earth actually buckles in the central portion of the United States, but it it fractures first in the West Coast, and then it fractures further in, as I said, towards the, you know, Colorado and Nebraska area, and then on the East Coast, is the changes are kind of the last part of it. In other words, the East Coast will be affected later, and by later I'm talking about months to at the most a year.
+The Earth actually buckles in the central portion of the United States, but it fractures first in the West Coast, and then it fractures further in, as I said, towards the, you know, Colorado and Nebraska area, and then on the East Coast, is the changes are kind of the last part of it. In other words, the East Coast will be affected later, and by later I'm talking about months to at the most a year.
 
 [01:45:06] Art Bell:  
 I have a I have a mother who lives out on the very tip of Long Island. Toward those final changes, where would Long Island be?
@@ -1266,7 +1266,7 @@ Yes, sir.
 I was wondering about the sun. You said there's going to be two suns. Will the sun split, or will it just- Where will the other sun come from?
 
 [02:01:40] Gordon-Michael Scallion:  
-I've done an article on it in our newsletter. It's a past issue. If you want all the details, it's available there. But generally, what I've seen in the vision is that another sun moves. We the Earth itself doesn't move into another orbit, but another another sun moves in almost. In the vision, it was like it just appeared, but I was aware that that it had moved outside of our system and entered into and entered into our system, and it literally appeared overnight. And again, you have to remember that this would be like a star. Like you could imagine at night looking at the brightest star, you can see it would be like that during the day. It would be clearly visible, and then you would know that this is a tiny another sun, but it would be clearly there. So how how it happens and the whole dynamics of that is another matter entirely. But it it comes from outside of our system, really.
+I've done an article on it in our newsletter. It's a past issue. If you want all the details, it's available there. But generally, what I've seen in the vision is that another sun moves. We the Earth itself doesn't move into another orbit, but another another sun moves in almost. In the vision, it was like it just appeared, but I was aware that that it had moved outside of our system and entered into and entered into our system, and it literally appeared overnight. And again, you have to remember that this would be like a star. Like you could imagine at night looking at the brightest star, you can see it would be like that during the day. It would be clearly visible, and then you would know that this is a tiny another sun, but it would be clearly there. So how how it happens and the whole dynamics of that is another matter entirely. But it comes from outside of our system, really.
 
 [02:02:47] Art Bell:  
 All right, sir. Thank you. Fascinating. First-time caller line. You're on the air with Gordon-Michael Scallion.
@@ -1449,7 +1449,7 @@ But that implies a technological civilization that did not exist, and that impli
 [02:16:15] Gordon-Michael Scallion:  
 Yeah. For me, you know, and I have a technical background, so I tend to look at things a little differently. And and when if you if you go into that pyramid, and I was there, I wondered. I actually wondered how many Egyptologists actually have gone inside and spent the kind of time I did inside of the Great Pyramid because if you went to the the Grand Gallery there and observed the magnificence of this gallery, 30 feet high, stones weighing up to 50 tons, polished, perfectly straight, you can see the you can see tracks that have been cut and grooved in the thing. Perfect.
 
-I mean, everything is is perfect. And you you look at this thing and you say, there is. I mean, we could not construct that today. The Japanese tried to do a scale model there right on the plateau and gave up.
+I mean, everything is is perfect. And you look at this thing and you say, there is. I mean, we could not construct that today. The Japanese tried to do a scale model there right on the plateau and gave up.
 
 [02:16:59] Art Bell:  
 And gave up. I heard that. Yes.

@@ -2897,7 +2897,7 @@ Yes, I will pick a night, an open line night, and I will do it
 because that was completely amazing.
 
 [02:44:52] Art Bell:  
-I know, I know. I yes, I promise I will pick an open line night pretty soon and do it. Okay. All right. All right. Thank you very much. Sure, I'll do it. That is an amazing, amazing tape. Sure. In fact, I I had promised to do it and I had not yet followed up. Sorry about that. East of the East of the Rockies, you're on the air. Hi.
+I know, I know. I yes, I promise I will pick an open line night pretty soon and do it. Okay. All right. All right. Thank you very much. Sure, I'll do it. That is an amazing, amazing tape. Sure. In fact, I had promised to do it and I had not yet followed up. Sorry about that. East of the East of the Rockies, you're on the air. Hi.
 
 [02:45:10] Caller 29 (Chris):  
 Hi, Art. How you doing?
@@ -3905,7 +3905,7 @@ Now consider that statement. I get probably, I don't know, thousands of letters 
 Well, my name's Kurt, and it's about the sounds of hell. I was wondering if you send me a copy of that on tape.
 
 [03:21:08] Art Bell:  
-Well, you've got to consider how many people would would want that. I I can't, but I'll tell you what I'll do. If you if you get your recorder set up, I'll play it for you one night.
+Well, you've got to consider how many people would would want that. I can't, but I'll tell you what I'll do. If you if you get your recorder set up, I'll play it for you one night.
 
 [03:21:19] Caller 43 (Kurt):  
 Okay.

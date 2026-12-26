@@ -394,7 +394,7 @@ Well, I shouldn't be a bit surprised.
 [00:39:47] Art Bell:  
 All right, I want you to hold on for a second. I want to get the numbers out. We're about to open up the lines when we come back from the bottom of the hour break. So if you would like to call us, here are the phone numbers.
 
-First-time callers at area code 702, 271-222. I feel like I I ought to set up a line for Masons, past a certain degree. Wildcard lines, area code 702-727-1295. Toll-free west of the Rockies, 1-800-618-8255. That's 1-800-618-8255. East of the Rockies, it's 1-800-825-5033. 1-800-825-5033. My guest is Jordan Maxwell. We're talking about ancient symbols and groups and mythology, and we'll be right back.
+First-time callers at area code 702, 271-222. I feel like I ought to set up a line for Masons, past a certain degree. Wildcard lines, area code 702-727-1295. Toll-free west of the Rockies, 1-800-618-8255. That's 1-800-618-8255. East of the Rockies, it's 1-800-825-5033. 1-800-825-5033. My guest is Jordan Maxwell. We're talking about ancient symbols and groups and mythology, and we'll be right back.
 
 [00:40:59] Art Bell:  
 All right. Without pulling punches, Jordan, are you there?
@@ -745,7 +745,7 @@ But but, Jordan, of course they have the Catholic- The bishops, I think, just ma
 [01:02:35] Jordan Maxwell:  
 Absolutely, but I'm saying it is even involved on a far more esoteric level. It's a far more deeper level. Has the Vatican been involved in the politics of Europe? It has engaged itself in the murder and the violence in the Europe in revolutions. We know that the Jesuits are guilty of all sorts of intrigue and government. I am sure there's a lot of blood that has been shed during the Middle Ages, during the Reformation, the Inquisitions.
 
-As a matter of fact, I believe that the Catholic Church became, and I didn't bring the the Catholic Church up, but since it's been brought up, let me say this: I believe that the Catholic Church is a very wealthy organization. It is a very prominent theological institution in the world, for the very reason that at a time, a certain periods in history, you you had to be a Catholic or you were beheaded, you were put to death on the stake and burned at the stake, and and until such time as we find out how these great religious institutions got to be great and large, because of violence and bloodshed and murder, there is nothing holy about how the Catholic Church got to be a great empire, it's got to be that way by being-
+As a matter of fact, I believe that the Catholic Church became, and I didn't bring the the Catholic Church up, but since it's been brought up, let me say this: I believe that the Catholic Church is a very wealthy organization. It is a very prominent theological institution in the world, for the very reason that at a time, a certain periods in history, you had to be a Catholic or you were beheaded, you were put to death on the stake and burned at the stake, and and until such time as we find out how these great religious institutions got to be great and large, because of violence and bloodshed and murder, there is nothing holy about how the Catholic Church got to be a great empire, it's got to be that way by being-
 
 [01:03:48] Art Bell:  
 Yeah, Jordan, you seem to be angry at religion?
@@ -877,7 +877,7 @@ Hi there. I'm calling from San Diego.
 Yes, sir.
 
 [01:14:03] Caller 11:  
-Mr. Maxwell, I just want to make a couple of comments. I think you're right on, and I really appreciate your outspokenness. And I think you really hit it on the head with that comment that that our blindness is due to the fact that we want to identify with these sanctimonious organizations and and hold ourselves up. Yeah, that's all I wanted to say.
+Mr. Maxwell, I just want to make a couple of comments. I think you're right on, and I really appreciate your outspokenness. And I think you really hit it on the head with that comment that that our blindness is due to the fact that we want to identify with these sanctimonious organizations and hold ourselves up. Yeah, that's all I wanted to say.
 
 [01:14:24] Art Bell:  
 All right, thank you. Thank you. There is some support. Yeah, well, it seems, Jordan, as though you're either received well with those who agree or almost violently from those who disagree.

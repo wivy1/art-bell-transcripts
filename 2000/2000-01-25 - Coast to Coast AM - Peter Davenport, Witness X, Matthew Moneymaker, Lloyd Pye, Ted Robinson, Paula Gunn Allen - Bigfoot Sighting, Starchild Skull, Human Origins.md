@@ -356,10 +356,10 @@ Oh yeah, it was right there beside me.
 I was just waiting for something to crash through the door or the window, you know.
 
 [00:19:25] Art Bell:  
-Yeah. Well, see, you did. I hate to say it, but exactly what I would have done. I would have panicked. I would not have confronted the animal. I might have thought about a camera, but I'm not so sure that I'd have had the guts to, you know, to to do it. So you you really did exactly what I would have done. I want to thank you for coming out in the middle of the night in the cold to tell this story. When I know you really didn't want to tell it at all in the first place anyway, did you?
+Yeah. Well, see, you did. I hate to say it, but exactly what I would have done. I would have panicked. I would not have confronted the animal. I might have thought about a camera, but I'm not so sure that I'd have had the guts to, you know, to to do it. So you really did exactly what I would have done. I want to thank you for coming out in the middle of the night in the cold to tell this story. When I know you really didn't want to tell it at all in the first place anyway, did you?
 
 [00:19:53] Witness X:  
-No, Art, I I really didn't. I'm not going to be bragging about this to my friends and stuff. That's for sure.
+No, Art, I really didn't. I'm not going to be bragging about this to my friends and stuff. That's for sure.
 
 [00:20:02] Art Bell:  
 I appreciate your coming on the program, sir. And if more of you would do what you have done, maybe we'd get to the bottom of what all's going on out there. Thanks so much.
@@ -635,7 +635,7 @@ The others are also here right now. I'm one of them. I'm Art Bell. Hi. And here'
 Thank you, Art. I'm so glad to be back.
 
 [00:51:48] Art Bell:  
-Okay, I had you on, of course, as a guest before, talking about your book, which I really like. Everything You Know Is Wrong. And since that time, a lot's happened to you. You you stumbled into something, I guess, didn't you?
+Okay, I had you on, of course, as a guest before, talking about your book, which I really like. Everything You Know Is Wrong. And since that time, a lot's happened to you. You stumbled into something, I guess, didn't you?
 
 [00:52:04] Lloyd Pye:  
 Right, I sure did.
@@ -1034,7 +1034,7 @@ I took it to a number of anthropologists in different aspects of cranial physiol
 I don't know. I don't know what all that is.
 
 [01:12:45] Lloyd Pye:  
-I know it's these are all genetic disorders, and I I wasn't hearing the same thing from anybody, but I was hearing great assurance from everybody that their opinion was correct. And so for the first few weeks until I could get, I was out on a road trip at that time that I got it. So until I got back to New Orleans, I was my my belief that it was unusual had been pretty battered. They were all telling me now there's nothing unusual about this. We see these all the time. Until I went into medical libraries myself and began to look it up for myself, and I found out it wasn't true. They were not telling me the truth. Either they were misleading me, or they were remembering wrong, or or whatever was the case. There was nothing like that in the books that I could find anywhere, having to do with deformity, and there are certain rules of deformity, and this thing broke all the rules. So it didn't strike me anymore that they really knew what they were talking about. That I had something here that was indeed highly unusual and had never been seen before in terms of a standard genetic type of deformity. It really didn't have a name. So that had that there are two kinds of deformities. There's genetic and there's congenital. A congenital deformity is a one-time sperm-egg misconnect. Something goes wrong. Some kind of tragic developmental mistake. And in those cases, they almost never survive when they're extensive. You can you can survive one thing going wrong with your head, possibly two things, three things, you're pretty much out of the money. This thing, all every area of it, all eight major areas, all parts of it, nothing is the same as it would be on a human. So, and yet it lived. It shouldn't have lived. It shouldn't have been kept around in those kinds of societies that long ago when something came out really badly misformed or or misshapen. There was no stigma. If
+I know it's these are all genetic disorders, and I I wasn't hearing the same thing from anybody, but I was hearing great assurance from everybody that their opinion was correct. And so for the first few weeks until I could get, I was out on a road trip at that time that I got it. So until I got back to New Orleans, I was my my belief that it was unusual had been pretty battered. They were all telling me now there's nothing unusual about this. We see these all the time. Until I went into medical libraries myself and began to look it up for myself, and I found out it wasn't true. They were not telling me the truth. Either they were misleading me, or they were remembering wrong, or or whatever was the case. There was nothing like that in the books that I could find anywhere, having to do with deformity, and there are certain rules of deformity, and this thing broke all the rules. So it didn't strike me anymore that they really knew what they were talking about. That I had something here that was indeed highly unusual and had never been seen before in terms of a standard genetic type of deformity. It really didn't have a name. So that had that there are two kinds of deformities. There's genetic and there's congenital. A congenital deformity is a one-time sperm-egg misconnect. Something goes wrong. Some kind of tragic developmental mistake. And in those cases, they almost never survive when they're extensive. You can you can survive one thing going wrong with your head, possibly two things, three things, you're pretty much out of the money. This thing, all every area of it, all eight major areas, all parts of it, nothing is the same as it would be on a human. So, and yet it lived. It shouldn't have lived. It shouldn't have been kept around in those kinds of societies that long ago when something came out really badly misformed or misshapen. There was no stigma. If
 
 [01:14:44] Art Bell:  
 You were to relate this thing to human ages, was there a way that the experts could tell you what the probable age of this? Ah,
@@ -1097,7 +1097,7 @@ I've got you.
 But what happened was the skull the skull was buried in soil that was very highly acidic, and so it chopped the DNA instead of having nice long strands like the human one had.
 
 [01:17:58] Lloyd Pye:  
-The human was a female. the Starchild turned out to be a male. Now the strands, instead of being long and nice and easy to read, they were chopped as if they had been put in a blender by the acid. Now the skull itself, the bone is very highly porous. It's very different from human bone. It weighs half of what human bone weighs. Oh, if you you look at it under a microscope, it's put together a little bit differently. So it weighs
+The human was a female. the Starchild turned out to be a male. Now the strands, instead of being long and nice and easy to read, they were chopped as if they had been put in a blender by the acid. Now the skull itself, the bone is very highly porous. It's very different from human bone. It weighs half of what human bone weighs. Oh, if you look at it under a microscope, it's put together a little bit differently. So it weighs
 
 [01:18:25] Art Bell:  
 Half of what human
@@ -1406,7 +1406,7 @@ They said it weighs half as much as an equivalent. It's human.
 It's like bird bone. It is so light you almost don't know you have anything in your hand, and and we don't know why that is. It's also very porous, as Lloyd indicated, which has been, you know, one of the things that has caused us a great deal of frustration with respect to the DNA testing. But these are characteristics which, you know, do not suggest to me that this is an ordinary human skull.
 
 [01:55:19] Art Bell:  
-Well, I can't tell you how much I appreciate your coming on the air. We needed somebody of your sort of authority, and and here you are. So, thank you for staying up late with us and telling us all you could.
+Well, I can't tell you how much I appreciate your coming on the air. We needed somebody of your sort of authority, and here you are. So, thank you for staying up late with us and telling us all you could.
 
 [01:55:34] Ted Robinson:  
 Well, it's been a pleasure, and I intend to continue working on it. As Lloyd indicated, we are actively seeking further funding because we don't have the end of the story yet, and I would dearly love to.
@@ -1808,7 +1808,7 @@ Absolutely.
 I don't know what else to do except to say everybody's going to say Lloyd that you should take the next step with regard to the genetic testing, and everybody's going to want that. And without making a direct appeal to the audience, which I don't think would be a good idea for money, you're looking for a private sponsor of some sort.
 
 [02:24:03] Lloyd Pye:  
-Well, no, actually, to tell you the truth, we are looking for contributions, small contributions from individuals, rather than from a large entity or one person. Because again, by taking the commercialization out of it, by making it just a people project, which is what we've tried to do from the beginning, we take away the ability of critics to say that if any one person put up a lot of money into it, that that person would then have motivation for, in some way, altering the results or in some way shifting the results so that it it puts money in their pockets. If we have a number of just small contributions from ordinary people, it takes away the ability of critics to say that about what we're doing, so we've tried to put it on that basis from the very beginning.
+Well, no, actually, to tell you the truth, we are looking for contributions, small contributions from individuals, rather than from a large entity or one person. Because again, by taking the commercialization out of it, by making it just a people project, which is what we've tried to do from the beginning, we take away the ability of critics to say that if any one person put up a lot of money into it, that that person would then have motivation for, in some way, altering the results or in some way shifting the results so that it puts money in their pockets. If we have a number of just small contributions from ordinary people, it takes away the ability of critics to say that about what we're doing, so we've tried to put it on that basis from the very beginning.
 
 [02:24:48] Art Bell:  
 But don't you have to, when you do that, form some sort of nonprofit? We
@@ -1862,7 +1862,7 @@ No, I wouldn't mind. We would we would certainly have to look at the at who it i
 Yeah. But if you so, I mean, so what if it's John Gotti?
 
 [02:27:23] Lloyd Pye:  
-Well, because again, when you you get up twenty grand, let's just say, let's for a moment say that the answer is positive, that this thing turns out or looks to be, or we announce that it is not entirely human. Right now, if we are sponsored by someone who is standing to gain a huge amount of money from this announcement, then suddenly the critics are going to say, "Oh, well, you can't believe that answer because look, this guy's making a fortune because he got the answer he paid for."
+Well, because again, when you get up twenty grand, let's just say, let's for a moment say that the answer is positive, that this thing turns out or looks to be, or we announce that it is not entirely human. Right now, if we are sponsored by someone who is standing to gain a huge amount of money from this announcement, then suddenly the critics are going to say, "Oh, well, you can't believe that answer because look, this guy's making a fortune because he got the answer he paid for."
 
 [02:27:50] Art Bell:  
 Yeah, but we're talking now about science. We're talking about repeatable, testable science. We're talking about an in-depth genetic examination.
@@ -2131,7 +2131,7 @@ Aztecs, white god, bearded, supposedly was stayed with the people for a certain 
 And there was also a very detailed carving in stone that depicted, and it didn't look, it didn't have the gray bot, you know, the head or anything. It looked like an Indian descendancy, but he was in a spaceship or in a spacesuit, excuse me. And that's the Maya, the the carving on the sarcophagus. Yes, and he's operating some type of craft or something with gauges and dials and things that there's no way they would have any of this back then or even where would it come from?
 
 [02:46:16] Art Bell:  
-Oh no, your point is very well taken, caller. There is a lot of that, and it's simply inexplicable. I mean, they they are depicting things that could not have existed at that time. Period. That's all there is to it. East of the Rockies, you're on the air with Lloyd Pye and Art Bell. Hi.
+Oh no, your point is very well taken, caller. There is a lot of that, and it's simply inexplicable. I mean, they are depicting things that could not have existed at that time. Period. That's all there is to it. East of the Rockies, you're on the air with Lloyd Pye and Art Bell. Hi.
 
 [02:46:34] Caller 3 (Steve):  
 Yes. Good morning.
@@ -2164,7 +2164,7 @@ So possibly that you know maybe maybe their genes reflect that. I mean, this is 
 I don't know. That's as good a theory as anybody's, Lloyd.
 
 [02:48:32] Lloyd Pye:  
-I don't. I don't really think so because progeria is a genetic defect that's pretty well known. For those who don't know what it is, it's the disease that afflicts children and makes them age very rapidly, and they all have a very distinct look about themselves. That's right. Very easy to see a progeria child, but the problem there is they they occur in, as far as I know, in all races across the broad spectrum of humanity. Always have, and perhaps always will. It is a fundamental genetic flaw in our gene pool, and we have many like that. And I don't I don't think it was one that got loose and just put one put a few progeria children in their area. It would have it would have had to be when humanity was first getting started.
+I don't. I don't really think so because progeria is a genetic defect that's pretty well known. For those who don't know what it is, it's the disease that afflicts children and makes them age very rapidly, and they all have a very distinct look about themselves. That's right. Very easy to see a progeria child, but the problem there is they occur in, as far as I know, in all races across the broad spectrum of humanity. Always have, and perhaps always will. It is a fundamental genetic flaw in our gene pool, and we have many like that. And I don't I don't think it was one that got loose and just put one put a few progeria children in their area. It would have it would have had to be when humanity was first getting started.
 
 [02:49:19] Art Bell:  
 All right, then in fact, not a very likely scenario. Not a scenario. All right, west of the Rockies, you're on the air with Lloyd Pye. Hello,

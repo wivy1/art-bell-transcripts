@@ -38,7 +38,7 @@ And where where are your doctorates from?
 Northeastern University.
 
 [00:03:35] Art Bell:  
-All right. Very good. So you you worked for NASA. You worked for the government, and you finally got out. How long ago did that occur?
+All right. Very good. So you worked for NASA. You worked for the government, and you finally got out. How long ago did that occur?
 
 [00:03:45] Lee Shargel:  
 1993\.
@@ -274,7 +274,7 @@ Ku band, maybe?
 Possibly that. I'm going to find out tomorrow, and I'm going to let you know. But it's a very, very high frequency, and they are able to interpolate this signal so that they can use it to digitize it into the images that they're projecting,
 
 [00:13:32] Art Bell:  
-Right? Which you you say are mathematical in nature,
+Right? Which you say are mathematical in nature,
 
 [00:13:34] Lee Shargel:  
 Right?

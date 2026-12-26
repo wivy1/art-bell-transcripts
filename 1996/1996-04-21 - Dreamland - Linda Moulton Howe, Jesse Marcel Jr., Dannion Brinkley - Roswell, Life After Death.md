@@ -352,7 +352,7 @@ Why do you think you did, Dannion?
 Well, I think it was because people ask me all the time, Dannion, why do you think you were chosen to bring about this information and to build the centers, the things that I work on, and to deal with the health care issues, which is what they told me.
 
 [00:38:21] Art Bell:  
-You you see so much death, Dannion's. You said a hundred and how many?
+You see so much death, Dannion's. You said a hundred and how many?
 
 [00:38:25] Dannion Brinkley:  
 Fifty one,
@@ -583,7 +583,7 @@ It's expanding itself, and we're like getting microcosms. This expanding.
 Yes.
 
 [01:00:56] Dannion Brinkley:  
-And I have I listen to the advertisers, the people that you you have as your advertisers. It's so easy and obvious that you are aware of the transition, and you're trying to get the word out. Much of the predictions will be between ninety four and ninety six in 1975 and '76. I said ninety four and ninety six would be the most critical years.
+And I have I listen to the advertisers, the people that you have as your advertisers. It's so easy and obvious that you are aware of the transition, and you're trying to get the word out. Much of the predictions will be between ninety four and ninety six in 1975 and '76. I said ninety four and ninety six would be the most critical years.
 
 And you know, I didn't really understand art so long ago. What all this was? I'm a guy from South Carolina. I mean, and I never voted myself into this. I never, you know, this was not my life. And then all of a sudden, I'm there. But we're going to speed up, and it's going to get even more rapid. Look at the world situation. Look at what's happening. I mean, I come. I've been out of touch for like 15 days. I come back and I look at the information about where the Middle East is and what would be happening, and Arifat and Jordan and the Palestinians, and all those are in my book. I mean, all these things I've talked about, and I said that this is what I saw. I think it's really important to realize that we are able to control it. You know, there. I'd like to. I'm probably going to. I'd like to say this. I took and I don't know. I have copies of my book. I just I bought a bunch of copies of my book, the hardbacks, and I wanted to be able to offer them to people who didn't have the predictions and who wanted to really look at it and see it. So, if they call me or write me, then I'd send them an autographed copy, and I'd give it the best price that I could.
 
@@ -786,7 +786,7 @@ Yeah, it's like you're still at 15,000 feet, Dannion.
 Oh, you calm down.
 
 [01:17:33] Art Bell:  
-No, no, no, no, no. I'm just noting it, and and maybe I ought to just ask you. You must have been spiritually renewed, or that's
+No, no, no, no, no. I'm just noting it, and maybe I ought to just ask you. You must have been spiritually renewed, or that's
 
 [01:17:45] Dannion Brinkley:  
 Exactly what happens there.

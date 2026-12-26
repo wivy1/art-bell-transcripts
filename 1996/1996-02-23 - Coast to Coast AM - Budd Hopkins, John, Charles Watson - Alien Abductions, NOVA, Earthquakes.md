@@ -132,7 +132,7 @@ Great. Well, I think that John could start by talking about how he happened to c
 Yeah, absolutely. Up until two years ago, I was pretty skeptical myself about the whole abduction phenomenon. Although I really didn't know that much about it, I was very skeptical. My wife bought me a book. It happened to be Budd's book, Intruders. And as I was reading into the book, I was getting more. I became more and more disturbed because in the accounts of the abductees, I was recognizing, I mean, a whole laundry list of memories and experiences that I've had in my life, and here it was in front of me in a book, you know, that my own personal life experiences fit this pattern, and that that pattern was connected to UFOs and aliens, and it just blew me out of the water. I think I put the book down at three thirty in the morning and knocked the letter out to Budd right away. And what I did was describe what I thought was a horrible, vivid nightmare I had had some years before. And when I mailed the letter, I didn't. First of all, I never expected to hear back from Budd, and if I did hear back from him, I fully expected him to, you know, bash off a little note saying, "Oh, don't worry about it. This has nothing to do with anything." Instead, what we ended up doing was arranging an interview, and the more I talked, the more I realized how much material was there, and it became very frightening for me initially.
 
 [00:24:09] Art Bell:  
-All right, John, let me stop you there and ask Budd. Budd, I know because I get hundreds of letters, I get email I can't ever answer. Right, you you get probably many times that, and so what was it in John's letter that inspired you to to write back to respond?
+All right, John, let me stop you there and ask Budd. Budd, I know because I get hundreds of letters, I get email I can't ever answer. Right, you get probably many times that, and so what was it in John's letter that inspired you to to write back to respond?
 
 [00:24:25] Budd Hopkins:  
 Well, to tell you the truth, I don't remember exactly in the letter because I get so many letters. Because what happens is, of course, I read the letter. We sent off the form letter response, and when John came in, then of course I did an extensive interview, and many different incidents then surfaced in the interview, and it's very hard for me to sort out what came in the letter.
@@ -210,7 +210,7 @@ So, you know, just in regard to this NOVA business, you know, I don't expect to 
 John, John, how did Nova find out about you?
 
 [00:33:12] John Velez:  
-Well, actually, I guess they had asked Budd to to offer you know some cases of people that were willing to publicly come forward. Denise DiIanni reviewed one of those. Budd, with my permission, Budd called me and asked me if it was okay to show these people my regression tapes and and share my case with them. And I said, sure, fine, go ahead, Budd. And Denise DiIanni reviewed my hypnotic regressions and I guess whatever other information Budd gave her verbally or showed her in writing. I think the selection was made that way.
+Well, actually, I guess they had asked Budd to to offer you know some cases of people that were willing to publicly come forward. Denise DiIanni reviewed one of those. Budd, with my permission, Budd called me and asked me if it was okay to show these people my regression tapes and share my case with them. And I said, sure, fine, go ahead, Budd. And Denise DiIanni reviewed my hypnotic regressions and I guess whatever other information Budd gave her verbally or showed her in writing. I think the selection was made that way.
 
 [00:33:47] Art Bell:  
 What did they Ask of you? I know that you volunteered to do certain things for them, and I'd like to know what those certain things were and their reaction to those efforts.
@@ -305,7 +305,7 @@ I'll tell you what. I'll fax you a copy of this letter on their letterhead signe
 All right.
 
 [00:45:39] John Velez:  
-I'm going to let me read this to you on the air, if you'll allow me, please. This letter is dated October 19th, 1995 of last year, I had written a letter to them complaining about their choice of title because I I thought they were sensationalizing the topic and setting a tone that didn't you know just didn't engender open mindedness or seriousness. And also, again in writing, requesting that they do all these tests. This is the response letter I got, dear John. Thank you for your thoughtful fax of last week. As far as the title for our Nova program,
+I'm going to let me read this to you on the air, if you'll allow me, please. This letter is dated October 19th, 1995 of last year, I had written a letter to them complaining about their choice of title because I thought they were sensationalizing the topic and setting a tone that didn't you know just didn't engender open mindedness or seriousness. And also, again in writing, requesting that they do all these tests. This is the response letter I got, dear John. Thank you for your thoughtful fax of last week. As far as the title for our Nova program,
 
 [00:46:13] Art Bell:  
 Okay, hold on, hold on, everybody, hold on a moment. We had a big tone there. I'm sorry. That's right. Please begin again, John.
@@ -377,7 +377,7 @@ If I can interject for just one second, it's really important to note that it's 
 Well, they certainly call it science here, to bring a scientific NOVA kind of investigation into this area. And then they've applied none of what they claim.
 
 [00:56:58] Budd Hopkins:  
-Absolutely not. If you could say that I presented physical evidence to them in slide form photograph form they didn't even they simply suppressed it they refused to show it and pretended it didn't exist it might have meant something if they had shown the pictures and as john said they'd brought in an expert and he could have said well this could possibly be a such and such or we're not sure about this uh incidentally the fungus issue about ground traces is totally idiotic because the fungus, in the cases I'm referring to, the fungus doesn't do anything in terms of turning the soil to rock down below. I mean, they're almost fusing it. Plus, it it tends to grow in circles, the fungus, and this was, the ground was studied by an agricultural expert who examined it and found that there was no fungus involved, plus the fact that one of the marks leading from the circle, which seems to have to do with the takeoff path of the UFO, is 48 feet long, and it's a straight path about three feet wide, and this fungus, of course, never grows in that area. that anyone could tell just by looking at the photograph but they simply made these assumptions we must remember that they had as a consultant Philip Klass, Philip Klass, Philip-Philip Klass, really. He was the consultant, and they brought in Baker and and every kind of hardline skeptic who was a CSICOP committee member, and they made absolutely no attempt to investigate, to look into any of the evidence. They suppressed evidence, and they intimidated witnesses and ridiculed witnesses, and this is the shamefulness of this program.
+Absolutely not. If you could say that I presented physical evidence to them in slide form photograph form they didn't even they simply suppressed it they refused to show it and pretended it didn't exist it might have meant something if they had shown the pictures and as john said they'd brought in an expert and he could have said well this could possibly be a such and such or we're not sure about this uh incidentally the fungus issue about ground traces is totally idiotic because the fungus, in the cases I'm referring to, the fungus doesn't do anything in terms of turning the soil to rock down below. I mean, they're almost fusing it. Plus, it tends to grow in circles, the fungus, and this was, the ground was studied by an agricultural expert who examined it and found that there was no fungus involved, plus the fact that one of the marks leading from the circle, which seems to have to do with the takeoff path of the UFO, is 48 feet long, and it's a straight path about three feet wide, and this fungus, of course, never grows in that area. that anyone could tell just by looking at the photograph but they simply made these assumptions we must remember that they had as a consultant Philip Klass, Philip Klass, Philip-Philip Klass, really. He was the consultant, and they brought in Baker and and every kind of hardline skeptic who was a CSICOP committee member, and they made absolutely no attempt to investigate, to look into any of the evidence. They suppressed evidence, and they intimidated witnesses and ridiculed witnesses, and this is the shamefulness of this program.
 
 [00:58:47] Art Bell:  
 Well, then there's this, Budd. Unless I missed my guess, NOVA is at least in part, though it's controversial, funded funded by U.S. taxpayer dollars.
@@ -1033,7 +1033,7 @@ As each wave passed by and then and as they passed by me it was almost like I wa
 As a geologist you're sort of dispassionately standing there going cool
 
 [01:47:02] Charles Watson:  
-Oh yeah oh yeah you know I was I had my hand on the building and you know looking over there was this huge cement thing where they make concrete and this big tower and I was watching this thing oscillate and making sure my truck wasn't in its way. but it it was. You know, I was up in Humboldt County in 1980 when they had a 7.0 earthquake up there, and that was a they had a freeway come down and a lot of damage, and we were going through Humboldt County, California.
+Oh yeah oh yeah you know I was I had my hand on the building and you know looking over there was this huge cement thing where they make concrete and this big tower and I was watching this thing oscillate and making sure my truck wasn't in its way. but it was. You know, I was up in Humboldt County in 1980 when they had a 7.0 earthquake up there, and that was a they had a freeway come down and a lot of damage, and we were going through Humboldt County, California.
 
 [01:47:32] Art Bell:  
 Ah, yes, I know the area. In fact, there are so many people smoking pot there; it's a wonder that anybody even notices. It is
@@ -1182,7 +1182,7 @@ It is possible because you know he said that it's pretty close when you look fro
 It's kind of like the hair on the back of my neck stands up when I follow Gordon and I follow you,
 
 [02:00:01] Charles Watson:  
-Well, you know, and I follow a lot of other predictors too, Jim Bertrand and Jack Peston, and other people that have these seismic windows and places and times in which earthquakes could happen. And Gordon came up with the four quake scenario one. And every time you know they start making that that box around the the quote unquote ring of fire, I I you know my eyebrows stick up and I I just look for it. I don't you know I I know the possibilities are there, and I know that it could happen. And so I just watch. And so that if it happens, it happens. If it doesn't, well, when's the next cycle going to start?
+Well, you know, and I follow a lot of other predictors too, Jim Bertrand and Jack Peston, and other people that have these seismic windows and places and times in which earthquakes could happen. And Gordon came up with the four quake scenario one. And every time you know they start making that that box around the the quote unquote ring of fire, I I you know my eyebrows stick up and I just look for it. I don't you know I I know the possibilities are there, and I know that it could happen. And so I just watch. And so that if it happens, it happens. If it doesn't, well, when's the next cycle going to start?
 
 [02:00:49] Art Bell:  
 Precisely.
@@ -1401,7 +1401,7 @@ Because that was I think I think he left off the adjective, which would be a sig
 All right,
 
 [02:12:46] Art Bell:  
-Very good. Well, those were his words, so I I would also agree with you. That's probably what he meant. East of the Rockies, you're on the air with Charles Watson in Reno. Hello.
+Very good. Well, those were his words, so I would also agree with you. That's probably what he meant. East of the Rockies, you're on the air with Charles Watson in Reno. Hello.
 
 [02:12:55] Caller 4:  
 Hello.

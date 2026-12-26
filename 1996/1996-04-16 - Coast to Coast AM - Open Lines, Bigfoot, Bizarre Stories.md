@@ -1212,7 +1212,7 @@ Have you ever done any hunting?
 No, but I got a friend that does, and I'm gonna tell him about it. I'm gonna tell him about it tomorrow.
 
 [01:16:00] Art Bell:  
-All right. All right. Thank you very much. I'll we'll look forward to that. I want to hear from some hunters. That's one of the only ways I can quantify this story. I'm just a layperson in this area, and to me, it sounded legit. But but I'd like to hear from some hunters west of the Rockies. You're on the air. Hello.
+All right. All right. Thank you very much. I'll we'll look forward to that. I want to hear from some hunters. That's one of the only ways I can quantify this story. I'm just a layperson in this area, and to me, it sounded legit. But I'd like to hear from some hunters west of the Rockies. You're on the air. Hello.
 
 [01:16:29] Caller 16 (Paul):  
 Oh, my name is Paul.
@@ -1702,7 +1702,7 @@ Not necessarily. Now I'm not an expert in how things decompose, but 23 years is 
 Yeah, that's true. Okay, I just would like Bugs to reconsider, and because if they're seven feet tall, it's hard to find a male and a female that's that big. As far as humans go, I think that they could prove that it was a bigfoot, and I'd love to hear the interview. I didn't get to hear the interview, so I'd love to hear you play it.
 
 [01:44:01] Art Bell:  
-Well, I'll think. I'll think about that part of it. Thank you very much. I I really have some thinking I've got to do about that. I mean, I've got a request, sincere request, not to replay it. So maybe I shouldn't. I don't know. I'll think that one over. That that part of it. West of the Rockies. You're on the air. Hello. Hello there.
+Well, I'll think. I'll think about that part of it. Thank you very much. I really have some thinking I've got to do about that. I mean, I've got a request, sincere request, not to replay it. So maybe I shouldn't. I don't know. I'll think that one over. That that part of it. West of the Rockies. You're on the air. Hello. Hello there.
 
 [01:44:24] Art Bell:  
 I guess we missed him. First time caller line. You're on the air. Hello.
@@ -1777,7 +1777,7 @@ Yeah. In other words, the creature may have reacted in that manner when it was h
 It's possible. It would have jerked back or recoiled. But he said, you know, it literally knocked it back three or four feet.
 
 [01:46:37] Art Bell:  
-Well, to the perceptions of the shooter, I'm sorry. I don't see the difference. In other words, if you shoot and the creature or whatever it is appears to be thrown back or is in fact thrown back, you may be right about the physics of it that it would not, as a result of the actual hit, be thrown back in that way. That it was thrown back or that its reaction was being thrown back to the shooter would seem an effect from his shot, and he would describe it in that manner. I I do believe.
+Well, to the perceptions of the shooter, I'm sorry. I don't see the difference. In other words, if you shoot and the creature or whatever it is appears to be thrown back or is in fact thrown back, you may be right about the physics of it that it would not, as a result of the actual hit, be thrown back in that way. That it was thrown back or that its reaction was being thrown back to the shooter would seem an effect from his shot, and he would describe it in that manner. I do believe.
 
 [01:47:14] Art Bell:  
 West of the Rockies. Hello. Hello.
@@ -2106,7 +2106,7 @@ Well, he said he was 50 feet into it, and that it was only what 4 or 5 feet tall
 Well, I think he described the side in it being about 150 feet long, 50 feet.
 
 [02:01:10] Art Bell:  
-In totality, yes, but he he only went 50 feet in.
+In totality, yes, but he only went 50 feet in.
 
 [02:01:14] Caller 33 (Ron):  
 Okay, well, he must have been crawling in.
@@ -2193,7 +2193,7 @@ I-I would have to-to walk somebody right to it. Forget the pictures. Let's go do
 All right. I don't know how you do that. I-I don't know how you cover yourself legally. And I understand his reluctance. No, I would say don't forget the pictures. The pictures are of the creatures as they were when they were shot. So I wouldn't say forget the pictures. I would say that would be a good place to begin. Frankly, very good place to begin.
 
 [02:06:09] Art Bell:  
-Well, all right. The reaction continues to pour in, and guess what? I've got one more communication here from Bugs. and here it is. We knew what we were shooting at using two five hundred thousand candlepower quartz spotlights. Excuse me, quartz spotlights. We always knew what we were shooting at. These spotlights would light up the area for three hundred yards to see with. We used Weaver nine to fifteen by fifty power scopes. If we could not identify what we were looking at, we would not shoot. There were a lot of cattle in this part of the country, and you sure didn't want to shoot a cow. We were sportsmen in the true sense. We lost a lot of money by not shooting. The weapons we were using were were a Remington 700 BDL 243 caliber 125 grain bullet, a Weatherby 300 Magnum 280 grain bullet, the pistol I used was a Ruger 44 Magnum Blackhawk 240 grain bullet. The reason we hunted was that coyotes were bringing from $50 to $100 each, bobcats $750 or more on good nights. You could make $400 or $500, and I can't read you the rest of this. So there you are for whatever it's worth, and I of course have a flood of faxes here. Now what I intend to do is take the the half hour that we we had and replay it tomorrow night, probably in this hour, so I can be sure that everybody by then has heard it. I'm just getting flooded with faxes. The Bigfoot story, the tone of it, Art. I've hunted a lot. I've been around a lot of good old boys like this guy and his buddies. I know a lot about firearms. Everything he said sounded right on. The whole tone of his story sounded authentic, and I tend to believe it. It rings sincere. I sure hope he and his buddies agree to reveal the photos and the location of the graves. His description of the eyes reflecting light tends to make me think these things are more animal than human. Human eyes don't reflect light. They sound like the giants who roamed Earth, described in the Old Testament of the Bible. Could they behold over us? Or this? No doubt, the bug's account was real. To listen to him speak about how, after the incident, he gave up weapons, was a very telling modulation in his voice during this time. When you get the tape of it, listen closely. It was certain to me that he feels deeply about the experience and is wanting absolution before his own death. Mark in Honolulu. About bugs and the Bigfoot, another one from Riverside. By the way, hunting deer at night with a light is called jack lighting, and to my knowledge, has been illegal in the states for quite some time. Yes, I believe that's true. So the moral questions aside, the legal questions looming. I personally judge it to be a real story, and I don't know exactly where it's going to take me, but I think it's real. And if we ever want to settle this whole thing, this whole damn thing, with regard to Bigfoot, here is an opportunity, one that I can't let pass. So we'll see where it goes. East of the Rockies, you're on the air. Good morning.
+Well, all right. The reaction continues to pour in, and guess what? I've got one more communication here from Bugs. and here it is. We knew what we were shooting at using two five hundred thousand candlepower quartz spotlights. Excuse me, quartz spotlights. We always knew what we were shooting at. These spotlights would light up the area for three hundred yards to see with. We used Weaver nine to fifteen by fifty power scopes. If we could not identify what we were looking at, we would not shoot. There were a lot of cattle in this part of the country, and you sure didn't want to shoot a cow. We were sportsmen in the true sense. We lost a lot of money by not shooting. The weapons we were using were were a Remington 700 BDL 243 caliber 125 grain bullet, a Weatherby 300 Magnum 280 grain bullet, the pistol I used was a Ruger 44 Magnum Blackhawk 240 grain bullet. The reason we hunted was that coyotes were bringing from $50 to $100 each, bobcats $750 or more on good nights. You could make $400 or $500, and I can't read you the rest of this. So there you are for whatever it's worth, and I of course have a flood of faxes here. Now what I intend to do is take the the half hour that we had and replay it tomorrow night, probably in this hour, so I can be sure that everybody by then has heard it. I'm just getting flooded with faxes. The Bigfoot story, the tone of it, Art. I've hunted a lot. I've been around a lot of good old boys like this guy and his buddies. I know a lot about firearms. Everything he said sounded right on. The whole tone of his story sounded authentic, and I tend to believe it. It rings sincere. I sure hope he and his buddies agree to reveal the photos and the location of the graves. His description of the eyes reflecting light tends to make me think these things are more animal than human. Human eyes don't reflect light. They sound like the giants who roamed Earth, described in the Old Testament of the Bible. Could they behold over us? Or this? No doubt, the bug's account was real. To listen to him speak about how, after the incident, he gave up weapons, was a very telling modulation in his voice during this time. When you get the tape of it, listen closely. It was certain to me that he feels deeply about the experience and is wanting absolution before his own death. Mark in Honolulu. About bugs and the Bigfoot, another one from Riverside. By the way, hunting deer at night with a light is called jack lighting, and to my knowledge, has been illegal in the states for quite some time. Yes, I believe that's true. So the moral questions aside, the legal questions looming. I personally judge it to be a real story, and I don't know exactly where it's going to take me, but I think it's real. And if we ever want to settle this whole thing, this whole damn thing, with regard to Bigfoot, here is an opportunity, one that I can't let pass. So we'll see where it goes. East of the Rockies, you're on the air. Good morning.
 
 [02:09:44] Caller 34 (Brett):  
 Hi, Art. This is Brett calling from Chicago.
@@ -2376,7 +2376,7 @@ They didn't. They said that some of the things he said just couldn't be true. th
 Yeah,
 
 [02:18:01] Caller 36 (Lone Eagle):  
-He should have known better. Not only is he a blight to hunters, but he's also a blight to Vietnam veterans. He he casts the image: the Vietnam veterans are killers, and that's what he did. Oh, for heaven's
+He should have known better. Not only is he a blight to hunters, but he's also a blight to Vietnam veterans. He casts the image: the Vietnam veterans are killers, and that's what he did. Oh, for heaven's
 
 [02:18:16] Art Bell:  
 Sakes! All right, enough. Thank you. I was in Vietnam. That's a bunch of crap. He did not. He did not cast some sort of shadow of all Vietnam vets as killers. That's ridiculous. Look, I'm not a hunter. I don't kill things. But that statement is just asinine, and that kind of makes me angry. If you want to know the truth, look. Whatever else you may think of the story, I can easily understand that somebody may have regrets over this. Can't you understand that? Don't you think that you might, if you did such a thing, have regrets about what you did? And the approach that you just came on with that kind of made me angry. I I didn't get that out of it at all. And now I think that your objection to the story is more of one based on some sort of moral judgment that you've made, or perhaps some some guilt that you feel yourself that that tweaked in you. First time caller line, you're on the air. Hello.
@@ -3340,7 +3340,7 @@ In other words, if they're able to date the photographs,
 Yeah,
 
 [03:18:32] Art Bell:  
-To the time period that he talked about, Huh. I think then, and and I recall pretty well, Polaroids were regarded as as legitimate then.
+To the time period that he talked about, Huh. I think then, and I recall pretty well, Polaroids were regarded as as legitimate then.
 
 [03:18:42] Caller 53 (Larry):  
 Uh huh. Well, you may have me on that. Yeah, I tend to believe him. He sounds very real. Is there? Did he indicate where this happened? The state, or was could that even be talked about?

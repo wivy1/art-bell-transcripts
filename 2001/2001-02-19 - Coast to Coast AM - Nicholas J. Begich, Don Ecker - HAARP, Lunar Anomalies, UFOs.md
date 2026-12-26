@@ -1367,7 +1367,7 @@ One sixth. Okay. Well, you know, the astronauts, even with that equipment on, yo
 No, wait a minute. I did see some of that.
 
 [02:17:54] Don Ecker:  
-Yeah, I was going to mention I I did too. But you know, now remember, these guys were approximately a quarter of a million miles away. If there would have been an accident, if something would have happened, they would have torn their suit or something. They would have had some serious problems. And and they had a very very tight schedule on scientific experiments that they were carrying out and various things. Plus those suits, from all accounts that I've read about those lunar suits, the space suits that they were wearing, are extraordinarily restrictive. I mean, they were pressurized suits, and it was pretty darn tough to operate in those. So, I would have to say that that I wouldn't judge the entire Apollo program by the fact that you didn't see these guys jumping around and playing all the time.
+Yeah, I was going to mention I did too. But you know, now remember, these guys were approximately a quarter of a million miles away. If there would have been an accident, if something would have happened, they would have torn their suit or something. They would have had some serious problems. And and they had a very very tight schedule on scientific experiments that they were carrying out and various things. Plus those suits, from all accounts that I've read about those lunar suits, the space suits that they were wearing, are extraordinarily restrictive. I mean, they were pressurized suits, and it was pretty darn tough to operate in those. So, I would have to say that that I wouldn't judge the entire Apollo program by the fact that you didn't see these guys jumping around and playing all the time.
 
 [02:18:49] Caller 2:  
 Okay. Well, what about the video footage when they when they sped up the video footage? It clearly looked like that we're dealing with Earth-bound physics.
@@ -1559,7 +1559,7 @@ Hello.
 Hello.
 
 [02:29:36] Caller 5:  
-Yeah. I I have a book here. I don't know whether Don is familiar with it. Maybe had something to do with it. But it was it was a fellow took and researched a lot of things on the moon, and he said that there was water there, and he was there was greenery, but he also had a lot of pictures of domes inside of you know giant, you know I guess looked like craters, and I was wondering if Don had ever looked at any of those and and what-
+Yeah. I have a book here. I don't know whether Don is familiar with it. Maybe had something to do with it. But it was it was a fellow took and researched a lot of things on the moon, and he said that there was water there, and he was there was greenery, but he also had a lot of pictures of domes inside of you know giant, you know I guess looked like craters, and I was wondering if Don had ever looked at any of those and and what-
 
 [02:30:01] Don Ecker:  
 Lunar domes?

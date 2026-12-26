@@ -295,7 +295,7 @@ You know what? I think I've seen your book. Yeah, I may have. All right, my—
 It has a caricature of Bill on the cover, dropping his pants to Paula Jones.
 
 [00:35:00] Art Bell:  
-Well, then it it looks like it's aptly titled. All right, are you ready?
+Well, then it looks like it's aptly titled. All right, are you ready?
 
 [00:35:05] Caller 6:  
 Yeah, and let me give you one limerick from as I could. We have to give you that.
@@ -1419,7 +1419,7 @@ Do you think there are really immortals?
 I think it's possible.
 
 [01:36:17] Caller 20:  
-Yeah. Well, you know, there was a guy who called, and you kind of cut him off, and and he was talking about like in the Bible, they were talking about immortals, and I've read that too. Are you familiar with that?
+Yeah. Well, you know, there was a guy who called, and you kind of cut him off, and he was talking about like in the Bible, they were talking about immortals, and I've read that too. Are you familiar with that?
 
 [01:36:27] Art Bell:  
 Yes.

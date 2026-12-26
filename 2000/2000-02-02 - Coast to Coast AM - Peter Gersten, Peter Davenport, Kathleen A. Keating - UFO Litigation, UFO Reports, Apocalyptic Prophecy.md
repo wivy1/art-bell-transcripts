@@ -1751,7 +1751,7 @@ He created martyrs, and that was wrong as far as Lucifer was concerned. A lot of
 That would make sense.
 
 [01:48:13] Kathleen A. Keating:  
-And part of the Hitler's plan was to eradicate the Jews so that they would not have their own homeland, and that was part of the Satan-driven plot so that it it would mess up the prophecy and the coming of Jesus.
+And part of the Hitler's plan was to eradicate the Jews so that they would not have their own homeland, and that was part of the Satan-driven plot so that it would mess up the prophecy and the coming of Jesus.
 
 [01:48:32] Art Bell:  
 Father Martin and I talked extensively about possession, real serious possession. As you know, he was an exorcist.
@@ -2419,7 +2419,7 @@ I I do agree with that. But I mean, very strict dogma says all kinds of things a
 Well, the best part is we're all going to find out soon, aren't we? Who's right?
 
 [02:26:51] Caller 8:  
-I I I personally believe that church and religion was created for one purpose: money. I mean,
+I personally believe that church and religion was created for one purpose: money. I mean,
 
 [02:26:59] Art Bell:  
 There are a lot of people.
@@ -2664,7 +2664,7 @@ No, in fact, they come off very positive.
 Exactly.
 
 [02:40:03] Kathleen A. Keating:  
-There are a lot of stories about healings and and benevolence and so forth. They they don't have the disparity there of oh geez, it was a horrible experience. You're going to see a lot of that. In fact, I I really think that you're going to see these UFOs and the creatures in them have a have a cure for AIDS. I think you're going to see that. I think they're going to come and they're going to win your friendship. But you know, you don't catch. flies with vinegar, you know.
+There are a lot of stories about healings and and benevolence and so forth. They they don't have the disparity there of oh geez, it was a horrible experience. You're going to see a lot of that. In fact, I really think that you're going to see these UFOs and the creatures in them have a have a cure for AIDS. I think you're going to see that. I think they're going to come and they're going to win your friendship. But you know, you don't catch. flies with vinegar, you know.
 
 [02:40:35] Art Bell:  
 So it'll all be a deception.
@@ -3023,7 +3023,7 @@ Yes.
 Times are short.
 
 [02:53:01] Kathleen A. Keating:  
-Yes, they they are.
+Yes, they are.
 
 [02:53:02] Caller 13:  
 Well, thank you very much, and thanks again for the enlightening program.
@@ -3142,7 +3142,7 @@ And I was taught in that particular form of Christianity that the Pope was the A
 And you think he's changed? He's a different God today?
 
 [02:59:18] Caller 16 (Bill):  
-No, I I believe that because of the fact that what we call Christianity became accepted by then the largest single empire in the world, the Roman Empire, that this one particular heretical sect gained in popularity and exposure and control and power. It had the impetus of the biggest empire in the world at that time behind it, and consequently it has spread so far and so wide that it it has become a self-fulfilling prophecy. I mean, Christians deserve hell for much of what Christianity has undoubtedly and undeniably done in its own name.
+No, I I believe that because of the fact that what we call Christianity became accepted by then the largest single empire in the world, the Roman Empire, that this one particular heretical sect gained in popularity and exposure and control and power. It had the impetus of the biggest empire in the world at that time behind it, and consequently it has spread so far and so wide that it has become a self-fulfilling prophecy. I mean, Christians deserve hell for much of what Christianity has undoubtedly and undeniably done in its own name.
 
 [03:00:05] Art Bell:  
 It's an interesting point of view, Kathleen.

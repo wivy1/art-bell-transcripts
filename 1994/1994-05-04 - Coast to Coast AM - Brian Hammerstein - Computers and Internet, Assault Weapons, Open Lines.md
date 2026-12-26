@@ -577,13 +577,13 @@ No, no, you can't.
 A directory of fax numbers and cellular numbers. God, that's a great idea.
 
 [00:41:29] Caller 7:  
-It is, and people are are really excited about it. I've bought a one eight hundred beep fax phone number, so that it it can be used that way, and it's just it's such a new idea though that that people are, you know, they think it's a great idea once they understand what it is, but they're you know kind of hesitant. I guess I'm not sure.
+It is, and people are are really excited about it. I've bought a one eight hundred beep fax phone number, so that it can be used that way, and it's just it's such a new idea though that that people are, you know, they think it's a great idea once they understand what it is, but they're you know kind of hesitant. I guess I'm not sure.
 
 [00:41:54] Art Bell:  
 Well, I'm an amateur radio operator, and there is a program called HamBase in which every amateur radio operator in the United States can immediately be his name and address and information about him can be accessed. Boom, just like that. And maybe you could create a database of that sort and sell it. Sell it as people would sell a telephone directory. Is that a good idea, Brian?
 
 [00:42:18] Brian Hammerstein:  
-Yes, and it it might be something that you could start doing locally.
+Yes, and it might be something that you could start doing locally.
 
 [00:42:23] Unknown Speaker 3:  
 Huh.
@@ -637,7 +637,7 @@ Yes.
 And I'm wondering what might be the number of that or description and and its source.
 
 [00:43:48] Brian Hammerstein:  
-Oh, I don't know offhand, but I'm sure that if you you went to a dealer, they could possibly tell you, or even better, a local Macintosh Users Group.
+Oh, I don't know offhand, but I'm sure that if you went to a dealer, they could possibly tell you, or even better, a local Macintosh Users Group.
 
 [00:43:58] Caller 8 (Dan):  
 Okay, okay. I wonder how I would access that.
@@ -1175,7 +1175,7 @@ Fumes of death.
 Give me a break.
 
 [01:18:57] Caller 13 (Pagan Plinton):  
-You know, and then after you get through watching the special on 48 Hours, where you you see things like Ebola and stuff like that.
+You know, and then after you get through watching the special on 48 Hours, where you see things like Ebola and stuff like that.
 
 [01:19:03] Art Bell:  
 Was that about the most frightening thing?
@@ -1811,7 +1811,7 @@ Okay, you can't manufacture. Okay, once this law is in effect, that person goes 
 You can't do it.
 
 [01:43:48] Caller 20 (Jerry):  
-Well, I mean, you you probably will be able to somewhere.
+Well, I mean, you probably will be able to somewhere.
 
 [01:43:51] Art Bell:  
 Well, not
@@ -2450,7 +2450,7 @@ Because I got a snee-I got a real nasty suspicion that like most of them, it was
 Well, okay. How would you ask that question to elicit that response,
 
 [02:09:46] Caller 31 (The Hawk):  
-I don't know. I'm not, you know, I'm not into doing polls and stuff. But I've heard of several of them that were done that way, where they they slant the questions, where you know you can only answer one or two ways, and they make it sound like you're answering something you're not really answering.
+I don't know. I'm not, you know, I'm not into doing polls and stuff. But I've heard of several of them that were done that way, where they slant the questions, where you know you can only answer one or two ways, and they make it sound like you're answering something you're not really answering.
 
 [02:10:03] Art Bell:  
 Ah, it is true.
@@ -2998,7 +2998,7 @@ I don't think that's a good idea.
 I mean that that's pretty stupid. I mean, you know, and how? So, because and also, another thing I like to point out is I don't know how many people she's going to get involved in her march. If seven out of ten people actually do think that this ban is a good idea,
 
 [02:33:09] Art Bell:  
-It it apparently is so, and I'm scratching my head over it. Well, listen, I've got to scoot, but I I appreciate your call, sir.
+It apparently is so, and I'm scratching my head over it. Well, listen, I've got to scoot, but I I appreciate your call, sir.
 
 [02:33:15] Caller 38 (Paul):  
 Okay, thank you.
@@ -3088,7 +3088,7 @@ It is. The whole thing is a fraud. That's what Wayne LaPierre called it yesterda
 And just the way that they have it, and the way that it's worded, I can't help but feel that with the way the situation is with the government and the way that people are starting to wake up, that primarily what they're trying to do is ban militia weapons.
 
 [02:35:45] Art Bell:  
-Well, look, the real truth here is that these guns are no different than hunting guns that can have big clips in them as well, so there you you can say they're banning militia weapons, but they're not really because they would have to ban many many hundreds of additional guns to do that, because any of these guns would be good militia guns. So what they're doing is just stupid feel good legislation. That's all it is.
+Well, look, the real truth here is that these guns are no different than hunting guns that can have big clips in them as well, so there you can say they're banning militia weapons, but they're not really because they would have to ban many many hundreds of additional guns to do that, because any of these guns would be good militia guns. So what they're doing is just stupid feel good legislation. That's all it is.
 
 [02:36:17] Caller 40 (Kevin):  
 Yes, I I do understand that. I also understand too that in a portion of I think it's in the crime bill. I may be mistaken. In the last page, there's a paragraph that states that with through the present legislative stuff that they're working on, that they do have the ability to at that point say that they were going to go for, for instance, all the hunting rifles, the rimfire, which would include the twenty two s and so forth. So, I think anybody that's been paying attention to what's actually going on, they can see what's coming down the road, and they they themselves have make it has made it perfectly clear through the handgun with Sarah Brady, her little organization of criminals, that they plan to disarm America to accomplish their agenda. I mean, that's really what it boils down to.
@@ -3230,7 +3230,7 @@ Yeah.
 Okay. Well, drugs have a lot to do with this, and they're making it look bad to all the people. Okay. And what they're doing is in the perfect American's eyes, they're they're making it look real bad, and then the guy that sits home and watches television every night and sees how bad the system really is is is the one who's going to vote against this, and they're they're just that's how they're doing it. I mean,
 
 [02:43:10] Art Bell:  
-All right, sir, I don't quite read it the same way. Hawaii, Hawaii, beautiful place. I don't read it the same way at all. I I don't see the government as putting the guns out there for the people. As I I was being a little facetious, of course, but if that's what they were doing, then I I really missed the boat because I had to pay good hard-earned money for mine. On the toll-free line, you're on the air.
+All right, sir, I don't quite read it the same way. Hawaii, Hawaii, beautiful place. I don't read it the same way at all. I I don't see the government as putting the guns out there for the people. As I was being a little facetious, of course, but if that's what they were doing, then I really missed the boat because I had to pay good hard-earned money for mine. On the toll-free line, you're on the air.
 
 [02:43:35] Caller 44 (Bill):  
 Hi, Art. This is Bill. Listen to KPNW.
@@ -3387,7 +3387,7 @@ Mr. Bell. This is Nathan from Santa Cruz.
 Hello, Nathan.
 
 [02:50:56] Caller 47 (Nathan):  
-Well, I just like to say this is how it seems to me. I consider myself a liberal, and I believe in the right to bear arms. I actually think a lot more liberals do than people think. And matter of fact, I think when you get to the left, towards even towards socialists, you actually tend to get more people. That's been my experience. I I don't think that the way to solve problems, like you say, is to fly off the handle and do things that are irrational, like go violate Congress people's jury, you know, Sixth Amendment rights, trial by jury.
+Well, I just like to say this is how it seems to me. I consider myself a liberal, and I believe in the right to bear arms. I actually think a lot more liberals do than people think. And matter of fact, I think when you get to the left, towards even towards socialists, you actually tend to get more people. That's been my experience. I don't think that the way to solve problems, like you say, is to fly off the handle and do things that are irrational, like go violate Congress people's jury, you know, Sixth Amendment rights, trial by jury.
 
 [02:51:35] Art Bell:  
 Yeah,

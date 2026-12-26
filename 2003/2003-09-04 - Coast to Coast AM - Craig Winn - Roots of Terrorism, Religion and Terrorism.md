@@ -356,7 +356,7 @@ Good evening, boy. It's my pleasure to be with you. You're the king of late nigh
 It is an honor to be here, actually. Thank you. I'm probably going to twist all of your questions out of the proper order here. The first thing I'm really quite curious about is *Tea with Terrorists*. Why? Why would you? Why did you decide? Well, no. Even before I ask you that, let me go back. What the hell is a vapor billionaire? I mean, you were a billionaire for a little while.
 
 [00:48:28] Craig Winn:  
-I was indeed. Well, that's what my stock certificates said. Anyway, if you when you found a company, you you own 100% of the shares, and you gradually give up a percentage as you raise money. I raised 300 million dollars for Value America, and by the time I had finished raising money, I owned about 45% of the of the company, and when we went public, if you multiply my number of shares times the, I think it was seventy some odd dollars a share, I was worth well over a billion dollars.
+I was indeed. Well, that's what my stock certificates said. Anyway, if you when you found a company, you own 100% of the shares, and you gradually give up a percentage as you raise money. I raised 300 million dollars for Value America, and by the time I had finished raising money, I owned about 45% of the of the company, and when we went public, if you multiply my number of shares times the, I think it was seventy some odd dollars a share, I was worth well over a billion dollars.
 
 [00:48:57] Art Bell:  
 What does that feel like?
@@ -986,7 +986,7 @@ And the same thing is true with all these jihadists that have gone into Iraq to 
 All right, but I guarantee you, we're we're not going to go marching into Saudi Arabia and surround the oil fields and take them without a fight, or Syria, or I don't know Iran or any anywhere you want to talk about.
 
 [01:41:09] Craig Winn:  
-Right now, unfortunately, we we actually abandoned Saudi Arabia when the the Fahd family would not allow us to use our bases and the largest. Yes,
+Right now, unfortunately, we actually abandoned Saudi Arabia when the the Fahd family would not allow us to use our bases and the largest. Yes,
 
 [01:41:19] Art Bell:  
 Well, yes. If the truth were known, though, about where a lot of the money came from for the attack on 9/11, that nine, you know, on those buildings and on the Pentagon, the truth is a lot came out of Saudi Arabia, but nobody wants to talk about that. And
@@ -1094,7 +1094,7 @@ We didn't, though.
 I know we didn't. But, but would I believe that when it when it gets to the point we're talking about millions, like it is in the Sudan, like it is, like it was in Cambodia, like it was in Nazi Germany, at that point, boy, it's awful hard to justify not doing anything allowing millions of people to die.
 
 [01:52:49] Art Bell:  
-I I know, and that's probably what the UN is for, if it's for anything. But, but, but again, that is.
+I know, and that's probably what the UN is for, if it's for anything. But, but, but again, that is.
 
 [01:52:55] Craig Winn:  
 But you do that collectively. I mean, you do that as a world.
@@ -1346,7 +1346,7 @@ No, that's counterproductive. First, depending on the whether it's an alpha or b
 Without detection.
 
 [02:05:36] Craig Winn:  
-Without detection. So if you were to take those two ingredients and surround them both by aluminum and and lead, and rather than having the coffee can the normal coffee can thickness, you put it in in the size of a of a 1-gallon pail, but you know constructed of the right aluminum and and lead, there is no way it could be detected. None. We have zero way in the United States to detect it. And even if we did, there is no government agency that's going around every boat that enters America and every airplane that enters America, and in checking for these things. So
+Without detection. So if you were to take those two ingredients and surround them both by aluminum and and lead, and rather than having the coffee can the normal coffee can thickness, you put it in in the size of a of a 1-gallon pail, but you know constructed of the right aluminum and lead, there is no way it could be detected. None. We have zero way in the United States to detect it. And even if we did, there is no government agency that's going around every boat that enters America and every airplane that enters America, and in checking for these things. So
 
 [02:06:09] Art Bell:  
 Why do you think it has not yet happened?
@@ -1487,7 +1487,7 @@ Yes,
 Which when you do that, you always lose the high moral ground, and you manufacture your next enemy. And so, yes, we have done some terrible things as it relates to the Mujahideen that became Al Qaeda in Afghanistan when when we thought they were fighting the Russians, and we didn't like the Russians at that time. But to suggest that the United States is somehow involved in fundamentalist Islamic terror, so that we train people to scream "Allahu akbar" and fly planes into our buildings is utter nonsense.
 
 [02:16:36] Art Bell:  
-Well, I mean, there are not their motivation, but there are many people who believe that the government manufactures this in order to take away our precious freedoms, and you you believe that basically is utter nonsense.
+Well, I mean, there are not their motivation, but there are many people who believe that the government manufactures this in order to take away our precious freedoms, and you believe that basically is utter nonsense.
 
 [02:16:49] Craig Winn:  
 No, I've asked the terrorists themselves why they kill us, and I've spent ten thousand hours researching the scriptures that motivate them to kill, and no place do they say we follow the orders of the American CIA.
@@ -1832,7 +1832,7 @@ Yes.
 And if they take my life, they're going to hurry me on to heaven. I am. I am. He is no fool that gives that which he cannot hope to keep to gain that which he can never lose.
 
 [02:38:21] Art Bell:  
-So you you do believe in heaven then?
+So you do believe in heaven then?
 
 [02:38:24] Craig Winn:  
 Yes. Oh, I I work for Yahweh. Yahweh is the God of the Bible. I went on this mission because He asked me to. I volunteered because He asked me. It would have taken more courage not to go than to go.

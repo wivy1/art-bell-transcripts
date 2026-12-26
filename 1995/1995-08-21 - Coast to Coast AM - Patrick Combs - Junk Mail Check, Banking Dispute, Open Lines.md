@@ -438,7 +438,7 @@ Well, see, when I read that law, it hit me like you know what really happened he
 Because
 
 [00:53:23] Patrick Combs:  
-What you do to figure out if a check is real is you you look in the law book and you see does it match these four criteria that that every check has got to have and whether they write non negotiable or not it does not matter if it matches those five four criteria it's a check.
+What you do to figure out if a check is real is you look in the law book and you see does it match these four criteria that that every check has got to have and whether they write non negotiable or not it does not matter if it matches those five four criteria it's a check.
 
 [00:53:36] Art Bell:  
 Oh Patrick, so armed with this information, potentially then first interstate if they can't get any satisfaction from you...
@@ -531,7 +531,7 @@ But they didn't.
 No. You know, tellers. tell people. People are writing me from all over the world, and they're reading my website, and I'd like to give it out to your listeners later on.
 
 [00:57:30] Art Bell:  
-Oh, you you may.
+Oh, you may.
 
 [00:57:31] Patrick Combs:  
 So they can see the check for themselves, and the correspondence from the banks, and they can see the deposit slip, and everything. But tellers have written to me now, and I've written back and asked them, "How do you think this could possibly have happened?"
@@ -726,7 +726,7 @@ You got it.
 Then I don't know. I might give my back up a little bit. That's about what's happening.
 
 [01:07:45] Patrick Combs:  
-You got it. You you put your finger on it. I put it in these words. I put it like this. You know, they would have the money back already if when they first called me, they were nice, friendly, and that's where this whole you know take me to lunch thing came from because I almost imagined that they would. I thought twelve years at their bank, you know, they will when they find out that they legally lost money, they're going to get a VP to call me and treat me really nice and then you know and and thank me for not spending the money right away. Now, but but I'm I refuse to give to give that check back under circumstances where where I'm being intimidated, where I'm where I'm where they're trying to make me give it back out of fear.
+You got it. You put your finger on it. I put it in these words. I put it like this. You know, they would have the money back already if when they first called me, they were nice, friendly, and that's where this whole you know take me to lunch thing came from because I almost imagined that they would. I thought twelve years at their bank, you know, they will when they find out that they legally lost money, they're going to get a VP to call me and treat me really nice and then you know and and thank me for not spending the money right away. Now, but but I'm I refuse to give to give that check back under circumstances where where I'm being intimidated, where I'm where I'm where they're trying to make me give it back out of fear.
 
 [01:08:25] Art Bell:  
 I mean, you could have gone down and at least got yourself a brand new hundred megahertz Pentium or something like that.
@@ -882,7 +882,7 @@ Good morning.
 Yes, sir.
 
 [01:17:23] Caller 9:  
-Well, I think we're missing the whole point here. That money's not just not his. I mean, I don't care if it's legal or not legal. The money is not his. And and I mean, I can give you a perfect example of how this works. I went to an ATM machine in First Interstate. I asked for $100, and it gave me back. I think it was $120. Okay, so it's $20 more than I had in there. I wrote a check, sent it back to the bank, sent them a brief note, and got this terrific letter back from you know a bank vice president pointing out that that money is not my money, it's someone else's money. And and he also said that if at any time I want a loan at the bank, to come in at any time because I had demonstrated my you know faith and integrity,
+Well, I think we're missing the whole point here. That money's not just not his. I mean, I don't care if it's legal or not legal. The money is not his. And I mean, I can give you a perfect example of how this works. I went to an ATM machine in First Interstate. I asked for $100, and it gave me back. I think it was $120. Okay, so it's $20 more than I had in there. I wrote a check, sent it back to the bank, sent them a brief note, and got this terrific letter back from you know a bank vice president pointing out that that money is not my money, it's someone else's money. And and he also said that if at any time I want a loan at the bank, to come in at any time because I had demonstrated my you know faith and integrity,
 
 [01:18:18] Art Bell:  
 Your honesty.
@@ -1315,7 +1315,7 @@ I don't know. But but if he goes to if he himself goes to my website and he read
 That's right.
 
 [01:39:29] Patrick Combs:  
-You you learn something new. My edge, you know, I have become educated through this process. Other people aren't educating me. I've learned about banks and NSF funds, banks unfair handling about money practices.
+You learn something new. My edge, you know, I have become educated through this process. Other people aren't educating me. I've learned about banks and NSF funds, banks unfair handling about money practices.
 
 [01:39:43] Art Bell:  
 Look, I want to say something too. It's not like you're going to make any money by people going to your website. You're not going to make a penny from that, as far as I can see. Point two: you have written a book, and I'm going to let you plug it just for coming on the air with me. I don't care.
@@ -1595,7 +1595,7 @@ Yeah, that's what I think.
 All right. Do you do you think there's any of that in there, Patrick?
 
 [01:56:30] Patrick Combs:  
-I have no idea. No, I think that the I appreciate his response because to me it feels like support, and I can see that maybe some people would really like ninety-five thousand. I mean, I I would like ninety-five thousand. Well,
+I have no idea. No, I think that the I appreciate his response because to me it feels like support, and I can see that maybe some people would really like ninety-five thousand. I mean, I would like ninety-five thousand. Well,
 
 [01:56:44] Caller 15:  
 Sure.
@@ -1625,7 +1625,7 @@ Hi, I'm Lori from Layton, Utah.
 Yes.
 
 [01:57:38] Caller 16 (Lori):  
-I have a problem with legally and morally. Morally, that money's not his, and and even if he's trying to teach him a lesson, it's not his money to get to teach him that lesson. I think that that's what's wrong with society now. We're going downhill because legally is a lot lower than morally.
+I have a problem with legally and morally. Morally, that money's not his, and even if he's trying to teach him a lesson, it's not his money to get to teach him that lesson. I think that that's what's wrong with society now. We're going downhill because legally is a lot lower than morally.
 
 [01:57:59] Unknown Speaker 4:  
 Agreed.
@@ -1745,7 +1745,7 @@ I know he didn't. But I'm saying that nothing on the front of the check means an
 Oh, I see. Would there be that's interesting? Would there be anything to that, Patrick?
 
 [02:03:47] Patrick Combs:  
-I I don't know. I have no idea.
+I don't know. I have no idea.
 
 [02:03:51] Art Bell:  
 Okay, good answer. First time caller line, you're on the air with Patrick Combs.
@@ -2002,7 +2002,7 @@ Yeah, and they the ark also had an opening in the floor engineered so that as th
 Oh, that's incredible.
 
 [02:22:28] Caller 23 (Herr Wilhelm):  
-And and it would get rid of the refuse of the animal, and at the same time it would replace the air in the ark. So it constantly got fresh air, and I forget how many cycles per minute this thing would go up and down, and and automatically from the work of the ocean and the water it would automatically breathe as a human being and replace the air and get rid of the refuse.
+And and it would get rid of the refuse of the animal, and at the same time it would replace the air in the ark. So it constantly got fresh air, and I forget how many cycles per minute this thing would go up and down, and automatically from the work of the ocean and the water it would automatically breathe as a human being and replace the air and get rid of the refuse.
 
 [02:22:54] Art Bell:  
 That's amazing.
@@ -2023,7 +2023,7 @@ In other words, the metallic content allows the radar return.
 Evidently, it had it was it was as though the sand they used in the concrete had minute particles of metal in the sand.
 
 [02:24:12] Art Bell:  
-Sure. Sure. Well, it it would. I mean, there are minerals, and it may be that what they used had a high mineral content.
+Sure. Sure. Well, it would. I mean, there are minerals, and it may be that what they used had a high mineral content.
 
 [02:24:18] Caller 23 (Herr Wilhelm):  
 Yes. Yes. Now, but further, what you don't know. And by the way, you ought to have Vendyl on your program. You can spend 10 hours with him easily.
@@ -2774,7 +2774,7 @@ Oh boy!
 And now I've never forgot that my whole life. I said, I don't know how they can make these machines that they don't give you change.
 
 [02:53:28] Art Bell:  
-Well, look, it's even. Thank you. It's even worse than that. Look, I I went to a car wash not long ago, and the car wash swallowed $5 of my money. This is one of those things where you put bills in, right? And it swallowed $5, and so I left a big note there, you know, hoping that whoever managed the car wash, I left my name and phone number and address and stuff, and I thought whoever managed the car wash would make it right, but they didn't. So I realize that this is, I suppose, an example of maybe even the quickening. But I consider me and machines to be about even, machines and me. Anyway, in our relationship, they have, in my opinion, taken more from me than than I have taken from them. So I know that sounds like rationalization, and it may be, but it's life in the modern world.
+Well, look, it's even. Thank you. It's even worse than that. Look, I went to a car wash not long ago, and the car wash swallowed $5 of my money. This is one of those things where you put bills in, right? And it swallowed $5, and so I left a big note there, you know, hoping that whoever managed the car wash, I left my name and phone number and address and stuff, and I thought whoever managed the car wash would make it right, but they didn't. So I realize that this is, I suppose, an example of maybe even the quickening. But I consider me and machines to be about even, machines and me. Anyway, in our relationship, they have, in my opinion, taken more from me than than I have taken from them. So I know that sounds like rationalization, and it may be, but it's life in the modern world.
 
 Maybe we'll talk about this some tomorrow, sort of ethics, situational ethics 101, if you will, for modern America.
 

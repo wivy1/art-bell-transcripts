@@ -278,7 +278,7 @@ And that's the part that you know is literally some of the reasons what we did. 
 It's a very interesting perspective.
 
 [00:28:22] Ted Flynn:  
-The West is more responsible and more culpable. It it has had the ability to make choices and has chosen the wrong path. This is the reason why it seems the die is cast, and unless this spiritual state is reversed, what appears to be very, very rapidly, it seems as if they will happen.
+The West is more responsible and more culpable. It has had the ability to make choices and has chosen the wrong path. This is the reason why it seems the die is cast, and unless this spiritual state is reversed, what appears to be very, very rapidly, it seems as if they will happen.
 
 [00:28:44] Art Bell:  
 One of the aggravating circumstances, Ted. There are, I think, about 1.5, 1.6 million abortions a year now in America. I take it your view would be that's a big aggravating circumstance.
@@ -386,7 +386,7 @@ The Flynns, The Thunder of Justice. It's about Catholic prophecy. And you know s
 
 Then to the news, this hour was full of Rwanda. Thousands of victims being plowed into shallow graves, death on a scale we can't imagine.
 
-And then they they wound it up with a story that I think is worth repeating. You go go figure on this one. But up in the northeast part of the country, at some gathering, there was some fellow who dressed up as Big Bird. You know what Big Bird is? You know PBS Big Bird. Everybody knows what Big Bird is. For some reason unexplainable, a lot of youth began to swear at this costumed Big Bird, and then ended up attacking him with baseball bats. Baseball bats, Big Bird, Rwanda, prophecy, moral deterioration. We'll get back to Ted Flynn in just a moment.
+And then they wound it up with a story that I think is worth repeating. You go go figure on this one. But up in the northeast part of the country, at some gathering, there was some fellow who dressed up as Big Bird. You know what Big Bird is? You know PBS Big Bird. Everybody knows what Big Bird is. For some reason unexplainable, a lot of youth began to swear at this costumed Big Bird, and then ended up attacking him with baseball bats. Baseball bats, Big Bird, Rwanda, prophecy, moral deterioration. We'll get back to Ted Flynn in just a moment.
 
 Now, back to Ted Flynn. Ted, I intentionally left the pot up on the news so that you could hear it, and you must have heard roughly what I heard. If there is a, if these are end times, I just think that listening to each newscast underscores everything you've been saying. Do you feel that way?
 
@@ -511,7 +511,7 @@ And you
 Have said, world, write them down.
 
 [00:54:22] Art Bell:  
-Yes, you you have said, Ted, there will be no scientific explanation for what occurs.
+Yes, you have said, Ted, there will be no scientific explanation for what occurs.
 
 [00:54:28] Ted Flynn:  
 That's correct. Science will not be able to explain it, and it specifically says when you get along the lines of the warning and the miracle that it will undeniably be a spiritual event explained spiritually.

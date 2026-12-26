@@ -515,7 +515,7 @@ Larger than the Earth.
 Now, an object this size, one would think. Well, if it's truly larger than the Earth, wouldn't the comet be orbiting it? And that brings us to the idea that it is most likely hollow. Hollow. Therefore, the mass is low.
 
 [00:56:51] Art Bell:  
-So you you conclude that because it is not otherwise, the comet would indeed because of the gravitic attraction. It would it would either consume it or or orbit it.
+So you conclude that because it is not otherwise, the comet would indeed because of the gravitic attraction. It would it would either consume it or or orbit it.
 
 [00:57:05] Prudence Calabrese:  
 Exactly.
@@ -524,7 +524,7 @@ Exactly.
 Huh. And so it
 
 [00:57:08] Prudence Calabrese:  
-Clearly can't be a comet chunk either because it changes its position relative to Hale-Bopp, but it it doesn't trail Hale-Bopp all the time, and it doesn't orbit Hale-Bopp either.
+Clearly can't be a comet chunk either because it changes its position relative to Hale-Bopp, but it doesn't trail Hale-Bopp all the time, and it doesn't orbit Hale-Bopp either.
 
 [00:57:20] Art Bell:  
 Do we have documentation aside from Mr. Shramek's photograph of other positions of this object?
@@ -577,7 +577,7 @@ Now all that I know is that it had some type of complicated pattern to it, and t
 [01:00:07] Prudence Calabrese:  
 Sure.
 
-But but this pattern apparently is very complex, and so it it seems to rule out some type of natural natural means. And they're working on decoding it. They don't know what it means.
+But but this pattern apparently is very complex, and so it seems to rule out some type of natural natural means. And they're working on decoding it. They don't know what it means.
 
 [01:00:20] Art Bell:  
 That was my next question.
@@ -805,7 +805,7 @@ Relation to the Earth, and at that at that point, you know, Hale-Bopp is still s
 123 million miles. Correct.
 
 [01:13:49] Prudence Calabrese:  
-Exactly. That that we wouldn't we we would be able to see it visually, but it wouldn't have that kind of effect on Earth. Now, we don't know if this object is going to disappear. it it sometimes is seen, sometimes it isn't seen. We don't know if it's going to change its course all of a sudden and go somewhere else, or if it's going to come closer. and we don't understand the complete nature of this object. It could be something that that breaks apart into multiple pieces as well. There are just so many unknowns that it it is just impossible to predict what this thing is going to do.
+Exactly. That that we wouldn't we we would be able to see it visually, but it wouldn't have that kind of effect on Earth. Now, we don't know if this object is going to disappear. it it sometimes is seen, sometimes it isn't seen. We don't know if it's going to change its course all of a sudden and go somewhere else, or if it's going to come closer. and we don't understand the complete nature of this object. It could be something that that breaks apart into multiple pieces as well. There are just so many unknowns that it is just impossible to predict what this thing is going to do.
 
 [01:14:32] Art Bell:  
 All right, you are also a trained remote viewer. Aside from your scientific background, you're a trained remote viewer. Are you comfortable that this object has benign intentions?
@@ -1075,7 +1075,7 @@ Hi. I'm sorry. I'm just curious if if he's this gentleman is going to have a pre
 All right, it's a good question. What will the nature of the press conference be? Do you think, Prudence?
 
 [01:34:50] Prudence Calabrese:  
-Well, my my my feeling on that, and and and really, I have no way of knowing that for sure. But but if he decides, you know, for certain to come forward, a person of his credentials and stature would certainly, it would be CNN type of news. It certainly would be. This would be something that everyone would want to know because of his credentials and his background and the evidence that he's amassing at this point. So I would expect that if this press conference happens, as we we are really hoping that it does, that that it will be big news and you won't miss it. Now,
+Well, my my my feeling on that, and and and really, I have no way of knowing that for sure. But if he decides, you know, for certain to come forward, a person of his credentials and stature would certainly, it would be CNN type of news. It certainly would be. This would be something that everyone would want to know because of his credentials and his background and the evidence that he's amassing at this point. So I would expect that if this press conference happens, as we are really hoping that it does, that that it will be big news and you won't miss it. Now,
 
 [01:35:31] Caller 3:  
 If if the if the comet comes close enough in April, is I guess would the networks cover it more towards then or
@@ -1144,7 +1144,7 @@ Pardon me.
 I said, all right. Prudence, does that coincide with pretty much what you have determined to be true?
 
 [01:39:20] Prudence Calabrese:  
-It it certainly does on quite a few levels.
+It certainly does on quite a few levels.
 
 [01:39:23] Caller 4:  
 There's more.
@@ -1797,7 +1797,7 @@ Right, and I would always, as I do in my meditations, always begin and end with 
 There are going to be people, Whitley, who are going to need, literally need, counseling.
 
 [02:48:06] Whitley Strieber:  
-Well, I'll be there eleven to twelve central time every night this week in the open chat room and available. And and they can always leave questions for me in the bulletin board section called Questions for Whitley.
+Well, I'll be there eleven to twelve central time every night this week in the open chat room and available. And they can always leave questions for me in the bulletin board section called Questions for Whitley.
 
 [02:48:22] Art Bell:  
 Okay. All right, and that that email address again.

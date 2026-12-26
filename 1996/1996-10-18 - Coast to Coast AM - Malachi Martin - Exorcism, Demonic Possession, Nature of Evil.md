@@ -56,7 +56,7 @@ Yes.
 Between possession by the devil and possession by a demon?
 
 [00:10:54] Malachi Martin:  
-Yes, there is. You see, the mythology, or the legend, or the doctrine, or the teaching, whichever you want to regard it as, it it holds that there is a major evil spirit called Lucifer, and there is another one called Satan, and they are accompanied by, or they are among, many many smaller demons, and these do attack and possess human beings in their will and their intellect. That's the general sort of picture you get from books and studies and doctrine and teaching about the devil and about evil. And I think what I was saying was that I think at the edge of our consciousness there's always the fear that perhaps indeed there is such a thing. We don't believe it. We Catholics do hold it, and Christians in general do hold it. But there's a consciousness. There's some evil spirit at work. It could be in our world, and we're afraid of it. And that it can, according to the belief in many parts of the world and in many parts of history of man, there is there is possibility of being possessed, of one's body being dominated by such an evil spirit, and used for nefarious ends.
+Yes, there is. You see, the mythology, or the legend, or the doctrine, or the teaching, whichever you want to regard it as, it holds that there is a major evil spirit called Lucifer, and there is another one called Satan, and they are accompanied by, or they are among, many many smaller demons, and these do attack and possess human beings in their will and their intellect. That's the general sort of picture you get from books and studies and doctrine and teaching about the devil and about evil. And I think what I was saying was that I think at the edge of our consciousness there's always the fear that perhaps indeed there is such a thing. We don't believe it. We Catholics do hold it, and Christians in general do hold it. But there's a consciousness. There's some evil spirit at work. It could be in our world, and we're afraid of it. And that it can, according to the belief in many parts of the world and in many parts of history of man, there is there is possibility of being possessed, of one's body being dominated by such an evil spirit, and used for nefarious ends.
 
 [00:12:22] Art Bell:  
 Doctor, the devil is the devil a fallen angel? Is that correct?
@@ -110,7 +110,7 @@ It can go on for the the the classic one in the United States was about two and 
 Two and a half years.
 
 [00:18:20] Malachi Martin:  
-Two and a half years. Yeah, yeah. It's been written up very recently by a simple reporter who simply chronicled the entire thing. But I've existed at ones which went on for oh 17 weeks. Oh my goodness! We measure it in weeks. Sometimes it's only a week. Sometimes it's only hours. It depends. It depends on the tenacity of the demon in in possession, it depends on the antecedents of the person. It depends on so many factors; you you just can't predict. You go into it blind in that sense.
+Two and a half years. Yeah, yeah. It's been written up very recently by a simple reporter who simply chronicled the entire thing. But I've existed at ones which went on for oh 17 weeks. Oh my goodness! We measure it in weeks. Sometimes it's only a week. Sometimes it's only hours. It depends. It depends on the tenacity of the demon in in possession, it depends on the antecedents of the person. It depends on so many factors; you just can't predict. You go into it blind in that sense.
 
 [00:18:57] Art Bell:  
 You said again, you said demons. So the majority of possessions are by demons.
@@ -164,7 +164,7 @@ Once he went into the real thing.
 My question was going to be how many people who thought they were possessed were diagnosed, in your opinion, incorrectly by psychiatrists who might tend to, because of their own prejudice, want to claim this apparent malady as as their own territory. So, how many never made it to you because they were incorrectly diagnosed?
 
 [00:21:20] Malachi Martin:  
-A very great number, especially when we come down to a thing called MPDs. It's a it's an abbreviation used by psychiatrists for multiple personality disorders. That is, you know, say, let's take the name Hilda, and Hilda says that she becomes Mary in certain occasions, then she becomes a Joan on other occasions, right? And she becomes Geraldine on third occasion. You know, multiple personality disorder, and for a long time, MPDs were simply analysed as MPDs, and then, under certain circumstances, they began to find out that it was much more than that. It was a case of demonic possession, and that has to be very carefully distinguished because you you can make a dreadful mistake and think a true MPD is possessed, or vice versa, that a person really possessed is an MPD.
+A very great number, especially when we come down to a thing called MPDs. It's a it's an abbreviation used by psychiatrists for multiple personality disorders. That is, you know, say, let's take the name Hilda, and Hilda says that she becomes Mary in certain occasions, then she becomes a Joan on other occasions, right? And she becomes Geraldine on third occasion. You know, multiple personality disorder, and for a long time, MPDs were simply analysed as MPDs, and then, under certain circumstances, they began to find out that it was much more than that. It was a case of demonic possession, and that has to be very carefully distinguished because you can make a dreadful mistake and think a true MPD is possessed, or vice versa, that a person really possessed is an MPD.
 
 [00:22:10] Art Bell:  
 Well, then I would ask, I guess, can a person be possessed by more than one entity?
@@ -236,7 +236,7 @@ Yes, he will accept that. That will be those are the three marks of the Antichri
 Well, you've already done it to me. You're already giving me chills. I've been a talk show host, doctor, for about in this incarnation, 13 years doing this program, and in the last several years, Doctor, I have begun to observe something that I just picked a word and I began to call it the quickening.
 
 [00:33:55] Malachi Martin:  
-And it's a very good word, Art. It's a very discerning word. You you must speak from experience.
+And it's a very good word, Art. It's a very discerning word. You must speak from experience.
 
 [00:34:02] Art Bell:  
 Well, you must.
@@ -455,7 +455,7 @@ Yes. Yes. Let me explain that. It's not that that possession is passed on with s
 How how does a person how does a person know? Does a person know? Is in the in the mind or the soul of the possessed? Yes. Is there always knowledge of that possession?
 
 [01:07:49] Malachi Martin:  
-There is, but it can be limited knowledge, and can also be inhibited knowledge. Some of them can't even tell you about it. Some of them can. It it depends on the particular type of demon. There are many types of demons. Some of them are quite intelligent. Some of them are very stupid. Most of them are specialized in one thing and one thing only, and that's all they can do. And it's a reflection of some gift as angels, which they had, now distorted as demons. And in these matters, as in everything connected with it, go to the expert. Don't try and do it yourself. And then do not a big confusion out, which we should clear up for everybody. And it's this: there are many healers and deliverance experts, and many people will undergo lengthy prayers and incensings and various ceremonies. But the truth is this: the horrible truth is this, that if there is a demon in your life, and he dictates your behavior at least in one province of life, one area of life, he can only be expelled by direct confrontation, by somebody with authority to expel him. So when I say him, of course, spirits have no sex; they're not male or female. I just use him in the generic sense of the English word. But it's the confrontation. It's not a prayer. Chief, was it was a prayer to be very simple to get rid of them.
+There is, but it can be limited knowledge, and can also be inhibited knowledge. Some of them can't even tell you about it. Some of them can. It depends on the particular type of demon. There are many types of demons. Some of them are quite intelligent. Some of them are very stupid. Most of them are specialized in one thing and one thing only, and that's all they can do. And it's a reflection of some gift as angels, which they had, now distorted as demons. And in these matters, as in everything connected with it, go to the expert. Don't try and do it yourself. And then do not a big confusion out, which we should clear up for everybody. And it's this: there are many healers and deliverance experts, and many people will undergo lengthy prayers and incensings and various ceremonies. But the truth is this: the horrible truth is this, that if there is a demon in your life, and he dictates your behavior at least in one province of life, one area of life, he can only be expelled by direct confrontation, by somebody with authority to expel him. So when I say him, of course, spirits have no sex; they're not male or female. I just use him in the generic sense of the English word. But it's the confrontation. It's not a prayer. Chief, was it was a prayer to be very simple to get rid of them.
 
 [01:09:28] Art Bell:  
 All right, this is something I want to ask about, if I might, for a moment, Doctor.
@@ -595,7 +595,7 @@ Can any person of faith be possessed?
 Can a person of great faith be possessed?
 
 [01:19:48] Malachi Martin:  
-No, no, without without the renouncing. The time comes when you're asked to make a change. You you can't be possessed against your will, and if your will is strong in your faith, you can't be possessed. You can be obsessed. You can be bothered. You can be harassed.
+No, no, without without the renouncing. The time comes when you're asked to make a change. You can't be possessed against your will, and if your will is strong in your faith, you can't be possessed. You can be obsessed. You can be bothered. You can be harassed.
 
 [01:20:06] Art Bell:  
 Yes.
@@ -727,10 +727,10 @@ He's going to say this is one of those " don't try to home things." In other wor
 That's right.
 
 [01:40:10] Art Bell:  
-You you don't sit by a bed and attempt yourself, not knowing what you're doing, to say say a nice little prayer that this spirit will leave the body.
+You don't sit by a bed and attempt yourself, not knowing what you're doing, to say say a nice little prayer that this spirit will leave the body.
 
 [01:40:18] Malachi Martin:  
-You you can do that if you want to, and it's okay to do it, and it does relieve the pressure and the tension, but but but but. But it does not. It does not dispossess a possessing spirit. It does not. For that you need authority, and this is the difficulty that Buddhists and Jews and non-Catholics sometimes come to us and say we've been trying exorcism and it doesn't work. And one would laugh if it weren't so pathetic at times, because there must have the. It's only the authority of Christ can get rid of the can get rid of the spirit, and that's what takes place. And then that can be long or short. It can be a long game of cat and mouse, trying to trap the demon, trying to get it to conceal. And then it lapses into complete thuds or violence.
+You can do that if you want to, and it's okay to do it, and it does relieve the pressure and the tension, but but but but. But it does not. It does not dispossess a possessing spirit. It does not. For that you need authority, and this is the difficulty that Buddhists and Jews and non-Catholics sometimes come to us and say we've been trying exorcism and it doesn't work. And one would laugh if it weren't so pathetic at times, because there must have the. It's only the authority of Christ can get rid of the can get rid of the spirit, and that's what takes place. And then that can be long or short. It can be a long game of cat and mouse, trying to trap the demon, trying to get it to conceal. And then it lapses into complete thuds or violence.
 
 [01:41:08] Art Bell:  
 Doctor, we hear of successes at the end. The story usually ends well. Are there failures? Are there times?
@@ -1162,7 +1162,7 @@ Yes, yes. In fact, there's a twist to that I'd like to give to it. You can, thro
 What if, if you were to give out sort of a general piece of advice to people who are wondering about possession, what signs do you look for?
 
 [02:20:12] Malachi Martin:  
-If, if, if in your life there is some imperative coming out of left field, not of your choice, but commanding you, urging you to do something, to yield, to be controlled, and know that that can herald demonic activity. For instance, let me explain something to you. We heard a lot for a long time. We still hear a lot about transcendental meditation, and the essence of it was that you you made your mind blank.
+If, if, if in your life there is some imperative coming out of left field, not of your choice, but commanding you, urging you to do something, to yield, to be controlled, and know that that can herald demonic activity. For instance, let me explain something to you. We heard a lot for a long time. We still hear a lot about transcendental meditation, and the essence of it was that you made your mind blank.
 
 [02:20:53] Art Bell:  
 Yes.
@@ -1531,7 +1531,7 @@ The power of cackling something.
 Of course,
 
 [02:49:38] Malachi Martin:  
-When that's diminished and diminished and diminished, then that's why I speak about little bits of you departing, little bits of you die. It's a sacrifice you make. You you can give as the analogy I use was children to whom you give love. You can't get it back.
+When that's diminished and diminished and diminished, then that's why I speak about little bits of you departing, little bits of you die. It's a sacrifice you make. You can give as the analogy I use was children to whom you give love. You can't get it back.
 
 [02:49:58] Art Bell:  
 Of your life essence or energy.
@@ -2263,7 +2263,7 @@ And if there is any demonic possession related to remote viewing.
 Yes, there is. There is a demonic possession related to it.
 
 [03:46:52] Art Bell:  
-In in the process of doing what these remote viewers do, do and it it is very interesting, Doctor, because there was a Nightline program.
+In in the process of doing what these remote viewers do, do and it is very interesting, Doctor, because there was a Nightline program.
 
 [03:47:00] Malachi Martin:  
 Yes.

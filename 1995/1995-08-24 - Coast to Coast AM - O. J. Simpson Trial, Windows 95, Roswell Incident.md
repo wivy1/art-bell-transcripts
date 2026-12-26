@@ -150,7 +150,7 @@ All right. Well, that is one compelling argument. The other compelling argument 
 Well, do you think that if we if we don't ignore them, that there's something to be said for the fact that we will be making them a more sophisticated society, and that in some ways they may be more dangerous because of that?
 
 [00:34:00] Art Bell:  
-Well, I guess I guess I'm an advocate of economic upswing being followed by political change. It it seems almost inevitable. And China has changed a little bit, sir, and it's because of the economic change.
+Well, I guess I guess I'm an advocate of economic upswing being followed by political change. It seems almost inevitable. And China has changed a little bit, sir, and it's because of the economic change.
 
 [00:34:21] Caller 2 (Mike):  
 Well, you saw it. I mean, I take your word for it. I trust your opinion on that. I'm just wondering if if a situation develops where free and open trade to China is the norm. I think that might enable them to get a hold of a lot of technology there. Right now, they have to they have to go through a lot of back doors to get.
@@ -1294,7 +1294,7 @@ It even sends out checks to insurance.
 No, no, no, no, no. You guys are the ones that want to give welfare to the cigarette companies. That want to give welfare. You you guys want to give welfare to the rich, and that's what it's all about.
 
 [01:45:49] Art Bell:  
-All right, thank you. Well, when you give breaks to the rich, people with money, then you create jobs. Now you choose to call that welfare, but for example, if if somebody's able to sell something and not get raped by tax, then they take that money and reinvest it, and they're the ones who have the power to do that, create jobs. So you may call it welfare for the rich. I call it investing in the future for America and the creation of jobs. But for those people that you claim you want to represent, but in fact your real constituency are the people sitting on their butts getting the check from people just like you every month? That's your real constituency. That's why you never really talk about welfare unless you talk about welfare for the rich, welfare for corporations. You want to talk about well? Don't want to talk about welfare for the people because those are the only people that you've got left to vote for you. East of the Rockies, you're on the air.
+All right, thank you. Well, when you give breaks to the rich, people with money, then you create jobs. Now you choose to call that welfare, but for example, if somebody's able to sell something and not get raped by tax, then they take that money and reinvest it, and they're the ones who have the power to do that, create jobs. So you may call it welfare for the rich. I call it investing in the future for America and the creation of jobs. But for those people that you claim you want to represent, but in fact your real constituency are the people sitting on their butts getting the check from people just like you every month? That's your real constituency. That's why you never really talk about welfare unless you talk about welfare for the rich, welfare for corporations. You want to talk about well? Don't want to talk about welfare for the people because those are the only people that you've got left to vote for you. East of the Rockies, you're on the air.
 
 [01:47:01] Caller 18 (Agile Independent):  
 Hello, this is the Agile Independent out of Austin, Texas.
@@ -2227,7 +2227,7 @@ How are you doing tonight?
 Okay,
 
 [02:27:54] Caller 32 (Dean):  
-I'm glad for that. I'm, you know, how everybody's talking about the end of the world, and you you call it the quickening, and I see it more as there's more.
+I'm glad for that. I'm, you know, how everybody's talking about the end of the world, and you call it the quickening, and I see it more as there's more.
 
 [02:28:05] Art Bell:  
 I'm not. Look, I want to be clear.
@@ -2427,7 +2427,7 @@ Well, because you know, if there's eight million, let's say there's eight millio
 Oh, I'm glad of that, and I'm staying up all night listening to you. And my wife goes to sleep every night. Does your wife keep any sort of hours to match your schedule, or do you?
 
 [02:36:24] Art Bell:  
-Ah, it's kind of a combination. At the moment, she's thanks for the call. She's sleeping very soundly. Many times she stays up and listens to the program, makes it say halfway through, or even all the way through, and because of the nature of the work that I do in the hours that I keep, it it is all very erratic. Sometimes I will sleep a little bit in the morning. and times not. Sometimes I will sleep at one or two in the afternoon, or sometimes I get barely any sleep at all. It's not a healthy sleep schedule, you know. There's no question about it. I do not have a healthy sleep schedule, and it is because of events. I'm driven to monitor events, and the O.J. Simpson trial has disrupted my life now for a long time. And I, for one, will be very glad from a life point of view when it's over, so that I can get a little bit of sleep. I'm magnetically drawn to it. I know that you can watch the little 30-minute summaries they give or were giving on CNN every night, but it's not enough. I am fascinated enough with it, drawn to it enough that I make it a point to get a little nap so I can get up to watch the O.J. Simpson trial until my eyes can't stand it anymore, and then I drop back off to sleep again. So that's typical, and my wife sort of mirrors that. East of the Rockies, you're on the air. Hi.
+Ah, it's kind of a combination. At the moment, she's thanks for the call. She's sleeping very soundly. Many times she stays up and listens to the program, makes it say halfway through, or even all the way through, and because of the nature of the work that I do in the hours that I keep, it is all very erratic. Sometimes I will sleep a little bit in the morning. and times not. Sometimes I will sleep at one or two in the afternoon, or sometimes I get barely any sleep at all. It's not a healthy sleep schedule, you know. There's no question about it. I do not have a healthy sleep schedule, and it is because of events. I'm driven to monitor events, and the O.J. Simpson trial has disrupted my life now for a long time. And I, for one, will be very glad from a life point of view when it's over, so that I can get a little bit of sleep. I'm magnetically drawn to it. I know that you can watch the little 30-minute summaries they give or were giving on CNN every night, but it's not enough. I am fascinated enough with it, drawn to it enough that I make it a point to get a little nap so I can get up to watch the O.J. Simpson trial until my eyes can't stand it anymore, and then I drop back off to sleep again. So that's typical, and my wife sort of mirrors that. East of the Rockies, you're on the air. Hi.
 
 [02:38:04] Caller 35:  
 Good morning, Art. How are you this morning?

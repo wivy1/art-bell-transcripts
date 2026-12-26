@@ -41,7 +41,7 @@ Well, you know, it was very interesting because when I first heard it, I, the th
 How? First of all, how much confidence do you now have that the story is true? I mean, I listen to various talk shows, and on a lot of them, people are so shocked they're calling in and saying it's a hoax.
 
 [00:11:06] Kevin FitzGerald:  
-Well, you know, that's that's you always want to see something like this repeated, especially by another lab. Now, my guess is as soon as the story broke, because when the story broke, they they told them a little bit about how it had been done, and I'm sure as soon as that happened, there were places around the world where people who had been working on this thing said, "This is the way we're going to go," and we've got to change direction here and try this technique or try this pattern of of techniques. And so, I wouldn't be surprised to hear within a few months if it has been repeated or not. People, if if they're not able to repeat it, people are going to start questioning. Now, when you look at the data itself, though, that was presented in this paper, they show everybody is familiar. Most people are familiar these days with the concept of DNA fingerprinting. A lot of the trials have given us that general knowledge, and they have DNA fingerprinted this young lamb. And when you look at the DNA fingerprint, it is exactly the same as the donor, the lamb, the sheep, excuse me, that donated the cell. So I mean that that in itself is pretty compelling evidence.
+Well, you know, that's that's you always want to see something like this repeated, especially by another lab. Now, my guess is as soon as the story broke, because when the story broke, they told them a little bit about how it had been done, and I'm sure as soon as that happened, there were places around the world where people who had been working on this thing said, "This is the way we're going to go," and we've got to change direction here and try this technique or try this pattern of of techniques. And so, I wouldn't be surprised to hear within a few months if it has been repeated or not. People, if if they're not able to repeat it, people are going to start questioning. Now, when you look at the data itself, though, that was presented in this paper, they show everybody is familiar. Most people are familiar these days with the concept of DNA fingerprinting. A lot of the trials have given us that general knowledge, and they have DNA fingerprinted this young lamb. And when you look at the DNA fingerprint, it is exactly the same as the donor, the lamb, the sheep, excuse me, that donated the cell. So I mean that that in itself is pretty compelling evidence.
 
 [00:12:27] Art Bell:  
 Hard evidence.
@@ -65,7 +65,7 @@ Yes, it is.
 How how much of an application is there? Do you think that having shown that it will work for sheep, it will work. It might work for a human somewhere down the line.
 
 [00:13:36] Kevin FitzGerald:  
-Well, one of the things that Dr. Bulfield said is they're not. They have tried this not only on sheep, but also on pigs and on cattle, and they have not yet been successful in those other species. So there are certainly obstacles to applying this technology to other species, and and you know people are going to have to do a good bit of work in order to get this to this particular technique to be successful in other species.
+Well, one of the things that Dr. Bulfield said is they're not. They have tried this not only on sheep, but also on pigs and on cattle, and they have not yet been successful in those other species. So there are certainly obstacles to applying this technology to other species, and you know people are going to have to do a good bit of work in order to get this to this particular technique to be successful in other species.
 
 [00:14:04] Art Bell:  
 I've heard it said that it may be either easier or very much harder to clone a human, and ostensibly, of course, nobody has tried that yet. I'm not sure. I believe that. By the way, do you? I I know that officially, and I I know what the laws are. But do you think it possible that in private labs, quietly, in some part of the world, that it's already been tried or even done with regard to humans?
@@ -140,7 +140,7 @@ Yes,
 If you were to look at how the brain is developing there, that you would see there were actually changes, there were differences in the way some of these nerve connections were made. So that even under those circumstances, would you you would still have some differences, even if you had genetically what you would call identical.
 
 [00:24:58] Art Bell:  
-But you you believe that those changes that you could document would be as a result of environment.
+But you believe that those changes that you could document would be as a result of environment.
 
 [00:25:04] Kevin FitzGerald:  
 Yes, they are result of factors which then which interact with the genetic code, which which interact with the genetic regulation of this development, and in some way direct it in that way.
@@ -158,7 +158,7 @@ Well, I'll give you one then, and it will thrust us into this ethical religious 
 Right,
 
 [00:26:53] Art Bell:  
-And I I see myself aging and deteriorating, you know, like the picture of Dorian Gray, slowly or not so slowly, getting older with organs failing, a clone that was say, 15 or 20 years old, which would have organs, presumably. Now you you you could answer this for me, but organs that would be absolutely compatible with me, I might consider that a great benefit. The clone might not, but I certainly would.
+And I I see myself aging and deteriorating, you know, like the picture of Dorian Gray, slowly or not so slowly, getting older with organs failing, a clone that was say, 15 or 20 years old, which would have organs, presumably. Now you could answer this for me, but organs that would be absolutely compatible with me, I might consider that a great benefit. The clone might not, but I certainly would.
 
 [00:27:21] Kevin FitzGerald:  
 Right, and and and right in there is one of the the big issues, not not only theologically and ethically, but maybe even legally and practically, in this country, and I I think in in most countries around the world, if even if you were to find someone as you were aging that was a perfect match for a transplant, they have to sort of agree to that, and so your 15 to 20 year old clone, who may not be too thrilled with the idea that you cloned him to begin with, might refuse. The on the other end of the scale, there though, if you talk to some of the scientists involved in this cloning of animals, one of the targets that they have down the road is that they would be able to in animals, genetically engineer an animal to be able to provide organs, which would be have a very low chance of rejection. And so the idea being, since the cloning has already you know started in animals with this one success. As they work on that and make it more successful, they could take a genetically engineered animal to that would provide for you, say, bone marrow for a transplant or something.
@@ -188,7 +188,7 @@ Oh,
 There is now. This is again this is the cutting edge right now in science, and it's I don't know how definitively this has been shown, but it is something that's being investigated, and this would be something, of course, that we'd have to ask ourselves certainly with a with an organ transplant, and I'm sure the people who transplanted the baboon heart had these issues in mind too. Now, there
 
 [00:33:11] Art Bell:  
-Was also let me stop you and remind you if you if you had not heard, there was in essence I believe the transfer of a baboon's immune system to an AIDS patient in San Francisco, whose immune system had been intentionally or completely eradicated. In other words, they had an AIDS patient, a human, and they they they eliminated his immune system almost entirely, and took the baboons and substituted it, and told us the public about it afterwards.
+Was also let me stop you and remind you if you if you had not heard, there was in essence I believe the transfer of a baboon's immune system to an AIDS patient in San Francisco, whose immune system had been intentionally or completely eradicated. In other words, they had an AIDS patient, a human, and they eliminated his immune system almost entirely, and took the baboons and substituted it, and told us the public about it afterwards.
 
 [00:33:47] Kevin FitzGerald:  
 Right.
@@ -317,13 +317,13 @@ Well, I mean there'd be a common. We wouldn't be that simple, but there'd be a l
 All right, Brad in Nashville, Tennessee, faxes: How much of intelligence is genetic, and how much is environment? That retraces a little of what we've done, but again, it's a good question. How much of intelligence is genetic? How much environment?
 
 [00:48:55] Kevin FitzGerald:  
-Boy, then that is a very good question, because intelligence would be one of those things that is a very complex trait, and one of the difficulties in answering that question is that there are different ways of measuring intelligence. For instance, if you were to take a world-renowned violinist and and someone who had or a composer, let's say, okay, and and someone who had incredible musical talent, that person might not be able to you know balance his or her checkbook, and and so would you say you know which part is the intelligence? So it's very very difficult to say exactly. But how do you measure intelligence? I mean, is it common sense? Is it mathematical ability? Musical ability? Linguistic ability? So these things are all, and there may actually be genetic, shall we say, proclivities or greater abilities, greater underlying basic trends in in genetics toward one or the other. Not to say that that's how it's always going to work out, but you you can see, for instance. Well,
+Boy, then that is a very good question, because intelligence would be one of those things that is a very complex trait, and one of the difficulties in answering that question is that there are different ways of measuring intelligence. For instance, if you were to take a world-renowned violinist and and someone who had or a composer, let's say, okay, and and someone who had incredible musical talent, that person might not be able to you know balance his or her checkbook, and and so would you say you know which part is the intelligence? So it's very very difficult to say exactly. But how do you measure intelligence? I mean, is it common sense? Is it mathematical ability? Musical ability? Linguistic ability? So these things are all, and there may actually be genetic, shall we say, proclivities or greater abilities, greater underlying basic trends in in genetics toward one or the other. Not to say that that's how it's always going to work out, but you can see, for instance. Well,
 
 [00:50:17] Art Bell:  
 Let's try this question. If if we were able to clone Einstein, would we have another Einstein potentially, or would we have just an average guy?
 
 [00:50:31] Kevin FitzGerald:  
-Well, I mean, one of the interesting things about Einstein is he. The biographies of his life, he was a pretty lousy student. He didn't do so well in school. He got terrible grades. So there were obviously a lot of people when he was growing up who didn't think he was very intelligent. Now perhaps they weren't, you know, measuring it the right way. What would we get? It'd be hard to say. I mean, I certainly would have some again underlying genetic ability. The question is, would that be able to be tapped and developed? And all maybe in in in some ways, in the process of saying, okay, you are, you know, the clone, the delayed identical twin, you know, of Einstein. I keep saying that because people keep thinking when you get a clone, you're getting a Xerox copy, but you're not. You you would say to that child as that child was growing up, you have to be this way. So maybe under those circumstances, you wouldn't get an Einstein. You get somebody who'd be more interested in playing soccer or basketball, you know, than doing physics.
+Well, I mean, one of the interesting things about Einstein is he. The biographies of his life, he was a pretty lousy student. He didn't do so well in school. He got terrible grades. So there were obviously a lot of people when he was growing up who didn't think he was very intelligent. Now perhaps they weren't, you know, measuring it the right way. What would we get? It'd be hard to say. I mean, I certainly would have some again underlying genetic ability. The question is, would that be able to be tapped and developed? And all maybe in in in some ways, in the process of saying, okay, you are, you know, the clone, the delayed identical twin, you know, of Einstein. I keep saying that because people keep thinking when you get a clone, you're getting a Xerox copy, but you're not. You would say to that child as that child was growing up, you have to be this way. So maybe under those circumstances, you wouldn't get an Einstein. You get somebody who'd be more interested in playing soccer or basketball, you know, than doing physics.
 
 [00:51:43] Art Bell:  
 All right. Again, your genetic expertise is being applied to cancer research.
@@ -525,7 +525,7 @@ Well, actually, I don't work for a company. I'm a sailor in the United
 The navy, in the military, as a matter of fact, is forcing people to give these samples.
 
 [01:13:41] Kevin FitzGerald:  
-Right now, that's an entirely different issue because you're talking about federal and and the military, and you you are presently in the navy.
+Right now, that's an entirely different issue because you're talking about federal and and the military, and you are presently in the navy.
 
 [01:13:55] Caller 1:  
 That's correct. I actually applied for a waiver from the DNA identification program on religious grounds, and I'm awaiting an answer from the Secretary of Defense.
@@ -648,7 +648,7 @@ Being secreted. Does the blood control aging?
 Right. No. No. But there, there, there are factors in the blood, as you just mentioned. Yeah. But you see, again, that those factors have to be provided to go into the bloodstream constantly. Those factors are are constantly broken down and cleaned out of the body, and
 
 [01:23:17] Caller 2 (Steve):  
-Then. Right, but you could, if you had the clone there, and that was a slave or a subordinate in the house. Then you you know it gets pretty heavy there.
+Then. Right, but you could, if you had the clone there, and that was a slave or a subordinate in the house. Then you know it gets pretty heavy there.
 
 [01:23:25] Art Bell:  
 Sounds it gets pretty horrible, isn't it?
@@ -675,7 +675,7 @@ Well, I mean, I'm let me see. I'm trying to remember how many of these diseases 
 Is there then, in that, in an understanding, eventual understanding of that, also an application to slow or or even stop the aging process? If we understand why somebody ages prematurely, and we can do something about that. Can we go the other direction?
 
 [01:24:52] Kevin FitzGerald:  
-Again, this is the thing. If you treated this disease genetically, the idea would be to return someone to normalcy. If you were to try and go the other way with it, again, my guess would be since this is a an enzyme which is involved in replication of the cell, I mean, a cell dividing and making a copy of itself and all. Again, if you push that and and try and get that to go faster or longer or something, again, you you move more into the realm of cancer.
+Again, this is the thing. If you treated this disease genetically, the idea would be to return someone to normalcy. If you were to try and go the other way with it, again, my guess would be since this is a an enzyme which is involved in replication of the cell, I mean, a cell dividing and making a copy of itself and all. Again, if you push that and and try and get that to go faster or longer or something, again, you move more into the realm of cancer.
 
 [01:25:25] Art Bell:  
 So you would run into all sorts of various cancers.
@@ -699,7 +699,7 @@ Have you been struggling to understand cloning? Ever since the story broke, a lo
 Back now to Dr. Kevin FitzGerald at Loyola University. I learned to say that, Doctor from a graduate from Loyola. The following fax: Wouldn't one of the obvious uses of cloning be the replacing of children who died. Here is the scenario: a young six-year-old son of a rich man dies tragically, say by drowning. Since early intellectual development is largely genetic, and growing up in the same family would produce the same environment, generally, wouldn't the obvious answer be to get a new copy of the son by cloning? Indeed, I can see a day when some agency might collect tissue samples instead of fingerprints of young children.
 
 [01:31:22] Kevin FitzGerald:  
-Right. Well, you you asked me just before this too: is there a time when this thing can go too far? And I think, in one sense, this may be an example of how that can happen. Not to say that in a situation like that a terrible tragedy has not occurred, and we want in some way to be able to fix it, to make the pain go away, to put something else in its place. And I think that's the problem here, because first of all, as we know, first you can't replace the child genetically. You might be able to through cloning or whatever to make a child that looks a lot like the child that was lost. But again, even though it may you may think it's a similar environment, imagine the pressures that this child is growing up under.
+Right. Well, you asked me just before this too: is there a time when this thing can go too far? And I think, in one sense, this may be an example of how that can happen. Not to say that in a situation like that a terrible tragedy has not occurred, and we want in some way to be able to fix it, to make the pain go away, to put something else in its place. And I think that's the problem here, because first of all, as we know, first you can't replace the child genetically. You might be able to through cloning or whatever to make a child that looks a lot like the child that was lost. But again, even though it may you may think it's a similar environment, imagine the pressures that this child is growing up under.
 
 [01:32:11] Art Bell:  
 Sure.
@@ -846,7 +846,7 @@ Oh, yeah. Oh, sure.
 Great.
 
 [01:46:33] Kevin FitzGerald:  
-I read the book. Great. I love that science fiction stuff, but and that that whole idea of of the chaos theory and and how it interacts with all this, but I mean it is interesting in one sense because I think for the for the human species in particular, our evolution has you know our sort of natural evolution or our physiological evolution has in in many ways been overtaken by our cultural evolution, and so if you you think about this, yeah, we could be losing a richness as cultures disappear as they interact. On the other hand, we could also gain a richness through this kind of global communication if cultures are not lost but are shared and if diversity is something which is then made available for many people to at least be exposed to, so that people in Japan are much more exposed to the way of life here, and we are much more exposed to the way of life in Ecuador and Ecuadorians, to people in Kenya and that sort of thing. I mean that may actually increase our richness and increase our diversity.
+I read the book. Great. I love that science fiction stuff, but and that that whole idea of of the chaos theory and how it interacts with all this, but I mean it is interesting in one sense because I think for the for the human species in particular, our evolution has you know our sort of natural evolution or our physiological evolution has in in many ways been overtaken by our cultural evolution, and so if you think about this, yeah, we could be losing a richness as cultures disappear as they interact. On the other hand, we could also gain a richness through this kind of global communication if cultures are not lost but are shared and if diversity is something which is then made available for many people to at least be exposed to, so that people in Japan are much more exposed to the way of life here, and we are much more exposed to the way of life in Ecuador and Ecuadorians, to people in Kenya and that sort of thing. I mean that may actually increase our richness and increase our diversity.
 
 [01:47:48] Art Bell:  
 But we may not have the answer to that in in our lifetime. Certainly,
@@ -984,7 +984,7 @@ So if we take something a little more common, it also works at present only in t
 I understand. Well, I the reason I said that is I was once told by a physician or a scientist that, with regard to the AIDS virus, he said, "When we get to the point where we can genetically change the color of your eyes, we'll be able to cure AIDS," and probably not until then.
 
 [01:58:09] Kevin FitzGerald:  
-Ah, well, I mean, the the the AIDS virus, what it does is gets into your cell and integrates itself in in there in these particular T cells where it goes, but it it can also hide away from the immune system, and so what he was talking about is the level of technology that would be needed to literally cure AIDS.
+Ah, well, I mean, the the the AIDS virus, what it does is gets into your cell and integrates itself in in there in these particular T cells where it goes, but it can also hide away from the immune system, and so what he was talking about is the level of technology that would be needed to literally cure AIDS.
 
 [01:58:34] Art Bell:  
 So, in a general sense, you would agree with that, then?
@@ -1086,7 +1086,7 @@ For a woman to be created from a man's DNA.
 Yes. In other words, we have the the X Y.
 
 [02:03:43] Kevin FitzGerald:  
-Right. Well, but actually, it's much it's becoming much more complicated than that, as always. It always does in science. It it also turns out the fact that When you put sperm and egg together and get the fertilization and a new human being, when the male and the female make their particular sex cells, whether they be sperm or egg, there's a process that goes on where we leave an imprint on our genes. Okay, the process in fact is called imprinting, and that process has to occur for the genetic material to be able to get together in fertilization and produce a new human being. If, for instance, you took say a male genome, the genes from a man, all right, the chromosomes, and just duplicated it. Okay, in a sperm, just make two copies.
+Right. Well, but actually, it's much it's becoming much more complicated than that, as always. It always does in science. It also turns out the fact that When you put sperm and egg together and get the fertilization and a new human being, when the male and the female make their particular sex cells, whether they be sperm or egg, there's a process that goes on where we leave an imprint on our genes. Okay, the process in fact is called imprinting, and that process has to occur for the genetic material to be able to get together in fertilization and produce a new human being. If, for instance, you took say a male genome, the genes from a man, all right, the chromosomes, and just duplicated it. Okay, in a sperm, just make two copies.
 
 [02:04:43] Art Bell:  
 Right.
@@ -1107,7 +1107,7 @@ All right. Here, here, here. Let me throw you a big curve then, since we're goin
 Well, I think this is, you know, sexual orientation is similar to intelligence. It's similar to other things. It's a very complex trait, and when we were talking about complex characteristics of human beings, where I think we're always talking about a mix of environment and genetics, and so to ever say that someone is going to find a gene, I think that is. I would be extremely surprised at that. I would say the odds of that happening are incredibly against it. You have a better chance of hitting the lottery tomorrow.
 
 [02:06:19] Art Bell:  
-But you you admitted to being extremely surprised when you heard about the cloning of the sheep the other day too.
+But you admitted to being extremely surprised when you heard about the cloning of the sheep the other day too.
 
 [02:06:24] Kevin FitzGerald:  
 That's true, but that's
@@ -1287,7 +1287,7 @@ What's up with that? I can't answer for somebody else's website. it may be that 
 I'm calling from the Antelope Valley. We're not far from you.
 
 [02:37:34] Art Bell:  
-Okay, well I I can't answer your question any better than I just did. Either you've got a browser problem, or there is some sort of level of authorization required to get on the site. Either one are possible, but the odds are that if you've made it to my site, and by the way, I I don't want to load the site down, folks. But we have a brand new setup on the web page. If you want to take a look at it, you're welcome to. I'm I don't want to cause the page to crash. So tentatively, I will just tell you. Take a look this sometime this weekend when you get an opportunity. Go to my website and take a look. You'll see a whole new look. It's `www.artbell.com`. And Keith Rowland has been working, sweating away, secretly over the last several days, redoing the website. And so it's going to look very different, very different to you indeed. But I don't want to send so many people up there all at once that I cause it to crash. So when you get an opportunity over the weekend, just casually meander on up there and take a look. See, East of the Rockies, you're on the air. Hi.
+Okay, well I can't answer your question any better than I just did. Either you've got a browser problem, or there is some sort of level of authorization required to get on the site. Either one are possible, but the odds are that if you've made it to my site, and by the way, I I don't want to load the site down, folks. But we have a brand new setup on the web page. If you want to take a look at it, you're welcome to. I'm I don't want to cause the page to crash. So tentatively, I will just tell you. Take a look this sometime this weekend when you get an opportunity. Go to my website and take a look. You'll see a whole new look. It's `www.artbell.com`. And Keith Rowland has been working, sweating away, secretly over the last several days, redoing the website. And so it's going to look very different, very different to you indeed. But I don't want to send so many people up there all at once that I cause it to crash. So when you get an opportunity over the weekend, just casually meander on up there and take a look. See, East of the Rockies, you're on the air. Hi.
 
 [02:38:57] Caller 13:  
 Hi.
@@ -1662,7 +1662,7 @@ Well, I think I have your flu bug.
 Yeah, it's going round. We have at our network in Oregon about 40 employees, and I think that about 10 of them at any given moment lately have been down with the flu. so it's a horrible little bug going around and getting just about everybody.
 
 [02:53:55] Caller 19:  
-Well, I'm glad to hear that. That at least you you survived it. So I have a feeling I I have the chance of surviving this too.
+Well, I'm glad to hear that. That at least you survived it. So I have a feeling I have the chance of surviving this too.
 
 [02:54:04] Art Bell:  
 Oh, you'll survive it. I I survived it, not according to the internet, but

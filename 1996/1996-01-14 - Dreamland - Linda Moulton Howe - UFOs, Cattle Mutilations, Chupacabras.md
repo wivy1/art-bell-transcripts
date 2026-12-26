@@ -200,7 +200,7 @@ Which type?
 It was. It looked like a machine, but the eyes-they were real. The eyes were real.
 
 [00:12:21] Linda Moulton Howe:  
-Well, my, my allusion was to the fact that abductees and so-called insiders in the government talk about the fact that the greys that interact with humans for the most part are not the primary intelligence, but that are in fact programmed biological androids made specifically to do work here, and the work can vary all over the place, and and that raises an even bigger question: What is the intelligence behind the gray phenomena on the earth?
+Well, my, my allusion was to the fact that abductees and so-called insiders in the government talk about the fact that the greys that interact with humans for the most part are not the primary intelligence, but that are in fact programmed biological androids made specifically to do work here, and the work can vary all over the place, and that raises an even bigger question: What is the intelligence behind the gray phenomena on the earth?
 
 [00:12:52] Art Bell:  
 And that might even be borne out by the Santilli autopsies, because right, it was mush inside that creature, save the crystal object removed. It didn't look like it should look. Of course, you know what should it look like? I have no idea. But I mean, it was-it almost seemed like biological soup.

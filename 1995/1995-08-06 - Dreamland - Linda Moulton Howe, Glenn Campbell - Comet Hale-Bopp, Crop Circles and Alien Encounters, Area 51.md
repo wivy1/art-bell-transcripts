@@ -214,7 +214,7 @@ That never happened. They ignored me totally. But there's a lot of data. As a co
 And so then, what was the idea to talk to the locals?
 
 [00:22:18] Glenn Campbell:  
-No, it was to first of all to come here to be here, and then to see what sort of avenues open themselves up. And indeed, avenues did come. You you have a base there that that officially does not exist. The question is how do you how do you crack this base? How do you find out more about it?
+No, it was to first of all to come here to be here, and then to see what sort of avenues open themselves up. And indeed, avenues did come. You have a base there that that officially does not exist. The question is how do you how do you crack this base? How do you find out more about it?
 
 [00:22:36] Glenn Campbell:  
 And the tools that I use are simply first of all to collect the open information that's there already. There are a lot of misconceptions when people come here as to what the basic geography of the area is, and and what what is that Area 51? What is that Groom base? And what do we know about? And simply to collect that and distribute that information pushes the movement ahead. It creates a base of general information that everyone else can build upon.
@@ -501,7 +501,7 @@ Oh yes, well there are a lot of different earthly projects going on at Area 51, 
 There is another. I'm trying to give them the practical now. There is a place you can go for those who don't feel they can afford the $600. Called Tikaboo Peak. Is that correct?
 
 [00:46:28] Glenn Campbell:  
-There remain number of distant mountains that you can climb to again see the base, but from a much greater distance. This would be 25 miles, which across the desert you you can still see the base, but you're going to need a pretty good telescope to see very much. Being Tikaboo Peak, for example, is an 8,000-foot peak. It takes it's a it's a strenuous two-hour hike to get to it. You can't get there in the winter when it's snowed in.
+There remain number of distant mountains that you can climb to again see the base, but from a much greater distance. This would be 25 miles, which across the desert you can still see the base, but you're going to need a pretty good telescope to see very much. Being Tikaboo Peak, for example, is an 8,000-foot peak. It takes it's a it's a strenuous two-hour hike to get to it. You can't get there in the winter when it's snowed in.
 
 But if you're willing to take this hike, you can see the base, and it might be a better viewpoint in some ways than the Freedom Ridge viewpoint because whenever anyone was in Freedom Ridge, the guards would report right back that someone's there, and as they say, watch dog goes into effect, meaning that they will call off secret aircraft and suppress operations while you're there.
 
@@ -511,7 +511,7 @@ Huh. So they've annexed that now, correct? In other words, you can no longer go 
 [00:47:37] Glenn Campbell:  
 We you can certainly speculate endlessly about where the saucers have been transferred if they have been. Again, Area 51, the base itself, the physical hangars that you see in these photos, this is almost has always been exclusively a conventional conventional base. That Bob Lazar says that he says there is nothing at Area 51. He saw his stuff south of Area 51.
 
-Now, as for whether the stuff has been moved, sure, you can move it. You can move something secret at any time, but you can't wipe out a history of a place. You can't wipe out all traces of it. And this is the sort of thing that that will continue to stay in the minds of workers. For example, there'll continue to be paperwork involved in it, and and that's the sort of thing that I'm trying to track.
+Now, as for whether the stuff has been moved, sure, you can move it. You can move something secret at any time, but you can't wipe out a history of a place. You can't wipe out all traces of it. And this is the sort of thing that that will continue to stay in the minds of workers. For example, there'll continue to be paperwork involved in it, and that's the sort of thing that I'm trying to track.
 
 [00:48:29] Art Bell:  
 All right. For the less adventurous, I doubt I'd hike up for a couple of. There is the Black Mailbox, and where is that? And on what road? And if people wanted to find it, go to infamous Black Mailbox. You might tell him about that.
@@ -653,7 +653,7 @@ Okay, so it's the total then is 19 bucks.
 19 bucks plus a dollar tax if you're in Nevada.
 
 [00:58:00] Art Bell:  
-How would you sum up the Area 51 Viewer's Guide? Kind of the way I did, as though it it leads you around all the pitfalls and.
+How would you sum up the Area 51 Viewer's Guide? Kind of the way I did, as though it leads you around all the pitfalls and.
 
 [00:58:07] Glenn Campbell:  
 It is it is basically a base of information. This is recording basically the first year of my stay in Rachel. Basically, I collected geographical information. I collected references, all the printed references that I could find to the area, and those all went into the book.
@@ -736,7 +736,7 @@ Well, that's pretty strong.
 [01:02:57] Glenn Campbell:  
 But again, I talked to him just as another human being, I'm interested in the story. I'm interested in collecting the story, working out the details, and seeing how they mesh with other stories that I know.
 
-And I call this folklore. I call this collecting like you collect any an old rancher's story or anybody else's story. You you want to understand the story first of all and collect as many details. He, like Lazar's story. It's a it's a story that's rich in details and it goes back to these crashes that these alleged UFO crashes that took place in the '40s and '50s.
+And I call this folklore. I call this collecting like you collect any an old rancher's story or anybody else's story. You want to understand the story first of all and collect as many details. He, like Lazar's story. It's a it's a story that's rich in details and it goes back to these crashes that these alleged UFO crashes that took place in the '40s and '50s.
 
 [01:03:36] Art Bell:  
 Roswell, etc.
@@ -779,7 +779,7 @@ Oh, okay.
 And, and it's interesting. We're not trying to protect him here from the government.
 
 [01:05:53] Art Bell:  
-I I know. I listen. I don't blame him. In his position, I wouldn't do it either. The press would descend on him. Life would change.
+I know. I listen. I don't blame him. In his position, I wouldn't do it either. The press would descend on him. Life would change.
 
 [01:06:00] Glenn Campbell:  
 And Bob Lazar is the best example, proof of that.
@@ -907,7 +907,7 @@ He was sitting in the audience, just observing.
 Yes. Now, I I knowing Bob, I would think that he would regard that as is pretty ridiculous. Bob is a very nuts and bolts guy. He'll say, "This is what I experienced, and this is all I know."
 
 [01:12:21] Art Bell:  
-Right, and he refuses. I'm one of the lucky few that has been able to interview Bob Lazar, and you're quite correct. The moment anybody gets off into the deep end, Bob will stop and say, "Look, I don't know anything about that. I don't even want to speculate about it. Here's what I did." As you said, he's a nuts-and-bolts kind of guy. To me, that's always made him quite believable. You you sort of stay away from these social UFO. I don't want to use the word cults, but
+Right, and he refuses. I'm one of the lucky few that has been able to interview Bob Lazar, and you're quite correct. The moment anybody gets off into the deep end, Bob will stop and say, "Look, I don't know anything about that. I don't even want to speculate about it. Here's what I did." As you said, he's a nuts-and-bolts kind of guy. To me, that's always made him quite believable. You sort of stay away from these social UFO. I don't want to use the word cults, but
 
 [01:12:56] Glenn Campbell:  
 I think I want to stay away, separate what is the evidence from what is the interpretation of the evidence. Bob Lazar's story is evidence. It's either false evidence or true evidence.
@@ -1204,7 +1204,7 @@ You have to understand how this man thinks, and I think that intellectually you 
 But what about, same category, named Carl Sagan?
 
 [01:25:59] Glenn Campbell:  
-Carl Sagan, I don't know as much about as I know about Phil. Carl Sagan has it just seems to be a sourpuss in my view. But I I can't comment too much on his personality. I just don't know him.
+Carl Sagan, I don't know as much about as I know about Phil. Carl Sagan has it just seems to be a sourpuss in my view. But I can't comment too much on his personality. I just don't know him.
 
 [01:26:13] Art Bell:  
 All right, east of the Rockies, you're on the air with Glenn Campbell. Hi.
@@ -1389,13 +1389,13 @@ All right, I'll broaden the question a little bit, Glenn. It seems to go in grea
 [01:36:23] Glenn Campbell:  
 It does, and I've been on. I'm have observed the media firsthand. I've seen which is essentially a big blip in the media over Area 51, and the people are always saying this must be part of the government plan to release the information. No, I don't believe that.
 
-I believe that the media naturally goes through these cycles. Interest naturally goes through cycles, and once one large media organization jumps on a UFO story, then everybody else follows, and then sooner or later we become satiated with that story, and it it drops off for a while.
+I believe that the media naturally goes through these cycles. Interest naturally goes through cycles, and once one large media organization jumps on a UFO story, then everybody else follows, and then sooner or later we become satiated with that story, and it drops off for a while.
 
 [01:36:55] Art Bell:  
 All right, with stories like Roswell and this comet and all the rest of it, we must be. Plus, there have been a lot of sightings lately. It seems like- would you say we're at sort of a high point in a cycle?
 
 [01:37:11] Glenn Campbell:  
-Certainly, we're in a high point, and and it could keep on going like this. Certainly, if any news got released, it would keep on going. But anyone's guess as to where it's going to go now.
+Certainly, we're in a high point, and it could keep on going like this. Certainly, if any news got released, it would keep on going. But anyone's guess as to where it's going to go now.
 
 [01:37:24] Art Bell:  
 All right, very good. Back to the lines. You're on the air with Glenn Campbell. Good evening. Where are you calling from, please?
@@ -1750,7 +1750,7 @@ No, no, no. What I'm talking about is the manual that you had.
 Oh, okay. Well, there is a security manual that has been placed on the internet. A security manual for the Cammo Dudes. In fact, describing some of their function.
 
 [01:50:17] Caller 19:  
-Okay, I connected to that, but I it didn't. I didn't know if I was getting it right up or if I was getting the actual manual that you put on there. I mean, it it didn't make a you know the connection. It just it kind of blinked there for a second and went back to the main web web page.
+Okay, I connected to that, but I it didn't. I didn't know if I was getting it right up or if I was getting the actual manual that you put on there. I mean, it didn't make a you know the connection. It just it kind of blinked there for a second and went back to the main web web page.
 
 [01:50:34] Glenn Campbell:  
 Oh, you're talking about a technical problem. I can't say. You probably should send me an email message at one of those addresses there. And did you get to a main page, an Area 51 page?

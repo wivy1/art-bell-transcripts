@@ -455,7 +455,7 @@ I have a bloodhound, and he makes that woo woo woo, you know. Right. Right. But 
 Yeah, that's what they do. That they scream. They definitely scream, and I know people are going to want me to play that again. I did. I just hit the button on that that one part, but that that scary stuff. It really is scary stuff. And how often are you visited?
 
 [00:39:56] Elaine:  
-I may be visited every night, but the screaming and the chaos usually happens every other night. Like I believe they hunt the coyotes, because he goes in there and he screams for the coyotes, and they start yipping, and and the chaos is there, and then it suddenly just stops.
+I may be visited every night, but the screaming and the chaos usually happens every other night. Like I believe they hunt the coyotes, because he goes in there and he screams for the coyotes, and they start yipping, and the chaos is there, and then it suddenly just stops.
 
 [00:40:16] Art Bell:  
 Yeah, and some of the other recordings, you could really hear the coyotes going berserk. I mean, really berserk. It was obvious, and the dogs, and something big was out there, and that's what they were reacting to, and they sounded scared.
@@ -1625,7 +1625,7 @@ And another thing that I want to you know, wish I hadn't have gave my name now, 
 Behind us, any direction for me. If I heard that sound, I'd be running the other direction.
 
 [02:05:20] Caller 16 (Aaron):  
-Well, you know, we we we we had our guns, and so we you know we worked. We weren't too scared. But what was weird was the next.
+Well, you know, we had our guns, and so we you know we worked. We weren't too scared. But what was weird was the next.
 
 [02:05:26] Art Bell:  
 Listen, I'm up against a break. I got to run. Can you hold on?

@@ -420,7 +420,7 @@ Yes.
 His contact resumed in 1989, and he was told that the Talmud of Jmmanuel, as he had it, had quite a few errors in it that hadn't been carefully enough edited and everything originally, and that his contactor told him what the corrections were, and he entered all those in and kind of revised the version, changed the verse numbers around, stuff like that. But it's only about 5% change from what it was, so we can probably ignore that here. But sort of muddies up the waters, I think a little bit.
 
 [00:34:49] Art Bell:  
-Well, it does, and who is to know whether he made corrections that made the document more accurate or made corrections that were themselves inaccurate? But you you say it only represents about 5% of the total document at best.
+Well, it does, and who is to know whether he made corrections that made the document more accurate or made corrections that were themselves inaccurate? But you say it only represents about 5% of the total document at best.
 
 [00:35:02] James W. Deardorff:  
 Yeah, and actually, my book came out before we had those corrections available in the final version, so I was just going by the earlier version in

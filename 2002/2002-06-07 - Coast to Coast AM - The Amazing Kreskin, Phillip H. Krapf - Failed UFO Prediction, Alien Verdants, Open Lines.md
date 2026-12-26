@@ -1051,7 +1051,7 @@ We've been fooled a few times.
 Oh yeah, especially last night. All right, thanks.
 
 [01:19:08] Art Bell:  
-All right, you're very welcome. You you just go ahead and email the website to me, and I'd be glad to review it. But on occasion, as innocent as one URL may sound on the air, when it's actually engaged by the people who just heard about it, they find you know something awful or pornographic or something, and I'm sure that's not the case. But when that happened, we made that rule immediately that we don't just allow random URLs to be given out on the air for that exact reason. On the first-time caller line, you're on the air. Hello.
+All right, you're very welcome. You just go ahead and email the website to me, and I'd be glad to review it. But on occasion, as innocent as one URL may sound on the air, when it's actually engaged by the people who just heard about it, they find you know something awful or pornographic or something, and I'm sure that's not the case. But when that happened, we made that rule immediately that we don't just allow random URLs to be given out on the air for that exact reason. On the first-time caller line, you're on the air. Hello.
 
 [01:19:44] Caller 4 (Jason):  
 Oh hi, this is Jason in Pennsylvania.
@@ -1158,7 +1158,7 @@ But there's another side of me too, and that's a pretty primal side, and I don't
 And it's coming out in everyone.
 
 [01:25:07] Art Bell:  
-Yeah, I know. I mean, as far as I'm concerned, if we could catch these people in one general place, these these people who killed our people, I say drop, attack, nuke on them, and turn them into total ash. I mean, that's the primal side of me, and and I'm not going to hide hide it. That's how I feel.
+Yeah, I know. I mean, as far as I'm concerned, if we could catch these people in one general place, these these people who killed our people, I say drop, attack, nuke on them, and turn them into total ash. I mean, that's the primal side of me, and I'm not going to hide hide it. That's how I feel.
 
 [01:25:26] Caller 5:  
 And a lot of people feel that way, sir. There's many people feel that way.
@@ -1176,7 +1176,7 @@ So I I agree. So I don't know how we're going to come out of this.
 I don't know. I was born in '62. So when I was born, there was something sort of like happening like this. So I don't know. It's wild.
 
 [01:25:57] Art Bell:  
-There sure was. It is wild. Thank you very much. Yeah. I I agree. I know it seems duplicitous. Probably isn't the right word. Just not not really workable. I mean, on the one side, nobody wants war. Nobody really and nobody with any sanity wants war. Oh, by the way, don't forget the insanity test on my website. I'd love to get some comments on that, either in fast blast or here on phone lines. It's really fun. You'll really enjoy this. It'll take you about one minute. It's under what's new, and it it reads the insanity test. Be sure you have your computer speakers on. Take the insanity test. It comes from apparently Cornell University. If you look at the URL, it's a Cornell URL, and it's really worth the look see and the listen. The insanity test on my website now. Want to know how you make out? East of the Rockies, you're on the air. Hi. Hello.
+There sure was. It is wild. Thank you very much. Yeah. I I agree. I know it seems duplicitous. Probably isn't the right word. Just not not really workable. I mean, on the one side, nobody wants war. Nobody really and nobody with any sanity wants war. Oh, by the way, don't forget the insanity test on my website. I'd love to get some comments on that, either in fast blast or here on phone lines. It's really fun. You'll really enjoy this. It'll take you about one minute. It's under what's new, and it reads the insanity test. Be sure you have your computer speakers on. Take the insanity test. It comes from apparently Cornell University. If you look at the URL, it's a Cornell URL, and it's really worth the look see and the listen. The insanity test on my website now. Want to know how you make out? East of the Rockies, you're on the air. Hi. Hello.
 
 [01:27:01] Caller 6:  
 Hello.
@@ -1884,7 +1884,7 @@ I'll hold on to you. All right.
 All right, cool.
 
 [02:00:44] Art Bell:  
-And it it is actually me in the back room.
+And it is actually me in the back room.
 
 You know, you got that one right on the money. I'm Art Bell, and this is Coast.
 
@@ -2045,7 +2045,7 @@ But but how? Just before you get going too much, even in 1,500 feet, there can't
 Well, at 1,500 feet, the air, the barometric pressure, is different than here on planet Earth. But it's a.
 
 [02:08:37] Art Bell:  
-I beg your pardon? Oh, you you mean at 1,500 feet, sir? I live in the high desert. We're at 2,600 plus here. Okay. So.
+I beg your pardon? Oh, you mean at 1,500 feet, sir? I live in the high desert. We're at 2,600 plus here. Okay. So.
 
 [02:08:49] Caller 18 (Gary):  
 But the altitude differential.

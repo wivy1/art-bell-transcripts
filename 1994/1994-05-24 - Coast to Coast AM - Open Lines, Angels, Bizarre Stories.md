@@ -805,7 +805,7 @@ Well, let me say this to you: Why would you buy anything from anybody who had fi
 Oh, she said she was.
 
 [00:59:10] Art Bell:  
-Who had? Yeah, but who had first offered you food stamps and and proven that she was willing to commit a crime? I mean, I mean, you kind of walked into that one.
+Who had? Yeah, but who had first offered you food stamps and proven that she was willing to commit a crime? I mean, I mean, you kind of walked into that one.
 
 [00:59:20] Caller 9:  
 Well, maybe I did, but see, I just I feel sorry for people, and I've learned my lesson not to help anyone.
@@ -1110,7 +1110,7 @@ I'm not sure that it's a process that can be reversed. You know, it sounds good,
 Thank you.
 
 [01:15:15] Art Bell:  
-Bye bye. There are some days when I believe that But everything can be pulled out, and frankly, I think there is hope. But there are other days when I see the process as nearly irreversible, and it it may not be reversible.
+Bye bye. There are some days when I believe that But everything can be pulled out, and frankly, I think there is hope. But there are other days when I see the process as nearly irreversible, and it may not be reversible.
 
 [01:15:33] Art Bell:  
 Hello there, on the wild card line, you're on the air.
@@ -1294,7 +1294,7 @@ Now, see, searching them on what basis?
 I guess suspicion.
 
 [01:29:55] Art Bell:  
-Based on what? I mean, you you really can't just do that. We do have a Fourth Amendment in this country, and you have a right not to be unreasonably searched. So there should be some basis for the search.
+Based on what? I mean, you really can't just do that. We do have a Fourth Amendment in this country, and you have a right not to be unreasonably searched. So there should be some basis for the search.
 
 [01:30:08] Caller 16 (Dave):  
 Well, you got to take the good with the bad because anytime you take your family down to Forest Park, all you see is like drug dealers, like walking up the cart. I can see that, but I don't agree with you know illegal entry and breaking into people's homes.
@@ -1312,7 +1312,7 @@ But you know,
 They're doing some good and they're doing some bad.
 
 [01:30:50] Art Bell:  
-Somehow, I guess. Yeah, but what I'm saying is, the some of the community blows this all up out of proportion, and pretty soon we we have the police knocking on people's doors randomly, asking to search and then threatening if they don't get it. Now that would be horrible.
+Somehow, I guess. Yeah, but what I'm saying is, the some of the community blows this all up out of proportion, and pretty soon we have the police knocking on people's doors randomly, asking to search and then threatening if they don't get it. Now that would be horrible.
 
 [01:31:06] Caller 16 (Dave):  
 That's true.
@@ -1931,7 +1931,7 @@ Did you happen to see the NBC program on angels last night?
 Well, actually, I didn't, and that's why I called, because I had to work. And I did hear you say though that it took you, and I was kind of curious what about it. I mean, could you tell us anything about it?
 
 [01:55:12] Art Bell:  
-Well, it it ranged all the way from World War One to present day, and it gave many. It was a two hour special, and it gave example after example of people who have been visited by angels, and without relating each story to you, I just tell you some of them cause the hair on the back of my neck to go straight up.
+Well, it ranged all the way from World War One to present day, and it gave many. It was a two hour special, and it gave example after example of people who have been visited by angels, and without relating each story to you, I just tell you some of them cause the hair on the back of my neck to go straight up.
 
 [01:55:32] Caller 24:  
 It sounds a lot like about about this book too. Each each individual story. So.
@@ -2808,7 +2808,7 @@ Yeah, but anyway, what I'm saying is that now that you see Jesus and Mary and Go
 Who who wait a minute who verified you died?
 
 [02:37:18] Caller 32:  
-Myself and a few of my friends just said that I was flopping around on the floor like in convulsions, and I would say it was death because at that point I I stopped all human thought.
+Myself and a few of my friends just said that I was flopping around on the floor like in convulsions, and I would say it was death because at that point I stopped all human thought.
 
 [02:37:30] Art Bell:  
 All right, sir. All right. Well, I've really got to run along, but I'm beginning to see some holes in this story. You see a few holes there. Flopping around on the floor. There was no doctor in attendance. I'm not saying people don't flop after they're dead, but for the most part they don't. The most part they're dead. So it it may it may have been that you did not clinically expire. It may be that in your own mind you died. And I'm not fully disputing your story. I'm just saying that as it went on there, I began to see a few holes developing. On the wild card line, you're on the air. Hello.

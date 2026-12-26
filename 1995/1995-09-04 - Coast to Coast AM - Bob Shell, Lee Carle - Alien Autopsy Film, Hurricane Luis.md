@@ -1272,7 +1272,7 @@ Thank you very much.
 All right, thank you. This, this plot is really, really, really thickening, and it seems to me, Bob, that at some point it's going to reach an absolute critical mass. Whether or not the networks have access to the film, which they don't, Fox has the right- rights. It seems like it's going to reach some sort of critical mass. Maybe I'm going to help that process. Maybe you are too.
 
 [01:15:15] Bob Shell:  
-I hope so. It it has already done so outside of the U.S. For some reason, we've had very little coverage of this here in the U.S., whereas it's been covered quite extensively in England, in major newspapers, in Germany, in France.
+I hope so. It has already done so outside of the U.S. For some reason, we've had very little coverage of this here in the U.S., whereas it's been covered quite extensively in England, in major newspapers, in Germany, in France.
 
 [01:15:30] Art Bell:  
 Going to tell- I'm going to tell you one reason why I know why, because I do programs and have for years on these kinds of subjects, Bob. We are Judeo-Christian. The whole idea, the whole concept of aliens, is challenging to many people's religious faith in this country, and that's one answer. I don't know what's the totality of the answer, but it's at least one answer.

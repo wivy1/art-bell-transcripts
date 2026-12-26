@@ -2326,7 +2326,7 @@ Dr. Gerritsen, actually.
 Gerritsen. Sorry, Dr. Gerritsen is reading, with as part of a book list where she was included in sort of a medical thriller list, and I was hoping to get her impression on one of Tom Clancy's books where he actually illustrates the effects of someone using weapons of terror, sort of a viral attack on the U.S. And I was wondering what what she would feel about that. They actually used the the Ebola virus, the Ebola Mayinga strain, and I was wondering just what her thoughts were. And Art, if you wouldn't mind playing my part for any follow up, I'd be more than interested to hear what you guys have.
 
 [02:41:51] Art Bell:  
-All righty, you betcha, coming right up. Okay, so yes, we live in an age of terror, and being a doctor and up on this sort of thing, you you probably know how how big and terrible a threat is a biological attack on the U.S.
+All righty, you betcha, coming right up. Okay, so yes, we live in an age of terror, and being a doctor and up on this sort of thing, you probably know how how big and terrible a threat is a biological attack on the U.S.
 
 [02:42:06] Tess Gerritsen:  
 It depends on the organism. Anthrax, I'm not too worried about. Ebola would be a pretty serious threat. The trouble is, it's very hard to control. You know, once you've let it out there, how are you going to keep your vector from getting sick himself? And the other concern, of course, was smallpox because if that got out, that would that would be bad. But you know what?

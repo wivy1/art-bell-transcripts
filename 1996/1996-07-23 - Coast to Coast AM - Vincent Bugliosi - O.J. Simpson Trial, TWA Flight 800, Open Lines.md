@@ -115,7 +115,7 @@ Well, Clark was the chief prosecutor, and the co-prosecutor was a Darden. Clark 
 You don't you don't make charges though beyond incompetence. In other words,
 
 [00:17:06] Vincent Bugliosi:  
-No, absolutely not. No, no, there are people that say, well, maybe they wanted to lose, there was a payoff or whatever. No, no, no. These are good people. They wanted to win, but they just did not know how to try try a criminal case, and and what I've told you so far, we're just touching the surface.
+No, absolutely not. No, no, there are people that say, well, maybe they wanted to lose, there was a payoff or whatever. No, no, no. These are good people. They wanted to win, but they just did not know how to try try a criminal case, and what I've told you so far, we're just touching the surface.
 
 [00:17:22] Art Bell:  
 All right. Well, let's let's go back to the beginning. Remember when they began to produce the domestic abuse evidence?
@@ -400,7 +400,7 @@ Okay. Let Let me just briefly tell you why why he did it. Normally, you collect 
 Yeah, but it would have made the argument that he had carried it around and had opportunity impossible.
 
 [00:51:11] Vincent Bugliosi:  
-Yeah, right. But yes, but so so it was inadvisable. But I mean, how could he ever dream that people like Scheck and Cochran are out there accusing him of framing someone for murder? I mean, here's a guy, 28 years on the force, not one citizen complained against him in 28 years. He's about to retire in a few months with his wife Rita to his farm in Indiana, and he's going to frame OJ Simpson. It's mind boggling. You you plant evidence in a capital case in California and testify falsely, you can get the death penalty yourself under 128 of the California Penal Code. The prosecutors never even made that argument. In any event, Fung had already given item number one to the spot of blood above the door handle, and so so Vannatter brings the vial of blood back to Fung, and any detective will tell you that when they turn over items of evidence to the to the criminalist, in their mind, that's the equivalent of booking. Now, I just I'm giving you the background as to why he brought it back here, why he brought it back to Rockingham at 5:20 p.m. on the day after the murders. But here's the point that I want to get into. The defense argument of police frame up and conspiracy and all that. At the heart of that very argument was Vannatter bringing the vial of blood back, and what they claimed is that Vannatter and his evil co-conspirators took blood out of that vial and planted it at Rockingham and Bundy. It was a major major major issue at the trial, post trial, post trial, several of the jurors said that it was the most suspicious thing that the LAPD did during the entire case. Okay, now there were several arguments that the prosecution could have made to knock down this core defense argument about Vannatter bringing the vial of blood back to Rockingham. I mentioned several in the book. I'll just give you two very brief ones right here. If he was going to bring the vial of blood back to Rockingham, obviously he put it in his suit pocket. He wouldn't put it in a large envelope, thereby advertising to everyone that he was bringing something onto the premises. That's just common sense.
+Yeah, right. But yes, but so so it was inadvisable. But I mean, how could he ever dream that people like Scheck and Cochran are out there accusing him of framing someone for murder? I mean, here's a guy, 28 years on the force, not one citizen complained against him in 28 years. He's about to retire in a few months with his wife Rita to his farm in Indiana, and he's going to frame OJ Simpson. It's mind boggling. You plant evidence in a capital case in California and testify falsely, you can get the death penalty yourself under 128 of the California Penal Code. The prosecutors never even made that argument. In any event, Fung had already given item number one to the spot of blood above the door handle, and so so Vannatter brings the vial of blood back to Fung, and any detective will tell you that when they turn over items of evidence to the to the criminalist, in their mind, that's the equivalent of booking. Now, I just I'm giving you the background as to why he brought it back here, why he brought it back to Rockingham at 5:20 p.m. on the day after the murders. But here's the point that I want to get into. The defense argument of police frame up and conspiracy and all that. At the heart of that very argument was Vannatter bringing the vial of blood back, and what they claimed is that Vannatter and his evil co-conspirators took blood out of that vial and planted it at Rockingham and Bundy. It was a major major major issue at the trial, post trial, post trial, several of the jurors said that it was the most suspicious thing that the LAPD did during the entire case. Okay, now there were several arguments that the prosecution could have made to knock down this core defense argument about Vannatter bringing the vial of blood back to Rockingham. I mentioned several in the book. I'll just give you two very brief ones right here. If he was going to bring the vial of blood back to Rockingham, obviously he put it in his suit pocket. He wouldn't put it in a large envelope, thereby advertising to everyone that he was bringing something onto the premises. That's just common sense.
 
 [00:53:02] Art Bell:  
 Good point.
@@ -837,7 +837,7 @@ Yes, sir.
 What do you want to know about?
 
 [01:39:39] Art Bell:  
-Well, you you know what I want to know about. I this story. we've got a story that some creature. Where where are you actually?
+Well, you know what I want to know about. I this story. we've got a story that some creature. Where where are you actually?
 
 [01:39:48] Caller 7:  
 Miami.
@@ -1539,7 +1539,7 @@ Right.
 Maybe someone, General Shalikashvili, or someone else, came to him and told him, "Hey, we accidentally knocked down our own guys. You know, we accidentally knocked some of our own people out of the air. That could explain his his demeanor."
 
 [02:07:03] Art Bell:  
-All right, my friend. Thank you. I appreciate your call. I've got something I want you guys to hear. This is a rare song. At least I don't remember it. And maybe it serves. Maybe it will serve for those who believe that we are, that when we die, we we don't die. We come back. I don't know. That we come back. Do you think we come back? Anyway, see if you remember this as we head toward the top of the hour. It always sent us a chill down my spine. Listen, care. Listen to the words.
+All right, my friend. Thank you. I appreciate your call. I've got something I want you guys to hear. This is a rare song. At least I don't remember it. And maybe it serves. Maybe it will serve for those who believe that we are, that when we die, we don't die. We come back. I don't know. That we come back. Do you think we come back? Anyway, see if you remember this as we head toward the top of the hour. It always sent us a chill down my spine. Listen, care. Listen to the words.
 
 [02:10:26] Art Bell:  
 Don't know. Maybe comfort to those who have lost somebody. Maybe not.
@@ -2774,7 +2774,7 @@ I had a long time to speak. Women like that, Art, seem to take for granted that 
 Boy, you better believe it. And and to have that translated into war mongering really ticks me off, and I just wouldn't have those kind of words. You know, I'll have a discussion or even a debate about it, but I'll not allow anybody to put those kind of words in my mouth.
 
 [03:08:28] Caller 34:  
-I'll tell you, Arthur, it just blows my mind. Makes me want to crawl through the phone and and you know, wrap her upside the head. But I can see where you get angry over it because she obviously isn't listening. And just look around. This is not a pretty place in the world. It's pretty pretty violent and pretty aggressive out there. By nature, that's what we are. That is the reality. You got to defend yourself if you want to stay.
+I'll tell you, Arthur, it just blows my mind. Makes me want to crawl through the phone and you know, wrap her upside the head. But I can see where you get angry over it because she obviously isn't listening. And just look around. This is not a pretty place in the world. It's pretty pretty violent and pretty aggressive out there. By nature, that's what we are. That is the reality. You got to defend yourself if you want to stay.
 
 [03:08:49] Art Bell:  
 Ah, you betcha. Thank you. And the reason that that lady and others are free enough, have their First Amendment privileges to call talk shows and blah blah blah, is because we are strong. We have not fought wars on our shore because we are strong. We remain free today to have all these wonderful arguments and disagreements because we are strong. This is a basic fact of life. It's not even debatable, as far as I'm concerned. And to twist that into the wish for war or war mongering is crazy. However, to put those words in my mouth will get you. Well, you heard what happened to her. My goodness, I don't know what has happened to the time. This whole night has just flat flown by. I want to remind everybody that this Friday night, Saturday morning, what is today anyway? It's already Wednesday, isn't it? Friday night, Saturday morning. Richard Hoagland is going to be here. And for those of you who have never heard Richard Hoagland, man, are you ever in for a treat? After Graham Hancock and all the rest of the people we've had on, Hoagland is going to come roaring back. After a lot of what he said has been absolutely substantiated, we will be right back.
@@ -2870,7 +2870,7 @@ No, sir. You're saying Pulaski is the birthplace of it. The birthplace of the Kl
 I didn't know nothing about it.
 
 [03:17:31] Art Bell:  
-No, I can't say as I could verify that, or I mean, you you ought to be able to tell us. You're living in here. Yeah,
+No, I can't say as I could verify that, or I mean, you ought to be able to tell us. You're living in here. Yeah,
 
 [03:17:36] Caller 36 (Kevin):  
 I live down here, but I just found out myself.

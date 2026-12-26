@@ -3230,7 +3230,7 @@ Yes, sir.
 Well, I don't give them too much of a chance. There's been small pockets of rebellion throughout our history, and all of them have been crushed.
 
 [03:10:05] Art Bell:  
-Nearly. Yeah, but here, he said. Now you can either choose to believe it or not believe it, but he said we're not the only ones. There are groups, similar groups, ready all over the country. Now, that may easily be an exaggeration, but it it doesn't take much, and a lot of revolutions have begun with very small groups, numerically, percentage-wise, very small groups.
+Nearly. Yeah, but here, he said. Now you can either choose to believe it or not believe it, but he said we're not the only ones. There are groups, similar groups, ready all over the country. Now, that may easily be an exaggeration, but it doesn't take much, and a lot of revolutions have begun with very small groups, numerically, percentage-wise, very small groups.
 
 [03:10:30] Caller 35 (Kevin):  
 Well, they say that they're not going to attack civilian targets, but

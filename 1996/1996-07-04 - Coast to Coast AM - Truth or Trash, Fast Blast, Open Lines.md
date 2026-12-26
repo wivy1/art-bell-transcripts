@@ -64,7 +64,7 @@ Okay, a jump door is in a C-123 type aircraft. Okay, this is a support aircraft 
 This is a door you open to jump out.
 
 [00:18:10] Caller 1 (Marv):  
-Right, like we we had paratroopers aboard. They would be in the back, and we open up the door, and they jump.
+Right, like we had paratroopers aboard. They would be in the back, and we open up the door, and they jump.
 
 [00:18:15] Art Bell:  
 I've got you. All right, all right. I've got you.
@@ -1621,7 +1621,7 @@ Yeah, this is Pete here in Denver.
 Hello, Pete.
 
 [01:12:07] Caller 43 (Pete):  
-And I don't know if you've ever heard of this or not, but there's a little device called a Levitron. It's a magnetic type of a play toy. Supposed to be science behind it of sorts, where you you set it down and you spin this little magnetic top, and then you lift it up.
+And I don't know if you've ever heard of this or not, but there's a little device called a Levitron. It's a magnetic type of a play toy. Supposed to be science behind it of sorts, where you set it down and you spin this little magnetic top, and then you lift it up.
 
 [01:12:26] Art Bell:  
 I know exactly what it is. Okay. It's like an adult Rubik's cube because it's so damn hard to do.
@@ -1816,7 +1816,7 @@ All right, John. They say it is trash. It's close, but they say trash. What do y
 Urban myth. Absolute trash.
 
 [01:21:07] Art Bell:  
-Thank God. You you got that out of Playboy, did you?
+Thank God. You got that out of Playboy, did you?
 
 [01:21:11] Caller 44 (John):  
 No, no, no. Actually, a friend of mine told me that that had happened to some friends of his, and then I thought the story was so absolutely hilarious. I told it to a couple of other people, and they said, and everybody knew someone who said that that had happened to them in Tijuana or in Baja, or somebody even told me it had happened to them in Detroit.
@@ -2273,7 +2273,7 @@ And you never ended up getting a guest house.
 We did not get a guest house, not yet. But if there's anyone out there,
 
 [01:40:38] Art Bell:  
-So you you were trying to be sort of a house guest, like like our friend from the O.J. Simpson trial.
+So you were trying to be sort of a house guest, like like our friend from the O.J. Simpson trial.
 
 [01:40:45] Caller 65 (Eric):  
 You're right.
@@ -3013,7 +3013,7 @@ Well, I really really into military stuff. I'm kind of a military nut, though. I
 you just thought it would be cool.
 
 [02:06:57] Caller 84 (Rich):  
-Oh yeah, it it sounds like kind of the chance of a lifetime. And one of my goals in life is to get near a live nuke. Though I don't think that's ever going to
+Oh yeah, it sounds like kind of the chance of a lifetime. And one of my goals in life is to get near a live nuke. Though I don't think that's ever going to
 
 [02:07:04] Art Bell:  
 a live nuclear weapon.

@@ -218,7 +218,7 @@ They sure might.
 No, what I did was I paralleled parallel to primary coil and series to secondary.
 
 [00:10:33] Art Bell:  
-Ah, okay. So you you liberated the transformers. Now, those things must be awful. How heavy are they?
+Ah, okay. So you liberated the transformers. Now, those things must be awful. How heavy are they?
 
 [00:10:42] Mike Marcum:  
 The 25 kilowatts are about 350 pounds.

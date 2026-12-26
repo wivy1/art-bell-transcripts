@@ -223,7 +223,7 @@ Welded the nails, nails. Welded the nails right to the floor.
 Right, and threw me in the air, suspended me in the air, and slammed me down on the bed.
 
 [00:15:45] Art Bell:  
-You you caught fire, right?
+You caught fire, right?
 
 [00:15:46] Dannion Brinkley:  
 Well, they estimated that it was one hundred and eighty thousand volts that had passed through that line. The ampage they couldn't tell, but a strike of bolt of lightning can go from one volt to fifty thousand volts with a hundred thousand amperes in one point two seconds.
@@ -271,7 +271,7 @@ Yeah,
 And the hair was burned off of mine, but it was like consuming battery acid. I was burning from the inside and out, not only burning from the inside and out. I could not move. I couldn't see. The lightning had put a ball of fire that went around the room. It burnt my eyes so bad, and here I am.
 
 [00:18:46] Art Bell:  
-All right. I've seen this happen to cartoon characters, you know, they come out smoking and singed. Well, for a real human with real lightning, it's not so humorous, and it it stopped you. Oh. In other words, they found you. They called. What they do?
+All right. I've seen this happen to cartoon characters, you know, they come out smoking and singed. Well, for a real human with real lightning, it's not so humorous, and it stopped you. Oh. In other words, they found you. They called. What they do?
 
 [00:19:01] Dannion Brinkley:  
 Went next door and called the paramedics.
@@ -534,7 +534,7 @@ No, it was trying to analyze the situation. Whenever I thought it was an incomin
 That's right. Sure, you wouldn't think about it. No, right.
 
 [00:33:52] Dannion Brinkley:  
-My mindset was locking and loading. I was trying to find a position. Where was my weapon? I'm smelling the air, trying to figure out was it C4, plastique, what kind of weapons grade material it was, because I never. My mindset was that. That's how I thought things. I couldn't move. I couldn't see. You know, it's like hitting a bunker with a with a shock grenade. You you must find some way to defend yourself because they're coming. What my mind was doing was when I thought about Sandy, I could not bear the fact of all that overload mentally, and then the pain was so much. Then I'm out of the body. I'm only out a few moments. I don't. I'm missing that blue gray place, the place that now, after the third near-death experience, I know a ton of more things about it.
+My mindset was locking and loading. I was trying to find a position. Where was my weapon? I'm smelling the air, trying to figure out was it C4, plastique, what kind of weapons grade material it was, because I never. My mindset was that. That's how I thought things. I couldn't move. I couldn't see. You know, it's like hitting a bunker with a with a shock grenade. You must find some way to defend yourself because they're coming. What my mind was doing was when I thought about Sandy, I could not bear the fact of all that overload mentally, and then the pain was so much. Then I'm out of the body. I'm only out a few moments. I don't. I'm missing that blue gray place, the place that now, after the third near-death experience, I know a ton of more things about it.
 
 [00:34:33] Art Bell:  
 So then you weren't viewing your own body, you weren't viewing the. No,
@@ -921,13 +921,13 @@ Past euphoric.
 Yeah, ecstasy. You know, and you know, a sustained ecstasy. You know, not something out of context. Everybody, I'm not nothing but it out of context. Nothing around you but white light.
 
 [01:10:17] Dannion Brinkley:  
-The light had hue to it. It would be silvery. It had a almost a sky blue hue to it. Like, but it was white. But it was like sky blue, a cloudless sky. But the part of it was it was living, it it it wasn't inanimate. It was like a fog or a mist, but you knew it was living, and it was a form of yourself. I knew that all that I saw, I was, it, and it was me. And this is when I began to come, what I would say, come into a place of acceptance of whatever this was. And until that time, I would there was a part of me that was fighting this. I didn't, you know, but it was still comfortable. It was still safe, and it was still wonderment, and it was fighting me, but it was still doing that. When this being appeared, as though it molded itself.
+The light had hue to it. It would be silvery. It had a almost a sky blue hue to it. Like, but it was white. But it was like sky blue, a cloudless sky. But the part of it was it was living, it wasn't inanimate. It was like a fog or a mist, but you knew it was living, and it was a form of yourself. I knew that all that I saw, I was, it, and it was me. And this is when I began to come, what I would say, come into a place of acceptance of whatever this was. And until that time, I would there was a part of me that was fighting this. I didn't, you know, but it was still comfortable. It was still safe, and it was still wonderment, and it was fighting me, but it was still doing that. When this being appeared, as though it molded itself.
 
 [01:11:09] Art Bell:  
 All right, now let me stop you right there. Brian Asks, Art. I beg you, I really do. Please, if Dannion can, please have him describe the physical appearance of the beings that he saw, including the ones that presented the boxes. But this first encounter, Dannion, what did this look like?
 
 [01:11:33] Dannion Brinkley:  
-It it molded itself out of the mist. I mean, out of that area, it like took shape. And then the feeling that I felt was a place like Judgment, but it wasn't. And I always say this, Art. You know, if you if your dad caught you doing something when you're seven or eight years old,
+It molded itself out of the mist. I mean, out of that area, it like took shape. And then the feeling that I felt was a place like Judgment, but it wasn't. And I always say this, Art. You know, if you if your dad caught you doing something when you're seven or eight years old,
 
 [01:11:54] Art Bell:  
 I remember that.
@@ -981,7 +981,7 @@ Like that.
 But but still, there was a presence there that had some kind of physical form.
 
 [01:13:33] Dannion Brinkley:  
-Yeah, the it was it molded itself. It it looked like a hologram made of color. It looked like a body, a body of a being.
+Yeah, the it was it molded itself. It looked like a hologram made of color. It looked like a body, a body of a being.
 
 [01:13:41] Art Bell:  
 Of a being. A human being?
@@ -2292,7 +2292,7 @@ No,
 No psychic lines. But I mean, I'm not. John is. I can't. I can't say that I can say that John's not real. But I'm not going to support John in his style and his technique of how he does it, equal to George Anderson or James Van Praagh or Sylvia Browne. I'm just not going to do that.
 
 [02:44:46] Art Bell:  
-You you ask for an assessment, caller. You got it.
+You ask for an assessment, caller. You got it.
 
 [02:44:48] Caller 14 (Sean):  
 Okay.

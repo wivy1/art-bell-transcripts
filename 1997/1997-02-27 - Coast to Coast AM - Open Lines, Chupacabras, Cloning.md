@@ -92,7 +92,7 @@ Oh, that's true.
 I don't know.
 
 [00:28:22] Caller 2:  
-Well, you you never really know. But I mean, even if it was true, it would be kind of neat to go up there and kind of spy in the military with some like night vision goggles and and you know kind of you know do our own thing.
+Well, you never really know. But I mean, even if it was true, it would be kind of neat to go up there and kind of spy in the military with some like night vision goggles and you know kind of you know do our own thing.
 
 [00:28:34] Art Bell:  
 Well, look, if you're into kicks like that, oh, you know where Area 51 is.
@@ -190,7 +190,7 @@ Thank you.
 [00:31:20] Art Bell:  
 Thank you so much.
 
-Take care. But it's really it's hard fighting a rumor. Have you ever tried to fight a rumor? It's a damnedest thing. Once it gets started, it takes on a life of its own. And whoever did this, I guess it's like a chain letter or something, you know. Somebody gets it. Oh my God, Art Bell's dead, and they start faxing it and emailing it around and blah blah blah. I've still got the thing somewhere here. They wanted to read it to me earlier. KXNT called and they wanted to read it to me. I said, No, I know. I've seen it. I've seen it. Anyway, maybe I didn't save it. That's too bad. You should always save your own death notice. Yeah, doesn't look like I have it. Oh well. Anyway, it it was very specific, you know, written almost sadly and very professionally, outlining my survivors and all those sorts of stuff. But I mean, even a week after I've been back on the air, I was only sick for a total what three days or something.
+Take care. But it's really it's hard fighting a rumor. Have you ever tried to fight a rumor? It's a damnedest thing. Once it gets started, it takes on a life of its own. And whoever did this, I guess it's like a chain letter or something, you know. Somebody gets it. Oh my God, Art Bell's dead, and they start faxing it and emailing it around and blah blah blah. I've still got the thing somewhere here. They wanted to read it to me earlier. KXNT called and they wanted to read it to me. I said, No, I know. I've seen it. I've seen it. Anyway, maybe I didn't save it. That's too bad. You should always save your own death notice. Yeah, doesn't look like I have it. Oh well. Anyway, it was very specific, you know, written almost sadly and very professionally, outlining my survivors and all those sorts of stuff. But I mean, even a week after I've been back on the air, I was only sick for a total what three days or something.
 
 [00:32:41] Art Bell:  
 Oh, people with too much time on their hands. First-time caller line, you're on the air. Hi.
@@ -996,7 +996,7 @@ But what I have gathered from my audience, which is an honest audience, more I t
 Well, the people with money, they ain't gonna think about anything else.
 
 [01:22:57] Art Bell:  
-You're really exactly right, and I appreciate your honesty. Maybe it's not right, but it's honest, and we all know that facing the decrepit, deteriorating old age, given the opportunity, of brand-spanking-new bodies, especially knowing what you know now. People are going to take that opportunity, particularly rather than die. They're just going to do it because it's the nature of humanity. So that that it really lays out a lot of very basic important questions about about cloning. But I I mean this genie folks is out of the bottle. First time caller line, you're on the air. Good morning.
+You're really exactly right, and I appreciate your honesty. Maybe it's not right, but it's honest, and we all know that facing the decrepit, deteriorating old age, given the opportunity, of brand-spanking-new bodies, especially knowing what you know now. People are going to take that opportunity, particularly rather than die. They're just going to do it because it's the nature of humanity. So that that it really lays out a lot of very basic important questions about about cloning. But I mean this genie folks is out of the bottle. First time caller line, you're on the air. Good morning.
 
 [01:23:42] Caller 14 (Craig):  
 Yes, good morning, Art. This is Craig in Old Town, Maine.
@@ -1213,7 +1213,7 @@ You mean?
 What?
 
 [01:29:38] Art Bell:  
-You you don't think you're ugly?
+You don't think you're ugly?
 
 [01:29:40] Caller 15:  
 No.

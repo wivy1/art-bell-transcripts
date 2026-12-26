@@ -127,7 +127,7 @@ That's correct.
 So you're kind of like where the Philadelphia experiment went. I guess I would think of you that way. Now we've got these craft and they're flying about. Why has this technology not yet been made available? Because my God, it would be a power source. It would be all kinds of things that would benefit mankind. Why don't we know about it except from you?
 
 [00:23:29] Stan Deyo:  
-Well, Art, you sound kind of like I did back in 1973 or 74 down here when I really got cranky with the fellows that I work for here in that area, because I said to them the very same thing: Why aren't we sharing this? There are people that need this technology to survive. Hundreds of millions of people need it, and they kind of told me that I didn't understand the situation about the factions, the groups that are vying for control of the entire planet, and that they couldn't just release this because it would create havoc and precipitate wars. I didn't buy it, and that's where we we parted company in very unfriendly terms. I wanted to make it public, which I have certainly started doing, and they didn't.
+Well, Art, you sound kind of like I did back in 1973 or 74 down here when I really got cranky with the fellows that I work for here in that area, because I said to them the very same thing: Why aren't we sharing this? There are people that need this technology to survive. Hundreds of millions of people need it, and they kind of told me that I didn't understand the situation about the factions, the groups that are vying for control of the entire planet, and that they couldn't just release this because it would create havoc and precipitate wars. I didn't buy it, and that's where we parted company in very unfriendly terms. I wanted to make it public, which I have certainly started doing, and they didn't.
 
 [00:24:12] Art Bell:  
 Well, you are, and I should tell the audience, an author. You have written something called the Cosmic Conspiracy and the Vindicator Scrolls. What are those books?
@@ -238,7 +238,7 @@ Yes. Well, I can see it. I mean, I guess I'm a pragmatist, and I like to see the
 All right. Again, so that we might understand, you're in essence laying out some scientific evidence. You say that backs up what Scallion says he sees. So give it to me again, please. This what are you able to access that tells you that the magma is moving in in this way.
 
 [00:35:19] Stan Deyo:  
-Well, I've gone into the NASA for people that are on the internet. They can access this through NASA's web page for SeaWif S E A W I F. In fact, they can do a search and find SeaWif and get into the SeaWif color images for the planet. Those are done fairly regularly each week. And this is a color map of the temperature of the Earth's water surfaces, as as done by their satellite and other data gathering services. What you do is you take two of those photographs and you use something like Photoshop, a photo processing program, the two images to get the change in temperature, whether it be dropping or rising, and that is how you make a differential thermograph of that, which is what we've been doing in our newsletter and various other email feeds that we we supply, keeping an eye on it. And by golly, you can see it. There's there's just no question about it. Big white splashes appear where the temperature is rising in these areas off California coast, off the Aleutians, and Japan. I tell you what, I wouldn't live there in a fit at the moment. That the heat spot is very concentrated under Japan, all the way into the Chinese coast, and I would expect earthquakes and small tidal waves between now and December. That's just an educated guess, not a prophecy, or just just a guess.
+Well, I've gone into the NASA for people that are on the internet. They can access this through NASA's web page for SeaWif S E A W I F. In fact, they can do a search and find SeaWif and get into the SeaWif color images for the planet. Those are done fairly regularly each week. And this is a color map of the temperature of the Earth's water surfaces, as as done by their satellite and other data gathering services. What you do is you take two of those photographs and you use something like Photoshop, a photo processing program, the two images to get the change in temperature, whether it be dropping or rising, and that is how you make a differential thermograph of that, which is what we've been doing in our newsletter and various other email feeds that we supply, keeping an eye on it. And by golly, you can see it. There's there's just no question about it. Big white splashes appear where the temperature is rising in these areas off California coast, off the Aleutians, and Japan. I tell you what, I wouldn't live there in a fit at the moment. That the heat spot is very concentrated under Japan, all the way into the Chinese coast, and I would expect earthquakes and small tidal waves between now and December. That's just an educated guess, not a prophecy, or just just a guess.
 
 [00:36:43] Art Bell:  
 We are having in America, in the Caribbean, one of the very worst hurricane seasons in all of recorded history. You'd have to go back 60 or 70 years to find something equivalent. And it looks like, and it's still very early in the season, so something is going on with the weather. Is it related?
@@ -649,7 +649,7 @@ I'd like to ask your guest why he was expelled from the Air Force Academy. I bel
 All right, stay on the line and let him answer, Stan.
 
 [01:11:53] Stan Deyo:  
-Okay. First question: I resigned, as did 180 others. If you look at the newspapers of the time in '64, you'll see that 180 resigned. The first press release was that we were cheating on exams. The U.S. government later recanted and admitted that we'd had a disciplinary disagreement with U.S. Air Force for becoming involved in cadet activities to the point of hypnosis. And we had we had passed our final exams or like waived them because we we refused to take them if they didn't get out of our affairs.
+Okay. First question: I resigned, as did 180 others. If you look at the newspapers of the time in '64, you'll see that 180 resigned. The first press release was that we were cheating on exams. The U.S. government later recanted and admitted that we'd had a disciplinary disagreement with U.S. Air Force for becoming involved in cadet activities to the point of hypnosis. And we had we had passed our final exams or like waived them because we refused to take them if they didn't get out of our affairs.
 
 [01:12:24] Caller 4:  
 Wait a minute, you say you were expelled for hypnosis?
@@ -1640,7 +1640,7 @@ How the yard did she in San Francisco.
 How you doing?
 
 [02:30:46] Caller 22:  
-I just got off the the FM band. You you were on the radio tonight in other areas besides when you're on live. It's pretty amazing. You're just nationwide news. KPFA is the station in Berkeley and they have a program running for many years called Over the Edge. It's run by guys who are part of a kind of a radio troupe performance band called Negativland.
+I just got off the the FM band. You were on the radio tonight in other areas besides when you're on live. It's pretty amazing. You're just nationwide news. KPFA is the station in Berkeley and they have a program running for many years called Over the Edge. It's run by guys who are part of a kind of a radio troupe performance band called Negativland.
 
 [02:31:07] Art Bell:  
 You know what I've heard about this?
@@ -2066,7 +2066,7 @@ So far, yeah.
 But there has just been millions who have, who have died in this century from natural disasters. I just happen to pick out some of the big ones.
 
 [02:48:51] Art Bell:  
-You you did very well.
+You did very well.
 
 [02:48:54] Caller 28:  
 And I just thought if Charlie wants to check it out, he can pull out the World Almanac and look at it himself.

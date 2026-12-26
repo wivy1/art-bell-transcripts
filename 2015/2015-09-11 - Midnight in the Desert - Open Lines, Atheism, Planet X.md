@@ -1251,7 +1251,7 @@ I don't know if we. I just I think we do a lot of house to house stuff. We do a 
 So you think we're all going to be put in internment camps?
 
 [01:03:32] Caller 16 (Johnny):  
-Well, they they exist.
+Well, they exist.
 
 [01:03:33] Art Bell:  
 Let's
@@ -2326,7 +2326,7 @@ So. So to add to that, then then you believe life has no meaning. Then is that w
 No, I never said that either. I mean, I choose to do with my life, which I believe I only have one of. I don't believe in reincarnation or anything like that. I believe I should make the most of it, and I do that. I do some volunteer work. I mean, I even donated a year of my life to AmeriCorps to go ahead and work with homeless people in North Dakota and help write some of their. They had grants there for big oil projects that were happening there to help the homeless people and the Native American people who weren't really getting a fair shake out of life, and I figured that I could at least, as a person, donate a year of my life to that, and I just reached that conclusion just on, you know, myself because I think that you know I got a pretty good fair shake in life, and I want somebody else to maybe have one too.
 
 [01:51:24] Caller 27 (Timothy, Candlelight LM):  
-But if we die and and nothing happens, other what what good did did that do?
+But if we die and nothing happens, other what what good did did that do?
 
 [01:51:31] Caller 15 (Matt):  
 Well, because I live in the present, I don't live for you know tomorrow in some sort of sky fairy. I mean, I live in a sense where I want to go ahead and make the most of this current life that I'm living right now. So I want to go ahead and maybe be able to sleep at night because you know, hey, an atheist still has a conscience that doesn't like reflect on any kind of religious belief.

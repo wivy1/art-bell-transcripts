@@ -427,7 +427,7 @@ Ah, and it sounds to me, and you stop me if I'm wrong, but it sounds to me as th
 this is now not just what you are researching, as a scientist would research something, but something that you now believe is true. In the existence of Jesus and Mary, etc. Their lineage, as you have described it, that the that Jesus did not die on the cross. That correct?
 
 [00:50:09] Art Bell:  
-You you now believe this as an article of faith? Is that an unfair statement?
+You now believe this as an article of faith? Is that an unfair statement?
 
 [00:50:16] Robert Morning Sky:  
 With due respect, yes, I believe it is.
@@ -487,7 +487,7 @@ Would very much like to put all the information that we have. The original Terra
 She was staying way out. I think that'd be a good idea. She was she was talking about on tape.
 
 [00:52:27] Robert Morning Sky:  
-I think that's probably very plausible to to sit and and to narrate or read from the papers. What we have is very plausible. I think it it's very likely. I mean, again, that once we get past the medical bills and these other things, that we can do that. Yeah.
+I think that's probably very plausible to to sit and to narrate or read from the papers. What we have is very plausible. I think it it's very likely. I mean, again, that once we get past the medical bills and these other things, that we can do that. Yeah.
 
 [00:52:46] Art Bell:  
 Yep. All right. First time caller line. You're on the air with Robert Morning Sky. Hello.
@@ -715,7 +715,7 @@ Well, that's one of the things that that occurs in in college when you get into 
 Yes, hold on here while we get out the sharper instruments here.
 
 [01:10:14] Robert Morning Sky:  
-I I am not persuaded that Jesus, the persona in the Bible or excuse me in the New Testament, existed. I do believe that there was an individual who the Athenians referred to as the teacher of righteousness. I do believe there was a figure at that time, but one of the the difficulties with contemporary scholars in their research is that they will often take a name as Mary or a name like Joshua or even Moses and consider it to be in fact a name when in fact it's a title. It it is appropriate to a priestess or a priest or a teacher. And so I'm going to suggest that Joshua or the figure that we call Jesus that is in fact a title and not a name. It refers to a teacher.
+I am not persuaded that Jesus, the persona in the Bible or excuse me in the New Testament, existed. I do believe that there was an individual who the Athenians referred to as the teacher of righteousness. I do believe there was a figure at that time, but one of the the difficulties with contemporary scholars in their research is that they will often take a name as Mary or a name like Joshua or even Moses and consider it to be in fact a name when in fact it's a title. It is appropriate to a priestess or a priest or a teacher. And so I'm going to suggest that Joshua or the figure that we call Jesus that is in fact a title and not a name. It refers to a teacher.
 
 [01:11:05] Art Bell:  
 Robert, we're about bottom of the hour, but I I want to try this one out. I had you on the rack right now, and I had a nice sharp instrument. I was beginning to slice open your belly and expose your innards so that you might see them yourself, and telling you, either you embrace Jesus now and renounce everything you have said that you believe you have discovered and apparently believe, or we're going to start pulling out the pieces here until you either decide or expire. One of the two. Would you be busily renouncing, or would you be busily holding on till the till the very end?
@@ -937,7 +937,7 @@ Well,
 I'd put you on the record. I mean, everybody should know. I said if I were sleeping your side and opening your belly and telling you to embrace Christ as Christians believe Christ to be, or you know, we're going to yank out your intestines. That was the context of your very controversial remarks.
 
 [01:24:10] Caller 11 (Joe):  
-Well, please, please understand, I am a Christian man, and I remain so even after night after night of listening to Art Bell, having people on to you know to convince me that we we probably descended from star creatures, and that the area that I live in is soon probably going to to all be underwater, and you know, there's just a whole lot of really terrible things that could just knock my faith all to hell, so to speak. But I'm still kind of hanging on to it, and I do find the things that you're saying very, very interesting, especially the way that that you seem to be able to tie it into to so many of the other prophecies and and various religions. I and who knows you know what I believe may be completely wrong.
+Well, please, please understand, I am a Christian man, and I remain so even after night after night of listening to Art Bell, having people on to you know to convince me that we probably descended from star creatures, and that the area that I live in is soon probably going to to all be underwater, and you know, there's just a whole lot of really terrible things that could just knock my faith all to hell, so to speak. But I'm still kind of hanging on to it, and I do find the things that you're saying very, very interesting, especially the way that that you seem to be able to tie it into to so many of the other prophecies and and various religions. I and who knows you know what I believe may be completely wrong.
 
 [01:24:57] Art Bell:  
 I appreciate your call, sir.
@@ -973,7 +973,7 @@ Holy Blood, Holy Grail.
 Holy Blood, Holy Grail has a lot of the very, very same information that we have been working with for a long time. I'm sure that I'm not going to put myself in any greater danger than to identify what other authors have identified as a family known as the Merovingians, the only possible problem I may have with what you said is that apparently Jesus did not go to France; that he fled to India. There is a remarkable author from Australia, Barbara Thiering, who has done work on the Dead Sea Scrolls, and she in fact found evidence in Dead Sea scrolls that are generally not released or translated. Evidence in the scrolls suggests that Jesus and Mary did not have a good relationship at the end; that she was very concerned for his safety, understandably so, and her family, and that there was a Passover plot, and he fled to India. She left to France with her family, and at the Merovingians, the secret family, as as I portray them, were descended from Mary and her offspring, and Holy Blood, Holy Grail, I think, is a must-read for anybody. And if anyone follows that book, then perhaps the target on my forehead will get a little bit smaller, and perhaps we'll look to Europe for some other authors.
 
 [01:27:15] Art Bell:  
-Yeah, but in the meantime, if Salman Rushdie is out there, he he could probably sublet you some space for a while here. East of the Rockies, you're on the air with Robert Morning Sky. Hello.
+Yeah, but in the meantime, if Salman Rushdie is out there, he could probably sublet you some space for a while here. East of the Rockies, you're on the air with Robert Morning Sky. Hello.
 
 [01:27:26] Caller 13 (Ken):  
 All right, how in the world are you?
@@ -1167,7 +1167,7 @@ Our research has suggested that the planet Nebiru, in fact, is not a planet as p
 I I interviewed him, and that is exactly what he said.
 
 [01:43:35] Robert Morning Sky:  
-Yes, and he this this is a harbinger of Nibiru, and and my understanding, and unfortunately, I wish I I had more contact with the gentleman. I I am not sure when he suggests the return of Nibiru occurs, but in a book that we published a few months ago called Prophecy, in it we link the Blue Star Kachina, the Mesopotamian goddess, the sun disk of the Egyptians, and Nibiru. We have an entire linguistic study on Nibiru and how, in fact, the term Nibiru is what gave birth to the term Nephilim, which is obviously a biblical term referring to to the sons of the gods of long ago, and so I hesitate almost to mention it in in the very very brief time. But Nibiru I suggest is linked with the Hale-Bopp comet, which is linked with Hopi prophecies, which ties in dramatically well with Mister Sitchin's work. I do not disagree with virtually anything he says. What we do disagree on are just minor interpretations of some old words.
+Yes, and he this this is a harbinger of Nibiru, and and my understanding, and unfortunately, I wish I had more contact with the gentleman. I I am not sure when he suggests the return of Nibiru occurs, but in a book that we published a few months ago called Prophecy, in it we link the Blue Star Kachina, the Mesopotamian goddess, the sun disk of the Egyptians, and Nibiru. We have an entire linguistic study on Nibiru and how, in fact, the term Nibiru is what gave birth to the term Nephilim, which is obviously a biblical term referring to to the sons of the gods of long ago, and so I hesitate almost to mention it in in the very very brief time. But Nibiru I suggest is linked with the Hale-Bopp comet, which is linked with Hopi prophecies, which ties in dramatically well with Mister Sitchin's work. I do not disagree with virtually anything he says. What we do disagree on are just minor interpretations of some old words.
 
 [01:44:40] Art Bell:  
 All right, first time caller line, you're on the air with Robert Morning Sky. Good morning.
@@ -1365,10 +1365,10 @@ Oh. Well, I have so many questions, Robert. First of all, I want to say, I haven
 The. All right, that that is a good question. What do we do, given that all of this is true? What what what is the path that you advise?
 
 [02:00:34] Robert Morning Sky:  
-My immediate reaction is, you know, that it is such a a oh why this is a really good question. There is so much that is involved. So many different groups, organizations, societies, the myriad-it's a dummy corporation inside a dummy corporation, et cetera, et cetera. But basically, I think if if we look at the overall view, and again, again, I'm really oversimplifying here. But the power that controls the planet, whether one deems it terrestrial or extraterrestrial, the power that controls this planet are in the hands of a very precious few. And the way in which they succeed is that we, the general public, are taught to accept and never question and never challenge. We are not taught, in fact, to use our minds-the very gift which, if everyone believes in a god, we are given a mind which we are then not permitted to use. The problem is we're taught to accept, and so my immediate reaction is accept nothing, challenge everything. I agree with with Mr. Hancock. I I will. Yeah, I meant... As a matter of fact, I meant to come back to that. But I I will go a step further, and as I I used to say in all my workshops, accept nothing, challenge everything. Up is down, black is white, and everything you've ever been taught is a lie. One of the things that we had put in the Second Coming conspiracy papers is a linguistic study that shows, in fact, that the very earliest terms applied to male and female have been reversed. And so, without getting into it in depth, the those human beings who we today refer to as male, in the very ancient societies, that individual was a female. In other words, the sex roles, the names, the appellations have been reversed.
+My immediate reaction is, you know, that it is such a a oh why this is a really good question. There is so much that is involved. So many different groups, organizations, societies, the myriad-it's a dummy corporation inside a dummy corporation, et cetera, et cetera. But basically, I think if if we look at the overall view, and again, again, I'm really oversimplifying here. But the power that controls the planet, whether one deems it terrestrial or extraterrestrial, the power that controls this planet are in the hands of a very precious few. And the way in which they succeed is that we, the general public, are taught to accept and never question and never challenge. We are not taught, in fact, to use our minds-the very gift which, if everyone believes in a god, we are given a mind which we are then not permitted to use. The problem is we're taught to accept, and so my immediate reaction is accept nothing, challenge everything. I agree with with Mr. Hancock. I I will. Yeah, I meant... As a matter of fact, I meant to come back to that. But I I will go a step further, and as I used to say in all my workshops, accept nothing, challenge everything. Up is down, black is white, and everything you've ever been taught is a lie. One of the things that we had put in the Second Coming conspiracy papers is a linguistic study that shows, in fact, that the very earliest terms applied to male and female have been reversed. And so, without getting into it in depth, the those human beings who we today refer to as male, in the very ancient societies, that individual was a female. In other words, the sex roles, the names, the appellations have been reversed.
 
 [02:02:29] Art Bell:  
-Yeah, I think I'm beginning to catch on. Everything is a lie. You you almost embrace the faith of the lie that that nothing is as we we have been led to believe or taught.
+Yeah, I think I'm beginning to catch on. Everything is a lie. You almost embrace the faith of the lie that that nothing is as we have been led to believe or taught.
 
 [02:02:42] Robert Morning Sky:  
 Exactly. We're taught to accept. We're not taught to challenge. That's why when you go into the classroom and you ask a question that may plague the teacher to some extent, the first thing she says is, "Don't get smart."
@@ -1475,7 +1475,7 @@ But but there's there's a lot of importance in details. I mean, we may gloss ove
 [02:07:37] Robert Morning Sky:  
 The difference is that I I do not believe that he died on the cross. I believe that he survived it, and this gentleman is saying that he was resurrected and came back in full physical life. And so, perhaps, but actually non-trivial details.
 
-Yeah, perhaps I've demeaned it by saying it's a detail when in fact it it could be very vital to you know the belief system and what we're presenting.
+Yeah, perhaps I've demeaned it by saying it's a detail when in fact it could be very vital to you know the belief system and what we're presenting.
 
 [02:08:01] Art Bell:  
 All right, look, Robert, let's stick. There's only one hour of the show left. I don't feel like doing an hour after this, so stick around for one more, and you will have done it. All right. One more hour, Robert.
@@ -1532,7 +1532,7 @@ It may be, but it's true. Trust me, it's true. But I, I, you know, I, I will tak
 Right. As a matter of fact, when we were doing the quest, the vision quest for the various individuals, you know, over the last year that I've been very fortunate to be in contact with one of the first things that what we told them was you're going to have to unlearn everything you have taught. That's just to get you back to ground zero, so that then you can turn around and take a look at what is really out there. So Zeb is is remarkably insightful. You know, you do have to unlearn. That's absolutely correct. The difficulty is as you and I, because I I have the feeling that Zeb is a relatively young man and he's very fortunate. Your experience and mine tends to lead us to you know the conclusion that the world probably isn't ready. On the other hand, I think we need to to put the material out there, and that's what I hope. That's what my wife and I are hoping will happen is that we have an opportunity to print all of this stuff at least you know one last time and let the public take a look at it and then let them judge after that.
 
 [02:12:10] Art Bell:  
-They they will do that, believe me. Yeah. Wildcard line, you're on the air with Robert Morning Sky. Hi.
+They will do that, believe me. Yeah. Wildcard line, you're on the air with Robert Morning Sky. Hi.
 
 [02:12:16] Caller 28 (Mike):  
 Hi, Art. This is Mike in KEX Country.
@@ -1745,7 +1745,7 @@ I'm in Nashville, Tennessee.
 Nashville, all right. Okay, fair question. Tell her.
 
 [02:26:35] Robert Morning Sky:  
-Okay, I'm not familiar with with the name York. York, I'm sorry, York. With apologies, I'm not familiar with this individual. I can sit and quote some of the authors and the researchers if you would like. Certainly, Baigent, Leigh, Lincoln, Barbara Thiering, several researchers who are probably nameless, but the individual that she named, I I am not familiar with.
+Okay, I'm not familiar with with the name York. York, I'm sorry, York. With apologies, I'm not familiar with this individual. I can sit and quote some of the authors and the researchers if you would like. Certainly, Baigent, Leigh, Lincoln, Barbara Thiering, several researchers who are probably nameless, but the individual that she named, I am not familiar with.
 
 [02:27:03] Caller 34:  
 A lot of people call him the Messiah. He's been teaching, you know, a lot of things what you're saying about angelic beings or aliens breeding with the human race and us being a part of them. A lot of what you're saying, he's been teaching for well over 25 years. It's really not something new to to people who who read his teachings. He's written over hundreds of books that can date back to 20 years ago, where you can get the same information from. And it seems like about the Chitnubiru or the Planetnubiru. He's from Planet Reds and the Orión Nebula. And it seems like a lot of what you're saying is a lot of what he's written about. I mean,
@@ -1909,7 +1909,7 @@ Good morning, Art.
 Good morning.
 
 [02:33:09] Caller 38:  
-Good morning, Robert. Good morning, sir. Ah, what I think is really amazing. I listened to you all night long, and was Graham Hancock last night, and it it seems like you're both coming from the same direction.
+Good morning, Robert. Good morning, sir. Ah, what I think is really amazing. I listened to you all night long, and was Graham Hancock last night, and it seems like you're both coming from the same direction.
 
 [02:33:26] Art Bell:  
 I began to discern the same thing. Graham, of course, more indirectly, but there's certainly a tie, isn't there?
@@ -1939,7 +1939,7 @@ But what really amazes me is if it's like Roswell. If the people that want to hi
 It's an awfully good bet. If I had to answer the question, what do you think, Robert?
 
 [02:34:50] Robert Morning Sky:  
-Oh yeah, oh I I definitely agree. It's, I mean it's just common sense I believe, and so yes I agree. And and I got to tell you that I am an admirer of Graham Hancock, and the sheer fate of all of this was that I was going to get on a plane the very next day to go to Dartmouth College and to be on the venue with Graham Hancock. I cannot tell you how really sorry I am that I was not able to get on the plane to go be with him. So I am an admirer, and I really do believe that our research is coming from the same place. Perhaps we vary slight in the conclusion where we're going with it, but I am an admirer, and I'm sorry that I missed this program. I thought.
+Oh yeah, oh I definitely agree. It's, I mean it's just common sense I believe, and so yes I agree. And and I got to tell you that I am an admirer of Graham Hancock, and the sheer fate of all of this was that I was going to get on a plane the very next day to go to Dartmouth College and to be on the venue with Graham Hancock. I cannot tell you how really sorry I am that I was not able to get on the plane to go be with him. So I am an admirer, and I really do believe that our research is coming from the same place. Perhaps we vary slight in the conclusion where we're going with it, but I am an admirer, and I'm sorry that I missed this program. I thought.
 
 [02:35:31] Art Bell:  
 I'm sorry you did too. It was it was a very significant program, as by the way this has been East of the Rockies. You're on the air with Robert Morning Sky.

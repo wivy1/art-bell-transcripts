@@ -2548,7 +2548,7 @@ Then it's I'll be damned. There it is, kind of deal.
 Yeah, over another location.
 
 [02:27:04] Art Bell:  
-So you really don't know how long necessarily it was gone. You you saw it disappear and you thought perhaps it just gone gone.
+So you really don't know how long necessarily it was gone. You saw it disappear and you thought perhaps it just gone gone.
 
 [02:27:11] John Hutchison:  
 Yeah, and then it reappears, and then of course these kind of samples. I had the German crew at Max Planck Institute look them over, and they said there's dark material in there, some kind of dark material, and some of it's still transparent without any kind of energy fields around it. This documentation, luckily, I have that.
@@ -2592,7 +2592,7 @@ Oh yeah. Well, I really don't know the answer to that, John. It's about perhaps 
 Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George, here's special guest host Art Bell.
 
 [02:30:33] Art Bell:  
-George is probably off on an island somewhere, sipping martinis with pretty island girls and palm fronds, and it's probably not that, but that's what you want to imagine, right? Anyway, he's recharging his batteries with some good zero-point something or another, and he'll be back Monday. In the meantime, I'm Art Bell. How you doing? My guest is John Hutchison, and he's either, I suppose, from many points of view out there, a total raving lunatic, or he's a man onto something that could literally save civilization, pull it up by its bootstraps, and give it the energy it's going to need to survive. We'll be right back. I'm curious, John. very curious. Do you invite more media attention? I mean, if after doing this program, for example, you you get calls from I I don't know the BBC, independents up there, American television stations or networks that want to come and film your effect. Do you invite that? Do you want that, or is that a pain in the butt?
+George is probably off on an island somewhere, sipping martinis with pretty island girls and palm fronds, and it's probably not that, but that's what you want to imagine, right? Anyway, he's recharging his batteries with some good zero-point something or another, and he'll be back Monday. In the meantime, I'm Art Bell. How you doing? My guest is John Hutchison, and he's either, I suppose, from many points of view out there, a total raving lunatic, or he's a man onto something that could literally save civilization, pull it up by its bootstraps, and give it the energy it's going to need to survive. We'll be right back. I'm curious, John. very curious. Do you invite more media attention? I mean, if after doing this program, for example, you get calls from I I don't know the BBC, independents up there, American television stations or networks that want to come and film your effect. Do you invite that? Do you want that, or is that a pain in the butt?
 
 [02:31:50] John Hutchison:  
 I kind of enjoy interacting with people. I you know if you get a good producer and director, it's kind of fun to do these things because I find kids love it. You know the finished product. I get kind of shy. I don't want to go outside. You know I kind of hide away for a while when it airs.

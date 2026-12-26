@@ -214,7 +214,7 @@ Yes, I do.
 Now I'm thinking that the end result. Well, there's a number of ways of reforming that. One is to have a big population crash. That'll stop the reaction.
 
 [00:37:15] Art Bell:  
-Well, that'll stop a lot. Thank you, Pete. Look, let's make the case against technology. Much as I hate to do that, I understand to some degree what it is doing, it is depersonalizing society. In other words, in the good old days, people had to have contact with each other. You had to do that. Stories, news, current events, what was going on in the community, had to be relayed from person to person. This necessitated contact between people. For those who wanted to be informed or hear the latest rumor or whatever it was, there was social connection. With technology, the internet, things like Vidian, which I I just dearly love, and I really think they're more positive than negative, but they do allow people to sequester themselves and not have the kind of social contact they once had. So that is certainly a possible downside to the technological revolution, and probably what the Unabomber, to some degree, was talking about. East of the Rockies, you're on the air.
+Well, that'll stop a lot. Thank you, Pete. Look, let's make the case against technology. Much as I hate to do that, I understand to some degree what it is doing, it is depersonalizing society. In other words, in the good old days, people had to have contact with each other. You had to do that. Stories, news, current events, what was going on in the community, had to be relayed from person to person. This necessitated contact between people. For those who wanted to be informed or hear the latest rumor or whatever it was, there was social connection. With technology, the internet, things like Vidian, which I just dearly love, and I really think they're more positive than negative, but they do allow people to sequester themselves and not have the kind of social contact they once had. So that is certainly a possible downside to the technological revolution, and probably what the Unabomber, to some degree, was talking about. East of the Rockies, you're on the air.
 
 Hi, Cor,
 
@@ -287,7 +287,7 @@ Yes, true.
 If he didn't go on the stand, that would be his prime opportunity. What would be the point of, you know, sending bombs and running his manifesto. If he's going to sit quietly in the courtroom,
 
 [00:48:48] Art Bell:  
-It's true. I I appreciate your call, and you're right. I'm sure he'll have something to say. Here's another quote from the Unabomber. A lot of people are sending them to me. Thus, science marches on blindly, without regard to the real welfare of the human race, or to any other standard, obedient only to the psychological needs of the scientists and the government officials and corporation executives who provide the funds for research. And this, ABC News, of course, reported the maintenance supervisor of the airport that Secretary Brown's plane was supposed to land at. Killed himself after an investigation. It though was decided the suicide was not connected at all with the crash. Isn't that interesting? East of the Rockies, you're on the air. Hello.
+It's true. I appreciate your call, and you're right. I'm sure he'll have something to say. Here's another quote from the Unabomber. A lot of people are sending them to me. Thus, science marches on blindly, without regard to the real welfare of the human race, or to any other standard, obedient only to the psychological needs of the scientists and the government officials and corporation executives who provide the funds for research. And this, ABC News, of course, reported the maintenance supervisor of the airport that Secretary Brown's plane was supposed to land at. Killed himself after an investigation. It though was decided the suicide was not connected at all with the crash. Isn't that interesting? East of the Rockies, you're on the air. Hello.
 
 [00:49:39] Caller 6:  
 Hi, Mr. Bell.
@@ -383,7 +383,7 @@ Yes.
 Did you actually see this?
 
 [00:54:11] Caller 7:  
-I I actually seen it with my own eyes.
+I actually seen it with my own eyes.
 
 [00:54:16] Art Bell:  
 All right, and what did it look like? Describe as best you can what you saw.
@@ -1238,7 +1238,7 @@ Well, there's sort of two paths I see here. One is the idea that oh, technology 
 So there would be almost a religious or moral sort of like the Chinese revolution against anything academic.
 
 [01:32:26] Caller 15 (Gary):  
-Absolutely, it it wouldn't be a question of suppressing a Galileo or a Buckminster Fuller or a Francis Bacon. It would just people like that just simply wouldn't be allowed to exist. There'd be a sort of like a steady state where, yeah, we've got just enough. We're producing, we're conceiving about as often as we're dying, and we're producing enough of this and that. So that would be it. I mean, it would be it would be.
+Absolutely, it wouldn't be a question of suppressing a Galileo or a Buckminster Fuller or a Francis Bacon. It would just people like that just simply wouldn't be allowed to exist. There'd be a sort of like a steady state where, yeah, we've got just enough. We're producing, we're conceiving about as often as we're dying, and we're producing enough of this and that. So that would be it. I mean, it would be it would be.
 
 [01:32:52] Art Bell:  
 Do you think the technological Inquisition would be on every corner?

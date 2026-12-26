@@ -179,7 +179,7 @@ That's
 Right. Out of a turnip, and you know, because I guess one problem is I saw this for a total of maybe 15 or 20 minutes. know, tops about 50 years ago, and the only reason I remember any of it at all is because it was such an unusual event. You know, the material itself had a very unusual characteristic, and that's the only reason I remember this happening at all.
 
 [00:11:27] Art Bell:  
-All right, in the movie, and that's my only reference other than books. They talked about the foil foil material, and it it almost looked magical, as though it you would crumple it and it would just suddenly return to shape.
+All right, in the movie, and that's my only reference other than books. They talked about the foil foil material, and it almost looked magical, as though it you would crumple it and it would just suddenly return to shape.
 
 [00:11:45] Jesse Marcel Jr.:  
 Yeah, I heard other people describe that physical attribute. I did not witness that myself. I didn't try to fold it up or bend it or tear it or do anything like that. So I just looked at it and just carefully put it back down. I didn't try to do anything with it.
@@ -548,7 +548,7 @@ No, sir.
 What drove you to become a doctor?
 
 [00:31:03] Jesse Marcel Jr.:  
-Well, I guess partly family pressure. My uncle was a doctor, and you know, I wanted to go in one of the fields of sciences. Actually, I was more interested in physical sciences like physics and chemistry. But but because of, I have to admit, pressures from the family, I went into medicine. I was interested in aviation or going into physics, and but I ended up in medicine.
+Well, I guess partly family pressure. My uncle was a doctor, and you know, I wanted to go in one of the fields of sciences. Actually, I was more interested in physical sciences like physics and chemistry. But because of, I have to admit, pressures from the family, I went into medicine. I was interested in aviation or going into physics, and but I ended up in medicine.
 
 [00:31:34] Art Bell:  
 Interesting. If you had to do it all over again, would you change that direction and instead move toward the sciences, do you think?
@@ -1831,7 +1831,7 @@ Yeah, it could be
 One possibility.
 
 [01:40:50] Caller 14:  
-Yeah, and I wanted to comment about that that monster who said that stuff to Polycloth's father. I mean, that that guy he he he couldn't die soon enough, man. I mean, you're absolutely right. That guy. I mean, if he did that to my daughter, I would. There's
+Yeah, and I wanted to comment about that that monster who said that stuff to Polycloth's father. I mean, that that guy he couldn't die soon enough, man. I mean, you're absolutely right. That guy. I mean, if he did that to my daughter, I would. There's
 
 [01:41:08] Art Bell:  
 Some kill him. I mean, there's you know there are conditions under which a reasonably well balanced person is capable of murder, and it would be murder. There's no question about that. But I would, I wouldn't hesitate.
@@ -2208,7 +2208,7 @@ All right, dear. I'll look forward to it. Thank you.
 Bye.
 
 [01:56:47] Art Bell:  
-I firmly believe, and that's why you see me into these topics, and that's why you see me treat them seriously. Because I firmly believe that we are more than just our shell, our bodies, our minds are capable of things that we have not yet begun to dream about. There are things out there. I'm going to begin to sound like Neil Armstrong, but there really are things out there that we have not begun to explore yet. And I think more and more people these days are waking up to that fact. And so you you hear me do a lot of that sort of thing. My wife is in her second day of a pretty serious asthma attack, and so that's taken a lot out of me in the last day or so. She has asthma. The poor gal has had it since she was a child, and it's a pretty serious attack. not as serious yet as the last one, but very serious, disabling. I mean, to the point where you can only sit and concentrate on trying to breathe. East of the Rockies, you're on the air. Hello,
+I firmly believe, and that's why you see me into these topics, and that's why you see me treat them seriously. Because I firmly believe that we are more than just our shell, our bodies, our minds are capable of things that we have not yet begun to dream about. There are things out there. I'm going to begin to sound like Neil Armstrong, but there really are things out there that we have not begun to explore yet. And I think more and more people these days are waking up to that fact. And so you hear me do a lot of that sort of thing. My wife is in her second day of a pretty serious asthma attack, and so that's taken a lot out of me in the last day or so. She has asthma. The poor gal has had it since she was a child, and it's a pretty serious attack. not as serious yet as the last one, but very serious, disabling. I mean, to the point where you can only sit and concentrate on trying to breathe. East of the Rockies, you're on the air. Hello,
 
 [01:58:00] Caller 19 (Scott):  
 Morning, Art. How you doing?
@@ -2631,7 +2631,7 @@ He was very interested in UFOs, and I wonder if you ever heard the story that he
 There is that rumor floating around.
 
 [02:18:02] Caller 25 (Ed):  
-Yeah, he was a friend of President Nixon, and he asked Nixon to see the bodies. And I I just heard vaguely a little bit about, and I wonder, you know. No,
+Yeah, he was a friend of President Nixon, and he asked Nixon to see the bodies. And I just heard vaguely a little bit about, and I wonder, you know. No,
 
 [02:18:12] Art Bell:  
 I cannot confirm it. I, you know, I heard the same rumor.
@@ -2760,7 +2760,7 @@ I am I am suspicious of that.
 Yeah, they're going to do sort of like the X-Files. He said.
 
 [02:22:32] Art Bell:  
-Yeah, I see. All right. Well, thank you. I I am suspicious of that reenactments. I I could envision, for example, a reenactment of the the Roswell mystery, but why would that necessarily be any more accurate or reliable than anybody else's example? The interview we did in the first hour tonight, I think, is as close to hearing what really happened as you're going to hear. That was Jesse Marcel Jr. And he told us what he really saw, and what he didn't see, and unfortunately, when you do reenactments and you're doing something for dramatic value, you know, as in a television show, you're under pressure to make it interesting. And I'm sorry, and I no reflection on Dan Aykroyd, and I'm sure that it will come out just fine. But there's you know there's pressure to make it look better than it it was, and if even the movie Roswell, which even Jesse Marcel said was fairly faithful, found it necessary to put twists in the story, the the un the unfolding foil which Jesse never saw, the piece which Jesse supposedly took or kept, which in real life he did not. And it's a little difficult to separate myth from reality. And when you're doing things in reenactments, it's I think too tempting for people in the TV industry to include things that ought not be. First time caller line, you're on the air. Hi.
+Yeah, I see. All right. Well, thank you. I I am suspicious of that reenactments. I I could envision, for example, a reenactment of the the Roswell mystery, but why would that necessarily be any more accurate or reliable than anybody else's example? The interview we did in the first hour tonight, I think, is as close to hearing what really happened as you're going to hear. That was Jesse Marcel Jr. And he told us what he really saw, and what he didn't see, and unfortunately, when you do reenactments and you're doing something for dramatic value, you know, as in a television show, you're under pressure to make it interesting. And I'm sorry, and I no reflection on Dan Aykroyd, and I'm sure that it will come out just fine. But there's you know there's pressure to make it look better than it was, and if even the movie Roswell, which even Jesse Marcel said was fairly faithful, found it necessary to put twists in the story, the the un the unfolding foil which Jesse never saw, the piece which Jesse supposedly took or kept, which in real life he did not. And it's a little difficult to separate myth from reality. And when you're doing things in reenactments, it's I think too tempting for people in the TV industry to include things that ought not be. First time caller line, you're on the air. Hi.
 
 [02:24:19] Caller 28:  
 Hi. Yeah. About the chupacabra.

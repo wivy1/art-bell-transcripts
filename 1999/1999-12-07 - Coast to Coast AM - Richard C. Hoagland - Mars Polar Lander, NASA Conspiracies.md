@@ -592,7 +592,7 @@ Of course, because it wasn't dumbness, it wasn't stupidity, it wasn't ignorance,
 Yes.
 
 [00:56:56] Richard C. Hoagland:  
-Well, but what that does is put you behind the eight ball at the beginning of the race, because you you define science in terms of ordinary claims versus extraordinary claims.
+Well, but what that does is put you behind the eight ball at the beginning of the race, because you define science in terms of ordinary claims versus extraordinary claims.
 
 [00:57:07] Art Bell:  
 Well, how about extraordinary failures demand extraordinary investigation?
@@ -1043,7 +1043,7 @@ A Nazi. That is the most remarkable piece of disinformation. Because the powers 
 You bet.
 
 [01:37:42] Richard C. Hoagland:  
-Now, if Pat were to add to his arsenal of weapons, taking back the Constitution and kind of giving us a space program we we deserve to find out what's really out there that we bought and paid for.
+Now, if Pat were to add to his arsenal of weapons, taking back the Constitution and kind of giving us a space program we deserve to find out what's really out there that we bought and paid for.
 
 [01:37:53] Art Bell:  
 Right.
@@ -1793,7 +1793,7 @@ But in other cases, it's extraordinarily poetical and metaphorical.
 Oh yeah, it is. You're correct there. But a lot of preachers use it to their own context and their own benefit to people who haven't exactly studied the Bible with great. I don't know how to describe with a lot of enthusiasm
 
 [02:15:45] Art Bell:  
-Yeah, it is so subjective, though. And what that caller said at the beginning, I thought was rather revealing. He wanted to know if everything you've studied about Egypt and so forth points to the Christian God. And behind that remark is a wish, and a hope, and a prayer that you're going to say yes, obviously. So it it really relates to the entire apple cart that would get turned over, and maybe why we're not getting the information that's being held from us.
+Yeah, it is so subjective, though. And what that caller said at the beginning, I thought was rather revealing. He wanted to know if everything you've studied about Egypt and so forth points to the Christian God. And behind that remark is a wish, and a hope, and a prayer that you're going to say yes, obviously. So it really relates to the entire apple cart that would get turned over, and maybe why we're not getting the information that's being held from us.
 
 [02:16:17] Richard C. Hoagland:  
 Well, you know, Art, you tapped on something important here because in any conspiracy, you have. I mean, the term during the Nixon years was unindicted co-conspirator.

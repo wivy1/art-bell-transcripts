@@ -228,7 +228,7 @@ Well,
 They take our attention off what's important.
 
 [00:27:05] Art Bell:  
-Okay, let's let's ask you straight out. If you managed to get into the debates, and you could interject as Stephen suggested ideas, which you you certainly could do if you were in the debates, what ideas would you be injecting into the debates that are not there now?
+Okay, let's let's ask you straight out. If you managed to get into the debates, and you could interject as Stephen suggested ideas, which you certainly could do if you were in the debates, what ideas would you be injecting into the debates that are not there now?
 
 [00:27:22] Heather Anne Harder:  
 Well, certainly the idea of one law, one bill, written standard English. The whole way all the dysfunction occurs in Washington is through these four thousand page documents that go through Congress, written in legalese and garbledy gloop, with riders and attachments and pork and things changed in the last minute, so people don't even know what they're voting for. If they even tried to read it, they couldn't by putting things in standard English, plain English, with only one item per bill. Then you and I become able to be a part of that process and have a say, and and be able to hold our elected officials accountable for what they're doing in Washington.
@@ -993,7 +993,7 @@ All right, so you believe it's about to happen. Stephen is lobbying for it to ha
 I don't think disclosure is going to occur voluntarily. I think possibly through the judicial process, we can cause something to occur that might not ordinarily occur if we can open the door a little bit through a hearing, through calling witnesses, presenting evidence, possibly we can create a result that wouldn't ordinarily occur through, say, congressional hearings or the political process.
 
 [01:45:59] Richard C. Hoagland:  
-Well, let me give you one example, specifically on NASA and this film. You you try to subpoena or you demand through FOIA all documents relating to what went on between NASA and Disney relating to this film.
+Well, let me give you one example, specifically on NASA and this film. You try to subpoena or you demand through FOIA all documents relating to what went on between NASA and Disney relating to this film.
 
 [01:46:10] Art Bell:  
 Can you do that, Peter?

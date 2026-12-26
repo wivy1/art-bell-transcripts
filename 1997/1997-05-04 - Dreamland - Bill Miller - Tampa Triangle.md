@@ -201,7 +201,7 @@ The radar showed nothing. You lost radios and you lost GPS.
 Right.
 
 [00:11:42] Art Bell:  
-Now, GPS is a constellation of satellites that orbit the Earth. Right. So you you lost low frequency radio and you lost the spectrum all the way up through satellite.
+Now, GPS is a constellation of satellites that orbit the Earth. Right. So you lost low frequency radio and you lost the spectrum all the way up through satellite.
 
 [00:11:56] Bill Miller:  
 Yes, and it came back shortly after it disappeared. So I don't know. It was like a fog, like a low fog, but it wasn't a fog. Because it was a beautiful morning, and it was there, and then it was gone. So it was an interesting phenomenon to see.
@@ -363,7 +363,7 @@ Yes.
 And and women report going out to the park and they're out there fishing, and they report seeing a very handsome man in his late 30s or early 40s, and he's wading along the flats, casting his lure out, trout fishing. And and he gets closer to them, and he's kind of smiling at them and kind of flirting and winking, but he doesn't speak. And and when they when he seems to get closer, you know, they kind of move down the shore, trying to get a little closer, hoping maybe he'll speak to them and they can get something going. And as they get closer, he disappears, and and the women have have gone to the bait shop and and talked about this and mentioned it to the bait shop clerk, and the bait shop clerk says, "Oh, you saw Dalton, the ghost of the romantic trout fisherman, and he's only seen by women,
 
 [00:27:16] Art Bell:  
-Only by women." All right, we did a show once, an entire program, on spontaneous human combustion. Right, it is a very strange topic, Captain. As a matter of fact, I've got some photographs of one doctor, for example, who burned up. They're very gory up on my website, and all that you you see is this spot. He was in the bathroom, doing his thing at the moment that he burned, and all that's left is his leg, and the charred remains of a very incredibly intense fire that occurred locally. Didn't even set the house on fire. Charred it. In fact, burned right through the floor, but didn't set any of the rest of the house on fire. But burned him up completely, with the exception of one leg. Pretty horrible, but it's a real photograph. And I understand there was a combustion incident in the Tampa Triangle, wasn't there?
+Only by women." All right, we did a show once, an entire program, on spontaneous human combustion. Right, it is a very strange topic, Captain. As a matter of fact, I've got some photographs of one doctor, for example, who burned up. They're very gory up on my website, and all that you see is this spot. He was in the bathroom, doing his thing at the moment that he burned, and all that's left is his leg, and the charred remains of a very incredibly intense fire that occurred locally. Didn't even set the house on fire. Charred it. In fact, burned right through the floor, but didn't set any of the rest of the house on fire. But burned him up completely, with the exception of one leg. Pretty horrible, but it's a real photograph. And I understand there was a combustion incident in the Tampa Triangle, wasn't there?
 
 [00:28:15] Bill Miller:  
 That's right. Perhaps one of the most studied scientifically instances of spontaneous human combustion did occur right here in St. Petersburg, Florida, in the heart of the Tampa Triangle. It was the case of Mary Hardy Reeser. And you know what you're saying is right. it just takes incredible heat to consume a body. Funeral directors say that to cremate a human body, it takes temperatures of at least 2,500 to 3,000 degrees Fahrenheit for several hours.
@@ -396,7 +396,7 @@ Well, Mary Reeser was a widow. Her husband was a doctor, and when he died, she m
 Sure.
 
 [00:29:44] Bill Miller:  
-And she was sitting. In fact, this happened right around the corner from my sister's house. This happened in the early fifties. She was sitting in her easy chair and just went up in smoke, and and the amazing thing was that there was there wasn't a lot of smoke that came out of the apartment or anything. None of the furnishings were damaged, and all that was left was her foot. Everything else was what? Yeah, all that was left with it when the firemen came in. Her landlord did smell smoke in the morning, finally, but it wasn't like it was. In fact, the landlord thought that the insulation on the irrigation pump had overheated, or you know, had burned through, and so it wasn't a major smoke that she was smelling. And and so when they finally opened the door to Mary Hardy Reeser's apartment and went inside, they found this burned easy chair
+And she was sitting. In fact, this happened right around the corner from my sister's house. This happened in the early fifties. She was sitting in her easy chair and just went up in smoke, and the amazing thing was that there was there wasn't a lot of smoke that came out of the apartment or anything. None of the furnishings were damaged, and all that was left was her foot. Everything else was what? Yeah, all that was left with it when the firemen came in. Her landlord did smell smoke in the morning, finally, but it wasn't like it was. In fact, the landlord thought that the insulation on the irrigation pump had overheated, or you know, had burned through, and so it wasn't a major smoke that she was smelling. And and so when they finally opened the door to Mary Hardy Reeser's apartment and went inside, they found this burned easy chair
 
 [00:30:33] Art Bell:  
 And
@@ -518,7 +518,7 @@ But boy, that's a terrific story. That's right where I'm working.
 And that comes from the National UFO Reporting Center. It was just faxed to me, and I would love to get a copy of that videotape, Captain. So, I guess strange things occur at sea.
 
 [00:39:56] Bill Miller:  
-Oh boy, I'll tell you. And oh, you you talked about the Magellan GPS. Oh, excellent, excellent unit. It sets the standard for excellence in the GPS navigation industry. They're wonderful units.
+Oh boy, I'll tell you. And oh, you talked about the Magellan GPS. Oh, excellent, excellent unit. It sets the standard for excellence in the GPS navigation industry. They're wonderful units.
 
 [00:40:07] Art Bell:  
 I know it, and we get we can't keep them.
@@ -676,7 +676,7 @@ That's right, and I'm familiar with his story. That's absolutely right. German s
 Would make sense,
 
 [00:49:20] Bill Miller:  
-Right? It it came to the surface, and this just happens to be it was Halloween night in 1942, and it was late in the evening, and it had been under, it had been submerged all day, running on batteries, and it came to the surface just before dark to charge its batteries. And it just so happened that a U.S. naval blimp was in the area and saw it surface, and of course they radioed headquarters right away, and headquarters radioed out to a destroyer escort to attack the sub, track it down, and attack it.
+Right? It came to the surface, and this just happens to be it was Halloween night in 1942, and it was late in the evening, and it had been under, it had been submerged all day, running on batteries, and it came to the surface just before dark to charge its batteries. And it just so happened that a U.S. naval blimp was in the area and saw it surface, and of course they radioed headquarters right away, and headquarters radioed out to a destroyer escort to attack the sub, track it down, and attack it.
 
 [00:49:53] Art Bell:  
 Of course.
@@ -1372,7 +1372,7 @@ Oh, excuse me. Just second.
 Sure, it's quite all right. So that Marian apparition not only was there, but is there remains there now.
 
 [01:23:02] Caller 14:  
-Yes, and it it looks quite much more human in person. Like I said, the there are almost features, but it's not really doesn't have any facial features that are distinct, but it looks much more human in person.
+Yes, and it looks quite much more human in person. Like I said, the there are almost features, but it's not really doesn't have any facial features that are distinct, but it looks much more human in person.
 
 [01:23:18] Art Bell:  
 Well, you heard, I think, what I said about it earlier. Let me ask you, caller. Why do you think we're having so much of this now? What's your best guess?

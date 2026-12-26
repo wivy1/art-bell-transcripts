@@ -140,7 +140,7 @@ Oh yes,
 And about the special, special the, especially the segment about the man who turned water into gasoline.
 
 [00:28:41] Caller 2:  
-Well, I I understand that he lived into the 1970s, and actually it was something like acetylene that he was making. You know those toy cans that they used to have through.
+Well, I understand that he lived into the 1970s, and actually it was something like acetylene that he was making. You know those toy cans that they used to have through.
 
 [00:28:53] Art Bell:  
 Well, you know, I okay, you're going to have to pardon me, but I don't buy that one any more than I buy the other one. To be honest with you, a man who was able that's like the man who turned lead into gold, right? A man who would be able to turn water into gasoline would be put in the same crusher as the car she mentioned at the beginning of the call and turned into the same small postage stamp little guy. You know they just wouldn't put up with that. First time caller line, you're on the air. Hello.
@@ -1676,7 +1676,7 @@ What?
 Want to take a ride? Yeah. I've got two quick questions. Number one, if they can merge this technology with the human brain, doesn't that provide for the possibility for an absolute super intellect? And if that be the case, can they also possibly implant into, say, chimpanzees to make their IQ high enough to be able to communicate with us better? That's question one.
 
 [02:36:00] Douglas Mulhall:  
-Well, the as I mentioned, once you have super fast computing merged with organic matter such as the human brain, then you obviously have possibilities to merge it with the brains of other species. So you could foreseeably see that you you have this upgrade happening with these with these different species. But I need to emphasize something. We're not talking about now when we're saying that. What we're doing is extrapolating from the development of these various technologies that will allow us to do super computing in a very small space and interface with the human brain. So this is some time off. But what you're saying has merit in that direction.
+Well, the as I mentioned, once you have super fast computing merged with organic matter such as the human brain, then you obviously have possibilities to merge it with the brains of other species. So you could foreseeably see that you have this upgrade happening with these with these different species. But I need to emphasize something. We're not talking about now when we're saying that. What we're doing is extrapolating from the development of these various technologies that will allow us to do super computing in a very small space and interface with the human brain. So this is some time off. But what you're saying has merit in that direction.
 
 [02:36:44] Caller 13 (Greg):  
 Wow. The second question is, you know, when when physicists talk about we have, you know, many dimensions beyond just, you know, three or four, they say that there's some kind of like a frequency or something that the matter vibrates on. I was wondering if they if they're getting down to the area where they could possibly change frequencies where the matter becomes interdimensional.

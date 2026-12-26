@@ -554,7 +554,7 @@ I think so. I think in a way that that's absolutely correct. And I think, unfort
 Gee, Charlie, I thought you were going to say political power only grows from the barrel of a gun.
 
 [00:59:34] Caller 8 (Charlie Liberal):  
-Well, well, in a way, they only understand meanness. Bill Clinton's the first person on the left in about thirty years to understand that concept, and it's too bad that a lot of liberals don't understand that. But you have to answer meanness with meanness. Let me say on this on these gun wackos out there who want to water this anti-terrorist thing down, it it just goes to show you the Republicans are being pushed around and and who they bow down to and kiss the feet of. But again, how in the hell can a person be? You know, on one hand, you you have to register your car, and they're saying that that that bombs don't have to be registered. What kind of garbage is that? I think it shows you how extremists these people actually are.
+Well, well, in a way, they only understand meanness. Bill Clinton's the first person on the left in about thirty years to understand that concept, and it's too bad that a lot of liberals don't understand that. But you have to answer meanness with meanness. Let me say on this on these gun wackos out there who want to water this anti-terrorist thing down, it just goes to show you the Republicans are being pushed around and and who they bow down to and kiss the feet of. But again, how in the hell can a person be? You know, on one hand, you have to register your car, and they're saying that that that bombs don't have to be registered. What kind of garbage is that? I think it shows you how extremists these people actually are.
 
 [01:00:18] Art Bell:  
 How do you register a bomb?
@@ -1880,7 +1880,7 @@ Exactly.
 Sure.
 
 [02:19:12] Caller 28 (Mitch):  
-I'll tell you if they if they try to paper this over somehow, it it isn't just stupid. Like I mean, he was trying to give him too much credit, I think, before when he, you remember that little bit that he talked about the stupidity of things.
+I'll tell you if they if they try to paper this over somehow, it isn't just stupid. Like I mean, he was trying to give him too much credit, I think, before when he, you remember that little bit that he talked about the stupidity of things.
 
 [02:19:23] Art Bell:  
 Yes.

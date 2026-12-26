@@ -225,7 +225,7 @@ Oh yes, absolutely.
 Like everything's brighter and greater.
 
 [00:24:44] Dannion Brinkley:  
-Well, everything is far more detailed and more comprehensible. Things are as you look at it, you you absorb and understand what it is, and you know very consciously what it is. It's more like you can see things than you think them through. The ability of the thought processes begin to change. But here I am, never heard any of this stuff. You know, I you know I was never heard of it. I never even thought about it. They wouldn't, and I would have humiliated or probably slugged the guy or shot him to see if he had a near-death experience, whoever told me this story. And all of a sudden the guy says he's gone. He's gone. I'm thinking to myself, gone where? Because I'm not paying attention to what he's doing. He begins to move the sheet, and I look over my shoulder at me. The tunnel forms. The tunnel is moving, whether I'm moving or not, and I'm pulled down it. I become more comfortable and more at peace with where I'm going and what I'm doing than ever before. I was not afraid, but it didn't matter where I was, as opposed to that body on fire and burning, and I couldn't walk, and I couldn't see, and I couldn't move, and the pain that I was in. To the place that I was at that moment, I would have never ever thought about going back. Never. I would never, even to this day, if I had a choice, I wouldn't have gone back to that body, and I wouldn't be in this pain now if it was really totally up to me. So I come into this place of the most radiant light. It's really terrific. I mean, it's bright and brilliant, and has this-it's like fog or a mist. I'm looking around in mist. I'm thinking about whether it is. Where am I? Where is this place? What exactly is happening to me? But not quite that way. More in a lighter state. Not quite as worried about it. Sure. All of a sudden, out of the right side to my right, this being appears. And when I say a being, I mean a B E I N G for people west of the Rockies.
+Well, everything is far more detailed and more comprehensible. Things are as you look at it, you absorb and understand what it is, and you know very consciously what it is. It's more like you can see things than you think them through. The ability of the thought processes begin to change. But here I am, never heard any of this stuff. You know, I you know I was never heard of it. I never even thought about it. They wouldn't, and I would have humiliated or probably slugged the guy or shot him to see if he had a near-death experience, whoever told me this story. And all of a sudden the guy says he's gone. He's gone. I'm thinking to myself, gone where? Because I'm not paying attention to what he's doing. He begins to move the sheet, and I look over my shoulder at me. The tunnel forms. The tunnel is moving, whether I'm moving or not, and I'm pulled down it. I become more comfortable and more at peace with where I'm going and what I'm doing than ever before. I was not afraid, but it didn't matter where I was, as opposed to that body on fire and burning, and I couldn't walk, and I couldn't see, and I couldn't move, and the pain that I was in. To the place that I was at that moment, I would have never ever thought about going back. Never. I would never, even to this day, if I had a choice, I wouldn't have gone back to that body, and I wouldn't be in this pain now if it was really totally up to me. So I come into this place of the most radiant light. It's really terrific. I mean, it's bright and brilliant, and has this-it's like fog or a mist. I'm looking around in mist. I'm thinking about whether it is. Where am I? Where is this place? What exactly is happening to me? But not quite that way. More in a lighter state. Not quite as worried about it. Sure. All of a sudden, out of the right side to my right, this being appears. And when I say a being, I mean a B E I N G for people west of the Rockies.
 
 [00:26:44] Art Bell:  
 Okay, not a being.
@@ -665,7 +665,7 @@ Ah, thank you very, very much.
 I have read the book *Embraced by the Light*, by Betty, Betty, Betty Eadie or Edie. I'm sorry.
 
 [01:23:46] Dannion Brinkley:  
-We're different, Mike. I don't have a lot of religion as I attach to it. Mine are clear-cut ways that a person that's just an everyday guy who had this happen to him, who looks at it, who searched it out. You know, the everyday way I look at it, mine's not filled with religion. It's just straight out looking at what happened to me, then looking which is saved by the light, and all the prophecies and all that cosmic stuff. That you know, I can't help it. I just happen to make mistake of telling everybody, okay. And then, what I figured out how you do with it, how to take this stuff and incorporate it into your lives, so every day you you understand the spiritual side of yourself as we deal with what the future holds.
+We're different, Mike. I don't have a lot of religion as I attach to it. Mine are clear-cut ways that a person that's just an everyday guy who had this happen to him, who looks at it, who searched it out. You know, the everyday way I look at it, mine's not filled with religion. It's just straight out looking at what happened to me, then looking which is saved by the light, and all the prophecies and all that cosmic stuff. That you know, I can't help it. I just happen to make mistake of telling everybody, okay. And then, what I figured out how you do with it, how to take this stuff and incorporate it into your lives, so every day you understand the spiritual side of yourself as we deal with what the future holds.
 
 [01:24:29] Caller 1 (Mike):  
 Okay, I was just curious on what you did think of the Bible. Are we living revelations?
@@ -993,7 +993,7 @@ All right.
 Hi, brother.
 
 [01:48:23] Caller 4 (Jack):  
-Hi. Yes. Good evening, both you gentlemen. You know, I, on the other hand, really feel that I can understand what you're saying because it resonates from a kind of non-theistic point of view, and it does. It also resonates with the Tibetan take on death, and they've sort of developed a science of dying even since the eighth century with the Tibetan Book of the Dead and so on. And you you really do agree from what you've been saying on two very important points. One is that what you experience at the time of death is whether it be peaceful or wrathful is yourself.
+Hi. Yes. Good evening, both you gentlemen. You know, I, on the other hand, really feel that I can understand what you're saying because it resonates from a kind of non-theistic point of view, and it does. It also resonates with the Tibetan take on death, and they've sort of developed a science of dying even since the eighth century with the Tibetan Book of the Dead and so on. And you really do agree from what you've been saying on two very important points. One is that what you experience at the time of death is whether it be peaceful or wrathful is yourself.
 
 [01:49:03] Dannion Brinkley:  
 Yes, the mind aware. But you know people feel this enormous amount of love and that's how they describe it. What they don't really really realize is they're feeling themselves for the first time, you know, in about 70 or 80 years.
@@ -1043,7 +1043,7 @@ Yeah, these are going to be interesting years, aren't they?
 These are the most mag. The next 10 or 12 years aren't are they going to be the most wondrous, ever evolving, erupting, changing, chaotic, horrendous, marvellous, terrific times that's been? I mean, I don't think that's ever come since the since the
 
 [01:55:14] Art Bell:  
-I know. I've not had your experiences, but I I certainly can feel that. That's true. East of the Rockies, back home, Dannion. Discipline, discipline, discipline. Yeah, east of the Rockies. You're on the air with Dannion Brinkley. Hello.
+I know. I've not had your experiences, but I certainly can feel that. That's true. East of the Rockies, back home, Dannion. Discipline, discipline, discipline. Yeah, east of the Rockies. You're on the air with Dannion Brinkley. Hello.
 
 [01:55:28] Caller 5:  
 Hello, Art.
@@ -1079,7 +1079,7 @@ I mean, I you know it's hard watching yourself in two hour TV movies and things 
 Fairly representative?
 
 [01:56:00] Dannion Brinkley:  
-Yeah, it was pretty did a pretty good job. I was a lot worse than they they made me out to be. I was a lot bigger jerk than even. But I was. I mean, you know, they.
+Yeah, it was pretty did a pretty good job. I was a lot worse than they made me out to be. I was a lot bigger jerk than even. But I was. I mean, you know, they.
 
 [01:56:10] Caller 5:  
 That kind of leads into my question to you, Dannion, is do you think that the way we act is mainly is the effect of past lives that we have lived? And I also wanted to ask you if you were familiar with mental procedures called Avatar.
@@ -1112,7 +1112,7 @@ Yay!
 Yeah, no doubt. See,
 
 [01:59:18] Dannion Brinkley:  
-If we can get people to pay attention to, and when you you look at it from how I see it, that one day you're going to be those people. Can you imagine a guy in 1975 getting to be the people whose lives he brutalized and literally destroyed and some of killed? Then 14 years later, getting to be the person that when they walk, when I walk in that room, they have nobody. Like the children dropped them off at the emergency room. They've been in this nursing home for 10 years, and no one's ever come to see them until I've come to see them, and I get them because they have three weeks left to live, and to know that I'm going to be that person one day doesn't make me real heroic to do the work that we, we do, Barbara. So it doesn't make us bad. It just makes people understand that we have to get back touching our spiritual selves.
+If we can get people to pay attention to, and when you look at it from how I see it, that one day you're going to be those people. Can you imagine a guy in 1975 getting to be the people whose lives he brutalized and literally destroyed and some of killed? Then 14 years later, getting to be the person that when they walk, when I walk in that room, they have nobody. Like the children dropped them off at the emergency room. They've been in this nursing home for 10 years, and no one's ever come to see them until I've come to see them, and I get them because they have three weeks left to live, and to know that I'm going to be that person one day doesn't make me real heroic to do the work that we, we do, Barbara. So it doesn't make us bad. It just makes people understand that we have to get back touching our spiritual selves.
 
 [02:00:07] Caller 6 (Peggy):  
 Okay. Here's my question. When you had your,

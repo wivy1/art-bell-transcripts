@@ -2087,7 +2087,7 @@ Oh, you still sound relatively sane.
 Yeah, so far. But I just I wonder, you know, about how many people been calling in with these concocted stories lately, and I was just very curious whether that checked out or not. Because, well, I stood up, I sat up, and took notice.
 
 [03:08:32] Art Bell:  
-Well, actually, I mean, actually, halfway, yes. I've got to say, on behalf of him, his story pretty pretty well checked out. But it it may be that people that reported to me felt that there was a strong chance that he embellished. No, not embellished. I, you know, I look, wait and see what I do. All right, I don't want to, I don't want to hurt anybody. I don't want to give any false hope. I just, I got to finish what I'm doing.
+Well, actually, I mean, actually, halfway, yes. I've got to say, on behalf of him, his story pretty pretty well checked out. But it may be that people that reported to me felt that there was a strong chance that he embellished. No, not embellished. I, you know, I look, wait and see what I do. All right, I don't want to, I don't want to hurt anybody. I don't want to give any false hope. I just, I got to finish what I'm doing.
 
 [03:09:15] Caller 24 (Kurt):  
 I understand.

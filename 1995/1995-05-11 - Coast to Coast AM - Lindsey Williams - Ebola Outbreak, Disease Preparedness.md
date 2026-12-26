@@ -300,7 +300,7 @@ Oh, you know that really? I doubt they're going to show those. You know, that's 
 Stock footage taken a long time ago.
 
 [00:33:04] Art Bell:  
-Now, as this story ratchets up, which it is doing right now, even if it even if it gets here, it it goes back down. Right now, it's ratcheting up. You're damn right. The networks and everybody else concerned are going to be sending correspondents. I'm sure they're on the way right now.
+Now, as this story ratchets up, which it is doing right now, even if it even if it gets here, it goes back down. Right now, it's ratcheting up. You're damn right. The networks and everybody else concerned are going to be sending correspondents. I'm sure they're on the way right now.
 
 [00:33:20] Lindsey Williams:  
 Well, they'll sneak in there if they don't. I don't know of a man in his right mind that would take such an assignment as that. But if some news person wants that startling picture that they get a fortune for, or that particular story that's going to make real news, they'll sneak in through the jungle and get it.
@@ -336,7 +336,7 @@ Yeah.
 I never thought I'd see it in a tabloid. No, I don't mean New York Times. That's not a tabloid, is it? All right.
 
 [00:34:29] Art Bell:  
-No, and - but, but, but, but, you know, Lindsey, let's examine the rationale a little bit. This is very interesting. I might, if I were a CDC official, let's say, and and all you say this morning so far is true. I don't know that I tell the American people, and to what end? In other words, it it surely would create a panic. And to what end, Lindsey? Maybe change in policy. I get. I'm trying to imagine. Could we could we say all flights from Zaire are hereby canceled? Would that stop it? Would is anything going to stop it?
+No, and - but, but, but, but, you know, Lindsey, let's examine the rationale a little bit. This is very interesting. I might, if I were a CDC official, let's say, and and all you say this morning so far is true. I don't know that I tell the American people, and to what end? In other words, it surely would create a panic. And to what end, Lindsey? Maybe change in policy. I get. I'm trying to imagine. Could we could we say all flights from Zaire are hereby canceled? Would that stop it? Would is anything going to stop it?
 
 [00:35:09] Lindsey Williams:  
 I'm glad they're not telling the truth, Art. It would frighten the American people. Many people can't handle it. Now, I only - well, after I talked with you this afternoon on the phone, and you asked me to be on your program tonight. I was contacted by the owner, and I will not mention the name of the company. Don't worry. Owner of one of the largest supplement companies in America. He has three doctors on staff in Dallas, Texas, with his company. One of them was in touch this afternoon with a friend of his at the Center for Disease Control in Atlanta, Georgia.
@@ -1157,7 +1157,7 @@ Well, this is what I was referring to a moment ago. I'm so glad to hear you adve
 And as far as the, I'm not going to mention a product name, but as far as the the name of the substance that you just mentioned, I started taking something to do away with free radicals just recently myself, and there are some excellent products out there right now, and if we can help to give that body something to promote its own immune system with, there's some things in vital chemicals right now that are exciting.
 
 [02:01:43] Art Bell:  
-You know, but still Ebola, Ebola. Now I I heard a discourse, I think it was yesterday on CNN, and they were saying, well, why hasn't there been more study about Ebola? And the answer was, one, it's not that much of a problem, of course, until now. So we have, you know, spent the big bucks like cancer and AIDS and all the rest of it.
+You know, but still Ebola, Ebola. Now I heard a discourse, I think it was yesterday on CNN, and they were saying, well, why hasn't there been more study about Ebola? And the answer was, one, it's not that much of a problem, of course, until now. So we have, you know, spent the big bucks like cancer and AIDS and all the rest of it.
 
 And the second item is there's nothing in it for the people who would contrive the drugs, and you know, I suppose there's some measure of truth in that, Lindsey. So far, it's been in Zaire, you know, over there in Africa. Nobody with any money who could buy any drugs, so the drug companies have not been interested in pursuing. Now, now we may have a chance to be sorry we didn't do that, huh?
 
@@ -1210,7 +1210,7 @@ Oh, I feel exactly like the person who sent you that fax. When someone, when my 
 But the University of Wisconsin is giving an example of the question that you asked a moment ago. It seems that I only use one or two things. You'll remember from the previous broadcast that I had the privilege of doing with you. I used a multitude of things from many different sources.
 
 [02:10:03] Art Bell:  
-Oh, you did. No, I was coming to your defense in that sense. In other words, you are collecting information from reliable sources, so I'm not exactly sure that that's a very valid complaint. What's wrong with quoting USA Today or, for that matter, the best work that we know of on the subject, which happens just happens to be Hot Zone. Yes, I I see no problem with that at all. Here, there's this.
+Oh, you did. No, I was coming to your defense in that sense. In other words, you are collecting information from reliable sources, so I'm not exactly sure that that's a very valid complaint. What's wrong with quoting USA Today or, for that matter, the best work that we know of on the subject, which happens just happens to be Hot Zone. Yes, I see no problem with that at all. Here, there's this.
 
 RT CNN reported tonight that the Ebola Ebola virus outbreak is not airborne. Have you heard other reports of this? Is it a lie? Lock high and dry in New Orleans. Glad you're high and dry, Lock. So yeah, CNN, that's right, is reporting it's not airborne. And here we come again to the definition of airborne, I guess, huh?
 

@@ -470,7 +470,7 @@ That's a terribly serious allegation.
 Unfortunately, there's based on all the scientific facts as well as the circumstantial evidence. Any fool would have to speculate that that is a seriously plausible theory and explanation for the events. Again, remember. it was the same strain, virtually identical to Ebola Zaire. How could a same virus that mutates extremely rapidly, with no known host species, go twenty years, over a thousand miles, and come out the same exact virus, or virtually identical?
 
 [00:35:33] Art Bell:  
-You know what you're saying is so close to outbreak that it's not even funny. None of it's funny, but I mean, it it really is very close to the investigative side of outbreak, isn't it?
+You know what you're saying is so close to outbreak that it's not even funny. None of it's funny, but I mean, it really is very close to the investigative side of outbreak, isn't it?
 
 [00:35:45] Leonard G. Horowitz:  
 Well, Robin Cook is a physician. He did exactly what I did. He went into to the research literature and he started to dig. And what I found in the government documents and the scientific reports would make anyone's hair stand on end. I mean, if you if you're basically normal human being with basic loving motives and ethics and morals, you can't conceive of what these people have done. You just cannot.
@@ -1370,7 +1370,7 @@ The world? How in the world did you contract all of this?
 I don't know.
 
 [01:44:11] Leonard G. Horowitz:  
-Well, again, I I highly suspect it was a vaccine contamination.
+Well, again, I highly suspect it was a vaccine contamination.
 
 [01:44:16] Caller 8:  
 Possibly.
@@ -1822,7 +1822,7 @@ Put your cat in
 There, and it it hunched all up and hissed for about five minutes straight. It wouldn't move. I finally went out and got my fishing net out of the garage, and it's got a handle on it, and I stuck it in there and pulled it out, and I haven't seen the cat since.
 
 [02:07:11] Art Bell:  
-You you you had to capture your cat with a net,
+You had to capture your cat with a net,
 
 [02:07:16] Rodney:  
 Right? I'm not going to.
@@ -2089,7 +2089,7 @@ But it's just a not not glowing. I mean, not like what I would picture a ghost.
 Mm-hmm. I wonder. Has anybody suggested any experiments to you that you might do while you have this entity trapped?
 
 [02:13:41] Rodney:  
-Not at all. We we know nobody that has any any type of information on this. Period.
+Not at all. We know nobody that has any any type of information on this. Period.
 
 [02:13:47] Art Bell:  
 Well, maybe we'll find somebody out there. Wildcard line, you're on the air with Rodney in Arkansas.
@@ -2185,7 +2185,7 @@ So, did you try calling him out, or you know,
 Your? Oh yeah, yeah. I tried calling him out, and it worried me. Then I run to the garage, and got my fishing net.
 
 [02:16:27] Art Bell:  
-And you you fished him out,
+And you fished him out,
 
 [02:16:28] Rodney:  
 Right?
@@ -3671,7 +3671,7 @@ Unknown. Fear of the unknown.
 Yeah, that's exactly right. All right. Well, it's just a manifestation that is similar to you. you're a spirit being.
 
 [03:02:51] Art Bell:  
-And what would you say if, if he flipped the switch and tomorrow you you read in the paper there in Arkansas about Rodney's house burning down?
+And what would you say if, if he flipped the switch and tomorrow you read in the paper there in Arkansas about Rodney's house burning down?
 
 [03:02:58] Caller 29 (Ken):  
 Well, I'd come up and help him. I sure would.

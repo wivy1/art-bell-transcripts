@@ -428,7 +428,7 @@ So boy, in your dimension, we have a lot more land. I mean, we swallowed Canada 
 Well, the Confederate States took Mexico. We took Mexico, and then what you call the United States took Canada.
 
 [00:18:15] Art Bell:  
-Yes, sir. So you you all were rebels with a real cause.
+Yes, sir. So you all were rebels with a real cause.
 
 [00:18:19] Caller 2 (Robert):  
 Ah yes, we were. I guess now
@@ -1912,7 +1912,7 @@ Yes, it's a new video documentary, completely about time travel. I guess the bes
 How about your research? Is that in there?
 
 [01:59:11] David Anderson:  
-Yes, it's included. Actually, we we have more detail on our research in that video documentary, and like I mentioned, this year we're planning on really taking a lot of our research more public than we have in the past.
+Yes, it's included. Actually, we have more detail on our research in that video documentary, and like I mentioned, this year we're planning on really taking a lot of our research more public than we have in the past.
 
 [01:59:24] Art Bell:  
 All right, let me let's let people know how to get. How do you get it?
@@ -2362,7 +2362,7 @@ I see. Are you familiar with how a CRT, a cathode ray tube, works? A color with 
 No, we have not. We have not done it. We have not done it in a vacuum, and no, we have not. We have not speculated about doing it in a zero gravity effect, mainly because it's not practical due to the size of the the equipment and the the power required.
 
 [02:23:52] Caller 12:  
-One other thing is, do do you you create a large enough field to actually put a video camera camcorder that and and reproduce and the field and then play it back and see what it sees.
+One other thing is, do do you create a large enough field to actually put a video camera camcorder that and and reproduce and the field and then play it back and see what it sees.
 
 [02:24:01] David Anderson:  
 Yes, we we actually actually in the the current one that we've done, we've put target objects in with a small digital digital recorder, and we pulled them out. We had some problems in certain areas because of the interference with the camera, but it showed that the object is there in the field, even though the boundary layer of the field is opaque. When that field goes opaque, is it really there? Is the camera and the object really there, or is the camera and the object really somewhere else? I guess I can't answer that.

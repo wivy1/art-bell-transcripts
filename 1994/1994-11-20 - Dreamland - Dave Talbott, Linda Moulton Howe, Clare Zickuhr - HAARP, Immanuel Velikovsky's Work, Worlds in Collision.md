@@ -455,7 +455,7 @@ Yeah, I was interested. I heard you talking about how Venus may have entered the
 Yes, the physicists who have expressed an interest in this subject, and there are some very well-trained, very competent engineers and physicists and astronomers with a strong interest in this subject. They do emphasize the anomalous rotation of Venus. It rotates reverse from the other planets, and very very slowly. That's one of a list of anomalies about Venus and so on that are very noteworthy and have gained a lot of attention from the Velikovskys.
 
 [00:57:59] Caller 1:  
-I've often wondered if there could be a series of planets on the opposite side of the sun that rotate possibly in the same gravitational plane or maybe in another gravitational plane of the sun and maybe as you know different planes of the sun rotate in opposite directions and and at different speeds I believe or maybe not at different speeds but they they rotate in opposite directions and they rotate separately.
+I've often wondered if there could be a series of planets on the opposite side of the sun that rotate possibly in the same gravitational plane or maybe in another gravitational plane of the sun and maybe as you know different planes of the sun rotate in opposite directions and and at different speeds I believe or maybe not at different speeds but they rotate in opposite directions and they rotate separately.
 
 [00:58:31] Dave Talbott:  
 Okay, this is, this is, I'm sorry to say, outside completely my own area of expertise. All those subjects are very fascinating to me, but I just have to defer to people who are really expert in that area.

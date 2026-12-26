@@ -434,7 +434,7 @@ I would imagine.
 Because what has happened is that immediately, the damnedest thing is is that nobody was questioned. The first thing that happened, the blood stains and everything that were on the in the hallways, coming from the room, were cleaned up. And the federals immediately said that there is no way that it was done by any locals. That it must have been a professional hit. People who had been down in at this resort for a previous wedding a couple of days earlier, they had they left and flew back here to Canada. And now we've got these two single moms from a place called Thunder Bay who are now being fingered as the as the most likely perpetrators of this hit.
 
 [00:32:56] Art Bell:  
-All right. Well, I'm going to hold it right there because it's getting. sounds like a case that is still being, you know, in the investigation stage, and I'm not so sure that I want to proceed with that line of a discussion. I'm very sorry to hear about that, of course, and you know, you do take your chances when you go to a foreign country. Americans really have to remember that that other countries are a bit more dangerous than America is. Other countries don't have quite the same rights as we are used to here in America. I think a lot of Americans who have not traveled think or feel that these rights are kind of universal. Let me tell you, they're not. And you can get in an awful lot of trouble in a foreign country, without without any recourse as you would have here in America. So check into the laws of wherever you go. It it can be dangerous. Welcome to the Rockies. You're on the air. Hi.
+All right. Well, I'm going to hold it right there because it's getting. sounds like a case that is still being, you know, in the investigation stage, and I'm not so sure that I want to proceed with that line of a discussion. I'm very sorry to hear about that, of course, and you know, you do take your chances when you go to a foreign country. Americans really have to remember that that other countries are a bit more dangerous than America is. Other countries don't have quite the same rights as we are used to here in America. I think a lot of Americans who have not traveled think or feel that these rights are kind of universal. Let me tell you, they're not. And you can get in an awful lot of trouble in a foreign country, without without any recourse as you would have here in America. So check into the laws of wherever you go. It can be dangerous. Welcome to the Rockies. You're on the air. Hi.
 
 [00:34:04] Caller 9 (Thomas):  
 Good morning, Art. Or, well, actually, it's not morning there, is it yet?
@@ -1079,7 +1079,7 @@ Aha.
 I don't know how you go about measuring love.
 
 [01:09:49] Art Bell:  
-Oh, I don't either. I don't either. There was a movie which gave me a great line, and I will usually line somebody up for the duck shoot by asking them. You know, when we're talking about matters of faith and things like that, I will ask them, "Do you love your mother?" Well, of course, the answer is yes, and then I respond by prove it. Prove it. Well, you can't prove you love because you you just can't.
+Oh, I don't either. I don't either. There was a movie which gave me a great line, and I will usually line somebody up for the duck shoot by asking them. You know, when we're talking about matters of faith and things like that, I will ask them, "Do you love your mother?" Well, of course, the answer is yes, and then I respond by prove it. Prove it. Well, you can't prove you love because you just can't.
 
 [01:10:17] Rama P. Coomaraswamy:  
 Well, I agree with you. So the problem that's the problem of dealing with someone who says that they love love something. I think Augustine speaks about the fact that some people love cockfights, and you know that that you can love something that's not good. Now, of course, someone will immediately say, "Oh, cockfights are wonderful."
@@ -2284,7 +2284,7 @@ Thank you for taking my call.
 Sure.
 
 [02:19:27] Caller 27 (Lorene):  
-My son died November the 11th. He [unclear: choked to death] on a peanut butter sandwich and had a heart attack, and I want to know why some people have to suffer so much in this world. He was head injured when he was sixteen, and for 22 years he he tried to get back to where he was, but he never did. And he was just starting to turn around, and when this happened, and also, do do souls know when they're going to die? Because he was writing things like, " I hope the angels are coming down on me again tonight, and I'm going again to, I'm going real soon to see the good Lord."
+My son died November the 11th. He [unclear: choked to death] on a peanut butter sandwich and had a heart attack, and I want to know why some people have to suffer so much in this world. He was head injured when he was sixteen, and for 22 years he tried to get back to where he was, but he never did. And he was just starting to turn around, and when this happened, and also, do do souls know when they're going to die? Because he was writing things like, " I hope the angels are coming down on me again tonight, and I'm going again to, I'm going real soon to see the good Lord."
 
 [02:20:04] Art Bell:  
 All right. Well, I guess the question on suffering is first, really.

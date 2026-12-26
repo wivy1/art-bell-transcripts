@@ -2090,7 +2090,7 @@ The second one I thought of was Jimmy Stewart's old old classic movie, Harvey. Y
 I remember Harvey. Sure.
 
 [03:06:47] Caller 18 (Pete):  
-Well, there was Jessie White, the nurse in Doctor Chumley's sanatorium, and he wonders what the heck is a puka, so he grabs a big dictionary and he opens the dictionary to puka and it says a a spritful spirit and it's neither this nor that neither here nor there and how are you, Mister Wilson? And he freaks out and he shakes the book trying to figure out how his name can appear in the middle of a dictionary under the definition of puka, and it just it it is it's sort of like that. It's so circular and so self-referential. Right. It it sort of closes the loop, and that's what I wonder. You know, if you look at the cosmos, you could think of it as a giant time loop, a giant time machine.
+Well, there was Jessie White, the nurse in Doctor Chumley's sanatorium, and he wonders what the heck is a puka, so he grabs a big dictionary and he opens the dictionary to puka and it says a a spritful spirit and it's neither this nor that neither here nor there and how are you, Mister Wilson? And he freaks out and he shakes the book trying to figure out how his name can appear in the middle of a dictionary under the definition of puka, and it just it it is it's sort of like that. It's so circular and so self-referential. Right. It sort of closes the loop, and that's what I wonder. You know, if you look at the cosmos, you could think of it as a giant time loop, a giant time machine.
 
 [03:07:38] Art Bell:  
 Right?

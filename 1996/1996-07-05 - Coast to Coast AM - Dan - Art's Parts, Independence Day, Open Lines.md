@@ -373,7 +373,7 @@ I know.
 They had about 500 special effects in it, in the whole movie, and and they made they even made some reference to Roswell.
 
 [00:37:09] Art Bell:  
-I heard that. I've also heard, and I'm asking people to listen. I got a fax from a man and his wife, who both say in one of the war room scenes. Now, I don't know what that means. In one of the war room scenes, they they heard my name mentioned in background chatter.
+I heard that. I've also heard, and I'm asking people to listen. I got a fax from a man and his wife, who both say in one of the war room scenes. Now, I don't know what that means. In one of the war room scenes, they heard my name mentioned in background chatter.
 
 [00:37:26] Caller 6:  
 Really?
@@ -1206,7 +1206,7 @@ Thank you.
 Thank you very much.
 
 [01:34:33] Art Bell:  
-It's very kind of you. Thank you, sir. And there hasn't been a lot of that. I didn't. Fortunately, thank you very much. I did not serve a full tour in Vietnam. I was at Kadena Air Base on Okinawa, and when the first casualties began coming out of Vietnam, they were flown directly to the continental U.S. I mean, they were flown out of Saigon directly to the continental U.S. And the newspaper got hold of that fact, and it wasn't a bright idea, but that's what we did at the beginning of the conflict. And when the press got hold of it quickly from the top, the word came down. I can't do this. Minimal treatment on a long flight like that is not the way this is going to happen. So, at the beginning, we started flying them then to Clark Air Base in the Philippines, and I TDY'd there, and then then to Da Nang, and so that that was, and I was there for several months. That was my experience with Vietnam, quite sufficient, thank you. I was a medic, and it's a kind of a funny thing about those years. You you don't want to remember, and yet you do constantly. It's one of those things that your mind sort of holds at bay the horrors, and there were boy, there were a lot of horrors. So your mind holds all that at bay, sort of a protective mechanism. Even after all these years, first time caller, a line. You're on the air. Hi.
+It's very kind of you. Thank you, sir. And there hasn't been a lot of that. I didn't. Fortunately, thank you very much. I did not serve a full tour in Vietnam. I was at Kadena Air Base on Okinawa, and when the first casualties began coming out of Vietnam, they were flown directly to the continental U.S. I mean, they were flown out of Saigon directly to the continental U.S. And the newspaper got hold of that fact, and it wasn't a bright idea, but that's what we did at the beginning of the conflict. And when the press got hold of it quickly from the top, the word came down. I can't do this. Minimal treatment on a long flight like that is not the way this is going to happen. So, at the beginning, we started flying them then to Clark Air Base in the Philippines, and I TDY'd there, and then then to Da Nang, and so that that was, and I was there for several months. That was my experience with Vietnam, quite sufficient, thank you. I was a medic, and it's a kind of a funny thing about those years. You don't want to remember, and yet you do constantly. It's one of those things that your mind sort of holds at bay the horrors, and there were boy, there were a lot of horrors. So your mind holds all that at bay, sort of a protective mechanism. Even after all these years, first time caller, a line. You're on the air. Hi.
 
 [01:36:06] Caller 12 (Dave):  
 Hi, Art. How you doing there?
@@ -1437,7 +1437,7 @@ Art, I have to trash ID4.
 Why?
 
 [01:46:44] Caller 17 (Pat):  
-It it was okay on a on a special effects scale, it was awesome, but on an acting scale, the male actors were just a hokey. Is the best way I can explain it.
+It was okay on a on a special effects scale, it was awesome, but on an acting scale, the male actors were just a hokey. Is the best way I can explain it.
 
 [01:46:56] Art Bell:  
 Why Why do you think that so many people have so many different opinions? I mean, some people thought it was superb, even in the acting category. Others, like you, have said.
@@ -1449,7 +1449,7 @@ I think because well, I really like sci fi films. I used to be a member of the S
 And.
 
 [01:47:15] Caller 17 (Pat):  
-I wanted to really like it, and and the you know the buildup was great and everything, and the special effects were just literally awesome. But it it was such a letdown when.
+I wanted to really like it, and and the you know the buildup was great and everything, and the special effects were just literally awesome. But it was such a letdown when.
 
 [01:47:30] Art Bell:  
 Now don't don't tell the end.
@@ -2360,7 +2360,7 @@ Right. I just wanted to put in. I kind of
 Boy, they must carry the show all the way through on Saturday morning.
 
 [02:28:17] Caller 31:  
-Yeah, they they sort of varied. I think they're doing that now.
+Yeah, they sort of varied. I think they're doing that now.
 
 [02:28:20] Art Bell:  
 That's good.

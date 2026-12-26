@@ -1339,7 +1339,7 @@ I'm a truck driver over the road. I drive a tanker, and about a year and a half 
 No, I think what you're describing is the air exchange. I'm really not sure what you're describing.
 
 [01:56:42] Caller 21 (Clark):  
-Okay, but it it was these things that have like steam coming out of them. I guess there's like water that still drains down through them.
+Okay, but it was these things that have like steam coming out of them. I guess there's like water that still drains down through them.
 
 [01:56:49] Scott Portzline:  
 Yeah,
@@ -1507,7 +1507,7 @@ I appreciate your call, sir. Thank you, and that's why I thought this was a very
 Hi. Hi, how's it going? Fine. I have a question for you. Sure. Actually, a couple quick ones. This is Ed from Rocky again. Yes. I'm wondering, how you like that Super Bowl? I loved it. Packers really took care of business, didn't they? Yes. Okay. yeah, I was wondering if you do that Chupacabra voice.
 
 [02:12:36] Art Bell:  
-Chupacabra? Oh, you mean the scream or whatever it was? Ah, no, that isn't a Chupacabra scream, sir. Oh. That's a Bigfoot scream. Oh yeah. I get mixed up. Yeah. Right. Well, I'll try and get it on for you. Yes, I've got it here, but it it causes domestic animals to have bad moments, and I hear about it always when I do it. First time caller line, you're on the air.
+Chupacabra? Oh, you mean the scream or whatever it was? Ah, no, that isn't a Chupacabra scream, sir. Oh. That's a Bigfoot scream. Oh yeah. I get mixed up. Yeah. Right. Well, I'll try and get it on for you. Yes, I've got it here, but it causes domestic animals to have bad moments, and I hear about it always when I do it. First time caller line, you're on the air.
 
 [02:13:01] Caller 26:  
 Hi, this is Chicken over here, the beach Delaware. Yes, sir. I used to live in Wilmington, Delaware, which is not too far from the artificial island plan, which sticks pretty much out into the Delaware River. Right. I always thought it would be so easy for somebody to just go up the Delaware River with, say, a small rocket and blow up Artificial Island. Yeah. Wipe out everything from Philly to, say, Cape May. I know.
@@ -1974,7 +1974,7 @@ Look, I don't have the slightest idea. I just had them on the air, and the catal
 I thought maybe it had pictures in it or something.
 
 [02:39:08] Art Bell:  
-Oh, it it does. It's got diagrams.
+Oh, it does. It's got diagrams.
 
 [02:39:10] Caller 36 (Doc):  
 Oh, really?

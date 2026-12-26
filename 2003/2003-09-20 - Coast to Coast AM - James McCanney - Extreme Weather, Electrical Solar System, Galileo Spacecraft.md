@@ -483,7 +483,7 @@ Oh
 Yeah. And you said tunnel through the atmosphere. What are they doing specifically?
 
 [00:54:05] James McCanney:  
-Well, it it works like this. A Tesla coil is an amplifier, and it's also like a transformer.
+Well, it works like this. A Tesla coil is an amplifier, and it's also like a transformer.
 
 [00:54:11] Art Bell:  
 Mm-hmm.
@@ -575,7 +575,7 @@ Well, there's two ideas. One is that they didn't know what they were doing, and 
 But I mean, you don't. Are you stating you believe that was their intent? That was their motive.
 
 [00:59:48] James McCanney:  
-They were. They were trying to figure out if this, how to work. In fact, that's what you you started by saying. Wouldn't our government, for their own purposes,
+They were. They were trying to figure out if this, how to work. In fact, that's what you started by saying. Wouldn't our government, for their own purposes,
 
 [00:59:58] Art Bell:  
 I did say that. Yeah.
@@ -857,7 +857,7 @@ Hard to believe.
 That's hard to believe.
 
 [01:24:14] James McCanney:  
-Yeah, you you can't breathe at that pressure. You know, I mean, talk about having a bad air day.
+Yeah, you can't breathe at that pressure. You know, I mean, talk about having a bad air day.
 
 [01:24:20] Unknown Speaker 1:  
 Yeah.
@@ -1668,7 +1668,7 @@ Well, any way you can produce electricity, you can produce hydrogen. Just be car
 Well, that was from the aluminum paint, not from hydrogen. They've shot incendiary bullets into hydrogen tanks, and they don't go off.
 
 [02:26:38] James McCanney:  
-Well, I wouldn't want to be near one, but actually, it is a like gasoline. It it can be made into a safe fuel.
+Well, I wouldn't want to be near one, but actually, it is a like gasoline. It can be made into a safe fuel.
 
 [02:26:45] Caller 8 (Dave):  
 Well, it's so light that it escapes from every pore.
@@ -2111,7 +2111,7 @@ Wait a minute. I have a mathematical model.
 All right, listen, sir. Do you have a question for my guest?
 
 [02:47:02] Caller 13 (Jim):  
-Well, I would just ask him what would what would happen if you could put a black hole inside of a tornado or or a hurricane?
+Well, I would just ask him what would what would happen if you could put a black hole inside of a tornado or a hurricane?
 
 [02:47:08] Art Bell:  
 All right. Well, James, you want to try and tackle that one?

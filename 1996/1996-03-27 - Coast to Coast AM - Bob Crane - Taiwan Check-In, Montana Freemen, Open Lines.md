@@ -2558,7 +2558,7 @@ Art, it has to do with the fact that they feel like the government's being tyran
 Oh, that's BS. That's absolute. That's absolute BS.
 
 [02:54:52] Caller 25:  
-Well, it it is, but in their opinion,
+Well, it is, but in their opinion,
 
 [02:54:54] Art Bell:  
 no, no, no, no, no, no.

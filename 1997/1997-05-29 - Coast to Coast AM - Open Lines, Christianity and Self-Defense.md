@@ -2380,7 +2380,7 @@ Oh, I know, I know. It's like it's like a, I don't know, kind of a dumb analogy,
 Oh yes.
 
 [02:14:07] Caller 30:  
-Same thing, but except with. I'm not going to say, you know, for all those animal rights activists or whatever that might be listening, but the human mind's more evolved than a deer. You know, you can basically say that. You know, put a, you know, pin on that one. You know, so it it only stands to reason that would be tuned into, I don't know, our band would be much wider, so to speak.
+Same thing, but except with. I'm not going to say, you know, for all those animal rights activists or whatever that might be listening, but the human mind's more evolved than a deer. You know, you can basically say that. You know, put a, you know, pin on that one. You know, so it only stands to reason that would be tuned into, I don't know, our band would be much wider, so to speak.
 
 [02:14:31] Art Bell:  
 You're right. The only solution may be throwing a large quantity of AM virgins into erupting volcanoes. That may calm things down.

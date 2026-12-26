@@ -74,7 +74,7 @@ I
 Do. I do. I do. Is the answer
 
 [00:16:53] Caller 1:  
-Right? And you would know that he he had always said that Jesus was the master and Jesus was the way. So, well, then
+Right? And you would know that he had always said that Jesus was the master and Jesus was the way. So, well, then
 
 [00:17:02] Art Bell:  
 Why not? I'd rather. Then why not quote the master? Why quote Cayce? Quote the master. Well, you want to combat Lucifer, go to the big guy.
@@ -926,7 +926,7 @@ Yes.
 And the thing that will make this happen is the time machine. The time machine is going to be given to the U.S. government, and it will be protected by nuclear weapons.
 
 [01:12:17] Art Bell:  
-It's going to be well. You you have the plans for it, or did I just hear you say a moment ago that you have built it?
+It's going to be well. You have the plans for it, or did I just hear you say a moment ago that you have built it?
 
 [01:12:25] Aaron C. Donahue:  
 There are both plans. A prototype right now is being explored. There are two plans. One involves human DNA and a light switching mechanism, and you have you also have a neural net using computer systems, and they're set in separate areas all over the world, and they can be all over the United States as well. Right now, we have people working on the neural net. There's a problem with technology. It's being developed as I'm talking to you now, and by the way, I'm funding right now. This is coming out of my pocket. I'm funding research into two areas. One, this light switching mechanism, which is a photonics problem. Photonics experts are dealing, and nanotechnologists. This is their problem. These are the engineers. These are the people who specialize in areas that will help make this happen quickly. We have the technology right now, today, to make it happen. What we do is we take human DNA and we use a light switching mechanism. Now, this is so efficient. What we're doing is we're measuring the difference when these samples of genetic material match resonance with one another in different locations. Yes. We can measure the difference by stimulating them, and I'm not going to give the secret out here on air. I can't do it. Won't do it. But there's a way to stimulate this.
@@ -1094,7 +1094,7 @@ I don't know why. The thing is, Ed took me out of that movie behind my back for 
 Well, it was a very good movie, actually. I thought it was excellent.
 
 [01:25:30] Aaron C. Donahue:  
-I didn't like it, of course. You know, as a biased opinion, I thought it was terrible because they they injected this idea of Christ and everything and redemption and all it. They took me out of the movie. I'm still in the movie technically. My name's in the screen in the credits.
+I didn't like it, of course. You know, as a biased opinion, I thought it was terrible because they injected this idea of Christ and everything and redemption and all it. They took me out of the movie. I'm still in the movie technically. My name's in the screen in the credits.
 
 [01:25:45] Art Bell:  
 Oh, is it really?
@@ -1106,7 +1106,7 @@ Yes. So I'm technically still there. However, when when it was found out that I 
 Oh, I hate to disagree with you. I thought it was quite good. I really did. I thought it was quite good.
 
 [01:26:14] Aaron C. Donahue:  
-For us in this field, we love stuff like this. But for the real movie critics out there, the acting was terrible. It was one of the worst. It made Aaron Eckhart look it virtually destroyed his career. He's trying to bounce back from it. Kingsley was great. Carrie Moss, all of them had a terrible time after this because they did an awful job in that movie, and everyone just did a it was it was choppy it was it was it was basically a terrible movie. I would have done it completely different, but you see, I didn't have much say there. Ed did, and Ed put me on the cutting room floor, and they injected the scene where you have the remote viewer on his you know in a church. They they did that on purpose. If you know the inside story here, you realize what's really going on here. It was revenge. Ed put me on the cutting room floor. These people fell for it, and I cursed them. You're not having very good luck since since that time, by the way. But I do see people dying now, so I don't want that to happen. I want all of it to stop. So my magicians are listening to me, and this curse is hereby ended. So you made the balance right by helping me out here, Art. So there's no more curse upon you.
+For us in this field, we love stuff like this. But for the real movie critics out there, the acting was terrible. It was one of the worst. It made Aaron Eckhart look it virtually destroyed his career. He's trying to bounce back from it. Kingsley was great. Carrie Moss, all of them had a terrible time after this because they did an awful job in that movie, and everyone just did a it was it was choppy it was it was it was basically a terrible movie. I would have done it completely different, but you see, I didn't have much say there. Ed did, and Ed put me on the cutting room floor, and they injected the scene where you have the remote viewer on his you know in a church. They did that on purpose. If you know the inside story here, you realize what's really going on here. It was revenge. Ed put me on the cutting room floor. These people fell for it, and I cursed them. You're not having very good luck since since that time, by the way. But I do see people dying now, so I don't want that to happen. I want all of it to stop. So my magicians are listening to me, and this curse is hereby ended. So you made the balance right by helping me out here, Art. So there's no more curse upon you.
 
 [01:27:22] Art Bell:  
 All right.
@@ -1298,7 +1298,7 @@ By the way, by the way, by by the way, you may recall Ed said that he remote rem
 No one ever is, and I mean that from the deepest core of my being.
 
 [01:41:27] Art Bell:  
-So you you believe he did have an encounter then?
+So you believe he did have an encounter then?
 
 [01:41:31] Aaron C. Donahue:  
 Ed knows that he turned his back on the father of the human race. He just doesn't understand it yet. He will come to understand it in time. Traitors are not treated very well.
@@ -1532,7 +1532,7 @@ Where'd you go? Oh no! Oh, there you are. Okay, go ahead, ma'am. I'm sorry.
 Hi. Did did did you just hear me before?
 
 [01:56:25] Art Bell:  
-Yes. Yes. You you said you got very excited
+Yes. Yes. You said you got very excited
 
 [01:56:27] Caller 10 (Fargo):  
 About Ed Dames and the whole possibility of being able to remote view. And as time went on, and it seemed like much of what he was saying wasn't panning out, and you know, being off by a thousand miles and calling it hits. And I, you know, I then heard you interviewing Aaron, and I thought, hmm, maybe there's something a bit better. So Aaron, now that you've gotten me and probably a bunch of other people excited about this PAN, I go to your website and it's really unclear. Are you actually about teaching it? Is there some way that we can actually learn this from you?
@@ -1937,7 +1937,7 @@ Very afraid. This has been a problem that has been encroaching on us. These spir
 Aaron, I once had a Satanist on the program that I'll never forget. A young lady. I don't know if you ever heard a replay of this, or you heard the original program, or maybe never heard it all at all. But she was a Satanist, and she said that she was working as hard as she could to see to it that her young child would join her in hell.
 
 [02:18:25] Aaron C. Donahue:  
-For her, that may be real. To me, it's symbolic. Now, I was a Satanist. I mean, I practiced the seven deadly sins, and I I did so honestly. That's what I love about the Satanists. They're honest about it, whereas a Christian often is a hypocrite.
+For her, that may be real. To me, it's symbolic. Now, I was a Satanist. I mean, I practiced the seven deadly sins, and I did so honestly. That's what I love about the Satanists. They're honest about it, whereas a Christian often is a hypocrite.
 
 [02:18:38] Art Bell:  
 Well, that's that. There's something to that.
@@ -2108,7 +2108,7 @@ Yes, but let me do ask this. How have your parents reacted, if it's not too pers
 Oh well, I'll tell you. Originally, they were born-again Christians, and hidden within that, and they refused their own psychic abilities for the longest time. And I deprogrammed them of their religion in about five minutes. Took me five minutes to deprogram them, and now they were instantly reborn, and aware, and awake, and now their spiritual eyes wide opening, and they're amazed and alive and happy, and they're growing spiritually on a daily basis. They're excited by life.
 
 [02:24:06] Art Bell:  
-So you you you reprogrammed your born-again Christian parents in five minutes.
+So you reprogrammed your born-again Christian parents in five minutes.
 
 [02:24:12] Aaron C. Donahue:  
 I can do it to anyone in five minutes. Yes.

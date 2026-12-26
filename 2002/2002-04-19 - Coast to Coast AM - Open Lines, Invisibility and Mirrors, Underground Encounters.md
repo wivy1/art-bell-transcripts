@@ -637,7 +637,7 @@ It was like a reflection in the mirror, but it was very blurry. I couldn't make 
 Okay. It
 
 [00:49:54] Caller 8 (Kelly):  
-Was, you know, it was almost like you might describe seeing something in a dream. You you can see it, but not totally clear.
+Was, you know, it was almost like you might describe seeing something in a dream. You can see it, but not totally clear.
 
 [00:50:01] Art Bell:  
 Okay. Okay,
@@ -1898,7 +1898,7 @@ Mirror. Your energy was being pulled into the mirror.
 Yes, it's a it was it's a very strange sensation. That's the only way I can really express it. And I thought, oh well, okay, let's see. I mean, it wasn't that I was standing in there saying, "Okay, come on, let's go and let's do everything."
 
 [02:08:47] Art Bell:  
-So, so you you let it go. What happened?
+So, so you let it go. What happened?
 
 [02:08:48] Caller 22 (Trace):  
 Yes. Well, I had a past life as an Indian woman, and it went through from when I was born to when I died.
@@ -2488,7 +2488,7 @@ No, no, not at all. It was. It was just. It was it was just an event in my life,
 Holy mackerel!
 
 [02:36:56] Caller 28 (Jeremy):  
-So it was it was pretty it was definitely interesting. I had another quick story I had I just had to tell you about that's a little off the subject, but definitely in a similar vein. It happened to my cousin. I'll make it quick. He's a guitar player and a songwriter in Nashville, and when he he gets ideas, he'll pick up his acoustic guitar and play his little miniature cassette recorder, and just put it on his leg and strum a melody. Right. And he was just playing a song that he was coming up with, and he does this all the time. And and he he took a moment to put the guitar down before he stopped it, so there was a space at the end where it was completely blank, and he listened to himself playing. And as he got to the end of the guitar playing, just about to turn it off, and he heard a voice on the recorder. And it it was a a very it was it was kind of in the background. It was staticky, but he heard a like very irrational sounding voice say, "Get me out of here! Get me out of here! Get get me out of here!" You know, like completely freaked out, saying, "Get me out of here! Get me out of here!" And it completely freaked my cousin out.
+So it was it was pretty it was definitely interesting. I had another quick story I had I just had to tell you about that's a little off the subject, but definitely in a similar vein. It happened to my cousin. I'll make it quick. He's a guitar player and a songwriter in Nashville, and when he he gets ideas, he'll pick up his acoustic guitar and play his little miniature cassette recorder, and just put it on his leg and strum a melody. Right. And he was just playing a song that he was coming up with, and he does this all the time. And and he took a moment to put the guitar down before he stopped it, so there was a space at the end where it was completely blank, and he listened to himself playing. And as he got to the end of the guitar playing, just about to turn it off, and he heard a voice on the recorder. And it it was a a very it was it was kind of in the background. It was staticky, but he heard a like very irrational sounding voice say, "Get me out of here! Get me out of here! Get get me out of here!" You know, like completely freaked out, saying, "Get me out of here! Get me out of here!" And it completely freaked my cousin out.
 
 [02:37:58] Art Bell:  
 Yeah, I'm sure it did.
@@ -2952,7 +2952,7 @@ Certainly is. Good morning, everybody. This is Art Bell. Let's go directly back 
 Just under a mile and a half, right?
 
 [03:01:42] Art Bell:  
-A mile and a half down, and you you located this craft, which was a triangular in shape, and you were seeing the back portion of it.
+A mile and a half down, and you located this craft, which was a triangular in shape, and you were seeing the back portion of it.
 
 [03:01:50] Caller 31 (Mark):  
 Right at this at this point, we we'd come over almost what you I would best describe as broadside to to the craft. The nose, what I would determine is the nose end was submerged in mud.
@@ -3183,19 +3183,19 @@ That again, it's just. Did
 You confirm its size when it came up as being roughly the size of, say, an F-14?
 
 [03:18:23] Caller 31 (Mark):  
-Right. It it was a little bit actually a little bit longer. Longer than the aircraft would be probably eight six to eight feet. I would say in excess of what you would anticipate for F-14. Well,
+Right. It was a little bit actually a little bit longer. Longer than the aircraft would be probably eight six to eight feet. I would say in excess of what you would anticipate for F-14. Well,
 
 [03:18:39] Art Bell:  
 Colonel, Colonel, a straight out question is: Do you believe that you recovered an alien craft?
 
 [03:18:46] Caller 31 (Mark):  
-I've never, you know, I've had conversation with the individual, my friend, that actually was there. We're still in contact quite often. I can't definitively say that it was. I can only say that it it was a an object that didn't belong there, and certainly would not have belonged there 30 or 40 years prior to when we were on site. And no visible means of you know, if you anticipate it was an aircraft and I saw a cockpit, I would say it was definitely somebody's here that was in development. But but technology would not allow you to fly such a craft 30 or 40 years ago without some type of visual.
+I've never, you know, I've had conversation with the individual, my friend, that actually was there. We're still in contact quite often. I can't definitively say that it was. I can only say that it was a an object that didn't belong there, and certainly would not have belonged there 30 or 40 years prior to when we were on site. And no visible means of you know, if you anticipate it was an aircraft and I saw a cockpit, I would say it was definitely somebody's here that was in development. But but technology would not allow you to fly such a craft 30 or 40 years ago without some type of visual.
 
 [03:19:30] Art Bell:  
 You ever, and I don't suppose you did, get feedback on any of the missions like that one?
 
 [03:19:38] Caller 31 (Mark):  
-No, basically, once the recovery is over, we we were not involved in not only this this vehicle, any vehicle, and some were quite obvious. We recovered some Korean aircraft. We've never heard back. Well, once they're recovered, they're taken for analysis. We're no longer involved in the process.
+No, basically, once the recovery is over, we were not involved in not only this this vehicle, any vehicle, and some were quite obvious. We recovered some Korean aircraft. We've never heard back. Well, once they're recovered, they're taken for analysis. We're no longer involved in the process.
 
 [03:19:58] Art Bell:  
 Yeah, you did your job. All right.
@@ -3213,7 +3213,7 @@ Right. The one lieutenant commander and I are still very much in communication.
 And what does he think? What are his what conclusions? I mean, what is when you're sitting around having a beer or something, and you're talking? What does he think you brought up?
 
 [03:20:23] Caller 31 (Mark):  
-He believes that it it was something extraterrestrial. He very much firmly believes that it was. And there was one there was one other individual on the original dive. It was a weapons officer. He immediately was of that belief. He's the one that kind of started that conversation with him. Can
+He believes that it was something extraterrestrial. He very much firmly believes that it was. And there was one there was one other individual on the original dive. It was a weapons officer. He immediately was of that belief. He's the one that kind of started that conversation with him. Can
 
 [03:20:44] Art Bell:  
 You can you put me in touch with either one of those people?
@@ -3413,7 +3413,7 @@ Military weather control. The Indiana Hum, Planet X, Earth Changes, Underground 
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [03:29:24] Art Bell:  
-Well, this kind of talk radio, you you just never know what's going to happen, and that was a an ideal example of that. You never know what you're going to just run into, like a bomb going off. That's just kind of like what that was. I have the lieutenant commander's name. They've got sketches. The lieutenant commander is willing to come on the air. Doesn't get much better than that. So depend on the fact that I will a follow up, and we'll probably be interviewing that lieutenant commander, assuming that he's willing to talk, and certainly Mark thought so. So, seems to me the next logical step. I will follow up.
+Well, this kind of talk radio, you just never know what's going to happen, and that was a an ideal example of that. You never know what you're going to just run into, like a bomb going off. That's just kind of like what that was. I have the lieutenant commander's name. They've got sketches. The lieutenant commander is willing to come on the air. Doesn't get much better than that. So depend on the fact that I will a follow up, and we'll probably be interviewing that lieutenant commander, assuming that he's willing to talk, and certainly Mark thought so. So, seems to me the next logical step. I will follow up.
 
 [03:32:09] Art Bell:  
 Again, back into the wild night, and I mean wild. East of the Rockies, you're on the air. Hello.
@@ -3541,7 +3541,7 @@ I have that locked. Thank you very much.
 Hi, thanks, Art.
 
 [03:35:57] Art Bell:  
-Take care. That's. I had to resort to that, you know, radar detectors. Those are really good ones, and they they can see way past the horizon. So I I can't personally detect it, but I you know I do that with the machine very well, very handily. West of the Rockies, you're on the air. Hello.
+Take care. That's. I had to resort to that, you know, radar detectors. Those are really good ones, and they can see way past the horizon. So I can't personally detect it, but I you know I do that with the machine very well, very handily. West of the Rockies, you're on the air. Hello.
 
 [03:36:17] Caller 34:  
 Good morning, Mr. Bell.
@@ -3631,7 +3631,7 @@ Well, oh sure, sell somebody else your problem.
 So not everyone that's experiencing these things are intentionally sitting in front of a mirror wanting things to happen or
 
 [03:39:50] Art Bell:  
-See. Your point is well made, and it it kind of cozies up very well with this lady's research, Donna Higbee, that I've been reading about tonight. I'm going to obviously try and pursue her as a guest, but she's doing deep research in these areas, and in almost every case, she has cited and documented. It's all been involuntary.
+See. Your point is well made, and it kind of cozies up very well with this lady's research, Donna Higbee, that I've been reading about tonight. I'm going to obviously try and pursue her as a guest, but she's doing deep research in these areas, and in almost every case, she has cited and documented. It's all been involuntary.
 
 [03:40:12] Caller 34:  
 Right.
@@ -3675,7 +3675,7 @@ Oh, what rocks
 Now? The lava rocks from Hawaii.
 
 [03:40:44] Art Bell:  
-Oh, yeah. I'm told that you you cannot take them off the island if you do bad, very, very bad luck.
+Oh, yeah. I'm told that you cannot take them off the island if you do bad, very, very bad luck.
 
 [03:40:53] Caller 35:  
 Yeah, I actually had a friend bring me one once, and.
@@ -3747,7 +3747,7 @@ Have you ever tried it again or anything like that?
 No, it'd have to be the right circumstance.
 
 [03:43:01] Art Bell:  
-That's incredible. That's really incredible. So you you successfully boarded a plane, took a flight, found a seat.
+That's incredible. That's really incredible. So you successfully boarded a plane, took a flight, found a seat.
 
 [03:43:10] Caller 35:  
 I landed before my friends, too.

@@ -483,7 +483,7 @@ You want never to be put in that situation.
 Yeah, but you remember the movie? They threw pictures of the women and children down on the table. They threw down copies of the Constitution and the Bill of Rights, and they said, "Look here, these are U.S. citizens you're talking about."
 
 [00:24:14] Ken Goddard:  
-That's right. And you guys decide: Do you you set up something equivalent to martial law to try to stop the spread, or do you not? Let's hope we're not put in those situations. Those those are terrifying.
+That's right. And you guys decide: Do you set up something equivalent to martial law to try to stop the spread, or do you not? Let's hope we're not put in those situations. Those those are terrifying.
 
 [00:24:28] Art Bell:  
 Well, how would you, as a scientist, what would I do? Well, how would you even in a you you take Phoenix for example, spread out, sprawling city? Well, you're going to find problems right there, and and to try to create a military force that would be around it to contain it, forget it. You can't. No. Somebody and the natural human thing is to flee, to run from something that's threatening him. You're damn right. And the more security they put up, the more people try to run. Absolutely. So it's self defeating. So we're talking, we're talking elimination of the city if that behavior is contained by a continent.
@@ -1259,7 +1259,7 @@ Yeah, I'm not a fisheries biologist. I don't know the nature of the vector invol
 Do you know what it is? I've never even heard of whirling disease. It's
 
 [01:11:49] Ken Goddard:  
-If my memory serves me, I I hate to do this on the air because I'm not sure I'm right. I believe it's with the balance of the fish that it'll maintain itself, so
+If my memory serves me, I hate to do this on the air because I'm not sure I'm right. I believe it's with the balance of the fish that it'll maintain itself, so
 
 [01:12:01] Art Bell:  
 They start whirling around
@@ -1396,7 +1396,7 @@ Yes, Rick.
 Hey, I had a question or a topic to bring up. I read several months ago that the way some things are introduced into the into our United States here is because of the spreaders and shipping that comes across the let's say dock in Hong Kong, and then what they theorize is that's how the swine flu got here, is that attaches itself like the barnacles the ships, and then they bring it across to support.
 
 [01:18:02] Ken Goddard:  
-Although keep in mind, we seem to be getting the we keep getting the new variations that come across from Asia. So you you kind of suspect that there is the old human transport as well.
+Although keep in mind, we seem to be getting the we keep getting the new variations that come across from Asia. So you kind of suspect that there is the old human transport as well.
 
 [01:18:14] Art Bell:  
 Uh huh. I mean, I flew. Everybody flies every day. We get plane after plane from Hong Kong and Tokyo and Bangkok and far eastern points, and so sure.

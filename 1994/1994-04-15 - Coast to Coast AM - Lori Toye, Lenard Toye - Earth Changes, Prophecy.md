@@ -175,7 +175,7 @@ Who would not think that? So, after I got the first thousand copies of this map 
 Lori, are you sure that that wasn't just a protective action of your own brain? In other words,
 
 [00:14:42] Lori Toye:  
-No, I'm positive it was not because it happened too frequently. Anyway, what what happened what happened for me is that I began to understand what prophecy is. That that of course we were dealing with Earth changes material, but that this was a work of prophecy. And so I looked up the word prophecy and what prophecy means. And for anyone listening out there, if you really want to grow and and take on a transformational journey, get yourself a very good dictionary, even dated past the 30s. Start looking up the meaning of words and what they say because the spoken word is really powerful. So I looked at the word prophecy, and I'm going to give you the noun.
+No, I'm positive it was not because it happened too frequently. Anyway, what what happened what happened for me is that I began to understand what prophecy is. That that of course we were dealing with Earth changes material, but that this was a work of prophecy. And so I looked up the word prophecy and what prophecy means. And for anyone listening out there, if you really want to grow and take on a transformational journey, get yourself a very good dictionary, even dated past the 30s. Start looking up the meaning of words and what they say because the spoken word is really powerful. So I looked at the word prophecy, and I'm going to give you the noun.
 
 [00:15:32] Art Bell:  
 All right.
@@ -348,7 +348,7 @@ Yeah. Where does that place you?
 [00:26:15] Lori Toye:  
 We're up on a range of mountains near the White Mountains on the Mogollon Rim, which is a granite formation. And they say, which this is one thing I have found out in working with Earth Changes prophecies, that living in areas where there's granite formations, it is safer in terms of if you're hunting for a safe place to look to live.
 
-Primarily because basalt rock explodes under pressure, particularly if you get the grinding of tectonic plates and that kind of activity going on with major Earth changes. You you get an earthquake, say above an eight point. It some of that basalt will just turn into ash. In fact, most of Oregon is covered by basalt flows.
+Primarily because basalt rock explodes under pressure, particularly if you get the grinding of tectonic plates and that kind of activity going on with major Earth changes. You get an earthquake, say above an eight point. It some of that basalt will just turn into ash. In fact, most of Oregon is covered by basalt flows.
 
 [00:27:08] Art Bell:  
 All right. Now, when might this happen? Do you have any idea? Does your prophecy give any timeline at all?
@@ -881,7 +881,7 @@ This is business. She's doing a business on your show.
 Well, I know, but there are limits. I mean, you you can certainly ask whether it's a high-profit item or you know whatever you want, but I'm not going to have her.
 
 [01:00:18] Caller 3:  
-All right, then I have another question for her. You you said that these are you're claiming to be a prophet now. You're taking notes as being a prophet simply because you feel a prophet, according to your definition, is because of your inner a prophet is something that's inside of you.
+All right, then I have another question for her. You said that these are you're claiming to be a prophet now. You're taking notes as being a prophet simply because you feel a prophet, according to your definition, is because of your inner a prophet is something that's inside of you.
 
 [01:00:37] Lori Toye:  
 A connection to the great inner self.
@@ -1953,7 +1953,7 @@ Yes, Chet Snow is a friend of mine.
 Oh, good.
 
 [01:56:19] Lori Toye:  
-And his work is incredible. He he hypnotized 1,000 people, and instead of doing past life regression, he did future life progression.
+And his work is incredible. He hypnotized 1,000 people, and instead of doing past life regression, he did future life progression.
 
 [01:56:28] Caller 22:  
 Right, that's what I understand.

@@ -245,7 +245,7 @@ Well, you know, the thing is, is at one point it it sounds where I am now in my 
 All right. I remember how Peter Pan got out his window. How'd you get out? How do you? I mean, how do they get you from point A, your bedroom, to point B? I presume their craft.
 
 [00:21:40] Michelle LaVigne:  
-Well, generally there's usually a beam of light coming from the craft and I can't say that I remember this every single time I'm picked up, but I do remember it quite often. The craft is usually somewhere around the area. The beam of light that comes into the room attaches to the craft, and when you step into the beam of light, you you just sort of float towards it, and you float relatively quickly. You pass through solid objects, and I know that's hard to believe, but you just pass right through walls and windows, and you appear in the craft, standing on a piece of the floor seems to close up underneath you.
+Well, generally there's usually a beam of light coming from the craft and I can't say that I remember this every single time I'm picked up, but I do remember it quite often. The craft is usually somewhere around the area. The beam of light that comes into the room attaches to the craft, and when you step into the beam of light, you just sort of float towards it, and you float relatively quickly. You pass through solid objects, and I know that's hard to believe, but you just pass right through walls and windows, and you appear in the craft, standing on a piece of the floor seems to close up underneath you.
 
 [00:22:19] Art Bell:  
 You know, you listen to Linda Moulton Howe, I'm sure, who was on the on the air prior to yourself,
@@ -329,7 +329,7 @@ All right.
 Well, this is good. I asked for detail, and you're giving me exactly what I wanted-a lot of detail-and your your recollection recollection seem very sharp. Now, they so there you are. They get you on an examination table, or do you hop up there by yourself?
 
 [00:25:12] Michelle LaVigne:  
-Well, it it depends on what kind of a mood I'm in. Actually, usually, though, I know that if I just go along with it and get it over with, it's a lot easier than fighting it and ending up with a headache. So, generally, I'll walk into the room and I'll sit on the table. Lots of times, lots of times there's a memory lapse. I'll be in my bedroom. I'll know they're in the room. They'll wake me up. I'll see the light. Next thing you know, I'm on the table. So some so sometimes I'm not given the choice. Let me think. Let me see. So then when I'm put on the table, generally the taller being, the one that a lot of people have like a taller being in events. You know, instead of just the little grays, they have the taller gray also.
+Well, it depends on what kind of a mood I'm in. Actually, usually, though, I know that if I just go along with it and get it over with, it's a lot easier than fighting it and ending up with a headache. So, generally, I'll walk into the room and I'll sit on the table. Lots of times, lots of times there's a memory lapse. I'll be in my bedroom. I'll know they're in the room. They'll wake me up. I'll see the light. Next thing you know, I'm on the table. So some so sometimes I'm not given the choice. Let me think. Let me see. So then when I'm put on the table, generally the taller being, the one that a lot of people have like a taller being in events. You know, instead of just the little grays, they have the taller gray also.
 
 [00:25:55] Art Bell:  
 Okay, I was going to ask you to describe the beings, but I kind of want to know what are they
@@ -838,7 +838,7 @@ Now. No, I mean about your regressions, your stories. Did you get the impression
 Oh yeah, and and through the regression and and I keep in touch with John to this day. I attend his support group meetings. I work with Pierre. I send them an awful lot of referrals. I speak to them on the phone often. I went to their Christmas party. He really doesn't treat me like I'm a crackpot. He treats me with respect. He asked me he when he has different things. As a matter of fact, the film of some interviews he did in South Africa, he asked me to view them. I have to qualify that by saying not just me. There were several people there,
 
 [00:59:11] Michelle LaVigne:  
-But I I feel that John has always treated me with respect, and that if I were a crackpot, in John's eyes, that he probably would have let me go the way of several other people who have come into his company.
+But I feel that John has always treated me with respect, and that if I were a crackpot, in John's eyes, that he probably would have let me go the way of several other people who have come into his company.
 
 [00:59:24] Art Bell:  
 You know, I'm sure. All right, with that in mind.
@@ -982,7 +982,7 @@ Yes,
 Then you think that you'd see their lives start to fall apart as they learn to as they work with this and to handle this that that and it would start taking over them and you'd start to see them deteriorate physically, mentally, spiritually, and actually just the opposite happens.
 
 [01:06:17] Art Bell:  
-And they they invigorate, they grow spiritually. All right, Michelle, hold on, it's break time. We'll try to concentrate more on the phones when we come back. My guest is Michelle LaVigne. She has written the Alien Abduction Survival Guide, and she has the experience to know what she's talking about. More in a moment. I'm going to read you something. I think you'll find this intriguing from Sacramento, California. Michelle, I've had several experiences with E.T.s. One incident that remains unsolved in 1978 is I had a dream I was being examined by an E.T. Believe it or not, after that, my wife began producing milk. She went to the doctor two weeks later, only to find that she was not pregnant at that time. Shortly thereafter the milk stopped. Weird, huh?
+And they invigorate, they grow spiritually. All right, Michelle, hold on, it's break time. We'll try to concentrate more on the phones when we come back. My guest is Michelle LaVigne. She has written the Alien Abduction Survival Guide, and she has the experience to know what she's talking about. More in a moment. I'm going to read you something. I think you'll find this intriguing from Sacramento, California. Michelle, I've had several experiences with E.T.s. One incident that remains unsolved in 1978 is I had a dream I was being examined by an E.T. Believe it or not, after that, my wife began producing milk. She went to the doctor two weeks later, only to find that she was not pregnant at that time. Shortly thereafter the milk stopped. Weird, huh?
 
 [01:07:18] Michelle LaVigne:  
 Actually, it's pretty common.
@@ -997,7 +997,7 @@ Abduction experience. There's his wife obviously must have had an abduction expe
 Right.
 
 [01:07:26] Michelle LaVigne:  
-To find out that they're lactating after an experience. theory is that they could have been carrying a fetus for the ETs, and after the fetus was taken, just like in a normal pregnancy, after the baby is born, or just before the mother stops lactating to provide sustenance to the baby, it could also be that the hormones after a fetus is delivered are such that the woman stops to lactate for several days after. It it actually happens to many women, and many women are sort of embarrassed to talk about it.
+To find out that they're lactating after an experience. theory is that they could have been carrying a fetus for the ETs, and after the fetus was taken, just like in a normal pregnancy, after the baby is born, or just before the mother stops lactating to provide sustenance to the baby, it could also be that the hormones after a fetus is delivered are such that the woman stops to lactate for several days after. It actually happens to many women, and many women are sort of embarrassed to talk about it.
 
 [01:08:01] Art Bell:  
 Sure. Well, I can imagine. Sure. East of the Rockies, you're on the air with Michelle LaVigne. Where are you calling from, please? Nashville. Nashville. All right. Good.
@@ -1006,7 +1006,7 @@ Sure. Well, I can imagine. Sure. East of the Rockies, you're on the air with Mic
 Yes, I'd like to ask Michelle. Michelle, how long were you gone? Pretty much the same amount of time. I've got two Art. All right. Were you gone pretty much the same amount of time every time, or was it different amount of time?
 
 [01:08:20] Michelle LaVigne:  
-Well, it it really varies from time to time. It's hard to say when you're sleeping, you know. I mean, if I go to bed at ten o'clock or whatever, and I get up at six the next morning, and I had an event during the night, I really probably would wouldn't be aware of how long I was gone, whether it was one hour, two hours, three hours, whatever.
+Well, it really varies from time to time. It's hard to say when you're sleeping, you know. I mean, if I go to bed at ten o'clock or whatever, and I get up at six the next morning, and I had an event during the night, I really probably would wouldn't be aware of how long I was gone, whether it was one hour, two hours, three hours, whatever.
 
 [01:08:37] Art Bell:  
 Or whether the time spent there was relevant to the time spent away.
@@ -1045,7 +1045,7 @@ Tone deaf. There we go. Yeah.
 It's a good point, and it's a good point, and and I guess you wouldn't really have any way of knowing for sure whether you had it right.
 
 [01:10:14] Michelle LaVigne:  
-Right. you know, going a half tone up, a half tone down from it. but really, I did practice with the piano. You know, hitting the piano and listening to the sound of the piano and matching it and everything, and and it was a lot of trouble to go through to test. test this particular
+Right. you know, going a half tone up, a half tone down from it. but really, I did practice with the piano. You know, hitting the piano and listening to the sound of the piano and matching it and everything, and it was a lot of trouble to go through to test. test this particular
 
 [01:10:31] Michelle LaVigne:  
 Theory, but it's something that you do. You get obsessed with these little things. You want to find out, you know.

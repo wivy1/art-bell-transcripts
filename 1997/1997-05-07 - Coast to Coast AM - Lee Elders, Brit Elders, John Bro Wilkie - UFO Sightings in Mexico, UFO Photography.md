@@ -632,7 +632,7 @@ Traveling from Guadalajara to Mexico City. It was a night flight. It arrived Mex
 There have also been a lot of near collisions and avoidances taken by commercial aircraft in the Mexico City area to avoid UFOs. Correct.
 
 [01:02:50] Lee Elders:  
-Well, it's so serious right now, Art, that the pilots' association in Mexico they're demanding answers. They want to know what in the world is going on. It's tremendous danger to them, and so they're demanding answers. Nobody can give them any answers. They've come to Jaime. Jaime has set up a lecture series with them. The last event he had over 300 pilots that attended this event, and they're concerned because not only is something in the way of their commercial aircraft, but also they're getting erroneous readings from their instruments. Instruments, for example, we we have two air traffic controllers that went on camera with us, and they did so at great danger for their job because it's like an FAA situation there as well, you know, is what we have here.
+Well, it's so serious right now, Art, that the pilots' association in Mexico they're demanding answers. They want to know what in the world is going on. It's tremendous danger to them, and so they're demanding answers. Nobody can give them any answers. They've come to Jaime. Jaime has set up a lecture series with them. The last event he had over 300 pilots that attended this event, and they're concerned because not only is something in the way of their commercial aircraft, but also they're getting erroneous readings from their instruments. Instruments, for example, we have two air traffic controllers that went on camera with us, and they did so at great danger for their job because it's like an FAA situation there as well, you know, is what we have here.
 
 [01:03:46] Art Bell:  
 Boy, they sure won't do it here.
@@ -908,7 +908,7 @@ Yeah, these are not bugs. If they're bugs, I don't ever want to see them. I know
 Well, what we're doing is eliminating the direct light and catching the angled light. And as that light is bouncing in all kind of you know spread out directions, it seems to be revealing something that if we did not direct block out the direct light would not be visible to us.
 
 [01:23:36] Art Bell:  
-I believe that. In addition, I believe that I can see a shadow, damn near a shadow, coming from some structure on the lead craft. You you all see that too? Yes. So John, these are incredible photographs, and you may want to send me some more, and we'll have you on independently. But I wanted you to explain to the audience where you got them. and particularly about this one, since we've got it up there for everybody to see. I mean, it's a stopper. You look at it and you go, "Well, you say something that can't be repeated on the radios, what you do?"
+I believe that. In addition, I believe that I can see a shadow, damn near a shadow, coming from some structure on the lead craft. You all see that too? Yes. So John, these are incredible photographs, and you may want to send me some more, and we'll have you on independently. But I wanted you to explain to the audience where you got them. and particularly about this one, since we've got it up there for everybody to see. I mean, it's a stopper. You look at it and you go, "Well, you say something that can't be repeated on the radios, what you do?"
 
 [01:24:12] John Bro Wilkie:  
 Art, if people would go to your website and go to related websites, you have a link to a place called How to Photograph or Videotape UFOs in Your Own Backyard.
@@ -1148,7 +1148,7 @@ Yes. The devil.
 I see. All right. Well, how do you two react when you hear about? When you hear about the religious angle, how do you guys react to that?
 
 [01:34:06] Brit Elders:  
-I don't know that it it plays into it too much, other than creation, exists in everything as far as I'm concerned. And you have to take this on a very very personal level because everyone's religion is different. So I have a tough time attaching any religious aspect to it. There's not enough communication going on with E.T.s to attach anything to it.
+I don't know that it plays into it too much, other than creation, exists in everything as far as I'm concerned. And you have to take this on a very very personal level because everyone's religion is different. So I have a tough time attaching any religious aspect to it. There's not enough communication going on with E.T.s to attach anything to it.
 
 [01:34:28] Art Bell:  
 That's what I would have said. I can't attach anything to it. I don't know what it is, but when we get these kind of clear photographs, I really, really want to know.
@@ -1280,7 +1280,7 @@ No, sir. No drinking. No drugs. And I remember looking over at my sister. And I'
 Right.
 
 [01:39:31] Caller 7:  
-And they brought us out of this room, and I see all these people, and they're like loading us up in some type of transports, and it was it's blank from there. I I I I woke up one afternoon, and a lot of this stuff happens at night for some reason. I woke up one afternoon, and there's this guy. I'm laying on this table, and the gentleman he he was an older guy, looked like a one of those southerners, and here he was dressed in white, and he was sitting down, and I'm like on my stomach, and it was like when he realized that I was awake, he shot something in my back, and I just I just went out.
+And they brought us out of this room, and I see all these people, and they're like loading us up in some type of transports, and it was it's blank from there. I I I I woke up one afternoon, and a lot of this stuff happens at night for some reason. I woke up one afternoon, and there's this guy. I'm laying on this table, and the gentleman he was an older guy, looked like a one of those southerners, and here he was dressed in white, and he was sitting down, and I'm like on my stomach, and it was like when he realized that I was awake, he shot something in my back, and I just I just went out.
 
 [01:40:13] Art Bell:  
 Oh brother.
@@ -1403,7 +1403,7 @@ Ah, okay.
 The animals.
 
 [01:46:54] Art Bell:  
-Yeah, I've got a long article here. It's sickening. I I can't believe that we're doing this.
+Yeah, I've got a long article here. It's sickening. I can't believe that we're doing this.
 
 [01:46:58] Caller 9 (Nancy):  
 Can't we expose the companies that are doing it? I mean, you've got leverage. I'm just a person, you know. You know, with your name and stuff. I mean, couldn't you put it on the website or something?

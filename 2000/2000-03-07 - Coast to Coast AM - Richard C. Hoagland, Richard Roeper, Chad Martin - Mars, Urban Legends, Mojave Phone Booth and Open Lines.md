@@ -90,7 +90,7 @@ Yep. Anyway, the Sunday night of the of the print press preview, the print press
 What?
 
 [00:08:19] Richard C. Hoagland:  
-And this boggles the mind because one of the stories that came wrangling its way out of Disney in terms of an excuse was, well, he got ticked off at some of the reactions of some of the members of the press, and then decided he wasn't going to talk to anybody and and you know got out of Dodge.
+And this boggles the mind because one of the stories that came wrangling its way out of Disney in terms of an excuse was, well, he got ticked off at some of the reactions of some of the members of the press, and then decided he wasn't going to talk to anybody and you know got out of Dodge.
 
 [00:08:35] Art Bell:  
 Okay, they've been having some press previews, right?
@@ -303,7 +303,7 @@ I have a request of my audience coming up in a moment. Stay right there, Richard
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell.
 
 [00:19:31] Art Bell:  
-Well, good morning, everybody. Richard C. Hoagland is here. We're talking about Mission to Mars now. Once again, I need your help, and here's how I need it. If any of you have this new Mission to Mars trailer on tape, videotape, or you can tape it, turn it into an MPEG-3 file and send it to me in email. You'll never know how much I would appreciate that. I'm Art Bell at `mindspring.com`, and I need a copy of this quickly. Consider, consider what's on on this trailer, in authoritative voiceover. Now, ask yourself as I read this: Would NASA approve this? “For 25 years, the government has concealed evidence of a life-like formation on Mars.” Script approval? Then a wide shot of Mars, and then a close-up of the real face on Cydonia. Cydonia. Now you you think about it. You think they would have approved that one? You know the way NASA has been about face on Mars, right? So there are two trailers out there, and I need a copy of this trailer from somebody in the audience. As soon as possible. In a moment, we'll discuss if true what this might mean.
+Well, good morning, everybody. Richard C. Hoagland is here. We're talking about Mission to Mars now. Once again, I need your help, and here's how I need it. If any of you have this new Mission to Mars trailer on tape, videotape, or you can tape it, turn it into an MPEG-3 file and send it to me in email. You'll never know how much I would appreciate that. I'm Art Bell at `mindspring.com`, and I need a copy of this quickly. Consider, consider what's on on this trailer, in authoritative voiceover. Now, ask yourself as I read this: Would NASA approve this? “For 25 years, the government has concealed evidence of a life-like formation on Mars.” Script approval? Then a wide shot of Mars, and then a close-up of the real face on Cydonia. Cydonia. Now you think about it. You think they would have approved that one? You know the way NASA has been about face on Mars, right? So there are two trailers out there, and I need a copy of this trailer from somebody in the audience. As soon as possible. In a moment, we'll discuss if true what this might mean.
 
 All right, now we're going to discuss what all of this may mean right now, actually. All right, now let's think about this. If this trailer is as stated, what might this mean to me? It might mean the following: Touchstone slash Disney is screwing with us all for promotional purposes, and myself and Richard, in particular. It could mean that. It could mean Mr. De Palma is screwing with NASA, which of course would mean that he would have burned his bridges forever with NASA, something you wouldn't think he would do. And that's all I can think it would mean. I mean, either there's some giant promotional brouhaha doing with this second trailer, and it's really aimed at stirring up controversy, which it sure is doing, or and and and ticking off Richard myself, or De Palma has ticked off, really ticked off NASA, and I've not heard any comment from NASA yet, but you just know if it's a real face at Cydonia, either in the trailer or the movie, they're going to be really really pissed. What what have I missed here, Richard?
 
@@ -1217,7 +1217,7 @@ So, also, in other words, you're saying
 Maybe. I'm saying maybe, and it's sort of like the truth is in the eye of the beholder. Now, in one case,
 
 [01:27:38] Art Bell:  
-Well, you you looked, right? So, what have you beheld?
+Well, you looked, right? So, what have you beheld?
 
 [01:27:41] Richard Roeper:  
 I have, all in the name of research. I've spent some time on this. Well, I can give you one case where absolutely there was an image, and that's the movie called The Rescuers, which was released originally in 1977, but was re-released just about one year ago in the in the winter of 1999. And about 38 minutes into the movie, there was a scene where a train is is flying through a town, and in the window of a particular building, you can see a topless woman, and you have to actually freeze frame the VCR because it was exactly two frames out of 110,000 frames in the movie. But sure enough, there was this topless girl, and Disney had to recall 3.4 million copies of the movie because of some animators' prank, and they actually did release a statement saying, "Yep, it's there, and yep, we're sorry, and yep, we're going to recall the movie because this is supposed to be for kids."
@@ -1511,7 +1511,7 @@ Oh, come on, you know what I mean.
 But you know, the rumors about people being buried under home plate or in Jimmy Hoffa's case, maybe the end zone at the Meadowlands have been around forever, but they've never been able to dig up any evidence.
 
 [01:43:26] Art Bell:  
-Well, they they couldn't. He'd be in concrete. There you go. No, as far as I know, it's not true.
+Well, they couldn't. He'd be in concrete. There you go. No, as far as I know, it's not true.
 
 [01:43:31] Caller 2:  
 All right,
@@ -1559,7 +1559,7 @@ All right. What about this Nike shoe rebate thing?
 Oh yeah, boy! You know, all you have to do is send them your old shoes, and they'll send you a pair of new shoes, according to the urban legend, at least. And that's another one where, you know, a company gets besieged by these well-meaning emails and responses from people who really believe that Nike's giving away free shoes. Well, you know, if they did that, they'd kind of go out of business at some point. They're going to have to do more than just get your old shoes.
 
 [01:45:24] Art Bell:  
-Well, I think the big question is if you call Nike and say, "How many shoes do you get back?" Yeah, demanding the offer, what do they say? They they call you bad names and hang up on you
+Well, I think the big question is if you call Nike and say, "How many shoes do you get back?" Yeah, demanding the offer, what do they say? They call you bad names and hang up on you
 
 [01:45:33] Richard Roeper:  
 Because that's
@@ -1694,7 +1694,7 @@ And I work in the movie industry. And about it being sort of shoddy filmmaking a
 So you're saying it's absolutely possible at times.
 
 [01:51:54] Caller 7:  
-Oh, absolutely, 100. Yeah, you you get crews that are that are trying to do x number of shots a day and trying to do so many things at once, and it sometimes the little things get messed. Sure. There's actually a whole books on little flubs and right. Really famous one is Raiders of the Lost Ark when he falls down into the pit and he lands in the cobras right in front of him. You can see the reflection of the cobra in the glass that they're using to separate between him and the snake.
+Oh, absolutely, 100. Yeah, you get crews that are that are trying to do x number of shots a day and trying to do so many things at once, and it sometimes the little things get messed. Sure. There's actually a whole books on little flubs and right. Really famous one is Raiders of the Lost Ark when he falls down into the pit and he lands in the cobras right in front of him. You can see the reflection of the cobra in the glass that they're using to separate between him and the snake.
 
 [01:52:25] Art Bell:  
 You're kidding?
@@ -2097,7 +2097,7 @@ Yes I have 27 pictures of my adventures out there. You do just over the millenni
 Oh, so you so you do work then?
 
 [02:10:37] Chad Martin:  
-Yes, I'm a subcontractor, so I I can work when I want. I just contract myself out to various companies, and I see it allows me to do what I want.
+Yes, I'm a subcontractor, so I can work when I want. I just contract myself out to various companies, and I see it allows me to do what I want.
 
 [02:10:47] Art Bell:  
 So, so you can then devote your spare time to your hobby.
@@ -2427,7 +2427,7 @@ So I get a little closer to my window. I'm looking at it, and there's nothing. T
 Huh. And
 
 [02:23:59] Chad Martin:  
-All of a sudden, I don't want to say it didn't make this sound, but the only way I can describe it is it it just popped in the view, and there it was. I mean,
+All of a sudden, I don't want to say it didn't make this sound, but the only way I can describe it is it just popped in the view, and there it was. I mean,
 
 [02:24:08] Art Bell:  
 Were there what was

@@ -1300,7 +1300,7 @@ I hear a little catch in your voice now, indicating that.
 If I had enough resources to make it interesting, I'd do it.
 
 [01:06:17] Art Bell:  
-Well, you you wouldn't be getting the latest movies. I mean.
+Well, you wouldn't be getting the latest movies. I mean.
 
 [01:06:20] Caller 16 (David):  
 Well, who cares about that? I mean, if they equip the expedition properly. In other words, if they just sent people there just to be there, in typical government fashion, and did something pointless, I wouldn't go for it. But if they had all the scientific equipment you need for exploring Mars, I would love that.

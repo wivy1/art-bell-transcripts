@@ -62,7 +62,7 @@ So there were close to about 100 people there that came for that particular case
 Do you think that the that kind of attendance has any effect on a federal judge? You know, I mean, he can obviously see it's packed. There's tremendous interest in this. Does it? Would it have any subtle effect?
 
 [00:09:21] Peter Gersten:  
-Well, I think maybe not generally, but in this particular case, it might have because one of his questions during the arguments was directed to the fact that I only had a sample number of affidavits from certain locations that he considered populated, and he wanted to know if this object was seen in populated areas. How come I wouldn't have more affidavits? So basically, I indicated to him that I could have produced hundreds and thousands of affidavits. These were just samples, and I alluded to the audience, and I and I made reference to the fact that I would say that at least half the people in the audience, if not more, has seen this object. So I would think the fact that not only was the audience packed, but it was full of people who were eyewitnesses to what it is that I was trying to prove existed, to infer that the Department of Defense would have to have information on it. I think for that effect, it it it was was effective.
+Well, I think maybe not generally, but in this particular case, it might have because one of his questions during the arguments was directed to the fact that I only had a sample number of affidavits from certain locations that he considered populated, and he wanted to know if this object was seen in populated areas. How come I wouldn't have more affidavits? So basically, I indicated to him that I could have produced hundreds and thousands of affidavits. These were just samples, and I alluded to the audience, and I and I made reference to the fact that I would say that at least half the people in the audience, if not more, has seen this object. So I would think the fact that not only was the audience packed, but it was full of people who were eyewitnesses to what it is that I was trying to prove existed, to infer that the Department of Defense would have to have information on it. I think for that effect, it was was effective.
 
 [00:10:22] Art Bell:  
 What was the other side of the aisle like? What what kind of attorneys were there representing the DOD?
@@ -119,7 +119,7 @@ That's correct.
 They don't owe any favors, and he's the chief judge, which I didn't know until I got there. The chief judge of the district.
 
 [00:13:32] Art Bell:  
-Well, they sure don't owe any favors after the administration that has appointed them has passed away, as administrations always do. Whether you you might argue that appointed judges by the current administration might be subject to a little back pressure.
+Well, they sure don't owe any favors after the administration that has appointed them has passed away, as administrations always do. Whether you might argue that appointed judges by the current administration might be subject to a little back pressure.
 
 [00:13:54] Peter Gersten:  
 Well, I get you know they're subjected to certain concerns.
@@ -327,7 +327,7 @@ Well, you'd get a lot of publicity.
 Yeah, you sure would.
 
 [00:29:57] Peter Gersten:  
-You know, you would get an acknowledgement that the object exists at least, but but you know, basically the agency has done it in the past, and they're still you know the CIA still withholding the fifty-seven documents after what twenty-something years.
+You know, you would get an acknowledgement that the object exists at least, but you know, basically the agency has done it in the past, and they're still you know the CIA still withholding the fifty-seven documents after what twenty-something years.
 
 [00:30:12] Art Bell:  
 Yeah, I noticed also the president just the other day, without referring to Area 51 by name, said the military facility or secret facility near Groom Lake, and he signed another document holding that as secret.
@@ -885,7 +885,7 @@ You heard about the ring on that?
 Yeah,
 
 [01:26:21] Joel Rothschild:  
-Yeah, I I believe that.
+Yeah, I believe that.
 
 [01:26:22] Art Bell:  
 That's what I was about to say.
@@ -1053,7 +1053,7 @@ And so you know, it's changed for me.
 Well, maybe some are meant or supposed to go through that, and maybe others are not, or are not prepared for it in this life.
 
 [01:33:28] Joel Rothschild:  
-Well, I think we all suffer. I think everybody, every human being suffers. I don't think we suffer equally, but I think we all suffer. And you know, maybe there is a, you know, maybe maybe suffering functions. If we're all collected, we're all connected in this collective body of God. Perhaps suffering is like the liver in a body, you know it cleanses. I don't. I don't understand the the meaning and the purpose in suffering. But one of the things that Albert said to me the night that he died was that there is meaning and purpose in the suffering, and it's something that I I profoundly believe. It was one of the biggest changes throughout this.
+Well, I think we all suffer. I think everybody, every human being suffers. I don't think we suffer equally, but I think we all suffer. And you know, maybe there is a, you know, maybe maybe suffering functions. If we're all collected, we're all connected in this collective body of God. Perhaps suffering is like the liver in a body, you know it cleanses. I don't. I don't understand the the meaning and the purpose in suffering. But one of the things that Albert said to me the night that he died was that there is meaning and purpose in the suffering, and it's something that I profoundly believe. It was one of the biggest changes throughout this.
 
 [01:34:10] Art Bell:  
 There's meaning in in the suffering.
@@ -1289,7 +1289,7 @@ West of the Rockies, you're on the air with Joel Rothschild. Hi.
 Hi. This is a great show. I'm really enjoying it, Art and Joel. I'm David from San Francisco. I'm very much a heterosexual Christian, but I read the book and loved it.
 
 [01:52:56] Art Bell:  
-Oh, you you read Signals?
+Oh, you read Signals?
 
 [01:52:57] Caller 3 (David):  
 Yeah. There was a big stack of it at Borders, and it's got a great cover, and I picked it up. It's a beautiful read, and I've been telling people stories from it. The stories are so incredible, Joel. I wish you could tell the story of the pregnant woman, even the stop the car one. But
@@ -1370,7 +1370,7 @@ May it may it may give you some. I mean, you know, it's secondhand, but it's pre
 Do you do you think that when somebody is open to this, when you have made yourself receptive to these sorts of messages, that they are very much more likely to be received? I guess the answer to that is absolutely
 
 [01:57:35] Joel Rothschild:  
-Yes. I would assume so, but I don't know. You know, these were thrust upon me. I didn't ask for any of this to happen. I didn't expect any of this. You know, and and there's times where I wish, you know, I wish it would happen more. If something goes wrong, I'm wishing I I would know. you know. I could hear Albert say what to do. It's just not something that you can turn on and off.
+Yes. I would assume so, but I don't know. You know, these were thrust upon me. I didn't ask for any of this to happen. I didn't expect any of this. You know, and and there's times where I wish, you know, I wish it would happen more. If something goes wrong, I'm wishing I would know. you know. I could hear Albert say what to do. It's just not something that you can turn on and off.
 
 [01:57:57] Art Bell:  
 Do you now feel his presence really gone? In other words, from where it was when you would get occasional signals, messages suddenly gone. I mean, you can feel the vacuum.
@@ -1502,7 +1502,7 @@ The bulk of my experiences happened a year after Albert was already dead, and I 
 Yeah, but you were mentally set for it. I mean, at the moment you were holding his dead body, and you got that message. From that moment on, you would be unlikely to ignore any other message you would get. I would think.
 
 [02:07:13] Joel Rothschild:  
-Yeah, I still was. I was in a cloud. I mean, you know, you you go through death. You're holding, you know, a dead body. I was wrecked. I had lost my best friend, so I was grieving then, and I, I did. You know, it was. I didn't give that whole situation a lot of thought. I, you know, for years I looked back and analyzed hopping that wall and getting that note, and I thought about it time and time again, but at that point in time, I didn't think about it. It just, you know, I just was reacting. And that that night that he came to me, I was just, you know, it planted a seed of hope. I didn't digest it for years. I didn't think that—
+Yeah, I still was. I was in a cloud. I mean, you know, you go through death. You're holding, you know, a dead body. I was wrecked. I had lost my best friend, so I was grieving then, and I, I did. You know, it was. I didn't give that whole situation a lot of thought. I, you know, for years I looked back and analyzed hopping that wall and getting that note, and I thought about it time and time again, but at that point in time, I didn't think about it. It just, you know, I just was reacting. And that that night that he came to me, I was just, you know, it planted a seed of hope. I didn't digest it for years. I didn't think that—
 
 [02:07:54] Art Bell:  
 When you— when you say he came to you, do you mean you were mentally aware of his presence? Do you mean you saw something? Do you mean-
@@ -1766,7 +1766,7 @@ I I don't know what to say to something like that.
 Well, I mean it it it almost goes, it it almost goes to the sixth sense, and I don't want to give that away because a lot of people have yet to well crash into that movie, or the movie crash into them, and and and. But that is kind of what it was about there.
 
 [02:23:35] Joel Rothschild:  
-Well, in my case, I would want to hold on to Albert if I could now more than ever. I mean, or as much as much as ever, and things haven't happened. So I don't know. I I don't think we're that powerful.
+Well, in my case, I would want to hold on to Albert if I could now more than ever. I mean, or as much as much as ever, and things haven't happened. So I don't know. I don't think we're that powerful.
 
 [02:23:49] Art Bell:  
 Yeah, it's a good point. First time caller line. You're on the air with Joel Rothschild. Hi.
@@ -1817,10 +1817,10 @@ Your cat? No, it doesn't sound silly.
 Well, see, that's the reluctant. sensibility, not wanting to tell. I mean, I still have it. I mean, here I have this book out, and I still, it's still difficult to share these stories at times.
 
 [02:26:34] Art Bell:  
-No, I have this definite feeling that while I'm still searching for evidence of life beyond, I have this feeling that love is such a bindingly, incredibly strong force that if anything can can can pierce the veil, that is what does it, and that is what does it. I mean, you could listen to these stories, whether it's a cat or a person or a loved one, somebody desperately loved. You you could hear these stories all day long, and a lot of them cannot be attributed, just like the beginning of your story, to some sort of random protection of the brain, grief exhibiting itself in your brain-that's not what I would call your stories, and a lot of the other ones I've heard. Wildcard line, you're on the air with Joel Rothschild. Hi. Hello.
+No, I have this definite feeling that while I'm still searching for evidence of life beyond, I have this feeling that love is such a bindingly, incredibly strong force that if anything can can can pierce the veil, that is what does it, and that is what does it. I mean, you could listen to these stories, whether it's a cat or a person or a loved one, somebody desperately loved. You could hear these stories all day long, and a lot of them cannot be attributed, just like the beginning of your story, to some sort of random protection of the brain, grief exhibiting itself in your brain-that's not what I would call your stories, and a lot of the other ones I've heard. Wildcard line, you're on the air with Joel Rothschild. Hi. Hello.
 
 [02:27:28] Caller 11:  
-Hello. Hi, Art, and hi, Joel. I've got one comment. Well, actually, two. First of all, Joel, that idiot who called and said the demons were visiting you-I don't think the devil would send anything that would produce you closer to God. Would come from the devil. Would only come from God. So, actually, that's probably the purpose on suffering. I used to volunteer with children in Dallas that were HIV positive. We had a home for the children, and a lot of times the children we would go to their hospital and basically on their deathbed, and the children would talk about the light and everything. And I had one child in particular who was only four years old who would tell me about the light man who would take away all his hurt because everybody was worried about all the suffering he was going through. And what I found out and through this child, what I learned was suffering. It's like natural disasters. People are drawn together that normally wouldn't be drawn together, and there is this unconditional love that comes around. And sometimes when people are sick and they're suffering, people who would not be drawn together tend to have this unconditional love and and surpass the things that we look at here on Earth, and their purpose seems to be to draw those people together, and to produce a unconditional love. And I know with this child, what's really odd is he. It's like he's been reincarnated through my nephew. The things that this child did, my nephew does. And then we found out my nephew is terminally ill. And what's really odd is everybody in my family, nobody would be a genetic match except me to donate a kidney to him, which is really really odd because the child that I took care of would play with the lights and he would talk particularly about the light, and so does my nephew, and so it's like this reincarnation, and and he doesn't seem to be suffering at all physically. It's just this learning process that he has taught the whole family and everyone else, and I was just wondering if that you have experienced that a lot of people through that suffering have learned unconditional love because of your friend.
+Hello. Hi, Art, and hi, Joel. I've got one comment. Well, actually, two. First of all, Joel, that idiot who called and said the demons were visiting you-I don't think the devil would send anything that would produce you closer to God. Would come from the devil. Would only come from God. So, actually, that's probably the purpose on suffering. I used to volunteer with children in Dallas that were HIV positive. We had a home for the children, and a lot of times the children we would go to their hospital and basically on their deathbed, and the children would talk about the light and everything. And I had one child in particular who was only four years old who would tell me about the light man who would take away all his hurt because everybody was worried about all the suffering he was going through. And what I found out and through this child, what I learned was suffering. It's like natural disasters. People are drawn together that normally wouldn't be drawn together, and there is this unconditional love that comes around. And sometimes when people are sick and they're suffering, people who would not be drawn together tend to have this unconditional love and surpass the things that we look at here on Earth, and their purpose seems to be to draw those people together, and to produce a unconditional love. And I know with this child, what's really odd is he. It's like he's been reincarnated through my nephew. The things that this child did, my nephew does. And then we found out my nephew is terminally ill. And what's really odd is everybody in my family, nobody would be a genetic match except me to donate a kidney to him, which is really really odd because the child that I took care of would play with the lights and he would talk particularly about the light, and so does my nephew, and so it's like this reincarnation, and he doesn't seem to be suffering at all physically. It's just this learning process that he has taught the whole family and everyone else, and I was just wondering if that you have experienced that a lot of people through that suffering have learned unconditional love because of your friend.
 
 [02:29:47] Joel Rothschild:  
 Well, you remind me of your story. Reminds me of my favorite book of all time, and which sort of says the same thing that you said. There was a Holocaust survivor, Viktor Frankl, wrote a book called *Man's Search for Meaning*. Greatest book I've ever read in my life, and actually my inspiration for putting this thing on paper because I didn't want to share these stories even though friends were telling me to share these stories and and his courage in telling his Holocaust story is what encouraged me to do this and I couldn't agree with you more I mean there there is there's a solidification there's people coming together there's lessons to be learned here lessons about hope lessons about love I mean there's so many lessons that are learned in this suffering I mean AIDS for example we're all going to die I mean we're all dying and one of the things that AIDS did for me which was a gift is stripped away my natural human denial of my own death so that I was able to live in the moment which was actually a gift
@@ -1962,7 +1962,7 @@ Great question. We one of the strangest things in our relationship is that there
 For no reason at all, and you just run into each other.
 
 [02:39:55] Joel Rothschild:  
-We we constantly were having these synchronicities where we were running into each other and odd events like that during our lifetime, during during his lifetime when he was, you know. Yeah, and in
+We constantly were having these synchronicities where we were running into each other and odd events like that during our lifetime, during during his lifetime when he was, you know. Yeah, and in
 
 [02:40:06] Art Bell:  
 Los Angeles, that's pretty synchronistic. Yeah,
@@ -2360,7 +2360,7 @@ Well, she was—well, no—
 I asked her about that, and
 
 [03:04:28] Caller 22:  
-yeah, I listened to the program, but then a caller asked about you know a tribe in Africa or something that. Yes. And she said, " Well, you know, God touches them in in his own his own way." Well, all right, so then okay, but how do you draw from that that they're all going to hell? No, I'm not saying that they're all going to hell at all. They could very well be going to heaven. I she, to me, it it sounded like she was implying that they had to believe in a God in God, and they would go to heaven. But you know, which God? It just sounded to me like her opinion was that God is only one God. God is God.
+yeah, I listened to the program, but then a caller asked about you know a tribe in Africa or something that. Yes. And she said, " Well, you know, God touches them in in his own his own way." Well, all right, so then okay, but how do you draw from that that they're all going to hell? No, I'm not saying that they're all going to hell at all. They could very well be going to heaven. I she, to me, it sounded like she was implying that they had to believe in a God in God, and they would go to heaven. But you know, which God? It just sounded to me like her opinion was that God is only one God. God is God.
 
 [03:05:12] Art Bell:  
 Well, to me, a rose by any other name. In other words, a creator.

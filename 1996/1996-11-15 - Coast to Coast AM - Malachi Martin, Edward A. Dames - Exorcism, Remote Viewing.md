@@ -272,7 +272,7 @@ Respect it in the sense of fear. There are two kinds of fear. Let's distinguish 
 Yes.
 
 [00:29:38] Malachi Martin:  
-It it does. It introduces a balance, not always listened to when you're 20 and 30, but when you hit 40, 50, 60, 70, and face the 80s, you suddenly realise that there is a Lord of life, and He finally is the Lord of everything. So that sort of a fear, yes, but not craven fear, Michael. Art, not craven fear.
+It does. It introduces a balance, not always listened to when you're 20 and 30, but when you hit 40, 50, 60, 70, and face the 80s, you suddenly realise that there is a Lord of life, and He finally is the Lord of everything. So that sort of a fear, yes, but not craven fear, Michael. Art, not craven fear.
 
 [00:30:00] Art Bell:  
 Right, Father. The Pope recently said, surprisingly, shockingly, for a lot of Catholics and not for some, that evolution is more than just a theory, seeming to affirm the process of evolution, and that was quite a shock for many. Were you surprised?
@@ -523,7 +523,7 @@ And personally, only personally, Father. Of course, I know. I know what you're s
 No, not not exception. I don't it. I have no sort of horror or sudden say, oh my God! I have no reaction like that. I'm just fascinated by it all for the moment.
 
 [00:45:54] Edward A. Dames:  
-Well, and and some other experiences. Individuals who feel presences around them, or with or ostensibly within them. Yes. What these techniques can do, and they are difficult to to work. It takes approximately 45 minutes of pen on paper with a disciplined remote viewer to gain any information whatsoever, and it takes many more hours to gain a good pattern of what we are dealing with. But its patterns are accurate. We're able to take that information and determine if, if for instance, a presence is angelic, demonic, or somewhere in between, something like a diva or an elemental, all the various sort and sundries of both religious realities or created beings, and material or semi-material beings, and they're intense, and and that is a very very useful tool for a modern age where there are so many so much obfuscations. It it can make life complex, interesting, and and but in certain regards quite simple.
+Well, and and some other experiences. Individuals who feel presences around them, or with or ostensibly within them. Yes. What these techniques can do, and they are difficult to to work. It takes approximately 45 minutes of pen on paper with a disciplined remote viewer to gain any information whatsoever, and it takes many more hours to gain a good pattern of what we are dealing with. But its patterns are accurate. We're able to take that information and determine if, if for instance, a presence is angelic, demonic, or somewhere in between, something like a diva or an elemental, all the various sort and sundries of both religious realities or created beings, and material or semi-material beings, and they're intense, and and that is a very very useful tool for a modern age where there are so many so much obfuscations. It can make life complex, interesting, and and but in certain regards quite simple.
 
 [00:46:57] Malachi Martin:  
 And can't it also solve a lot of problems that people go with which people go to psychiatrists and psychologists?
@@ -691,7 +691,7 @@ Frenetic behavior is one. That is that is one red flag. The the individual. Anot
 Father, with what you've heard about remote viewing, those types of personalities aside, would there be a relatively safe way to do what Ed does?
 
 [01:08:40] Malachi Martin:  
-Oh yeah, absolutely. You see, he he, I mean, as sort of as his ordinary business, he laid out a system of checks and balances from the point of view of intention and method and technique and an intimate knowledge of the various entities that do people this region in which he enters and and works, and that is very different from the loosey goosey, if I can use that expression, approach to opening my mind and receiving whatever comes into it.
+Oh yeah, absolutely. You see, he he, I mean, as sort of as his ordinary business, he laid out a system of checks and balances from the point of view of intention and method and technique and an intimate knowledge of the various entities that do people this region in which he enters and works, and that is very different from the loosey goosey, if I can use that expression, approach to opening my mind and receiving whatever comes into it.
 
 [01:09:22] Edward A. Dames:  
 May I say one other thing, Father?
@@ -733,7 +733,7 @@ Ed, could I stop you there and ask you a question, which is pertinent? Of course
 I'm not essentially, but what I said was I I feel that it's I I have absolute trust now. That's
 
 [01:10:25] Malachi Martin:  
-Right. But faith, therefore, in in on your lips meant something else other than what I mean by faith, because obviously, if you do depend on angelic protection and divine protection, you have what, in classical terms, would be called religious faith. Do you understand me? Yes, but but it's not. My wife, I have no words to describe this, but it is one. You've made several acts of what would be called theological faith throughout your entire discussion of this, and you have a certain almost childlike dependence on their protection. Yeah, to preserve you, because that's why you venture into this field, unafraid. In that sense, you are you are certain peers, or you you take care of certain things out of respect for your enemy, or for the things that could deceive you.
+Right. But faith, therefore, in in on your lips meant something else other than what I mean by faith, because obviously, if you do depend on angelic protection and divine protection, you have what, in classical terms, would be called religious faith. Do you understand me? Yes, but but it's not. My wife, I have no words to describe this, but it is one. You've made several acts of what would be called theological faith throughout your entire discussion of this, and you have a certain almost childlike dependence on their protection. Yeah, to preserve you, because that's why you venture into this field, unafraid. In that sense, you are you are certain peers, or you take care of certain things out of respect for your enemy, or for the things that could deceive you.
 
 [01:11:28] Edward A. Dames:  
 But what I meant was by that was that I can perceive what what these things are. They are all the and and and in the past when I was a young man before I was exposed and imbued and learned to be a professional in the techniques that I use, I did not know what these were, and then I needed what I called in my classical terms faith. I had to rely upon a higher power, you know, my God, to protect me from these dark from from the darkness, but now I can see into the darkness. I can shine this light in there and see. Aha, over here is this. Over there is that. Yes,
@@ -997,7 +997,7 @@ Incest. No, no. There's no way I can sanction the killing of a human life, in an
 Mean?
 
 [01:35:05] Malachi Martin:  
-There's this instinct. Let's kill him. Let's get rid of him. But I I can't even sanction that.
+There's this instinct. Let's kill him. Let's get rid of him. But I can't even sanction that.
 
 [01:35:10] Art Bell:  
 All right. What about those wonderful little birth control pills that, if taken regularly as prescribed, to 90% or better will prevent birth.
@@ -1380,7 +1380,7 @@ And no doubt up there, the church is the way you recall it.
 Yes, of course.
 
 [02:06:10] Art Bell:  
-All right, I I would like to begin to take some calls here, if we might. Lots of people want to talk to you. So east of the Rockies, you're on the air with Dr. Malachi Martin. Hi. Hello there. No, I guess I didn't push the right button. First time caller line. You're on the air with Dr. Malachi Martin. Hi.
+All right, I would like to begin to take some calls here, if we might. Lots of people want to talk to you. So east of the Rockies, you're on the air with Dr. Malachi Martin. Hi. Hello there. No, I guess I didn't push the right button. First time caller line. You're on the air with Dr. Malachi Martin. Hi.
 
 [02:06:29] Malachi Martin:  
 Yes.
@@ -1937,7 +1937,7 @@ And I'll tell you something, caller. Too, if you if you do read that, do read in
 I read in the English.
 
 [02:27:20] Malachi Martin:  
-Okay, it doesn't matter. In double Dutch, it's just as good. If you read it and cultivate him, you'll find that you you begin to get great instruction from it. Do you understand me? And enlightenment, and encouragement too. Right. Enlightenment above all. You begin to understand human frailty and human goodness and God's justice and that sort of business. You know.
+Okay, it doesn't matter. In double Dutch, it's just as good. If you read it and cultivate him, you'll find that you begin to get great instruction from it. Do you understand me? And enlightenment, and encouragement too. Right. Enlightenment above all. You begin to understand human frailty and human goodness and God's justice and that sort of business. You know.
 
 [02:27:42] Caller 6:  
 Besides,
@@ -2160,7 +2160,7 @@ Got a comment for you and Art. All right.
 He
 
 [02:33:37] Caller 8 (Tony):  
-Deserves. I well, I've been watching. I've been watched by people for a little while, and and you know they try to plug me as paranoid schizophrenic.
+Deserves. I well, I've been watching. I've been watched by people for a little while, and you know they try to plug me as paranoid schizophrenic.
 
 [02:33:49] Malachi Martin:  
 Yes.
@@ -2627,7 +2627,7 @@ It would of course. Although that's a long way away to judge by the Orthodox. Th
 But
 
 [02:49:36] Malachi Martin:  
-The present pope is always is almost grumbling with them in the good sense of the word. But they sort of walk by them. They sort of say, Oh no, you've got to change everything. We don't care about the papacy. It's quite a distance away. Unless unless keeping our eyes in the skies, we see the sign and and the Queen of Heaven comes. It's you know at that stage at the age of 81 and my age of 76, we shouldn't really care about it, John, because I think that it it will be after our time, darling. We'll be playing hop to looking down.
+The present pope is always is almost grumbling with them in the good sense of the word. But they sort of walk by them. They sort of say, Oh no, you've got to change everything. We don't care about the papacy. It's quite a distance away. Unless unless keeping our eyes in the skies, we see the sign and and the Queen of Heaven comes. It's you know at that stage at the age of 81 and my age of 76, we shouldn't really care about it, John, because I think that it will be after our time, darling. We'll be playing hop to looking down.
 
 [02:50:11] Caller 14 (Joan):  
 I hope,

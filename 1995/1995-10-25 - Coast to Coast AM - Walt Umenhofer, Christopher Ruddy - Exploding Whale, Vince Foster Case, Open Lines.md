@@ -1060,7 +1060,7 @@ It is a little bit of that, Chris.
 You know, I'm overstating it slightly here, but the point is that here you had a major news event that took place. A prestigious financial newsletter held a conference. A preeminent expert. They used more examples and exemplars than the government did. They demonstrated how the government did not handle it properly. They demonstrated why it was a forgery over ten separate different points, yet, and yet, and yet, it was not on the top of the news. It's not on the top of the newspapers. AP ran it in two or three paragraphs at the end of its story.
 
 [01:14:27] Art Bell:  
-I want to ask you a question, Chris. I am not a fan of Bill Clinton's, particularly his administration. I don't like the way he operates, but I'm also not one of his dire enemies. I'm not a Rush Limbaugh, right? And I I really, really do want the audience to understand that I'm not just out to get a president. But my God, the truth ought to be out on this. If this is a cover up or in a big obstruction of justice, whether or not it goes to that level, I just don't see how they can ignore this.
+I want to ask you a question, Chris. I am not a fan of Bill Clinton's, particularly his administration. I don't like the way he operates, but I'm also not one of his dire enemies. I'm not a Rush Limbaugh, right? And I really, really do want the audience to understand that I'm not just out to get a president. But my God, the truth ought to be out on this. If this is a cover up or in a big obstruction of justice, whether or not it goes to that level, I just don't see how they can ignore this.
 
 [01:15:01] Christopher Ruddy:  
 Well, let's get something straight. Truth is not Republican or Democrat. One of the reasons why I think we're not having progress as much progress as we should in getting to the bottom of the Foster case.
@@ -1147,7 +1147,7 @@ Yeah,
 I took a pay cut to continue doing this story. So what do you say? I mean, how do you how do you argue against that? Mike Wallace knew that, and he knew that I never reported that Foster was left handed first. That was the Boston Globe. But I was going to be held responsible for every error that any newspaper had ever done in this case. It only indicates to people out there that do look into it that I'm on the right track. It only indicates to me I'm on the right track when they have to make such a smear. When Mike Wallace, who's almost 80 years old now, the dean of American television journalism, has to bring down a 30-year-old reporter-that's how old I am-and try to destroy his reputation. That shows that I'm having an impact.
 
 [01:23:54] Art Bell:  
-Well, if we look at it from the other direction, the implication is, and I'm not making the charge, but the implication is that the administration has control of very large segments of the media. And I'm not making that charge, but you you could almost begin to believe that could be so because of the Associated Press underreporting, because of 60 Minutes going after you as they did, and because the news now is so shocking that it just it has to be out there. And well, I think it's not. So so what does that say? I mean, if you look at what it says, it says a large portion of the media is in bed with the government.
+Well, if we look at it from the other direction, the implication is, and I'm not making the charge, but the implication is that the administration has control of very large segments of the media. And I'm not making that charge, but you could almost begin to believe that could be so because of the Associated Press underreporting, because of 60 Minutes going after you as they did, and because the news now is so shocking that it just it has to be out there. And well, I think it's not. So so what does that say? I mean, if you look at what it says, it says a large portion of the media is in bed with the government.
 
 [01:24:46] Christopher Ruddy:  
 Well, or the key media. I don't know if everyone, but the key media, the leaders. 60 Minutes is the lead program. You know, Don Hewitt has gone on the record. He's the producer of 60 Minutes, saying that he helped get Clinton elected after the Gennifer Flowers thing. That he edited that tape in such a way that he remained recast Bill Clinton as the candidate. You know, ABC News has a very close association with this administration. A former Clinton campaign advisor was the head of the news for a while, Rick Kaplan. You know, so you see these connections. The Clintons are not good at governing, but they're very good at dealing with the media, handling the media.
@@ -1303,7 +1303,7 @@ If this supposed suicide note or note, either way you look at it, you want to ca
 Oh, I would have to agree with you. In fact, I would say this is probably the the only Clinton no I wouldn't even call it an anti Clinton story. It's not. It's really the most incriminating thing to the White House that I've ever heard come about.
 
 [01:45:54] Art Bell:  
-Look, I I want everybody to know my attitude. I I am not fond of this president. But
+Look, I want everybody to know my attitude. I am not fond of this president. But
 
 [01:45:59] Caller 13 (Jeff):  
 I've heard you praise him on the air.
@@ -1865,7 +1865,7 @@ Yeah, on the rich because the rich were getting away with murder under Bush and 
 Well, wait a minute. No, no, he told the rich just the other day that he hurt them needlessly. He said, "I raised your taxes too much." Well, he wants
 
 [02:24:28] Caller 20 (Doctor Democrat):  
-Their votes. He just can't beat an American style. I wish you. If you're so much fun, Doc, you you might win once in a while.
+Their votes. He just can't beat an American style. I wish you. If you're so much fun, Doc, you might win once in a while.
 
 [02:24:35] Art Bell:  
 All right. Thanks for the call. Ha ha. God, I don't know. I don't know. It's easier talking about flying saucers. Ha know, how can you defend the absolutely indefensible, and yet bravely, Doc comes forward and tries. Absolutely incredible, just absolutely incredible. These people are incredible. They deserve awards. Some sort of award should be given to talk show callers like Doc. Unbelievable. First time caller line, you are on the air. Hello.
@@ -2180,7 +2180,7 @@ All right, but that doesn't necessarily mean anything.
 Well, it doesn't. It doesn't. Who came him? Who gave him his appointment? New York University, as you know, is a hot was a hotbed of liberalism.
 
 [02:51:12] Art Bell:  
-Yeah, yeah, but I I know. But then he's got a military background. So you could argue it either way. You know, a military background is a damn.
+Yeah, yeah, but I know. But then he's got a military background. So you could argue it either way. You know, a military background is a damn.
 
 [02:51:18] Caller 25 (Bob):  
 Was a unilateral disarm the United States while we were while we were again grinding up the Iraqis. All right.

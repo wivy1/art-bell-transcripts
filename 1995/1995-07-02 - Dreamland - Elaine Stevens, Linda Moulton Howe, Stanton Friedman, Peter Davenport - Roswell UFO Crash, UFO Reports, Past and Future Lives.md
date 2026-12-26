@@ -866,7 +866,7 @@ Yes. So then, why is the answer to my previous question no? In other words, I wo
 Well, I have never directed a group to a time before like 2300, and because you have to consider that while we are part of the mass of men, we are part of a collective consciousness, if you will. We are also individuals, and
 
 [01:06:59] Art Bell:  
-Okay, but at 2300, you see a very controlled life, but you you do see a life, and you said you see not all of those future lives at all on this planet.
+Okay, but at 2300, you see a very controlled life, but you do see a life, and you said you see not all of those future lives at all on this planet.
 
 [01:07:12] Elaine Stevens:  
 Yes,
@@ -1662,7 +1662,7 @@ I hope to think that there are dimensions to me that I need to explore and I nee
 Okay, east of the Rockies, you're on the air with Elaine Stevens. Good evening.
 
 [01:51:52] Caller 7 (Bob):  
-Hi, Art. We must have some sort of conscious link going on here right now because I I want to touch on a or make a comment directed to your guest.
+Hi, Art. We must have some sort of conscious link going on here right now because I want to touch on a or make a comment directed to your guest.
 
 [01:52:02] Art Bell:  
 All right, where are you, Bob?

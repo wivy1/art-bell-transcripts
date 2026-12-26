@@ -798,7 +798,7 @@ Yes, security level, right? Exempt from downgrade. It'll say that down the lower
 Okay. All right. This person, how did it come about that you got these diagrams of what is below Wright-Patt?
 
 [01:01:02] Robert Collins:  
-Well, it it goes back to the the civil what I call my civil engineering person, without mentioning names.
+Well, it goes back to the the civil what I call my civil engineering person, without mentioning names.
 
 [01:01:09] Art Bell:  
 Right.

@@ -620,7 +620,7 @@ All right. From Craig in Oklahoma, he says your book is so hot that a lot of peo
 That's what I've run into. I think it's been too hot to handle. I think that a lot of the of the so-called mainstream heavy hitters in the media have have cowered from it. I'm hoping that that being on the bestseller list, the kind of populist reception, word of mouth, the popularity the book has enjoyed, and and from shows like this, that they'll take another look because those are still powerful institutions. I think they have a an obligation to tell their listeners, their viewers, what's going on. But he's quite right. It's been it's been rejected and sort of ignored. Looked, they've been looking the other way.
 
 [01:17:52] Art Bell:  
-And yet it it climbs the bestseller list anyway. Roger, for the record, you sound like a happy, bright, energetic guy. you don't have any suicidal tendencies, do you?
+And yet it climbs the bestseller list anyway. Roger, for the record, you sound like a happy, bright, energetic guy. you don't have any suicidal tendencies, do you?
 
 [01:18:02] Roger Morris:  
 No, I, I don't. You know, in doing this book, I had people warn me in Arkansas and elsewhere that there, there was some danger in doing this kind of thing. And, you know, I'm, I was born and raised in the Midwest in Kansas City. I, I guess I'm an old-fashioned patriot who still thinks that that you ought to be able to speak your mind in America. And I'm operating on that premise.
@@ -1092,7 +1092,7 @@ And I certainly don't mind those sort of things.
 What is it that you didn't like about it?
 
 [01:45:48] Caller 17:  
-Well, it it opens like the build up is good,
+Well, it opens like the build up is good,
 
 [01:45:52] Art Bell:  
 And it
@@ -1624,7 +1624,7 @@ Well, it certainly would affect your workday, wouldn't it?
 Well, I would assume so, yeah.
 
 [01:58:47] Art Bell:  
-Your workday would definitely be longer. Your sleep period would be longer, and you'd have to spend more time dreaming of violet things in bed. I I don't know. I don't have the answer to that stuff. Tell your sister never to make you call again. First time caller line, you're on the air.
+Your workday would definitely be longer. Your sleep period would be longer, and you'd have to spend more time dreaming of violet things in bed. I don't know. I don't have the answer to that stuff. Tell your sister never to make you call again. First time caller line, you're on the air.
 
 [01:59:05] Caller 25 (Jerry):  
 Hello, brother Art.
@@ -2050,7 +2050,7 @@ Away? That sounds mean spirited.
 Oh yes, of course. Hey, I got to tell you, I'm proud to say that when Clinton loses, he when he chokes, let's say, the chicken bone in his throat is going to be called California. He went down to Mexico and he he apologized on almost on his knees to that venal corrupt, two-bit government down there. Apologize for the people of California voting for 187.
 
 [02:12:53] Caller 30 (Rittmeister Gerhard):  
-Well, we we have not forgotten that insult. Bob Dole was here today.
+Well, we have not forgotten that insult. Bob Dole was here today.
 
 [02:12:58] Art Bell:  
 Still not law, is it?
@@ -2212,7 +2212,7 @@ Well, and I hope you don't.
 All right, thank you very much for the call. The American people need to meet the real Bob Dole. That needs to happen. We'll be right back.
 
 [02:19:28] Art Bell:  
-You ought to thank this radio station because it cares enough for you to have live talk radio on for you instead of regurgitated, recycling, relentless, repetitive repeats. Yes, live right here in the middle of the night. I like this fax. Check this out, Art. If I was Hillary's political advisor and a Bill Clinton strategist, I would advise Hillary, if backed into a political corner in Whitewater, Nannygate, Travelgate, Filegate, or Fingerprints on Documentsgate, whether billing records or FBI files, cry. The answer is to cry. and what would that affect you? You know, you guys out there, you, you real men. Would it affect you if Hillary cried? Now wait a minute, I got to get my Hillary voice. I can do it. Let's see, we go up here and we get to that right there. I didn't mean to do it. I I did news a long time ago in Arkansas. I didn't mean.
+You ought to thank this radio station because it cares enough for you to have live talk radio on for you instead of regurgitated, recycling, relentless, repetitive repeats. Yes, live right here in the middle of the night. I like this fax. Check this out, Art. If I was Hillary's political advisor and a Bill Clinton strategist, I would advise Hillary, if backed into a political corner in Whitewater, Nannygate, Travelgate, Filegate, or Fingerprints on Documentsgate, whether billing records or FBI files, cry. The answer is to cry. and what would that affect you? You know, you guys out there, you, you real men. Would it affect you if Hillary cried? Now wait a minute, I got to get my Hillary voice. I can do it. Let's see, we go up here and we get to that right there. I didn't mean to do it. I did news a long time ago in Arkansas. I didn't mean.
 
 [02:20:46] Art Bell:  
 What about it? Would you guys melt as tears course down the cheeks of one Hillary Clinton? East of the Rockies, you're on the air. Good morning.

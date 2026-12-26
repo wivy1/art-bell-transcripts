@@ -50,7 +50,7 @@ Exactly, and so the first contacts are usually female, and especially for men, f
 Well, all right, describe them.
 
 [00:05:50] James Gilliland:  
-They're very beautiful. They would be almost like what you would call a supermodel. That you you would see. They're very genetically refined. The energy exchange that happens when you greet them, you fall in love with them almost instantly because they're just very beautiful beings and very.
+They're very beautiful. They would be almost like what you would call a supermodel. That you would see. They're very genetically refined. The energy exchange that happens when you greet them, you fall in love with them almost instantly because they're just very beautiful beings and very.
 
 [00:06:08] Art Bell:  
 Okay, in a human sense, James. In other words, you said supermodel. Do you mean all the way human, or are there, if there are distinctions between a beautiful human supermodel and what you saw, what are those distinctions?
@@ -841,7 +841,7 @@ And it's just real hard stuff.
 Yeah, it's got to be hard. If you file, say, I don't know, a fairly complicated biomedical patent of some sort these days, what are you looking at in terms of cost, time before you finally get it or don't. What
 
 [01:29:20] Bart Kosko:  
-First? There's several hundred dollars just naked filing fee. That's if you kind of commit legal suicide and do it yourself. You have to take it to a patent attorney, and that's going to be probably a few thousand dollars, maybe several if it's real complicated. And and this, by the way, is kind of getting at the heart of where the debate is in Congress now about how to how to deal with the patent situation. You want to favor the bigger company or the smaller inventor? There's lots of arguments either ways. The system now that we've adopted is 20 years from date of filing.
+First? There's several hundred dollars just naked filing fee. That's if you kind of commit legal suicide and do it yourself. You have to take it to a patent attorney, and that's going to be probably a few thousand dollars, maybe several if it's real complicated. And this, by the way, is kind of getting at the heart of where the debate is in Congress now about how to how to deal with the patent situation. You want to favor the bigger company or the smaller inventor? There's lots of arguments either ways. The system now that we've adopted is 20 years from date of filing.
 
 [01:29:51] Art Bell:  
 Oh my God!
@@ -853,7 +853,7 @@ And so the trouble is the backlog has gotten worse. There's some patents that ta
 Wow.
 
 [01:31:26] Bart Kosko:  
-And by the way, now when you bring a patent action, the first thing you have to do is have what's called a Markman hearing, which is where the judge either early on in the process or right up before trial makes a decision about what the claims mean. That's a huge battle. It's something I think like 40% of the outcomes are appealed. And oddly enough, if it goes to a jury, the jury is not allowed to interpret the patent. Yet, if if there's an infringing patent, they have to compare the two patents and make a decision. So, the patent law is really complex and and in flux. And I want to say another thing: very few judges have any technical training.
+And by the way, now when you bring a patent action, the first thing you have to do is have what's called a Markman hearing, which is where the judge either early on in the process or right up before trial makes a decision about what the claims mean. That's a huge battle. It's something I think like 40% of the outcomes are appealed. And oddly enough, if it goes to a jury, the jury is not allowed to interpret the patent. Yet, if if there's an infringing patent, they have to compare the two patents and make a decision. So, the patent law is really complex and in flux. And I want to say another thing: very few judges have any technical training.
 
 [01:32:02] Art Bell:  
 Yeah.
@@ -871,7 +871,7 @@ I bet they are.
 That what they're doing is they're simply going ahead and manufacturing a product X with this new invention in it, and they're saying, look, instead of getting involved in patent law and lawsuits that are going to come out of it and all the rest of it, we might as well put this product on the market, make as much money as we can as fast as we can because we know somebody's going to steal it and not get involved in the big litigation that's sure to happen, and even trying to file a patent, just go ahead and market the damn thing, make the money, and be done with it.
 
 [01:32:58] Bart Kosko:  
-Here's the trouble with that, Art, and I understand the motivation and the frustration of the inventor in that case, because the average patent litigation case, again, I think it's $2 million now, but that's got to be on the downside. The cases I've been involved with, in different ways over the years, I've seen them up to $10 million, $15 million, $20 million in terms of litigation fees, and really warranted fees. The problem is, you go ahead and do that, Art, then you may be looking down the wrong side of the gun barrel because someone else has got a patent or is getting a patent, and and you may have to defend anyway against that. You might have been much better off having gone in and gotten the patent yourself.
+Here's the trouble with that, Art, and I understand the motivation and the frustration of the inventor in that case, because the average patent litigation case, again, I think it's $2 million now, but that's got to be on the downside. The cases I've been involved with, in different ways over the years, I've seen them up to $10 million, $15 million, $20 million in terms of litigation fees, and really warranted fees. The problem is, you go ahead and do that, Art, then you may be looking down the wrong side of the gun barrel because someone else has got a patent or is getting a patent, and you may have to defend anyway against that. You might have been much better off having gone in and gotten the patent yourself.
 
 [01:33:29] Bart Kosko:  
 I don't think there's any easy way out of this.
@@ -1000,13 +1000,13 @@ Among many other things, it could crack your security for wireless codes. Most o
 Right.
 
 [01:43:27] Bart Kosko:  
-And then to try to figure out whether what you've got is is figure out what the product of primes is very difficult. You really can't do it today, but if you had a lot of quantum computers working in parallel, you could arguably break things. So it it could potentially undermine security in a very deep way.
+And then to try to figure out whether what you've got is is figure out what the product of primes is very difficult. You really can't do it today, but if you had a lot of quantum computers working in parallel, you could arguably break things. So it could potentially undermine security in a very deep way.
 
 [01:43:42] Art Bell:  
 Great.
 
 [01:43:43] Bart Kosko:  
-It well it cuts that way. On the other hand, you if you and I are having a quantum communication, if we're talking a quantum channel, because of the nature of entanglement, we'll be able to detect in many cases whether anybody eavesdrops on us through very strange. To think about the quantum effects is this action at a distance that seems impossible when things are entangled and and so computationally, if there are mathematical type algorithms that we just don't have fast enough computers to solve, quantum computing has the promise to solve those. But it's been real tough delivering on that. On the other hand, there's comparatively simple nanotechnology, which, with the help of the carbon nanotube, is making great strides. There are many patents on using carbon nanotubes as different types of transistors. A lot of companies working on that. We're all waiting to see. We hear a lot of promises, and they've been used in different devices. But a nanotube looks like rolled-up chicken wire, with at the intersections of chicken wire carbon atoms there. So it's like diamond. It's a big molecule.
+It well it cuts that way. On the other hand, you if you and I are having a quantum communication, if we're talking a quantum channel, because of the nature of entanglement, we'll be able to detect in many cases whether anybody eavesdrops on us through very strange. To think about the quantum effects is this action at a distance that seems impossible when things are entangled and so computationally, if there are mathematical type algorithms that we just don't have fast enough computers to solve, quantum computing has the promise to solve those. But it's been real tough delivering on that. On the other hand, there's comparatively simple nanotechnology, which, with the help of the carbon nanotube, is making great strides. There are many patents on using carbon nanotubes as different types of transistors. A lot of companies working on that. We're all waiting to see. We hear a lot of promises, and they've been used in different devices. But a nanotube looks like rolled-up chicken wire, with at the intersections of chicken wire carbon atoms there. So it's like diamond. It's a big molecule.
 
 [01:44:43] Art Bell:  
 All of this so far sounds great for the military. I mean, they'll crack codes, and maybe it's great for the terrorists. I don't know.

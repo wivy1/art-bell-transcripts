@@ -454,7 +454,7 @@ Three feet
 Three feet movement. I said, "Gee, this is dangerous because the wires are coming to my place." So I went outside and looked, and I didn't see any car tangled in any guy wires. And people are starting to come out and look around, and I thought, "Oh, it could be the equipment, could it?" So I slammed the main breakers down. Once it did that, it stopped.
 
 [00:23:02] Art Bell:  
-Yeah, John, you only sort of know what you're doing, huh? In other words, you you you know you've learned how to fine tune frequencies and produce effects, but you're not you're not totally sure, are you? What what this is all about?
+Yeah, John, you only sort of know what you're doing, huh? In other words, you know you've learned how to fine tune frequencies and produce effects, but you're not you're not totally sure, are you? What what this is all about?
 
 [00:23:21] John Hutchison:  
 Many things I'm not sure. It's always an exploration, and that's what makes, you know, life so interesting, is this ongoing exploration. I haven't got all the answers.

@@ -556,7 +556,7 @@ I know.
 And of course, as I said in the flurry of our end notes the other night,
 
 [00:29:53] Art Bell:  
-Well, it does two things. It it it gives us the ability to go technically rather easily, and it gives us a motivation to go, because where there's water, there's probably life, and so you know, do we want to discover life on another planet? Yes, good question.
+Well, it does two things. It gives us the ability to go technically rather easily, and it gives us a motivation to go, because where there's water, there's probably life, and so you know, do we want to discover life on another planet? Yes, good question.
 
 [00:30:12] Richard C. Hoagland:  
 Well, NASA is claiming every time it writes a press release that that's what it's trying to do.
@@ -577,7 +577,7 @@ There's a game in Washington called plausible deniability. This is what NASA has
 And by the way, Richard, I get most of my good news from London. From London. And you know something that's interesting because the British press is highly restricted compared to the American press, and yet when it comes to American stories, I've got inevitably I get it from one of the big pieces of British press. That's where I get the news.
 
 [00:31:13] Richard C. Hoagland:  
-You you want to hear something really cool? We've just moved Enterprise to another server, and a neat guy named Olaf Phillips is our new Scotty. All right.
+You want to hear something really cool? We've just moved Enterprise to another server, and a neat guy named Olaf Phillips is our new Scotty. All right.
 
 [00:31:22] Art Bell:  
 Okay.
@@ -772,7 +772,7 @@ It fell right on my head.
 Yep. So this is not.
 
 [00:39:59] Art Bell:  
-It was so yellow. It was so yellow here that you you you had very limited visibility. I mean, it was that bad, Richard. Actually, they were
+It was so yellow. It was so yellow here that you had very limited visibility. I mean, it was that bad, Richard. Actually, they were
 
 [00:40:07] Richard C. Hoagland:  
 Ground bursts. If they you know design them to basically dig in,
@@ -894,7 +894,7 @@ I yeah, who is we? I mean, you know, it's like trying to get school bus drivers 
 I mean, this is my question: Why is it presumed the United States would have to go in and clean it up? That's incredible.
 
 [00:50:46] Harvey Wasserman:  
-It's a theory. It's a myth. It won't happen. You you can't define cleanup. You can't define decommissioning a nuclear plant. You can't define cleaning up the area around Chernobyl. They haven't cleaned up the area around Chernobyl. What are they supposed to do? Is cleaning up, you know, digging down to the.
+It's a theory. It's a myth. It won't happen. You can't define cleanup. You can't define decommissioning a nuclear plant. You can't define cleaning up the area around Chernobyl. They haven't cleaned up the area around Chernobyl. What are they supposed to do? Is cleaning up, you know, digging down to the.
 
 [00:51:03] Art Bell:  
 What is the current situation in Chernobyl?
@@ -1020,7 +1020,7 @@ Absolutely if they were going to push if if I knew someone was going to push the
 You would kill them first.
 
 [00:59:00] Harvey Wasserman:  
-I would I would kill them first. It is it is an absolute crime against humanity. And once that cat is out the bag, people will die all over the planet, including my children. And you know, it's one thing, Slobodan Milosevic. You you know you can put him on trial. Idi Amin, all these other guys who committed crimes against humanity, they need to go on trial. But they did not use nuclear weapons. Nuclear weapons are a crime against all of humanity, not just the hundreds of thousands they may have killed in their own backyard. And it's an it's on another level, and it's got to be stopped. And that's why you know, as we'll get to it, I'm so opposed to nuclear power plants because their operation is equally irresponsible in many ways. There you go, Art. And what do you want? What do I really think, right?
+I would I would kill them first. It is it is an absolute crime against humanity. And once that cat is out the bag, people will die all over the planet, including my children. And you know, it's one thing, Slobodan Milosevic. You know you can put him on trial. Idi Amin, all these other guys who committed crimes against humanity, they need to go on trial. But they did not use nuclear weapons. Nuclear weapons are a crime against all of humanity, not just the hundreds of thousands they may have killed in their own backyard. And it's an it's on another level, and it's got to be stopped. And that's why you know, as we'll get to it, I'm so opposed to nuclear power plants because their operation is equally irresponsible in many ways. There you go, Art. And what do you want? What do I really think, right?
 
 [00:59:50] Art Bell:  
 Yeah. What do you really think? Okay, well that's just fine. I cannot say as I disagree with you. I have looked at the present war on terror, and by the way, most of these rats are hiding in Kashmir. It's now thought the exact area they'd be fighting over. Huh. And of course we we've had this has virtually stopped. By the way, the war on terrorism over there. In other words, we're not even we we don't even have people in the field at the moment hunting for Al Qaeda because of the threat of what's going on. I mean, that's how serious it is.
@@ -1449,7 +1449,7 @@ No, I didn't see it.
 You never saw that?
 
 [01:30:46] Harvey Wasserman:  
-But you're going to get a lot of that in the next few years, and some maybe one of them will work. But the point is, you don't. You know, if it works, then you you deal deal with the stuff on site. You don't start shipping it all over the place. And and by the way, Nevada may be small, but you got those casinos out there, and you got a ton of money. And I wish these casino owners would get off their duffs and start fighting this nuclear stuff. I know there's some of them are doing it, but well,
+But you're going to get a lot of that in the next few years, and some maybe one of them will work. But the point is, you don't. You know, if it works, then you deal deal with the stuff on site. You don't start shipping it all over the place. And and by the way, Nevada may be small, but you got those casinos out there, and you got a ton of money. And I wish these casino owners would get off their duffs and start fighting this nuclear stuff. I know there's some of them are doing it, but well,
 
 [01:31:11] Art Bell:  
 We used to have a lot of mafia here. They could have taken care of it, but yeah,
@@ -1473,7 +1473,7 @@ The industry an offer it couldn't
 Refuse. I don't know about today, though.
 
 [01:31:22] Harvey Wasserman:  
-Yeah, but the reality is that this stuff has got to stay where it is. Art, you you can't move it. You got to stop creating it. And as you know, and we've talked it previously, wind power is now cheaper. If there was some economic reason to continue operating these plants, that might be one thing. But there is not. There, there is no place in the country except for the three we mentioned: Chicago, South Carolina, and Vermont. And Vermont, by the way, really wants to shut their nuclear plant. And you know, they're dependent on one because it's a small state. But that plant's going to be shut. And we have plenty of cushion in the grid. These wind power plants, which are getting so big and so efficient and so cheap, can be built very rapidly. The amount of wind, the amount of nuclear power, for example, that's used in Chicago could be very easily supplanted by wind power in in a year, because you know you've got the Saudi Arabia of wind between the Mississippi and the Rockies. You've got Minnesota building huge numbers of windmills. You know what? Actually, the biggest state in the country is for wind power now, by far. It's Texas. Texas, Texas is huge on wind power because it's huge as a state and there's unlimited wind. If you look at Iowa, the Dakotas, Minnesota, you could build within a within a year, literally within a year, enough wind power capacity to shut the nuclear plants around.
+Yeah, but the reality is that this stuff has got to stay where it is. Art, you can't move it. You got to stop creating it. And as you know, and we've talked it previously, wind power is now cheaper. If there was some economic reason to continue operating these plants, that might be one thing. But there is not. There, there is no place in the country except for the three we mentioned: Chicago, South Carolina, and Vermont. And Vermont, by the way, really wants to shut their nuclear plant. And you know, they're dependent on one because it's a small state. But that plant's going to be shut. And we have plenty of cushion in the grid. These wind power plants, which are getting so big and so efficient and so cheap, can be built very rapidly. The amount of wind, the amount of nuclear power, for example, that's used in Chicago could be very easily supplanted by wind power in in a year, because you know you've got the Saudi Arabia of wind between the Mississippi and the Rockies. You've got Minnesota building huge numbers of windmills. You know what? Actually, the biggest state in the country is for wind power now, by far. It's Texas. Texas, Texas is huge on wind power because it's huge as a state and there's unlimited wind. If you look at Iowa, the Dakotas, Minnesota, you could build within a within a year, literally within a year, enough wind power capacity to shut the nuclear plants around.
 
 [01:32:40] Art Bell:  
 I'm also, if you look at maps that indicate where wind power would work and solar power would be efficient and all the rest of it, I'm also in one of those areas. Yeah. And in fact, there was a proposed giant windmill farm here in from Nevada. Might still happen for all I know, but they were talking about these giant windmills, and Maybe I agree. We should be certainly moving quickly in that direction, and we are not.

@@ -97,7 +97,7 @@ Oh, happy to give it.
 It's gotten thanks to thanks to you very much. It's the interest is beyond anything. But I want to say something, and we will talk when this is all over. There's a lot more to this that I've even hinted at, and I think it'll be clear when it's all over.
 
 [00:06:59] Art Bell:  
-Well, to name the day and the time, Kreskin. I got to say that takes amazing cojones. You you take care, and we'll see you soon.
+Well, to name the day and the time, Kreskin. I got to say that takes amazing cojones. You take care, and we'll see you soon.
 
 [00:07:07] The Amazing Kreskin:  
 Take care, and Godspeed. Talk in a few days.
@@ -568,7 +568,7 @@ Okay, so you obviously have new data, then, right?
 Yeah, we we had to resume this case. First of all, how are you?
 
 [00:43:58] Art Bell:  
-I'm about fine. What I want to do is let's first go back. I mean, you you did say she was tossed in the Potomac, or would be found in the Potomac. I think you said near bridge, is what I recall. Is that roughly accurate?
+I'm about fine. What I want to do is let's first go back. I mean, you did say she was tossed in the Potomac, or would be found in the Potomac. I think you said near bridge, is what I recall. Is that roughly accurate?
 
 [00:44:12] Edward A. Dames:  
 That's roughly accurate. That was a bad analytical call on my case. I'll tell you how that happened in a minute. You remember you you were the one that asked us to do this. That asked my institute to do this, and oh
@@ -700,7 +700,7 @@ Well, you constantly surprise me, Ed.
 Well, we want we want to be make sure we're successful on this. Well, like I say, we're on the ground this time. It's not just remote viewing. It's a sandman team on the ground. It's a reconnaissance on the ground in Washington D.C. The remote viewing's over. It's time to go down with our work and and point or dig, and we've got we've got at least we have proof positive or affirmation from Oregon City that yes the person that we say is the murder is indeed one of the people that they are looking at.
 
 [00:58:54] Art Bell:  
-All right, all right, Ed. Hold on, we're at the bottom of the hour. It's very interesting. I mean, Ed could have easily, because of all the talk that's going on in D.C. right now, just said, well, the body was in the Potomac and was moved, or a million other things, because they just really don't know, and it seems so impossible they didn't find the body. But no, he's just saying straight out, it was a miss. Every time I expect something of Ed, it seems like I I get the exact opposite. It's really interesting. We're going to ask you, incidentally, about India-Pakistan and the ongoing tensions in a moment. I'm Art Bell. This is Coast.
+All right, all right, Ed. Hold on, we're at the bottom of the hour. It's very interesting. I mean, Ed could have easily, because of all the talk that's going on in D.C. right now, just said, well, the body was in the Potomac and was moved, or a million other things, because they just really don't know, and it seems so impossible they didn't find the body. But no, he's just saying straight out, it was a miss. Every time I expect something of Ed, it seems like I get the exact opposite. It's really interesting. We're going to ask you, incidentally, about India-Pakistan and the ongoing tensions in a moment. I'm Art Bell. This is Coast.
 
 [00:59:38] Art Bell:  
 Once again, Major Dames, Major Dames, welcome back. All right, listen. I don't know if you can do anything to alleviate fears or enhance them, but of course the world is kind of hanging right now on this Pakistan-India situation. damn serious. I mean, they're recommending Americans leave the area. Probably at minimum sixty thousand, they said in India. I mean, that's pretty serious. Now they got to go on their own nickel, take an airliner. So it's not like the military jets are waiting. We're taking Americans away ourselves, yet. But it's pretty worrisome what's going on over there. Do you have any words for all this?
@@ -1153,7 +1153,7 @@ I think I mentioned to you that I'm executive director for the Matrix Intelligen
 Right?
 
 [01:30:46] Edward A. Dames:  
-All right. So on an earlier show, right after 9/11, we we set ourselves looking for foreign terrorists in the United States and what they were after, and we saw that there was one cell that didn't an al Qaeda cell that got away, and they were targeting. They had they missed their target. Their target was Senator
+All right. So on an earlier show, right after 9/11, we set ourselves looking for foreign terrorists in the United States and what they were after, and we saw that there was one cell that didn't an al Qaeda cell that got away, and they were targeting. They had they missed their target. Their target was Senator
 
 [01:31:08] Art Bell:  
 No.
@@ -1366,7 +1366,7 @@ When? You know, I'm really sticking my neck out on this art.
 Well, it's not like your neck hadn't been out before.
 
 [01:45:03] Edward A. Dames:  
-No, it hasn't. I'm really sticking it out this time. Now, if if you do the calculations on theoretical Marduk or or Nemesis, it it comes in like a bow at hell, swings around the sun, it's gone, and it's moving so fast you're looking at nominally three months between the time it enters the the the orbit of Pluto to the time it gets to the inner planets. So you get it's not like you don't have warning that this thing's coming. You get some warning, but you need to have a place to go. Anyway, I'm dancing around your question. As early as 2003.
+No, it hasn't. I'm really sticking it out this time. Now, if if you do the calculations on theoretical Marduk or or Nemesis, it comes in like a bow at hell, swings around the sun, it's gone, and it's moving so fast you're looking at nominally three months between the time it enters the the the orbit of Pluto to the time it gets to the inner planets. So you get it's not like you don't have warning that this thing's coming. You get some warning, but you need to have a place to go. Anyway, I'm dancing around your question. As early as 2003.
 
 [01:45:41] Art Bell:  
 Oh, that that is early.
@@ -1933,7 +1933,7 @@ Coating. Okay, that's fine. Okay, we these bases are on the moon and on Mars. If
 Sir. Sir, my website is absolutely full of the same kind of footage. The question, bottom line question, is Ed, these UFOs. Why is it not, he said, feasible to imagine or to know they are not ours, or they are ours.
 
 [02:19:32] Edward A. Dames:  
-Many auroras are ours. I mean, the Aurora program itself. You got something moving that fast, let's say, you know, Mach fifteen, Mach twenty, diamond coated surfaces cover on them so it doesn't burn up. You you can't communicate with it normally because it has a plasma around it. So that's out. So the point is, you can't put a man in there either because they can't take the G's. So it's a robot, pre-programmed and all of that. You have to get around. You have to go up further out into the future to have a technology where you can put people in a in a vehicle and not have them die from G forces.
+Many auroras are ours. I mean, the Aurora program itself. You got something moving that fast, let's say, you know, Mach fifteen, Mach twenty, diamond coated surfaces cover on them so it doesn't burn up. You can't communicate with it normally because it has a plasma around it. So that's out. So the point is, you can't put a man in there either because they can't take the G's. So it's a robot, pre-programmed and all of that. You have to get around. You have to go up further out into the future to have a technology where you can put people in a in a vehicle and not have them die from G forces.
 
 [02:20:06] Art Bell:  
 Turn to jelly.
@@ -1951,7 +1951,7 @@ Hello.
 Hello.
 
 [02:20:13] Caller 13:  
-Hello, Major Art Bell, thank you for taking my call. I have a couple of quick questions, and I'll get off the air. Number one, something personally that happened to me: since I was about 13, I'm 30 now. Until I was about 25, I was able to put myself asleep by viewing as if I was flying over grids or surfaces and seeing, pinpointing a hole, diving into it, and then I would level out again. And the further I would go, the further into sleep I would get. I don't do this anymore because the last time that I did it, out of nowhere, I I heard a metallic sounding voice, and a caller about a year and a half ago described the same thing, and I called in and I didn't get on, but it reminded me of my experience, and I'm wondering if the major has any comments on, in a raw sense, if this has anything to do with remote viewing in a kind of a naive way, or what I probably encountered. The voice said to me, "Who are you?" and it was very ominous and enough to kind of scare me straight. And I'm wondering if, in your travels, remote viewing, if you've ever encountered anything that has come into your path, whether it be an entity or another remote viewer.
+Hello, Major Art Bell, thank you for taking my call. I have a couple of quick questions, and I'll get off the air. Number one, something personally that happened to me: since I was about 13, I'm 30 now. Until I was about 25, I was able to put myself asleep by viewing as if I was flying over grids or surfaces and seeing, pinpointing a hole, diving into it, and then I would level out again. And the further I would go, the further into sleep I would get. I don't do this anymore because the last time that I did it, out of nowhere, I heard a metallic sounding voice, and a caller about a year and a half ago described the same thing, and I called in and I didn't get on, but it reminded me of my experience, and I'm wondering if the major has any comments on, in a raw sense, if this has anything to do with remote viewing in a kind of a naive way, or what I probably encountered. The voice said to me, "Who are you?" and it was very ominous and enough to kind of scare me straight. And I'm wondering if, in your travels, remote viewing, if you've ever encountered anything that has come into your path, whether it be an entity or another remote viewer.
 
 [02:21:33] Art Bell:  
 Okay, that very much like that confronted you. Obviously, was communicating directly to you, Ed.

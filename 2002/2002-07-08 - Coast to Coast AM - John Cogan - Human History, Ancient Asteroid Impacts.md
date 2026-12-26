@@ -29,7 +29,7 @@ Okay.
 And I don't know if I go quite so far as to say it's communism, but I'm very disappointed that the World Wildlife Fund would come out with such a report that's so clearly to me biased towards you know their own agenda.
 
 [00:24:27] Art Bell:  
-All right. Instead of you know going at it that way, they named a whole lot of facts in here. You know, they they rattled off a bunch of facts about species and about abuse of current a deterioration in our you know our ecology and all the rest of it. I mean, they have a lot of facts in here, so you might want to take those on and tell me where they're wrong here.
+All right. Instead of you know going at it that way, they named a whole lot of facts in here. You know, they rattled off a bunch of facts about species and about abuse of current a deterioration in our you know our ecology and all the rest of it. I mean, they have a lot of facts in here, so you might want to take those on and tell me where they're wrong here.
 
 [00:24:51] Caller 1 (Chris):  
 Well, I think that the facts that they're citing are so they're saying that they're facts, and they're such that.

@@ -499,7 +499,7 @@ Well, no. I mean, I think what the near-death experience is, and here again, I'm
 Okay. Well, from the stories we get, there seems to be consciousness during this whole process.
 
 [00:31:32] James R. Lewis:  
-Oh yeah, oh yeah, oh yeah. You know, and I would, I would say that, you know, there there are even memories from that time that you you spend in that state. How you would access those memories, I'm not sure.
+Oh yeah, oh yeah, oh yeah. You know, and I would, I would say that, you know, there there are even memories from that time that you spend in that state. How you would access those memories, I'm not sure.
 
 [00:31:50] Art Bell:  
 Huh. So then, do you? I know it's like asking how high is the sky, but I'll probe anyway until you stop me. Okay. So so then, our consciousness, as we know it now, yeah, our reality continues to be that reality through a near-death experience and presumably into it or and or until we are reincarnated or or not.
@@ -623,7 +623,7 @@ Doctor. How do we even get evidence of what goes on in an exorcism, for example,
 [00:42:11] James R. Lewis:  
 Oh, I mean, I there there are plenty of exorcisms that are recorded. I mean, you can there's a literature, there's an exorcism literature that you can go to a good library or a good university library and look up. And it's not just confined to the Catholic Church.
 
-I mean, there are there are even Protestant exorcism manuals now. Most mainstream denominations look at that as superstition now and don't like to talk about that, but I have a good friend who's a Methodist minister, and he showed me a Methodist exorcism manual. Really, really, really. And but you know, the modern Methodist Church has been so influenced by secularism that it it kind of looks at that as antiquated superstition, and so it doesn't like to admit. Well, I mean, they'll of course they'll admit it, but they don't practice exorcism. I mean, I can't I can't imagine a Methodist minister, contemporary Methodist minister, performing an exorcism. But apparently, at one time, that was done.
+I mean, there are there are even Protestant exorcism manuals now. Most mainstream denominations look at that as superstition now and don't like to talk about that, but I have a good friend who's a Methodist minister, and he showed me a Methodist exorcism manual. Really, really, really. And but you know, the modern Methodist Church has been so influenced by secularism that it kind of looks at that as antiquated superstition, and so it doesn't like to admit. Well, I mean, they'll of course they'll admit it, but they don't practice exorcism. I mean, I can't I can't imagine a Methodist minister, contemporary Methodist minister, performing an exorcism. But apparently, at one time, that was done.
 
 [00:43:29] Art Bell:  
 All right. Ah, My mother's husband, my stepdad,
@@ -700,7 +700,7 @@ Yes.
 That it made the general public look skeptically on all mediums, mediums, even the ones who were at least attempting to be serious.
 
 [00:48:12] Art Bell:  
-I look very skeptically at the channeling business. My very own sister, doctor, has been a channel. And and I've told her just as I'm going to tell you right now, I'm sorry, but I think it's a bunch of baloney. Now maybe maybe not, but and maybe there's some seed of reality behind the whole concept of channeling.
+I look very skeptically at the channeling business. My very own sister, doctor, has been a channel. And I've told her just as I'm going to tell you right now, I'm sorry, but I think it's a bunch of baloney. Now maybe maybe not, but and maybe there's some seed of reality behind the whole concept of channeling.
 
 [00:48:40] James R. Lewis:  
 Yeah.

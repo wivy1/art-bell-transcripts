@@ -681,7 +681,7 @@ When you say there've been developments in physics and other sciences and areas,
 Exactly. Yeah, things that I've learned and things that that were told to me, and things that you know people are experiencing out there. Things that to a to a primitive level society, and I I would call Earth that because we haven't even yet reached the point where we can contain and control the energies of our own natural resources, let alone the sun. And these people are are from a class three civilization, which has the power to harness billions of suns.
 
 [01:01:53] Art Bell:  
-Now, the the class zero to class three civilization thing, as you're well aware, is from Dr. Michio Kaku, who I'm going to have, by the way, back on the 19th, I think. But but I'm sure that's where you're drawing this general generality.
+Now, the the class zero to class three civilization thing, as you're well aware, is from Dr. Michio Kaku, who I'm going to have, by the way, back on the 19th, I think. But I'm sure that's where you're drawing this general generality.
 
 [01:02:05] Robert D. Miles:  
 Yeah, and and it's as you're absolutely right that there that he has talked about that in his book *Hyperspace*.
@@ -765,7 +765,7 @@ Well, that that's where it gets really bizarre.
 Okay.
 
 [01:07:14] Robert D. Miles:  
-She said, what I want you to do is imagine that you're there, and I said I can't do that. I mean, I'd love to. I've heard about people that could, you know, bilocate or or transport themselves mentally.
+She said, what I want you to do is imagine that you're there, and I said I can't do that. I mean, I'd love to. I've heard about people that could, you know, bilocate or transport themselves mentally.
 
 [01:07:32] Art Bell:  
 She just wanted you to imagine you were in New York City.
@@ -921,7 +921,7 @@ And I then went over. I I took a short, very short ride on a maybe three floors 
 Wasn't. No, wait a minute. So you go in LaGuardia, you go to a boarding ramp. Is that accurate?
 
 [01:13:50] Robert D. Miles:  
-Well, it it was more like a walkway. I guess we could call it a ramp, but you had this.
+Well, it was more like a walkway. I guess we could call it a ramp, but you had this.
 
 [01:13:54] Art Bell:  
 I mean, were you following directions to this, or had they given you directions to it?
@@ -1137,7 +1137,7 @@ So, are you telling me the first time you looked out that the world was already 
 That's correct.
 
 [01:21:13] Art Bell:  
-Oh, so, but you you felt no excitement. That's very interesting because, of course, as you know, trying to escape the Earth's atmosphere requires a very great deal of oomph, as in millions of pounds of thrust, and you feel many G's as you accelerate to 18,000 miles an hour in a craft that we build to get away from the Earth. But you know, I'm told that in these kinds of craft that you're describing, the effects of gravity and acceleration are somehow negated, so that you felt nothing is very interesting.
+Oh, so, but you felt no excitement. That's very interesting because, of course, as you know, trying to escape the Earth's atmosphere requires a very great deal of oomph, as in millions of pounds of thrust, and you feel many G's as you accelerate to 18,000 miles an hour in a craft that we build to get away from the Earth. But you know, I'm told that in these kinds of craft that you're describing, the effects of gravity and acceleration are somehow negated, so that you felt nothing is very interesting.
 
 [01:21:50] Robert D. Miles:  
 Yeah, they do it different.
@@ -1194,7 +1194,7 @@ That you know that I didn't take time to try to understand it, Art.
 No, that's fair enough. So in two to three minutes of linear time, you were landing.
 
 [01:24:05] Robert D. Miles:  
-Right, we we landed.
+Right, we landed.
 
 [01:24:07] Art Bell:  
 Do you actually remember any process of? Well, you felt no acceleration, so you wouldn't feel deceleration, I suppose. But could were you viewing anything that you were approaching?
@@ -1290,7 +1290,7 @@ Most incredible sky.
 Okay. Exactly. What were you seeing? Was there a city in front of you? Were you at an obvious airport or landing place or what?
 
 [01:32:55] Robert D. Miles:  
-I was at an actual, what would probably be described as a spaceport, and it had buildings and structures that were white and marble-like looking. They they were not particularly tall. They they you know they might be six or seven stories. They weren't terribly imposing. I wasn't in the middle of a large metropolitan area.
+I was at an actual, what would probably be described as a spaceport, and it had buildings and structures that were white and marble-like looking. They were not particularly tall. They they you know they might be six or seven stories. They weren't terribly imposing. I wasn't in the middle of a large metropolitan area.
 
 [01:33:26] Art Bell:  
 Buildings like our buildings,
@@ -1913,7 +1913,7 @@ Well, there's always somebody whose boss has a boss. You always got a boss, some
 Yeah, that's right.
 
 [02:14:00] Art Bell:  
-You you do know Robert, don't you? How this sounds to everyone?
+You do know Robert, don't you? How this sounds to everyone?
 
 [02:14:05] Robert D. Miles:  
 Well, I don't think it sounds that way to everybody.
@@ -1970,7 +1970,7 @@ Well, again, Robert, at the beginning of the program, I spent a lot of time on y
 Well, I think that I didn't meet the Anunnaki or the Nibirians, or as he describes them, but I I the Federation predated, and predates that that civilization, but certainly their desire for gold and the tribute that is paid to them and paid by all interstellar civilizations is gold is a very valuable ingredient. And I think that we're going to see a lot more about that in the future.
 
 [02:19:53] Art Bell:  
-You sold one story. You you first wrote *SafeSpace*. That was a short story, and that sold to Columbia Pictures, right?
+You sold one story. You first wrote *SafeSpace*. That was a short story, and that sold to Columbia Pictures, right?
 
 [02:20:05] Robert D. Miles:  
 That's correct. Yes, I worked with Peter Guber and Douglas Trumbull, who did 2001.
@@ -1979,7 +1979,7 @@ That's correct. Yes, I worked with Peter Guber and Douglas Trumbull, who did 200
 Right. That's pretty heavy heavy stuff, I would say, Columbia. And so there are those who will say you wrote this book and did the I'm sorry, short story, and now the book and and the motion picture and all the rest of it. It's just something you're doing to sell books or whatever. People say that. I mean, they are saying that. They're on my screen here. What? How do you answer that?
 
 [02:20:36] Robert D. Miles:  
-Well, first of all, I I came back very very much filled with my mission, which was to take this information. It was like I was to be you know the herald or the messenger to put the information out. And the most I published a short story manuscript, and after the first thousand run, one landed in the hand of a producer, which sold the story idea to Columbia, and I worked for two years with them. And unfortunately, the Regent Varce, who actually the mission is to save the planet, ends up being a villain. And fortunately, the whole thing never went into production. So the mission is not fulfilled with the with the writing of the *SafeSpace* story, and with the establishment of the network, the digital network that's out there now. I think that the time is right, and I think that you know the truth. People, when they read it, they'll either sense that it it has truth in it, or they won't.
+Well, first of all, I I came back very very much filled with my mission, which was to take this information. It was like I was to be you know the herald or the messenger to put the information out. And the most I published a short story manuscript, and after the first thousand run, one landed in the hand of a producer, which sold the story idea to Columbia, and I worked for two years with them. And unfortunately, the Regent Varce, who actually the mission is to save the planet, ends up being a villain. And fortunately, the whole thing never went into production. So the mission is not fulfilled with the with the writing of the *SafeSpace* story, and with the establishment of the network, the digital network that's out there now. I think that the time is right, and I think that you know the truth. People, when they read it, they'll either sense that it has truth in it, or they won't.
 
 [02:21:44] Art Bell:  
 Yes,

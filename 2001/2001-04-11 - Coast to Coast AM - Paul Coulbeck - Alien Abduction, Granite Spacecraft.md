@@ -3182,7 +3182,7 @@ Yes, I do. The aliens told him that they had been watching him during the Second
 That's right.
 
 [03:01:34] Paul Coulbeck:  
-They also told him that they are working was that they had been watching many others. They've been working with others on the planet and in government and all over. But they they they said that they weren't getting anywhere with the governmental types that they were very secretive and and withheld the information and they wanted the information to be common like everyone in their society knows it it's it's they they live with it all the time and this is they they they're taking bits and pieces of this and and using it for military purposes or whatever other purposes they they they have in mind and these the aliens weren't really very happy about them and they revealed quite a bit about what goes on behind the scenes to Daniel as well and just the story just goes on and on. Do we have another caller or any more questions?
+They also told him that they are working was that they had been watching many others. They've been working with others on the planet and in government and all over. But they said that they weren't getting anywhere with the governmental types that they were very secretive and and withheld the information and they wanted the information to be common like everyone in their society knows it it's it's they they live with it all the time and this is they they they're taking bits and pieces of this and and using it for military purposes or whatever other purposes they have in mind and these the aliens weren't really very happy about them and they revealed quite a bit about what goes on behind the scenes to Daniel as well and just the story just goes on and on. Do we have another caller or any more questions?
 
 [03:02:54] Art Bell:  
 We have nothing but calls. I just wanted to see where you were going. First-time caller line, you're on the air with Paul Coulbeck. Hi.
@@ -3497,7 +3497,7 @@ It's everywhere.
 Yeah.
 
 [03:21:33] Paul Coulbeck:  
-And you know, the one thing that's really kind of come to me through this program, I feel kind of blessed to have done this program because what's kind of come to me is is all these other reports that I usually don't have as wide a net as as you do, and it it seems to me now that I stop to think about the crop circles and everything else-it's like they're trying to reach us any way they can.
+And you know, the one thing that's really kind of come to me through this program, I feel kind of blessed to have done this program because what's kind of come to me is is all these other reports that I usually don't have as wide a net as as you do, and it seems to me now that I stop to think about the crop circles and everything else-it's like they're trying to reach us any way they can.
 
 [03:22:02] Art Bell:  
 Yes, but in different ways, as their technology is different. So, so obviously, is their method of communication. As if you want to consider the crop circles and a guy named Doug Ruby a long time ago, you won't know about that. And or you want to consider what you have told us about their technology and what we can see in the photos, and on and on and on. It all makes sense. East of the Rockies, you're on the air with Paul Coulbeck. Hi.

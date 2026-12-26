@@ -237,7 +237,7 @@ But there are not thousands of incidences where somebody shot by the feds.
 No, no, no, not shot.
 
 [00:31:24] Art Bell:  
-Well, you you reference the Malibu situation,
+Well, you reference the Malibu situation,
 
 [00:31:27] Caller 4 (Bill):  
 Right? That's one that was outrageous. But I think it's outrageous to confiscate old man's house.
@@ -554,7 +554,7 @@ You don't get a paycheck.
 No, but I I sell suppressed information on computer, and which is also free on my BBS. But I'm not going to go into that. But if I could address some other things about Schweitzer or some of the other things that have been reported.
 
 [00:51:18] Art Bell:  
-No, we'll have to hold it there. Thank you. I'm unclear, frankly, about how you do what you do. I've been long familiar with the contention by many that income tax is voluntary. As far as I know, it is in fact not voluntary, and in fact you must pay it. Now, the Freemen-that is one contention of the Freemen that I take issue with. We may argue about how our tax dollars are wasted, or how there is fraud in the spending of our tax dollars. And NBC regularly runs a series called "The Fleecing of America," and I certainly agree that a lot of it is wasted. However, as a citizen of this state and this country, I feel an obligation to pay tax. I believe I have a legal obligation to pay tax, and I believe there is a legitimate reason to be collecting taxes. This argument is aside from the argument about what's done with the money. And I don't believe that my unhappiness, at least now with the way it's being spent, justifies my saying that's it. I'm not participating in this fraudulent thing. I drive on the highways. I have these streets that are paved. I use the various facilities to me and rights afforded to me as a citizen of this country. But I refuse to participate in paying for any of it. I I don't feel that way, and I don't see the justification for anybody feeling that way. First time caller line, you're on the air.
+No, we'll have to hold it there. Thank you. I'm unclear, frankly, about how you do what you do. I've been long familiar with the contention by many that income tax is voluntary. As far as I know, it is in fact not voluntary, and in fact you must pay it. Now, the Freemen-that is one contention of the Freemen that I take issue with. We may argue about how our tax dollars are wasted, or how there is fraud in the spending of our tax dollars. And NBC regularly runs a series called "The Fleecing of America," and I certainly agree that a lot of it is wasted. However, as a citizen of this state and this country, I feel an obligation to pay tax. I believe I have a legal obligation to pay tax, and I believe there is a legitimate reason to be collecting taxes. This argument is aside from the argument about what's done with the money. And I don't believe that my unhappiness, at least now with the way it's being spent, justifies my saying that's it. I'm not participating in this fraudulent thing. I drive on the highways. I have these streets that are paved. I use the various facilities to me and rights afforded to me as a citizen of this country. But I refuse to participate in paying for any of it. I don't feel that way, and I don't see the justification for anybody feeling that way. First time caller line, you're on the air.
 
 [00:53:13] Caller 8 (John):  
 Hello, Art. This is John from Carson City.
@@ -700,7 +700,7 @@ Yeah, back on the air, Art.
 Back on the air, sir.
 
 [01:01:46] Caller 10 (Tim):  
-Yeah. Before the station break, I was commenting on the fact that I I spent eight years in the United States Navy.
+Yeah. Before the station break, I was commenting on the fact that I spent eight years in the United States Navy.
 
 [01:01:55] Art Bell:  
 Mm-hmm.
@@ -1490,7 +1490,7 @@ I don't have a lot of details on it. I know that he had gone up there to try to,
 And so he deserved an arrest warrant issued.
 
 [01:50:22] Caller 19:  
-For some reason, I I can't comment on that. I'm sorry.
+For some reason, I can't comment on that. I'm sorry.
 
 [01:50:25] Art Bell:  
 I see. All right. Well, thank you very much for the call and an outline of what it is you believe. West of the Rockies, you're on the air. Hello.
@@ -1860,7 +1860,7 @@ And Bob, I don't want your last name. You're calling from Chico.
 Yeah, I'm with the Sovereign Patriot Group. They know us here quite well.
 
 [02:11:00] Art Bell:  
-I know you quite well too, and I will affirm for the audience that I have received, though not read, because they're too long. Bob, I've received many faxes from you, and you are the genuine article. And you you regard yourself as part of a sovereign patriot group.
+I know you quite well too, and I will affirm for the audience that I have received, though not read, because they're too long. Bob, I've received many faxes from you, and you are the genuine article. And you regard yourself as part of a sovereign patriot group.
 
 [02:11:16] Caller 24 (Bob):  
 Yes, thank you.
@@ -2190,7 +2190,7 @@ The key. It
 Should. Citizens have more rights up here than government. People in government have no rights. They have power, enumerated power. We say, listen, we give you a gun, you can do certain things, but that's it. You don't go over the line. Now, you tell me where that line is nowadays. Can they kick in your door? Can they take your kid? Can they seize your bank account? Can they seize your car? Where do you want me to stop?
 
 [02:19:25] Caller 25 (Jim):  
-In certain circumstances, they they can.
+In certain circumstances, they can.
 
 [02:19:27] Caller 24 (Bob):  
 No, in any.

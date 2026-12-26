@@ -343,7 +343,7 @@ Money. Well, as I said, there were a number of Republican administrations, and a
 I'd give anything if he'd inhale.
 
 [00:28:43] Art Bell:  
-You you think it'd be a different country, right? I think it'd be. Oh well, yeah, yeah. So maybe it'll happen eventually. I don't know what what it takes. I think, is people speaking the truth about it, and combating the image that they put on TV and and everywhere else, and at least telling the truth. That's all I ask is tell the truth.
+You think it'd be a different country, right? I think it'd be. Oh well, yeah, yeah. So maybe it'll happen eventually. I don't know what what it takes. I think, is people speaking the truth about it, and combating the image that they put on TV and and everywhere else, and at least telling the truth. That's all I ask is tell the truth.
 
 [00:29:09] Willie Nelson:  
 Well, you know, it's such a politically suicidal issue, politicians. believe that they don't want to take a stand on it. That's the reason that I'm sure our president doesn't admit that he might have inhaled because at the time he felt like it might have cost him an election. And there's a lot of other politicians out there who would not come out of the closet for the same reason. They don't want to lose voters.
@@ -1080,7 +1080,7 @@ Yeah.
 And it really, it really upset me to think that that they would insult my intelligence like
 
 [01:03:45] Art Bell:  
-Have you you changed a lot over the years? I mean, how have you? If you had to describe how you've changed from like when you were in your twenties to now, you a different person. You the same
+Have you changed a lot over the years? I mean, how have you? If you had to describe how you've changed from like when you were in your twenties to now, you a different person. You the same
 
 [01:03:56] Willie Nelson:  
 Person? Just in my habits. I think I've dropped a few bad habits. Hopefully, along the way, but my attitude about everything I don't think has changed a degree hardly. I don't know whether that's just because I'm a stubborn Taurus or what.
@@ -1098,7 +1098,7 @@ No, no, no. We're talking ever.
 Ever have I spent any time in jail? Well, sure.
 
 [01:04:22] Art Bell:  
-Yeah. because you you do a lot of work, you know, for people who are in the joint, and I got to tell you, I get a lot of letters, man. I got so many. I have so many listeners who are in jail, federal institutions, local institutions, you name it. And and you go and you you you sing for them sometimes, don't you?
+Yeah. because you do a lot of work, you know, for people who are in the joint, and I got to tell you, I get a lot of letters, man. I got so many. I have so many listeners who are in jail, federal institutions, local institutions, you name it. And and you go and you sing for them sometimes, don't you?
 
 [01:04:43] Willie Nelson:  
 Sure, I do. Well, you know, a lot of my friends and relatives are in there.
@@ -1638,7 +1638,7 @@ Yeah.
 And look where they went, and that seems to happen to people who come from real strict or religious backgrounds. For some reason, they just something clicks, something's changing, and all of a sudden they're in a whole different world, and it's a natural progression from gospel.
 
 [01:22:34] Willie Nelson:  
-Oh yeah, I I believe that. I think you know if you start out singing gospel music, you've got you you know you like you got two strikes with you. By knowing that kind of music, you already know the blues. You know country. You know a lot of different kind of music without even knowing that you do.
+Oh yeah, I believe that. I think you know if you start out singing gospel music, you've got you you know you like you got two strikes with you. By knowing that kind of music, you already know the blues. You know country. You know a lot of different kind of music without even knowing that you do.
 
 [01:22:57] Art Bell:  
 Do you ever sing any other kind of music? I mean, when you're just jamming, do you ever get into anything else?
@@ -1892,7 +1892,7 @@ Hi, I'm from Lake County. my name's Marsha, and hi Willie.
 Hi.
 
 [01:34:32] Caller 16 (Marsha):  
-I'm glad to hear that you you did a reggae album.
+I'm glad to hear that you did a reggae album.
 
 [01:34:36] Willie Nelson:  
 Yeah.
@@ -2410,7 +2410,7 @@ Well, I don't know about that, but there's been a lot of people who've been behi
 Well, I don't know about those people. The way I feel about it personally is that I've always felt like that if I made enough money, I didn't mind paying taxes. I think we're being overtaxed a lot now, but as long as I'm making enough money to pay my taxes, then I didn't bitch about it too much, you know.
 
 [01:55:29] Art Bell:  
-It hurts a little bit when when when you look at what they take because it it is a lot. I you know it's a lot. There's no question about it. If you
+It hurts a little bit when when when you look at what they take because it is a lot. I you know it's a lot. There's no question about it. If you
 
 [01:55:36] Willie Nelson:  
 Look at it like well it's a it's a you know a pretty good price you know to pay to live in America and if you look at it that way it is.

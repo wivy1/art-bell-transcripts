@@ -376,7 +376,7 @@ And there were some early pictures taken of the comet that could use some explai
 I took a brief look at that picture. My feeling is that that was just probably an artifact in the electronic CCD camera that was used. I happened to be looking at the comet that very same night that that photo was taken, and I didn't see anything unusual about it. So, more than likely, at least my feeling is, is that it was just an artifact, a cosmic ray hits, an artifact in the processing of CCD images. I'm not an expert really in taking CCD images, but I've taken some, and a lot of cosmic ray hits, just glitches in the software can produce things like this. So, it's not not all that unusual.
 
 [00:29:59] Art Bell:  
-All right. I want to read you something and see if this makes any sense to you, and and have you explain what it means to me. Here we go. This is written by an astronomer named Mike. I can't identify better than that. We lost 3.5 days of our recent observing run due to a winter storm, but managed to obtain a total of six hours observing on the comet. The water production rate is running about 1e31 molecules per second, and the spectral lines are bright. However, the continuum longward of 3 µm, whatever that is, has brightened enormously, enormously since January 21st. So the line continuum brightness ratio is small. This is getting tough. Typically 0.1 for bright lines. This is similar to Comet Hyakutake during the IRTF TO team survey in mid-April of '96. In contrast sharply with our PI team, don't fall asleep, folks. Data of March 23rd and 24th. We believe this is the interesting line. We believe we are seeing the signature of organic grain emission in the continuum intensity versus wavelength. What does that mean?
+All right. I want to read you something and see if this makes any sense to you, and have you explain what it means to me. Here we go. This is written by an astronomer named Mike. I can't identify better than that. We lost 3.5 days of our recent observing run due to a winter storm, but managed to obtain a total of six hours observing on the comet. The water production rate is running about 1e31 molecules per second, and the spectral lines are bright. However, the continuum longward of 3 µm, whatever that is, has brightened enormously, enormously since January 21st. So the line continuum brightness ratio is small. This is getting tough. Typically 0.1 for bright lines. This is similar to Comet Hyakutake during the IRTF TO team survey in mid-April of '96. In contrast sharply with our PI team, don't fall asleep, folks. Data of March 23rd and 24th. We believe this is the interesting line. We believe we are seeing the signature of organic grain emission in the continuum intensity versus wavelength. What does that mean?
 
 [00:31:15] Alan Hale:  
 Okay, organic molecules simply mean molecules which contain carbon. There are a lot of substances which contain carbon. Of course, a lot of the chemicals within our own bodies are carbon carbon compounds. So there's this impression, which is maybe half true, that we're talking organic chemistry, we're in organic compounds, we're talking life because life is carbon-based. But there are plenty of other compounds which contain carbon, which really have nothing to do with life. Hydrocarbons, you know, smog, formaldehyde, and various other substances of that nature. We know that comets contain a fair amount of organic materials. During the Halley return of Halley 11 years ago, specifically the spacecraft flybys, like the European Space Agency's Giotto mission, detected a large number of organic molecules in and around Halley.
@@ -1312,7 +1312,7 @@ Okay. It's of course I had to capitalize on this thing like anyone should, and
 Nothing wrong with that.
 
 [01:33:32] Alan Hale:  
-Yeah. The title was very deliberate. I wanted this to be a comet for everyone to enjoy, and it's I it's written in layman's language. Before this ever got to the publisher, I ran this the manuscript by my next door neighbor, by my mother, so they could say I don't understand that. I rewrite that. So I I did, and it went through all that, and then then it finally went to the publishers. And there's basically five sections. The first one is about comets in general. What do we know about comets? What have we learned about them for the past few centuries? Second section is how was Hale-Bopp discovered, and what were the early signs that this was an unusual object, and so on. The second the next section is where do I look? How do I look? When do I look? And so on.
+Yeah. The title was very deliberate. I wanted this to be a comet for everyone to enjoy, and it's I it's written in layman's language. Before this ever got to the publisher, I ran this the manuscript by my next door neighbor, by my mother, so they could say I don't understand that. I rewrite that. So I did, and it went through all that, and then then it finally went to the publishers. And there's basically five sections. The first one is about comets in general. What do we know about comets? What have we learned about them for the past few centuries? Second section is how was Hale-Bopp discovered, and what were the early signs that this was an unusual object, and so on. The second the next section is where do I look? How do I look? When do I look? And so on.
 
 [01:34:22] Art Bell:  
 Sure.
@@ -2116,7 +2116,7 @@ And are you familiar with it?
 I've heard of it.
 
 [02:24:38] Caller 11:  
-I haven't. I don't know specifically about it. It's basically a a long drawn out poem. It's more more like Nostradamus's quatrains more than anything, but it it really kind of struck me because it it hit on things like Vietnam, not specific, saying anything specifically, but it hit on things like Vietnam and Korea and World World War II. Even you can even pick out the OJ trial in it, but yeah, at the very end of it, this was the this was kind of the scary thing that kind of fits in with the tone of the evening. All right, may I read from it real real briefly here? It's just the last eight lines basically.
+I haven't. I don't know specifically about it. It's basically a a long drawn out poem. It's more more like Nostradamus's quatrains more than anything, but it really kind of struck me because it hit on things like Vietnam, not specific, saying anything specifically, but it hit on things like Vietnam and Korea and World World War II. Even you can even pick out the OJ trial in it, but yeah, at the very end of it, this was the this was kind of the scary thing that kind of fits in with the tone of the evening. All right, may I read from it real real briefly here? It's just the last eight lines basically.
 
 [02:25:22] Art Bell:  
 All right, go.
@@ -2494,7 +2494,7 @@ Yeah. Great show, Art.
 Thank you.
 
 [02:35:49] Caller 19:  
-Yeah, I I don't have anything solid about HAARP, but I I have some information from a natural point of view.
+Yeah, I don't have anything solid about HAARP, but I have some information from a natural point of view.
 
 [02:35:57] Art Bell:  
 You didn't hear HAARP?
@@ -2952,7 +2952,7 @@ Yeah. Well, that's what we learned when you know when he would be bad in the hou
 Yeah.
 
 [02:50:57] Caller 24:  
-And this time, you know, we we looked. We were sitting there watching TV, and we looked, and you know, we didn't hear any noise, but we saw him there in the door, and he he looked at me, and he looked at my mom.
+And this time, you know, we looked. We were sitting there watching TV, and we looked, and you know, we didn't hear any noise, but we saw him there in the door, and he looked at me, and he looked at my mom.
 
 [02:51:10] Art Bell:  
 And this was while he was actually locked in the cage.

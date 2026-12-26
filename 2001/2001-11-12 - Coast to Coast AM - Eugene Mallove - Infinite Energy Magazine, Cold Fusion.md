@@ -1477,7 +1477,7 @@ Well, space space time they call it.
 How could something explode if it wasn't there yet? Well,
 
 [02:43:22] Eugene Mallove:  
-Yeah, you you got an essence of part of the problem. I actually believe the universe is probably infinitely old. Didn't have a beginning, won't have an end. Galaxies are coming into existence.
+Yeah, you got an essence of part of the problem. I actually believe the universe is probably infinitely old. Didn't have a beginning, won't have an end. Galaxies are coming into existence.
 
 [02:43:37] George Noory:  
 Do you believe that there may be more than one universe?

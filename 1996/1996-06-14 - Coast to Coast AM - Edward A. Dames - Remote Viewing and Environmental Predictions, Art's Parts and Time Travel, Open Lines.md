@@ -77,7 +77,7 @@ All right, if you would give now everybody, not everybody knows what remote view
 Let me mention first that prior to its discovery in 1983, the Army, my team, used altered states. That is, and we would have agents, if you will, gifted natural psychics from within our own ranks, lying down on a bed in a darkened room. They were wired up to electronic equipment. We would be watching for certain things and whole body states, for instance, there, as most people know, there there is an electric flow through one's body. When this electric flow from head to foot, when there was 180 degrees voltage shift, a phase shift, we generally assumed that someone was on target, that is in an altered state. And our agents were trained against military targets, many different types of targets, unknowns, so they could be provided with feedback before they were set against unknowns. In
 
 [00:13:14] Art Bell:  
-Other words, you you would go after General Gazarov or whoever he is in Moscow, and that would be your target, and you you would literally try to see. Let's define what it is. Do you, when you're on target, see what he sees. See what's around him. Get a general picture of him. Are you able to actually read his mind? What do you do?
+Other words, you would go after General Gazarov or whoever he is in Moscow, and that would be your target, and you you would literally try to see. Let's define what it is. Do you, when you're on target, see what he sees. See what's around him. Get a general picture of him. Are you able to actually read his mind? What do you do?
 
 [00:13:38] Edward A. Dames:  
 Well, again, let me hark back to the early days where six or seven individuals from within the army's ranks were in altered states. And when one is in an altered state, I used those techniques prior to the discovery of the thing that I teach now. You are an observer. hears your speech slurred. You are not operating at the same pace that you would normally operate in the waking state. And we practiced against known targets so that we could validate and calibrate each. We could calibrate each individual team member, that really wasn't. That's what the extent of remote viewing was in those days. And in an altered state like that, indeed one could be much aware of the mind state of an individual and their surroundings. But we had lots of problems with regard to dimensionality and positioning. We were not sure. For instance, I'll give you an example. There was an individual on the television. I think his name was Joe McMoneagle. He was a Warren officer assigned to our early team. Joe was a natural psychic, and he was employed by me against a number of intelligence operations. When Joe would report on a room next door, I would go to satellite photography, look down at the light table, and indeed there was a next door, but it was down the street. So Joe did not was not aware of that. Those are the kinds of problems you have in altered states: distances, directions, vectors, azimuths, those kinds of things.
@@ -89,7 +89,7 @@ Depth perception, even.
 Very. Oh yes, it's as if you're looking. It's very myopic, as if you're looking through a tunnel. It's tunnel vision and black and gray. Very little color vision. But it's real time, and it can. It was used not extremely effectively, but in good stead in a couple of different scenarios. We employed people who use altered states to take a look at the radio station in Tehran, Iran, prior to our board of invasion, our board of rescue attempt.
 
 [00:15:51] Art Bell:  
-You you looked for and tried to find the hostages too, didn't you?
+You looked for and tried to find the hostages too, didn't you?
 
 [00:15:54] Edward A. Dames:  
 We were looking for the hostages. We were looking for how many weapons were there. What were the nature of the weapons? Those kinds of problems are solved now, although albeit with a lot of work, with what my company employs technical remote viewing. Technical remote viewing is an evolution of the discovery, which was called termed coordinate remote viewing when it was discovered at Stanford Research Institute using Army funds in 1983. As operations officer, I ironed out the wrinkles. We essentially took this the ball and ran with it, and out the bugs. Those people who discovered those people who discovered those techniques were really the the Wright brothers of remote viewing, and we're flying much faster aircraft now, metaphorically.
@@ -119,7 +119,7 @@ All right. Why did you change it?
 Good question.
 
 [00:18:02] Edward A. Dames:  
-Because the discovery was. Give you some background. When this this was a structure, a structure of how the unconscious mind communicates to the conscious mind, to conscious awareness, a grammar and a syntax, if you will. It's very much like a language. If you do not have a grammar and a syntax for language, one cannot communicate. You need that. And just as language is a natural ability, remote viewing is a natural ability also. The way that we do it, the way that discovery had it, a very natural process. This natural structure was what was discovered. It was the way that the this this was a protocol, a series of protocols that could be taught. And when I and four others of an initial prototype team were trained in this technique, we performed better than the best natural psychics that ever lived on record. That was how our performance was, and so this was a glowing success. We took the success into the black world with us, and we we ironed out the bugs over a period of many years, so that we could be not only consistent against the target, because this was the problem with natural psychics, such as as Mr. McMoneagle and other naturals in the unit.
+Because the discovery was. Give you some background. When this this was a structure, a structure of how the unconscious mind communicates to the conscious mind, to conscious awareness, a grammar and a syntax, if you will. It's very much like a language. If you do not have a grammar and a syntax for language, one cannot communicate. You need that. And just as language is a natural ability, remote viewing is a natural ability also. The way that we do it, the way that discovery had it, a very natural process. This natural structure was what was discovered. It was the way that the this this was a protocol, a series of protocols that could be taught. And when I and four others of an initial prototype team were trained in this technique, we performed better than the best natural psychics that ever lived on record. That was how our performance was, and so this was a glowing success. We took the success into the black world with us, and we ironed out the bugs over a period of many years, so that we could be not only consistent against the target, because this was the problem with natural psychics, such as as Mr. McMoneagle and other naturals in the unit.
 
 [00:19:23] Art Bell:  
 All right, Major, hold it right there. We're at the bottom of the hour. We'll be right back to you, and we'll pick it up at that point. The transition from electronics and altered states to remote viewing as we know it today. Major Ed Dames, my guest, right back.
@@ -421,7 +421,7 @@ The
 Metallurgical processes that you see in front of you and on the screen are really not that far from what we can do now. If we really wanted to put the money into it, we could produce the kinds of pressures that would be necessary to produce the kind of density and those kinds of alloys. It could be done, and I'm sure technicians have have said as much. But they're not here yet. It slipped back.
 
 [00:50:00] Art Bell:  
-Well, this bismuth piece of the supposed skin of the craft, whatever kind of craft it is, while it it could be done, I don't think it has been done. We've had people checking very carefully. Nobody's done it. They don't know what it could be-some sort of a superconductor or collector of energy on the skin of a craft of some kind. So what you say could be-it's
+Well, this bismuth piece of the supposed skin of the craft, whatever kind of craft it is, while it could be done, I don't think it has been done. We've had people checking very carefully. Nobody's done it. They don't know what it could be-some sort of a superconductor or collector of energy on the skin of a craft of some kind. So what you say could be-it's
 
 [00:50:31] Edward A. Dames:  
 About another generation out there of technology, and it just slipped back. But I want to illustrate how this first event occurred. In phenomenology, there is an occasional report of when a tornado passes by a certain place that later people find pieces of straw and sometimes wood right through a glass window. The window supposedly fused around the straw.
@@ -476,7 +476,7 @@ The same way, yes, essentially that kind of thing.
 Yes.
 
 [00:56:55] Edward A. Dames:  
-And we were picking up. We were looking into the future, and we were looking at certain things and in ways that that we we do. I don't want to get into all the technologies tonight, but but we the team was describing and sketching dying babies over wide areas, and we we traced back the source of the dying babies, and they were cows. Cows' milk, cows' milk was killing dying babies. And late in later years, actually about four years ago, I had PSI TECH take a look at the cause, the causal agent behind that, and it appears to be a virus in the milk. We think it's a bovine AIDS. We're not positive about that, but we think that it is something like a bovine AIDS that's transmitted by dairymen's needles, the same needle that's used to inject each cow.
+And we were picking up. We were looking into the future, and we were looking at certain things and in ways that that we do. I don't want to get into all the technologies tonight, but but we the team was describing and sketching dying babies over wide areas, and we traced back the source of the dying babies, and they were cows. Cows' milk, cows' milk was killing dying babies. And late in later years, actually about four years ago, I had PSI TECH take a look at the cause, the causal agent behind that, and it appears to be a virus in the milk. We think it's a bovine AIDS. We're not positive about that, but we think that it is something like a bovine AIDS that's transmitted by dairymen's needles, the same needle that's used to inject each cow.
 
 [00:57:50] Art Bell:  
 An immune problem of some kind.
@@ -634,7 +634,7 @@ You Know, unknown quantity, and water is going to be a real problem. So, and the
 Yeah, it's very close to what the Native Americans believe that Earth is almost a living entity, and that we have insulted Earth and continue to insult Earth, and in fact, you're saying we have insulted Earth to the degree that it's too late.
 
 [01:13:42] Edward A. Dames:  
-I think yes, that's correct. I remember once years ago, I found a pelican on the beach with it sitting very still, and a brown pelican. And I picked it up and it bit me a few times. I put it in the trunk of my car. I was felt really bad for it because it was covered with ants, small ants. Oh. And I took it to a vet, and the vet called me up and said, Hey, we dusted the pelican with it was just with a powder, an antibiotic powder, and it's fine now. It was just sick, and all of a sudden I realized that it it knew to land and have those ants eat these lice that were attacking it, these mites that were attacking the bird.
+I think yes, that's correct. I remember once years ago, I found a pelican on the beach with it sitting very still, and a brown pelican. And I picked it up and it bit me a few times. I put it in the trunk of my car. I was felt really bad for it because it was covered with ants, small ants. Oh. And I took it to a vet, and the vet called me up and said, Hey, we dusted the pelican with it was just with a powder, an antibiotic powder, and it's fine now. It was just sick, and all of a sudden I realized that it knew to land and have those ants eat these lice that were attacking it, these mites that were attacking the bird.
 
 [01:14:25] Art Bell:  
 Yes.
@@ -646,7 +646,7 @@ If it stood very still, the ants would naturally pick off the lice and eat them,
 Well, I've had a number of Native Americans on this show and on Dreamland, and chillingly, they have predicted big wins. Have you have you have you? And I'm sure you've heard some of that, but I wonder: Have you consulted with Native Americans? Have you traded any information with them, or are you?
 
 [01:15:06] Edward A. Dames:  
-No, never. We are. We really rely on our own methods for this. And years ago, we were picking up winds. It took us a long time, by process of elimination and direct knowledge, because that's what remote viewing is, to ascertain where these winds were coming from. I mean, we we ran the gamut of: Is this nuclear war? Is it volcanic activity? Is it a pole shift? On and on and on. We could not find the answer until we popped up in the upper levels of the atmosphere and said, oh, there's no atmosphere, or it's chaos up here. So we had to check and double check our work. Otherwise, I would not be telling you on the air.
+No, never. We are. We really rely on our own methods for this. And years ago, we were picking up winds. It took us a long time, by process of elimination and direct knowledge, because that's what remote viewing is, to ascertain where these winds were coming from. I mean, we ran the gamut of: Is this nuclear war? Is it volcanic activity? Is it a pole shift? On and on and on. We could not find the answer until we popped up in the upper levels of the atmosphere and said, oh, there's no atmosphere, or it's chaos up here. So we had to check and double check our work. Otherwise, I would not be telling you on the air.
 
 [01:15:43] Art Bell:  
 Yes. Well, I would think that governments, the governments of the world, particularly in view of your track record and your history, would be more than a little interested in what you're saying tonight. Have you had any contact?
@@ -729,7 +729,7 @@ All right, Area 51 is a test site. They don't build anything there per se. There
 Right,
 
 [01:23:59] Edward A. Dames:  
-Things are built somewhere else and brought in. Okay, there's a reason why that kind of secrecy exists, and and I'm going to talk about that. That level of secrecy,
+Things are built somewhere else and brought in. Okay, there's a reason why that kind of secrecy exists, and I'm going to talk about that. That level of secrecy,
 
 [01:24:13] Edward A. Dames:  
 You're dealing with nuclear weapons, and defending the nation against nuclear weapons, you need to have things that are protected, operationally secure, as well as securing other ways too. Let me be specific. There is a set of satellites out there that that many of your listeners know about, called DSPs, Deep Space Platforms. These satellites look down on planet Earth, particularly places other than the United States, for signs of an intercontinental ballistic missile launch,
@@ -1203,7 +1203,7 @@ Yes,
 This is not very entertaining, but it's very true. And the tools that we teach-that again, tax dollars paid for so many years of research and operations-it's a tool that can discern direct knowledge and truth. And we'll try to get that in the hand of as many young people as possible in the future.
 
 [01:58:02] Art Bell:  
-The people who directed those tax dollars, if they heard this this morning, and I presume many of them did, are they they really upset with you for this?
+The people who directed those tax dollars, if they heard this this morning, and I presume many of them did, are they really upset with you for this?
 
 [01:58:13] Edward A. Dames:  
 I think a couple may be and are already, but others like Stan Spill, Turner, former head of the CIA, would not be at all. We tend in our eleventh hour of life to change. Oftentimes, I I have a little practical exercise. I move along to the moment just before I die, and I look back along to the left, and I ask myself at that point, problematically, is there anything I regret? And if I can find something I regret, then I make sure I take note of that, so I don't let it happen. I don't have any roads not taken that I regret not taking. That's a good exercise to do.
@@ -1636,7 +1636,7 @@ Oh,
 Maya Angelou.
 
 [02:25:06] Art Bell:  
-I would love to have some comics on. I have Maya Angelou. Look, you you name them, I'll consider them.
+I would love to have some comics on. I have Maya Angelou. Look, you name them, I'll consider them.
 
 [02:25:12] Caller 4:  
 Yeah.
@@ -1774,7 +1774,7 @@ All right. So I think that that if I know Keith at all, there's already a link t
 Okay, I'll check it out. Anyway, what I'd like to say is one question for you. Who's got control of Lake Mead? What happens when things get pushed to shove with California?
 
 [02:29:56] Art Bell:  
-I I don't do prophecy. He does, and it's no, that's not even accurate. He doesn't do prophecy. I guess it sounds like prophecy. It's not though. Thank you. I I don't know who's got control of Lake Mead. What do I know? Right now, the government. Later, who knows? East of the Rockies, you're on the air. Top of the morning.
+I I don't do prophecy. He does, and it's no, that's not even accurate. He doesn't do prophecy. I guess it sounds like prophecy. It's not though. Thank you. I don't know who's got control of Lake Mead. What do I know? Right now, the government. Later, who knows? East of the Rockies, you're on the air. Top of the morning.
 
 [02:30:18] Caller 7 (Mike):  
 Morning, Art. Hi, Mike and Blair.

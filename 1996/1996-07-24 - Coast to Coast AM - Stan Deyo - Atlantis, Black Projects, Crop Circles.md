@@ -173,7 +173,7 @@ Well, he's going to speak on a number of things. One of them relating to a moon 
 Ah, yeah, because it changed a lot on the terrain between the missions. Is that the one?
 
 [00:25:20] Art Bell:  
-Well, they may have. I I can't talk about it, Stan, on the air. Right.
+Well, they may have. I can't talk about it, Stan, on the air. Right.
 
 [00:25:24] Stan Deyo:  
 Right.
@@ -1494,7 +1494,7 @@ This was for world peace.
 What does a Sundance do? What is its function? What I'm trying to ask, I guess.
 
 [01:44:20] Caller 21:  
-Well, the dancers and the people that support the dancers go there and they dance literally in the sun for about four days and and pray.
+Well, the dancers and the people that support the dancers go there and they dance literally in the sun for about four days and pray.
 
 [01:44:36] Stan Deyo:  
 What do they wear and eat?
@@ -1545,7 +1545,7 @@ That's a big variation. Well,
 It is, but it's localized. It's not across the whole planet. It's just localized magnetic storms, and they are a nuisance, and they can cause plane wrecks and all kinds of stuff. If we do have the kind of behavior in the sun that that I suspect personally is going to happen shortly, look, we'll have we'll have a number of things happen, but I'm sure that it will affect our magnetic field to the point that we could see an axis shift. And I say soon, say in the next 10 years, maybe less.
 
 [01:47:36] Art Bell:  
-All right, we we seem to be globetrotting, so let's go to Anchorage, Alaska, way up north. You're on the air, sir,
+All right, we seem to be globetrotting, so let's go to Anchorage, Alaska, way up north. You're on the air, sir,
 
 [01:47:42] Caller 23:  
 Mr. Bell.
@@ -1689,7 +1689,7 @@ Yes.
 Ah, that's bad. Well, I know that's what they teach, but certainly let me ask you this: Does the velocity of light change in a different density medium? Yes, it does. Right. If space is not uniform, will it change its velocity through space? If it passes through another medium, yes. But it's not because. Okay. I think what our caller, I think what that caller meant that you're talking to before was probably the density, the photon density has increased rather than the velocity, but I understood what he was saying.
 
 [01:51:47] Art Bell:  
-All right, and and I I think I almost do now myself. Very good, thank you, Stan. And our first time caller line, you're on the air with Stan in Australia. Where are you, please?
+All right, and and I think I almost do now myself. Very good, thank you, Stan. And our first time caller line, you're on the air with Stan in Australia. Where are you, please?
 
 [01:51:57] Caller 25 (Shane):  
 Hello, Art.
@@ -1980,7 +1980,7 @@ But I'll send that fax over to you. And one thing I want to mention: we they wer
 Well, do you give any thoughts?
 
 [02:06:27] Art Bell:  
-I can imagine that any information that it was indeed terrorism, you you bet it would cause panic. Now, whether they would hold it back or not, I don't know. I know the families are really angry. I mean, they're really angry. They kept their mouth shut. They were in a hotel. Is there a problem there on your end, sir?
+I can imagine that any information that it was indeed terrorism, you bet it would cause panic. Now, whether they would hold it back or not, I don't know. I know the families are really angry. I mean, they're really angry. They kept their mouth shut. They were in a hotel. Is there a problem there on your end, sir?
 
 [02:06:48] Caller 29:  
 No, I just set the fax machine to.
@@ -2076,7 +2076,7 @@ I don't know.
 If this man already has this information, you know the government's already had and covering it up.
 
 [02:09:05] Art Bell:  
-All right. Well, yeah, but listen, believe half of what you hear, or even a little less, from unnamed sources, and credit taken after an event. I appreciate the call, sir, but I don't a lot attach a lot of weight to that. That doesn't mean it's not true. That doesn't. Let me say it again. It doesn't mean it's not true, but after an event, anonymous source, you know, I don't know that it it represents an exclusive breaking piece of news. Of course, then on the other hand, it could prove to be true. You never know. First time caller line, you're on the air. Hi. Hello. Going once. Going twice. Gone. Wild card line. You're on the air.
+All right. Well, yeah, but listen, believe half of what you hear, or even a little less, from unnamed sources, and credit taken after an event. I appreciate the call, sir, but I don't a lot attach a lot of weight to that. That doesn't mean it's not true. That doesn't. Let me say it again. It doesn't mean it's not true, but after an event, anonymous source, you know, I don't know that it represents an exclusive breaking piece of news. Of course, then on the other hand, it could prove to be true. You never know. First time caller line, you're on the air. Hi. Hello. Going once. Going twice. Gone. Wild card line. You're on the air.
 
 [02:09:52] Caller 31 (Teodora):  
 Hello, Art. This is Teodora in Reno.
@@ -2490,7 +2490,7 @@ Well, for example, what what do you? Now, I'm not a physics student myself, but 
 Right.
 
 [02:29:19] Art Bell:  
-And it it literally sucks light in, right?
+And it literally sucks light in, right?
 
 [02:29:22] Caller 39:  
 Well, it just doesn't let it out.
@@ -2514,7 +2514,7 @@ And what do you suppose happens to light as it accelerates toward this incredibl
 Well, that's an interesting question.
 
 [02:29:46] Art Bell:  
-Yes, it is. I I appreciate the call, sir. Thank you. I have no idea myself. I just threw that out. East of the Rockies, you're on the air. Hello.
+Yes, it is. I appreciate the call, sir. Thank you. I have no idea myself. I just threw that out. East of the Rockies, you're on the air. Hello.
 
 [02:29:54] Caller 40 (Brian):  
 Hi, Art. This is Brian in Omaha, Nebraska.
@@ -3099,7 +3099,7 @@ Ah, very similar. It's true. I think they were the same people myself.
 It could be the same people that did 800.
 
 [02:50:07] Art Bell:  
-Ah, it it all could be tied together. I don't, you know, at this point, as they say, you can't rule out anything. And I have always admired Benjamin Netanyahu. I have always really admired that man, and he has always been high on my list of people I wanted to interview. And I had an interview set up with him one point, but now, of course, he's the Israeli prime minister, so it's going to be more difficult, but not impossible. I would really like to interview him. East of the Rockies, you're on the air. Good morning.
+Ah, it all could be tied together. I don't, you know, at this point, as they say, you can't rule out anything. And I have always admired Benjamin Netanyahu. I have always really admired that man, and he has always been high on my list of people I wanted to interview. And I had an interview set up with him one point, but now, of course, he's the Israeli prime minister, so it's going to be more difficult, but not impossible. I would really like to interview him. East of the Rockies, you're on the air. Good morning.
 
 [02:50:40] Caller 47:  
 Yes, sir. Art Bell?
@@ -3141,7 +3141,7 @@ Yeah, it's change keeps on changing. But what I was thinking, naval test of that
 Right.
 
 [02:51:08] Caller 47:  
-Accidental misfire of a air to air missile, and therefore, see if it was a Stinger, it it would be a heat seeking missile, and it would take out the engines, but the plane itself wouldn't have blown up like that.
+Accidental misfire of a air to air missile, and therefore, see if it was a Stinger, it would be a heat seeking missile, and it would take out the engines, but the plane itself wouldn't have blown up like that.
 
 [02:51:24] Art Bell:  
 Well, that depends. It would depend on many things. Once you've taken out an engine, pieces and parts are going to fly all over the place. You've got an explosion that could ignite the fuel. Uh huh. So, the reports I heard say a streak of light, followed by a white explosion, which would mean high explosive, followed by a ball of orange flame, which would indicate fuel. Uh huh. So, I don't know. Who knows?

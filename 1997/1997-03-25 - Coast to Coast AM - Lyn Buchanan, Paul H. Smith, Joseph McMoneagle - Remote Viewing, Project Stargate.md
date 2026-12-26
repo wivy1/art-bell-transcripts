@@ -497,13 +497,13 @@ This is Paul. Yes, as a matter of fact, the past is easier to do. The future is 
 Wow.
 
 [00:57:54] Joseph McMoneagle:  
-One of the problem. This is Joe. One of the problems you might you might run into in remote viewing the future. If you go out too many years, you may you may in fact have a 100% correct remote viewing. But since it it involves some something that might pertain to technology or something that we don't yet know about, there's no conceptual conceptualization that you can put it in no order that will make sense. So, you you run into some technical problems when you remote view the past. There's an even more interesting problem. History is sort of mobile, and history seems to be written to support whatever the political or social requirements of the present are
+One of the problem. This is Joe. One of the problems you might you might run into in remote viewing the future. If you go out too many years, you may you may in fact have a 100% correct remote viewing. But since it involves some something that might pertain to technology or something that we don't yet know about, there's no conceptual conceptualization that you can put it in no order that will make sense. So, you run into some technical problems when you remote view the past. There's an even more interesting problem. History is sort of mobile, and history seems to be written to support whatever the political or social requirements of the present are
 
 [00:58:35] Art Bell:  
 That's right.
 
 [00:58:36] Joseph McMoneagle:  
-So you open a bucket of worms where you you have to be willing to then take on and defend whatever you said against the anthropologists, theologians, and revisionists. Exactly.
+So you open a bucket of worms where you have to be willing to then take on and defend whatever you said against the anthropologists, theologians, and revisionists. Exactly.
 
 [00:58:50] Art Bell:  
 Ed Dames has said, and I wish to ask you all about this, that there is in the next few years a point past which he really cannot see. He sees some large event which he can't quite discern, which he describes as possibly spiritual event of some sort, a massive spiritual event. Have any of you seen or sensed this? This
@@ -695,13 +695,13 @@ Okay, Lyn, you say there are. Anybody else?
 Well, this is Paul. I, I am convinced there are myself, and based on remote viewing. To the degree, extent, what their involvement is with the human race, I'm not even going to venture opinions on that. I think there are too many opinions already as far as all that's concerned. But I am convinced that there are what we would call aliens, and that what we call extraterrestrial conveyances, you know, UFOs, so to speak.
 
 [01:19:53] Joseph McMoneagle:  
-This is Joe. In in my response, I'm going to be probably a little bit more specific. All right. I one of the problems I have is the definition for alien, and there's a lot of constructs that immediately jump to mind when someone brings that subject up. I I believe, based on my remote viewing and my experiences, that that UFOs are real. Let me say that up front. I have not seen any evidence that there are aliens associated with UFO phenomena. I've not seen direct proof of that. However, within the context of aliens, I would have to say that also based on my experiences, I believe that there are entities that people would perhaps call alien, but that doesn't guarantee that they're extraterrestrial. They could be essentially time travelers, extra-dimensional projections. They could be almost anything. Sure. And I don't think we possess sufficient proof to say one way or the other yet what they might be. Good answer, Joe.
+This is Joe. In in my response, I'm going to be probably a little bit more specific. All right. I one of the problems I have is the definition for alien, and there's a lot of constructs that immediately jump to mind when someone brings that subject up. I believe, based on my remote viewing and my experiences, that that UFOs are real. Let me say that up front. I have not seen any evidence that there are aliens associated with UFO phenomena. I've not seen direct proof of that. However, within the context of aliens, I would have to say that also based on my experiences, I believe that there are entities that people would perhaps call alien, but that doesn't guarantee that they're extraterrestrial. They could be essentially time travelers, extra-dimensional projections. They could be almost anything. Sure. And I don't think we possess sufficient proof to say one way or the other yet what they might be. Good answer, Joe.
 
 [01:20:55] Art Bell:  
 Yes. Very. However, all of you agree there is certainly something out there other than us.
 
 [01:21:02] Joseph McMoneagle:  
-Well, this is Joe again. this isn't a new issue. Art. This is. This has been around for 2,000 years that we know of, and it will continue to be around because those are simply experiences that that people are having. And while we may not be able to say specific, very much specifically about it, other than they are experiences, doesn't mean that it should not be properly investigated or or looked at. What happens, unfortunately, is that a lot of the data is is mixed with disinformation, or it's collected improperly or poorly, and and we wind up with some very interesting concepts about it, but we we don't get any closer to the truth.
+Well, this is Joe again. this isn't a new issue. Art. This is. This has been around for 2,000 years that we know of, and it will continue to be around because those are simply experiences that that people are having. And while we may not be able to say specific, very much specifically about it, other than they are experiences, doesn't mean that it should not be properly investigated or looked at. What happens, unfortunately, is that a lot of the data is is mixed with disinformation, or it's collected improperly or poorly, and and we wind up with some very interesting concepts about it, but we we don't get any closer to the truth.
 
 [01:21:45] Art Bell:  
 All right. Are there are there aspects of Stargate that the three of you are still unable to discuss publicly.
@@ -821,7 +821,7 @@ I can I can respond to that first. I guess this is Joe. Okay, Joe. I I had a pri
 And hence, then of course, the story about the weather balloon.
 
 [01:35:29] Joseph McMoneagle:  
-Yes, the data I had did not specifically match a weather balloon, but it it did indicate that there was probably an event, but it was probably not a alien associated.
+Yes, the data I had did not specifically match a weather balloon, but it did indicate that there was probably an event, but it was probably not a alien associated.
 
 [01:35:41] Art Bell:  
 All right, Joe. A fax for you from Orange County: "Art, in reading Joseph's book *Mind Trek*, which, by the way, I thought was a great book, He talks about a stage in which he sees creatures or ghosts or spirits..." And the person wants to know: "Does everybody who remote views eventually get there?"
@@ -1064,7 +1064,7 @@ That is possible, at least based on my sessions. Now I don't know what other vie
 Okay, you just came up with that particular piece of gear. What about O.J. Simpson? Anybody on that one?
 
 [02:04:10] Joseph McMoneagle:  
-No. No. I I originally said, and I still stand by it, that while said certain connections to whoever may have killed the two people, that I do not think that he physically did it himself. I believe that that that was done by someone else, and I don't think the real reason for that that occurrence or the death has come to the forefront, and we may never know exactly why they were killed.
+No. No. I originally said, and I still stand by it, that while said certain connections to whoever may have killed the two people, that I do not think that he physically did it himself. I believe that that that was done by someone else, and I don't think the real reason for that that occurrence or the death has come to the forefront, and we may never know exactly why they were killed.
 
 [02:04:49] Art Bell:  
 All right, at the top of the hour here, I think you know it's getting late. It's getting toward five o'clock. What I would like to do, if I can, is probably let Joe and Paul go and hold on to Lyn to ask questions of the answering questions of the audience, if that's agreeable, or we can hold on to everybody.
@@ -1385,7 +1385,7 @@ with knowledge of the human anatomy and so forth and so on, were fully trained a
 Absolutely, yes. Wow. Uh, this is, uh, I mean, this is one of the more obvious applications and in fact, we're looking into project. One of the students that I have had that has now graduated the advanced course is sort of picking up the ball on this and is contacting doctors, doing remote viewing on blind cases of you know patients' envelopes without the names and so forth that are sealed, and seeing if actual diagnostics can be developed through remote viewing, which match those things found by regular testing. The results are coming out very positive.
 
 [02:23:29] Art Bell:  
-That's astounding. You you teach a school, correct? In other words, you you take on students.
+That's astounding. You teach a school, correct? In other words, you take on students.
 
 [02:23:36] Lyn Buchanan:  
 That's right.
@@ -1760,7 +1760,7 @@ Yes, it is. One of the things that's been pretty well shown is that beginning re
 is it possible through remote viewing, or has anybody viewed whether physical time travel itself is possible? I think that's what his question probably was.
 
 [02:43:45] Lyn Buchanan:  
-I think that some people have viewed it. I know I've heard talk about it from some of the other viewers. I don't know exactly what the findings were. It it was things I heard in passing, you know, just conversations around the office and so forth. But I have never viewed that particular aspect. As far as I'm concerned, if you can go into the future mentally and experience everything that's there, do you really need to go in physically?
+I think that some people have viewed it. I know I've heard talk about it from some of the other viewers. I don't know exactly what the findings were. It was things I heard in passing, you know, just conversations around the office and so forth. But I have never viewed that particular aspect. As far as I'm concerned, if you can go into the future mentally and experience everything that's there, do you really need to go in physically?
 
 [02:44:25] Art Bell:  
 That's a good question.

@@ -131,7 +131,7 @@ What kind of sound was it?
 Well, it was a really strange kind of a sound. You know, the closer I got to it, the more I became aware of it. First, you know, it was such a low sound that I didn't notice it. But then, when I got up close to it, it rose up and started to move, and there was this powerful swell in the sound and the volume.
 
 [00:06:05] Art Bell:  
-You you were close enough to it that you should have been able to see. I really shouldn't say that. Oh, was it just a light glow, or could you perceive substance of a craft?
+You were close enough to it that you should have been able to see. I really shouldn't say that. Oh, was it just a light glow, or could you perceive substance of a craft?
 
 [00:06:16] Travis Walton:  
 I could. You know, I it was not so. It was not like this blinding light that you couldn't look into. I could see the surface of the object. I could see that it was giving off light. But you know how you can look at a light bulb and you can still see the surface of it. It wasn't even that bright as far as looking directly into it. It didn't it didn't hurt my eyes to look at it, and I could see the surface of it was was very shiny and very very smooth, and you know there was there was no mistaking this for some glowing ball of gas. This was not what I was looking at, and you know, all of us saw the same thing, and we, you know, we described the same object. But when it when it moved like that, I was really scared, and you know, I jumped for cover. Right, right when that happened, I got down behind a log that was sticking up there, and those guys were still yelling at me to get away from there. And you know, tension was really building. I was I was pretty scared, and I made up my mind to make a run for it. And when I when I raised up, I just felt this shock go through my body. It was just kind of a like a tingling sort of a feeling.
@@ -218,7 +218,7 @@ And the other guys, they didn't seem to be looking back. Right at first, I looke
 All right, in the in the movie Fire in the Sky. They showed a totally frantic drive, bumping up and down, crashing nearly into things, just really applying the pedal to the metal and trying to get the hell out of there as fast as possible.
 
 [00:12:11] Mike Rogers:  
-Well, that is a very accurate scene of all the things that they did in the film to detract a little from the actual reality of what happened. That was something that was almost identical to what really did happen. That's the way it really was. I mean, we-I literally flew down that road, and it was-it was a rougher road than they showed in the film, and there was these humps in the road, and I kept hitting them and flying over them and crashing down on the, you know, on the other side, and and I mean, the UFO had scared the hell out of us. I'm sure this drive was scaring them too. Sure.
+Well, that is a very accurate scene of all the things that they did in the film to detract a little from the actual reality of what happened. That was something that was almost identical to what really did happen. That's the way it really was. I mean, we-I literally flew down that road, and it was-it was a rougher road than they showed in the film, and there was these humps in the road, and I kept hitting them and flying over them and crashing down on the, you know, on the other side, and I mean, the UFO had scared the hell out of us. I'm sure this drive was scaring them too. Sure.
 
 [00:12:42] Art Bell:  
 How far do you think you got before you stopped?
@@ -266,7 +266,7 @@ Yeah, I'd like to say I was the first one to bring that up, but I think it proba
 All right, and everybody saw that because everybody was there.
 
 [00:16:37] Mike Rogers:  
-Well, not everybody saw it. Okay. Not all of the guys, but it it did make it easier to go back because we we knew, at least I knew for certain, a couple of the other guys knew that this thing must be gone. So, you know, even though we'd already made the decision to go back, seeing it leave made it a little easier.
+Well, not everybody saw it. Okay. Not all of the guys, but it did make it easier to go back because we we knew, at least I knew for certain, a couple of the other guys knew that this thing must be gone. So, you know, even though we'd already made the decision to go back, seeing it leave made it a little easier.
 
 [00:16:54] Art Bell:  
 All right. How much time do you think elapsed from when you left till when you got back?
@@ -335,7 +335,7 @@ Yeah, it was about a half an hour search there, and we got ahead and jumped back
 Who was that? Was that the sheriff?
 
 [00:22:54] Mike Rogers:  
-No, it was a fellow there. I can't remember his name. Just one of the local authorities. And and he he in turn called the sheriff right after we'd talked to him. And the sheriff and another deputy came on down there to Heber, and they brought a four-wheel drive and a and another car, and and they had a big truck there with a lot of lights on and whatnot, and the three of them and three of us, me, Allen Dalis, and Ken, went back up the hill that very night to search for Travis again right away. The other three that didn't want to go back, they were too afraid afraid to go back, and I let them take my truck and and take it on into town and notify girlfriends and wives and whatnot. And we we with the three, the sheriff and the other two deputy sheriffs, under sheriffs whatever they were, we went back up the hill and conducted another search. That search was more intense, and and that one of the guys there, I think his name was Ken Coplan, he claimed to be an expert tracker, and they had the lights and all the gear and everything for it, four wheel drive, and they searched all the roads. Search lasted two hours or maybe three hours in the middle of the night, and they couldn't find hide nor hair of him either.
+No, it was a fellow there. I can't remember his name. Just one of the local authorities. And and he in turn called the sheriff right after we'd talked to him. And the sheriff and another deputy came on down there to Heber, and they brought a four-wheel drive and a and another car, and and they had a big truck there with a lot of lights on and whatnot, and the three of them and three of us, me, Allen Dalis, and Ken, went back up the hill that very night to search for Travis again right away. The other three that didn't want to go back, they were too afraid afraid to go back, and I let them take my truck and and take it on into town and notify girlfriends and wives and whatnot. And we we with the three, the sheriff and the other two deputy sheriffs, under sheriffs whatever they were, we went back up the hill and conducted another search. That search was more intense, and and that one of the guys there, I think his name was Ken Coplan, he claimed to be an expert tracker, and they had the lights and all the gear and everything for it, four wheel drive, and they searched all the roads. Search lasted two hours or maybe three hours in the middle of the night, and they couldn't find hide nor hair of him either.
 
 [00:24:07] Art Bell:  
 By now, since you had been back up there previously, I assume that you had more or less obscured the singular path of Travis, the footprints, by searching for him.
@@ -908,7 +908,7 @@ Let me let me find this. Yeah. Did you did you did you see the UFO? Did you cons
 And my questions were a little different. They asked me the first couple. They asked me, for instance, after after seeing the bright flash of light that hit Travis, did I see Travis Walton propelled backwards through the air between November 5th and 10th of 1975? And Travis Walton was reported missing. Did you have any verbal or personal contact with him? And did you conspire with the Walton brothers or anyone else to perpetrate hoax about that UFO sighting in 1975?
 
 [01:05:38] Art Bell:  
-All right, those are the straight-on questions, and you you all passed with flying colors, to say the least.
+All right, those are the straight-on questions, and you all passed with flying colors, to say the least.
 
 [01:05:44] Travis Walton:  
 Yeah. Yeah.
@@ -1037,7 +1037,7 @@ Oh yeah. As a matter of fact, are you talking about the newly discovered physica
 Yes, sir.
 
 [01:10:15] Mike Rogers:  
-Yeah. In '93, right before the movie came out, they the Paramount sent a bunch of film crews, various people, Hard Copy, Entertainment Tonight, and the like. One of which went out on snowcats in the middle of the winter. There's two and a half foot of snow, or so. And I think it was Entertainment Tonight. And and when we got to the site, it didn't look like the site. I mean, this was a clearing. By clearing, it was specifically it was a clearing in large timber. It had a few small trees, you know, very short and like jack pines, scattered throughout the opening. But basically, it was a clearing except for that. When we went back there, you know, we we recognized the road. I mean, the road's even labeled and and it's very recognizable. We've been there many times, especially way back many many years ago. I hadn't been there in several years until then. And this clearing no longer existed due to the fact that these small trees that were in the middle of the opening had had grown tremendously, almost to the size of the larger trees around it.
+Yeah. In '93, right before the movie came out, they the Paramount sent a bunch of film crews, various people, Hard Copy, Entertainment Tonight, and the like. One of which went out on snowcats in the middle of the winter. There's two and a half foot of snow, or so. And I think it was Entertainment Tonight. And and when we got to the site, it didn't look like the site. I mean, this was a clearing. By clearing, it was specifically it was a clearing in large timber. It had a few small trees, you know, very short and like jack pines, scattered throughout the opening. But basically, it was a clearing except for that. When we went back there, you know, we recognized the road. I mean, the road's even labeled and and it's very recognizable. We've been there many times, especially way back many many years ago. I hadn't been there in several years until then. And this clearing no longer existed due to the fact that these small trees that were in the middle of the opening had had grown tremendously, almost to the size of the larger trees around it.
 
 [01:11:18] Art Bell:  
 Wow!
@@ -1076,7 +1076,7 @@ Pine trees grow extremely slow. To give you an example of that, see, I went back
 Mm-hmm.
 
 [01:12:25] Mike Rogers:  
-And this tree was almost 40 feet tall, and when I cut it down, I could immediately see very something very unusual there, and so I took some slabs like that, and I took them home and I polished them and whatnot and made some samples out of it. But what we have there is a tree that in 1975, at the time of the incident, was you know, and you you notice by counting the growth rings, you got a dark ring for winter and a white ring for the growing season. You know, summer growing season.
+And this tree was almost 40 feet tall, and when I cut it down, I could immediately see very something very unusual there, and so I took some slabs like that, and I took them home and I polished them and whatnot and made some samples out of it. But what we have there is a tree that in 1975, at the time of the incident, was you know, and you notice by counting the growth rings, you got a dark ring for winter and a white ring for the growing season. You know, summer growing season.
 
 [01:12:53] Art Bell:  
 Sure.
@@ -1190,7 +1190,7 @@ All right, you both will enjoy this, I think. From Steve in Santa Barbara. All r
 Well, no one's ever going to get him to agree to something like that. No way. He's got too much to hide. He'll never take a lie detector test, no matter how hard he's pushed for it, I just don't believe he ever would. Not not from anyone that was in a skeptical, you know, serious position of trying to get to what's behind his activity.
 
 [01:21:55] Art Bell:  
-Well, I mean, after the second lie detector test, even his own guy took off and and left the Klass camp. Now, what does Klass say about all of this?
+Well, I mean, after the second lie detector test, even his own guy took off and left the Klass camp. Now, what does Klass say about all of this?
 
 [01:22:07] Travis Walton:  
 Well, I don't really care. You know, he spoke about me and dragged my name through the mud for years and years and years and years, and all I've come out and to do is is to speak the correct version of things and and just let the chips fall where they may. I don't have any intention of even you know caring what he has to say.

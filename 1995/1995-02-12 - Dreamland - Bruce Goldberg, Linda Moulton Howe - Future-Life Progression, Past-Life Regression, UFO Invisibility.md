@@ -107,7 +107,7 @@ Take care. And I'm going to repeat her phone number for those listening to WYDE 
 
 old Donahue, Joan Rivers, Regis and Kathie Lee, CNN and CBS News, among others, he's also served as a consultant on the film version of The Search for Grace, which was made into a movie for CBS, starring Lisa Hartman and Ken Wahl, and aired in May of 1994.
 
-He also, by the way, in December was on a program called Other Side, the Other Side NBC Television, where he progressed a studio audience member into a future life, and then later guided the entire studio audience into the future of this life and a future lifetime. December 3rd, CNBC reran his 1993 interview with Tom Snyder, and there they they talked about physics and progression. So he's been all over the media. Now he's over it a little more.
+He also, by the way, in December was on a program called Other Side, the Other Side NBC Television, where he progressed a studio audience member into a future life, and then later guided the entire studio audience into the future of this life and a future lifetime. December 3rd, CNBC reran his 1993 interview with Tom Snyder, and there they talked about physics and progression. So he's been all over the media. Now he's over it a little more.
 
 Here, with just a couple of minutes before the bottom of the hour, is Dr. Bruce Goldberg. Hi, Dr. Goldberg.
 
@@ -217,7 +217,7 @@ Sure.
 [00:24:15] Bruce Goldberg:  
 Most people they don't have that. What they do is they just unfortunately get hit by this gloom and doom.
 
-We were talking a little bit before the show about how back. I remember I was doing a radio interview here in Los Angeles on KFI radio, big radio station out here, and and I was regressing and progressing the host of the show into the future. And she went to the 23rd century. That was a great great show. But what happened was that she was very nervous during that show because that was November of 1991, and the following month, this seismologist at Caltech predicted a major major earthquake in the Midwest, the Mississippi River Valley, covering like about ten to twelve states. It was supposed to be the worst earthquake in the world's history.
+We were talking a little bit before the show about how back. I remember I was doing a radio interview here in Los Angeles on KFI radio, big radio station out here, and I was regressing and progressing the host of the show into the future. And she went to the 23rd century. That was a great great show. But what happened was that she was very nervous during that show because that was November of 1991, and the following month, this seismologist at Caltech predicted a major major earthquake in the Midwest, the Mississippi River Valley, covering like about ten to twelve states. It was supposed to be the worst earthquake in the world's history.
 
 [00:24:50] Art Bell:  
 I remember it, yeah.
@@ -542,7 +542,7 @@ It is a daydream.
 So basically, the only difference is the person doesn't snore usually, and that the fact that they're interspersing the hypnotic level with the conscious mind proper or willpower or beta brainwave level, whereas at night the nocturnal dream or the what we call the regular dream is going to be interspersed with the theta and delta of the unconscious mind. That's the only difference.
 
 [00:53:54] Art Bell:  
-One last O.J. question, then I'm done. All right. I know you deal with obsessive-compulsive people, right? And my take on the O.J. thing has been that he was obsessive and compulsive about her, and that she may have broken the straw of the camel by a little bit of taunting. I mean, you you taunt an obsessive-compulsive person, and you may well push them over the edge. Right? Is that a reasonable take?
+One last O.J. question, then I'm done. All right. I know you deal with obsessive-compulsive people, right? And my take on the O.J. thing has been that he was obsessive and compulsive about her, and that she may have broken the straw of the camel by a little bit of taunting. I mean, you taunt an obsessive-compulsive person, and you may well push them over the edge. Right? Is that a reasonable take?
 
 [00:54:19] Bruce Goldberg:  
 It's a reasonable take, but see, but you see, what you're doing here is you're making the same assumption that a lot of people, both in and out of the media, do, and they assume that he's guilty, and that still isn't something that has been demonstrated yet. But yes.
@@ -1152,7 +1152,7 @@ Oh, surely. Well, they could always simply- What they've done is they can simply
 Now, of course, they lost because now there's so much evidence cropping up, and Linda Howe’s reports and others, and the idea of things surfacing and people's experiences. When you have ex-presidents who talk about their UFO experiences, you know, what do you do now? You know, do you say it was all swamp gas in Atlanta? I mean, you know, you can't you can't keep the old scams going anymore. So now people are getting are getting a lot more sophisticated, and there are simply too many cases and too much evidence piling up. But again, apparently our society isn't ready for it.
 
 [01:32:16] Art Bell:  
-You you sound a lot more sure these days to me of this sort of thing than you were when I first began interviewing you long ago, Doctor. Is that true?
+You sound a lot more sure these days to me of this sort of thing than you were when I first began interviewing you long ago, Doctor. Is that true?
 
 [01:32:25] Bruce Goldberg:  
 Well, I mean it's only been you know a couple of years, a year and a half or so. But I I'm just starting to see as far as I mean I don't have any doubt. I've never doubted the extraterrestrial contact, if you will, because of my work going back over 20 years, and I have cases of extraterrestrial contact going back about 17 or 18 years ago.
@@ -1312,7 +1312,7 @@ I'm more spiritual.
 [01:41:37] Bruce Goldberg:  
 Well, that that could be part of it because you see, when you have a repeated dream, even if it's annual, I don't know whether it was the same time of the year that you got this dream, but this means that you're not getting something and your higher self is trying to communicate with you.
 
-If you become more spiritual and become more, which is the point of being on the earth plane anyway, if you do that, now you're starting to get it. And if you get it, your dream now opens up just like the house becomes lit, and just because now you you become more aware and enlightened, if you will, that's what you're doing in your life right now with the spiritual acclamation that you're making. So basically, what you're doing is you got it, as they used to say.
+If you become more spiritual and become more, which is the point of being on the earth plane anyway, if you do that, now you're starting to get it. And if you get it, your dream now opens up just like the house becomes lit, and just because now you become more aware and enlightened, if you will, that's what you're doing in your life right now with the spiritual acclamation that you're making. So basically, what you're doing is you got it, as they used to say.
 
 [01:42:12] Art Bell:  
 All right, very good. I have an annual nightmare, doctor. It occurs right around April 15th every year.

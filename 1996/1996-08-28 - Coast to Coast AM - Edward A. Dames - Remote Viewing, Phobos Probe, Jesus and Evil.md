@@ -92,7 +92,7 @@ It was used. The team, the team existed from 1977 in the army to 1986 as an army
 Okay, and until recently, nobody in America knew that all of that had been going on. All the news is fairly recent about remote viewing that they did in fact do it. They seem to suggest they are ending the program, but to me, if the program worked, I would rather imagine that right now, secretly, it would still be going on. What do you imagine?
 
 [00:05:53] Edward A. Dames:  
-I don't have to imagine for that. Of course, having been a senior intelligence officer and plugged in at celestial levels of intelligence, I generally have old cronies of mine that are still there, and it's not going on because I took all of the best and the brightest with me to form my company, PSI TECH, and that technology, those that technology resides with my company at present. That no long, it's no longer within the the Defense Intelligence Agency or DOD or CIA, and those are for reasons that we've discussed in the past. It has just become such a political liability and white elephant that a hot potato that it it was taken off the hands of all those agencies.
+I don't have to imagine for that. Of course, having been a senior intelligence officer and plugged in at celestial levels of intelligence, I generally have old cronies of mine that are still there, and it's not going on because I took all of the best and the brightest with me to form my company, PSI TECH, and that technology, those that technology resides with my company at present. That no long, it's no longer within the the Defense Intelligence Agency or DOD or CIA, and those are for reasons that we've discussed in the past. It has just become such a political liability and white elephant that a hot potato that it was taken off the hands of all those agencies.
 
 [00:06:44] Art Bell:  
 All right, the last time you were on the program, you clearly said before any of the news broke, and we replayed the program while I was on vacation. You said, "Watch Mars."
@@ -185,7 +185,7 @@ Oh, he was.
 Yes, Courtney was trained by me.
 
 [00:15:51] Art Bell:  
-He has a lot to say about what lies below the surface of Mars, and a lot of it seems to agree with what you are suggesting right now. And sure enough, if there could be a meteorite that shows us there was billions of years ago rudimentary life on Mars, a shocking revelation, then it it is reasonable to conclude that more advanced forms of life could easily have followed. And and you are suggesting they did. You you don't say there is Martians down there now, but there are at the very least, I guess, what's left of that the technology was developed.
+He has a lot to say about what lies below the surface of Mars, and a lot of it seems to agree with what you are suggesting right now. And sure enough, if there could be a meteorite that shows us there was billions of years ago rudimentary life on Mars, a shocking revelation, then it is reasonable to conclude that more advanced forms of life could easily have followed. And and you are suggesting they did. You don't say there is Martians down there now, but there are at the very least, I guess, what's left of that the technology was developed.
 
 [00:16:31] Edward A. Dames:  
 Art, there is something that appears to be living below the surface. My company has has yet to to finger that. We're going to have to to devote another project to it. Right now, we're interested in hardware.
@@ -221,7 +221,7 @@ I believe that we still have. I'm sure we do a link to your web page from my web
 We make these reports available to the public now for a nominal price, and that it is available through through our international office, our website.
 
 [00:20:09] Art Bell:  
-I see. All right. Just very briefly, because it is so important and You said to me during a previous interview that during your military years, you began as sort of a side look to pick up images of many babies dying and the jet stream coming down to the surface. And these were things that you just picked up during the military years and did not really concentrate on because they were not your assignment. So you you sort of dismissed them, which is understandable. You had a specific job to do. It must have been a disturbing vision to get then. Is that is there anything new on that? Have you looked further into that since we last talked? We
+I see. All right. Just very briefly, because it is so important and You said to me during a previous interview that during your military years, you began as sort of a side look to pick up images of many babies dying and the jet stream coming down to the surface. And these were things that you just picked up during the military years and did not really concentrate on because they were not your assignment. So you sort of dismissed them, which is understandable. You had a specific job to do. It must have been a disturbing vision to get then. Is that is there anything new on that? Have you looked further into that since we last talked? We
 
 [00:20:58] Edward A. Dames:  
 Have not, Art. We've been concentrating on one thing at a time, and it will be a while before we go into those subjects with as much detail as we we have, for instance, on this particular report. I I think that the reason that we're concentrating on real time events or near real time events is because there are physical observables involved. It's and this does two things. This this these incidents at Mars that are about to be in a short period of time validated are very important things. These of the our relationship to others in the universe, and as a validation to to technical remote viewing, the techniques that we use in the company, and they're near real time. The events, the other events, are going to be are a little bit further out and not so real time. Although those the kinds of things that are happening now that fosters those catastrophes are available to any scientist who really turns their scrutiny in a general way to the to ecological problems at hand. It's only PSI TECH can do the work that we did vis-a-vis the Mars Phobos 2 loss. But any any good ecologist can come up with some of the same conclusions that we do vis-a-vis ecology. So we tend to concentrate on things where only technical remote viewing can solve the problem or provide pieces of the puzzle.
@@ -320,7 +320,7 @@ We pick the best viewers,
 Of course. What system is used for keeping the target unknown to the viewer during the training exercises,
 
 [00:31:33] Edward A. Dames:  
-We choose random numbers that are associated with a target folder, and that's all that the trainees are provided with. Their unconscious is trained to do the work. In other words, we'll choose a target. For instance, I think a good example would be I was told by one of my officers that while I was in Europe, you you had somebody do an ESP exercise where they attempted to describe something that was in front of you.
+We choose random numbers that are associated with a target folder, and that's all that the trainees are provided with. Their unconscious is trained to do the work. In other words, we'll choose a target. For instance, I think a good example would be I was told by one of my officers that while I was in Europe, you had somebody do an ESP exercise where they attempted to describe something that was in front of you.
 
 [00:32:05] Art Bell:  
 That's right.
@@ -746,7 +746,7 @@ Never spend any time with escapees and Alcatraz. Lots of time with AIDS.
 Lots of time with AIDS. All right, that yes, it's a good question. What can you tell us about AIDS? A million rumors, a million conspiracy theories. What What do you What do you
 
 [01:07:08] Edward A. Dames:  
-Know? Well, I think I may have mentioned this cursorily on an earlier program, but if I have not, I'll cover some of the same ground. The AIDS virus and AIDS as a disease are two separate subjects for remote viewing. The AIDS virus itself, we're interested. There was a pharmaceutical company that was interested in looking at the origin of the AIDS virus because if one could discern its its Achilles' heel, so to speak, it may be easier to develop antibodies or or defenses against it to attack it. And when remote viewers, technical remote viewer professionals, turn their attention to the origin of the AIDS virus virus itself, we know that about a number of thousands of years ago, it was a canine virus.
+Know? Well, I think I may have mentioned this cursorily on an earlier program, but if I have not, I'll cover some of the same ground. The AIDS virus and AIDS as a disease are two separate subjects for remote viewing. The AIDS virus itself, we're interested. There was a pharmaceutical company that was interested in looking at the origin of the AIDS virus because if one could discern its its Achilles' heel, so to speak, it may be easier to develop antibodies or defenses against it to attack it. And when remote viewers, technical remote viewer professionals, turn their attention to the origin of the AIDS virus virus itself, we know that about a number of thousands of years ago, it was a canine virus.
 
 [01:08:04] Art Bell:  
 Canine.
@@ -821,7 +821,7 @@ But they would have. I mean, you would have been declared a witch, a sorcerer, w
 Hi.
 
 [01:15:48] Caller 8:  
-Hello, Major Ed Dames. I'm reading Cosmic Voyage at this time, and and I get the impression through Courtney's method of remote viewing, it's rather easy and exact. And and what is the difference between scientific remote viewing and technical remote viewing?
+Hello, Major Ed Dames. I'm reading Cosmic Voyage at this time, and I get the impression through Courtney's method of remote viewing, it's rather easy and exact. And and what is the difference between scientific remote viewing and technical remote viewing?
 
 [01:16:04] Art Bell:  
 All right, scientific remote viewing versus technical remote viewing. Good question, and I don't know the answer.
@@ -1115,7 +1115,7 @@ Okay. I was wondering, can you teach yourself to remote view? And you said you c
 All right, it's a good question. And are there dangers?
 
 [01:37:00] Edward A. Dames:  
-I I know of no dangers to one's a person or one's psyche. so I I in fact no dangers. They in terms of accuracy, there is there are extreme problems. You you really can't teach yourself to remote view. You have to know the protocols, and you have to be taught these things. If you one were to try to teach oneself to ice skate or to fly without ever seeing that done, you would run into some problems. You wouldn't be able to do it.
+I I know of no dangers to one's a person or one's psyche. so I I in fact no dangers. They in terms of accuracy, there is there are extreme problems. You really can't teach yourself to remote view. You have to know the protocols, and you have to be taught these things. If you one were to try to teach oneself to ice skate or to fly without ever seeing that done, you would run into some problems. You wouldn't be able to do it.
 
 [01:37:30] Art Bell:  
 People really need to understand this is not something that was acquired through channeling from the great guru of the past or something. This was developed by the U.S. military.
@@ -1127,7 +1127,7 @@ You have to be able to recognize when your imagination is present and overlaying
 Isn't not a worry of yours? You mentioned that you've got 10% rogue students-students that go out there and either don't finish the course or take off in their own direction. Isn't that a danger for the entire reputation, not of your company, but of remote viewing in general? In other words, as more and more students pass through, that 10% number begins to grow-the actual numerical number of those who are out there, in effect, doing harm to the reputation of remote viewing.
 
 [01:38:45] Edward A. Dames:  
-It's extremely disturbing for me. It reminds me of the situation vis-a-vis clairvoyance in the late eighteen hundreds, where psychometry was recognized. There was something to psychometry. That is, it's psychometry similar to to clairvoyant and ESP techniques, and yet there were so many charlatans that began to to spring up around the idea of this very real phenomenon that they tainted the whole field to the point where the public no longer trusted anyone in the in the field of psychometry at all. And it took another 35 years before parapsychology could come along and and be resurrected. This was in the 1920s in Europe primarily, and and begin to to build a new reputation.
+It's extremely disturbing for me. It reminds me of the situation vis-a-vis clairvoyance in the late eighteen hundreds, where psychometry was recognized. There was something to psychometry. That is, it's psychometry similar to to clairvoyant and ESP techniques, and yet there were so many charlatans that began to to spring up around the idea of this very real phenomenon that they tainted the whole field to the point where the public no longer trusted anyone in the in the field of psychometry at all. And it took another 35 years before parapsychology could come along and be resurrected. This was in the 1920s in Europe primarily, and and begin to to build a new reputation.
 
 [01:39:37] Art Bell:  
 What was Nostradamus doing?
@@ -1784,7 +1784,7 @@ All right. Finally, because we're almost out of time, the caller was dead right.
 I think I would have to recommend Rupert Sheldrake's works, the Morphogenic Field, and anyone who is interested in why this may be happening could probably attribute theories,
 
 [02:27:02] Art Bell:  
-You you affirm though that that it is happening.
+You affirm though that that it is happening.
 
 [02:27:05] Edward A. Dames:  
 Yes, yeah, it it is happening, and there seems to be not if it's not an exponential increase in these abilities, a linear geometric increase in these abilities. People are becoming better and better and better, more plugged in to something. I don't know whether that's driven by a sense of urgency at the unconscious level or what, but my students are becoming better and better and better at what they do.

@@ -3739,7 +3739,7 @@ get that there radio. All right, this is Rockabilly Reverend out here in Norther
 Yes, sir.
 
 [03:02:13] Caller 33 (Rockabilly Reverend):  
-I was just calling. Actually, I was calling because I I done up and wrote a a song. It's a it's about you.
+I was just calling. Actually, I was calling because I done up and wrote a a song. It's a it's about you.
 
 [03:02:23] Art Bell:  
 You wrote a song about me.
@@ -3757,7 +3757,7 @@ Yeah, and that's kind of what got me to calling.
 I see.
 
 [03:02:31] Caller 33 (Rockabilly Reverend):  
-Because I I heard you playing that there song, and figured I might send you the one I wrote. But I don't I don't exactly have your address.
+Because I heard you playing that there song, and figured I might send you the one I wrote. But I don't I don't exactly have your address.
 
 [03:02:42] Art Bell:  
 Well, I could I could give you my address, but I frankly would like to hear a little of the song before I stick my neck out.

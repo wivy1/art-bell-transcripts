@@ -1483,7 +1483,7 @@ Oh, good here. Hey, you were talking about how you were getting scared that you 
 Yeah,
 
 [01:50:28] Caller 27 (Jim):  
-Yeah, it it is. Well, it makes sense, though. I don't know if anybody's thought about this, but you know, it's getting closer to election time, and everybody knows how liberals start turning more conservative when it gets closer to election.
+Yeah, it is. Well, it makes sense, though. I don't know if anybody's thought about this, but you know, it's getting closer to election time, and everybody knows how liberals start turning more conservative when it gets closer to election.
 
 [01:50:40] Art Bell:  
 Well, I certainly would rather believe Charlie's coming to the right than I would believe that I'm going left.
@@ -2553,7 +2553,7 @@ There are two other additional reactors, I believe, at Chernobyl.
 Okay.
 
 [02:35:52] Art Bell:  
-And the reactor that was covered in concrete is thought to be very dangerous, and they've talked about the possibility of an explosion there. Mm-hmm. So it it could be. That's probably the CNN Presents program.
+And the reactor that was covered in concrete is thought to be very dangerous, and they've talked about the possibility of an explosion there. Mm-hmm. So it could be. That's probably the CNN Presents program.
 
 [02:36:09] Caller 44 (G H):  
 Yes.
@@ -2715,7 +2715,7 @@ I want to know what. What if this earth is just a big test tube? Ever think abou
 Frequently, yes. Would you think that it would be when regarded by the scientist, whoever that would be, conducting the experiment? Would it be a success?
 
 [02:48:45] Caller 47:  
-I don't know because when you think about it, it's like us being here. It it seems so artificial at times, you know. it's like there's like I don't know, it's like because because if all these cells were you know out there and learning to adapt, and cells could learn to adapt on Mars, on Jupiter, or any place else, then it's just like I don't know, it's Earth. It feels like it's just a big test tube, and you know, and you know, it's like one thing about us and the dinosaurs. It's like we were brought here, and the dinosaurs and stuff were here first, and you know that we couldn't survive with them because they were bigger. So it's like where we dropped the sulfur, like killed the dinosaurs, so we can live. I don't know.
+I don't know because when you think about it, it's like us being here. It seems so artificial at times, you know. it's like there's like I don't know, it's like because because if all these cells were you know out there and learning to adapt, and cells could learn to adapt on Mars, on Jupiter, or any place else, then it's just like I don't know, it's Earth. It feels like it's just a big test tube, and you know, and you know, it's like one thing about us and the dinosaurs. It's like we were brought here, and the dinosaurs and stuff were here first, and you know that we couldn't survive with them because they were bigger. So it's like where we dropped the sulfur, like killed the dinosaurs, so we can live. I don't know.
 
 [02:49:29] Art Bell:  
 Think of it this way, sir. Maybe one of these days soon, a great hand will come down and take the Earth like a petri dish and dump it into the lab sink, and down the drain we'll go.
@@ -2976,7 +2976,7 @@ Well, then I guess the militias would get very upset. I've got even a better wha
 Bert, I can't hardly believe this.
 
 [03:02:57] Art Bell:  
-Well, you you can believe it.
+Well, you can believe it.
 
 [03:02:59] Caller 53 (Brian):  
 Brian, first-time caller from Holberg up here in beautiful British Columbia.
@@ -3108,7 +3108,7 @@ Yeah, a lot of Canadians are doing that
 And bypassing the CRTC with like stick it up, you know.
 
 [03:07:41] Art Bell:  
-No one, but now. All right, all right, sir. I appreciate the sentiment and understand where you are headed there. A lot of Canadians are doing exactly that, and the CRTC in Canada is it would make the the FCC look like a totally deregulated body. I mean, they have a lot of regulation up there, and a lot of the broadcasters live somewhat in fear of the CRTC. And while they certainly can put American broadcasting on up there, they sort of live in fear of that. So you you want to see a government with a lot of regulation look up to Canada, talk to Canadian broadcasters, and boy, I'll tell you, they'll tell you some stories. We'll be right back. West of the Rockies, you're on the air. Hi.
+No one, but now. All right, all right, sir. I appreciate the sentiment and understand where you are headed there. A lot of Canadians are doing exactly that, and the CRTC in Canada is it would make the the FCC look like a totally deregulated body. I mean, they have a lot of regulation up there, and a lot of the broadcasters live somewhat in fear of the CRTC. And while they certainly can put American broadcasting on up there, they sort of live in fear of that. So you want to see a government with a lot of regulation look up to Canada, talk to Canadian broadcasters, and boy, I'll tell you, they'll tell you some stories. We'll be right back. West of the Rockies, you're on the air. Hi.
 
 [03:08:38] Caller 54:  
 You are propagandist for the government, you you pound on the Aryan movement. You have invited to your show.
@@ -3195,7 +3195,7 @@ Because the case is not as big as to want that. Now you just need a racial patri
 Maybe if he gets free on bail, even the Unabomber.
 
 [03:10:26] Caller 54:  
-I don't know why do you you want to invite him? I don't know what he has to do with the alien movement.
+I don't know why do you want to invite him? I don't know what he has to do with the alien movement.
 
 [03:10:32] Art Bell:  
 Nothing.
@@ -3321,13 +3321,13 @@ Otherwise, you want to be a jerk? Be a jerk. You know. That's right. I'm. I've g
 Do.
 
 [03:12:46] Caller 55 (Marilyn):  
-You know, I've got more. You know, I I picked my fights. Let's put it that way.
+You know, I've got more. You know, I picked my fights. Let's put it that way.
 
 [03:12:51] Art Bell:  
 More carefully.
 
 [03:12:52] Caller 55 (Marilyn):  
-Yeah. I I more carefully considered what was worth fighting about. Let's put it that way. And I was just much more peaceful about about my life and everything.
+Yeah. I more carefully considered what was worth fighting about. Let's put it that way. And I was just much more peaceful about about my life and everything.
 
 [03:13:04] Art Bell:  
 So it was just the vegetable in you.
@@ -3464,7 +3464,7 @@ Do the heads independently think?
 Yes, yes,
 
 [03:15:48] Art Bell:  
-Yes. And really, I mean, you you swear on the Bible and the TV Guide of daytime television, this is true.
+Yes. And really, I mean, you swear on the Bible and the TV Guide of daytime television, this is true.
 
 [03:15:56] Caller 57:  
 I do, and I am a religious person, and that's why I was so amazed.

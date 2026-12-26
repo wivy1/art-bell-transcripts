@@ -1572,7 +1572,7 @@ A magnet sticks very strongly to portions of it. If I had a strong enough magnet
 What would you estimate it weighs?
 
 [02:52:56] Caller 9:  
-It it actually weighs 48 pounds.
+It actually weighs 48 pounds.
 
 [02:52:59] Art Bell:  
 God, that's a lot of magnetism.
@@ -2190,7 +2190,7 @@ parts. Once were two things, two objects.
 Two objects, like male or female, or black and white.
 
 [03:14:48] Art Bell:  
-I understood that, but it it it goes no further in explaining the origin of the two items or whatever might come after than the Big Bang theory does.
+I understood that, but it goes no further in explaining the origin of the two items or whatever might come after than the Big Bang theory does.
 
 [03:14:58] Caller 16:  
 True. You had a guest on once that talked. I believe it was Michio Kaku, who talked about different little pockets of creation that were spread out all over, and maybe taking the theory of like a glass is empty or it's a container that was made that had theoretically nothing in it, and two parts met at that in that vessel of creation of that universal vessel that we call universe, and those two created. And it's interesting to make water. You get those two gases in a container, and use fire to make the water. And to separate the water, you use electricity in the water to separate it back into gases.

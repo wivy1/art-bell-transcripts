@@ -634,7 +634,7 @@ Yeah, effectively. But I guess that the real issue is, are you waiting for the j
 Yeah, that some people would ask that question. Sure.
 
 [00:48:39] John A. Nolan:  
-Yeah, exactly. And you know, I I read something just the other day. It was a quote of some of a German professor was visiting in the United States, and he was giving a speech in New York, and he talked about the the black cloud of fascism is descending upon the United States. And I think it was somebody like Moynihan pointed out that, yeah, while Europeans very often see the black cloud of fascism floating over the United States, it always seems to come to roost in Europe. However, and
+Yeah, exactly. And you know, I read something just the other day. It was a quote of some of a German professor was visiting in the United States, and he was giving a speech in New York, and he talked about the the black cloud of fascism is descending upon the United States. And I think it was somebody like Moynihan pointed out that, yeah, while Europeans very often see the black cloud of fascism floating over the United States, it always seems to come to roost in Europe. However, and
 
 [00:49:17] Art Bell:  
 Well, Europe is a lot. The English are a lot different with regard to their internal security than we are. Really, a whole lot different. You, you, you and I couldn't be having this conversation legally
@@ -856,7 +856,7 @@ That's right. Hiding about. That's right. Hold it right there. Kilo, kilo, kilo.
 This is one of Miss Presley's lesser known tunes, but I love it. It's always been my favorite, actually. I don't know why. I think it's the background. That music.
 
 [01:00:11] Art Bell:  
-Anyway, good morning, everybody. We're talking to another spook. Probably object to that phrase, John Nolan, and we're talking to him about echelon and privacy and whether we really want to trade the privacy we have. You know, actually, I guess academically you can consider that question if you want to. But the fact of the matter is that we weren't asked about that, or at least I don't remember being asked about that. Would I be willing to trade the privacy that I thought I had, this little world that I was living in, this bubble that I had, thinking that my phone calls and emails were really private? Nobody ever asked me if I'd be willing to trade it. They just, you know, they they took it away.
+Anyway, good morning, everybody. We're talking to another spook. Probably object to that phrase, John Nolan, and we're talking to him about echelon and privacy and whether we really want to trade the privacy we have. You know, actually, I guess academically you can consider that question if you want to. But the fact of the matter is that we weren't asked about that, or at least I don't remember being asked about that. Would I be willing to trade the privacy that I thought I had, this little world that I was living in, this bubble that I had, thinking that my phone calls and emails were really private? Nobody ever asked me if I'd be willing to trade it. They just, you know, they took it away.
 
 [01:01:25] Art Bell:  
 You know, I'd like to warn that computer running those commercials that have shot machines before. I really have. I shot a computer once, an entire computer. So if you, in your electronic blackness, can hear me in there in that machine, that's two. That's two. When we get to three, it's bullet hole time. Now, very briefly, Darrell, a friend who faxes frequently with regard to my final caller of the last hour, said, "I wonder if that caller voted in Tuesday's primary." Then again, I don't. For those of you who heard that caller, all right. Back to John Nolan. As I said, it's kind of fun to talk to a spook because you can ask all kinds of questions that they can only answer in certain ways. But you know, you do your best, and it's fun to try. Hi, John.
@@ -1352,7 +1352,7 @@ Sure,
 Wouldn't they? Well, one would hope.
 
 [01:27:31] John A. Nolan:  
-Well, they wouldn't do that. You see, what they would do is they would put that all together. Okay, you you take the four pieces or however many,
+Well, they wouldn't do that. You see, what they would do is they would put that all together. Okay, you take the four pieces or however many,
 
 [01:27:38] Art Bell:  
 Yeah,
@@ -2646,7 +2646,7 @@ Yeah, but we didn't we we didn't bring the Third Reich over here. We brought sci
 Scientists,
 
 [02:24:27] Art Bell:  
-And so you you believe that the Third Reich came along with them and all its tactics?
+And so you believe that the Third Reich came along with them and all its tactics?
 
 [02:24:33] Caller 16:  
 You bet.

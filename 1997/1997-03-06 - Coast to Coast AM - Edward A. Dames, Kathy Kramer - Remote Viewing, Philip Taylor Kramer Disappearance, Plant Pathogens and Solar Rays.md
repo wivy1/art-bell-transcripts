@@ -586,7 +586,7 @@ Well, that work is posted on our website, and in actually, in summary, in two le
 Yes, sir.
 
 [01:07:25] Edward A. Dames:  
-And up above the engine in the pylon is a pump, a hydraulic pump, not a fuel pump, and it is that pump shaft that broke and fractured, and caused an ensuing chain of events. And we we laid that out on our website, point by point. The shaft fractured the pump housing. The shrapnel from that event severed a fuel line, and a fuel-air mist was created, which exploded. That explosion ignited the right wing tank, severing the right wing from the aircraft. The fireball migrated. The explosion, the conflagration, actually migrated to the to the almost empty center tank, and then the plane was entirely consumed. So there were two very large explosions. One was the right wing tank, and the second was the main tank, and that is the order of events. And you know that is not that difficult for our team to do. Had the plane actually been subject to bombing, as was the case with the Lockerbie Pan Am flight, you remember that,
+And up above the engine in the pylon is a pump, a hydraulic pump, not a fuel pump, and it is that pump shaft that broke and fractured, and caused an ensuing chain of events. And we laid that out on our website, point by point. The shaft fractured the pump housing. The shrapnel from that event severed a fuel line, and a fuel-air mist was created, which exploded. That explosion ignited the right wing tank, severing the right wing from the aircraft. The fireball migrated. The explosion, the conflagration, actually migrated to the to the almost empty center tank, and then the plane was entirely consumed. So there were two very large explosions. One was the right wing tank, and the second was the main tank, and that is the order of events. And you know that is not that difficult for our team to do. Had the plane actually been subject to bombing, as was the case with the Lockerbie Pan Am flight, you remember that,
 
 [01:08:31] Art Bell:  
 Of course.
@@ -955,7 +955,7 @@ You're probably going to want to die, Art.
 Yeah. It. That's. That's right, Ed. What is this? What have you? Have you taste tested some Chlorella?
 
 [01:45:39] Edward A. Dames:  
-Yes, I did. I taste tested it, and I don't know how long we can live on this? It's going to need some Tabasco sauce or something. But but the it's a wonderful wonderful thing. It's extremely healthy and it it has all the essential amino amino acids that we require for life. You can live on this stuff, and I'll say more about it. But bland is an understatement.
+Yes, I did. I taste tested it, and I don't know how long we can live on this? It's going to need some Tabasco sauce or something. But but the it's a wonderful wonderful thing. It's extremely healthy and it has all the essential amino amino acids that we require for life. You can live on this stuff, and I'll say more about it. But bland is an understatement.
 
 [01:46:05] Art Bell:  
 Bland is an understatement.
@@ -964,7 +964,7 @@ Bland is an understatement.
 I mean, it's like sauerkraut without the bad component.
 
 [01:46:11] Art Bell:  
-I I understand. Yuck. There is no way to avoid what's coming, is there?
+I understand. Yuck. There is no way to avoid what's coming, is there?
 
 [01:46:19] Edward A. Dames:  
 There is not.
@@ -1030,7 +1030,7 @@ So wherever you are, you'll be on the web.
 I'll be I'll be on the web and on this phone, probably talking to you. All right. AM waves propagate.
 
 [01:50:57] Art Bell:  
-All right. This may be too political, but it is an obvious question: if the world is going to face the kind of food shortages that you're talking about, and soon, then there are considerations with regard to Red China, what used to be the Soviet Union, all the remaining nuclear weapons. One good reason to have a big war, Ed, has always been, other than religion, food. And what will happen geopolitically? Do you you think once this catastrophe begins to unfold?
+All right. This may be too political, but it is an obvious question: if the world is going to face the kind of food shortages that you're talking about, and soon, then there are considerations with regard to Red China, what used to be the Soviet Union, all the remaining nuclear weapons. One good reason to have a big war, Ed, has always been, other than religion, food. And what will happen geopolitically? Do you think once this catastrophe begins to unfold?
 
 [01:51:36] Edward A. Dames:  
 Keep your head down. I think that this is not based upon remote viewing, but based upon my work and the intelligence field, I think you're going to see a terrorist situation with certain portions of rocket forces in certain foreign countries who command the keys and the locks for nuclear weapons and have the weapons themselves. Why shouldn't I? If I were a Ukrainian commander and my family was hungry and my troops were hungry and I had access to nuclear weapons, I think I think what I would do is I would point one of the weapons at the People's Republic of China
@@ -1102,7 +1102,7 @@ Antidote. And that this is the well, the antidote or the penicillin for Mother E
 Yes, we're very anthropocentric. We're very human-oriented thinking that we're on the top of the food chain, and that we can destroy the very the very ground that we stand on that gives us life. And this is an antidote for Earth. That's our perspective in house, an antibiotic, antibio, and is going to have a very great curative effect. It's going to take away the food supply for the disease.
 
 [01:56:44] Art Bell:  
-And and because of this barrier, that you see, out not very far before or right around two thousand, you you simply can't tell us how we're going to fare. You can tell us in the short term, how we can live, and survive, and survive, but you can't tell us, can you, long term, about our children's survival?
+And and because of this barrier, that you see, out not very far before or right around two thousand, you simply can't tell us how we're going to fare. You can tell us in the short term, how we can live, and survive, and survive, but you can't tell us, can you, long term, about our children's survival?
 
 [01:57:09] Edward A. Dames:  
 I'll say one thing, Art, and that is that our children and their children will be here with another race, and they will rebuild the planet together. There will be another race that's here after this specific event that I'm talking about, this discontinuity, and together, a la alienation, they will rebuild the planet.
@@ -1204,7 +1204,7 @@ That's correct.
 Which of course is the you know you don't want you don't want to say the next best thing too, but the closest thing to a nuclear detonation, and I suppose would look very much the same with a big cloud and all that.
 
 [02:07:38] Edward A. Dames:  
-Yeah, we didn't explore it any further. We automatically assumed that. See, this is where analysis can be can really get you. Your remote viewing can be dead on, and it better be if you work for my company. But Analysis can be faulty, and in this case, it was my mistake, and and I take respons I took responsibility for to our to our client that it it was indeed a fuel air explosive. But that was many years ago, and we we have installed all kinds of cross checks now to make sure that doesn't happen again.
+Yeah, we didn't explore it any further. We automatically assumed that. See, this is where analysis can be can really get you. Your remote viewing can be dead on, and it better be if you work for my company. But Analysis can be faulty, and in this case, it was my mistake, and and I take respons I took responsibility for to our to our client that it it was indeed a fuel air explosive. But that was many years ago, and we have installed all kinds of cross checks now to make sure that doesn't happen again.
 
 [02:08:08] Art Bell:  
 All right, east of the Rockies, you're on the air with Major Ed Dames. Hello.
@@ -2412,7 +2412,7 @@ Yes.
 Okay. Get a hold of your AT&T operator. Yep. And tell them the number is 800-893-0903. Actually, from Canada, I've been trying to do this, and I try and go through my operator to get a hold of the AT&T operator, and my system here says that you can't do that, and I can't do that, and I can't get a hold of them. And they put me through to their supervisor, and she said she couldn't do it either. So off of your web page, I found the toll-free number 1-800-575-2222, which puts me through to the AT&T operator. Anyway, the reason I'm calling.
 
 [03:16:31] Art Bell:  
-Well, no, no. Now you're really confusing me. Okay. You you got the AT&T operator who said you couldn't do it, but then you got another number putting you through to another AT&T operator who could do it. Is that right?
+Well, no, no. Now you're really confusing me. Okay. You got the AT&T operator who said you couldn't do it, but then you got another number putting you through to another AT&T operator who could do it. Is that right?
 
 [03:16:44] Caller 22 (Rog):  
 No, the other way around. She put me through to her supervisor, and she as well said that they can't do that. They cannot connect me with an AT&T operator.

@@ -1233,7 +1233,7 @@ We've talked to a number of people. One of them is Frankie Rowe, who is a 12-yea
 Oh my!
 
 [01:20:45] Kevin Randle:  
-Now you could assume that maybe the 12-year-old misunderstood what she was being told by the military. She she overreacted to it. We've had it corroborated by other family members, but there are other civilians.
+Now you could assume that maybe the 12-year-old misunderstood what she was being told by the military. She overreacted to it. We've had it corroborated by other family members, but there are other civilians.
 
 Glenn Dennis, the Roswell mortician, was told he'd be picking his bones out of the sand. Sheriff Wilcox's family. Sheriff Wilcox was told that if he talked about it, his family would be killed. One of the deputies that we found still alive said he wouldn't talk to us because he didn't want to get shot.
 
@@ -1288,7 +1288,7 @@ A lot of the German scientists ended up at White Sands or, sorry, Alamogordo thr
 Operation Paperclip. All right, wild card line 2. You're on the air with Kevin Randle. Hi.
 
 [01:23:11] Caller 17 (Rick):  
-Good morning, Art. This is Rick, a Rolls Cab Driver out of Portland, and I I wanted to ask your guest if he had a take on the incident that Richard Hoagland brought up, referring to a firefight in the sky up against something over the skies of Los Angeles in 1942.
+Good morning, Art. This is Rick, a Rolls Cab Driver out of Portland, and I wanted to ask your guest if he had a take on the incident that Richard Hoagland brought up, referring to a firefight in the sky up against something over the skies of Los Angeles in 1942.
 
 [01:23:28] Kevin Randle:  
 The only thing I know is what the conventional wisdom is that it was supposedly written off as war nerves and hysteria, and there was nothing really being shot at by the people. They thought there was something there. That's the only thing I know about it. I haven't heard that Richard Hoagland has any any evidence or any theories that go beyond that.
@@ -2514,7 +2514,7 @@ It could. I know it. I know it.
 He better be very careful.
 
 [02:41:32] Art Bell:  
-I agree with you, sir. Thank you. I I agree. Be very careful. It's a short, you know, it's a very short little path from the statement he made yesterday in St. Louis to regulatory action, for example. Guy's got a temper. Oh, Clinton's got a temper, and you you felt it, didn't you feel it yesterday? Did you hear the president? That was raw temper. You don't think a man like that could go back to the White House, sit behind his Oval Office desk and wig out one day on something. Rush says, " Give me that executive order form. Give me that thing. Let me sign that right now." There, William Jefferson Clinton, go get him. Could be first-time caller line. You're on the air. Hello. Hello there. Goodbye. Wildcard line. You're on the air. Good morning.
+I agree with you, sir. Thank you. I agree. Be very careful. It's a short, you know, it's a very short little path from the statement he made yesterday in St. Louis to regulatory action, for example. Guy's got a temper. Oh, Clinton's got a temper, and you felt it, didn't you feel it yesterday? Did you hear the president? That was raw temper. You don't think a man like that could go back to the White House, sit behind his Oval Office desk and wig out one day on something. Rush says, " Give me that executive order form. Give me that thing. Let me sign that right now." There, William Jefferson Clinton, go get him. Could be first-time caller line. You're on the air. Hello. Hello there. Goodbye. Wildcard line. You're on the air. Good morning.
 
 [02:42:30] Caller 35 (Don):  
 Good morning, Art. Let me turn on the Crane box here.

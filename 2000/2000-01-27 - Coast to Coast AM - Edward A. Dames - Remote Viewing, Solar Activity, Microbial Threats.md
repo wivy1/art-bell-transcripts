@@ -779,7 +779,7 @@ Divine
 God, you know Thor, and it's like that. It's time to defrag and reboot that kind of thing. Start all over again. It's like a garden coming, a gardener who who and who tills the soil, tills the soil, leaves the land fallow and replants. More than that, though, as a remote viewer, you have to use analogies when you run up against these big things like this, these big ideas. You have to use metaphor and analogies, and a good one.
 
 [01:08:00] Art Bell:  
-Well, if you're using a metaphor and analogy, you you had a pretty good one there. Defrag, you said. I have a feeling if we were to defrag the world right now, we'd come back with a lot of bad sectors.
+Well, if you're using a metaphor and analogy, you had a pretty good one there. Defrag, you said. I have a feeling if we were to defrag the world right now, we'd come back with a lot of bad sectors.
 
 [01:08:11] Edward A. Dames:  
 Well, yes, and so the better analogy and the one that is more apropos, and indeed the one that pops up, and at least in my remote viewing sessions, time and again, is that of a cancer patient, patient, who is undergoing chemotherapy or about to undergo chemotherapy.
@@ -949,7 +949,7 @@ I go back to about 1980.
 He's a he's the real McCoy, no question about that. I know his background, and he's as real as it gets. His first wife experienced a miraculous recovery from cancer after you remote viewed her problem. What happened?
 
 [01:23:26] Edward A. Dames:  
-That is something that is very personal, Art, and it it is is not connected with remote viewing per se. That was a spontaneous healing that is.
+That is something that is very personal, Art, and it is is not connected with remote viewing per se. That was a spontaneous healing that is.
 
 [01:23:40] Art Bell:  
 Okay, then let's.
@@ -1014,7 +1014,7 @@ I do. Oh, I. How does one become connected?
 Well, I guess you just have to work at
 
 [01:29:06] Art Bell:  
-It. It it doesn't seem like it's something that you you just go and do. It seems like a process.
+It. It it doesn't seem like it's something that you just go and do. It seems like a process.
 
 [01:29:12] Edward A. Dames:  
 It does. It really does. And it's very effective. I could give you other examples that I've collected over the years, but I think those two serve the purpose well.
@@ -1225,7 +1225,7 @@ We have streaming video on our modules and on our news presentations of various 
 I would I would think your tapes in a school, would be a really controversial item, really controversial.
 
 [01:43:01] Edward A. Dames:  
-It depends on the school. Are it all depends on the school, and I'm sometimes I'm a little reticent about the program myself, only because once high school kids get rolling on these tapes, they le they sometimes are remiss in doing their homework and other things because it's a very exciting thing, you know. You've got to realize to be able to look through time and space and and discern things that you could never do before because you have a skill that is essentially a superpower, so there's some pros and cons about distributing these to young people, but I think the pros outweigh the cons.
+It depends on the school. Are it all depends on the school, and I'm sometimes I'm a little reticent about the program myself, only because once high school kids get rolling on these tapes, they le they sometimes are remiss in doing their homework and other things because it's a very exciting thing, you know. You've got to realize to be able to look through time and space and discern things that you could never do before because you have a skill that is essentially a superpower, so there's some pros and cons about distributing these to young people, but I think the pros outweigh the cons.
 
 [01:43:40] Art Bell:  
 Ah, you did something that you said you would never do-you remote viewed your own death. Something that can be done with a technical remote viewing, and you didn't exactly expound on the manner of your death, if you even know, or the time of your death, if you know. But I do note that you did it after remote viewing Satan, and I wondered if the two were in any way connected.
@@ -1359,7 +1359,7 @@ In in in in in the world, yeah, very close to it.
 Do you have any idea, as a concept, of what would occur or might occur should it be opened?
 
 [01:52:04] Edward A. Dames:  
-No, I don't know if it's like Pandora's box or what. I don't have. It might be a non-event. Who knows? I I have not researched that. I'd rather wait and see.
+No, I don't know if it's like Pandora's box or what. I don't have. It might be a non-event. Who knows? I have not researched that. I'd rather wait and see.
 
 [01:52:15] Art Bell:  
 In other words, whether there would be, I guess, what we would consider a spiritual or paranormal event associated with the opening, or whether it would be, as you correctly forecast, a non-event with Y2K.
@@ -1436,7 +1436,7 @@ No, that I think what you're looking at, Art, is the interplanetary magnetic fie
 Yeah, that's what I was pointing out earlier.
 
 [01:59:46] Art Bell:  
-It it goes for those who know. I'm not sure. It GOES H P that chart.
+It goes for those who know. I'm not sure. It GOES H P that chart.
 
 [01:59:51] Edward A. Dames:  
 That's the magnetic field.
@@ -1997,10 +1997,10 @@ I was just curious.
 I've been really tempted, and then but something has held me back. And for sure, there are some people I think who don't want to know the answer to some questions. They have their head in the sand and are happy with it there. I might be slightly in that category in some areas. It's not for everybody, is it?
 
 [02:37:09] Edward A. Dames:  
-No, no, it's not. And I I agree with you. There are there are instances in my life where I did not want to know answers because either it destroyed your idea of somebody as a role model, or in the case of a, for instance, the evacuation of Saigon, the plans to evacuate, I inadvertently saw the evacuation plans, and it was something I wish I had never seen because it it meant the sacrifice of almost a half a division of people. That's right. And I didn't want to see that as a young man.
+No, no, it's not. And I I agree with you. There are there are instances in my life where I did not want to know answers because either it destroyed your idea of somebody as a role model, or in the case of a, for instance, the evacuation of Saigon, the plans to evacuate, I inadvertently saw the evacuation plans, and it was something I wish I had never seen because it meant the sacrifice of almost a half a division of people. That's right. And I didn't want to see that as a young man.
 
 [02:37:46] Art Bell:  
-So once you have learned the discipline, Ed, I mean there are things that you said you would never do with remote viewing that you've done. You said you would never remote view your own death. You did that. Is that generally is that true of most people? In other words, once you have the ability, you you lose the resistance to go where you said you wouldn't go.
+So once you have learned the discipline, Ed, I mean there are things that you said you would never do with remote viewing that you've done. You said you would never remote view your own death. You did that. Is that generally is that true of most people? In other words, once you have the ability, you lose the resistance to go where you said you wouldn't go.
 
 [02:38:15] Edward A. Dames:  
 No, I don't think that your basic character or ethics changes. Your morality doesn't change.

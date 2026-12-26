@@ -1129,7 +1129,7 @@ So what? So what are people mailing letters to people in the Houston area based 
 Well, if the police department wants to operate on any level of integrity, perhaps they should consider either changing the name or changing the emblem. Changing the name of the city or changing the emblem on the car.
 
 [01:36:20] Art Bell:  
-Well, all right, thank you. I don't see that as any big deal one way or the other. So what if it says Space City? It's just a little variation on " to serve and protect." I mean, it's sort of a city type. We're proud to be a part of the the NASA genre. So what's the big deal? And I don't see how that mixes in or has anything to do with. In fact, I I don't even know where that guy was coming from. East of the Rockies, you're on the air. Hi.
+Well, all right, thank you. I don't see that as any big deal one way or the other. So what if it says Space City? It's just a little variation on " to serve and protect." I mean, it's sort of a city type. We're proud to be a part of the the NASA genre. So what's the big deal? And I don't see how that mixes in or has anything to do with. In fact, I don't even know where that guy was coming from. East of the Rockies, you're on the air. Hi.
 
 [01:36:51] Caller 17 (Debbie):  
 Hi.
@@ -1435,7 +1435,7 @@ Oh, 35.
 All right. My boyfriend has a 17-year-old daughter, and supposedly she doesn't take it, but most of her friends do.
 
 [01:55:26] Art Bell:  
-I I appreciate your call, and that seems to be the repeating theme that we're hearing this morning from everybody in that age group, and we're getting a lot of calls from people in that age group. Half my friends, 75% of my friends, most of my friends. So the stats we're hearing are real. Again, I don't really, despite what I had to say to Charles, specifically blame the administration for this or the president. I blame mostly, I think, a forgetful new generation of thrill seekers, of people who want immediate satisfaction, a generation of people even more devoted to the concept of immediate satisfaction than those 30 years ago. East of the Rockies, you're on the air.
+I appreciate your call, and that seems to be the repeating theme that we're hearing this morning from everybody in that age group, and we're getting a lot of calls from people in that age group. Half my friends, 75% of my friends, most of my friends. So the stats we're hearing are real. Again, I don't really, despite what I had to say to Charles, specifically blame the administration for this or the president. I blame mostly, I think, a forgetful new generation of thrill seekers, of people who want immediate satisfaction, a generation of people even more devoted to the concept of immediate satisfaction than those 30 years ago. East of the Rockies, you're on the air.
 
 [01:56:20] Caller 21 (Beth):  
 Hi.
@@ -1666,7 +1666,7 @@ We we cannot trust.
 Citing, but yeah, but citing a couple of aberrant, terrible things that occurred don't make the argument to stop all laws against drugs. I mean, please, please, police make, sir, police make mistakes. All right, in the enforcement of all kinds of laws, they're human; they make mistakes. But citing a couple of aberrant things does not make a case for getting rid of the laws.
 
 [02:13:59] Caller 24 (BJ):  
-Well, Art, you you want to stay on the side of the issue that has proven unworkable, and and that is our war on drugs.
+Well, Art, you want to stay on the side of the issue that has proven unworkable, and and that is our war on drugs.
 
 [02:14:08] Art Bell:  
 I didn't say I want
@@ -1789,7 +1789,7 @@ But well, anything's possible. The Russian mafia wouldn't have been my first cho
 Yeah, well, that's the thing with the Chechnya deal. The Muslim fanatics are really having a big impact on the underground there in Russia. It's really getting weird. Well, you were there. That Charlie liberal when he calls up, you ought to tell him there you've been to the end result of his liberal ideas. You've been to Russia. That's what that's what it all leads to-the socialism.
 
 [02:22:23] Art Bell:  
-Well, and it certainly it didn't work. I will bring it up with him next time. I think I did mention his name. was the only thing I saw actually scratched there on the Kremlin wall, half in jest. Yeah, it didn't work, of course, and now they're in the pains, and and I can't even tell you whether they're going to make it. I tend to think not. I I can hope that I'm wrong, but I think not. I I don't think they're going to make the transition. They're too far gone. We'll see. We'll see. West of the Rockies, you're on the air. Hello.
+Well, and it certainly it didn't work. I will bring it up with him next time. I think I did mention his name. was the only thing I saw actually scratched there on the Kremlin wall, half in jest. Yeah, it didn't work, of course, and now they're in the pains, and and I can't even tell you whether they're going to make it. I tend to think not. I can hope that I'm wrong, but I think not. I don't think they're going to make the transition. They're too far gone. We'll see. We'll see. West of the Rockies, you're on the air. Hello.
 
 [02:23:00] Caller 27:  
 Hi. Hi, Art Bell. You're back.
@@ -1987,7 +1987,7 @@ Right. That's a new way of doing it.
 Yeah, I mean it's great, but you know you can't get anything done. And you know, you know, I've taken a few biology, medical biology classes, and my theory is that you know if you've got the pain receptors open, you know, to the to the opiates, you know, which are you know just artificial endorphins, you know, your body's just going to use them to to use them to be to plug the pain receptors. So you don't, you know, so you can't really get them if you're in pain. And a doctor is the one who knows how much to give you, and that's why the doctor can give them to you, and why you know we're not supposed to be able to get them, you know, over the counter, you know, without a doctor's prescription, right? You know, and that's why that you know, and to say that we should make you know all these other drugs legal because these drugs are legal, it's like letting letting a genie out of the bottle. bottle-it's like pouring gas on the fire. You know, I mean, maybe alcohol and cigarettes shouldn't be legal, but you know, just because they are legal, we shouldn't let every other genie out of the bottle because.
 
 [02:32:25] Art Bell:  
-I agree. I agree completely. Thank you very much for the call, sir. I agree completely, and I tire terribly of every time we have this argument about legalization of drugs. It inevitably degenerates into well, tobacco and alcohol are legal. That that simply doesn't make the argument. It's an effective, cheap way, I suppose, to try to come at it, but it does not make the argument. It it confuses people a little bit. They say, "Well, yeah, you know, they're very harmful." Well, they're right; they are very harmful, and if you view me as hypocritical because I smoke cigarettes, that's fine. I understand the nature of addiction because I do. I know how awful it is. That doesn't lead me to want to say, well, hey, I smoke cigarettes, so I understand people ought to be able to have heroin, crack, cocaine. I don't feel that way at all. And I may be ignoring my own hypocrisy in saying that. If so, so be it. That is truly the way I feel. I know about the nature of addiction and it's horrible. And I also know about crack cocaine and it's horrible. I have watched people destroy their lives and their families' lives and their careers and all about them with crack cocaine. Ditto with heroin. East of the Rockies, you're on the air.
+I agree. I agree completely. Thank you very much for the call, sir. I agree completely, and I tire terribly of every time we have this argument about legalization of drugs. It inevitably degenerates into well, tobacco and alcohol are legal. That that simply doesn't make the argument. It's an effective, cheap way, I suppose, to try to come at it, but it does not make the argument. It confuses people a little bit. They say, "Well, yeah, you know, they're very harmful." Well, they're right; they are very harmful, and if you view me as hypocritical because I smoke cigarettes, that's fine. I understand the nature of addiction because I do. I know how awful it is. That doesn't lead me to want to say, well, hey, I smoke cigarettes, so I understand people ought to be able to have heroin, crack, cocaine. I don't feel that way at all. And I may be ignoring my own hypocrisy in saying that. If so, so be it. That is truly the way I feel. I know about the nature of addiction and it's horrible. And I also know about crack cocaine and it's horrible. I have watched people destroy their lives and their families' lives and their careers and all about them with crack cocaine. Ditto with heroin. East of the Rockies, you're on the air.
 
 [02:33:50] Caller 30 (Chief Full of Reality and Humor):  
 Hello.
@@ -2059,7 +2059,7 @@ Give me an example of that.
 Well, the word love. Yes,
 
 [02:35:38] Art Bell:  
-You you suddenly understood what love meant.
+You suddenly understood what love meant.
 
 [02:35:40] Caller 30 (Chief Full of Reality and Humor):  
 Yeah, for the first time in my life.

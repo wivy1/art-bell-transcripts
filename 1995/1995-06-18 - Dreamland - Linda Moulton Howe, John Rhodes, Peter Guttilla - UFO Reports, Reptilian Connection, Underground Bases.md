@@ -281,7 +281,7 @@ You know that- you're right. I mean, it would have national security implication
 [00:27:43] John Rhodes:  
 All the billions of dollars they had spent so far. Now they've just figured out that they've only done 50% of their job. So there had to be this large launch into being able to see who and what is underground at what depth and who they are. If, as I believe, there are other alien species coexisting here on this planet with us, they want to make sure not that these species are telling them where they are, but they want to be able to make sure of being able to verify themselves exactly who is where.
 
-And also, when you start looking at the fact that in 1988 they they created a National Cave Resources Act, which prevents people from going into a cave.
+And also, when you start looking at the fact that in 1988 they created a National Cave Resources Act, which prevents people from going into a cave.
 
 [00:28:23] Art Bell:  
 That's right.
@@ -887,7 +887,7 @@ And when I initially read this article, I started a four-year search to see if t
 You know, John, this is also interesting because there have been reports, rumors, myths, whatever you want to call it, some of them fairly substantial, that there's something going on in the Grand Canyon that some area of it has been cordoned off to the public. Nobody's allowed to go near it. Nobody knows what it is. Have you have you heard those reports?
 
 [01:22:01] John Rhodes:  
-Well, they they justify it by saying it's just dangerous. However, I can tell you that I mean honestly, after four years of research, I have finally located that exact same location where Kinkaid had walked into the cave and found the Egyptian mummies, the metal that nobody could explain where it came from, the hieroglyphics that were that looked like they were from central Yucatán, but not, and the cat-sized net. And then, like I said, they said that there was enough room for 50,000 people to live in.
+Well, they justify it by saying it's just dangerous. However, I can tell you that I mean honestly, after four years of research, I have finally located that exact same location where Kinkaid had walked into the cave and found the Egyptian mummies, the metal that nobody could explain where it came from, the hieroglyphics that were that looked like they were from central Yucatán, but not, and the cat-sized net. And then, like I said, they said that there was enough room for 50,000 people to live in.
 
 But the question is this: is that if there were in fact 50,000 people in the Grand Canyon, there is no evidence on the surface of that area, that 50,000 people ever walked that area.
 
@@ -1268,7 +1268,7 @@ I think the majority of the reason why it's been so hard to have other researche
 Sure.
 
 [01:49:06] John Rhodes:  
-And when it's underground, we really don't have we don't have anywhere to go with that, other than to look at the logic and listen to the information that's being provided. Many of these installations and and natural cavern systems are very inaccessible. The one, for example, in the Grand Canyon that I discovered is extremely dangerous to try and get to. And I wouldn't suggest that anybody you know should they find something like that, just go alone.
+And when it's underground, we really don't have we don't have anywhere to go with that, other than to look at the logic and listen to the information that's being provided. Many of these installations and natural cavern systems are very inaccessible. The one, for example, in the Grand Canyon that I discovered is extremely dangerous to try and get to. And I wouldn't suggest that anybody you know should they find something like that, just go alone.
 
 [01:49:35] Art Bell:  
 Don't try this.

@@ -274,7 +274,7 @@ We've seen it. Oh yeah, because of what was happening, I ran a new study on my o
 Yes, sir.
 
 [00:25:20] Stan Deyo:  
-Ocean floor, and we found a distinct pattern year by year, which shows this. I'll be putting up the website in a couple days, but it it shows this pointer like a long extended finger from Japan, and it closes down over toward San Francisco and up into Oregon.
+Ocean floor, and we found a distinct pattern year by year, which shows this. I'll be putting up the website in a couple days, but it shows this pointer like a long extended finger from Japan, and it closes down over toward San Francisco and up into Oregon.
 
 [00:25:40] Art Bell:  
 Really.

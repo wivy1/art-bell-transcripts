@@ -698,7 +698,7 @@ But it's this telescope has been continually upgraded, and in fact, the dish now
 Yep. Yep. That's almost impossible for me to comprehend. 18 acres. I really want to come to Puerto Rico and see it. I want to stand where Jodie did up there and look down. Is that possible?
 
 [00:52:57] Seth Shostak:  
-Well, you should definitely do that. Actually, I I recommend to anybody who comes to Puerto Rico. Of course, given our experience here with a with the SETI Cam, maybe we shouldn't invite the listeners to do too much here. But the next the next time they they that anybody comes to Puerto Rico, they should take the hour and a half drive that's required to come on up here, they have a wonderful visitor center, and you know it's an impressive thing. But I have to say, Art, curiously enough, when you sit up here in the control room, we have a view of the antenna, but it it just doesn't look that impressive when when you're up here. You have to walk down to the edge of the dish, and then you look over this thing. You know, it's 26 football fields in size, more or less, and then you really get some sense of how mammoth this antenna really is.
+Well, you should definitely do that. Actually, I I recommend to anybody who comes to Puerto Rico. Of course, given our experience here with a with the SETI Cam, maybe we shouldn't invite the listeners to do too much here. But the next the next time they they that anybody comes to Puerto Rico, they should take the hour and a half drive that's required to come on up here, they have a wonderful visitor center, and you know it's an impressive thing. But I have to say, Art, curiously enough, when you sit up here in the control room, we have a view of the antenna, but it just doesn't look that impressive when when you're up here. You have to walk down to the edge of the dish, and then you look over this thing. You know, it's 26 football fields in size, more or less, and then you really get some sense of how mammoth this antenna really is.
 
 [00:53:44] Art Bell:  
 Can I ask you a sort of a technical question?
@@ -863,7 +863,7 @@ And they've written this book. I think it's called Rare Earth. Not to plug their
 Based on what?
 
 [01:05:35] Seth Shostak:  
-Well, if you you know what they did was they sort of made a laundry list of things that are special about Earth. For example, I'll give you a couple of examples. They point out that Earth has a big moon, something you've no doubt noticed.
+Well, if you know what they did was they sort of made a laundry list of things that are special about Earth. For example, I'll give you a couple of examples. They point out that Earth has a big moon, something you've no doubt noticed.
 
 [01:05:49] Art Bell:  
 I've seen it. Yes.
@@ -1031,7 +1031,7 @@ Well, the first modern experiment was done almost exactly 40 years ago by Frank 
 Oh sure.
 
 [01:14:42] Seth Shostak:  
-You put them all together and it wouldn't equal the power of what you got there now. Well, the same is true with SETI. The experiment we're running here is really you know it just blows away all the previous experiments put together. And five years from now, I'll be able to make the same statement that the experiment we're running there. Jen. Will will be better than all the previous ones. So, it it keeps getting better in some sense. And within five, ten years, we hope to build a telescope that can be used twenty four hours a day, seven days a week for this. That will look not at 1,000 nearby stars like we're trying to do now, but it'll look at 100,000 or maybe 1 million nearby stars.
+You put them all together and it wouldn't equal the power of what you got there now. Well, the same is true with SETI. The experiment we're running here is really you know it just blows away all the previous experiments put together. And five years from now, I'll be able to make the same statement that the experiment we're running there. Jen. Will will be better than all the previous ones. So, it keeps getting better in some sense. And within five, ten years, we hope to build a telescope that can be used twenty four hours a day, seven days a week for this. That will look not at 1,000 nearby stars like we're trying to do now, but it'll look at 100,000 or maybe 1 million nearby stars.
 
 [01:15:20] Art Bell:  
 Wow.
@@ -1271,13 +1271,13 @@ Who he got quite upset by this because he thought sending this message was a dip
 Oh.
 
 [01:31:42] Seth Shostak:  
-Now he wasn't successful at that, but there still is, I think, a little bit of political sensitivity here. That if you broadcast something, you you know the chances that it's really dangerous are very very small, but the consequences if that were to happen might be very large.
+Now he wasn't successful at that, but there still is, I think, a little bit of political sensitivity here. That if you broadcast something, you know the chances that it's really dangerous are very very small, but the consequences if that were to happen might be very large.
 
 [01:31:59] Art Bell:  
 Well, let me ask you this: if you had the opportunity to make a transmission of that magnitude yourself, and you could send it anywhere you wanted to send it, where would you send it?
 
 [01:32:12] Seth Shostak:  
-Well, that's a good question. I'll tell you one suggestion that's been made, which I find kind of interesting. And well, I'll give you a simpler thing. You you could sort of send it 180 degrees away from the direction to the center of the Milky Way galaxy.
+Well, that's a good question. I'll tell you one suggestion that's been made, which I find kind of interesting. And well, I'll give you a simpler thing. You could sort of send it 180 degrees away from the direction to the center of the Milky Way galaxy.
 
 [01:32:29] Art Bell:  
 Away from?
@@ -1889,7 +1889,7 @@ We did. I can tell you, we sat around the computers back there in California. No
 I was about to ask how how long does it take for a scientist of your stature and the ones you work with to really get excited. I mean, I know you guys are really cool, and you check this out and check that out, and but I mean, at some point the adrenaline pumps.
 
 [02:11:52] Seth Shostak:  
-Yeah, well, this was a once in several years kind of event, so it it takes on the order of I don't know half an hour, an hour before the signal is so interesting that you're beginning to pay exclusive attention to what's going on, and you're not sitting in the chair anymore. Okay, but this went on much longer than that. This went on for almost a day.
+Yeah, well, this was a once in several years kind of event, so it takes on the order of I don't know half an hour, an hour before the signal is so interesting that you're beginning to pay exclusive attention to what's going on, and you're not sitting in the chair anymore. Okay, but this went on much longer than that. This went on for almost a day.
 
 [02:12:15] Art Bell:  
 A day.
@@ -2225,7 +2225,7 @@ Yes, I can hear you.
 Okay, great. Well, I'm right in the middle of a thunderstorm here, so before I have a Dannion Brinkley experience here, and I'll just say to the gentleman, unless you have ever seen one of those large, black, very quiet, huge things beside you or above you, You will be a believer. You won't know where it's from, but you will definitely believe that it's there, and it's very real.
 
 [02:30:32] Art Bell:  
-All right. Well, listen. I'll back that up. I I have seen what she's talking about, Seth. 150 feet above me, defying gravity, floating, massive, blotting out the stars and the moon. I saw that, Seth, personally. Along with my wife, we both stood stood there and watched the damn thing float right above us. Now, could it be our own? Of course, it could be. But if it is, that means that we have technology that, by your by your definition, couldn't be kept secret. I mean, we we would have anti-gravitic technology, and I don't see how we could keep that secret.
+All right. Well, listen. I'll back that up. I I have seen what she's talking about, Seth. 150 feet above me, defying gravity, floating, massive, blotting out the stars and the moon. I saw that, Seth, personally. Along with my wife, we both stood stood there and watched the damn thing float right above us. Now, could it be our own? Of course, it could be. But if it is, that means that we have technology that, by your by your definition, couldn't be kept secret. I mean, we would have anti-gravitic technology, and I don't see how we could keep that secret.
 
 [02:31:16] Seth Shostak:  
 Yeah, well, I don't think you'd want to keep it secret. I mean, something like that-you, you, you'd want to let it loose on as many experts as you could, of course.
@@ -2249,7 +2249,7 @@ Alien, as in, I'm not-they are there, Seth. It's not if I'm telling you they are
 Right. Well, exactly. That's the next point, and there I'm afraid you gotta you know attack that beard with Occam's razor again, and and just say, well, there are two possibilities. One is it's some sort of phenomenon that you know it's terrestrial. It's either some sort of aircraft that I don't know about, or it's some other phenomenon that I don't understand or don't know about, or it's the alien. And you know, the aliens are a pretty easy explanation because they're capable of anything, after all. But on the other hand, Occam's razor, which says you know take the simpler possibility first, suggests well you ought to consider all the possibilities here on Earth.
 
 [02:33:39] Art Bell:  
-And I am willing to do that. In fact, it it is demanded that you do that. Perhaps even as the first, most likely option. But the problem here is that if that's true, then again we have a really, really big secret that we're keeping really well.
+And I am willing to do that. In fact, it is demanded that you do that. Perhaps even as the first, most likely option. But the problem here is that if that's true, then again we have a really, really big secret that we're keeping really well.
 
 [02:34:00] Seth Shostak:  
 Well, let me ask this. I mean, it's not my task here to ask the questions.

@@ -1393,7 +1393,7 @@ Okay. Well, see, I don't know.
 It's a place north of Melbourne. That's about 150 k.
 
 [01:49:36] Art Bell:  
-All right, that was a very important part of the story. oh my goodness, what a story! Good one too. Yeah. All right, buddy. Thank you very very much. He he left out the part that suddenly made you go, "Oops! My goodness, Chris, somewhere or another." Hello,
+All right, that was a very important part of the story. oh my goodness, what a story! Good one too. Yeah. All right, buddy. Thank you very very much. He left out the part that suddenly made you go, "Oops! My goodness, Chris, somewhere or another." Hello,
 
 [01:49:52] Caller 14 (Chris):  
 Hello, Art.
@@ -1459,7 +1459,7 @@ And what do you say to an atheist? I mean, he just doesn't believe, period.
 Well, from what I heard from him, it's sort of a contention that I have with a lot of atheists. I obviously can't force someone to believe anything.
 
 [01:53:01] Art Bell:  
-No, but I mean, there is torture. You can torture them until they they believe.
+No, but I mean, there is torture. You can torture them until they believe.
 
 [01:53:07] Caller 14 (Chris):  
 Well, I try to stay away from that, at least at least with people I don't know very well. But he did not sound like a particularly scientifically minded person, even though I do believe that he studies, or at least reads about science. I find it hard to believe that he himself actually participates in any scientific experiments. Well, that's one of the issues that I have with a lot of, well, I guess popular atheists is that they will rely on scientific theories, but they themselves do very little exploration in those matters. So in the end, they are still relying on other people to get their information. So for

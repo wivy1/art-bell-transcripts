@@ -116,7 +116,7 @@ There's a statement starting in verse eight. It talks, or verse, verse nine actu
 Fell from the sky into the earth.
 
 [00:14:57] Larry Wilson:  
-Right. And it affects a third of the rivers and the springs of water, and the Bible goes on to say that as a result of the second impact, that the water becomes poisonous or contaminated, and many people drink the water and and die.
+Right. And it affects a third of the rivers and the springs of water, and the Bible goes on to say that as a result of the second impact, that the water becomes poisonous or contaminated, and many people drink the water and die.
 
 [00:15:15] Art Bell:  
 All right, you've got a timeline roughly attached, don't you?
@@ -1966,7 +1966,7 @@ Charlie Liberal, California.
 Mm-hmm.
 
 [02:41:15] Caller 22 (Charlie Liberal):  
-I must say, these end of the world nuts that you've had on lately are really starting to irk me. Well, they've always irked me. These Bible thumpers. You know, if they think if they're so excited about the end of the world, why they all get on a cliff and jump up, jump off the cliff and see God as much as they want? It absolutely makes me sick to my stomach. In a sense, in a sense, they're right. You know, everybody, most of the people listening to your radio show, yeah, the end of the world is going to come in the next century because because probably 99% of the people listening to the show are going to die sometime in the next century, probably relatively early in the next century.
+I must say, these end of the world nuts that you've had on lately are really starting to irk me. Well, they've always irked me. These Bible thumpers. You know, if they think if they're so excited about the end of the world, why they all get on a cliff and jump up, jump off the cliff and see God as much as they want? It absolutely makes me sick to my stomach. In a sense, in a sense, they're right. You know, everybody, most of the people listening to your radio show, yeah, the end of the world is going to come in the next century because probably 99% of the people listening to the show are going to die sometime in the next century, probably relatively early in the next century.
 
 [02:41:52] Art Bell:  
 Well, that'll be the end of their world. But look, Charles, you know there are there really are aside from what you're saying, and I know how you're coming at this. You hear the story out of L.A. this morning?

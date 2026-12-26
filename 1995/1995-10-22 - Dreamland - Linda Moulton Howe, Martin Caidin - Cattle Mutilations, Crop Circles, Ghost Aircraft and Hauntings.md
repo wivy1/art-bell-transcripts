@@ -73,7 +73,7 @@ This is the first time I've ever seen anything like this.
 And what was your reaction?
 
 [00:08:20] J. D. Temple:  
-Well, mystified. Have no blood, no death cells, and that. When they're cut open like that, are you know mutilated? It it really makes you wonder. And that was my whole feelings as well. How how how does this take place?
+Well, mystified. Have no blood, no death cells, and that. When they're cut open like that, are you know mutilated? It really makes you wonder. And that was my whole feelings as well. How how how does this take place?
 
 [00:08:46] Linda Moulton Howe:  
 Right.
@@ -823,7 +823,7 @@ All right. We thank you for the call. What happens, of course, is these stories 
 Of course, they do.
 
 [01:16:23] Art Bell:  
-It must be tough trying to collect them intact from the originators, so that you you don't get them embellished.
+It must be tough trying to collect them intact from the originators, so that you don't get them embellished.
 
 [01:16:31] Martin Caidin:  
 Look, Art, you flew in the Air Force, right?
@@ -1096,7 +1096,7 @@ Oh, I sure didn't know the brakes were like that. It was fine when I left.
 Yeah, I'm sure a lot of stories like that get told too.
 
 [01:40:13] Martin Caidin:  
-Well, you know, it's strange, but but this story grew out of bounds to where this became an impossible tale. And what I told you was just what happened.
+Well, you know, it's strange, but this story grew out of bounds to where this became an impossible tale. And what I told you was just what happened.
 
 [01:40:24] Art Bell:  
 No, I appreciate your honesty, really. East of the Rockies, you're on the air with Martin Caidin. Hi.
@@ -1535,7 +1535,7 @@ Yeah, yeah. And so, are you comforted by the feeling that your number isn't goin
 I don't know if I'm comforted by it, but I certainly believe it. I've been flying for 54 years, I haven't scratched an airplane yet.
 
 [02:15:03] Art Bell:  
-You know, after hearing that one takeoff, about that one takeoff, I can't imagine why. But it it is miraculous, that's for sure.
+You know, after hearing that one takeoff, about that one takeoff, I can't imagine why. But it is miraculous, that's for sure.
 
 [02:15:11] Martin Caidin:  
 Every word you just said, I deserved.

@@ -500,7 +500,7 @@ I don't know what you mean by reading, actually.
 Well, intuitively reading through them in the remote viewing process. What I'm asking is, is it possible to go to beyond that and actually control another mind?
 
 [00:58:22] Edward A. Dames:  
-We have never been able to do that. Our Soviet counterparts, the KGB team known as the Extra Sensors-that was the Russian term-they attempted to they attempted those kinds of things, mostly unsuccessfully. They tried to stop hearts by experimenting with frogs, stopping frogs' hearts, and attempting to move up and up the ante, but they were fairly unsuccessful. We never attempted anything like that, and as far as I know, we we wouldn't be able to do it. I would not engage in that kind of thing.
+We have never been able to do that. Our Soviet counterparts, the KGB team known as the Extra Sensors-that was the Russian term-they attempted to they attempted those kinds of things, mostly unsuccessfully. They tried to stop hearts by experimenting with frogs, stopping frogs' hearts, and attempting to move up and up the ante, but they were fairly unsuccessful. We never attempted anything like that, and as far as I know, we wouldn't be able to do it. I would not engage in that kind of thing.
 
 [00:58:55] Art Bell:  
 Okay,
@@ -539,10 +539,10 @@ I have certain built-in controls. Yes.
 Yeah, I'm sure you would. Are you getting close to the Unabomber?
 
 [01:03:56] Edward A. Dames:  
-You know, we've got we've we've got the principles. Yes, they're concentrated in the South Bend, Indiana area. As I have, I I mentioned that publicly once, but but the details, further details, we have to provide to law enforcement agents.
+You know, we've got we've we've got the principles. Yes, they're concentrated in the South Bend, Indiana area. As I have, I I mentioned that publicly once, but the details, further details, we have to provide to law enforcement agents.
 
 [01:04:11] Art Bell:  
-I I understand. Did they come to you, or did you go to them?
+I understand. Did they come to you, or did you go to them?
 
 [01:04:15] Edward A. Dames:  
 The Unabomber or the federal? No,
@@ -563,7 +563,7 @@ I don't know, Mr. Bell. I really don't know. would be a world without secrets. W
 I understand why it scares people. I don't want somebody in my mind.
 
 [01:04:52] Edward A. Dames:  
-I understand that. It's it would be a brave new world. I and again I I civilianize this to use it against just practical solutions outside of law enforcement too. We can look at the causes of illnesses and the treatments, those kinds of things. Lots of science applications, things that we used it for in the military. As a matter of fact, where it's going,
+I understand that. It's it would be a brave new world. I and again I civilianize this to use it against just practical solutions outside of law enforcement too. We can look at the causes of illnesses and the treatments, those kinds of things. Lots of science applications, things that we used it for in the military. As a matter of fact, where it's going,
 
 [01:05:22] Art Bell:  
 Sky's limit. Here's a fax. Ask your guest, Art, to comment on the suspicious circumstances surrounding the death of Ingo Swann and others who were involved in the original projects.
@@ -599,13 +599,13 @@ If that kid was prepared to come with me and start from square one in a training
 Of the two possibilities, would you rather train the untrained and you know the those who have a sort of latent ability that you can bring out, or would you rather have somebody already with a great power in this area come to you?
 
 [01:08:56] Edward A. Dames:  
-I've been training training since 1983, and I think it's split down down the middle, fifty-fifty. About half of the people I have trained who have become all-stars rather than just mere professionals, were said they had no psychic ability to speak of, and it turns out that they they did and didn't know it, and they were superb. The other half were people who had natural psychic ability and knew it, but were willing to toe the line and submit to the training protocols, which are rigorous.
+I've been training training since 1983, and I think it's split down down the middle, fifty-fifty. About half of the people I have trained who have become all-stars rather than just mere professionals, were said they had no psychic ability to speak of, and it turns out that they did and didn't know it, and they were superb. The other half were people who had natural psychic ability and knew it, but were willing to toe the line and submit to the training protocols, which are rigorous.
 
 [01:09:30] Art Bell:  
 Is there a physical, psychological price somebody pays for doing this work?
 
 [01:09:36] Edward A. Dames:  
-I think only that it it changes the way you look at the world, and that does have certain ramifications. It does not empower you, but but when you app you reach a point in training where you can stick your heads metaphorically up above the cloud, and see where you've been, where you're going, and your relationship to everything else around you for the first time. That is a fairly life-changing event. So, yes, that and with regard to that, attached.
+I think only that it changes the way you look at the world, and that does have certain ramifications. It does not empower you, but but when you app you reach a point in training where you can stick your heads metaphorically up above the cloud, and see where you've been, where you're going, and your relationship to everything else around you for the first time. That is a fairly life-changing event. So, yes, that and with regard to that, attached.
 
 [01:10:07] Art Bell:  
 All right. There's two sides to every story, and here's another side. Suppose I take your course. I become an all-star, and I decide that I'm going to say target the head of Disney or ABC, and I'm going to do this because I think there might be something going on, and I find out there's going to be a merger, and so I buy the right stock, and I start making a lot of money with this power. Is that an improper use of the power?
@@ -629,7 +629,7 @@ Way that we employ the our our company is the same way that we used it in the mi
 So it's not it's not a matter matter of additional power. It's a matter of a cooperation. So yeah,
 
 [01:11:56] Edward A. Dames:  
-Mutually corroborating data. We we have built-in controls. Half the viewing team has absolutely no idea what the target is. Some have just a modicum of target information.
+Mutually corroborating data. We have built-in controls. Half the viewing team has absolutely no idea what the target is. Some have just a modicum of target information.
 
 [01:12:07] Art Bell:  
 So you've got a control group.
@@ -659,7 +659,7 @@ The global mind. The
 Global mind. All right. There you are.
 
 [01:13:57] Edward A. Dames:  
-Yeah. Using the protocols that we use, we turn our conscious attention to a target. Our unconscious attention follows. It's our unconscious attention is already immersed in this global mind. It's already there. It doesn't go anywhere. It simply turns and looks in the direction. Look, I'm using the term loosely. It it focuses upon that specific area that we're interested in.
+Yeah. Using the protocols that we use, we turn our conscious attention to a target. Our unconscious attention follows. It's our unconscious attention is already immersed in this global mind. It's already there. It doesn't go anywhere. It simply turns and looks in the direction. Look, I'm using the term loosely. It focuses upon that specific area that we're interested in.
 
 [01:14:24] Art Bell:  
 I don't suppose you coined the phrase "think globally."
@@ -729,7 +729,7 @@ Many of my students who are scientists and doctors do subscribe to that. I'm mor
 All right. As you look into the collective unconscious, I too share that half-empty glass of water. View with you, by the way, but I'm not sure what lies upon the other side. I simply know that, like the airplane halfway across the Pacific in the old days, the little red light saying " point of no return." That's already on for humanity. We are going to go on to whatever is next. I just don't know what is next. Maybe you do.
 
 [01:19:59] Edward A. Dames:  
-I really don't. I don't think that this is necessarily the forum to to discuss that. It it involves things that we perceive in the out ears, and they're fairly esoteric. And I don't want to really, as president of SciTech, talk about those things now because they are sort of off the wall, let's say.
+I really don't. I don't think that this is necessarily the forum to to discuss that. It involves things that we perceive in the out ears, and they're fairly esoteric. And I don't want to really, as president of SciTech, talk about those things now because they are sort of off the wall, let's say.
 
 [01:20:29] Art Bell:  
 Off the wall.
@@ -993,7 +993,7 @@ Non symbiotic organism.
 Yeah, there you go.
 
 [01:41:33] Dr. Rod Lewis:  
-So, but yeah, it's interesting that that you should mention that because we we did we followed that story about the Nicaraguan outbreak and then they're not really sure what it is. They haven't identified it yet. But we have we have these hotspots around the world. We have the the Ebola virus and in Zaire that popped up this past summer. And there's just a lot of things I think they're really worried about, and they're telling us about it in the form of books like Laurie Garrett's book, The Coming Plague, Richard Preston's book, The Hot Zone. We we saw the movie Outbreak. And by the way, we have found that this they they alluded to this Operation Clean Sweep, which if there's any area of the United States that is biologically contaminated, they basically go with a a bomb of some type. It's non-nuclear, but it's a fuel air bomb and wipe out. And that is true. We found that there there is such a thing as Operation Clean Sweep.
+So, but yeah, it's interesting that that you should mention that because we we did we followed that story about the Nicaraguan outbreak and then they're not really sure what it is. They haven't identified it yet. But we have we have these hotspots around the world. We have the the Ebola virus and in Zaire that popped up this past summer. And there's just a lot of things I think they're really worried about, and they're telling us about it in the form of books like Laurie Garrett's book, The Coming Plague, Richard Preston's book, The Hot Zone. We saw the movie Outbreak. And by the way, we have found that this they they alluded to this Operation Clean Sweep, which if there's any area of the United States that is biologically contaminated, they basically go with a a bomb of some type. It's non-nuclear, but it's a fuel air bomb and wipe out. And that is true. We found that there there is such a thing as Operation Clean Sweep.
 
 [01:42:27] Art Bell:  
 There really is.
@@ -1194,7 +1194,7 @@ What I'm wondering about is if alien beings or out of the body entities are capa
 All right. Thank you. Sure. Good question. How do we know? How are we able to verify the validity of the information we get through these kinds of sources?
 
 [01:54:08] Dr. Rod Lewis:  
-Well, we're not, and that's part of the problem. Is that as Mr. Dames pointed out, these people aren't always correct. And also, if you you talk with people who claim to be victims of the alien abduction phenomenon-they are fed usually constant streams of information, particularly about eschatology or the end of the world-and many of these events never come true. So you're right that that there doesn't seem to be any consistency in the veracity of what people are being told as far as their communications or or whatever they're engaged in.
+Well, we're not, and that's part of the problem. Is that as Mr. Dames pointed out, these people aren't always correct. And also, if you talk with people who claim to be victims of the alien abduction phenomenon-they are fed usually constant streams of information, particularly about eschatology or the end of the world-and many of these events never come true. So you're right that that there doesn't seem to be any consistency in the veracity of what people are being told as far as their communications or or whatever they're engaged in.
 
 [01:54:48] Art Bell:  
 Okay, the retired major didn't seem inclined to go much into the UFO aspect, and I understand that you are. Yeah, and your qualifications are very impressive. Your academic background very impressive. Dr. John Mack at Harvard has sort of been dragged across the bottom of the ship academically for his look see into these sorts of areas. Aren't you afraid of being barnacles?
@@ -1377,7 +1377,7 @@ Ongoing a genetics experiment that was being done by the Russians under the ausp
 Holy mackerel!
 
 [02:10:26] Dr. Rod Lewis:  
-Okay, so my I was approached and asked, Dr. Lewis, what do you think would be the best way to get people to believe that extraterrestrials exist? If we had a body, what would be the best way to show this body? I said, Well, I don't know. I said I assume through a film or something like that. And by George, two years later, we have this alien autopsy film turn up, and my guess-and this is this is not-I don't have any hard documentation, but my best guess is that went something like this: the group at Crestone basically formed a limited partnership. They were contacted or arranged this through Ray Santilli. Ray Santilli bought the body, or the limited partnership bought the body. They made the film. Ray Santilli turned around, sold it to Fox, and of course sold a hundred thousand plus videotape. So he recovered his investment on it, but it had nothing to do with Roswell. But it it showed that.
+Okay, so my I was approached and asked, Dr. Lewis, what do you think would be the best way to get people to believe that extraterrestrials exist? If we had a body, what would be the best way to show this body? I said, Well, I don't know. I said I assume through a film or something like that. And by George, two years later, we have this alien autopsy film turn up, and my guess-and this is this is not-I don't have any hard documentation, but my best guess is that went something like this: the group at Crestone basically formed a limited partnership. They were contacted or arranged this through Ray Santilli. Ray Santilli bought the body, or the limited partnership bought the body. They made the film. Ray Santilli turned around, sold it to Fox, and of course sold a hundred thousand plus videotape. So he recovered his investment on it, but it had nothing to do with Roswell. But it showed that.
 
 [02:11:25] Art Bell:  
 Okay, with what motive? Not on Santilli's part. Forget that. The people who wanted, who came to you originally, person said, "What would be the best way to do this? What motive would that person have?"

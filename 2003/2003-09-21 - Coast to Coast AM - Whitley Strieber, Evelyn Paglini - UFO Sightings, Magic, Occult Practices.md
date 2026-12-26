@@ -71,7 +71,7 @@ The first being from British Columbia, A gentleman, wife, stepped out on their d
 Oh, okay. What does it show? We don't have it, so describe it.
 
 [00:07:24] Whitley Strieber:  
-What it shows is a circular, very very shiny circular object. Now, what's interesting is that the object has a metallic ring around the edges of it, which fades over three frames. This ring does not is not retracted. It does not just disappear in one frame. It fades over three frames, and which is going to be a really hard thing to do with a model. The thing is not a digital insertion. It's definitely in that video. It has a black object that protrudes out of the edge of it. Then it it makes a begins to move and it changes. It it exhibits its its side to the thing becomes a disc rather than a circle, and it morphs. It changes form, and something bizarre happens. It literally disappears, but not in a puff. Part of it you can see a sort of something, kind of flow off of it. That's clear, but seems to be this distorting an area of the sky as it moves away. It is a really weird piece of video.
+What it shows is a circular, very very shiny circular object. Now, what's interesting is that the object has a metallic ring around the edges of it, which fades over three frames. This ring does not is not retracted. It does not just disappear in one frame. It fades over three frames, and which is going to be a really hard thing to do with a model. The thing is not a digital insertion. It's definitely in that video. It has a black object that protrudes out of the edge of it. Then it it makes a begins to move and it changes. It exhibits its its side to the thing becomes a disc rather than a circle, and it morphs. It changes form, and something bizarre happens. It literally disappears, but not in a puff. Part of it you can see a sort of something, kind of flow off of it. That's clear, but seems to be this distorting an area of the sky as it moves away. It is a really weird piece of video.
 
 [00:08:49] Art Bell:  
 So much of the UFO reporting seems to, when you listen to the stories, as I just listened to you, almost mix with the paranormal. I mean, it really does get close. It appeared, it disappeared, it morphed, you know, all that stuff.
@@ -310,7 +310,7 @@ Yeah.
 But the military can't begin to control them, and I don't think they ought to be shooting at them.
 
 [00:29:49] Whitley Strieber:  
-Well, I think that they found. I mean, this is now. This isn't anything that I've. I I don't have any. I am not privy to any secret knowledge. Unfortunately, I wish I was. But I feel that what they have done over the years is that they've discovered two things, three things. One, this is happening at a very low kind of level; it smolders, it doesn't burn. Two, they can get the visitors to move off by like flying at them and stuff. And three, they really can't control them, and they don't know what they're doing. So that all adds up to: if you see a lot of them around, you put up a plane or two, and they'll go away. And you, above all, you don't tell the public about it because it's weird and it's scary, and they can't do anything about. So that's.
+Well, I think that they found. I mean, this is now. This isn't anything that I've. I don't have any. I am not privy to any secret knowledge. Unfortunately, I wish I was. But I feel that what they have done over the years is that they've discovered two things, three things. One, this is happening at a very low kind of level; it smolders, it doesn't burn. Two, they can get the visitors to move off by like flying at them and stuff. And three, they really can't control them, and they don't know what they're doing. So that all adds up to: if you see a lot of them around, you put up a plane or two, and they'll go away. And you, above all, you don't tell the public about it because it's weird and it's scary, and they can't do anything about. So that's.
 
 [00:30:40] Art Bell:  
 But but again, if you're looking to motive, then, I guess, conclude we're being observed, we're being experimented on
@@ -1357,7 +1357,7 @@ Has it?
 Yeah, it's always been done. It's always been tried. It's always had magic as an influence. There is sometimes a succession because remember there is an opposing factor. But yeah, it has been used.
 
 [01:42:43] Art Bell:  
-Well, I mean, if that's true, then it it may be that our national policy, whatever it happens to be at the moment, is shaped by a force not inside the White House at all.
+Well, I mean, if that's true, then it may be that our national policy, whatever it happens to be at the moment, is shaped by a force not inside the White House at all.
 
 [01:42:55] Evelyn Paglini:  
 Well, there's always been a rumor that there is a governing body that is within the government that no one knows thereof.
@@ -1806,7 +1806,7 @@ Blessed be to you.
 The question I originally had got blown out the window when you mentioned shadow walkers. When you mentioned that, I got this real strong energy surge. It was real, I guess you could say, yucky. So the current question is: is are there are the shadow walkers on the increase on the negative side of it?
 
 [02:05:04] Evelyn Paglini:  
-Are you saying that? The ability. Many practitioners are not shadow walkers. It it is an ability that is let's say reserved for ceremonial and ritualistic are high magic.
+Are you saying that? The ability. Many practitioners are not shadow walkers. It is an ability that is let's say reserved for ceremonial and ritualistic are high magic.
 
 [02:05:16] Caller 3 (Amber):  
 Okay,
@@ -2276,7 +2276,7 @@ Oh, he's been there all along, Evelyn. I can tell you right now, he's been there
 That's correct.
 
 [02:28:40] Art Bell:  
-And to the casual observer, that seems crazy, just crazy as can be. But it it just may not be as crazy.
+And to the casual observer, that seems crazy, just crazy as can be. But it just may not be as crazy.
 
 [02:28:49] Evelyn Paglini:  
 That's why I say that there are societies with agendas that they pack thousands of years, and we are now becoming privy to that information, and it is now being exposed by the likes of myself and by Mr. Hoagland.

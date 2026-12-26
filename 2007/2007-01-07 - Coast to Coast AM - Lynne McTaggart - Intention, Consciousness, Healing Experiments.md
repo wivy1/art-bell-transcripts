@@ -397,7 +397,7 @@ A number of years ago.
 Of what?
 
 [00:33:36] Caller 6 (Cat Lady):  
-But they they didn't. There was no diagnosis made. He was just. They said he was just gone.
+But they didn't. There was no diagnosis made. He was just. They said he was just gone.
 
 [00:33:41] Art Bell:  
 Okay. Well, I guess it happens, and those miracles Do happen. I mean, the doctor I had on last night. One of the very first stories he told was of a man he had examined in order to call the fact that he was dead, no heartbeat, no brain activity, no breathing, nothing that would indicate life. A very careful examination, and thirty thirty minutes later, the guy sat up and was talking, not particularly coherently, according to the doctor, but was talking. Now, how does that happen? How in the world does that happen? But it did. So there are many things in this world of ours that we simply that the scientists, the doctors, those who should know, don't know. And that makes me wonder why they are so-the majority of them-so adverse to learning about the unusual things that just simply don't make sense. They're scientists. They should be curious when something like that happens that should not happen. But they're not. They just sort of let it go. West of the Rockies, John in San Diego,

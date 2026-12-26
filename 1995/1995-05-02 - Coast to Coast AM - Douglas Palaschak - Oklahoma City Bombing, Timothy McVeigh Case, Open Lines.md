@@ -1244,7 +1244,7 @@ We're speaking in metaphorical terms here. I don't think that we have to deal wi
 But I mean, you know, just by letting McVeigh go, that doesn't mean that him and people that think like him would take the war is over.
 
 [01:13:10] Art Bell:  
-Yeah, Douglas, you were the one who ascribed the larger field of war. Then you you started talking about the drugs and all the rest of it. So you seem to include that as part of the war.
+Yeah, Douglas, you were the one who ascribed the larger field of war. Then you started talking about the drugs and all the rest of it. So you seem to include that as part of the war.
 
 [01:13:20] Douglas Palaschak:  
 Oh, I definitely do think it's a problem. I'm just saying, if you bite off too big of a chunk here, you're going to ensure your failure because we cannot cure all the problems of mankind in the next couple of months, but I think we can deal with the Waco situation.
@@ -1505,7 +1505,7 @@ Because you - no, sir. Don't don't tell me that. Well,
 The why am I dangerous?
 
 [01:23:09] Art Bell:  
-Overtaxed. Everybody thinks they're overtaxed. That's like talking about motherhood. But you you think that we should not pay tax, or would defend somebody who did not pay their tax, or who did not put a license plate on their car, or even worse yet, who went and blew up a building because of what happened at Waco. That's how I come to my conclusion. I consider you, McVeigh, and anybody else who would kill innocent people to try to send these messages in a country where we still have representative government.
+Overtaxed. Everybody thinks they're overtaxed. That's like talking about motherhood. But you think that we should not pay tax, or would defend somebody who did not pay their tax, or who did not put a license plate on their car, or even worse yet, who went and blew up a building because of what happened at Waco. That's how I come to my conclusion. I consider you, McVeigh, and anybody else who would kill innocent people to try to send these messages in a country where we still have representative government.
 
 [01:23:43] Douglas Palaschak:  
 Did you say? Did you say I would kill innocent people?
@@ -1757,7 +1757,7 @@ Oh, I'm not at all. In fact, my reason for trying to do something here is I want
 The impression I got from what you were saying earlier was that because of what happened in Waco, that he was forced to do what he did in Oklahoma, and that he should be acquitted for that. Yeah,
 
 [01:37:07] Art Bell:  
-I'm sorry. I read it the exact same way as this man in North Carolina. That you you were in effect justifying his acquittal or his release, if you will, as a prisoner of war because of a tit-for-tat situation. You did say that, Douglas.
+I'm sorry. I read it the exact same way as this man in North Carolina. That you were in effect justifying his acquittal or his release, if you will, as a prisoner of war because of a tit-for-tat situation. You did say that, Douglas.
 
 [01:37:25] Douglas Palaschak:  
 Okay. Well, yes, it does have to do with Waco, absolutely.
@@ -2143,7 +2143,7 @@ On what do you think is going to happen if McVeigh happens to be cut loose, or i
 All right.
 
 [01:58:34] Douglas Palaschak:  
-If he's cut loose, there's a real problem, and we we forget for a moment that the legal system is one thing, but there is the opinions of everybody you're with, and as somebody who kills that many people, would always have to watch his back, and there are going to be people, I'm sure, if O.J. is acquitted, who will always think that he did something wrong, and it's a bad situation in any case. All right. That's the best I can answer that question.
+If he's cut loose, there's a real problem, and we forget for a moment that the legal system is one thing, but there is the opinions of everybody you're with, and as somebody who kills that many people, would always have to watch his back, and there are going to be people, I'm sure, if O.J. is acquitted, who will always think that he did something wrong, and it's a bad situation in any case. All right. That's the best I can answer that question.
 
 [01:59:01] Art Bell:  
 All right, Douglas. We're going to wrap it up. My guest has been Douglas Palaschak. Douglas, you are an attorney at law, practicing in California. If you would like to give out your professional telephone number, you are welcome to do so, or you may decline.
@@ -2265,7 +2265,7 @@ Also, I'm calling down here from Phoenix, Arizona, and I would just listen to th
 Yes.
 
 [02:16:05] Caller 40:  
-I forget what his name is. I just think, you know, everybody needs something to stand for, and looks like that guy's found its calling. And good luck to him, and I I hope he can do something. You know.
+I forget what his name is. I just think, you know, everybody needs something to stand for, and looks like that guy's found its calling. And good luck to him, and I hope he can do something. You know.
 
 [02:16:16] Art Bell:  
 Thanks for the call, sir. East of the Rockies, you're on the air.
@@ -2479,7 +2479,7 @@ One, one thing about this that you should know and everybody else should know: I
 Right. Okay. And another thing: since this was a federal building, and the federal government is kind of like the victims of this, along with everybody else who has lost- everybody has lost on this. Everybody.
 
 [02:28:32] Art Bell:  
-All right. Well, I I sure agree with that. I hope you were listening to what I said a few minutes ago. God, we're in a dangerous moment. This is such a dangerous moment, and I have this descending feeling of sadness because I'm not so sure we're going to get out of it.
+All right. Well, I sure agree with that. I hope you were listening to what I said a few minutes ago. God, we're in a dangerous moment. This is such a dangerous moment, and I have this descending feeling of sadness because I'm not so sure we're going to get out of it.
 
 In other words, I don't think it's ended here. I mean, how do you read what the president did? Promoting this guy who was censured because of Waco, censured because of Waco, promotes him to Assistant FBI Director. He's the same guy who's in charge of the Oklahoma City bombing. The same guy, who was at Waco. Now, again, I'm not taking away from this man's qualifications. He may be a hell of a law enforcement officer, and the word that comes from the FBI is that he is. But this is such an obvious, horrible, terrible sign from the White House to allow this to occur. I mean, it's almost like a declaration of war by proxy. This guy is going to go after the militias. It's really not hard to imagine that, is it? And what do you think's going to happen when they go after the militias? What do you think is going to happen? East of the Rockies, you're on the air.
 
@@ -2901,7 +2901,7 @@ I like your show very much. I happen to be a liberal, or so-called, and I think 
 No, that isn't why I think that I'm popular. I have never said- you've never heard me say that. I, if, if there's popularity to this program, sir, I think it's because it's an open forum for ideas. And and under underline the open part, I let anybody within you know certain legal bounds. I let anybody on the air.
 
 [03:00:21] Caller 50:  
-Yeah, well, I I think that that comes across that you're very reasonable and seemingly open to other people's concepts if they're reasonable. I don't think it's helpful for our country anymore to really label each other so much liberal Democrat. In fact, you know, you were at once for Perot, I still voted for Perot, even though on a lot of other issues I call myself a liberal.
+Yeah, well, I think that that comes across that you're very reasonable and seemingly open to other people's concepts if they're reasonable. I don't think it's helpful for our country anymore to really label each other so much liberal Democrat. In fact, you know, you were at once for Perot, I still voted for Perot, even though on a lot of other issues I call myself a liberal.
 
 [03:00:52] Art Bell:  
 I voted for Perot.

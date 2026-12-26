@@ -1432,7 +1432,7 @@ Not true.
 Not true. The but but the Fed definitely is private.
 
 [01:25:37] Caller 29:  
-Yeah. And last but not least, you you left out one important part of the media here. How would Art Bell cover the end of the world? But I think you already. I would. I can tell you. I think you already did.
+Yeah. And last but not least, you left out one important part of the media here. How would Art Bell cover the end of the world? But I think you already. I would. I can tell you. I think you already did.
 
 [01:25:49] Art Bell:  
 I would cover it live. The way I do everything else, my wife would be out on the porch with a microphone, you know, and we'd talk that sucker in. I mean, if it was an asteroid, we'd you know do do some color and get out there and talk it in. I think it
@@ -2834,7 +2834,7 @@ No, no.
 Okay, all right. Do that for me because that was very interesting.
 
 [02:35:18] Art Bell:  
-I know, I know. When I can get, believe me, if I could get hold of Madman, we'd bring him on the air. But I, I fear the worst and hope for the best. He he built what he thought was a time machine, and it's a long, complicated story. Anyway, he was going to walk through this thing, and I think he probably fried himself. It's sad. Now, since I was unable to connect with as many people in Philadelphia as I wanted to, I'm going to give out two things in case you're in Philadelphia or listening to Philadelphia. All right? They are my fax number. If you want to fax the program, it is area code 702-727-8499. Let me give it again. If you want to fax the program, it's area code 702-727-8499. If you want to send email, it's Art Bell. That's A R T B E L L at aol dot com. Art Bell at aol dot com. East of the Rockies. East of the Rockies, you're on the air.
+I know, I know. When I can get, believe me, if I could get hold of Madman, we'd bring him on the air. But I, I fear the worst and hope for the best. He built what he thought was a time machine, and it's a long, complicated story. Anyway, he was going to walk through this thing, and I think he probably fried himself. It's sad. Now, since I was unable to connect with as many people in Philadelphia as I wanted to, I'm going to give out two things in case you're in Philadelphia or listening to Philadelphia. All right? They are my fax number. If you want to fax the program, it is area code 702-727-8499. Let me give it again. If you want to fax the program, it's area code 702-727-8499. If you want to send email, it's Art Bell. That's A R T B E L L at aol dot com. Art Bell at aol dot com. East of the Rockies. East of the Rockies, you're on the air.
 
 [02:36:27] Caller 50 (Brad):  
 Hi, Arthur. This is Brad in
@@ -3710,7 +3710,7 @@ Ah, you don't want to. All right. Well then, see the answer is then you won't. A
 Right.
 
 [03:12:41] Art Bell:  
-So you you really are opting for life, and that's most people opt for life. You know, I mean, you get a short enough shot at it as it is.
+So you really are opting for life, and that's most people opt for life. You know, I mean, you get a short enough shot at it as it is.
 
 [03:12:49] Caller 64 (Tony):  
 Right.
@@ -4001,7 +4001,7 @@ Yeah, it was great shows always with Mr. Hoagland. I wonder, are you familiar, o
 Never heard of it.
 
 [03:21:23] Caller 69 (Devin):  
-Ah, that's now. So they just had a. press release was a couple months ago about it, the new their rocketless space vehicles that they're going to start testing. I think in '99. They had something on the web about it, but I I don't know if it was Mister Hoagland or somebody mentioned that you know when they do
+Ah, that's now. So they just had a. press release was a couple months ago about it, the new their rocketless space vehicles that they're going to start testing. I think in '99. They had something on the web about it, but I don't know if it was Mister Hoagland or somebody mentioned that you know when they do
 
 [03:21:42] Art Bell:  
 Rocketless space vehicles,
@@ -4208,7 +4208,7 @@ You did. Did you did you win some money on it? No, I didn't bet.
 Oh, you turkey.
 
 [03:28:04] Art Bell:  
-Ah, I knew you would. You know what? A lot of people did, and I got a lot of faxes and email, and I I think I I recall asking you, what method, and you said inside information.
+Ah, I knew you would. You know what? A lot of people did, and I got a lot of faxes and email, and I think I I recall asking you, what method, and you said inside information.
 
 [03:28:16] Caller 73 (Carl):  
 Yes, I know the jockey, Gary Stevens.

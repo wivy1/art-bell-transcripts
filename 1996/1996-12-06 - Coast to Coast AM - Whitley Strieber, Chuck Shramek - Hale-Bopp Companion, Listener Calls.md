@@ -44,7 +44,7 @@ Yeah, and like you, Whitley, I have a son, 18 years old now, and
 Yeah,
 
 [00:01:08] Chuck Shramek:  
-And I realized, well, Jesus, the whole truth come up comes out, it's going to be strange, because I knew at first that I was looking at something very very odd here, and and if the whole truth did come out, I'd have to say, well, it's really really odd. It's something I've never seen before.
+And I realized, well, Jesus, the whole truth come up comes out, it's going to be strange, because I knew at first that I was looking at something very very odd here, and if the whole truth did come out, I'd have to say, well, it's really really odd. It's something I've never seen before.
 
 [00:01:29] Art Bell:  
 Chuck, how many photographs did you take?
@@ -211,7 +211,7 @@ That's incredible. That I did not know, Chuck. I mean, in other words, what you'
 Oh, absolutely.
 
 [00:10:43] Whitley Strieber:  
-Now I have to tell you that to any astronomer who's participating in this and who's listening to this program, and I know from my email that a lot of you are listening to it, you need really to look at the morality of that. That is not a moral act at all, not in any way. It it is in fact a form of lie.
+Now I have to tell you that to any astronomer who's participating in this and who's listening to this program, and I know from my email that a lot of you are listening to it, you need really to look at the morality of that. That is not a moral act at all, not in any way. It is in fact a form of lie.
 
 [00:11:05] Art Bell:  
 Well, and then there's even more evidence. Again, the so-called Hale-Bopp eyes that are on the Hale-Bopp site itself. I to best my knowledge, have not been explained. Chuck, what about you?
@@ -220,7 +220,7 @@ Well, and then there's even more evidence. Again, the so-called Hale-Bopp eyes t
 No, I've I've not heard it, and you know that was one of the first thoughts that went through my mind when I saw that thing there, because I was aware of that Hale-Bopp Eyes picture for several months. In fact, I had a link from my page to the site page,
 
 [00:11:35] Art Bell:  
-And it it shows an object every bit as bright. Maybe you're a better judge of this than I am. I'm just a layman, but I look at it, and to me, it looks like two objects of equal size and brightness.
+And it shows an object every bit as bright. Maybe you're a better judge of this than I am. I'm just a layman, but I look at it, and to me, it looks like two objects of equal size and brightness.
 
 [00:11:45] Chuck Shramek:  
 It's pretty unmistakable, and I have enough experience. And of course, if you even see the star, you can see the star background there, and it's literally within 10 minutes. The thing was there, and 10 minutes later, it wasn't there, and the separation on the nucleus to that eye, you're talking about a distance there that is probably comparable to the from the Earth to the Moon, or maybe at least half that distance. So that's a,
@@ -271,7 +271,7 @@ And even for example, the Hubble has imaged this a number of times. They're supp
 Actually, I think nothing since what October, Chuck.
 
 [00:13:54] Chuck Shramek:  
-Well, they have put up some new ones, but they've obviously jacked down the resolution, zoomed out on them. They they hurriedly put up some later ones, and it's interesting. The
+Well, they have put up some new ones, but they've obviously jacked down the resolution, zoomed out on them. They hurriedly put up some later ones, and it's interesting. The
 
 [00:14:08] Whitley Strieber:  
 Sixth one was put up, and I was sent a very a very condescending piece of email that I should take a look at it immediately, which I did, and I was struck by the fact that it was so poor compared to the usual Hubble imagery.
@@ -364,7 +364,7 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 Once again, here I am. In Phoenix, the stonewalling and obfuscation by astronomers and scientists about Hale-Bopp is to be expected. The anomalies that they find challenge their beliefs. The problem arises from their belief that they know how the universe works, and that it is impossible for other beings to traverse the vast distances of space. I submit for your consideration. Remember basic algebra. Remember how many exceptions, special cases, fudge factors there were. Well, if you extrapolate those fudge factors, by the time you get to quantum mechanics and astrophysics, I think the scientific explanations may be just a bit off. And when you begin to challenge a set of beliefs that people have built their identity on, you are basically challenging their religious dogma. Ask Galileo. What do you think about that, Whitley?
 
 [00:20:15] Whitley Strieber:  
-Well, they they nearly lit Galileo up, and I think you and I and people like us are very fortunate that burning at the stake is going out of fashion.
+Well, they nearly lit Galileo up, and I think you and I and people like us are very fortunate that burning at the stake is going out of fashion.
 
 [00:20:22] Art Bell:  
 Yeah, we'd all already
@@ -694,7 +694,7 @@ Well, thank you.
 Okay, Mr. Strieber, with your experiences of abduction and knowledge of ETs, if this comes to first contact, in your opinion, how do you think that we will be approached?
 
 [00:44:35] Whitley Strieber:  
-It's going to be a very stressful experience, and it will be devised that way because, as I've said earlier, this experience is in its overall structure, it's evolutionary. I think we should be very cautious about the experience, just in general. I always advise that this is how it appears to me, but evolution-remember-to the to the creatures that are experiencing it-is is a difficulty. Is difficult. It's only afterwards when you look at the results that you think, "Oh, what a wonderful thing has happened!" But while it's happening, it isn't easy. When I saw Independence Day come out last summer, I thought to myself, "It's quite possible that the visitors are getting closer, and that this has something to do with it." The reason being that they come when they come into the individual's life, they come on a tide of fear. The first thing that that happens to you when when when they usually they're in your life when you're a child, and it's wonderful. Then they go away and they come back again when you're an adult, and it's terrible. And you you are then in a position of you have to overcome your fear, and you do that not by convincing yourself that they're not dangerous because they won't let you do that. The more you try to convince yourself of that, as it happened to me and many other people, the more dangerous they seem. You have to just surrender to the situation completely. Okay, I think it's going to be tough, but I can guarantee you one thing: we'll get through it. The individual always gets through this thing. You don't. You just don't find people who are destroyed by the contact experience. A few probably, but the great majority of people who have it get through it. It seems impossible, but they do, and they grow from it. Most of them, I think, as a species and as a society, we certainly will.
+It's going to be a very stressful experience, and it will be devised that way because, as I've said earlier, this experience is in its overall structure, it's evolutionary. I think we should be very cautious about the experience, just in general. I always advise that this is how it appears to me, but evolution-remember-to the to the creatures that are experiencing it-is is a difficulty. Is difficult. It's only afterwards when you look at the results that you think, "Oh, what a wonderful thing has happened!" But while it's happening, it isn't easy. When I saw Independence Day come out last summer, I thought to myself, "It's quite possible that the visitors are getting closer, and that this has something to do with it." The reason being that they come when they come into the individual's life, they come on a tide of fear. The first thing that that happens to you when when when they usually they're in your life when you're a child, and it's wonderful. Then they go away and they come back again when you're an adult, and it's terrible. And you are then in a position of you have to overcome your fear, and you do that not by convincing yourself that they're not dangerous because they won't let you do that. The more you try to convince yourself of that, as it happened to me and many other people, the more dangerous they seem. You have to just surrender to the situation completely. Okay, I think it's going to be tough, but I can guarantee you one thing: we'll get through it. The individual always gets through this thing. You don't. You just don't find people who are destroyed by the contact experience. A few probably, but the great majority of people who have it get through it. It seems impossible, but they do, and they grow from it. Most of them, I think, as a species and as a society, we certainly will.
 
 [00:46:41] Caller 7 (Doug):  
 Do you feel positive about this situation?

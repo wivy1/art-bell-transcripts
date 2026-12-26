@@ -818,7 +818,7 @@ Okay.
 I never thought I'd. Oh, by the way, Charlie is in the customs. He's not with the
 
 [01:38:47] Art Bell:  
-U.S. Customs. All right. Well, they they also though would be on the lookout for anybody entering illegally with substances or their own bodies.
+U.S. Customs. All right. Well, they also though would be on the lookout for anybody entering illegally with substances or their own bodies.
 
 [01:38:54] Caller 7 (Rittmeister Gerhardt):  
 Knowing Charlie, he's probably there handing them the address to the nearest welfare office. He said something quite amusing, by the way, which is that William Bennett is a conservative.
@@ -2228,7 +2228,7 @@ Kind. I'm not so sure about that. When was
 Last they do have a missile technology that we gave them in the late 60s and early 70s, which I'm sure they have worked on since that time.
 
 [02:53:22] Art Bell:  
-Well, either way, all I'm saying is it would be bloody. It certainly would be bloody, and it it even might be likely if this election elects a president and decides to a mandate independence. I think China will strike out one way or the other, and if it begins, it's going to be awful, and we're going to have a choice to make, not an easy one.
+Well, either way, all I'm saying is it would be bloody. It certainly would be bloody, and it even might be likely if this election elects a president and decides to a mandate independence. I think China will strike out one way or the other, and if it begins, it's going to be awful, and we're going to have a choice to make, not an easy one.
 
 [02:53:46] Caller 27 (Lee):  
 I think the choice we need to make is we need to support a fellow democracy, and I think we should recognize their independence because if we were to, then the European countries would, your Asian countries would follow along, and I think that would put China in a box where they couldn't really do a lot without China. China

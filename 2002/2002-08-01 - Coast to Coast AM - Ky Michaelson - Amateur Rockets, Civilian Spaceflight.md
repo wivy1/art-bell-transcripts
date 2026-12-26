@@ -115,7 +115,7 @@ Yes.
 And he stood there and he put two pens. He said, "You have two pens." I said, "Yeah, I do, right here." Put them on the counter, and he says, "This might shock you a little bit, but my nose might start to bleed." And at this point, I'm thinking, "My God, I got a psycho here." I stood back from the counter, and I'm not kidding. I got this on tape. All of a sudden, the pen started rising up off the counter. He went into this trance, and all of a sudden, these pens went up off the off the counter and started spinning and dropped. Okay, this freaked me out.
 
 [00:27:56] Art Bell:  
-Whoa! Now you you have all of this.
+Whoa! Now you have all of this.
 
 [00:27:57] Caller 1 (Teresa):  
 I have this on tape, Art Bell. I have this on tape. I had my customers wanting to buy the tape. My manager want to buy that. Wanted wanted me to do whatever wanted tape.
@@ -327,13 +327,13 @@ Well, we definitely chase them. Witness the story over over our capital just a w
 Yeah, I'm surprised that they even got that far on the air. But like I've heard that SDI, we do push, we do shoot one across the bow to let them know that they're not welcome here. But in Mexico, a lot of people there are pretty curious, and and the UFOs do hang around there quite often. And the UFO investigations really move forward, really to a point in Mexico where they're getting a lot of good information. I found exactly a location, an Area 51 base in the Soviet Union, and and there's an Area 51 in the Soviet Union where they have five damned UFOs that they've been reverse engineering. And
 
 [00:35:06] Art Bell:  
-Well, wouldn't it be the damnedest thing if because we shoot and chase UFOs, shoot at them, that when contact eventually comes, it it comes to some formally third world nation somewhere that all of a sudden has this technology dropped on them that makes them king of the hill, and it all because we shot at these things, like Stephen Greer says.
+Well, wouldn't it be the damnedest thing if because we shoot and chase UFOs, shoot at them, that when contact eventually comes, it comes to some formally third world nation somewhere that all of a sudden has this technology dropped on them that makes them king of the hill, and it all because we shot at these things, like Stephen Greer says.
 
 [00:35:30] Caller 2:  
 But that's exactly right, and we're pretty much ahead of everybody else in UFO investigation. Field since World War II, we've been documenting with the Foo Fighters and you know the so-called Gremlins.
 
 [00:35:43] Art Bell:  
-Yeah, I know, but you you just think about it for a second. Imagine a headline. I don't know how it would read. Bangladesh dictates terms to world. Maybe something like that. Bangladesh takes over world. You know, gets welcomes technology that the U.S. would not allow anywhere near its shores without a threat of terminal bodily harm, and so they go to Bangladesh or something, and that's it for us. East of the Rockies, you're on the air. Hello. Hello. Yes. Hello.
+Yeah, I know, but you just think about it for a second. Imagine a headline. I don't know how it would read. Bangladesh dictates terms to world. Maybe something like that. Bangladesh takes over world. You know, gets welcomes technology that the U.S. would not allow anywhere near its shores without a threat of terminal bodily harm, and so they go to Bangladesh or something, and that's it for us. East of the Rockies, you're on the air. Hello. Hello. Yes. Hello.
 
 [00:36:20] Caller 3:  
 Yes. You know, I'm really concerned about this. I say railing about against Iraq, and I think that people have got to start using their own head because the Democrats, the Republicans, and the corporate media, which interlocks with the military-industrial corporations in this country, always bipartisanly support wars, interventions that cause deaths of millions of people abroad and hundreds and thousands of Americans.
@@ -497,7 +497,7 @@ In other words, you were going down a hill.
 Oh yeah,
 
 [00:51:49] Art Bell:  
-Downhill and pedaling. And then so then then at some great rate of speed, you you sort of went over a lift, launching yourself. Yep. Young boy. Uh huh. And
+Downhill and pedaling. And then so then then at some great rate of speed, you sort of went over a lift, launching yourself. Yep. Young boy. Uh huh. And
 
 [00:52:00] Ky Michaelson:  
 My mom bought me a or I got a chemistry set from Santa Claus, and that started the whole deal. And I eventually learned how to make black powder.
@@ -1674,7 +1674,7 @@ There is. Actually, you probably are either at the high end or the low end of th
 Still walking.
 
 [02:01:22] Art Bell:  
-So you you think you'll just keep on doing this until you can't do it anymore? Of
+So you think you'll just keep on doing this until you can't do it anymore? Of
 
 [02:01:26] Ky Michaelson:  
 Course. Oh yeah, I mean you know you know, working in the stunt industry. I mean, you know, I've been all over the world. I have met more interesting people than you could shake a stick at.
@@ -1758,7 +1758,7 @@ No, that's right. You have to stop thinking about it, or you you lose what littl
 That
 
 [02:04:45] Art Bell:  
-One. That's all true. So you you really think then, with the vastness out there, it's entirely possible that some of these things that have been seen may not be ours.
+One. That's all true. So you really think then, with the vastness out there, it's entirely possible that some of these things that have been seen may not be ours.
 
 [02:04:53] Ky Michaelson:  
 I'm not possible. It's probable. I mean, it's. I mean, it makes sense to me. Doesn't. Why not? Doesn't. Why not?
@@ -1845,7 +1845,7 @@ Well, yeah. Well, no, not now because I have too much to lose. I have a home, I 
 Your young wife would hate that. My wife has what she calls veto power, you know, and I occasionally want to do things that hang gliding. I'm big on hang gliding, and oh well, yeah, I know, but she extends this veto power, and I'm wondering if your wife is. Oh
 
 [02:10:12] Ky Michaelson:  
-Yeah, she's in the kind of the veto power right now. I I promised her last October that I wasn't going to spend any more money on this project, and yet,
+Yeah, she's in the kind of the veto power right now. I promised her last October that I wasn't going to spend any more money on this project, and yet,
 
 [02:10:21] Art Bell:  
 And yet you have, Ky. Hold on a second, okay.
@@ -2583,7 +2583,7 @@ How good job?
 How much money? I'm just being really bottom line here. I mean, if a person goes successfully into a stunt career, what kind of money can they expect to make today?
 
 [02:47:25] Ky Michaelson:  
-Well, you know, it's a really specialized thing. There's some deals out there. I mean, you can live very well. I mean, you you could become a millionaire from being a stunt man. You know, I mean, these full time guys, they make a tremendous amount of money that are locked in there.
+Well, you know, it's a really specialized thing. There's some deals out there. I mean, you can live very well. I mean, you could become a millionaire from being a stunt man. You know, I mean, these full time guys, they make a tremendous amount of money that are locked in there.
 
 [02:47:39] Art Bell:  
 Have you have you become a millionaire?
@@ -2661,7 +2661,7 @@ For sure. But you know, there's these stories about contrails that are nothing b
 No, no, not at all. I mean, all a rocket is is all all is a controlled explosion. That's exactly what a rocket is: is a controlled explosion.
 
 [02:50:34] Art Bell:  
-Right, but this apparently starts making a rocket go faster and faster in almost no atmosphere, riding on the coattails of each explosion. You you can imagine.
+Right, but this apparently starts making a rocket go faster and faster in almost no atmosphere, riding on the coattails of each explosion. You can imagine.
 
 [02:50:48] Ky Michaelson:  
 Yeah, you know, I just be honest with you, I know nothing about that.

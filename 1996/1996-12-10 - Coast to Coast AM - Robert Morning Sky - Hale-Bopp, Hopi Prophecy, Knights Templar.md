@@ -47,7 +47,7 @@ Well, that's one of the reasons that I'm here this evening. And again, I have to
 So and I and I can give you that one. There's no question about it. How long ago was it? Was it about a year ago? It seems that you made such a prediction.
 
 [00:06:53] Robert Morning Sky:  
-Yes, it was shortly after the appearance of Hale-Bopp. We had actually in Australia a couple of years earlier. I'm sorry, three years earlier. We had predicted that there would be a long-tailed comet that would appear before the turn of the century. That was just an estimate. I had mixed emotions when the comet Hale-Bopp was announced to the world because, gee guys, you know, in our research we did it, family. And at the same time, it's like, oh my God, guys, the the prophecies are real here. And so after we we predicted Hale-Bopp or at least a long-tailed comet years ago, but then when Hale-Bopp appeared, the next step in the progression was a companion. And so, yes, it was probably in August when we began to predict. And I think it was in August when I spoke to you. We predicted then that we should be seeing a companion sometime shortly thereafter.
+Yes, it was shortly after the appearance of Hale-Bopp. We had actually in Australia a couple of years earlier. I'm sorry, three years earlier. We had predicted that there would be a long-tailed comet that would appear before the turn of the century. That was just an estimate. I had mixed emotions when the comet Hale-Bopp was announced to the world because, gee guys, you know, in our research we did it, family. And at the same time, it's like, oh my God, guys, the the prophecies are real here. And so after we predicted Hale-Bopp or at least a long-tailed comet years ago, but then when Hale-Bopp appeared, the next step in the progression was a companion. And so, yes, it was probably in August when we began to predict. And I think it was in August when I spoke to you. We predicted then that we should be seeing a companion sometime shortly thereafter.
 
 [00:07:50] Art Bell:  
 Well, you're right. There's been a raging controversy about this whole thing, and I've got a number of photographs, quite a number now, up on the website. I presume you've had an opportunity to see a few.
@@ -344,7 +344,7 @@ Let me, if I may, I'm going to interrupt the progression here of the Hopi prophe
 All right.
 
 [00:48:48] Robert Morning Sky:  
-This particular gentleman has suggested, and again, he is a physicist, that if you have a cluster of bodies that have a magnetic field around them, in other words, if you could imagine a cluster of grapes that have a magnetic field, this comet, we already have several astronomers, professionals, and observatories that are telling us that the comet Hale-Bopp is not only spinning on its axis, it is also tumbling. So it it is falling forward and spinning. Now, if there is a cluster of bodies in the comet Hale-Bopp, and a cluster could be as simple as four or five, what we would see is as this again using the analogy of the grape cluster, as it is turning, there will be points at which perhaps numerous bodies of the of the grape cluster face the sun. Yes. It would be brighter.
+This particular gentleman has suggested, and again, he is a physicist, that if you have a cluster of bodies that have a magnetic field around them, in other words, if you could imagine a cluster of grapes that have a magnetic field, this comet, we already have several astronomers, professionals, and observatories that are telling us that the comet Hale-Bopp is not only spinning on its axis, it is also tumbling. So it is falling forward and spinning. Now, if there is a cluster of bodies in the comet Hale-Bopp, and a cluster could be as simple as four or five, what we would see is as this again using the analogy of the grape cluster, as it is turning, there will be points at which perhaps numerous bodies of the of the grape cluster face the sun. Yes. It would be brighter.
 
 [00:49:53] Art Bell:  
 Yes.
@@ -611,7 +611,7 @@ Yes, I have. I've written four books, and we have a series of audio tapes we've 
 Okay, how do they get it?
 
 [01:32:08] Robert Morning Sky:  
-Easiest way is to give us a phone call. My family is always here. We have a message machine. Should we not be awake? Give us a call. It's area code six zero two four zero four eight zero five zero or area code six zero two four zero four eight zero nine four. So they have two lines that they can give us the call in case either one is busy. And my daughters would be happy to send them information or give them updates on all these newest releases. I'm working right now on an audio tape on specifically the Hale-Bopp Companion, in which we we try to sum up some of the prophecies that we've been talking about this evening, and we provide a transcript with the sources, reference material where they can look up some of these Hopi prophecies. they can you know take a look at them and see if they have a different decipherment and see what they can do with the information.
+Easiest way is to give us a phone call. My family is always here. We have a message machine. Should we not be awake? Give us a call. It's area code six zero two four zero four eight zero five zero or area code six zero two four zero four eight zero nine four. So they have two lines that they can give us the call in case either one is busy. And my daughters would be happy to send them information or give them updates on all these newest releases. I'm working right now on an audio tape on specifically the Hale-Bopp Companion, in which we try to sum up some of the prophecies that we've been talking about this evening, and we provide a transcript with the sources, reference material where they can look up some of these Hopi prophecies. they can you know take a look at them and see if they have a different decipherment and see what they can do with the information.
 
 [01:33:07] Art Bell:  
 All right, for my own good and yours, I need to give these numbers again. Correct me if I got it wrong. Area code six zero two, four zero four, eight zero five zero. That's number one, right?
@@ -1024,7 +1024,7 @@ All right.
 And I was wondering what he thought, like as far as if you can collaborate, maybe like on what maybe the messages from Garabandal, Spain, and how Father Malachi believes in those, I guess, visionaries that had, and that there will be a celestial worldwide warning, and it would be coming around April, I guess. And also another question is that it'd be great to get Father Malachi Martin and.
 
 [02:20:13] Art Bell:  
-Well, you you well know what Malachi said, and I'll just leave it there.
+Well, you well know what Malachi said, and I'll just leave it there.
 
 [02:20:17] Caller 11 (Christopher):  
 Between winter of '96 and spring of '97.

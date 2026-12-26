@@ -547,7 +547,7 @@ Oh, they're fascinating.
 Unbelievable, extraordinary, and talking about what happens if you were to hit one. If you were to take a piece of a neutron star the size of your fist, and suspend it over the Earth and break the suspension. Then it would rush towards the center of the Earth. It would crash through your floor. It would rush through the granite underneath you. It would just keep plunging through the Earth because its density would be so much greater than that of the Earth. It would move with the same freedom that your hand moves through the air right in your room. It would go right through the center of the Earth, rush all the way to the far side of the Earth, say to China, turn around and bounce back because of the gravitational tug. Be like a big yo-yo going up and down.
 
 [01:03:01] Art Bell:  
-That would be very bad. How fast does a neutron star spin? And as it spins, it it generates, does it not, radio waves?
+That would be very bad. How fast does a neutron star spin? And as it spins, it generates, does it not, radio waves?
 
 [01:03:12] Richard Berendzen:  
 Yeah, and its rate of spin depends upon the object, its mass and so on, but they spin exceedingly fast. They might be of the order of turning around its axis once a second, or maybe even a hundred times a second. So you have to imagine an object which is initially ten times perhaps the mass of the sun, now collapsing down to such a small, compact, rapidly rotating object that it can spin around a hundred times a second. Quite

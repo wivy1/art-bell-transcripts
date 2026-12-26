@@ -3512,7 +3512,7 @@ I could feel that it was it was playing with me. At first, it came up, and it wa
 Yes.
 
 [03:26:13] Caller 37:  
-Exactly, it was the same thing like that, and I knew something was there, and it started. It it lightly touched me, and then, I instead of you know like repelling it, I tried to welcome it, and I know it sounds weird to welcome it, but I like tried to open up all my senses to it, and then it like completely came at me. It kept like it was going these weird like like ebbs, you know, it would come and go, and you know some it would, oh god, I can't explain it, but it was it was creepy, but at the same time it was really weird and invigorating at the same time. So I kept playing with it
+Exactly, it was the same thing like that, and I knew something was there, and it started. It lightly touched me, and then, I instead of you know like repelling it, I tried to welcome it, and I know it sounds weird to welcome it, but I like tried to open up all my senses to it, and then it like completely came at me. It kept like it was going these weird like like ebbs, you know, it would come and go, and you know some it would, oh god, I can't explain it, but it was it was creepy, but at the same time it was really weird and invigorating at the same time. So I kept playing with it
 
 [03:26:45] Art Bell:  
 Mmm.

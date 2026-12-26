@@ -812,7 +812,7 @@ All right.
 It seems like people think that they won't have their own brains or anything. I mean,
 
 [01:02:00] Art Bell:  
-Well, it depends. As I said, what the previous caller suggested, it it could be. Let's look at it philosophically. If it were an actual clone, that means a true, identical, precisely identical human being to you, in every single way, right down to DNA. Yeah. Would that be a separate individual, or simply a sort of a shadow, a hollow shadow of you?
+Well, it depends. As I said, what the previous caller suggested, it could be. Let's look at it philosophically. If it were an actual clone, that means a true, identical, precisely identical human being to you, in every single way, right down to DNA. Yeah. Would that be a separate individual, or simply a sort of a shadow, a hollow shadow of you?
 
 [01:02:32] Caller 13:  
 Well, I mean, think about it.
@@ -1669,7 +1669,7 @@ Man, that must have been a really a big temptation. I mean, there were a lot of 
 Yeah, now my friend still thanks me today that I talked him out of that.
 
 [01:45:44] Art Bell:  
-All right. Well, you you fooled him, but good, Cy.
+All right. Well, you fooled him, but good, Cy.
 
 [01:45:46] Caller 32 (Cy):  
 Thank you a lot, Art.
@@ -3055,7 +3055,7 @@ When the last of the tape comes out,
 Yeah,
 
 [02:36:27] Caller 75 (Doug):  
-It it goes into this canister. It's got a special seal. It's sealed. It was being put on our helicopter. It was blown to the USS America. It was stuck. On the USS America was put on a jet. It's floating straight to the Pentagon.
+It goes into this canister. It's got a special seal. It's sealed. It was being put on our helicopter. It was blown to the USS America. It was stuck. On the USS America was put on a jet. It's floating straight to the Pentagon.
 
 [02:36:44] Art Bell:  
 So what do you? We got to get to it here, Doug. What what what had happened? I mean,

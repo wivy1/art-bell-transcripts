@@ -74,7 +74,7 @@ You know, it's funny because I've been on your show oh a gazillion times, and I 
 I can't either.
 
 [00:06:07] Richard C. Hoagland:  
-For those people who claim they're only in this for the money, I have probably done a dozen or two dozen shows on your show without mentioning that I've authored a book on this, and it's in its fourth printing. It's a bestseller. It's the real story, going back to the very beginning when these photographs were taken, you know, almost 25 years ago now. And it it was written back in well, it took me five years to write the initial draft. It was published in 1987, and it's now in its fourth printing, and I'm in the process of upgrading it one more time with feeling because things are now moving very rapidly. But again,
+For those people who claim they're only in this for the money, I have probably done a dozen or two dozen shows on your show without mentioning that I've authored a book on this, and it's in its fourth printing. It's a bestseller. It's the real story, going back to the very beginning when these photographs were taken, you know, almost 25 years ago now. And it was written back in well, it took me five years to write the initial draft. It was published in 1987, and it's now in its fourth printing, and I'm in the process of upgrading it one more time with feeling because things are now moving very rapidly. But again,
 
 [00:06:45] Art Bell:  
 The original date,
@@ -271,7 +271,7 @@ That went up and confronted this thing. You mean all those pilots developed amne
 Or the recent incident in Texas, Richard? I had the pilots on the air.
 
 [00:25:29] Richard C. Hoagland:  
-Yes, I I heard that show.
+Yes, I heard that show.
 
 [00:25:30] Art Bell:  
 A triangle. You remember that?
@@ -325,7 +325,7 @@ I would simply advise people, you know, leave your antennas and your ears at hom
 Well, what can the government do when you think about it? And and it's worth a little consideration. In other words, on the one hand, I guess they could come back and say this is nothing that they can say national security, but that carries a problem with it too. So they can say they know of no such object in our atmosphere, operated by themselves or anybody else. But that would be a problem for them too, with all the witnesses. So what do they do? What do they do, Richard?
 
 [00:29:49] Richard C. Hoagland:  
-Well, I don't know what they do. I mean, if you look at the Area 51 case, the environmental case that was filed by Jonathan Turley some years ago, that was slapped down vigorously by the administration. in this case, you you have a different scenario. You may have the visible effects of the subliminal war that we have been postulating has been going on between what we call the hangout crowd and the cover up crowd, and that this is an opportunity for the hangout crowd who understand that public policy has got to get in sync with the citizenry at some point in a republic such as ours. This may be the foil and the mechanism they're going to use to actually open the door to their version of events, because remember, there is no such thing as quote disclosure either on the ruins at Cydonia or on UFOs or black technology, or secret weapons, or you know the weird radar stuff, or the chemtrails. It is always going to be someone's version of the truth.
+Well, I don't know what they do. I mean, if you look at the Area 51 case, the environmental case that was filed by Jonathan Turley some years ago, that was slapped down vigorously by the administration. in this case, you have a different scenario. You may have the visible effects of the subliminal war that we have been postulating has been going on between what we call the hangout crowd and the cover up crowd, and that this is an opportunity for the hangout crowd who understand that public policy has got to get in sync with the citizenry at some point in a republic such as ours. This may be the foil and the mechanism they're going to use to actually open the door to their version of events, because remember, there is no such thing as quote disclosure either on the ruins at Cydonia or on UFOs or black technology, or secret weapons, or you know the weird radar stuff, or the chemtrails. It is always going to be someone's version of the truth.
 
 [00:30:55] Richard C. Hoagland:  
 And the advantage of a legal process is you can get people under oath, under pain of perjury, to try to tell you the truth. Whereas in the political arena, you are much more dependent on the honor of men and women.
@@ -379,7 +379,7 @@ But again, what are his options? That you mentioned that they've been taken into
 Was during the height of the Cold War.
 
 [00:33:06] Art Bell:  
-But I mean, would that result, for example, in a judge coming back out stern-faced and and accepting a national security kind of answer?
+But I mean, would that result, for example, in a judge coming back out stern-faced and accepting a national security kind of answer?
 
 [00:33:15] Richard C. Hoagland:  
 Well, if that were to happen, if that were to happen, and again, you know, I'm obviously not a legal expert here, and we really should be asking Peter these questions, right? I think it's going to depend on the case he makes on Monday morning, and we know there are ten thousand plus witnesses. Heck, the head of the Republican committee there in Phoenix, when Frances Barwood was on her campaign to become Secretary of State, stood up in an open meeting when she was discussing the issue and admitted that he had seen it.
@@ -572,7 +572,7 @@ Okay, but this is where I have a hard time understanding this. I know that we ha
 Right.
 
 [00:49:38] Art Bell:  
-But have we really opened the door? Really opened the door to anti-aging? You you told us where it is. We know where it is now. How far ahead is the door to the first big step? And by that I mean, I don't know, doubling the lifespan, for example, of a human being, or tripling it, or some gigantic step in the lifespan business here.
+But have we really opened the door? Really opened the door to anti-aging? You told us where it is. We know where it is now. How far ahead is the door to the first big step? And by that I mean, I don't know, doubling the lifespan, for example, of a human being, or tripling it, or some gigantic step in the lifespan business here.
 
 [00:50:10] Ronald Klatz:  
 You know, we we need to have a historic view of man, which which really none of us have because we're so much exposed to here and now, thanks to the media that surrounds us, which is good in some ways and perhaps not so good in others. Realize that if you subscribe to the fossil record, man in one form or another has walked this planet for 3.1, 3.2 million years.
@@ -1048,7 +1048,7 @@ Know, inequalities in access to these clinical procedures of one kind or other. 
 As do I.
 
 [01:32:18] Vernon A. Howard:  
-As do I. I mean, I I do believe the technology is driving us in that direction, but whether the social structures, the political structures, attitudes, cultural attitudes, and other resistances, ageism and the like, whether these elements, the cultural elements, will change in time to bring about equitable conditions, I just don't know, and I don't think Dr. Klatz knows either. But he hopes they will, and I just remain a bit skeptical.
+As do I. I mean, I do believe the technology is driving us in that direction, but whether the social structures, the political structures, attitudes, cultural attitudes, and other resistances, ageism and the like, whether these elements, the cultural elements, will change in time to bring about equitable conditions, I just don't know, and I don't think Dr. Klatz knows either. But he hopes they will, and I just remain a bit skeptical.
 
 [01:32:45] Art Bell:  
 Dr. Howard, I think rightly so. At least by today's standards, if you are in Central Africa right now and you get AIDS, you are going to die. If you're in America and you get AIDS, there is every possibility you'll live a fairly long life with the advances they've made.
@@ -1108,7 +1108,7 @@ Let's let's let's look at this another way. You know, you know, aging and immort
 Well, no matter how long that would be, you live in a really idyllic world. If there was such a pill, doctor, I don't for one second think that it would cost practically nothing. They would absolutely figure out a way to have that pill. I'm sure it would very very expensive.
 
 [01:36:40] Ronald Klatz:  
-I agree with you as a matter of politics and and reality. But I'm just trying for the sake of this argument, let's not talk about immortality for a second. Let's talk about cancer. Who would tolerate? Who would tolerate having the knowledge that there was a company that had the cure for cancer, and they were not going to release it to everyone? They were only going to give it to their friends and to the guys in Washington and their buddies at the FDA. But the rest of us poor mortals would have to suffer because, you know, if we eliminate cancer, there might be a population explosion. There certainly would be a ding in the bank account of the powers that you know live off the cancer industry.
+I agree with you as a matter of politics and reality. But I'm just trying for the sake of this argument, let's not talk about immortality for a second. Let's talk about cancer. Who would tolerate? Who would tolerate having the knowledge that there was a company that had the cure for cancer, and they were not going to release it to everyone? They were only going to give it to their friends and to the guys in Washington and their buddies at the FDA. But the rest of us poor mortals would have to suffer because, you know, if we eliminate cancer, there might be a population explosion. There certainly would be a ding in the bank account of the powers that you know live off the cancer industry.
 
 [01:37:26] Art Bell:  
 At the very least, and that would be a what a multi. multi-billion-dollar hit.

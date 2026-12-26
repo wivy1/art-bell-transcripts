@@ -218,7 +218,7 @@ Well, why go to a lot of trouble, no matter who you are, to erase a benign messa
 Well, it's something where this particular message. What was curious about it is that the circumstances of everything happening at the same time.
 
 [00:16:05] Art Bell:  
-I mean, you you say here in the final final analysis, I believe that we've been denied another important crop circle message, as the early season trends in England were showing a buildup to something significant. So here you you think it's going to be significant, not benign, or I guess it could be benign and significant, huh?
+I mean, you say here in the final final analysis, I believe that we've been denied another important crop circle message, as the early season trends in England were showing a buildup to something significant. So here you think it's going to be significant, not benign, or I guess it could be benign and significant, huh?
 
 [00:16:26] Marshall Masters:  
 Well, it was, and I think that the August ninth article that I did with the crop circle key was probably a triggering event in this whole sequence, and the reason why was that I just put it up on the site a day and a half ago, and we are declaring it a contact event. That reoccurring glyph that I had told you about earlier, it caught the attention of a fellow by the name of Matt Rock, who is a Canadian crop circle researcher, and he started analyzing it, and he found that that recurring glyph that appeared four times and on the fourth time was the header of a large message, was actually a formation of stars in the constellation Pisces, and we have published that on the site. So the August ninth interpretation that I put up, while I didn't know it at the time, basically I had found that part of the header message that said this is where the signal is going to be coming from, or where the formation, whatever's whoever the sender of the message is.
@@ -671,7 +671,7 @@ And I have I have my own unique method. I am not going to reveal to coast to coa
 Well darn.
 
 [00:55:48] Caller 4:  
-Okay, so the first night I I used my signaling method. Overhead came just as dusk came a huge circular craft, massive in size, hovered silently above my head for about three minutes, and moved landbound. I stayed on the beach, kept signaling, nothing. As darkness fell, a very strange thing. I'm flashing my light on the shoreline. I saw.
+Okay, so the first night I used my signaling method. Overhead came just as dusk came a huge circular craft, massive in size, hovered silently above my head for about three minutes, and moved landbound. I stayed on the beach, kept signaling, nothing. As darkness fell, a very strange thing. I'm flashing my light on the shoreline. I saw.
 
 [00:56:18] Art Bell:  
 Aha! You just told us. So you-it's a light, a flashing light. You're using.

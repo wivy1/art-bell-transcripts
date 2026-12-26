@@ -686,7 +686,7 @@ I might try to avoid.
 All right, back now, Mike, to you. So this went on. There was five days of pure hell. I mean, Travis was gone for five days. What did that- what happened? You talked to the police the first time, I guess. They arrived and you started telling them this story.
 
 [00:33:55] Mike Rogers:  
-Yeah, it was it was a very harrowing five days. Believe me, it it was the worst five days of my life, and it didn't get much better the next several days after that. But, yeah, they- the sheriff, although he's always held held a line publicly that he's skeptical.
+Yeah, it was it was a very harrowing five days. Believe me, it was the worst five days of my life, and it didn't get much better the next several days after that. But, yeah, they- the sheriff, although he's always held held a line publicly that he's skeptical.
 
 [00:34:13] Art Bell:  
 Mm-hmm.
@@ -919,7 +919,7 @@ He's going to give you an honest test.
 [00:47:40] Mike Rogers:  
 Yeah, exactly, and that's the way he presented this to me.
 
-So I went ahead and was tested then, and the whole thing, you know, went normally. And and then the next couple of guys came in and everybody got done. It didn't didn't finish until late that night because it took so long for each one.
+So I went ahead and was tested then, and the whole thing, you know, went normally. And then the next couple of guys came in and everybody got done. It didn't didn't finish until late that night because it took so long for each one.
 
 [00:47:56] Art Bell:  
 Ooh, that's a big process.
@@ -964,7 +964,7 @@ Oh, really? Now, see, that- had I been you, Travis, or or you, Mike, I'd have be
 Yeah. Well, you know, that was that was the reason they threw that in there was to add suspicion, and the movie, you know, ignored a lot of you know corroborating evidence and and threw in a lot of suspicious things that never really even happened.
 
 [00:49:21] Art Bell:  
-Yeah, but that one would have made me angry. Would have made me angry because it it cast doubt on all of your characters.
+Yeah, but that one would have made me angry. Would have made me angry because it cast doubt on all of your characters.
 
 [00:49:28] Mike Rogers:  
 Well, there is one thing Travis passed over there between him and Allen. Allen did nearly hit him with a tree that day.
@@ -1482,7 +1482,7 @@ It didn't happen like that with me. I wasn't the brother-in-law he called. Again
 Right. No, I understand that, that you were not the one called, but surely somebody at some point picked up the phone, called you, and said, "Guess what?" Right.
 
 [01:15:14] Mike Rogers:  
-Well, see, this is where I kind of got left out. Everything that happened when Travis's brother and brother-in-law went out and and picked him up, he- he was- actually had already been transported down to Phoenix, and was beginning this this process of being analyzed by doctors and hypnotists and psychotherapists and every every expert that they could throw at him.
+Well, see, this is where I kind of got left out. Everything that happened when Travis's brother and brother-in-law went out and picked him up, he- he was- actually had already been transported down to Phoenix, and was beginning this this process of being analyzed by doctors and hypnotists and psychotherapists and every every expert that they could throw at him.
 
 I didn't even know that he was returned for almost a whole day after he had actually been returned. I- nobody had even told me for a long time. Of course, when I did learn of it, you know, I was elated. I was, I was thrilled. I was, I was relieved. You know, and-
 
@@ -1603,7 +1603,7 @@ Yeah. There was also the possibility it was just an injury that I'd received at 
 Okay. How has this experience affected your life? In other words, spiritually, emotionally, psychologically, is it is it a major trauma to your life, or is it?
 
 [01:21:41] Travis Walton:  
-You know, it's just like my life ended at that point, and a new life started. I mean, I, you know, kind of like, you know, a measured time in terms of this thing happening. It's just, it just changed everything. It's just one of those things, like when you you come to a fork in the road and you and you take this path, and you know that this is a very different thing that you've gone off on. You you have no way of knowing what it would been like to have gone down the other road.
+You know, it's just like my life ended at that point, and a new life started. I mean, I, you know, kind of like, you know, a measured time in terms of this thing happening. It's just, it just changed everything. It's just one of those things, like when you come to a fork in the road and you and you take this path, and you know that this is a very different thing that you've gone off on. You have no way of knowing what it would been like to have gone down the other road.
 
 [01:22:12] Art Bell:  
 Would you say the same thing, Mike? In other words, did did your life from that moment on change forever?

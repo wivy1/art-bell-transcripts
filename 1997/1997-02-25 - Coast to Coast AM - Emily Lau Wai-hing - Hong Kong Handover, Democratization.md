@@ -89,7 +89,7 @@ Of course, I mean, I think the situation must be quite tense, and there is, of c
 What is your sense of this new leader? Is he- he is handpicked, is he not? And is he not likely to continue policies exactly as they were?
 
 [00:11:37] Emily Lau Wai-hing:  
-Well, I mean, it's very uncertain. I mean, he used to be a bit of a hardliner, but during Deng's funeral, he gave a speech which talked about reform and so on. And and I think people are just waiting and see. Not so much of what he stands for, but whether he is able to maintain his grip on power. That is the first thing. and what does he have to do to win over the various factions? I read in a paper last week that the CIA recently had a report saying there are about six or seven factions which are fighting against him. So I don't know whether that report is correct or not, but it is of course correct to say there's constant power struggle going on, and heaven knows whether he will ultimately triumph.
+Well, I mean, it's very uncertain. I mean, he used to be a bit of a hardliner, but during Deng's funeral, he gave a speech which talked about reform and so on. And I think people are just waiting and see. Not so much of what he stands for, but whether he is able to maintain his grip on power. That is the first thing. and what does he have to do to win over the various factions? I read in a paper last week that the CIA recently had a report saying there are about six or seven factions which are fighting against him. So I don't know whether that report is correct or not, but it is of course correct to say there's constant power struggle going on, and heaven knows whether he will ultimately triumph.
 
 [00:12:22] Art Bell:  
 Are these pro-democracy factions that are opposed to him?

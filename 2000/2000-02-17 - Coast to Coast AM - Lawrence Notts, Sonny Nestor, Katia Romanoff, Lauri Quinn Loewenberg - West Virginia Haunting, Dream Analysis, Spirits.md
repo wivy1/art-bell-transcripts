@@ -227,7 +227,7 @@ I say he. Who the heck knows if it's he, or maybe you did.
 Well, it, you know, it covered everything. But it, I nicknamed it Taz. After a while, it.
 
 [00:08:39] Art Bell:  
-Taz, you you called the ghost Taz.
+Taz, you called the ghost Taz.
 
 [00:08:43] Lawrence Notts:  
 Yeah, because it it would make. God, so if he do anything that didn't like, it'd make grumbling noises like that little cartoon character the kids watches.
@@ -449,7 +449,7 @@ All right. I didn't know you had videotaped Lawrence. Is there a way we can get 
 Well, probably. I I don't have nothing to copy them up with myself. But
 
 [00:22:28] Art Bell:  
-Okay, maybe you can work it out with Sonny or somebody else because you know obviously we'd love to have copies. This is real important stuff. Now for you, I guess a horror. You lost your mom. She she left. Your fiance, you said left. That's a horror in itself. Tell me something, Lawrence. Why haven't you left?
+Okay, maybe you can work it out with Sonny or somebody else because you know obviously we'd love to have copies. This is real important stuff. Now for you, I guess a horror. You lost your mom. She left. Your fiance, you said left. That's a horror in itself. Tell me something, Lawrence. Why haven't you left?
 
 [00:22:53] Lawrence Notts:  
 Well, I lived here for 28 years and I built the place up myself. And
@@ -788,7 +788,7 @@ Correct.
 Ever since you cut that wood.
 
 [00:45:55] Lawrence Notts:  
-Yeah, well, yeah. It it started before actually the timber cutting was done. It started the week that I sold the timber off of it.
+Yeah, well, yeah. It started before actually the timber cutting was done. It started the week that I sold the timber off of it.
 
 [00:46:07] Art Bell:  
 Oh, you mean when you signed the contract to have the timber cut?
@@ -1334,7 +1334,7 @@ Well, consciousness. Oh, what a realm that is. We have our unconscious, our subc
 Okay, but he was asking this entity questions, and it was answering by slapping him.
 
 [01:17:34] Katia Romanoff:  
-Right, right. That I think the angrier they are, and the more unfinished business that the spirit has, the more conscious it's going to be. And I know there are many that disagree and don't even believe in ghosts. They think that it's a psychological projection coming from the man's subconscious mind, and that's a very provocative theory. I I have struggled with that one for years. That ghosts are all in the mind. Having never seen a ghost, it it makes us all doubters and skeptics. But hey,
+Right, right. That I think the angrier they are, and the more unfinished business that the spirit has, the more conscious it's going to be. And I know there are many that disagree and don't even believe in ghosts. They think that it's a psychological projection coming from the man's subconscious mind, and that's a very provocative theory. I I have struggled with that one for years. That ghosts are all in the mind. Having never seen a ghost, it makes us all doubters and skeptics. But hey,
 
 [01:18:11] Art Bell:  
 If he's got photographs, videotape even better, and he does of the bed coming up off the floor.
@@ -1997,7 +1997,7 @@ Right. You are having a dream and you're responding to it with your full range o
 Yeah.
 
 [01:59:44] Katia Romanoff:  
-It would be nice if you could remember the dream, and and deal with it. But it's okay if you don't, because you'll get the same message in another form. That's the beauty of dreams. If you don't get it the first time, it'll come again and again, just like recurring nightmares and recurring dreams. that means we haven't gotten the message.
+It would be nice if you could remember the dream, and deal with it. But it's okay if you don't, because you'll get the same message in another form. That's the beauty of dreams. If you don't get it the first time, it'll come again and again, just like recurring nightmares and recurring dreams. that means we haven't gotten the message.
 
 [02:00:03] Art Bell:  
 Gotcha. All right. Well, anyway, the heck with me. That's enough. I wanted to get that out, because I guess I wanted to see if other people were experiencing it. I wanted to run it by the two of you. What I want to do next is allow the audience to get in here and say what they want to say. And so that's what we'll do. As he grabs some more dream bumper music, irresistible.
@@ -3002,7 +3002,7 @@ So I'm going along, going along. I might have gone maybe you know 10, 15 miles. 
 What did you do?
 
 [03:10:08] Caller 9 (Wolfe):  
-I just waited, basically. I I waited. It seemed like I waited for you know just a few minutes, maybe five minutes, and then everything came back into focus again.
+I just waited, basically. I waited. It seemed like I waited for you know just a few minutes, maybe five minutes, and then everything came back into focus again.
 
 [03:10:17] Art Bell:  
 In your body?
@@ -3290,7 +3290,7 @@ It was as good a place as any, I guess.
 Yeah, it came over a. Well, it kind of like hovered, over a patch of trees, and it stopped right above me and three other people. We just looked up at it for I don't know how long, but. Yep. It just, I mean, kind of grew small.
 
 [03:21:01] Art Bell:  
-Oh, you you heard probably Peter Gersten, didn't you?
+Oh, you heard probably Peter Gersten, didn't you?
 
 [03:21:05] Caller 13 (Mike):  
 Earlier, yes.

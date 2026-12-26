@@ -318,7 +318,7 @@ Yes, there is. There is a trace back that that it was published almost 20 years 
 3.2 million years ago.
 
 [00:34:06] Richard C. Hoagland:  
-And yes, in the history of the universe and certainly in the history of the solar system. Where I'm coming from is, you know, I'm both as a science quest because if you get into the sciences as I did at an early age, you you really have to start out motivated by wanting to know, and then as you find that there are these fossilized bureaucrats in your and and the knowledge, you know, you tend to get a little bit pissed off, particularly when an agency which has been formed and in the minds of most people and most yeah, white hope for mankind, you know, Reagan's shining city on a hill in the sense of being the best and the brightest and dedicated to to that knowing. And you find when you open the door that it's filled with creaky bureaucrats who were much more concerned with their public image and oh my God, if we damage the telescope than they are with finding out. 
+And yes, in the history of the universe and certainly in the history of the solar system. Where I'm coming from is, you know, I'm both as a science quest because if you get into the sciences as I did at an early age, you really have to start out motivated by wanting to know, and then as you find that there are these fossilized bureaucrats in your and and the knowledge, you know, you tend to get a little bit pissed off, particularly when an agency which has been formed and in the minds of most people and most yeah, white hope for mankind, you know, Reagan's shining city on a hill in the sense of being the best and the brightest and dedicated to to that knowing. And you find when you open the door that it's filled with creaky bureaucrats who were much more concerned with their public image and oh my God, if we damage the telescope than they are with finding out. 
 
 It reminds me that Mister Kirk is in a situation with the Enterprise and the crew and all that, and it comes down to a major decision. And he has a little get together in the briefing room, and he says, " Risk." He said that's what this starship is all about.
 
@@ -934,7 +934,7 @@ I think you're being very charitable, Tom. You're really bending over backwards 
 I'm a lot more interested in the science than I am in who gets disappointed about their project.
 
 [01:24:56] Richard C. Hoagland:  
-Even under Tom's assumptions, it it doesn't wash, and I'll tell you why. Remember the heads up I gave you about Steven Squyres and the conference last spring in England, where Steven Squyres, Carl Sagan's protégé from Cornell, was at this conference, basically claiming to have invented the Europa proposal years ago.
+Even under Tom's assumptions, it doesn't wash, and I'll tell you why. Remember the heads up I gave you about Steven Squyres and the conference last spring in England, where Steven Squyres, Carl Sagan's protégé from Cornell, was at this conference, basically claiming to have invented the Europa proposal years ago.
 
 [01:25:17] Art Bell:  
 Remember
@@ -987,7 +987,7 @@ It's our spaceships. Okay, let's go with that. Paid for with a black project and
 NASA need not apply. Doctor, do you buy the premise that Richard just put forth? That is, that we have all kinds of capability, anti-gravity craft, craft capable of speeds that we can only imagine or hope for in the far distant future. That we have all that right now, and we're using it. And that the present space program is sort of just a big sham.
 
 [01:28:44] Tom Van Flandern:  
-That's all a lot to take in. If the main evidence for that is the STS video, I'm at a disadvantage of not having seen the latest. But well, it it does seem that it's quite a leap of faith to to adopt all of that as more than just a hypothesis.
+That's all a lot to take in. If the main evidence for that is the STS video, I'm at a disadvantage of not having seen the latest. But well, it does seem that it's quite a leap of faith to to adopt all of that as more than just a hypothesis.
 
 [01:29:10] Richard C. Hoagland:  
 Well, I'm only proposing it as a hypothesis. But look what it explains. What you have is a public program, funded to the tune of about fifteen billion a year, which basically is funding a whole bunch of cronies and in crowd, you know, and circulating contracts. And outsiders need not apply. It's a make work program for grad students and aerospace people and aerospace companies. One company, Lockheed Martin, has 65% of the total aerospace budget. One company, 65%. That's astonishing monopoly. All right, and these are public figures. If you read Avly, these numbers are available. The fact is, Tom, that if we had a two tier program, where you had a military group behind the scenes developing stunning technology, which you know flies rings around Newton, and you had a public program based on Newton's first and second and third laws, meaning rockets. Never the twain need meet.
@@ -1005,7 +1005,7 @@ Doesn't that require a lot of people though to participate in the conspiracy?
 Yeah.
 
 [01:30:28] Richard C. Hoagland:  
-No, it requires a black program where you're on a need to know basis and only a small elite group, like the Skunk Works. We've had technology flying around the skies of this planet that the general population, the general engineering community, the general scientific community had no hint about for decades. Now, if you you can do that in Palmdale, all right, in North America, what happens if you base an even more interesting elite group using very interesting technology and physics somewhere offshore, maybe Australia, all right? My point is that if you look at this video and you come to the conclusion that what you see on this is not ordinary stuff, but is definitely some kind of space vehicles in plural tooling around with very non-Newtonian physics, then all bets are off.
+No, it requires a black program where you're on a need to know basis and only a small elite group, like the Skunk Works. We've had technology flying around the skies of this planet that the general population, the general engineering community, the general scientific community had no hint about for decades. Now, if you can do that in Palmdale, all right, in North America, what happens if you base an even more interesting elite group using very interesting technology and physics somewhere offshore, maybe Australia, all right? My point is that if you look at this video and you come to the conclusion that what you see on this is not ordinary stuff, but is definitely some kind of space vehicles in plural tooling around with very non-Newtonian physics, then all bets are off.
 
 [01:31:18] Art Bell:  
 Well, they're ours. I agree with that, Richard, but I find it a stretch, as does the doctor, to imagine that they are ours. If they're doing non-Newtonian type things, I would more easily buy the model that they are from elsewhere than I would that we have some great secret sub program.
@@ -1233,7 +1233,7 @@ No, no, no, no, no, no, no. It was the length.
 Yeah, that's what I'm saying. In other words, it was not repeatable. It was a very short duration.
 
 [01:46:42] Richard C. Hoagland:  
-Well, I mean, you you could look at an occultation. No, 10 seconds is a huge duration. Tom, tell him what we're what we're going for here.
+Well, I mean, you could look at an occultation. No, 10 seconds is a huge duration. Tom, tell him what we're what we're going for here.
 
 [01:46:48] Tom Van Flandern:  
 Yeah, that implies something much, much larger than any possible single nucleus of the comet.
@@ -1308,7 +1308,7 @@ Tom?
 No, I think. The short answer to that one is no. That that was it was great science fiction, but no, it was just it was like who was it? Jonathan the prediction of the moons of Mars before they were discovered. Swift. Yes, it was just an inspiration by a well educated, well informed, and very creative writer.
 
 [01:50:54] Art Bell:  
-Yes, but it it it points to the high probability in his mind when he wrote that science fiction of life of Europa being the one place where life is most likely other than Earth to exist,
+Yes, but it points to the high probability in his mind when he wrote that science fiction of life of Europa being the one place where life is most likely other than Earth to exist,
 
 [01:51:09] Richard C. Hoagland:  
 Well, no, wait, wait, is that fair? Arthur and I have known each other a long time, and obviously, I know the background of 2010. Arthur admits that he developed 2010 as the successor to 2001, correct? Based on my idea, life in the oceans of Europa.

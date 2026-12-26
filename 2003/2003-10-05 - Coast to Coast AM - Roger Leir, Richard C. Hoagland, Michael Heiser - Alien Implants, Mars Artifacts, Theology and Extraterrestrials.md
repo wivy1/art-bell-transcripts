@@ -1550,7 +1550,7 @@ Well, there's one. I think Hugh Ross is technically a clergyman right now, but h
 Well. He'll do. He'll fit. Believe me, he'll fit. He'll be your guy.
 
 [01:30:06] Michael Heiser:  
-Well, you you have to realize we have we actually have quite a mix here. It's kind of an interesting setup. You know, this all started actually by this was initiated by a listener of yours.
+Well, you have to realize we have we actually have quite a mix here. It's kind of an interesting setup. You know, this all started actually by this was initiated by a listener of yours.
 
 [01:30:20] Art Bell:  
 Oh,
@@ -2144,7 +2144,7 @@ Well, so did it suggest that such a discovery would perhaps better not be made p
 Yes, it did. Yes, it did.
 
 [02:05:59] Art Bell:  
-So it it set a kind of a policy.
+So it set a kind of a policy.
 
 [02:06:02] Richard C. Hoagland:  
 And it questioned the role of several groups in society.
@@ -2356,7 +2356,7 @@ Let me read.
 There is a significant disconnect here, but I again I have to agree with you, Art, that people aren't gonna. I understand what you're saying. That a lot of people aren't going to even ask the question: Is there a disconnect? They're going to just react.
 
 [02:21:30] Art Bell:  
-Now I don't minimize what you guys are doing because it is my belief that the Brookings report governs what we do now. It governs what we're not told right now. It it certainly allows for secrecy and top secrecy and levels a million times above that of things that we're never going to know about. It laid the groundwork for that. It it was the baseline for all of that, and they like to keep secrets anyway. So they just will cite that forevermore, and maybe they're not wrong.
+Now I don't minimize what you guys are doing because it is my belief that the Brookings report governs what we do now. It governs what we're not told right now. It certainly allows for secrecy and top secrecy and levels a million times above that of things that we're never going to know about. It laid the groundwork for that. It was the baseline for all of that, and they like to keep secrets anyway. So they just will cite that forevermore, and maybe they're not wrong.
 
 [02:22:02] Richard C. Hoagland:  
 Just below the religious paragraph I read before,
@@ -2743,7 +2743,7 @@ So you're going to try and demonstrate this, in essence, to the political powers
 That's our goal, and what will what will be the criteria of success will be if other universities pick up on this conference, if they invite us to take this show on the road to Georgetown, to UCLA, to Podunk U in Iowa, wherever. We will know we've got something by the tail that the interest of the body politic is bigger than the fear.
 
 [02:43:29] Art Bell:  
-Well, I certainly agree that is your goal. I'm just thinking though that you're going to run into a brick wall, and and you know I could be wrong. It I could be, but I don't think I.
+Well, I certainly agree that is your goal. I'm just thinking though that you're going to run into a brick wall, and you know I could be wrong. It I could be, but I don't think I.
 
 [02:43:43] Richard C. Hoagland:  
 Hey, you've got a front row seat, my friend.

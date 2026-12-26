@@ -58,7 +58,7 @@ Right?
 Oh yes.
 
 [00:24:11] Caller 1 (Ben):  
-But like about every 15 to 30 seconds, there's cycles in to the broadcast a buzzing noise that lasts for about another 15, 30 seconds, and then it it increases in loudness, and then it just cuts out. And I cannot figure out what to do. Do you have any idea on what would be causing this and what could solve it?
+But like about every 15 to 30 seconds, there's cycles in to the broadcast a buzzing noise that lasts for about another 15, 30 seconds, and then it increases in loudness, and then it just cuts out. And I cannot figure out what to do. Do you have any idea on what would be causing this and what could solve it?
 
 [00:24:31] Art Bell:  
 How far are you from Salt Lake City?
@@ -3362,7 +3362,7 @@ Some primal termites knocked on wood and tasted it and found it good, and that i
 Thanks, Bryn. That's so Bryn. West of the Rockies, you're on the air.
 
 [02:28:45] Caller 98:  
-Hey, in Denver, we just had Graham Hancock here, and he he had a great speech there. But I wanted to say when you get him in there, you know, he he overlooked the fact that the Sphinx is obviously a combination of Virgo and Leo. It did not begin in Leo. It began in Virgo.
+Hey, in Denver, we just had Graham Hancock here, and he had a great speech there. But I wanted to say when you get him in there, you know, he overlooked the fact that the Sphinx is obviously a combination of Virgo and Leo. It did not begin in Leo. It began in Virgo.
 
 [02:29:00] Art Bell:  
 All right, we'll ask him about that. First time caller line. Call us toll free at 1-800-618-8255. That's terrible. That's I can't hear that. Wildcard line, you're on the air.
@@ -4576,7 +4576,7 @@ KABC and KOGO, I guess, is all that's left.
 KOGO in San Diego-that'd be good. Yeah.
 
 [03:02:54] Caller 191:  
-KVEG is coming in right now, but it it doesn't last long.
+KVEG is coming in right now, but it doesn't last long.
 
 [03:02:58] Art Bell:  
 All right. Well, what town are you in?
@@ -4771,7 +4771,7 @@ What against the Republicans? Yeah, D’Amato needs a criminal referral against 
 Why? Because he didn't invite her. Oh, give me a break! That is not a criminal act because he did not invite her to appear before the committee. Now, when did that get to be a criminal act? No, sirree, sir. The legal process will unwind, and either it will come to nothing, to naught, as you hope, or it's going to come to something. And I wouldn't say as I hope. I would say just follow the leads wherever they may go. And I've been saying for a year and a half now that where they're going to go is right up to the first lady's doorstep. Mark my words. We'll see about that. Time will tell, but I bet I'm right. Then it's going to be a very curious thing to watch. What do you think our president will do? Would he issue a pardon for the first lady and then leave, leaving the whole thing to Al Gore? I don't know. We'll see, and I think we're going to see because this is going somewhere. Anyway, as I said, Doc, practice saying that phrase. Criminal referrals. That'll be Thursday. The highlight of Thursday. You'll be hearing a lot today. You're listening to CBC.
 
 [03:09:49] Art Bell:  
-Bell. Top of the morning, everybody. Good to be here. On Art's parts, Dan and Eugene just sent this. "Art, has anyone pointed out the fact that bismuth, that is the substance in some of Art’s Parts, is one of the most powerfully anti-magnetic substances on Earth. It will actually repel a magnet. Check into it; could be important." Dan and Eugene, bismuth is really strange stuff. Dan, the more I find out about it, the stranger it seems. it's very high up on the element scale, and it it really is strange. Can anybody tell me what what is bismuth? What number is it on the element group? Anyway, we'll get a full report this coming Sunday from Linda Howe on Dreamland. A lot to tell. West of the Rockies, you're on the air.
+Bell. Top of the morning, everybody. Good to be here. On Art's parts, Dan and Eugene just sent this. "Art, has anyone pointed out the fact that bismuth, that is the substance in some of Art’s Parts, is one of the most powerfully anti-magnetic substances on Earth. It will actually repel a magnet. Check into it; could be important." Dan and Eugene, bismuth is really strange stuff. Dan, the more I find out about it, the stranger it seems. it's very high up on the element scale, and it really is strange. Can anybody tell me what what is bismuth? What number is it on the element group? Anyway, we'll get a full report this coming Sunday from Linda Howe on Dreamland. A lot to tell. West of the Rockies, you're on the air.
 
 [03:10:44] Unknown Speaker 13:  
 Yes. Pancake.

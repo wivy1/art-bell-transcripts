@@ -2697,7 +2697,7 @@ Am I a? Is my clone a baby or a fully grown adult or what?
 Oh, it's a baby.
 
 [02:06:12] Caller 42:  
-Okay, so it it has to grow up and learn.
+Okay, so it has to grow up and learn.
 
 [02:06:15] Art Bell:  
 But actually, you really want it that way because depending, of course, on what you're going to use your clone for, you want good, fresh, absolutely fresh organs.
@@ -3219,7 +3219,7 @@ Wow.
 I know. I'm pretty sure she's got that little, that special something.
 
 [02:23:36] Art Bell:  
-I know. Do you you know how she got her name, or maybe you don't? We call her Ten.
+I know. Do you know how she got her name, or maybe you don't? We call her Ten.
 
 [02:23:44] Caller 47:  
 Okay.

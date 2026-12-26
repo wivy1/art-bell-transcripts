@@ -452,7 +452,7 @@ No, I have a guess there, but it's no better than anybody else's. I come down on
 Do you buy the conventional explanation? They're leaning toward the heated air conditioning units causing some.
 
 [00:54:54] John B. Alexander:  
-I'm not sure what specific unit, but my guess is that you you talked before about fuel air. That's basically what you're talking about is a fuel air explosion set off by something. But again, I I like to get into any detail because I do not have any more knowledge than and probably less than many other people listening.
+I'm not sure what specific unit, but my guess is that you talked before about fuel air. That's basically what you're talking about is a fuel air explosion set off by something. But again, I I like to get into any detail because I do not have any more knowledge than and probably less than many other people listening.
 
 [00:55:18] Art Bell:  
 All right. Lasers again. Lasers. I understand that it would be possible to pulse a laser from space, a satellite, to build up a pulse, and and Would it be possible to use a laser with any effectiveness, or microwave radiation, with any effectiveness from space to Earth?
@@ -593,13 +593,13 @@ I yeah, I think so. However, you've touched on, I think, an area that is one of 
 Well, we've talked about a number of weapons, and a lot of them, lasers, not effective through the atmosphere. Sound effective, but you can hold your ears. And and so, in a lot of ways, they don't seem effective. Psychological weapons, yes, effective, I suppose. Prior to something that, but then again, you've got to have the backup and be prepared to use the real weapons if you're really going to mix it up. So, what would you classify if you were to lay out the most effective non-lethal weapons that you could use? What would they be?
 
 [01:13:31] John B. Alexander:  
-Well, I think they run a wide range. Let me address lasers - lasers again. We we left that one a little early, and I'd like to give an example of what was done in Somalia.
+Well, I think they run a wide range. Let me address lasers - lasers again. We left that one a little early, and I'd like to give an example of what was done in Somalia.
 
 [01:13:41] Art Bell:  
 Okay.
 
 [01:13:42] John B. Alexander:  
-Now one of the major problems we had there were snipers, and what would happen is the snipers would be surrounded by willing hostages, namely women and children. And up until that time, our response was just to shoot everybody. I mean, we bring in helicopters with miniguns, and and we killed lots and lots of folks.
+Now one of the major problems we had there were snipers, and what would happen is the snipers would be surrounded by willing hostages, namely women and children. And up until that time, our response was just to shoot everybody. I mean, we bring in helicopters with miniguns, and we killed lots and lots of folks.
 
 [01:14:02] Art Bell:  
 I recall that.
@@ -748,7 +748,7 @@ UFO literature, of course, stopping engines is a common topic. One difference be
 Ah. In other words, for example, the electronic ignition systems-you've burned out something in that, or something something more severe.
 
 [01:33:52] John B. Alexander:  
-Right. I don't care which part, but something that you you have actually burned up the system, and it's not going to start again ever. You're going to have to go in and replace that part. It's also the reason that they're leery about using it on the public in general, because you may have some significant auto repair bills.
+Right. I don't care which part, but something that you have actually burned up the system, and it's not going to start again ever. You're going to have to go in and replace that part. It's also the reason that they're leery about using it on the public in general, because you may have some significant auto repair bills.
 
 [01:34:17] Art Bell:  
 Doctor, were you aware there is a regulation that allows, with 30 days' notice, for the United States to experiment biologically or chemically on civilian populations, with 30 days' notice to local authorities, that can be done.
@@ -1174,7 +1174,7 @@ First time caller, and I think I'm almost a fan of your show.
 Well, I'm glad.
 
 [02:17:37] Caller 8:  
-For Doctor Alexander, I'm actually the director of covert activities for Penn and Teller, and I I heard you mention Penn Jillette earlier, and and and I just wanted to clarify exactly what that was about.
+For Doctor Alexander, I'm actually the director of covert activities for Penn and Teller, and I heard you mention Penn Jillette earlier, and and and I just wanted to clarify exactly what that was about.
 
 [02:17:54] John B. Alexander:  
 Oh, they were here this past week. I went to see them Sunday. I actually gave them my car. I talked to Penn after the show. He greets everybody leaving, or anybody who wants to talk to him. And so I asked if they would if they wanted to talk sometime. I would agree that it would be very interesting discussion. His response was that he would have to check it with Randi first. I assured him that Randi would know who I am.
@@ -1198,7 +1198,7 @@ All right, I'm not sure the general public understands what the two of you are t
 You got me. Why don't you explain it?
 
 [02:19:55] John B. Alexander:  
-Randi has been putting together. I don't know what it's up to. It started out as a $10,000 challenge to anybody who could produce a psychic event, and I think they're now up in excess of $500,000 with backers that are pledged from other other groups that are supposedly give him will give him the money. The problem is, I have not seen the actual writing for some time. But he had sent he sent me a letter once that said if I just read his book, I'd be saved, and in that he had a copy of the challenge. And the challenge is written in such. I mean, it it in of itself is a magician's trick. I mean, it's no win.
+Randi has been putting together. I don't know what it's up to. It started out as a $10,000 challenge to anybody who could produce a psychic event, and I think they're now up in excess of $500,000 with backers that are pledged from other other groups that are supposedly give him will give him the money. The problem is, I have not seen the actual writing for some time. But he had sent he sent me a letter once that said if I just read his book, I'd be saved, and in that he had a copy of the challenge. And the challenge is written in such. I mean, it in of itself is a magician's trick. I mean, it's no win.
 
 [02:20:42] Caller 8:  
 I see.
@@ -1240,7 +1240,7 @@ All right, and then he suggested that you were stonewalling about HAARP, and tha
 Oh no, that's not. We discussed practical things like how long are we going to do this? And no, HAARP is not something that I have been actively involved in at all.
 
 [02:24:53] Art Bell:  
-Doctor, you you really are going to spoil all their expectations. Let's just tell them that you told me the whole scoop, and it's horrible. It's the worst thing you can possibly imagine. They can do anything they want with HAARP, and that's what we really talked about during the break.
+Doctor, you really are going to spoil all their expectations. Let's just tell them that you told me the whole scoop, and it's horrible. It's the worst thing you can possibly imagine. They can do anything they want with HAARP, and that's what we really talked about during the break.
 
 [02:25:07] John B. Alexander:  
 Okay, and then you can use that whenever you want to really boost your ratings. You can tell them you're going to go public.
@@ -1385,7 +1385,7 @@ No, I think I think he mentioned that as a problem.
 Right.
 
 [02:36:17] Caller 12 (Rod):  
-Well, you know they they fire by compression.
+Well, you know they fire by compression.
 
 [02:36:20] Art Bell:  
 We understand. He said that was a problem.
@@ -1472,7 +1472,7 @@ All right. Well, he really did comment already on Blue Book, its content, and th
 Well, I'll do that, and I'll give you a gratuitous anecdote that some will find interesting. I don't believe that the contact has been made or anything like this. The comment on it that says that none of this is real is that Tom Clancy is a pretty good friend of mine, and I and he's not a supporter of these unusual areas. So I ping him from time to time, and we were, you know, he owns the Baltimore Orioles, so we were there watching a game and chit-chatting about these things. And I said, you know, what about UFOs? He says, well, it's simple or not. He says, we asked specifically about Roswell and if we had it. He says, no. He says, well, how can you be so sure? He says, somebody would have told me.
 
 [02:41:08] Art Bell:  
-And that's probably a fairly accurate statement. It really is west of the Rockies. Although there is then the Goldwater conversation with a general that that was very interesting, and I've got Barry Goldwater on tape who made inquiries about Roswell and was shut down very quickly. I I don't know if you're familiar with that or not, but I actually have that on audio tape. Western Rockies, you're on the air with Doctor John Alexander.
+And that's probably a fairly accurate statement. It really is west of the Rockies. Although there is then the Goldwater conversation with a general that that was very interesting, and I've got Barry Goldwater on tape who made inquiries about Roswell and was shut down very quickly. I don't know if you're familiar with that or not, but I actually have that on audio tape. Western Rockies, you're on the air with Doctor John Alexander.
 
 [02:41:40] Caller 14 (Pete):  
 Yes, this is Pete in Portland. Good evening, gentlemen.
@@ -1580,7 +1580,7 @@ Is that to me?
 Yes, sir.
 
 [02:46:38] John B. Alexander:  
-Okay. I didn't know if you're still recapping. Or I don't believe so. And again, we we addressed this one earlier. I just think that the experience that they had. Well, I can tell you, for instance, that when MK Ultra went down, remember all of those experiments were terminated. It happened that it was not an easy blow, and I know of people who actually lost projects totally unrelated to that one. And the only sin they had was to be kept in the same safe drawer. And as I mentioned earlier, I've been I've talked to very senior people in the agency who just you know say absolutely under no way are they going to risk the wrath. The problem is that if, if I think if Congress ever caught you dabbling with those things without permission, they would hurt your budget. I mean, that's why I say it's a golden rule issue, and sooner or later they would get caught, and it's just not worth the risk.
+Okay. I didn't know if you're still recapping. Or I don't believe so. And again, we addressed this one earlier. I just think that the experience that they had. Well, I can tell you, for instance, that when MK Ultra went down, remember all of those experiments were terminated. It happened that it was not an easy blow, and I know of people who actually lost projects totally unrelated to that one. And the only sin they had was to be kept in the same safe drawer. And as I mentioned earlier, I've been I've talked to very senior people in the agency who just you know say absolutely under no way are they going to risk the wrath. The problem is that if, if I think if Congress ever caught you dabbling with those things without permission, they would hurt your budget. I mean, that's why I say it's a golden rule issue, and sooner or later they would get caught, and it's just not worth the risk.
 
 [02:47:57] Art Bell:  
 All right, Doctor, we're at the end of the show here, and I want to thank you for being my guest this morning, and we will have you back on another occasion. You're a fascinating guy, and say hello for me to everybody at the
@@ -2300,7 +2300,7 @@ Oh, I, I, I agree.
 Very professional.
 
 [03:20:05] Art Bell:  
-I agree, but look, somebody in, uh, thank you, in his position, as Ed Dames said, he obviously has knowledge of very highly classified projects. The government does have a right to keep secrets, so there are things he could say, and there are things he could not say. Operational details, that sort of thing, technical specific capabilities, and some projects that I'm sure, and mechanisms that exist that he can't talk about. But you know, if he could, he said, our reaction would be, well, oh yeah, I knew that, or I suspected that. So I do respect that. I I understand there are things that people like the doctor cannot talk about. Obviously, there are. Ah, west of the Rockies, you're on the air. Hi,
+I agree, but look, somebody in, uh, thank you, in his position, as Ed Dames said, he obviously has knowledge of very highly classified projects. The government does have a right to keep secrets, so there are things he could say, and there are things he could not say. Operational details, that sort of thing, technical specific capabilities, and some projects that I'm sure, and mechanisms that exist that he can't talk about. But you know, if he could, he said, our reaction would be, well, oh yeah, I knew that, or I suspected that. So I do respect that. I understand there are things that people like the doctor cannot talk about. Obviously, there are. Ah, west of the Rockies, you're on the air. Hi,
 
 [03:21:03] Caller 26 (Rick):  
 hi, Art. Ah, it's Rick in Tacoma.

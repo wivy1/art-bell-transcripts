@@ -1491,7 +1491,7 @@ Well, that really does make sense to me because somebody surely would have stopp
 I don't know if they would have or not. I mean, technically, it'd be kind of hard to prove it was a suicide attempt. I mean, and when it exactly wasn't.
 
 [01:41:19] Art Bell:  
-They might have looked at that equipment and figured out it was going to be a suicide, whether no matter what. Hold on one sec, Mike. All right, so phone lines are open, folks. Here it is. Finally, they're open. You can ask questions if you would like, and I'm sure you have questions. This is a man who's traveled in time. Area code 952-225-5278. Put a one in front of that. 1-952-225-5278. If you're calling on Skype, MITD five one, or outside North America, MITD five five. They probably would have. I think Madman figured Madman figured you you were going to do yourself in, and they you know somebody would have stopped you, I'm sure.
+They might have looked at that equipment and figured out it was going to be a suicide, whether no matter what. Hold on one sec, Mike. All right, so phone lines are open, folks. Here it is. Finally, they're open. You can ask questions if you would like, and I'm sure you have questions. This is a man who's traveled in time. Area code 952-225-5278. Put a one in front of that. 1-952-225-5278. If you're calling on Skype, MITD five one, or outside North America, MITD five five. They probably would have. I think Madman figured Madman figured you were going to do yourself in, and they you know somebody would have stopped you, I'm sure.
 
 [01:42:06] Michael Marcum:  
 Well, nobody did.
@@ -1575,7 +1575,7 @@ I wanted to ask the key thing that you really need the most is funding, right?
 Funding or equipment. So...
 
 [01:45:49] Caller 1 (Torch):  
-Okay. Well, if you could travel into the future, or even if you can travel into the past, wouldn't the number one thing would be to find out what the numbers are going to be for tomorrow and come back and play those numbers, and and you'd be able to fund yourself with millions of dollars.
+Okay. Well, if you could travel into the future, or even if you can travel into the past, wouldn't the number one thing would be to find out what the numbers are going to be for tomorrow and come back and play those numbers, and you'd be able to fund yourself with millions of dollars.
 
 [01:46:08] Michael Marcum:  
 Well, I mean, obviously that's the first thing I thought. I when I told the when I first actually had a reporter ask me that back in 1995 when it's like, what were you planning to do with this thing?

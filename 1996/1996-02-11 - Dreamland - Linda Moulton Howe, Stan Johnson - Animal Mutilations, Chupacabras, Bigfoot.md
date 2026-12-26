@@ -1685,7 +1685,7 @@ Not going to give up.
 Does seem like that they do have some control over whether or not you can see them and find them. So that's part of the problem.
 
 [01:21:06] Art Bell:  
-I know, and unfortunately, it it gives some credence to what part of what at least Stan was trying to say-that they can come and go at will.
+I know, and unfortunately, it gives some credence to what part of what at least Stan was trying to say-that they can come and go at will.
 
 [01:21:15] Caller 16:  
 Yeah, yeah, I could sort of buy that. It just wasn't clearly, you know,

@@ -1541,7 +1541,7 @@ Well, in 1979, I had picked up a mask for Halloween, and it was like a mask of a
 Oh yes.
 
 [01:20:58] Caller 17 (Paul):  
-And well, in the summer of 1980, I had I was living with my parents, and they had me had a bed set up for me in the basement. I was sleeping late one morning, and I was having this dream that I was being strangled by like a witch or or a hag.
+And well, in the summer of 1980, I had I was living with my parents, and they had me had a bed set up for me in the basement. I was sleeping late one morning, and I was having this dream that I was being strangled by like a witch or a hag.
 
 [01:21:22] Art Bell:  
 Uh-huh.
@@ -2713,7 +2713,7 @@ And to you, sir. Have a good one.
 
 We'll be right back.
 
-The guts, turn your lights out. I have. And by the way, I want to thank my wife for decorating my studio with all kinds of nifty things. As a matter of fact, there is a skull. She's hung crape as she always does for me. There's a skull right above me, and if I clap my hands, it chatters its teeth. And it it lights up and it sounds horrible. And then there's a little guy from one of the horrible TV shows that's here. Now I've got a little thing and I can push buttons on this little thing and I get weird sounds of all kinds. I'm telling you, she has done it up for me. So you see, I'm in the mood here, and how much you want to get in the mood is dependent on well the guts you have, the body parts you have, how far you're willing to turn down the lights. The only thing I won't do is open the closet. East of the Rockies, you are on the air. Top of the morning to you.
+The guts, turn your lights out. I have. And by the way, I want to thank my wife for decorating my studio with all kinds of nifty things. As a matter of fact, there is a skull. She's hung crape as she always does for me. There's a skull right above me, and if I clap my hands, it chatters its teeth. And it lights up and it sounds horrible. And then there's a little guy from one of the horrible TV shows that's here. Now I've got a little thing and I can push buttons on this little thing and I get weird sounds of all kinds. I'm telling you, she has done it up for me. So you see, I'm in the mood here, and how much you want to get in the mood is dependent on well the guts you have, the body parts you have, how far you're willing to turn down the lights. The only thing I won't do is open the closet. East of the Rockies, you are on the air. Top of the morning to you.
 
 [02:18:39] Caller 30:  
 Well, when I was 12 years old.
@@ -2960,7 +2960,7 @@ And so I would go down to the basement, and the layout of the station, say from 
 That's not- none of that is good.
 
 [02:29:33] Caller 32 (Grant):  
-Do you stay down there and get the Coke, or do you go back upstairs and face it? The strange thing about this ghost, it it was connected to one of the DJs that worked there. Before it ever appeared at the station, it was at his house, and I guess it was a pretty things that happened to me at the station weren't violent. Things that happened previously to other DJs that were pretty violent, things being thrown at them.
+Do you stay down there and get the Coke, or do you go back upstairs and face it? The strange thing about this ghost, it was connected to one of the DJs that worked there. Before it ever appeared at the station, it was at his house, and I guess it was a pretty things that happened to me at the station weren't violent. Things that happened previously to other DJs that were pretty violent, things being thrown at them.
 
 [02:29:59] Art Bell:  
 Well, that can happen. Yeah. In other words, it can be transferred. Usually, because it occupies a person, and that person brings it to a new place.
@@ -3530,7 +3530,7 @@ And was only asleep for maybe a couple minutes when my wife let out the most blo
 Oh, wait, wait, wait, wait! What was clawing at the door?
 
 [02:55:28] Caller 40 (Brad):  
-My wife was. She she jumped. She woke up, was screaming, jumped out of bed, ran to the door of our hotel room, and was clawing at the door on her knees, trying to get out of the room, just just screaming, trying to get out of this room. And I brought her up, and she said she came to, and there was there was something standing over the bed, looking down at her, and this was just a couple of moments later. And I did my best to calm her down, and she went back to sleep almost immediately, like almost like if you were talking to someone who had been walking in their sleep.
+My wife was. She jumped. She woke up, was screaming, jumped out of bed, ran to the door of our hotel room, and was clawing at the door on her knees, trying to get out of the room, just just screaming, trying to get out of this room. And I brought her up, and she said she came to, and there was there was something standing over the bed, looking down at her, and this was just a couple of moments later. And I did my best to calm her down, and she went back to sleep almost immediately, like almost like if you were talking to someone who had been walking in their sleep.
 
 And in the morning we spoke, and I had the distinct feeling that I had seen this lady dancing. That her her familiar or whatever it was she used to do her act had seen me and followed me back to the room, and the second I'd fallen asleep, this thing had hovered over my wife, woken her up, and just
 

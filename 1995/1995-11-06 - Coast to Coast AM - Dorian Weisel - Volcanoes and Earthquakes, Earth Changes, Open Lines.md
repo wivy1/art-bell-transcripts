@@ -187,7 +187,7 @@ Of Pat Buchanan.
 Oh yeah.
 
 [00:15:18] Caller 2:  
-He he doesn't stand a snowball's chance in hell.
+He doesn't stand a snowball's chance in hell.
 
 [00:15:21] Art Bell:  
 No, I know him. I know.
@@ -424,7 +424,7 @@ Absolutely.
 Really? How are we to know that you didn't cut the deal?
 
 [00:23:12] Caller 4 (Jeff):  
-Well, let me tell you. Let me finish the story. I was confused. You know, feel like I was, like I'd just been awakened rather than I was in a dream, and it was the dream seemed too real to me. I guess is why it confused me so much. And it was like I had no control of the subject matter or anything, because I tried to wake up at that point because I had a bad feeling and I couldn't wake up. He he repeated his offer, and all the time moved closer. And about this time, he was maybe ten or fifteen feet away, and I just got a real bad feeling about it. And since I couldn't wake up, I just started saying no, never, absolutely not. And when I did, he started to change and started to grow much taller, and horns did appear.
+Well, let me tell you. Let me finish the story. I was confused. You know, feel like I was, like I'd just been awakened rather than I was in a dream, and it was the dream seemed too real to me. I guess is why it confused me so much. And it was like I had no control of the subject matter or anything, because I tried to wake up at that point because I had a bad feeling and I couldn't wake up. He repeated his offer, and all the time moved closer. And about this time, he was maybe ten or fifteen feet away, and I just got a real bad feeling about it. And since I couldn't wake up, I just started saying no, never, absolutely not. And when I did, he started to change and started to grow much taller, and horns did appear.
 
 [00:24:00] Art Bell:  
 Ah,
@@ -1096,7 +1096,7 @@ Right.
 But you listen to the program; you've heard a lot of other people feel the same thing. I don't have a scientific basis for it. You seem to have more of one. Would you agree that right now, as not in my memory, volcanically with regard to earthquakes, the Ring of Fire is certainly come alive?
 
 [01:20:09] Dorian Weisel:  
-Absolutely, we we what Gordon said, what you said in his press release is backed up by all sorts of press releases. If person people were just to follow the weekly, the little weekly report that comes out in people's Sunday papers, the Earthwatch report, you would know that they've been reporting the highest records of earthquakes per month in the six and above category all over the place. We are in a very heightened state of something, but that alone, I'm trying to point out for those in the California area that we're not just in a heightened state of having earthquakes generically, but those earthquakes are also showing us heightened heightened states of dramatic changes. Gordon says the first break in California will essentially be along the San Andreas Fault. He he in your interview said Eureka through Bakersfield.
+Absolutely, we we what Gordon said, what you said in his press release is backed up by all sorts of press releases. If person people were just to follow the weekly, the little weekly report that comes out in people's Sunday papers, the Earthwatch report, you would know that they've been reporting the highest records of earthquakes per month in the six and above category all over the place. We are in a very heightened state of something, but that alone, I'm trying to point out for those in the California area that we're not just in a heightened state of having earthquakes generically, but those earthquakes are also showing us heightened heightened states of dramatic changes. Gordon says the first break in California will essentially be along the San Andreas Fault. He in your interview said Eureka through Bakersfield.
 
 [01:21:01] Art Bell:  
 That's right.
@@ -1731,7 +1731,7 @@ Yeah, I know.
 That's the area you're talking about, there, right?
 
 [02:10:12] Dorian Weisel:  
-Well, you you have to understand you you live in the Cascade Range. That your network is in the Cascade Range, essentially, the lower part of it, but it's still the Cascade Range. And what drives that?
+Well, you have to understand you you live in the Cascade Range. That your network is in the Cascade Range, essentially, the lower part of it, but it's still the Cascade Range. And what drives that?
 
 [02:10:24] Art Bell:  
 All right, look, we're at the we're at the top of the hour. I think I get the picture. So today we'll be back with Dorian next hour. Stay right where you are.
@@ -2154,7 +2154,7 @@ Myself, no.
 No.
 
 [02:38:06] Dorian Weisel:  
-I imagine that all sorts of people would consider all sorts of things. A lot of people take it personally, so they get themselves personally involved, but but realistically, you know, this is probably one of the most monitored volcanoes in the world, and there are potential for very very very large changes. And a lot of the places on this volcano that those changes are expected to occur are have large amounts of community type developments, as well as we have a geothermal development that was put into right down the middle of our most active rift zone on the island. And the activity currently is maybe ten miles away, but uprift. And the long term historic record says that the vents migrate over time downrift. And I mean, these people, the government still has allowed us to become dependent upon electricity that's generated from that environment.
+I imagine that all sorts of people would consider all sorts of things. A lot of people take it personally, so they get themselves personally involved, but realistically, you know, this is probably one of the most monitored volcanoes in the world, and there are potential for very very very large changes. And a lot of the places on this volcano that those changes are expected to occur are have large amounts of community type developments, as well as we have a geothermal development that was put into right down the middle of our most active rift zone on the island. And the activity currently is maybe ten miles away, but uprift. And the long term historic record says that the vents migrate over time downrift. And I mean, these people, the government still has allowed us to become dependent upon electricity that's generated from that environment.
 
 [02:39:04] Art Bell:  
 So, in other words, with regard then to virgins, you are in favor of retention of our national resources.
@@ -2220,7 +2220,7 @@ More so.
 Yes.
 
 [02:42:13] Art Bell:  
-So you you agree with Stan Deyo?
+So you agree with Stan Deyo?
 
 [02:42:15] Dorian Weisel:  
 Oh, absolutely. We are 100% dependent on our coral reefs. They produce some some statistical amount, 40% of our oxygen or something, comes from coral reefs. Coral reefs are some of the most sensitive biological environments. It's ridiculous. They are dependent on the ocean level being at a level. They are dependent upon all sorts of things that are disruptive. I mean, I just got I get articles. People cut out newspaper article. I get article about how we are taking cyanide and using it in the in the in like Indonesia and and and they're about there they're fishing for fish with it by spraying it on the coral reef...

@@ -35,7 +35,7 @@ Well, I think there are some lessons for all of us. I'm realizing as I travel ar
 Well, a better question is, were we all? In other words, I presume that you've reviewed the television coverage, and I'll tell you up front: I was a junkie. I was there every single day. I rearranged my sleep patterns to see that trial, and I wonder if we saw what we saw on television was even a close, accurate representation of what went on.
 
 [00:05:21] Gerald Uelmen:  
-Well, it was close enough to create the impression that we were seeing everything the jury saw, and I think that's one reason so many people are ready to say, "Well, I saw the same thing the jury saw, and I came to a different conclusion and reject the verdict of the jury." But but it was an illusion. You you really did not see the trial that that the jury saw. Believe me, I can offer just one example of that. We were all really struck by how the jury was impressed by the view they they made of the premises, which was not, of course, televised. How when the jurors walked into OJ's house and saw that the the stairway leading up to the second floor and back to his bedroom was covered with white carpet, and and you could just see them almost thinking, well, how could somebody drenched in blood make their way from this door up to that bedroom without leaving a drop of blood on the carpet?
+Well, it was close enough to create the impression that we were seeing everything the jury saw, and I think that's one reason so many people are ready to say, "Well, I saw the same thing the jury saw, and I came to a different conclusion and reject the verdict of the jury." But but it was an illusion. You really did not see the trial that that the jury saw. Believe me, I can offer just one example of that. We were all really struck by how the jury was impressed by the view they made of the premises, which was not, of course, televised. How when the jurors walked into OJ's house and saw that the the stairway leading up to the second floor and back to his bedroom was covered with white carpet, and and you could just see them almost thinking, well, how could somebody drenched in blood make their way from this door up to that bedroom without leaving a drop of blood on the carpet?
 
 [00:06:31] Art Bell:  
 Right.
@@ -47,7 +47,7 @@ And lots of little things like that, that nuances that you just can't pick up fr
 Were you were you surprised at all at the verdict, the speed of the verdict, and then the verdict itself?
 
 [00:06:47] Gerald Uelmen:  
-Well, I certainly anticipated a longer wait for the verdict, but because it's, it was because I thought the jury would be more divided than it actually was. You know, the criticism of the jury for reaching a verdict so fast really misapprehends the purpose of jury deliberation. The jurors don't go into the jury room as as twelve empty vessels waiting to be filled as they shuffle through the exhibits. They've been thinking about this all along. They sat through 10 days of argument and and instructions. And ordinarily, the first thing a jury does when they go into the jury room is take a vote and see how far apart they are, and the deliberations are for jurors to persuade each other. But this jury quickly discovered they they were not far apart at all, and it wouldn't take a lot of persuading to to achieve unanimity.
+Well, I certainly anticipated a longer wait for the verdict, but because it's, it was because I thought the jury would be more divided than it actually was. You know, the criticism of the jury for reaching a verdict so fast really misapprehends the purpose of jury deliberation. The jurors don't go into the jury room as as twelve empty vessels waiting to be filled as they shuffle through the exhibits. They've been thinking about this all along. They sat through 10 days of argument and and instructions. And ordinarily, the first thing a jury does when they go into the jury room is take a vote and see how far apart they are, and the deliberations are for jurors to persuade each other. But this jury quickly discovered they were not far apart at all, and it wouldn't take a lot of persuading to to achieve unanimity.
 
 [00:07:44] Art Bell:  
 How do you answer the charges that some jurors were intentionally targeted and eliminated the famous letter, and so forth, that resulted in Judge Ito dismissing a juror who might have held out for conviction?
@@ -77,7 +77,7 @@ Well, you know, from a tactical standpoint, what that motion really revealed was
 So, that planted the seed that resulted in the you think in the dismissal in their minds of the DNA evidence, which did really seem quite compelling.
 
 [00:10:43] Gerald Uelmen:  
-Well, it was compelling only if you you actually believed that each exhibit came from the source that they said it came from, that there had been no contamination, no mixing up of swatches, you know, that every everything had been done by the book, and and it was pretty clear, I think, especially with the suspicions raised about the the blood that that was found on the sock and on the back gate.
+Well, it was compelling only if you actually believed that each exhibit came from the source that they said it came from, that there had been no contamination, no mixing up of swatches, you know, that every everything had been done by the book, and and it was pretty clear, I think, especially with the suspicions raised about the the blood that that was found on the sock and on the back gate.
 
 [00:11:17] Art Bell:  
 Professor, you-if you had to do all over again from the day you got the call from Robert Shapiro, would you do it all over again?
@@ -107,7 +107,7 @@ Well, all the lawyers I think are being consulted from time to time as the as th
 Well, I'm going to try a question on you, and maybe you can and can't answer it. NBC, it was several days ago, reported that in deposition, Marcus Allen said that O.J. had called him and asked him to lie for him in suggesting that Marcus had had a an affair with Nicole, and that O.J. was trying to show that, in fact, he was not wildly jealous and had hosted Marcus's wedding and all the rest of it. Marcus denied all this and said O.J. lied. Well,
 
 [00:14:40] Gerald Uelmen:  
-I think we'll have to see who's lying about that. You have to bear in mind that there's lots of motivation to to conceal the relationship, if it existed, on Marcus Allen's part too, and Marcus was a very very reluctant witness. He fought the subpoena when when he was subpoenaed at trial. So we'll see how that how that all shakes out. I I would be very careful about what what stock you put into these leaks of what's coming out of the of the depositions. It's a it's really a replay of what happened at the trial where the the plaintiffs' lawyers have have motives in terms of trying to shape public opinion by leaking selected true portions of the evidence without the whole thing coming out, and that's what was going on prior to, to the criminal trial with the LAPD leaking a lot of information.
+I think we'll have to see who's lying about that. You have to bear in mind that there's lots of motivation to to conceal the relationship, if it existed, on Marcus Allen's part too, and Marcus was a very very reluctant witness. He fought the subpoena when when he was subpoenaed at trial. So we'll see how that how that all shakes out. I would be very careful about what what stock you put into these leaks of what's coming out of the of the depositions. It's a it's really a replay of what happened at the trial where the the plaintiffs' lawyers have have motives in terms of trying to shape public opinion by leaking selected true portions of the evidence without the whole thing coming out, and that's what was going on prior to, to the criminal trial with the LAPD leaking a lot of information.
 
 [00:15:49] Art Bell:  
 Speaking of reluctance, did did your defense team have a terrible time trying to get witnesses to testify because of the you know the public nature of this whole thing? A lot of reluctance.
@@ -167,7 +167,7 @@ My guest, Professor Gerald Uelmen, OJ Simpson's attorney, and we'll get back to 
 Back now to Professor Uelmen, professor from Milo in El Paso. He asks me, "How does it feel, Art, to be dancing with the devil?" So there you go, Professor. They just they just attach it right to you, don't they?
 
 [00:23:20] Gerald Uelmen:  
-Yeah, you you run into a lot of that, and you know, defense lawyers learn to live with that. We're in we're in a business where we know we're going to be identified with the unpopularity of our client.
+Yeah, you run into a lot of that, and you know, defense lawyers learn to live with that. We're in we're in a business where we know we're going to be identified with the unpopularity of our client.
 
 [00:23:35] Art Bell:  
 Yeah, sort of talk show hosts, believe me.
@@ -211,7 +211,7 @@ Well, you know that the difference in style, in part, reflected the the differen
 All right. Well, again, the motion, though, to dismiss: were you surprised that did not succeed on the on the Fourth Amendment violation grounds?
 
 [00:30:07] Gerald Uelmen:  
-No, I was disappointed, but I wasn't surprised because I realized how difficult it is for judges to call police officers liars, and they will they will use every device possible to avoid coming to that conclusion. And I think that's one reason that police perjury is so prevalent. They they regularly get away with it.
+No, I was disappointed, but I wasn't surprised because I realized how difficult it is for judges to call police officers liars, and they will they will use every device possible to avoid coming to that conclusion. And I think that's one reason that police perjury is so prevalent. They regularly get away with it.
 
 [00:30:37] Art Bell:  
 What about Judge Ito? How would you assess his performance throughout?
@@ -500,7 +500,7 @@ Well, see, the wind was already out there, and you, you can anybody with brains 
 Yeah.
 
 [01:16:22] Caller 3:  
-Well, it's normal. I mean, it it just has not been regular weather, and I don't know right now if my home, my just a cedar home-the only thing I have of over 20 years of marriage-is destroyed or not because nobody's allowed back in there.
+Well, it's normal. I mean, it just has not been regular weather, and I don't know right now if my home, my just a cedar home-the only thing I have of over 20 years of marriage-is destroyed or not because nobody's allowed back in there.
 
 [01:16:43] Art Bell:  
 So you've got a home in the area.
@@ -936,7 +936,7 @@ Why did it take them six hours to pull this out of the water? It didn't look tha
 I don't know. I don't have that answer. Maybe the photographic scale fooled you or something, but they said it was incredibly hard to get out of the water, and Yazooze took about six hours.
 
 [01:38:30] Caller 12:  
-Well, it it didn't look that huge, you know. It's just-I don't think there was any ribs on it. It was just the spine and the head. As I remember.
+Well, it didn't look that huge, you know. It's just-I don't think there was any ribs on it. It was just the spine and the head. As I remember.
 
 [01:38:39] Art Bell:  
 Yeah, I have absolutely no answer for you. I just, you know, I read the Reuters story, and you're ahead of me because you've seen the photographs.
@@ -1047,7 +1047,7 @@ Well, I was that that was a joke.
 I know, I know, but I'll.
 
 [01:44:03] Art Bell:  
-I'm glad to tell you what I know, sir. Listen on the air. The Chupacabra is, I believe, some sort of creature, and I I don't know exactly what it is, but it has something, has killed about two thousand animals, and whatever you may hear or read, the truth of the matter is that there have been there have been a number of autopsies done, many autopsies done on animals that have been killed by this creature. The autopsies show the bite marks in the neck, typically on the outside, two large bite marks, and then on the inside, four marks. The blood has been drained from these creatures. The chupacabra is not a bat, and I don't want to want to get gross with you here, but bats bite necks and then lap up the blood. They do not, as a vampire would, suck the blood. This creature, this chupacabra, or whatever you want to call it, or imagine that it is, does that, or something out there is doing that. It began with reports as far back as a couple of years ago in Puerto Rico. Then began to be reported in South America, then Central America, now border states including California, Arizona, Texas, and other areas. So there is something to this. How much there is to it, I don't know. Somebody sent me what purports to be a photograph of a chupacabra. It is the only one I know of. It may be real. It may be a fake. I don't know. It's on the web page. There have been drawings by eyewitnesses. They too have been scoffed at by zoologists, as has my photograph. It's not. I didn't take it. If you want to see the drawings and the photograph of the chupacabra, which by the way are going to be published in our newsletter, otherwise we get the photographs up on the internet. My web page is `www.artbell.com`. That's `www.artbell.com`. East of the Rockies, you're on the air.
+I'm glad to tell you what I know, sir. Listen on the air. The Chupacabra is, I believe, some sort of creature, and I don't know exactly what it is, but it has something, has killed about two thousand animals, and whatever you may hear or read, the truth of the matter is that there have been there have been a number of autopsies done, many autopsies done on animals that have been killed by this creature. The autopsies show the bite marks in the neck, typically on the outside, two large bite marks, and then on the inside, four marks. The blood has been drained from these creatures. The chupacabra is not a bat, and I don't want to want to get gross with you here, but bats bite necks and then lap up the blood. They do not, as a vampire would, suck the blood. This creature, this chupacabra, or whatever you want to call it, or imagine that it is, does that, or something out there is doing that. It began with reports as far back as a couple of years ago in Puerto Rico. Then began to be reported in South America, then Central America, now border states including California, Arizona, Texas, and other areas. So there is something to this. How much there is to it, I don't know. Somebody sent me what purports to be a photograph of a chupacabra. It is the only one I know of. It may be real. It may be a fake. I don't know. It's on the web page. There have been drawings by eyewitnesses. They too have been scoffed at by zoologists, as has my photograph. It's not. I didn't take it. If you want to see the drawings and the photograph of the chupacabra, which by the way are going to be published in our newsletter, otherwise we get the photographs up on the internet. My web page is `www.artbell.com`. That's `www.artbell.com`. East of the Rockies, you're on the air.
 
 [01:46:32] Caller 15:  
 Hi, Art.
@@ -2214,7 +2214,7 @@ Was
 Actually the instigator of the anti-Semitic acts in Nazi Germany and so forth. And there's been a lot of suppression of his book. He was going to have it published. This is in England, and supposedly the pressure was so much that the book has been banned in effect. So, well, my
 
 [02:38:44] Art Bell:  
-Experience is the only the only effect that banning books has is to make people want to read them. The underground supplies them. Banning books is never work. Never is going to work. Can't ban books. It it has the precise opposite effect. It's just like when people get angry at films, and they go and they protest films, and they march up and down in front of a theater. People are then dying, even if it's a lousy film. You know, it it doubles the box office. It's not a good tactic. East of the Rockies, you're on the air. Hello.
+Experience is the only the only effect that banning books has is to make people want to read them. The underground supplies them. Banning books is never work. Never is going to work. Can't ban books. It has the precise opposite effect. It's just like when people get angry at films, and they go and they protest films, and they march up and down in front of a theater. People are then dying, even if it's a lousy film. You know, it doubles the box office. It's not a good tactic. East of the Rockies, you're on the air. Hello.
 
 [02:39:21] Caller 34 (Mark):  
 Hey, Art, how's it going? Hold on, let me get my radio.
@@ -2598,7 +2598,7 @@ Oh, that's probably never going to happen. That's a that's a promise made that w
 I tend to agree with that. I do think he's going to get reelected though. Oh yeah, I think it'll probably be the best thing the country's ever had for it.
 
 [02:56:44] Art Bell:  
-Well, it it may be in a twisted, sick kind of way.
+Well, it may be in a twisted, sick kind of way.
 
 [02:56:46] Caller 40 (David):  
 After two more years of him, the people will be crying for somebody to throw these people out of the country.

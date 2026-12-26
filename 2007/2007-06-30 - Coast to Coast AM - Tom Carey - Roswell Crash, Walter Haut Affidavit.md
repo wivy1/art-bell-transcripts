@@ -254,7 +254,7 @@ Yes, and and I have some good friends here in Woodstock, New York, who are looki
 No no no no no no no no George Noory does not live here.
 
 [00:35:19] Caller 6 (Edna P. Pringle):  
-Oh oh, J.C. told me you you had a compound. You and George Noory there.
+Oh oh, J.C. told me you had a compound. You and George Noory there.
 
 [00:35:24] Art Bell:  
 Well, he's wrong.
@@ -590,7 +590,7 @@ Oh, absolutely!
 A man who could have made a lot of money, who could have been famous, could have virtually done anything he wanted to do with that information when he was alive. To have written it as an affidavit, as an affidavit, and one only to be opened on his death, it's a big story. I'm glad the press now is recognizing it as such, and I suppose eventually we're going to see something in the American media virtually any minute.
 
 [01:05:44] Tom Carey:  
-We we hope.
+We hope.
 
 [01:05:48] Art Bell:  
 All right. Well, let's let's let's come back for a moment. Even though this certainly qualifies as breaking news, let's come back to I guess what what got you or what convinced you, and that's a strong word. Convinced, convinced you about Roswell in the first place.
@@ -743,7 +743,7 @@ Yes.
 Knew it wasn't going to go home. Was there anything else about the beings themselves, the reason, the motivation for the visit, anything at all that was allegedly communicated by this being?
 
 [01:29:37] Tom Carey:  
-Not to this witness. If if anything like that would have transpired, I would suspect that it was when it was in not well captivity. I don't like to use the word, but when it was
+Not to this witness. If anything like that would have transpired, I would suspect that it was when it was in not well captivity. I don't like to use the word, but when it was
 
 [01:29:50] Art Bell:  
 Well, that's probably the right word.
@@ -1313,7 +1313,7 @@ No, he didn't. He didn't ever say he saw the bodies. He just saw the material be
 Okay.
 
 [02:07:29] Caller 8 (John):  
-He but Walter had Walter had talked to my dad and told him about the about the bodies and about the other things and there were there were a lot of people that you know they didn't they kept it all pretty close to the vest nobody wanted to get in trouble and they were all they were all very strict military men they they lived up to their oath of silence they didn't want to they didn't want to mess it up I mean they were they were stand up guys and anybody that'll do a little homework I know I have some friends that that think I'm just you know they just go okay great you know and I go okay well do a little research they were men of America's greatest generation
+He but Walter had Walter had talked to my dad and told him about the about the bodies and about the other things and there were there were a lot of people that you know they didn't they kept it all pretty close to the vest nobody wanted to get in trouble and they were all they were all very strict military men they lived up to their oath of silence they didn't want to they didn't want to mess it up I mean they were they were stand up guys and anybody that'll do a little homework I know I have some friends that that think I'm just you know they just go okay great you know and I go okay well do a little research they were men of America's greatest generation
 
 [02:08:11] Art Bell:  
 Yeah, I was going to say it's a very different generation we're in now
@@ -1631,7 +1631,7 @@ Yeah, yeah,
 Triangular shape.
 
 [02:27:55] Art Bell:  
-Well, it it had irregular shape to in order to deflect radar, as well as the composite materials. Anyway, go ahead, caller.
+Well, it had irregular shape to in order to deflect radar, as well as the composite materials. Anyway, go ahead, caller.
 
 [02:28:04] Caller 14 (David):  
 Yeah. Okay. Well, I worked on that project, and and it was called Have Blue when we first started it. As you know, the word blue is connected to UFO investigation and reverse engineering projects. So when we were first told that this thing that we're developing is similar to something that was reverse engineered, okay? Now this aircraft was made of all composite materials, and outer skin portion before we put the special paint on it, was made out of a material precisely, exactly what you described is a foil. It's a plastic foil. You you you wad it up in your hand. As soon as you open up your hand, it turns completely flat. And guess what? The military spec, the MLS spec, is this won't burn, tear, or fuse. Which means you can't tear it, you can't burn it, or anything. It's incredibly strong and durable. And it exactly when I hear this Roswell to the vessel and holding something in their hand, they could bend it up and curl it up, and and it's precisely like the material we used on F-117A. And looking at that, it's just bizarre how how much of a coincidence that is. And then number number two here, I've talked to people, you know, being around the project and stuff, and asked them about UFO stuff because they were talking about UFO reconnaissance and using a stealth fighter actually to get close to UFOs to get pictures of it since, you know, it's radar absorbent and reflective. And they said that we actually have some hybrid beings in some facilities that help with technology. And I found it completely bizarre when I first heard that. But here, you want the smoking gun on UFOs? I really, and Art Bell, he's so passionate about this UFO thing that I'll really give it to you right now, okay? UFO research basically, most UFOs globally admit have an orange aura to them. They're like a glowing orange light. Okay, they look like a glowing orb, an orb basically. Okay, when most people see these devices, most of them will land in in a area wooded areas. Now the government came to this conclusion and said, okay, the first people who's going to be on scene at any UFO when UFO lands, a lot of the time they're having a problem. They just don't land and become visible visible to people. They're you know there's something wrong. The UFO lands and people see it. There's something wrong with the craft. So the government said, okay, who's going to be the first on scene? Is it going to be the police officers? No, it's going to be the fire department. Why? Because when a UFO lands and it's flickering orange, it looks like a fire. Okay, people when they see a flickering orange something in the bushes, they go, oh my God, there's a fire. They call the fire department. So the fire department is on the scene first. so guess what? Here's your smoking gun. Every single fire department in the United States of America has a instruction manual, and guess what's in that manual? On one of the pages, how to deal with crashed UFOs, extraterrestrial craft, is inside of every fire department in the United States. You can get a photocopy of that. Go to any fire department; they have it in there. How? What to deal with an extraterrestrial craft? Now they don't exist. What's that doing in every fire department in the United States?

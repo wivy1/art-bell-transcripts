@@ -648,7 +648,7 @@ Hello.
 Hello there.
 
 [01:13:54] Caller 4 (Anna):  
-Oh, I'm Anna from Springfield in Ohio. I saw one of those orange balls about 12, 15 years ago. I don't recall. It was. I I couldn't sleep one night. I woke up out of a dead sleep. And I come downstairs. I was mad because I couldn't sleep. Had more milk. Went back upstairs and sat a bed, and I didn't have curtains up on my back side of my window, and I saw this orange ball come real slow, and then it stopped, and it just went down to the ground. There's a lake behind our home, and one night I had one of those little gray guys standing by my bed, and I swung at it and told it to get the hell out of here, and it went.
+Oh, I'm Anna from Springfield in Ohio. I saw one of those orange balls about 12, 15 years ago. I don't recall. It was. I couldn't sleep one night. I woke up out of a dead sleep. And I come downstairs. I was mad because I couldn't sleep. Had more milk. Went back upstairs and sat a bed, and I didn't have curtains up on my back side of my window, and I saw this orange ball come real slow, and then it stopped, and it just went down to the ground. There's a lake behind our home, and one night I had one of those little gray guys standing by my bed, and I swung at it and told it to get the hell out of here, and it went.
 
 [01:14:36] Greg Long:  
 Well, that's interesting.
@@ -797,7 +797,7 @@ That's interesting.
 But they didn't know if what they did was ball lightning. Is it blue? This had followed them down the highway.
 
 [01:28:39] Greg Long:  
-Well, there is a problem with something following an automobile. Typically, ball lightning appears to be attracted to some metallic objects when they enter homes, and they they usually explode with a very loud report. In fact, they've been known to kill people when they explode.
+Well, there is a problem with something following an automobile. Typically, ball lightning appears to be attracted to some metallic objects when they enter homes, and they usually explode with a very loud report. In fact, they've been known to kill people when they explode.
 
 There are accounts in the UFO literature of balls that do follow automobiles for miles and miles. We've we've got a problem here though with the weather. Certainly, it's possible for ball lightning to enter into an automobile if there is some kind of crack between the window and the door or that kind of thing. So it has to be researched more.
 

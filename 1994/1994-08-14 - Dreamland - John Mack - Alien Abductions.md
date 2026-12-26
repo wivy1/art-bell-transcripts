@@ -335,7 +335,7 @@ Then, but under hypnosis, this turned out to be much more humiliating, as it was
 So, so he modified the story when he told it?
 
 [00:35:08] John Mack:  
-When he told the story consciously, which again relates to the question about hypnosis. I mean, here, his conscious recall, because he wanted to represent himself to himself and to me in a more favorable light, was less accurate, in my view, than what came out when he was relaxed under hypnosis and and brought forth, which was a much more typical account of being forced into this situation.
+When he told the story consciously, which again relates to the question about hypnosis. I mean, here, his conscious recall, because he wanted to represent himself to himself and to me in a more favorable light, was less accurate, in my view, than what came out when he was relaxed under hypnosis and brought forth, which was a much more typical account of being forced into this situation.
 
 [00:35:32] Art Bell:  
 The diversity in the stories is in itself revealing, isn't it?
@@ -499,7 +499,7 @@ But but what makes this more unknown than anything else? I mean, we've never rea
 Well, what kind of answers do you come up with? Is it is it is it religious-based? Is it some some other part of our social structure? Where?
 
 [00:51:21] John Mack:  
-I think it has to do with what you were talking about earlier-the need to feel that we're somehow in control. I sometimes call it the Astrodome mentality. You know, that we can somehow wall ourselves off from nature and control nature, and and that we're the top of the intelligence pecking order in the cosmos, and not only does this show that we're not at the top, that there's other intelligences probably far greater than our own in certain capacities, anyway. But they can also do with us what they will, take us against our will, and and show us that we're not in control. I mean,
+I think it has to do with what you were talking about earlier-the need to feel that we're somehow in control. I sometimes call it the Astrodome mentality. You know, that we can somehow wall ourselves off from nature and control nature, and that we're the top of the intelligence pecking order in the cosmos, and not only does this show that we're not at the top, that there's other intelligences probably far greater than our own in certain capacities, anyway. But they can also do with us what they will, take us against our will, and and show us that we're not in control. I mean,
 
 [00:52:04] Art Bell:  
 Well, maybe one could suggest, Doctor, there's not enough evidence to support that egotistical sort of narrow view either.
@@ -629,7 +629,7 @@ Yep.
 Is that pretty common with people who've been abducted?
 
 [00:59:10] John Mack:  
-Well, this sleep paralysis-paralysis is associated often with a syndrome called narcolepsy, where the person is-body is paralyzed, or they suddenly fall asleep unexpectedly. They can't stay awake, and you know, in certain instances, these individuals do have some aspects that look like sleep paralysis, that they're that they wake up and they they can't move. But there's a whole set of other phenomena that go along with that.
+Well, this sleep paralysis-paralysis is associated often with a syndrome called narcolepsy, where the person is-body is paralyzed, or they suddenly fall asleep unexpectedly. They can't stay awake, and you know, in certain instances, these individuals do have some aspects that look like sleep paralysis, that they're that they wake up and they can't move. But there's a whole set of other phenomena that go along with that.
 
 In other words, that in this in these situations, you have these little beings with the dark eyes around the bed that are consistently described. The person is-experiences being floated down the hall, through the wall, up into the sky. Procedures in the UFO and these stories quite consistently told. And I talked with a doctor Ansch in the St. Louis area, who's an expert of sleep paralysis. And I spoke with him about this, and I have spoke with other experts who actually study sleep paralysis. And they say that it doesn't contain all the dimensions that are found in the abduction syndrome. So it's one. Often we find that you know that that somebody will will take one aspect of this whole syndrome and say, well, maybe that's what it's about. You know, for example, that UFOs are sort of a womb-like, so maybe this is a recollection of a birth experience or something of that kind. Was it take one aspect and then make a whole theory out of it?
 
@@ -696,7 +696,7 @@ I think we need to establish once and for all that if that can be done, that the
 I would think by the time a clinician comes to you, for example, he would be sort of at his last last hope. In other words, he would have reached out to every other conventional psychiatric road that he could, and then be coming to you as a final, desperate move. Is that typical?
 
 [01:07:20] John Mack:  
-Well, I often do see clinicians who begin to suspect that they can't explain their cases, but until recently, it was more likely to be that the person themselves would leave a psychologist that was trying to put them into a particular category. I, very often, the, because there is this sexual, reproductive aspect to the encounter, a lot of times, the mental health professional will be looking for a history of sexual abuse, which can be doubly harmful because it it not only is barking up the wrong tree sometimes, but it also will tend to sow distrust between family members unnecessarily. So that that can be a particular problem.
+Well, I often do see clinicians who begin to suspect that they can't explain their cases, but until recently, it was more likely to be that the person themselves would leave a psychologist that was trying to put them into a particular category. I, very often, the, because there is this sexual, reproductive aspect to the encounter, a lot of times, the mental health professional will be looking for a history of sexual abuse, which can be doubly harmful because it not only is barking up the wrong tree sometimes, but it also will tend to sow distrust between family members unnecessarily. So that that can be a particular problem.
 
 [01:08:13] Art Bell:  
 All right, all right. Doctor Mack, hold on. We'll be back to you. We're at the half hour mark. You're listening to Dreamland. My guest is Harvard Professor John Mack. Remember, to get a copy of this program or any other Dreamland program, call area code 503-664-7966, 24 hours a day.
@@ -797,7 +797,7 @@ I was just wanting your feelings on that, and I wanted to see if you can give so
 [01:15:17] John Mack:  
 Well, first of all, yeah, I mean, I was very moved by the by the tape. He showed that at a conference, actually, and then I, I saw it privately with him. Yeah, I mean, I saw the reaction of the child when that that image appeared. I mean, she really became very upset when the, when the alien picture.
 
-For the audience that doesn't know what he's referring to, Budd Hopkins, as an artist, has developed ten cards which have pictures of typical things that kids would know. You know, a boy, a girl, a fireman, a witch, a skeleton, a Batman, a Ninja Turtle, etc. And an alien. And it's very dramatic when you show kids these pictures. They recognize them and go along merrily. And then when you show them the abductee children, you show them the alien card, and they recoil, and suddenly they express intense emotion, become very distressed, want to cling to their parents, and point and say, "That's the one." In other words, that's the one that takes them up into the ship. And when you see that, you you have a lot of trouble attributing this to the imagination.
+For the audience that doesn't know what he's referring to, Budd Hopkins, as an artist, has developed ten cards which have pictures of typical things that kids would know. You know, a boy, a girl, a fireman, a witch, a skeleton, a Batman, a Ninja Turtle, etc. And an alien. And it's very dramatic when you show kids these pictures. They recognize them and go along merrily. And then when you show them the abductee children, you show them the alien card, and they recoil, and suddenly they express intense emotion, become very distressed, want to cling to their parents, and point and say, "That's the one." In other words, that's the one that takes them up into the ship. And when you see that, you have a lot of trouble attributing this to the imagination.
 
 You know, and I think that the advice to parents I would give is: don't dismiss the child who tells you that they've been taken in the night by strange beings up into a planet or into the sky, rather, or into a ship. Listen to them. Don't tell them it's a nightmare or it's a dream. Talk to them and take it seriously.
 

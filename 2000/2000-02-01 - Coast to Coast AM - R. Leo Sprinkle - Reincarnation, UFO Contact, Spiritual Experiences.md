@@ -68,13 +68,13 @@ Still is. Yep, you're right. And that's really a good question for you. Do you t
 I think it's changing gradually. More and more people are involved. In '49, when my buddy and I saw flying saucer, there was a lot of newspaper hype, but it was more in the sense of sensationalism, according to some people, and wasn't accepted by the general public. Now I think that the general public. partly because of people like you and others who have brought information to the forefront, there's not only a recognition by the public in general, but there are more and more people who are military, professional, governmental, who are accepting the information as an indication of extraterrestrial presence.
 
 [00:09:23] Art Bell:  
-Oh, listen! I I had two airline pilots on who were a hundred miles apart down in Texas, you know, driving heavy seven forty sevens and such, and they came on the air and they described what they saw. That was a first. Then I had two police officers here a couple of weeks ago from state of Illinois come on and describe what they saw. That was a first, and there were about I don't know seven or eight different police departments that all saw this thing, large triangular again triangular object. So you know the professions are beginning to come forward now. Air traffic controllers, those kinds of people. I've had them on the show recently. People are starting to talk.
+Oh, listen! I had two airline pilots on who were a hundred miles apart down in Texas, you know, driving heavy seven forty sevens and such, and they came on the air and they described what they saw. That was a first. Then I had two police officers here a couple of weeks ago from state of Illinois come on and describe what they saw. That was a first, and there were about I don't know seven or eight different police departments that all saw this thing, large triangular again triangular object. So you know the professions are beginning to come forward now. Air traffic controllers, those kinds of people. I've had them on the show recently. People are starting to talk.
 
 [00:10:06] R. Leo Sprinkle:  
 And the literature has changed from tabloid to more middle class literature, and now the upper class literature. Some of the higher newspapers and writers are focusing on the perspective of ET presence. So, so there is a shift, and in my view, it's likely the next few years there'll be almost a necessity for those in authority to recognize that they're caught between continuing cover-up or releasing information.
 
 [00:10:46] Art Bell:  
-So you you don't question the fact of a cover-up? You you believe that factions at least of our government know.
+So you don't question the fact of a cover-up? You believe that factions at least of our government know.
 
 [00:10:52] R. Leo Sprinkle:  
 One young man asked me, he said, Leo, do you think there's a cover-up? And I said, yes, I think there's evidence for a cover-up at the ET level. I think there's evidence for cover-up at the governmental level. But I said, I know damn well there's cover-up at the personal level. And he looked at me kind of strangely because he just got to tell me, Leo, don't tell anybody about my sighting. So I said, if we don't talk about our personal sightings, then how can we expect people in governmental circles to talk about what they know. So I, I know a lot of people want it to come from the top down, but I think the push is from the bottom up. I think as we, as a humanity, become more and more aware, then we will almost automatically give encouragement to the authorities to release information.
@@ -164,13 +164,13 @@ Did you have any private conversations that would confirm that for you with him?
 No, we talked briefly as we were in makeup before the show, but it was more about the program and about things that were going on. But I, I know from people who knew him personally. I worked with one woman who was a UFO contactee who later worked with him as a graduate student, and the impression I had, although I can't confirm it, was that he knew more than he was talking about in terms of ET presence.
 
 [00:22:39] Art Bell:  
-Well, you know, in the last few years, he went through a kind of an interesting metamorphosis. He began to change his publicly stated views, and if you read between the lines, or even not so between the lines in The Demon-Haunted World, he he was obviously beginning to change as he as he became.
+Well, you know, in the last few years, he went through a kind of an interesting metamorphosis. He began to change his publicly stated views, and if you read between the lines, or even not so between the lines in The Demon-Haunted World, he was obviously beginning to change as he as he became.
 
 [00:23:01] R. Leo Sprinkle:  
 And then the movie that he and his wife wrote, of course, showed what his game had been earlier, and the game that so many physical scientists and governmental officials play is that we can't. depend upon psychological and psychic information. We can only depend upon physical evidence. And since there's no physical evidence, then we have nothing to show. And to me, that game is slowly changing, recognizing that people intuitively, psychically, know information as well as physically sensing and interpreting physical evidence. So I hope that that game will shift to the point where we can rely both on physical and mystical procedures in which we look at what we call reality. If we do that, then of course the UFO game will be up as far as these people are concerned, because hiding the physical evidence and then claiming there is no physical evidence is one way to play the game. But I think it's a it's a childish way of trying to keep people ignorant.
 
 [00:24:12] Art Bell:  
-Hiding the physical evidence. What's the best? I I hold on to some physical evidence myself, Professor, and have had it for quite some time. It's material that nobody can explain, nobody can duplicate. Really, an interesting material. How much more physical evidence is out there?
+Hiding the physical evidence. What's the best? I hold on to some physical evidence myself, Professor, and have had it for quite some time. It's material that nobody can explain, nobody can duplicate. Really, an interesting material. How much more physical evidence is out there?
 
 [00:24:35] R. Leo Sprinkle:  
 I don't know personally. I've seen some artifacts of the the National Enquirer UFO panel: J. Allen Hynek and Harder and Salisbury others. We would get artifacts from time to time, and the various laboratories would not be able to explain what the metallic substances were.
@@ -374,7 +374,7 @@ Yes. So there are lots of people who are doing interesting work along this line,
 Enjoy your own
 
 [00:44:40] R. Leo Sprinkle:  
-Funeral. Yeah, enjoy your own funeral. He wrote an earlier book called After Life, After Death, What Happens, or something like that. He has models of the various levels of consciousness and what both religion and science seem to argue for without dogma, in regard to the journey of the soul, and it's the perennial philosophy that is seek the consciousness of God, know oneself, serve others, and step by step we seem to go away and then come back to the original source. So it it seems as if all these lines of evidence not only support the notion of life after death, but also a kind of a progression of the human spirit.
+Funeral. Yeah, enjoy your own funeral. He wrote an earlier book called After Life, After Death, What Happens, or something like that. He has models of the various levels of consciousness and what both religion and science seem to argue for without dogma, in regard to the journey of the soul, and it's the perennial philosophy that is seek the consciousness of God, know oneself, serve others, and step by step we seem to go away and then come back to the original source. So it seems as if all these lines of evidence not only support the notion of life after death, but also a kind of a progression of the human spirit.
 
 [00:45:31] Art Bell:  
 God, I love the title of that book. Enjoy your own funeral.
@@ -398,7 +398,7 @@ You know their own ghost stories and, you know, I could do that as a show and do
 Yeah, there was one time at a Halloween celebration here in Laramie, a couple who have a family ghost. A couple I've known for many years, they're very trustworthy people, and they described experiences, and then people in the audience began to describe their experiences. As you say, it just it swells up.
 
 [00:47:11] Art Bell:  
-That's right. It it has a close relationship to UFOs because you just sort of don't talk to people about a ghost you saw unless you hear other people talking about it. Unless you think in your mind it's okay to talk about it.
+That's right. It has a close relationship to UFOs because you just sort of don't talk to people about a ghost you saw unless you hear other people talking about it. Unless you think in your mind it's okay to talk about it.
 
 [00:47:28] R. Leo Sprinkle:  
 Yes, I've had that experience many times when I started talking about my own UFO experiences with other researchers. Where they would say, " Oh, Leo, don't talk about that." So because you lose your credibility, and I think, well, which is more important, credibility or integrity? And I think that our whole society is going through that struggle now.
@@ -1050,7 +1050,7 @@ Well, I don't understand how you kept your cool during that. If a being like tha
 Well, it it it it kind of, which would say, knocked me out.
 
 [01:46:45] Art Bell:  
-Now, you know, that's interesting because I've heard that from a lot of abductees, a lot of experiencers of various kinds. They say that they were put at ease, that the emotions that I just described, you know, would really be scared to death, frankly. But the emotions that I just described are all washed away by the beings. That there is some sort of control, and it's just like you know, Valium Central. Suddenly, they they just calm you right down so that you don't have this panic attack. Have you heard a lot of that?
+Now, you know, that's interesting because I've heard that from a lot of abductees, a lot of experiencers of various kinds. They say that they were put at ease, that the emotions that I just described, you know, would really be scared to death, frankly. But the emotions that I just described are all washed away by the beings. That there is some sort of control, and it's just like you know, Valium Central. Suddenly, they just calm you right down so that you don't have this panic attack. Have you heard a lot of that?
 
 [01:47:20] R. Leo Sprinkle:  
 Yes. How much is technically induced, or how much is higher consciousness? I don't know, but maybe a combination. But certainly, it seems as if people oftentimes move from a terror state to a tranquil state, and they can't understand how they moved so quickly. But that description often occurs.

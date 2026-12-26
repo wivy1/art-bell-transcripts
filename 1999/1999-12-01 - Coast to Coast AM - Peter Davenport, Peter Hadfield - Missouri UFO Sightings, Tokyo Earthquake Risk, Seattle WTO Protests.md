@@ -275,7 +275,7 @@ Who freaked me out.
 Freaked you out. How bad?
 
 [00:29:50] David Palmer:  
-I couldn't move. I was stuck. I mean, I was scared, but I couldn't move. It it didn't bother them, but it bothered me. I mean, I'm still a little shook up about it. I went out first, and I was in the yard, and it was right over me. It was, I mean, I, I don't. She said she believed it was going 45. There's no way, because I mean, it was right above us,
+I couldn't move. I was stuck. I mean, I was scared, but I couldn't move. It didn't bother them, but it bothered me. I mean, I'm still a little shook up about it. I went out first, and I was in the yard, and it was right over me. It was, I mean, I, I don't. She said she believed it was going 45. There's no way, because I mean, it was right above us,
 
 [00:30:13] Art Bell:  
 Right above you. Yeah,
@@ -674,7 +674,7 @@ Well, yeah, I hate to give you an I don't know answer, but that is, I'm afraid, 
 No, no. It was something about horseshoes and atom bombs. You know, close counts. I think. Anyway, here's another question for you, and that is: we know in California they we are expecting the big one, and they say every so many years it probably is going to happen. With respect to the the faults that we've been talking about near Tokyo, are they are they overdue? Is it a hundred years away that we should be worried? Is it any minute? Are we overdue? What's the situation?
 
 [01:07:52] Peter Hadfield:  
-Okay, let me let me start by saying we do hear this so often from you know geologists that oh an earthquake's overdue and people get very complacent because they think well they've been warning about this for years. So so let me just take a couple of minutes to explain the situation that I think people will get a much better understanding of why we know this is going to happen. If you take a ruler for example and you you put the end of the ruler over the desk, and you put your hand on the ruler and bend it down. You can keep bending that ruler down until it's either going to snap or it's going to spring back up.
+Okay, let me let me start by saying we do hear this so often from you know geologists that oh an earthquake's overdue and people get very complacent because they think well they've been warning about this for years. So so let me just take a couple of minutes to explain the situation that I think people will get a much better understanding of why we know this is going to happen. If you take a ruler for example and you put the end of the ruler over the desk, and you put your hand on the ruler and bend it down. You can keep bending that ruler down until it's either going to snap or it's going to spring back up.
 
 [01:08:24] Art Bell:  
 That's right.
@@ -800,7 +800,7 @@ I will be. I don't want to take your audience away from you, but if anyone is li
 10 o'clock in the morning. So we're going to get to see this thing swing around the world. I guess it begins somewhere in the Marshall Islands or something out in the middle of Pacific.
 
 [01:25:45] Peter Hadfield:  
-Yes, or whichever dateline you you care to pick. With all these islands that are arguing about where it should be, Tokyo is going to be one of the the first big cities to be hit. Sydney, of course, will be an hour ahead of
+Yes, or whichever dateline you care to pick. With all these islands that are arguing about where it should be, Tokyo is going to be one of the the first big cities to be hit. Sydney, of course, will be an hour ahead of
 
 [01:25:58] Peter Hadfield:  
 us.
@@ -812,7 +812,7 @@ But then Tokyo will be next, and it'll be very interesting to see, you know, wha
 Well, let me try and understand something. Although they use dates, as you suggested, by the length of the last emperor's reign or whatever, actually their PCs aren't any different than ours, really, are they? In other words, they still keep dates in PCs the way we do.
 
 [01:26:44] Peter Hadfield:  
-That's right, absolutely. They they do, and in fact, up until a few years ago, NEC, which is the largest computer company here, had a real lock on the market, had its own software system, and it was not compatible with PCs in the States. They've come around now to making that compatible. So virtually they're indistinguishable. I actually run off a Japanese computer because it's useful for me because you can print out Japanese writing on it. But it's yeah, they're now lock in step with the U.S. system.
+That's right, absolutely. They do, and in fact, up until a few years ago, NEC, which is the largest computer company here, had a real lock on the market, had its own software system, and it was not compatible with PCs in the States. They've come around now to making that compatible. So virtually they're indistinguishable. I actually run off a Japanese computer because it's useful for me because you can print out Japanese writing on it. But it's yeah, they're now lock in step with the U.S. system.
 
 [01:27:16] Art Bell:  
 That's absolutely fascinating. You you can you can print katakana or kanji or. Well,
@@ -845,7 +845,7 @@ It's called Vancouver on the fault line, and it was this investigation done by g
 Do you have a specific question, sir?
 
 [01:30:07] Caller 1 (Tim):  
-Yes, subversion and subduction. Like, I'm kind of confused about that. I've read sometimes they seem like the same, but at other times they they get different explanations.
+Yes, subversion and subduction. Like, I'm kind of confused about that. I've read sometimes they seem like the same, but at other times they get different explanations.
 
 [01:30:17] Art Bell:  
 All right. Well, let's get the one that Peter gives. Yeah.
@@ -1054,7 +1054,7 @@ Yeah. Oh, yeah. I think there's a tendency once these things are done to forget 
 Yeah, well, that's what I'm getting at. In other words, if you have some sort of really current hook, you're going to get it on the air. But I mean, this is a monster story that ought to be run whenever anybody would be willing to look at it.
 
 [01:53:10] Peter Hadfield:  
-Well, yeah. I mean, for example, do you know what's going on in Taiwan? You know, remember we had that earthquake a few months ago, and I bet you know there's very little being done to say, well, how how is the situation out there now, and how they're recovering. I guess you know we all see something, we we gasp, and then we move on. That that is the nature of humanity, isn't it?
+Well, yeah. I mean, for example, do you know what's going on in Taiwan? You know, remember we had that earthquake a few months ago, and I bet you know there's very little being done to say, well, how how is the situation out there now, and how they're recovering. I guess you know we all see something, we gasp, and then we move on. That that is the nature of humanity, isn't it?
 
 [01:53:31] Art Bell:  
 Short attention spans. 10,000 people die in India in a cyclone, and you sort of go, oh wow, and then it's on with the rest of the day. Listen, I would like to I'd like to take this opportunity to thank you for coming on the show with me, Peter.
@@ -1453,7 +1453,7 @@ For those who don't hear at the archive, of course, is going to be available sho
 Well, I'm a little gray-haired grandmother who's legally blind, and I don't have a computer, so I'm kind of handicapped. I have to depend on my tape recordings and so on and so forth.
 
 [02:30:19] Art Bell:  
-I understand. Well, it it will be repeated about an hour from now.
+I understand. Well, it will be repeated about an hour from now.
 
 [02:30:24] Caller 9:  
 Okay. Oh, and the man that wrote you the facts about what happened to him during the surgery?
@@ -1522,7 +1522,7 @@ You'd never know it if you watch TV, though.
 No, and I've hated the coverage, and it's made me angry. And I was out there marching yesterday. There was twenty or thirty thousand people. There was people from the unions and also protesters, and it was a wonderful experience.
 
 [02:39:14] Art Bell:  
-Well, what it makes you do, Deb, is to understand. When I talk about the way media reports things, you don't understand it unless you're in the center of it, watching the way the national media covers something that you you know the truth about.
+Well, what it makes you do, Deb, is to understand. When I talk about the way media reports things, you don't understand it unless you're in the center of it, watching the way the national media covers something that you know the truth about.
 
 [02:39:29] Caller 10 (Debbie):  
 Absolutely, and it's been the same two or three hundred people all along. In fact, when you broke for the news, they just came on the news and they said that protesters were by the East Precinct and were told to disperse and were tear gassed. And once again, it's two to three hundred, and that's been the same number all along.
@@ -1555,7 +1555,7 @@ I know.
 I know. I wanted to thank you,
 
 [02:40:31] Art Bell:  
-Debbie. Thank you and take care. Yes, I'm very well aware, having been in the center of several media blitzes myself. I think I complained bitterly about it previously on the air, but they-they don't, you know-they report a story the way they want it reported. And God help anything that gets in the way of that. If they've got a certain angle or a slant they want to apply to a story, that's the way it's going to get reported nationally, and then of course down to the local level, because most of the radio stations and smaller TV stations are either taking feeds from the network or the wire service. In the business, what we call ripping and reading-you know-you don't investigate anything; you just read what is given to you on the wire service, and so you really cannot understand how twisted a lot of national reporting is for their own reasons until you're actually in the middle of the truth, watching it being misreported on TV. Otherwise, you would think that there's absolute anarchy reigning totally throughout Seattle. You know that's what it looks like on TV, and they they really need to straighten that out. East of the Rockies, you're on the air. Hello.
+Debbie. Thank you and take care. Yes, I'm very well aware, having been in the center of several media blitzes myself. I think I complained bitterly about it previously on the air, but they-they don't, you know-they report a story the way they want it reported. And God help anything that gets in the way of that. If they've got a certain angle or a slant they want to apply to a story, that's the way it's going to get reported nationally, and then of course down to the local level, because most of the radio stations and smaller TV stations are either taking feeds from the network or the wire service. In the business, what we call ripping and reading-you know-you don't investigate anything; you just read what is given to you on the wire service, and so you really cannot understand how twisted a lot of national reporting is for their own reasons until you're actually in the middle of the truth, watching it being misreported on TV. Otherwise, you would think that there's absolute anarchy reigning totally throughout Seattle. You know that's what it looks like on TV, and they really need to straighten that out. East of the Rockies, you're on the air. Hello.
 
 [02:41:48] Caller 11 (Chris):  
 Hello.

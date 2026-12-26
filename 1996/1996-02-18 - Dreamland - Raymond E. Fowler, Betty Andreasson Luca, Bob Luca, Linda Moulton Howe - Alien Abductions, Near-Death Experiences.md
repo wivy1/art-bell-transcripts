@@ -103,7 +103,7 @@ Well, what seems to be going on, and this is so far out that I hardly even dare 
 Right.
 
 [00:21:06] Raymond E. Fowler:  
-It would almost seem that the those abduction experiences involving physical examinations and things like that may not be specifically genetic engineering at all. It it almost looks like we are being bred like we would breed a herd of cattle. In other words, people being tested, examined, and so forth, for something else that's coming. In a nutshell, I would make an analogy like this: that we have larvae, for example, that lives in a water dimension, and later on it transforms into a dragonfly that lives in a totally different air dimension. And I hypothesize, and this is just a summary statement, that perhaps the dragonflies are the entities, and they're returning to care for and warn the larvae, humans, that they are polluting the pond, the earth, so badly that the larvae's existence is in danger. No more larvae, no more dragonflies, and this would explain the abduction NDE similarities. The entities' great concern about Earth's ecology and its attempts to monitor and preserve the human form for the next plane of existence.
+It would almost seem that the those abduction experiences involving physical examinations and things like that may not be specifically genetic engineering at all. It almost looks like we are being bred like we would breed a herd of cattle. In other words, people being tested, examined, and so forth, for something else that's coming. In a nutshell, I would make an analogy like this: that we have larvae, for example, that lives in a water dimension, and later on it transforms into a dragonfly that lives in a totally different air dimension. And I hypothesize, and this is just a summary statement, that perhaps the dragonflies are the entities, and they're returning to care for and warn the larvae, humans, that they are polluting the pond, the earth, so badly that the larvae's existence is in danger. No more larvae, no more dragonflies, and this would explain the abduction NDE similarities. The entities' great concern about Earth's ecology and its attempts to monitor and preserve the human form for the next plane of existence.
 
 [00:22:30] Art Bell:  
 That's very good.
@@ -361,13 +361,13 @@ Yes, that's quite possible. The biopsies that are often like scars, often seen o
 Did you ever during this whole process, doubt your own sanity?
 
 [00:49:33] Betty Andreasson Luca:  
-Yes, yes, very often, Art, because it was so fantastic what I was going through, and in the very beginning I was very fearful of it. And one of the investigators came to me and said I I wanted to stop because it it seemed like science fiction, and he pleaded with me not to stop because he wasn't supposed to say anything, but much of what I was experiencing was happening to people worldwide, and I had no knowledge of the UFO phenomena at the time.
+Yes, yes, very often, Art, because it was so fantastic what I was going through, and in the very beginning I was very fearful of it. And one of the investigators came to me and said I I wanted to stop because it seemed like science fiction, and he pleaded with me not to stop because he wasn't supposed to say anything, but much of what I was experiencing was happening to people worldwide, and I had no knowledge of the UFO phenomena at the time.
 
 [00:50:11] Art Bell:  
 Well, being a devout Christian, I would have guessed that you would have run to your church. Did you do that? Well,
 
 [00:50:16] Betty Andreasson Luca:  
-I ran to the Bible, and of course I had been reading and studying the Bible for many years. And then when I realized that I was having these encounters, I asked Jesus, Why? What is this? Why am I going through this? What is happening? And I began to look into a lot of the prophetic books and could see that the Ezekiel's wheel was quite possibly the dealing with the UFO phenomena. And many other parts in the Bible show that it it is UFO connected.
+I ran to the Bible, and of course I had been reading and studying the Bible for many years. And then when I realized that I was having these encounters, I asked Jesus, Why? What is this? Why am I going through this? What is happening? And I began to look into a lot of the prophetic books and could see that the Ezekiel's wheel was quite possibly the dealing with the UFO phenomena. And many other parts in the Bible show that it is UFO connected.
 
 [00:50:59] Art Bell:  
 Well, again, I take it you're, you were, and probably are now church going.
@@ -450,7 +450,7 @@ Well, let me tell you, Doctor Begich said that he has got a document which says 
 Mm-hmm. Now, when you think that one over a little bit, and then you begin considering shooting a hole in or heating up the ionosphere, I don't know if it sounds like such a good idea.
 
 [01:01:27] Betty Andreasson Luca:  
-Right. No, it it causes a lot of strange storms and also a lot of electrical storms where people are seeing bright lights and so forth. I think this is being caused not by the UFO phenomena, but because of the HAARP Project.
+Right. No, it causes a lot of strange storms and also a lot of electrical storms where people are seeing bright lights and so forth. I think this is being caused not by the UFO phenomena, but because of the HAARP Project.
 
 [01:01:49] Bob Luca:  
 Also, they mentioned that with Project HAARP, they could use it to bounce X-rays off the ionosphere into the earth to see if enemy countries are hiding below the surface of the earth, nuclear weapons and so forth. But my question again is, what happens to the people that happen to be standing between the surface of the earth and the ionosphere?

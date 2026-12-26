@@ -125,10 +125,10 @@ Is there a war going on now?
 There are wars within our members. Like I could have a warring within my member where one part of me is at opposition to another part of me, and then there are threatenings of world war. There are always people on this planet.
 
 [00:14:23] Art Bell:  
-No, I meant on a spiritual plane. In other words, you you mentioned like Armageddon in another dimension.
+No, I meant on a spiritual plane. In other words, you mentioned like Armageddon in another dimension.
 
 [00:14:30] Art Bell:  
-No, just a very strong present conflict between what whatever it is that creates evil now on Earth and and our Creator. It seems like there's a war going on, and I I sometimes think the dark forces are winning.
+No, just a very strong present conflict between what whatever it is that creates evil now on Earth and and our Creator. It seems like there's a war going on, and I sometimes think the dark forces are winning.
 
 [00:14:46] Elizabeth Clare Prophet:  
 Well, the war has been going on a long time. Aliens arrived on planet Earth, according to Zechariah's vision, about half a million years ago. And there's a certain group of people in this world who who will never say die? They will always be engaged in some type of war, and also in the desire to amass wealth and territory.
@@ -176,7 +176,7 @@ Hi.
 Hi. I would like to deal with a little bit with you with the essence or what really is on what we call the other side. It's humanity's greatest question. Is there any simple answer to it, or is it a complicated answer? When, in other words, when we die, what occurs? Where do we go?
 
 [00:23:09] Elizabeth Clare Prophet:  
-I'm very grateful that you you brought this question to the fore because. I wanted to talk about suicide.
+I'm very grateful that you brought this question to the fore because. I wanted to talk about suicide.
 
 [00:23:18] Art Bell:  
 Good.
@@ -314,7 +314,7 @@ Well, we certainly are moving rapidly.
 Yes, we are.
 
 [00:34:01] Art Bell:  
-And I sometimes wonder if not too rapidly. For example, the recent the recent news that it it at least is possible they think to clone a human being.
+And I sometimes wonder if not too rapidly. For example, the recent the recent news that it at least is possible they think to clone a human being.
 
 [00:34:15] Elizabeth Clare Prophet:  
 Oh yes.
@@ -353,7 +353,7 @@ Well, the soul, as we've discussed, is mortal, and therefore can be terminated. 
 So therefore, if we see societal conditions degenerating at a pretty fast pace, what does that say about future incarnations and karma? Is there hope that it's going to get better, or will it continue to deteriorate?
 
 [00:38:48] Elizabeth Clare Prophet:  
-See, this is what Christianity has done, and it it really is evil, because Christianity says that you can sin, go to the altar, confess your sin and be forgiven.
+See, this is what Christianity has done, and it really is evil, because Christianity says that you can sin, go to the altar, confess your sin and be forgiven.
 
 [00:39:01] Art Bell:  
 Right,
@@ -941,7 +941,7 @@ Right,
 Is not willingly going.
 
 [01:27:47] Elizabeth Clare Prophet:  
-He he was put in the electric chair.
+He was put in the electric chair.
 
 [01:27:49] Art Bell:  
 Exactly. Oh, very very interesting. To
@@ -1031,7 +1031,7 @@ The whole spiritual thing it goes a lot deeper, and there's a lot bigger picture
 In what sense?
 
 [01:34:48] Caller 5 (Chris):  
-The spiritual sense. There's a well, first for a lot, a lot, a lot of years. I guess you can call them witch cults or whatever. But there's a universal understanding of life, and it's called spiritualism, and it it deals with everything that that lives and grows lives off the same energy, and it's you know it's the same energy that the grass grows from that puppies are born from everything that lives and moves it it comes from some energy and it exists throughout the universe it's called nature and a lot of people misinterpret it for God and you know I'm not saying that there's not somebody there that guides us.
+The spiritual sense. There's a well, first for a lot, a lot, a lot of years. I guess you can call them witch cults or whatever. But there's a universal understanding of life, and it's called spiritualism, and it deals with everything that that lives and grows lives off the same energy, and it's you know it's the same energy that the grass grows from that puppies are born from everything that lives and moves it it comes from some energy and it exists throughout the universe it's called nature and a lot of people misinterpret it for God and you know I'm not saying that there's not somebody there that guides us.
 
 [01:35:34] Art Bell:  
 Why why do you think there is some great difference, sir, between what you might call nature and I might call God?
@@ -1388,7 +1388,7 @@ How many are there before me?
 Go right ahead. Ask a question.
 
 [01:54:02] Caller 12:  
-Oh, okay. first of all, I just wanted to say hi to Art, and that I it seems like I've known Art all this time only because I listen to his tapes. my my husband works day and night, and he records them. Anyway, I just wanted to tell Elizabeth Clare Prophet that I am grateful that she was interviewed, and also that Art's wishes, you know, came true. I'm originally from South America, but I'm living here in Boise, and I just like to testify of the the Violet Flame. I found the teachings in 1977, and this is '97, so I think it's been 20 years. My children grew up over there, and you know I served on staff for almost 12 years, and I could really testify, you know, with the you know with the violet flames and Saint Germain, and I just wanted to share this with all the audience, which I consider my brothers and sisters out there listening, that they they should try to give it a try.
+Oh, okay. first of all, I just wanted to say hi to Art, and that I it seems like I've known Art all this time only because I listen to his tapes. my my husband works day and night, and he records them. Anyway, I just wanted to tell Elizabeth Clare Prophet that I am grateful that she was interviewed, and also that Art's wishes, you know, came true. I'm originally from South America, but I'm living here in Boise, and I just like to testify of the the Violet Flame. I found the teachings in 1977, and this is '97, so I think it's been 20 years. My children grew up over there, and you know I served on staff for almost 12 years, and I could really testify, you know, with the you know with the violet flames and Saint Germain, and I just wanted to share this with all the audience, which I consider my brothers and sisters out there listening, that they should try to give it a try.
 
 [01:55:12] Art Bell:  
 Well, at least hold an open mind and listen, and with an open mind, and when you do that, you're liable to actually hear something and learn something, and be surprised that what you thought was true perhaps is not. Wildcard line, you're on the air with Elizabeth Clare Prophet. Hi.
@@ -1688,7 +1688,7 @@ Man, it's great to talk to you. Let me let me tell you, I I agree with this prop
 Maybe so.
 
 [02:18:07] Caller 19:  
-And you tell me if I'm wrong. I see it as I grew up Southern Baptist from South Carolina, and I see it as I have questioned it. And I went through a struggle, but being Baptist alone is enough to make you question. And so, as as I went through about six years of heavy debating, even thinking that maybe I was agnostic at some point, I finally have come to the conclusion. I see it as a pie. As we have Christianity, we have Buddhism, we have a number of religions. You add all of them into this piece of the pie, and we've kind of broken our own pieces of the pie into Christianity. And this is what I believe. Well, I think if we're willing to see, just like Miss Prophet has done, she has her pieces of the pie, and and who knows if we'll ever see that whole picture or eat the whole pie, if you will. But if we'll just look beyond those walls, we'll see the connectedness, and that the the it's one big pie. It's not separate from one another. All these pieces come together, and if we look outside of it, we'll see the connectedness of it. But I think it's the things that we're taught keeps us limited into that little piece.
+And you tell me if I'm wrong. I see it as I grew up Southern Baptist from South Carolina, and I see it as I have questioned it. And I went through a struggle, but being Baptist alone is enough to make you question. And so, as as I went through about six years of heavy debating, even thinking that maybe I was agnostic at some point, I finally have come to the conclusion. I see it as a pie. As we have Christianity, we have Buddhism, we have a number of religions. You add all of them into this piece of the pie, and we've kind of broken our own pieces of the pie into Christianity. And this is what I believe. Well, I think if we're willing to see, just like Miss Prophet has done, she has her pieces of the pie, and who knows if we'll ever see that whole picture or eat the whole pie, if you will. But if we'll just look beyond those walls, we'll see the connectedness, and that the the it's one big pie. It's not separate from one another. All these pieces come together, and if we look outside of it, we'll see the connectedness of it. But I think it's the things that we're taught keeps us limited into that little piece.
 
 [02:19:13] Art Bell:  
 Well, I thought I thought a key thing that she said, and you may have heard me ask her, a key thing she said was that there are many possible paths to the same answers, and not not not just hers. She does not hold hers out as the only true path, the only true answer,
@@ -1787,7 +1787,7 @@ You actually wrote something called "The Quickening."
 Yeah, and I think that you'll really like it. And I am sure. Oh, this is another thing I wanted to mention. This is why I've been trying to call all night. I'm. I haven't gotten your book yet, but do you talk anything about the quickening with the entertainment industry? because one thing I've noticed is yes it's happening with our government it's happening in religious situations but as a musician and I've been given a blessing by my teacher who is Elizabeth Clare Prophet to write music to actually teach people because what do we see nowadays we see bands out there and I'm not necessarily trying to judge their music but look look at the subtlety of their message the heart of of the rock and roll and and you know the lyrics to these things I think they're promoting the quickening in a very subtle way a very subtle way
 
 [02:24:41] Art Bell:  
-Well look I've even wondered about myself sir I I appreciate your call. I've had deep thoughtfulness about my own part in it. In other words, am I documenting it, or am I at the head of the parade? Well, I think that I'm documenting it. Am I ducking this one? No, I don't think so. I've thought it out carefully myself, and I believe that I am documenting it. And I believe that exposing its ongoing occurrence is an important thing to do. Hence the book, East of the Rockies. You're on the air. Hi.
+Well look I've even wondered about myself sir I appreciate your call. I've had deep thoughtfulness about my own part in it. In other words, am I documenting it, or am I at the head of the parade? Well, I think that I'm documenting it. Am I ducking this one? No, I don't think so. I've thought it out carefully myself, and I believe that I am documenting it. And I believe that exposing its ongoing occurrence is an important thing to do. Hence the book, East of the Rockies. You're on the air. Hi.
 
 [02:25:27] Caller 21 (JJ):  
 Hi, Radio.

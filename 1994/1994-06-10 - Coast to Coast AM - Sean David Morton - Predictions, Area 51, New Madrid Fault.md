@@ -175,7 +175,7 @@ Lots. I got, as a matter of fact, the one really good video that I got, which wa
 Do you think if you had not cooperated and had pressed forward, they would have shot you?
 
 [00:17:47] Sean David Morton:  
-I don't know. It it would have been a call because I was on public land. I mean, I wasn't on their land. I was in the middle of the valley. On on that's the only reason why I got belligerent and walked, got out of my car and started walking towards them in the first place.
+I don't know. It would have been a call because I was on public land. I mean, I wasn't on their land. I was in the middle of the valley. On on that's the only reason why I got belligerent and walked, got out of my car and started walking towards them in the first place.
 
 [00:18:01] Sean David Morton:  
 That's the only real run-in I've had with the guys. Other than, I mean, actually, you can't-they're not allowed to talk to you. You can run after the Wackenhut guys, and they'll run away because they-they can't do anything to you without the sheriff. And of course, now 51 is. Well, I wasn't sure if this was the topic for tonight. I mean, I can.
@@ -270,7 +270,7 @@ And the requests were for them to turn off their radar on Wednesday nights betwe
 Right,
 
 [00:26:45] Sean David Morton:  
-They were flying right over our heads, and we were videotaping them. And the first time I'd ever seen a UFO in my life was when I was out there in February of '91, and one of these things swooped my car, and I chased after it with a friend of mine, and and we got our faces nice and sunburned, and we're very very ill for about three days after that, with very very high fevers, and that's you know, and then I was sold. I was just hooked. I wanted to get out there as much as I could and take as much video as I could and tell all my friends about it.
+They were flying right over our heads, and we were videotaping them. And the first time I'd ever seen a UFO in my life was when I was out there in February of '91, and one of these things swooped my car, and I chased after it with a friend of mine, and we got our faces nice and sunburned, and we're very very ill for about three days after that, with very very high fevers, and that's you know, and then I was sold. I was just hooked. I wanted to get out there as much as I could and take as much video as I could and tell all my friends about it.
 
 [00:27:10] Art Bell:  
 How how good is your videotape?
@@ -314,7 +314,7 @@ Well, no, because I don't like talking negatively about people on you know on th
 All right, I don't remember any claims. I think that I know who you're talking about, and I think I've interviewed this individual a number of times. Yes. And I don't recall any claims, Sean, that he ever saw any alien being at all.
 
 [00:29:53] Sean David Morton:  
-Well, like like I said, it's the original part of the story was that he actually on one occasion had actually seen something, and there were hypnosis transcripts, which I can't get I can't get you far into this because it's not a like I said, it's not you know, it's not really negative. It's just you know, I believe his story. I think he's legitimate. I think that he's changed his story slightly from that there was alien technology and that he saw an alien on the base simply because you know he got a lot more famous, and I think he was going for the credibility, and you know he's doing a big movie now, and and it just seemed to me as as if you know maybe that's why the story got altered for some reason. I think that there's alien technology there. I think that some very credible witnesses have actually physically seen alien beings at the facility.
+Well, like like I said, it's the original part of the story was that he actually on one occasion had actually seen something, and there were hypnosis transcripts, which I can't get I can't get you far into this because it's not a like I said, it's not you know, it's not really negative. It's just you know, I believe his story. I think he's legitimate. I think that he's changed his story slightly from that there was alien technology and that he saw an alien on the base simply because you know he got a lot more famous, and I think he was going for the credibility, and you know he's doing a big movie now, and it just seemed to me as as if you know maybe that's why the story got altered for some reason. I think that there's alien technology there. I think that some very credible witnesses have actually physically seen alien beings at the facility.
 
 [00:30:48] Art Bell:  
 Can you go any farther with it? In other words, what kind of deal have we made with these aliens?
@@ -606,7 +606,7 @@ Because they think it's Canada now, because the magnetic pole has actually shift
 I had R. W. Whitfield on the program. He thought the magnetic poles would shift. There would be one very quick shift. Do you agree with that?
 
 [01:02:51] Sean David Morton:  
-It's possible. It it seems to be shifting very gradually now. However, it there does seem to be in in what I see in my visions. I don't see the planet flipping all the way over as many as many people see. I don't think unless there is a meteor and the visions that I've had are that there is a meteor that strikes the Earth, but it's very very far off in the distant future. Well, it's like twenty.
+It's possible. It seems to be shifting very gradually now. However, it there does seem to be in in what I see in my visions. I don't see the planet flipping all the way over as many as many people see. I don't think unless there is a meteor and the visions that I've had are that there is a meteor that strikes the Earth, but it's very very far off in the distant future. Well, it's like twenty.
 
 [01:03:16] Art Bell:  
 Do you know where it strikes?
@@ -1258,7 +1258,7 @@ If you want to call the hotline 310-217-7579, I could probably work them out.
 Tell me something. What is life like in a Tibetan monastery? Do you sit around what do you do? Do you meditate all the time?
 
 [01:52:33] Sean David Morton:  
-Well, it's a lot of work, actually. I mean, remember when I got there, I was very much a novice, so it was me sweeping the floors and and doing the laundry, and I mean it was a it was a it was a great deal of work.
+Well, it's a lot of work, actually. I mean, remember when I got there, I was very much a novice, so it was me sweeping the floors and doing the laundry, and I mean it was a it was a it was a great deal of work.
 
 There were of course classes every day. Meditation was very very strict. There were very specific things that we needed to learn about. The monastery was actually pretty well funded by Tangba, which was the city the little town at the bottom of the hill.
 
@@ -2151,7 +2151,7 @@ Well, you know, yeah, okay. But the point I'm trying to get at is actually the q
 All right, it'll have to be a quick answer, Sean.
 
 [02:48:35] Sean David Morton:  
-No, everybody has their own personal path. I think mankind will begin to polarize where we have we have groups of people who begin to become enlightened very rapidly. We'll have groups of people who will just go straight down into the pit, so to speak. We'll have groups of people who will have to continue to come back over and over again because they don't get it. So it it polarizes into a number of different paths.
+No, everybody has their own personal path. I think mankind will begin to polarize where we have we have groups of people who begin to become enlightened very rapidly. We'll have groups of people who will just go straight down into the pit, so to speak. We'll have groups of people who will have to continue to come back over and over again because they don't get it. So it polarizes into a number of different paths.
 
 [02:48:58] Art Bell:  
 If there is reincarnation, Sean, how how does reincarnation or the theory of it account for the fact that we are increasing in our numbers?

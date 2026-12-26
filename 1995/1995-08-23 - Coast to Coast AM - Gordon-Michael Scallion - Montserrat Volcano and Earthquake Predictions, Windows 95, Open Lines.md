@@ -1055,7 +1055,7 @@ Scallion.
 Scallion. He's making some good guesses. Okay. And what he's done is just picked some large areas where earthquakes occur frequently of that magnitude, and probably just the statistics have worked out that he's lucked out so far.
 
 [01:53:06] Art Bell:  
-Well, that may be, but over a period of say 10 years, his accuracy rating is 86 or 7 percent, something like that. And I, you know, you can say good guesses, and I've thought about that. And sure, you can predict things are going to occur in the Ring of Fire, and they they definitely will. Well, that presents a problem. But wait a minute, Al. Let me finish. Okay. Then you can go. When you predict the magnitude, the geographic location, and the time, and you do it again and again and again, well, I would think that if you were just making good guesses, you might do like you do in Las Vegas a little better than 50% if luck is on your side, but not up in the 80s.
+Well, that may be, but over a period of say 10 years, his accuracy rating is 86 or 7 percent, something like that. And I, you know, you can say good guesses, and I've thought about that. And sure, you can predict things are going to occur in the Ring of Fire, and they definitely will. Well, that presents a problem. But wait a minute, Al. Let me finish. Okay. Then you can go. When you predict the magnitude, the geographic location, and the time, and you do it again and again and again, well, I would think that if you were just making good guesses, you might do like you do in Las Vegas a little better than 50% if luck is on your side, but not up in the 80s.
 
 [01:53:50] Caller 19 (Ed):  
 Okay. Yeah. Yeah. I mean, that's you know quite quite valid a valid point. But I the question is is you know whether a prediction in you know such a large area is you know really worth studying or is it valid?
@@ -1118,7 +1118,7 @@ You could use that argument for anything. But the thing is, rather than do that,
 Because the two are not always mutually exclusive, Charles. They're simply not. A lot of science supports what religion has said, and vice versa.
 
 [01:57:51] Caller 20 (Charlie Liberal):  
-The people who wrote the Bible had very limited knowledge. Even if they were scientists back then, you're talking about 2,000 years ago. There's things that they simply did not understand. Doesn't mean the Bible is, is bad. It doesn't mean God doesn't exist. It does mean that there were things that these guys simply could not have known. And there's nothing wrong with that. And actually, if you look at if you investigate the real world, if you really want to find out who God is, then then you don't put blinders on and say, okay, the Earth is 6,000 years old. Human beings have been here. We're the first created animals. You don't do that. If you really want to know who God is, you you look at the facts and you direct yourself toward the facts. And actually, if you do that, you see a you actually see a rather awesome God. If you believe in God, you see a you see a planet that's almost five billion years old. You see a God that's capable of creating an entire species, letting it rule the planet for 143 million years, and then getting rid of that species and putting mammals on the earth. I think that's rather impressive.
+The people who wrote the Bible had very limited knowledge. Even if they were scientists back then, you're talking about 2,000 years ago. There's things that they simply did not understand. Doesn't mean the Bible is, is bad. It doesn't mean God doesn't exist. It does mean that there were things that these guys simply could not have known. And there's nothing wrong with that. And actually, if you look at if you investigate the real world, if you really want to find out who God is, then then you don't put blinders on and say, okay, the Earth is 6,000 years old. Human beings have been here. We're the first created animals. You don't do that. If you really want to know who God is, you look at the facts and you direct yourself toward the facts. And actually, if you do that, you see a you actually see a rather awesome God. If you believe in God, you see a you see a planet that's almost five billion years old. You see a God that's capable of creating an entire species, letting it rule the planet for 143 million years, and then getting rid of that species and putting mammals on the earth. I think that's rather impressive.
 
 [01:58:57] Art Bell:  
 I do too, Charlie. And if you really feel that way about it, then I suggest you begin showing him more reverence. First time caller line, you're on the air.
@@ -2288,7 +2288,7 @@ Hi, Art.
 Hello.
 
 [02:55:01] Caller 39:  
-I was running. I I just got done installing it. It's running fine.
+I was running. I just got done installing it. It's running fine.
 
 [02:55:05] Art Bell:  
 Really?

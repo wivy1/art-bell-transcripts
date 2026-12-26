@@ -363,7 +363,7 @@ Well, for me, I don't struggle with what the other side looks like. For example,
 Gotcha.
 
 [00:45:38] Larry Dossey:  
-I I want to know if there's a yes or no to the question: Does anything persist? Is anything carried over? And again, just to say, that's where the logic points. If there is some quality of our consciousness that can extend beyond the brain and the body, as we see in these double-blind studies, that has wonderful implications for immortality.
+I want to know if there's a yes or no to the question: Does anything persist? Is anything carried over? And again, just to say, that's where the logic points. If there is some quality of our consciousness that can extend beyond the brain and the body, as we see in these double-blind studies, that has wonderful implications for immortality.
 
 [00:46:02] Art Bell:  
 Well, there are all kinds of as you pursue trying to answer that question about a survival of some sort. There are all kinds of really interesting things you run into, like a million. I do a show every now and then about ghosts, and I must tell you, the stories are never ending.
@@ -864,7 +864,7 @@ Well, I don't know if I've gotten any smarter over the years or not. I probably 
 But her point is well taken, and that is that even if it's silent contemplation and prayer without specific religions involved. Could that affect the society in general? Could such a mass action as removing prayer from school affect society in general? Could that be one answer to the mindless, violent crimes and deterioration in our school system that we've seen? She is right.
 
 [01:29:42] Larry Dossey:  
-Yes, I think that there's a very strong possibility that that's a factor in social deterioration. Art, I presume that you you know about these experiments in mass meditation, which for which there is some published evidence that when a certain number of people, a certain percentage of the population, come together and meditate in a certain way. The quality of life in that surrounding area changes for the better.
+Yes, I think that there's a very strong possibility that that's a factor in social deterioration. Art, I presume that you know about these experiments in mass meditation, which for which there is some published evidence that when a certain number of people, a certain percentage of the population, come together and meditate in a certain way. The quality of life in that surrounding area changes for the better.
 
 [01:30:09] Art Bell:  
 I was not aware. No,
@@ -1075,7 +1075,7 @@ Let me give you the data.
 Okay.
 
 [01:44:47] Larry Dossey:  
-Currently, three fourths of the medical schools in the country have courses in alternative therapies. Now, that's not saying that they're jumping up and down cheering this on. A lot of them have developed these courses because the students have gone to the dean's office and banged on the door and said, you know, we we want this. But that really is a major start. I mean, 10 years ago this was dead in the water. So I think this is a generational thing, though, Art. I mean, we're not going to see modern medicine, you know, coming on board overnight. But I am extremely hopeful that as these young doctors really become comfortable with these modalities, we're going to see this trickle down to the doctor's office near you. So I think that there's no turning back in this. The data is too strong. There's too much of it, and we we really have made some great gains in the past four or five years.
+Currently, three fourths of the medical schools in the country have courses in alternative therapies. Now, that's not saying that they're jumping up and down cheering this on. A lot of them have developed these courses because the students have gone to the dean's office and banged on the door and said, you know, we we want this. But that really is a major start. I mean, 10 years ago this was dead in the water. So I think this is a generational thing, though, Art. I mean, we're not going to see modern medicine, you know, coming on board overnight. But I am extremely hopeful that as these young doctors really become comfortable with these modalities, we're going to see this trickle down to the doctor's office near you. So I think that there's no turning back in this. The data is too strong. There's too much of it, and we really have made some great gains in the past four or five years.
 
 [01:45:50] Art Bell:  
 All right, I really have not given you a proper opportunity to plug your latest book. Reinventing Medicine is your latest book. What is this book about?
@@ -1619,7 +1619,7 @@ Why? Yep. Well, the book states oh, probably three or four hundred times that th
 But you know that just doesn't. I'm sorry, that's not logical to me. Maybe you can make it logical to me. But if by whatever name you pray to him and you're sincere and you love him, not using the name, then, would he really reject your pleas or your prayers based on the fact that you weren't saying his name right?
 
 [02:17:25] Caller 15:  
-Well, no, no. I mean, you you could be in the wrong. You could be using the wrong name and still have your prayers answered, but that doesn't mean that when you come into a understanding of truth that you that you you should accept this truth and follow it. See, the thing about the about Buddha, you know, Muslim, all these other religions, the fact that the Bible has prophecies in it that have been fulfilled and very accurately.
+Well, no, no. I mean, you could be in the wrong. You could be using the wrong name and still have your prayers answered, but that doesn't mean that when you come into a understanding of truth that you that you you should accept this truth and follow it. See, the thing about the about Buddha, you know, Muslim, all these other religions, the fact that the Bible has prophecies in it that have been fulfilled and very accurately.
 
 [02:17:59] Art Bell:  
 Well, there are other religions, sir. I appreciate your call that have had prophecy fulfilled very accurately as well. I don't know. We're off into territory that really tomorrow night it would be better served tomorrow night. A wild card line. You're on the air. Hi.
@@ -2006,7 +2006,7 @@ Yeah, I've always wondered about that.
 They said, "You made it." I was almost to heaven.
 
 [02:31:59] Art Bell:  
-I've got you. I've always wondered about that. In other words, in heaven or in an afterlife, how would those who preceded us appear? As old and wrinkled and near death as they they were the moment they died, well, not likely. That wouldn't be very heavenly, would it? They would have to appear as we remembered them at their best. So, therefore, I guess we create our own environment over there. That's just about.
+I've got you. I've always wondered about that. In other words, in heaven or in an afterlife, how would those who preceded us appear? As old and wrinkled and near death as they were the moment they died, well, not likely. That wouldn't be very heavenly, would it? They would have to appear as we remembered them at their best. So, therefore, I guess we create our own environment over there. That's just about.
 
 First time callers, area code 775-727-1222. First time caller line, you're on the air.
 
@@ -2220,7 +2220,7 @@ Well, it would be repeating what you and I are saying six seconds later, and it 
 No feedback loops or anything like that?
 
 [02:39:24] Art Bell:  
-There can't be feedback unless it's unless the delay system is not on. You see, I have a built-in delay system here, so if you say something terrible, I can push a button and it it gets erased.
+There can't be feedback unless it's unless the delay system is not on. You see, I have a built-in delay system here, so if you say something terrible, I can push a button and it gets erased.
 
 [02:39:37] Art Bell:  
 You understand?

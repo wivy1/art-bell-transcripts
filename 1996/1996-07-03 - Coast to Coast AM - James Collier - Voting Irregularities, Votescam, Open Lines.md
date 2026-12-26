@@ -48,7 +48,7 @@ That was Superman. He ended up getting sued, as a matter of fact, by DC Comics t
 And
 
 [00:08:08] James Collier:  
-They were 99.99% perfect. And in one case, in the state senate race, four people, They were 100% perfect, right on the nose, and of course that was impossible. And what should have been the end of the book, right there in seventy, has gone on now 25 years, and and so the day after the election, we went to the TV stations and we got the on air readout that shows what you actually saw on the air that night. And it said from NBC, it said that the criteria for calling perfect vote totals was one voting machine somewhere in Dade County, and so the people who know Dade County on the west in Pepper's district, the west is Liberty City and Overtown, which is the black area that often burns.
+They were 99.99% perfect. And in one case, in the state senate race, four people, They were 100% perfect, right on the nose, and of course that was impossible. And what should have been the end of the book, right there in seventy, has gone on now 25 years, and so the day after the election, we went to the TV stations and we got the on air readout that shows what you actually saw on the air that night. And it said from NBC, it said that the criteria for calling perfect vote totals was one voting machine somewhere in Dade County, and so the people who know Dade County on the west in Pepper's district, the west is Liberty City and Overtown, which is the black area that often burns.
 
 [00:09:03] Art Bell:  
 Yes.
@@ -389,7 +389,7 @@ Right. Okay. So that's Alex. He he was he's a terrific attorney. Anyway, it didn
 Right.
 
 [00:25:28] James Collier:  
-Television cameras in tow. and he he goes in. He waives immunity, which they made him do to intimidate him. Which means if you're lying, we can prosecute you.
+Television cameras in tow. and he goes in. He waives immunity, which they made him do to intimidate him. Which means if you're lying, we can prosecute you.
 
 [00:25:38] Art Bell:  
 And
@@ -443,7 +443,7 @@ It's sold big numbers so far, just word of mouth because the media won't review 
 Mm-hmm.
 
 [00:28:53] James Collier:  
-And it's not because if the book had no validity, it would die a boring. But it it has it because people say, look, just what we found when we and these are intelligent men and women investigated themselves and have sued, gone to court. And wait till I tell you about the primaries. I mean, hang in there, guys. These last primaries, as far as I could determine, were all rigged, and I wrote an article for Media Bypass magazine saying so.
+And it's not because if the book had no validity, it would die a boring. But it has it because people say, look, just what we found when we and these are intelligent men and women investigated themselves and have sued, gone to court. And wait till I tell you about the primaries. I mean, hang in there, guys. These last primaries, as far as I could determine, were all rigged, and I wrote an article for Media Bypass magazine saying so.
 
 [00:29:18] Art Bell:  
 I've got I've got that article. Okay. Anyway,
@@ -461,7 +461,7 @@ And they're not dumb. I mean, this is Palm Beach.
 You're on. You're on the air there right now. They're listening.
 
 [00:29:40] James Collier:  
-Okay. Yeah. Great. And and they're mad. I mean, they got a city out there, Wellington. It wasn't a city. There's like 20,000 people out there, and and somebody got the bright idea: Hey, if we incorporate these people, we can become councilmen and mayors and set up judges and all that, and really get all the money out of these taxpayers more than they're paying the county. All right, and the people didn't want it, and and the polls showed they couldn't possibly win, and it won. They became a city.
+Okay. Yeah. Great. And and they're mad. I mean, they got a city out there, Wellington. It wasn't a city. There's like 20,000 people out there, and and somebody got the bright idea: Hey, if we incorporate these people, we can become councilmen and mayors and set up judges and all that, and really get all the money out of these taxpayers more than they're paying the county. All right, and the people didn't want it, and the polls showed they couldn't possibly win, and it won. They became a city.
 
 [00:30:09] Art Bell:  
 James, you've reasonably documented what happened in Florida. How do you know this is going on everywhere?
@@ -698,7 +698,7 @@ And in the book, I describe it down to every scene, including the dialogue. So, 
 
 And then we went to Cincinnati. We got brought into there by Jim Condit, who you should have on your show too. He he's been doing. He's another investigator like myself, and has done some great work. And we videotaped the League of Women Voters there using tweezers to tweeze out a slate of candidates under threat of arrest. We were there, and we get brought that to the TV station, Channel Nine, the next day, and they ran it. And we went on WCKY radio, the Jan Mickelson show, the next day. And Jan's now on WHO in Des Moines, that big fifty thousand watt. So people can call him and say, " Hey, is it true?" Anyway, he challenged the election supervisor, Alvera Radford, been there twenty years to deny it, and instead she resigned. And then Cincinnati Enquirer didn't write a word.
 
-So and we've gone around the country, but but now I'm telling people to go do it themselves. That's why I say get the book because it's like a blueprint of what because everyone said, well, what can we do? I don't want people to despair. What I'm telling people, and I'm now speaking everywhere I can get where people will bring me across this country now, that yes, you can solve this problem, and we can turn America back into what we thought it was anyway. Norman Rockwell was America,
+So and we've gone around the country, but now I'm telling people to go do it themselves. That's why I say get the book because it's like a blueprint of what because everyone said, well, what can we do? I don't want people to despair. What I'm telling people, and I'm now speaking everywhere I can get where people will bring me across this country now, that yes, you can solve this problem, and we can turn America back into what we thought it was anyway. Norman Rockwell was America,
 
 [00:46:25] Art Bell:  
 And
@@ -1069,7 +1069,7 @@ Oh,
 And I've been telling people, fight them.
 
 [01:08:28] Caller 4:  
-Oh boy, how do you get to do that? These people seem like they they guard that with a militancy.
+Oh boy, how do you get to do that? These people seem like they guard that with a militancy.
 
 [01:08:34] James Collier:  
 That's scary. You're talking billion-dollar business vote rigging in America. It isn't just here. It isn't there. And it isn't dead people. It's billion-dollar organized business. They have a newsletter that every election supervisor gets. Election administration report. You can get it in the Library of Congress. They they meet. Election supervisors meet in little Appalachia-type meetings in big resorts in America every year.
@@ -2075,7 +2075,7 @@ Mail
 Mail in across the country, the state of Oregon, and everywhere is a licensed deal.
 
 [01:46:53] Caller 18:  
-Yeah, and they don't count them in the same place. No, they and and I saw a van full of votes going to a building. I inquired about it. They did not count votes there. I did that quite, you know, cleverly, I think. And I think it's a it's a it's a shame. What I want to ask you is this. Therefore, isn't it it likely that the press and the media would know for sure and be able to say with certainty, Clinton? You got to give it to him. Clinton's going to win.
+Yeah, and they don't count them in the same place. No, they and and I saw a van full of votes going to a building. I inquired about it. They did not count votes there. I did that quite, you know, cleverly, I think. And I think it's a it's a it's a shame. What I want to ask you is this. Therefore, isn't it likely that the press and the media would know for sure and be able to say with certainty, Clinton? You got to give it to him. Clinton's going to win.
 
 [01:47:23] James Collier:  
 Yeah.
@@ -2800,7 +2800,7 @@ Right. That's what I was going to say. the The war room chats are very, you know
 Well, you know, it it could be. I mean, it could be. They could have slipped it in there. You know, when they do movies like that, I mean, who knows?
 
 [02:29:24] Caller 30 (Tom):  
-Right. Also, I I heard the guy call from Germany.
+Right. Also, I heard the guy call from Germany.
 
 [02:29:27] Art Bell:  
 Yes.

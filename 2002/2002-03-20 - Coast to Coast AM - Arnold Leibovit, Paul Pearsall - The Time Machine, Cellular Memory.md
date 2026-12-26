@@ -314,7 +314,7 @@ Would you be interested in what the theoretical physicists say would happen if y
 Well, that's the, that's the conundrum because can you imagine if you had ten or a hundred or a thousand people popping around in time?
 
 [00:28:58] Art Bell:  
-Yes. Well, you you couldn't very well have that, I suppose, without utter chaos. But what what they suggest, Arnold, is that if somebody went back and actually, for example, prevented 9/11 in one universe, 9/11 would still happen in another universe that had suddenly been created, and that's the way a universe is created. It is suggested by these physicists that that just suddenly another universe in which 9/11 doesn't happen is created, and then everything goes forward from there. So the two don't mix, and the paradox doesn't occur. That's the latest theory.
+Yes. Well, you couldn't very well have that, I suppose, without utter chaos. But what what they suggest, Arnold, is that if somebody went back and actually, for example, prevented 9/11 in one universe, 9/11 would still happen in another universe that had suddenly been created, and that's the way a universe is created. It is suggested by these physicists that that just suddenly another universe in which 9/11 doesn't happen is created, and then everything goes forward from there. So the two don't mix, and the paradox doesn't occur. That's the latest theory.
 
 [00:29:31] Arnold Leibovit:  
 Well, that's a pretty neat theory. I mean, I'm happy with that. I'm okay with that because you know I'm just a filmmaker, and that notion makes perfect sense to me because then you can have a thousand different stories.
@@ -587,7 +587,7 @@ Oh, main island.
 On the main island.
 
 [00:47:37] Art Bell:  
-Yep. All right. Ah, you are going to talk about something that is just absolutely it just rivets me. Ah, because there's just appears to be so much that we don't understand about ourselves, and it you know to the average person, Doctor, it seems utterly impossible that any sort of memory or any sort of anything could transfer in one of our lower organs, our heart, our liver, our lungs - something like that - is just you know it's nice to have, but it's not the brain, or at least we we didn't think that it was the brain, or that it was any could possibly be. I mean, it's science fiction almost to imagine there could be transference of any kind of memory with the transference of just an organ. But but do you believe that to be true?
+Yep. All right. Ah, you are going to talk about something that is just absolutely it just rivets me. Ah, because there's just appears to be so much that we don't understand about ourselves, and it you know to the average person, Doctor, it seems utterly impossible that any sort of memory or any sort of anything could transfer in one of our lower organs, our heart, our liver, our lungs - something like that - is just you know it's nice to have, but it's not the brain, or at least we didn't think that it was the brain, or that it was any could possibly be. I mean, it's science fiction almost to imagine there could be transference of any kind of memory with the transference of just an organ. But but do you believe that to be true?
 
 [00:48:33] Paul Pearsall:  
 Well, I know you have so many really excellent scientists on your show, and I don't think it really matters what I believe. I think what really matters is what does the data show us.
@@ -1519,7 +1519,7 @@ And the reason for that is that we must understand that this heart is joining a 
 That's right.
 
 [01:56:12] Paul Pearsall:  
-So this raises the interesting thing to me as a scientist is that that raises those questions. I am no guru. I don't have the answers. I only know as someone who was dying that I would have given anything, and I know that if I had not had my transplant, I would have died. And those are things that your listeners would have to look at, each in their own way. I did have one case where the wife said, since my husband got that heart, he has been the most. He used to be the most passive, kind man, and now he just is the most aggressive, swearing, cussing, really angry man I've ever seen. And it turned out he he had had the heart of a of a somebody who had been a prisoner.
+So this raises the interesting thing to me as a scientist is that that raises those questions. I am no guru. I don't have the answers. I only know as someone who was dying that I would have given anything, and I know that if I had not had my transplant, I would have died. And those are things that your listeners would have to look at, each in their own way. I did have one case where the wife said, since my husband got that heart, he has been the most. He used to be the most passive, kind man, and now he just is the most aggressive, swearing, cussing, really angry man I've ever seen. And it turned out he had had the heart of a of a somebody who had been a prisoner.
 
 [01:56:55] Art Bell:  
 Oh.

@@ -14,7 +14,7 @@ A lot of you aren't going to believe this. This comes from the Guardian in the U
 I think my wife made a crack. We, I went into the other room during the break and said, "Well, what got to you?" The part about stretching the fat for the wings. She said, "Yeah, you'd fly a lot farther than I would." By the way, it was 24 hours ago. The weather bureau began to say we were going to have 60 mile an hour plus winds in excess of 60 miles an hour. So Ramona and I went down to the radio station, prepared to dig in, you know, and we were going to report on this horrendous event approaching Pahrump, Nevada. Well, somehow it never happened. Indeed, all the dust was in the air. It was about thirty or forty miles an hour, but that's okay for out here. Sixty? That's not cool at all. We just kept waiting. Forecast never changed. It never changed, and they kept saying it would happen. And in the end, it never happened.
 
 [00:24:13] Art Bell:  
-It was a strange day here, kind of a hazy shade of winter out there, hazy shade of dust, actually. You know, there was a-I don't know how many of you watch reality TV or what they call reality TV. The Great Race two is on now, and we've enjoyed the Great Race. It's kind of fun for some reason or another. My wife is really nuts about it, and and I like it too. It's very good actually. And the Great Race this time, we just realized, began down the street from our house. Now, yes, amazing race, yeah, the great race, the amazing, the great amazing, amazing race. Anyway, the Amazing Race literally began down the street from us. Last night we turned on the TV, and there was The Amazing Race 2, first episode. It began in Pahrump, Nevada. Wow, wow! Then they show where it is. It's just literally down the street from us in this dry lake bed, where there is virtually nothing. I mean, when I say dry lake bed, we're talking surface of the moon. I threatened to go down there and take photographs because it looks just like surface of the moon. And if I took the right photographs, I would say you could not discern it from the surface of the moon. That's where they began the show. It came that showed them racing up the street in these gigantic RVs, and I remembered, I remembered coming home one day, so about a month ago, two months ago, I don't know, and I said, "Oh my God, look at that dust cloud! There's no wind. What's that gigantic dust cloud down there?" And what it was was helicopters landing, and all these RVs taking off for Las Vegas on the first leg of their amazing race. They raced right by us. It was pretty cool. So anybody who saw the first episode of the Amazing Race, by the way, is repeated. If you missed it, I don't know who carries it. One of the cable channels carries it. I'm sure my wife will tell me. It it begins right here in Pahrump, Nevada, right down the street. Right by the house. God, it's incredible.
+It was a strange day here, kind of a hazy shade of winter out there, hazy shade of dust, actually. You know, there was a-I don't know how many of you watch reality TV or what they call reality TV. The Great Race two is on now, and we've enjoyed the Great Race. It's kind of fun for some reason or another. My wife is really nuts about it, and I like it too. It's very good actually. And the Great Race this time, we just realized, began down the street from our house. Now, yes, amazing race, yeah, the great race, the amazing, the great amazing, amazing race. Anyway, the Amazing Race literally began down the street from us. Last night we turned on the TV, and there was The Amazing Race 2, first episode. It began in Pahrump, Nevada. Wow, wow! Then they show where it is. It's just literally down the street from us in this dry lake bed, where there is virtually nothing. I mean, when I say dry lake bed, we're talking surface of the moon. I threatened to go down there and take photographs because it looks just like surface of the moon. And if I took the right photographs, I would say you could not discern it from the surface of the moon. That's where they began the show. It came that showed them racing up the street in these gigantic RVs, and I remembered, I remembered coming home one day, so about a month ago, two months ago, I don't know, and I said, "Oh my God, look at that dust cloud! There's no wind. What's that gigantic dust cloud down there?" And what it was was helicopters landing, and all these RVs taking off for Las Vegas on the first leg of their amazing race. They raced right by us. It was pretty cool. So anybody who saw the first episode of the Amazing Race, by the way, is repeated. If you missed it, I don't know who carries it. One of the cable channels carries it. I'm sure my wife will tell me. It begins right here in Pahrump, Nevada, right down the street. Right by the house. God, it's incredible.
 
 [00:26:28] Art Bell:  
 First time caller line. You're on the air. Good morning.
@@ -465,7 +465,7 @@ Yeah. Well, I'd like to say something about the about the airplane, the in Washi
 Yes.
 
 [00:41:07] Caller 8 (Steve):  
-Well, I found I found that that when these things are happening live, you you see and hear things that later on completely disappear. And one of the things that happened as that day progressed was that there was. At first, they said that there were four, three planes. Then they said there were four plane.
+Well, I found I found that that when these things are happening live, you see and hear things that later on completely disappear. And one of the things that happened as that day progressed was that there was. At first, they said that there were four, three planes. Then they said there were four plane.
 
 [00:41:30] Art Bell:  
 That's right.
@@ -672,7 +672,7 @@ Well, it's interesting to study pulsars because they are the collapsed remains o
 It does to me.
 
 [01:00:39] Seth Shostak:  
-Well, it turns out if you take a star that's say two or three times as big as the sun, ultimately, of course, it'll run out of fuel, just as our own sun will run out of fuel. And when it does, it it collapses because there's no more heat to keep it from collapsing.
+Well, it turns out if you take a star that's say two or three times as big as the sun, ultimately, of course, it'll run out of fuel, just as our own sun will run out of fuel. And when it does, it collapses because there's no more heat to keep it from collapsing.
 
 [01:00:52] Art Bell:  
 Right.
@@ -843,7 +843,7 @@ An active probe. It's not so easy. What you really want, as they say at NASA, yo
 That's right.
 
 [01:17:06] Seth Shostak:  
-Right. Finding the animals is a little harder, but a lot of animals on Earth produce methane. You know, cows and pigs they they produce methane as part of their exhaust gases, and you find that in our atmosphere. If you found a planet with a bunch of methane in the atmosphere, you might say pigs in space, right? So, so there are some things you could do to find, as it were, stupid life.
+Right. Finding the animals is a little harder, but a lot of animals on Earth produce methane. You know, cows and pigs they produce methane as part of their exhaust gases, and you find that in our atmosphere. If you found a planet with a bunch of methane in the atmosphere, you might say pigs in space, right? So, so there are some things you could do to find, as it were, stupid life.
 
 [01:17:30] Art Bell:  
 Ah, so then how would you get word back? Word would leave what at the speed of light, or do you imagine there might be a way to speed that up somewhat?
@@ -1170,7 +1170,7 @@ And so we've had lots of interesting signals so far. They've all turned out to b
 Going off. What does that mean?
 
 [01:41:56] Seth Shostak:  
-Yeah. Well, it it sounds like something wrong with our mental state, but actually that's not it. It just means that the telescope has found a signal that it thinks is interesting enough to go look at another part of the sky and see if we can see it.
+Yeah. Well, it sounds like something wrong with our mental state, but actually that's not it. It just means that the telescope has found a signal that it thinks is interesting enough to go look at another part of the sky and see if we can see it.
 
 [01:42:08] Art Bell:  
 Oh, I see, and then come back and see if...
@@ -1976,7 +1976,7 @@ We sure did.
 And Joe, about all I could tell you is that indeed there were these crop circles, and they were located next to the Chilbolton telescope there. But in fact, that that particular antenna is not used as a radio telescope so much. It's used for meteorology, in other words, for you know weather, for weather. So you know, really, isn't a receiving station. But my opinion of all that, and to be honest, the opinion of all the people I talked to at Chilbolton was that it was due to British students and not due to aliens. have to keep in mind that the signal that it was supposedly replying to was sent from this telescope down here in Puerto Rico in 1974, and so it's been on its way for what 27 years, something like that, 28 years. That means it's only 28 light years out, and you know that's not even the distance of Zeta Reticuli, by the way.
 
 [02:41:33] Art Bell:  
-Oh, I see. Okay, you you did a little quick check.
+Oh, I see. Okay, you did a little quick check.
 
 [02:41:36] Seth Shostak:  
 We did, yeah, yeah, yeah. Zeta Reticuli is in the south. It's about 40 light years away. It's a wide binary, sun-like star. So I think it's in our observing list, actually.
@@ -2023,7 +2023,7 @@ How do they go about decipher the signal? How do they break it down? Do they use
 Yeah, it's a very, it's a very good question. Once, once you discover the fact that you had an ET signal, doctor, I remember the movie Contact, and they there were sort of layered aspects to the signal, and they found subcarriers and all kinds of things that were carrying additional information. Is that likely?
 
 [02:43:10] Seth Shostak:  
-Well, I think if we get a signal, it probably will have a message on it. Now, mind you, might not be a message intended for us. It might be some sort of internal communication. It might be, you know, an attempt to send sell magazine subscriptions in their home planetary system. Who knows? Who knows what the message might be? But Lewis, the problem is that it's very difficult to actually receive the message to get those bits, because if you think of a television signal, right? There's a lot of power in a television signal in a very narrow spectral component of that signal. In other words, at one spot on the dial, there's about a third of the power is in what's called the carrier. But the picture and sound, the part that you're really interested in, that's spread over five megahertz of band. And it it would take the bottom line here is that it would take an instrument ten thousand times as big as anything we have to actually see the message. So our job is to simply find that carrier, find that they're on the air, find that their transmitter is turned on. If we find that, then we can think about building this huge instrument would be required to go back and see the message, and at that point you could start worrying about decoding.
+Well, I think if we get a signal, it probably will have a message on it. Now, mind you, might not be a message intended for us. It might be some sort of internal communication. It might be, you know, an attempt to send sell magazine subscriptions in their home planetary system. Who knows? Who knows what the message might be? But Lewis, the problem is that it's very difficult to actually receive the message to get those bits, because if you think of a television signal, right? There's a lot of power in a television signal in a very narrow spectral component of that signal. In other words, at one spot on the dial, there's about a third of the power is in what's called the carrier. But the picture and sound, the part that you're really interested in, that's spread over five megahertz of band. And it would take the bottom line here is that it would take an instrument ten thousand times as big as anything we have to actually see the message. So our job is to simply find that carrier, find that they're on the air, find that their transmitter is turned on. If we find that, then we can think about building this huge instrument would be required to go back and see the message, and at that point you could start worrying about decoding.
 
 [02:44:20] Art Bell:  
 Well, all right, but even when you consider the carrier, as I recall, the first contact in the movie Contact, it was pulsing prime numbers. Would that be a reasonable a mathematical communication that could be done with the carrier itself?
@@ -2125,7 +2125,7 @@ Well, I think we'll have to talk about that. Have to think about that.
 All right. Why don't you do exactly that and consider it? It might be kind of a fun time actually. Stanton's a very reasonable guy. He doesn't get all that outrageous, and I think he'd give you a pretty fair debate.
 
 [02:52:30] Seth Shostak:  
-Well, you you make it sound very reasonable.
+Well, you make it sound very reasonable.
 
 [02:52:32] Art Bell:  
 Well, I'm trying. So hopefully you will at least consider that. You'll be down at the telescope there for how long?

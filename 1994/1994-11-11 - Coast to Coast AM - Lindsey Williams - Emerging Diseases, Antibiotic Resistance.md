@@ -715,7 +715,7 @@ Well, I- I just really felt like even though I got very good care for them, I fe
 Yes, that's true. And they will harass, they'll intimidate. Remember, the doctors made money off of that, but they also are protecting themselves because if they happen not to get it, and you did get that particular malady, then they could be sued. So they protect themselves.
 
 [01:08:21] Art Bell:  
-Well, I wonder how much of this- this apparent intimidation or intrusion that he felt does come from all the litigation that's going on, Lindsey. In other words, they they really press you very hard on certain things, not- not for your sake, for their sake.
+Well, I wonder how much of this- this apparent intimidation or intrusion that he felt does come from all the litigation that's going on, Lindsey. In other words, they really press you very hard on certain things, not- not for your sake, for their sake.
 
 [01:08:42] Lindsey Williams:  
 Oh, positively! And after all, remember they made money off of that shot.
@@ -1351,7 +1351,7 @@ Yes, and oh, I'm so excited to get through. I've been involved in herbs for a lo
 Recently, my eight-year-old daughter came down with some flu-like symptoms, and I don't go to doctors. Well, I didn't know if it was going to be bacterial or viral, so I called up my friend, who's kind of like an upline distributor and supervisor in this company, and she she just said, "We'll get one of each. If it's viral, get use this, and if it's bacterial, boneset will help with all the flu symptoms." I said, "Boneset? What in the heck is that?" She said, "Well, it's an herb, and it'll help all the flu symptoms." And then this other one is a viral remedy. It's a conglomeration of Chinese herbs that boost the immune system.
 
 [01:52:35] Art Bell:  
-All right. Well, all these are very good points, ma'am. Lindsey, could we stop the use of penicillins, stop the use of virtually every other chemical medicine we have devised, go to herbal treatment and alternative treatments, and and be in much better shape?
+All right. Well, all these are very good points, ma'am. Lindsey, could we stop the use of penicillins, stop the use of virtually every other chemical medicine we have devised, go to herbal treatment and alternative treatments, and be in much better shape?
 
 [01:52:55] Lindsey Williams:  
 Humanity did prior to 50 years ago, and they got along quite well. People living in the rainforest today, who have no knowledge of modern day civilization, use the bark, the leaves, the herbs, and they say they can cure almost anything imaginable, except maybe Ebola.

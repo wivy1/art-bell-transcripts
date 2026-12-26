@@ -1975,7 +1975,7 @@ because they couldn't send the Secretary of State.
 Why? Why is that? Because he had to appear at a date to appear on MacNeil/Lehrer.
 
 [01:42:19] Caller 23 (Doctor Democrat):  
-No, because it it would give the appearance that we are caving in. Well, so we couldn't do that because North Korea was the one that escalated this situation, and to send Warren Christopher over there right now would just say, "Hey, Clinton is a cow talent." So by sending a private citizen,
+No, because it would give the appearance that we are caving in. Well, so we couldn't do that because North Korea was the one that escalated this situation, and to send Warren Christopher over there right now would just say, "Hey, Clinton is a cow talent." So by sending a private citizen,
 
 [01:42:35] Art Bell:  
 what are we saying? Warren Christopher is above negotiating as a diplomat.
@@ -2200,7 +2200,7 @@ Yeah.
 Well, you know, this is ridiculous. They have a point man. They should be doing it themselves.
 
 [01:53:04] Art Bell:  
-I I know.
+I know.
 
 [01:53:05] Caller 25 (Don):  
 This is it's it it should be we should be able to charge them for something with this. This is ridiculous. This is this could be if we lose any American lives, or if any lives are lost because these jerks didn't directly deal with this problem because they sent forth a bunch of. bunch of bureaucrats to deal with this problem, they should they should be hung from the highest
@@ -2634,7 +2634,7 @@ And, well, actually, yes, you have. You know, we've got all these problems facin
 We probably- You know, sir, we probably hired that gal to go sit on Gary Hart's lap, huh?
 
 [02:15:29] Caller 30:  
-Sir, you you shouldn't hold a man personally accountable for his personal characteristics. If he's doing a good job, you know, it doesn't matter what I do when I go home, as long as when I'm on the job, I do my best and I give my employee, employee or the-
+Sir, you shouldn't hold a man personally accountable for his personal characteristics. If he's doing a good job, you know, it doesn't matter what I do when I go home, as long as when I'm on the job, I do my best and I give my employee, employee or the-
 
 [02:15:47] Art Bell:  
 So it doesn't matter, a hundred women, a thousand women? Who cares? As long as he's doing a good job.

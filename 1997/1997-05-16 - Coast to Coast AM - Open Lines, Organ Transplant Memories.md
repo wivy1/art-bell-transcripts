@@ -151,7 +151,7 @@ That's true.
 Yeah.
 
 [00:18:41] Art Bell:  
-I did a little thing on that one time where we we ruminated about what was called the Canadian invasion plan.
+I did a little thing on that one time where we ruminated about what was called the Canadian invasion plan.
 
 [00:18:48] Caller 2:  
 Remember that.
@@ -304,7 +304,7 @@ Oh my god. Oh my god.
 And so I, yeah, I believe it. I. I don't know if that's the seat or if it's one of the seats, or one of maybe one of the access points, or maybe this has always been happening, but like you say with the quickening, maybe 20 years ago this was happening, but the mass consciousness was not able to become aware of this.
 
 [00:29:31] Art Bell:  
-Dead on. You are absolutely dead on. Thank you very much. Absolutely dead on. What do you, the rest of you, think about that? There is no question that we are affected by electromagnetic energy. We are, in essence, electrical beings. Neurons firing in our brains, impulses sent, for example, so that when we hurt ourselves or burn ourselves, we go out. Well, that's a little electrical signal that was sent. So, would electrical signals be affected by large, changing magnetic or electromagnetic fields? Yes, of course. And again, it translates right back to this incredible story. Could it be that our soul is perhaps even evenly somehow distributed in our entire body? You cannot rule out that possibility. And if that is true, then it gives weight to what 20/20 ran last night and and tells us something about the nature of the soul, doesn't it? Or is it some sort of stored genetic memory? I don't know. Fascinating. East of the Rockies, you're on the air. Hi.
+Dead on. You are absolutely dead on. Thank you very much. Absolutely dead on. What do you, the rest of you, think about that? There is no question that we are affected by electromagnetic energy. We are, in essence, electrical beings. Neurons firing in our brains, impulses sent, for example, so that when we hurt ourselves or burn ourselves, we go out. Well, that's a little electrical signal that was sent. So, would electrical signals be affected by large, changing magnetic or electromagnetic fields? Yes, of course. And again, it translates right back to this incredible story. Could it be that our soul is perhaps even evenly somehow distributed in our entire body? You cannot rule out that possibility. And if that is true, then it gives weight to what 20/20 ran last night and tells us something about the nature of the soul, doesn't it? Or is it some sort of stored genetic memory? I don't know. Fascinating. East of the Rockies, you're on the air. Hi.
 
 [00:31:01] Caller 5 (Steve):  
 Hello.
@@ -496,7 +496,7 @@ No, what what you're saying generally sounds correct. Yeah, I believe it.
 Yeah, and I was just kind of I don't know I'm just not really I don't know if our heart and lungs could have it would be interesting if they did that would certainly be interesting, but that that would be my take on it.
 
 [00:38:15] Art Bell:  
-Well, okay, thank you very much. What you said makes some sense, a lot of sense, actually. But what is particularly intriguing here is that we're dealing with a woman in her fifties who suddenly developed the cravings of a teenage boy. Boy, I mean, you you could not find a bigger difference to talk about. To point out the prospect of this possibility being true. So, what does this mean if true? Could it just have been some sort of hallucination or a subliminal Suggestion made to her psychologically. Sure, it could have been, or there could be really something to it. They apparently thought there was. West of the Rockies, you're on the air. Hi.
+Well, okay, thank you very much. What you said makes some sense, a lot of sense, actually. But what is particularly intriguing here is that we're dealing with a woman in her fifties who suddenly developed the cravings of a teenage boy. Boy, I mean, you could not find a bigger difference to talk about. To point out the prospect of this possibility being true. So, what does this mean if true? Could it just have been some sort of hallucination or a subliminal Suggestion made to her psychologically. Sure, it could have been, or there could be really something to it. They apparently thought there was. West of the Rockies, you're on the air. Hi.
 
 [00:39:11] Caller 7 (Marcus):  
 Good morning or evening, Art. This is Marcus in Portland. You're a pistol back in Bayan.
@@ -759,7 +759,7 @@ I don't know, sir. You called me.
 Huh.
 
 [00:58:18] Art Bell:  
-So you you tell me what's going on.
+So you tell me what's going on.
 
 [00:58:22] Caller 10:  
 The that red tide, you know, it's something, you know.
@@ -900,7 +900,7 @@ Well, hopefully, this teenage boy is now not stuck inside this 57-year-old woman
 Well, I don't know. She has his energy. That's a plus.
 
 [01:07:42] Art Bell:  
-Thank you very much for the call. Hopefully, you know he's not sort of in there bouncing around somehow or another. And as long as that's not the case, I guess it's all right. I don't know. It it really goes to these very deep questions about the nature of who we are. But it is certainly intriguing, isn't it? East of the Rockies, you're on the air. Hi.
+Thank you very much for the call. Hopefully, you know he's not sort of in there bouncing around somehow or another. And as long as that's not the case, I guess it's all right. I don't know. It really goes to these very deep questions about the nature of who we are. But it is certainly intriguing, isn't it? East of the Rockies, you're on the air. Hi.
 
 [01:08:07] Caller 13 (Stephen):  
 Oh,
@@ -1995,13 +1995,13 @@ Yes, sir.
 Okay.
 
 [02:04:00] Caller 26 (John):  
-And it it was going horizontal, straight
+And it was going horizontal, straight
 
 [02:04:04] Art Bell:  
 Line. Right.
 
 [02:04:05] Caller 26 (John):  
-And it took a little bit of a bend, and then it it stopped. And when it stopped, the trailing intense bright white light, it was like it caught up to the initial object and collected into a bright white. and I thought, well, it's a shooting star, but it stopped.
+And it took a little bit of a bend, and then it stopped. And when it stopped, the trailing intense bright white light, it was like it caught up to the initial object and collected into a bright white. and I thought, well, it's a shooting star, but it stopped.
 
 [02:04:28] Art Bell:  
 No shooting star.
@@ -2190,7 +2190,7 @@ Yeah, I wonder. Do you know anybody who had a pig valve or porcine valve replace
 Not personally, no.
 
 [02:11:48] Caller 27 (Juanita):  
-I I did, and it well, I didn't like the lady, so I can't say whether I didn't know her before, so I don't know if she had any.
+I did, and it well, I didn't like the lady, so I can't say whether I didn't know her before, so I don't know if she had any.
 
 [02:11:56] Art Bell:  
 You're not telling me that
@@ -2438,7 +2438,7 @@ All right, all right, sir.
 I would like to offer to be on the program some night.
 
 [02:26:17] Art Bell:  
-Well, you can offer. You can offer if you wish, but I, you know, on the face of it, you're beginning with something that is simply not true. You can't say there's one stick. There's not one stick of science, one shred of scientific evidence that evolution is true. There's all kinds of evidence that evolution is true. I'm sorry, your statement is simply totally inoperative. It may not be a conclusive done deal, but your statement that there's not one shred of evidence indicating that evolution is a fact is fatally ridiculous, absolutely ridiculous. So there would be no argument with you. You're accepting that as a matter of conviction, like a religion. So there would be no arguing with you. And with regard to the abortion, I'll simply refer you to what I said a little while ago. Even if it's one in a thousand, if a doctor told me that to continue with a birth would kill my wife, I'm telling you right now, there would be no choice. I would say, save my wife. And if you or anybody else got in my way, you'd have immediate physical problems. Do you understand? So I I don't begrudge you, sir, your belief system. But you try and get in the way of my wife's life, and yours won't be worth two cents if you follow me. Wildcard line, you're on the air. Hello,
+Well, you can offer. You can offer if you wish, but I, you know, on the face of it, you're beginning with something that is simply not true. You can't say there's one stick. There's not one stick of science, one shred of scientific evidence that evolution is true. There's all kinds of evidence that evolution is true. I'm sorry, your statement is simply totally inoperative. It may not be a conclusive done deal, but your statement that there's not one shred of evidence indicating that evolution is a fact is fatally ridiculous, absolutely ridiculous. So there would be no argument with you. You're accepting that as a matter of conviction, like a religion. So there would be no arguing with you. And with regard to the abortion, I'll simply refer you to what I said a little while ago. Even if it's one in a thousand, if a doctor told me that to continue with a birth would kill my wife, I'm telling you right now, there would be no choice. I would say, save my wife. And if you or anybody else got in my way, you'd have immediate physical problems. Do you understand? So I don't begrudge you, sir, your belief system. But you try and get in the way of my wife's life, and yours won't be worth two cents if you follow me. Wildcard line, you're on the air. Hello,
 
 [02:28:10] Caller 30 (Ten):  
 KQMS, Redding, California.
@@ -2678,7 +2678,7 @@ Hi, Margie.
 Is a definition of a pagan is one that does not believe in the traditional Christian beliefs.
 
 [02:33:36] Art Bell:  
-Ah, Margie, would you yell into your phone for us? I I heard that somebody who does not believe in traditional Christian beliefs. Well, I I wouldn't think of a Buddhist as a pagan,
+Ah, Margie, would you yell into your phone for us? I heard that somebody who does not believe in traditional Christian beliefs. Well, I I wouldn't think of a Buddhist as a pagan,
 
 [02:33:48] Caller 31 (Margie):  
 But the Christians do.
@@ -3053,7 +3053,7 @@ It really is the deal.
 Okay, well, I'll talk to you some other time. Thanks for taking my call.
 
 [02:47:33] Art Bell:  
-Thanks for calling. Take care. I I don't want to think about how big the show is getting. Hello, Art Bell. This is Dean from Venice. Are you familiar with the program content of ABC Nightline for Friday night? Yes, I am actually, Dean. This fax is to inform you of the topic. For those of you that did not see it, I believe you'll find it interesting, and hope you'll discuss it on your show. They covered alien life forms, mainly of microbiological and bacterial origin, they stated that a probe was sent to the moon before the Apollo mission. In that probe was a solar panel that an installation technician sneezed on. The bacteria left on the panel was launched to the moon. The probe stayed on the moon for two years in a zero oxygen, highly radioactive environment. When the Apollo NASA mission retrieved the probe, they discovered the bacteria to be alive and active. Scientists are concerned that bringing soil samples back from Mars could contain microbial life forms that are not killed by the harsh environment of space. They spoke about the very real possibility that these life forms could have serious negative impact on Earth. If you have seen this Nightline segment, I would like to hear your opinion and ask you to open the topic for discussion. Yeah, sure. Dean, by the way, thank you for the fax, Dean. I think that's pretty good evidence that such a thing is indeed possible, and that if we bring back material objects, rocks, whatever, such a thing could occur. However, bear in mind that the Earth is constantly being bombarded by meteorites of various size, many of which do not burn up in the atmosphere. One of which we now know contains microbial life from Mars. So, if that danger was real, then we should have already been infected by, and perhaps are infected by, and one day will be infected by something from somewhere else that doesn't quite burn up completely in the atmosphere. So, I would think the risk of bringing back something from Mars would be no bigger than we we experience as a general basis as meteorites reenter and make it. Just my thought. West of the Rockies, you're on the air. Hi.
+Thanks for calling. Take care. I don't want to think about how big the show is getting. Hello, Art Bell. This is Dean from Venice. Are you familiar with the program content of ABC Nightline for Friday night? Yes, I am actually, Dean. This fax is to inform you of the topic. For those of you that did not see it, I believe you'll find it interesting, and hope you'll discuss it on your show. They covered alien life forms, mainly of microbiological and bacterial origin, they stated that a probe was sent to the moon before the Apollo mission. In that probe was a solar panel that an installation technician sneezed on. The bacteria left on the panel was launched to the moon. The probe stayed on the moon for two years in a zero oxygen, highly radioactive environment. When the Apollo NASA mission retrieved the probe, they discovered the bacteria to be alive and active. Scientists are concerned that bringing soil samples back from Mars could contain microbial life forms that are not killed by the harsh environment of space. They spoke about the very real possibility that these life forms could have serious negative impact on Earth. If you have seen this Nightline segment, I would like to hear your opinion and ask you to open the topic for discussion. Yeah, sure. Dean, by the way, thank you for the fax, Dean. I think that's pretty good evidence that such a thing is indeed possible, and that if we bring back material objects, rocks, whatever, such a thing could occur. However, bear in mind that the Earth is constantly being bombarded by meteorites of various size, many of which do not burn up in the atmosphere. One of which we now know contains microbial life from Mars. So, if that danger was real, then we should have already been infected by, and perhaps are infected by, and one day will be infected by something from somewhere else that doesn't quite burn up completely in the atmosphere. So, I would think the risk of bringing back something from Mars would be no bigger than we experience as a general basis as meteorites reenter and make it. Just my thought. West of the Rockies, you're on the air. Hi.
 
 [02:50:26] Caller 34 (Joe):  
 Hey, Mel.

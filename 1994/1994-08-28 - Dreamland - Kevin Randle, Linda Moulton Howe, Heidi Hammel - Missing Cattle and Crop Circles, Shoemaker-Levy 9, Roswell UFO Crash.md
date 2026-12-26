@@ -718,7 +718,7 @@ So, what I'm saying is, we now have the documentation on our side. It's no longe
 What do you think movies like Roswell and books like your book will eventually produce?
 
 [00:57:27] Kevin Randle:  
-Well, what we're hoping is is the movie, because they followed as closely as they possibly could (keeping in mind it is a movie) the situation, it it opens that door to a lot of people who had never heard of Roswell. What is Roswell? Well, the movie tells you pretty much what it is. It doesn't tell you how detailed the information is. 
+Well, what we're hoping is is the movie, because they followed as closely as they possibly could (keeping in mind it is a movie) the situation, it opens that door to a lot of people who had never heard of Roswell. What is Roswell? Well, the movie tells you pretty much what it is. It doesn't tell you how detailed the information is. 
 
 Our book, because we were very careful in listing the sources, footnoting everything, giving a bibliography that has more than two hundred items in it, the list of organizations that participated in the investigation, provided us with information. All that information is detailed in the book, so that when someone comes into this new, they realize the level of investigation is not Don Schmitt and Kevin Randle, sensationalists, decided that they were going to blow Roswell up into something.
 
@@ -878,7 +878,7 @@ Right. Not necessarily face to face, but through radio astronomy, and they deter
 
 But we also understand that when they were attempting to hide things, the government, the military, the government representatives went in and threatened people. Frankie Rowe, who was twelve at the time, was told that if she ever talked about what she'd seen, she'd be taken out in the desert and she wouldn't come home. Glenn Dennis, the Roswell mortician, was told they would be picking his bones out of the sand. The Chaves County Sheriff was told that not only would he be killed, but the entire family would be eliminated. So there was a large number of civil rights violations that were involved in this as well. 
 
-And I just read a couple of interesting things that Ken Jeffries sent to me that dealt with the hiding of the fact that there may have been living American POWs left behind in Vietnam and Laos when the war ended in the early '70s, and and that was one of the questions that that came up. Why do they continue to hide this stuff? And Hodding Carter III, in an article that he did, said it it makes no sense to continue to classify stuff when when the Soviet Union has collapsed, that the Cold War has ended, and yet we continue to classify stuff and hold things that classified that clearly have no relevance in the world today.
+And I just read a couple of interesting things that Ken Jeffries sent to me that dealt with the hiding of the fact that there may have been living American POWs left behind in Vietnam and Laos when the war ended in the early '70s, and that was one of the questions that that came up. Why do they continue to hide this stuff? And Hodding Carter III, in an article that he did, said it it makes no sense to continue to classify stuff when when the Soviet Union has collapsed, that the Cold War has ended, and yet we continue to classify stuff and hold things that classified that clearly have no relevance in the world today.
 
 [01:09:30] Art Bell:  
 Why do you think we're doing that? Do you think it's just nobody makes a decision?
@@ -1532,7 +1532,7 @@ As and Barry Goldwater was a major general in the Air Force Reserve.
 Right.
 
 [01:50:25] Kevin Randle:  
-And and LeMay, of course, was a four star general and and told him he wasn't entitled to the information and LeMay could make that stick.
+And and LeMay, of course, was a four star general and told him he wasn't entitled to the information and LeMay could make that stick.
 
 [01:50:31] Caller 22:  
 Uh huh. Okay, I was aware of that.

@@ -2156,7 +2156,7 @@ got to do. I appreciate your show so much, and there was one other thing I wante
 What what what you got to do is just generally find somebody like me who doesn't give a damn.
 
 [03:06:35] Caller 39 (Paul):  
-Well, I know, I understand, but listen, if the people that are running the world are messing it up, and there's not doesn't seem to be a clear way. So if that is an alien ship, it's a damn good thing. If they're any better, but that's that's. I just wanted to say that too, and you know, what can you say? And this stuff has been going on for years, and it it hasn't been out in the public. But they always try to prevent you from finding ways to cure things because if you cure them, you know, with alternative medicine and the like, then they won't be able to sell you the new like anti-fat gene information.
+Well, I know, I understand, but listen, if the people that are running the world are messing it up, and there's not doesn't seem to be a clear way. So if that is an alien ship, it's a damn good thing. If they're any better, but that's that's. I just wanted to say that too, and you know, what can you say? And this stuff has been going on for years, and it hasn't been out in the public. But they always try to prevent you from finding ways to cure things because if you cure them, you know, with alternative medicine and the like, then they won't be able to sell you the new like anti-fat gene information.
 
 [03:07:14] Art Bell:  
 Well, you know

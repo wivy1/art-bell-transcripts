@@ -334,7 +334,7 @@ Yes,
 Those good feelings will evaporate very fast, and the American people will then start to blame their leader for it. And it doesn't matter who they are, whether they're Republicans or Democrats. They're giving themselves a free lunch, I think, in ignoring the kind of integrity misadventures of Mr. and Mrs. Clinton.
 
 [00:41:01] Art Bell:  
-All right, thank you. I - look, at one level, it doesn't matter. In other words, he's correct. As long as things are going well, money's in the pocket, people have jobs, the market is booming, things are going well. People just aren't going to pay attention. That's another factor and another reason this may not be resonating with the American people. But frankly, it's more than that. I mean, look at Nixon. Things were winding down. The war was ending, and things basically were on their way back to normal. And yet, Watergate did resonate, didn't it? Hard. Well, that hasn't happened with Filegate, not yet. Anyway, and the reason is because the American people have had their heads pounded into the sidewalk. Yes, by some in talk radio, by the press, by the people who just plain don't like Bill Clinton, and there have been so many times that the conservatives, in my opinion, have basically cried wolf, that the American people are just sort of yawning and not paying attention right now. And maybe I'm wrong about that, but I don't think so. I don't think so. So, in a kind of a strange way, the continuing pounding from the right on Clinton is now-it's gone so far that it's actually helping Clinton. That's what I believe. At any rate, we're going to break here at the top of the hour, and you think that over, and you you try and figure out for yourself whether that is right or wrong. And I would like to hear from you.
+All right, thank you. I - look, at one level, it doesn't matter. In other words, he's correct. As long as things are going well, money's in the pocket, people have jobs, the market is booming, things are going well. People just aren't going to pay attention. That's another factor and another reason this may not be resonating with the American people. But frankly, it's more than that. I mean, look at Nixon. Things were winding down. The war was ending, and things basically were on their way back to normal. And yet, Watergate did resonate, didn't it? Hard. Well, that hasn't happened with Filegate, not yet. Anyway, and the reason is because the American people have had their heads pounded into the sidewalk. Yes, by some in talk radio, by the press, by the people who just plain don't like Bill Clinton, and there have been so many times that the conservatives, in my opinion, have basically cried wolf, that the American people are just sort of yawning and not paying attention right now. And maybe I'm wrong about that, but I don't think so. I don't think so. So, in a kind of a strange way, the continuing pounding from the right on Clinton is now-it's gone so far that it's actually helping Clinton. That's what I believe. At any rate, we're going to break here at the top of the hour, and you think that over, and you try and figure out for yourself whether that is right or wrong. And I would like to hear from you.
 
 [00:43:41] Art Bell:  
 Good morning, everybody, and welcome again to WELI in New Haven, Connecticut. 960 on the dial, 5,000 nondirectional big ones. I suspect they cover a lot of that that country. And also KGFW AM in Kearney, Nebraska, 1340 on the dial. Good to have you with us.
@@ -905,7 +905,7 @@ Oh wow, he's cool. And one other thing, I want to ask. I remember a long time ag
 Oh yes.
 
 [01:14:49] Caller 15 (Lily):  
-And you you asked about people that had experiences with the see a story about seeing you know I guess their children before they were born or something.
+And you asked about people that had experiences with the see a story about seeing you know I guess their children before they were born or something.
 
 [01:14:58] Art Bell:  
 That's right. Yes.
@@ -1465,7 +1465,7 @@ Yeah, down here in the middle of town.
 Yes, sir.
 
 [01:45:40] Caller 23:  
-I was just making a point in '92 when Clinton got elected. Mm-hmm. bunch of people. I was in Birmingham at the time, and we had a march for the pro-life, and how they they just laughed. All the people were laughing at us because I, you guys, your cause is gone awry. You might as well just forget it and pray, you know. And then when I moved back up here to New England, I met a lot of people my age that in '92 were feeling very discouraged and talking about joining militia groups because of Clinton and them, and just it seemed like everything was just going to pot.
+I was just making a point in '92 when Clinton got elected. Mm-hmm. bunch of people. I was in Birmingham at the time, and we had a march for the pro-life, and how they just laughed. All the people were laughing at us because I, you guys, your cause is gone awry. You might as well just forget it and pray, you know. And then when I moved back up here to New England, I met a lot of people my age that in '92 were feeling very discouraged and talking about joining militia groups because of Clinton and them, and just it seemed like everything was just going to pot.
 
 [01:46:22] Art Bell:  
 Pot.
@@ -2252,7 +2252,7 @@ Maybe, maybe you will have.
 But I mean, first in Mesa.
 
 [02:16:55] Caller 38:  
-But first of all, as I understand it, you you cannot smoke on the street.
+But first of all, as I understand it, you cannot smoke on the street.
 
 [02:17:00] Art Bell:  
 Really.

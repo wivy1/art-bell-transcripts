@@ -167,7 +167,7 @@ Well, people in stressful situations, for example, at war,
 Yeah,
 
 [00:32:20] Art Bell:  
-Have been known to claim that they absolutely made themselves invisible. The enemy shooting everything in sight walked right past them in plain sight, and they weren't seen. And it may be, thank you, it may be that the human brain, under certain extreme conditions, is capable of almost anything, including invisibility. In other words, you you could be in such a an adrenaline driven state that if some sort of paranormal something were possible, that would be the moment. You could sure do it. You would be pouring every ounce of your adrenaline-driven brain into thinking yourself not to be seen, and you never know. Maybe occasionally it actually works. West of the Rockies, you're on the air. Good morning.
+Have been known to claim that they absolutely made themselves invisible. The enemy shooting everything in sight walked right past them in plain sight, and they weren't seen. And it may be, thank you, it may be that the human brain, under certain extreme conditions, is capable of almost anything, including invisibility. In other words, you could be in such a an adrenaline driven state that if some sort of paranormal something were possible, that would be the moment. You could sure do it. You would be pouring every ounce of your adrenaline-driven brain into thinking yourself not to be seen, and you never know. Maybe occasionally it actually works. West of the Rockies, you're on the air. Good morning.
 
 [00:33:15] Caller 4 (Kathleen):  
 Good morning, Art. This is Kathleen in Coeur d'Alene, Idaho.
@@ -389,7 +389,7 @@ Well, now your friend is a thinking guy. Okay. You know, if they've really got t
 The other thing, on a serious note, is I, you know, they've got all the calculations. It's going to reverse the poles. It's going to do this. It's going to do that. Yep. It may scare the bejesus out of everybody, only to find out that maybe six, seven out of ten people survive. And people like me that are a mile and a half from the Atlantic Ocean, you know, will be underwater. But maybe it won't be as bad. But it'll sure be sure be a revelation. People will got get religion, and it would really, you know, wreck us. It would almost look like the end days that you see in the Bible.
 
 [00:40:54] Art Bell:  
-And so, how do you think the majority of the population would would react? You you think they'd get religion?
+And so, how do you think the majority of the population would would react? You think they'd get religion?
 
 [00:41:00] Caller 6 (Larry):  
 It would be a mess because you forget it's not just our government. There's enough independent astronomers that this thing would leak, and it would be a problem. We, yes, I do think that people would have to move to a higher plane.
@@ -2286,7 +2286,7 @@ And of course, Nancy Lieder in the last few days. So we've had a number of guest
 Yeah, like you're like you're mentioning, like like when Ed Dames was talking about the shot from the bow or the flare from the sun. You know, I guess it would depend. Like maybe like one part of the world would get the. Of course, that that thing with the sun is different than a planet coming. But you know, of course, it's so crowded here. It's like L.A. Like everything's by car and.
 
 [02:12:29] Art Bell:  
-Yeah, I'm curious. The last time I was there in Bangkok, the air was totally obnoxious. You you just could barely breathe the air in downtown Bangkok.
+Yeah, I'm curious. The last time I was there in Bangkok, the air was totally obnoxious. You just could barely breathe the air in downtown Bangkok.
 
 [02:12:42] Caller 30 (Paul):  
 They have a new train and subway system that seems to have made things better. I haven't been here for about five years. I'm just on vacation, but it seems to me like the air's a lot better or a bit better.
@@ -2558,7 +2558,7 @@ Well, I did ask about that, and she did say she'd have a gun. And it seems like 
 I'd have at least what I already own.
 
 [02:22:19] Art Bell:  
-I see. There you are. So it it seems like one one truth that's coming out of tonight seems to be, even despite the nice attitude of that one girl, that if nine tenths of the people were to die in a tragedy of that sort, the tenth left would mostly kill each other. Now, what does that say about us?
+I see. There you are. So it seems like one one truth that's coming out of tonight seems to be, even despite the nice attitude of that one girl, that if nine tenths of the people were to die in a tragedy of that sort, the tenth left would mostly kill each other. Now, what does that say about us?
 
 [02:22:42] Caller 34 (Ray):  
 Oh, it kind of brings to mind that scene from Terminator Two where the kids are playing with guns, and they're pow pow pow, and the young star, the young John Connor, says, "We're not going to make it, are we?"
@@ -2918,7 +2918,7 @@ We'll try and leave it on the links page. All right.
 That would be really cool.
 
 [02:39:11] Art Bell:  
-All right, all right, you got it. Right now, it's under what's new, and you know, you can't keep things there forever. We should sort of use it as an instant, easy reference point for you to hit the website, and there it is. You know, what's new? First item, can't miss it. Even that, at that, you know, people do. They they miss it. It's amazing. West of the Rockies, you're on the air. Good morning.
+All right, all right, you got it. Right now, it's under what's new, and you know, you can't keep things there forever. We should sort of use it as an instant, easy reference point for you to hit the website, and there it is. You know, what's new? First item, can't miss it. Even that, at that, you know, people do. They miss it. It's amazing. West of the Rockies, you're on the air. Good morning.
 
 [02:39:32] Caller 39:  
 Yeah. All right, Bill.

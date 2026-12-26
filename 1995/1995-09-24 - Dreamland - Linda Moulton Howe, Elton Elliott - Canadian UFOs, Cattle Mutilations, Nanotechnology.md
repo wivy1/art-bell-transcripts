@@ -551,7 +551,7 @@ May be. It may be possible. It may be possible to create something like that. Th
 That's right.
 
 [00:44:31] Elton Elliott:  
-And some of his comments and some of the comments the viewers made about life and how special it is. And the question is, can we we create life? If you mean, could we create something that is small on the order of a virus or a bacteria?
+And some of his comments and some of the comments the viewers made about life and how special it is. And the question is, can we create life? If you mean, could we create something that is small on the order of a virus or a bacteria?
 
 [00:44:48] Art Bell:  
 No. I don't mean that.
@@ -1039,7 +1039,7 @@ The gray goo?
 Yeah.
 
 [01:14:42] Elton Elliott:  
-It's the notion that you create a that a machine accidentally runs amok and it it essentially takes oh let's say all carbon based life forms, strips them down to their essential atoms and just turns out goo.
+It's the notion that you create a that a machine accidentally runs amok and it essentially takes oh let's say all carbon based life forms, strips them down to their essential atoms and just turns out goo.
 
 [01:14:55] Art Bell:  
 So all of humanity.
@@ -1138,7 +1138,7 @@ Well, the fact of the matter is that
 I mean they've got to be able to manage us, right?
 
 [01:23:05] Elton Elliott:  
-That's right. That's right. And they may be they may be able to manage something like that, but they can't manage nanotechnology. It cannot. It it simply can't be stopped. Happening all around the world.
+That's right. That's right. And they may be they may be able to manage something like that, but they can't manage nanotechnology. It cannot. It simply can't be stopped. Happening all around the world.
 
 [01:23:17] Art Bell:  
 I sorrowfully agree with you. In a way, it's the genie's out. It's not going to be put back in the bottle. The trouble is, I've got this awful feeling they're far ahead of the private sector. I mean, I'm sure they've got labs working. Anything this powerful, anything this powerful, Elton, they're working on it hard. You know it.

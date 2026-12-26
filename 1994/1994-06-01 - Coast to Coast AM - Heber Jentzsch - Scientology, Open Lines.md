@@ -335,7 +335,7 @@ That's right.
 And if it is, then you could imagine the government not wanting anyone to know what that is.
 
 [00:39:39] Art Bell:  
-Of course, it it sounds like you lean toward that view.
+Of course, it sounds like you lean toward that view.
 
 [00:39:42] Heber Jentzsch:  
 Well, I'm terribly worried about it because I don't have an exact document on it. But you know, when I see these documents of disease after disease and targeting ethnic minorities in America for decimation and developing the weapons and spending who knows hundreds of millions of dollars to do it, it bothers me.
@@ -555,7 +555,7 @@ Standing San Diego.
 San Diego. All right.
 
 [01:01:44] Caller 5:  
-Yes, Reverend. Really, it seems like quite an attack on this gentleman from est. That I have no particular attachment or or feelings. It just seems like a great ad hominem attack. But my question is this: You seem to follow great causes, sort of sort of an all around church. You you rally on causes that most people could get attached to, the anti AMA kind of a thing, and the government chemical kind of a thing. Would you discuss any affiliation, present or past, and how you may have been affiliated or worked with Reverend Sun Myung Moon's Unification Church, known as the Moonies, and any charges of fraud that were charged against you for mind manipulation of people? Thank you. I'll take the answer.
+Yes, Reverend. Really, it seems like quite an attack on this gentleman from est. That I have no particular attachment or or feelings. It just seems like a great ad hominem attack. But my question is this: You seem to follow great causes, sort of sort of an all around church. You rally on causes that most people could get attached to, the anti AMA kind of a thing, and the government chemical kind of a thing. Would you discuss any affiliation, present or past, and how you may have been affiliated or worked with Reverend Sun Myung Moon's Unification Church, known as the Moonies, and any charges of fraud that were charged against you for mind manipulation of people? Thank you. I'll take the answer.
 
 [01:02:32] Art Bell:  
 All right. All right. Thank you. Affiliations with Reverend Moon. Yes.
@@ -833,7 +833,7 @@ Here's the, here's the strange thing. In California, here in Los Angeles, the sc
 
 And I think that, I mean, this is insane. I think that it's time for some morality to go back in the schools. We've turned it over to psychiatrists. They're a disaster. And I think the fact that it's time for people to have some morals. But again, you can't enforce it.
 
-And Mr. Hubbard wrote, by the way, a non-religious moral code which has basic principles of morals. And and by the way, that's had millions of copies of that around the world, translated in a lot of different languages. It's really become, I think, one of the most popular works of his writings.
+And Mr. Hubbard wrote, by the way, a non-religious moral code which has basic principles of morals. And by the way, that's had millions of copies of that around the world, translated in a lot of different languages. It's really become, I think, one of the most popular works of his writings.
 
 [01:19:32] Art Bell:  
 All right, Reverend, let's keep moving. Not a lot of time, but a lot of calls on the toll free line. You're on the air with Reverend Jentzsch. Where are you calling from, please? Hello there. Going once, going twice, three times gone. And on the first time caller line, you're on the air. Hello.
@@ -2436,7 +2436,7 @@ About a kid with chickenpox, but I didn't catch where it was.
 It was in Seattle allegedly, and the kid had it. I guess eating away. I think he said at his leg, but they performed surgery and stopped it.
 
 [02:41:17] Caller 33 (Will):  
-Okay, so now it it has spread into the United States. Now I heard that there was some cases in England and in Iceland.
+Okay, so now it has spread into the United States. Now I heard that there was some cases in England and in Iceland.
 
 [02:41:24] Art Bell:  
 Yes, but there is nothing to worry about. We have little clusters like this, and you know it occurs, and there's nothing to worry about.

@@ -322,7 +322,7 @@ Yeah.
 Pulls his tie off. He's Mister Casual, and he's claiming to be an outsider. I mean, look, I'm a pretty good conservative, but I laughed my butt off when I saw that. I mean, one day, folks, one day makes you an outsider.
 
 [00:34:10] Caller 5:  
-And one other thing, you you sound like him quite a bit. It would not take much for you to go say something say Bob Dole, and when I hear you say that, I crack up laughing. When I hear you mention his name,
+And one other thing, you sound like him quite a bit. It would not take much for you to go say something say Bob Dole, and when I hear you say that, I crack up laughing. When I hear you mention his name,
 
 [00:34:22] Art Bell:  
 Well, Art Bell would never do that.
@@ -724,7 +724,7 @@ Yeah. Oh, oh, Ed, Edgar Mitchell and Richard Hoagland. Yes. Yeah. While they wer
 Well, I think that's what Created the magic was the contrast of Hoagland, who is rapid fire. Yeah, he's a he's a laser machine gun man. Yeah, that's right. And Mitchell, who is, as you point out, plotting and very scientific and very careful with his words. It's like the rabbit in the hare, almost something like that. And yet, there was a meeting, a slow meshing of the minds that was magical to listen to.
 
 [00:47:40] Caller 11 (Mitch):  
-Oh, it was, it was. There was something about that, though. It it was almost frustrating to me. Let me let me see if you agree with my reading on this. I have a feeling that towards the end there, that Ed Mitchell was going towards spirits' action on matter. It wasn't actually said in those words. Yes, but I believe that that's where he was going with that.
+Oh, it was, it was. There was something about that, though. It was almost frustrating to me. Let me let me see if you agree with my reading on this. I have a feeling that towards the end there, that Ed Mitchell was going towards spirits' action on matter. It wasn't actually said in those words. Yes, but I believe that that's where he was going with that.
 
 [00:48:05] Art Bell:  
 Yes,
@@ -1003,7 +1003,7 @@ Well, we've got a whole different situation on our hands. If that's true,
 Yeah. So I don't know how this is going to turn out. It's almost like you know, what are we going to do? Just sit out here and and wait for them? But they don't want it to be another Waco.
 
 [00:58:46] Art Bell:  
-No, and I don't either. Thank you very much for the call. Look, they have not committed a capital crime or a potential capital crime at Waco. No matter how you feel about Waco, there were federal officers killed, people at the compound too. Here, nobody's been killed. There are children and women inside. However, however, if they are being forced to remain, then instead of a standoff, you really have a hostage situation, don't you? So that's going to change it. If this report is true, it's going to change it. And if the report came from Bo Grites, then I would be more inclined to believe it. Not because I'm a Bo Grites follower or fan necessarily, but because Bo Grites would tend, it seems to me, because of his own ideology, to not want to report such a thing. So it it gives it, in a sense, more credibility. And I. hope that it's not true. If it is, it really, really does change things. First time caller line, you're on the air. Hi.
+No, and I don't either. Thank you very much for the call. Look, they have not committed a capital crime or a potential capital crime at Waco. No matter how you feel about Waco, there were federal officers killed, people at the compound too. Here, nobody's been killed. There are children and women inside. However, however, if they are being forced to remain, then instead of a standoff, you really have a hostage situation, don't you? So that's going to change it. If this report is true, it's going to change it. And if the report came from Bo Grites, then I would be more inclined to believe it. Not because I'm a Bo Grites follower or fan necessarily, but because Bo Grites would tend, it seems to me, because of his own ideology, to not want to report such a thing. So it gives it, in a sense, more credibility. And I. hope that it's not true. If it is, it really, really does change things. First time caller line, you're on the air. Hi.
 
 [01:00:08] Caller 15 (Laurie):  
 Hi, Art.
@@ -1785,7 +1785,7 @@ Carburet. Correct, you got me
 There. those guys have been frozen cryogenically, and they're being kept at a special site at an oil company.
 
 [01:39:29] Caller 26 (War Dancer 492):  
-Are you sure it's not Area 51? Yeah, the quickening. Have you you ever watched Highlander the series?
+Are you sure it's not Area 51? Yeah, the quickening. Have you ever watched Highlander the series?
 
 [01:39:36] Art Bell:  
 You know I really have not. I'm of course aware of it.

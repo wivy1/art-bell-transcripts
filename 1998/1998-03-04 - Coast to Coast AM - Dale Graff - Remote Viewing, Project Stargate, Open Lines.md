@@ -1931,7 +1931,7 @@ Patrick Flanagan. From what area?
 Well, he lives, I think in Arizona. Anyways, he is the inventor of a machine called the Neurophone, which, theoretically, and with some speculative, what is the word? Proof. Anyways, it induces ESP and remote viewing and astral projection and that. In other
 
 [02:39:43] Art Bell:  
-words, in other words, it it puts you in some sort of altered state.
+words, in other words, it puts you in some sort of altered state.
 
 [02:39:47] Caller 12 (Kyle):  
 Like yeah, like elect electric electronic telepathy sort of.

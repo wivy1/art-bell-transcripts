@@ -361,7 +361,7 @@ He has been investigating a technology based on the work of Michael Faraday. Mic
 Okay.
 
 [00:25:12] Richard C. Hoagland:  
-Because what Faraday found, unlike what you are taught in every textbook everywhere in the world, from MIT to Milan, from Moscow to Minsk, is that you do not need to have the field of a magnet rotating relative to a conductor, a wire, in order to generate an electric current. What Faraday found, and what DePalma has spent 25 years trying to figure out and put to use as a practical power generation technology for so-called free energy. I hate that term because it's not free. It it demeans it to say it's free.
+Because what Faraday found, unlike what you are taught in every textbook everywhere in the world, from MIT to Milan, from Moscow to Minsk, is that you do not need to have the field of a magnet rotating relative to a conductor, a wire, in order to generate an electric current. What Faraday found, and what DePalma has spent 25 years trying to figure out and put to use as a practical power generation technology for so-called free energy. I hate that term because it's not free. It demeans it to say it's free.
 
 [00:25:53] Art Bell:  
 It makes it easy to criticize.
@@ -411,7 +411,7 @@ No, no, no. They're worried that if they got close to it, this wire would wrap i
 Well, I heard they didn't have enough fuel to get to it.
 
 [00:29:16] Richard C. Hoagland:  
-Well, that's not true. Not true. The reason is that well, it it depends on what it did after it cut loose, and that has to do back to the thrusters and the depleted fuel, you know, the nitrogen and all that. Apparently, it accelerated by its lonesome after it left the shuttle. You know, normally you'd think that it would be like a slingshot, where if I'm, you know, twirling a stone around and I let go of the rope, the stone will fly off at a tangent at a given velocity. Sure.
+Well, that's not true. Not true. The reason is that well, it depends on what it did after it cut loose, and that has to do back to the thrusters and the depleted fuel, you know, the nitrogen and all that. Apparently, it accelerated by its lonesome after it left the shuttle. You know, normally you'd think that it would be like a slingshot, where if I'm, you know, twirling a stone around and I let go of the rope, the stone will fly off at a tangent at a given velocity. Sure.
 
 Well, the normal separation rate of the satellite and the tether from the shuttle was supposed to be a few feet per second. Instead, we wound up with a situation where the separation rate of the shuttle and the tether and the satellite was 250 miles per hour.
 
@@ -431,7 +431,7 @@ Yeah. Now, what created the extra force? Well, I am strongly suspecting that's w
 A giant spike probably took out the computer.
 
 [00:30:27] Richard C. Hoagland:  
-Well, what it did is it it entered weird commands in the computer, which basically, like like someone going through a cataleptic fit.
+Well, what it did is it entered weird commands in the computer, which basically, like like someone going through a cataleptic fit.
 
 [00:30:34] Art Bell:  
 Yeah, of course.

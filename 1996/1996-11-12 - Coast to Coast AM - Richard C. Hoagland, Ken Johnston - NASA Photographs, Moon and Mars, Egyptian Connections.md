@@ -209,7 +209,7 @@ Okay, well I'm certainly not an expert in photography, but from what I understan
 Detail is masked.
 
 [00:26:40] Richard C. Hoagland:  
-And this again gets back to why this woman did not want the press, because we're talking about the focal point for the coverage of the entire mission, all gathered on one 100 by 50 foot strip of lawn, on a little you know piece of concrete located 6,135 feet from the launch pad, an hour before this thing was going up. So I'm standing there, toe to toe with this person who's getting progressively more angry and more insistent, and she's telling me things like, you know, well, if you don't take it down, I'm going to have to get the air force and they're going to eject you. So she she did. She went and she got an air force. Was it a colonel?
+And this again gets back to why this woman did not want the press, because we're talking about the focal point for the coverage of the entire mission, all gathered on one 100 by 50 foot strip of lawn, on a little you know piece of concrete located 6,135 feet from the launch pad, an hour before this thing was going up. So I'm standing there, toe to toe with this person who's getting progressively more angry and more insistent, and she's telling me things like, you know, well, if you don't take it down, I'm going to have to get the air force and they're going to eject you. So she did. She went and she got an air force. Was it a colonel?
 
 [00:27:19] Ken Johnston:  
 No, second lieutenant. Second lieutenant.
@@ -757,10 +757,10 @@ And then he closed his speech with the most remarkable phraseology. He said to t
 Layers.
 
 [01:32:41] Richard C. Hoagland:  
-There are places to go beyond belief. This is a man who walked on the moon, the first American to walk on the moon. Now, what you need to know about Neil Armstrong is there's a lot of rumors out there that Neil Armstrong is a Mason. Ken Johnston has been able to ascertain through his sources and his scholarship Unequivocally, that Neil Armstrong is not-I repeat, not a Mason. But this is where the story gets really interesting because Neil Armstrong, when he came home, was offered. Well, Ken, you you pick up the story.
+There are places to go beyond belief. This is a man who walked on the moon, the first American to walk on the moon. Now, what you need to know about Neil Armstrong is there's a lot of rumors out there that Neil Armstrong is a Mason. Ken Johnston has been able to ascertain through his sources and his scholarship Unequivocally, that Neil Armstrong is not-I repeat, not a Mason. But this is where the story gets really interesting because Neil Armstrong, when he came home, was offered. Well, Ken, you pick up the story.
 
 [01:33:11] Ken Johnston:  
-Okay, Neil Armstrong Jr. is is not a Mason. The Grand Lodge of Ohio put together a an award, a presentation for you know contributions that they they award Masons for good service, and they were prepared to present him with that, and he declined it and wanted to have nothing to do with it. My research went out a little further and found out that Neil Armstrong Jr. is a 32nd degree Mason. I thought he's a 33rd degree Mason.
+Okay, Neil Armstrong Jr. is is not a Mason. The Grand Lodge of Ohio put together a an award, a presentation for you know contributions that they award Masons for good service, and they were prepared to present him with that, and he declined it and wanted to have nothing to do with it. My research went out a little further and found out that Neil Armstrong Jr. is a 32nd degree Mason. I thought he's a 33rd degree Mason.
 
 [01:33:41] Art Bell:  
 Oh my!

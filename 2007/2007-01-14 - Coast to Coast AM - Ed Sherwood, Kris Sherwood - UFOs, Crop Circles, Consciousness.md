@@ -1255,7 +1255,7 @@ I don't know. I mean, I have a lot of questions about it. I mean, I've been unde
 Did it work?
 
 [02:16:16] Caller 18 (Stephen):  
-It did. It sure did. And it just you know, I just I find cigarettes. You know, I still think of them in a positive way, but I also think of them in a very negative way for some reason, and and you know I still had to fight it. I still get cravings, but but but it did work. And but anyway, you know I don't know. I think hypnosis causes people to imagine and and fantasize rather than.
+It did. It sure did. And it just you know, I just I find cigarettes. You know, I still think of them in a positive way, but I also think of them in a very negative way for some reason, and you know I still had to fight it. I still get cravings, but but but it did work. And but anyway, you know I don't know. I think hypnosis causes people to imagine and and fantasize rather than.
 
 [02:16:50] Art Bell:  
 No, there is a great there's a great debate about that. That you know the line and the way the line of questioning by the hypnotist is laid out can lead a person down a road of fantasy.
@@ -1492,7 +1492,7 @@ Hi, Art. You know what? You with JC? I want JC to understand that Jack Kevorkian
 Actually, they have no idea, sir, why cats purr.
 
 [02:29:41] Caller 24 (Jim):  
-I know that's why, and you know what? I believe me, Art. I know when that cat lay because she was 21 years old when she died. But but when she laid on my chest and worked better than any medicine that I ever had for my condition, she would purr, and that is sort of like we'll call it an ultrasonic. feeling; it it made me feel like a real person.
+I know that's why, and you know what? I believe me, Art. I know when that cat lay because she was 21 years old when she died. But but when she laid on my chest and worked better than any medicine that I ever had for my condition, she would purr, and that is sort of like we'll call it an ultrasonic. feeling; it made me feel like a real person.
 
 [02:30:05] Art Bell:  
 Actually, sir, I think there's science to back that up. I believe there is actual science to back that up. Now, when you pet a cat or a dog, or you allow a cat to purr with you, it has a healing effect. And then, of course, you mentioned, I believe, the Egyptians. Well, there's a saying that the Egyptians once worshipped cats, and cats have never forgotten that. West of the Rockies, you're on the air, Larry.

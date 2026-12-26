@@ -779,7 +779,7 @@ Right. Right.
 It won't stop in midair and decide. Oh, I'm going to go this way,
 
 [01:28:33] Art Bell:  
-Unless it it meets an equal and opposing force.
+Unless it meets an equal and opposing force.
 
 [01:28:36] Richard C. Hoagland:  
 Exactly. No. Yeah. And now, if it's a rocket and it has its own propulsion system, obviously it can maneuver, it can station keep, and all that. But you see a visible effect of rockets when you look at this video. When when you get to see it, you are going to be mind boggled. There are a series of linking objects at various rates that change their blink rates as they move back and forth across the field of view. The camera zooms in on some of them and then zooms back. They maneuver into frame at relatively high speed. They then decelerate in the frame and hang motionless behind the shuttle at some indeterminate distance, while the shuttle is moving in Earth orbit at five miles every second. A phenomena we call station keeping. Then the same object decides it's bored with doing this, and it literally stops dead in space. And the way you can tell this is that suddenly it's sharing the motion of the clouds behind the shuttle, and it's moving off into the distance as the clouds two hundred miles beneath are moving off toward the horizon.

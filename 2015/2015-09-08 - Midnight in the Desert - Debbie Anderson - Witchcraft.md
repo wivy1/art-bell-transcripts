@@ -2032,7 +2032,7 @@ Well,
 No.
 
 [02:04:08] Art Bell:  
-She has a job. She has a job to defend somebody, and that you've really got to understand that's what an attorney does. If they don't do it, the bar will go after him. You you present a zealous defense no matter what, and if you don't, you're not doing your job. Right.
+She has a job. She has a job to defend somebody, and that you've really got to understand that's what an attorney does. If they don't do it, the bar will go after him. You present a zealous defense no matter what, and if you don't, you're not doing your job. Right.
 
 [02:04:25] Debbie Anderson:  
 Exactly. I'm not doing my job, and I pride myself on doing my job well.
@@ -2263,7 +2263,7 @@ Hi.
 Art, I just wanted real quick tell you that I'm Marlene from Buffalo, and I'm the one that called you the first week you were on the air and I told you to surround yourself with white light.
 
 [02:16:19] Art Bell:  
-I I tried it.
+I tried it.
 
 [02:16:22] Caller 20 (Marlene):  
 So I just wanted to say that this is who I am now.

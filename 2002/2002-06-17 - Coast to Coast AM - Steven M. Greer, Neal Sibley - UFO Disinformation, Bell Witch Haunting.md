@@ -22,7 +22,7 @@ Yeah, that's that. It's a it's a it's a briefing paper and a white paper. And of
 Well, if you're in the defense industry, if you're building bombs and missiles and stuff like that, then you you probably what is it a billion dollars a day? I think we spend on our defense at a billion dollars with a B a day, and that's a whole lot of money. President Eisenhower told us to beware military industrial complex, and now we have enemies at the moment. But unless you have enemies, then you can't justify spending a billion dollars a day, can you?
 
 [00:05:52] Steven M. Greer:  
-Well, I think it's even more than that. I think it's an entire question of a paradigm. You know what we have found is that, and the reason I wrote this paper, cosmic deception, is that while of course we we know that there are UFOs that exist, we know that some of them are extraterrestrial. However, we also know that there are a number of them that are made by humans, and that they have been used in countermeasures or disinformation events that include the attempts to hoax extraterrestrial events that would appear frightening to people. And I think that one of the problems with this is that there is a trillion dollar a year, a global military and industrial laboratory complex that, for many decades, and and some of the classified information that that I have seen, have spoken of needing to create eventually an enemy out in space to justify the continued expansion of those resources, but also to control the way people react to the phenomenon. So it's a centralized and and fear and control sort of response to the problem. And I think this is a very very dangerous thing. And it's come to my attention that there will be an increasing effort to put that kind of information out into the public.
+Well, I think it's even more than that. I think it's an entire question of a paradigm. You know what we have found is that, and the reason I wrote this paper, cosmic deception, is that while of course we know that there are UFOs that exist, we know that some of them are extraterrestrial. However, we also know that there are a number of them that are made by humans, and that they have been used in countermeasures or disinformation events that include the attempts to hoax extraterrestrial events that would appear frightening to people. And I think that one of the problems with this is that there is a trillion dollar a year, a global military and industrial laboratory complex that, for many decades, and and some of the classified information that that I have seen, have spoken of needing to create eventually an enemy out in space to justify the continued expansion of those resources, but also to control the way people react to the phenomenon. So it's a centralized and and fear and control sort of response to the problem. And I think this is a very very dangerous thing. And it's come to my attention that there will be an increasing effort to put that kind of information out into the public.
 
 [00:07:06] Art Bell:  
 All right, but you know the bottom line of what you seem to be saying is you believe it's possible. And just straight out question: Do you believe it's possible the the military or some cabal or group within the government or above the government, whatever the case might be, actually would stage an event to scare the hell out of us and justify lots of money for space type weapons and fighting aliens and that kind of thing. Is that really the bottom line?
@@ -34,7 +34,7 @@ I think that's exactly what has been planned, and in fact, this is something tha
 Yeah, go ahead.
 
 [00:07:44] Steven M. Greer:  
-I began interviewing people as early as 1992 that had information on this particular plan, and as recently as a year or two ago, we had Wernher von Braun, the spokesperson, Dr. Carol Rosin, who was his spokesperson for Wernher von Braun for the last four years of his life, who said that he had specifically warned that there would be an attempt to do that after there was the period of the Cold War, that there would be a period of rogue states, and that would be followed by a global terrorism, a stage where we find ourselves today, and by the way, this testimony was acquired prior to 9/11, and that the Trump card that would be played would be a threat from space, and that there would be an attempt to hoax and and to frame a presence in outer space that would be a threat, so that we could justify a multi-trillion dollar, eventually a multi-trillion dollar buildup that would be a completely a ruse.
+I began interviewing people as early as 1992 that had information on this particular plan, and as recently as a year or two ago, we had Wernher von Braun, the spokesperson, Dr. Carol Rosin, who was his spokesperson for Wernher von Braun for the last four years of his life, who said that he had specifically warned that there would be an attempt to do that after there was the period of the Cold War, that there would be a period of rogue states, and that would be followed by a global terrorism, a stage where we find ourselves today, and by the way, this testimony was acquired prior to 9/11, and that the Trump card that would be played would be a threat from space, and that there would be an attempt to hoax and to frame a presence in outer space that would be a threat, so that we could justify a multi-trillion dollar, eventually a multi-trillion dollar buildup that would be a completely a ruse.
 
 [00:08:38] Art Bell:  
 Well, what would happen politically, do you think, Doctor? In other words, not only would it mean lots of good military spending for us, but it would affect the world as well. And if somebody wanted to, I don't know, begin to get the world together under some sort of centralized for some centralized purpose, wouldn't this hit that bill?
@@ -124,7 +124,7 @@ And of course, I've been exposed to plenty of that being in the position I'm in 
 No, on the other hand, if they were to announce that a military installation had been destroyed with saucer sightings, that there had been some kind of beam from a saucer, and they'd have to have photographs, and there would be destruction, and there probably would be death. Now that would mean that you would have to reach out and kill to create this deception. Do you think they would be prepared to go that far?
 
 [00:29:30] Steven M. Greer:  
-I think they've already have done this, and in fact, I'm quite certain of the of the fact that there's an arm of this group that that's extremely lethal. I I kind of half jokingly call it Murder Incorporated, that has without any doubt in my mind at all engaged in extreme behavior that up to and including the taking of life. I don't believe that this is something that that they would flinch at. You know, one of the things that I think the power that's derived here is the deception. If people can get to the bottom of what's going on, and unfortunately, it's not as neat and tidy as people are told when they when they look at this subject superficially. There are extraterrestrial events that take place, but there's also an enormous number of events that look extraterrestrial that I'm quite convinced are of man-made origin and are done so for deceptive purposes.
+I think they've already have done this, and in fact, I'm quite certain of the of the fact that there's an arm of this group that that's extremely lethal. I kind of half jokingly call it Murder Incorporated, that has without any doubt in my mind at all engaged in extreme behavior that up to and including the taking of life. I don't believe that this is something that that they would flinch at. You know, one of the things that I think the power that's derived here is the deception. If people can get to the bottom of what's going on, and unfortunately, it's not as neat and tidy as people are told when they when they look at this subject superficially. There are extraterrestrial events that take place, but there's also an enormous number of events that look extraterrestrial that I'm quite convinced are of man-made origin and are done so for deceptive purposes.
 
 [00:30:24] Art Bell:  
 Let me ask you a personal question, Doctor. My program is now the second largest program in terms of the numbers of affiliates of any program in the country, right next to Rush.
@@ -187,7 +187,7 @@ Imagine the danger to the national security.
 But imagine our biggest national security people sitting around a table, maybe with some scientific advisors or whatever, and as you pointed out yourself, these would be beings who cross, you know, more light years than we could even imagine, very quickly who could probably dispose of entire worlds, and you're sitting there making a decision to shoot one of these craft down. Now, you know, well, that'd be some conversation.
 
 [00:37:43] Steven M. Greer:  
-It is, but I think they know that they're essentially not hostile, and that this is the other point they they would like to see situations evolve where they could justify a conflict. And I think this is what is so dangerous. I mean, you you have to know that there are enormous vested interests, not only in terms of finances and funding, but in terms of worldview paradigm, a sort of a way of controlling the way things are through centralized, fear-oriented military control, as opposed to other more positive things. This is not in any way to slam the legitimate defense needs of the United States or other countries. Oh
+It is, but I think they know that they're essentially not hostile, and that this is the other point they they would like to see situations evolve where they could justify a conflict. And I think this is what is so dangerous. I mean, you have to know that there are enormous vested interests, not only in terms of finances and funding, but in terms of worldview paradigm, a sort of a way of controlling the way things are through centralized, fear-oriented military control, as opposed to other more positive things. This is not in any way to slam the legitimate defense needs of the United States or other countries. Oh
 
 [00:38:22] Art Bell:  
 No, fear is fear is great motivator. Look at what 9/11 has accomplished. And my God, it's slammed the economy. It's I can't even begin to detail all it's actually done, other than bring down the buildings and hit the Pentagon. It's stunned the entire nation.
@@ -469,7 +469,7 @@ It became nationwide known.
 It was national news?
 
 [00:57:54] Neal Sibley:  
-Yes, national news. They had an open house policy; anybody could come that wanted to come, and and they would, you know, not charge them to stay at the house and try to figure out what this was. And of course, at the same time, it took pressure off of them. Now, when this thing started talking, it it and it would physically attack people. I mean, it would attack Betsy Bell, and it would hit her so hard, slap her face that you could see the marks. She was only 12 years old. You could see the marks on her face, and and to drag her across the floor by her hair. So it was hideous to some, but yet to others, it was nice and it tended to. It was, it you know, this doesn't make any sense. It's obviously, you know, I'm looking at this from a biblical perspective. It's obviously a demonic spirit.
+Yes, national news. They had an open house policy; anybody could come that wanted to come, and they would, you know, not charge them to stay at the house and try to figure out what this was. And of course, at the same time, it took pressure off of them. Now, when this thing started talking, it it and it would physically attack people. I mean, it would attack Betsy Bell, and it would hit her so hard, slap her face that you could see the marks. She was only 12 years old. You could see the marks on her face, and and to drag her across the floor by her hair. So it was hideous to some, but yet to others, it was nice and it tended to. It was, it you know, this doesn't make any sense. It's obviously, you know, I'm looking at this from a biblical perspective. It's obviously a demonic spirit.
 
 [00:58:39] Art Bell:  
 Well,
@@ -537,7 +537,7 @@ Oh, great!
 Put that on me. A guy named Bell. Yeah, I wonder if I should be concerned. And you know, all the years that I've been doing this program, I've had references to the Bell Witch. People have mentioned it many times, but for some reason, I've never chosen to research what the Bell Witch really was all about. And I wonder why it's called Bell Witch.
 
 [01:01:11] Neal Sibley:  
-Well, this is why. When when it first appeared, or made its presence known, the slaves on the farm, the servants, they they labeled this a witch. Now I think that terminology is comparable to demon.
+Well, this is why. When when it first appeared, or made its presence known, the slaves on the farm, the servants, they labeled this a witch. Now I think that terminology is comparable to demon.
 
 [01:01:28] Art Bell:  
 Well, that was the terminology of the day. You said they were afraid of being called witches, right?
@@ -675,7 +675,7 @@ That's right.
 This is not feeding into the Bible the way it's supposed to fit.
 
 [01:09:17] Art Bell:  
-I tell you, I have interviewed people like the late Father Malachi Martin and other exorcists, and and this story does not fit into any of those molds at all.
+I tell you, I have interviewed people like the late Father Malachi Martin and other exorcists, and this story does not fit into any of those molds at all.
 
 [01:09:27] Neal Sibley:  
 No. Now, now, interesting though, John Bell Jr. He's he felt that this was similar though to in the book of Job in the Old Testament where God did allow Satan to attack. Don't ask me why. I'm not a Bible scholar, and but he allowed Satan himself to attack his servant Job, but Job, but he could not kill him. And Job, under this, you know, tremendous persecution, remained faithful to the Lord. Now, but anyhow, the only thing that they could parallel this to and make sense out of was for some reason God was allowing this to happen to this good man.
@@ -738,7 +738,7 @@ Yeah, I think I was selling farm at that time, but.
 Well, now that makes me begin to think that this has something to do with the Bell lineage. Why would it? Why would it? If it was on a mission from God, why would it?
 
 [01:12:43] Neal Sibley:  
-Now wait a minute. Let me say this much. It was, from a biblical perspective, this thing was simply the way I would explain this. It was a demon. It even acknowledged that it had- it was doomed for eternity to live in misery. It it had no chance of happiness.
+Now wait a minute. Let me say this much. It was, from a biblical perspective, this thing was simply the way I would explain this. It was a demon. It even acknowledged that it had- it was doomed for eternity to live in misery. It had no chance of happiness.
 
 [01:13:03] Art Bell:  
 Well, you would everybody would ask themselves why God would deal with a demon, but you know there are people in this country that believe that the U.S. government dealt with the mafia to get Castro. I'm not kidding. So dealing with the devil.
@@ -897,10 +897,10 @@ Well, anyhow, when it came back with John Bell Jr. stayed three months. It just 
 That's incredible.
 
 [01:19:35] Art Bell:  
-So when it... This thing, this thing just continues to exist. It it did whatever it did. It killed John Bell, but still. Well,
+So when it... This thing, this thing just continues to exist. It did whatever it did. It killed John Bell, but still. Well,
 
 [01:19:45] Neal Sibley:  
-Yeah, it it demonstrated incredible power during the original haunting. It would sort of what am I trying to say? It would
+Yeah, it demonstrated incredible power during the original haunting. It would sort of what am I trying to say? It would
 
 [01:19:55] Art Bell:  
 Manifest
@@ -1050,7 +1050,7 @@ Yes, pretty much. So this was not a happy spirit. So anyhow, but but it demonstr
 Well, it said that's what demons do, right? They they lie and they they lie and deceive, right?
 
 [01:28:53] Neal Sibley:  
-Now it it stated very clearly according to this thing said the dead do not talk, that a demon spirit could deceive you.
+Now it stated very clearly according to this thing said the dead do not talk, that a demon spirit could deceive you.
 
 [01:29:01] Art Bell:  
 The dead do not talk.
@@ -1086,7 +1086,7 @@ Now, the dead don't talk. It's a spirit. It's a demon spirit. Can deceive you, a
 Yeah.
 
 [01:30:03] Neal Sibley:  
-So anyhow, it it basically tries to win him over. and of course he John Bell Jr. absolutely wants nothing to do with this thing. Mm-hmm. And only after three months, it finally invited his best friend to come over, and it told him essentially that it would it was going to depart, and that it would return in seven years, to which add a hundred. That would have been 1935.
+So anyhow, it basically tries to win him over. and of course he John Bell Jr. absolutely wants nothing to do with this thing. Mm-hmm. And only after three months, it finally invited his best friend to come over, and it told him essentially that it would it was going to depart, and that it would return in seven years, to which add a hundred. That would have been 1935.
 
 [01:30:36] Art Bell:  
 Right.
@@ -1427,7 +1427,7 @@ So the point I'm getting at is, is that I have to. I realize when I'm starting t
 You couldn't end the story without a motive.
 
 [01:52:11] Neal Sibley:  
-No, I couldn't even write my script. I could not. I had to know the motive. It it wasn't going to work unless I knew the motive because when it came back.
+No, I couldn't even write my script. I could not. I had to know the motive. It wasn't going to work unless I knew the motive because when it came back.
 
 [01:52:23] Art Bell:  
 All right. Pretty soon you got to give us a motive, or I'm coming through this phone line and strangle you myself.
@@ -1712,7 +1712,7 @@ No, I'm telling you that we had a cane in our house and it was always. Well, I j
 So you really don't know, then?
 
 [02:09:25] Art Bell:  
-No, it it was supposed to be passed on to me, and you know, it. So, I don't know.
+No, it was supposed to be passed on to me, and you know, it. So, I don't know.
 
 [02:09:31] Neal Sibley:  
 So you'll need to do a little research, but I know where it's going. Anyhow,

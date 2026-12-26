@@ -2852,7 +2852,7 @@ Well, if I remember Richard, he said they designed a special film, and and that 
 Well, I can't remember what he said about that. But my take on all this is that it's probably cold on the moon all the time. And let me give give you some examples.
 
 [02:40:09] Art Bell:  
-Oh, it it surely is yes.
+Oh, it surely is yes.
 
 [02:40:12] Caller 32:  
 All the time.

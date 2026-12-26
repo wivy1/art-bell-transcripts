@@ -590,7 +590,7 @@ I don't know if I'd call it a growl. Yeah, I guess maybe it is. I can't even sim
 Art, I appreciated your response to the woman that just called, expounding her views on marriage. You were right on the money. However, further explanation is necessary to my way of thinking, first of all, I don't agree with same-sex marriages simply for the reason that it is not natural for anything or any human being to act in that manner. I do believe in God and am firm in the belief that Christ came to this earth and died for our sins. Having said that, I would like to state also the argument that marriage is not man-made or a man-made institution is not, in my opinion, correct. I've read the Bible front backs on several occasions. Don't recall ever seeing a marriage ceremony set down in there. I recall reading several of the specific do's and don'ts, along with the shoulds and shouldn'ts, and about the celebrations and gatherings observed by the people involved, but no specific ceremony have I ever seen written there. The only reason I mention all of this is now I'm writing it down. It feels somewhat trivial. I feel that people like the woman who was complaining about the sanctity of marriage with regard to this subject are really missing the mark by a mile. Wrong is wrong, and no ceremony or lack thereof is going to make it right. People search out the truth for themselves and stop relying on what people think. Well, I can't. This doesn't make sense. Ultimately, you are the only one responsible, Dan. So I'm not sure what Dan said there exactly. West of the Rockies, you're on the air. Good morning.
 
 [01:09:39] Caller 11:  
-Hi. I I have my own theory about what's causing the sperm count to drop.
+Hi. I have my own theory about what's causing the sperm count to drop.
 
 [01:09:43] Art Bell:  
 What do you think it is?
@@ -1206,7 +1206,7 @@ However, He did. I, you know, I don't think He just said, "Okay, let that planet
 Evolution.
 
 [01:32:58] Caller 18 (Alice):  
-Right. You you can bring evolution into this, and I can understand how they say evolution, and then-
+Right. You can bring evolution into this, and I can understand how they say evolution, and then-
 
 [01:33:04] Caller 17 (Anson):  
 Okay.
@@ -2128,7 +2128,7 @@ For example, if they have a child,
 Yes,
 
 [02:11:49] Caller 26 (Tim):  
-That child is going to be beneficial to that child and and therefore to society. Now, if a man and a man, for example, adopt a child, Yes, I think that should be their burden of proof to show that that will be beneficial to society.
+That child is going to be beneficial to that child and therefore to society. Now, if a man and a man, for example, adopt a child, Yes, I think that should be their burden of proof to show that that will be beneficial to society.
 
 [02:12:07] Art Bell:  
 Well, the burden of proof is only met by demonstration. In other words, by allowing them to adopt and then show they have raised a well-balanced contribution to society.
@@ -2161,7 +2161,7 @@ Well, I'm going with your premise here. Right. And I'm asking, what about the he
 I don't I don't think I don't think anybody's raising the child to I mean intentionally to kill somebody. If I mean if you can obviously show that I guess I don't see the point there. I don't.
 
 [02:13:32] Art Bell:  
-Well, all right. Listen, I've got to run. I'm sorry, but the point I think I do see. At least I I saw your premise, and you just couldn't figure out a way to answer what I said. You were suggesting that the burden of proof be on those who raise a child, and I was saying, well then, okay, fine. What about the heterosexuals who raise a child that doesn't turn out well? What should happen to them? We'll be back.
+Well, all right. Listen, I've got to run. I'm sorry, but the point I think I do see. At least I saw your premise, and you just couldn't figure out a way to answer what I said. You were suggesting that the burden of proof be on those who raise a child, and I was saying, well then, okay, fine. What about the heterosexuals who raise a child that doesn't turn out well? What should happen to them? We'll be back.
 
 [02:14:41] Art Bell:  
 Top of the morning, everybody. Here is a fax addressed to Alice in Wonderland. That would be Alice of the debate, I'm sure. Regarding caller Alice's statement about Christianity being for everyone, I was a Christian, and that God, little g, never paid the little never paid the least bit of attention to me. I also saw at a very young age what Christian dogma was doing to the world, beginning with Genesis, when God, little G, gave Adam the guy domination over the earth, etc., etc. Right? Well, Alice, Christianity is not for everyone. I'm a neo-pagan. I do not worship anything. Worship is for slaves. I have learned honor the earth, life, human beings, freedom and choice. I work with and enjoy the company of beings conveniently referred to as gods and goddesses, beings who have been in consciousness for millennia, who are non-human, non-physical, very wise, and willing to teach. Beings who have no need or desire to be worshipped. These are the same old ones of our pagan ancestors, and pagan means only from the countryside. 
@@ -2225,7 +2225,7 @@ I would say yes, it does. I would say yes, it does.
 Uh huh.
 
 [02:18:23] Caller 27 (Chuck):  
-Yes, it does. Because, plus, look at it from their point of view and from the point of the view of the society. Even though we've gone completely off of what I was curious about, but say two people do love each other. Okay, be they man, man, woman, woman, man, and woman, and somebody wants to take care of them. Fine. It's good that there's somebody out there who will take care of them, because it's better than having like a sick, decrepit person leeching off the state. Actually, I think it's nice to see that there would be people willing to do this for each other. It it warms the heart. Personally, I think that same-sex marriage. It's like no, thank you.
+Yes, it does. Because, plus, look at it from their point of view and from the point of the view of the society. Even though we've gone completely off of what I was curious about, but say two people do love each other. Okay, be they man, man, woman, woman, man, and woman, and somebody wants to take care of them. Fine. It's good that there's somebody out there who will take care of them, because it's better than having like a sick, decrepit person leeching off the state. Actually, I think it's nice to see that there would be people willing to do this for each other. It warms the heart. Personally, I think that same-sex marriage. It's like no, thank you.
 
 [02:18:59] Art Bell:  
 I know. I react to it the same way.
@@ -2436,7 +2436,7 @@ Up until it was politically now. First again, political soundness has nothing to
 Yes, sir.
 
 [02:29:26] Caller 29 (Mike):  
-We're being made to accept this. This is not normal. It is, it is, and it usually comes from emotional focus where somebody found something either with a woman or with their with their parents that they they focused on, and life and maturity went and passed them up while they focused on this thing.
+We're being made to accept this. This is not normal. It is, it is, and it usually comes from emotional focus where somebody found something either with a woman or with their with their parents that they focused on, and life and maturity went and passed them up while they focused on this thing.
 
 [02:29:43] Art Bell:  
 All right. Look, I appreciate your call, but I'm not sure that I entirely agree with you, and I think that the evidence is still not in. Period. On homosexuality, is it a mental illness? I don't know. Is there a physical difference that defines homosexuality? I don't know. There are studies out there right now that would lean towards saying that there is a physical difference, but they are controversial. They are not proven. We don't know one way or the other yet, medically, scientifically. Maybe we never will. I don't know. But I'm unwilling to make the judgment that it is a mental illness, and that the only change in definition has come as a result of political pressure. That's just not true. Some of it is scientific inquiry, and the last word on all of that is simply not in yet. That is the scientific truth. 

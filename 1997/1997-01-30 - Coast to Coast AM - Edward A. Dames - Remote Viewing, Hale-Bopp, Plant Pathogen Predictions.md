@@ -511,7 +511,7 @@ Right, now let's get down to the harder aspect of it, the one that I have addres
 We'd be perfectly willing to do that, but you have to make a decision what you would like first, Mr. Kramer, or or the perpetrator.
 
 [00:55:18] Ed Dames:  
-Again, we we are capacity constrained, and we do have an in-house project in addition to training scientists and engineers. And I'll tell you about that if you're interested.
+Again, we are capacity constrained, and we do have an in-house project in addition to training scientists and engineers. And I'll tell you about that if you're interested.
 
 [00:55:27] Art Bell:  
 Well, I'll let you decide on the priority.
@@ -784,7 +784,7 @@ They're not they're not human. That's all. That's about as as much as I can say 
 They're not human. I remember you predicting Ed a spiritual event, some massive event that would affect everybody. I guess Wormwood, if that's what it is, would qualify.
 
 [01:16:55] Ed Dames:  
-No, that's not it. It's something. This pathogen appears to run its course in about three years, and essentially, it it either becomes dormant or it's engineered to live out its lifespan the same way our lives are. We have a clock inside, and when the time's up, it's up. So humans are alive then, Earth seems to be seems to be replanted, and I won't go into that right now. We just we don't have a lot of indication what's happening there.
+No, that's not it. It's something. This pathogen appears to run its course in about three years, and essentially, it either becomes dormant or it's engineered to live out its lifespan the same way our lives are. We have a clock inside, and when the time's up, it's up. So humans are alive then, Earth seems to be seems to be replanted, and I won't go into that right now. We just we don't have a lot of indication what's happening there.
 
 [01:17:23] Art Bell:  
 Do you know offhand how many of us get plowed under?
@@ -1087,7 +1087,7 @@ It is. It is very horrible to see. But wouldn't it be more horrible to deny the 
 I know.
 
 [01:49:45] Ed Dames:  
-I understand. I would. I certainly would as a man of science. Had I not been ensconced in a top secret unit that did this kind of thing and and perfected it into a technology, but there are many others who are listening and wondering, and and when their relatives and their sons and daughters and parents start to learn remote viewing, and they all come up with the same information, you've got to sit back and and begin to wonder and begin to think about insurance, insurance policy in the form of food, because if everybody is correct, now it's not just Psi Tech speaking. Now it's a lot of people who are saying the same thing.
+I understand. I would. I certainly would as a man of science. Had I not been ensconced in a top secret unit that did this kind of thing and perfected it into a technology, but there are many others who are listening and wondering, and and when their relatives and their sons and daughters and parents start to learn remote viewing, and they all come up with the same information, you've got to sit back and begin to wonder and begin to think about insurance, insurance policy in the form of food, because if everybody is correct, now it's not just Psi Tech speaking. Now it's a lot of people who are saying the same thing.
 
 [01:50:23] Art Bell:  
 I remember you're telling me that you're going to leave.
@@ -1108,7 +1108,7 @@ Escape from L.A. I just recently saw that.
 I didn't see it, but I know about the movie.
 
 [01:50:35] Art Bell:  
-Ah, you you might want to see it. It it depicts a future for L.A. that sounds not far from what you're talking. Well, it is really, but it's pretty bleak, Ed. So we've got all the first signs now: the deformed frogs, the horrible weather, the jet stream down, all of that already underway. And that's just a precursor to what's going to occur after we pass through, what's left of the the trail of Hale-Bopp, then these.
+Ah, you might want to see it. It depicts a future for L.A. that sounds not far from what you're talking. Well, it is really, but it's pretty bleak, Ed. So we've got all the first signs now: the deformed frogs, the horrible weather, the jet stream down, all of that already underway. And that's just a precursor to what's going to occur after we pass through, what's left of the the trail of Hale-Bopp, then these.
 
 [01:51:09] Ed Dames:  
 Now, now Hale-Bopp itself will look very beautiful in the night sky. Don't get me wrong. The comet itself will be extraordinarily beautiful, but it is a harbinger of things. It's leaving something behind.
@@ -1480,7 +1480,7 @@ Yes, sir.
 I wanted to ask both of you if you're aware that Mr. Shramek happened to be on a worldwide Christian broadcast about two weeks prior to your Courtney Brown show, and that I don't know to call it a hoax or whatever, or his involvement with it, but that may you know help you if you intend to remote view the source of the whatever you want to call it.
 
 [02:12:31] Ed Dames:  
-Sir, when when we actually look a target a specific event or a thing, we go in with no preconceived notions to speak of. Now, as individuals, we may have ideas about what something is. For instance, I truly thought that TWA Flight 800 was was blown up by a bomb until I remote viewed it and saw that a part broke. So we can have predispositions consciously, but in the act of remote viewing, all that goes out. We we we shunt all our predispositions away. So even if we felt suspicious about someone or something, we adjudicate that in the in the process. The protocols shunt all our biases away, so it doesn't help us to have names or photos or things like that.
+Sir, when when we actually look a target a specific event or a thing, we go in with no preconceived notions to speak of. Now, as individuals, we may have ideas about what something is. For instance, I truly thought that TWA Flight 800 was was blown up by a bomb until I remote viewed it and saw that a part broke. So we can have predispositions consciously, but in the act of remote viewing, all that goes out. We shunt all our predispositions away. So even if we felt suspicious about someone or something, we adjudicate that in the in the process. The protocols shunt all our biases away, so it doesn't help us to have names or photos or things like that.
 
 [02:13:20] Caller 6 (Clyde):  
 I see. Well, since Shramek was involved there, I thought perhaps that would help you. Well,
@@ -1750,7 +1750,7 @@ Okay. Well, I just I didn't know if that would be a possibility, and the other w
 I know.
 
 [02:26:23] Caller 10:  
-Well, it it talks about how there is a law to life, like there's a law to everything else, like aerodynamics. There's a law to everything. Yes. We've denied this law of life, and humans have made enemies with the earth.
+Well, it talks about how there is a law to life, like there's a law to everything else, like aerodynamics. There's a law to everything. Yes. We've denied this law of life, and humans have made enemies with the earth.
 
 [02:26:35] Art Bell:  
 Well, I think that's about what Ed is saying, is
@@ -1957,7 +1957,7 @@ Hi, I'm Bill from Washington State, and I live on the Columbia River. So great. 
 All right. Good. I'm glad you asked, Ed.
 
 [02:35:00] Ed Dames:  
-Well, we used in the in the early days of the military team, we attempted to use astral projection or out of body acquisition of information. Remote viewing, technical remote viewing, specifically, we use our minds, we use our our unconscious mind, and we plug into a target as it exists as a pattern of information in sort of a collective unconscious or a global mind. Astral travel is something else. There's a there, and I I really don't know what it is. When it happens to you, it's very different. Although I cannot define it, one one experiences it's very different than remote viewing. You you you really do perceive as if your body is at the site, while in techno remote viewing you always know that it's just your mind. One takes the idea of their body to the site in techno remote viewing, but in astral travel you really feel like you're there. Other than that, I because I'm not familiar enough with it, I can't I can't I can't give you any further descriptions.
+Well, we used in the in the early days of the military team, we attempted to use astral projection or out of body acquisition of information. Remote viewing, technical remote viewing, specifically, we use our minds, we use our our unconscious mind, and we plug into a target as it exists as a pattern of information in sort of a collective unconscious or a global mind. Astral travel is something else. There's a there, and I I really don't know what it is. When it happens to you, it's very different. Although I cannot define it, one one experiences it's very different than remote viewing. You really do perceive as if your body is at the site, while in techno remote viewing you always know that it's just your mind. One takes the idea of their body to the site in techno remote viewing, but in astral travel you really feel like you're there. Other than that, I because I'm not familiar enough with it, I can't I can't I can't give you any further descriptions.
 
 [02:36:06] Art Bell:  
 Ed, as you know, over the years, and we've talked about this many times. You know, I've talked about the quickening. It's just a general observation of a non-remote viewer, me, a talk show host who listens to the news every day. Some might argue overexposed to it, but I really do see events accelerating without question in every category: geophysical, political, economic, social. Every single category, events are definitely quickening toward something. It's
@@ -1990,7 +1990,7 @@ Yeah, I'll get the radionics in a moment. The only experience that I and my team
 Angels block you?
 
 [02:38:42] Ed Dames:  
-Angels are real, and they can edit information. They can they can shunt you off and slide you off a target onto something else, and that's my experience with regard to radionics. There, it's a very interesting technology. It's a very if it is a technology at all? Whatever is there doesn't seem to be calibratable. It seems to differ. It has different standards from individual to individual. I attempted to utilize it in the military and to study it to see if it could be useful as a military tool in any number of areas. But we weren't able to calibrate it or to standardize its use. It it it was different from user to user, so it wasn't useful to us as a military tool.
+Angels are real, and they can edit information. They can they can shunt you off and slide you off a target onto something else, and that's my experience with regard to radionics. There, it's a very interesting technology. It's a very if it is a technology at all? Whatever is there doesn't seem to be calibratable. It seems to differ. It has different standards from individual to individual. I attempted to utilize it in the military and to study it to see if it could be useful as a military tool in any number of areas. But we weren't able to calibrate it or to standardize its use. It was different from user to user, so it wasn't useful to us as a military tool.
 
 [02:39:27] Caller 15:  
 Could it be very effective at times and other times not effective at all?
@@ -2068,7 +2068,7 @@ Call Art Bell, toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 e
 Is. All right. from Bellevue, Nebraska, Ed. The following: If this is to come to pass, what about the rainforests all over the world? They're a direct link to the weather around the world. And if they didn't exist, we here in the U.S. would not receive much rain. And without rain, the U.S. would be without water. And without water, nothing would grow.
 
 [02:44:36] Ed Dames:  
-That's exactly right. That's one of the reasons we're perceiving a barren earth because of that kind of quickening. That's when you when you talk about a quickening, there's a specific example of what we mean of an accelerating effects. The rainforests go. It affects all kinds of things. So it's a it's this pathogen, this plant pathogen, essentially a facilitator. It is something that starts the quickening, if you will, in terms of weather effects and and atmospherics.
+That's exactly right. That's one of the reasons we're perceiving a barren earth because of that kind of quickening. That's when you when you talk about a quickening, there's a specific example of what we mean of an accelerating effects. The rainforests go. It affects all kinds of things. So it's a it's this pathogen, this plant pathogen, essentially a facilitator. It is something that starts the quickening, if you will, in terms of weather effects and atmospherics.
 
 [02:45:13] Art Bell:  
 All right, first time caller line. You're on the air with Major Ed Dames and Art Bell. Good morning.
@@ -2230,7 +2230,7 @@ Hello, Art, Ned. Hi. Hi. I just wanted to make a little link here. you had Chris
 Well, I would think though it might thrive in ultraviolet, and I believe that's correct.
 
 [02:51:00] Ed Dames:  
-There's a lot of plants that thrive in high levels of UV, but most, unfortunately, most other life forms, including insect eggs, do not live on the below the surface of the leaves. They live on top. They they die, and that's why I say that this pathogen that's inbound will deliver the coup de grace because it takes out the things that are going to thrive. The rest of the food that we eat, it's eliminating the food supply for the disease. Disease being us.
+There's a lot of plants that thrive in high levels of UV, but most, unfortunately, most other life forms, including insect eggs, do not live on the below the surface of the leaves. They live on top. They die, and that's why I say that this pathogen that's inbound will deliver the coup de grace because it takes out the things that are going to thrive. The rest of the food that we eat, it's eliminating the food supply for the disease. Disease being us.
 
 [02:51:29] Art Bell:  
 Ah, the disease being us. First time caller line. You're on the air with Ed Dames. Hi.
@@ -2329,7 +2329,7 @@ It appears that, unfortunately, I did not want to believe this, nor did I for ma
 Wow!
 
 [02:59:23] Ed Dames:  
-But not from a pistol, from a device. How bizarre! That's sad because, of course, it it confirms that there was a conspiracy, and that possibly. Well, let's use a hypothetical example. Suppose why are the records sealed for ninety nine years? Suppose you're an FBI agent, and suppose hypothetically that that Hoover, J. Edgar Hoover, was was part of this conspiracy. You'd want the records sealed because you'd be ineffective as an agent, flashing that badge anywhere.
+But not from a pistol, from a device. How bizarre! That's sad because, of course, it confirms that there was a conspiracy, and that possibly. Well, let's use a hypothetical example. Suppose why are the records sealed for ninety nine years? Suppose you're an FBI agent, and suppose hypothetically that that Hoover, J. Edgar Hoover, was was part of this conspiracy. You'd want the records sealed because you'd be ineffective as an agent, flashing that badge anywhere.
 
 [02:59:55] Caller 23 (Joe):  
 Certainly.
@@ -2410,7 +2410,7 @@ The ones here on Earth, the ones we see every day.
 Which ones? There's... If you name a specific sighting, that's what we target. If you look at UFOs in general, there's all kinds of species.
 
 [03:07:03] Caller 25:  
-Right. That well, those are some of the most important questions that we have. Now I got another question. I just want to know if you could describe the inside of a UFO after I finish the second question. It it would seem to me that if you could remote view something, the first thing you would be remote viewing would be the well the UFOs here. I already said that. Okay, but you call it technically remote viewing, right?
+Right. That well, those are some of the most important questions that we have. Now I got another question. I just want to know if you could describe the inside of a UFO after I finish the second question. It would seem to me that if you could remote view something, the first thing you would be remote viewing would be the well the UFOs here. I already said that. Okay, but you call it technically remote viewing, right?
 
 [03:07:29] Ed Dames:  
 Technical remote viewing.
@@ -2470,7 +2470,7 @@ Thank you, Art. Thank you, Ed.
 All right, thank you.
 
 [03:09:28] Ed Dames:  
-And there's a lot of there are a lot of robotic or android types out there too. There's technologies, as you might guess, that are not human, but they they look human. But when you remote view them, you you perceive immediately that you're not dealing with you're dealing with a sentient machine that does not have a soul.
+And there's a lot of there are a lot of robotic or android types out there too. There's technologies, as you might guess, that are not human, but they they look human. But when you remote view them, you perceive immediately that you're not dealing with you're dealing with a sentient machine that does not have a soul.
 
 [03:09:49] Art Bell:  
 All right, Ed. With respect to what you said earlier about the plant pathogen, ah, gosh, particularly with this late news. If all of this would come to pass, Ed, 85% to pass on, 15% to linger

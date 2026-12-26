@@ -314,7 +314,7 @@ It's an impending storm that's on the horizon.
 Yes. As you mentioned, weather changes. Now I'm beginning to think the weather is changing. I'm not saying that some little Wizard of Oz behind a curtain is pulling levers. I don't know. Maybe it's environmental, but the weather does seem to be changing. So you build shelters. What kind of shelters?
 
 [00:34:38] Philip Hoag:  
-Well, most of the shelters that you know. Let me let me go back to square one here. I started out at a point that I was concerned about preparedness, and so the natural thing that I did, that a lot of your listeners out there will try and do, is I'm going to contact FEMA, the Federal Emergency Management Agency, and I'm going to see if they have any information on how to prepare. And so I did that ten, twelve, thirteen years ago, and they send you out these Xeroxes of 1960 brochures, and they were virtually worthless. There really wasn't any information there that was comprehensive, that was usable, that was in any way effective. So the scenario that they were using back in the '60s was the old doomsday scenario that if if we had a nuclear war, the Russians would fire off all their weapons and the U.S. would fire off all their weapons, and then you know the dust would settle, and then after 14 days, the radio radioactivity would decay to the point that we could all come out and start the new age, you know, rebuild civilization.
+Well, most of the shelters that you know. Let me let me go back to square one here. I started out at a point that I was concerned about preparedness, and so the natural thing that I did, that a lot of your listeners out there will try and do, is I'm going to contact FEMA, the Federal Emergency Management Agency, and I'm going to see if they have any information on how to prepare. And so I did that ten, twelve, thirteen years ago, and they send you out these Xeroxes of 1960 brochures, and they were virtually worthless. There really wasn't any information there that was comprehensive, that was usable, that was in any way effective. So the scenario that they were using back in the '60s was the old doomsday scenario that if we had a nuclear war, the Russians would fire off all their weapons and the U.S. would fire off all their weapons, and then you know the dust would settle, and then after 14 days, the radio radioactivity would decay to the point that we could all come out and start the new age, you know, rebuild civilization.
 
 [00:35:52] Art Bell:  
 Right.
@@ -398,7 +398,7 @@ I remember that.
 Yeah. And that people were pounding, "Let us in. Have you no mercy?" That's what would happen to you.
 
 [00:42:37] Philip Hoag:  
-Well, you know, I can talk about that. Number one, if you build a shelter, you you really need to consider the security factor because a shelter is a very vulnerable thing. I mean, you can make strong doors on it, but no matter how well you design your system, your air supply is is very vulnerable. When you're in a shelter, you're like being under the water with a snorkel, and so you know this is something you have to look at. And now, a lot of times when you make security preparations, people will accuse you of being anti-government.
+Well, you know, I can talk about that. Number one, if you build a shelter, you really need to consider the security factor because a shelter is a very vulnerable thing. I mean, you can make strong doors on it, but no matter how well you design your system, your air supply is is very vulnerable. When you're in a shelter, you're like being under the water with a snorkel, and so you know this is something you have to look at. And now, a lot of times when you make security preparations, people will accuse you of being anti-government.
 
 [00:43:14] Art Bell:  
 Yep.
@@ -743,7 +743,7 @@ Okay, now I go into that in great detail. I've got a very extensive chapter on f
 Sure.
 
 [01:10:52] Philip Hoag:  
-But you know the optimum thing is number ten steel number ten cans because when you open the can up, you just got a short-term amount of food supply, and you you haven't opened up a big five-gallon bucket. But it's not necessarily cost effective to do everything that way. They also make these metal, I think they're a four-gallon tin. I discuss all this in detail in the book, and I go into all the details on how you long-term preserve food, whether it's with CO2, with nitrogen, or diatomaceous earth, and there's a lot of options there, including what's called MREs. I cover that all in detail. The other thing is water. It's very difficult to store water for long periods of time.
+But you know the optimum thing is number ten steel number ten cans because when you open the can up, you just got a short-term amount of food supply, and you haven't opened up a big five-gallon bucket. But it's not necessarily cost effective to do everything that way. They also make these metal, I think they're a four-gallon tin. I discuss all this in detail in the book, and I go into all the details on how you long-term preserve food, whether it's with CO2, with nitrogen, or diatomaceous earth, and there's a lot of options there, including what's called MREs. I cover that all in detail. The other thing is water. It's very difficult to store water for long periods of time.
 
 [01:11:37] Art Bell:  
 Why?

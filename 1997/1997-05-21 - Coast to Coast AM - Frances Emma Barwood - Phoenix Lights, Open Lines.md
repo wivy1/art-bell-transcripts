@@ -188,7 +188,7 @@ Yeah. So it's been it, you know, it's kind of been just a total opposite philoso
 Right.
 
 [00:17:02] Frances Emma Barwood:  
-And there's a lot of people that feel that you know we need more laws and we need government to protect us, and you know, and I feel just the opposite. People need to take responsibility for their own actions. So you know, I'm I am not shy, and it it causes me some grief from time to time. But I sleep well.
+And there's a lot of people that feel that you know we need more laws and we need government to protect us, and you know, and I feel just the opposite. People need to take responsibility for their own actions. So you know, I'm I am not shy, and it causes me some grief from time to time. But I sleep well.
 
 [00:17:23] Art Bell:  
 I understand, and that's really what counts in the end. You've got to be able to sleep well, and I feel exactly the same way. I would describe myself as a fiscal conservative, politically somewhat of a mixture, with an awful lot of libertarian thrown in.
@@ -884,7 +884,7 @@ Good morning, everybody. I'm Art Bell. My guest is Phoenix Councilwoman Frances 
 I've done a few. When anybody asks me, I'll talk to anybody. So it's kind of it's been interesting. When I'm not on a show, I got blasted. Our attorney general seems to enjoy poking fun, and he has a talk show on Friday afternoons. And he really blasted me. His name is Grant Woods, and he gives out what he calls Woody's to whatever he feels, you know, like he feels like making fun of. And I was nominated by him, and it was interesting.
 
 [01:04:29] Art Bell:  
-It's such an easy, cheap shot to make. I take them all the time, but I I think, Frances, that for example, Gallup polls taken recently show that the greater percentage of the American public happens to be on your side. Now you're being very conservative in the way you're approaching this request for an investigation, and I must tell you, and whatever his name is, should take this into consideration, that more Americans than not believe something real is going on, and they're not chuckling, and it's showing up in every Gallup poll. So you know, some of your colleagues perhaps would be wise to read the polls, which politicians normally do, before acting and opening mouth and engaging. You know.
+It's such an easy, cheap shot to make. I take them all the time, but I think, Frances, that for example, Gallup polls taken recently show that the greater percentage of the American public happens to be on your side. Now you're being very conservative in the way you're approaching this request for an investigation, and I must tell you, and whatever his name is, should take this into consideration, that more Americans than not believe something real is going on, and they're not chuckling, and it's showing up in every Gallup poll. So you know, some of your colleagues perhaps would be wise to read the polls, which politicians normally do, before acting and opening mouth and engaging. You know.
 
 [01:05:18] Frances Emma Barwood:  
 Well, I don't read the polls, so I guess I'm kind of guilty of that myself.
@@ -2336,7 +2336,7 @@ For those weapons to be activated requires a code, requires concurrence of anoth
 Well, in the event, another issue.
 
 [02:30:22] Art Bell:  
-That doesn't lessen the tremendous responsibility she has. It it is tremendous. There's no question about it.
+That doesn't lessen the tremendous responsibility she has. It is tremendous. There's no question about it.
 
 [02:30:30] Caller 22:  
 Right, but taking this one step further, then let's say that she does end up going and getting off on an honorable discharge at taxpayer expense.
@@ -2387,7 +2387,7 @@ She well, she's in Eastern Canada, and she acquired her own information through 
 I caught an article a few days ago in a weekly paper here about you know cannibalism, and so I thought maybe that's what you basically were talking about.
 
 [02:34:30] Art Bell:  
-It was called her book is called Food Pets Die For. Rendering. Rendering, and basically it it suggests that that pets are used as pet food.
+It was called her book is called Food Pets Die For. Rendering. Rendering, and basically it suggests that that pets are used as pet food.
 
 [02:34:48] Caller 23 (Kathy):  
 Yeah.

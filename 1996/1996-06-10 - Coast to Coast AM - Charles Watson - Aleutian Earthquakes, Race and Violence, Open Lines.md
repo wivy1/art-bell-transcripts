@@ -21,7 +21,7 @@ I suspect there are probably a few. Yeah.
 Yeah.
 
 [00:04:55] Art Bell:  
-Nevertheless, it it makes for good radio. And when somebody really enjoys what they do, I do, and I know you do, and so what the hell's going on in the Aleutians?
+Nevertheless, it makes for good radio. And when somebody really enjoys what they do, I do, and I know you do, and so what the hell's going on in the Aleutians?
 
 [00:05:06] Charles Watson:  
 It's come unglued, Art. This is a this is a major quake. The USGS and Harvard just released the moment magnitude for this quake to be 7.9.
@@ -36,7 +36,7 @@ Yeah, so they upped it a few points from the 7.7 they released earlier. Huh. So 
 Let's. Not everybody knows where the Aleutians are. Where are the Aleutians?
 
 [00:05:32] Charles Watson:  
-The Aleutians are a string of islands that stretch between Alaska and the Kamchatka Peninsula and on eastern Russia. The Bering Sea on one side and the Pacific Ocean on the other. It's where the the Pacific plate is being forced under the the North American plate rather brutally, and every now and again it it sticks and jars and spits and sputters and then finally it just goes.
+The Aleutians are a string of islands that stretch between Alaska and the Kamchatka Peninsula and on eastern Russia. The Bering Sea on one side and the Pacific Ocean on the other. It's where the the Pacific plate is being forced under the the North American plate rather brutally, and every now and again it sticks and jars and spits and sputters and then finally it just goes.
 
 [00:06:00] Art Bell:  
 Well. Now and again is now.
@@ -114,7 +114,7 @@ Well, there's been thousands so far.
 Thousands.
 
 [00:09:00] Charles Watson:  
-Yeah, thousands, and these these range from little magnitudes to magnitudes. The largest aftershock was seven oh seven point two. I don't have a moment magnitude for that one yet, but it it occurred about 12 hours after the initial jolt, and yeah, that's. There hasn't been any six point oh's yet, so it's been about a dozen, maybe a little little more than a dozen fives, about four or five dozen fours. It's when when earthquakes aftershock sequences happen this fast, it's tough to get reliable information.
+Yeah, thousands, and these these range from little magnitudes to magnitudes. The largest aftershock was seven oh seven point two. I don't have a moment magnitude for that one yet, but it occurred about 12 hours after the initial jolt, and yeah, that's. There hasn't been any six point oh's yet, so it's been about a dozen, maybe a little little more than a dozen fives, about four or five dozen fours. It's when when earthquakes aftershock sequences happen this fast, it's tough to get reliable information.
 
 [00:09:38] Art Bell:  
 Are there any research centers out there? You know, sort of isolated military outposts or anything at all there?
@@ -162,7 +162,7 @@ Okay. In January, there were ten quakes measuring six point zero or larger. Okay
 But when you track them this way, can you discern any pattern? Is there any pattern as far back as you can look? I don't know how far back you can you can look, but is there a discernible pattern?
 
 [00:11:39] Charles Watson:  
-Oh yeah. Oh well, following April and May, I can say that definitely we're in an upswing of seismicity. It's there. There are things happening now that it's mind-boggling, and this this is what like happened in 1995 when we had the most six point zeros ever recorded during a year, and we we got 192, and I know I left a couple of them out, and there could be over 200 of them once all the final analyses are done.
+Oh yeah. Oh well, following April and May, I can say that definitely we're in an upswing of seismicity. It's there. There are things happening now that it's mind-boggling, and this this is what like happened in 1995 when we had the most six point zeros ever recorded during a year, and we got 192, and I know I left a couple of them out, and there could be over 200 of them once all the final analyses are done.
 
 [00:12:09] Art Bell:  
 Yikes!
@@ -204,7 +204,7 @@ And so it's actually it's really seismically it's somewhat doing its normal thin
 Someone sent me. Oh, I know what it was. I remember now. Somebody sent me a piece of email that said the Hayward fault, which is normally just sort of sludging along at a slow pace, has been lunging. Do you hear anything about that?
 
 [00:14:49] Charles Watson:  
-Yeah, there was there was a creep meter, and creep meters are they measure the soil displacement across the fault. You know what's happening in the near surface, the real you know, like 10 meters or so, Thirty top thirty feet, and usually this moves right after rainstorms. You know, you you wet the ground; the ground gets wet, and then the friction gives way, and it kind of surges maybe a centimeter or two.
+Yeah, there was there was a creep meter, and creep meters are they measure the soil displacement across the fault. You know what's happening in the near surface, the real you know, like 10 meters or so, Thirty top thirty feet, and usually this moves right after rainstorms. You know, you wet the ground; the ground gets wet, and then the friction gives way, and it kind of surges maybe a centimeter or two.
 
 [00:15:13] Art Bell:  
 Sure,
@@ -228,7 +228,7 @@ Well, personally, I-I look at that and I-I go, well, that's different than what 
 Yes,
 
 [00:16:44] Charles Watson:  
-It it kind of relieved the strain and along the the Hayward Fault, and and so that it just didn't all the creep stopped all the all the micro earthquakes slowed down, but they're saying now that perhaps that shadow has kind of gone away, and you know we can expect to start seeing increased seismicity in that direction again.
+It kind of relieved the strain and along the the Hayward Fault, and and so that it just didn't all the creep stopped all the all the micro earthquakes slowed down, but they're saying now that perhaps that shadow has kind of gone away, and you know we can expect to start seeing increased seismicity in that direction again.
 
 [00:17:06] Charles Watson:  
 Yeah. Yeah. All right. And the Calaveras Fault, which is you know another offshoot of the Hayward, just a little bit to the east, is a another one of equally high importance, it's got just as long a rupture, possible rupture zone, and it's cut through towns like Danville, Pleasanton, San Jose. I mean, some areas which are heavily populated.
@@ -300,7 +300,7 @@ Here we go again. I'm going to give you an opportunity to ask Charles Watson, co
 Yes, I am.
 
 [00:21:12] Art Bell:  
-Okay. So, you you would not care then to try your predictive powers, I take it, and tell us where or what you expect from here with this. In other words, more in the islands? Will it move around the Ring of Fire? What do you think?
+Okay. So, you would not care then to try your predictive powers, I take it, and tell us where or what you expect from here with this. In other words, more in the islands? Will it move around the Ring of Fire? What do you think?
 
 [00:21:30] Charles Watson:  
 Well, you know, one of the good things about being in the public eye, like I am, is that I try not to do the predicting thing. What I try to-I leave that up to Gordon and you know some other people. And but what I do is I just kind of keep track of everything for everybody, and so that we, what I've been doing is just putting together one of the best archive resources around for earthquakes. It's the only private or corporate kind of thing that we've got going besides USGS. And some people, what I do is I kind of review everything a little bit more, you know, kind of gather information from a lot of different sources.
@@ -315,7 +315,7 @@ Yeah.
 I I get information from you, boom, just like that. Oh, by the way, this Aleutian quake, how deep was it?
 
 [00:22:23] Charles Watson:  
-Well, there have been two estimates, both of which are really shallow. USGS put it at about 6 kilometers. Thrusting kind of earthquake, that's really shallow. I can't see those boys on a deck, you know, standing on their feet. So, but the the Harvard group put it at about 24 kilometers, which probably may be more realistic. Anyway, it it ruptured 100 miles. Okay.
+Well, there have been two estimates, both of which are really shallow. USGS put it at about 6 kilometers. Thrusting kind of earthquake, that's really shallow. I can't see those boys on a deck, you know, standing on their feet. So, but the the Harvard group put it at about 24 kilometers, which probably may be more realistic. Anyway, it ruptured 100 miles. Okay.
 
 [00:22:50] Art Bell:  
 Wow.
@@ -369,7 +369,7 @@ Yeah. One of the things that's really interesting is that it re ruptured the sam
 Is this, if Charles, if you go way back, is this because the continents were connected and they're pulling apart, or what's the big picture?
 
 [00:25:25] Charles Watson:  
-Well, the big picture is that the Pacific Plate is just moving northward, just like it's moving northward off the coast of California and northern or central North America. It's moving northward and displacing rocks and pushing. So it's got to butt up against something. And what it has is the North America plate kind of just sticks out across the Bering Sea and kind of wraps around towards Siberia and down into Japan. And the Pacific plate is just it's being forced underneath the North American plate. And right in the Andreanof Islands, something happens to the plate. It doesn't go down smoothly. There's a very strange transition in which it it dives very shallowly and then it steepens up real real radically. And there's a lot of seismicity related to that real steepening area.
+Well, the big picture is that the Pacific Plate is just moving northward, just like it's moving northward off the coast of California and northern or central North America. It's moving northward and displacing rocks and pushing. So it's got to butt up against something. And what it has is the North America plate kind of just sticks out across the Bering Sea and kind of wraps around towards Siberia and down into Japan. And the Pacific plate is just it's being forced underneath the North American plate. And right in the Andreanof Islands, something happens to the plate. It doesn't go down smoothly. There's a very strange transition in which it dives very shallowly and then it steepens up real real radically. And there's a lot of seismicity related to that real steepening area.
 
 [00:26:16] Art Bell:  
 All right, let's give it a try. West of the Rockies, you're on the air. Where are you calling from, please?
@@ -402,7 +402,7 @@ Yeah. Well, I I haven't heard from my buddies about volcanoes doing anything unu
 We had gotten some tsunami warnings here in Kodiak, but they had all been canceled. Luckily, so it didn't generate a very big wave, about a two footer over there around Adak or so.
 
 [00:27:27] Charles Watson:  
-That's right, right, and it it really dissipated quickly.
+That's right, right, and it really dissipated quickly.
 
 [00:27:31] Caller 1:  
 Yep. So we were lucky this time, but have to wait and see what happens.
@@ -594,13 +594,13 @@ I guess is because it's really it's happening now. This is what's going on, and 
 Yeah, when it when it goes quiet and it stays quiet for a long time in a particular area, is there more reason to be then concerned? Do you think? Is that a reasonable assumption?
 
 [00:37:11] Charles Watson:  
-Yeah, yeah. Standard plate tectonic says that the plates are in constant motion, and so that you always have these plates that are moving, and they have to relieve the strain of you know because some you know they they bind and they they don't quite move and they build up strain and then they go, and so that process of building strain is always going on. Places like Parkfield or famous place called San Juan Bautista along the San Andreas Fault.
+Yeah, yeah. Standard plate tectonic says that the plates are in constant motion, and so that you always have these plates that are moving, and they have to relieve the strain of you know because some you know they bind and they they don't quite move and they build up strain and then they go, and so that process of building strain is always going on. Places like Parkfield or famous place called San Juan Bautista along the San Andreas Fault.
 
 [00:37:42] Art Bell:  
 I know where it is. Yes,
 
 [00:37:43] Charles Watson:  
-They they have active creep in which they get you know a few dozen you know ones, twos, and threes each week. We've got a newspaper down there that we we submit a Seismo-Watch graphic to, and it's really exciting.
+They they have active creep in which they get you know a few dozen you know ones, twos, and threes each week. We've got a newspaper down there that we submit a Seismo-Watch graphic to, and it's really exciting.
 
 [00:37:58] Art Bell:  
 All right, listen, we've got to get going. And now I will get back to you as events dictate. This is very interesting in the Aleutians, though, Charles. I want to thank you for coming on. Tell people how to get involved with your fax setup. I love that.
@@ -678,7 +678,7 @@ You acknowledge then? You acknowledge he's?
 No, I'm not acknowledging, but I'm telling you a fact of political life today.
 
 [00:54:44] Art Bell:  
-Well, you you did everything, but if you read between the lines there, with the sound of your voice, it doesn't matter that he's a liar. You are therefore admitting or acknowledging that he is a liar, but it doesn't matter.
+Well, you did everything, but if you read between the lines there, with the sound of your voice, it doesn't matter that he's a liar. You are therefore admitting or acknowledging that he is a liar, but it doesn't matter.
 
 [00:54:54] Caller 3 (Doc):  
 Show me a politician that doesn't lie, and and so the American people understand that, but the thing of it is, there is absolutely no evidence that they used it. Just like Leon Panetta said, they didn't use it for anything, and that's the bottom line. And Republicans are trying to waste our tax dollars by holding these hearings, because, like you said, 82% of the American people are the same or better off than they were 4 years ago. Republicans know that, so the only way they think they can beat Clinton is throw this mud, but it's not going to work. So, you know, the Republicans should come out with some better ideas and try to outsell Clinton on those ideas. That's the only way they can beat Clinton. I have enough brains to tell them that. But anyhow, as far as these church fires go,
@@ -1417,7 +1417,7 @@ I mean, you're the one who started out with an I'm a Christian identity person. 
 Yes, I am. Even a skinhead. I'm a white separatist.
 
 [01:26:25] Art Bell:  
-Well, now wait a minute. Now you you moved away from that one pretty quick. Either you are a white supremacist, which means you believe the white race is supreme.
+Well, now wait a minute. Now you moved away from that one pretty quick. Either you are a white supremacist, which means you believe the white race is supreme.
 
 [01:26:35] Caller 12 (Jeff):  
 Well, I feel if I move myself away from all non-whites, then who do I have to be superior over? So therefore, I'm a white separatist.
@@ -1633,7 +1633,7 @@ Yeah, yeah, matchstick. I mean,
 I Know
 
 [01:35:03] Caller 15 (Eric):  
-It was really weird because I was going through there, and there's all these houses that are just torn to bits, and they got like State Farm, and then their like address on there because so many you know adjusters coming out or whatever and looking at it. It was just kind of a weird comment on or just a weird sight to see something like that, and just an amazing thing. It was like a vacuum cleaner had gone through there and hit it, and and I had been gone for a while. I hadn't listened to you or whatever, but it was just an amazing thing to see the forces of nature.
+It was really weird because I was going through there, and there's all these houses that are just torn to bits, and they got like State Farm, and then their like address on there because so many you know adjusters coming out or whatever and looking at it. It was just kind of a weird comment on or just a weird sight to see something like that, and just an amazing thing. It was like a vacuum cleaner had gone through there and hit it, and I had been gone for a while. I hadn't listened to you or whatever, but it was just an amazing thing to see the forces of nature.
 
 [01:35:36] Art Bell:  
 I was about to say that Mother Nature is amazing, and tornadoes are an amazing part of Mother Nature, and we unusually have most of the world's tornadoes right here.
@@ -1792,7 +1792,7 @@ Us knew about it.
 Yeah, it's better than thinking you're about to become a volcano.
 
 [01:44:30] Caller 17 (Ralph):  
-Correct. And I just wanted to bring it to attention that they just had that similar situation happen in L.A. down there by Burbank and that in the Glendale area of a smell where they were also looking looking for the cause of it and weren't able to find it. And after a few days, again, it disappeared. and I I wanted to bring it to the attention that to everybody's attention that that after an earthquake I I do believe that there are gases that are released and the sulfur smell that they had encountered is is somewhat similar to what happens after an earthquake in a volcanic area. 
+Correct. And I just wanted to bring it to attention that they just had that similar situation happen in L.A. down there by Burbank and that in the Glendale area of a smell where they were also looking looking for the cause of it and weren't able to find it. And after a few days, again, it disappeared. and I I wanted to bring it to the attention that to everybody's attention that that after an earthquake I do believe that there are gases that are released and the sulfur smell that they had encountered is is somewhat similar to what happens after an earthquake in a volcanic area. 
 
 That's one question. Another you know thing that I was thinking about was the church situation. I do believe the government is correct in their does in their belief that there isn't a conspiracy because the situation that I was involved with with the L A burnings where the riots became very the L.A.
 
@@ -3710,7 +3710,7 @@ There's two books I found. One, it's it's About LSD actually, but they get into 
 Yes.
 
 [03:25:43] Caller 47 (Lee):  
-And it was saying they found documents saying like one in six of the demonstrators at the Democratic Convention in Chicago was actually either hired by the CIA or paid by them, you know, to cause trouble. And I start looking at that, and I start looking at like the L.A. riots and other things. And what I'm starting to see is like you have all these people blaming each other, and somebody gets them to point the finger, and that they're so caught up in this race deal where they got to attack and and hate each other that they miss the point. And things like you know terrible social programs and eugenics programs and stuff are just going straight through straight by them, and they never see it. You know, they're so focused on hating blacks or white and blacking whites, it's just it gets to the point where you wonder if there's not a different agenda.
+And it was saying they found documents saying like one in six of the demonstrators at the Democratic Convention in Chicago was actually either hired by the CIA or paid by them, you know, to cause trouble. And I start looking at that, and I start looking at like the L.A. riots and other things. And what I'm starting to see is like you have all these people blaming each other, and somebody gets them to point the finger, and that they're so caught up in this race deal where they got to attack and hate each other that they miss the point. And things like you know terrible social programs and eugenics programs and stuff are just going straight through straight by them, and they never see it. You know, they're so focused on hating blacks or white and blacking whites, it's just it gets to the point where you wonder if there's not a different agenda.
 
 [03:26:34] Art Bell:  
 Well, all right, I I see where you're headed. You're trying to say the government is doing it, the CIA is out here sponsoring it, encouraging it, whatever. I don't think so. Or if there's something to that, there's not much to it. You can't really create hatreds that aren't there. They're really there. That's an attempt to shift blame. Say, I'm not doing it. I, I don't. You know, it's not people out there really hating each other. It's the CIA making them do it. I don't believe in that. Sorry. East of the Rockies, you're on the air. Hello.

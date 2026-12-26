@@ -7,7 +7,7 @@
 [00:00:00] Art Bell:  
 If you're in the Western time zone or further west in Hawaii, you have yet to know. But there was a show tonight, apparently on Nightline, that dealt with the new Europa information.
 
-And Ted Koppel did a committed a good act. Ted Koppel committed an honest act, and he gave Richard C. Hoagland credit for predicting that this is exactly what they would find on Europa seventeen years ago. Every now and then, Richard, they they do something right.
+And Ted Koppel did a committed a good act. Ted Koppel committed an honest act, and he gave Richard C. Hoagland credit for predicting that this is exactly what they would find on Europa seventeen years ago. Every now and then, Richard, they do something right.
 
 [00:00:34] Richard C. Hoagland:  
 Well, yesterday time and today Nightline, yes.
@@ -34,7 +34,7 @@ Actually, if you do a volume calculation, Europa is about the size of our moon, 
 Yes,
 
 [00:02:57] Richard C. Hoagland:  
-I've been. Who I have debated with on the Mars issue and who, of course, has become rather antagonistic, and Wes Huntress is not exactly in my corner either. And when Ted announced that I was the one who had predicted this, to come up with a concept 17 years ago, you could see Wes Huntress really gulp. But they they they toughed it out and they discussed the extraordinary possibilities, and they were extraordinarily conservative. I mean, what I would like to do when we come back on next week is to lim out what I think is really waiting for us, and the fact that there is an aggressive NASA effort now to go to Europa to send missions. Huntress was talking about going into orbit and taking pictures. Greeley was talking about getting down to the surface and drilling through the ice, and Ted said querulously, " Well, how exactly do you, by remote control, go down through several miles of ice? And Huntress kind of let the cat out of the bag when he said, " Well, we've been doing some interesting things in the Antarctic along these lines." What has NASA been doing in the Antarctic?
+I've been. Who I have debated with on the Mars issue and who, of course, has become rather antagonistic, and Wes Huntress is not exactly in my corner either. And when Ted announced that I was the one who had predicted this, to come up with a concept 17 years ago, you could see Wes Huntress really gulp. But they toughed it out and they discussed the extraordinary possibilities, and they were extraordinarily conservative. I mean, what I would like to do when we come back on next week is to lim out what I think is really waiting for us, and the fact that there is an aggressive NASA effort now to go to Europa to send missions. Huntress was talking about going into orbit and taking pictures. Greeley was talking about getting down to the surface and drilling through the ice, and Ted said querulously, " Well, how exactly do you, by remote control, go down through several miles of ice? And Huntress kind of let the cat out of the bag when he said, " Well, we've been doing some interesting things in the Antarctic along these lines." What has NASA been doing in the Antarctic?
 
 [00:03:58] Art Bell:  
 Good question.
@@ -46,7 +46,7 @@ We have information which we will impart next week.
 All right. Well, now there's also, without going into a long thing about it, there's the possibility of life is increased, is it not, by the probability of volcanic venting underwater.
 
 [00:04:18] Richard C. Hoagland:  
-Well, this is something I pointed out, you know, 17 years ago that because of all the conditions of Europa, living there in this incredible tidal action of Jupiter. if Io, which we saw in '79 from the Voyager images, has this incredible volcanic activity, literally turning that little moon inside out, it's also about the size of our moon, about 2,000 miles across. Then I reasoned then, and the data now supports the idea that there is internal heating due to tidal energy stolen from Jupiter inside Europa, which could fuel undersea volcanoes and could provide the oases, the nexes for some kind of evolutionary process, up to and including microbes. And I believe stunning things far beyond microbes. But of course, NASA was 17 years behind us back then, and they're about 17 years behind us now. They they were just dealing with possibilities of microbes tonight, and frankly, because of hyperdimensional physics, which we have seen played out in the heavens, allow the sun. I think that the evolution on Europa is much more exciting, and in fact, that's the quiet behind the scenes reason for this flat all out push now to send missions to Europa. Huntress was talking about less than two years.
+Well, this is something I pointed out, you know, 17 years ago that because of all the conditions of Europa, living there in this incredible tidal action of Jupiter. if Io, which we saw in '79 from the Voyager images, has this incredible volcanic activity, literally turning that little moon inside out, it's also about the size of our moon, about 2,000 miles across. Then I reasoned then, and the data now supports the idea that there is internal heating due to tidal energy stolen from Jupiter inside Europa, which could fuel undersea volcanoes and could provide the oases, the nexes for some kind of evolutionary process, up to and including microbes. And I believe stunning things far beyond microbes. But of course, NASA was 17 years behind us back then, and they're about 17 years behind us now. They were just dealing with possibilities of microbes tonight, and frankly, because of hyperdimensional physics, which we have seen played out in the heavens, allow the sun. I think that the evolution on Europa is much more exciting, and in fact, that's the quiet behind the scenes reason for this flat all out push now to send missions to Europa. Huntress was talking about less than two years.
 
 [00:05:36] Art Bell:  
 All right, we will get into depth about what you think might be there. I don't
@@ -94,7 +94,7 @@ And it is it is what's fueling all of this the social, the consciousness, the ch
 All right, Richard. One last question: Is it possible that while they predicted it would hit us, and now they're saying it's going to miss us or is missing us? You know, it's a twenty-four hour event. So, could they still be wrong? Could there still be effects that we will feel in the next 24 hours?
 
 [00:09:02] Richard C. Hoagland:  
-Oh, sure. I mean, this is not a point in space. This is a huge, massive electrified material. It's called a plasma. It's protons and electrons primarily. You know, they had some incredible time lapse video on CNN this afternoon, which I'm hoping to get up on our website, and I'm sure that Keith will put it on yours, showing this thing being ejected from the sun, and it it it caused people, U.S. Naval Observatory and NRL and other places to go, wow, and incredible, and we've never seen anything like this. So there was a reasonable anticipation there be some be some pretty interesting things occurring. It looks like we're not going to get clobbered, but there should be some effects. And as I said, it is a harbinger of things to come. It's like the reason hurricanes are getting more and more severe. The physics is rising. There is a quickening in the reality surrounding us all.
+Oh, sure. I mean, this is not a point in space. This is a huge, massive electrified material. It's called a plasma. It's protons and electrons primarily. You know, they had some incredible time lapse video on CNN this afternoon, which I'm hoping to get up on our website, and I'm sure that Keith will put it on yours, showing this thing being ejected from the sun, and it caused people, U.S. Naval Observatory and NRL and other places to go, wow, and incredible, and we've never seen anything like this. So there was a reasonable anticipation there be some be some pretty interesting things occurring. It looks like we're not going to get clobbered, but there should be some effects. And as I said, it is a harbinger of things to come. It's like the reason hurricanes are getting more and more severe. The physics is rising. There is a quickening in the reality surrounding us all.
 
 [00:09:54] Art Bell:  
 Richard, long show, five hour type next week. We'll get into all of this. All right.
@@ -304,7 +304,7 @@ Gosh, you know, not being an expert, it's hard for me to say. I mean, it's very 
 Believe me, believe me. We'll get Whitley's impressions here shortly. But I, you know, you're a television kind of gal, at least, and so, again, I'll try, just generally, compelling. Did you find it? Were you left with questions in your mind about it? Did you tend to think it was the real McCoy or not?
 
 [00:20:52] René Barnett:  
-It's hard for me to say. As I said, it was it was very interesting. It was very compelling, somewhat disturbing, and I think you'll find out more about that from Whitley. The being that was portrayed in the video was seemed somewhat distressed, and you know, to think that possibly that this might be our first glimpse, you know, as a as a nation at a from somewhere else, and to obviously see it in distress and and you know in captivity was was very disturbing in some ways.
+It's hard for me to say. As I said, it was it was very interesting. It was very compelling, somewhat disturbing, and I think you'll find out more about that from Whitley. The being that was portrayed in the video was seemed somewhat distressed, and you know, to think that possibly that this might be our first glimpse, you know, as a as a nation at a from somewhere else, and to obviously see it in distress and you know in captivity was was very disturbing in some ways.
 
 [00:21:36] Art Bell:  
 All right, René, I'm looking forward to the broadcast. I know a lot of other people are looking forward to the broadcast. Are you going to be in it?
@@ -412,10 +412,10 @@ Video. Yes, and some others did, I believe, who are now going to be in the docum
 So, in other words, they went and shopped the networks and that sort of thing?
 
 [00:26:32] Whitley Strieber:  
-Yeah, I think they probably did. In any case, that that was not to be. Whether for what reason, I have no idea. I think it would have probably been a very successful special. But and anyone who tries to get television films and books and so forth out in this area knows that it it gets special treatment. So goodness only knows why they didn't succeed.
+Yeah, I think they probably did. In any case, that that was not to be. Whether for what reason, I have no idea. I think it would have probably been a very successful special. But and anyone who tries to get television films and books and so forth out in this area knows that it gets special treatment. So goodness only knows why they didn't succeed.
 
 [00:26:56] Whitley Strieber:  
-In any case, I would also like to talk a little bit about the poor people who were there because two of them were quite unique people in the world. It wasn't just an ordinary sort of garden variety group of witnesses like like me. I mean, I I don't have any. There's no physical evidence connected with my case, at least not yet. But with the case of Alice Leavy and Jesse Long, they are unique people because their cases are substantiated by remarkable physical evidence.
+In any case, I would also like to talk a little bit about the poor people who were there because two of them were quite unique people in the world. It wasn't just an ordinary sort of garden variety group of witnesses like like me. I mean, I don't have any. There's no physical evidence connected with my case, at least not yet. But with the case of Alice Leavy and Jesse Long, they are unique people because their cases are substantiated by remarkable physical evidence.
 
 [00:27:35] Art Bell:  
 What kind of physical evidence?
@@ -910,7 +910,7 @@ But I do I do think there's a possibility that they will continue to act out of 
 All right, let us leave this horrible little topic for a moment and come back to the video. Finally, yes, there's going to be this video, folks. For those of you who just joined us on a strange universe, Monday the fourteenth, it is a video that supposedly came smuggled from Area 51. The interrogation is that the right word, Whitley?
 
 [01:01:14] Whitley Strieber:  
-Well, let me. In a way, it is. It it looks like an attempt at an interrogation.
+Well, let me. In a way, it is. It looks like an attempt at an interrogation.
 
 [01:01:20] Art Bell:  
 All right, just lay it out.

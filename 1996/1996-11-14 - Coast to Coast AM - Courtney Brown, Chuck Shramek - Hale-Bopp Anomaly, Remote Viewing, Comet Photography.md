@@ -110,7 +110,7 @@ Kidding.
 In the tradition of the types that I do, and our course fees are very comparable to those of any private university or college,
 
 [00:25:31] Art Bell:  
-And so that everybody understands, Farsight Institute was formed in a kind of unusual, strange way. You you wrote a book.
+And so that everybody understands, Farsight Institute was formed in a kind of unusual, strange way. You wrote a book.
 
 [00:25:40] Courtney Brown:  
 That's right. It originally started with me pursuing and obtaining training by one person, a high ranking person in the original military program, who was a trainer, and then I wrote a book using those procedures called Cosmic Voyage, and it literally was a an exploration, a scientific, replicable, and corroborated exploration of extraterrestrials that were visiting Earth. And the two extraterrestrial species that I studied studied in the book called Cosmic Voyage, and it's available in most bookstores. and if it's sold out in your particular bookstore, it's available by special order. Just go to the desk and tell them to order it, and they'll get it in a few days. But Cosmic Voyage is a scientific, as its subtitle says, a scientific discovery of extraterrestrials visiting Earth. And the two groups of extraterrestrials that I studied are the small guys with the large wraparound eyes called Greys, that John Mack, the professor of psychiatry, Harvard Medical School, founder of his department, Pulitzer Prize-winning author, wrote about in his book Abduction, his very courageous book of a couple years back. And the other species, the other group that I've written about, is a group that was as shocking to me as it would be to absolutely anyone, and that is Survivors of a very ancient race on Mars, and we are about to discover all about them very very soon. But the full information about that is is in the book Cosmic Voyage and on the website. And I've talked about it on your show twice.
@@ -167,7 +167,7 @@ Thus, that means that literally, literally, we are all connected. Your subspace 
 Yes, I know of it.
 
 [00:35:06] Courtney Brown:  
-Takes about six days, and they take you literally through using a mechanical sound-based technology. They they have a way of generating brainwave patterns between very low frequency brainwave patterns between the left and right hemispheres of the brain.
+Takes about six days, and they take you literally through using a mechanical sound-based technology. They have a way of generating brainwave patterns between very low frequency brainwave patterns between the left and right hemispheres of the brain.
 
 [00:35:22] Art Bell:  
 Right.
@@ -905,7 +905,7 @@ This professor of astronomy confirms that the object is there. Many astronomers 
 Doctor, how does he explain
 
 [01:29:16] Courtney Brown:  
-It? Well, they, this astronomer said that it's that it's quite clear that the thing seems to be moving under artificial control, and that it it is emitting light, and it's completely uniform in its in its in its in in terms of the light. There's no dark spots or light spots. Exactly what Mr. Shramek said, and all
+It? Well, they, this astronomer said that it's that it's quite clear that the thing seems to be moving under artificial control, and that it is emitting light, and it's completely uniform in its in its in its in in terms of the light. There's no dark spots or light spots. Exactly what Mr. Shramek said, and all
 
 [01:29:40] Art Bell:  
 Right.
@@ -914,7 +914,7 @@ Right.
 That it also, you know, I must say that the comet is too far away from the sun to have that much of a halo around it, that much of a of a of a corona around it, and it's probably being boosted up a bit by this object. But anyway, the object itself is emitting light, and and again, where I've still got a number of pages of this first remote viewing session that really puts the cap on what this object actually is.
 
 [01:30:03] Art Bell:  
-All right, we we better do this though, Professor. I've got your resume here, but would you please tell the audience, many of whom are probably just tuning in because of the remarkable nature of what we're talking about, tell them who you are and what you do, please.
+All right, we better do this though, Professor. I've got your resume here, but would you please tell the audience, many of whom are probably just tuning in because of the remarkable nature of what we're talking about, tell them who you are and what you do, please.
 
 [01:30:20] Courtney Brown:  
 Okay. I'm Professor. I'm Dr. Courtney Brown. I am a professor of political science at Emory University in Atlanta, Georgia. I am also president of the Farsight Institute in Atlanta, Georgia. That's F-A-R-S-I-G-H-T, and we teach here at the Farsight Institute a highly modernized course of something called scientific remote viewing, it was originally developed by the U.S. military and used for espionage purposes. We have taken that original military technology, civilianized it, and teach it to people. And it's a data gathering process. It you might consider it akin to a psychic procedure, but the accuracy rate is way above 85%. It's been used in the and it's been used operationally in the military, in the Defense Intelligence Agency, the DIA, not the CIA, the DIA, during the 80s and 90s. Officially, the program was stopped in the Defense Intelligence Agency. I actually do know now that it's not stopped. There is actually still something still going on. it's. But that's another whole story. You can talk about that on another day. I'm not surprised. I'm not surprised. The point is that it's a military defense intelligence agency technology that that we are that we are now using and teaching in the civilian realm for exploration and evolutionary purposes. And again, we have an accuracy rate per session of people do everything they say, and there's no technical mistakes of above 85%.
@@ -956,7 +956,7 @@ Well, I've heard that from others. Yeah, for you know whatever it's worth. It
 Matches everything that I've seen with other realms as well. Yeah.
 
 [01:34:36] Art Bell:  
-All right. I would like you to continue, if you would. But well, maybe before you do, for the sake of those who have joined, you should summarize, if it's possible, the first portions of the report that you you read to us.
+All right. I would like you to continue, if you would. But well, maybe before you do, for the sake of those who have joined, you should summarize, if it's possible, the first portions of the report that you read to us.
 
 [01:34:49] Courtney Brown:  
 Well, the basic idea is that this object, this object four times the size of the planet Earth, is both. It is composed of both natural and technological composite materials. Most importantly, it is. It is. It is a device, but that it is also not just an inanimate object like a doorknob, it actually has a sentience about it, and the object is being thought of as a weapon by people here in the United States, by our own political leadership. That's what the session is coming back with. Are you sure? But it's not a weapon.
@@ -1337,7 +1337,7 @@ Nothing like that. We never do that. We only do blind sessions because those are
 Right.
 
 [02:24:39] Courtney Brown:  
-We follow our procedures. Work. We got the bugs worked out of this. And if people want to know more about it, two sources. Go to my book, Cosmic Voyage: A Scientific Discovery of Extraterrestrials Visiting Earth. It's Dutton Press. That's a division of Penguin, and also the website www.farsight, F-A-R-S-I-G-H-T, dot org and O-R-G. And, you know, we explain everything about remote viewing there. We have classes at the Farsight Institute in Atlanta with the whole thing. But the information we get from our students and from our professionals, we don't sell. We give it away, and it's up on our website. We're doing that right now. Websites. Yeah, we we this is you know information from the spirit is is a gift, and we give it back. All right. Now, the the the. know, the viewer then goes into the the place, the sort of the the target of the object, meaning what the object is trying to do, what's trying to get, what the perp, the people that is trying to get it, and he says, this target object has its focal point on human beings, humans, people, trying to create a new understanding necessary for future growth, a new paradigm arising, and somebody he's picking up somebody is very pleased. Some people seem to be very happy, pleased with what the target object is or represents. Now that does not necessarily mean humans. It could mean the galactic federation out there, the group that's involved in this, but it it could also mean many humans as well. It's not specified here. Now he does a deep mind probe of the target people, meaning the the target that the the target people are the people that the object is going towards. And he picks up mixed emotions:
+We follow our procedures. Work. We got the bugs worked out of this. And if people want to know more about it, two sources. Go to my book, Cosmic Voyage: A Scientific Discovery of Extraterrestrials Visiting Earth. It's Dutton Press. That's a division of Penguin, and also the website www.farsight, F-A-R-S-I-G-H-T, dot org and O-R-G. And, you know, we explain everything about remote viewing there. We have classes at the Farsight Institute in Atlanta with the whole thing. But the information we get from our students and from our professionals, we don't sell. We give it away, and it's up on our website. We're doing that right now. Websites. Yeah, we we this is you know information from the spirit is is a gift, and we give it back. All right. Now, the the the. know, the viewer then goes into the the place, the sort of the the target of the object, meaning what the object is trying to do, what's trying to get, what the perp, the people that is trying to get it, and he says, this target object has its focal point on human beings, humans, people, trying to create a new understanding necessary for future growth, a new paradigm arising, and somebody he's picking up somebody is very pleased. Some people seem to be very happy, pleased with what the target object is or represents. Now that does not necessarily mean humans. It could mean the galactic federation out there, the group that's involved in this, but it could also mean many humans as well. It's not specified here. Now he does a deep mind probe of the target people, meaning the the target that the the target people are the people that the object is going towards. And he picks up mixed emotions:
 
 [02:26:30] Courtney Brown:  
 Some happy, some confused, some focused. People are struggling, struggling to wake up to something new, trying to incorporate new information into the into the preset patterns of their lives. Gosh. Then he moves on to the most significant people and describes those, and he finds groups, families, a big group.
@@ -1427,7 +1427,7 @@ I had to ask.
 Yeah, it's a it's a great question. I personally am interested in the answer myself. Is it time for me to get into the third viewer? Because they well, no, we'll
 
 [02:31:14] Art Bell:  
-Do that after the top of the hour break. You have given us so much information this morning. You you study social phenomena. You look at politics. That's part of what you do.
+Do that after the top of the hour break. You have given us so much information this morning. You study social phenomena. You look at politics. That's part of what you do.
 
 [02:31:26] Courtney Brown:  
 That's my specialty.
@@ -1627,7 +1627,7 @@ Oh, yes. They'll be up on the web.
 All right.
 
 [02:50:29] Courtney Brown:  
-Interesting. At times, it it seems homogeneous, and at times it seems like, well, it's dealing with revelation, study, projection, and time. There are hallways inside of the thing. its purpose is both ancient. It has the purpose that somehow connects to religious study and then again, I can only describe the pictures. The pictures are really great, but they'll be up on the website. The significant people that are associated with this object are teachers, planners, and the target object is involved with education. It's like a time capsule involved with discovery. This is the same word that the other viewers used: timing and evolution. It is a very old artifact with technology that's hidden. The end of that session.
+Interesting. At times, it seems homogeneous, and at times it seems like, well, it's dealing with revelation, study, projection, and time. There are hallways inside of the thing. its purpose is both ancient. It has the purpose that somehow connects to religious study and then again, I can only describe the pictures. The pictures are really great, but they'll be up on the website. The significant people that are associated with this object are teachers, planners, and the target object is involved with education. It's like a time capsule involved with discovery. This is the same word that the other viewers used: timing and evolution. It is a very old artifact with technology that's hidden. The end of that session.
 
 [02:51:37] Art Bell:  
 Yikes! Yikes!

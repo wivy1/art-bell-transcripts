@@ -30,7 +30,7 @@ Next couple of stories, I guess, several stories in a way about women, women at 
 
 The late ABC show did a piece on women in bathrooms, and it's all extremely sad. Apparently, women don't have, or one of their biggest complaints, period, is that they do not have bathrooms. There are not bathrooms for women, or enough bathrooms for women. So, I wonder what you make out of that? Not enough bathrooms for women. They showed long, long lines for women, and women were complaining bitterly that going to events, you know, movies and stage shows and wherever it is that women go, there are not enough women. Moreover, it takes them more time in the bathroom.
 
-Now, all of this may seem silly, but some women are getting so incensed and in a hurry that they're marching into men's rooms, which they say are empty or nearly empty, and it's a real horror. I mean, I I would be horrified to be the one guy in a in a men's room and have a troop of ladies or a lady or a troop of ladies come marching in, demanding demanding to be able to use the facility alongside myself. That would that would bother me. So I wonder if it would if it would bother you. Anyway, that's a little more news on women and women out there may wish to confirm it and say, yes, it is true, Art, or it's a bunch of baloney, and they were just doing a kind of a story that looks interesting. I have a feeling, kind of a sneaky suspicion, that it's probably true.
+Now, all of this may seem silly, but some women are getting so incensed and in a hurry that they're marching into men's rooms, which they say are empty or nearly empty, and it's a real horror. I mean, I would be horrified to be the one guy in a in a men's room and have a troop of ladies or a lady or a troop of ladies come marching in, demanding demanding to be able to use the facility alongside myself. That would that would bother me. So I wonder if it would if it would bother you. Anyway, that's a little more news on women and women out there may wish to confirm it and say, yes, it is true, Art, or it's a bunch of baloney, and they were just doing a kind of a story that looks interesting. I have a feeling, kind of a sneaky suspicion, that it's probably true.
 
 Susan Smith, new details, the final hours, the final days before she killed her children. First, apparently, we found out she was trying to drive off a bridge with her children. In other words, she was going to commit suicide with her children. But one of her children began to cry, so she kept going, went on to the lake, where she first released the parking brake, was going to drown herself. Then pulled it back again.
 
@@ -1571,7 +1571,7 @@ You can you can criticize a person's actions without disrespecting the author.
 You never heard the phrase the Teflon President, huh?
 
 [02:14:23] Caller 23 (Mickey):  
-I don't think that's disrespectful. I think that shows they they thought he was artful, and he was.
+I don't think that's disrespectful. I think that shows they thought he was artful, and he was.
 
 [02:14:30] Art Bell:  
 Well, okay, okay. So then, if that if if the Teflon President means an artful president, then Slick Willie means an artful President Clinton.

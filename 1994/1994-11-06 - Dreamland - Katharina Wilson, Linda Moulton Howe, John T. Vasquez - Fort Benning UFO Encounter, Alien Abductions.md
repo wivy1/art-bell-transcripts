@@ -469,7 +469,7 @@ Now again, here I am. My guest is Katharina Wilson. She is author of a book call
 Hi.
 
 [00:42:51] Art Bell:  
-Hi. All right. So, you you think that there's some sort of genetic motive, some sort of genetic motive behind all they are doing with human abduction? Is that correct?
+Hi. All right. So, you think that there's some sort of genetic motive, some sort of genetic motive behind all they are doing with human abduction? Is that correct?
 
 [00:43:06] Katharina Wilson:  
 Well, not just genetic motive. I think I may have left some of your listeners hanging. I was going to say I feel as if I've been told why they're creating these children, but I haven't been allowed to remember it consciously. I think that there is some holding back of information by the aliens themselves for whatever their purposes are.
@@ -861,7 +861,7 @@ I don't think any of us, when we were six years old or five years old, said, "Ge
 Well, I'm sure there are some people, Katharina, who listen to this and think, "Oh, how romantic! Oh, it'd be great! Boy, what a story I'd have to tell! I'd be a unique individual if this happened to me." I mean, there are people who, for their own reasons, maybe even self-esteem, Katharina would like to have this happen.
 
 [01:12:56] Katharina Wilson:  
-Well, I would say that we are all unique. You don't have to have this in your life to be special. I don't think I'm special at all. You know, I'm simply a normal person who happens to be involved. You know, or they happen to be involved with me. But I I don't. You know, I I would feel a little sad for somebody that would want that would really want this in their life.
+Well, I would say that we are all unique. You don't have to have this in your life to be special. I don't think I'm special at all. You know, I'm simply a normal person who happens to be involved. You know, or they happen to be involved with me. But I don't. You know, I I would feel a little sad for somebody that would want that would really want this in their life.
 
 It is a wondrous story, you know. But when you look at the whole picture, it's mind-boggling, you know. It's the biggest story that you know the biggest event that that humankind has ever had to look at.
 
@@ -1094,7 +1094,7 @@ Why? I would definitely- I mean, look what we're doing. We're manipulating the g
 Soon, humans. Why are so many aliens here at this time in history, do you think? I guess that goes to the answer you just gave. You think something is about to happen?
 
 [01:26:39] Katharina Wilson:  
-Well, I think something is is going to happen. Yeah. Whether it's a man-made catastrophe or if it's an asteroid followed by enormous geologic repercussions, which is what's going to happen if we have a large enough asteroid. And I'm not talking about this because "Without Warning" was on last weekend. This is something I published in my book in March, way before the movie came out. I think that you know you you would want to take samples and and representations of the life on that planet and perhaps put it back in a million years in some other form or put it on another planet or in a laboratory for that matter.
+Well, I think something is is going to happen. Yeah. Whether it's a man-made catastrophe or if it's an asteroid followed by enormous geologic repercussions, which is what's going to happen if we have a large enough asteroid. And I'm not talking about this because "Without Warning" was on last weekend. This is something I published in my book in March, way before the movie came out. I think that you know you you would want to take samples and representations of the life on that planet and perhaps put it back in a million years in some other form or put it on another planet or in a laboratory for that matter.
 
 So I mean I I kind of you know back back when I really didn't know anything about abductions except that I was involved and oh my God you know I got to figure this out. My first thought back in 1987 or early '88- I remember it was in this different house. It was early '88. Was, "Well, gee, this must be what the rapture is all about." You know, how else can you get human bodies off the planet without any trace? You know, you beam them up. So, and I, you know, I hate that phrase. It's so Star Trek-y. But you know, when you can move bodies in white light and blue light, when you can move physical objects and change physical objects and change the molecular structure of people and objects, which apparently these beings can do, you know, that's to me that you know, back in 1988, I thought, well, that would explain the rapture, that scenario.
 
@@ -1561,7 +1561,7 @@ I think the hardest thing is the mental the mental wounds. You know, the anxiety
 Yes.
 
 [01:58:01] Katharina Wilson:  
-You know, the best we can, even though all this other stuff is going on. And and the people that are successful at getting beyond that, like like myself and a lot of other people, shouldn't be blamed or or looked upon with suspicion because we've gotten through it. You know, we should, I think we should, you know, be commended for our strength and that we're willing to move on and willing to share our information.
+You know, the best we can, even though all this other stuff is going on. And and the people that are successful at getting beyond that, like like myself and a lot of other people, shouldn't be blamed or looked upon with suspicion because we've gotten through it. You know, we should, I think we should, you know, be commended for our strength and that we're willing to move on and willing to share our information.
 
 [01:58:24] Art Bell:  
 Have you been abducted since your book?

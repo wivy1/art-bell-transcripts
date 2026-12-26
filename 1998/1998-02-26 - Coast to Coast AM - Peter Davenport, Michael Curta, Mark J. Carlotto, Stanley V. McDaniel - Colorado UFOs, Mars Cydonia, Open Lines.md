@@ -2918,7 +2918,7 @@ I see.
 Yeah, and we drove down and we went to the space center in Alabama and Huntsville, and then we drove on down to his in-laws' house. They lived down just inside Mississippi, and then we drove back. Nice, nice weekend. So we listened to your show all the way back, and we neither neither of us slept on the way home. So
 
 [03:10:36] Art Bell:  
-I really, to me, it it makes me nervous to hear about that. I appreciate your call, sir.
+I really, to me, it makes me nervous to hear about that. I appreciate your call, sir.
 
 [03:10:42] Caller 21:  
 Oh, to hear about what?

@@ -1439,7 +1439,7 @@ thank you. And I'm an avid computer user. My wife and I spend about 70 hours a m
 Oh, that's a hot radio.
 
 [01:48:37] Caller 7 (Jeff):  
-Oh yeah, it it really works great. I've got my ham license, and I'm bucking the trend. I didn't get it till I was 57 years old, so that was only a year ago. And I went to Radio Shack and bought a $ 120 handheld two-meter. Yep. Before I had my license, just as an incentive to myself to get it, I've now got my technician plus. And a comment for Wayne, I was hoping to make past the stupid five-word-per-minute test is a good title and it hooked me. But the fact is that the VE's don't let you do that, at least not in our area.
+Oh yeah, it really works great. I've got my ham license, and I'm bucking the trend. I didn't get it till I was 57 years old, so that was only a year ago. And I went to Radio Shack and bought a $ 120 handheld two-meter. Yep. Before I had my license, just as an incentive to myself to get it, I've now got my technician plus. And a comment for Wayne, I was hoping to make past the stupid five-word-per-minute test is a good title and it hooked me. But the fact is that the VE's don't let you do that, at least not in our area.
 
 [01:49:14] Wayne Green:  
 Well, they can't stop you from doing that. There are no regulations at all to prevent you.

@@ -254,7 +254,7 @@ It all. That
 Man knew it then. What that? The man at the Coral Castle knew and utilized the same technology.
 
 [00:37:50] Gordon-Michael Scallion:  
-Yeah. And he was you know a spindly man. Ed was all of 95 pounds, and yet he he constructed 80, 100, 120 ton structures, you know, by himself. But he discovered that same the same secret, the same technology, and Tesla did too. And I have no doubt that that Tesla knew exactly how the energy system of the Earth worked, and unfortunately, he didn't figure how to put a meter on it to charge. He saw he saw it as a gift to humanity. Westenhous, you know, who was backing him, needed some way of making it a profitable. And that's really where the division was. That's where his technology stopped.
+Yeah. And he was you know a spindly man. Ed was all of 95 pounds, and yet he constructed 80, 100, 120 ton structures, you know, by himself. But he discovered that same the same secret, the same technology, and Tesla did too. And I have no doubt that that Tesla knew exactly how the energy system of the Earth worked, and unfortunately, he didn't figure how to put a meter on it to charge. He saw he saw it as a gift to humanity. Westenhous, you know, who was backing him, needed some way of making it a profitable. And that's really where the division was. That's where his technology stopped.
 
 [00:38:37] Art Bell:  
 In other words, if we can't get a meter on it, we don't want it.
@@ -643,7 +643,7 @@ We could see a shifting of seasons, for example. It could be that severe.
 Well, how else do they account for the woolly mammoths with the green things in their mouths and bellies that they have found in the ice? I mean, there is how else could you account for that?
 
 [01:24:42] Gordon-Michael Scallion:  
-Well, it depends on what what scientific group is studying it. There is no consensus whatsoever. It's one of those enigmas like the Great Pyramid. But you know, you do know one thing. One of the things they do know is they know when it happened. I mean, first it was well, last Ice Age was at this date, you know, plus or minus two, three thousand years. Now, then they got it down to well, it happened within a couple of years. Now they're at the point where they know exactly, almost to the week, when those mammoths died. And they knew that because the buttercups, the things they were feeding on at that time, they knew when they would be in bloom. So by studying the seeds, they were able to tell, you know, know the month it would be in. They were able to tell several things by studying many of them, and from that study, they know that snow piled up. You know, so so extensive that that they just kept walking on top of each other and stacking them up like cordwood. And so something happened, twelve thousand years ago, eleven thousand five hundred years ago, that changed weather patterns to shift instantly. I believe that what happened is that when the plate that was supporting Atlantis let go, it it entirely disrupted the magnetic field and also the jet stream, the Gulf Stream. The Gulf Stream at that time would have went to the east and around the Antarctic and up the African coast. So immediately you changed the ocean currents, you changed the magnetic field, and so you are now changing the weather. And it just it just sucked in all the cold air from the the Arctic, just drove it in, and created a whole new ecosystem. And it stabilized itself, and it's been that way ever since.
+Well, it depends on what what scientific group is studying it. There is no consensus whatsoever. It's one of those enigmas like the Great Pyramid. But you know, you do know one thing. One of the things they do know is they know when it happened. I mean, first it was well, last Ice Age was at this date, you know, plus or minus two, three thousand years. Now, then they got it down to well, it happened within a couple of years. Now they're at the point where they know exactly, almost to the week, when those mammoths died. And they knew that because the buttercups, the things they were feeding on at that time, they knew when they would be in bloom. So by studying the seeds, they were able to tell, you know, know the month it would be in. They were able to tell several things by studying many of them, and from that study, they know that snow piled up. You know, so so extensive that that they just kept walking on top of each other and stacking them up like cordwood. And so something happened, twelve thousand years ago, eleven thousand five hundred years ago, that changed weather patterns to shift instantly. I believe that what happened is that when the plate that was supporting Atlantis let go, it entirely disrupted the magnetic field and also the jet stream, the Gulf Stream. The Gulf Stream at that time would have went to the east and around the Antarctic and up the African coast. So immediately you changed the ocean currents, you changed the magnetic field, and so you are now changing the weather. And it just it just sucked in all the cold air from the the Arctic, just drove it in, and created a whole new ecosystem. And it stabilized itself, and it's been that way ever since.
 
 [01:26:52] Art Bell:  
 Well, except that it's not all that stable right now. And as you look at the current signs that we know about and can document, what's your feeling with regard to where we are? I mean, here we are moving along with all these signs we all can see. Where are we with respect to the shift?
@@ -676,7 +676,7 @@ Really hard. Yes.
 Yeah.
 
 [01:29:31] Art Bell:  
-So, oh, by the way, Gordon, I meant to mention, it it went largely unnoticed. Well, no, it didn't. It was in the news. There was a seven point oh earthquake, very very close to me, Gordon. It shook the you know what out of us here. I mean, it really scared us. That that was a big earthquake here in Provo, Nevada. It was out just out a little bit in the desert, and it it scared me, but good.
+So, oh, by the way, Gordon, I meant to mention, it it went largely unnoticed. Well, no, it didn't. It was in the news. There was a seven point oh earthquake, very very close to me, Gordon. It shook the you know what out of us here. I mean, it really scared us. That that was a big earthquake here in Provo, Nevada. It was out just out a little bit in the desert, and it scared me, but good.
 
 [01:29:59] Gordon-Michael Scallion:  
 Yeah, I. What one of the things I had said for for '99 was that we would have to see a quake greater than seven in South America. Now there was a quake in Central America, Mexico, and then very shortly thereafter that quake hit you. But I haven't. I'm seeing more weather related changes than I'm seeing and and volcanic changes. Like I think I think next year is going to be the year of volcano.
@@ -691,7 +691,7 @@ So I think we're going to see volcanoes coming alive, especially after the sprin
 So then, to some degree, Gordon, have you changed your mind? You had a very strong vision of a series of earthquakes around the Ring of Fire, and I recall you said that if we had a series which damn near completed, you about got it.
 
 [01:31:17] Gordon-Michael Scallion:  
-Yeah. We had to go. It had to be four of them. Four of them. Yeah. It it was like a 12 part prediction.
+Yeah. We had to go. It had to be four of them. Four of them. Yeah. It was like a 12 part prediction.
 
 [01:31:23] Art Bell:  
 And people say, well, you know, it never happened. Well, most of it happened actually.
@@ -715,7 +715,7 @@ Perception. I'll say you watch it go, Bing, Bing, Bing, and then and then the la
 Right.
 
 [01:32:22] Gordon-Michael Scallion:  
-You know, which is a good thing. I think it's still active, but you know, the things that I'm seeing now seem to be much more powerful visions than than the earthquakes, and it it deals with massive amounts of water moving around and fire, volcanoes. The fire and water is is what
+You know, which is a good thing. I think it's still active, but you know, the things that I'm seeing now seem to be much more powerful visions than than the earthquakes, and it deals with massive amounts of water moving around and fire, volcanoes. The fire and water is is what
 
 [01:32:48] Art Bell:  
 I see for 2000. Boy, I hate to say this, but what you're saying now coincides with what a lot of other intuitives have said, particularly particularly about the sun, and about the current weather changes.
@@ -733,13 +733,13 @@ Do? Well, you know, probably nobody has had as much feedback on this type of wor
 Sure.
 
 [01:34:53] Gordon-Michael Scallion:  
-Total denial. The next phase was that you know you start having dreams and nightmares, and so you say, " Well, I'll tell some of my closest friends, " and then you do that, and they react. In that case, not positively, so you you withdraw again, and then the dreams and nightmares will continue, and then you you finally it out, and then all of a sudden, before you know it, the information is out there. Now, for myself, what I've done is I said, I believe that you know, there's no way to totally protect yourself from anything. I mean, you can be you can be in the city like New York City tonight, you know, celebrating. You can be in a crowd and having a great time, and and somebody who you know who just like you know attack Harrison. You know, you just don't know what can happen.
+Total denial. The next phase was that you know you start having dreams and nightmares, and so you say, " Well, I'll tell some of my closest friends, " and then you do that, and they react. In that case, not positively, so you withdraw again, and then the dreams and nightmares will continue, and then you you finally it out, and then all of a sudden, before you know it, the information is out there. Now, for myself, what I've done is I said, I believe that you know, there's no way to totally protect yourself from anything. I mean, you can be you can be in the city like New York City tonight, you know, celebrating. You can be in a crowd and having a great time, and and somebody who you know who just like you know attack Harrison. You know, you just don't know what can happen.
 
 [01:35:45] Art Bell:  
 Yeah, here he was with giant fences and 24-hour day guards and all the rest of it, and it happened anyway.
 
 [01:35:53] Gordon-Michael Scallion:  
-So, so the most important thing, though, is that if you get locked into fear, then you're a goner because fear will take over, and you're no longer able to take advantage of your God-given abilities of intuition. And intuition is not something that you, you know, have to, you know, train for ten years and do yoga. It's something that you you have, and you just have to learn how to wake it up, and then learn how to trust it. But there's certain things that I believe, that at least what I did for my family. I did the first thing. I said, well, what if we, just like Y2K, you know, I
+So, so the most important thing, though, is that if you get locked into fear, then you're a goner because fear will take over, and you're no longer able to take advantage of your God-given abilities of intuition. And intuition is not something that you, you know, have to, you know, train for ten years and do yoga. It's something that you have, and you just have to learn how to wake it up, and then learn how to trust it. But there's certain things that I believe, that at least what I did for my family. I did the first thing. I said, well, what if we, just like Y2K, you know, I
 
 [01:36:29] Gordon-Michael Scallion:  
 I have a preparedness kit. I have one in my car, I have one in our home. You know, we're moving towards a total off the grid, as I understand you are now. Yes,
@@ -765,7 +765,7 @@ Is your guidance about these events becoming more or less urgent than it was, sa
 I would I would say that when I looked at it back two years ago, it was almost as if it was reading a story that somebody had written, you know, and you know I'm reading it and I'm saying, oh, well, that's kind of interesting, you know, a little scary but interesting, and now I look at it and I say, you know, I see I see the physical ramifications of what I said ten years ago or twenty years ago. I see the weather, the deviations of the magnetic field. You know, I see all these things occurring. So when they start happening like that, you know, the indications are that that this window, this next twenty-four month window, is going to be very critical. I'm hopeful that we'll just pass through it, and and the flares will not be enough to trigger it, and and we'll just
 
 [01:38:45] Art Bell:  
-Move on. Do you you assign odds to something like this? In other words, it does look like there are a lot of negative signs with regard to the next 24 months. How negative? What chance of passing through it unscathed? Fifty fifty, you think or what?
+Move on. Do you assign odds to something like this? In other words, it does look like there are a lot of negative signs with regard to the next 24 months. How negative? What chance of passing through it unscathed? Fifty fifty, you think or what?
 
 [01:39:02] Gordon-Michael Scallion:  
 Oh, you know, I don't think anything is 100%. You know, but I would have to say that in the next two years we're going to see, you know, things that will change the maps of the world, and I would have to say it's 90%.
@@ -1172,7 +1172,7 @@ I believe so. All right. Thank you very much.
 Okay, Cola. Thank you. We don't have a whole lot of time left, Gordon. We could take calls for a million years here, or at least another a thousand. But let me do it one more time. Your book is Notes from the Cosmos, and it's available in bookstores. We we think nationwide, certainly `Amazon.com` and you may make a phone call and get a copy on the way. It's area code six zero three three six three four one six four. And with that, is there anything else you'd like to tell everybody? I mean, it is a fairly momentous. The new millennium is about to crash over the the Midwest time zone in a few moments. Anything you want to tell everybody?
 
 [02:25:11] Gordon-Michael Scallion:  
-I'm very, you know, especially tonight watching CNN go through the different time zones and seeing that you know for these moments there's kind of an international unity, you know, that that goes beyond politics and religion. It's a universal celebration, and so I'm very hopeful about things that I'm seeing. I do know that we are going to make great spiritual strides in the next year. Amazingly so, and it it does not mean that everything will stop because it's the end of the cycles that we're going to see challenges and difficulties, but the the potential for personal growth will be greater than it's ever been in our lifetime.
+I'm very, you know, especially tonight watching CNN go through the different time zones and seeing that you know for these moments there's kind of an international unity, you know, that that goes beyond politics and religion. It's a universal celebration, and so I'm very hopeful about things that I'm seeing. I do know that we are going to make great spiritual strides in the next year. Amazingly so, and it does not mean that everything will stop because it's the end of the cycles that we're going to see challenges and difficulties, but the the potential for personal growth will be greater than it's ever been in our lifetime.
 
 [02:25:58] Art Bell:  
 So in other words, there is more than just a date change.
@@ -1879,7 +1879,7 @@ The mid midnight blue or black, almost blue black color. It's really yeah.
 Those are nice vehicles.
 
 [03:13:51] Art Bell:  
-Oh, they are. But but they they displace a lot.
+Oh, they are. But but they displace a lot.
 
 [03:13:54] Caller 8 (David):  
 Well, I've got to get on this airplane. It leaves in 15 minutes. I've been a long time listener of your show, and I just read your book. The your book you wrote with Whitley Strieber. Oh,
@@ -3135,7 +3135,7 @@ And we're going to bury it really deep.
 Bury it really, really, really.
 
 [04:10:50] Art Bell:  
-All right. Thanks. That's a cute picture we we did. So if you get an opportunity, take a look at the studio camera. And I have had one glass of champagne. So that's all. So it should should be a remaining interesting remaining portion of the show. Now they're showing a shot on CNN of somebody in Seattle. It looks pretty windy in Seattle, I would say, right now, and she's got a big jacket on, and I wonder what's going on. Well, what's going on in Seattle? You tell me. West of the Rockies, you're on the air. Hi.
+All right. Thanks. That's a cute picture we did. So if you get an opportunity, take a look at the studio camera. And I have had one glass of champagne. So that's all. So it should should be a remaining interesting remaining portion of the show. Now they're showing a shot on CNN of somebody in Seattle. It looks pretty windy in Seattle, I would say, right now, and she's got a big jacket on, and I wonder what's going on. Well, what's going on in Seattle? You tell me. West of the Rockies, you're on the air. Hi.
 
 [04:11:23] Caller 24:  
 Hey, Art.
@@ -3591,7 +3591,7 @@ Well, I'm sorry. I just I wanted to go with something that I could you know be p
 Well, it's a sure bet, all right.
 
 [04:24:11] Caller 29:  
-Okay. I wish you and all of yours the best. I I enjoy your shows so much. You're a breath of fresh air in this world.
+Okay. I wish you and all of yours the best. I enjoy your shows so much. You're a breath of fresh air in this world.
 
 [04:24:18] Art Bell:  
 Well, I'm here anyway. Thank you. Take care. Wildcard line, you're on the air. Hello.
@@ -6216,7 +6216,7 @@ You know, like,
 You remember the Brookings report? Of course. Well, I think the problems still exist. You know, like, look at how people have started freaking out about Y2K.
 
 [06:14:07] Art Bell:  
-Actually, actually, people, by and large, really didn't freak out about Y2K. It it was done rather smoothly, I thought, and you've got to give the authorities some marks, good marks for that. Yeah, around the world they did pretty well.
+Actually, actually, people, by and large, really didn't freak out about Y2K. It was done rather smoothly, I thought, and you've got to give the authorities some marks, good marks for that. Yeah, around the world they did pretty well.
 
 [06:14:23] Caller 58:  
 Yeah, they handled it pretty good. And so, what about the landing? What better person to tell the world that the aliens aren't that bad than a non-threatening person like the King of England? A lot of people respect him.
@@ -6252,7 +6252,7 @@ Boy, now there's a name, Deadman Lake.
 Yeah, well, you know, I sent you a video a couple years ago. I don't know if you remember getting it. I fly a skull and crossbone flag out in
 
 [06:15:00] Art Bell:  
-Out in front. I do that too. I do it in the back, but I I occasionally fly it. I think we've got the French flag up there right now.
+Out in front. I do that too. I do it in the back, but I occasionally fly it. I think we've got the French flag up there right now.
 
 [06:15:06] Caller 59 (Ron):  
 You don't remember me sending you that video, then?

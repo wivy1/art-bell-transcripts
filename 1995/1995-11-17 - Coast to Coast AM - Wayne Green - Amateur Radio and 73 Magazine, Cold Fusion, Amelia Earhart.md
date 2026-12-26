@@ -1426,7 +1426,7 @@ And I was just gonna to chime in there and say when other hams and we get this s
 Oh, heck, we've got over two dozen satellites up there just for ham radio.
 
 [01:28:55] Art Bell:  
-We we do, but Wayne, that brings up a really important question. It seems to me, now I don't want to get too technical for people, but a typical television satellite, you know, that brings HBO and all the rest of it, we got a lot of them up there now, have an incredible amount of spectrum. available, unbelievable amounts of spectrum, and ham radio could literally leave the shortwave bands altogether if we had one or a series of geosynchronous satellites, and we don't. And why don't we?
+We do, but Wayne, that brings up a really important question. It seems to me, now I don't want to get too technical for people, but a typical television satellite, you know, that brings HBO and all the rest of it, we got a lot of them up there now, have an incredible amount of spectrum. available, unbelievable amounts of spectrum, and ham radio could literally leave the shortwave bands altogether if we had one or a series of geosynchronous satellites, and we don't. And why don't we?
 
 [01:29:32] Wayne Green:  
 Well, because nobody has done it. I talked with the owners of several of the commercial satellites when I was a member of the FCC's long-range planning committee, and the heads of all of the major communications companies were part of that committee. And I talked with them about that, and they said yes, they'd love to make some of their unused channels available for amateur radio communication.

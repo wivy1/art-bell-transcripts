@@ -572,7 +572,7 @@ Well, treasury bills, notwithstanding, I mean they wouldn't want to escalate pas
 Well, once again, you have to keep in mind one of the reasons why we got involved in the Korean War was because of a misperception on both parts. We did not anticipate that the Chinese would have the capability of flying the MiG-15, then the most sophisticated aircraft in the world, and it came as a rude shock that they were quite capable of dealing at a high tech level. Do not, under any circumstances, underestimate their capabilities or a determination. They would quite willingly sacrifice at a nine or ten to one ratio if they could bring, say, fifty to a hundred thousand casualties. They do not, and this is right out of the OCMC-that's the Office of Military Command in PLA headquarters doctrine, they do not believe that we have the guts to take that kind of loss and walk without walking away. They've witnessed us more than once do that. So, do you think we would absorb fifty thousand casualties, especially in say a three to six month period?
 
 [01:08:34] Art Bell:  
-Well, I think that the ten or twenty to one or a hundred to one ratio that you you say they can absorb, they would be absorbing that and more if they let it escalate too far. You know, I'm pointing out that they're you know in an end game, there there are no competition.
+Well, I think that the ten or twenty to one or a hundred to one ratio that you say they can absorb, they would be absorbing that and more if they let it escalate too far. You know, I'm pointing out that they're you know in an end game, there there are no competition.
 
 [01:08:54] Charles R. Smith:  
 This is where again we have to be very careful about what is their capabilities. Keep in mind, the Chinese are fielding the DF-31, which is a road mobile intercontinental ballistic missile. We also have the wonderful event that followed 1996, where General Zong Gang Kai, then the number two commander of the PLA, said basically, you would not want to lose Los Angeles if you get with get into a scrap with us.
@@ -608,7 +608,7 @@ That's right.
 One of the things that he gave to us was some plans that a guy by the name of Dr. Khan from A.Q. Khan from Pakistan had sold to them. Those were A-bomb plans. Those blueprints were Chinese blueprints. If you want to know where the proliferation came from, all you have to do is look back right directly at Beijing. That
 
 [01:11:07] Art Bell:  
-Well, you you can get plans for an atomic bomb on the internet.
+Well, you can get plans for an atomic bomb on the internet.
 
 [01:11:11] Charles R. Smith:  
 No, no, no, no, no, no, not not those kind of plans. These are the kind of plans for a delivery device that you can build in a sophisticated format for either air or missile delivery type of systems. This is the kind of thing that Pakistan built for themselves, which is one of the reasons where you're kind of seeing India looking at the United States these days in a much more favorable eye. They know where the Pakistani inventory came from. They know where the technology came from. The same thing applies to the North Koreans. The North Korean plans-they didn't get them from Japan. They weren't stolen from Los Alamos. It came directly from Beijing.

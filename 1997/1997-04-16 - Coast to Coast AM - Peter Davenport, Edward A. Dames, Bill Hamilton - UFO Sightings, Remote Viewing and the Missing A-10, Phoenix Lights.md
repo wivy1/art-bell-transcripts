@@ -362,7 +362,7 @@ You bet.
 All right, good, Peter. All right, folks. Here's the deal. Please, unless you have information on what's going on at Cheyenne Mountain NORAD or the photographs we've got posted on our website right now, anomalous photographs that appear to be quite inexplicable, please do not call. If you do have good, hard information on that or the Arizona sightings, then pick up the telephone by all means and give us a call. We'll be right back with Peter Davenport from Seattle.
 
 [00:42:32] Art Bell:  
-All right, my guest is Peter Davenport, and there is some pretty high strangeness going on out there. Peter Davenport heads the UFO Reporting Center in Seattle, and we'll try and catch everybody up because I know a lot of you join the program at midnight. So stand by and buckle in. This one's really weird. Now, back to the material at hand. This is all very odd. NORAD is on alert. Cheyenne Mountain, NORAD. Now, my understanding of NORAD, and I may be corrected shortly, is that it can it concerns itself with things in space and strategic matters. In other words, incoming ICBMs, that kind of awful scenario. They've gone to a higher stage of alert. CNN reported that they say it is not connected to the stolen or crashed A10. That it is not connected to the coming anniversary of Waco on the 19th. I'm going to ask Peter one more time to explain a conversation Peter Davenport that he had with a government employee. We're not going to identify this person so as not to get them in trouble. About two photographs now posted on my website, very anomalous photographs that would appear to show a very large object, so large that it it makes it hard to talk about, frankly. But let us once again, if you wouldn't mind, Peter. Sorry to retrench, but tell everybody about your conversation with this man.
+All right, my guest is Peter Davenport, and there is some pretty high strangeness going on out there. Peter Davenport heads the UFO Reporting Center in Seattle, and we'll try and catch everybody up because I know a lot of you join the program at midnight. So stand by and buckle in. This one's really weird. Now, back to the material at hand. This is all very odd. NORAD is on alert. Cheyenne Mountain, NORAD. Now, my understanding of NORAD, and I may be corrected shortly, is that it can it concerns itself with things in space and strategic matters. In other words, incoming ICBMs, that kind of awful scenario. They've gone to a higher stage of alert. CNN reported that they say it is not connected to the stolen or crashed A10. That it is not connected to the coming anniversary of Waco on the 19th. I'm going to ask Peter one more time to explain a conversation Peter Davenport that he had with a government employee. We're not going to identify this person so as not to get them in trouble. About two photographs now posted on my website, very anomalous photographs that would appear to show a very large object, so large that it makes it hard to talk about, frankly. But let us once again, if you wouldn't mind, Peter. Sorry to retrench, but tell everybody about your conversation with this man.
 
 [00:44:38] Peter Davenport:  
 I'd be glad to, Art. I think it deserves repeating, and even for those people who may have heard the the recounting of it the first time, they can test me and see whether I do an accurate job of it the second time.
@@ -812,7 +812,7 @@ I'm in Arizona, Peoria.
 So, are you saying, sir, that you saw space material coming back into the atmosphere that was burning up? Is that what you're saying?
 
 [01:11:53] Caller 10:  
-No, it it came down, and we could see the sun reflecting off the bottom. It was way up there. We knew it was good, 25 miles across. This is a few months ago. Yeah, we both saw it, and it sounds like that thing.
+No, it came down, and we could see the sun reflecting off the bottom. It was way up there. We knew it was good, 25 miles across. This is a few months ago. Yeah, we both saw it, and it sounds like that thing.
 
 [01:12:06] Art Bell:  
 All right. Well, we appreciate the report. I just don't know what to do with all these reports. Wildcard line, you're on the air with Peter Davenport. Hello.
@@ -995,7 +995,7 @@ Really, really.
 And it's pretty like square type, but rectangular. Okay, I mean each side is you know is pretty much about the same. The sides are just a little bit smaller on the sides, right and left, and it's a little bit longer on the top and the bottom. But it's perfectly you know like square. It's not like different types of are perfectly rectangular. I guess should say. Wow. Okay, that's one of them. Now the other one, okay, it is it has got a little bit of a chunk taken out. It's not perfectly rectangular.
 
 [01:17:22] Art Bell:  
-It it appeared to me to be an inverted L shape when you enhanced it.
+It appeared to me to be an inverted L shape when you enhanced it.
 
 [01:17:26] Caller 15 (Frank):  
 Right, that's kind of it, and that's what I brought up on the screen here, and that's what it pretty much shows on that one.
@@ -1660,7 +1660,7 @@ Going on the subject of these sightings.
 Yes, sir.
 
 [02:08:05] Caller 18:  
-It doesn't seem like anybody's mentioned the fact that back last month that you you asked everybody to join together.
+It doesn't seem like anybody's mentioned the fact that back last month that you asked everybody to join together.
 
 [02:08:15] Art Bell:  
 Remember? That's right, I do. That's a fine. Lay it on me.
@@ -1738,7 +1738,7 @@ Well, thanks for scaring the hell out of everybody in Louisville.
 Yeah, well, better they know than not knowing, you know.
 
 [02:12:22] Art Bell:  
-I appreciate the call, thank you. And again, I want to warn the audience: what you're hearing is from the general public. I have no way of verifying what that man said. I I I don't doubt his sincerity. Sounded sincere, but you never ever know. It's it is the nature of open line talk radio. First time caller line, you're on the air. Good morning.
+I appreciate the call, thank you. And again, I want to warn the audience: what you're hearing is from the general public. I have no way of verifying what that man said. I don't doubt his sincerity. Sounded sincere, but you never ever know. It's it is the nature of open line talk radio. First time caller line, you're on the air. Good morning.
 
 [02:12:50] Caller 20:  
 Hey Art, I'm calling from Colorado.

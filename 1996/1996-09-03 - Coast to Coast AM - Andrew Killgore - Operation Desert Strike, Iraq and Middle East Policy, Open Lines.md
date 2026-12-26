@@ -356,7 +356,7 @@ Yes, sir.
 Basically, I wanted to make a quick observation of my own. I think this is just an attempt by President Clinton to try to shore himself up in the polls and such a little bit more than he already is. And we really shouldn't be meddling in Iraq's internal affairs. But beyond that, I wanted to ask the ambassador a question here. It occurs to me that the Sunni Muslims are of the two Muslim groups, the Shiites and the Sunnis, the two predominant ones. The Sunnis are the ones who are really the more peaceful and more friendly towards us. And isn't it true that Iraq is really the only military giant? I mean, other than Egypt, which is removed from the situation. Aren't they the only ones standing? As you said earlier, they're the only ones standing between Iran and Syria, where obviously Shiite Muslims, who are obviously hostile to the Americans.
 
 [00:44:02] Andrew Killgore:  
-Well, they they they are. They have a big army and a pretty good army in Iraq. I don't know if I would if I would get in. if I would quite agree with you. I think obviously that the action by the president does have a obviously the political campaign is going on, and he had to do what he did, otherwise he would been blasted as weak, particularly in view of the fact he didn't have any military career at all, and did not address the American Legion as I believe he was invited to do.
+Well, they are. They have a big army and a pretty good army in Iraq. I don't know if I would if I would get in. if I would quite agree with you. I think obviously that the action by the president does have a obviously the political campaign is going on, and he had to do what he did, otherwise he would been blasted as weak, particularly in view of the fact he didn't have any military career at all, and did not address the American Legion as I believe he was invited to do.
 
 [00:44:42] Caller 1 (Tim):  
 Well,
@@ -377,7 +377,7 @@ Mr. Ambassador. Is it worth it really, though, for us to fool with the situation
 Huh. Well, mostly people who've mixed around and tried to help, quote unquote, help the Kurds, are playing some sort of a game. Not so much designed to help the Kurds, but to to grind their own axes. Has been my my impression. The Kurds have been revolting ever since when they were established, when Iraq was established, at the end of of World War One, when when the Ottoman Empire collapsed,
 
 [00:46:37] Art Bell:  
-I don't think anybody cares about the Kurds. I mean, you you pretty well documented where they're located, and a lot of people give lip service to caring about the Kurds. Right. That that that's right. But it seems only in pursuit of other objectives.
+I don't think anybody cares about the Kurds. I mean, you pretty well documented where they're located, and a lot of people give lip service to caring about the Kurds. Right. That that that's right. But it seems only in pursuit of other objectives.
 
 [00:46:53] Andrew Killgore:  
 I don't know. I think the caller raises an interesting question, Mama. I don't know. I was what we are doing now is very awkward.
@@ -1007,13 +1007,13 @@ Okay. Hello, sir. This is San Diego, California, and I'm just calling to, oh, po
 Yeah.
 
 [01:33:19] Caller 8:  
-I I I sort of feel that it would, you know, carry through with the president having his political reasons because I think the possibility of maybe cleaning up the embarrassment of like two missiles missing from, you know, the flight 800. I think that would kind of, you know, erase all the bad publicity around that. At least that's sort of what I I feel.
+I I I sort of feel that it would, you know, carry through with the president having his political reasons because I think the possibility of maybe cleaning up the embarrassment of like two missiles missing from, you know, the flight 800. I think that would kind of, you know, erase all the bad publicity around that. At least that's sort of what I feel.
 
 [01:33:49] Art Bell:  
 Well, I have not heard one public utterance that would a affirm that it was a missile or even an act a bomb or a missile. They haven't made that determination. Number two, they're not even close to naming who might be responsible. And number three, they they've not said publicly that it has a thing to do with flight 800. Not a thing.
 
 [01:34:11] Caller 8:  
-Oh yes, I know that, sir. But the point that I'm trying to make is that like prior shows that I have listened to here recently since I tuned in your station, you you did point out that there was like two missing missiles. And
+Oh yes, I know that, sir. But the point that I'm trying to make is that like prior shows that I have listened to here recently since I tuned in your station, you did point out that there was like two missing missiles. And
 
 [01:34:27] Art Bell:  
 No, I didn't point that out. Okay, that was pointed out by Richard Hoagland.
@@ -1130,7 +1130,7 @@ Huh. I wonder if we're ready to go to war if we've got to.
 I don't think we're ready, Art.
 
 [01:44:14] Art Bell:  
-I don't think we're ready either. I appreciate your call, sir. Hi, Art just heard you talk to Dr. Democrat. His view that he agrees with our president on what he's doing. If memory serves me correctly, he was against the Gulf Crisis with President Bush. Yeah, that's right. Wonder why these Democrats have dual standards. Signed Barry, whoever Barry is. Well, Barry, that's you know, dual standards have never been a problem for Democrats. And again, don't interpret this to mean that I I don't support what we're doing. I just don't understand what we're doing. I don't like Saddam any better than anybody else. I just don't understand where this is supposed to supposed to supposed to lead what the end game is supposed to be, or even what we hope to accomplish. I really, really don't understand it. First time caller line, you're on the air. Hi.
+I don't think we're ready either. I appreciate your call, sir. Hi, Art just heard you talk to Dr. Democrat. His view that he agrees with our president on what he's doing. If memory serves me correctly, he was against the Gulf Crisis with President Bush. Yeah, that's right. Wonder why these Democrats have dual standards. Signed Barry, whoever Barry is. Well, Barry, that's you know, dual standards have never been a problem for Democrats. And again, don't interpret this to mean that I don't support what we're doing. I just don't understand what we're doing. I don't like Saddam any better than anybody else. I just don't understand where this is supposed to supposed to supposed to lead what the end game is supposed to be, or even what we hope to accomplish. I really, really don't understand it. First time caller line, you're on the air. Hi.
 
 [01:45:13] Caller 11:  
 Oh, hello, Art. Hello. San Francisco.
@@ -1190,7 +1190,7 @@ So I take it you don't believe we're doing this as a compassionate act help out 
 No, I don't think so.
 
 [01:46:35] Art Bell:  
-Yeah, I don't either. All right. Well, thank you very much. That's one somewhat cynical offering that we're doing it at the behest of the oil companies to drive the price of oil up. I'm sure that's not considered to be a negative negative effect, or or is it? I mean, if the price of oil goes up, arguably you get inflation in the U.S. And if you have inflation in the U.S., you have a president who doesn't look as economically wise as he he did look. So there's a downside to that too. I mean, if the president drives the price of oil up and we begin to get inflation before the election. Then, then he's not going to look so good. So there's a downside to that. East of the Rockies, you're on the air. Hi.
+Yeah, I don't either. All right. Well, thank you very much. That's one somewhat cynical offering that we're doing it at the behest of the oil companies to drive the price of oil up. I'm sure that's not considered to be a negative negative effect, or or is it? I mean, if the price of oil goes up, arguably you get inflation in the U.S. And if you have inflation in the U.S., you have a president who doesn't look as economically wise as he did look. So there's a downside to that too. I mean, if the president drives the price of oil up and we begin to get inflation before the election. Then, then he's not going to look so good. So there's a downside to that. East of the Rockies, you're on the air. Hi.
 
 [01:47:26] Caller 12:  
 Hi.
@@ -1238,7 +1238,7 @@ We can unimpeded by our action.
 Well, we can ratchet the action up. In other words, we can show him that we're serious, and then we can slowly ratchet it up, and then eventually he'll get the message. In other words, if we did it all at one time, then there'd be people criticizing us for just you know butchering a lot of troops and innocent people. But this way, we can knock out his installations first. If that doesn't do it, we can ratchet the action up. We don't have to do it in a week. Okay,
 
 [01:49:07] Art Bell:  
-Let me put you then in that position. I you know it's an interesting scenario you're laying out. If you are the president, and you you you do what the president has done to date, the two attacks, and Saddam responds by actively going after every aircraft that he can that goes over, shooting at him with whatever he's got left. What is your next move?
+Let me put you then in that position. I you know it's an interesting scenario you're laying out. If you are the president, and you do what the president has done to date, the two attacks, and Saddam responds by actively going after every aircraft that he can that goes over, shooting at him with whatever he's got left. What is your next move?
 
 [01:49:30] Caller 12:  
 Well, first of all, we we could we saw in the last Persian Gulf War in the in the last Desert Storm that they weren't very effective at shooting our aircraft down, and I don't think we have to send aircraft over his gunneries in order to act like a bunch of ducks and decoys. I mean, we can we can simply sit offshore and we can bomb the hell out of him with B-52s and and with Tomahawk missiles off the Navy ships until until the year 2000 if we have to. I mean, we're in a perfect position to just start to wait him out, hurt him a little bit more each day or each week till he finally gets the message and gets tired of it and retracts his troops and stops the aggression.
@@ -1376,7 +1376,7 @@ The
 Year the Cubs are going to win, and I have the feeling.
 
 [01:58:31] Art Bell:  
-All right, thanks very much for the call. I had a very good weekend of football betting, by the way. Three out of four, not bad, huh? The only one I missed was the the Raiders. I was I was disheartened by the Raiders' performance, and I expected more out of them in their first game of the season. The other three I called, but I just I missed that Raiders game. I I just know what happened to the Raiders. Back in Oakland, they should get mean again. Not just get penalties, but get mean. This is CBC.
+All right, thanks very much for the call. I had a very good weekend of football betting, by the way. Three out of four, not bad, huh? The only one I missed was the the Raiders. I was I was disheartened by the Raiders' performance, and I expected more out of them in their first game of the season. The other three I called, but I just I missed that Raiders game. I just know what happened to the Raiders. Back in Oakland, they should get mean again. Not just get penalties, but get mean. This is CBC.
 
 [01:59:39] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
@@ -1499,7 +1499,7 @@ I have rats too, but oh,
 You do?
 
 [02:06:37] Caller 16 (Matt):  
-Oh yeah, I have a pair of fat rats. My daughter Jessica, you you talked to her before.
+Oh yeah, I have a pair of fat rats. My daughter Jessica, you talked to her before.
 
 [02:06:41] Art Bell:  
 I did.
@@ -1925,7 +1925,7 @@ Ahead. But the last caller, I think you misunderstood him. He wasn't talking abo
 Well, then I misheard it certainly.
 
 [02:29:01] Caller 22:  
-And I want to kind of talk about your or the Montana rat story a little bit. No. You you started talking when that story was was hot. You was talking about kissing a snake. There was a story on Paul Harvey, I think it was about two, three weeks ago. About a couple that took their python into bed with them, and snakes started biting her on the leg and started squeezing her. He tried to save her. It started wrapping around him, and they had to call nine one one and ended up cutting the snake's head off.
+And I want to kind of talk about your or the Montana rat story a little bit. No. You started talking when that story was was hot. You was talking about kissing a snake. There was a story on Paul Harvey, I think it was about two, three weeks ago. About a couple that took their python into bed with them, and snakes started biting her on the leg and started squeezing her. He tried to save her. It started wrapping around him, and they had to call nine one one and ended up cutting the snake's head off.
 
 [02:29:31] Art Bell:  
 Are you serious?
@@ -2603,7 +2603,7 @@ Yes, hello.
 I've been trying to get you on the internet. I just got this new computer, and I had to call you.
 
 [03:06:24] Art Bell:  
-Well, I'm glad you you did.
+Well, I'm glad you did.
 
 [03:06:26] Caller 33:  
 This it was. I was trying all these different directories to get a hold of you. I wanted to get some of that stuff. What was your final conclusion on that airliner? I know that's a different subject, but I want to talk about the Gulf War.
@@ -2687,7 +2687,7 @@ He has every right to do that.
 Yeah, sure he does. All right,
 
 [03:08:47] Art Bell:  
-And end of story. Thanks, but I'm not. I'm not. I don't want to play that game. I'm no happier with what Bill Clinton did in Vietnam than anybody else. But this man was elected. He's legitimate president of the United States, he is the Commander in Chief. Whether you like it or not, and the U and I, I no matter what, I'm telling you right now, if our armed services are ordered to accomplish a mission by the Commander in Chief of the United States, they will damn well do it. And I guess I don't like, much as I I too am disgusted with his record on Vietnam, I don't like the suggestion that our troops ought not follow orders. Or ought not do what they're doing, and should feel disgust and disdain, and and not be ordered about by somebody who himself avoided service. Be that as it may. He is the commander in chief and the president of this country. And it rankles me to hear that kind of suggestion. Wildcard line, you're on the air. Hello.
+And end of story. Thanks, but I'm not. I'm not. I don't want to play that game. I'm no happier with what Bill Clinton did in Vietnam than anybody else. But this man was elected. He's legitimate president of the United States, he is the Commander in Chief. Whether you like it or not, and the U and I, I no matter what, I'm telling you right now, if our armed services are ordered to accomplish a mission by the Commander in Chief of the United States, they will damn well do it. And I guess I don't like, much as I too am disgusted with his record on Vietnam, I don't like the suggestion that our troops ought not follow orders. Or ought not do what they're doing, and should feel disgust and disdain, and and not be ordered about by somebody who himself avoided service. Be that as it may. He is the commander in chief and the president of this country. And it rankles me to hear that kind of suggestion. Wildcard line, you're on the air. Hello.
 
 [03:10:02] Caller 34 (Flora):  
 Hi. I just love your show, and you're a lifeline for me because the. Oh, I'm sorry. I'm Flora from Oregon.

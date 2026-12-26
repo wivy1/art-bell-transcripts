@@ -3989,7 +3989,7 @@ Yup.
 And actually, and I hope you don't mind, I'd like to elaborate on reasonably on the Macintosh versus PC issue.
 
 [03:48:41] Art Bell:  
-All right. Quickly. You you favor Macintosh.
+All right. Quickly. You favor Macintosh.
 
 [03:48:46] Caller 32 (Kevin):  
 I do. And I agree with the guys that Linuxes are superior to Mac OS. FreeBSD works too. Yes. Okay. BFD. Any Unix. But the hardware in the Mac. I mean, like the previous caller. I also have a 300 megahertz G3, and it will running Linux. It'll run a circle around any of your PCs any day.

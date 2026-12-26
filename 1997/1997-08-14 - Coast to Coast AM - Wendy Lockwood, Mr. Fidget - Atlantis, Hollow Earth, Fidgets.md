@@ -623,7 +623,7 @@ Well, let me tell you what my philosophies are about religion. Religion is the b
 That's always bothered me as well.
 
 [00:48:05] Wendy Lockwood:  
-Yes, right. It it kept them. It was it was a power tactic to keep people involved in religion and it drove religion into being more of a business than than what it was originally set up for, just to teach the great the great laws and rules of the cosmos and science. That's what religion is really about.
+Yes, right. It kept them. It was it was a power tactic to keep people involved in religion and it drove religion into being more of a business than than what it was originally set up for, just to teach the great the great laws and rules of the cosmos and science. That's what religion is really about.
 
 [00:48:28] Art Bell:  
 Yes, I've always struggled with that as well with regard to religion. No question about it.
@@ -680,7 +680,7 @@ Who was that? The, the gods?
 Atlantis.
 
 [00:50:02] Wendy Lockwood:  
-The Atlanteans? Well, yes, they they mated, but their gestation period was a lot longer than ours too, and it wasn't too frequent. Their gestation period was nine years, where ours is nine months, and so it wasn't a real active life for them. They were then. Then they only reproduced by choice because they were immortals. Uh huh.
+The Atlanteans? Well, yes, they mated, but their gestation period was a lot longer than ours too, and it wasn't too frequent. Their gestation period was nine years, where ours is nine months, and so it wasn't a real active life for them. They were then. Then they only reproduced by choice because they were immortals. Uh huh.
 
 [00:50:29] Art Bell:  
 Pregnant? Pregnant for nine years?

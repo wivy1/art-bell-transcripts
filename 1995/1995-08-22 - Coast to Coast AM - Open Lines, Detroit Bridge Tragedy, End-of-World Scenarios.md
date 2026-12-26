@@ -94,7 +94,7 @@ Yeah. All right. Well, that, you know. All right. I'll take that. It is true tha
 
 These guys who preach and preach and preach, and I've got to tell you, there's been a couple of instances in my own life. Naturally, I'm not going to name anybody, but I mean, people have been real preachy, preachy, preachy, preachy. You know, you've got to follow God's way, they'll say, and and it's almost annoying to be preached to the way some of them do.
 
-Very high and mighty on morals. I'll tell you, some of these people, and this is the truth, and I don't care whether you believe it or not, have turned out to be thieves, cokeheads. Low class. I mean, I just it it is the most. And I was the one who got preached to. I got preached to by these lowlifes. Turned out to be lowlifes. And you want to hear something even weirder? After they were caught stealing and and more, they kept on preaching. You know, preaching preaching to me. I actually flipped my top at a situation a few years ago, which I won't go into. But you know, and not it's not necessary that I I do. I'm sure you take my meaning.
+Very high and mighty on morals. I'll tell you, some of these people, and this is the truth, and I don't care whether you believe it or not, have turned out to be thieves, cokeheads. Low class. I mean, I just it it is the most. And I was the one who got preached to. I got preached to by these lowlifes. Turned out to be lowlifes. And you want to hear something even weirder? After they were caught stealing and and more, they kept on preaching. You know, preaching preaching to me. I actually flipped my top at a situation a few years ago, which I won't go into. But you know, and not it's not necessary that I do. I'm sure you take my meaning.
 
 So from that, in that spirit, I understand exactly what you were saying, sir. East of the Rockies, you're on the air.
 
@@ -235,7 +235,7 @@ See, you're easy to get hold of.
 Well, there you are.
 
 [00:33:43] Caller 4 (Mark):  
-This is just only the second time it it rang, and it probably only redial twelve, thirteen times.
+This is just only the second time it rang, and it probably only redial twelve, thirteen times.
 
 [00:33:48] Art Bell:  
 Well, it's like, it's kind of like a lottery.
@@ -810,7 +810,7 @@ Yes,
 and it was a big to-do about trying to roll out a second toll-free line. Whether you could get that to work and everything, that was a lot of fun.
 
 [01:04:25] Art Bell:  
-Well, it only made sense, and it it did work. Thank you very much for the call. And call again. Yeah, we had one toll-free line, and because the network had its big start here in the West, because we are here in the West, right? Makes sense. The poor people in the East, as we moved east, could not get through. They were absolutely swamped. So it made sense to finally get a separate eight hundred line. And when you think about it, since we don't put people on hold, and don't screen calls, you can only answer one line at a time anyway. So aside from the basic charge, there is no difference whether I have one or ten lines here. Doesn't make any difference. You can only answer one at a time. East of the Rockies, you're on the air. Hello. Goodbye. West of the Rockies, you're on the air. Hello.
+Well, it only made sense, and it did work. Thank you very much for the call. And call again. Yeah, we had one toll-free line, and because the network had its big start here in the West, because we are here in the West, right? Makes sense. The poor people in the East, as we moved east, could not get through. They were absolutely swamped. So it made sense to finally get a separate eight hundred line. And when you think about it, since we don't put people on hold, and don't screen calls, you can only answer one line at a time anyway. So aside from the basic charge, there is no difference whether I have one or ten lines here. Doesn't make any difference. You can only answer one at a time. East of the Rockies, you're on the air. Hello. Goodbye. West of the Rockies, you're on the air. Hello.
 
 [01:05:24] Caller 11 (Doctor D):  
 Doctor D from KCNR Land.
@@ -1115,7 +1115,7 @@ Well, looking at daytime TV, it's possible.
 That's just one thought to ponder.
 
 [01:28:20] Art Bell:  
-Thank you, sir. Maybe, maybe the whole O.J. trial is not of this earth. Advice to a new father. Advice to a - no, I don't have any. I really don't have any. I'm no Doctor Spock. Maybe closer to the one with the pointed ears and the one that used to tell you how to raise children. I I don't have any advice, except follow your heart. That's all you can do. So I'm sorry. I hope that doesn't disappoint you. I really don't have any advice.
+Thank you, sir. Maybe, maybe the whole O.J. trial is not of this earth. Advice to a new father. Advice to a - no, I don't have any. I really don't have any. I'm no Doctor Spock. Maybe closer to the one with the pointed ears and the one that used to tell you how to raise children. I don't have any advice, except follow your heart. That's all you can do. So I'm sorry. I hope that doesn't disappoint you. I really don't have any advice.
 
 Somebody writes to me here and says I live with this Seattle Space Needle only a half mile from my front window. It has not been painted to look like the Wheel of Fortune. At night, the Space Needle looks like just like the flying saucer in the movie Close Encounters of the Third Kind, boy, it does. It's incredible.
 
@@ -2770,7 +2770,7 @@ No.
 Thank you. Maybe they figured they were doing you a favor.
 
 [02:55:40] Caller 40 (Bill):  
-They did. They did all around. Believe me. On, on this subject about that, that poor gal that in that that bridge incident, I've been in towing for years, and and I tell you, if if you can put a ring and a curtain around an accident scene of whatever magnitude, you could get more money out of it than the Tyson fight. I tell you, the people out there are sick with this. And I've been to dozens and dozens of fatalities, and I've seen more accidents from the rubbernecks going the other way.
+They did. They did all around. Believe me. On, on this subject about that, that poor gal that in that that bridge incident, I've been in towing for years, and I tell you, if if you can put a ring and a curtain around an accident scene of whatever magnitude, you could get more money out of it than the Tyson fight. I tell you, the people out there are sick with this. And I've been to dozens and dozens of fatalities, and I've seen more accidents from the rubbernecks going the other way.
 
 [02:56:15] Art Bell:  
 Yeah.

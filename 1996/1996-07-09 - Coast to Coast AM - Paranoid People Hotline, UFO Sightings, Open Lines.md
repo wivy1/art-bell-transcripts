@@ -114,7 +114,7 @@ Yes, it was. I think it was in the fifties, actually.
 Okay, I'm just wondering, what if they had a warning that that we took them took some of their people, aliens, captive, and if the truth be known, that they would retaliate, and that's why the government is not putting that out.
 
 [00:27:18] Art Bell:  
-Well, you you saw what happened in the White House in ID four, right?
+Well, you saw what happened in the White House in ID four, right?
 
 [00:27:22] Caller 1 (Jim):  
 Pardon me.
@@ -1437,7 +1437,7 @@ Yeah.
 I can't remember his name.
 
 [01:15:06] Caller 20 (American Observer):  
-Well, he mentioned something about all the three parties getting together and deciding that Dole would be the nominee, but they all knew that that what's his name Buchanan would win the popular vote in the Republican Party. Now I did some polling. It turned out to be here in Houston for Bob Dole, and all the Republicans that we called, most of them were for Buchanan. A lot of people were reluctant. Very few people were were for Bob Dole, and these were hardcore Republicans. Because at first I was kind of skeptical about the whole idea, but when he said that, it it made a lot of sense. It made a lot of sense to me.
+Well, he mentioned something about all the three parties getting together and deciding that Dole would be the nominee, but they all knew that that what's his name Buchanan would win the popular vote in the Republican Party. Now I did some polling. It turned out to be here in Houston for Bob Dole, and all the Republicans that we called, most of them were for Buchanan. A lot of people were reluctant. Very few people were were for Bob Dole, and these were hardcore Republicans. Because at first I was kind of skeptical about the whole idea, but when he said that, it made a lot of sense. It made a lot of sense to me.
 
 [01:15:48] Art Bell:  
 Bob Dole never misses an opportunity to disappoint.
@@ -1604,7 +1604,7 @@ Well,
 And if you get a chance Saturday, go see ID4. It's well worth it. Got to run. Have a good night. Good show. Thank you. Thanks.
 
 [01:21:23] Art Bell:  
-See you later. Well, I'm going to have Harry Browne on the air. I said I would do that after he was, and if he was nominated, and looked as though he was going to be. I talked to his campaign about four or five days ago, and I I told them I don't want to have him now because we've had him once, you know, prior to the nominating process, and I wanted to wait until he was a nominee, and then he would be worth having on again. Indeed, he would be, and we'll have him on again soon. So, if the Harry Browne headquarters people want to call me, we will schedule him on. You know, I wish I could believe that a third-party candidate really could win, because frankly, I don't give two hoots for what we've got out there right now. But I don't believe it. I don't think Harry Browne can win. I don't think Governor Lamm can win. I don't think the Little Texan can win. It may be that Colin Powell could win, but Colin Powell isn't running. As a matter of fact, he's not even really campaigning for Bob Dole. I don't blame him, frankly. East of the Rockies, you're on the air. Hello.
+See you later. Well, I'm going to have Harry Browne on the air. I said I would do that after he was, and if he was nominated, and looked as though he was going to be. I talked to his campaign about four or five days ago, and I told them I don't want to have him now because we've had him once, you know, prior to the nominating process, and I wanted to wait until he was a nominee, and then he would be worth having on again. Indeed, he would be, and we'll have him on again soon. So, if the Harry Browne headquarters people want to call me, we will schedule him on. You know, I wish I could believe that a third-party candidate really could win, because frankly, I don't give two hoots for what we've got out there right now. But I don't believe it. I don't think Harry Browne can win. I don't think Governor Lamm can win. I don't think the Little Texan can win. It may be that Colin Powell could win, but Colin Powell isn't running. As a matter of fact, he's not even really campaigning for Bob Dole. I don't blame him, frankly. East of the Rockies, you're on the air. Hello.
 
 [01:22:33] Caller 24:  
 I got a couple of questions for you.
@@ -2047,7 +2047,7 @@ Well, if you haven't been here, the scenery is unbelievable.
 It's nice at the Grand Canyon too, but it doesn't have that rep. So, what is it about Sedona?
 
 [01:37:14] Caller 28 (Joe):  
-Well, when you study history and and where the Indian peoples lived, they would not live amongst the red rocks where they say all the mystical things happen. They lived on the outskirts, and their ruins are all around Sedona, is a it is a mystical place.
+Well, when you study history and where the Indian peoples lived, they would not live amongst the red rocks where they say all the mystical things happen. They lived on the outskirts, and their ruins are all around Sedona, is a it is a mystical place.
 
 [01:37:34] Art Bell:  
 Well,
@@ -2765,7 +2765,7 @@ Right. I know that.
 So,
 
 [02:05:50] Caller 35:  
-But but the thing that I saw, the engine that I saw, was a Pratt and Whitney engine that that blew up. But it it didn't. You see, it shot this streak. It didn't go towards the cab section. It shot out over over a residential area.
+But but the thing that I saw, the engine that I saw, was a Pratt and Whitney engine that that blew up. But it didn't. You see, it shot this streak. It didn't go towards the cab section. It shot out over over a residential area.
 
 [02:06:04] Art Bell:  
 All right, we're giving you an an A plus then on your prediction. So the next time you have one, you need to call us immediately.
@@ -3019,7 +3019,7 @@ No, but I bet if you go up there and do a search with a browser, you'll find som
 All right, thanks. You all.
 
 [02:13:57] Art Bell:  
-And if there's any, and you, and if there's any photographs up there, pass them along. I would even like to see some of what they they found. That'd be very interesting. It's entirely possible that there are prehistoric creatures that are left that have survived that have somehow at deep water levels, managed to avoid whatever Holocaust killed them all, and there are remnants of them still here on Earth. Sure, it could be. East of the Rockies, you're on the air.
+And if there's any, and you, and if there's any photographs up there, pass them along. I would even like to see some of what they found. That'd be very interesting. It's entirely possible that there are prehistoric creatures that are left that have survived that have somehow at deep water levels, managed to avoid whatever Holocaust killed them all, and there are remnants of them still here on Earth. Sure, it could be. East of the Rockies, you're on the air.
 
 [02:14:28] Caller 39 (Kevin):  
 Yes, this is Kevin from Pulaski, Tennessee.
@@ -3738,19 +3738,19 @@ Yes, I've seen it.
 [02:39:10] Caller 48:  
 It well, of course, and it never rotates. But now it is rotating. It's begun to spin.
 
-Actually, it it is vibrating between attempting to spin in both directions.
+Actually, it is vibrating between attempting to spin in both directions.
 
 [02:39:26] Art Bell:  
 Now that would be a problem. I I will go out and take a look, and I've got this new wonderful pair of binoculars.
 
 [02:39:32] Caller 48:  
-No, no, you you need at least a sixteen power telescope to see this. It moves only. It began in 1968 when they began to go looking at how they're going to land on the moon for the first time in '69, and what occurred was they they saw a two foot rotational, and it it produced earthquakes on on the moon or moonquakes we should say that were equivalent to a three point scale, but now it is moving at 17 feet and producing 11 point earthquakes. Do you realize what that would do to Earth?
+No, no, you need at least a sixteen power telescope to see this. It moves only. It began in 1968 when they began to go looking at how they're going to land on the moon for the first time in '69, and what occurred was they saw a two foot rotational, and it produced earthquakes on on the moon or moonquakes we should say that were equivalent to a three point scale, but now it is moving at 17 feet and producing 11 point earthquakes. Do you realize what that would do to Earth?
 
 [02:40:16] Art Bell:  
 Where do you get these figures?
 
 [02:40:18] Caller 48:  
-I I can't be specific, and the reason why I'm calling you is I need to tell somebody. But
+I can't be specific, and the reason why I'm calling you is I need to tell somebody. But
 
 [02:40:24] Art Bell:  
 Well, I'm listening. But I mean, you've got to be able to quote some sources here. I mean,

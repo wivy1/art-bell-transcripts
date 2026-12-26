@@ -618,7 +618,7 @@ The car wasn't moving. The car had stopped. It had two headlights, and one of th
 Wow!
 
 [00:35:41] Fred Bell:  
-Yeah, that was the first experiment. In the second experiment, we we we got it going. Really wound up more, and there was nothing outside the window.
+Yeah, that was the first experiment. In the second experiment, we got it going. Really wound up more, and there was nothing outside the window.
 
 [00:35:50] Art Bell:  
 Nothing.
@@ -666,7 +666,7 @@ You know, after those experiences, you know, first of all, during this time, we 
 I remember
 
 [00:37:52] Fred Bell:  
-This was during that time. Those three months of solid rain was when we were doing all this, and I remember when we stopped doing it, I was very disoriented. I mean, it was it was very disorienting for me. My intuition seemed to work backwards, and I could drive down the hill knowing that I got to make a left hand turn to go to the grocery store, and I would turn right every time and get about a block and realize what done, so it it really caused me to space out and behave in a strange way for a while.
+This was during that time. Those three months of solid rain was when we were doing all this, and I remember when we stopped doing it, I was very disoriented. I mean, it was it was very disorienting for me. My intuition seemed to work backwards, and I could drive down the hill knowing that I got to make a left hand turn to go to the grocery store, and I would turn right every time and get about a block and realize what done, so it really caused me to space out and behave in a strange way for a while.
 
 [00:38:20] Art Bell:  
 Well, now as you know, in the Philadelphia experiment,
@@ -1389,7 +1389,7 @@ Yeah, that's one type of proposal. But there's another one where we use element 
 Ah, there you go.
 
 [01:19:26] Fred Bell:  
-Yeah, element 115 is the propulsion. It see when a star, when a star collapses, you know, and and just as it it goes into a supernova, and we talked about the first one we warped the space and time, but the second we actually supernova. When we supernova, we now have a type of matter that you know the surface of the sun down to the size of a basketball before it blows up. That matter has a very high gravity to it because obviously it can almost warp space and time.
+Yeah, element 115 is the propulsion. It see when a star, when a star collapses, you know, and and just as it goes into a supernova, and we talked about the first one we warped the space and time, but the second we actually supernova. When we supernova, we now have a type of matter that you know the surface of the sun down to the size of a basketball before it blows up. That matter has a very high gravity to it because obviously it can almost warp space and time.
 
 [01:19:54] Art Bell:  
 Sure.
@@ -2482,7 +2482,7 @@ Well, I don't know. You know, you bring it cactus, and you think, oh, you know, 
 Wait! Wait! Wait! Wait! How do you know that a tarantula? I'm serious about this. Is sweet, or that that it loves you, or that it even cares about you?
 
 [02:15:41] Caller 17 (Kate):  
-I know that's the problem. What's really docile is actually what the term actually would be, because I got this book and it says that your tarantula doesn't love you; it doesn't have any affection at all. The only reason it doesn't bite you is because it it like senses the chemicals in your skin and it recognizes that you would not make a tasty meal. This is the only reason it doesn't bite me.
+I know that's the problem. What's really docile is actually what the term actually would be, because I got this book and it says that your tarantula doesn't love you; it doesn't have any affection at all. The only reason it doesn't bite you is because it like senses the chemicals in your skin and it recognizes that you would not make a tasty meal. This is the only reason it doesn't bite me.
 
 [02:16:01] Art Bell:  
 Well, that is not what I would call affection and love.
@@ -2614,7 +2614,7 @@ What about all these truckers' networks? Oh,
 The TRM. You know, some of the old fogies listen to that stuff. But, I'm, you know, I run down the road at night, and and I, somebody hollers on the CB and says, "Did you hear what he just said?" And they're always talking about, you know, whoever you have have on tonight.
 
 [02:22:26] Art Bell:  
-Right. I'm trying to prove a point, and you're really helping me. I I appreciate it, Thank you for the next 30 minutes, truckers only. From the High Desert, this is CBC.
+Right. I'm trying to prove a point, and you're really helping me. I appreciate it, Thank you for the next 30 minutes, truckers only. From the High Desert, this is CBC.
 
 [02:23:30] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255. Truckers only 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
@@ -3388,7 +3388,7 @@ Younger. That'll change you.
 Uh huh. And I'm very open-minded. And one thing I'd like to say to all the people out there who listen to you, man, keep tuned in, Art Bell, because man, you can't go wrong. And for all the people out there who are doubting Thomases, man, you know, hey, just look around you in the world today. What's going on? If you're a doubting Thomas, look with real eyes at the real world. What's going on around you? What you see on ABC, NBC, CBS realize that most of that is just a big blanket, and realize that Art Bell is telling the truth. And if he's getting something strange on the air, hey, just in a few short months, what's coming across the Art Bell show is going to be reality. It's coming or it's here now.
 
 [02:49:04] Art Bell:  
-Thank you. I don't know if that's true. Look, some of what I put on the air is BS. You know, who are we kidding? Not all of it is true, and I I appreciate support. It's not all true. What I put on is strange, and it's different, and it's chancy, and it's weird, or it's mainstream. A lot of times I'll go that way too, but it's out there on the edge. Now a lot of it is true, and a lot of it is stuff you don't hear in the mainstream media. But a lot of it's probably BS too. I don't know. I try and stay out on the edge and let you hear things that you don't hear elsewhere. That's the magic to the program. I believe. Wildcard line, no international line. You're on the air. Hi.
+Thank you. I don't know if that's true. Look, some of what I put on the air is BS. You know, who are we kidding? Not all of it is true, and I appreciate support. It's not all true. What I put on is strange, and it's different, and it's chancy, and it's weird, or it's mainstream. A lot of times I'll go that way too, but it's out there on the edge. Now a lot of it is true, and a lot of it is stuff you don't hear in the mainstream media. But a lot of it's probably BS too. I don't know. I try and stay out on the edge and let you hear things that you don't hear elsewhere. That's the magic to the program. I believe. Wildcard line, no international line. You're on the air. Hi.
 
 [02:49:50] Caller 43 (Clay):  
 Holy smokes! I can't believe it. I finally got through.

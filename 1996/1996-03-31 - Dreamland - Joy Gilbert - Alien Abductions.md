@@ -11,7 +11,7 @@ A child would would be screaming for mom. Did you do that?
 No, no. I didn't have those feelings of fear, Art. I experienced the being that came into my room at night have the same love for me and the same feelings for me as my grandfather did.
 
 [00:00:31] Art Bell:  
-So you you took it as a natural, as a child would take magic as a natural thing.
+So you took it as a natural, as a child would take magic as a natural thing.
 
 [00:00:37] Joy Gilbert:  
 Exactly, exactly, normal. Like you were saying about my experience being abnormal. My perception is: is this a normal experience? And it's abnormal not to have these experiences.
@@ -767,7 +767,7 @@ Okay,
 All right. See, that's going to be my feeling about.
 
 [00:47:00] Joy Gilbert:  
-Well, you know, the thing is, is that you know, fear really keeps people from experiencing what's happening with this phenomena. You know, when you're afraid, you you react to the situation. You see it totally different. I mean, like a child.
+Well, you know, the thing is, is that you know, fear really keeps people from experiencing what's happening with this phenomena. You know, when you're afraid, you react to the situation. You see it totally different. I mean, like a child.
 
 [00:47:17] Art Bell:  
 For instance, it's sort of like how I learned to love the bomb.
@@ -836,7 +836,7 @@ Well, I do too.
 Well, you are. It's this fellow and myself that I, as I said, you know, anybody comes at me with a needle, and they're going you know, I'm gonna find out how, how quickly that, that, that, that gray skin will go down.
 
 [00:48:50] Joy Gilbert:  
-Right. So. See, I don't see a separation between me and them, and I don't see a separation between you and me. So when you you see everything as one thing, you know, it's
+Right. So. See, I don't see a separation between me and them, and I don't see a separation between you and me. So when you see everything as one thing, you know, it's
 
 [00:49:02] Art Bell:  
 All you. Yeah, that's the reason she's on here, sir. She has seen something in a way that you haven't, and I sure haven't.
@@ -935,7 +935,7 @@ All right, I'll say this, Doing a talk show, and I do a weekday talk show that c
 Yeah.
 
 [00:55:09] Art Bell:  
-Inevitable. And you know, well, it's just a word, but it it describes what I have noticed that is going on, and it is definitely accelerating, Joy.
+Inevitable. And you know, well, it's just a word, but it describes what I have noticed that is going on, and it is definitely accelerating, Joy.
 
 [00:55:17] Joy Gilbert:  
 Yes.
@@ -1073,7 +1073,7 @@ Yes, I do.
 You do?
 
 [01:00:06] Joy Gilbert:  
-Yeah. I mean, my experience of this is that we, our physical forms are adapted to the environment that we live in. Genetically, our genetic material is made from the same substance. So all, no matter what color, you know, no matter whatever. Now, if you look into some of the Tibetan scripts and some of the Eastern philosophies and even the Indian culture, you you see myths about the star beings coming, and and you see myths about the star beings and women and men all, you know, integrating, you know, racially, if you will, and a breed of, you know, children being born, or you know, that are called star beings, and my perception is that that that that's very elitist, you know, for people to think that there are certain group of people that might might have some, you know, better. Which is which is, you know, I mean, it's not a bad thing to think, but I'm just saying that we all come from genetic material. We all come from the same source. We all have the same potential. One being, no matter what color or where they're from, isn't better than another. And each of us have the ability to know that we are all travelers in time and space. So my perception, my view, my knowledge tells me to say, you know, that no, it isn't just some people. It's all people who exist in the human form on this planet are aliens.
+Yeah. I mean, my experience of this is that we, our physical forms are adapted to the environment that we live in. Genetically, our genetic material is made from the same substance. So all, no matter what color, you know, no matter whatever. Now, if you look into some of the Tibetan scripts and some of the Eastern philosophies and even the Indian culture, you see myths about the star beings coming, and and you see myths about the star beings and women and men all, you know, integrating, you know, racially, if you will, and a breed of, you know, children being born, or you know, that are called star beings, and my perception is that that that that's very elitist, you know, for people to think that there are certain group of people that might might have some, you know, better. Which is which is, you know, I mean, it's not a bad thing to think, but I'm just saying that we all come from genetic material. We all come from the same source. We all have the same potential. One being, no matter what color or where they're from, isn't better than another. And each of us have the ability to know that we are all travelers in time and space. So my perception, my view, my knowledge tells me to say, you know, that no, it isn't just some people. It's all people who exist in the human form on this planet are aliens.
 
 [01:01:36] Art Bell:  
 Okay, wild card line, you're on the air with Joy Gilbert. Hi.
@@ -1115,7 +1115,7 @@ No, I well I I don't know about that. Yes and no. Yes, he does say something lik
 They were supposed to call me, Art.
 
 [01:03:05] Art Bell:  
-That's why I find your reaction so intriguing because it is utterly opposite than than most people's. I I would have to. It's one of those things where you had to be there, I guess. You
+That's why I find your reaction so intriguing because it is utterly opposite than than most people's. I would have to. It's one of those things where you had to be there, I guess. You
 
 [01:03:17] Joy Gilbert:  
 Had to be there. You have to be it.

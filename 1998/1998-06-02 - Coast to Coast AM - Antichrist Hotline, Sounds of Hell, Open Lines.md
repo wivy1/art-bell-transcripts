@@ -3898,7 +3898,7 @@ So what?
 I think the American people are
 
 [02:38:43] Art Bell:  
-right. So now you've said it. I mean, you got on the air. You you you beat all the odds and you got on the air. So what do you think that means?
+right. So now you've said it. I mean, you got on the air. You beat all the odds and you got on the air. So what do you think that means?
 
 [02:38:50] Caller 41:  
 That means to me, and that's what I was thinking. That either a, you're involved somehow.

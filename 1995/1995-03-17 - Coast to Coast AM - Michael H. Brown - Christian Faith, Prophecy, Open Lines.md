@@ -537,7 +537,7 @@ But once again, you got to be careful because I used to think of it as just a sc
 Yes.
 
 [00:53:39] Michael H. Brown:  
-But it it often isn't. Often, again, often you got to be careful because it can come from the dark side with with a with a certain entity playing games with us. So just like games are played with UFOs and Ouija boards and everything else.
+But it often isn't. Often, again, often you got to be careful because it can come from the dark side with with a with a certain entity playing games with us. So just like games are played with UFOs and Ouija boards and everything else.
 
 [00:53:55] Art Bell:  
 Is there - isn't there a danger, Michael, that coming from the Christian perspective, you would tend to perhaps miss something that is real and has a scientific explanation, and that you would miss it and tend to label it from the dark side?
@@ -901,7 +901,7 @@ All right, this may be a good way to launch into this hour. "Dear Art, I'm a Chr
 Charlotte, up in Portland, Michael. Oh, wait a minute. Let's press the button. Michael, there you are.
 
 [01:23:24] Michael H. Brown:  
-Yeah, I don't know. I really don't know anything about gemstones and all that. But it it makes me a little bit wary because it gets into all this crystal New Age-type things, and I, I don't know. I mean, I guess I'm Christian enough that what I- if I'm going to wear something, it's going to be a cross, a crucifix. But I I really don't know. It's something that may make him feel anxious because it's tied into- some of it can be tied into the occult.
+Yeah, I don't know. I really don't know anything about gemstones and all that. But it makes me a little bit wary because it gets into all this crystal New Age-type things, and I, I don't know. I mean, I guess I'm Christian enough that what I- if I'm going to wear something, it's going to be a cross, a crucifix. But I I really don't know. It's something that may make him feel anxious because it's tied into- some of it can be tied into the occult.
 
 Again, this gets back to ancient pagan practices, and you know they call it New Age, but it's old age in a new in a new bottle. It's just a rehashed occultism, and we have to be careful.
 
@@ -1235,7 +1235,7 @@ Yeah. And anyway, what I'm calling about is that I personally I feel that I've h
 
 One was when I was 11 years old. It was in December of '69. It only lasted for a short time, but it was after a church service. By the way, I'm my background is Lutheran. That's not to say to say that I'm a particularly good Lutheran, but you know I've always taken it seriously.
 
-But the second time that it happened was in January of '93. And earlier in that day, I was in my university. I'm a graduate student, and anyhow, I talked. We were talking in class about the possibility of supernatural events being considered in histories, and anyhow, I I did I mentioned about Medjugorje that this was something that you you had to take seriously. Not that I was any expert on it, but I knew a little bit about it. You know, particularly the fact that there were predictions of a war, and of course this was in Bosnia, and we all know what happened there.
+But the second time that it happened was in January of '93. And earlier in that day, I was in my university. I'm a graduate student, and anyhow, I talked. We were talking in class about the possibility of supernatural events being considered in histories, and anyhow, I I did I mentioned about Medjugorje that this was something that you had to take seriously. Not that I was any expert on it, but I knew a little bit about it. You know, particularly the fact that there were predictions of a war, and of course this was in Bosnia, and we all know what happened there.
 
 So anyhow, I remember at the at the point that I started talking about that, there was a certain feeling of warmth that that I felt within myself. And later on, when I came back home from class, I felt very I really did feel like there was an angelic presence, incredible feeling of warmth, love, peacefulness, and it stayed with me for, I would say, over an hour, and after that, after that, I actually ended up writing a beautiful poem, which was published in a local publication, which had quite a bit of, what you might call, subtle religious imagery. But at any rate, I just basically wanted to come out of the closet and say that yeah, this is for real.
 
@@ -1247,7 +1247,7 @@ Well, of course, you know, as you know, with a fax machine and telephones and TV
 
 But it certainly it certainly seems as if this much I can tell you with Marian apparitions, apparitions of the Virgin Mary. There, I've spoken in the last two and a half years in 108, last count, 108 cities, and everywhere I go, I run into people who are having experiences like your other caller, or even stronger experiences, visually seeing things, or or hearing hearing prophecy. And so we didn't. I know that I didn't hear this three years ago, or four years ago, or ten years ago, so something is definitely going on.
 
-Like you said, if nothing else, you can sense it. And and if you talk to bishops and priests, they'll tell you that they've been around for a long time and they've never seen anything, anything approaching this. So I think there's an objective reason to think that it is increasing tremendously in frequency and intensity. And and I hope we heed the reason for this whole episode.
+Like you said, if nothing else, you can sense it. And and if you talk to bishops and priests, they'll tell you that they've been around for a long time and they've never seen anything, anything approaching this. So I think there's an objective reason to think that it is increasing tremendously in frequency and intensity. And I hope we heed the reason for this whole episode.
 
 [01:55:39] Art Bell:  
 All right, you don't have to answer this. I'm going to try to pin you to the wall a little bit here. Given no change in course, and I mean no change in course, and I don't think there's going to be one. I guess I'm pessimistic here. How long do you think we have before there is a major event?
@@ -1461,7 +1461,7 @@ Well, I mean, it's amazing how how you can look at other religions and see and c
 What what about the what about the Koran thumpers?
 
 [02:21:46] Caller 13 (Charlie):  
-Actually, if you look at the Koran, I think it's a far more peaceful religion than than fundamentalist Christians. Heck, I would hate I would hate to live in a country, say, ruled by some of these fundamentalists. But anyway, let me say lastly that the Republicans I'm sure you the Republicans really have gone overboard in their in their cutting. And but it it shows you what Republican Republicanism is all about. You know, they cut programs for poor kids.
+Actually, if you look at the Koran, I think it's a far more peaceful religion than than fundamentalist Christians. Heck, I would hate I would hate to live in a country, say, ruled by some of these fundamentalists. But anyway, let me say lastly that the Republicans I'm sure you the Republicans really have gone overboard in their in their cutting. And but it shows you what Republican Republicanism is all about. You know, they cut programs for poor kids.
 
 [02:22:15] Art Bell:  
 Mean spirited, right?
@@ -1680,7 +1680,7 @@ He was excellent. What I find is fascinating is that many of the prediction he h
 Well, what startled me was the similarity to what Gordon Michael Scallion said regarding a smaller event, yet we'll think of it as large, followed by a gigantic event. There were so many similarities in what the two men said, and yet they come from such dissimilar points of view.
 
 [02:34:34] Caller 18 (Bill):  
-It it is amazing, and and if you if you read and you understand the Bible, much most of what he said is is quite understandable. The Virgin Mary appearing all over the place, making predictions that are going to come true.
+It is amazing, and and if you if you read and you understand the Bible, much most of what he said is is quite understandable. The Virgin Mary appearing all over the place, making predictions that are going to come true.
 
 [02:34:46] Art Bell:  
 Yes,
@@ -1831,7 +1831,7 @@ Coming from Utah, I would hope it would be. Now let's hear it.
 Okay. I like to go down and watch the kids jump and scream at the park. Fortunately for them, I'm using blanks.
 
 [02:41:32] Art Bell:  
-Oh, well, that's- You know. You you must be calling from New Orleans, right?
+Oh, well, that's- You know. You must be calling from New Orleans, right?
 
 [02:41:37] Caller 21:  
 No.

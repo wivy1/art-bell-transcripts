@@ -139,7 +139,7 @@ All right, so obviously both sides were into optical illusion, a psyops kind of 
 Exactly.
 
 [00:12:37] Art Bell:  
-Uh huh. No, that makes sense. Right. You would absolutely want to do that if it it would save lives.
+Uh huh. No, that makes sense. Right. You would absolutely want to do that if it would save lives.
 
 [00:12:42] Marshall Barnes:  
 Exactly. Now, so the next step. I mean, they did everything, but go for real, true invisibility the way you know it's described in the story.
@@ -226,7 +226,7 @@ Indeed, Marshall, hold on. We're at the bottom of the hour. We'll be right back 
 Top of the morning, everybody. Ever really want to know what happened with the Philadelphia Experiment? A man who thinks he knows-he's been investigating it for three years. Marshall Barnes. Back in a moment. He'll be giving a presentation May second at Columbus State Community College, all about the Philadelphia Experiment. We'll get back to him in just a moment.
 
 [00:21:40] Art Bell:  
-Back now to Marshall Barnes in Ohio. Marshall, I'm going to tell you a little story about a fellow named Mad Man Marcum, and you you tell me whether you think he's so mad because this relates. As a young fellow in or near Kansas City, Missouri, that I interviewed, I don't know, a couple of years ago now, and this young fellow had built a Jacob's ladder, a small scale model of a Jacob's ladder, you know, voltage running up, and he took a little screw, just a little metal screw, and he threw it through the center of this Jacob's ladder, and he claimed the little screw disappeared for a second, and then reappeared, actually going invisible for a second, and so the madman part of Marcum said, "Aha!" And he went out and appropriated, stole giant transformers from the power company. And he was in the middle of hooking these transformers up to the main line voltage coming in off the. He actually hooked it up and dimmed out the whole city. Well, they caught him for stealing the transformers, and he went to the pokey. And that's where the madman part of this comes from. But could such a thing occur?
+Back now to Marshall Barnes in Ohio. Marshall, I'm going to tell you a little story about a fellow named Mad Man Marcum, and you tell me whether you think he's so mad because this relates. As a young fellow in or near Kansas City, Missouri, that I interviewed, I don't know, a couple of years ago now, and this young fellow had built a Jacob's ladder, a small scale model of a Jacob's ladder, you know, voltage running up, and he took a little screw, just a little metal screw, and he threw it through the center of this Jacob's ladder, and he claimed the little screw disappeared for a second, and then reappeared, actually going invisible for a second, and so the madman part of Marcum said, "Aha!" And he went out and appropriated, stole giant transformers from the power company. And he was in the middle of hooking these transformers up to the main line voltage coming in off the. He actually hooked it up and dimmed out the whole city. Well, they caught him for stealing the transformers, and he went to the pokey. And that's where the madman part of this comes from. But could such a thing occur?
 
 [00:23:01] Marshall Barnes:  
 Maybe. you know, I'd love to see somebody try it again. I mean, that's one of the things that that I did. I didn't. I haven't messed around with like actual electrical voltages or anything like that. But what I did do I tested the theory about refraction of light because the key to the whole Philadelphia experiment thing for me that I found where I made my major breakthrough was this one portion of the book where the scientist talks about that if they didn't do it correctly they'd end up with an unsteady mirage effect and an uneven refraction of light
@@ -436,7 +436,7 @@ Well, I would imagine they work just fine.
 No, I mean, did you possibly tap into another planet's magnetic field and travel at the speed?
 
 [00:44:51] Marshall Barnes:  
-No, I don't believe that at all. Absolutely not. In fact, I don't believe in the space warping thing where you you generate a gravitational field strong enough to like basically bend space time so that you know that the kind of the warped sheet of paper effect because what happens to all the other planets and all the other things that are in between points B and you know C or whatever. In
+No, I don't believe that at all. Absolutely not. In fact, I don't believe in the space warping thing where you generate a gravitational field strong enough to like basically bend space time so that you know that the kind of the warped sheet of paper effect because what happens to all the other planets and all the other things that are in between points B and you know C or whatever. In
 
 [00:45:14] Art Bell:  
 Other words, jumping you're talking about jumping across the bent piece of paper,
@@ -481,7 +481,7 @@ Right.
 And rumor over here is they were making nuclear torpedoes, which they tested in Port Chicago. Do you know anything about that?
 
 [00:46:02] Marshall Barnes:  
-No, the closest thing to that that I've heard is that they there was some kind of a nuclear accident that happened in Philadelphia, but that happened after the Philadelphia experiment supposedly happened. But the other thing I want to mention is the fact that Einstein-he may have visited the base that you're at, but his real base of operation was Princeton. That's what he and he would go from like that area over to Philadelphia, but he may have also been at where you you are too. I don't know. It's funny you say that because he used to teach at Caltech, which is right down the street. Why? Well, he he was his actual base of operations was Princeton.
+No, the closest thing to that that I've heard is that they there was some kind of a nuclear accident that happened in Philadelphia, but that happened after the Philadelphia experiment supposedly happened. But the other thing I want to mention is the fact that Einstein-he may have visited the base that you're at, but his real base of operation was Princeton. That's what he and he would go from like that area over to Philadelphia, but he may have also been at where you are too. I don't know. It's funny you say that because he used to teach at Caltech, which is right down the street. Why? Well, he he was his actual base of operations was Princeton.
 
 [00:46:39] Art Bell:  
 All right.
@@ -667,10 +667,10 @@ I don't think so. No.
 Apollo astronaut Edgar Mitchell that I had on.
 
 [01:00:34] Marshall Barnes:  
-Oh, okay. No, I didn't hear him. No, I I can't get the show where I'm at, so I didn't hear it.
+Oh, okay. No, I didn't hear him. No, I can't get the show where I'm at, so I didn't hear it.
 
 [01:00:39] Caller 7:  
-Well, he he was on Art Show, and it was a magnificent show.
+Well, he was on Art Show, and it was a magnificent show.
 
 [01:00:45] Art Bell:  
 Well, I'm glad you enjoyed it, sir. But there's no reference for him since he didn't happen to hear it. Marshall, hold on. We'll do another 30 minutes of of calls and explanation. Marshall Barnes has been looking into the Philadelphia experiment for three solid years. He would like to repeat it. He believes it occurred, and is in the business of separating the myth of it from what he considers to be the reality. He will, as a matter of fact, give an address on this to Columbus State Community College on the second of May. He will say the U.S. Office of Naval Naval Research has been covering all this up for many many years. We'll be right back.
@@ -832,7 +832,7 @@ Huh. You're in Colorado, is that correct?
 That's correct.
 
 [01:12:37] Art Bell:  
-All right, and you you actually had a typo in your fax.
+All right, and you actually had a typo in your fax.
 
 [01:12:40] Caller 11:  
 Yes.
@@ -2194,7 +2194,7 @@ Which struck me is very similar to a famous tape, I believe, taped in the '40s o
 Bigfoot. So you think it smacked of a little Yeti vanity?
 
 [02:24:19] Caller 33:  
-A bit, in the sense, in the sense that when when they froze the frame on this particular program, with the left hip facing the camera and the head turned towards the camera and the arms swinging astride, it it seemed very reminiscent. I mean, again, I'm not in my league at all, but I mean,
+A bit, in the sense, in the sense that when when they froze the frame on this particular program, with the left hip facing the camera and the head turned towards the camera and the arms swinging astride, it seemed very reminiscent. I mean, again, I'm not in my league at all, but I mean,
 
 [02:24:42] Art Bell:  
 imagine how ugly we must seem to a yeti.
@@ -2401,7 +2401,7 @@ No, they don't.
 And I, you know, with the kind of show you've got going there, I really think it's a shame because you know you kind of run the type of show that's kind of a I like to characterize it as kind of a party line of the midnight hour or whatever.
 
 [02:31:29] Art Bell:  
-Yeah, it's kind of eclectic, and it it reflects what's going on out there. And what's going on out there right now is a less civil society.
+Yeah, it's kind of eclectic, and it reflects what's going on out there. And what's going on out there right now is a less civil society.
 
 [02:31:37] Caller 36 (Andy):  
 Yeah, and that that's scary. I mean, if you extrapolate that a little bit, that gets real scary. Well,

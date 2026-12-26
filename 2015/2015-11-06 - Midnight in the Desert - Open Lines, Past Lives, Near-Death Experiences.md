@@ -1699,7 +1699,7 @@ All right. Right away, I'm going to ask you. You say it was a past-life dream. S
 Correct.
 
 [01:30:19] Art Bell:  
-Were you the center? In other words, were you you in the dream?
+Were you the center? In other words, were you in the dream?
 
 [01:30:24] Caller 24 (Sheila):  
 Well, that's a good question, and it's really significant because that was the first thing that alerted me to the fact that it was a past life. I was the person in the dream. I was inside looking out. When I had the dream, I was walking down a street. I had I was carrying a black smallish cocker spaniel.

@@ -1463,7 +1463,7 @@ Right, I know it's speculation, but.
 No,
 
 [01:20:44] Caller 11 (Charlie):  
-You're correct. I mean, you know, if there is if that is going on, maybe you you will be wanting to look at where the guinea pigs are going to be, and then that's where the experimenters are going to be too.
+You're correct. I mean, you know, if there is if that is going on, maybe you will be wanting to look at where the guinea pigs are going to be, and then that's where the experimenters are going to be too.
 
 [01:20:55] Art Bell:  
 I sure would like to talk to a doctor in Jasper.
@@ -1753,7 +1753,7 @@ And I'm almost afraid to even talk about it because it's got to do with the viru
 Did you believe him?
 
 [01:39:10] Caller 15 (Mary):  
-In a weird kind of sense, in some kind of way, because I'm dealing with a bunch of stuff that involves children and and viruses.
+In a weird kind of sense, in some kind of way, because I'm dealing with a bunch of stuff that involves children and viruses.
 
 [01:39:22] Caller 15 (Mary):  
 Yeah, and the government and

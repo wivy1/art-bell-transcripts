@@ -422,7 +422,7 @@ Sure.
 Sure.
 
 [00:27:59] Richard C. Hoagland:  
-When he kind of joined our effort, he came to this completely independent. Now, science is supposed to be, you know, scientists look at stuff, they make some bold speculations, they they hypothesize, and then they're supposed to gather more data to try to prove themselves wrong or right. In that process, other scientists are supposed to kind of stand on the sidelines, like a referee, you know, at halftime at the an Oakland Raiders game, be it played in L.A. or in Oakland, and they're supposed to referee. They're supposed to decide if the field is level, if the playing field is level, if the players are playing by the rules. That's what Stan McDaniel did in terms of our independent investigation, looking at our stuff and looking at NASA's response.
+When he kind of joined our effort, he came to this completely independent. Now, science is supposed to be, you know, scientists look at stuff, they make some bold speculations, they hypothesize, and then they're supposed to gather more data to try to prove themselves wrong or right. In that process, other scientists are supposed to kind of stand on the sidelines, like a referee, you know, at halftime at the an Oakland Raiders game, be it played in L.A. or in Oakland, and they're supposed to referee. They're supposed to decide if the field is level, if the playing field is level, if the players are playing by the rules. That's what Stan McDaniel did in terms of our independent investigation, looking at our stuff and looking at NASA's response.
 
 He was and and still is the former chairman of the Department of Philosophy at Sonoma State University in Northern California. By the way, you know we've never met to this day. We have not met. I've not met Stan McDaniel face to face.
 
@@ -1230,7 +1230,7 @@ Conclusions.
 Okay. No firm conclusion would ever be possible because there was no data. The pipeline had been broken. The data stream had been severed. There was no engineering telemetry on which to base any real scientific conclusion. So basically, my house cat and the NRL, you know, panel could reach the same conclusion, and one would be just as good as the other in terms of strict science.
 
 [01:15:21] Art Bell:  
-I I agree. Without the radio on, they had nothing to go on. Nothing.
+I agree. Without the radio on, they had nothing to go on. Nothing.
 
 [01:15:25] Richard C. Hoagland:  
 So they were basing their guess on a probable scenario, and they guessed, including rather remarkable 3D color computer graphics to back it up.

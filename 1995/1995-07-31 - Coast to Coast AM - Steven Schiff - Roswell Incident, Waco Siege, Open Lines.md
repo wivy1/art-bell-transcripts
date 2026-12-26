@@ -390,7 +390,7 @@ And time after time, I saw the report. They came back and said no.
 [00:29:55] Steven Schiff:  
 It's my understanding by those who've studied this incident far more than I have that, for example, the Central Intelligence Agency, which says in this report that they have no records on Roswell, was never point blank asked and responded in the past, and so that would be an accomplishment. As for example, the Federal Bureau of Investigation was asked point blank, "Do they have anything?" and and they have not. You know, they have their response, and there was essentially they say no, except that they did recognize the teletype I referred to a moment ago.
 
-I think probably the most important accomplishment was going back here to the fact that the Air Force acknowledged this wasn't a weather balloon, and it it didn't take a rocket scientist, as they say, to to come to to that conclusion, but that was the first time that the military has said it wasn't what we've been saying for almost 50 years.
+I think probably the most important accomplishment was going back here to the fact that the Air Force acknowledged this wasn't a weather balloon, and it didn't take a rocket scientist, as they say, to to come to to that conclusion, but that was the first time that the military has said it wasn't what we've been saying for almost 50 years.
 
 [00:30:52] Art Bell:  
 All right. Well, there is a survey out, just breaking news this morning, that about three out of four people do not trust the government. You are part of the government, so in behalf of the government, how do you respond to that? I mean, Roswell is a perfect situation that fits right into the mold, and we could go through the years and come forward to Waco today. And three out of four Americans don't trust the government. Should we believe this story, in your opinion, about the destroyed records?
@@ -544,7 +544,7 @@ Anyway, this is what the this is what the film shows, and once again, it's like 
 Sure.
 
 [00:41:10] Steven Schiff:  
-But anyway, it it again they proceeded to be be doing an autopsy in this alien and removing certain organs and examining them, and I only have one conclusion at this time. If if this was a hoax, it it took some degree of planning. In other words, this was not a matter of two people having too much to drink at a party and saying, "Let's pull out the video cam,
+But anyway, it it again they proceeded to be be doing an autopsy in this alien and removing certain organs and examining them, and I only have one conclusion at this time. If if this was a hoax, it took some degree of planning. In other words, this was not a matter of two people having too much to drink at a party and saying, "Let's pull out the video cam,
 
 [00:41:33] Art Bell:  
 That's right.
@@ -708,7 +708,7 @@ Well, but the president. Excuse me. Once again, I misspoke. The witnesses have s
 
 Webb Hubbell testified that he called the White House, not didn't talk to the president directly, but talked to White House staff to keep them advised of what was what was happening here.
 
-And the point is, we may all be talking about the same thing. And I and I don't find anything in the president asking to be kept informed - let's just start there - that by itself causes me any concern. And and if the president was more involved, I don't know why that would be a negative in and of itself.
+And the point is, we may all be talking about the same thing. And I and I don't find anything in the president asking to be kept informed - let's just start there - that by itself causes me any concern. And if the president was more involved, I don't know why that would be a negative in and of itself.
 
 [00:53:54] Art Bell:  
 It's almost like-
@@ -998,7 +998,7 @@ It is,
 And I think one of the purposes of the Waco hearings is the idea that Congress is part of the government is going to let everything it possibly can hang out there, and so again, people then can come to their own conclusions. As you've already heard, people will come to different conclusions.
 
 [01:20:02] Caller 4 (Kevin):  
-That's one thing I can say about the television media is that you know we have these live hearings. As far as everything else, the news and everything else, I think it's pretty much worthless to trust the media, the television in particular. I think they do everything they can to distort things or just spin things the way they they want.
+That's one thing I can say about the television media is that you know we have these live hearings. As far as everything else, the news and everything else, I think it's pretty much worthless to trust the media, the television in particular. I think they do everything they can to distort things or just spin things the way they want.
 
 [01:20:24] Steven Schiff:  
 Well, let me tell you, I think I hope that people have had the opportunity to watch these hearings as much as possible in live form or or word for word form. I mean, and that's because I think that there was a deliberate intention to manipulate the media in this particular case. And and Art, I've got an example or two if I got time here.
@@ -1050,7 +1050,7 @@ Now, another national newspaper on the following Monday summarized three days of
 Nor even the local sheriff in Waco, who said, "You know, they really should have come to me. It didn't all have to happen this way. We know the people out there."
 
 [01:25:08] Steven Schiff:  
-Right, but if you don't want that information to get get in the news media, how do you prevent it? And the answer is, you you you bring out the fact that David Koresh had a perverted sexual interest, and the news media will swarm to it like bees to honey. And that's exactly what happened. And they knew that that was going to happen.
+Right, but if you don't want that information to get get in the news media, how do you prevent it? And the answer is, you bring out the fact that David Koresh had a perverted sexual interest, and the news media will swarm to it like bees to honey. And that's exactly what happened. And they knew that that was going to happen.
 
 [01:25:28] Art Bell:  
 You know,
@@ -1367,7 +1367,7 @@ How you doing?
 Okay.
 
 [01:57:11] Caller 9 (Susan):  
-Well, good. I have to disagree with the previous caller. If he is listening, you you do get into many diverse things, but it just happens to be that there are a lot of political things that are of much relevancy right now.
+Well, good. I have to disagree with the previous caller. If he is listening, you do get into many diverse things, but it just happens to be that there are a lot of political things that are of much relevancy right now.
 
 [01:57:26] Art Bell:  
 Yeah, we talk about current events. You know.
@@ -1924,10 +1924,10 @@ Yes,
 And I'm certainly no expert on gas agents. Art, I, in boot camp, stood in the chamber and took my mask off and recited my general orders. But as I understand it, that's CN gas and CS gas. Again, as I understand it, is not tear gas, although that's what the media has been calling it. I think it's a much more debilitating agent than the tear gas that anybody that was in the service is familiar with.
 
 [02:29:43] Art Bell:  
-No, I'm not sure about that. I, I would suspect you are correct. I remember running through that little stupid house too, and it it sure teared me, but good.
+No, I'm not sure about that. I, I would suspect you are correct. I remember running through that little stupid house too, and it sure teared me, but good.
 
 [02:29:53] Caller 18 (Libertarian Nationalist):  
-Yeah, well, it it teared my eyes up a little bit, but I didn't feel any discomfort or any throat constriction, or it affected different people differently, but I think the administration is putting out that line with a complicit media that this is tear gas when, in fact, it's not the CS gas.
+Yeah, well, it teared my eyes up a little bit, but I didn't feel any discomfort or any throat constriction, or it affected different people differently, but I think the administration is putting out that line with a complicit media that this is tear gas when, in fact, it's not the CS gas.
 
 Art, I haven't seen any of the hearings, but from what I've heard, the the Republicans haven't exactly been going for the jugular.
 
@@ -2753,7 +2753,7 @@ But I'm saying that. Right. Chicanos, Chicanos will cutthroat for that. Whites w
 I- and no, I wasn't. I wasn't. In her case, you know, she mentioned that the doctor originally had been an African American.
 
 [03:17:12] Art Bell:  
-All right, thank you. You you seem to want to get that in a little too many times for my taste. Thank you very much.
+All right, thank you. You seem to want to get that in a little too many times for my taste. Thank you very much.
 
 There's a lot of people in prison to slit your throat. You committed crime against children. You molest child. You go to prison. Your chances of getting out are not real good. They will hold Susan Smith without question in isolation. And as I said, it'll be hell on earth for however many years, unless she does commit suicide, and she may. She's she's got hell. What could be more hellish than to be behind bars for your adult life, thinking about what you did? Truly hellish.
 

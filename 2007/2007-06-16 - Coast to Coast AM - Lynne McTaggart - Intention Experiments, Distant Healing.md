@@ -203,7 +203,7 @@ Excuse me.
 I gave you a compliment, J.C. Never mind. Go ahead. The birds. What about the birds?
 
 [00:24:25] Caller 5 (J.C.):  
-Let me tell you about the birds. Yes, the birds are being murdered by an overpopulation of cats. Too many demonic cats. They're killing chickens and turkeys, and and they're trying to depopulate so the will starve to death.
+Let me tell you about the birds. Yes, the birds are being murdered by an overpopulation of cats. Too many demonic cats. They're killing chickens and turkeys, and they're trying to depopulate so the will starve to death.
 
 [00:24:39] Art Bell:  
 J.C. Cats are not demonic.

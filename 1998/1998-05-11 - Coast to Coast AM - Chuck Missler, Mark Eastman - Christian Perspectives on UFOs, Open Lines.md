@@ -1855,7 +1855,7 @@ Well, again, again, though, gentlemen, what I see or what I come away from this 
 trying again.
 
 [02:34:54] Art Bell:  
-They're trying again, but a more modern method. Thank you very much. More antiseptic. Thank you very much. But you know, it it seems to lead to both conclusions. Well, anyway, west of the Rockies, you're on the air with Chuck Missler and Dr. Mark Eastman. Hello.
+They're trying again, but a more modern method. Thank you very much. More antiseptic. Thank you very much. But you know, it seems to lead to both conclusions. Well, anyway, west of the Rockies, you're on the air with Chuck Missler and Dr. Mark Eastman. Hello.
 
 [02:35:13] Caller 11:  
 Hello.

@@ -398,7 +398,7 @@ I think there are also others who are simply, you know, I believe subscribing to
 You're describing the fear, the main fear, I think, of the militias. I've always rather thought the gun controllers are doing it because they're powerless to do anything else, and the gun is basically defenseless politically and an easy target, so well.
 
 [00:36:02] Alan Keyes:  
-See, that's what I mean by the totemic approach. Sure. Because I think it's basically setting the gun up as a totem, and and then by getting rid of the totem, you're getting rid of the problem. It's an excuse for looking like you're doing something, even though it has nothing to do with the real issue.
+See, that's what I mean by the totemic approach. Sure. Because I think it's basically setting the gun up as a totem, and then by getting rid of the totem, you're getting rid of the problem. It's an excuse for looking like you're doing something, even though it has nothing to do with the real issue.
 
 [00:36:15] Art Bell:  
 Your take on the militias and the investigations?
@@ -477,7 +477,7 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 [00:43:27] Art Bell:  
 The last hour, we interviewed Ambassador and presidential candidate Alan Keyes, and that took up the entire hour. And that wasn't enough time. I could have covered about hundred miles more territory with a man. Certainly, an interesting individual, hanging in, I would say, the second part of the pack, if you will. Despite some polling information, sort of in a category with, I think, Pat Buchanan, and I don't know even how to assess the race anymore. It's a different straw polls, different polling information tells us all kinds of things. Dole is up, Dole is down. Keyes is up, Keyes is down. Buchanan is hot and catching fire or not? I don't know that I know, and I guess there's just we'll have to wait.
 
-We are again adding affiliates to the network, going to the 192 mark. There's going to be a big celebration when we hit 200 coming shortly. WAZL in Hazleton, Pennsylvania, and KIOV in Payette, Idaho. Another station in Indiana. So those two stations on the way. 192. So we're you know I don't. It's hard to say because it it goes in big spurts sort of, but it's possible I suppose that we're going to hit 200 within the month, and we will use that as a mark to celebrate. There's no doubt about it. That's awfully big. I don't know how it got so big.
+We are again adding affiliates to the network, going to the 192 mark. There's going to be a big celebration when we hit 200 coming shortly. WAZL in Hazleton, Pennsylvania, and KIOV in Payette, Idaho. Another station in Indiana. So those two stations on the way. 192. So we're you know I don't. It's hard to say because it goes in big spurts sort of, but it's possible I suppose that we're going to hit 200 within the month, and we will use that as a mark to celebrate. There's no doubt about it. That's awfully big. I don't know how it got so big.
 
 I want to update you on the Roswell situation before we get into the news, and there is some updating to do. Boy, there's a couple interesting things. The Roswell film, the stills of what, or from that film, I've got a couple of comments, and then I've got some information from Congressman Schiff on this on this particular a set of 16-millimeter films. Hi again, Art. Why did Congress really decide? Let's see. No, wait a minute. That's one I want to hold. Here we go.
 
@@ -2617,7 +2617,7 @@ My opinion. My opinion of David Koresh. That's correct. I stand by that.
 Exactly. And what I'm saying is, is that we have to be disciplined against that. And the reason is
 
 [02:54:08] Art Bell:  
-No, no, no. But sir, no, we don't. And I don't want to listen to the reason. There is no reason. I'm allowed to think that, and I am thinking that. That doesn't mean that I think Koresh necessarily, absolutely did it. Or, boy, did she ever convict him of child molestation? I didn't say that either. I said I tended to believe what she said. Yeah, I think she was coached, but I think she was telling the truth. And so it, you know, that's just I think it's not he's convicted of. It's just I was affected by that testimony. I I admit it.
+No, no, no. But sir, no, we don't. And I don't want to listen to the reason. There is no reason. I'm allowed to think that, and I am thinking that. That doesn't mean that I think Koresh necessarily, absolutely did it. Or, boy, did she ever convict him of child molestation? I didn't say that either. I said I tended to believe what she said. Yeah, I think she was coached, but I think she was telling the truth. And so it, you know, that's just I think it's not he's convicted of. It's just I was affected by that testimony. I admit it.
 
 East of the Rockies, you're on the air. Hello. Oh,
 
@@ -2820,7 +2820,7 @@ Yard work. Actually, you know, it's funny as you get older, yard work actually d
 
 Anyway. Art, just spent the last half hour trying to call. Lots of busies. Think I'd rather try my chances getting through this way on fax. Couple things. I listened with great interest the other night to the interview with Ray Santilli. I thought he was eminently credible, a breath of fresh air in the UFO biz. With regard to that, and also Mr. Hoagland, since there are so many conspiracy theorists and so many theories, I wonder how you sort through it all and decide what you think is credible.
 
-No, that's a really good question. I don't know. I I sort through and try to find and present the most credible-sounding things I can. As we explore these areas that are arguably a little different and a little abnormal, I try to find people in these areas that sound credible. Beyond that, how do you establish the credibility of somebody making claims that cannot be firmly established yet? You can't. So you just you know you sort through. That's all.
+No, that's a really good question. I don't know. I sort through and try to find and present the most credible-sounding things I can. As we explore these areas that are arguably a little different and a little abnormal, I try to find people in these areas that sound credible. Beyond that, how do you establish the credibility of somebody making claims that cannot be firmly established yet? You can't. So you just you know you sort through. That's all.
 
 Art, a question and a comment, and on to the meat of the fax here. A question: Why do we call tuna fish tuna fish? We all know that tuna is a fish. So why do we say it twice? We don't say we're going to have a steak cow for dinner or a chicken fowl. So why do we say tuna fish?
 
@@ -2883,7 +2883,7 @@ Well, you know why? Because I don't want to get that started. Oh, I. I'll run on
 That's great.
 
 [03:05:44] Art Bell:  
-Just thank you. That's just I'm writing a book. I'm writing a book. They chased after me to write a book. So yeah, I'm doing it. And that's just one I thought of, The Art of Talk. But I don't know if it sufficiently says what it is. But but I I thought it fairly good, The Art of Talk. But see, I don't really want to get this started. That's why I'm not mentioning it. So try not to call me on the air with suggested titles for a book. Send it to me in the mail or fax it to me. Otherwise, we're going to get caught in that quagmire, and I'm never going to be able to get it stopped.
+Just thank you. That's just I'm writing a book. I'm writing a book. They chased after me to write a book. So yeah, I'm doing it. And that's just one I thought of, The Art of Talk. But I don't know if it sufficiently says what it is. But but I thought it fairly good, The Art of Talk. But see, I don't really want to get this started. That's why I'm not mentioning it. So try not to call me on the air with suggested titles for a book. Send it to me in the mail or fax it to me. Otherwise, we're going to get caught in that quagmire, and I'm never going to be able to get it stopped.
 
 Hello, Art. Loved the debate tonight. I will say this: Charlie made a very strong case for retaining the 15th Amendment, but I don't recall anybody trying to repeal that. If one were to apply the 15th Amendment in this argument, one would see that affirmative action is by application of quotas and preferential treatments unconstitutional. But then, that's never bothered liberals before. That's from Kevin down in Phoenix.
 
@@ -3186,7 +3186,7 @@ Republicans are trying to divide us.
 [03:15:50] Art Bell:  
 All right, Doc. Thanks. Yeah, little burner. Thousand points of affirmative action light. Yes, siree, sir. If that's what he was calling for, then that's utterly legitimate, and I have no problem with it at all. But see, I was listening to him, and he seemed to be saying to me that he wanted to change affirmative action, not eliminate it, but change it. Now, if it's utterly voluntary, if the whole thing is voluntary, then we're talking about a thousand points of affirmative action light, and I have no problem with that at all, none whatsoever.
 
-But that that just isn't what I heard our president say, and it seems to me that if you retain affirmative action, then you're saying there must be, because of the definition of it, there's got to be some sort of preference given, some sort of a quota fulfilled. It inevitably inexorably leads to that. It must lead to that. So how do you have both? How do you have both? No, I'm sorry, Doc. I I just didn't hear it as a thousand points of light speech. I heard it as we shouldn't end it yet. I'm pretty sure that's what he said, Doc. Actually,
+But that that just isn't what I heard our president say, and it seems to me that if you retain affirmative action, then you're saying there must be, because of the definition of it, there's got to be some sort of preference given, some sort of a quota fulfilled. It inevitably inexorably leads to that. It must lead to that. So how do you have both? How do you have both? No, I'm sorry, Doc. I just didn't hear it as a thousand points of light speech. I heard it as we shouldn't end it yet. I'm pretty sure that's what he said, Doc. Actually,
 
 East of the Rockies, you're on the air. Hello. Going once, going twice, going three times, gone like the wind. On the wild card line, you're on the air. Hi.
 

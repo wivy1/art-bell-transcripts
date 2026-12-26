@@ -844,7 +844,7 @@ Vance, I want you to hold on. All right.
 Okay.
 
 [00:36:56] Art Bell:  
-Stand by, please. All right. Well, anyway, so you you arrived in Atlanta, and then you went up to Tennessee, where you were waiting for a van. Then what?
+Stand by, please. All right. Well, anyway, so you arrived in Atlanta, and then you went up to Tennessee, where you were waiting for a van. Then what?
 
 [00:37:13] Vance Davis:  
 Then from there, we went to Gulf Breeze to visit a couple women. One of them was a psychic that had worked with the FBI for almost ten years to ask her about a lot of these things.

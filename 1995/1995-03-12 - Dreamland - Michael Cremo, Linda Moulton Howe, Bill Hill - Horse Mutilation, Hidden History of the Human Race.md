@@ -1385,7 +1385,7 @@ That means you're a little-
 So I think I think I think we've got to look off of this planet for the origin of all the species, whether we're talking about the mammals in the oceans or the ones walking around on the land. And I think there are all kinds of extraterrestrial contacts that have taken place.
 
 [01:45:49] Art Bell:  
-Okay, let me throw a little monkey wrench, maybe, in all of this. Okay, Michael, how would you account for new species? Not only do some species, according to scientists, become extinct, but there are new species that appear on the planet. Now, are these carried down by our extraterrestrial friends, or are they just a product of nature and and the evolution of mammals and all matter on this earth? In other words, how do these new species get here?
+Okay, let me throw a little monkey wrench, maybe, in all of this. Okay, Michael, how would you account for new species? Not only do some species, according to scientists, become extinct, but there are new species that appear on the planet. Now, are these carried down by our extraterrestrial friends, or are they just a product of nature and the evolution of mammals and all matter on this earth? In other words, how do these new species get here?
 
 [01:46:25] Michael Cremo:  
 On the wider cosmic scale, from the information that I've gathered from various sources, including the ancient writings of various countries, including the Sanskrit writings of India, is that there is a fixed number of species, numbering in the millions, on the universal level, and these may be imported to the Earth that we know on different time scales.

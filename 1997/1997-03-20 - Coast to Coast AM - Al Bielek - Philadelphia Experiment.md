@@ -316,7 +316,7 @@ Yes, was on the other ships.
 Oh, on the other ships. Okay, so they two two other ships, one starboard, one port.
 
 [00:23:43] Art Bell:  
-I've got you. So they they began all this by simply turning power on from the other ships.
+I've got you. So they began all this by simply turning power on from the other ships.
 
 [00:23:48] Al Bielek:  
 Correct.
@@ -400,7 +400,7 @@ What were you doing? Were you a labor person, setting up coils, building things,
 We were brought on board by the Navy, and apparently because of our fathers' connections, we both had degrees, PhDs in physics. We both graduated in the summer of 39 from Harvard, and brother Duncan from University of Edinburgh in Edinburgh, Scotland. And we enlisted in the Navy in September of 39. Went through a 90-day wonder school training, as we called it, and. 1940 we became part of the project. Now, what did we do is what you asked. Basically, we had to be brought up to speed of what we thought we knew everything, but we quickly found out we didn't know what the cutting edge of science and technology was far ahead of the schools. When we were brought up to speed, our task was twofold: one, to give whatever assistance we could theoretically, or in terms of building some specialized equipment, and secondly, to learn and understand what the whole system was about, because at a later date, the two of us were designated as the people who operated the equipment when it came to the point of onboard equipment on an operating ship.
 
 [00:27:40] Art Bell:  
-So, in other words, they at that point already were anticipating a live experiment down line, and you you had to be brought up to speed, know know the theory, and understand how to operate the equipment,
+So, in other words, they at that point already were anticipating a live experiment down line, and you had to be brought up to speed, know know the theory, and understand how to operate the equipment,
 
 [00:27:53] Al Bielek:  
 And also what to do in case something went wrong.

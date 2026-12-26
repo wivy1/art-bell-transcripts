@@ -101,7 +101,7 @@ Too horrifying.
 Too horrifying to contemplate, and so I sort of cop an attitude about it. I guess.
 
 [00:11:17] Stephen Quayle:  
-Right. Well, I think the best way to deal with it is people really, you know, like again, you know, they can download nuclear war survival skills written by a physicist, written by a guy that worked at Oak Ridge Laboratories, Crescent, Kearny. Yeah. It's all low tech stuff, and it it gives them a feel for what can happen. I think also the thing that people need to recognize is that this is serious. This is no longer, you know, hi, turn on channel seven, hear about the nuclear war that may be happening, and then go watch the baseball game. I think people have to prioritize what they're saying, and I think our country, the United States, is really, really missing the boat here because they could be telling people, look, the world's changed. You know, you remember the '60s? You know, that we should have an active civil defense program nationally, like Switzerland, Finland, all of the all of the Scandinavian countries do, but why don't we? What
+Right. Well, I think the best way to deal with it is people really, you know, like again, you know, they can download nuclear war survival skills written by a physicist, written by a guy that worked at Oak Ridge Laboratories, Crescent, Kearny. Yeah. It's all low tech stuff, and it gives them a feel for what can happen. I think also the thing that people need to recognize is that this is serious. This is no longer, you know, hi, turn on channel seven, hear about the nuclear war that may be happening, and then go watch the baseball game. I think people have to prioritize what they're saying, and I think our country, the United States, is really, really missing the boat here because they could be telling people, look, the world's changed. You know, you remember the '60s? You know, that we should have an active civil defense program nationally, like Switzerland, Finland, all of the all of the Scandinavian countries do, but why don't we? What
 
 [00:12:03] Art Bell:  
 About the old saying that if a major war occurred, let's say the worst happened, we and the Russians were to back India, China backs Pakistan, we get mixed it up with them a little bit, and so a lot of people have said, well, I would rather not survive a major nuclear war, and the survivors would be the sorry ones. What about that attitude? There's a lot of that out there, you know.
@@ -119,7 +119,7 @@ Well, you make that jump when you figure out that the first twelve million numbe
 Yeah.
 
 [00:14:03] Stephen Quayle:  
-And then the deal is U.S. Air Force using that that specific computer program. That's how they came up with it. Okay, those are the U.S. Air Force's numbers, not mine. So if you just take, like I said, you take the three cities, Delhi, Bombay, and Karachi. There's, you know, there's 38 million people right there, and and you know we can't do the little map of blast for them. But the point being is, is that when you do, you know, just project the average yield. By the way, the average yield on a Pakistani warhead is considered to be about 35 kilotons. Okay, and the deal is, is that India claims
+And then the deal is U.S. Air Force using that that specific computer program. That's how they came up with it. Okay, those are the U.S. Air Force's numbers, not mine. So if you just take, like I said, you take the three cities, Delhi, Bombay, and Karachi. There's, you know, there's 38 million people right there, and you know we can't do the little map of blast for them. But the point being is, is that when you do, you know, just project the average yield. By the way, the average yield on a Pakistani warhead is considered to be about 35 kilotons. Okay, and the deal is, is that India claims
 
 [00:14:38] Art Bell:  
 That's what 35 times the size of Hiroshima Nagasaki, right?
@@ -185,7 +185,7 @@ And from there it heats up, and we get to our 72 hours. Now the other thing is, 
 No.
 
 [00:18:43] Stephen Quayle:  
-And so, you know, that's what's scary. By the way, it's interesting. Sixty-five hundred years ago, in the Indians' writings in the Mahabharata, they talk about a nuclear war. And so it's kind of interesting, isn't it? If that was one of the places in in in prehistory, even Dr. Oppenheimer of the famous Manhattan Project, the guy that brought us the atom bomb, he he believed that the Indians were the first ones to actually experience ancient atomic warfare. Now people may say, well, that's really far out. But that guy was no slouch. And here we are, right now, sixty-five hundred years later, in the same battlefield, and they're ready to turn the seat of glass.
+And so, you know, that's what's scary. By the way, it's interesting. Sixty-five hundred years ago, in the Indians' writings in the Mahabharata, they talk about a nuclear war. And so it's kind of interesting, isn't it? If that was one of the places in in in prehistory, even Dr. Oppenheimer of the famous Manhattan Project, the guy that brought us the atom bomb, he believed that the Indians were the first ones to actually experience ancient atomic warfare. Now people may say, well, that's really far out. But that guy was no slouch. And here we are, right now, sixty-five hundred years later, in the same battlefield, and they're ready to turn the seat of glass.
 
 [00:19:22] Art Bell:  
 And you're thinking the odds are pretty heavily in favor of this is going to happen, huh?
@@ -332,7 +332,7 @@ So, can you? Are you there?
 Yes, I am.
 
 [00:37:04] Art Bell:  
-You can honestly say that you you unconditionally love all people, including the people that blew up the buildings and killed.
+You can honestly say that you unconditionally love all people, including the people that blew up the buildings and killed.
 
 [00:37:13] Bruce Moen:  
 No, I wouldn't say that. I would say that I have not learned to unconditionally love everything. I still.
@@ -380,7 +380,7 @@ Yeah,
 Yeah. I was I was raised as a Lutheran, but you know, somewhere in my in my teens, I had questions, and the answers they had were just a little strange.
 
 [00:38:29] Art Bell:  
-I know. I ran into the same problem, so now I'm an exiled Lutheran. So so you're not, but you so you're not religious particularly. You're certainly not a fundamentalist religious person. You you just really want to know about the afterlife.
+I know. I ran into the same problem, so now I'm an exiled Lutheran. So so you're not, but you so you're not religious particularly. You're certainly not a fundamentalist religious person. You just really want to know about the afterlife.
 
 [00:38:43] Bruce Moen:  
 Yeah, that was that was certainly my purpose in exploring it. As as one of those critical minded engineer types, it would be it'd be pretty hard to swallow most of what most religions teach.
@@ -1409,7 +1409,7 @@ Which brings us to Focus Twenty Seven, or maybe we could go at Area Twenty Seven
 It's the third major area of our afterlife existence, and it's an area I would describe as one in which all the people there are in free association with all the other people there. That no one's beliefs are forced on anyone else. No one's will is forced on anyone else. It's a place where where thoughts are things and anything you desire. I mean, art. Maybe you'd like to live in a huge house overlooking the ocean in the tropics. Focus 27 is a place where the act of imagining such a place creates it in a way that is so real to you that it's just like a physical reality. A place where there's really no need to work for a living. I mean, you want a steak, you want it done exactly the way you like it. Just imagine it, and it's as real as it is.
 
 [01:57:49] Art Bell:  
-So then you you certainly are telling me then that in the afterlife, there is physicality as we understand it here. I mean, you're talking steaks the way you want them, and beer and women and sex and all that, right?
+So then you certainly are telling me then that in the afterlife, there is physicality as we understand it here. I mean, you're talking steaks the way you want them, and beer and women and sex and all that, right?
 
 [01:58:04] Bruce Moen:  
 I would say that for the inhabitants of these realities, their surroundings are as real to them as ours is to us.
@@ -1700,7 +1700,7 @@ Or what I found out later was what this was. I watched this movie called Doctor 
 Oh,
 
 [02:18:08] Caller 3:  
-And that's when 10 years later I seen the movie art, and that's when it it hit me like a ton of bricks. I thought, my God,
+And that's when 10 years later I seen the movie art, and that's when it hit me like a ton of bricks. I thought, my God,
 
 [02:18:15] Art Bell:  
 Got you.

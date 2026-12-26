@@ -1730,7 +1730,7 @@ And and oh, and and something else too. I really do hope, and and all this all t
 I think that they're the Republicans are hurting the country if they bring up Whitewater if they try to crucify.
 
 [01:45:56] Art Bell:  
-Oh wait, now wait a minute. Now, well, yes. I mean, if there is nothing to Whitewater and it's just a political crucifixion, you're absolutely correct. But what if there is something to it? I mean, we certainly don't know from the sham of an investigation they they had into Whitewater here recently.
+Oh wait, now wait a minute. Now, well, yes. I mean, if there is nothing to Whitewater and it's just a political crucifixion, you're absolutely correct. But what if there is something to it? I mean, we certainly don't know from the sham of an investigation they had into Whitewater here recently.
 
 [01:46:11] Caller 29 (Bill):  
 Well, if they can if they can come up with a way that it has affected his presidency and affected the way that he's governed the country,
@@ -1815,7 +1815,7 @@ I tried to get through Tuesday night. I know that Doc got through, and I was ama
 I did not hear any humble pie eating there at all.
 
 [01:51:08] Caller 30 (the Representative Republic):  
-Well, you you know what I'm saying. You you got to understand one thing. One thing for sure, the Republicans are going to do a number. And what I'm looking forward to is the is the Watergate hearings. And I know that D'Amato is going to do something about that.
+Well, you know what I'm saying. You you got to understand one thing. One thing for sure, the Republicans are going to do a number. And what I'm looking forward to is the is the Watergate hearings. And I know that D'Amato is going to do something about that.
 
 [01:51:21] Art Bell:  
 Well, sir, the Watergate hearings occurred back in the Nixon administration.

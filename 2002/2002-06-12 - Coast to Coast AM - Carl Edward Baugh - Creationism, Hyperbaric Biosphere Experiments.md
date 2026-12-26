@@ -865,7 +865,7 @@ And this tuatara lizard has four foramen holes in his head, so technically, he's
 Now back to the human beings. In this context, with the pre-flood world having greater atmospheric pressure, Having stronger electromagnetic energy, this not only affects the system of mammals and reptiles, but it affects the plant life as well. In fact, a Japanese scholar, Dr. Kei Mori, simulated these conditions with a cherry tomato plant. And before he died, that cherry tomato plant was 16 feet tall, had 903 tomatoes on it.
 
 [01:18:28] Art Bell:  
-Hey, let me tell you an interesting story. It's interesting you should mention that we have. My wife is a gardener here in the desert. This is a it's a doggoneest thing. We we grow artichokes and tomatoes and you know a lot of things you wouldn't think you can grow in the desert, she grows. One year, doctor, I swear to you, what I'm going to tell you is true. We planted the usual. I love, you know, those little tomatoes.
+Hey, let me tell you an interesting story. It's interesting you should mention that we have. My wife is a gardener here in the desert. This is a it's a doggoneest thing. We grow artichokes and tomatoes and you know a lot of things you wouldn't think you can grow in the desert, she grows. One year, doctor, I swear to you, what I'm going to tell you is true. We planted the usual. I love, you know, those little tomatoes.
 
 [01:18:55] Carl Edward Baugh:  
 Yeah.
@@ -1194,7 +1194,7 @@ Dark matter is still speculation. It's needed if we're going to explain the univ
 Yet.
 
 [01:42:54] Carl Edward Baugh:  
-Yet, but again, that's speculation. So, in my opinion, it appears that the expansion of the universe, the entire universe, is slowing. It it it accelerated in the past, but the slowing of our space probes is a near Earth verification that probably, on a universal scale, the acceleration is slowing. Now we see the acceleration through the Hubble telescopes, for this reason, we're not seeing the objects; we're seeing the image of those objects, the light, of the light, and the signals coming back could have been generated thousands of years ago at the time of the flood, and due to the expansion of space fabric, would actually have tired or matured into billions of years of time.
+Yet, but again, that's speculation. So, in my opinion, it appears that the expansion of the universe, the entire universe, is slowing. It accelerated in the past, but the slowing of our space probes is a near Earth verification that probably, on a universal scale, the acceleration is slowing. Now we see the acceleration through the Hubble telescopes, for this reason, we're not seeing the objects; we're seeing the image of those objects, the light, of the light, and the signals coming back could have been generated thousands of years ago at the time of the flood, and due to the expansion of space fabric, would actually have tired or matured into billions of years of time.
 
 [01:43:56] Art Bell:  
 You know, doctor, to to and I and I understand what you're saying, but aren't you required to walk out on a shorter scientific plank than than the evolutionists to get where you need to go to try and prove that you know we've only been here 6,000 years. I mean you're on a much shorter plank than they are, really.
@@ -1413,7 +1413,7 @@ Yes, yes,
 Yes. So I'm aware of that certainly, and it alters consciousness.
 
 [02:03:23] Art Bell:  
-See, so I have thought about it a little bit. I mean, what are you suggesting? If you affect it, in what way it it produces these results?
+See, so I have thought about it a little bit. I mean, what are you suggesting? If you affect it, in what way it produces these results?
 
 [02:03:31] Carl Edward Baugh:  
 Well, aberrations of the brain can be stimulated with a number of basic factors. But again, I'm totally honest in that while I'm intrigued with the idea, I really haven't had time to give it an honest appraisal, and without an honest appraisal, you know, I'd be dishonest if I just shot in the dark and said.
@@ -1874,7 +1874,7 @@ I first, I'd like to preface this question for Doctor Baugh saying I really like
 You've got about five million viewers each week worldwide on that program.
 
 [02:43:22] Caller 15 (Matthew):  
-Much to Mister Bell's chagrin, I I am and do believe in creation and and what you're doing. But I have a couple questions.
+Much to Mister Bell's chagrin, I am and do believe in creation and and what you're doing. But I have a couple questions.
 
 [02:43:29] Art Bell:  
 That's fine. I don't have a problem with that. I never question people's belief systems.

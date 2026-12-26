@@ -434,7 +434,7 @@ Well, think of computer tape. Computer tape is a long series of zeros and ones,
 Right? Correct. Yes.
 
 [00:28:22] Michio Kaku:  
-Now think of a DNA molecule. A DNA molecule is not zeros and ones. It's ATCG. Right. Combination of A's and T's and C's and G's, all the nucleic acid. So a DNA molecule is actually more complicated than computer tape. And by cutting the computer tape, by cutting it up and remixing it, calculations on computer tape or calculations on DNA. And this was first proven around 1996 by Professor Adler at Princeton University. He got bottles of liquid containing DNA, mixed them like you you do in a laboratory with bottles of water.
+Now think of a DNA molecule. A DNA molecule is not zeros and ones. It's ATCG. Right. Combination of A's and T's and C's and G's, all the nucleic acid. So a DNA molecule is actually more complicated than computer tape. And by cutting the computer tape, by cutting it up and remixing it, calculations on computer tape or calculations on DNA. And this was first proven around 1996 by Professor Adler at Princeton University. He got bottles of liquid containing DNA, mixed them like you do in a laboratory with bottles of water.
 
 [00:28:59] Art Bell:  
 Right.
@@ -566,7 +566,7 @@ Computers don't ask that question yet, right?
 Not yet.
 
 [00:37:19] Michio Kaku:  
-Right. But you know, on a time frame of about 50 years or so, long after Moore's law has exhausted itself, and we have this new generation of computers, we may have computers that have that kind of capability to begin to ask themselves that question. Now, my personal point of view is that we'll have silicon consciousness or or atomic consciousness. They won't think like us. Our thinking is is a byproduct of our evolution on the Earth. We want to know where our next meal comes from, where our next date comes from. We want to know how to relax and have fun and and be entertained and have a good laugh. That's our consciousness. Robots may not have that consciousness. They may have a totally different way of looking at the universe than than us.
+Right. But you know, on a time frame of about 50 years or so, long after Moore's law has exhausted itself, and we have this new generation of computers, we may have computers that have that kind of capability to begin to ask themselves that question. Now, my personal point of view is that we'll have silicon consciousness or atomic consciousness. They won't think like us. Our thinking is is a byproduct of our evolution on the Earth. We want to know where our next meal comes from, where our next date comes from. We want to know how to relax and have fun and and be entertained and have a good laugh. That's our consciousness. Robots may not have that consciousness. They may have a totally different way of looking at the universe than than us.
 
 [00:37:58] Art Bell:  
 Can we imagine how that might be?
@@ -1249,7 +1249,7 @@ Yes, well, you're correct. The standard physical interpretation, using Einstein'
 Now, in gravity, we know to be a function of mass.
 
 [01:22:39] Michio Kaku:  
-A function of mass, and gravity is an illusion created by the bending of space. So gravity, in some sense, is an optical illusion. You know, Shakespeare said that life is a stage, and we are all actors on a stage. But if the stage were hilly, if the stage had bumps on it, and you were to reenact Romeo and Juliet on a stage that was curved, you would say that there's a force acting on you. You can't walk in a straight line. You you cannot walk straight. There's a force acting on you. That force is equivalent to gravity. So gravity is a consequence of the folding and bending of the stage of space itself, which is which is invisible, of course. And this has been verified to, like I said, to enormous accuracy now with the Hubble Space Telescope.
+A function of mass, and gravity is an illusion created by the bending of space. So gravity, in some sense, is an optical illusion. You know, Shakespeare said that life is a stage, and we are all actors on a stage. But if the stage were hilly, if the stage had bumps on it, and you were to reenact Romeo and Juliet on a stage that was curved, you would say that there's a force acting on you. You can't walk in a straight line. You cannot walk straight. There's a force acting on you. That force is equivalent to gravity. So gravity is a consequence of the folding and bending of the stage of space itself, which is which is invisible, of course. And this has been verified to, like I said, to enormous accuracy now with the Hubble Space Telescope.
 
 [01:23:23] Art Bell:  
 Okay, let me ask you about perhaps a little problem in this area. We've got some spacecraft, you know, the Pioneer, early Pioneer spacecraft,

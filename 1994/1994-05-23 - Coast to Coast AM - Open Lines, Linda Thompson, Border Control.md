@@ -4084,7 +4084,7 @@ I also just wanted to mention too on that crazy virus.
 Yes.
 
 [02:47:25] Caller 52:  
-That a couple of people had called. I heard that too. It was either today or yesterday on the radio. I only heard it once, so I didn't. I would need to hear it again to be able to absorb it better. But anyway, it it sounds terrible. It this virus works so fast, and in just a matter of a few days, it can just practically eat you alive.
+That a couple of people had called. I heard that too. It was either today or yesterday on the radio. I only heard it once, so I didn't. I would need to hear it again to be able to absorb it better. But anyway, it sounds terrible. It this virus works so fast, and in just a matter of a few days, it can just practically eat you alive.
 
 [02:47:48] Art Bell:  
 What did they say? Mankind may not go out with a bang, but a whimper.

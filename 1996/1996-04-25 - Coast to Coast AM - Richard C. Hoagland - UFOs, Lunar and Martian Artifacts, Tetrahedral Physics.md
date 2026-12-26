@@ -266,7 +266,7 @@ Would strike the surface and then explode.
 Yeah, or if something came in at something of an angle, you could get something that would be sort of a smooshed out area, as opposed to a perfect hole, which would mean a direct impact, right?
 
 [00:29:58] Richard C. Hoagland:  
-Actually, the experiments experiments that NASA conducted years ago at Ames and at Johnson indicate that most impacts, even at shallow angles, will create a circular hole. It's because the velocities are so high. We're not talking about bullets into you know furniture or or concrete. We're talking about objects that are moving at miles per second. If something is moving at miles per second, when it strikes a solid object, the impact is faster than the speed of sound in the object. Therefore, the dynamics of the resulting conversion of kinetic energy into potential or potential energy into into a thermal energy is very very very high. It creates a round explosion crater. It's like a bomb goes off, even at a very shallow angle. What we're seeing in these approach shots, and we will put them up on the web so people can see them, we are seeing the lunar module Antares landing in what, if I showed this to an anthropologist or an archaeologist, would look like an aerial photograph taken in the Middle East of some of the Sumerian or Babylonian or Assyrian tells and berms and and ancient cities drifted over by desert sand.
+Actually, the experiments experiments that NASA conducted years ago at Ames and at Johnson indicate that most impacts, even at shallow angles, will create a circular hole. It's because the velocities are so high. We're not talking about bullets into you know furniture or concrete. We're talking about objects that are moving at miles per second. If something is moving at miles per second, when it strikes a solid object, the impact is faster than the speed of sound in the object. Therefore, the dynamics of the resulting conversion of kinetic energy into potential or potential energy into into a thermal energy is very very very high. It creates a round explosion crater. It's like a bomb goes off, even at a very shallow angle. What we're seeing in these approach shots, and we will put them up on the web so people can see them, we are seeing the lunar module Antares landing in what, if I showed this to an anthropologist or an archaeologist, would look like an aerial photograph taken in the Middle East of some of the Sumerian or Babylonian or Assyrian tells and berms and and ancient cities drifted over by desert sand.
 
 [00:31:16] Art Bell:  
 All right, let me tell you what a lot of people say, Richard, because this is important. They look at your photographs and or NASA's photographs, enhanced by you, and they say, " But look, this is all pixel stuff. We're down so far into the pixel range and magnified so much that you could-it's almost like a giant space Rorschach test-and you could see anything in this.”
@@ -685,7 +685,7 @@ I had to get ready to do this show.
 Yes, of course.
 
 [00:56:18] Richard C. Hoagland:  
-So I took a little, a bit of a nap, and and I figure that people will, you know, take 24 hours to make the transition, and by tomorrow we will start uploading some very interesting new things that we've been working on, including some stills from this Apollo 10 film showing Earthrise over the horizon.
+So I took a little, a bit of a nap, and I figure that people will, you know, take 24 hours to make the transition, and by tomorrow we will start uploading some very interesting new things that we've been working on, including some stills from this Apollo 10 film showing Earthrise over the horizon.
 
 [00:56:39] Art Bell:  
 Are these good, clear?
@@ -2278,7 +2278,7 @@ It can make images of objects in space in X rays.
 Well, it
 
 [02:30:20] Richard C. Hoagland:  
-Saw. What the guys did was as a kind of a lark, you know, maybe in the middle of the night when nobody was looking, they just kind of turned it towards the comet and and took some data. In other words, they acted as real scientists. They didn't they didn't have a defensible position in their back pocket that could say to anybody, "This is why we think we might find something." They just decided. I mean, good grief, guys! They decided to just look, and because they threw away their preconceptions, they made a stunning Nobel-level prize discovery. When the prizes get around to be handing out, they found X rays coming from Hyakutake, this comet that flew by the Earth between March 25th and April 1st.
+Saw. What the guys did was as a kind of a lark, you know, maybe in the middle of the night when nobody was looking, they just kind of turned it towards the comet and took some data. In other words, they acted as real scientists. They didn't they didn't have a defensible position in their back pocket that could say to anybody, "This is why we think we might find something." They just decided. I mean, good grief, guys! They decided to just look, and because they threw away their preconceptions, they made a stunning Nobel-level prize discovery. When the prizes get around to be handing out, they found X rays coming from Hyakutake, this comet that flew by the Earth between March 25th and April 1st.
 
 [02:31:01] Art Bell:  
 Why? Why? Why is it emitting X rays?

@@ -407,7 +407,7 @@ Yeah, it's really nice. So that's your The Art of Deception. So this is your new
 That's the second book. The first one was The Art of Deception.
 
 [00:48:36] Art Bell:  
-Yeah, I was reading the back here where it talks about the art. Actually, you you talk a lot about the art of deception. We're going to talk about that tonight, right? The art of deception.
+Yeah, I was reading the back here where it talks about the art. Actually, you talk a lot about the art of deception. We're going to talk about that tonight, right? The art of deception.
 
 [00:48:45] Kevin Mitnick:  
 Sure, sure, absolutely. The reason that I chose the title, "The Art of," is really paying tribute to the to the book, "The Art of War," one of my favorites by Sun Tzu.
@@ -761,7 +761,7 @@ Well, otherwise known as hackers that have come into the main world. Listen, ID 
 Well, usually with respect to identity theft, if your computer is vulnerable and a bad guy breaks in, of course he might have certain data on there that might help them. But usually, the people you have to be concerned about are looking for many pieces of information on many different people, so they're going to target databases. Like for example, in the recent news, I don't know if you heard about this, Art. ChoicePoint, which is a company that sells non-public personal identifying information was essentially hacked. LexisNexis apparently had some problems too, and this is where the bad guys get hundreds, thousands, tens of thousands of social security numbers matched with names, with addresses, dates of birth, and so on. And this is where this is where the serious problem exists. And because in America our system is broken, to essentially become somebody else, all you need to know is certain key pieces of information to get a birth certificate, to get a certified copy of a birth certificate. All the requester has to know is the person's full name, date of birth, place of birth, mother's name, father's name. Then the bad guy gets a copy of the birth certificate, and they can essentially become you. I mean, it's a real simple process, and that's because of how the system with identity works here in America.
 
 [01:11:22] Art Bell:  
-No, you're absolutely right, and I've seen all the ads on TV. How widespread is it? How likely is anybody out there to get their ID stolen and and then their money spent or whatever else?
+No, you're absolutely right, and I've seen all the ads on TV. How widespread is it? How likely is anybody out there to get their ID stolen and then their money spent or whatever else?
 
 [01:11:33] Kevin Mitnick:  
 Well, it's highly likely, but these people are since they're targeting so many people, not just one, two, three, ten.
@@ -860,7 +860,7 @@ And what they do is they base their they they measure their losses. They call th
 Right.
 
 [01:17:01] Kevin Mitnick:  
-Usually online, you do that through a password. But the problem is, is with all these phishing scams going on on the internet, how do you you know? And people are giving up their password through phishing scams by people that are victims of social engineering attacks. So these static passwords are are really dangerous because you never know when somebody else has your password. So stronger forms of authentication are like smart cards, maybe a device you carry on your keychain that the code changes every 60 seconds, maybe a biometric like your like your your thumbprint or you know an eye retina scan. Well, the problem is for banks, credit card companies, and banks to deploy these technologies, it will actually cost them more money to deploy that technology than than what they would then what the losses they were suffering. So what they do is they just choose to accept the loss.
+Usually online, you do that through a password. But the problem is, is with all these phishing scams going on on the internet, how do you know? And people are giving up their password through phishing scams by people that are victims of social engineering attacks. So these static passwords are are really dangerous because you never know when somebody else has your password. So stronger forms of authentication are like smart cards, maybe a device you carry on your keychain that the code changes every 60 seconds, maybe a biometric like your like your your thumbprint or you know an eye retina scan. Well, the problem is for banks, credit card companies, and banks to deploy these technologies, it will actually cost them more money to deploy that technology than than what they would then what the losses they were suffering. So what they do is they just choose to accept the loss.
 
 [01:17:54] Art Bell:  
 But again, do you know what percentage they consider to be tolerable and what in fact they are paying-that's probably very secret.
@@ -2030,7 +2030,7 @@ I mean, even, even at the university level. I mean, if you're in college and you
 That's right. It's a mighty thin line, and on the part of somebody who might be monitoring such actions, I don't know that they'd see a difference at all.
 
 [02:23:12] Kevin Mitnick:  
-No, they they don't. The federal government doesn't distinguish; they just look at it. Did you have authorization? If you didn't, they don't call it hacking; they call it fraud. So if you access a system, what they call a federal interest computer, which usually has some sort of interstate nexus,
+No, they don't. The federal government doesn't distinguish; they just look at it. Did you have authorization? If you didn't, they don't call it hacking; they call it fraud. So if you access a system, what they call a federal interest computer, which usually has some sort of interstate nexus,
 
 [02:23:30] Art Bell:  
 That is in itself the violation.
@@ -2486,7 +2486,7 @@ You
 Never imagine the company that you're conducting the transaction is it a reputable company or is this a fly-by-night company of a hacker that simply set up a website that purports to sell products and services and you for a discounted price and you conduct a transaction with it and yet they get your credit card information and it's an illegitimate site.
 
 [02:44:45] Art Bell:  
-So you you never explain man-in-the-middle really.
+So you never explain man-in-the-middle really.
 
 [02:44:48] Kevin Mitnick:  
 Man-in-the-middle of attack is where it's a type of attack of where the consumer is communicating through the hacker's computer the legitimate site. So imagine that you are connecting to, you know, say you're with Washington Mutual and you're online banking. But unbeknownst to you, when you when you're connecting to your bank, you're really going through my computer, and I'm and I'm acting as the man in the middle, taking your information and relaying it to the bank, and the bank is sending me the information. I'm relaying it to you.
@@ -2612,7 +2612,7 @@ Mean there's no what
 Happens.
 
 [02:51:51] Kevin Mitnick:  
-I I know exactly what you're talking about, and you're absolutely right. I have a colleague I had an office here in Los- in Los Angeles, and and it's an office space, you know, for for tech for tech companies, and they share the same network. And when one of those companies gets hit, it it drags down the network for everyone, and usually it's because of the same thing, you know, of the peer to peer networks. In businesses, you basically just restrict it by blocking out the firewall, but at the consumer level, like you know, it's running products, I guess, like PestPatrol, hopefully, and you know, and running AV software. But the problem is, is when if if a user of a peer-to-peer network, you know, runs executable code, you know, a lot of these peer-to-peer networks are not only sharing movies and music, but they're sharing software.
+I know exactly what you're talking about, and you're absolutely right. I have a colleague I had an office here in Los- in Los Angeles, and and it's an office space, you know, for for tech for tech companies, and they share the same network. And when one of those companies gets hit, it drags down the network for everyone, and usually it's because of the same thing, you know, of the peer to peer networks. In businesses, you basically just restrict it by blocking out the firewall, but at the consumer level, like you know, it's running products, I guess, like PestPatrol, hopefully, and you know, and running AV software. But the problem is, is when if if a user of a peer-to-peer network, you know, runs executable code, you know, a lot of these peer-to-peer networks are not only sharing movies and music, but they're sharing software.
 
 [02:52:41] Art Bell:  
 Mm-hmm.

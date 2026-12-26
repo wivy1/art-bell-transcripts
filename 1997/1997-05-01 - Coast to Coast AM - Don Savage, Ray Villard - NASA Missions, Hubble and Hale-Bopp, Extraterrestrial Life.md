@@ -473,7 +473,7 @@ Yeah, let me say that. You know, I don't know that we've been hedging exactly. W
 Essentially,
 
 [01:05:46] Don Savage:  
-What they what they hope they can get with possibly the medium resolution camera is a swath of territory that would include a pretty decent, probably much better resolution than we we got with Viking. and if we can, you know, we'll do that, and we'll tell everybody in advance. The problem is we we don't know now when we're going to be able to do that because it's not it's not possible to predict right now exactly how the orbit is going to to be established and where it's going to be on any given day until it gets into its mapping orbit, which will be later in March. You're talking about the Mars Global Surveyor,
+What they what they hope they can get with possibly the medium resolution camera is a swath of territory that would include a pretty decent, probably much better resolution than we got with Viking. and if we can, you know, we'll do that, and we'll tell everybody in advance. The problem is we we don't know now when we're going to be able to do that because it's not it's not possible to predict right now exactly how the orbit is going to to be established and where it's going to be on any given day until it gets into its mapping orbit, which will be later in March. You're talking about the Mars Global Surveyor,
 
 [01:06:27] Art Bell:  
 Yes,
@@ -485,7 +485,7 @@ That's correct.
 Don, years ago, after the original imaging of the face and the artifacts at Cydonia or whatever they are, NASA seemed very intent on continually saying that these are nothing but tricks of shadow and light and all the rest of it. I mean, very much so. A lot of statements of that sort. Is that accurate?
 
 [01:06:54] Don Savage:  
-Yeah, that was, I guess, one of the original, I guess, Sea of the Pans estimates on on what possibly caused the formation to look the way it does, and it it does sort of look like a face. You you sort of see, which I don't have a picture here in front of me, but I'm sure a lot of people are familiar with it. It it has a kind of a vague, either somewhat human or semi and possibly look to it.
+Yeah, that was, I guess, one of the original, I guess, Sea of the Pans estimates on on what possibly caused the formation to look the way it does, and it it does sort of look like a face. You you sort of see, which I don't have a picture here in front of me, but I'm sure a lot of people are familiar with it. It has a kind of a vague, either somewhat human or semi and possibly look to it.
 
 [01:07:23] Art Bell:  
 Sure does. And
@@ -524,7 +524,7 @@ In other words, for Mars, you sent
 A probe to orbit her. That's right, and we we looked down at Giza and saw these pyramidal type things. What do you think we might conclude? Sure. About the same thing, huh?
 
 [01:12:37] Ray Villard:  
-Well, they well, it's funny because pyramids are kind of shaped like mountains, and they cast the same sort of pointed shadow. I've noted with the Mars face, it it casts a pointed shadow too. Yes, frankly tells me it's a mountain. And for the record, I think it's interesting that if you look at some Mars pictures, you find Kermit the Frog and and a couple smiley faces on Mars. So, personally, I've never been convinced with this particular feature.
+Well, they well, it's funny because pyramids are kind of shaped like mountains, and they cast the same sort of pointed shadow. I've noted with the Mars face, it casts a pointed shadow too. Yes, frankly tells me it's a mountain. And for the record, I think it's interesting that if you look at some Mars pictures, you find Kermit the Frog and and a couple smiley faces on Mars. So, personally, I've never been convinced with this particular feature.
 
 [01:13:06] Art Bell:  
 All right, gentlemen, because we have such limited time, I've got to keep moving on here. The STS 48 mission. I know you both are well aware of the controversy surrounding the footage that came from the STS 48 mission. NASA characterizes what we see as ice crystals. Other people absolutely argue that argue that ice crystals could not do the kind of gyrations that we see in that footage. Moreover, it was at about that point that NASA quit allowing live coverage and went to delayed coverage of what comes from the shuttle. Anybody have comments
@@ -548,7 +548,7 @@ I'm not aware of anything from STS 80. This, I mean, I you know, hate to say I c
 All right, all right, try try this one then. One of the Discovery missions. This is from a listener in Portland that were selected to study the moons of Mars by sending projectiles onto them and collecting samples in a slow flyby. What in the world is more interesting about the moons of Mars over a moon which seems to contain all the elements for life? Again, of course, Europa.
 
 [01:15:47] Don Savage:  
-Okay, well, let me go back to what I said before about why these missions were selected. We we have a panel of fifty scientists in this case that looked at all the proposals. They selected the missions that have the highest probability of achieving their objective and have the highest the highest science objectives that they're trying to answer. So it's more than just you know is this something that's really interesting and we would like to do? Yeah, of course we would love to to go back to Europa, but we want to do it in the right way. And and the the answer about the moons of is we don't know what's there. We've only gotten, in my understanding, only about I don't know maybe less than a dozen or so. Ray, you might know pictures from Russian flyby missions which have imaged that, and it's you know very very limited amount of knowledge on these moons. So we really don't know what we'll find there, and you know you're talking about a total blank slate. We we just don't know. That's where some of the biggest discoveries could be made in areas you don't know about. So with Europa though, we we do plan to follow up on it, and and
+Okay, well, let me go back to what I said before about why these missions were selected. We we have a panel of fifty scientists in this case that looked at all the proposals. They selected the missions that have the highest probability of achieving their objective and have the highest the highest science objectives that they're trying to answer. So it's more than just you know is this something that's really interesting and we would like to do? Yeah, of course we would love to to go back to Europa, but we want to do it in the right way. And and the the answer about the moons of is we don't know what's there. We've only gotten, in my understanding, only about I don't know maybe less than a dozen or so. Ray, you might know pictures from Russian flyby missions which have imaged that, and it's you know very very limited amount of knowledge on these moons. So we really don't know what we'll find there, and you know you're talking about a total blank slate. We just don't know. That's where some of the biggest discoveries could be made in areas you don't know about. So with Europa though, we do plan to follow up on it, and and
 
 [01:17:09] Art Bell:  
 You both would say again without equivocation that the the video footage with the aside from the health matters and the personal communications of the astronauts on the shuttle, is not delayed, but coming down, we're seeing it real time. There's no 10 second, 20 second, 30 second, one minute delay. Is that correct?
@@ -581,7 +581,7 @@ And there is some controversy, I might add, about just how old the universe is, 
 All right, my question continues in this way. What is NASA doing to test challenges to the Big Bang? For example, Markarian two hundred five is a high redshift quasar with an apparent luminous bridge to a low redshift galaxy, and has the potential to falsely even the basic idea that the universe is expanding. Why is that luminous bridge not yet inspected with the Hubble telescope to determine?
 
 [01:20:21] Ray Villard:  
-Oh, I've got that, Art. We in fact now, you know, I think we got a question like this on email. Let me tell you what I understand about it. In fact, we had an amateur astronomy program a few years ago, and one of these bridges was a target picked by the amateurs, and they imaged one of these things that may have been Markarian 205 or another one. They never saw the bridge in the Hubble pictures. More fundamentally, Hubble has shown really unequivocally what quasars really are, and quasars really are these very active, explosive cores of galaxies that existed long ago, and that has sort of put to bed this much older theory that the quasars somehow challenge the expanding universe, or they're shot out of galaxies like cannon. That was an old idea. Hubble has really helped put that to rest. We we show they they are truly cosmological things that existed long ago.
+Oh, I've got that, Art. We in fact now, you know, I think we got a question like this on email. Let me tell you what I understand about it. In fact, we had an amateur astronomy program a few years ago, and one of these bridges was a target picked by the amateurs, and they imaged one of these things that may have been Markarian 205 or another one. They never saw the bridge in the Hubble pictures. More fundamentally, Hubble has shown really unequivocally what quasars really are, and quasars really are these very active, explosive cores of galaxies that existed long ago, and that has sort of put to bed this much older theory that the quasars somehow challenge the expanding universe, or they're shot out of galaxies like cannon. That was an old idea. Hubble has really helped put that to rest. We we show they are truly cosmological things that existed long ago.
 
 [01:21:22] Art Bell:  
 All right, you are both public affairs officers for NASA, and I would I would ask you to try and give me as honest an answer to this as you can. If there was a major discovery made by any aspect of NASA's research regarding life, do you believe a that you both would be told about it immediately? and B that we the public then would be told about it immediately. I'm asking first on your own part. In other words, would they even come to you immediately, or would there be a process that...
@@ -644,7 +644,7 @@ They had been working on it for quite some time. At the point where they decided
 So they told you at the last minute?
 
 [01:27:34] Don Savage:  
-No, not at the last minute at all. It was submitted for publication, meaning it would go through peer review. In the peer review process, it takes quite some time, time, and a number of scientists, in fact, in this case, considerably more than than the normal, were reviewing the paper to to look for any obvious flaws or any flaws in their reasoning and research. Not necessarily to disprove it, but to find something that would stick out and and you know maybe not make a very strong case. At that point, we we were in a wait and see mode. When the paper was accepted for publication, we began our planning. That was some weeks before the paper was to be published in Science, and the magazine itself had an embargo. That is, you know, in the news business, not to go public with it. However, at that point, not a not a large number of people knew about it. People at Science Magazine, some people within NASA, people within some of the institutions involved. But the number of people, of course, a big story like that is very difficult to to keep it quiet. So the numbers of people involved in in this or knew about it grew with each passing day.
+No, not at the last minute at all. It was submitted for publication, meaning it would go through peer review. In the peer review process, it takes quite some time, time, and a number of scientists, in fact, in this case, considerably more than than the normal, were reviewing the paper to to look for any obvious flaws or any flaws in their reasoning and research. Not necessarily to disprove it, but to find something that would stick out and you know maybe not make a very strong case. At that point, we we were in a wait and see mode. When the paper was accepted for publication, we began our planning. That was some weeks before the paper was to be published in Science, and the magazine itself had an embargo. That is, you know, in the news business, not to go public with it. However, at that point, not a not a large number of people knew about it. People at Science Magazine, some people within NASA, people within some of the institutions involved. But the number of people, of course, a big story like that is very difficult to to keep it quiet. So the numbers of people involved in in this or knew about it grew with each passing day.
 
 [01:28:53] Art Bell:  
 Well, the Mars Rock Don was interesting but controversial. Suppose there was something very unambiguous. Suppose one of your probes took pictures of some sort of craft that came along and blew it to smithereens, and you knew darn well, or NASA knew darn well, that it was something extraterrestrial. Just for the sake of the discussion here, How quickly would that information reach you, in in your honest opinion?
@@ -755,7 +755,7 @@ I don't know. There's been some studies on that. The the Department of Defense a
 I saw a recent bit of news about a proposed U.S. British joint project to fly some probes toward a couple of asteroids. One, I think, less than a mile, and one in two miles in size, in the next few years, photograph it as we approach it, and then slam into it at forty-two thousand miles an hour and see what happens. Have you heard about that?
 
 [01:49:30] Don Savage:  
-Yeah, I've heard about that and some other proposals as well to to try to by doing that, of course, taking you know measurements, seismic measurements to see if we can determine just how how these things are composed and how well they they hang together, so to speak. Are they solid or are they? I think Ray used the term collagulates or you know like rock, just a whole bunch of gravel, you know, clumped together.
+Yeah, I've heard about that and some other proposals as well to to try to by doing that, of course, taking you know measurements, seismic measurements to see if we can determine just how how these things are composed and how well they hang together, so to speak. Are they solid or are they? I think Ray used the term collagulates or you know like rock, just a whole bunch of gravel, you know, clumped together.
 
 [01:49:59] Art Bell:  
 Yes,
@@ -776,7 +776,7 @@ Oh boy. Okay, Art. Let's see. The conclusion that this could be done safely agai
 Yeah, a lot of people would be in front of congressional committees trying explain it. Why did you do that?
 
 [01:53:16] Ray Villard:  
-Now, this other, I, without getting into a lot of detail with the other science, we had released a picture, I believe in '95 that showed spiral shape of plumes coming off the nucleus. Yes. You expect that the nucleus is rotating. The nucleus is is eruptive. It's explosive, and those things are happening. We did monitor this nucleus for more than a year before it went into solar avoidance. There was a lot of research from that that was published in Science magazine, and I I think we we've made a very meaningful contribution. And again, it's unfortunate, but because comets do go around the sun, they get close to the sun, and we can't we can't follow them.
+Now, this other, I, without getting into a lot of detail with the other science, we had released a picture, I believe in '95 that showed spiral shape of plumes coming off the nucleus. Yes. You expect that the nucleus is rotating. The nucleus is is eruptive. It's explosive, and those things are happening. We did monitor this nucleus for more than a year before it went into solar avoidance. There was a lot of research from that that was published in Science magazine, and I think we we've made a very meaningful contribution. And again, it's unfortunate, but because comets do go around the sun, they get close to the sun, and we can't we can't follow them.
 
 [01:53:57] Art Bell:  
 Understand?
@@ -1094,7 +1094,7 @@ I absolutely and completely agree with you. It is my way when I do an interview 
 Well, I would agree with you because of the the not only religious ramifications, but just the fanatics out there that would just cause so much chaos. Well,
 
 [02:28:22] Art Bell:  
-You want to hear something interesting? Yes, there would be religious problems, but you know the group that they suggest would be most affected. Interesting. The scientists. I I agree. In other words, they would be least able to accept the reality of intelligent life, and they would be most disturbed by that news. The scientific community. Isn't that interesting?
+You want to hear something interesting? Yes, there would be religious problems, but you know the group that they suggest would be most affected. Interesting. The scientists. I agree. In other words, they would be least able to accept the reality of intelligent life, and they would be most disturbed by that news. The scientific community. Isn't that interesting?
 
 [02:28:49] Caller 9 (James):  
 That that's very interesting.
@@ -1103,7 +1103,7 @@ That that's very interesting.
 Well, I appreciate your comment. I appreciate your call, sir. Thank you. And good morning, west of the Rockies. You're on the air. Good morning.
 
 [02:28:59] Caller 10 (Jeff):  
-Hi, Art. I was listening to the NASA interview, and I was just, you know, I I just couldn't believe a lot of what I was hearing. first of all, the whole UFO phenomenon, you know, I mean they failed to look at this as having anything to do with E T S or anything. Instead, they're looking at a
+Hi, Art. I was listening to the NASA interview, and I was just, you know, I just couldn't believe a lot of what I was hearing. first of all, the whole UFO phenomenon, you know, I mean they failed to look at this as having anything to do with E T S or anything. Instead, they're looking at a
 
 [02:29:22] Art Bell:  
 Dumb rock. Okay, I'm not sure that's fair. Listen, I've got a break. Can you hold on?
@@ -1289,7 +1289,7 @@ Right. Would there be a noise reducer for a cellular phone?
 Absolutely. In other words, if you had an external microphone plugged into a cellular, which you would do, because you wouldn't want to have to hold a cellular phone while you were flying an airplane. Look, I'm not saying that what happened is real. I'm just saying that if you had an external mic hooked up to a cellular, it and it was a noise canceling mic, you would not hear engine noise. I see. That's that's where I was. I was lost. Well, you'd want to have hands off. In other words, you wouldn't have to be trying to hold on to a cellular phone while you were trying to fly a plane. Absolutely. Yeah. Absolutely. So I, you know, I look. I'm not saying it's real. Who the hell knows?
 
 [02:38:34] Caller 12 (Dennis):  
-Well, I I just figured it was it was a batter day April Fool's joke.
+Well, I just figured it was it was a batter day April Fool's joke.
 
 [02:38:41] Art Bell:  
 It may have been. It may have been.
@@ -1460,7 +1460,7 @@ Yes, sir.
 And on this system, the sound of the engines is apparent. Well, the slightest split seconds before and after he starts every word. There's a.
 
 [02:42:28] Art Bell:  
-I know. I know. I I also heard that, and you're the first one to call public attention to it. But I heard that too, and of course I'm sitting here with headphones on and really hearing the original thing, so-
+I know. I know. I also heard that, and you're the first one to call public attention to it. But I heard that too, and of course I'm sitting here with headphones on and really hearing the original thing, so-
 
 [02:42:38] Caller 15 (Jess):  
 Mm-hmm.
@@ -1500,7 +1500,7 @@ And doesn't mean it's real,
 [02:43:37] Caller 15 (Jess):  
 But
 
-No. But but if if everybody could hear it, like we've probably heard it, they they may change their ideas if they think it's they're convinced it's a hoax. I'm not convinced it's a hoax. the some of those engines, a split second before and after every word, quite a bit of credibility in my opinion, especially in surround.
+No. But but if if everybody could hear it, like we've probably heard it, they may change their ideas if they think it's they're convinced it's a hoax. I'm not convinced it's a hoax. the some of those engines, a split second before and after every word, quite a bit of credibility in my opinion, especially in surround.
 
 [02:43:57] Art Bell:  
 Well, especially in surround, huh? All right, thank you very much. Of course, it would have to be. You wouldn't have real surround because we're not providing real stereo. You know, we could do that technically. We have the ability to transmit in stereo from here from here through the uplinks to the radio stations, and we have a significant number of FM stations out there. We may do that one day. I'm always trying to figure out what would be the point. Well, the bumper music would all come out in stereo, and you could always take callers and put them on one channel and the talk host on the other, or if you had a debate going, talk host in the middle, one caller on one side, the other caller on the other side, or maybe that's just a dumb fun idea. I don't know. West of the Rockies, you're on the air. Good morning.
@@ -1691,7 +1691,7 @@ Well,
 They maybe.
 
 [02:48:23] Caller 17 (Kevin):  
-Well, they they they are, and and it can actually be proven.
+Well, they are, and and it can actually be proven.
 
 [02:48:26] Art Bell:  
 Where do you think this is going? I mean, we're more and more now. We've got people hold up. We've got standoffs. We've got people with automatic weapons. God, I saw one of the weapons I collected from these people that are on the way to the standoff, and it looked like it would hold about 500 rounds. You know. Yeah. And then now we've got people with and big enough to blow up three city blocks and all this crap going on. Where's all this going in your mind?

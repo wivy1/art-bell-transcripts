@@ -556,7 +556,7 @@ We're actually having angel mania across America right now.
 [00:59:39] John Hogue:  
 It's one of the many symptoms of kind of, you know, some somewhat authentic and mostly mass hysterical events that are going to be common in the next seven or so years concerning millennial feelings.
 
-Now, certainly, I- my own studies of the occult and and astral projection. I mean, at one time, I was even one of the fifty thousand or so white mice in the experiment that Robert Monroe was doing with the Gateway Program.
+Now, certainly, I- my own studies of the occult and astral projection. I mean, at one time, I was even one of the fifty thousand or so white mice in the experiment that Robert Monroe was doing with the Gateway Program.
 
 [01:00:14] Art Bell:  
 Oh, I know all about- I interviewed Robert.
@@ -780,7 +780,7 @@ Are you prepared to argue history does not repeat itself?
 [01:19:12] John Hogue:  
 Well, I think we've reached a point in our evolution where, for the first time, the human race has to grow up. That means one of the things that we have to stop doing is repeating history, being so predictable. I'm quite essentially. I'm anti-prophetic, and I have a rather strange, eccentric angle of dealing with that.
 
-I learn every nook and cranny about the subject. In a way, my discipline is more of an Eastern form of tantra, where you you know a thing and transcend it rather than repress it. And I think our essentially, what everybody needs to see is how we keep repeating the mistakes of the past, and we call it the future.
+I learn every nook and cranny about the subject. In a way, my discipline is more of an Eastern form of tantra, where you know a thing and transcend it rather than repress it. And I think our essentially, what everybody needs to see is how we keep repeating the mistakes of the past, and we call it the future.
 
 [01:19:56] Art Bell:  
 Have you checked your own attitude for denial?

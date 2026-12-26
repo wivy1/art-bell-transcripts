@@ -26,7 +26,7 @@ And I always thought that when times were good and the stock market was booming,
 That's right.
 
 [00:04:04] Art Bell:  
-All right. The economy may be okay. I wouldn't. Doesn't seem to me that it's ragingly good. The Christmas season was bad. People are not feeling particularly comfortable about keeping their jobs, that you know that's a that's a fair economy I guess, but it's not great, and so the stock market is going up and the price of gold has gone up precipitously. You you don't have the latest figures on that, do you?
+All right. The economy may be okay. I wouldn't. Doesn't seem to me that it's ragingly good. The Christmas season was bad. People are not feeling particularly comfortable about keeping their jobs, that you know that's a that's a fair economy I guess, but it's not great, and so the stock market is going up and the price of gold has gone up precipitously. You don't have the latest figures on that, do you?
 
 [00:04:30] Andrew Gause:  
 Gold closed today at four oh seven eighty.
@@ -302,7 +302,7 @@ Loss of sovereignty. Loss of sovereignty. See, the one thing that those people w
 How do you foreclose on the U.S.?
 
 [00:23:12] Andrew Gause:  
-The same way you foreclose on any of the other banana republics that owe more than they take in. You simply get a judgment against a debtor that doesn't pay, and in the case of an international issue, that jurisdiction falls under the World Trade Organization, right in The Hague. So you you cannot assume that you're going to default on your debt and then not be brought to bear. You know,
+The same way you foreclose on any of the other banana republics that owe more than they take in. You simply get a judgment against a debtor that doesn't pay, and in the case of an international issue, that jurisdiction falls under the World Trade Organization, right in The Hague. So you cannot assume that you're going to default on your debt and then not be brought to bear. You know,
 
 [00:23:36] Art Bell:  
 I mean, practically, what would occur practically in the real world? I mean, they're not going to come and start hauling our houses away, or our cities.
@@ -577,7 +577,7 @@ Yes.
 Should this nation eventually suffer a drastic economic downturn, the people will at least have food to feed their families. Would you agree with that?
 
 [00:45:20] Andrew Gause:  
-100%. That's the way I was raised. I thought that almost goes without saying. You know, you you should keep a well-stocked pantry, and figure that, you know, if you have kids and and you know that they're not doing it, figure that you better do it for them, because you know what happens in these tough economic times is that the offspring tend to come running right back home, and if you think you have enough for you and the wife put away, will you add a hungry son and a wife or daughter-in-law and a couple of kids? You know it'll be gone quick.
+100%. That's the way I was raised. I thought that almost goes without saying. You know, you should keep a well-stocked pantry, and figure that, you know, if you have kids and you know that they're not doing it, figure that you better do it for them, because you know what happens in these tough economic times is that the offspring tend to come running right back home, and if you think you have enough for you and the wife put away, will you add a hungry son and a wife or daughter-in-law and a couple of kids? You know it'll be gone quick.
 
 [00:45:47] Art Bell:  
 Sure.
@@ -589,7 +589,7 @@ So yes, I'm firmly in in favor of that. I believe in that. I was raised like tha
 So prepare yourself in every way.
 
 [00:45:58] Andrew Gause:  
-That's right. You don't want to try to run to the store or try to develop a barter network after you know it's like buying fire insurance after the flames are licking at your heels. You you want to take care of it in advance.
+That's right. You don't want to try to run to the store or try to develop a barter network after you know it's like buying fire insurance after the flames are licking at your heels. You want to take care of it in advance.
 
 [00:46:09] Art Bell:  
 But you know we're almost in a day and age where you can do that. They're talking now about health insurance, for example, that that you can effectively buy after you have become sick.
@@ -919,7 +919,7 @@ Right.
 There's a lot more buyers out there for one $20 gold piece in a lower grade than for one that's you know one or two of a kind.
 
 [01:02:52] Art Bell:  
-And it depends, of course, on what you are buying it for. If you expect the price of an ounce of gold to go up, and you want safe currency, as it were, of the realm. Right. You you buy a low grade gold coin. You've still got yourself an ounce gold.
+And it depends, of course, on what you are buying it for. If you expect the price of an ounce of gold to go up, and you want safe currency, as it were, of the realm. Right. You buy a low grade gold coin. You've still got yourself an ounce gold.
 
 [01:03:06] Andrew Gause:  
 That's right. That's exactly right. And you know, with the higher grade coins, there is a place in in any larger portfolio for those things. But for the average guy, you know, the guy who just has a few hundred bucks to put away or a few thousand bucks to put away, you shouldn't ever put more than 10% of your total coin assets into one coin. So with that in mind, if you're a guy who has $1 million to invest, then go ahead and buy twenty or fifty thousand dollar coins. But if you're a guy with $10,000 to invest, don't go over 1,000 bucks on any one coin. You keep yourself liquid. You'll keep yourself close to the market, and when it comes time to sell, you won't have to worry about finding the buyer for that one rare coin that you have in your portfolio.
@@ -1297,7 +1297,7 @@ All right. I'll be talking about it after you're gone in the next hour. But what
 No, it's not. It's a you know same woman, different gown. A flat tax is no different from a graduated tax. It's still a direct tax. I just I don't know. I have a problem with the notion of allowing multinational corporations to import products into this country tax-free, and then taxing the wages and the lifeblood of the American people.
 
 [01:27:48] Art Bell:  
-So you you would rather see it based on consumption?
+So you would rather see it based on consumption?
 
 [01:27:51] Andrew Gause:  
 Absolutely, because you know what? If I decide I'm going to go in my yard and grow a garden, so I don't have to buy fruits and vegetables and pay a tax on that, then I'm going to do it. If I if I decide to recycle stuff, or to you know, it will just encourage a drop in consumption, which is what we need. We need more production, more savings, less consumption. We cannot be the world's consumer. We cannot have other nations producing their goods and then bringing them here for us to consume. We need to produce.
@@ -1539,7 +1539,7 @@ Good point, and and you know it's funny that the extremist militia guys are the 
 All right, look, you've been a really good sport, and you've answered just about everything very directly. So I'm going to give you another chance to plug. You send out information to people, right?
 
 [01:46:25] Andrew Gause:  
-That's right. I send out four booklets that there are not glossy. They're just four, nothing but words. You know, no pictures. I lay it out the way I see it. And if after reading these four booklets you agree that what I say is correct, then you need to take the action that I recommend. There are many fine gold and silver brokers in this nation. One advertises right here on our show. Call a few, and and shop around and you know I hope that you'll eventually do business with me or my firm. But if you don't, as long as you're doing it, it doesn't matter where you got the information. So if you get the four booklets, you educate yourself. Mention you heard it on Art Bell's show and call me at 1-800-468-2646.
+That's right. I send out four booklets that there are not glossy. They're just four, nothing but words. You know, no pictures. I lay it out the way I see it. And if after reading these four booklets you agree that what I say is correct, then you need to take the action that I recommend. There are many fine gold and silver brokers in this nation. One advertises right here on our show. Call a few, and shop around and you know I hope that you'll eventually do business with me or my firm. But if you don't, as long as you're doing it, it doesn't matter where you got the information. So if you get the four booklets, you educate yourself. Mention you heard it on Art Bell's show and call me at 1-800-468-2646.
 
 [01:47:06] Art Bell:  
 Information is free, right?
@@ -2296,7 +2296,7 @@ All right. Well, I've got a break and I've got to do Maria, so here she is.
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [02:23:26] Art Bell:  
-Once again, here I am. Somebody from the County of Los Angeles Department of the Coroner. This is actually from the Department of the Coroner, Coroner's office in L.A. Says, "Art, no way does that guy—" It's on you know. It's on stationery here. "Art, no way does that guy hold his breath for four and a half minutes. If he did, he'd no longer be here with us. Lieutenant Mike." Oh, right on, Mike. In my view, he'd be there with you. Four and a half minutes. You know, I mean, if he wonders why his life is getting strange and he he holds his breath for four and a half minutes, Mike, you and I are on the same page here. That's actually from the Coroner's office in L.A. Cool. You're back on the air again. Hi.
+Once again, here I am. Somebody from the County of Los Angeles Department of the Coroner. This is actually from the Department of the Coroner, Coroner's office in L.A. Says, "Art, no way does that guy—" It's on you know. It's on stationery here. "Art, no way does that guy hold his breath for four and a half minutes. If he did, he'd no longer be here with us. Lieutenant Mike." Oh, right on, Mike. In my view, he'd be there with you. Four and a half minutes. You know, I mean, if he wonders why his life is getting strange and he holds his breath for four and a half minutes, Mike, you and I are on the same page here. That's actually from the Coroner's office in L.A. Cool. You're back on the air again. Hi.
 
 [02:24:14] Caller 27 (Bob):  
 Hi. Yeah, we were talking about Bigfoot, Art.

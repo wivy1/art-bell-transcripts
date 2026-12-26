@@ -987,12 +987,12 @@ In fact, if you do it via tapes like the tapes I was talking about, there's alwa
 So you're
 
 [01:35:40] Bruce Goldberg:  
-Perfectly safe. And like I say, the out-of-body experience tape is is a very complicated one in a sense that you don't just play it once and all of a sudden you know go to Cleveland. But it it takes a little bit of conditioning, but it's a very beautiful experience and it's one that like I say anyone can do.
+Perfectly safe. And like I say, the out-of-body experience tape is is a very complicated one in a sense that you don't just play it once and all of a sudden you know go to Cleveland. But it takes a little bit of conditioning, but it's a very beautiful experience and it's one that like I say anyone can do.
 
 And have you had some experiences that that that have you had out-of-body experiences that you can recall, Jennifer, that you're referring to?
 
 [01:36:02] Caller 6 (Jennifer):  
-No, no. Well, actually, there there was one experience, and I don't know if you would call it an astral thing, but I did have one experience where I was doing some pretty heavy thinking about nature and and the earth, and I felt, you know, I had my eyes closed, and I felt like I had just zoomed away from the earth and and saw everything in kind of a different way.
+No, no. Well, actually, there there was one experience, and I don't know if you would call it an astral thing, but I did have one experience where I was doing some pretty heavy thinking about nature and the earth, and I felt, you know, I had my eyes closed, and I felt like I had just zoomed away from the earth and and saw everything in kind of a different way.
 
 [01:36:27] Bruce Goldberg:  
 Well, that that's what you but that that's what you're describing. What you're describing isn't— that's one of the characteristics of a near-death experience. You you may not have heard the earlier caller who was watching an eclipse on their rooftop.
@@ -1321,7 +1321,7 @@ Do- I wanted to ask you? Do you do like small group lectures or seminars?
 [01:54:22] Bruce Goldberg:  
 Well, basically, I do the Learning Annex class, and I do, I do occasional. I go, I do those, but most of the time I don't because most of my time is spent with my full-time practice here in Los Angeles.
 
-Really, do that much public speaking? Is I'm asked to do a lot, but I usually don't do that much. But occasionally, I will if if the spirit moves me, and with people like you and your attitude, that usually gets me to be move a lot more than other than most.
+Really, do that much public speaking? Is I'm asked to do a lot, but I usually don't do that much. But occasionally, I will if the spirit moves me, and with people like you and your attitude, that usually gets me to be move a lot more than other than most.
 
 [01:54:44] Caller 13 (Joyce):  
 Okay.
