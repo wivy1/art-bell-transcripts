@@ -23,7 +23,13 @@ Oh, brother.
 Yeah. Then in October 1998, his second alleged abduction occurred in the Campo Grande region, and then his third abduction was allegedly on Sunday, September 15th, also at the Campo Grande site. The event with the body prints on the bedsheet and the ceiling. And Mr. Oliveira does not speak English, but Felipe Branco does. Mr. Branco, an executive at Castelo Branco Limited, was educated at the University of London, and he runs businesses now for his family's ranches and holding companies in Rio de Janeiro, Italy, and Campo Grande. Mr. Branco was driving to see Mr. Oliveira, who he has befriended since 1996, and this date on September 15th, he was coming along a road, could see the house, and as he neared the house, small round rocks fell from the sky onto Mr. Branco's car, and the surrounding ground. And what happened next, Mr. Branco is going to tell us in his own words. But first, there is now controversy about what happened. In early December, Brazil's Mutual UFO Network director A.J. Gevaerd, who publishes and edits Brazilian UFO magazine, told me on the phone that the alleged Oliveira abduction was a hoax perpetrated for publicity in order to scam money from people and make Mr. Oliveira and his followers rich. On December 13th,
 
 [00:05:12] Art Bell:  
-May I stop you and ask a question? Yeah. Is there any sign that that in fact has been occurring? That there's been solicitation of funds for any reason surrounding this that we know about?
+May I stop you and ask a question?
+
+[00:05:13] Linda Moulton Howe:  
+Yeah.
+
+[00:05:13] Art Bell:  
+Is there any sign that that in fact has been occurring? That there's been solicitation of funds for any reason surrounding this that we know about?
 
 [00:05:21] Linda Moulton Howe:  
 No. And when you hear Mr. Branco, I think you will understand this is a very rural area, and he explains to some extent how an association to research this area got started, and they raised funds to build a facility where they could have some kind of just basic housing with people being out there in this rural area where there's nothing else there. And outside of that, the so far the indications of everything that I know is that this is not a man who is wealthy, and that this I don't think is a scam. But in fairness to Mr. Gevaerd, we should at least quote what in an email that he sent to quote the international UFO community by email on December 13th. And the email begins, quote, please be informed that the story of a man abducted in Brazil with dramatic photos of the scenario is a campaign to promote overseas the biggest UFO hoaxer of all time in Brazil, Urandir Fernandes de Oliveira, who has actually created a sect of fanatics around him, composed of people who blindly believe in his alleged ET contacts and healing powers, none of them ever confirmed by anyone. The man has been repeatedly exposed as a hoaxer by dozens of UFO researchers and many people, even from his sect, after waking up to reality, have come forward to describe Urandir's tricks and scheme. Unquote. Now, Felipe Branco had also received A.J. Gevaerd's email when I reached him by telephone on December 13th at his Campo Grande office.
@@ -1604,7 +1610,13 @@ Sure,
 And ever since then, I've been hearing like these little voices in my head.
 
 [02:11:27] Sylvia Browne:  
-Oh, absolutely! See that all you have to do-that's what Art and I were talking about earlier. The veil is thinning. All you have to do is just sort of reach your hand through, and they'll grab it. You see what I'm saying? Mm-hmm. That's all you have to do is just put your finger out, and they'll grab it.
+Oh, absolutely! See that all you have to do-that's what Art and I were talking about earlier. The veil is thinning. All you have to do is just sort of reach your hand through, and they'll grab it. You see what I'm saying?
+
+[02:11:40] Caller 1 (Sean):  
+Mm-hmm.
+
+[02:11:41] Sylvia Browne:  
+That's all you have to do is just put your finger out, and they'll grab it.
 
 [02:11:45] Caller 1 (Sean):  
 Yeah.

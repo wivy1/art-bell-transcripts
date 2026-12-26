@@ -47,19 +47,43 @@ Well, I, you know, I'm staying with the same way that I thought back, you know, 
 Do do excuse me. Do do Christians when martyred enjoy some benefit that you know Muslims do when martyred, or similar benefit?
 
 [00:10:12] Ralph Sarchie:  
-Well, I don't believe that you know we have any kind of sexually orientated rewards at the end of time. It's more along the lines. I believe that there are levels in heaven, like there are levels in hell, and it is believed that the first level, the closest level to the beatific face of God, is reserved for the holy martyrs of the Church Triumphant. The next level would be reserved for the people that have lived their whole entire lives, you know, in a chaste manner. The second level is out for me, but I could still obtain the first level, you know. And yeah,
+Well, I don't believe that you know we have any kind of sexually orientated rewards at the end of time. It's more along the lines. I believe that there are levels in heaven, like there are levels in hell, and it is believed that the first level, the closest level to the beatific face of God, is reserved for the holy martyrs of the Church Triumphant. The next level would be reserved for the people that have lived their whole entire lives, you know, in a chaste manner. The second level is out for me, but I could still obtain the first level, you know. And-
 
 [00:11:00] Art Bell:  
-Define that one again, please. Level one. Sorry, define that one again, please. I'm trying to figure out where I fit in here too.
+Yeah, define that one again, please. Level one.
+
+[00:11:03] Ralph Sarchie:  
+Sorry?
+
+[00:11:03] Art Bell:  
+Define that one again, please. I'm trying to figure out where I fit in here too.
 
 [00:11:07] Ralph Sarchie:  
-The closest level, yeah, would be if you were in the service of God and you were murdered because of that reason, because of your faith, because of your spirituality. Really? Yeah. So you know, and the
+The closest level?
+
+[00:11:08] Art Bell:  
+Yeah. Mm-hmm.
+
+[00:11:09] Ralph Sarchie:  
+Would be if you were in the service of God and you were murdered because of that reason, because of your faith, because of your spirituality.
+
+[00:11:20] Art Bell:  
+Really?
+
+[00:11:21] Ralph Sarchie:  
+Yeah. So you know, and the
 
 [00:11:26] Art Bell:  
 Can we go through some more levels? Because I'm not in there yet.
 
 [00:11:30] Ralph Sarchie:  
-Those are the only two levels that I know of. Oh, I don't know of any other levels. Ah, you know, I'm still on the journey myself, and I'm still learning. And my mentor is gone, so I don't have the a way of cheating anymore and making a phone call and getting my answers. So now it takes me a lot longer because I need to pray on it. And you know, if I specifically look into certain areas, you know, I will pray on it, and I will pray for the answer and. Most of the time, I get some kind of an answer. I'll be led to something, you know, and that's the way I live my life.
+Those are the only two levels that I know of.
+
+[00:11:32] Art Bell:  
+Oh.
+
+[00:11:33] Ralph Sarchie:  
+I don't know of any other levels, Art. You know, I'm still on the journey myself, and I'm still learning. And my mentor is gone, so I don't have the a way of cheating anymore and making a phone call and getting my answers. So now it takes me a lot longer because I need to pray on it. And you know, if I specifically look into certain areas, you know, I will pray on it, and I will pray for the answer and. Most of the time, I get some kind of an answer. I'll be led to something, you know, and that's the way I live my life.
 
 [00:12:09] Art Bell:  
 Is that the way you did your job as a cop?

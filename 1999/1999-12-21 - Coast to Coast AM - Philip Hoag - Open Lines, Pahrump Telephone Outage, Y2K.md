@@ -599,7 +599,13 @@ Certainly. When did you notice we didn't have any phone service to the outside w
 Well, actually, I've been noticing off and on for the last couple of days where we've been running into problems with it. I contacted the telephone company because I happen to work in the industry that provides the switching equipment.
 
 [00:30:33] Art Bell:  
-Oh, really? Yeah. Oh, then maybe you're in a good position to tell me what you think might have gone wrong.
+Oh, really?
+
+[00:30:33] Caller 7 (Roger):  
+Yeah.
+
+[00:30:34] Art Bell:  
+Oh, then maybe you're in a good position to tell me what you think might have gone wrong.
 
 [00:30:37] Caller 7 (Roger):  
 Well, it appears to me now. I don't know if there was, you know, some type of catastrophic failure in the outside plant. Most everything is either on fiber now or going through the microwave system.
@@ -779,10 +785,22 @@ Yes,
 And we spend the evenings down there. And we came out, and the wind has died down. And I always turn you on as I leave the park. You know, as I'm coming.
 
 [00:37:39] Art Bell:  
-Yeah, but you know what? About 4:30. Yeah. Or 5:30, it was screaming out there.
+Yeah, but you know what? About 4:30.
+
+[00:37:42] Caller 8:  
+Yeah.
+
+[00:37:42] Art Bell:  
+Or 5:30, it was screaming out there.
 
 [00:37:45] Caller 8:  
-Was it? Yeah. Yeah. Well, see, we're in your end of the valley, but we're kind of protected a little bit from that north wind.
+Was it?
+
+[00:37:46] Art Bell:  
+Yeah.
+
+[00:37:46] Caller 8:  
+Yeah. Well, see, we're in your end of the valley, but we're kind of protected a little bit from that north wind.
 
 [00:37:56] Art Bell:  
 Are you?
@@ -791,7 +809,13 @@ Are you?
 Yeah, but as we went down towards the park, we could see that flag was right out straight out of the north.
 
 [00:38:02] Art Bell:  
-Oh yeah. Yeah. Screaming out of the north.
+Oh yeah.
+
+[00:38:02] Caller 8:  
+Yeah.
+
+[00:38:03] Art Bell:  
+Screaming out of the north.
 
 [00:38:03] Caller 8:  
 Yeah.
@@ -800,10 +824,16 @@ Yeah.
 All right. Well, listen. Thank you for the call and the support here. Anyway, my own little town is keeping me on the air.
 
 [00:38:09] Caller 8:  
-Oh yeah, we love to talk to you. Thank you, Warren.
+Oh yeah, we love to talk to you. Thank you, Art.
 
 [00:38:12] Art Bell:  
-Thank you. Take care. So there you are. Yeah, this has been pretty strange. This is kind of like sort of a Y2K. Here, here's what could happen, kind of deal. Maybe it couldn't happen with Y2K. Maybe it was a test. Maybe it's just a massive failure. But in all the years that I've lived out here, I've never seen one this quite this massive. First time, whoops! You would have been on the air, first time caller line. All I've got now is Pahrump at 727-1222 and 727-1295. I there were a number of things I wanted to talk to you about, but we may not get that chance on the first time caller line. You're on the air, hi.
+Thank you. Take care.
+
+[00:38:12] Caller 8:  
+Good luck.
+
+[00:38:13] Art Bell:  
+So there you are. Yeah, this has been pretty strange. This is kind of like sort of a Y2K. Here, here's what could happen, kind of deal. Maybe it couldn't happen with Y2K. Maybe it was a test. Maybe it's just a massive failure. But in all the years that I've lived out here, I've never seen one this quite this massive. First time, whoops! You would have been on the air, first time caller line. All I've got now is Pahrump at 727-1222 and 727-1295. I there were a number of things I wanted to talk to you about, but we may not get that chance on the first time caller line. You're on the air, hi.
 
 [00:39:06] Caller 9 (Joe):  
 Hi, Art. This is Joe.

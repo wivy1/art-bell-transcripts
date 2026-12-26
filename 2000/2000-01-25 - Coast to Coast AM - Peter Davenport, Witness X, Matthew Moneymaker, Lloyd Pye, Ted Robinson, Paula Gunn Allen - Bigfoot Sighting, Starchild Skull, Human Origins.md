@@ -2203,21 +2203,36 @@ Yeah, and also it was mentioned that the Neanderthal brain was the same as ours.
 To. Gee, we only, as far as I know, use 10 of our brains. Right.
 
 [02:50:46] Lloyd Pye:  
-He's right in that, and and when Ted said that, I think he meant just in general terms, about the same. I don't think he said specifically the same. They averaged about 1500 cubic centimeters. Neanderthals did, and we average 1,400 cubic centimeters today as well. Right. So that's those are the averages, and indeed the Starchild has a 1,600 cubic centimeter brain capacity. So it is, as he said, two hundred cubic centimeters larger than average human.
+He's right in that, and and when Ted said that, I think he meant just in general terms, about the same. I don't think he said specifically the same. They averaged about 1500 cubic centimeters. Neanderthals did, and we average 1,400 cubic centimeters today as well.
+
+[02:51:03] Caller 4:  
+Right.
+
+[02:51:04] Lloyd Pye:  
+So that's those are the averages, and indeed the Starchild has a 1,600 cubic centimeter brain capacity. So it is, as he said, two hundred cubic centimeters larger than average human.
 
 [02:51:17] Caller 4:  
-Yeah,
+Yeah, that's more than a little bit suspicious.
 
 [02:51:17] Lloyd Pye:  
-That which is more than a little bit for another species.
+Which is indeed enough for another species.
 
 [02:51:20] Caller 4:  
-Yeah. Also, a couple callers back, a gentleman asked about the presence of DNA in this specimen, and how could that possibly exist if it was alien? Right. And my answer to that is simply: What if they are our progenitors? You know, what if we are descended from aliens.
+Yeah. Also, a couple callers back, a gentleman asked about the presence of DNA in this specimen, and how could that possibly exist if it was alien?
+
+[02:51:35] Lloyd Pye:  
+Right.
+
+[02:51:35] Caller 4:  
+And my answer to that is simply: What if they are our progenitors? You know, what if we are descended from
 
 [02:51:45] Art Bell:  
 Sure.
 
-[02:51:46] Caller 4:  
+[02:51:45] Caller 4:  
+Aliens?
+
+[02:51:46] Art Bell:  
 Sure.
 
 [02:51:46] Lloyd Pye:  

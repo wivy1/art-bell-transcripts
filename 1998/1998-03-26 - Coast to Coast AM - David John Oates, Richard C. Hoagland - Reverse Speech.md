@@ -325,14 +325,23 @@ Would you cue that one up, please?
 [00:22:06] Caller 1 (Ken):  
 Okay. I'll give the one about you what you said. Okay. Here we go. This is what you said, and then I want to play one at the end too. Okay. Well, here we go.
 
-[00:22:18] Art Bell:  
-Well, let's begin by finding out whether you're using this line properly or not. I can barely hear it.
+[00:22:18] Art Bell (recording):  
+Well, look. Let's begin by finding out whether you're using this line properly or not.
+
+[00:22:22] Art Bell:  
+I can barely hear it.
 
 [00:22:23] Caller 1 (Ken):  
 Okay. Did you hear it?
 
 [00:22:25] Art Bell:  
-I can barely. You need more audio. I can barely hear it.
+I can barely.
+
+[00:22:25] David John Oates:  
+We need more audio.
+
+[00:22:25] Art Bell:  
+You need more audio. I can barely hear it.
 
 [00:22:27] Caller 1 (Ken):  
 Oh boy.
@@ -361,32 +370,56 @@ Yeah, it sounded at the wrong speed.
 [00:23:02] Caller 1 (Ken):  
 Well, that's Dave's little machine I'm using right now. Okay, I'll let you. What I got right here is unreal or not. Now you have some to say. You're not playing it enough. I'm making this up, and listen carefully. Here we go. Wait, I'll be right here, right now.
 
-[00:23:23] Art Bell:  
-All right, I think it's very weak. I heard a make up at the what could be heard as one,
+[00:23:30] Art Bell:  
+All right, I think it's very weak.
 
-[00:23:36] David John Oates:  
-But was that on Art or was that on the caller?
+[00:23:32] David John Oates:  
+I heard a make up at the, what could
+
+[00:23:34] Art Bell:  
+Yes, so did I.
+
+[00:23:35] David John Oates:  
+Be heard as one, but was that on Art or was that on the caller?
 
 [00:23:39] Caller 1 (Ken):  
-That was that reversal was an art.
+That was-
+
+[00:23:41] David John Oates:  
+That reversal was on Art.
 
 [00:23:43] Art Bell:  
 Was that on me, caller?
 
 [00:23:45] Caller 1 (Ken):  
-Yeah, that was on you, Ken. Right.
+Yeah, that was on you.
+
+[00:23:46] Art Bell:  
+Ken...
+
+[00:23:47] David John Oates:  
+Right, well, we-
 
 [00:23:47] Art Bell:  
 Well, then that's baloney because I have no idea who the Area 51 caller is, so I couldn't have been making anything up.
 
 [00:23:54] Caller 1 (Ken):  
-Okay, I got. Okay, I got a very weak reversal too. I got one on you, Art, when you said you don't have enough time, so give us something quick.
+Okay, I got. Okay, I got-
+
+[00:23:57] David John Oates:  
+It was a very weak reversal too.
+
+[00:23:58] Caller 1 (Ken):  
+I got one on you, Art, when you said you don't have enough time, so give us something quick.
 
 [00:24:02] Art Bell:  
 Look, are you just holding your phone near the speaker?
 
 [00:24:05] Caller 1 (Ken):  
-I'm holding it as close. This illustrates.
+I'm holding it as close-
+
+[00:24:06] David John Oates:  
+You know, this illustrates-
 
 [00:24:07] Art Bell:  
 David, hold on a moment, please. Ken, again, are you holding the phone near the speaker?
@@ -460,7 +493,7 @@ Heat. No, it doesn't. Okay. Heat. Hey, Dave. Yeah. Dave. No, no, no, it isn't. I
 [00:27:12] Art Bell:  
 All right, hold on, caller. Ken, hold on. Play it again, and you're saying it's heal the feet. Yes. Heal the feet. Play it, David.
 
-[00:27:20] Unknown Speaker 1 (recording):  
+[00:27:20] Unknown Speaker 1 (reversed recording):  
 Heel it. Heel it. Heel it.
 
 [00:27:24] Art Bell:  
@@ -586,7 +619,7 @@ Yeah, let's. All right, Ken, hold on. Let's play the one to get through,
 [00:31:58] David John Oates:  
 And I'll tell you why I didn't document the word alien.
 
-[00:32:01] Unknown Speaker 1 (recording):  
+[00:32:01] Unknown Speaker 1 (reversed recording):  
 That I want to get through. That I want to get through.
 
 [00:32:05] Art Bell:  
@@ -905,13 +938,31 @@ Yeah. Now it really hit me because I've never heard the word "hammering it" in r
 One, wow. One from Kathleen Willey. One from the First Lady.
 
 [00:47:44] David John Oates:  
-And I don't think. Yeah, and you know, part of the things I've documented in reverse speech is what I call a peer group metaphor. Certain people who operate together tend to have the same metaphoric language in reverse speech, like if you hang around with a group of Aussies, you'll hear the word mate all the time. But if you hang around with Americans, you'll hear buddy or dude. And we all have our own unique language, which you can also see in reverse speech. But it's a metaphoric language. So, and here's this. Let's do the one on Willey once again. Her sore lips are hammering. That's one. They're hammering. Yep. And again, oops. One more time. That's one. They're hammering. And see, I think this is the unconscious mind thinking in a completely different way.
+And I don't think. Yeah, and you know, part of the things I've documented in reverse speech is what I call a peer group metaphor. Certain people who operate together tend to have the same metaphoric language in reverse speech, like if you hang around with a group of Aussies, you'll hear the word mate all the time. But if you hang around with Americans, you'll hear buddy or dude. And we all have our own
+
+[00:48:10] Art Bell:  
+Dude.
+
+[00:48:11] David John Oates:  
+Unique language, which you can
+
+[00:48:12] Art Bell:  
+Yeah.
+
+[00:48:12] David John Oates:  
+Also see in reverse speech. But it's a metaphoric language. So, and here's this. Let's do the one on Willey once again. Her sore lips are hammering. That's one. They're hammering. Yep. And again, oops. One more time. That's one. They're hammering. And see, I think this is the unconscious mind thinking in a completely different way.
 
 [00:48:34] Art Bell:  
 And what do you think it's saying?
 
 [00:48:36] David John Oates:  
-What do I think that means? Yeah. My opinion is it's referring to a sexual act. I think that there is a sexual metaphor running throughout the White House.
+What do I think that means?
+
+[00:48:37] Art Bell:  
+Yeah.
+
+[00:48:38] David John Oates:  
+My opinion is it's referring to a sexual act. I think that there is a sexual metaphor running throughout the White House.
 
 [00:48:45] Art Bell:  
 So you think that's oral sex?

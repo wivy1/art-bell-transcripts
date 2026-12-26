@@ -2162,7 +2162,13 @@ Yeah, love your show.
 Thank you.
 
 [02:46:46] Caller 19 (Phil):  
-Yeah, I have a few questions, really quick, several questions I can get on. I hope. Okay. I was wondering about the creature when you came up over the rise. When you first saw it with your dog. Jonathan? Yeah. By the way, commend your bravery. It's really incredible. Same with you, Robert, and Art also.
+Yeah, I have a few questions, really quick, several questions I can get on. I hope. Okay. I was wondering about the creature when you came up over the rise. When you first saw it with your dog.
+
+[02:46:56] Jonathan Reed:  
+Yes.
+
+[02:46:57] Caller 19 (Phil):  
+Jonathan? Yeah. By the way, I commend your bravery. It's really incredible. Same with you, Robert, and Art also.
 
 [02:47:02] Robert Raith:  
 Thank you.

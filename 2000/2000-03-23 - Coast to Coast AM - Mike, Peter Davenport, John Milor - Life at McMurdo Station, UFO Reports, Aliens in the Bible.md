@@ -2990,19 +2990,37 @@ He, you know, he does his best. It's not.
 You've got to give it to the guy, boy. He's really hanging in there. He really is so frail, and yet he still makes trips.
 
 [03:15:07] Caller 16:  
-And he listens to God with all his heart.
+And he listens to God with all his heart. I believe that.
 
 [03:15:09] Art Bell:  
 Danger, dangerous trips, I might add. On top of that.
 
 [03:15:12] Caller 16:  
-Yeah, and oh, Elijah. Yes. Elijah did come back. Remember when they were on the mount? Yeah. Jesus and Elijah and Moses.
+Yeah, and oh, Elijah?
+
+[03:15:14] Art Bell:  
+Yes.
+
+[03:15:14] Caller 16:  
+Elijah did come back. Remember when they were on the mount?
+
+[03:15:17] Art Bell:  
+Yeah.
+
+[03:15:17] Caller 16:  
+Jesus and Elijah and Moses?
 
 [03:15:18] Art Bell:  
 Mm-hmm.
 
 [03:15:19] Caller 16:  
-And Peter says, "Let's build three tents to show that Jesus was not Elijah."
+And Peter says, "Let's build three tents."
+
+[03:15:23] Art Bell:  
+Yes.
+
+[03:15:23] Caller 16:  
+To show that Jesus was not Elijah.
 
 [03:15:24] Art Bell:  
 Right.

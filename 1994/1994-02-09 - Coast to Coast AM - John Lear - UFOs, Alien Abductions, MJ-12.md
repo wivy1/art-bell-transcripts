@@ -98,7 +98,19 @@ You know, one of the things they do, and I say they is is we the public don't ge
 Oh no, but Art Bell's not said that.
 
 [00:12:21] John Lear:  
-And then when they're in the briefing room, they say, Hey man, guess what? Art Bell says he saw yeah saw me flying. I guess I'm an alien, huh? Yeah. And that's their little joke that they play on the public. So I'm not saying that happened, but that's the little things that they like to do.
+And then when they're in the briefing room, they say, Hey man, guess what? Art Bell says he saw-
+
+[00:12:25] Art Bell:  
+Yeah.
+
+[00:12:26] John Lear:  
+Saw me flying. I guess I'm an alien, huh?
+
+[00:12:28] Art Bell:  
+Yeah.
+
+[00:12:28] John Lear:  
+And that's their little joke that they play on the public. So I'm not saying that happened, but that's the little things that they like to do.
 
 [00:12:35] Art Bell:  
 John, my guess would have to be I said it earlier in the week. If somebody pressed me against the wall and said, We want your best guess, and out with it now, or we're punching you, I'd have had to say I thought that it might be some sort of military secret aircraft.

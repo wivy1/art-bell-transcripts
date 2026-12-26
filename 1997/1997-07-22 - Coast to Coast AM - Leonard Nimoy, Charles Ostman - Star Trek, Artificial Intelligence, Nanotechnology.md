@@ -1616,7 +1616,13 @@ Exactly. This is what the NSA has proved essentially as being the de facto stand
 Unbreakable, basically.
 
 [01:57:47] Charles Ostman:  
-They claim it would take with a 10 gigaflops of processing power, 10,000 years continuously to break one code. Well, gee whiz, these guys did it in about seven weeks. Really? Yes. And when this happened, of course, the NSA, as one might expect,
+They claim it would take with a 10 gigaflops of processing power, 10,000 years continuously to break one code. Well, gee whiz, these guys did it in about seven weeks.
+
+[01:57:57] Art Bell:  
+Really?
+
+[01:57:57] Charles Ostman:  
+Yes. And when this happened, of course, the NSA, as one might expect,
 
 [01:58:01] Art Bell:  
 Went bonkers.

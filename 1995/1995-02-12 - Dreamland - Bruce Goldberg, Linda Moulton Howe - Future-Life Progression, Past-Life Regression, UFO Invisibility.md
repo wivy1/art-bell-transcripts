@@ -839,7 +839,13 @@ Oh yes, I was wondering. Oh, you know how all science fact has proven that the B
 Well, when you say the Bible is wrong, I don't know what you specifically mean. I
 
 [01:10:41] Caller 5 (Saul):  
-Mean, what do you mean, Colby? Yeah. Well, you people would listen to this show and think that you that you're evil. They don't in church. They say that aliens aren't evil, real. They're etc. etc. You know.
+Mean, what do you mean, Colby? Yeah. Well, you people would listen to this show and think that you that you're evil. They don't in church. They say that aliens aren't evil, real. They're
+
+[01:10:52] Bruce Goldberg:  
+Mm-hmm.
+
+[01:10:53] Caller 5 (Saul):  
+Etc. etc. You know.
 
 [01:10:55] Bruce Goldberg:  
 Well, you have to understand. You know, to me, I don't like the word wrong here. I prefer that everybody's entitled to their belief system. And the Bible, of course, has made certain predictions which are supposed to occur in the next four or five years, and those will be either right or wrong. I can tell you that, and and I can tell you that they're not going to happen. 

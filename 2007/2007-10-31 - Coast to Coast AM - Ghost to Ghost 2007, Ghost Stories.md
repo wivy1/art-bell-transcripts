@@ -922,7 +922,13 @@ So actually, what happened was, is I had stopped and take a break, and my, you k
 Okay, Mike, we've got to get to the end of it here.
 
 [01:16:52] Caller 19 (Mike):  
-Oh, okay, sorry. So I say, you know, okay, I'm sorry, I'm sorry. And you know, the guy, you know, I say I'm late for school. You know, by and the guy says, you know, okay, leave and don't look back. And so I run off, and I'm walking down the railroad tracks towards the Doss High School over there. And I'm thinking to myself, you know, I'm not going to look back. Not going to look back. You know, and what man is not going to look back? Right. And as I look back, the man and his dog is gone. But in that field where I was standing, was about a hundred, over a hundred apparitions, gray-looking figures.
+Oh, okay, sorry. So I say, you know, okay, I'm sorry, I'm sorry. And you know, the guy, you know, I say I'm late for school. You know, by and the guy says, you know, okay, leave and don't look back. And so I run off, and I'm walking down the railroad tracks towards the Doss High School over there. And I'm thinking to myself, you know, I'm not going to look back. Not going to look back. You know, and what man is not going to look back?
+
+[01:17:18] Art Bell:  
+Right.
+
+[01:17:19] Caller 19 (Mike):  
+And as I look back, the man and his dog is gone. But in that field where I was standing, was about a hundred, over a hundred apparitions, gray-looking figures.
 
 [01:17:30] Art Bell:  
 What had been all those voices?

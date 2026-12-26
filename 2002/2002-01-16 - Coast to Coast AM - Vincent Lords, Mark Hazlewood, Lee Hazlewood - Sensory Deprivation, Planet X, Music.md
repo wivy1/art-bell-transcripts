@@ -1766,7 +1766,19 @@ Not whatsoever.
 Well, then why not stay in Florida?
 
 [02:05:31] Mark Hazlewood:  
-Well, no. I mean, for someone who has lived, you know, a long good life. I mean, why would they want to pull up roots? Yeah. And start again. It would just be too hard on them. So they experience, you know, as long as they don't sit around and fear this, you know, as it comes, just to welcome it. I mean, there's no reason for them to try to start over again. I really believe that's the reason why there's so many elder people here in Florida. They just been naturally led here.
+Well, no. I mean, for someone who has lived, you know, a long good life. I mean,
+
+[02:05:37] Art Bell:  
+Yes.
+
+[02:05:37] Mark Hazlewood:  
+Why would they want to pull up roots?
+
+[02:05:39] Art Bell:  
+Yeah.
+
+[02:05:39] Mark Hazlewood:  
+And start again. It would just be too hard on them. So they experience, you know, as long as they don't sit around and fear this, you know, as it comes, just to welcome it. I mean, there's no reason for them to try to start over again. I really believe that's the reason why there's so many elder people here in Florida. They just been naturally led here.
 
 [02:06:02] Art Bell:  
 I see. So their level of acceptance, you feel, would be much higher. Their que sera, sera kind of attitude.

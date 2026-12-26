@@ -1927,7 +1927,16 @@ I heard something like thumping or making a noise in with that. Did you?
 Yeah, that was Barbara walking.
 
 [02:24:40] Art Bell:  
-Oh, it was. Oh, okay. So, the mic was picking up both, and there are lots of occasions you've told me in the past, I believe, where you've talked over each other, or you have been talking when a voice says something and they mix together, right? Yes. Making it more difficult.
+Oh, it was. Oh, okay. So, the mic was picking up both, and there are lots of occasions you've told me in the past, I believe, where you've talked over each other, or you have been talking when a voice says something and they mix together, right?
+
+[02:25:00] Barbara McBeath:  
+Yes.
+
+[02:25:00] Brendan Cook:  
+Yes.
+
+[02:25:01] Art Bell:  
+Making it more difficult.
 
 [02:25:02] Brendan Cook:  
 Extremely frustrating, because you could have this amazing, amazing loud, clear EVP, but you get somebody talking over it, and it just becomes useless.
@@ -1954,7 +1963,10 @@ And there are very few occasions. There have been times that we have heard these
 All right, number thirteen.
 
 [02:25:59] Brendan Cook:  
-Okay, now this one. This was I was sitting in a room by myself, and I thought that a friend of mine was in the room with me. And you'll hear me say, "Hey Lee, Lee," and of course nobody answers me. He's not even in the room with me anymore. and then a child comes in and says, "I'm hungry,"
+Okay, now this one. This was I was sitting in a room by myself, and I thought that a friend of mine was in the room with me. And you'll hear me say, "Hey Lee, Lee," and of course nobody answers me. He's not even in the room with me anymore. and then a child comes in and says, "I'm hungry."
+
+[02:26:19] Art Bell:  
+Mm.
 
 [02:26:20] Brendan Cook:  
 And to me, this child sounds like the same child in track seven.
@@ -1963,7 +1975,7 @@ And to me, this child sounds like the same child in track seven.
 All right. Oh, really? Okay. Here we go.
 
 [02:26:28] Brendan Cook (recording):  
-Hey, Lee?
+Hey, Lee? Lee?
 
 [02:26:36] Unknown Speaker 18 (recording):  
 Wait.

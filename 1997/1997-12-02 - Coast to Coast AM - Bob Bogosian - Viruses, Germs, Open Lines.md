@@ -447,7 +447,19 @@ Or he said, yeah, well, he said that there's going to be a big thing that killed
 Yeah. Well, I was just wondering if that was so. If that was true, then how the time travel thing could actually like become possible?
 
 [00:32:14] Art Bell:  
-Well, because everybody was going to die. Ah, remember? Yeah. So, so then, in fact, if you think about it, it's a perfect time travel story. If in fact there is going to be this horrible event, the sun or some other horrid little event, wouldn't people in the future come back and try to change that?
+Well, because he didn't say everybody was going to die.
+
+[00:32:18] Caller 7 (GW):  
+Ah, okay.
+
+[00:32:19] Art Bell:  
+Remember?
+
+[00:32:19] Caller 7 (GW):  
+Yeah.
+
+[00:32:20] Art Bell:  
+So, so then, in fact, if you think about it, it's a perfect time travel story. If in fact there is going to be this horrible event, the sun or some other horrid little event, wouldn't people in the future come back and try to change that?
 
 [00:32:39] Caller 7 (GW):  
 Ah, that makes sense to me. I have one other thing.

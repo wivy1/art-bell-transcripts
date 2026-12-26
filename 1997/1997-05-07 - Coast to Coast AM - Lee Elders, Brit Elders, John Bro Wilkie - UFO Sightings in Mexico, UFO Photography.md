@@ -533,10 +533,22 @@ Yes, very interesting.
 How do you explain why you will not investigate something?
 
 [00:51:16] Lee Elders:  
-A couple of reasons. One, they have covered it up so long that they don't know what to say at this point in time, or they don't know what is going on.
+A couple of reasons.
+
+[00:51:19] Brit Elders:  
+Very carefully.
+
+[00:51:20] Lee Elders:  
+One, they have covered it up so long that they don't know what to say at this point in time, or they don't know what is going on.
 
 [00:51:28] Art Bell:  
-Well, I can imagine they don't know. But if things look, the Air Force, one of its main jobs, the way I understand it, and I was in the Air Force, is to protect us against whatever. They guard our airspace, right? Right. So if things are flying around in our airspace that they don't recognize or understand, aren't they supposed to go and investigate them, no matter what?
+Well, I can imagine they don't know. But if things look, the Air Force, one of its main jobs, the way I understand it, and I was in the Air Force, is to protect us against whatever. They guard our airspace, right?
+
+[00:51:47] Brit Elders:  
+Right.
+
+[00:51:48] Art Bell:  
+So if things are flying around in our airspace that they don't recognize or understand, aren't they supposed to go and investigate them, no matter what?
 
 [00:51:57] Lee Elders:  
 One would think so. But that's also a two-edged sword. If it's flying around in our airspace, that means they can't protect the airspace.
@@ -908,7 +920,22 @@ Yeah, these are not bugs. If they're bugs, I don't ever want to see them. I know
 Well, what we're doing is eliminating the direct light and catching the angled light. And as that light is bouncing in all kind of you know spread out directions, it seems to be revealing something that if we did not direct block out the direct light would not be visible to us.
 
 [01:23:36] Art Bell:  
-I believe that. In addition, I believe that I can see a shadow, damn near a shadow, coming from some structure on the lead craft. You all see that too? Yes. So John, these are incredible photographs, and you may want to send me some more, and we'll have you on independently. But I wanted you to explain to the audience where you got them. and particularly about this one, since we've got it up there for everybody to see. I mean, it's a stopper. You look at it and you go, "Well, you say something that can't be repeated on the radios, what you do?"
+I believe that. In addition, I believe that I can see a shadow, damn near a shadow, coming from some structure on the lead craft.
+
+[01:23:46] Brit Elders:  
+Mm-hmm.
+
+[01:23:46] Lee Elders:  
+Mm-hmm.
+
+[01:23:47] Art Bell:  
+You all see that too?
+
+[01:23:48] Brit Elders:  
+Yes.
+
+[01:23:50] Art Bell:  
+So John, these are incredible photographs, and you may want to send me some more, and we'll have you on independently. But I wanted you to explain to the audience where you got them. and particularly about this one, since we've got it up there for everybody to see. I mean, it's a stopper. You look at it and you go, "Well, you say something that can't be repeated on the radios, what you do?"
 
 [01:24:12] John Bro Wilkie:  
 Art, if people would go to your website and go to related websites, you have a link to a place called How to Photograph or Videotape UFOs in Your Own Backyard.

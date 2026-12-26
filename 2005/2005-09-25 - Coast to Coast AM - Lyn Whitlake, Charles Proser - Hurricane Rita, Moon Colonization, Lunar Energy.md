@@ -1987,11 +1987,17 @@ I see. All right. Well, and there you met the salesman and acquired your Moon re
 [02:27:57] Caller 18:  
 Yes, I'm calling to respond about these people who talk about more oil. And I think it's a moot question whether or not we have more oil. If we could pump 25,000 times the oil we've already burned out of the center of the earth, all we're doing is putting more carbon in the atmosphere. The real emergency here is that we have to stop poisoning our world.
 
-[02:28:22] Art Bell:  
-There is that, isn't there? Yes. Yes.
+[02:28:21] Art Bell:  
+There is that, isn't there? Yes.
 
-[02:28:27] Caller 18:  
-That's really what needs to be focused on, is really stopping this poisoning from carbon based fuels, whether it's there or not. Even if we get it, that's where the earth has given us the warning. We've got to look someplace else. What really surprises me in all of this discussion is that we don't hear on Coast to Coast, and I listen quite regularly. And incidentally, I will say ditto to everyone else who gives you such compliments. It's a great, great service that you render.
+[02:28:23] Caller 18:  
+Yes.
+
+[02:28:24] Art Bell:  
+Um, I, I-
+
+[02:28:24] Caller 18:  
+And that's really what needs to be focused on, is really stopping this poisoning from carbon based fuels, whether it's there or not. Even if we get it, that's where the earth has given us the warning. We've got to look someplace else. What really surprises me in all of this discussion is that we don't hear on Coast to Coast, and I listen quite regularly. And incidentally, I will say ditto to everyone else who gives you such compliments. It's a great, great service that you render.
 
 [02:28:54] Art Bell:  
 Thank you.

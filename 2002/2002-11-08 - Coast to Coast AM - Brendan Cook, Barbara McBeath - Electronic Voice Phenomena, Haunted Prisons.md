@@ -1979,7 +1979,19 @@ Sure.
 And Jenny recorded this voice responding, "A perfect circle," which the infrared, when you're looking at it, is a perfect circle.
 
 [02:13:44] Art Bell:  
-Oh my! Yes, it would be a perfect circle. Of course, the lens would be a perfect circle from the other side, right? Mm-hmm. Gotcha. Here it is.
+Oh my!
+
+[02:13:44] Barbara McBeath:  
+Camera or the scope.
+
+[02:13:45] Art Bell:  
+Yes, it would be a perfect circle. Of course, the lens would be a perfect circle from the other side, right?
+
+[02:13:52] Barbara McBeath:  
+Mm-hmm.
+
+[02:13:53] Art Bell:  
+Gotcha. Here it is.
 
 [02:13:54] Barbara McBeath (recording):  
 Come and see Brendan if it makes a difference with the infrared.

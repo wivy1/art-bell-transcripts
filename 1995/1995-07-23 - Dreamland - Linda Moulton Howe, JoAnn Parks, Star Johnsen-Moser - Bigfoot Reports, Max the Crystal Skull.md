@@ -362,7 +362,13 @@ Yeah, we don't. Well, I'm not an expert either, but I'm just going to tell you w
 All right, good enough for the both of you then. Let's see what we've got here. East of the Rockies, you're on the air with JoAnn and Star.
 
 [00:32:43] Caller 1:  
-Yeah, I'm glad to talk to you. I'm very interested in the healing aspect. How serious of you know cancer that has healed? You know, as far as maybe TB, has it healed TB? it old TB? Okay. What serious diseases have healed?
+Yeah, I'm glad to talk to you. I'm very interested in the healing aspect. How serious of you know cancer that has healed? You know, as far as maybe TB, has it healed TB?
+
+[00:33:01] Art Bell:  
+Okay.
+
+[00:33:01] Caller 1:  
+What serious diseases has it healed?
 
 [00:33:02] JoAnn Parks:  
 Here, when I was working with the healer,
@@ -910,7 +916,13 @@ I find this really fascinating tonight. I wonder. There's a lot of question abou
 Yes.
 
 [00:58:25] Caller 10 (Edward):  
-Have you ever considered the fact that if you knew what's the face that matches the skull, whether it was a model or whether it was the original person or being who owned the skull, so to speak? Mm-hmm. If you knew what that face looked like.
+Have you ever considered the fact that if you knew what's the face that matches the skull, whether it was a model or whether it was the original person or being who owned the skull, so to speak?
+
+[00:58:45] JoAnn Parks:  
+Mm-hmm.
+
+[00:58:46] Caller 10 (Edward):  
+If you knew what that face looked like.
 
 [00:58:48] Art Bell:  
 You mean was it a self-portrait?

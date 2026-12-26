@@ -53,7 +53,13 @@ Well, hey, Art, let me turn the radio down.
 Thank you. First thing everybody should do, so you don't become confused.
 
 [00:16:19] Caller 2:  
-You know when you had the New Year's and you were letting people come in with predictions? Yes. Well, me and about nine hundred ninety nine thousand other people try to get through to you that night.
+You know when you had the New Year's and you were letting people come in with predictions?
+
+[00:16:23] Art Bell:  
+Yes.
+
+[00:16:25] Caller 2:  
+Well, me and about nine hundred ninety nine thousand other people try to get through to you that night.
 
 [00:16:30] Art Bell:  
 Well, actually, we did it for two or three nights. I'm sorry you didn't make it through. Obviously, you wish to make one, huh?
@@ -2183,7 +2189,25 @@ Yeah, it was, and I was there. I mean, you know, I couldn't ignore it. So I wasn
 Well, what there was a claim that it had off-world properties.
 
 [03:23:49] Stanton Friedman:  
-Well, they were talking about isotope ratios. Right. There are two problems there. One, when you make the chips, One way to dope them is to expose them to neutrons, because you convert silicon into phosphorus, and so you would have different isotope ratios. Second, isotope ratios are dependent on how much of the stuff is there in the first place. In a certain range, the accuracy isn't that good. So they hadn't had the work done by a commercial forensic testing lab, and it was done at a university. And I hate to say it, but if I want something tested, I don't go to a university. I go to a lab whose business it is to test and be able to provide testimony that will stand up in a court of law. You know, it's like OJ Simpson. Simpson trial and DNA, you better get the best guys because the other guy is going to have the best guys. Right, and so they didn't do that, and it wasn't published anywhere, and there was no provenance. Here's this stuff, and as I understand it, the stuff actually came from Israel. So I was very wary of the performance, and I let them both know it.
+Well, they were talking about isotope ratios.
+
+[03:23:54] Art Bell:  
+Right.
+
+[03:23:54] Stanton Friedman:  
+There are two problems there. One, when you make the chips, One way to dope them is to expose them to neutrons, because you convert silicon into phosphorus, and so you would have different isotope ratios. Second, isotope ratios are dependent on how much of the stuff is there in the first place. In a certain range, the accuracy isn't that good. So they hadn't had the work done by a commercial forensic testing lab, and it was done at a university. And I hate to say it, but if I want something tested, I don't go to a university. I go to a lab whose business it is to test and be able to provide testimony that will stand up in a court of law. You know, it's like OJ Simpson. Simpson trial and DNA, you better get the best guys because the other guy is going to have the best guys.
+
+[03:24:52] Art Bell:  
+Right.
+
+[03:24:52] Stanton Friedman:  
+And so they didn't do that, and it wasn't published anywhere, and there was no provenance. Here's this stuff, and as I understand it, the stuff actually came from Israel. So
+
+[03:25:05] Art Bell:  
+Mm-hmm.
+
+[03:25:05] Stanton Friedman:  
+I was very wary of the performance, and I let them both know it.
 
 [03:25:09] Art Bell:  
 All right, West of the Rockies, you're on the air with Stanton Friedman, and not a lot of time. Hi.

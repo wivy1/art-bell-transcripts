@@ -1727,10 +1727,34 @@ Yeah, well, I've always been close to animals and shellfishing,
 And so we have an absolute interconnection, interdependence, and interreliability with all forms of all other things. It's a sacred law, and there are water, wind, earth, fire, and you know, spirit energies that exist in the fourth dimension, and therefore they can become very, very present in our dimension. There's also those kinds of energies that exist in the fifth dimension, meaning primarily in dream time. And those dream beings can force you into a shadow dream. If you're in a shadow dream, it's like you're looking at yourself on a television set. You're not in contextual presence in the dream. When you have that kind of dream, you need to train yourself to wake up, go to the bathroom, go get a drink of water.
 
 [01:59:50] Caller 3 (John):  
-Right. Okay. Can I just move on to number five real quick? Yes. Go ahead. Okay. As a matter of fact, I was sleeping, and I woke up. My dog was kind of panting or something. And I woke up and I sat up and walking. Well, it darted at me at first. But what was funny was my dog was sitting there looking 30 degrees away from it, staring at the wall. You know, so it was like it was seeing it, but not in the same space I was. And as you know, as I looked at it, it came at me real quick and then slowed down. And you know, my religious belief, I said the Hail Mary in about 10 seconds. But that didn't work.
+Right.
 
-[02:00:41] Thunder Strikes:  
-Go to the Jewish. Whatever works at those.
+[01:59:51] Thunder Strikes:  
+Because you-
+
+[01:59:51] Caller 3 (John):  
+Okay. Can I just move on to-
+
+[01:59:52] Thunder Strikes:  
+Yeah.
+
+[01:59:53] Caller 3 (John):  
+Number five
+
+[01:59:53] Art Bell:  
+Yes.
+
+[01:59:53] Caller 3 (John):  
+Real quick?
+
+[01:59:54] Art Bell:  
+Yes. Go ahead.
+
+[01:59:54] Caller 3 (John):  
+Okay. As a matter of fact, I was sleeping, and I woke up. My dog was kind of panting or something. And I woke up and I sat up and walking. Well, it darted at me at first. But what was funny was my dog was sitting there looking 30 degrees away from it, staring at the wall. You know, so it was like it was seeing it, but not in the same space I was. And as you know, as I looked at it, it came at me real quick and then slowed down. And you know, my religious belief, I said the Hail Mary in about 10 seconds. But-
+
+[02:00:40] Thunder Strikes:  
+If that didn't work, go to the Jewish. Whatever works at those.
 
 [02:00:43] Caller 3 (John):  
 Yeah, but then it stopped and it sank right down through the floor.
@@ -2798,7 +2822,13 @@ Okay.
 And they can get it through `amazon.com` also. I think.
 
 [02:38:19] Art Bell:  
-Really? Yes. So I- well, I just, it's like I don't know how to thank you enough for being here tonight. And you were exactly what I needed.
+Really?
+
+[02:38:19] Thunder Strikes:  
+Yes.
+
+[02:38:20] Art Bell:  
+So I- well, I just, it's like I don't know how to thank you enough for being here tonight. And you were exactly what I needed.
 
 [02:38:29] Thunder Strikes:  
 Great honor to be on your show, Art. I really appreciate the invitation.

@@ -1662,7 +1662,13 @@ I have a question. I'm not what you call a smart man, but I was asking to want t
 Yes.
 
 [02:46:52] Caller 9 (Chris):  
-You remember when Luke Skywalker took his jet craft into the Death Star? You remember that scene? Right. And do you remember when he shot that one shot that knocked out the entire Death Star?
+You remember when Luke Skywalker took his jet craft into the Death Star? You remember that scene?
+
+[02:46:59] Paul LaViolette:  
+Right.
+
+[02:47:00] Caller 9 (Chris):  
+And do you remember when he shot that one shot that knocked out the entire Death Star?
 
 [02:47:05] Paul LaViolette:  
 Yeah.
