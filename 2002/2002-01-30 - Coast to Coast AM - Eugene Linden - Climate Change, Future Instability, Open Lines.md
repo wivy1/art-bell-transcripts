@@ -26,13 +26,19 @@ I did.
 And how far short did you fall?
 
 [00:21:51] Caller 1 (Brandy):  
-I'd say about an inch and a half, two inches. If my tongue were a little bit longer,
+I'd say about an inch and a half, two inches.
+
+[00:21:53] Art Bell:  
+Oh.
+
+[00:21:53] Caller 1 (Brandy):  
+If my tongue were a little bit longer,
 
 [00:21:54] Art Bell:  
-Gene Simmons' tongue,
+Oh, hey.
 
-[00:21:56] Caller 1 (Brandy):  
-I'd been in there.
+[00:21:54] Caller 1 (Brandy):  
+If I had Gene Simmons' tongue, I'd have been in there.
 
 [00:21:56] Art Bell:  
 You are good.

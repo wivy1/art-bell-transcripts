@@ -1609,10 +1609,10 @@ Yeah, well, it's a senseless waste of humans, I would think.
 Well, I, it depends on your point of view. I mean, from the cow's point of view, I'm sure that hamburgers are a senseless waste.
 
 [01:44:00] Glenn Campbell:  
-Senseless waste of cows.
+Senseless waste of cows, correct.
 
 [01:44:01] Art Bell:  
-Correct. That's right. East of the Rockies, you're on the air with Glenn Campbell. Hi. Hello. No, you're not. Wildcard line, you're on the air with Glenn Campbell.
+That's right. East of the Rockies, you're on the air with Glenn Campbell. Hi. Hello. No, you're not. Wildcard line, you're on the air with Glenn Campbell.
 
 [01:44:11] Caller 17 (Fritz):  
 Hello, this is Fritz from Phoenix calling.

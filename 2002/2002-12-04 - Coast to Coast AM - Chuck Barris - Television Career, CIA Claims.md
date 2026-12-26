@@ -1283,10 +1283,10 @@ Well, Art, I would suggest that you don't think of it as any literary license, o
 Yeah, but we've got you to tell us. I mean, should we imagine that what we're going to see in that movie has basis in truth?
 
 [01:19:58] Chuck Barris:  
-I can't tell you that. I mean, I can't discuss that. In other words, you're telling me is it true? You're asking me to answer the question.
+I can't tell you that. I mean, I can't discuss that. In other words, you're telling me is it true? You're asking me to answer the question, "Is it true?"
 
 [01:20:05] Art Bell:  
-No, no, no, no, no, no.
+Oh, no, no, no, no, no, no.
 
 [01:20:06] Chuck Barris:  
 And I wouldn't tell my wife it was true or not.
@@ -1295,16 +1295,16 @@ And I wouldn't tell my wife it was true or not.
 No, I'm just saying that I'm asking whether there's some germ of truth in it, some basis of truth in it.
 
 [01:20:22] Chuck Barris:  
-Ah, Art, I love your show.
+Ah, Art, I love your show. I love you.
 
 [01:20:24] Art Bell:  
-I love you.
+Ah!
 
 [01:20:25] Chuck Barris:  
-I can't tell you.
+And I can't tell you.
 
 [01:20:26] Art Bell:  
-You're not gonna answer that.
+You're not gonna answer that, huh?
 
 [01:20:26] Chuck Barris:  
 I can't tell you about that. I'm sorry.
@@ -1319,10 +1319,10 @@ Oh, I you've got to get it.
 I will.
 
 [01:20:34] Chuck Barris:  
-I'll send it to you.
+I'll send one to you.
 
 [01:20:35] Art Bell:  
-Actually, you know what? I'd love to have an autographed copy.
+In fact, actually, you know what? I'd love to have an autographed copy.
 
 [01:20:38] Chuck Barris:  
 I'll send you one tomorrow.

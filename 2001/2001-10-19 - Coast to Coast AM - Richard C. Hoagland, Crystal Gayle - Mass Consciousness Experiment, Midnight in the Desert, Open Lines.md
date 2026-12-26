@@ -1585,10 +1585,28 @@ Exactly.
 They don't know. So all I know is this is a significant occurrence, and whether we ought to try to prove anything else, I'm not so sure yet.
 
 [02:00:14] Caller 21 (Mark):  
-To be perfectly honest, I wouldn't for the base fact, even though it would be wonderful scientific knowledge. Maybe. You mentioned with the atom bomb, it's too easy to warp into the wrong minds.
+To be perfectly honest, I wouldn't for the base fact, even though it would be wonderful scientific knowledge.
+
+[02:00:23] Art Bell:  
+Maybe.
+
+[02:00:23] Caller 21 (Mark):  
+As you mentioned with the atom bomb,
+
+[02:00:25] Art Bell:  
+Yeah.
+
+[02:00:25] Caller 21 (Mark):  
+It's too easy to warp into the wrong minds.
 
 [02:00:29] Art Bell:  
-Right. Thank you. See, there you are, folks. You wanted to get a range of reactions to this. You're getting them, and you I hope you understand my caution now. West of the Rockies, you're on the air. Hello. Hello. Hello. Hello. Yes, sir. You're on the air.
+Right. Thank you. See, there you are, folks. You wanted to get a range of reactions to this. You're getting them, and you- I hope you understand my caution now. West of the Rockies, you're on the air. Hello. Hello?
+
+[02:00:47] Caller 22 (Bob):  
+Hello?
+
+[02:00:47] Art Bell:  
+Yes, sir. You're on the air.
 
 [02:00:48] Caller 22 (Bob):  
 Oh, this is Bob, Sacramento.
