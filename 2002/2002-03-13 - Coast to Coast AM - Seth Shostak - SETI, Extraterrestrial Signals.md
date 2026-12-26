@@ -94,7 +94,7 @@ I don't know if you know anything about like ornithology, but
 No, not much.
 
 [00:28:13] Caller 2 (Shams):  
-I think like a normal person would have to have like a thirty-foot wingspan for that to work.
+I think like a normal person would have to have like a 30-foot wingspan for that to work.
 
 [00:28:18] Art Bell:  
 Well, I don't know.
@@ -690,7 +690,7 @@ Well, it turns out if you take a star that's say two or three times as big as th
 Right.
 
 [01:00:52] Seth Shostak:  
-And when it does that, it's you know something's got to stop the collapse. Either that, or it's going to collapse indefinitely and turn into a black hole. Okay. Some stars do that, but stars that aren't quite big enough to collapse to form a black hole will collapse down to about the size of Manhattan Island, say something ten miles across, a very very dense ball of essentially all neutrons, a very peculiar state of matter. One one teaspoonful of a pulsar would weigh 10 million tons.
+And when it does that, it's you know something's got to stop the collapse. Either that, or it's going to collapse indefinitely and turn into a black hole. Okay. Some stars do that, but stars that aren't quite big enough to collapse to form a black hole will collapse down to about the size of Manhattan Island, say something 10 miles across, a very very dense ball of essentially all neutrons, a very peculiar state of matter. One one teaspoonful of a pulsar would weigh 10 million tons.
 
 [01:01:23] Art Bell:  
 Wow.
