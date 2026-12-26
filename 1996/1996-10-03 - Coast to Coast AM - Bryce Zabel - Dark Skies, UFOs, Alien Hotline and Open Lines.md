@@ -1316,40 +1316,70 @@ Sixth,
 And so we're we're, you know, we have a. It's tough because if you you know we have a lot of post production that we have to do.
 
 [01:29:57] Art Bell:  
-Do you take advantage of, for example, the two weeks hiatus right now. Are you still working? Oh,
+Do you take advantage of, for example, the two weeks' hiatus right now? Are you still working on-
 
 [01:30:02] Bryce Zabel:  
-We're cranking,
+Oh, we're cranking.
 
 [01:30:03] Art Bell:  
-Cranking. We're
+Cranking, huh?
 
 [01:30:03] Bryce Zabel:  
-Cranking. By the way, just as something that was very unusual in the world of series television, you know, I thought we had a terrific two-hour pilot, and then we had actually Brent and I, among these backup scripts, had written an episode called "Paranoia Strikes Deep," which was which took place exclusively in Dallas, Texas. And the network originally said, "Well, we don't think anyone will be interested in Kennedy because we had they had done the JFK movie that Oliver Stone had done, and they'd re-aired it, and it didn't do well for them. So they said, 'No one will be interested in Kennedy, so you can't do that.' So we had to throw out our 'Paranoia Strikes Deep' script, and We shot another episode instead about Loengard going home in the aftermath to get money and and frankly we all looked at that film about three weeks ago and said you know this is a good episode but it ain't a great episode and so we literally put it downstream you'll see some version of it air later and we we wrote an entire new episode that merged the the best parts of the paranoia script in with the Roswell situation and made the episode that you saw last week Moving Targets and and that is highly unusual we the crew had to kill themselves we did a we normally would have like a forty day post we did the post on that in 11 days
+We're cranking. By the way, just as something that was very unusual in the world of series television, you know, I thought we had a terrific two-hour pilot, and then we had- actually, Brent and I, among these backup scripts, had written an episode called "Paranoia Strikes Deep," which was- which took place exclusively in Dallas, Texas. And the network originally said, "Well, we don't think anyone will be interested in Kennedy," because we had- they had done the JFK movie that Oliver Stone had done, and-
+
+[01:30:34] Art Bell:  
+Right.
+
+[01:30:34] Bryce Zabel:  
+They'd re-aired it, and it didn't do well for them. So they said, "No one will be interested in Kennedy, so you can't do that." So we had to throw out our 'Paranoia Strikes Deep' script, and we shot another episode instead about Loengard going home in the aftermath to get money, and-
+
+[01:30:52] Art Bell:  
+Right.
+
+[01:30:52] Bryce Zabel:  
+And frankly, we all looked at that film about three weeks ago and said, "You know, this is a good episode, but it ain't a great episode." And so we literally put it downstream. You'll see some version of it air later. And we wrote an entire new episode that merged the best parts of the paranoia script in with the Roswell situation and made the episode that you saw last week, "Moving Targets."
+
+[01:31:18] Art Bell:  
+All right.
+
+[01:31:19] Bryce Zabel:  
+And that is highly unusual. We- the crew had to kill themselves. We did a- we normally would have like a forty-day post. We did the post on that in 11 days.
 
 [01:31:27] Art Bell:  
-Yikes
+Yikes!
 
 [01:31:28] Bryce Zabel:  
-So that's how much we to start with, you know, the best material for the fans.
+So that's how much we cared to start with, you know, the best material for the fans.
 
 [01:31:36] Art Bell:  
 What about a general comment, Bryce? In I've been doing this sort of thing for many, many, many years. This show for about thirteen, dealing with these kinds of topics. But in the last two years, it has absolutely gone nuts! Absolutely gone nuts! Not just Dark Skies, but so many other series and reports, and the whole genre has exploded. And here you are at just the right time with Dark Skies. Do you agree with that?
 
 [01:32:05] Bryce Zabel:  
-Well, I do think that the time is certainly right for it. I think a couple of trends are kind of cresting right now. We are harvesting in the '90s a distrust of the government that that was begun, basically going back even before the Kennedy assassination to you know the fact that there were LSD experiments the CIA was doing to the fact that
+Well, I do think that the time is certainly right for it. I think a couple of trends are kind of cresting right now. We are harvesting in the '90s a distrust of the government that was begun, basically going back even before the Kennedy assassination to, you know, the fact that there were LSD experiments the CIA was doing-
+
+[01:32:27] Art Bell:  
+Yeah.
+
+[01:32:28] Bryce Zabel:  
+To the fact that-
 
 [01:32:29] Art Bell:  
-Look they were feeding plutonium to people they
+Look, they were feeding plutonium to people. They-
 
 [01:32:31] Bryce Zabel:  
-Sure bomb tests all that kind of that you know Watergate Iran Contra we are harvesting the paranoia and the distrust of government
+Sure. Bomb tests, all that kind of- that, you know, Watergate, Iran-Contra. We are harvesting the paranoia and the distrust of government.
 
 [01:32:38] Art Bell:  
-I don't think it's at all over because the other day for example yesterday we went from 150 soldiers exposed to some sort of nerve agent in the Gulf War to about a hundred thousand
+I don't think it's at all over because-
+
+[01:32:40] Bryce Zabel:  
+No.
+
+[01:32:40] Art Bell:  
+The other day, for example, yesterday we went from 150 soldiers exposed to some sort of nerve agent in the Gulf War to about a hundred thousand.
 
 [01:32:51] Bryce Zabel:  
-Well that's a great example of of so is it any more outrageous that that they would have covered up a spacecraft that crashed in Roswell. In fact, it's far less outrageous.
+Well, that's a great example of- so is it any more outrageous that they would have covered up a spacecraft that crashed in Roswell? In fact, it's far less outrageous.
 
 [01:33:03] Art Bell:  
 Clearly,
@@ -1613,19 +1643,31 @@ And more specifically, if he'd heard of Courtney Brown's book Cosmic Voyage, whi
 Good point. All right.
 
 [01:44:58] Bryce Zabel:  
-Yes, I've heard of remote viewing, and I've even seen that book. I think it's our intention, definitely, to delve into that issue. One of the things that were it's not I was going to say we're hampered by, but we're not really hampered by it. But it's just a reality we have to deal with. We want to be appropriate to our time frame and not introduce concepts. Ah
+Yes, I've heard of remote viewing, and I've even seen that book. I think it's our intention, definitely, to delve into that issue. One of the things that we're- it's not- I was going to say we're hampered by, but we're not really hampered by it. But it's just a reality we have to deal with. We want to be appropriate to our time frame and not introduce concepts-
 
 [01:45:21] Art Bell:  
-Yes, but Wade Bryce
+Ah, yes, but wait, Bryce, wait.
 
 [01:45:22] Bryce Zabel:  
-In the '60s, oh yes, you know, necessarily coming to the forefront in the '90s.
+In the '60s that are-
+
+[01:45:23] Art Bell:  
+Oh, yes.
+
+[01:45:23] Bryce Zabel:  
+You know, necessarily coming to the forefront in the '90s.
 
 [01:45:27] Art Bell:  
-Yes, but when you get to the '70s, Bryce, they did a Ted Koppel did a Nightline show, and had remote viewers on, and released the news on that show that the U.S. government had secretly been doing remote viewing, had spent $20 million over the last 20 years, so
+Yes, but when you get to the '70s, Bryce-
+
+[01:45:29] Bryce Zabel:  
+Mm-hmm.
+
+[01:45:29] Art Bell:  
+They did a- Ted Koppel did a Nightline show, and had remote viewers on, and released the news on that show that the U.S. government had secretly been doing remote viewing, had spent $20 million over the last 20 years. So-
 
 [01:45:47] Bryce Zabel:  
-We can definitely get into that.
+So we can definitely get into that.
 
 [01:45:49] Art Bell:  
 You could sure hit it in the '70s.
@@ -1775,16 +1817,16 @@ I come down on the public has a right to know. I do understand that there's a lo
 Well, it's a good question then to ask: Is Dark Skies helping that process or hurting it?
 
 [01:52:22] Bryce Zabel:  
-I don't think it's hurting anything, and I believe that the fact that I'm on your show now and I'm having a dialogue with people from all over the United States on this topic, and we're we are yes we're talking about a TV show, and I think that those of us who are talking about understand it's a TV show, and yet our dialogue is able to advance beyond the TV show to a discussion of the
+I don't think it's hurting anything, and I believe that the fact that I'm on your show now and I'm having a dialogue with people from all over the United States on this topic, and we're- we are- yes, we're talking about a TV show, and I think that those of us who are talking about it understand it's a TV show, and yet our dialogue is able to advance beyond the TV show to a discussion of the-
 
 [01:52:47] Art Bell:  
-Yes
+Yes.
 
 [01:52:47] Bryce Zabel:  
-Of the real situation. So I think we are dramatic proof that of the negation of that.
+Of the real situation. So I think we are dramatic proof that- of the negation of that.
 
 [01:52:54] Art Bell:  
-Well, in one sense certainly that's true, and I think most people understand it is a TV show, but there are a lot of you know true believers out there that are somewhat offended at what it's psychologically doing to the American people. In other words, if we are being prepared for contact, surely that thing yanked from that guy's brain isn't isn't help anybody to walk up to the nearest spaceship, but you're saying they shouldn't.
+Well, in one sense certainly that's true, and I think most people understand it is a TV show, but there are a lot of you know true believers out there that are somewhat offended at what it's psychologically doing to the American people. In other words, if we are being prepared for contact, surely that thing yanked from that guy's brain isn't- isn't going to help anybody to walk up to the nearest spaceship. But you're saying they shouldn't.
 
 [01:53:19] Bryce Zabel:  
 Well, yeah, I think. Well, let me put it this way: I, I wish I, if there, maybe there are some people in this country who absolutely know the "quote unquote" truth. I don't know any of them, and I'm certainly not one of them. So I can't really speak for exactly what the truth is, but I, I think we should, and because of that, I think we should proceed with caution, no matter what we're doing. But in terms of, you know, a lot of people talk about the rollout of this information. You bet. Let's assume that there is a rollout that is being, you know, postured for. First of all, I'm not part of it. I'm just a guy doing a TV show. But to the extent that there is a rollout, this is just a you know another part of the cultural landscape that the that rollout will have to deal with.
@@ -2027,16 +2069,16 @@ Well, yeah, I know, but remember, you've got an atmosphere there in L.A.
 No, yeah, well, it was it was it was definitely something else.
 
 [02:00:39] Art Bell:  
-It was something else, and
+It was something else, and-
 
 [02:00:42] Caller 19:  
-You should, you should open the lines up later on for
+You should- you should open the lines up later on for-
 
 [02:00:44] Art Bell:  
 Be assured.
 
 [02:00:44] Caller 19:  
-People that have seen
+People that have seen the-
 
 [02:00:45] Art Bell:  
 Be assured. I will.
@@ -2372,16 +2414,16 @@ And I haven't heard anybody say anything like that.
 How do you know it was simultaneous?
 
 [02:19:28] Caller 25 (David):  
-Because my kids were outside, and they came running in because they seen the
+Because my kids were outside, and they came running in because they seen the-
 
 [02:19:33] Art Bell:  
-Really
+Really?
 
 [02:19:33] Caller 25 (David):  
 The lights through the sky, and they said it was real close. They thought it was real close.
 
 [02:19:39] Art Bell:  
-Huh.
+Uh-huh.
 
 [02:19:41] Art Bell:  
 Well, apparently it was big and bright, and that translates to people thinking that it was very close. I appreciate the information. Did anybody else out there experience a power loss or a power jog at the moment this thing passed over? Whatever it was, first-time caller line, you're on the air. Hello.

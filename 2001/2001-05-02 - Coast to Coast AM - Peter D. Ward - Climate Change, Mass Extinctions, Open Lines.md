@@ -1802,13 +1802,25 @@ Well, yes. I mean, and who's to say next century that we won't get closer? But I
 How far ahead is science of the social ability to handle these advances? How big a gulf are we getting here?
 
 [02:36:40] Peter D. Ward:  
-Well, I was really struck by the movie Gattaca because that movie a couple years ago in which you had a group of people that are genetically enhanced and a group that aren't seems to me to be the only reasonable way of producing a new human species and the whole reasoning goes like this that let's say we can genetically engineer somebody who lives to be 150 years old they could have kids for say 120 of that 150 years and let's say we engineer them with a high IQ as well well somebody lives 150 years think of the wealth they could amass just you have a longer time for your investments to do better and you've got a whole bunch of kids
+Well, I was really struck by the movie Gattaca because that movie a couple years ago-
+
+[02:36:45] Art Bell:  
+Ah, yes.
+
+[02:36:46] Peter D. Ward:  
+In which you had a group of people that are genetically enhanced and a group that aren't, seems to me to be the only reasonable way of producing a new human species. And the whole reasoning goes like this, that let's say we can genetically engineer somebody who lives to be 150 years old. They could have kids for, say, 120 of that 150 years, and let's say we engineer them with a high IQ as well. Well, somebody lives 150 years, think of the wealth they could amass.
+
+[02:37:14] Art Bell:  
+Hmm.
+
+[02:37:15] Peter D. Ward:  
+Just, you have a longer time for your investments to do better, and you've got a whole bunch of kids.
 
 [02:37:19] Art Bell:  
 Might get our first trillionaire.
 
 [02:37:21] Peter D. Ward:  
-so well very quickly what you do is you start building up these enormous financial empires, and people in that group-they're not going to want to breed with people that don't have their genes because they want their kids to live 150 years, and so you have an incentive to create something that nature at the moment can't do, which is split a group of humans off from the gene pool. As it is now, we travel all over, we fall in love with the people in foreign countries, we mate with them, we produce babies, and our gene pool is just is tremendously mobile. This is one way because because genes-the way to produce a new species is geographic isolation, but here's a social isolation. So I thought that movie is fascinating as one way that we could produce a new species.
+So, well, very quickly what you do is you start building up these enormous financial empires, and people in that group-they're not going to want to breed with people that don't have their genes because they want their kids to live 150 years, and so you have an incentive to create something that nature at the moment can't do, which is split a group of humans off from the gene pool. As it is now, we travel all over, we fall in love with the people in foreign countries, we mate with them, we produce babies, and our gene pool is just is tremendously mobile. This is one way because because genes-the way to produce a new species is geographic isolation, but here's a social isolation. So I thought that movie is fascinating as one way that we could produce a new species.
 
 [02:38:04] Art Bell:  
 Isn't it sort of likely though that if we were to survive, which seems so unlikely now. But if we were to survive, eventually the crossbreeding would turn us into something I don't know. We'd all become grays or something. There'd be some. Eventually, it would all mix, wouldn't it?

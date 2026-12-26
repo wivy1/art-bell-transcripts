@@ -578,19 +578,25 @@ Oh, it's well. Obviously, the CIA is very, very interested in this in terms of s
 Well, and if you so much as identify the exact whereabouts very publicly of somebody very publicly missing, you could immediately add ten tons of credibility, and you'd have people rapping at your door. No question.
 
 [00:48:50] Edward A. Dames:  
-It's going to come fast. It's going to come. We we after the field test, we immediately applied it operationally. My primary role is still that of an educator. I teach people to do this, but I'm still an intelligence officer, and I use remote viewing exclusively for the information that I collect and that my team collects. But we've got this precision guidance system now, and we took it into the field very recently on a missing child case. Now, I have sent Lex Lonehood and you overhead photography. I do not want to talk about that this case, nor do I want to talk about what's on that film. But you'll see at the crosshairs in one of the overhead photos that I sent you, specifically right there is a child's body, and the murderer is on that particular property. But what we have to do, and because the FBI and law enforcement agencies are so so overworked, and these kids, for instance, when we're dealing with kids, they fall off the radar screen really quickly, and we'll have more to say about the about that tonight. But but we have to do the entire. We found after all of our failures what we went back and looked at what we were doing right and wrong, and we realized we have to do everything ourselves. Not only do the field work, but we have to investigate a culprit, and that means
+It's going to come fast. It's going to come. We we after the field test, we immediately applied it operationally. My primary role is still that of an educator. I teach people to do this, but I'm still an intelligence officer, and I use remote viewing exclusively for the information that I collect and that my team collects. But we've got this precision guidance system now, and we took it into the field very recently on a missing child case. Now, I have sent Lex Lonehood and you overhead photography. I do not want to talk about that this case, nor do I want to talk about what's on that film. But you'll see at the crosshairs in one of the overhead photos that I sent you, specifically right there is a child's body, and the murderer is on that particular property. But what we have to do, and because the FBI and law enforcement agencies are so so overworked, and these kids, for instance, when we're dealing with kids, they fall off the radar screen really quickly, and we'll have more to say about the about that tonight. But we have to do the entire- we found after all of our failures what we- we went back and looked at what we were doing right and wrong, and we realized we have to do everything ourselves. Not only do the field work, but we have to investigate a culprit, and that means-
 
 [00:50:06] Art Bell:  
 Well, that's a lot of resources for one thing.
 
 [00:50:09] Edward A. Dames:  
-Well, once you streamline the process, it we know exactly what to do. For instance, on this a current case, a child murder. Not only not only do we have to be on the ground and surveil a location and perhaps a person, a murderer, abductor, murderer, kidnapper. In this case, but we've got to actually do more than that. And sometimes we, for instance, we have to interact with the murderer to get to to gain intelligence. We have
+Well, once you streamline the process, it- we know exactly what to do. For instance, on this- a current case, a child murder. Not only- not only do we have to be on the ground and surveil a location and perhaps a person, a murderer, abductor, murderer, kidnapper in this case, but we've got to actually do more than that. And sometimes we- for instance, we have to interact with the murderer to get- to gain intelligence. We have to actually-
 
 [00:50:44] Art Bell:  
-To. You mean you mean virtually get in the murderer's mind?
+You mean- you mean virtually get in the murderer's mind?
 
 [00:50:47] Edward A. Dames:  
-No, no. No. We have to be on the ground and actually interact. So, in addition to, for instance, I've got to publicly express my gratitude to David Rosetta for a recent operation. One of my team members-you can see his picture on a past webcam web page, our show-he he actually had a hidden camera and video, and he actually interacted with the murderer and got close enough, put himself in harm's way, so that we could get the essential evidence we need. And he came up with some really critical data too. He was on near the murderer and about the murderer-stuff that we need to put together a portfolio to put together a case to present to FBI and other law enforcement cognizant agencies to convince them to conduct a search. Otherwise, DA won't grant search warrants and those kinds of things. So we've got to actually put together an entire case, and that means intelligence collection, the whole bit. We can't depend on law enforcement to do this. We'd like to. I think one of my goals has always been to become an operating arm of America's Most Wanted, and now, now we can realize that. So I'm just ecstatic.
+No, no.
+
+[00:50:48] Art Bell:  
+No.
+
+[00:50:48] Edward A. Dames:  
+We have to be on the ground and actually interact. So, in addition to, for instance, I've got to publicly express my gratitude to David Rosetta for a recent operation. One of my team members-you can see his picture on a past webcam web page, our show-he he actually had a hidden camera and video, and he actually interacted with the murderer and got close enough, put himself in harm's way, so that we could get the essential evidence we need. And he came up with some really critical data too. He was on near the murderer and about the murderer-stuff that we need to put together a portfolio to put together a case to present to FBI and other law enforcement cognizant agencies to convince them to conduct a search. Otherwise, DA won't grant search warrants and those kinds of things. So we've got to actually put together an entire case, and that means intelligence collection, the whole bit. We can't depend on law enforcement to do this. We'd like to. I think one of my goals has always been to become an operating arm of America's Most Wanted, and now, now we can realize that. So I'm just ecstatic.
 
 [00:51:57] Art Bell:  
 Well, over
@@ -1262,16 +1268,16 @@ I know that there is a race very far away, in possibly in another galaxy, that w
 Controllers,
 
 [01:30:51] Edward A. Dames:  
-I call them controllers. Yeah, they appear to be running things at least in this galaxy. Well,
+I call them controllers. Yeah, they appear to be running things at least in this galaxy.
 
 [01:30:57] Art Bell:  
-That starts to answer the question about whether they're puppets or
+Well, that starts to answer the question about whether they're puppets or-
 
 [01:31:01] Edward A. Dames:  
-No. It really doesn't because I don't. There's no chain of custody between that we've established between the controllers and the greys. Are they just observing what the greys are doing as well as observing or
+No, it really doesn't because I don't- there's no chain of custody between- that we've established between the controllers and the greys. Are they just observing what the greys are doing, as well as observing everybody else?
 
 [01:31:11] Art Bell:  
-Orchestrating it?
+Or orchestrating it?
 
 [01:31:13] Edward A. Dames:  
 Yes, I don't know if that's the case. So I don't know who the progenitors of the greys are at all. But I do know that if we get further into this and we do have contact, we'll probably meet our own progenitors. This system we know as as viewers, as professional viewers, manipulated DNA in the Rift Valley a long time ago, hominid DNA, and made us what we are today, good or bad. So they may not be our progenitors, but they did manipulate us. But they did manipulate humans and human DNA a long time ago, millions of years ago.
@@ -2104,40 +2110,56 @@ Can't do a damn thing.
 [02:13:24] Art Bell:  
 Oh, hold it. Let him answer.
 
-Okay, Ed.
+[02:13:26] Edward A. Dames:  
+Okay.
+
+[02:13:27] Art Bell:  
+Ed?
 
 [02:13:28] Edward A. Dames:  
-Two things. Let's as an example. Let's.
+Two things. Let's- as an example, let's use-
 
 [02:13:30] Caller 23 (Kurt):  
-Oh you got to target you got to target an airplane you got to target two buildings in New York and then you're up on the air saying you got all this you okay now that you can pinpoint things tomorrow I expect to know where Bin Laden is
+Oh, you got to target. You got to target an airplane. You got to target two buildings in New York. And then you're up on the air saying you got all this. You- okay, now that you can pinpoint things, tomorrow I expect to know where Bin Laden is.
 
 [02:13:45] Art Bell:  
-Where who is where who is caller
+Where who is? Where who is, caller?
 
 [02:13:49] Caller 23 (Kurt):  
-Huh
+Huh?
 
 [02:13:50] Art Bell:  
-You said you expect to know where who is
+You said you expect to know where who is?
 
 [02:13:52] Caller 23 (Kurt):  
-Bin Laden tomorrow obviously he can pinpoint things to he can pinpoint things now okay tomorrow he should call the authorities and say okay Bin Laden is here and then they'll go get him
+Bin Laden. Tomorrow!
+
+[02:13:52] Art Bell:  
+Okay.
+
+[02:13:53] Caller 23 (Kurt):  
+Obviously, he can pinpoint things tom- he can pinpoint things now. Okay, tomorrow he should call the authorities and say, "Okay, Bin Laden is here," and then they'll go get him.
 
 [02:14:05] Art Bell:  
-Okay well I don't disagree with that at all Ed
+Okay, well, I-
+
+[02:14:05] Caller 23 (Kurt):  
+Pinpoint man.
+
+[02:14:06] Art Bell:  
+I don't disagree with that at all. Ed?
 
 [02:14:08] Edward A. Dames:  
-Well what do I do with this child murderer leave him on the streets you want to to kill again
+Well, what do I do with this child murderer? Leave him on the streets? You want to- to kill again?
 
 [02:14:14] Art Bell:  
-No But
+No, but-
 
 [02:14:15] Edward A. Dames:  
-What would the caller?
+Well, what would the caller- well, what would the caller-
 
 [02:14:16] Art Bell:  
-I mean, the caller is right. I mean, if you called the government, someone in the government said Osama bin Laden is here, and you hit it, that'd be a good one.
+But I mean, the caller is right. I mean, if you called the government, someone in the government, said, "Osama bin Laden is here," and you hit it, that'd be a good one.
 
 [02:14:24] Edward A. Dames:  
 How how do how do we how do they know I'm going to hit it? The last time I have a direct line to MacDill Air Force Base to Special Operations Command. 48 hours. 48 hours after nine eleven, we delivered extremely detailed maps of the command post where that particular attack was planned. I wanted to know who funded, who paid for that attack, and where the command post was.
