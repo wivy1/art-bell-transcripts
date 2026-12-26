@@ -517,7 +517,13 @@ In one year at the peak of that initiative, it was 5% of the budget at that poin
 Wow.
 
 [00:59:05] Robert Bigelow:  
-And oh, by the way, half of that budget is spent for the shuttle to maintain the shuttle and the ISS. So that's the yeah right, and so Bush said, "Go forward and cast your bread on the waters and multiply on your own here, because we're not giving you any new money. You're going to go to the moon, based on the cannibalization of the shuttle and ISS programs after 2010. We're going to you're going to shut them down, you're going to phase them out, and those dollars, that half of the annual budget, you're now going to allocate toward the moon."
+And oh, by the way, half of that budget is spent for the shuttle to maintain the shuttle and the ISS. So that's the-
+
+[00:59:12] Art Bell:  
+Hol-
+
+[00:59:13] Robert Bigelow:  
+Yeah, right. And so, so Bush said, "Go forward and cast your bread on the waters and multiply on your own here, because we're not giving you any new money. You're going to go to the moon, based on the cannibalization of the shuttle and ISS programs after 2010. We're going to you're going to shut them down, you're going to phase them out, and those dollars, that half of the annual budget, you're now going to allocate toward the moon."
 
 [00:59:40] Art Bell:  
 Oh my God. Yeah, so that's why politics is up at the top of your list.

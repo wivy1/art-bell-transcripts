@@ -2005,16 +2005,19 @@ Really?
 Yes.
 
 [02:11:08] Art Bell:  
-Well, I guess most people do that.
+Well, I guess-
+
+[02:11:08] Caller 25 (Jerry):  
+I don't- Who that was.
 
 [02:11:09] Art Bell:  
-They'd call mom. Why not?
+Most people would do that. They'd call mom.
 
 [02:11:14] Caller 25 (Jerry):  
-Yeah,
+It was scare-
 
-[02:11:15] Art Bell:  
-I understand, and I understand calling mom too. Thank you very much for the call. That's hard to envision. Somebody, can you imagine that somebody grabbing a scalding hot cup, or you know, what would you call it? I guess a ten cups, twelve cups would hold, and just downing it right in front of you. A pot that big? All right, let's go to Summerfield. I think on the phones. Hello, Summerfield. Hello, Illinois. I think going once, going twice. Oh, waiting all that time. You're not going to talk, really? I can hear you breathing. Oh well, Waynesville. I think North Carolina.
+[02:11:14] Art Bell:  
+Why not? Yeah, I understand, and I understand calling mom too. Thank you very much for the call. That's hard to envision. Somebody, can you imagine that somebody grabbing a scalding hot cup, or you know, what would you call it? I guess a ten cups, twelve cups would hold, and just downing it right in front of you. A pot that big? All right, let's go to Summerfield. I think on the phones. Hello, Summerfield. Hello, Illinois. I think going once, going twice. Oh, waiting all that time. You're not going to talk, really? I can hear you breathing. Oh well, Waynesville. I think North Carolina.
 
 [02:12:23] Caller 26 (David):  
 Art, this is David in North Carolina.

@@ -248,10 +248,10 @@ I know.
 Now I heard one time that what you're to do is to bring the kitten in a box, and you put the box in the middle of the floor, and all the cats come in, and you introduce all the cats to this box, and then somehow open this box slowly so the kitten can find its way out. That way they don't blame you for bringing this kitten in; it just appeared out of this box. Have you heard anything about that?
 
 [00:30:47] Art Bell:  
-No, but that's an interesting idea. In other words, you're saying they discover it themselves, right?
+No, but that's an interesting idea. In other words, you're saying they discover it themselves.
 
 [00:30:54] Caller 4 (Rob):  
-Like you, I didn't bring it in, so they're not going to get mad at me and they're not going to pee all over my clothes anymore.
+Right. Like you, I didn't bring it in, so they're not going to get mad at me and they're not going to pee all over my clothes anymore. No?
 
 [00:30:58] Art Bell:  
 You sound like you're going through cat hell.

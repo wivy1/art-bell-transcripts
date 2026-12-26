@@ -506,7 +506,19 @@ That's what's his name, Jim Lehrer.
 Yes. Uh huh.
 
 [00:29:02] David John Oates:  
-That's his voice over the top of it. I see. Let's just. But I wanted to play. It's such a significant reversal. Let's just do it again. Sure. Do that one more time. No winning. No winning. No winning.
+That's his voice over the top of it.
+
+[00:29:04] Art Bell:  
+I see.
+
+[00:29:05] David John Oates:  
+Let's just- But I wanted to play- It's such a significant reversal. Let's just-
+
+[00:29:08] Art Bell:  
+Do it again. Sure.
+
+[00:29:09] David John Oates:  
+Run that one more time. No winning. No winning. No winning.
 
 [00:29:15] Art Bell:  
 Winning a lover.

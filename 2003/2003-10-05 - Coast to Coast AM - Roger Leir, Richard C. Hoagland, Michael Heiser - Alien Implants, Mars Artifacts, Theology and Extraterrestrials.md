@@ -1676,19 +1676,25 @@ No, it isn't. Ah, we evolved from, or they evolved from, that kind of relatednes
 I thought we evolved from.
 
 [01:38:45] Richard C. Hoagland:  
-Well, but I'm saying if you didn't know, if you didn't have a genetic, if
+Well, but I'm saying if you didn't know, if you didn't have a genetic-
 
-[01:38:48] Unknown Speaker 3:  
-We're
-
-[01:38:48] Michael Heiser:  
-If we're all related. Mm-hmm.
+[01:38:47] Michael Heiser:  
+All of these, if we're all related.
 
 [01:38:50] Unknown Speaker 3:  
-And
+Mm-hmm.
 
 [01:38:51] Michael Heiser:  
-Again, I don't see a theological problem with that either. If we're all related,
+And again, I don't see a theological problem with that either.
+
+[01:38:51] Richard C. Hoagland:  
+Well, primates on Earth-
+
+[01:38:54] Michael Heiser:  
+If we're all related,
+
+[01:38:54] Richard C. Hoagland:  
+Primates on Earth are related-
 
 [01:38:55] Art Bell:  
 Hold on now, hold on, you guys, one at a time.

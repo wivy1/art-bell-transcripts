@@ -50,13 +50,19 @@ Yep.
 One of the best movies that I've seen recently, aside from Contact, which I loved.
 
 [00:03:47] Bob Guccione:  
-Oh, beautiful!
+Oh, beautiful! I saw it, yeah, yeah.
 
 [00:03:48] Art Bell:  
-I thought yes, that's a great movie. Was the People versus Larry Flynt?
+That's a great movie. Was The People versus Larry Flynt. Now-
 
 [00:03:53] Bob Guccione:  
-No, I haven't seen that yet. Actually, what? I haven't.
+I haven't seen that yet, actually.
+
+[00:03:55] Art Bell:  
+You what?
+
+[00:03:56] Bob Guccione:  
+Oh, I haven't.
 
 [00:03:57] Art Bell:  
 You haven't seen that yet?

@@ -2202,7 +2202,19 @@ First of all, you sat there.
 If somebody commits treason, can I go and arrest that person?
 
 [02:37:59] Caller 18 (Charlie Liberal):  
-Hold it. Hold it. First of all, you told me that the majority of people in Montana believe in violently overthrowing the state. No, I didn't say that at all. They're still left wing. Which is absolutely ridiculous. Now you're telling.
+Hold it. Hold it. First of all, you told me that the majority of people in Montana believe in violently overthrowing the state.
+
+[02:38:04] Caller 19 (David):  
+No, I didn't say that at all. That's your left-wing theory
+
+[02:38:06] Caller 18 (Charlie Liberal):  
+Which is absolutely ridiculous.
+
+[02:38:07] Caller 19 (David):  
+twisting your mind around again.
+
+[02:38:09] Caller 18 (Charlie Liberal):  
+Now you're tell- Now you're telling me-
 
 [02:38:11] Caller 19 (David):  
 I didn't tell you nothing about the majority of people. I told you the people on that township, on that ranch out there, are supporting what they're doing.
@@ -2211,10 +2223,28 @@ I didn't tell you nothing about the majority of people. I told you the people on
 I don't give a damn what they're supporting. If you've got people who are threatening the United States, either the United States government or a state or a state government, our government not only has the right to take action, they have an obligation to take action because they are protecting not only my interests, they're protecting your interests.
 
 [02:38:41] Caller 19 (David):  
-If that government is operating illegally, by your own oath, you are obligated to go and arrest the people operating illegally. Uh huh.
+If that government is operating illegally, by your own oath, you are obligated to go and arrest the people operating illegally.
 
 [02:38:48] Caller 18 (Charlie Liberal):  
-And you're telling me that a group of say 100 people out of the entire population of Montana, they can sit there and with their high intelligence decide whether their government is going against them or not, and the federal government should listen to that minority and not the majority of people in Montana who think that the election process in Montana still works.
+Uh-huh. And you're telling me
+
+[02:38:49] Caller 19 (David):  
+By your oath.
+
+[02:38:50] Caller 18 (Charlie Liberal):  
+that-
+
+[02:38:50] Caller 19 (David):  
+Have you read the Constitution?
+
+[02:38:51] Caller 18 (Charlie Liberal):  
+You're telling me that a group of, say, 100 people
+
+[02:38:52] Caller 19 (David):  
+You understand what treason is?
+
+[02:38:53] Caller 18 (Charlie Liberal):  
+out of the entire population of Montana, they can sit there and with their high intelligence decide whether their government is going against them or not, and the federal government should listen to that minority and not the majority of people in Montana who think that the election process in Montana still works.
 
 [02:39:12] Caller 19 (David):  
 So you're telling me that they haven't proved to you that these people are acting treasonous in this area?

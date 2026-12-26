@@ -1555,7 +1555,19 @@ Yeah, rock throwing is quite common, and what that generally means is the Bigfoo
 Annoyed,
 
 [01:55:18] Michael Rugg:  
-Letting you know that you're not wanted here, that you're bothering him in some way, shape, or form. Maybe he didn't like the sound of what you guys were talking about or the smell of your jib. I don't know. He, for some reason, was trying to make you think about maybe moving on down the road. That's generally what it's about. And they will throw a pretty good. Go ahead.
+Letting you know that you're not wanted here, that you're bothering him in some way, shape, or form. Maybe he didn't like the sound of what you guys were talking about or the smell of your jib. I don't know. He, for some reason, was trying to make you think about maybe moving on down the road.
+
+[01:55:36] Art Bell:  
+Mm-hmm.
+
+[01:55:36] Michael Rugg:  
+That's generally what it's about. And they will throw a pretty good-
+
+[01:55:39] Caller 9 (John):  
+Tell you-
+
+[01:55:41] Michael Rugg:  
+Go ahead.
 
 [01:55:42] Caller 9 (John):  
 The only emotion that we ever got out of this thing was sheer terror. And the rocks it was throwing were half the size of basketballs.
