@@ -932,10 +932,16 @@ And then you had the weight of the line itself. Now, at some point, people say t
 Well, yeah, I would think so. You know, and again, the only thing is, I do recall I got back to you, and what I did is I actually measured the weight of the line in the hole.
 
 [00:55:05] Art Bell:  
-Okay,
+Okay.
 
 [00:55:05] Mel Waters:  
-I had little spring fisherman's scale, put on the thing, and I believe I had somewhere between with the weight on the bottom between 17 and 18 pounds of weight attached to
+Okay, I had a little spring fisherman's scale-
+
+[00:55:07] Art Bell:  
+Okay, I see.
+
+[00:55:08] Mel Waters:  
+I put on the thing, and I believe I had somewhere between with the weight on the bottom between 17 and 18 pounds of weight attached to
 
 [00:55:17] Art Bell:  
 Okay,
@@ -1007,7 +1013,19 @@ Yeah, this was almost
 Nobody knew about the hole until the broadcast. Immediately after the broadcast, next day he goes back, and they're giving him this plane crash trash.
 
 [00:58:44] Mel Waters:  
-And you know, I said, you know, I mean, I, you know, I'm not dumb. I'm looking around. I don't see any smoke. I don't smell any smoke, and I didn't see any evidence of what would be a plane crash. So I'm pretty much believing they're handing me a bill of goods, right? And you know, I said, look, this is my property. I want to get onto it. And basically, there were some threats made against me that, you know, I was being told that it would be fairly easy for people to find a drug lab on my property there. I'm basically a man who deals in herbs and Native American herbal medicine.
+And you know, I said, you know, I mean, I, you know, I'm not dumb. I'm looking around. I don't see any smoke. I don't smell any smoke, and I didn't see any evidence of what would be a plane crash. So I'm pretty much believing they're handing me a bill of goods.
+
+[00:58:56] Art Bell:  
+Right.
+
+[00:58:57] Mel Waters:  
+And you know, I said, look, this is my property. I want to get onto it.
+
+[00:59:01] Art Bell:  
+Mm.
+
+[00:59:02] Mel Waters:  
+And basically, there were some threats made against me that, you know, I was being told that it would be fairly easy for people to find a drug lab on my property there. I'm basically a man who deals in herbs and Native American herbal medicine.
 
 [00:59:18] Art Bell:  
 So they're saying like, "Back off, buddy," or "We got you by the shorts."
@@ -1043,10 +1061,10 @@ Oh, the people that know, and I've worked extensively with Native Americans, and
 Okay, so it's not like you had a meth lab up there? Anything?
 
 [01:00:17] Mel Waters:  
-Yeah, that's what they were. They were implying there was. It was herbal stuff.
+Yeah, that's what they were. They were implying there was something-
 
-[01:00:20] Art Bell:  
-All right. Well, all right. So they scare you the hell away. Then, how did you come to make a deal with the government? How did that happen?
+[01:00:19] Art Bell:  
+It was herbal stuff. All right. Well, all right. So they scare you the hell away. Then, how did you come to make a deal with the government? How did that happen?
 
 [01:00:27] Mel Waters:  
 I, you know, I have a hard time figuring out what led around here. But basically, I wasn't going to back off. I was talking, basically, talking to the press. You are the press, Art Bell. And so what they did is offered to lease my property from me in perpetuity for a very healthy sum of money, and I'm talking like $250,000 a month to have use of the property.
@@ -1196,7 +1214,19 @@ I well, again, when you have a lot of money,
 Yeah.
 
 [01:09:11] Mel Waters:  
-I mean, you could only eat so much food and drink so much good scotch. That's right. You know, I mean, that's right. And I devoted a good deal of the money I had one for the research I was doing. That was my activity, and two, creating a facility for dealing with our wombat friends in Australia.
+I mean, you could only eat so much food and drink so much good scotch.
+
+[01:09:15] Art Bell:  
+That's right.
+
+[01:09:15] Mel Waters:  
+You know, I mean-
+
+[01:09:16] Art Bell:  
+That's right.
+
+[01:09:17] Mel Waters:  
+And I devoted a good deal of the money I had one for the research I was doing. That was my activity, and two, creating a facility for dealing with our wombat friends in Australia.
 
 [01:09:30] Art Bell:  
 Yeah, I know you were very concerned about that. I remember you were writing about wombats.
@@ -1487,10 +1517,10 @@ So if a person were to go to this property, they would be halted or stopped befo
 I'm going to assume a number of things since I have not actually gone anywhere within 5 miles of the property since then. That there's a chain link fence around it. There's probably a sign that says Agricultural Research, Do Not Enter" or something like that. That's what I'm going to assume. Okay. Okay. I'm also going to assume that what it looked like when I owned it, or had it in my possession, doesn't look like it now. I will also clue everybody into one thing. Art, are you familiar with the TerraServer?
 
 [01:20:09] Art Bell:  
-Ah, yes. That's the
+Ah, yes. That's-
 
 [01:20:11] Mel Waters:  
-Satellite imagery.
+The satellite imagery?
 
 [01:20:12] Art Bell:  
 Yes, you can get satellite imagery of almost any spot on Earth.
@@ -1646,7 +1676,13 @@ Right now, I tell you, look, you know, it's there. Don't go there. You don't hav
 It brings us certainly up to date. Yes.
 
 [01:23:44] Mel Waters:  
-And you know I got a couple of other interesting things. These things are kind of loose ends, but they're not loose ends.
+And-
+
+[01:23:45] Art Bell:  
+On the whole.
+
+[01:23:45] Mel Waters:  
+You know I got a couple of other interesting things. These things are kind of loose ends, but they're not loose ends.
 
 [01:23:50] Art Bell:  
 All right, you're going to have to hold on because we're at the top of the hour, and then we're going to shortly get to the next hole. Mel has a new apparently endless hole. I'm Art Bell from the High Desert. This is Coast to Coast AM.
@@ -1673,10 +1709,10 @@ My goodness! But what a blotch!
 Isn't that something?
 
 [01:28:03] Art Bell:  
-Yes,
+Yes, isn't that-
 
 [01:28:03] Mel Waters:  
-Isn't that? My nephew told me about that, and I said, "Well, you son of a gun!"
+My nephew told me about that, and I said, "Well, you son of a gun!"
 
 [01:28:08] Art Bell:  
 Well, he's right. We've got it up on the website right now. People can go take a look for themselves. So now we have pinned down better than ever before the area where Mel's hole actually is. Thank you, Mel. That was that's damn good research.
@@ -2393,7 +2429,13 @@ Okay. It was like the barest turning a gas stove on. It was like it was glowing 
 Holy smokes!
 
 [01:53:21] Mel Waters:  
-I will tell you that this bucket, well, some of the bucket there is still sitting there, as far as I know today, still doing what it was doing the day we put it into the ground and brought it up. So, so this was September, and this is January now. That's how long it's been doing what I call burning. One guy took some of the stuff home. He put it in his wood stove, and you know he's got a cabin out there, and you know it gets damn cold where he is, and the thing has been keeping his place warm.
+I will tell you that this bucket, well, some of the bucket there is still sitting there, as far as I know today, still doing what it was doing the day we put it into the ground and brought it up.
+
+[01:53:34] Art Bell:  
+So-
+
+[01:53:35] Mel Waters:  
+So this was September, and this is January now. That's how long it's been doing what I call burning. One guy took some of the stuff home. He put it in his wood stove, and you know he's got a cabin out there, and you know it gets damn cold where he is, and the thing has been keeping his place warm.
 
 [01:53:58] Art Bell:  
 Yeah, Northern Nevada is very cold.
@@ -2435,7 +2477,10 @@ And the thing has been going since then. Now we have tried this experiment of ju
 Oh, of course.
 
 [01:55:20] Mel Waters:  
-You know, so and sometimes we would go down there and we would get nothing. Sometimes we would get melted. Sometimes, you know, not melted, but real ice. But every so often, this process duplicates itself, so we come up with the same thing. But it isn't like you know, every time you throw, you know, you lower a bucket full of stuff there, that... that it's going to happen every time.
+You know, so and sometimes we would go down there and we would get nothing. Sometimes we would get melted. Sometimes, you know, not melted, but real ice. But every so often, this process duplicates itself, so we come up with the same thing. But it isn't like you know, every time you throw, you know, you lower a bucket full of stuff there, that-
+
+[01:55:43] Art Bell:  
+That it's going to happen every time.
 
 [01:55:45] Mel Waters:  
 It doesn't happen every single time,
@@ -2543,10 +2588,10 @@ Well,
 But I want to respect my access, okay?
 
 [02:00:32] Art Bell:  
-What about an experiment, Mel, similar to the one you did in Washington, lowering some sort of line, or better yet, some sort of camera on the end of a line?
+What about an experiment, Mel, similar to the one you did in Washington, lowering some sort of line, or better yet, some sort of camera on the end of a line, or-
 
 [02:00:42] Mel Waters:  
-Or we didn't do that between the Basque and the Native Americans and me. We you know we don't have you know too many nickels to rub together. But I will tell you what we did do. One one of the Basque, kind of a wise acres, he wanted to lower some marijuana into the hole and see if would improve its stability. And so
+We didn't do that between the Basque and the Native Americans and me. We you know we don't have you know too many nickels to rub together. But I will tell you what we did do. One one of the Basque, kind of a wise acres, he wanted to lower some marijuana into the hole and see if would improve its stability. And so
 
 [02:01:15] Art Bell:  
 Then it would be a pothole, right?
@@ -2606,7 +2651,13 @@ Hey, look, we talked them out of going into the hole because we said, look, see 
 That's a good point.
 
 [02:03:00] Mel Waters:  
-It says we sent a bucket of ice down into this hole, and it's sitting up there on the surface burning. I mean, what are you made out of, mostly? Water. Water. What's going to happen to human being down there? What properties are going on over there? Yeah, they had, you know, but I mean, the Basque are as a race are fearless. When the Moors invaded Spain, they refused to go into Basque country.
+It says we sent a bucket of ice down into this hole, and it's sitting up there on the surface burning. I mean, what are you made out of, mostly?
+
+[02:03:10] Art Bell:  
+Water.
+
+[02:03:10] Mel Waters:  
+Water. What's going to happen to human being down there? What properties are going on over there? Yeah, they had, you know, but I mean, the Basque are as a race are fearless. When the Moors invaded Spain, they refused to go into Basque country.
 
 [02:03:32] Art Bell:  
 Well, what did this man say his motivation was for wanting to go into the hole? I mean, obviously
@@ -2693,10 +2744,10 @@ Not happy.
 It was not happy, and I, you know, I have a lot of respect for animals, and it's amazing what animals really know and what they sense.
 
 [02:09:41] Art Bell:  
-Well, you're right about that, and so if it was terrified, it was terrified.
+Well, you're right about that, and so if it was terrified-
 
-[02:09:45] Mel Waters:  
-So the Basque got the sheep away from the hole, and again, a lot of what I'm going to say now, I am thoroughly ashamed of.
+[02:09:44] Mel Waters:  
+It was terrified. So the Basque got the sheep away from the hole, and again, a lot of what I'm going to say now, I am thoroughly ashamed of.
 
 [02:09:56] Art Bell:  
 And that's all right. Just give us the raw truth.
@@ -2725,8 +2776,14 @@ Anyway, we it was just making the worst, god awful noises. We were getting it ab
 [02:10:47] Art Bell:  
 Yeah.
 
-[02:10:48] Mel Waters:  
-Even though it had been hit in the head, it stirred. By the time we got it crated up into the crate, there was enough room for it to lie down. And I guess if it wanted to, it could stand up. I don't know. Again, this is not pleasant to talk about, but we take the sheep and it's screaming and just the most piercing, horrible, ghastly noises coming out of this crate until we get it right over where we're going to let it into the hole, and then everything just stops, dead silent. There's not a sound coming out of that box. There's movement coming out of the box. You can still tell.
+[02:10:47] Mel Waters:  
+And-
+
+[02:10:48] Art Bell:  
+Even though it had been hit in the head?
+
+[02:10:49] Mel Waters:  
+It stirred. By the time we got it crated up into the crate, there was enough room for it to lie down. And I guess if it wanted to, it could stand up. I don't know. Again, this is not pleasant to talk about, but we take the sheep and it's screaming and just the most piercing, horrible, ghastly noises coming out of this crate until we get it right over where we're going to let it into the hole, and then everything just stops, dead silent. There's not a sound coming out of that box. There's movement coming out of the box. You can still tell.
 
 [02:11:28] Art Bell:  
 But no sound.
@@ -2738,10 +2795,10 @@ There's no sound anymore.
 Well, there's something about this hole and sound, isn't there?
 
 [02:11:33] Mel Waters:  
-I guess we will make that assumption. And so we started winching this sheep down into the hole, and you could feel from the line as we're lowering it, the thing is struggling, fighting. I don't know if it's screaming down there, but we're not hearing this thing screaming. And I think we got about halfway down into the hole, and was about to say 700 feet, and then the any movement that might have been coming from the crate, we couldn't
+I guess we will make that assumption. And so we started winching this sheep down into the hole, and you could feel from the line as we're lowering it, the thing is struggling, fighting. I don't know if it's screaming down there, but we're not hearing this thing screaming. And I think we got about halfway down into the hole, and was about to say 700 feet, and then the any movement that might have been coming from the crate, we couldn't-
 
 [02:12:10] Art Bell:  
-Feel it anymore.
+Couldn't feel it anymore.
 
 [02:12:11] Mel Waters:  
 No, no, we couldn't feel anything. So I don't know at 700 feet or so, about half the line. What happened over there? When we got to at this point here, the original experiment with the ice. You know, we were kind of nonchalant about it. You know, we just kind of lowered down there. Well, with this one here, we were all gathered around the top of the hole there, looking in, seeing what's going on.
@@ -2840,7 +2897,19 @@ Now, on the outside, the sheep looked just fine. You know that the hair, you kno
 Minus a bump on the head, yeah.
 
 [02:15:47] Mel Waters:  
-Well, yeah. Well, and he stirred from that, but he started cutting into the sheep, and it looked like the sheep had been cooked. It was the flesh was hot underneath. You know when he started cutting through the sheep here, looked like the sheep had been cooked. Oh my! Now, now these Basque guys-they're pretty good at butchering a sheep there, and they know their way around a sheep, and so they pretty much can butcher a. And they know what to expect when you open up a sheep, right? You know, so you know we got the sheep on this table that we you know eat that, and you know this guy is cutting the sheep open here, and he gets it so he can look inside and see the internal organs like he's going to eviscerate the sheep, right? Except they're not what we expected.
+Well, yeah. Well, and he stirred from that, but he started cutting into the sheep, and it looked like the sheep had been cooked. It was the flesh was hot underneath. You know when he started cutting through the sheep here, looked like the sheep had been cooked. Oh my! Now, now these Basque guys-they're pretty good at butchering a sheep there, and they know their way around a sheep, and so they pretty much can butcher a. And they know what to expect when you open up a sheep.
+
+[02:16:17] Art Bell:  
+Right.
+
+[02:16:17] Mel Waters:  
+You know, so you know we got the sheep on this table that we you know eat that, and you know this guy is cutting the sheep open here, and he gets it so he can look inside and see the internal organs like he's going to eviscerate the sheep.
+
+[02:16:36] Art Bell:  
+Right.
+
+[02:16:36] Mel Waters:  
+Except they're not what we expected.
 
 [02:16:39] Art Bell:  
 What do you mean?
@@ -2864,10 +2933,10 @@ I didn't. I didn't. I'm getting. You know, I'm getting kind of sick. I get kind 
 And what are these Basque guys who are doing this saying at this point?
 
 [02:17:31] Mel Waters:  
-Well, well, you know, some of them are muttering plenty of expletives over here, and you know, and they're you know they're freaked out there. And I, you know, I remember saying, "See, I told you didn't want to go into that hole."
+Well, well, you know, some of them are muttering plenty of expletives over here, and you know, and they're you know they're freaked out there. And I, you know, I remember saying, "See, I told you you didn't want to go into that hole." You know, I mean-
 
 [02:17:46] Art Bell:  
-You know, that's right. And the two guys who volunteered my first hour probably rethinking it right now too.
+That's right. And the two guys who volunteered my first hour probably rethinking it right now too.
 
 [02:17:50] Mel Waters:  
 Well, if they want to collect on some life insurance, fine, go for it.
@@ -2885,10 +2954,22 @@ Yeah,
 I say it's about as big as the sheep's cavity. I don't know, 2 feet long.
 
 [02:18:12] Art Bell:  
-In other words, the tumor was almost taking up the entire inside of the oh okay, so you got this tumor,
+In other words, the tumor was almost-
 
-[02:18:21] Mel Waters:  
-And we could detect, we could see that the tumor had some movement to it.
+[02:18:13] Mel Waters:  
+Looks like a tumor.
+
+[02:18:14] Art Bell:  
+Taking up the entire inside of the-
+
+[02:18:16] Mel Waters:  
+Yeah.
+
+[02:18:16] Art Bell:  
+Oh.
+
+[02:18:17] Mel Waters:  
+Okay, so you got this tumor, and we could detect, we could see that the tumor had some movement to it.
 
 [02:18:27] Art Bell:  
 What?
@@ -3191,10 +3272,10 @@ Oh, I'm so sorry.
 This was a six, you know, like the kind that says you have six months to live, but you know they're just telling you that, you know, that there's, you know, like nothing they can do about it. But it was very fast, fast, fast growing. And one of the reasons I came back here was to see the same doctor because I started feeling a lot better. And my last examination with the doctor finds me cancer-free. I can't explain it.
 
 [02:32:26] Art Bell:  
-Then you could document this, right? Because he had,
+Then you could document this, right? Because-
 
-[02:32:29] Mel Waters:  
-Yes, yes, because they had whatever stuff diagnosing the cancer, and I went back to the doctor, and they could find no evidence of any cancer.
+[02:32:28] Mel Waters:  
+He had- yes, yes, he- because they had whatever stuff diagnosing the cancer, and I went back to the doctor, and they could find no evidence of any cancer.
 
 [02:32:45] Art Bell:  
 Is it your feeling that your proximity to the hole or something about the hole changed this?
@@ -3221,7 +3302,7 @@ Well, that's right. You did,
 And I smelled the ozone from it, and it just the look that it gave me. There was something going on. I didn't. I can't say. Look, I was communing with the seal, and I was, you know, had this conversation with this seal. No, I can't say that. But what I can say is that I had this feeling of such incredible compassion from this seal that ultimately went back into the hole. We just said, you know, that was it.
 
 [02:33:53] Art Bell:  
-And what was the conversation like after all this was over, Mel? Between the Basques and the Native Americans and yourself?
+And what was the conversation like after all this was over, Mel? Between the Basques and the Native Americans and yourself, and-
 
 [02:34:02] Mel Waters:  
 Okay. Well, well. First of all, the Basque that I were with, they were young guys. Okay. And you know, I think before this kind of your kind of shiftless sort of characters, you know, partiers and all that, and they were like just profoundly moved. I mean, they were just had stuff going on in their mind after that, you know they had been to another place, another time, another anything. The reality had been all changed. Now I had the opportunity before I left Nevada to speak right before I left. You know, I went back into civilization and spoke with a Basque elder.
@@ -3248,10 +3329,10 @@ With the one in Nevada.
 Yes.
 
 [02:37:11] Mel Waters:  
-Well, I'm at this point. I don't know what we're going to. You know, I come back. I'm, you know, I'm. I'm overjoyed that I'm cancer free. I felt so good after that experience that I knew something happened to my body. So I was glad to get back and have it confirmed that the doctor said yes. But I do plan to go back. I do plan to study it. I hope to be a better human being about this and not send innocent animals into it or what have you. That to me, I guess I still can't believe that I allowed that to happen, but I did, you know.
+Well, I'm at this point. I don't know what we're going to. You know, I come back. I'm, you know, I'm. I'm overjoyed that I'm cancer free. I felt so good after that experience that I knew something happened to my body. So I was glad to get back and have it confirmed that the doctor said yes. But I do plan to go back. I do plan to study it. I hope to be a better human being about this and not send innocent animals into it or what have you. That to me, I guess I still can't believe that I allowed that to happen, but I did, you know. And-
 
-[02:37:50] Art Bell:  
-And well, I appreciate your telling the story straight out this way. That's the only way to do it.
+[02:37:52] Art Bell:  
+Well, I appreciate your telling the story straight out this way. That's the only way to do it.
 
 [02:37:57] Mel Waters:  
 That's the only way to do it, and you know, I got to tell you, I'm not selling a book.
@@ -3287,10 +3368,10 @@ Well, how closely are you willing to identify the location of this new hole?
 Well,
 
 [02:39:12] Art Bell:  
-Just northern Nevada. Is that as I'm going?
+Just northern Nevada? Is that as-
 
 [02:39:14] Mel Waters:  
-I'm going to put it there. I don't want. I don't want. I don't want the tribal people up there to be overwhelmed by people you know rushing out of Reno to get up there and
+I'm going- I'm going to put it there. I don't want. I don't want. I don't want the tribal people up there to be overwhelmed by people you know rushing out of Reno to get up there and
 
 [02:39:26] Art Bell:  
 Right, which they would.
