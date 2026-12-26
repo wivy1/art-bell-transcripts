@@ -229,22 +229,22 @@ Well, because they didn't think they would be facing.
 Oh come on! Oh come on! You know these aren't idiots. These are Washington insiders.
 
 [00:16:32] Art Bell:  
-Well, wait a minute, Richard. On the one hand, you paint them as idiots. No, the other hand, you tell me they're not idiots.
+Well, wait a minute, Richard. On the one hand, you paint them as idiots.
 
-[00:16:39] Richard C. Hoagland:  
-Well, they're
+[00:16:36] Richard C. Hoagland:  
+No.
+
+[00:16:37] Art Bell:  
+On the other hand, you tell me they're not idiots.
+
+[00:16:37] Richard C. Hoagland:  
+No, I've never said they're idiots. I said they're
 
 [00:16:39] Art Bell:  
-Very,
+Well, in-
 
 [00:16:40] Richard C. Hoagland:  
-Very clever, and they
-
-[00:16:40] Art Bell:  
-Have
-
-[00:16:41] Richard C. Hoagland:  
-Agendas. I've never claimed they're stupid or idiots.
+Very, very clever, and they have hidden agendas. I've never claimed they're stupid or idiots.
 
 [00:16:43] Art Bell:  
 Well, I know, but some of this would seem into the category and realm of stupid to me.
@@ -289,34 +289,31 @@ Pravda.
 Is there Earth-like life on Mars? That's the headline. There probably is. Same headline. The giant ice cluster is another confirmation of hypotheses that Earth-like life existed or even exists now on the planet. This information caused an increase in the talk about the possibility of sending manned exploration expeditions to Mars in the future. Some specialists suppose that NASA plans to perform an expedition of this kind within the nearest 20 years. In fact, regarding today's level of modern technology, the operation could be performed even sooner. Director General of Russia's Aerospace Agency Yuri Koptev says it is possible to organize a mission to Mars within the next two or three years.
 
 [00:19:58] Art Bell:  
-Two or three years. The Russians are
+Two or three years. The Russians are saying-
 
-[00:20:01] Richard C. Hoagland:  
-Saying.
-
-[00:20:01] Unknown Speaker 1:  
-And
+[00:20:00] Richard C. Hoagland:  
+This is Pravda.
 
 [00:20:01] Art Bell:  
-Pravda is the official
+Two or three years.
 
-[00:20:02] Richard C. Hoagland:  
-Mouthpiece of Russia.
+[00:20:01] Richard C. Hoagland:  
+Now Pravda is the official mouthpiece of Russia,
 
 [00:20:03] Art Bell:  
 Yes, I know.
 
 [00:20:04] Richard C. Hoagland:  
-Soviet Union.
+Former Soviet Union.
 
 [00:20:04] Art Bell:  
 All right, Richard. Hold.
 
 [00:20:05] Richard C. Hoagland:  
-I
+It's Putin's mouthpiece.
 
 [00:20:06] Art Bell:  
-Understand. Hold on. I know. I know who it is and who they are. And isn't that next two or three years? The Russians the Mars. Really, I'm Art Bell, and of course, in the nighttime, this is Coast to Coast AM.
+I understand. Hold on. I know. I know who it is and who they are. And isn't that next two or three years? The Russians to Mars. Really, I'm Art Bell, and of course, in the nighttime, this is Coast to Coast AM.
 
 [00:21:03] Art Bell:  
 Well, you've got to admit this is an incredible situation. However, you look at it, with the canceling of this news conference, it is pretty incredible when you consider some of the implications. Maybe we can drive that home in a second. Stay right there. Let's try something very quickly, Richard. I'll help you make your point here. You be a NASA guy for just a second, Richard.
@@ -495,11 +492,8 @@ People want to know where I pull that number from.
 [00:28:02] Art Bell:  
 Where'd you get that number?
 
-[00:28:03] Unknown Speaker 2:  
-Okay.
-
-[00:28:04] Richard C. Hoagland:  
-If in a rocket, you know, the payload to to mass of the rocket is like ten to one,
+[00:28:03] Richard C. Hoagland:  
+Okay. If in a rocket, you know, the payload to to mass of the rocket is like ten to one,
 
 [00:28:09] Art Bell:  
 Right?
@@ -519,7 +513,7 @@ Yeah.
 [00:28:25] Richard C. Hoagland:  
 If you don't have to, if you can refuel at your filling station at the other end of the line,
 
-[00:28:31] Unknown Speaker 3:  
+[00:28:31] Art Bell:  
 Yes.
 
 [00:28:31] Richard C. Hoagland:  
@@ -939,25 +933,25 @@ Worst case scenario.
 Oh, it's many orders of magnitude worse. A couple of orders. I mean, you know, it's going to be, God forbid, it should happen. It would be much worse than Chernobyl. Much worse than anything that's happened. I mean, you can't begin to calculate the impact that this radioactive material would have on the global population. And that's why, by the way, people are so freaked out about nuclear plants now after September 11th.
 
 [00:53:14] Art Bell:  
-Well, I was in. I was talking to Richard C. Hoagland privately before the last hour's program started, and he said maybe Rumsfeld's going over there to tell him, "Don't do it, or we'll blow you both up." I mean, you don't. If I
+Well, I was in. I was talking to Richard C. Hoagland privately before the last hour's program started, and he said maybe Rumsfeld's going over there to tell him, "Don't do it, or we'll blow you both up." I mean, you don't-
 
 [00:53:30] Harvey Wasserman:  
-Was Rumsfeld, I would I would threaten these leaders with individual assassination. I mean, you know, the height of irresponsibility would be.
+If I was Rumsfeld, I would I would threaten these leaders with individual assassination. I mean, you know, the height of irresponsibility would be.
 
 [00:53:38] Art Bell:  
-You would threaten them with individual
+You would threaten them with individual assassination? What do you mean?
 
 [00:53:40] Harvey Wasserman:  
-Assassination. Somebody's got to be. Somebody has got to be made accountable for this stuff. Do
+Somebody's got to be. Somebody has got to be made accountable for this stuff.
 
 [00:53:45] Art Bell:  
-You mean
+Do you mean-
 
 [00:53:46] Harvey Wasserman:  
-Individual? I believe in that.
+Any individual. I believe in that. Any individual.
 
 [00:53:47] Art Bell:  
-Any individual. Whoa, slow down. Are you saying that you would have Rumsfeld actually tell a head of state that he'd be assassinated if he keeps doing this?
+Whoa, slow down. Are you saying that you would have Rumsfeld actually tell a head of state that he'd be assassinated if he keeps doing this?
 
 [00:53:59] Harvey Wasserman:  
 If any any individual, you know, military or political, that launches a nuclear attack, is a has committed a crime against humanity, and they have to they they should be made to stand trial at an international court. They're no better than Osama bin Laden or any other you know terrorist.
@@ -978,13 +972,7 @@ Yeah, right. Well, you know these guys have got somebody has got to be made acco
 Should the United Nations? Why? Why isn't the UN involved right now?
 
 [00:55:08] Harvey Wasserman:  
-That I don't know.
-
-[00:55:09] Art Bell:  
-I
-
-[00:55:09] Harvey Wasserman:  
-Mean, I really it's a mystery to me. But somebody's got to stop it.
+That I don't know. I mean, I really it's a mystery to me. But somebody's got to stop it.
 
 [00:55:13] Art Bell:  
 Because as a world concern, you would think the Security Council would be meeting to decide something in behalf of the rest of the world that would be affected by all this.
@@ -1065,10 +1053,10 @@ Be a terrorist group,
 Right? Are you serious?
 
 [01:03:58] Harvey Wasserman:  
-Well, it would
+Well, it would be a terrorist group.
 
 [01:03:59] Art Bell:  
-Be a terrorist group, but where do you think where do you think it would come from, though?
+Sure it would be a terrorist group, but where do you think where do you think it would come from, though?
 
 [01:04:03] Harvey Wasserman:  
 Well, what good is a nuclear weapon against a terrorist group? That's the point. I mean, it doesn't make any sense. The
@@ -1287,10 +1275,16 @@ Chicago, South Carolina, and Vermont.
 Well, that's still pretty serious.
 
 [01:18:41] Harvey Wasserman:  
-Yes, it could be in the short term, but the grid overall has more than enough. The electric, the national electric grid has more than enough cushion to provide backup power for all areas of the country. Do you
+Yes, it could be in the short term, but the grid overall has more than enough. The electric, the national electric grid has more than enough cushion to provide backup power for all areas of the country
 
 [01:18:55] Art Bell:  
-Believe? Do you believe under the current circumstances, with the nuclear threat, that we have entertained the idea privately in government of shutting down the nuclear reactors?
+Do you believe-
+
+[01:18:56] Harvey Wasserman:  
+That would lose nuclear plants.
+
+[01:18:57] Art Bell:  
+Yeah. Do you believe under the current circumstances, with the nuclear threat, that we have entertained the idea privately in government of shutting down the nuclear reactors?
 
 [01:19:09] Harvey Wasserman:  
 Apparently not. I mean, I don't think the Bush administration has taken that option seriously. I mean, and it really is a travesty because these reactors, not they don't even need terrorist attack. I mean, we just won in Ohio, as you know, Davis-Besse near Toledo that turned up with a six-inch hole in its in its most one of its most important containment mechanisms. So these reactors are obsolete. They're dangerous. They're getting more dangerous, and they are certainly vulnerable to attack. And I would have to say that on a scale of one to ten, what has been done to make these reactors more secure since September 11th is basically about a one. I mean, they have not taken steps anywhere near what needs to be taken to protect these.
@@ -1304,7 +1298,7 @@ No, it's ridiculous. I mean, you could say that the ground security has been som
 [01:20:24] Art Bell:  
 All right, hold hold on, Harvey. All right, Harvey Wasserman's here. He's Greenpeace. He's the senior advisor to you know to Greenpeace. So you've got to say he is Greenpeace. His statement in this first hour was pretty interesting. Assassination of single individuals, but no use of any nuclear weapons. Boy, these are wild times we live in, aren't they? It's the the old Chinese curse at work once again. Actually, it's always at work out there. I'm Art Bell and this is Coast.
 
-[01:21:01] Unknown Speaker 4:  
+[01:21:01] Unknown Speaker 1:  
 Well, you got down about an hour ago.
 
 [01:21:47] Art Bell:  
@@ -1449,13 +1443,13 @@ Nowhere closer to a solution to the nuclear waste problem than we were when we s
 There was a guy who went on the ABC Good Morning America show who was showing how you could technically cause this stuff to decay very quickly, eating it up or something. He had this machine. Remember that?
 
 [01:30:44] Harvey Wasserman:  
-No, I didn't see it. You're
+No, I didn't see it.
 
 [01:30:45] Art Bell:  
-Going to
+You never saw that?
 
 [01:30:46] Harvey Wasserman:  
-Get a lot of that in the next few years, and some maybe one of them will work. But the point is, you don't. You know, if it works, then you you deal deal with the stuff on site. You don't start shipping it all over the place. And and by the way, Nevada may be small, but you got those casinos out there, and you got a ton of money. And I wish these casino owners would get off their duffs and start fighting this nuclear stuff. I know there's some of them are doing it, but well,
+But you're going to get a lot of that in the next few years, and some maybe one of them will work. But the point is, you don't. You know, if it works, then you you deal deal with the stuff on site. You don't start shipping it all over the place. And and by the way, Nevada may be small, but you got those casinos out there, and you got a ton of money. And I wish these casino owners would get off their duffs and start fighting this nuclear stuff. I know there's some of them are doing it, but well,
 
 [01:31:11] Art Bell:  
 We used to have a lot of mafia here. They could have taken care of it, but yeah,
@@ -1500,19 +1494,19 @@ All right. I mean, if all of this is so completely obvious, Harvey. Then why isn
 Because we don't have the kind of financial clout in the wind power business that we do in oil. You know, you got oil. Cheney and Bush, no way has to repeat our oil men, and they take a lot of money from the nuclear power industry and from the coal industry, by the way. And we don't have the clout in the solar power business that we will, but in ten years, I'm in the middle of writing a book now called Trillion Dollar Sun, which is going to, when it's done, will lay out the huge amounts of money, and we'll certainly want to advertise on the Art Bell show that people can make by investing in solar power. This is the growth business of the future. There will be more money invested in solar power, including wind and and fuel cells and hydrogen, in the next 20 years.
 
 [01:36:24] Art Bell:  
-The
+The argument-
 
 [01:36:24] Harvey Wasserman:  
-Art never invested. You know what the rap
+Than was ever invested in oil.
 
 [01:36:26] Art Bell:  
-Against these hydrogen fuel cells is?
+You know what the rap against these hydrogen fuel cells is?
 
 [01:36:28] Harvey Wasserman:  
-What's
+What's that?
 
 [01:36:29] Art Bell:  
-That? And you might want to address it. The rap is that look, a hydrogen fuel cell basically is just a storage device that you still have to obtain the power that you put into it from somewhere.
+And you might want to address it. The rap is that look, a hydrogen fuel cell basically is just a storage device that you still have to obtain the power that you put into it from somewhere.
 
 [01:36:42] Harvey Wasserman:  
 Well, but you get it from solar. You get it from solar, and particularly from wind. I mean, the way you create hydrogen is is you zap water with you know a current.
@@ -1533,16 +1527,16 @@ Well, the oil guys, the oil guys are dinosaurs. I mean, you know, this is going 
 I know, but if you believe that President Bush is an oil guy, then he's moving ahead on the hydrogen front. But I don't think he anticipates filling those things up by wind and solar, Harvey. I think he anticipates filling them up with you know
 
 [01:37:29] Harvey Wasserman:  
-Yeah, but that ain't going to
+Yeah, but that ain't going to-
 
 [01:37:30] Art Bell:  
-Be the
+Conventional energy.
 
 [01:37:32] Harvey Wasserman:  
-Way it goes. You will, you will. What you will be doing is you will have arrays of wind power and arrays of solar cells, photovoltaics, and others that will be producing the hydrogen by separating the the H from the two
+That ain't going to be the way it goes. You will, you will. What you will be doing is you will have arrays of wind power and arrays of solar cells, photovoltaics, and others that will be producing the hydrogen by separating the the H from the two O.
 
 [01:37:46] Art Bell:  
-O. Okay, but that's in Harvey Wasserman's dream world.
+Okay, but that's in Harvey Wasserman's dream world.
 
 [01:37:48] Harvey Wasserman:  
 No, no, no, Art. It's put your money on it. You and I can talk in 10 years, and I will tell you right now that there will be a trillion dollars invested in renewables within the next 20 years.
@@ -1950,16 +1944,16 @@ The human resistance to radiation hasn't improved.
 No problem. See, that's what I was trying to get at at the beginning of the program. I would like to understand the scale that we're talking about here. I know they have relatively dirty bombs, and I know that they have perhaps a hundred or more between them, and so I don't fully understand the scale of truly how serious it would be for somebody say in Chicago or on the West Coast, how potentially serious it would be. Do we really know? No, we don't.
 
 [02:07:14] Caller 1 (Brian):  
-We really don't. We do have data from old testing in the 1950s, which had to had to account for the. Let's see. Well, you know that we all receive a natural background radiation. Of
-
-[02:07:27] Harvey Wasserman:  
-Course,
+We really don't. We do have data from old testing in the 1950s, which had to had to account for the. Let's see. Well, you know that we all receive a natural background radiation dose.
 
 [02:07:27] Art Bell:  
-Yeah,
+Of course, yeah.
 
-[02:07:27] Caller 1 (Brian):  
-Yeah. And anywhere on the planet,
+[02:07:29] Harvey Wasserman:  
+Yeah.
+
+[02:07:29] Caller 1 (Brian):  
+And anywhere on the planet,
 
 [02:07:29] Harvey Wasserman:  
 So-called natural has somehow crept up.

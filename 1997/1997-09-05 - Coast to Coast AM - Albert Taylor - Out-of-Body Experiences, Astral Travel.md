@@ -1301,7 +1301,7 @@ All right, let me ask you a question that'll get you in more trouble.
 All right.
 
 [02:08:26] Art Bell:  
-Is organized religion a barrier, a detriment.
+Is organized religion a barrier, a detriment -
 
 [02:08:37] Albert Taylor:  
 Oh man, Art.

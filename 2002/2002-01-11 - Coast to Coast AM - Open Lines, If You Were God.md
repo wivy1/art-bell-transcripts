@@ -2754,10 +2754,10 @@ To answer your first time caller and more than I don't know what the word is. I 
 Yes.
 
 [02:15:58] Caller 47 (Mike):  
-I think that okay. One caller touched on earlier. What is it called when you can self inseminate? All species can. Like
+I think that okay. One caller touched on earlier. What is it called when you can self inseminate? All species can -
 
 [02:16:11] Art Bell:  
-Like an are you on a cell phone?
+You mean like - like an - are you on a cell phone?
 
 [02:16:15] Caller 47 (Mike):  
 Well, actually, I was trying the first, I was trying the wildcard line on the cell phone and trying the 1-800 number at home. I was trying on both phones.

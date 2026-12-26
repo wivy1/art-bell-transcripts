@@ -2243,10 +2243,10 @@ Yeah. Well, it's not me. My hair starting to turn gray.
 Well, it just came to mind that this week has been something on your show. It's really something.
 
 [03:10:14] Art Bell:  
-Yeah, I know. It's actually worn me down. I appreciate your call, sir. Thank you. Richard Hoagland may be here tomorrow night. He may be here tomorrow night. Depends. He's got news that he's trying to confirm about Egypt. So his presence depends on that confirmation. All right, here comes " P.S. I Love You," and it's a little sugary, I admit. But you know, if you want to give something different for Christmas that really does have an emotional impact, and you know anything at all about the female mind, then you should know this is going to go down very well. " P.S. I Love You" will create a song for her, using her her name and information that only you know about her, sung by professional vocalists with a very lush orchestration in the background. It is a very emotional, very powerful gift, and this is what it sounds like. An exact
+Yeah, I know. It's actually worn me down. I appreciate your call, sir. Thank you. Richard Hoagland may be here tomorrow night. He may be here tomorrow night. Depends. He's got news that he's trying to confirm about Egypt. So his presence depends on that confirmation. All right, here comes " P.S. I Love You," and it's a little sugary, I admit. But you know, if you want to give something different for Christmas that really does have an emotional impact, and you know anything at all about the female mind, then you should know this is going to go down very well. " P.S. I Love You" will create a song for her, using her her name and information that only you know about her, sung by professional vocalists with a very lush orchestration in the background. It is a very emotional, very powerful gift, and this is what it sounds like.
 
 [03:11:49] Art Bell:  
-example of what you can get. Not precise, in other words, it will differ, but it's just $29.95. And you get the cassette and you get the lyric sheet with it. P.S. I love you is the name of the company. The number to call is one eight hundred seven two five S O N G. That's one eight hundred seven two five song S O N G. One eight hundred seven two five S O N G. West of the Rockies, you're on the air. Good morning.
+That is an exact example of what you can get. Not precise, in other words, it will differ, but it's just $29.95. And you get the cassette and you get the lyric sheet with it. P.S. I love you is the name of the company. The number to call is one eight hundred seven two five S O N G. That's one eight hundred seven two five song S O N G. One eight hundred seven two five S O N G. West of the Rockies, you're on the air. Good morning.
 
 [03:12:20] Caller 41 (Vicki):  
 Hi, Art. This is Vicki in Honolulu.
@@ -2699,10 +2699,10 @@ Depends on your definition of what a good time is, I guess.
 Well, hey, you know, things are going to hell, and like, like Anthony Lake is going to be trying to be appointed to the CIA.
 
 [03:34:39] Art Bell:  
-Well, it looks to me like there's a lot standing in the way of that. I
+Well, it looks to me like there's a lot standing in the way of that.
 
 [03:34:42] Caller 53 (Joseph):  
-know. Hopefully, there is, because you know, he was privy to that arms shipment via Croatia.
+I know. Hopefully, there is, because you know, he was privy to that arms shipment via Croatia.
 
 [03:34:48] Art Bell:  
 Oh, he's got look. He's got a lot of skeletons that are going to have to walk out ahead of this nomination. We'll see. First time caller.

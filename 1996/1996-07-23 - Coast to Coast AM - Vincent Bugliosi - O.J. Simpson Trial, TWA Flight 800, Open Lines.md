@@ -409,16 +409,22 @@ Good point.
 Number two, number two, Vannatter already knew that hundreds upon hundreds of reporters and other members of the media had already congregated at Rockingham and Bundy. Their cameras blanketing the premises, picking up for the evening news, all the movements of everyone on the estate. There were helicopters up above filming everything down below. Obviously, planting would have been absolutely impossible. There are many, many other arguments. Now, what if I told you? What if I told you? Listen to this because it's unbelievable. There's no other adjective. That in the eight hours of summation that these two prosecutors gave, neither Clark nor Darden said one single word to try to knock down this core defense argument about Vannatter bringing the vial of blood back to Rockingham. They never once even touched on the issue. I checked the transcript three times. I had my wife check it because it's unbelievable. I said, "There's got to be some attempt to knock this down because it goes to the heart of the defense case." Art, when you get to the point when you don't even open up your mouth and utter one single solitary word on an absolutely critical issue. The question is, how does it get any worse? We're not talking incompetence here. We're talking beyond incompetence. If you didn't show up for work, Art, I wouldn't say that you were incompetent. Incompetence is showing up for work and doing a bad job. Right. Well, what about? Didn't even argue. They're not even showing up for work.
 
 [00:54:22] Art Bell:  
-What about the angle that right? Vannatter carried it out in the end. But a lot of people thought, well, Fuhrman socked away a little bit of it. Remember the sock business and took it over and planted it. That's what. Not the
+What about the angle that right? Vannatter carried it out in the end. But a lot of people thought, well, Fuhrman socked away a little bit of it. Remember the sock business and took it over and planted it. That's what they-
 
 [00:54:34] Vincent Bugliosi:  
-Sock. The glove.
+Well, not the sock, the glove.
 
-[00:54:35] Art Bell:  
-The
+[00:54:36] Art Bell:  
+The-
 
 [00:54:36] Vincent Bugliosi:  
-Glove. Okay. All right. Here now. There were fourteen uniformed officers that arrived at the Bundy murder scene before Fuhrman. Before Fuhrman. Fuhrman arrived there after two o'clock.
+The glove.
+
+[00:54:37] Art Bell:  
+Yeah.
+
+[00:54:37] Vincent Bugliosi:  
+Okay. All right. Here now. There were fourteen uniformed officers that arrived at the Bundy murder scene before Fuhrman. Before Fuhrman. Fuhrman arrived there after two o'clock.
 
 [00:54:45] Art Bell:  
 That's right.
@@ -1947,10 +1953,10 @@ well, they would, but we're not facing that kind of very close to hot war situat
 and then there's also the argument that we're not really, obviously, any better than any other nation, and for us to have the protection of a.
 
 [02:26:13] Art Bell:  
-What do you mean by better
+What do you mean by better than?
 
 [02:26:14] Caller 23:  
-than? Or just we have more discretion in using our nuclear weapons, since we are the only nation to have used nuclear weapons.
+Or just we have more discretion in using our nuclear weapons, since we are the only nation to have used nuclear weapons.
 
 [02:26:23] Art Bell:  
 Yes.
@@ -2124,10 +2130,16 @@ Yeah, and I'm thinking if it was one of our missiles, we also could have had sub
 They're going to want the engines. They're going to want every piece of that airplane they can bring up. I'm beginning to. I'm not sure what the right word is here. Get a little cynical about the way it's going.
 
 [02:37:16] Caller 26:  
-Yeah, because they're saying the satellites didn't see anything of sorts of. You
+Yeah, because they're saying the satellites didn't see anything of sorts of-
 
 [02:37:21] Art Bell:  
-know what I would say so far, sir. Satellites have to be focused. In other words, they can yeah, they can read license plates, but they've got to be looking at something. They don't see everything at once. You've got to point them a certain direction.
+You know what I would say so far, sir?
+
+[02:37:23] Caller 26:  
+Mm-hmm.
+
+[02:37:23] Art Bell:  
+Satellites have to be focused. In other words, they can yeah, they can read license plates, but they've got to be looking at something. They don't see everything at once. You've got to point them a certain direction.
 
 [02:37:33] Caller 26:  
 Field it or have a heat scanner.
@@ -2495,13 +2507,7 @@ I just basically want to know if you've actually heard anything of actually any 
 Well, I would like to answer, but as a 99th degree Mason.
 
 [02:53:57] Caller 29 (Sean):  
-It's
-
-[02:53:57] Art Bell:  
-A
-
-[02:53:57] Caller 29 (Sean):  
-Myth.
+That's a myth.
 
 [02:53:59] Art Bell:  
 What's a myth? A ninety-ninth degree Mason is a myth.

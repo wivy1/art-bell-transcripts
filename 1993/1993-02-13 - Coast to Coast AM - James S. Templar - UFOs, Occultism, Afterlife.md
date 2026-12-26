@@ -2392,19 +2392,19 @@ There's nothing. I know that I'm on the path of right, just like you believe you
 Well, that's the whole point. You see, an objective person has a threshold of evidence which he will consider before he'll draw the conclusion that he's absolutely right. You have no threshold of evidence.
 
 [02:10:17] James S. Templar:  
-I believe in investigating everything, and you believe in investigating nothing.
+I believe in investigating everything, and you believe in investigating nothing, 'cause you have a dogma that you believe in, a dogma that hasn't served this world for two thousand years.
 
-[02:10:18] Caller 44:  
-Read a book called Evidence That Demands a Verdict. World for two thousand years. Read a book that's entitled Evidence That Demands a Verdict, and then you can tell me that my faith is.
+[02:10:21] Caller 44:  
+Wrong. Wrong. Read a book called Evidence That Demands a Verdict. Read a book that's entitled Evidence That Demands a Verdict, and then you can tell me that my faith is -
 
 [02:10:30] James S. Templar:  
 I don't need some biblical nonsense forced down my throat. If you're so attached to yourself,
 
 [02:10:34] Caller 44:  
-No, no, I'm not. I'm not forcing it down to your throat.
+No, no, I'm not. I'm not forcing it down to your throat because I -
 
 [02:10:37] James S. Templar:  
-Because why don't you believe your own thing and change the world in your own day?
+Why don't, why don't you believe your own thing and change the world in your own thing?
 
 [02:10:41] Art Bell:  
 Caller, I've got to hold it there. Thank you very much. Hang tight, Mr. Templar. In fact, you might buckle an extra buckle, and we'll be right back.

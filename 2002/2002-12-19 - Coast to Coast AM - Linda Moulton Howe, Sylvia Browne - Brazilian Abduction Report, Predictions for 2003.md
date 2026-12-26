@@ -743,10 +743,10 @@ An awful lot of people, like yourself, are predicting dire occurrences for the s
 I am, and that's the first time in the history of being in this business six I mean, sixty six years of psychic, but 50 years of predicting. I have never come out with these kind of data.
 
 [01:08:32] Art Bell:  
-I understand. Did you? Did this begin? But how recent? How
+I understand. Did you? Did this begin? But how recent? How recent?
 
 [01:08:37] Sylvia Browne:  
-Recently started? Actually, honestly, before nine eleven, I started getting antsy about everything. I really started, and I thought, oh, come on, you know, don't get caught up in all this hubbub. And then when I began to sit down, I was telling you earlier in the program, sit down and start doing the predictions. I couldn't come up with anything that was that positive.
+It actually started, actually, honestly, before nine eleven, I started getting antsy about everything. I really started, and I thought, oh, come on, you know, don't get caught up in all this hubbub. And then when I began to sit down, I was telling you earlier in the program, sit down and start doing the predictions. I couldn't come up with anything that was that positive.
 
 [01:09:01] Art Bell:  
 I've had others tell me that they've hit blank areas where they just they cannot see anything past a certain area, and you think it could actually be

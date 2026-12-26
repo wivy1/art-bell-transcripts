@@ -76,7 +76,19 @@ Plane was in perfect condition. Plane landed normally.
 Plane landed normally. Well, taxied, stopped, engine stopped.
 
 [00:20:43] Art Bell:  
-And it freaked all those guys out. And then, when they examined him, they found he had a broken neck. He had a broken. Was he cold? Dead cold? Had he been dead for a while? Do you know? Or
+And -
+
+[00:20:43] Caller 1:  
+It was - it freaked all those guys out.
+
+[00:20:45] Art Bell:  
+And then, when they examined him, they found he had a broken neck.
+
+[00:20:49] Caller 1:  
+He had a broken -
+
+[00:20:50] Art Bell:  
+Was he cold? Dead cold? Had he been dead for a while? Do you know? Or -
 
 [00:20:53] Caller 1:  
 I don't know that one.

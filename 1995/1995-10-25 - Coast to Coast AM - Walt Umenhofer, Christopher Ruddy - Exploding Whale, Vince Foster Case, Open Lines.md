@@ -1240,10 +1240,10 @@ Sat in a mansion in D.C. collecting political refugee checks in the United State
 Yeah.
 
 [01:42:07] Caller 12 (Rittmeister Gerhard):  
-I
+Hmm?
 
-[01:42:10] Art Bell:  
-Know. I know. And look, it could be. I'm not saying it isn't. I don't have evidence about that. I don't have what I now have on Vince Foster on this case. I don't have. All I can say is this: I am not a forensic expert. But if you listen to Chris Ruddy, the world's foremost forensic handwriting expert, and the other two, together declared this letter to be a forgery. Now, look here. At this point, with that kind of information, either one of two things is true: either we are an America faced with undeniable, strong evidence that should be pursued. We are an America that will pursue the truth, or we have become an America that will no longer pursue the truth, no longer gives a damn. There's sometimes even on radio, and you wish you could use a stronger word, but you know you shouldn't and can't. Or even if you can at this time in the morning, you shouldn't. I don't know which which America we are, but I do know a bombshell piece of news when I hear it, and what Chris Ruddy just put on the air is bombshell. If we ignore it, then we are the second America. East of the Rockies, you're on the air. Hello. Going once, going twice, gone. West of the Rockies, you're on the air. Good morning.
+[01:42:08] Art Bell:  
+Yeah. I know. I know. And look, it could be. I'm not saying it isn't. I don't have evidence about that. I don't have what I now have on Vince Foster on this case. I don't have. All I can say is this: I am not a forensic expert. But if you listen to Chris Ruddy, the world's foremost forensic handwriting expert, and the other two, together declared this letter to be a forgery. Now, look here. At this point, with that kind of information, either one of two things is true: either we are an America faced with undeniable, strong evidence that should be pursued. We are an America that will pursue the truth, or we have become an America that will no longer pursue the truth, no longer gives a damn. There's sometimes even on radio, and you wish you could use a stronger word, but you know you shouldn't and can't. Or even if you can at this time in the morning, you shouldn't. I don't know which which America we are, but I do know a bombshell piece of news when I hear it, and what Chris Ruddy just put on the air is bombshell. If we ignore it, then we are the second America. East of the Rockies, you're on the air. Hello. Going once, going twice, gone. West of the Rockies, you're on the air. Good morning.
 
 [01:43:50] Caller 13 (Jeff):  
 Hello, Arthur. This is Jeff in California.

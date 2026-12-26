@@ -306,10 +306,10 @@ Which is
 Which is NIDS, N-I-D-S, at A-N-V dot net.
 
 [00:40:47] Art Bell:  
-That's
+That-
 
 [00:40:48] Colm Kelleher:  
-Albert Norman Victor dot net.
+That's Albert Norman Victor dot net.
 
 [00:40:50] Art Bell:  
 NIDS at A-N, as in Nora, V dot net. Well, that's easy.
@@ -1601,13 +1601,13 @@ And he goes extensively into these two planetary alignments: one in 82, and one 
 Actually, wasn't the one in 82 bigger than the one on May 5th of 2000?
 
 [02:26:00] Caller 8 (Bob):  
-No, the one on May fifth is bigger. It's
+No. No, the one on May fifth is bigger.
 
 [02:26:02] Art Bell:  
-bigger. In
+It's bigger, huh?
 
 [02:26:03] Caller 8 (Bob):  
-82, nothing happened.
+In 82, nothing happened.
 
 [02:26:06] Art Bell:  
 What? And frankly, scientists are saying on May fifth, nothing is going to happen.

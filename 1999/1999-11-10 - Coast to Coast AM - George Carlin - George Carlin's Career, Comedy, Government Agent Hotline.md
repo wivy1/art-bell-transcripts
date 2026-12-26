@@ -1785,7 +1785,7 @@ So you can imagine how I feel about you.
 [02:13:43] George Carlin:  
 Oh wow, yeah, it's very very true. I mean, this culture has degraded all of us to some degree or another, and all you can try to do is to cling to some little portions of yourself, and I mean self with almost like with a capital S that are important and that define you, and let the rest just fly. That's why I take pleasure in the disasters and in the troubles. And let me say something about this about the millennium thing, the Y2K, and what you spoke so so directly to before. I think it's kind of wonderful that the arrogance of this species is what will bring it down. If it goes as badly as you say, and if it really sends us back several decades or centuries or whatever to some level of barbarism, I think it's kind of interesting and ironic and poetic and literary that the fact that we have this admiration for triple zero, for round numbers and for a false calculation to start with. Never mind that we're a year off because people are so ignorant that they think the millennium begins with the two and not ends with the zero.
 
-[02:15:00] Unknown Speaker 1:  
+[02:15:00] Art Bell:  
 Right.
 
 [02:15:00] George Carlin:  
@@ -2416,13 +2416,16 @@ In the general media, is that ever going to change? In our lifetimes, maybe that
 Well, there is erosion. I mean, Newsweek would not have even put that much in there ten years ago, or certainly twenty years ago. So there's a certain erosion that takes place. But no, I can tell you a ten-letter and a twelve-letter one that they'll never print, unless it's a magazine with a smaller circulation that doesn't depend so much on mass advertising. It all has to do with money, the buck, money, money, money. Yeah, not offending a buyer.
 
 [02:46:15] Art Bell:  
-Well, you're very good at behaving yourself, aren't you? In other words, you can either be George, the HBO George, or the record album George, or you can be the George under control. Even doing stuff for kids, you do some stuff.
+Well, you're very good at behaving yourself, aren't you? In other words, you can either be George, the HBO George, or the record album George, or you can be the George under control.
 
-[02:46:29] Unknown Speaker 2:  
-No,
+[02:46:27] George Carlin:  
+Yeah.
+
+[02:46:28] Art Bell:  
+Even doing stuff for kids. You do some stuff for kids, don't you?
 
 [02:46:29] George Carlin:  
-I did a show on H-I'm sorry, on PBS. I did 45 episodes. I followed. I took the place of Ringo Starr. In that respect, I'm kind of the anti-Pete Best. A very inside rock joke. I'm the anti-Pete Best, but I played a character called Mr. Conductor, and it was a sweet, sweet, well-produced and well-written children's show. It was not a kind of a garbage show, and I took a lot of pride in that. I did it because it gave me a chance to act a little in in a manner where other people might not see that side of me, you know. This thing I do is all about self-expression, you know, kind of like exposing yourself to people and showing who you are. And this gave me a chance to show that I have another side, that I have another quality to me that perhaps they didn't they didn't think about.
+No, I did a show on H - I'm sorry, on PBS. I did 45 episodes. I followed - I took the place of Ringo Starr. In that respect, I'm kind of the anti-Pete Best. A very inside rock joke. I'm the anti-Pete Best, but I played a character called Mr. Conductor, and it was a sweet, sweet, well-produced and well-written children's show. It was not a kind of a garbage show, and I took a lot of pride in that. I did it because it gave me a chance to act a little in in a manner where other people might not see that side of me, you know. This thing I do is all about self-expression, you know, kind of like exposing yourself to people and showing who you are. And this gave me a chance to show that I have another side, that I have another quality to me that perhaps they didn't they didn't think about.
 
 [02:47:20] Art Bell:  
 Oh, you obviously do.

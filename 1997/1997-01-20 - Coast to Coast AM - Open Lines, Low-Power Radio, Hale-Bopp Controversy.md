@@ -3181,10 +3181,10 @@ But they are both basically one voice, almost they're the same.
 That's fair to say, but it was two people, both of whom claimed to have talked to this top ten university astronomer.
 
 [02:39:17] Caller 46:  
-I'm just wondering, do you feel any responsibility for that, or if your stories in the future, your
+I'm just wondering, do you feel any responsibility for that, or if your stories in the future, your parents?
 
 [02:39:25] Art Bell:  
-Parents? No, and if the question is, would I put on a similar claim, for example, based on similar evidence? The answer is yes, I would.
+No, and if the question is, would I put on a similar claim, for example, based on similar evidence? The answer is yes, I would.
 
 [02:39:34] Caller 46:  
 You would? I mean, without-

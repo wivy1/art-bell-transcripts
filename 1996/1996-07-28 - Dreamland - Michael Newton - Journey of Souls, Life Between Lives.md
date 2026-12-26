@@ -628,16 +628,16 @@ Yes, it does.
 And people have very different tolerances for that. They do. All right. Wildcard line, you're on the air with Dr. Michael Newton. Good evening.
 
 [00:59:06] Caller 2:  
-Good evening. Good evening, Dr. Newton. Good evening. Calling from Missouri. I always have a problem with the notion of victims really sort of condemning themselves to be victims. You use example of concentration camps. I didn't quite understand that because it seems like then everything was right that they were those things should have happened and they needed to happen for karmic reasons. I have a real problem.
+Good evening. Good evening, Dr. Newton.
+
+[00:59:09] Michael Newton:  
+Good evening.
+
+[00:59:10] Caller 2:  
+Calling from Missouri. I always have a problem with the notion of victims really sort of condemning themselves to be victims. You use example of concentration camps. I didn't quite understand that because it seems like then everything was right that they were those things should have happened and they needed to happen for karmic reasons. I have a real problem.
 
 [00:59:40] Michael Newton:  
-Have a real
-
-[00:59:40] Caller 2:  
-Problem with
-
-[00:59:41] Michael Newton:  
-That.
+Have a real problem with that.
 
 [00:59:41] Caller 2:  
 Yes.
@@ -774,11 +774,20 @@ That is a good question.
 [01:06:19] Michael Newton:  
 Well, let me just answer that very quickly. Yeah. What you need to do is write me in care of the publisher, and that address is in the first couple of pages of the book. And you must always include a self-addressed stamped envelope because I'm just overcome by mail. I can't tell you the hundreds of letters I get every week. and to be honest with you, I've been reduced to sending out form letters, in many cases because I just can't keep up with it. But they handle my mail for me. The address is in there. Just make sure you include a self-addressed stamped envelope, and I'll do my best to get back to you.
 
+[01:06:51] Art Bell:  
+All right.
+
 [01:06:51] Caller 4:  
-Thank you. And the other part is, what happens to the soul of the baby when the mother has an
+Thank you. And the other part is, what happens to the soul of the baby when the mother has an abortion?
 
 [01:06:58] Art Bell:  
-Abortion? Oh, I guess it would depend on what term the abortion, based on what you said earlier.
+Oh, I guess it would depend at what term the abortion,
+
+[01:07:03] Michael Newton:  
+That's right.
+
+[01:07:03] Art Bell:  
+Based on what you said earlier.
 
 [01:07:04] Michael Newton:  
 Yeah, we've covered that question, and I've already answered answered it. I think in terms of when the soul joins the body of the baby, and I just wanted to say, and I'll repeat myself here, that it is known in advance whether this child is going to live or not. Okay, and so the decision as to whether a soul will be assigned to that child is made on that premise.

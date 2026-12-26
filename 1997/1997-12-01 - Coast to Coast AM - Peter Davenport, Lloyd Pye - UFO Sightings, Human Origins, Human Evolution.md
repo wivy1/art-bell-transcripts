@@ -404,7 +404,7 @@ Good morning. How you doing, Art?
 Okay.
 
 [00:39:02] Caller 5 (Tony):  
-You know, I was listening to Peter Davenport a second ago. I didn't catch the top of the program, but did he mention? Because I saw something out in the jacuzzi last night, about three forty-eight in the morning. It was about fourteen gray circular discs moving at a.
+You know, I was listening to Peter Davenport a second ago. I didn't catch the top of the program, but did he mention? Because I saw something out in the jacuzzi last night, about 3:48 in the morning. It was about fourteen gray circular discs moving at a.
 
 [00:39:18] Art Bell:  
 All right. Well, you need to call Peter Davenport.
