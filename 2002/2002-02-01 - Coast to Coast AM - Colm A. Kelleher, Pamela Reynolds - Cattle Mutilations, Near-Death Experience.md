@@ -524,13 +524,13 @@ CAT scan, okay. He did a CAT scan. He got the results, and he sat you down and h
 Well, really, he didn't sit me down. He ordered me back into the office, and when I returned to his office, it was virtually vacated, but for him and a couple of the nurses I'd also grown up with.
 
 [00:50:52] Art Bell (recording):  
-And
+Ah.
 
 [00:50:52] Pamela Reynolds (recording):  
-He hugged me first, and had a lot of trouble talking.
+And he hugged me first, and had a lot of trouble talking.
 
 [00:50:57] Art Bell (recording):  
-Well, you've got a good doctor.
+Boy, you've got a good doctor.
 
 [00:50:58] Pamela Reynolds (recording):  
 Oh, I had a fabulous physician. Still do. He's a wonderful man.
@@ -776,13 +776,13 @@ And did what? Made a call?
 Yes, we immediately contacted Barrow Institute and sent our records out. And I was found to be an extremely good candidate for the surgery because, in every other way, I was perfectly healthy and very strong. So.
 
 [00:57:34] Art Bell (recording):  
-And young?
+And young? Yes.
 
-[00:57:35] Pamela Reynolds (recording):  
-Yes, yeah.
+[00:57:36] Pamela Reynolds (recording):  
+Right.
 
 [00:57:36] Art Bell (recording):  
-I would think you would be a very good candidate.
+Yeah, I would think you would be a very good candidate.
 
 [00:57:39] Pamela Reynolds (recording):  
 Right.
@@ -938,7 +938,7 @@ I guess if you're going to do something like this, you'd like to be with the one
 Absolutely.
 
 [01:01:35] Art Bell (recording):  
-That would be good, yes.
+That would be good, yes. Mm-hmm.
 
 [01:01:36] Pamela Reynolds (recording):  
 And imagine the nerve, the sheer nerve it would take to put a body through that process. Every time he does it, he lays himself on the line 100%.
@@ -1178,16 +1178,22 @@ So they were going they were attempting then to get in to remove all of your blo
 Exactly.
 
 [01:12:44] Art Bell (recording):  
-That's how they
+Ay-yi-yi.
 
 [01:12:44] Pamela Reynolds (recording):  
-Drain the blood, and it went into a holding tank, and
+That's how they drain the blood.
+
+[01:12:46] Art Bell (recording):  
+Uh-huh.
+
+[01:12:46] Pamela Reynolds (recording):  
+And it went into a holding tank, and
 
 [01:12:49] Art Bell (recording):  
-Your blood went into a holding tank, right?
+Your blood went into a holding tank?
 
-[01:12:53] Pamela Reynolds (recording):  
-Went into a holding tank until they reintroduce it into the body after the clipping of the aneurysm.
+[01:12:51] Pamela Reynolds (recording):  
+Right. Went into a holding tank until they reintroduce it into the body after the clipping of the aneurysm.
 
 [01:12:59] Art Bell (recording):  
 I take it they don't- do they drain your blood before they cool you down?
@@ -1220,7 +1226,13 @@ Well, here's a strange question for you: How can they drain your blood without y
 I don't know. I really don't know, and I could be confused about it.
 
 [01:13:46] Art Bell (recording):  
-No, not necessarily, because I think that you know, in mortuaries, I don't want to get too morbid, but they drain the blood there without the heart pumping. So obviously, there must be a way to do it. I'm not a medical expert, so there must be a way to do it. So they cool you off, and then they drain all your blood, and this is stored in a blood vat.
+No, not necessarily, because I think that you know, in mortuaries, I don't want to get too morbid, but they drain the blood there without the heart pumping. So obviously, there must be a way to do it. I'm not a medical expert, so there must be a way to do it. So they cool you off, and then they drain all your blood,
+
+[01:14:01] Pamela Reynolds (recording):  
+Mm-hmm.
+
+[01:14:01] Art Bell (recording):  
+And this is stored in a blood vat.
 
 [01:14:02] Pamela Reynolds (recording):  
 Right.
@@ -1256,7 +1268,25 @@ Pam, just one quick break-in question.
 Okay.
 
 [01:15:16] Art Bell (recording):  
-This I really want to understand. When you were seeing all of these things, and obviously you saw a great deal of detail, maybe too much. Thank you. Amen. Did you feel conscious in the way that you feel conscious right now? Was it the same kind of consciousness or a greater consciousness? Or
+This I really want to understand. When you were seeing all of these things,
+
+[01:15:21] Pamela Reynolds (recording):  
+Mm-hmm.
+
+[01:15:21] Art Bell (recording):  
+And obviously you saw a great deal of detail,
+
+[01:15:24] Pamela Reynolds (recording):  
+Right.
+
+[01:15:24] Art Bell (recording):  
+Maybe too much, thank you.
+
+[01:15:26] Pamela Reynolds (recording):  
+Amen.
+
+[01:15:27] Art Bell (recording):  
+Did you feel conscious in the way that you feel conscious right now? Was it the same kind of consciousness or a greater consciousness? Or
 
 [01:15:36] Pamela Reynolds (recording):  
 Yes, it was a heightened consciousness. Art, it was very heightened. I have never experienced anything before or since like that. It was absolute, total, and complete focus. My eyesight was more clear. My hearing was more acute. I was just
@@ -1466,13 +1496,19 @@ Right.
 I didn't know about the blood thing, or didn't I? I probably knew, but didn't understand it. I didn't know how completely I would be dead, but yes, I did have some warning, and I, when it happened to me, I was not surprised. I didn't expect it, but I was not surprised. It seemed as natural to me as waking up in the morning.
 
 [01:23:11] Art Bell (recording):  
-So after the relatives, or with them, after chatting with them, some voice or something imparted to you in what way? That listen, you can't really go any further, right? Or you shouldn't go any further. Which was it?
+So after the relatives, or with them, after chatting with them, some voice or something imparted to you in what way? That listen, you can't really go any further,
+
+[01:23:23] Pamela Reynolds (recording):  
+Right.
+
+[01:23:24] Art Bell (recording):  
+Or you shouldn't go any further. Which was it?
 
 [01:23:27] Pamela Reynolds (recording):  
-Right. Well, I was not allowed to. It was I can't. I was not given a decision, an opportunity to make a decision. That decision apparently had been made before I laid on that table. And I don't feel like it was a decision that was made for me. Even though, to be honest, once I got there, I changed my mind. I really had no desire to
+Right. Well, I was not allowed to. It was I can't. I was not given a decision, an opportunity to make a decision. That decision apparently had been made before I laid on that table. And I don't feel like it was a decision that was made for me. Even though, to be honest, once I got there, I changed my mind. I really had no desire
 
 [01:23:49] Art Bell (recording):  
-Go back.
+To go back?
 
 [01:23:50] Pamela Reynolds (recording):  
 To- well, I wanted to come back and rear my children and live my life. But at the end of the experience, when I saw the body, it-needless to say-it terrified me. I did not want to get in it. I knew it was going to hurt, and I had no interest in doing it at all whatsoever.
@@ -1526,7 +1562,13 @@ Does he?
 He's oh yes, he's a, you know, he runs a research center, and he's he once told me that we are in our infancy in our understanding of the brain and what it can do. And recounting that kind of evidence so quickly after surgery and having no way of knowing those details.
 
 [01:26:06] Art Bell (recording):  
-Right, not having talked to nurses who were there, surgical techs, or whatever.
+Right, not having talked to nurses who were there,
+
+[01:26:09] Pamela Reynolds (recording):  
+Right.
+
+[01:26:10] Art Bell (recording):  
+Or surgical techs, or whatever.
 
 [01:26:11] Pamela Reynolds (recording):  
 Right. He's certainly, although it doesn't correspond with what he knows about the brain, I believe he said on one of the Discovery Channel programs. He certainly is not all knowing enough to say it didn't happen, and it is quite unusual that those kinds of details in that grade of number would be so forthcoming so quickly after the process.
@@ -1775,10 +1817,22 @@ Yes. They came for me to retrieve me and take care of me and make sure that I ma
 Wow, this would indicate a soul has great value indeed.
 
 [01:42:01] Pamela Reynolds (recording):  
-Exactly, and it was also communicated to me that even though I didn't see them and talk with them on a daily basis, that they were able to come here and be with us. So I mean, for a while, I was a little nervous about getting in the shower.
+Exactly, and it was also communicated to me that even though I didn't see them and talk with them on a daily basis, that they were able to come here and be with us.
+
+[01:42:12] Art Bell (recording):  
+Hmm.
+
+[01:42:12] Pamela Reynolds (recording):  
+So I mean, for a while, I was a little nervous about getting in the shower. You know.
 
 [01:42:16] Art Bell (recording):  
-You know, in other words, a number of them told you they visit Earth.
+They- in other words, a number of them told you they visit
+
+[01:42:22] Pamela Reynolds (recording):  
+Yes.
+
+[01:42:22] Art Bell (recording):  
+Earth?
 
 [01:42:23] Pamela Reynolds (recording):  
 Yes, that they were with us. That they were with me.
@@ -1850,16 +1904,10 @@ So then, your attitude about dying since that experience obviously is, "Oh, well
 Oh, absolutely. It's not even "Oh, well." It's "Oh, good."
 
 [01:44:38] Art Bell (recording):  
-Oh, good.
+Oh, good?
 
 [01:44:39] Pamela Reynolds (recording):  
-Uh-huh.
-
-[01:44:40] Art Bell (recording):  
-I'm ready.
-
-[01:44:42] Pamela Reynolds (recording):  
-Call me home.
+Uh-huh. I'm ready. Call me home.
 
 [01:44:44] Art Bell (recording):  
 Has it changed the way you live your life since?
@@ -1874,10 +1922,22 @@ Oh.
 I'm pretty isolated. I'm very sensitive, highly intuitive.
 
 [01:45:00] Art Bell (recording):  
-Oh yes. Yeah. That's another thing that's happened to a lot of people who have done nearly what you have done, and that is that they have a heightened sense of psychic ability.
+Oh yes.
+
+[01:45:02] Pamela Reynolds (recording):  
+Yeah.
+
+[01:45:02] Art Bell (recording):  
+That's another thing that's happened to a lot of people who have done nearly what you have done, and that is that they have a heightened sense of psychic ability.
 
 [01:45:15] Pamela Reynolds (recording):  
-Although I don't like the word psychic, yes, I can certainly understand why it would be referred to as that-
+Although I don't like the word psychic,
+
+[01:45:17] Art Bell (recording):  
+Yes.
+
+[01:45:18] Pamela Reynolds (recording):  
+I can certainly understand why it would be referred to as that-
 
 [01:45:22] Art Bell (recording):  
 A heightened intuitiveness. How about that?
@@ -1985,10 +2045,10 @@ And I literally had the sensation of being fed and nurtured. And again, there co
 Oh my!
 
 [01:52:41] Pamela Reynolds (recording):  
-And how we couldn't.
+And how we couldn't, and-
 
 [01:52:42] Art Bell (recording):  
-And okay, tell us as much of that as you're able, if you would please, because this again is so typical of what others have experienced.
+Okay, tell us as much of that as you're able, if you would please, because this again is so typical of what others have experienced.
 
 [01:52:51] Pamela Reynolds (recording):  
 Yes, I saw what a lot of people, other people see, vast earth changes. I see a consciousness change, and I think that's going to happen around 2012.
@@ -2039,16 +2099,22 @@ It's just not like that.
 You say you saw Earth changes. How specific?
 
 [01:54:33] Pamela Reynolds (recording):  
-I'm thinking something like polar shifts. I'm thinking water where there was none. Ah. I'm thinking volcanoes and earthquakes, and of course we've had a lot of that going on already.
+I'm thinking something like polar shifts. I'm thinking water where there was none.
+
+[01:54:40] Art Bell (recording):  
+Ah.
+
+[01:54:41] Pamela Reynolds (recording):  
+I'm thinking volcanoes and earthquakes, and of course we've had a lot of that going on already.
 
 [01:54:49] Art Bell (recording):  
 Oh yes, we have.
 
 [01:54:50] Pamela Reynolds (recording):  
-And it, and
+And it-
 
 [01:54:52] Art Bell (recording):  
-There's also, Pam, you know, there's mounting evidence now that what we had previously thought about what happened here on Earth in man's history is all wrong.
+And there's also, Pam, you know, there's mounting evidence now that what we had previously thought about what happened here on Earth in man's history is all wrong.
 
 [01:55:05] Pamela Reynolds (recording):  
 Well, you're right because we're much older and we have been more civilized for a longer time than is in recorded history.
@@ -2075,7 +2141,13 @@ I see that happening, but I don't see it happening globally. I think that we've 
 In this great download of information that occurred to you, was there anything with regard to what's happening in the world, the environment of the world itself?
 
 [01:57:16] Pamela Reynolds (recording):  
-Yes, in terms of, like for instance, the war in the Middle East. Yes, that was something that I shared, as a matter of fact, with a very dear friend of mine shortly after the process.
+Yes, in terms of, like for instance, the war in the Middle East?
+
+[01:57:22] Art Bell (recording):  
+Oh, God.
+
+[01:57:22] Pamela Reynolds (recording):  
+Yes, that was something that I shared, as a matter of fact, with a very dear friend of mine shortly after the process.
 
 [01:57:29] Art Bell (recording):  
 Oh my!
@@ -2204,10 +2276,10 @@ Do you remember whether the movement you saw in the operating room and around yo
 Yes.
 
 [02:02:40] Art Bell (recording):  
-They were.
+They were?
 
 [02:02:41] Pamela Reynolds (recording):  
-It didn't go into hyper speed until I was out of the body and into the light, or in through the tunnel close to the light, and then everything seemed to be in.
+Mm-hmm. It didn't go into hyper speed until I was out of the body and into the light, or in through the tunnel close to the light, and then everything seemed to be in.
 
 [02:02:52] Art Bell (recording):  
 Now you had not mentioned a tunnel before. You mentioned a light.
@@ -2318,13 +2390,13 @@ You know, somebody, you name it. Somebody might say, "Well, look, you had this e
 Precisely.
 
 [02:07:19] Art Bell (recording):  
-So that even
+So that even-
 
 [02:07:19] Pamela Reynolds (recording):  
-Also, the timing of the conversation that I heard was precise.
+And also, the timing of the conversation that I heard was precise.
 
 [02:07:23] Art Bell (recording):  
-Was precise.
+Yes. Was precise.
 
 [02:07:26] Pamela Reynolds (recording):  
 Precise with the exiting of the body and the visual. I'm told that they normally do not have to defibrillate patients.
@@ -2434,7 +2506,7 @@ Oh yeah, I've been there.
 [02:16:43] Caller 1 (Joanne) (recording):  
 And I have found three people, so that's why I ask. And I don't know if you have anyone who is alive that you could ask that question of. If when you were a child, perhaps that might have happened to you. But I know three people who have had either aneurysms or one was cancer, in which they did live through it. But they had all the thing in common that they had had the wind knocked out of them, which means they set a negative thought up in their mind, which said, "I'm going to die if I do not get my breath back." And those literal words were like an energy that was set up there. That's what I'm postulating. I'm going to die if I don't get my breath back, and then it takes many years before it manifests with these people. It took around you know twenty some odd years before it manifested, and so anyway, that was the question. And then I had a so you know it'd be really interesting if you could find from a sister, a brother, or anyone else that was living if they know if that ever happened to you.
 
-[02:17:46] Art Bell (recording):  
+[02:17:46] Pamela Reynolds (recording):  
 Right.
 
 [02:17:47] Caller 1 (Joanne) (recording):  
@@ -2450,25 +2522,49 @@ I think she went to what you know. We say that she went some. We don't. We call 
 No, no. It's listen. We'll cut it off there, but it's a very good point. In other words, we tromping around Earth doing whatever we do every day, we think of this as reality, but the sense that I got from listening to you, Pam, was that there was a much greater reality, a much heightened sense of consciousness and reality where you were than here.
 
 [02:18:57] Pamela Reynolds (recording):  
-Precisely. A lot. It's a lot more increased.
+Precisely.
+
+[02:18:59] Art Bell (recording):  
+So-
+
+[02:18:59] Pamela Reynolds (recording):  
+A lot. It's a lot more increased.
 
 [02:19:03] Art Bell (recording):  
-But
+But you-
 
 [02:19:03] Pamela Reynolds (recording):  
-I got the feeling coming back into the body and being there a day or two that 99% of the people around me were asleep, and the rest of us were in a profound state of shock from what we were seeing. People sort of just like slumber.
+And I got the feeling coming back into the body and being there a day or two that 99% of the people around me were asleep, and the rest of us were in a profound state of shock from what we were seeing.
+
+[02:19:19] Art Bell (recording):  
+People sort of just-
+
+[02:19:19] Pamela Reynolds (recording):  
+It really is more like slumber. It's like-
 
 [02:19:21] Art Bell (recording):  
-People sort of like walking around like robots in a
+People sort of like walking around like robots-
 
 [02:19:24] Pamela Reynolds (recording):  
-Dream.
+In a dream.
 
 [02:19:24] Art Bell (recording):  
-In a dream, not all that conscious.
+In a dream,
+
+[02:19:25] Pamela Reynolds (recording):  
+Mm-hmm.
+
+[02:19:25] Art Bell (recording):  
+Not all that conscious.
 
 [02:19:27] Pamela Reynolds (recording):  
-Right, and I think perhaps that's what Joanne is trying to say-that this is the dream, and the real reality happens somewhere else. And I would concur with that.
+Right, and I think perhaps that's what Joanne is trying to say, that
+
+[02:19:31] Art Bell (recording):  
+Yes.
+
+[02:19:32] Pamela Reynolds (recording):  
+This is the dream, and the real reality happens somewhere else. And I would concur with that.
 
 [02:19:38] Art Bell (recording):  
 You know that kind of makes sense, though. If it is a better place, then there is a heightened sense of consciousness of everything, which is a joyful experience.
@@ -2510,19 +2606,13 @@ Yes. Hi, Art. How are you?
 Okay, sir.
 
 [02:20:48] Caller 2 (Adam) (recording):  
-Hello to you, Pam, too. My name is Adam calling from L.A.
-
-[02:20:52] Art Bell (recording):  
-Yeah.
-
-[02:20:52] Caller 2 (Adam) (recording):  
-What struck me the most about what she said was the downloading of information.
+Hello to you, Pam, too. My name is Adam calling from L.A. Yeah. What struck me the most about what she said was the downloading of information.
 
 [02:20:56] Art Bell (recording):  
 Yes.
 
 [02:20:57] Caller 2 (Adam) (recording):  
-And how? I mean, I've been listening to your show now couple weeks. I'm brand new, but I heard the Sean David Morton show.
+And how? I mean, I've been listening to your show now couple weeks, so I'm brand new, but I heard the Sean David Morton show.
 
 [02:21:04] Art Bell (recording):  
 Yes,
@@ -2749,11 +2839,32 @@ I'm sitting here trying to decide how to knock holes in it, but you know, she wa
 [02:30:03] Caller 4 (Kathy) (recording):  
 Did you, Pam? Did you discuss any of this soul business or what you actually were when you were out of the body with your doctor?
 
+[02:30:10] Art Bell (recording):  
+Hmm.
+
 [02:30:10] Pamela Reynolds (recording):  
-Not at great length. I was to tell you the truth. I treated it with a great deal of humor, assuming that everyone did that, and of course he knew all about it. Oh, he did. Well, I thought he did, but apparently, this was a very unusual case, and he, of course, at a time when my body was in such a state of shock, and that terrible shock had gone on, he was real interested in saving my life, so he didn't spend a lot of time discussing the fine points.
+Not at great length. I was to tell you the truth. I treated it with a great deal of humor,
+
+[02:30:16] Caller 4 (Kathy) (recording):  
+Uh-huh.
+
+[02:30:16] Pamela Reynolds (recording):  
+Assuming that everyone did that, and of course he knew all about it.
+
+[02:30:21] Caller 4 (Kathy) (recording):  
+Oh, he did?
+
+[02:30:23] Pamela Reynolds (recording):  
+Well, I thought he did, but apparently, this was a very unusual case, and he, of course, at a time when my body was in such a state of shock, and that terrible shock had gone on, he was real interested in saving my life, so he didn't spend a lot of time discussing the fine points with me.
 
 [02:30:43] Art Bell (recording):  
-But Pam, when you told him what you told him, and you said you told him almost immediately afterwards, right? Did you have the sense that even though an eyebrow went up, you said, did you have the sense that he'd heard some of these stories, before?
+But Pam, but Pam, when you told him what you told him, and you said you told him almost immediately afterwards,
+
+[02:30:50] Pamela Reynolds (recording):  
+Right.
+
+[02:30:51] Art Bell (recording):  
+Did you have the sense that even though an eyebrow went up, you said, did you have the sense that he'd heard some of these stories, before?
 
 [02:31:00] Pamela Reynolds (recording):  
 I didn't get the sense that he hadn't. I got the sense that he believed me totally and completely.
@@ -2927,7 +3038,19 @@ That'd be good.
 Mm-hmm. Or maybe "Death Experience."
 
 [02:39:46] Art Bell (recording):  
-Yeah, you want to. You probably want a title that pretty much says what happened to you somehow or another. You know, as best you can come up with it. I'm sure you'll get lots of suggestions for titles. But we'll get. You say it's `pamreynolds.com`.
+Yeah, you want to. You probably want a title that pretty much says what happened to you
+
+[02:39:53] Pamela Reynolds (recording):  
+Right.
+
+[02:39:53] Art Bell (recording):  
+Somehow or another.
+
+[02:39:54] Pamela Reynolds (recording):  
+Right.
+
+[02:39:54] Art Bell (recording):  
+You know, as best you can come up with it. I'm sure you'll get lots of suggestions for titles. But we'll get. You say it's `pamreynolds.com`.
 
 [02:40:01] Pamela Reynolds (recording):  
 Mm-hmm.
@@ -2983,8 +3106,17 @@ Yeah, the work not being done. I have two sons serving in the military right now
 [02:42:31] Art Bell (recording):  
 Oh boy!
 
+[02:42:32] Pamela Reynolds (recording):  
+Oh.
+
 [02:42:32] Caller 5 (Stephanie) (recording):  
-In his temporal lobe, and they did brain surgery. They got it, and he wanted to serve, and he left me last a year ago in October.
+In his temporal lobe,
+
+[02:42:34] Pamela Reynolds (recording):  
+Mm.
+
+[02:42:34] Caller 5 (Stephanie) (recording):  
+And they did brain surgery. They got it, and he wanted to serve, and he left me last a year ago in October.
 
 [02:42:45] Art Bell (recording):  
 Well, that's a remarkable story. We're talking to an awful lot of lucky people tonight. Most people who end up with brain cancer or an embolism, like I'm looking at right now on the screen, ay, ay, ay. They don't make it. So we have to depend on so few like you, Pam, who have been there and have been back. I've always been interested, fascinated with near death experiences, but yours goes way beyond. And there's almost no way to deny the obvious.
@@ -3017,10 +3149,10 @@ So the soul might be like a Netscape plug-in.
 There you go. That's a very good analogy.
 
 [02:45:34] Art Bell (recording):  
-Well, I don't know about that. East of the Rockies, you're on the air with Pam.
+Well, I don't know about that. East of the Rockies, you're on the air with Pam. Hi.
 
-[02:45:37] Caller 6 (recording):  
-Hi, Pam.
+[02:45:39] Caller 6 (recording):  
+Pam?
 
 [02:45:39] Art Bell (recording):  
 Yes.
@@ -3038,7 +3170,13 @@ Pam, I'd like to ask a question, if possible, you say you were out for the opera
 I spoke immediately.
 
 [02:46:01] Caller 6 (recording):  
-Immediately? Did the doctor?
+Immediately?
+
+[02:46:02] Pamela Reynolds (recording):  
+Mm-hmm.
+
+[02:46:03] Caller 6 (recording):  
+Did the doctor-
 
 [02:46:03] Pamela Reynolds (recording):  
 I woke up speaking.
