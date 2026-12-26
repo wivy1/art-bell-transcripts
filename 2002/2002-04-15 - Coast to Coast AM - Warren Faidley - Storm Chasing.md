@@ -1220,7 +1220,13 @@ Well, I don't. I don't really think there should be, but there are people who ha
 But there is a good old boy aspect to it. People just out there let's go see the tornado, honey.
 
 [01:20:22] Warren Faidley:  
-Yeah, and you know you've got your locals now, and the weather stations in Tornado Alley do such a wonderful job now of covering. I mean, they're on live when there's a storm. Yes. Listeners who have never been in the plains would be amazed. I mean, it's continuous live coverage with a radar that shows you right where the storm is. Well, a lot of people see that now and they get in the car and they tear after the tornado. So you've not only got the chasers from other areas, you've got the local people going out to take a look.
+Yeah, and you know you've got your locals now, and the weather stations in Tornado Alley do such a wonderful job now of covering. I mean, they're on live when there's a storm.
+
+[01:20:33] Art Bell:  
+Yes.
+
+[01:20:33] Warren Faidley:  
+Listeners who have never been in the plains would be amazed. I mean, it's continuous live coverage with a radar that shows you right where the storm is. Well, a lot of people see that now and they get in the car and they tear after the tornado. So you've not only got the chasers from other areas, you've got the local people going out to take a look.
 
 [01:20:50] Art Bell:  
 And you've even got the reports of radar. So if you're chasing, you know right where to go.
@@ -1256,10 +1262,10 @@ And
 You actually had an NDE?
 
 [01:23:04] Warren Faidley:  
-Actually had that, and I can remember it to this day. And of course, at 12 years old, there's not much, but there was a little significant, you know, fast moving little movie that everyone talks about. And to this day I can vividly remember it. I
+Actually had that, and I can remember it to this day. And of course, at 12 years old, there's not much, but there was a little significant, you know, fast moving little movie that everyone talks about. And to this day I can vividly remember it.
 
 [01:23:18] Art Bell:  
-Listen. Hold on, we're at the bottom of the hour. This is all about storm chasing. Warren Faidley is my guest. I'm Art Bell.
+I- listen. Hold on, we're at the bottom of the hour. This is all about storm chasing. Warren Faidley is my guest. I'm Art Bell.
 
 [01:26:52] Art Bell (recording):  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505 or log on `artbell.com`. Hit the library link to the secure server to order. Call now 1-888-727-5505.
@@ -1337,13 +1343,13 @@ Which would mean to you...
 Would mean to me that the wind speeds were so incredible that this machinery was deposited either somewhere where they can't find it, or
 
 [01:37:33] Art Bell:  
-Disintegrated, or
+Disintegrated?
 
 [01:37:34] Warren Faidley:  
-Buried in the ground, or just disintegrated.
+Or buried in the ground, or just disintegrated. But-
 
 [01:37:36] Art Bell:  
-But you would think something of that substance. I mean, it would certainly take some of it out, but the major body of the thing would have to have more or less survived. And so, oh gosh, I wonder if that'll turn up in a desert in Africa somewhere.
+You would think something of that substance. I mean, it would certainly take some of it out, but the major body of the thing would have to have more or less survived. And so, oh gosh, I wonder if that'll turn up in a desert in Africa somewhere.
 
 [01:37:52] Warren Faidley:  
 You never know. There may be some munchkin driving it around in the Land of Oz right now.
@@ -1478,7 +1484,7 @@ Correct. Straight line winds are just one direction.
 Yeah.
 
 [01:46:44] Warren Faidley:  
-In other words, when, for example, when the air falls from a thunderstorm and hits the ground, it moves out laterally in one direction. With a tornado, you have circulation, so the damage would be in a different type of pattern. The weather researchers or the people that go out and do damage surveys will look for this, they'll go and look at the weather data and see which way the wind was blowing and see if the damage relates to that. Of course, today there was no question; it was straight line winds.
+In other words, when, for example, when the air falls from a thunderstorm and hits the ground, it moves out laterally in one direction. With a tornado, you have circulation, so the damage would be in a different type of pattern. And weather researchers or the people that go out and do damage surveys will look for this, they'll go and look at the weather data and see which way the wind was blowing and see if the damage relates to that. Of course, today there was no question; it was straight line winds.
 
 [01:47:13] Art Bell:  
 All right. Here in the desert, we have these things called dust devils, and they always they look for all the world like miniature tornadoes. Now, what is the difference in the physics, if there is a difference, between a dust devil and a tornado that's formed as a result of a or you know comes from is mothered from a thunderstorm?
@@ -1538,10 +1544,10 @@ Dusty yellow look, and you could actually see the tube going up into the sky.
 Oh, that's really weird to be right in the center of it and to watch the wall all around you.
 
 [01:49:52] Warren Faidley:  
-That's great. You know, and I've thought about in recent history, nowadays, to go back and do it with some professional equipment and see if I can actually photograph it or videotape it. Of course, I'm sure if I was out there doing it, probably wouldn't be too long until the guys in little white uniforms show up.
+That's great. You know, and I've thought about in recent history, nowadays, to go back and do it with some professional equipment and see if I can actually photograph it or videotape it. Of course, I'm sure if I was out there doing it, probably wouldn't be too long until the guys in little white uniforms show up. So-
 
 [01:50:07] Art Bell:  
-So probably not. Do you get approached by local authorities frequently when you're out?
+Probably not. Do you get approached by local authorities frequently when you're out?
 
 [01:50:13] Warren Faidley:  
 Yes, as a matter of fact. Most of the time the local authorities want some kind of weather update, and I have a pretty good working relationship with most of them, as I do with the Weather Service offices throughout the plains. But yeah, you know, the law enforcement and the spotters really don't get a lot of the credit they deserve. I mean, in any community right now, a matter of fact, as we're talking as late as it is, I'm sure somewhere in the United States right now there are storm spotters out looking at a storm, reporting it back to the Weather Service. Storm spotters are really overlooked. You know, we hear all this about chasing, but storm spotters and the people that work at the Weather Service are often overlooked in all this.
@@ -1646,10 +1652,10 @@ But most people, when they see a tornado coming towards them, they panic. I mean
 That's right.
 
 [02:08:08] Warren Faidley:  
-There's something about them that just transfixes you for a while, and I'm sure there's a lot of people who have lost their lives because they've seen these things coming, and
+There's something about them that just transfixes you for a while, and I'm sure there's a lot of people who have lost their lives because they've seen these things coming.
 
 [02:08:17] Art Bell:  
-They just freeze.
+And they just freeze.
 
 [02:08:18] Warren Faidley:  
 And they freeze, and they're very hard to. It's very hard to judge distance and speed because it's such an odd phenomenon. It's just not something you see every day.
@@ -1739,10 +1745,16 @@ You keep talking about the physics of all of this. Do we completely understand? 
 Well, you know, weather forecasting is kind of interesting because of all the sciences, it's probably one of the ones that has not really advanced as fast as a lot of other science. I think.
 
 [02:14:43] Art Bell:  
-Well, why not? I mean, it's
+But why not? I mean, it's-
 
 [02:14:44] Warren Faidley:  
-Well, there's a good reason for that, and that is a lot of the top minds. And there are, trust me, there's some people in tornado research, and people, for example, out of Norman, Oklahoma, who are brilliant. I've met these people, I've read their work; they are absolutely brilliant people. The problem is, in the large scale, I don't think a lot of kids are enticed into meteorology. You know, people with the brilliant mind seem to go towards the money. They go towards you know engineering, law, medicine.
+Well, there's a good reason for that,
+
+[02:14:46] Art Bell:  
+Okay.
+
+[02:14:46] Warren Faidley:  
+And that is a lot of the top minds. And there are, trust me, there's some people in tornado research, and people, for example, out of Norman, Oklahoma, who are brilliant. I've met these people, I've read their work; they are absolutely brilliant people. The problem is, in the large scale, I don't think a lot of kids are enticed into meteorology. You know, people with the brilliant mind seem to go towards the money. They go towards you know engineering, law, medicine.
 
 [02:15:12] Art Bell:  
 Yeah, but you're a good example of somebody who's been able to chase his dream and storms and make money at the same time.
@@ -1825,11 +1837,8 @@ You know, there's some researchers in Oklahoma that are doing that right now. A 
 [02:22:21] Art Bell:  
 Oh, that's an interesting term.
 
-[02:22:23] Art Bell:  
-So they're learning.
-
-[02:22:24] Warren Faidley:  
-I mean, for example, they've found out that a lot of the tornadoes are the result of boundaries left over from other storms. Matter of fact, if I remember right, on this day, I believe there were some existing on the Oklahoma day in 1999. There were some boundaries from previous precipitation earlier in the day.
+[02:22:23] Warren Faidley:  
+So they're learning. I mean, for example, they've found out that a lot of the tornadoes are the result of boundaries left over from other storms. Matter of fact, if I remember right, on this day, I believe there were some existing on the Oklahoma day in 1999. There were some boundaries from previous precipitation earlier in the day.
 
 [02:22:42] Art Bell:  
 Just as a matter of interest, since you do this as a full time profession, when things are totally calm and it's a beautiful day and the birds are singing and there's no bad weather anywhere, do you sit around and pout or what?
@@ -2120,10 +2129,10 @@ Trademark your name?
 `WarrenFaidley.com`, which of course you can't do under intellectual property law.
 
 [02:48:51] Art Bell:  
-Right,
+Right, right.
 
 [02:48:52] Warren Faidley:  
-Right. I guess the point here is that you know, even with storm chasing, with the little fame I get, there's always going to be these bizarre, really kind of odd things that happen.
+I guess the point here is that you know, even with storm chasing, with the little fame I get, there's always going to be these bizarre, really kind of odd things that happen.
 
 [02:49:04] Art Bell:  
 That's right.
@@ -2147,7 +2156,13 @@ Oh, absolutely. You know, the laptop computer is really modern.
 How do you do it though? I mean, there's not all that much reliable out there.
 
 [02:49:43] Warren Faidley:  
-Well, believe it or not, with a laptop and a really good cell phone company that has a nationwide type, you know, plant, you can use in any location. I can get data. Last year, for example, there were only one or two times, and we're talking about you know, Chase area covers the Chaseville area of Tornado Alley covers like two hundred and fifty some hundred thousand miles of area. Right. There were only one or two times when I was in the absolute middle of nowhere where I couldn't acquire data.
+Well, believe it or not, with a laptop and a really good cell phone company that has a nationwide type, you know, plant, you can use in any location. I can get data. Last year, for example, there were only one or two times, and we're talking about you know, Chase area covers the Chaseville area of Tornado Alley covers like two hundred and fifty some hundred thousand miles of area.
+
+[02:50:05] Art Bell:  
+Right.
+
+[02:50:05] Warren Faidley:  
+There were only one or two times when I was in the absolute middle of nowhere where I couldn't acquire data.
 
 [02:50:10] Art Bell:  
 And you get data rates that are useful.
@@ -2303,13 +2318,25 @@ You've got this all on video.
 All on video. It's been shown on a number of television shows, and I looked over at my chase partner Tom. I said, you know, can you see? Because there was glass flying in the car. The windshield was shattered. It was just kind of going in and out from the wind, pulsing. And it took another hit, and I figured it was going to cave in. So at that point, I had a large map up against my chest, thinking, "Well, you know, the next one's going to come all the way through because there's really nothing holding that windshield together." And about that time, we got through it. And I tell you what, it was nerve wracking to say the least. But most chasers will tell you that getting into big hail is very scary.
 
 [03:10:12] Art Bell:  
-Can I ask a question? You've obviously got a very expensive vehicle, which you have a name for, right? Your Archangel, right? Your Archangel must be a very expensive vehicle.
+Can I ask a question? You've obviously got a very expensive vehicle, which you have a name for, right? Your Archangel?
+
+[03:10:19] Warren Faidley:  
+Right.
+
+[03:10:20] Art Bell:  
+Your Archangel must be a very expensive vehicle.
 
 [03:10:24] Warren Faidley:  
 True.
 
 [03:10:25] Art Bell:  
-Right. Absolutely. So when you go to your insurance company and you go to get insurance, and you tell them. I mean, usually they ask what you do for a living, right?
+Right?
+
+[03:10:25] Warren Faidley:  
+Absolutely.
+
+[03:10:26] Art Bell:  
+So when you go to your insurance company and you go to get insurance, and you tell them. I mean, usually they ask what you do for a living, right?
 
 [03:10:34] Warren Faidley:  
 Absolutely.
@@ -2375,7 +2402,13 @@ You're a ham.
 Oh, absolutely.
 
 [03:15:05] Art Bell:  
-Oh, no kidding. Absolutely. I'm W6OBB.
+Oh, no kidding.
+
+[03:15:06] Warren Faidley:  
+Oh, absolutely. Yeah, we-
+
+[03:15:07] Art Bell:  
+I'm W6OBB.
 
 [03:15:09] Warren Faidley:  
 KB7TVO.
@@ -2417,10 +2450,10 @@ Yes, sir.
 Yes, I don't know if you're aware. I had a comment and then a question. First of all, that you were asking about the predictability of weather, that the actual theory of chaos actually came out of weather prediction by Dr. Lorenz.
 
 [03:17:26] Art Bell:  
-That sounds correct.
+That sounds correct, yes.
 
 [03:17:27] Caller 19 (Dr. Bishop):  
-Yes. Okay. And my question was concerning tornadoes. We had a paper that came around; everybody read, and I think they sent it originally to NASA. That were telling everybody that was written by an aeronautical engineer, and he was postulating that a tornado was actually where it gets its power is where it intersects the Earth's magnetic field and actually turns itself into an electric motor. Have you heard that before?
+Okay. And my question was concerning tornadoes. We had a paper that came around; everybody read, and I think they sent it originally to NASA. That were telling everybody that was written by an aeronautical engineer, and he was postulating that a tornado was actually where it gets its power is where it intersects the Earth's magnetic field and actually turns itself into an electric motor. Have you heard that before?
 
 [03:17:59] Art Bell:  
 No, I don't think I have. But it's interesting. Warren?

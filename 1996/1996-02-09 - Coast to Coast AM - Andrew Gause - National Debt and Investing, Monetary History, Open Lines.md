@@ -59,13 +59,13 @@ Well, they're talking to the wrong guy. See, because as the secretary of his of 
 I suppose you could argue his larger responsibility was to see to it that it didn't default, go into default, for as long as he could. Still, I guess he's in trouble either way.
 
 [00:06:14] Andrew Gause:  
-Oh, he absolutely is. What what most people don't realize is that the majority of the money in this nation is not in the form of cash or in the form of demand deposits at the bank, but it's in the form of long-term treasury obligations.
+Oh, he absolutely is. What what most people don't realize is that the majority of the money in this nation is not in the form of cash or in the form of demand deposits at the bank, but it's in the form of long-term treasury obligations
 
 [00:06:30] Art Bell:  
-That
+Mm-hmm.
 
 [00:06:31] Andrew Gause:  
-Have anywhere from an 18 month to a 30 year maturity.
+That have anywhere from an 18 month to a 30 year maturity.
 
 [00:06:34] Art Bell:  
 All right, this is what we call the national debt, isn't it?
@@ -80,10 +80,10 @@ In other words, that's how the national debt is financed. We've got to start for
 Well, that's right because what has happened is over the years the government of the United States has convinced we the people through various maneuvers to establish different trust funds. Now there's some 170 different trust funds that we've established, as we the people, for various things, from fixing our roads to building new airports to our Medicaid trust fund and our Social Security trust funds and our government employees' retirement funds. You have almost $3 trillion of hard-earned money. I'm not talking about pie-in-the-sky money because each week, when you see those deductions come out of your paycheck, that's current money that you just earned, and it's remitted right into a big bucket, effectively because it's not segregated into the trust funds. What happens is the government takes all the money that comes into the trust funds every day,
 
 [00:07:55] Art Bell:  
-And
+Mm-hmm.
 
 [00:07:56] Andrew Gause:  
-They replace it with IOUs, Treasury bonds. So $3 trillion of the national debt is owed to trust funds that are earmarked for various things. Now, if you look, for example, at the highway trust fund, first of all, the condition of our roads is deplorable. But
+And they replace it with IOUs, Treasury bonds. So $3 trillion of the national debt is owed to trust funds that are earmarked for various things. Now, if you look, for example, at the highway trust fund, first of all, the condition of our roads is deplorable. But
 
 [00:08:12] Art Bell:  
 Yes, it is.
@@ -92,16 +92,22 @@ Yes, it is.
 There's $160 billion sitting in the highway trust fund. Why can't we fix our roads? Because it's $160 billion in IOUs in Treasury bonds, and until they mature, the money's just not there. So although that's where those people that tell you that this whole national debt is a mirage, that's where they get it from.
 
 [00:08:32] Art Bell:  
-All
+I see. That's-
 
 [00:08:33] Andrew Gause:  
-IOUs.
+All IOUs, Art.
 
 [00:08:33] Art Bell:  
-Yeah, it's very interesting. All IOUs. Well, I've had it has been suggested there are people out on the fringe who say, look, why don't we mint a five- or six-trillion-dollar coin, and that will cancel the debt. That's silly, isn't it?
+Yeah, it's very interesting. All IOUs. Well, I've had it has been suggested there are people out on the fringe who say, look, why don't we mint a five or six dollar trillion dollar coin, and that will cancel the debt. That's silly, isn't it?
 
 [00:08:47] Andrew Gause:  
-Well, it is. It is silly. It's like the million pound banknote and the Mark Twain story. You know, the fact of the matter is, however, that we do have a circulating money supply that is made up of $500 billion of notes, paper notes. Now, that's the thing that we call money. So, if you reach in your pocket and you read it, it says across the top of it, "Federal Reserve Note." Now, we could issue $500 billion worth of United States notes to replace those Federal Reserve notes and save about $45 billion a year in interest. Now, that's a prudent plan that can be taken without affecting any current spending programs. The only thing that
+Well, it is. It is silly. It's like the million pound banknote in the Mark Twain
+
+[00:08:52] Art Bell:  
+Yeah.
+
+[00:08:52] Andrew Gause:  
+Story. You know, the fact of the matter is, however, that we do have a circulating money supply that is made up of $500 billion of notes, paper notes. Now, that's the thing that we call money. So, if you reach in your pocket and you read it, it says across the top of it, "Federal Reserve Note." Now, we could issue $500 billion worth of United States notes to replace those Federal Reserve notes and save about $45 billion a year in interest. Now, that's a prudent plan that can be taken without affecting any current spending programs. The only thing that
 
 [00:09:27] Art Bell:  
 That would circumvent the the Fed, correct?
@@ -143,19 +149,31 @@ Well, that's right.
 And so it'll put the whole thing off. But at some point, even a layman looking at the numbers knows that it's going to crash and burn.
 
 [00:12:14] Andrew Gause:  
-Well, it's inflationary, is what it is. What the Congress is saying to the people, what the people should understand, is that the Congress is saying we want to raise the debt ceiling to $5.5 trillion. Then We're going to print $500 billion worth of bonds,
+Well, it's inflationary, is what it is. What the Congress is saying to the people, what the people should understand, is that the Congress is saying we want to raise the debt ceiling to $5.5 trillion.
+
+[00:12:24] Art Bell:  
+Mm-hmm.
+
+[00:12:25] Andrew Gause:  
+Then we're going to print $500 billion worth of bonds,
 
 [00:12:28] Art Bell:  
-And
+Mm-hmm.
 
 [00:12:29] Andrew Gause:  
-Then the Federal Reserve, if necessary, will create $500 billion in order to buy those bonds, so that see, there's no shortage of money. There's no crowding out effect. There's actually an increase in the supply of money, and proportionately, you know, one man in a hundred can't figure it out. They can't diagnose what's going on by increasing the money supply 10%. You're going to decrease the value of the dollar by
+And then the Federal Reserve, if necessary, will create $500 billion in order to buy those bonds, so that see, there's no shortage of money. There's no crowding out effect. There's actually an increase in the supply of money, and proportionately, you know, one man in a hundred can't figure it out. They can't diagnose what's going on by increasing the money supply 10%. You're going to decrease the value of the dollar by ten-
 
 [00:12:53] Art Bell:  
-By that same amount.
+By that same amount. Sure.
 
 [00:12:55] Andrew Gause:  
-Sure, that's right. And but it won't happen overnight. And by the time the effects are felt, are you know the people that are responsible for it, they'll be retired, spending their excess campaign contributions.
+That's right. And
+
+[00:12:56] Art Bell:  
+Mm-hmm.
+
+[00:12:56] Andrew Gause:  
+But it won't happen overnight. And by the time the effects are felt, Art, you know, the people that are responsible for it, they'll be retired, spending their excess campaign contributions.
 
 [00:13:07] Art Bell:  
 If you had to make a wild guess, and they always do come in and save it and manipulate, where will the smoke and mirrors and capability to manipulate any longer simply under the best of circumstances no longer be possible?
@@ -185,13 +203,13 @@ There was tremendous arm twisting to buy that issue of bonds. Yes, I would agree
 I see.
 
 [00:14:08] Andrew Gause:  
-I will say that the announcers on the financial news channels were amazed at the quantity of the debt that is being brought to market. They just never before in the history of this republic has this quantity of debt been brought to the market, and it's going to affect one of two things: either a, the federal government will crowd out all the private borrowers, thereby driving interest rates up, which in an election year is not going to happen, or b, the more likely scenario is they will simply create whatever supply of money is necessary to pay all this impending debt, and it will seem like there's no problem because our, you know, all that freshly created money's got to go somewhere. It'll go into the stock market. It'll go into gold. It'll go into real estate, and it'll lead to a general euphoria. I mean, you can track this back in history from the founding of the Federal Reserve. I hate to think of the implications of a roaring summer economy, a roaring economy into the election, a roaring Dow. You know, jobs everywhere, plenty of money everywhere, plenty of money that you can borrow, low interest rates.
+I will say that the announcers on the financial news channels were amazed at the quantity of the debt that is being brought to market. They just never before in the history of this republic has this quantity of debt been brought to the market, and it's going to affect one of two things: either a, the federal government will crowd out all the private borrowers, thereby driving interest rates up, which in an election year is not going to happen, or b, the more likely scenario is they will simply create whatever supply of money is necessary to pay all this impending debt, and it will seem like there's no problem because, Art, you know, all that freshly created money's got to go somewhere. It'll go into the stock market. It'll go into gold. It'll go into real estate, and it'll lead to a general euphoria. I mean, you can track this back in history from the founding of the Federal Reserve. I hate to think of the implications of a roaring summer economy, a roaring economy into the election, a roaring Dow. You know, jobs everywhere, plenty of money everywhere, plenty of money that you can borrow, low interest rates.
 
 [00:15:13] Art Bell:  
-Who do
+Oh yes.
 
 [00:15:14] Andrew Gause:  
-You think is going to get reelected?
+Who do you think is going to get reelected?
 
 [00:15:17] Art Bell:  
 Well, I already know that.
@@ -227,19 +245,15 @@ That's right,
 And we really don't know what's happening to us.
 
 [00:16:32] Andrew Gause:  
-That's a good
+That's a good analogy.
 
 [00:16:33] Art Bell:  
-Analogy. Yeah, sure. In other words, our purchasing power is being eroded to support or to lengthen the date at which there's going to be some sort of collapse.
+Yeah, sure. In other words, our purchasing power is being eroded to support or to lengthen the date at which there's going to be some sort of collapse.
 
 [00:16:44] Andrew Gause:  
-That's right, and I'll tell you who is pitting the husbands against the wives. You know, it's like every week my wife said had got her hand out for a few more dollars, brings home the same amount of groceries, and it's you know if I didn't know better, I'd be mad at her. Well, you Know, How are you wasting this money? I'm giving you the same money I've been giving you for the last five months. How come you're bringing home less groceries every week? You must be stopping off at the bingo parlor.
+That's right, and I'll tell you who is pitting the husbands against the wives. You know, it's like every week my wife got her hand out for a few more dollars, brings home the same amount of groceries, and it's you know if I didn't know better, I'd be mad at her. Well, you Know, How are you wasting this money? I'm giving you the same money I've been giving you for the last five months. How come you're bringing home less groceries every week? You must be stopping off at the bingo parlor.
 
-[00:17:07] Art Bell:  
-So
-
-[00:17:07] Andrew Gause:  
-This perception, this you know, you don't know who to point your finger at. It harkens back to the Jerry Ford administration when he used to wear that button, "Whip inflation now."
+So this perception, this you know, you don't know who to point your finger at. It harkens back to the Jerry Ford administration when he used to wear that button, "Whip inflation now."
 
 [00:17:17] Art Bell:  
 I remember, yes.
@@ -272,22 +286,40 @@ Sure,
 They don't have a voice in it, and the political implications of creating that debt are not felt for 10 or 20 years.
 
 [00:19:19] Art Bell:  
-All right. So in other words, that's going on. Realistically, even though you might like it to occur, there is not going to be a change. We are going to obviously go on as we are. Now, that's
+All right. So in other words, that's going on. Realistically, even though you might like it to occur, there is not going to be a change. We are going to
+
+[00:19:28] Andrew Gause:  
+That's right.
+
+[00:19:28] Art Bell:  
+Obviously go on as we are now.
 
 [00:19:29] Andrew Gause:  
-Right.
+That's right.
 
 [00:19:30] Art Bell:  
-That is going to produce a very predictable result. We just talked about it.
+That is going to produce a very predictable result.
 
 [00:19:34] Andrew Gause:  
-Very predictable.
+Inflation.
+
+[00:19:34] Art Bell:  
+We just talked about it.
+
+[00:19:34] Andrew Gause:  
+Yeah. Very predictable.
 
 [00:19:35] Art Bell:  
 And eventually, some kind of crash. And what I want to talk to you about is what would occur if it all came apart. And also, of course, the the coming debt ceiling hike, which is not exactly guaranteed. It is not going to be a clean hike. And if it's unclean enough, the president might even choose to veto it, and then we could be in default. And I would like to know, when we come back from the break, what would happen if we actually went into default, the unthinkable. Andrew Gause is my guest, and we shall consider the unthinkable after the break. Stay right there.
 
 [00:21:19] Art Bell:  
-This is nice, soothing music for what's about to be a not very soothing topic: the possibility of the U.S. government actually going into default. They call it the unthinkable, and I suppose it is in a way. People began to think it was going to occur, then it'd all come down around our ears right now. We're going to talk about that with Andrew Gause in just a moment. Back now, all the way to the East Coast, and Andrew Gause. Andrew, suppose this is just a what if. I know that we've got a debt ceiling hike coming up, or we face default. Right now, I think both you and I agree that they're not crazy enough, or maybe smart enough. I don't know which would be. I want to think about it. To allow default to occur, There are some who would argue you might as well let it crash and burn and rise from the ashes like the phoenix and come up with a real system. However, they won't do that. I'm sure we agree on that. They'll do what they are going to call the responsible thing.
+This is nice, soothing music for what's about to be a not very soothing topic: the possibility of the U.S. government actually going into default. They call it the unthinkable, and I suppose it is in a way. People began to think it was going to occur, then it'd all come down around our ears right now. We're going to talk about that with Andrew Gause in just a moment. Back now, all the way to the East Coast, and Andrew Gause. Andrew, suppose this is just a what if. I know that we've got a debt ceiling hike coming up, or we face default.
+
+[00:21:59] Andrew Gause:  
+Right.
+
+[00:21:59] Art Bell:  
+Now, I think both you and I agree that they're not crazy enough, or maybe smart enough. I don't know which would be. I want to think about it. To allow default to occur, There are some who would argue you might as well let it crash and burn and rise from the ashes like the phoenix and come up with a real system. However, they won't do that. I'm sure we agree on that. They'll do what they are going to call the responsible thing.
 
 [00:22:27] Andrew Gause:  
 I agree with you. Yes.
@@ -329,7 +361,7 @@ So that would be the way our phoenix would rise from the ashes.
 That's right. It wouldn't rise up as a free republic with its own monetary autonomy. You know, forget that because we would be in the court of international law. We would be a debtor nation with a judgment against us, and the creditors could move to enforce those actions, up to and including UN sanctions. Can you imagine UN sanctions?
 
 [00:25:35] Art Bell:  
-I can hardly imagine.
+I can hardly imagine that. No, I-
 
 [00:25:37] Andrew Gause:  
 Exactly. Exactly. You know, when when we were brought into the UN, it was all tongue in cheek, so to speak. Oh well, we're in the UN and we're we have voting power and we'll abide by their decisions. But if we don't like what they're doing, wink, wink, we'll veto it. And that's why the American people bought our membership in that body. But now, you know, with the World Trade Organization and that loss of sovereignty, who are the sanctions being put against? We, the people, we, the United States, and that's not what we intended, I'm sure.
@@ -401,10 +433,10 @@ Pretty low, Andrew, but true. I'm sure true. And so, boy, how did we get into th
 Right. The Federal Reserve Bank's Open Market Committee encourages the use of derivatives because they use them to shelter or to hide their financial maneuvers. In other words, if the Federal Reserve Bank of New York decides that interest rates need to go down, and in order to make them go down, they should buy bonds, thereby driving down the price.
 
 [00:31:51] Art Bell:  
-They
+Mm-hmm.
 
 [00:31:52] Andrew Gause:  
-Are driving up the price, driving down the yield. They sell or buy derivatives of bonds. They don't want to have to actually load up on bonds. They want to be able to sell options or contracts and affect the market. And the same is true with gold. So I really believe that this entire market, developed this derivatives market, as a way to allow the big boys to manipulate the markets so that the average guy cannot figure out what's going on. If you have a sharp rise in the price of gold, everyone panics. But if through the sale of derivatives, you're able here's here's the example. Let's assume everybody tomorrow panics and starts rushing out to buy gold. Normally the price of gold would skyrocket. But if the Federal Reserve Open Market Committee can sell contracts on gold, thereby filling the demand, filling the supply and causing the price to stay stable or at least not rise so quick, then they have the whole time that that derivative or that option runs to unwind their position. And instead of the price of gold shooting up 100 bucks overnight, it goes up 100 bucks over three months, and nobody figures out what's going on.
+They are driving up the price, driving down the yield. They sell or buy derivatives of bonds. They don't want to have to actually load up on bonds. They want to be able to sell options or contracts and affect the market. And the same is true with gold. So I really believe that this entire market, developed this derivatives market, as a way to allow the big boys to manipulate the markets so that the average guy cannot figure out what's going on. If you have a sharp rise in the price of gold, everyone panics. But if through the sale of derivatives, you're able here's here's the example. Let's assume everybody tomorrow panics and starts rushing out to buy gold. Normally the price of gold would skyrocket. But if the Federal Reserve Open Market Committee can sell contracts on gold, thereby filling the demand, filling the supply and causing the price to stay stable or at least not rise so quick, then they have the whole time that that derivative or that option runs to unwind their position. And instead of the price of gold shooting up 100 bucks overnight, it goes up 100 bucks over three months, and nobody figures out what's going on.
 
 [00:32:59] Art Bell:  
 So you know, I picture this guy. You've seen jugglers, right?
@@ -422,10 +454,16 @@ That's probably the where you got your admiration for the Federal Reserve becaus
 Well, so then it comes down to what does the average person? That's going to be valuable advice out there as this juggling act continues and enduring it, our money is keeps being worth less and less and less. What does the average person do to protect themselves? What's best thing they can do?
 
 [00:33:53] Andrew Gause:  
-Well, the best thing they can do is slowly start moving a portion of their wealth into the tangible markets. You mentioned North American Trading. There are brokers of gold.
+Well, the best thing they can do is slowly start moving a portion of their wealth into the tangible markets. You mentioned North American Trading. They're brokers of gold.
 
 [00:34:04] Art Bell:  
-That's right. Call them. Numismatic gold. Yeah.
+That's right.
+
+[00:34:05] Andrew Gause:  
+Give them a call.
+
+[00:34:06] Art Bell:  
+Numismatic gold. Yeah.
 
 [00:34:07] Andrew Gause:  
 Exactly. Call them up and say, you know, I want to buy gold and silver coins. Find a broker that deals in lawful issued constitutional gold and silver coins, and buy some. I mean, if you if you're not familiar with the market, familiarize yourself because we've all we've seen this so many times before that by now it's almost scientific. At that period from seventy seven to eighty, for example, when inflation was raging, saw the average gold coin increase in value by a thousand percent.
@@ -434,21 +472,39 @@ Exactly. Call them up and say, you know, I want to buy gold and silver coins. Fi
 They should know. By the way, you have no connection whatsoever to North American Trading.
 
 [00:34:41] Andrew Gause:  
-Oh no, I just I just heard the
+Oh no, I just I just heard the ad.
 
 [00:34:42] Art Bell:  
-Yeah. I know you did. Anyway, so in other words, slowly move into tangible assets. Now that's
+Yeah. I know you did.
+
+[00:34:44] Andrew Gause:  
+That, that-
+
+[00:34:44] Art Bell:  
+Anyway, so in other words, slowly move into tangible assets. Now
 
 [00:34:49] Andrew Gause:  
-Right.
+That's right.
 
 [00:34:50] Art Bell:  
 Not only will it be worth money, but as the economy gets in trouble, it's it'll be really worth a lot more money, or a lot more trading power, or whatever is left of an economic system when the paper money ceases to be of great value.
 
 [00:35:07] Andrew Gause:  
-That's right. Everyone knows the golden rule. That's right. Whoever has the gold makes the rules. And in a system where there's financial chaos everywhere, and people are losing their shirts to stocks and bonds and other paper-type investments, tangibles shine. And the person who has those tangibles will be able to swoop in and take advantage of bargains. I mean, I remember in 1980, entire houses trading hands for $2,000 in silver quarters, or for a couple of $20 gold pieces.
+That's right. Everyone knows the golden rule. That's right.
 
-These are the types of trades that you'll be able to take advantage of if you've properly positioned yourself. Now, if you're like everybody else in stocks and bonds, you'll be trying to get out with what's left of your skin. So, take a portion of your wealth and move it over to what the Constitution says is money, and that's gold or silver coins. I publish some booklets. Are you know? I'll give them away to any of your listeners who use your name. Educate yourself, find out what's going on out there, and then take action to protect yourself.
+[00:35:10] Art Bell:  
+Mm.
+
+[00:35:10] Andrew Gause:  
+Whoever has the gold makes the rules.
+
+[00:35:13] Art Bell:  
+Right.
+
+[00:35:13] Andrew Gause:  
+And in a system where there's financial chaos everywhere, and people are losing their shirts to stocks and bonds and other paper-type investments, tangibles shine. And the person who has those tangibles will be able to swoop in and take advantage of bargains. I mean, I remember in 1980, entire houses trading hands for $2,000 in silver quarters, or for a couple of $20 gold pieces.
+
+These are the types of trades that you'll be able to take advantage of if you've properly positioned yourself. Now, if you're like everybody else in stocks and bonds, you'll be trying to get out with what's left of your skin. So, take a portion of your wealth and move it over to what the Constitution says is money, and that's gold or silver coins. I publish some booklets, Art. You know, I'll give them away to any of your listeners who use your name. Educate yourself, find out what's going on out there, and then take action to protect yourself.
 
 [00:36:07] Art Bell:  
 You've got a number people can call.
@@ -457,7 +513,13 @@ You've got a number people can call.
 Oh sure. If you mention that you heard it on Art Bell's show, I'll send you four free booklets. Now they're entitled The Ravages of Inflation, Megaflation 2000, The Truth About Money, and Denominating Your Wealth. Now you can get these four booklets by calling me at 1-800-468-2646. There are operators standing by. That's 800-468-2646. And just mention that you heard it on Art Bell's show.
 
 [00:36:38] Art Bell:  
-All right, that's excellent. Well, see now there there goes your phone. They. I want to know about the new money, and this is an area of your expertise.
+All right, that's excellent. Well, see now there there goes your phone. They- I want to know about the new money.
+
+[00:36:47] Andrew Gause:  
+Oh, yeah.
+
+[00:36:48] Art Bell:  
+And this is an area of your expertise.
 
 [00:36:49] Andrew Gause:  
 Sure, wrote an article about it for the New England Times.
@@ -508,13 +570,9 @@ Yeah.
 What?
 
 [00:38:37] Andrew Gause:  
-Representative Bill McCollum revealed that to the people of the United States. I found it shocking. Not only did they sell him the press, but they sent technicians over there to align it and calibrate
+Representative Jim McCollum revealed that to the people of the United States. I found it shocking. Not only did they sell him the press, but they sent technicians over there to align it and calibrate it.
 
-[00:38:48] Art Bell:  
-It. And then,
-
-[00:38:51] Andrew Gause:  
-Of course, he fell out of power. The Ayatollah Khomeini came in, and the press fell into the wrong hands. And then, of course, the East Germans got the plates down there. And so now, in the Bekaa Valley in Lebanon, is a printing press that prints currency that the the Feds refer to as supernotes because they cannot tell them apart from the authentic thing. So when the Federal Reserve Bank can't tell them apart, how on earth are you and I supposed to?
+And then, of course, he fell out of power. The Ayatollah Khomeini came in, and the press fell into the wrong hands. And then, of course, the East Germans got the plates down there. And so now, in the Bekaa Valley in Lebanon, is a printing press that prints currency that the the Feds refer to as supernotes because they cannot tell them apart from the authentic thing. So when the Federal Reserve Bank can't tell them apart, how on earth are you and I supposed to?
 
 [00:39:18] Art Bell:  
 Well, we can't. And you know, I hear rumors. I'm going to be traveling to Scandinavia and Russia in August, but I'm hearing rumors that in a lot of countries in Europe, they won't even take a $100 bill anymore. Is that true?
@@ -1277,9 +1335,19 @@ All right, let's let's touch briefly on the other candidates. Fortress America, 
 Sure, the protectionist.
 
 [01:26:02] Art Bell:  
-Yeah, I like attitude.
+Yeah, I like-
 
-I like Pat. He's honest. He's straightforward. Means what he says. Says what he means. Nice guy to listen to.
+[01:26:02] Andrew Gause:  
+Attitude.
+
+[01:26:03] Art Bell:  
+I like Pat. He's honest. He's straightforward. Means what he says. Says what he means.
+
+[01:26:07] Andrew Gause:  
+Hmm.
+
+[01:26:07] Art Bell:  
+Nice guy to listen to.
 
 [01:26:09] Andrew Gause:  
 Certainly dangerous.
@@ -1288,7 +1356,13 @@ Certainly dangerous.
 But he would literally build a wall around us economically, and I guess in reality, you know, down on the border. But economically, he would close trade, and he we'd kind of stick our economic heads in the sand. What would that bring on?
 
 [01:26:28] Andrew Gause:  
-Well, there's a certain amount to be said for that. I certainly would would start protecting what little industry is left in this nation? I see the alarm in Pat's reasoning. You cannot manufacture wealth out of thin air. You need a productive society, and we have frankly encouraged our corporations and our people to not produce. I mean, how many farmers are we paying not to grow? It's true. You know, it's ridiculous this notion of stopping or slowing production in this country. We are the most productive nation on earth, folks. And until you get off of this taxing production and and not taxing consumption kick, we're going to continue down the path that we're on.
+Well, there's a certain amount to be said for that. I certainly would would start protecting what little industry is left in this nation? I see the alarm in Pat's reasoning. You cannot manufacture wealth out of thin air. You need a productive society, and we have frankly encouraged our corporations and our people to not produce. I mean, how many farmers are we paying not to grow?
+
+[01:26:53] Art Bell:  
+It's true.
+
+[01:26:54] Andrew Gause:  
+You know, it's ridiculous this notion of stopping or slowing production in this country. We are the most productive nation on earth, folks. And until you get off of this taxing production and and not taxing consumption kick, we're going to continue down the path that we're on.
 
 [01:27:10] Art Bell:  
 All right. I'll be talking about it after you're gone in the next hour. But what about Mr. Flat Tax Forbes, I can't let you get away without commenting on his flat tax idea. Is it a good idea?
@@ -1449,7 +1523,13 @@ No.
 No, huh?
 
 [01:37:35] Andrew Gause:  
-No. No. No, absolutely not. I mean, that's my opinion, Art. I could be wrong, but I just think that municipal bonds will suffer the same. You know, unlike stocks, bonds are all tied together with one rope, and the minute that the Treasury bond yield falls, that's it. It's over. All of the other municipal bonds, corporate bonds, everything goes right along with it. Unlike the stock market, where one stock can completely collapse and the others can still continue, if there is any break in the long bond, it will drag municipal bonds, corporate bonds, just all brands of commercial paper right down the tubes with it. So I'm just not a municipal bond fan. I think anyone who buys a municipal bond at this level has to really have their head examined. You know, you're looking at 6% long rates. Thirty year money is 6%. What's inflation? 3 or 4%. You know, what's your real gain there? You're almost losing money to inflation. So I would really think carefully before I tied up my money for thirty years at 6%.
+No.
+
+[01:37:36] Art Bell:  
+No?
+
+[01:37:37] Andrew Gause:  
+No, absolutely not. I mean, that's my opinion, Art. I could be wrong, but I just think that municipal bonds will suffer the same. You know, unlike stocks, bonds are all tied together with one rope, and the minute that the Treasury bond yield falls, that's it. It's over. All of the other municipal bonds, corporate bonds, everything goes right along with it. Unlike the stock market, where one stock can completely collapse and the others can still continue, if there is any break in the long bond, it will drag municipal bonds, corporate bonds, just all brands of commercial paper right down the tubes with it. So I'm just not a municipal bond fan. I think anyone who buys a municipal bond at this level has to really have their head examined. You know, you're looking at 6% long rates. Thirty year money is 6%. What's inflation? 3 or 4%. You know, what's your real gain there? You're almost losing money to inflation. So I would really think carefully before I tied up my money for thirty years at 6%.
 
 [01:38:35] Art Bell:  
 Well, let's say you had forty or fifty thousand dollars cash.
@@ -1587,16 +1667,16 @@ And it's not a pretty sight, you know, a default would be unprecedented. It woul
 All right. Since we're back to that, let me ask you this: It's not going to be a clean ceiling hike. Anything but. I suspect the Republicans are going to, at least it certainly looks like they're going to attach all kinds of conditions.
 
 [01:49:27] Andrew Gause:  
-Well, sure, but even if you look at the Republican plan, or even the Republican plan calls for creating another 800 billion
+Well, sure, but even if you look at the Republican plan, or even the Republican plan calls for creating another 800 billion in debt.
 
 [01:49:35] Art Bell:  
-Debt. Correct. Correct.
+Correct. Correct. Correct.
 
 [01:49:36] Andrew Gause:  
-That's the Republican
+That's the Republican plan.
 
 [01:49:37] Art Bell:  
-Plan. Yes, I do understand. Nevertheless, let's stay with the politics for a second.
+Yes, I do understand. Nevertheless, let's stay with the politics for a second.
 
 [01:49:42] Andrew Gause:  
 Okay.
@@ -1623,7 +1703,13 @@ Well, yes. I mean, Because
 Yes,
 
 [01:50:05] Andrew Gause:  
-Because the Treasury Secretary still has a couple of extraordinary options. He could technically take money and wait to be thrown in jail. I mean, technically, he could take that step.
+Because the Treasury Secretary still has a couple of extraordinary options.
+
+[01:50:10] Art Bell:  
+Uh-huh.
+
+[01:50:11] Andrew Gause:  
+He could technically take money and wait to be thrown in jail. I mean, technically, he could take that step.
 
 [01:50:18] Art Bell:  
 If you were the Treasury Secretary, and that political situation developed, what would you do?
@@ -1638,7 +1724,19 @@ You'd take the money.
 I'd take the money and pay the debt. That's right. Because, first of all, I believe that they would defend their Treasury Secretary with all the lawyers that they have, and secondly, I don't think I think that the implications of a default would be far worse than any personal repercussions to my freedom or my financial affairs with the action I've taken. I would divest a trust fund against legal authority and take the money and pay the Social Security recipients.
 
 [01:50:56] Art Bell:  
-All right, I'm not the Secretary of the Treasury. Well, I know not you aren't anymore. You were for a moment there. I was for a moment. East of the Rockies, you're on the air with Andrew Gause. Hi.
+All right.
+
+[01:50:57] Andrew Gause:  
+But I'm not the Secretary of the Treasury. If I-
+
+[01:50:58] Art Bell:  
+Well, I know, not- you aren't anymore. You were for a moment there.
+
+[01:51:01] Andrew Gause:  
+I was for a moment.
+
+[01:51:02] Art Bell:  
+East of the Rockies, you're on the air with Andrew Gause. Hi.
 
 [01:51:05] Caller 17:  
 Good evening, Art.
@@ -1676,11 +1774,17 @@ I don't know.
 [01:51:32] Art Bell:  
 We'll see. Go ahead, ask your question.
 
-[01:51:34] Caller 17:  
-Well, I well, I mean, since you're open, do you like Howard?
+[01:51:33] Caller 17:  
+Oh. Well, I well, I mean, since you're open, do you like Howard and Baba Booey?
 
 [01:51:39] Andrew Gause:  
-If Howard would just pick up a real issue like Art Bell does, if he would pick up one real issue instead of wasting the time of his listeners, you're an obviously intelligent listener.
+If Howard would just pick up a real issue like Art Bell does, if he would pick up one real issue
+
+[01:51:44] Art Bell:  
+Yes.
+
+[01:51:45] Andrew Gause:  
+Instead of wasting the time of his listeners, you're an obviously intelligent listener.
 
 [01:51:49] Art Bell:  
 I'm getting better. I can pick him out.
@@ -1689,10 +1793,16 @@ I'm getting better. I can pick him out.
 I'm telling you, if he was just if Howard Stern would just pick up one real issue, I think he'd get my respect in a hurry.
 
 [01:51:57] Art Bell:  
-Actually, he's a great entertainer, and at times he's very funny. But no,
+Actually, he's a great entertainer,
+
+[01:51:59] Andrew Gause:  
+He certainly is.
+
+[01:51:59] Art Bell:  
+And at times he's very funny. But-
 
 [01:52:01] Andrew Gause:  
-Comparing him to you, Art.
+No comparing him to you, Art.
 
 [01:52:03] Art Bell:  
 Well, I guess in some ways. Thank you, I appreciate that badge of honor. First time caller line, you're on the air with Andrew Gause.
@@ -1704,13 +1814,13 @@ Andrew Andrew Gause.
 Yes, where are you?
 
 [01:52:13] Caller 18 (Gary):  
-I'm in
+I'm in Alaska.
 
 [01:52:15] Art Bell:  
-Alaska. Alaska, all right.
+Alaska, all right.
 
 [01:52:15] Caller 18 (Gary):  
-Gary, how you doing, Art?
+Yeah. Name's Gary, how you doing, Art?
 
 [01:52:16] Art Bell:  
 Fine.
@@ -1782,16 +1892,16 @@ Have you heard this rumor that that one more hat that Rubin has available to him
 Well, yes, technically, except that the gold reserves of the nation are pledged against the Federal Reserve issue, so that's when he can't sell the gold reserve, and I assure you that'll be the last thing he does because it's pledged against our Federal Reserve note issue, so that technically doesn't even belong to the United States; it belongs to the privately owned Federal Reserve Bank.
 
 [01:55:31] Art Bell:  
-Andrew, I've got a question for you. I would love to have this settled. I saw, oh, I forget, with the new Bruce Willis movie, all of the
+Andrew, I've got a question for you. I would love to have this settled. I saw, oh, I forget, with the new Bruce Willis movie.
 
 [01:55:40] Andrew Gause:  
-Gold is in New York.
+All of the gold is in New York, yes.
 
 [01:55:41] Art Bell:  
-Yeah, yeah, that's right, and that's where they went. They hit the bank in New York, the Federal
+Yeah, that's right, and that's where they went. They hit the bank in New York. Not-
 
-[01:55:46] Andrew Gause:  
-Reserve Bank of New York.
+[01:55:45] Andrew Gause:  
+The Federal Reserve Bank of New York.
 
 [01:55:46] Art Bell:  
 That's right. Where is all of our gold? Is that where it is?
@@ -1800,10 +1910,16 @@ That's right. Where is all of our gold? Is that where it is?
 That's where it is, and it's not our gold. See, that's the point.
 
 [01:55:53] Art Bell:  
-Or the the gold. The
+Or the-
+
+[01:55:54] Andrew Gause:  
+We-
+
+[01:55:54] Art Bell:  
+The gold.
 
 [01:55:55] Andrew Gause:  
-Gold, the largest gold supply on the planet is buried beneath the Sub-Treasury Building, the former Sub-Treasury Building, which is now the Federal Reserve Bank of New York, and that's a privately owned bank. And in their vaults lies the biggest store of gold on the planet. So you know the golden rule comes pops its head up again. There is gold in Fort Knox, but it's pledged against the monetary reserve, so it doesn't belong to the United States. The only thing we have is a strategic gold reserve, and believe me, compared to our Federal Reserve note issue, it's minuscule.
+The gold, the largest gold supply on the planet is buried beneath the Sub-Treasury Building, the former Sub-Treasury Building, which is now the Federal Reserve Bank of New York, and that's a privately owned bank. And in their vaults lies the biggest store of gold on the planet. So you know the golden rule comes pops its head up again. There is gold in Fort Knox, but it's pledged against the monetary reserve, so it doesn't belong to the United States. The only thing we have is a strategic gold reserve, and believe me, compared to our Federal Reserve note issue, it's minuscule.
 
 [01:56:27] Art Bell:  
 So even that, even though that was a wild movie, the notion was roughly correct.
@@ -1821,43 +1937,70 @@ Good morning. I'm calling from Austin, Texas.
 Yes, sir.
 
 [01:57:05] Caller 20:  
-Which one would be a better investment, Howard Stern or Baba Booey? Baba Booey.
+Which one would be a better investment, Howard Stern or Baba Booey?
+
+[01:57:08] Andrew Gause:  
+Baba Booey, hands down.
 
 [01:57:09] Art Bell:  
 There you go. A straight-
 
 [01:57:11] Andrew Gause:  
-Much more intelligent.
+He's much more intelligent. Yeah.
 
 [01:57:11] Art Bell:  
-A straight-on answer. First-time caller line. You're on the air with Andrew Gause.
+A straight-on answer. First-time caller line. You're on the air with Andrew Gause. Hi.
 
-[01:57:15] Caller 21:  
-Hi.
-
-[01:57:17] Art Bell:  
+[01:57:16] Caller 21:  
 Good morning. How you doing?
 
-[01:57:17] Caller 21:  
-Okay. I'm calling from Detroit, Michigan.
+[01:57:17] Art Bell:  
+Okay.
+
+[01:57:18] Caller 21:  
+I'm calling from Detroit, Michigan.
 
 [01:57:19] Art Bell:  
 Yes, sir.
 
 [01:57:20] Caller 21:  
-And a quick question about the credit unions. How are credit union How are credit unions as opposed to banks and stuff like that? I don't have a whole heck of a lot of money, but well, credit unions.
+And a quick question about the credit unions. How are credit union How are credit unions as opposed to banks and stuff like that? I don't have a whole heck of a lot of money, but-
 
 [01:57:32] Andrew Gause:  
-Credit unions, generally speaking, don't create money. That's the primary difference. What credit unions do is they take a deposit from you and they loan it to someone else.
+Well, credit-
+
+[01:57:32] Caller 21:  
+Credit unions.
+
+[01:57:33] Andrew Gause:  
+Credit unions, generally speaking, don't create money.
+
+[01:57:36] Caller 21:  
+Right.
+
+[01:57:36] Andrew Gause:  
+That's the primary difference. What credit unions do is they take a deposit from you and they loan it to someone else.
 
 [01:57:41] Caller 21:  
 Okay.
 
 [01:57:41] Andrew Gause:  
-I like credit unions only because it's honest banking. Commercial banks create money out of thin air, so they have an advantage over credit unions. I would suggest if you have money in a credit union, understand that it's tied to your neighbor's 30-year mortgage. If you don't mind having money in there for 30 years, it's a great place to put it. But if you're looking for a short-term out, you might get caught in a squeeze if a bunch of depositors start requesting their money back from a credit union and the credit union has it all loaned out in 30-year bonds or
+I like credit unions only because it's honest banking. Commercial banks create money out of thin air, so they have an advantage over credit unions.
+
+[01:57:50] Caller 21:  
+Okay.
+
+[01:57:50] Andrew Gause:  
+I would suggest if you have money in a credit union, understand that it's tied to your neighbor's 30-year mortgage.
+
+[01:57:55] Art Bell:  
+Hmm.
+
+[01:57:55] Andrew Gause:  
+If you don't mind having money in there for 30 years, it's a great place to put it. But if you're looking for a short-term out, you might get caught in a squeeze if a bunch of depositors start requesting their money back from a credit union and the credit union has it all loaned out in 30-year bonds or 30-year mort-
 
 [01:58:10] Caller 21:  
-30-year bonds, right. So what what are you saying that for a small, very small first? I own my own home. Does that matter?
+Right. So what what are you saying that for a small, very small first? I own my own home. Does that matter?
 
 [01:58:17] Andrew Gause:  
 That's very good. I mean, that's. I'll tell you, you're far above a lot of people these days. It used to be the American dream, and now it's almost unattainable.
@@ -1878,10 +2021,22 @@ It's the sacred cow.
 Oh yeah.
 
 [01:58:42] Andrew Gause:  
-The lobbyists are much too strong. I saw a good cartoon the other day. Oh, I don't mind a flat tax as long as I can keep my mortgage deduction and my travel deduction. And you know, the fact of the matter is that a flat tax will never fly. We have to change the fundamental way we collect taxes in this country. The only way to do that is to go to a consumption-based tax. This flat tax proposal is a smokescreen, folks. Look to the real issue. The only candidate promoting it, Richard Lugar, out of Indiana. It's a consumption-based tax. How would you like to keep all the money that you earn every week? And the only method that decides how much taxes you pay is how much money you spend. Would you be encouraged to save money under that circumstance? I think you would.
+The lobbyists are much too strong. I saw a good cartoon the other day. Oh, I don't mind a flat tax as long as I can keep my mortgage deduction and my travel deduction. And you know, the fact of the matter is that a flat tax will never fly. We have to change the fundamental way we collect taxes in this country. The only way to do that is to go to a consumption-based tax. This flat tax proposal is a smokescreen, folks. Look to the real issue. The only candidate promoting it, Richard Lugar, out of Indiana. It's a consumption-based tax. How would you like to keep all the money that you earn every week? And the only method that decides how much taxes you pay is how much money you spend. Would you be encouraged to save money under that circumstance?
 
 [01:59:24] Art Bell:  
-Andrew, he's not going to be our next president. No, he's not. Probably our next president is going to be our current president,
+Right.
+
+[01:59:24] Andrew Gause:  
+I think you would.
+
+[01:59:24] Art Bell:  
+Andrew, he's not going to be our next president.
+
+[01:59:27] Andrew Gause:  
+No, he's not.
+
+[01:59:28] Art Bell:  
+Arguably, our next president is going to be our current president,
 
 [01:59:31] Andrew Gause:  
 Bill Clinton. Yes, unquestionably, the Federal Reserve will orchestrate a booming economy throughout the summer. He will go into the election, a sitting president with a roaring economy, low low unemployment, moderate inflation, low interest rates. He'll be reelected.

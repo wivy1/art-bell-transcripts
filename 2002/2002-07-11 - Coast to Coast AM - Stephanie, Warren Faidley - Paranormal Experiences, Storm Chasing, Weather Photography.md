@@ -1004,7 +1004,13 @@ Very true, and as a matter of fact, if you look at some of the data from this ye
 That's right.
 
 [00:41:42] Warren Faidley:  
-But you know, these weather patterns change over years. If you look, for example, at tree ring research, where they take the very old trees and cut them in half, of course, and look at the actual rings, they can tell there are fluctuations every so many hundred years or even thousands of years. If you look at some of the other fossilized data, so we go through these swings, and we may be at this time in our history preparing to go through a major swing, major change.
+But you know, these weather patterns change over years. If you look, for example, at tree ring research, where they take the very old trees and cut them in half, of course, and look at the actual rings, they can tell there are fluctuations every so many hundred years or even thousands of years. If you look at some of the other fossilized data, so we go through these swings, and we may be at this time in our history preparing to go through a major
+
+[00:42:08] Art Bell:  
+Swing.
+
+[00:42:08] Warren Faidley:  
+Major change.
 
 [00:42:09] Art Bell:  
 Yeah, I would say it's probably underway right now. Actually, I have no idea. They're upping the forecast for the number of hurricanes they think there's going to be. I know an El Niño is building quickly again in the Pacific, and so I guess we're really in for it. Which means that business for you is probably going to be pretty interesting.
@@ -1102,13 +1108,17 @@ Well, my first storm chase, believe it or not, at age 12, I got the wacky idea h
 [00:51:25] Art Bell:  
 Oh, really?
 
-And you actually had an NDE?
+[00:51:26] Warren Faidley:  
+And-
+
+[00:51:26] Art Bell:  
+You actually had an NDE?
 
 [00:51:28] Warren Faidley:  
 Actually had that, and I can remember it to this day. And of course at 12 years old, there's not much, but there was a little significant, you know, fast moving little movie that everyone talks about, and to this day I can vividly remember it.
 
 [00:51:41] Art Bell:  
-I listen, hold on, we're at the bottom of the hour. This is all about storm chasing. Warren Faidley is my guest. I'm Art Bell.
+I- listen, hold on, we're at the bottom of the hour. This is all about storm chasing. Warren Faidley is my guest. I'm Art Bell.
 
 [00:52:12] Art Bell:  
 All right, Warren. This may be outside your immediate storm chasing experience. However, it may relate to what we're talking about tonight. You know, we've got a situation in the world right now where, for example, the Larsen B ice shelf just collapsed and is in a million pieces right now and can be seen from satellite at the down at the Antarctic, at the North Pole, our Navy is talking about a new ocean because it's melting. No more subs being able to hide under the ice up there because there won't be any ice in Alaska. The tundra is melting. I mean, there are some fairly significant changes going on in the world right now, and that's bound to affect your work.
@@ -1318,7 +1328,13 @@ Something big is going to happen. Now, there are many days when the atmosphere i
 Okay, a lot of people are asking. I get these fast blast computer messages while I'm on the air, and they're saying you keep using the term straight line winds. In my opinion, that's what we had here today was straight line winds approaching 100 miles an hour. Now, what does straight line mean versus? I guess obviously a tornado is a twister. It's in rotation, right?
 
 [01:05:50] Warren Faidley:  
-Correct. Straight line winds are just one direction. Yeah. In other words, when, for example, when the air falls from a thunderstorm and hits the ground, it moves out laterally in one direction. With a tornado, you have circulation, so the damage would be in a different type of pattern. And whether our researchers or the people that go out and do damage surveys will look for this. They'll go and look at the weather data and see which way the wind was blowing and see if the damage relates to that. Of course, today there was no question; it was straight line winds.
+Correct. Straight line winds are just one direction.
+
+[01:05:53] Art Bell:  
+Yeah.
+
+[01:05:53] Warren Faidley:  
+In other words, when, for example, when the air falls from a thunderstorm and hits the ground, it moves out laterally in one direction. With a tornado, you have circulation, so the damage would be in a different type of pattern. And weather researchers or the people that go out and do damage surveys will look for this. They'll go and look at the weather data and see which way the wind was blowing and see if the damage relates to that. Of course, today there was no question; it was straight line winds.
 
 [01:06:22] Art Bell:  
 All right. Here in the desert, we have these things called dust devils, and they always they look for all the world like miniature tornadoes. Now, what is the difference in the physics, if there is a difference, between a dust devil and a tornado that's formed as a result of a or you know comes from is mothered from a thunderstorm.
@@ -1534,10 +1550,16 @@ You keep talking about the physics of all of this. Do we completely understand? 
 Well, you know, weather forecasting is kind of interesting because of all the sciences, it's probably one of the ones that has not really advanced as fast as a lot of other science. I think.
 
 [01:21:00] Art Bell:  
-But why not? I mean, it's well.
+But why not? I mean, it's-
 
 [01:21:02] Warren Faidley:  
-There's a good reason for that, and that is a lot of the top minds. And there are, trust me, there's some people in tornado research, and people, for example, out of Norman, Oklahoma, who are brilliant. I've met these people. I've read their work. They're absolutely brilliant people. The problem is, in the large scale, I don't think a lot of kids are enticed into meteorology. You know, people with a brilliant mind seem to go towards the money. They go towards you know engineering, law, medicine.
+Well, there's a good reason for that,
+
+[01:21:03] Art Bell:  
+Okay.
+
+[01:21:03] Warren Faidley:  
+And that is a lot of the top minds. And there are, trust me, there's some people in tornado research, and people, for example, out of Norman, Oklahoma, who are brilliant. I've met these people. I've read their work. They're absolutely brilliant people. The problem is, in the large scale, I don't think a lot of kids are enticed into meteorology. You know, people with a brilliant mind seem to go towards the money. They go towards you know engineering, law, medicine.
 
 [01:21:29] Art Bell:  
 Yeah, but you're a good example of somebody who's been able to chase his dream and storms and make money at the same time.
@@ -1660,10 +1682,10 @@ Very, very rare. As a matter of fact, I was just looking at the statement here. 
 Oh my God!
 
 [01:31:25] Warren Faidley:  
-And yeah,
+And-
 
 [01:31:27] Art Bell:  
-Well, we heard the 90s in Minnesota. So in other words, all of that heat is about to meet up with something.
+Yeah, well, we heard the 90s in Minnesota. So in other words, all of that heat is about to meet up with something.
 
 [01:31:32] Warren Faidley:  
 Absolutely, the moisture up there and the heat and those of the winds are going to come together tomorrow. And if you live up in that portion of the country, you'll want to really watch the weather tomorrow. The forecasting again, that's very rare. They issue these, and I saw the red come up on the screen. Or, matter of fact, if you go to my, we were talking about the `stormchaser.com` on the left hand side. There's actually a little graphic there from the SPC, and you can click on there. It'll give you all the data.
@@ -1738,10 +1760,10 @@ I don't remember there being a real strong cold front associated as you normally
 So, so in other words, what we had is what's headed their way to cause part of the problem.
 
 [01:34:52] Warren Faidley:  
-It's heading their way. That the strong winds when you mix that with you know when you mix any kind of a strong wind with surface heating dew points, you're looking for trouble, and that's obviously what they're seeing here.
+It's heading their way. That the strong winds when you mix that with you know when you mix any kind of a strong wind with surface heating dew points, you're looking for trouble, and that's obviously what they're seeing here. And-
 
 [01:35:05] Art Bell:  
-And by the way, folks, if you click on that little map, it gives you a big map, and then it gives you all the explanation. That's really a cool link.
+By the way, folks, if you click on that little map, it gives you a big map, and then it gives you all the explanation. That's really a cool link.
 
 [01:35:11] Warren Faidley:  
 Yeah, they do a great job at the SPC. I mean, this you can't give enough credit for putting this out.
@@ -1888,10 +1910,10 @@ Well, they didn't try to hijack that. There was a gentleman that was a fan. I ha
 Trademark your name
 
 [01:46:08] Warren Faidley:  
-`warrenfaidley.com`, which of course you can't do under intellectual property law. Right,
+`warrenfaidley.com`, which of course you can't do under intellectual property law.
 
-[01:46:14] Art Bell:  
-Right.
+[01:46:13] Art Bell:  
+Right, right.
 
 [01:46:15] Warren Faidley:  
 I guess the point here is that you know even with storm chasing, with the little little fame I get, there's always going to be these bizarre, really kind of odd things that happen.
@@ -2044,7 +2066,13 @@ Your Archangel must be a very expensive vehicle.
 True.
 
 [01:53:09] Art Bell:  
-Right. Absolutely. So when you go to your insurance company and you go to get insurance and you tell them, I mean, usually they ask what you do for a living, right? Absolutely. How wild are they about giving you insurance?
+Right?
+
+[01:53:09] Warren Faidley:  
+Absolutely.
+
+[01:53:10] Art Bell:  
+So when you go to your insurance company and you go to get insurance and you tell them, I mean, usually they ask what you do for a living, right? Absolutely. How wild are they about giving you insurance?
 
 [01:53:22] Warren Faidley:  
 Well, I actually have commercial insurance, which covers normal driving. I pay the extra and go the full commercial route for the vehicle. As far as that kind of damage goes, I self-insure myself. I, as much as people might not like insurance companies, I don't. I would not take the advantage of that of going out through my own decision and damage something. And just like that storm, we I think it ended up doing $700 or $800 damage just to the windows, the couple windows it took out. But that's all self-insured. I pay for that. I don't. I don't claim that because that is part of, in my opinion, part of business operations. And now, of course, if someone slams into the back of me when I'm driving home from chasing, that's a whole different issue or something you know that's in the normal course of business.
@@ -2107,7 +2135,7 @@ Oh, absolutely.
 Oh, no kidding.
 
 [01:57:50] Warren Faidley:  
-Absolutely.
+Oh, absolutely. Yeah, we-
 
 [01:57:51] Art Bell:  
 I'm W6OBB.

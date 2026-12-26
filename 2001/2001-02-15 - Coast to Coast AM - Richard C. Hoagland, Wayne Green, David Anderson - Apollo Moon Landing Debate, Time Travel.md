@@ -1112,7 +1112,13 @@ And then perhaps when it starts contracting, time will reverse itself.
 And then, and so, well, maybe it will. Maybe it will, and things will start running illogically backwards. Is that what would occur if that happened?
 
 [01:07:05] David Anderson:  
-I'm not sure if I agree with that, but there is. I mean, it is a worthwhile discussion point. There are many theories out there on the subject. But when you talk about time being illusion, you know the way we look at time again is a function of our own mind and biological and cultural evolution. You look at just within the United States, look at the history of the Navajo Indians. Seem to have many ties to many of these subjects in their language, in their ancient language, there was no past, present, and future tense like other languages.
+I'm not sure if I agree with that, but there is. I mean, it is a worthwhile discussion point. There are many theories out there on the subject. But when you talk about time being illusion, you know the way we look at time again is a function of our own mind and biological and cultural evolution. You look at just within the United States, look at the history of the Navajo Indians. Seem to have many ties to many of these subjects in their language, in their ancient language, there was no past, present, and future tense like-
+
+[01:07:39] Art Bell:  
+Right.
+
+[01:07:39] David Anderson:  
+Other languages.
 
 [01:07:40] Art Bell:  
 Right.
@@ -1172,10 +1178,10 @@ Well, actually, it was while I was doing work in the Air Force. I my specialty t
 Are you referring to for example the polar orbiters that could be tracked specifically, or the geosynchronous satellites, or all of them?
 
 [01:13:17] David Anderson:  
-All of them.
+All of them. All of them.
 
 [01:13:19] Art Bell:  
-All of them. All of them.
+All of them.
 
 [01:13:19] David Anderson:  
 All of them. And this anybody who's been involved in any satellite research, any astrophysics knows this is that satellite positions. There was this mystery surrounding them that they knew every year that they were going to be off in position by one or two meters, and it was not due to error of equipment; it was due to some phenomenon we didn't understand. Well, anyway, we created a mathematical model to help resolve the discrepancy. And after I left the Air Force and further investigation to that, we discovered a new relationship between time and energy that became the building block of what we're doing today.
@@ -1256,7 +1262,10 @@ And we know that if you put two poles together, sometimes they'll push away. Som
 You mean an electric field? You mean an, for example, the old spark generator?
 
 [01:18:18] David Anderson:  
-Exactly. They were gigantic electric fields, very wasteful, very broad, very powerful. They would do the job, but not really very well.
+Exactly.
+
+[01:18:19] Art Bell:  
+They were gigantic electric fields, very wasteful, very broad, very powerful. They would do the job, but not really very well.
 
 [01:18:27] David Anderson:  
 Not really very well. But as soon as, but when it was discovered that there was a coupling between an electric field and a magnetic field, what we call electromagnetic waves, which are your listeners, many of them are tuning into if they're not getting a real audio feed off your website. Once we discovered that, now I can take in my hand a small battery, a single 9-volt battery, put it in my hand, and power a transmitter that can send electromagnetic waves millions of miles into space.
@@ -1496,10 +1505,16 @@ Do you know that's our biggest problem too? Is that when you say when somebody s
 Was that number two?
 
 [01:39:31] David Anderson:  
-Yeah, that was actually plants were number two, and the bacteria was number three. But the biggest problem is that we're putting so much energy into this. We have to be very careful, or we create a radiation cooker, and which is very harmful to a living organism. Yeah.
+Yeah, that was actually plants were number two, and the bacteria was number three. But the biggest problem is that we're putting so much energy into this. We have to be very careful, or we create a radiation cooker, and-
+
+[01:39:44] Art Bell:  
+Yeah. Yeah.
+
+[01:39:44] David Anderson:  
+Which is very harmful to a living organism.
 
 [01:39:46] Art Bell:  
-Well, when you tried it with plants and then you said an organism, what happened?
+Yeah. Well, when you tried it with plants and then you said an organism, what happened?
 
 [01:39:51] David Anderson:  
 Well, what was interesting when we first did their experiment with plants, you know, we have a spherical field. When initially when we started our experiment, only those seedlings that were located at the very core of the field survived the experiment. Now, as we get better and better with the field, you know, when we did our first test, we put we used a set of seedlings that had a very predictable germination and life cycle, and we were able to demonstrate you know the acceleration and slowdown factor. But we also at the same time destroyed 90% of the sampling of seedlings that were inside the field almost in every experiment.
@@ -1609,10 +1624,16 @@ All right. Well, listen, Richard. Thank you.
 Well, there's one other one.
 
 [01:46:42] Art Bell:  
-One other one.
+One other one. Okay.
 
 [01:46:43] Richard C. Hoagland:  
-Okay. Most interesting one is the biology, because he put ordinary lawn grass on top of the turntable. Ah. On top of the turntable, the lawn grass was stationary. There was a metal shield to shield from electrical effects. The turntable rotated at the 33 and a third RPM for several days, and the control experiment in a dark room with ambient light, so there was no phototropic effect, had similar gadget sitting, you know, still with grass growing over it, non-rotating, and the grass growing over the rotating turntable grew in a very particular geometry, and faster and farther than the grass in the control.
+Most interesting one is the biology, because he put ordinary lawn grass
+
+[01:46:49] Art Bell:  
+Ah.
+
+[01:46:49] Richard C. Hoagland:  
+On top of the turntable. The lawn grass was stationary. There was a metal shield to shield from electrical effects. The turntable rotated at the 33 and a third RPM for several days, and the control experiment in a dark room with ambient light, so there was no phototropic effect, had similar gadget sitting, you know, still with grass growing over it, non-rotating, and the grass growing over the rotating turntable grew in a very particular geometry, and faster and farther than the grass in the control.
 
 [01:47:26] Art Bell:  
 All right, Richard. As always, thank you, my friend. We'll do a whole show soon.
@@ -1882,7 +1903,13 @@ So there's no 800 number to call.
 Not right now. No.
 
 [02:06:34] Art Bell:  
-Ah, too bad. All right. So if somebody has a computer out there, they can go to my website right now where we've got a link. Just jump right over, and you can order it online. And if they order it, how soon are they going to get
+Ah, too bad. All right. So-
+
+[02:06:36] David Anderson:  
+Yeah.
+
+[02:06:36] Art Bell:  
+If somebody has a computer out there, they can go to my website right now where we've got a link. Just jump right over, and you can order it online. And if they order it, how soon are they going to get it?
 
 [02:06:45] David Anderson:  
 It's available. It's in stock, available for shipment right now. So typically within four to five business days.
@@ -1962,11 +1989,14 @@ How do you know enough to be asking these questions?
 [02:09:42] Caller 1 (Anne):  
 I'm a physicist.
 
-[02:09:43] Art Bell:  
-Great, good answer. Great. This is good. It's good. I enjoy these types of conversations. Yeah.
+[02:09:43] David Anderson:  
+Great.
 
-[02:09:48] David Anderson:  
-Essentially, on every injector sensor, each of the six, we are pulling in 43 data points. And one of our biggest challenges is, is that our stability when we retard time rates inside the field, keeping the field stable is difficult. We try to do it with brute force. We read in 43 data points from six injectors. You can do the math. We feed that into our control system, and then we in turn try to modulate the field real time. And it's one of the biggest challenges we have right now because we cannot keep the field stable. We feel we could modulate it faster, that we'd be able to maintain the stability. So what we've done now is we're trying to, instead of take those 43 data points, we're looking for key characteristics in that data stream and data signal, and we're trying to use those instead of the entire data stream to modulate the field.
+[02:09:43] Art Bell:  
+Good answer.
+
+[02:09:44] David Anderson:  
+Great. This is good. It's good. I enjoy these types of conversations. Yeah. Essentially, on every injector sensor array, each of the six, we are pulling in 43 data points. And one of our biggest challenges is, is that our stability when we retard time rates inside the field, keeping the field stable is difficult. We try to do it with brute force. We read in 43 data points from six injectors. You can do the math. We feed that into our control system, and then we in turn try to modulate the field real time. And it's one of the biggest challenges we have right now because we cannot keep the field stable. We feel we could modulate it faster, that we'd be able to maintain the stability. So what we've done now is we're trying to, instead of take those 43 data points, we're looking for key characteristics in that data stream and data signal, and we're trying to use those instead of the entire data stream to modulate the field.
 
 [02:10:42] Caller 1 (Anne):  
 I have two more questions if that's all right.
@@ -1992,11 +2022,14 @@ You're using just standard interferometric methods in controlling this, or is it
 [02:12:36] David Anderson:  
 No, it's a distributed system. It's not fuzzy logic, and we yes we do and we have on the injector sensor array six of them. We have six points outside the field where we use interferometers.
 
+[02:12:48] Caller 1 (Anne):  
+Mm.
+
 [02:12:48] Art Bell:  
 You know what? She sounds like she ought to be working for you.
 
 [02:12:50] David Anderson:  
-You know, I'm, you know, actually, in a way, I don't mean to use your show to look. We, one of the things that, you know, our background and on our staff here, is, is all, you know, classical physics, classical mathematics. When we, when you brought up, and I'm sorry, your listener, your name was
+And you know, I'm- you know, actually, in a way, I don't mean to use your show to look. We, one of the things that, you know, our background and on our staff here, is, is all, you know, classical physics, classical mathematics. When we, when you brought up, and I'm sorry, your listener, your name was
 
 [02:13:08] Caller 1 (Anne):  
 Anne.
@@ -2290,7 +2323,13 @@ Yeah, we call it a time warp field because we slightly twist time. I mean, maybe
 I understand.
 
 [02:29:37] Art Bell:  
-All right, thank you. Thank you. Thank you very much. And wildcard line, you're on the air with Dr. David Anderson. Hi.
+All right, thank you.
+
+[02:29:37] Caller 5:  
+Okay. Thank you.
+
+[02:29:38] Art Bell:  
+Thank you very much. And wildcard line, you're on the air with Dr. David Anderson. Hi.
 
 [02:29:44] Caller 6:  
 Hello.

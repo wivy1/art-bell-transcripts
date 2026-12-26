@@ -431,10 +431,10 @@ It it basically it went away. He had what was called the Lafurgee Plan, which sl
 So boy, in your dimension, we have a lot more land. I mean, we swallowed Canada in one quick bite, and then a lot of Mexico as well, huh?
 
 [00:18:07] Caller 2 (Robert):  
-Well, the Confederate States took Mexico. We took Mexico, and then what you call the United States took Canada.
+Well, the Confederate States took Mexico. We took Mexico, and then what you call the United States took Canada. Yes, sir.
 
 [00:18:15] Art Bell:  
-Yes, sir. So you all were rebels with a real cause.
+So you all were rebels with a real cause.
 
 [00:18:19] Caller 2 (Robert):  
 Ah yes, we were. I guess now
@@ -449,13 +449,10 @@ Well, that was quite a while ago.
 I know that's what they say here too. So, what is the future for this dimension? Is it a rosy one or?
 
 [00:18:37] Caller 2 (Robert):  
-I don't know.
-
-[00:18:37] Unknown Speaker 1:  
-I'm
+I don't know. We're-
 
 [00:18:38] Art Bell:  
-Kind of a bumpy one.
+Some kind of a poopy one?
 
 [00:18:39] Caller 2 (Robert):  
 I guess the thing that we're most surprised about, since we went to a lot of dimensions with this level of technology, is the lack of space travel that that you have done. I've I've seen other I guess I've seen other areas with the same tech level or the same technology that you have, and they have already put they already have a colony on the moon. They've already landed people on Mars. They're towing asteroids.
@@ -1117,7 +1114,13 @@ Where are the time travelers? They're right here. And occasionally we even get p
 Yeah. There's another commonly held belief too now in the scientific community that possibly you know any physicist will tell you that time travel may be very very difficult, but it certainly doesn't violate the laws of our math and physics. The work we're doing, the work we've seen by Dr. Wang from NEC within the last year in superluminal light propagation, shows that this is possible.
 
 [00:44:28] Art Bell:  
-Well, all right. A good example is Dr. Michio Kaku. He's one of our nation's foremost theoretical physicists. Yes, and he agrees that time travel may well be possible. But then he talks about the power that would be required to achieve it, and putting things in perspective, he's suggesting we would have to be in control of the power of a sun or even greater power in order to actually I don't know bend time or to go back in time or forward in time, that we could do it when we get to that level. I take it you have issue with that.
+Well, all right. A good example is Dr. Michio Kaku. He's one of our nation's foremost theoretical physicists.
+
+[00:44:35] David Anderson:  
+Yes.
+
+[00:44:35] Art Bell:  
+And he agrees that time travel may well be possible. But then he talks about the power that would be required to achieve it, and putting things in perspective, he's suggesting we would have to be in control of the power of a sun or even greater power in order to actually I don't know bend time or to go back in time or forward in time, that we could do it when we get to that level. I take it you have issue with that.
 
 [00:45:06] David Anderson:  
 You know, actually, that that's the if when all boils down to being said and done with our research, we can talk about it. We can talk about the applications, the technology. Excuse me, but what essentially what our great accomplishment is is that we found a way to create a time dilation with at a much lower energy level. That is the bottom line foundation of our entire research.
@@ -1231,9 +1234,12 @@ Third generation. A lot of people in this country go, " What? I haven't heard of
 Well, you know what amazes me. Well, actually, actually, in many ways, it has. We've been published in many articles, many television shows around the world. You know, Art, I think it goes back to a comment you made earlier. You said that time, time, and time travel was one of your favorite subjects. What I don't understand is why aren't more people asking this question? You know, forget what we do in the research that we've been doing for 15 or 20 years, and what everybody else is doing around the world. I mean, people. You know, it's my my favorite dialogue is people ask what time is. Well, well, time is a really curious thing. If you ask anybody walking down the street if they know what time is, they're certainly going to immediately say yes, absolutely. But then, if you ask them to explain it to you, they'll be at a loss, complete loss for words. And I challenge all your listeners to try it with a friend, a family, a stranger in the street. And what's amazing to me, I don't understand why more people aren't asking this question about about what time is. It dominates our whole language, our life, our culture. We use it in almost every other sentence that we utter every day, but we don't understand it.
 
 [00:55:03] Art Bell:  
-Well, I'm lucky in this regard. I could ask a lot of people who probably are calling right now, but instead, I luckily have Dr. David Anderson here, who's building time warp field generators, and I can ask Dr. David Anderson what is time, and that's exactly what I'm going to do when we get back. So prepare yourself, and I'm sure you are prepared for that. Can you imagine, folks, if you could fire back, say to the Roman Age, check out a little bit of the atmosphere, something like that. We may be able to. All right, time travel. Dr. David Anderson, who's really doing it and building things like time warp field generators. And trust me when I tell you, we're going to get back to that. But in a moment, we are going to talk about the nature of time. I guess it's pretty core to whether time travel is ever going to really be possible. Dr. David Anderson certainly says. right. Once again, Dr. David Anderson, and I suppose a time traveling obstetrician would say, first you have time dilation, then you have a full grown adult popping out.
+Well, I'm lucky in this regard. I could ask a lot of people who probably are calling right now, but instead, I luckily have Dr. David Anderson here, who's building time warp field generators, and I can ask Dr. David Anderson what is time, and that's exactly what I'm going to do when we get back. So prepare yourself, and I'm sure you are prepared for that. Can you imagine, folks, if you could fire back, say to the Roman Age, check out a little bit of the atmosphere, something like that. We may be able to. All right, time travel. Dr. David Anderson, who's really doing it and building things like time warp field generators. And trust me when I tell you, we're going to get back to that. But in a moment, we are going to talk about the nature of time. I guess it's pretty core to whether time travel is ever going to really be possible. Dr. David Anderson certainly says-
 
-[00:56:38] Unknown Speaker 2:  
+[00:56:24] Art Bell:  
+All right. Once again, Dr. David Anderson, and I suppose a time traveling obstetrician would say, first you have time dilation, then you have a full grown adult popping out.
+
+[00:56:38] Art Bell:  
 Sorry.
 
 [00:56:41] Art Bell:  
@@ -1276,7 +1282,19 @@ And then perhaps when it starts contracting, time will reverse itself.
 And then, and so, well, maybe it will. Maybe it will, and things will start running illogically backwards. Is that what would occur if that that happened?
 
 [00:59:28] David Anderson:  
-I'm not sure if I agree with that, but there is, I mean, it is a worthwhile discussion point. There are many theories out there on the subject. Okay, but when you talk about time being illusion, you know, the way we look at time again is a function of our own mind and biological and cultural evolution. You look at just within the United States, look at the history of the Navajo Indians that seem to have many ties to many of these subjects. In their language, in their ancient language, there was no past, present, and future tense like other languages. Right. They always talked about events with regards to their quality of happening, not happening in the past or the future or some place in time.
+I'm not sure if I agree with that, but there is, I mean, it is a worthwhile discussion point. There are many theories out there on the subject. Okay, but when you talk about time being illusion, you know, the way we look at time again is a function of our own mind and biological and cultural evolution. You look at just within the United States, look at the history of the Navajo Indians that seem to have many ties to many of these subjects. In their language, in their ancient language, there was no past, present, and future tense like-
+
+[01:00:02] Art Bell:  
+Right.
+
+[01:00:02] David Anderson:  
+Other languages.
+
+[01:00:03] Art Bell:  
+Right.
+
+[01:00:03] David Anderson:  
+They always talked about events with regards to their quality of happening, not happening in the past or the future or some place in time.
 
 [01:00:10] Art Bell:  
 No, you're right.
@@ -1330,13 +1348,13 @@ Well, actually, it was why I was doing work in the Air Force. I my my specialty 
 Are you referring to, for example, the polar orbiters that could be tracked specifically, or the geosynchronous satellites, or all of them?
 
 [01:05:40] David Anderson:  
-All of them.
+All of them. All of them.
 
 [01:05:41] Art Bell:  
 All of them.
 
 [01:05:42] David Anderson:  
-All of them. All of them. And this anybody who's been involved in any any any satellite research, any astrophysics knows this: is that satellite positions. There was this mystery surrounding them that that they knew every year that they were going to be off in position by one or two meters, and it was not due to error of equipment; it was due to some phenomenon we didn't understand. Well, anyway, we created a mathematical model to help resolve the discrepancy. And after after I left the Air Force and further investigation to that, we discovered a new relationship between time and energy that became the building block of what we're doing today.
+All of them. And this anybody who's been involved in any any any satellite research, any astrophysics knows this: is that satellite positions. There was this mystery surrounding them that that they knew every year that they were going to be off in position by one or two meters, and it was not due to error of equipment; it was due to some phenomenon we didn't understand. Well, anyway, we created a mathematical model to help resolve the discrepancy. And after after I left the Air Force and further investigation to that, we discovered a new relationship between time and energy that became the building block of what we're doing today.
 
 [01:06:19] Art Bell:  
 Well, what did you discover? In other words, why was there this error in an absolute calculation? Do do we now know?
@@ -1369,7 +1387,13 @@ So the sun pulls it, actually, doesn't it?
 Yeah, it actually twists space and time around it. The element of gravity itself can dilate or change time. The fact that a massive body is spinning it adds another small effect to that dilation that is called frame dragging.
 
 [01:08:10] Art Bell:  
-All right, all right. You know, I can buy that. So taking that as the basis of something that can occur, you've designed the time warp field generator, and you claim that you can actually change. What's the right way to put it? Achieve time dilation, using your phrase, with lower energy levels. How low, relatively, can you begin to see? Because after all, even though a planet may not exert a lot of pressure on time and space, you have shown it does exert some. Yes. How do you then distill this to achieve it at a lower energy level? Because a planet's got a lot of energy after all.
+All right, all right. You know, I can buy that. So taking that as the basis of something that can occur, you've designed the time warp field generator, and you claim that you can actually change. What's the right way to put it? Achieve time dilation, using your phrase, with lower energy levels. How low, relatively, can you begin to see? Because after all, even though a planet may not exert a lot of pressure on time and space, you have shown it does exert some.
+
+[01:08:47] David Anderson:  
+Yes.
+
+[01:08:47] Art Bell:  
+How do you then distill this to achieve it at a lower energy level? Because a planet's got a lot of energy after all.
 
 [01:08:56] David Anderson:  
 Well, I'd like to go back and first comment on your question from Dr. Kaku, and I have a lot of respect for Dr. Kaku. His work is phenomenal. His view he presented is a very common view today, that that time travel to actually control or alter time rates would take a massive amount of energy.
@@ -1588,10 +1612,28 @@ Well, well, I think we know it's physically there. The answer is yes. We're virt
 Yeah, freak out, yeah, freak out. I would. God, I'd love to see that. And then then it virtually to the eye disappears. Would it disappear to a camera as well?
 
 [01:28:27] David Anderson:  
-Absolutely, because all it is is visible light, and actually this Doppler effect is is a huge you know problem we have because you got to remember what we have, we have a twelve laser array firing into this field generator. Right. Okay. It Dopplers energy. You know, our laser energy when we are accelerating the field the time rate field when the laser energy hits the boundary layer that plasma field I call it a plasma field. Yes. It's Dopplered up, which means very quickly it can get to ultravi ultraviolet and eventually gamma radiation, harmful radiation. So when we accelerate time rates and we have a living organism inside the field, we eventual essentially are putting it in a radiation cooker when we try to go too fast and accelerate time rate. And doing that more stably with lower power is important to us.
+Absolutely, because all it is is visible light, and actually this Doppler effect is is a huge you know problem we have because you got to remember what we have, we have a twelve laser array firing into this field generator.
+
+[01:28:39] Art Bell:  
+Right.
+
+[01:28:41] David Anderson:  
+Okay. It Dopplers energy. You know, our laser energy when we are accelerating the field the time rate field when the laser energy hits the boundary layer that plasma field I call it a plasma field.
+
+[01:28:54] Art Bell:  
+Yes.
+
+[01:28:54] David Anderson:  
+It's Dopplered up, which means very quickly it can get to ultraviolet and eventually gamma radiation, harmful radiation. So when we accelerate time rates and we have a living organism inside the field, we eventual essentially are putting it in a radiation cooker when we try to go too fast and accelerate time rate. And doing that more stably with lower power is important to us.
 
 [01:29:16] Art Bell:  
-All right, that was the first experiment. Now I'm going to sidetrack you for just one second because again I'm blown away. I had this character, Doctor Anderson, near out in KCMO territory, about 25 miles from KCMO, our affiliate, and I've got to tell you, I called a "Mad Man" Marcum. He was a young fellow who tried to make a time machine, and you know what he did? He eventually went out and stole a whole bunch of power company transformers. All right. Okay. For which he went to jail. I mean, I talked to his parole officer. The guy actually stole these transformers, hooked them up backwards to create this gigantic voltage, put together an electromag, an electromagnet affair, and modulated it with lasers, and claimed that he was going to be able to time travel. He had actually thrown I forget a screw or a nut through it or something that the first model he made, and the damn thing disappeared and then reappeared. Now this is a you know a wild ass story. I admit that, but it starts to sound an awful lot like or at least close to some of what you're doing.
+All right, that was the first experiment. Now I'm going to sidetrack you for just one second because again I'm blown away. I had this character, Doctor Anderson, near out in KCMO territory, about 25 miles from KCMO, our affiliate, and I've got to tell you, I called a "Mad Man" Marcum. He was a young fellow who tried to make a time machine, and you know what he did? He eventually went out and stole a whole bunch of power company transformers. All right?
+
+[01:29:56] David Anderson:  
+Okay.
+
+[01:29:56] Art Bell:  
+For which he went to jail. I mean, I talked to his parole officer. The guy actually stole these transformers, hooked them up backwards to create this gigantic voltage, put together an electromag, an electromagnet affair, and modulated it with lasers, and claimed that he was going to be able to time travel. He had actually thrown I forget a screw or a nut through it or something that the first model he made, and the damn thing disappeared and then reappeared. Now this is a you know a wild ass story. I admit that, but it starts to sound an awful lot like or at least close to some of what you're doing.
 
 [01:30:37] David Anderson:  
 See now that that's that's interesting that you say that because you know you're right. On the surface it sounds like a wild ass story. Now people say our experiment is like the technical description of the Philadelphia. It's absolutely nothing like it. We're using lasers to create the energy, not the electromagnetic field. We're more similar to a plasma generator than a magnetic field, a pure simple magnetic field. But what you're describing that "Mad Man" Marcum did has much more correlation to what we're doing.
@@ -1612,10 +1654,22 @@ Maybe he'll show up one day when you least expect it.
 He said that. He said, and I thought that when he walked through this thing, he would either turn into so much ash, or maybe he achieved what he was trying to achieve. The guy had cojones.
 
 [01:32:02] David Anderson:  
-Do you know? Do you know that that's our biggest problem too? Is that when you when you say when somebody when somebody steps into something like this turning into ash? When we did our testing on living plant organisms and bacteria, One of the problems that we've had is was that number two. Yeah, that was that was actually plants for number two, and the bacteria was number three. But the biggest problem is is that we're putting so much energy into this. We have to be very careful, or we create a radiation cooker, and which is very harmful to a living organism. Yeah.
+Do you know? Do you know that that's our biggest problem too? Is that when you when you say when somebody when somebody steps into something like this turning into ash? When we did our testing on living plant organisms and bacteria, one of the problems that we've had is-
+
+[01:32:17] Art Bell:  
+Was that number two?
+
+[01:32:18] David Anderson:  
+Yeah, that was actually plants were number two, and the bacteria was number three. But the biggest problem is is that we're putting so much energy into this. We have to be very careful, or we create a radiation cooker, and-
+
+[01:32:31] Art Bell:  
+Yeah. Yeah.
+
+[01:32:31] David Anderson:  
+Which is very harmful to a living organism.
 
 [01:32:33] Art Bell:  
-Well, when you tried it with plants, and then you said an organism, what what happened?
+Yeah. Well, when you tried it with plants, and then you said an organism, what what happened?
 
 [01:32:38] David Anderson:  
 Well, what was interesting when we first did did our experiment with plants, you know, we have a spherical field. When initially, when we started our experiment, only those seedlings that were located at the very core of the field survived the experiment. Now, as we get better and better with the field, you know, when we did our first test, we put we we used a set of seedlings that had a very predictable germination and life cycle, and we were able to demonstrate, you know, the acceleration and slowdown factor. But we also, at the same time, destroyed 90% of the sampling of seedlings that were inside the field, almost in every experiment.
@@ -1735,7 +1789,13 @@ Well, there's one other one.
 One other one. Okay.
 
 [01:40:02] Richard C. Hoagland:  
-Most interesting one is the biology, because he put ordinary lawn grass on top of the turntable. Ah. The lawn grass was stationary. There was a metal shield to shield from electrical effects. The turntable rotated at the 33 and a third RPM for several days, and the control experiment in a dark room with ambient light, so there was no phototropic effect, had a similar gadget sitting, you know, still with grass growing over it, non-rotating, and the grass growing over the rotating turntable grew in a very particular geometry and faster and farther than the grass in the control.
+Most interesting one is the biology, because he put ordinary lawn grass
+
+[01:40:08] Art Bell:  
+Ah.
+
+[01:40:08] Richard C. Hoagland:  
+On top of the turntable. The lawn grass was stationary. There was a metal shield to shield from electrical effects. The turntable rotated at the 33 and a third RPM for several days, and the control experiment in a dark room with ambient light, so there was no phototropic effect, had a similar gadget sitting, you know, still with grass growing over it, non-rotating, and the grass growing over the rotating turntable grew in a very particular geometry and faster and farther than the grass in the control.
 
 [01:40:44] Art Bell:  
 All right, Richard. As always, thank you, my friend. We'll do a whole show soon.
@@ -1996,10 +2056,16 @@ Absolutely.
 So there's no 800 number to call.
 
 [02:00:05] David Anderson:  
-Not right now.
+Not right now. No.
 
 [02:00:06] Art Bell:  
-No. Ah, too bad. All right. So if somebody has a computer out there, they can go to my website right now, where we've got a link. Just jump right over, and you can order it online. And if they order it, how soon are they going to get it?
+Ah, too bad. All right. So-
+
+[02:00:08] David Anderson:  
+Yeah.
+
+[02:00:08] Art Bell:  
+If somebody has a computer out there, they can go to my website right now, where we've got a link. Just jump right over, and you can order it online. And if they order it, how soon are they going to get it?
 
 [02:00:17] David Anderson:  
 It's available. It's in stock, available for shipment right now. So typically within within four to five business days.
@@ -2079,14 +2145,14 @@ How do you know enough to be asking these questions?
 [02:03:14] Caller 7 (Anne):  
 I'm a physicist.
 
-[02:03:15] Art Bell:  
-Great, good answer.
+[02:03:15] David Anderson:  
+Great.
 
-[02:03:17] Art Bell:  
-Great. This is good. It's good. I enjoy these types of conversations.
+[02:03:16] Art Bell:  
+Good answer.
 
-[02:03:22] David Anderson:  
-Yeah. Essentially, on every injector sensor array, each of the six, we are pulling in 43 data points. And one of our biggest challenges is, is that our stability. When we retard time rates inside the field, keeping the field stable is difficult. We try to do it with brute force. We read in 43 data points from six injectors. You can do the math. We feed that into into our control system, and then we in turn try to modulate the field real time. And it's one of the biggest challenges we have right now because we cannot keep the field stable. We feel we could modulate it faster, that we'd be able to maintain the stability. So what we've done now is we're trying to, instead of take those forty three data points, we're looking for key characteristics in that data stream and data signal, and we're trying to use those instead of the entire data stream to modulate the field.
+[02:03:17] David Anderson:  
+Great. This is good. It's good. I enjoy these types of conversations. Yeah. Essentially, on every injector sensor array, each of the six, we are pulling in 43 data points. And one of our biggest challenges is, is that our stability. When we retard time rates inside the field, keeping the field stable is difficult. We try to do it with brute force. We read in 43 data points from six injectors. You can do the math. We feed that into into our control system, and then we in turn try to modulate the field real time. And it's one of the biggest challenges we have right now because we cannot keep the field stable. We feel we could modulate it faster, that we'd be able to maintain the stability. So what we've done now is we're trying to, instead of take those forty three data points, we're looking for key characteristics in that data stream and data signal, and we're trying to use those instead of the entire data stream to modulate the field.
 
 [02:04:14] Caller 7 (Anne):  
 I have two more questions, if that's all right.
@@ -2109,11 +2175,14 @@ You're using just standard interferometric methods in controlling this, or is it
 [02:06:09] David Anderson:  
 No, it's a distributed system. It's not fuzzy logic. And we yes we do and we have on the injector sensor array six of them. We have six points outside the field where we use interferometers.
 
-[02:06:20] Art Bell:  
-You know what? She sounds like she ought to be working for you. You know, I'm, you know,
+[02:06:20] Caller 7 (Anne):  
+Mm.
 
-[02:06:25] David Anderson:  
-Actually in a way I don't mean to use your show to look. We one of the things that you know our background and on our staff here is is all you know classical physics, classical mathematics. When you brought up and I'm sorry, your listener, your name was
+[02:06:20] Art Bell:  
+You know what? She sounds like she ought to be working for you.
+
+[02:06:23] David Anderson:  
+And you know, I'm- you know, actually in a way I don't mean to use your show to look. We one of the things that you know our background and on our staff here is is all you know classical physics, classical mathematics. When you brought up and I'm sorry, your listener, your name was
 
 [02:06:41] Caller 7 (Anne):  
 Anne.
@@ -2155,10 +2224,10 @@ Okay.
 I had a comment about the definition of time or what time is. For years now, I've been meditating, and I've noticed repeatedly this phenomena for about the past 20 years. I'll call it frozen time. It's when a clock, if you keep a clock just outside of the your vision, doesn't matter what kind of clock, mechanical or digital, I noticed repeatedly that the second hand will freeze. Now, the moment, the very moment that you become aware of this, of course, it starts moving again. Now, I've noticed. doing this meditative practice called Qigong that, which is a control of the heart rate, which might be considered the basic organic measurement of time.
 
 [02:08:25] Art Bell:  
-Yogis do that,
+Yogis do that, yes.
 
-[02:08:30] Caller 8 (the Zen Man):  
-Yes. Okay, that I might be approximating some level of Satori, which might be considered to be the timeless state where the individual is in direct contact with the collective unconscious. And I wondered if if Doctor Anderson had any comments.
+[02:08:28] Caller 8 (the Zen Man):  
+Okay, that I might be approximating some level of Satori, which might be considered to be the timeless state where the individual is in direct contact with the collective unconscious. And I wondered if if Doctor Anderson had any comments.
 
 [02:08:44] Art Bell:  
 Well, yeah, we're moving into the metaphysical a little bit, but it is kind of an interesting question in view of the setup he did on the nature of time as well.
@@ -2265,11 +2334,8 @@ Well, if he could, he would have answered the question when I asked him. Oh, the
 [02:14:02] Caller 10:  
 Yeah. Right. It's fascinating because I mean, it goes on. The day goes. The day goes. You know, and so time must be happening as far as the sun rises and it goes down in the west.
 
-[02:14:14] Unknown Speaker 3:  
-Yeah.
-
 [02:14:14] Art Bell:  
-Very good. That's exactly how we measure how we measure time, right, Doctor?
+Yeah, very good. That's exactly how we measured... how we measure time, right, Doctor?
 
 [02:14:19] David Anderson:  
 Yes, that's a good question. But I guess I would challenge your listener to put him to the test. Okay, so we all know what time is. We see it every day, so we understand it. So, what is it? What is time itself?
@@ -2395,13 +2461,13 @@ Yeah, we call it a time warp field because we slightly twist time. I mean, maybe
 I understand.
 
 [02:22:25] Art Bell:  
-All right,
+All right, thank you.
 
 [02:22:26] Caller 11:  
-Thank you.
+Okay. Thank you.
 
 [02:22:26] Art Bell:  
-Thank you. Thank you very much. And wildcard line, you're on the air with Dr. David Anderson. Hi.
+Thank you very much. And wildcard line, you're on the air with Dr. David Anderson. Hi.
 
 [02:22:31] Caller 12:  
 Hello.
