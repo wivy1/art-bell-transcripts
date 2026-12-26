@@ -1790,7 +1790,7 @@ A neural network, like a neural network running over its body and went, taps the
 Well, I see why they had you there.
 
 [01:56:53] David Adair:  
-And I said, I need to step down this hole, take a look. And they said, Yeah, be careful. So I get down there and I look around and I saw a bunch of other things, just outrageous stuff, and I knew right then that this is not from our technological base. It's just nowhere near.
+And I said, "I need to step down this hole, take a look." And they said, "Yeah, be careful." So I get down there and I look around and I saw a bunch of other things, just outrageous stuff, and I knew right then that this is not from our technological base. It's just nowhere near.
 
 [01:57:10] Art Bell:  
 Did you raise this point with them?

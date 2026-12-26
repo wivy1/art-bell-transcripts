@@ -374,7 +374,7 @@ I'd be listening to them talking all about this phone jargon, and I started pick
 Good point. And
 
 [00:34:34] John Draper:  
-I said, Well, I don't know. He says, Why don't you use a fictitious name? It'll probably be safer. And I says, Yeah, I guess you're right. Well, let's see. Why don't I just use the name Captain Crunch? Is that name taken? They said, No, that's a good name. Let's use that name. So I sort of became known as Captain Crunch in the 2111 conference, which was for my first exposure to a large group of people all over the country that were accessing this big giant party line called the 2111 conference.
+I said, "Well, I don't know." He says, "Why don't you use a fictitious name? It'll probably be safer." And I says, "Yeah, I guess you're right. Well, let's see. Why don't I just use the name Captain Crunch? Is that name taken?" They said, "No, that's a good name. Let's use that name." So I sort of became known as Captain Crunch in the 2111 conference, which was for my first exposure to a large group of people all over the country that were accessing this big giant party line called the 2111 conference.
 
 [00:35:03] Art Bell:  
 All right, well, Captain, Captain, that was the day. Those were the days that AT&T had it all. They were the phone company, right?
