@@ -1301,7 +1301,7 @@ Why?
 I don't know.
 
 [01:43:20] Art Bell:  
-I have to tell you. Now, now, now, that's a really important question. We're talking about an animal here that either really or mythologically sucks the blood out of other animals. So why would you be a fan of that? I've also heard, by the way, that it moves at like fifty or sixty miles an hour. Now, why would you be a fan?
+I have to tell you. Now, now, now, that's a really important question. We're talking about an animal here that either really or mythologically sucks the blood out of other animals. So why would you be a fan of that? I've also heard, by the way, that it moves at like 50 or 60 miles an hour. Now, why would you be a fan?
 
 [01:43:42] Caller 4 (John):  
 Now that you mention that, I don't know if I'm a big fan of it or not.

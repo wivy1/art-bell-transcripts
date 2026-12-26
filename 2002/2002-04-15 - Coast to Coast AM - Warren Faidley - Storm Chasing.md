@@ -896,7 +896,7 @@ No, not too smart. I have never been too smart. But this tree, I swear, I could 
 Oh, you mean so? In other words, it was just sort of like slowly coming up out of the ground.
 
 [00:48:33] Caller 15 (Charles):  
-Right. Every time a gust would hit it, it would pick the tree up a few more inches off the ground. The gusts were about, I'd say, ten to fifteen miles faster than the average flow of the air.
+Right. Every time a gust would hit it, it would pick the tree up a few more inches off the ground. The gusts were about, I'd say, 10 to 15 miles faster than the average flow of the air.
 
 [00:48:44] Art Bell:  
 Oh yeah,

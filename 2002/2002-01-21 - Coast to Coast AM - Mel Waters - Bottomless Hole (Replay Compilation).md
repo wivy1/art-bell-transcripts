@@ -2191,7 +2191,7 @@ In fact, I sat around with one of my old professors, who is one of these guys wh
 Wow.
 
 [01:20:43] Caller 16 (Scott):  
-We'd actually heard of this. This was back oh, 1990, 1989, sometime about there, and we even heard that. And the one thing that really surprises me, this guy that was saying, "Well, if you get going in the media up there," what a lot of people don't realize, Art, and I think that most people don't realize is he lives about oh depending on where the hole is between five and ten miles away from one of the largest military reservations in the Pacific Northwest, possibly the Western United States.
+We'd actually heard of this. This was back oh, 1990, 1989, sometime about there, and we even heard that. And the one thing that really surprises me, this guy that was saying, "Well, if you get going in the media up there," what a lot of people don't realize, Art, and I think that most people don't realize is he lives about oh depending on where the hole is between 5 and 10 miles away from one of the largest military reservations in the Pacific Northwest, possibly the Western United States.
 
 [01:21:14] Mel Waters:  
 It is humongous.

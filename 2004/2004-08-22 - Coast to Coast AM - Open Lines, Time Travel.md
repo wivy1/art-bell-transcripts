@@ -2017,7 +2017,7 @@ She said, "Everybody in Victoria is dead." And when I we are girls that we weren
 Gotcha.
 
 [02:28:19] Caller 24 (Crystal):  
-And so she starts to scream, and she said, "Oh my God, everybody in the city is dead." And well, then I began to really at that point I began to worry. And then I watched, and after this maybe 15 or 20-minute period of time, that we were just kind of still moving, but not going anywhere. We were moving, like I said, at probably seventy-five or eighty miles an hour, because I could see the speedometer on the car. But we weren't really going anywhere.
+And so she starts to scream, and she said, "Oh my God, everybody in the city is dead." And well, then I began to really at that point I began to worry. And then I watched, and after this maybe 15 or 20-minute period of time, that we were just kind of still moving, but not going anywhere. We were moving, like I said, at probably 75 or 80 miles an hour, because I could see the speedometer on the car. But we weren't really going anywhere.
 
 [02:28:49] Art Bell:  
 Right.

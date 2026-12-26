@@ -157,7 +157,7 @@ If you ask them, how could they know that? I mean, how would you know that witho
 What you are reporting is that there are or were others.
 
 [00:16:03] Zecharia Sitchin:  
-That is it. What I'm telling people is that all the ancient evidence shows that we are not alone in our own solar system. In other words, the search for so-called intelligent life should not be conducted out there, you know, five and six and ten light years away from us, where even if there it exists, existed, communication or contact would be impossible, or not a practical reality.
+That is it. What I'm telling people is that all the ancient evidence shows that we are not alone in our own solar system. In other words, the search for so-called intelligent life should not be conducted out there, you know, 5 and 6 and 10 light years away from us, where even if there it exists, existed, communication or contact would be impossible, or not a practical reality.
 
 But there are others like us on a planet which is a member of our own solar system that comes to our vicinity every 3,600 years, and it is then that there were comings and goings between their planet and our planet going back to at least about 450,000 years ago. So this is what we are talking about, and not just about one more planet.
 

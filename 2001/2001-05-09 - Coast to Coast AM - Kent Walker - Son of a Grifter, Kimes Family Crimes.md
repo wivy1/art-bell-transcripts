@@ -3155,7 +3155,7 @@ Oh yes, it's really big.
 There's a volcano under water off the Oregon coast, so we're looking at some serious activity.
 
 [03:30:29] Art Bell:  
-Now let's see. This bulge is nine to twelve miles across, and presently they say about 4 inches high. That's a big bulge.
+Now let's see. This bulge is 9 to 12 miles across, and presently they say about 4 inches high. That's a big bulge.
 
 [03:30:41] Caller 25 (Christopher):  
 Oh, that's—that's—that's a huge-

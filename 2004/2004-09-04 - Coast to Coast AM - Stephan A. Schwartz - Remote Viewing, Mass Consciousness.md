@@ -582,7 +582,7 @@ Yeah. The reason
 Is your shack going to stay where it is?
 
 [00:34:15] Caller 12:  
-It has. I've been through three or four blows with up to seventy and eighty mile an hour winds in this little shack. So.
+It has. I've been through three or four blows with up to 70 and 80 mile an hour winds in this little shack. So.
 
 [00:34:22] Art Bell:  
 Huh.

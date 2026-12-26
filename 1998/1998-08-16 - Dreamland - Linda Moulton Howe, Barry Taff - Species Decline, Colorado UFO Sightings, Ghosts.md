@@ -1538,7 +1538,7 @@ Well, you start with the greatest simplicity first. You might try simple Polaroi
 Well, it's a new Sony camcorder that now they're claiming can see through clothing,
 
 [02:44:17] Barry Taff:  
-Which actually it can, by the way. It can. Yeah, it's well. Basically, you're in the I think the seven to ten micron region, and that can see thermal emission through clothes. Yeah. So it's not like being Superman, but it's getting there.
+Which actually it can, by the way. It can. Yeah, it's well. Basically, you're in the I think the 7 to 10 micron region, and that can see thermal emission through clothes. Yeah. So it's not like being Superman, but it's getting there.
 
 [02:44:31] Art Bell:  
 Well, CNN did a story on it. We're diverting here. CNN did a story on it last week, which said they tried under the brightest lights they could find, and they couldn't see through clothes. Nevertheless, Sony has announced they will ship no more of these cameras to the U.S., which is causing a run on the existing stock.

@@ -1287,7 +1287,7 @@ Let's say 18 months.
 Sure.
 
 [01:23:09] Roy A. Tucker:  
-Oh, gee whiz! With our current technology, a large object, on the order of say between the range of one to ten kilometers.
+Oh, gee whiz! With our current technology, a large object, on the order of say between the range of 1 to 10 kilometers.
 
 [01:23:20] Art Bell:  
 Right.

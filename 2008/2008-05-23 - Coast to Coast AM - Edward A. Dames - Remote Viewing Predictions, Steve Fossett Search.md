@@ -148,7 +148,7 @@ And so I just thought you might be interested that. I think this happened late F
 I recall that actually. Yeah,
 
 [00:29:43] Caller 2 (Bob):  
-And anyway, up in the sky were all these what we call klieg lights or searchlights, and there was it was a cloudy night, but there was like a little hole in the clouds, and we were like only maybe five to ten miles from the object, whatever it was, and I, everybody thought it was a dirigible, because that was what the Germans and the Japanese had been working on dirigibles, which I suppose your listeners know what they are.
+And anyway, up in the sky were all these what we call klieg lights or searchlights, and there was it was a cloudy night, but there was like a little hole in the clouds, and we were like only maybe 5 to 10 miles from the object, whatever it was, and I, everybody thought it was a dirigible, because that was what the Germans and the Japanese had been working on dirigibles, which I suppose your listeners know what they are.
 
 [00:30:13] Art Bell:  
 Sure.

@@ -1359,7 +1359,7 @@ So when I got up to the door, I knocked, and I go, "Come out here! Everybody, co
 Chasing it? You think?
 
 [01:34:15] Caller 19:  
-Yeah, chase. Well, come. It wasn't chasing because this was hovering. A black object hovering. As soon as the jets got any, well, probably eight to ten miles from it, it went off. The light went off, and a blink of an eye, it was gone.
+Yeah, chase. Well, come. It wasn't chasing because this was hovering. A black object hovering. As soon as the jets got any, well, probably 8 to 10 miles from it, it went off. The light went off, and a blink of an eye, it was gone.
 
 And if there was humans in that, you know anything about G-force? If there was human beings in that object,
 

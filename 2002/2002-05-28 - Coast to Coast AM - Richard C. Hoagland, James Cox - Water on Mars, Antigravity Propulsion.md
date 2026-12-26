@@ -926,7 +926,7 @@ Well, the motor starts to smoke, and the circuit breaker trips.
 Other than that, well, what? Let's see. How can I rephrase this? What? What? What anomalous activity do you begin to see?
 
 [00:46:16] James Cox:  
-What I've done is I've taken my machine and bolted it to four concrete blocks. These are the eight by eight by sixteen inch concrete blocks, which weigh 30 pounds each.
+What I've done is I've taken my machine and bolted it to four concrete blocks. These are the 8 by 8 by 16 inch concrete blocks, which weigh 30 pounds each.
 
 [00:46:29] Art Bell:  
 Right.
@@ -1967,7 +1967,7 @@ Right,
 Capability to move in three dimensions. If I sense a nearby object that's I'm going to collide with, you could easily automate my engine to deflect it.
 
 [01:42:13] Art Bell:  
-Okay, well then okay then it brings up a couple of questions. Your device, in simple terms, zero to sixty miles an hour in how fast?
+Okay, well then okay then it brings up a couple of questions. Your device, in simple terms, 0 to 60 miles an hour in how fast?
 
 [01:42:25] James Cox:  
 Oh, in terms of acceleration?

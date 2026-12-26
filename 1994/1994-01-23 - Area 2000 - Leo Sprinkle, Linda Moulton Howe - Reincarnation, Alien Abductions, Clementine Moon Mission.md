@@ -87,7 +87,7 @@ On December 13th, some witnesses reported that a large round light went from a p
 
 And the next morning on December 14th, which is now about a month and a week or so ago, near Eagle, Colorado, between Vail and Glenwood Springs, on the ranch of Lloyd Gerard, two animals were found mutilated. One was a young, two-year-old female cow, dead. And the only thing that had been excised from the cow's body was an what the rancher said was an eight-inch deep plug of tissue that had been removed from the brisket. Something like a biopsy plug. There was no blood. There were no tracks.
 
-And that same day, another rancher in Costilla County, Colorado, 40 miles north of New Mexico, found a 1,700-pound bull dead with its testicles and rectum removed. No blood. No tracks. And up to a week after the discovery, predator tracks came up to within eight to ten feet of the body, but the bull has remained untouched.
+And that same day, another rancher in Costilla County, Colorado, 40 miles north of New Mexico, found a 1,700-pound bull dead with its testicles and rectum removed. No blood. No tracks. And up to a week after the discovery, predator tracks came up to within 8 to 10 feet of the body, but the bull has remained untouched.
 
 This animal was examined by a veterinarian who said he could not determine the cause of death.
 

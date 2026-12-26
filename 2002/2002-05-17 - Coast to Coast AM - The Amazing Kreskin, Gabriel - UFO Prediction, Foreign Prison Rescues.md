@@ -632,7 +632,7 @@ Well, that happened while I was inside. After I was inside.
 When you were inside with other prisoners, what you're saying is it's some kind of federal prison.
 
 [00:53:56] Gabriel:  
-Yes. And you're now I know for a fact that they moved me from county. They moved me to another location, and then they moved me back again. So I know I was within a five to ten square mile radius of where I was detained. That much I can.
+Yes. And you're now I know for a fact that they moved me from county. They moved me to another location, and then they moved me back again. So I know I was within a 5 to 10 square mile radius of where I was detained. That much I can.
 
 [00:54:11] Art Bell:  
 However, look, you have to have given this a lot of thought, Gabe, obviously, about why they did this. So I was off on one scenario there- that you pissed somebody off, did something in the past, or-

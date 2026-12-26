@@ -257,7 +257,7 @@ Yeah, and it's just the sitting on pins and needles. It's just getting to everyo
 In the night sky, are you seeing from your location a glow in any direction?
 
 [00:29:35] Caller 3:  
-No, I mean right now the wind is really good at five to ten miles an hour. But they say tomorrow morning it's going to be picking up again.
+No, I mean right now the wind is really good at 5 to 10 miles an hour. But they say tomorrow morning it's going to be picking up again.
 
 [00:29:45] Art Bell:  
 Yes. Yes. CNN forecast. I was watching earlier. They're expecting up to I don't know, like 45 mile an hour gusts later in the day. So that's not good news. Tuesday at least it should calm down, but that's a lot of fire between now and then.

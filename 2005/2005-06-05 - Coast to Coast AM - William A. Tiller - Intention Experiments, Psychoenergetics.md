@@ -1631,7 +1631,7 @@ The people who owned the sites. I mean, they were basically medical practitioner
 All right.
 
 [01:43:24] William A. Tiller:  
-Basically, and what we did, we started to use the Missouri and Kansas and Payson site for the first beginning experiment with IIEDs, and we set up control sites within two to twenty miles from each of these, where there was no IIEDs, but the same equipment. We had the equipment delivered from the factory to these sites, and purified water delivered, and we gave them instructions as to how to do the experiment, and we asked them to send the data to us. In fact, even send it by snail mail rather than email. We didn't want much digital interaction.
+Basically, and what we did, we started to use the Missouri and Kansas and Payson site for the first beginning experiment with IIEDs, and we set up control sites within 2 to 20 miles from each of these, where there was no IIEDs, but the same equipment. We had the equipment delivered from the factory to these sites, and purified water delivered, and we gave them instructions as to how to do the experiment, and we asked them to send the data to us. In fact, even send it by snail mail rather than email. We didn't want much digital interaction.
 
 [01:44:08] Art Bell:  
 Okay, and the results?

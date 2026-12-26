@@ -1808,7 +1808,7 @@ Well, I don't know if 72 hours is fast enough for Norton or not.
 Yes, the Norton anti-nanotechnology utilities.
 
 [02:07:08] Art Bell:  
-Oh God. So, if you were to actually see the release of this gray goo, what would the eye see? If you could see the release and it were released, I don't know, five or ten miles from you, and you had a pair of binoculars, what would you see?
+Oh God. So, if you were to actually see the release of this gray goo, what would the eye see? If you could see the release and it were released, I don't know, 5 or 10 miles from you, and you had a pair of binoculars, what would you see?
 
 [02:07:26] Mark Pesce:  
 You'd probably see things melt. It would just look like things were melting. And there would be probably an energy release. It would probably be hot.

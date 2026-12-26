@@ -2872,7 +2872,7 @@ That if that dam ever blew, it would wipe out hundreds of square miles, maybe a 
 Yes.
 
 [03:24:07] Caller 32:  
-Down in, including the city of Seoul, with a standing body of water about six to twelve feet, which would virtually wipe out every aircraft and every piece of equipment on the ground.
+Down in, including the city of Seoul, with a standing body of water about 6 to 12 feet, which would virtually wipe out every aircraft and every piece of equipment on the ground.
 
 [03:24:18] Sean David Morton:  
 I'm not familiar with the dam, so

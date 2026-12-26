@@ -1060,7 +1060,7 @@ I was as close as you can get to one.
 Well, well, the meteorological officer he said this thing was about 200 feet above the ground and maybe another 200 feet to the side, so it didn't come directly over his head. And a really interesting feature of this case is he said how slow this craft was going to start with.
 
 [01:01:22] Nick Pope:  
-But I'm going to tell you the story, and you may laugh again because I think these are things that you'll recognise Maybe from your own sighting, but certainly from descriptions that some of your other guests have given. But this is from a military report made to the government's UFO project. Here, he said this thing was going maybe no more than twenty or thirty miles an hour. There was a narrow beam of light, he said, firing down from this craft and just sweeping across the fields.
+But I'm going to tell you the story, and you may laugh again because I think these are things that you'll recognise Maybe from your own sighting, but certainly from descriptions that some of your other guests have given. But this is from a military report made to the government's UFO project. Here, he said this thing was going maybe no more than 20 or 30 miles an hour. There was a narrow beam of light, he said, firing down from this craft and just sweeping across the fields.
 
 [01:01:53] Art Bell:  
 That I didn't see.

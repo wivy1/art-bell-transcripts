@@ -1271,7 +1271,7 @@ So the eye teeth, or not the eye teeth, the wisdom teeth that we now-
 That's not even taking into account ego inflation.
 
 [01:24:49] Kent Hovind:  
-Correct. Yeah, that's a big, big factor. But wisdom teeth typically have to be removed. I think 60% of the people now, because you know our jaws simply aren't big enough to handle it. Whereas I think God designed it where people were probably bigger. If I had to pick a number, I'd say eight or ten feet tall on the average.
+Correct. Yeah, that's a big, big factor. But wisdom teeth typically have to be removed. I think 60% of the people now, because you know our jaws simply aren't big enough to handle it. Whereas I think God designed it where people were probably bigger. If I had to pick a number, I'd say 8 or 10 feet tall on the average.
 
 [01:25:04] Art Bell:  
 That's why modern man has to take out his wisdom teeth. He gets to a certain age, got to take them out.

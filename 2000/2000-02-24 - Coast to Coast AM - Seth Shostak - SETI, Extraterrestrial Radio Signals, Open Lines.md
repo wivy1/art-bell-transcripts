@@ -1580,7 +1580,7 @@ Then we're going to be wiped out.
 Well, if it's Mr. Ed, maybe they'll just come down and take our horses and leave us alone.
 
 [01:47:57] Art Bell:  
-But anyway, the honest truth is, there could be signals. Certainly, radar pulsing, high output radar, would be detectable at sixty or fifty or forty light years out.
+But anyway, the honest truth is, there could be signals. Certainly, radar pulsing, high output radar, would be detectable at 60 or 50 or 40 light years out.
 
 [01:48:12] Seth Shostak:  
 It's certainly detectable. It takes a pretty big antenna. Now I can give you a maybe a more interesting number. We obviously have no idea what sort of setup the aliens have. We you know since we haven't had contact with them, we can't ask them what sort of transmitter and antenna they're using, the way, way a ham would do.

@@ -1002,7 +1002,7 @@ The next incident happened before Lorie. The visitors show up in the living room
 Well, that'll certainly modify a newlywed moment.
 
 [01:49:30] Whitley Strieber:  
-Yeah, well, they had their honeymoon, that's for sure. In any case, this is typical of these experiences. The encounters with the dead come in the context of encounters, especially with the little blue guys. And this is this thing, Art. It's not secret. It's that we don't choose to look. Let me tell you another story. This happened to a psychologist. He is driving on the Grand Central Parkway in New York, in Queens, near LaGuardia Airport, and suddenly he sees a plane coming toward him in the altitude of three hundred or two hundred feet, a huge jet looks like it's going to land on the highway. It's missed the runway and is somehow or another landing on the highway. And he thinks, "Holy God, we're all going to be killed."
+Yeah, well, they had their honeymoon, that's for sure. In any case, this is typical of these experiences. The encounters with the dead come in the context of encounters, especially with the little blue guys. And this is this thing, Art. It's not secret. It's that we don't choose to look. Let me tell you another story. This happened to a psychologist. He is driving on the Grand Central Parkway in New York, in Queens, near LaGuardia Airport, and suddenly he sees a plane coming toward him in the altitude of 300 or 200 feet, a huge jet looks like it's going to land on the highway. It's missed the runway and is somehow or another landing on the highway. And he thinks, "Holy God, we're all going to be killed."
 
 [01:50:26] Art Bell:  
 Sure, sure.

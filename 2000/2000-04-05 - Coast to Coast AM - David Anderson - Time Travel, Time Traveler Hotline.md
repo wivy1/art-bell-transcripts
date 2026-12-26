@@ -1127,7 +1127,7 @@ Absolutely fresh organs.
 Absolutely.
 
 [00:48:34] Art Bell:  
-So, but you're really people need to know you're deadly serious about this. You say you can create a thirty to forty centimeter. How big is that?
+So, but you're really people need to know you're deadly serious about this. You say you can create a 30 to 40 centimeter. How big is that?
 
 [00:48:45] David Anderson:  
 That would be roughly about 10 to 12 inches today.

@@ -209,7 +209,7 @@ But the moon keeps moving further and further apart from the Earth.
 Well, there is a small, an ever increasing distance. Yes, that's true.
 
 [00:28:16] Caller 5 (Kay):  
-Yeah, and the thing that they put up on the screen was that if the moon kept moving away from the Earth, our Earth would change its tilt from anywhere from zero to ninety degrees,
+Yeah, and the thing that they put up on the screen was that if the moon kept moving away from the Earth, our Earth would change its tilt from anywhere from 0 to 90 degrees,
 
 [00:28:31] Art Bell:  
 All kinds of bad things would happen. Kay, the tides would stop. The tides are basically a function of the moon, and the tides would stop. You know, we wouldn't have tides anymore. That'd be bad.

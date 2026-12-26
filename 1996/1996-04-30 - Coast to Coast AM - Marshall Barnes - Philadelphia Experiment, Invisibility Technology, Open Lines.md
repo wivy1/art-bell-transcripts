@@ -2407,7 +2407,7 @@ Yes.
 And what was your impression?
 
 [02:23:30] Art Bell:  
-I don't know. Eight to ten feet tall, big.
+I don't know. 8 to 10 feet tall, big.
 
 [02:23:33] Caller 33:  
 Right.

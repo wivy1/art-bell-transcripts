@@ -107,7 +107,7 @@ No, well, at first you don't know because there's some bright stars out and they
 Wow, that's a star.
 
 [00:07:37] Gene DeVito:  
-You know, then the other one showed up. Then it would fade out, and then would seem to go away. And pretty soon, I saw it reappear again, which I assume was the same one, about five or ten miles to the right, and like in about two or three seconds. And then it got really bright again out there, and the second one stayed where it was, and then this one came back in again, almost to the same location, and looking at a southwesterly direction. And if you look behind, away at the end below, you can see La Jolla, which juts out, but this was above the landmass, right? And it's I'd say it was about twenty five thirty minutes it was there, and then after I took the pictures, I took a lot of pictures, and after I took the pictures,
+You know, then the other one showed up. Then it would fade out, and then would seem to go away. And pretty soon, I saw it reappear again, which I assume was the same one, about 5 or 10 miles to the right, and like in about two or three seconds. And then it got really bright again out there, and the second one stayed where it was, and then this one came back in again, almost to the same location, and looking at a southwesterly direction. And if you look behind, away at the end below, you can see La Jolla, which juts out, but this was above the landmass, right? And it's I'd say it was about twenty five thirty minutes it was there, and then after I took the pictures, I took a lot of pictures, and after I took the pictures,
 
 [00:08:18] Art Bell:  
 You sure did. And I should tell the audience some of your description might not be there because we posted only two, three, make that three of the photos.

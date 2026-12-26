@@ -1460,7 +1460,7 @@ Oh, I know. I know.
 You've obviously been using it for years, so that tells people how long they last. That's amazing.
 
 [02:41:07] Red Elk:  
-Yeah, yeah, and then I got one of those that bring in all stations, and I'm living in a little eight by twenty six foot camp trailer. That's home, got a great big expensive stereo thing here, and I have to string wires across the ceiling. I still can't pick nothing up worth a darn. But I turn on that other one, and Lord Almighty, I'm a third of the way across the United States.
+Yeah, yeah, and then I got one of those that bring in all stations, and I'm living in a little 8 by 26 foot camp trailer. That's home, got a great big expensive stereo thing here, and I have to string wires across the ceiling. I still can't pick nothing up worth a darn. But I turn on that other one, and Lord Almighty, I'm a third of the way across the United States.
 
 [02:41:31] Art Bell:  
 Well, this is two days in a row. I've had unsolicited testimonials from my guests.

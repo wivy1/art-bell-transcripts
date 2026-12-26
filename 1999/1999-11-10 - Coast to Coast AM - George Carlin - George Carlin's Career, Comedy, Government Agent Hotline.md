@@ -1075,7 +1075,7 @@ Are you a meat eater?
 No, sir. I will eat some breast of chicken, meat, turkey kind of things, and occasional fish.
 
 [01:26:18] Art Bell:  
-Because they tell me that beef eaters have like five or ten pounds or twenty pounds of beef, undigested beef. Yeah,
+Because they tell me that beef eaters have like 5 or 10 pounds or 20 pounds of beef, undigested beef. Yeah,
 
 [01:26:25] George Carlin:  
 It's

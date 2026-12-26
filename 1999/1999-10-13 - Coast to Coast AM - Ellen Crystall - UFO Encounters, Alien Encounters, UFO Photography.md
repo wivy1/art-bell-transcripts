@@ -2979,7 +2979,7 @@ Well, I was thinking as I was running toward it. All right, you know this is gre
 Yes.
 
 [03:35:30] Caller 13 (Robert):  
-So I noticed something really different or different about it. There were colors in the center and on the dome area up top, and it was like tears of light, and they were kind of like oh I don't know how to explain this kind of like almost like socks in a dryer where they tumble, and the lengths of some of the strips in the saucer were anywhere from eight to twelve feet long, and they were different thicknesses: yellow, red, green, blue.
+So I noticed something really different or different about it. There were colors in the center and on the dome area up top, and it was like tears of light, and they were kind of like oh I don't know how to explain this kind of like almost like socks in a dryer where they tumble, and the lengths of some of the strips in the saucer were anywhere from 8 to 12 feet long, and they were different thicknesses: yellow, red, green, blue.
 
 [03:36:14] Art Bell:  
 So, what did this craft do? I mean, we don't have a lot of time here.

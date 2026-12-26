@@ -1129,7 +1129,7 @@ In '77.
 [01:42:54] Chad Deetken:  
 '77. That is pretty well pre-crop circle time. They may have been mounds, burial mounds.
 
-I've been to Stonehenge several times, and all around Stonehenge are very low mounds. They're only about four to ten feet high, and they keep them. They keep. They cover them in grass. They're not crops. In fact, they're grass, and they keep them closely cropped. But I don't really know what you were looking at. But I doubt if it was crop circle.
+I've been to Stonehenge several times, and all around Stonehenge are very low mounds. They're only about 4 to 10 feet high, and they keep them. They keep. They cover them in grass. They're not crops. In fact, they're grass, and they keep them closely cropped. But I don't really know what you were looking at. But I doubt if it was crop circle.
 
 [01:43:22] Caller 8:  
 Well, the other they're not really crop circles, but the other things they were like just right on the ground and indentions in the ground, maybe eight inches deep and perfect circles, and just everything seemed very symmetrical.

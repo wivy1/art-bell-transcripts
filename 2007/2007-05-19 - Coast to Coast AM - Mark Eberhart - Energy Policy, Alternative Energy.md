@@ -681,7 +681,7 @@ Well, listen, I've got this difficulty in trying to get through my concept to Vi
 And how would you think it would be done best?
 
 [00:39:06] Caller 17:  
-Well, simply build these gigantic crafts that are about five to ten kilometers across, big floating, fat, for lack of a better term, what do you call them? You know, the UFO type. What do you call those things?
+Well, simply build these gigantic crafts that are about 5 to 10 kilometers across, big floating, fat, for lack of a better term, what do you call them? You know, the UFO type. What do you call those things?
 
 [00:39:29] Art Bell:  
 UFOs.

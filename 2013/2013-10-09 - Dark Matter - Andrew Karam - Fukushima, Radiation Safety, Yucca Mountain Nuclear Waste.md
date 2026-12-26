@@ -1712,7 +1712,7 @@ Actually, it's about if I remember right, there's about a 1% chance of dying in 
 I see. He mentioned something about a dynamo.
 
 [02:21:06] Andrew Karam:  
-Yeah. Oh, yeah. And let me just say one more thing about the risk in Misawa, and then I'll try to tackle the dynamo part. In Misawa, that's far enough away that the radiation dose rates by the time you get there, they just are not nearly as high as what I measured close by. So I would have some concerns about living close by. I really wouldn't worry about living in Misawa at all. And I should also say that close by would be if I was in the area that was the most heavily contaminated. You can go maybe five or ten miles to the side of that, and the dose rates are back down to something that really is not that big a deal. So I cannot.
+Yeah. Oh, yeah. And let me just say one more thing about the risk in Misawa, and then I'll try to tackle the dynamo part. In Misawa, that's far enough away that the radiation dose rates by the time you get there, they just are not nearly as high as what I measured close by. So I would have some concerns about living close by. I really wouldn't worry about living in Misawa at all. And I should also say that close by would be if I was in the area that was the most heavily contaminated. You can go maybe 5 or 10 miles to the side of that, and the dose rates are back down to something that really is not that big a deal. So I cannot.
 
 [02:21:45] Art Bell:  
 That's kind of in the current state of the plant, though. I mean, we did discuss other things earlier, like you know, good old number four over there with all those rods and possible collapse and all of that sort of thing. You'd have to factor that into your thinking, I would imagine.

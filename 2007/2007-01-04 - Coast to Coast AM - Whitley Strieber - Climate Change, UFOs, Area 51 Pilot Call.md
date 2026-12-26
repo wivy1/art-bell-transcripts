@@ -89,7 +89,7 @@ LA.
 Yes. Just wanted to put that in. I wasn't able to get in on your prediction, but I know I'm not going to be on the record.
 
 [00:18:00] Art Bell:  
-Well, no, you're not. In the world of weather, world of weather, buddy, nothing surprises me. We're having like thirty and forty mile an hour winds here in the desert right now. It's screaming out there.
+Well, no, you're not. In the world of weather, world of weather, buddy, nothing surprises me. We're having like 30 and 40 mile an hour winds here in the desert right now. It's screaming out there.
 
 [00:18:11] Caller 1 (Jamie):  
 Yeah, it is. You're right. It's totally different out here this year.
