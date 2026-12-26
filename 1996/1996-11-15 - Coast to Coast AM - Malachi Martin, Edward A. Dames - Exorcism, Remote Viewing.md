@@ -533,7 +533,7 @@ And that is because I don't. I don't feel that I need faith anymore. I have abso
 Yes.
 
 [00:44:58] Edward A. Dames:  
-It's. reached the point by looking at certain nooks and crannies spiritually with the techniques that I employ and have learned that I'm so trusting. It's when you can see things around you, perceive things around you that are divine and demonic, and put them in their places, their respective places.
+It's reached the point by looking at certain nooks and crannies spiritually with the techniques that I employ and have learned that I'm so trusting. It's when you can see things around you, perceive things around you that are divine and demonic, and put them in their places, their respective places.
 
 [00:45:21] Malachi Martin:  
 Yes.

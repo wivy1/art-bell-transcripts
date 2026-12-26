@@ -320,7 +320,7 @@ That he's ever seen.
 Yeah.
 
 [00:36:50] Art Bell:  
-Now, this is something that I would think NORAD would be concerned with, rather than somebody with a truck bomb, or even an A ten or something like that, but something of this magnitude. occupying that kind of airspace. Now that would get NORAD's, or should get NORAD's attention, shouldn't it?
+Now, this is something that I would think NORAD would be concerned with, rather than somebody with a truck bomb, or even an A ten or something like that, but something of this magnitude occupying that kind of airspace. Now that would get NORAD's, or should get NORAD's attention, shouldn't it?
 
 [00:37:12] Peter Davenport:  
 I would hope so. If we have an object that is roughly 20 miles on the side, on the each side, 50 or so miles off the coast of San Francisco, I would hope that our military would get excited and agitated over that.

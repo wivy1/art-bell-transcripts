@@ -1134,7 +1134,7 @@ Okay. I mean, it's a you know, again, I'm not going to accept current understand
 Clearly.
 
 [02:00:29] David Pares:  
-And I will stand up and be counted. And it makes no difference. Failure, success, whatever, you learn something from all of it. And it's just this. Everything I've done in my entire life seems to wrap up into this project. From early days of radio. electronics, flight, and everything else that I've ever dabbled in, got into.
+And I will stand up and be counted. And it makes no difference. Failure, success, whatever, you learn something from all of it. And it's just this. Everything I've done in my entire life seems to wrap up into this project. From early days of radio, electronics, flight, and everything else that I've ever dabbled in, got into.
 
 [02:00:52] Art Bell:  
 By the way, I understand you're a ham operator. Is that right?

@@ -2041,7 +2041,7 @@ And well, your guest is gone now. I was hoping to get through.
 
 I'm actually shocked that I got through.
 
-how accurate do you think remote viewing is?
+How accurate do you think remote viewing is?
 
 [02:34:20] Art Bell:  
 Well, I think he made a pretty good case that that is one of the greatest possibilities for communication when communication and transportation wouldn't seem possible back then. So, how accurate is it? Well, you heard him describe. I don't know if you call it remote viewing or if you call it channeling or whatever. But if you speak technical text in another language, you've got to figure it's pretty accurate.

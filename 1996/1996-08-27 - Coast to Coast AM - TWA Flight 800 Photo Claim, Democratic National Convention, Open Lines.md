@@ -2753,7 +2753,7 @@ Sure.
 All right, officers, stay right there. And we'll be right back to you.
 
 [02:59:41] Art Bell:  
-Somebody faxed me the other night and said, you know, women, they ought to come with a set of instructions. That's true. There's something we'll never understand. much like the Kennedy assassination, the disappearance of Judge Crater, probably the TWA thing. There's lots of things we will never know about. Women are no doubt one of those. All right, the man who just before the break identified himself as an officer of law. Back on the air again.
+Somebody faxed me the other night and said, you know, women, they ought to come with a set of instructions. That's true. There's something we'll never understand, much like the Kennedy assassination, the disappearance of Judge Crater, probably the TWA thing. There's lots of things we will never know about. Women are no doubt one of those. All right, the man who just before the break identified himself as an officer of law. Back on the air again.
 
 [03:00:30] Caller 45 (Don):  
 Howdy, my name's Don, and I'm in Forks. And if you can guess what state I'm in, you win the prize.

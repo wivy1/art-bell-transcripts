@@ -799,7 +799,7 @@ And you know it wouldn't have to be a terribly sophisticated biological laborato
 Was going to be my next question: How sophisticated would it have to be?
 
 [01:18:51] Ronald Klatz:  
-Well, not you know. As the World Health Organization said, they sent out they sent out their samples to 4,000 laboratories around the world. So there's at least 4,000 laboratories that are capable of handling biological tissue and probably amplifying biological tissues, and that's and that's WHO approved laboratories. So if you assume that this would not be an approved laboratory, there's probably quite a few more. It would not have to be that sophisticated. It would be certainly within the reach of anyone who had access to standard. microbiological technologies, hospitals technologies. You know, you would not need this. Is not Star Wars stuff,
+Well, not you know. As the World Health Organization said, they sent out they sent out their samples to 4,000 laboratories around the world. So there's at least 4,000 laboratories that are capable of handling biological tissue and probably amplifying biological tissues, and that's and that's WHO approved laboratories. So if you assume that this would not be an approved laboratory, there's probably quite a few more. It would not have to be that sophisticated. It would be certainly within the reach of anyone who had access to standard microbiological technologies, hospitals technologies. You know, you would not need this. Is not Star Wars stuff,
 
 [01:19:40] Art Bell:  
 Doctor. Once you've unfortunately, once you've contracted Marburg, is there anything that you, as a doctor, can do to save that person's life? Anything at all?

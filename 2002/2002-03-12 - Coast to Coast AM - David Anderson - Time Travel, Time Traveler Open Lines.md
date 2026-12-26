@@ -2740,7 +2740,7 @@ The tape is $39.
 $39. That's not much money for a good grasp of an understanding of time and a glimpse into the lab where you're working. And you do get a glimpse in.
 
 [02:33:42] David Anderson:  
-Absolutely, get a glimpse in a summary of our technology. overview of our performance, our system configuration, and many other details too. It's a complete exploration into the nature of time and time travel from 20,000 years ago to the latest groundbreaking technology.
+Absolutely, get a glimpse in a summary of our technology, overview of our performance, our system configuration, and many other details too. It's a complete exploration into the nature of time and time travel from 20,000 years ago to the latest groundbreaking technology.
 
 [02:34:02] Art Bell:  
 Doctor, I hope you can get a little sleep before your flight. Boy, has this been a good program.

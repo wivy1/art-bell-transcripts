@@ -1862,7 +1862,7 @@ Wild. Holy, do you ever sound different on the phone?
 Nobody ever says that.
 
 [01:54:40] Caller 4:  
-Wild. Yeah. I'd just like to talk about a few things. about not going to Mars. There, what do you think of that?
+Wild. Yeah. I'd just like to talk about a few things about not going to Mars. There, what do you think of that?
 
 [01:54:49] Art Bell:  
 Not much.

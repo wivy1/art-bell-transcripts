@@ -954,7 +954,7 @@ John,
 [01:03:37] Art Bell:  
 John,
 
-John, John. Oh, I'm sorry. I don't know. The answer is I'll give you my answer right now. I don't know. I'm thinking about it. I'm. thinking about it. That's my honest answer. I really don't know. I'm not prepared to give you an answer.
+John, John. Oh, I'm sorry. I don't know. The answer is I'll give you my answer right now. I don't know. I'm thinking about it. I'm thinking about it. That's my honest answer. I really don't know. I'm not prepared to give you an answer.
 
 [01:03:51] John A. Nolan:  
 Well, how about this? Let me ask you the question. Now, I,

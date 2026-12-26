@@ -262,7 +262,7 @@ He was attacked by a son who was clearly not in his own mind, and the deputy was
 I see.
 
 [00:20:30] Caller 1:  
-Therefore, killing him. The details I collected from my grandfather were sporadically. I mean, at different times, I was I had to piece it all together. you know, in increments. But anyway, the townspeople after this came out wouldn't let the boy be buried in my little town.
+Therefore, killing him. The details I collected from my grandfather were sporadically. I mean, at different times, I was I had to piece it all together, you know, in increments. But anyway, the townspeople after this came out wouldn't let the boy be buried in my little town.
 
 [00:20:58] Art Bell:  
 I understand that.

@@ -828,7 +828,7 @@ You know, a lot of the good goes out with the bad. There's a there's a lot of le
 Yeah.
 
 [01:08:44] Edward A. Dames:  
-That appears to be the kind of thing, the kind of events that are about to take place in this next decade or so on Earth, that in terms of eliminating a cancer on the planet, but leaving the patient. requiring some time to rest and recover. The patient being earth, the cancer being man.
+That appears to be the kind of thing, the kind of events that are about to take place in this next decade or so on Earth, that in terms of eliminating a cancer on the planet, but leaving the patient requiring some time to rest and recover. The patient being earth, the cancer being man.
 
 [01:09:10] Art Bell:  
 We're the cancer?

@@ -233,7 +233,7 @@ Right.
 Is theory.
 
 [00:22:22] Rodney Barker:  
-I appreciate that, and I do too. So, I mean, right now they have found it almost everywhere they've looked. Biologists. water biologists, have asked for Dr. Burkholder to come and either teach them how to identify this organism, or they have sent her samples where they are having mysterious die-offs of fish that are unexplained by normal circumstances, and even physicians are contacting her where they are seeing mysterious medical syndromes that sound similar to the kind that those exposed to this organism are exhibiting.
+I appreciate that, and I do too. So, I mean, right now they have found it almost everywhere they've looked. Biologists, water biologists, have asked for Dr. Burkholder to come and either teach them how to identify this organism, or they have sent her samples where they are having mysterious die-offs of fish that are unexplained by normal circumstances, and even physicians are contacting her where they are seeing mysterious medical syndromes that sound similar to the kind that those exposed to this organism are exhibiting.
 
 [00:22:55] Art Bell:  
 All right, what are the human symptoms?

@@ -371,7 +371,7 @@ Hey, last night they were talking about Marsha. That staff-I want to say staphyl
 Yes.
 
 [00:35:26] Caller 4 (Jim):  
-They were saying that they haven't been able to find or the strongest antibiotic doesn't seem to work. I get these newsletters. I subscribe to them, and one of them suggested using honey, making a poultice out of honey, and wrapping the wound with this poultice and applying honey to it. And it-they seem to indicate that it worked pretty good of stopping this. staff infection,
+They were saying that they haven't been able to find or the strongest antibiotic doesn't seem to work. I get these newsletters. I subscribe to them, and one of them suggested using honey, making a poultice out of honey, and wrapping the wound with this poultice and applying honey to it. And it-they seem to indicate that it worked pretty good of stopping this staff infection,
 
 [00:36:02] Art Bell:  
 Maybe, but it spreads very, very, very quickly. And by the way, it's not the only thing that is immune to all the known antibiotics we have right now. There are more and more infections and things that are simply immune to the very latest we try and make. Every time we run into something new, we try and get a new antibiotic that will kill it. But I just have this sinking feeling that nature is going to win this particular battle as time goes on. One never knows. Science is doing its very best, but tis not easy, and in the end, it may be the little things that get us. Let's go to a wild card line. Say, Richard in New York, you're on the air.
