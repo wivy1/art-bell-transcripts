@@ -458,7 +458,7 @@ Let me mention first one of the lines of evidence that I mentioned myself as a p
 Nevertheless, in an interview with Linda Moulton Howe recently, he suggested the odds of it being not a natural object would be in the order of about 55 million to one.
 
 [01:12:59] Tom Van Flandern:  
-Yes, a fallacy that I've commented on myself many times. In a colloquium to NASA at Goddard Space Flight Center, there's a very big difference between long odds against something and something where the odds are unknown. In this case, we do don't have enough information to even begin to estimate odds because we don't know the probability that the galaxy is inhabited, that the that all the terrestrial planets have already been explored by other beings in the past. For all we know, all of the galaxy has already been explored, and the probability of finding artifacts on any one of them is nearly a hundred percent.
+Yes, a fallacy that I've commented on myself many times. In a colloquium to NASA at Goddard Space Flight Center, there's a very big difference between long odds against something and something where the odds are unknown. In this case, we do don't have enough information to even begin to estimate odds because we don't know the probability that the galaxy is inhabited, that the that all the terrestrial planets have already been explored by other beings in the past. For all we know, all of the galaxy has already been explored, and the probability of finding artifacts on any one of them is nearly 100%.
 
 [01:13:41] Art Bell:  
 All right, but let's stay with Mars for a second, in the face and the other objects, the pyramid objects, and so on and so on.

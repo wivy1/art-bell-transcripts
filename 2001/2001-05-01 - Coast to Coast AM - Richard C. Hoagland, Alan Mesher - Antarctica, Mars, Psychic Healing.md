@@ -2987,7 +2987,7 @@ Right.
 Okay.
 
 [02:44:34] Caller 13 (Louise):  
-Well, if they did that, that would mean that every year I would not be going to the drugstore and spending at least a hundred dollars.
+Well, if they did that, that would mean that every year I would not be going to the drugstore and spending at least $100.
 
 [02:44:41] Art Bell:  
 But you see, there would not be such a thing because if you know anything about the cold virus or the flu virus, you know that it's constantly changing.

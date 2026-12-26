@@ -458,7 +458,7 @@ All right, we'll pick up on this exact point when we come back. Relax, you've go
 Radio Network News. This is Russ Rothman. The race against the clock is underway. Teamsters and UPS negotiators are at the table trying to iron out a new contract and avoid a strike for tonight at midnight Eastern Time by some 200,000 members. Teamsters Matt Witt says the members voted 95% to strike if needed.
 
 [00:55:21] Matt Witt:  
-They're prepared to stay out as long as it takes. Nobody likes to strike, but this company made a billion dollars in profits last year and they can afford to provide good full-time jobs and pensions. This UPS worker is in Louisville and hoping there won't be a strike.
+They're prepared to stay out as long as it takes. Nobody likes to strike, but this company made $1 billion in profits last year and they can afford to provide good full-time jobs and pensions. This UPS worker is in Louisville and hoping there won't be a strike.
 
 [00:55:36] UPS Worker:  
 I just don't see them doing a strike this huge since it's nationwide. He just sometimes it just seems like it just wouldn't happen.

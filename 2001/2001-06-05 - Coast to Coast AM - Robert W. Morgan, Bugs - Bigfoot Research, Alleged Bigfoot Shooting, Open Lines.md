@@ -790,13 +790,13 @@ That is correct, Art. I wouldn't have sent you that map otherwise.
 No, I believe you. I believed you the first time, and I believe you now. There are a lot of people who don't like it, but this is a very important story in view of the probable physical evidence that still exists.
 
 [01:07:04] Bugs:  
-You've got to remember something. At that point in time, we were making our living basically hunting, aren't? There was a many a night that I went out and I made a thousand dollars in a night.
+You've got to remember something. At that point in time, we were making our living basically hunting, aren't? There was a many a night that I went out and I made $1,000 in a night.
 
 [01:07:17] Art Bell:  
 Really?
 
 [01:07:17] Bugs:  
-I mean, there was one night, my biggest night ever. We killed three bobcats, seven coyotes, and eighteen coons, and we had twenty four hundred dollars the next day.
+I mean, there was one night, my biggest night ever. We killed three bobcats, seven coyotes, and eighteen coons, and we had $2,400 the next day.
 
 [01:07:32] Art Bell:  
 I've got you. So again, I'm not judging you here. I somebody else would like to know. They've got a five year old listening, and they want to know really what this these creatures look like. Now you said not exactly human, not exactly total animal, like something in between. Is there any way you can describe the facial features of these creatures? It should be imprinted on your memory.

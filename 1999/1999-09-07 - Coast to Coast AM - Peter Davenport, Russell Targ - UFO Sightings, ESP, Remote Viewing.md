@@ -2179,7 +2179,7 @@ I've heard of Mr. Randi.
 I'm sure you have. Mr. Randi is a debunker. Mr. Randi is the opposite of the spiritual that we've been discussing. The precise opposite. Does he get what he thinks? In other words, as somebody who is quiet and listens and becomes spiritual, realizes it. Does somebody like James Randi get the exact opposite?
 
 [03:41:01] Russell Targ:  
-Well, I've agreed to do demonstrations for Randi. He wants to see something psychic, and he'll pay a million dollars.
+Well, I've agreed to do demonstrations for Randi. He wants to see something psychic, and he'll pay $1 million.
 
 [03:41:09] Art Bell:  
 That's right.

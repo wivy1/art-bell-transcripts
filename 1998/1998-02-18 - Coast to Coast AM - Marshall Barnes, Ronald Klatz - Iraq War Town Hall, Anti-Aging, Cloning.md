@@ -1145,7 +1145,7 @@ Well, he ain't doing it with vitamins alone. Let me put it that way.
 I always suspected that, and I always rather suspected that the upper crust, the financially stable and rich, have been doing this for some time,
 
 [01:54:47] Ronald Klatz:  
-Quite some time, and you know, anti-aging medicine is a it's a very serious technology, and the good news is it's available to anyone who's willing to educate themselves, anyone who's willing to make an effort. It's very very inexpensive life insurance. You can get started on an anti-aging medical program for as little as a thousand dollars a year.
+Quite some time, and you know, anti-aging medicine is a it's a very serious technology, and the good news is it's available to anyone who's willing to educate themselves, anyone who's willing to make an effort. It's very very inexpensive life insurance. You can get started on an anti-aging medical program for as little as $1,000 a year.
 
 [01:55:08] Art Bell:  
 Wow.
@@ -1187,7 +1187,7 @@ Well, yes, and we do that on a biochemical basis, and we measure these, you know
 And that can be done now for a thousand dollars a year.
 
 [01:56:38] Ronald Klatz:  
-Well, no, you can get started for a thousand dollars a year. To do the whole program starts, you know, with all the diagnostics and everything else, about four thousand dollars a year. And if you want to add in the hormone replacement therapy, growth hormone is probably the most expensive of the group. You're up to about ten thousand, twelve thousand dollars a year. But again, you know, what's that worth? If that's going to buy you an extra, you know, six months or a year of lifespan, or perhaps a whole lot more. If we're right about being 30 years from immortality, then it's a very, very intelligent investment.
+Well, no, you can get started for a thousand dollars a year. To do the whole program starts, you know, with all the diagnostics and everything else, about $4,000 a year. And if you want to add in the hormone replacement therapy, growth hormone is probably the most expensive of the group. You're up to about ten thousand, twelve thousand dollars a year. But again, you know, what's that worth? If that's going to buy you an extra, you know, six months or a year of lifespan, or perhaps a whole lot more. If we're right about being 30 years from immortality, then it's a very, very intelligent investment.
 
 [01:57:13] Art Bell:  
 All right. On behalf of all the people out there who don't live by all the proper rules, nutrition, exercise, and all the rest of it, somebody who might smoke, eat an occasional quarter pounder, that sort of thing, could they begin this regimen that you have discussed?

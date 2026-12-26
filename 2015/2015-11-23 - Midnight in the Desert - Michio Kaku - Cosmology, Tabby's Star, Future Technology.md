@@ -179,7 +179,7 @@ Well, let's hope that.
 Yeah.
 
 [00:22:13] Art Bell:  
-Yeah, I heard that we just committed a trillion dollars to updating our nuclear stockpiles.
+Yeah, I heard that we just committed $1 trillion to updating our nuclear stockpiles.
 
 [00:22:23] Michio Kaku:  
 Yes. Well, there's some debate about how much we have to update our stockpiles.
@@ -493,7 +493,7 @@ No, there's no danger. In fact, we wanted an even bigger machine outside Dallas,
 I know.
 
 [01:02:02] Michio Kaku:  
-It makes the Large Hadron Collider look like a pea shooter. The Super Collider outside Dallas, Texas, in the town of Waxahachie, was going to be many times bigger than the Large Hadron Collider, but Congress canceled it. You know, what can I say? You know, the fundamental question is: Is there intelligent life on the Earth? Probably not. Just look at the United States Congress. They gave us a billion dollars to dig a hole for the Super Collider. They canceled our machine in the '90s.
+It makes the Large Hadron Collider look like a pea shooter. The Super Collider outside Dallas, Texas, in the town of Waxahachie, was going to be many times bigger than the Large Hadron Collider, but Congress canceled it. You know, what can I say? You know, the fundamental question is: Is there intelligent life on the Earth? Probably not. Just look at the United States Congress. They gave us $1 billion to dig a hole for the Super Collider. They canceled our machine in the '90s.
 
 [01:02:31] Art Bell:  
 That's right.

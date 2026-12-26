@@ -979,7 +979,7 @@ There's a nice new one for you. I don't know if you've heard about it, Budd, but
 No, no.
 
 [01:46:07] Art Bell:  
-They tore down a building, ready to put up a hundred million dollar project, and they archaeologists right in the middle of the building they tore down have discovered this circle that approximates exactly what's at Stonehenge. And there's a big fight going on in Miami now about whether to plow it down and concrete over it, move it, save it, what they're going to do with it, they have no idea. But when you get time, look into it. It's absolutely fascinating. We've done several shows on it, and we've got them delayed a little bit, but the bulldozers are ready.
+They tore down a building, ready to put up a $100 million project, and they archaeologists right in the middle of the building they tore down have discovered this circle that approximates exactly what's at Stonehenge. And there's a big fight going on in Miami now about whether to plow it down and concrete over it, move it, save it, what they're going to do with it, they have no idea. But when you get time, look into it. It's absolutely fascinating. We've done several shows on it, and we've got them delayed a little bit, but the bulldozers are ready.
 
 [01:46:42] Budd Hopkins:  
 Right. I can see the battle between the people who are extremely curious and interested in and the archaeologists in preserving it, and the poor man that's bought the property trying to build one.

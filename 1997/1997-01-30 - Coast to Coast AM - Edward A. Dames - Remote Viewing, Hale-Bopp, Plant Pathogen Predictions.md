@@ -44,7 +44,7 @@ It's for a trained and experienced technical remote viewer. It is not a difficul
 Really,
 
 [00:12:17] Ed Dames:  
-But for some targets, if they're too far out, we and the likelihood, hypothetically, if the likelihood of an event does not reach a hundred percent, then we are we get information that's not consistent. So let's say using the Super Bowl again as an example, that the that two weeks prior to the game, it was not it had not been adjudicated at some other level, the winner of the team. Then we would get a mishmash of information and conflicting information and different colors from the opposing teams, and an experienced analyst would know that it has not yet been worked out at another level yet. It has not reached 100% likelihood.
+But for some targets, if they're too far out, we and the likelihood, hypothetically, if the likelihood of an event does not reach 100%, then we are we get information that's not consistent. So let's say using the Super Bowl again as an example, that the that two weeks prior to the game, it was not it had not been adjudicated at some other level, the winner of the team. Then we would get a mishmash of information and conflicting information and different colors from the opposing teams, and an experienced analyst would know that it has not yet been worked out at another level yet. It has not reached 100% likelihood.
 
 [00:13:02] Art Bell:  
 At the beginning of the season, the NFL season, I predicted Green Bay to go to the all the way. How did I do that?

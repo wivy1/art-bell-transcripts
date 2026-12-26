@@ -446,7 +446,7 @@ About $20,000.
 $20,000. Right. Wow. That's you know that's doable. God, this is so fascinating. You're looking for partners, Obviously, and you would like a I assume a big partner. But if the worst happens and you don't find a forward looking person or company to join in with you and you have to go it alone, what's the worst case scenario?
 
 [00:48:29] Paul Moller:  
-Well, what we would do then, pretty much what we did in the past, we developed a company called SuperTrapp, which you mentioned earlier, where we sold many millions of dollars of product and eventually sold the company for many millions of dollars, and that helped me helped us through a number of years. Right now, we've got an engine that is in such high demand that we have letters of intent for almost a billion dollars in those engines, and so we've got a couple partners right now just starting production of the engines. And if nothing else, the engines will fund the Skycar. And after all, we need the engine for the Skycar in any case.
+Well, what we would do then, pretty much what we did in the past, we developed a company called SuperTrapp, which you mentioned earlier, where we sold many millions of dollars of product and eventually sold the company for many millions of dollars, and that helped me helped us through a number of years. Right now, we've got an engine that is in such high demand that we have letters of intent for almost $1 billion in those engines, and so we've got a couple partners right now just starting production of the engines. And if nothing else, the engines will fund the Skycar. And after all, we need the engine for the Skycar in any case.
 
 [00:48:59] Art Bell:  
 Uh huh. Again, noise is something of an issue right now, and you imagine that the Skycar would, for example, then land on somebody's flat roof.
@@ -512,7 +512,7 @@ So if you had to replace what we've done, it's probably somewhere between two an
 That's still a lot of money.
 
 [00:52:52] Paul Moller:  
-It's a lot of money, but you know the auto industry spends a billion dollars just changing the models over. So in terms of real dollars, you've seen some of these major players in the dot com era go to $20 billion and see it go right down the drain. It's a small amount of money in terms of what it could do for transportation and the world today.
+It's a lot of money, but you know the auto industry spends $1 billion just changing the models over. So in terms of real dollars, you've seen some of these major players in the dot com era go to $20 billion and see it go right down the drain. It's a small amount of money in terms of what it could do for transportation and the world today.
 
 [00:53:13] Art Bell:  
 Do you foresee in your immediate financial future. I mean, so far, Doctor, this is a big gamble. A lot of money put into a really big gamble. I mean, do you see it coming back?

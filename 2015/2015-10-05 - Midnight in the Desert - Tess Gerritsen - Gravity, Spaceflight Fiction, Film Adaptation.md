@@ -169,7 +169,7 @@ I know, I know. I did a show on actually what would happen in a full exchange. I
 Yeah, yeah.
 
 [00:19:38] Art Bell:  
-And the world is deteriorating. Russia is looking more like the USSR every day, and they still got all the same weapons. In fact, they're upgrading. And we're upgrading too, Tess. We're spending a trillion dollars to upgrade our nuclear weapons.
+And the world is deteriorating. Russia is looking more like the USSR every day, and they still got all the same weapons. In fact, they're upgrading. And we're upgrading too, Tess. We're spending $1 trillion to upgrade our nuclear weapons.
 
 [00:19:55] Tess Gerritsen:  
 Well, that's because they're all deteriorating. All our missile silos are pretty much. They're probably have vines growing down into them right now.

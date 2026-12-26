@@ -646,7 +646,7 @@ That's right. And again, this is one of the prices we paid for the Cold War when
 The big problem is that today's friend almost always turns out to be tomorrow's enemy. I mean, it just happens again and again and again. So if we allow some country for political reasons because we're friendly to get weapons now or did then, well, then it may well be that in a few years they won't like us.
 
 [01:11:50] Michio Kaku:  
-Well, that's what happened. You know, we armed the Afghan rebels. You know that, right? A billion dollars went to the Afghan rebels in the '80s.
+Well, that's what happened. You know, we armed the Afghan rebels. You know that, right? $1 billion went to the Afghan rebels in the '80s.
 
 [01:11:55] Art Bell:  
 Almost shoulder-fired missiles and everything. Sure, that's where they got their Stingers.

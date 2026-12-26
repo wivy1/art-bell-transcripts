@@ -1012,7 +1012,7 @@ By the way, in the first hour, I don't know whether you've listened to the progr
 I think anything is possible. I think it's foolish. Yes, I think it's foolish. huh. But, but who am I to say?
 
 [01:20:10] Art Bell:  
-And he put up fifty thousand dollars if he's wrong.
+And he put up $50,000 if he's wrong.
 
 [01:20:13] Edward A. Dames:  
 Well, now that's okay and yeah, interesting.

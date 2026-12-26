@@ -457,7 +457,7 @@ Pretty good. Just want to talk briefly about Bigelow's plan to put a space hotel
 Actually, better than orbit, if you recall, because it'll go to the moon and back. Yes.
 
 [00:32:40] Caller 5 (Jeff):  
-I've actually talked to Gene Myers, and I've sent a packet out to Bob Bigelow, and I think that the perfect proof concept, a way for him to save money, because as you know, five hundred million dollars is not a lot of money in the aerospace business, compared to what Boeing has.
+I've actually talked to Gene Myers, and I've sent a packet out to Bob Bigelow, and I think that the perfect proof concept, a way for him to save money, because as you know, $500 million is not a lot of money in the aerospace business, compared to what Boeing has.
 
 [00:32:53] Art Bell:  
 No, but it's a real good start, though.

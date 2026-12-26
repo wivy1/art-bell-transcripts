@@ -2757,7 +2757,7 @@ That's what you're claiming.
 All right, it's a good question, Richard. Then let's follow up, Mr. Collier. Why?
 
 [03:14:34] James Collier:  
-Because they didn't have the technology to go. Then why did the LEM never flew and couldn't fly? They couldn't get through the Van Allen belt, and they didn't want to lose thirty billion dollars because that's great money.
+Because they didn't have the technology to go. Then why did the LEM never flew and couldn't fly? They couldn't get through the Van Allen belt, and they didn't want to lose $30 billion because that's great money.
 
 [03:14:45] Richard C. Hoagland:  
 Why? Why would we commit to doing something that we couldn't do? What was the worst part?

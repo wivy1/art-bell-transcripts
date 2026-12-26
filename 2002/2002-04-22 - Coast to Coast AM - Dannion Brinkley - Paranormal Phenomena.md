@@ -2552,7 +2552,7 @@ All right,
 I know who's going to make it worth eight fifty if Zecharia's right.
 
 [03:05:50] Art Bell:  
-There, you know, it's interesting though. There is something about gold, Dan. If you hold a twenty-dollar gold piece in your hand, you know, one of the old double eagles or whatever.
+There, you know, it's interesting though. There is something about gold, Dan. If you hold a $20 gold piece in your hand, you know, one of the old double eagles or whatever.
 
 [03:06:00] Dannion Brinkley:  
 Right.

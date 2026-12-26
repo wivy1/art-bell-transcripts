@@ -812,7 +812,7 @@ Art, I think that is is is precisely the question to ask, and in my own opinion,
 All right. When you hear that, Doctor Klatz, knowing the way the science is moving right now, and I know that you know the way it's moving, what do you say?
 
 [01:12:33] Ronald Klatz:  
-I say that Doctor Vernon Howard is absolutely correct. I think what's really exciting, two things I think are very interesting. I'd like to mention right now, anti-aging medicine is serendipity. It's a gift. It was not planned for. It was not supported. The National Institute of Aging, which has a six hundred and twenty-five million dollar budget to explore the issues of aging and aging-related disease, by their own admission, spends about a million dollars or less on clinical anti-aging research. The advances that we're talking about have come out of collateral fields. They were not planned for. They just kind of spun off of other technologies: research in cancer, diabetes, heart disease, genetic engineering, molecular biology. And we're having. We're sitting on the cusp of a new age that's looming before us-the ageless society-and it's happening in spite of the efforts of government and industry, not because of.
+I say that Doctor Vernon Howard is absolutely correct. I think what's really exciting, two things I think are very interesting. I'd like to mention right now, anti-aging medicine is serendipity. It's a gift. It was not planned for. It was not supported. The National Institute of Aging, which has a six hundred and twenty-five million dollar budget to explore the issues of aging and aging-related disease, by their own admission, spends about $1 million or less on clinical anti-aging research. The advances that we're talking about have come out of collateral fields. They were not planned for. They just kind of spun off of other technologies: research in cancer, diabetes, heart disease, genetic engineering, molecular biology. And we're having. We're sitting on the cusp of a new age that's looming before us-the ageless society-and it's happening in spite of the efforts of government and industry, not because of.
 
 [01:13:43] Art Bell:  
 Imagine how much faster it would go if we were to redirect some of our financial efforts.
@@ -2440,7 +2440,7 @@ Certainly, the latest evidence on human growth hormone. There was a concern with
 For the real downtown version of anti-aging. You know, when you come in with whatever dollars you need to undergo a year-by-year program, how expensive is it?
 
 [03:21:26] Ronald Klatz:  
-If you're relatively healthy, you could get by for as little as fifteen hundred dollars. If you're a little bit,
+If you're relatively healthy, you could get by for as little as $1,500. If you're a little bit,
 
 [03:21:34] Art Bell:  
 That's per year, right?

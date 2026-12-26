@@ -3413,7 +3413,7 @@ Some he keeps, some he spays and neuters, and then you know tags them, you know,
 Why does he do that?
 
 [02:58:28] Caller 38 (Bob):  
-Well, you have it's like three pages because the dog senses these cats, and they're he goes chases them, and they're just not they're special cats like blind or they have brain tumors and stuff. And this man was kind of hurt with like at in his garage, he was injured, and like Jimmy the dog, picked up on it, and it was in a magazine, you know, March, and they. Weird. Yeah, and he's been getting money. He the local vet helps him. He's in New York, and he got from the magazine subscribers six thousand dollars, including one check for fifteen hundred dollars from Cher.
+Well, you have it's like three pages because the dog senses these cats, and they're he goes chases them, and they're just not they're special cats like blind or they have brain tumors and stuff. And this man was kind of hurt with like at in his garage, he was injured, and like Jimmy the dog, picked up on it, and it was in a magazine, you know, March, and they. Weird. Yeah, and he's been getting money. He the local vet helps him. He's in New York, and he got from the magazine subscribers $6,000, including one check for $1,500 from Cher.
 
 [02:59:21] Art Bell:  
 Wow.

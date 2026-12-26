@@ -443,7 +443,7 @@ It's true. There's a certain truth to that. But remember, you're a man who is qu
 Yeah, I'm not driven by money, Steve.
 
 [00:29:45] Stephen Bassett:  
-Americans have a wonderful capacity to double, triple, and quadruple their income and still remain right on the edge. In other words, you're making a million a year, but now you've got an eight hundred thousand dollar townhouse, a country house. No, that's right. And even though you're respected, famous, and quite wealthy, the fact is that one wrong turn and suddenly you've got serious trouble. And so whatever, I mean, we're kind of going afield here.
+Americans have a wonderful capacity to double, triple, and quadruple their income and still remain right on the edge. In other words, you're making a million a year, but now you've got an $800,000 townhouse, a country house. No, that's right. And even though you're respected, famous, and quite wealthy, the fact is that one wrong turn and suddenly you've got serious trouble. And so whatever, I mean, we're kind of going afield here.
 
 [00:30:06] Art Bell:  
 No, no, not really. In other words, I don't live that kind of lifestyle, so I don't risk that kind of problem. In other words, one wrong turn and I'm, you know, I'm in deep doo. It's not like that. It is like there's enough money so that I don't. It's not even a consideration, and it frees me. I can go after anything I want.

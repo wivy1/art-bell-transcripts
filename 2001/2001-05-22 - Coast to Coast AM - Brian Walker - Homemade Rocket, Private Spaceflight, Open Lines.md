@@ -1475,7 +1475,7 @@ And anyway, that suit I'm wearing actually, that's a Russian microclimate suit. 
 Holy,
 
 [01:42:28] Brian Walker:  
-I mean, it's functional. It's got a locking a collar. It's got a radio headset inside. The face mask can open and close. It's full. It's. I've already run it up, and it maintains air pressure. I got it for a hundred bucks.
+I mean, it's functional. It's got a locking a collar. It's got a radio headset inside. The face mask can open and close. It's full. It's. I've already run it up, and it maintains air pressure. I got it for 100 bucks.
 
 [01:42:42] Art Bell:  
 No kidding. I bought a chess set for about same money in Saint Petersburg. Beautiful town, isn't it?

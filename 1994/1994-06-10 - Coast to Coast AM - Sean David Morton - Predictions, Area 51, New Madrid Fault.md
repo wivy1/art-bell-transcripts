@@ -1182,7 +1182,7 @@ Well, there's atmosphere on the moon. It is not as NASA is telling us that there
 Wait a minute. What I need to understand this. Why could they not have left footprints? There is, I think, on the moon about one eighth the gravity of Earth, and as long as you come down with some oomph, you leave a mark.
 
 [01:49:26] Sean David Morton:  
-Well, the data that I've seen from the dissident scientists is that the moon doesn't have one sixth the gravity of the earth. It's got almost fifty percent of the gravity of the earth. That the there's atmosphere on the backside of the moon. There have been photographs of clouds floating across the face of the moon, and these are NASA photos that I that I've seen. And you can pick up in these books once again, "Secrets of Our Starship Moon" and " Secrets of Our Spaceship Moon."
+Well, the data that I've seen from the dissident scientists is that the moon doesn't have one sixth the gravity of the earth. It's got almost 50% of the gravity of the earth. That the there's atmosphere on the backside of the moon. There have been photographs of clouds floating across the face of the moon, and these are NASA photos that I that I've seen. And you can pick up in these books once again, "Secrets of Our Starship Moon" and " Secrets of Our Spaceship Moon."
 
 [01:49:54] Art Bell:  
 That I've got to see.
@@ -2341,7 +2341,7 @@ Yes, Debbie.
 KFYI. Hi, Sean. A couple of questions. First one is: Is Clinton intentionally trying to head this country towards a totalitarian government?
 
 [02:58:36] Sean David Morton:  
-I think you know he's certainly heading that way. I think that there are certain forces. Him being a Democratic president, and I mean that the loosest of political term, you're seeing the same pattern going with I think Clinton that happened with Jimmy Carter. When Jimmy Carter was elected, it was my belief that Jimmy Carter was primarily only put into office just to do one thing, and that was to pass the Panama Canal treaties, make sure we gave away the Panama Canal, gave the Panamanians two billion dollars to take it off our hands, and provide a totally free country. so that the very big moneyed interest in this country could actually move drugs through the Panama Canal very easily.
+I think you know he's certainly heading that way. I think that there are certain forces. Him being a Democratic president, and I mean that the loosest of political term, you're seeing the same pattern going with I think Clinton that happened with Jimmy Carter. When Jimmy Carter was elected, it was my belief that Jimmy Carter was primarily only put into office just to do one thing, and that was to pass the Panama Canal treaties, make sure we gave away the Panama Canal, gave the Panamanians $2 billion to take it off our hands, and provide a totally free country. so that the very big moneyed interest in this country could actually move drugs through the Panama Canal very easily.
 
 I think Clinton was primarily put in specifically to get NAFTA and GATT passed. They have a lot of wars planned. I think the one problem that they may have with Clinton is the fact that you might want to say a lot of bad things about him. However, he does seem to be a pacifist. He is not primarily pro military and never has been. And there's a question of whether or not the military would actually follow him if he got us into a number of campaigns.
 
@@ -2508,9 +2508,9 @@ From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell on the C
 Good morning, Sean Morton is my guest, and we'll get back to him in just a moment. Now, this program has been so packed full of incredible information that I can imagine you might want a copy of it. So I've got a lot of faxes asking. Here's how to get it: 24 hours a day, including right now. Call area code 503-664-7966. And by the way, that applies also to the Richard Hoagland show, any other special program we've done. The Dreamland series is available. It's area code 503-664-7966. Now back to Sean Morton. And Sean, why don't you give out your telephone number and address as well?
 
 [03:07:56] Sean David Morton:  
-Okay. Once again, for anybody that is interested in ordering the book, The Millennium Factor. I don't know if I should give out prices or not, but oh well. The Millennium Factor is twenty dollars. The Gulf Breeze Prophecies is twenty five dollars. If you want to order both books, they're forty dollars, and I'll throw in the postage and handling.
+Okay. Once again, for anybody that is interested in ordering the book, The Millennium Factor. I don't know if I should give out prices or not, but oh well. The Millennium Factor is $20. The Gulf Breeze Prophecies is $25. If you want to order both books, they're $40, and I'll throw in the postage and handling.
 
-If you want to order the Delphi Associates newsletter, which is the predictive newsletter that I write every month, that's forty five dollars for a twelve issue subscription, and you can make all checks payable to PRI. That's the Prophecy Research Institute, PRI, and it's located at 2207 Hermosa Avenue, H E R M O S A, Hermosa Beach, California 90254.
+If you want to order the Delphi Associates newsletter, which is the predictive newsletter that I write every month, that's $45 for a twelve issue subscription, and you can make all checks payable to PRI. That's the Prophecy Research Institute, PRI, and it's located at 2207 Hermosa Avenue, H E R M O S A, Hermosa Beach, California 90254.
 
 And if you didn't get all that, I'll give you the phone number and you can call the voicemail, which is 310-217-7579.
 

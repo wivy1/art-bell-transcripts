@@ -1259,7 +1259,7 @@ I haven't asked him. Do you know? I don't know.
 The oil man, Bush, and his son, probably the next president, possibly the next president, or maybe Al Gore, the one-time environmentalist who wouldn't open his mouth about the environment during the recent campaign.
 
 [01:39:39] John Brandenburg:  
-Oh, well, the fossil fuel industry on this planet is the world's largest industry. It's a trillion dollar a year industry.
+Oh, well, the fossil fuel industry on this planet is the world's largest industry. It's a $1 trillion a year industry.
 
 [01:39:48] Art Bell:  
 Oh yes, it's big,

@@ -1544,7 +1544,7 @@ And Robert Maheu was the man who brought them together.
 I remember
 
 [02:18:26] Michael Drosnin:  
-This is who Howard Hughes chose to be his right-hand man and the man to whom he sent most of the memos and the man who then carried the black bag filled with hundred-dollar bills to presidents of the United States.
+This is who Howard Hughes chose to be his right-hand man and the man to whom he sent most of the memos and the man who then carried the black bag filled with $100 bills to presidents of the United States.
 
 [02:18:43] Art Bell:  
 I can't even imagine receiving a note like that-not my wildest dreams. And what would you do once you did receive it?

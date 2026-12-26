@@ -362,7 +362,7 @@ Ah, well, for example, there's this guy named Randi, you know, who keeps claimin
 Randi.
 
 [00:24:52] Art Bell:  
-Yeah, the Amazing Randi. Yes. Who claims he's got a million bucks, ready to go for somebody just like yourself.
+Yeah, the Amazing Randi. Yes. Who claims he's got 1 million bucks, ready to go for somebody just like yourself.
 
 [00:24:59] Vincent Lords:  
 Right.

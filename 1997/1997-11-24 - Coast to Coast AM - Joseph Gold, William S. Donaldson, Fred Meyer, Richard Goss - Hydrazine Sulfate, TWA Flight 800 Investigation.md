@@ -761,7 +761,7 @@ The reason is that when that aircraft was certified thirty some years ago, they 
 From the ambient
 
 [01:35:24] William S. Donaldson:  
-Right. Okay, now when I what I found out when I did that little simple two minute test it cost me about fifteen bucks for a thermos and a thermometer.
+Right. Okay, now when I what I found out when I did that little simple two minute test it cost me about 15 bucks for a thermos and a thermometer.
 
 [01:35:35] Art Bell:  
 Sure.

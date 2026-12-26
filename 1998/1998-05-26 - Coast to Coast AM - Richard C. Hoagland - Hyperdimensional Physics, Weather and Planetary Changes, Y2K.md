@@ -1853,7 +1853,7 @@ We have a thousand of them. Physics is specific predictions based on empirical m
 Yes. The anti-gravity.
 
 [02:08:33] Richard C. Hoagland:  
-Yes. He has put a million bucks of his own money into anti-gravity research, and we are supposed to have a conversation this coming week relating to the hyper-dimensional model.
+Yes. He has put 1 million bucks of his own money into anti-gravity research, and we are supposed to have a conversation this coming week relating to the hyper-dimensional model.
 
 [02:08:47] Art Bell:  
 Should be very interesting.

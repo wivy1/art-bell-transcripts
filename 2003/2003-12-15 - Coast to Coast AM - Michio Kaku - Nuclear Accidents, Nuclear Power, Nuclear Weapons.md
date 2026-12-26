@@ -1208,7 +1208,7 @@ Well, I think we should first of all admit that the Atoms for Peace program let 
 That's true.
 
 [01:40:02] Michio Kaku:  
-And now we have this technology proliferating all over the place. Take a look at North Korea. North Korea has uranium technology, which shocked us. We didn't think they had uranium technology. And where did they get it? The New York Times said they got it from Pakistan. Well, where did Pakistan get this uranium technology from? Essentially, from Germany and the United States. We allow that technology to flood into Pakistan during the Afghan War, when Ronald Reagan was opposing the Soviet Union in Afghanistan, and he wanted a billion dollars of aid to go to the Afghan rebels. Well, that's okay. But what happened was the Pakistanis wanted something in exchange.
+And now we have this technology proliferating all over the place. Take a look at North Korea. North Korea has uranium technology, which shocked us. We didn't think they had uranium technology. And where did they get it? The New York Times said they got it from Pakistan. Well, where did Pakistan get this uranium technology from? Essentially, from Germany and the United States. We allow that technology to flood into Pakistan during the Afghan War, when Ronald Reagan was opposing the Soviet Union in Afghanistan, and he wanted $1 billion of aid to go to the Afghan rebels. Well, that's okay. But what happened was the Pakistanis wanted something in exchange.
 
 [01:40:41] Art Bell:  
 So you're saying we are the proliferators?

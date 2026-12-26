@@ -2491,7 +2491,7 @@ This healthcare plan is the reason for it is the abolition of private property. 
 I have.
 
 [02:23:23] Caller 29 (Leonard):  
-You know about that five thousand dollar penalty?
+You know about that $5,000 penalty?
 
 [02:23:26] Art Bell:  
 Yes.

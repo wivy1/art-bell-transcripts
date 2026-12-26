@@ -931,7 +931,7 @@ I've been watching plants very carefully for a long time now, and I have develop
 Oh,
 
 [02:02:11] Caller 12 (Gerald):  
-One of them I've developed. Anyone with modest skills, could build for about twenty five dollars. Get the Backster effect. Notice when you admire plants, how plants respond to you. When you water a plant, you can get the plant's response to watering it, and it's just a joy to use.
+One of them I've developed. Anyone with modest skills, could build for about $25. Get the Backster effect. Notice when you admire plants, how plants respond to you. When you water a plant, you can get the plant's response to watering it, and it's just a joy to use.
 
 [02:02:30] Art Bell:  
 Well, what is it?

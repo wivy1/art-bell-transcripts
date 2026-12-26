@@ -2233,7 +2233,7 @@ Well, I do, and I try to put it in the right shoe.
 Yep. What I mean is, let's say you had 25¢ in your shoe, and then let's say on another day you had a $100 bill in your shoe. Would there be a difference in what they would bring?
 
 [02:00:02] Caller 19:  
-I believe it. Well, yes, from what I've experimented on the small change that I have, I know because now I haven't put a hundred dollar bill in there that would kindly, you know, rot out of there. But
+I believe it. Well, yes, from what I've experimented on the small change that I have, I know because now I haven't put a $100 bill in there that would kindly, you know, rot out of there. But
 
 [02:00:14] Art Bell:  
 Well, a $100 bill, all things considered, would be easier to walk on than say 25¢.

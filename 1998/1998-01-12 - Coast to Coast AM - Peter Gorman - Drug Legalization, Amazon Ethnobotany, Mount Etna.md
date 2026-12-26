@@ -734,7 +734,7 @@ I was just wondering, how much is a year subscription, and what's the phone numb
 Well, I get a.
 
 [01:23:15] Peter Gorman:  
-No, I hate to tell you, I don't have a subscription number right off the bat. We're in New York City, and we're about thirty bucks for a year subscription.
+No, I hate to tell you, I don't have a subscription number right off the bat. We're in New York City, and we're about 30 bucks for a year subscription.
 
 [01:23:22] Art Bell:  
 See, that's why they're giving you a year off. Exactly. Number.

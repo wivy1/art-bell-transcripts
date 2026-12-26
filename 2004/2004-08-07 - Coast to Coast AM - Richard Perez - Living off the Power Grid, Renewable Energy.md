@@ -792,7 +792,7 @@ Well, upgrading a power line is only slightly less expensive than building it in
 Oh.
 
 [00:51:38] Richard Perez:  
-And what we're talking about here is roughly a million dollars a mile.
+And what we're talking about here is roughly $1 million a mile.
 
 [00:51:41] Art Bell:  
 Oh.

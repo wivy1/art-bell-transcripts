@@ -1186,13 +1186,13 @@ You're stuck with what you have, like many of us are.
 And unfortunately, 99.9 percent of the time, you're also stuck without a camera. You know, for all the lecturing I've done to people who call me with these stories, why didn't you have a camera? The only thing I've ever seen close up, Martin, I didn't have a camera. I still, to be honest with you, don't carry one around. It would be a burden. I don't expect I may ever see anything like it again in my life, and so I'm not about to tote a camera around for the rest of my life. If you've got one handy, fine, but the odds of that are pretty slim. Nevertheless, there are photographs, Martin. There are. There are, and photographs that defy explanation.
 
 [01:45:00] Martin Caidin:  
-Much fewer photographs that defy explanation than you might possibly think are because we, you know, we spent. I think we examined thousands of these photographs, and we found that was a good, good fifty percent were fake.
+Much fewer photographs that defy explanation than you might possibly think are because we, you know, we spent. I think we examined thousands of these photographs, and we found that was a good, good 50% were fake.
 
 [01:45:15] Art Bell:  
 Oh, sure.
 
 [01:45:15] Martin Caidin:  
-Good twenty-five percent were impossible to tell what they were, and the rest of them were just basically muddy, and we couldn't tell what they were.
+Good 25% were impossible to tell what they were, and the rest of them were just basically muddy, and we couldn't tell what they were.
 
 [01:45:22] Art Bell:  
 Mm-hmm.

@@ -1579,7 +1579,7 @@ And all power companies are bound. You know, they sign something that swears the
 Yeah.
 
 [01:54:19] Art Bell:  
-So, if one little power company can do that, what's going to happen if ten percent of them fail?
+So, if one little power company can do that, what's going to happen if 10% of them fail?
 
 [01:54:25] George Carlin:  
 Yeah, it's nice to consider. And I'm not even prepared, Art. You know, I have a few cans of spaghetti. We have a couple of books and matches, and you know, we feel we're going to be okay. But you know, I'm along for the ride, and if I die, hey, it's okay with me. As long as things get really messed up, I just like the idea that I can turn. Well, maybe I can't turn on the news. I guess I got one of those wind-up radios you have.

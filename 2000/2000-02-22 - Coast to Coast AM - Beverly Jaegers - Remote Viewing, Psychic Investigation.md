@@ -2277,7 +2277,7 @@ According to a county spokesperson, this was the first level two alert they've h
 Oh, really?
 
 [02:05:33] Caller 10 (John):  
-It's amazing the coincidence of the timing of this. And this was a horrible spill, highly radioactive water spilling at a rate of 91 to 93 gallons per minute into the containment building. Unbelievable tragedy. Governor of New York calling for a major investigation, particularly considering the fact that there was a tentative eight hundred million dollar sale.
+It's amazing the coincidence of the timing of this. And this was a horrible spill, highly radioactive water spilling at a rate of 91 to 93 gallons per minute into the containment building. Unbelievable tragedy. Governor of New York calling for a major investigation, particularly considering the fact that there was a tentative $800 million sale.
 
 [02:06:01] Art Bell:  
 Yeah, how close to it are you?

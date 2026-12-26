@@ -3915,7 +3915,7 @@ And some of the first ones will be sooner. But if it piles up on me, if I get li
 On strike, but you're all right. Oh, that's right. How do you normally ship?
 
 [03:11:44] Mr. Fidget:  
-I've been mailing them just regular mail. It works great. Just padded up, just like what I sent to you, except a padded envelope, and not that overnight fifteen dollar charge.
+I've been mailing them just regular mail. It works great. Just padded up, just like what I sent to you, except a padded envelope, and not that overnight $15 charge.
 
 [03:11:55] Art Bell:  
 Yeah.

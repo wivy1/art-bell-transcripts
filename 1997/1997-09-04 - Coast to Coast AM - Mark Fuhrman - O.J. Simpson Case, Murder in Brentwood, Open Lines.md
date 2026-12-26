@@ -152,7 +152,7 @@ Oh, you just put them right back in.
 How so?
 
 [00:15:18] Mark Fuhrman:  
-Well, not only the gangs, but you just gave a an injection into organized crime. I'll just give you an example. You have a dealer, and this dealer's let's call him a mid level. He deals in pure ounces of cocaine. Today, August fourth, we have the laws that we have right now, and it's illegal. And that ounce, let's just say for all intents and purposes, that pure ounce costs him twelve hundred dollars.
+Well, not only the gangs, but you just gave a an injection into organized crime. I'll just give you an example. You have a dealer, and this dealer's let's call him a mid level. He deals in pure ounces of cocaine. Today, August fourth, we have the laws that we have right now, and it's illegal. And that ounce, let's just say for all intents and purposes, that pure ounce costs him $1,200.
 
 [00:15:48] Art Bell:  
 Okay.

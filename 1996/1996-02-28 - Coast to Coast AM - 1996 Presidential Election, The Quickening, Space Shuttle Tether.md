@@ -1461,7 +1461,7 @@ Can I say something?
 You bet. Go ahead.
 
 [01:36:51] Caller 20:  
-Whether you look at it from a biblical perspective, right? Or you imagine that on Earth now there seems to be an exception to anything you can name, even with AIDS, which is supposed to be a hundred percent fatal. There are prostitutes in Africa immune to AIDS. They have proven this now. So, if there's an exception to everything we can think about, then surely there are some humans walking around out there who had a little genetic switch thrown in another direction, however it was done, and they're not aging.
+Whether you look at it from a biblical perspective, right? Or you imagine that on Earth now there seems to be an exception to anything you can name, even with AIDS, which is supposed to be 100% fatal. There are prostitutes in Africa immune to AIDS. They have proven this now. So, if there's an exception to everything we can think about, then surely there are some humans walking around out there who had a little genetic switch thrown in another direction, however it was done, and they're not aging.
 
 [01:37:26] Art Bell:  
 Yeah, so it could be. I don't rule it out biblically or scientifically.

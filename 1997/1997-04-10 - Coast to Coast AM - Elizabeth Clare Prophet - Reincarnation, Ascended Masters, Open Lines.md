@@ -1589,7 +1589,7 @@ Well, my husband got very interested in her, and we went up there to see the who
 Well, that that doesn't make it a cult.
 
 [02:09:58] Caller 17:  
-No, but she sells it to them for forty-eight thousand dollars, and then they have to give it back to her. And they're only allowed a strip of land there. And we spoke to people that they're terrified to go on the outside because she depicts just doom for everybody if they leave that place. And one man was terribly upset. He said he just hates it there. His wife is terrified.
+No, but she sells it to them for $48,000, and then they have to give it back to her. And they're only allowed a strip of land there. And we spoke to people that they're terrified to go on the outside because she depicts just doom for everybody if they leave that place. And one man was terribly upset. He said he just hates it there. His wife is terrified.
 
 [02:10:21] Art Bell:  
 But I've had, but but, ma'am, I have had countless. You know, her visit to come on the show to be a guest,

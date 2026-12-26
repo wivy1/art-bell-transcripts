@@ -1238,7 +1238,7 @@ But what we have to do is be credible, and so far the credibility has been lacki
 And this is one of the incredible abysmal failures slash hidden agendas of NASA. When I was listening to the show in the first hour, and David was going through the extraordinary hurdles that he faced in the academic community, where instead of treating him seriously, they burst into giggles when he mentioned space tourism and space entrepreneurship. Sure. Sure. That is, get this, folks. That's 20 years after human beings walked on the moon. We're not back in the Buck Rogers and Flash Gordon era. We're supposed to be. I mean, there are most of the people in our audience tonight are were actually born, Art, after human beings walked on the surface of another planet, and for there to be such isolation and insulation in the academic community that didn't even know it was possible to send tourists cost effectively into space, and that anybody wanting to come in the front door and do a dissertation on it was considered to be one step above Bozo the Clown, is an extraordinary indictment of NASA's failure to make space a part of human activity and everyday existence.
 
 [01:56:01] Art Bell:  
-Well, I have a question. Let us, for the sake of this discussion, say that we could get $100 a pound, which is saying a lot. But let's say that we get it. If I wanted to buy a ticket for seven lovely days and nights-no, actually, in space you'd have-you could advertise it as probably about three hundred lovely days and nights. Yeah, it would take place. Forty-five minutes per. Whatever, whatever, whatever the math would work out to in space. If I wanted to go to space for a week, what might it cost me at a hundred bucks a pound?
+Well, I have a question. Let us, for the sake of this discussion, say that we could get $100 a pound, which is saying a lot. But let's say that we get it. If I wanted to buy a ticket for seven lovely days and nights-no, actually, in space you'd have-you could advertise it as probably about three hundred lovely days and nights. Yeah, it would take place. Forty-five minutes per. Whatever, whatever, whatever the math would work out to in space. If I wanted to go to space for a week, what might it cost me at 100 bucks a pound?
 
 [01:56:39] David Livingston:  
 Well, can I approach it from a different perspective?
@@ -2393,7 +2393,7 @@ It's definitely happening, and I'm seeing the business plans coming in that are 
 One of the indicators that David is right is the shrillness coming out of Washington from people like Mikulski and Bond and Goldin, because if they didn't see the handwriting on the wall, if they didn't know how important Tito was symbolically in breaking the logjam, in making the financial community say, oh yeah, it's possible. They wouldn't be so scared.
 
 [03:12:02] Art Bell:  
-Normally, these agencies and certainly our politicians are monitoring public polls very carefully. And if you get upward of seventy percent of the people in America believing anything, you better get on board. Usually,
+Normally, these agencies and certainly our politicians are monitoring public polls very carefully. And if you get upward of 70% of the people in America believing anything, you better get on board. Usually,
 
 [03:12:19] Richard C. Hoagland:  
 Usually, it ain't happening this time. And why isn't it? Because something else is driving the train, which is more important to them, to their survival, than the American people's will.

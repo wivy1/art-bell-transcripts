@@ -872,7 +872,7 @@ Great.
 It's a big problem.
 
 [01:28:03] Art Bell:  
-Ed. James Randi. James Randi. Let's cover James Randi because James Randi claims to have now well over a million dollars in a fund to anybody who can prove the kind of thing that you do. And James Randi, I talked to James. I had two or three opportunities to speak with him. You said, I believe, that you contacted his organization to take up his challenge. Where is all that now?
+Ed. James Randi. James Randi. Let's cover James Randi because James Randi claims to have now well over $1 million in a fund to anybody who can prove the kind of thing that you do. And James Randi, I talked to James. I had two or three opportunities to speak with him. You said, I believe, that you contacted his organization to take up his challenge. Where is all that now?
 
 [01:28:37] Ed Dames:  
 That it's nowhere. We want to do it on neutral turf. We don't want to do it on Randi's turf or on Psi Tech turf. We want a neutral party to do this, and we're willing to do that at any time. In fact, you know, I essentially, as much as informed Mr. Randi, write down on a piece of paper the name of the target, a person, a place, a thing, or an event, and that piece of paper goes into a folder somewhere, and we will describe that particular target and get it right and relieve you of your one mil.

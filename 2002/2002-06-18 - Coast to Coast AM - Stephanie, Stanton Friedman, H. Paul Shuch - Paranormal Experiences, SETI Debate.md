@@ -1805,7 +1805,7 @@ The project ends up taking twice as long, costing twice as much and working half
 All right, let's- All right. All right. All right. Fine. Let's forget about the money, whether it's private or whether it's public. Stan, is it a waste of time?
 
 [01:59:05] Stanton Friedman:  
-Compared, if you're, if the question is, is there intelligent life besides from Earth? Then I think the money is much better spent on serious ufology, but I think the government's already spending that in one of its black programs. So it's hard to balance these. The government has within its purview all kinds of efforts that we don't know about. The director of Central Intelligence admitted black budget of only twenty six billion dollars that year six years ago. So I think they're already spending a lot of money on that
+Compared, if you're, if the question is, is there intelligent life besides from Earth? Then I think the money is much better spent on serious ufology, but I think the government's already spending that in one of its black programs. So it's hard to balance these. The government has within its purview all kinds of efforts that we don't know about. The director of Central Intelligence admitted black budget of only $26 billion that year six years ago. So I think they're already spending a lot of money on that
 
 [01:59:38] Art Bell:  
 And a waste of time.
@@ -2054,7 +2054,7 @@ Not yet. I've got it on my. I'm ready, but not yet.
 No, I haven't yet had a chance to read it.
 
 [02:19:04] Art Bell:  
-Here's what it boils down to. He is convinced by talking to military witnesses and people that he considers to be very credible, who had the clearances and all the rest of it, that there is in the planning stages a cosmic deception that one way or the other we possess technology that we have back engineered or saucers that we have or God knows what we have developed. You both admit we probably have, and that because we don't have a good enemy right now to keep up this one billion dollar a day spending on defense, there is going to be a staged event, something so horrifying, so scary, that the world would quickly unite and the defense contractors would quickly bloat as we tried to get our space war weapons ready.
+Here's what it boils down to. He is convinced by talking to military witnesses and people that he considers to be very credible, who had the clearances and all the rest of it, that there is in the planning stages a cosmic deception that one way or the other we possess technology that we have back engineered or saucers that we have or God knows what we have developed. You both admit we probably have, and that because we don't have a good enemy right now to keep up this $1 billion a day spending on defense, there is going to be a staged event, something so horrifying, so scary, that the world would quickly unite and the defense contractors would quickly bloat as we tried to get our space war weapons ready.
 
 [02:19:57] H. Paul Shuch:  
 Oh, science fiction authors have long speculated that it would take a common enemy to bring Earth together. I would love to see our planet cooperating, although I would hope that it would not be in the capacity of waging war against our neighbors.

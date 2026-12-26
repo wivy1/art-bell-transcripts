@@ -525,7 +525,7 @@ Yeah. So, and I had a.
 So you had to finance it, right?
 
 [01:02:29] Matthew Alper:  
-Well, I had a chance experience with these Dutch students who were selling a truck that they crossed the Sahara in, hoping that they were going to sell for a large profit, and they couldn't sell it and they ran out of time. I gave them a hundred bucks for this truck. Me and my friend left the Overland Group, drove around on our own in this 1952 German fire engine, and the next thing we knew, we're selling the fire engine to these Nigerians, and that's how things started. See.
+Well, I had a chance experience with these Dutch students who were selling a truck that they crossed the Sahara in, hoping that they were going to sell for a large profit, and they couldn't sell it and they ran out of time. I gave them 100 bucks for this truck. Me and my friend left the Overland Group, drove around on our own in this 1952 German fire engine, and the next thing we knew, we're selling the fire engine to these Nigerians, and that's how things started. See.
 
 [01:02:56] Art Bell:  
 You sold it to the Nigerians.

@@ -99,7 +99,7 @@ Well, you know what? It's interesting. We think in dollar terms.
 Yeah.
 
 [00:12:42] Jeffrey Nyquist:  
-But to convert a billion dollars into weaponry takes years, and what's interesting is the Russians have the weaponry already. They don't need the money. They've got tens of thousands of tanks sitting in their country, and as I pointed out before, this idea that Russia's not ready for war because they're on the edge of starvation is very dangerous. Because the Russian people are a proud people, and the assumption that they will-
+But to convert $1 billion into weaponry takes years, and what's interesting is the Russians have the weaponry already. They don't need the money. They've got tens of thousands of tanks sitting in their country, and as I pointed out before, this idea that Russia's not ready for war because they're on the edge of starvation is very dangerous. Because the Russian people are a proud people, and the assumption that they will-
 
 [00:13:09] Art Bell:  
 I know.

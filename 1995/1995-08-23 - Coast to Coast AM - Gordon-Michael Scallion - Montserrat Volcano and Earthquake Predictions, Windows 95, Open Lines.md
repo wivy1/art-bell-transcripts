@@ -2849,7 +2849,7 @@ Well, that's news to me. Certainly news to me. And when did they manage to map t
 That well, you got me there.
 
 [03:16:37] Art Bell:  
-Okay. Well, I had to get you somewhere. All right, thank you. I don't know if that's true or not. Some of the rest of you may want to comment. Do we use a hundred percent of our brain? I don't think so. All traditional science that I've heard of all my life indicated something like 10%. Now maybe that's wrong. West of the Rockies, you're on the air.
+Okay. Well, I had to get you somewhere. All right, thank you. I don't know if that's true or not. Some of the rest of you may want to comment. Do we use 100% of our brain? I don't think so. All traditional science that I've heard of all my life indicated something like 10%. Now maybe that's wrong. West of the Rockies, you're on the air.
 
 [03:16:56] Caller 47 (Coma Vic):  
 This is Coma Vic in Kennewick.

@@ -1100,7 +1100,7 @@ Well, it depends. What that little lock symbol really indicates is when you're s
 Yeah, they're not actually getting the information as you're transmitting it; they're getting it where it's being stored.
 
 [01:49:18] Kevin Mitnick:  
-Exactly, because a lot of these e-commerce sites do not securely encrypt the information when it sits on their side, and that's what makes it vulnerable. But really, you have to ask yourself. I mean, when you, if somebody were to obtain just your credit card number, and we're not talking about like health-related information and such, what is the harm? Okay, somebody might defraud the credit card company, but at the end of the day, you may be responsible for you know up to fifty bucks. But the same thing holds true when you're going to a brick and mortar store. You go into May Company or you go into the Gap, for example, and you use your credit card there.
+Exactly, because a lot of these e-commerce sites do not securely encrypt the information when it sits on their side, and that's what makes it vulnerable. But really, you have to ask yourself. I mean, when you, if somebody were to obtain just your credit card number, and we're not talking about like health-related information and such, what is the harm? Okay, somebody might defraud the credit card company, but at the end of the day, you may be responsible for you know up to 50 bucks. But the same thing holds true when you're going to a brick and mortar store. You go into May Company or you go into the Gap, for example, and you use your credit card there.
 
 [01:50:03] Art Bell:  
 Yeah, so there's no real difference, and they store the information in the same way, which may or may not be as protected.

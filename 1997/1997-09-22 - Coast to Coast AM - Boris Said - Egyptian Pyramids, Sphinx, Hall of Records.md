@@ -395,7 +395,7 @@ I know. Now, now we're getting into the area of the photographs that I've got on
 Yes.
 
 [00:56:09] Art Bell:  
-All right. What I'm going to want to do is again tell everybody the photographs we're about to discuss are on my website. If you wish to go see them at `www.artbell.com`, and so with that in mind, we'll take the photographs one by one. So you paid somebody twenty bucks.
+All right. What I'm going to want to do is again tell everybody the photographs we're about to discuss are on my website. If you wish to go see them at `www.artbell.com`, and so with that in mind, we'll take the photographs one by one. So you paid somebody 20 bucks.
 
 [00:56:28] Boris Said:  
 To take me down a well, take me down an iron ladder, a rusty iron ladder.

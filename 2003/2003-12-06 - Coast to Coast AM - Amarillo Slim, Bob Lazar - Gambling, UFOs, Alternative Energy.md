@@ -542,7 +542,7 @@ Yeah, when the mob ran everything back there, you were safe walking down the str
 Yeah.
 
 [00:37:48] Amarillo Slim:  
-Well, I'm involved in. I know some places out there where with a hundred thousand dollar card, you can't even get a room during Chinese New Year or the Super Bowl or New Year.
+Well, I'm involved in. I know some places out there where with a $100,000 card, you can't even get a room during Chinese New Year or the Super Bowl or New Year.
 
 [00:37:56] Art Bell:  
 No, that's true. No, it's still successful. I mean, Las Vegas is it's growing like crazy.

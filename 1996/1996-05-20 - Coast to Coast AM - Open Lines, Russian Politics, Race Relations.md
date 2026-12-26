@@ -484,7 +484,7 @@ Well, look,
 That may be one thing you can, you know, one possibility.
 
 [00:49:22] Art Bell:  
-Anything is possible, sir. Or there might be something else inside, but it would have to be a horrible alloy indeed. cut one of them open, and they said it appeared to be aluminum throughout. If that is, if that's true, and if the center, which I have authorized to be tested one destructive test, tests out to be a hundred percent aluminum as well, then they've got themselves a most serious mystery. Right,
+Anything is possible, sir. Or there might be something else inside, but it would have to be a horrible alloy indeed. cut one of them open, and they said it appeared to be aluminum throughout. If that is, if that's true, and if the center, which I have authorized to be tested one destructive test, tests out to be 100% aluminum as well, then they've got themselves a most serious mystery. Right,
 
 [00:49:48] Caller 10:  
 That's why I come up with this theory. Perhaps maybe that could explain it. If maybe a physicist is listening out there, they could better explain that. Another theory, possibly, is that I also know that if you Either take away or attach protons or neutrons or electrons to an element, their atomic structure stays pretty much the same, but there's A Different volume and weight and mass.

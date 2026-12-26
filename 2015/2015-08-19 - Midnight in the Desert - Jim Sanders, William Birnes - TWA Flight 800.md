@@ -122,7 +122,7 @@ Right
 And tell me what Whiskey One Hundred and Five was-a military exercise area of some sort.
 
 [00:17:21] Jim Sanders:  
-Right. The Cooperative Engagement Capability program, which was a trillion-dollar program, literally to take the United States military into the 21st century, was tested because the Navy was the primary on this, and there was all these zones that are south of Long Island for doing different sorts of tests. And I got out of NASA of all places-the paperwork proving that there was six days worth of CEC exercises going on, starting that night when TWA Flight Eight Hundred was shot down. And there's little doubt that CEC was involved in this.
+Right. The Cooperative Engagement Capability program, which was a $1 trillion program, literally to take the United States military into the 21st century, was tested because the Navy was the primary on this, and there was all these zones that are south of Long Island for doing different sorts of tests. And I got out of NASA of all places-the paperwork proving that there was six days worth of CEC exercises going on, starting that night when TWA Flight Eight Hundred was shot down. And there's little doubt that CEC was involved in this.
 
 [00:17:57] Art Bell:  
 So, what kind of assets, if that's the right word, would we have had in this area?
@@ -137,7 +137,7 @@ And then you had a submarine, and you had the Seawolf, and the Sea Wolf was doin
 Okay,
 
 [00:19:21] Jim Sanders:  
-And it had a unique weapon system on it. It was the first American sub to be able to from underwater launch an anti aircraft missile, it all connected into CEC because the Sea Wolf was supposed to go into the littoral warfare scene, which is shallow water, is is what it means. They go in first, and they're there, and there's other CEC capable subs. Once this thing gets going, and they then protect the fleet as it comes in. That's what the Sea Wolf. It was a two billion dollar sub, which was a lot of money back in the 1990s. A tremendous amount of money, and Congress wasn't going to fund anymore unless it proved its ability in the littoral warfare. Guess how much money Congress spent on it after July 17th, 1996?
+And it had a unique weapon system on it. It was the first American sub to be able to from underwater launch an anti aircraft missile, it all connected into CEC because the Sea Wolf was supposed to go into the littoral warfare scene, which is shallow water, is is what it means. They go in first, and they're there, and there's other CEC capable subs. Once this thing gets going, and they then protect the fleet as it comes in. That's what the Sea Wolf. It was a $2 billion sub, which was a lot of money back in the 1990s. A tremendous amount of money, and Congress wasn't going to fund anymore unless it proved its ability in the littoral warfare. Guess how much money Congress spent on it after July 17th, 1996?
 
 [00:20:13] Art Bell:  
 How much?

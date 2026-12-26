@@ -263,7 +263,7 @@ I mean, it's like, well, if the utility, buckle utility, aren't going to use the
 So you loaded up. What did you do? Take a truck over there?
 
 [00:21:29] Michael Marcum:  
-I paid a co, basically a friend slash coworker of mine. He had a pickup truck, so I basically paid him, basically a hundred bucks to drive down there and help me pick these things up because they, these things aren't light. I mean, when the utility hooks them up on the pole, they got a crane to do it.
+I paid a co, basically a friend slash coworker of mine. He had a pickup truck, so I basically paid him, basically 100 bucks to drive down there and help me pick these things up because they, these things aren't light. I mean, when the utility hooks them up on the pole, they got a crane to do it.
 
 [00:21:47] Art Bell:  
 Oh

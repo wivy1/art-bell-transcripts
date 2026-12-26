@@ -943,7 +943,7 @@ And what do they, you know, just paraphrasing, say about you in that part of the
 Oh, it's quite a lengthy section with photographs. They go into all the mysteries and mystiques, yeah, and all that neat stuff about yours truly that I didn't know about. And you know I'm reading this stuff, and Nick Cook's an excellent writer and journalist. He works for *Jane's Defence Weekly* as the chief aviation editor, and I'm sort of rolling on the floor laughing because I didn't know these things happened that he found out about and was writing about. So I thought, okay, if they have the technology in that, according to what was on TLC, you know, I should get a little bit of recognition for it, maybe.
 
 [01:16:59] John Hutchison:  
-You would think so, but you know, I then my mind jumps back to 1993 when my sponsor there, Alex Pezarro, said that basically we felt that we let the government's too close to the project, and they just took off with it because prior to that, we were expecting thirty-five million dollars to R&D at a functional level. Of course, I walked away from the contract, but
+You would think so, but you know, I then my mind jumps back to 1993 when my sponsor there, Alex Pezarro, said that basically we felt that we let the government's too close to the project, and they just took off with it because prior to that, we were expecting $35 million to R&D at a functional level. Of course, I walked away from the contract, but
 
 [01:17:27] Art Bell:  
 You walk away from a lot of contracts, don't you?
@@ -1108,7 +1108,7 @@ Well,
 I mean, if what you're saying is true, it's incredible, and of course, it's just the very beginning, John. I mean,
 
 [01:23:29] John Hutchison:  
-Let me sort of mention something here that maybe you can relate to in the audience too. That there was a there's a surplus store. Let's say in Ohio, there, Fair Radio. They used to sell these barium titanate cylinders, and it's classified as self-reactive material. And these things would constantly, forever, maybe for hundreds of years, put out a constant voltage up and down. There would fluctuate in amplitude, and these units used to sell for from Phil. They're in at Fair Radios. Sells for around twenty-nine dollars.
+Let me sort of mention something here that maybe you can relate to in the audience too. That there was a there's a surplus store. Let's say in Ohio, there, Fair Radio. They used to sell these barium titanate cylinders, and it's classified as self-reactive material. And these things would constantly, forever, maybe for hundreds of years, put out a constant voltage up and down. There would fluctuate in amplitude, and these units used to sell for from Phil. They're in at Fair Radios. Sells for around $29.
 
 [01:24:09] Art Bell:  
 Yeah.

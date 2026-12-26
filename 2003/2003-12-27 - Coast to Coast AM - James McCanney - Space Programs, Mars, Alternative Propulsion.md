@@ -581,7 +581,7 @@ It was a now, Art. I've taken the liberty of putting a bunch of pictures from th
 All right.
 
 [00:51:36] James McCanney:  
-So people can go visit that. But basically, it looks exactly like what NASA is proposing today for what they call the mini shuttle, and so the point is that it's not difficult to go into space. It's not difficult to get lots of people into space. And why the U.S. space program has gone the route it's gone, with only 300 people in space for literally a trillion dollar price tag, is beyond me.
+So people can go visit that. But basically, it looks exactly like what NASA is proposing today for what they call the mini shuttle, and so the point is that it's not difficult to go into space. It's not difficult to get lots of people into space. And why the U.S. space program has gone the route it's gone, with only 300 people in space for literally a $1 trillion price tag, is beyond me.
 
 [00:52:09] Art Bell:  
 All right, I'm on your web page. I'm one of the ones who wants to see it. Where do I go to see cosmos?
