@@ -3853,7 +3853,7 @@ No, I mean you knew of one, I didn't even know of. Yeah.
 I've been going to the internet trying to get data, you know, like your affiliates and comparing your affiliates to all the audio carriers that are on the satellite dish. Ah,
 
 [03:13:03] Art Bell:  
-Now we are on real audio on the internet.
+Now we are on RealAudio on the internet.
 
 [03:13:06] Caller 52 (Bob):  
 Yeah, I understand that, see, but I'm not fortunate enough at the present time to have a PC in the house right now.

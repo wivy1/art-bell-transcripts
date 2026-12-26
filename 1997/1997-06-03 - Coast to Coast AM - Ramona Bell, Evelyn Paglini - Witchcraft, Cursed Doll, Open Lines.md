@@ -587,7 +587,7 @@ Says Steve in South Central Indiana.
 Hello, Steve.
 
 [01:16:41] Caller 6 (Steve):  
-I just got Web TV, and it's quite an amazing device. I went to your website, and I must say that it's one of the best I've seen.
+I just got WebTV, and it's quite an amazing device. I went to your website, and I must say that it's one of the best I've seen.
 
 [01:16:52] Art Bell:  
 Ah, it's pretty cool, isn't it?
@@ -620,7 +620,7 @@ I know. Now, now you're starting to depress me.
 Oh no, no, no, no! I don't want to do that.
 
 [01:17:41] Art Bell:  
-Hey, are you able? You've got Web TV, right?
+Hey, are you able? You've got WebTV, right?
 
 [01:17:44] Caller 6 (Steve):  
 Right.
@@ -1637,7 +1637,7 @@ Yeah. They have video games and virtuality games and everything right on Times S
 Really?
 
 [01:55:54] Caller 15 (Jim):  
-And you pay. I think it was $6 for a half hour, and I needless to say, I had to do it because I don't have a computer or web TV and haven't had the money to do it.
+And you pay. I think it was $6 for a half hour, and I needless to say, I had to do it because I don't have a computer or WebTV and haven't had the money to do it.
 
 [01:56:03] Art Bell:  
 Oh, that's.
@@ -2967,7 +2967,7 @@ Good morning.
 Yes. Good morning.
 
 [02:46:03] Caller 25:  
-I ordered that web TV last Wednesday.
+I ordered that WebTV last Wednesday.
 
 [02:46:05] Art Bell:  
 Ah, yes.
@@ -2996,7 +2996,7 @@ Oh, I know, and I've been hearing. That's what I'm saying. I've been hearing you
 [02:46:39] Art Bell:  
 Sure. Okay, yep. Yep. Thank you very much. Sure.
 
-Look, I'm telling you, not everybody in the world is a computer whiz. I mean, that's all there is to it. They're not. Not everybody is a computer whiz, and is ever going to be until computers, until the very nature of computers change. Now, I have worked hard, and I really mean I've worked hard for a couple of years, learning the IBM system first with Windows 3.1, and now with stinking Windows 95 and DOS and learned what I can about programming and you know I'm new and I still struggle and have a love hate relationship with my computers. So I do understand that not everybody out there wants to venture into this. I mean it's a fairly serious thing to begin to get into and yet the World Wide Web is extremely enticing and I can understand you would want to be on the World Wide Web. You should be. Web TV gives that opportunity. Boom and you're on. That's it. You don't have to be a rocket scientist to get on. You press one button and away you go. So I mean, there's a tiny learning curve. You have to learn to enter a website that you want to go to, and then you can put it in your favorites list. And then all you have to do is click on that, and boy, away you go. But web TV has a definite big place in the marketplace of technology. I recognize that. Even though I like my computers, I firmly recognize that web TV has a place because I don't blame you. A lot of people are intimidated by computers, and this will get you on the web just like that. East of the Rockies, in good style too. East of the Rockies, you're on the air. Good morning.
+Look, I'm telling you, not everybody in the world is a computer whiz. I mean, that's all there is to it. They're not. Not everybody is a computer whiz, and is ever going to be until computers, until the very nature of computers change. Now, I have worked hard, and I really mean I've worked hard for a couple of years, learning the IBM system first with Windows 3.1, and now with stinking Windows 95 and DOS and learned what I can about programming and you know I'm new and I still struggle and have a love hate relationship with my computers. So I do understand that not everybody out there wants to venture into this. I mean it's a fairly serious thing to begin to get into and yet the World Wide Web is extremely enticing and I can understand you would want to be on the World Wide Web. You should be. WebTV gives that opportunity. Boom and you're on. That's it. You don't have to be a rocket scientist to get on. You press one button and away you go. So I mean, there's a tiny learning curve. You have to learn to enter a website that you want to go to, and then you can put it in your favorites list. And then all you have to do is click on that, and boy, away you go. But WebTV has a definite big place in the marketplace of technology. I recognize that. Even though I like my computers, I firmly recognize that WebTV has a place because I don't blame you. A lot of people are intimidated by computers, and this will get you on the web just like that. East of the Rockies, in good style too. East of the Rockies, you're on the air. Good morning.
 
 [02:48:34] Caller 26 (Paul):  
 Yeah, good morning, Art. It's Paul in Philadelphia. Hi. Hi. I just wanted to say great show.

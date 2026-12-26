@@ -1489,10 +1489,10 @@ Then I presume that you could hear the show live on the real-
 Uh-
 
 [01:14:31] Art Bell:  
-Real audio.
+RealAudio.
 
 [01:14:33] Caller 18 (Salim):  
-I've been trying to get that, but see that the connections are not that well here. But the web page is current, and I can get all the information out of it. I'll try again to hook up through my personal account in the university and see if I can get the real audio through that.
+I've been trying to get that, but see that the connections are not that well here. But the web page is current, and I can get all the information out of it. I'll try again to hook up through my personal account in the university and see if I can get the RealAudio through that.
 
 [01:14:51] Art Bell:  
 Okay, I would very much like to know. You are my first call from the United Arab Emirates.
@@ -3612,7 +3612,7 @@ I can't really hear you. Oh,
 Sorry. This is Lee in San Antonio. Yes. I want to ask you, how do I get you after WOAI goes off in San Antonio?
 
 [02:34:40] Art Bell:  
-Well, on the internet, pretty much that's your only shot down there, as far as I know. I know we go off at 2 a.m. Pacific, so the internet has real audio if you've got a computer west of the Rockies. You're on the air.
+Well, on the internet, pretty much that's your only shot down there, as far as I know. I know we go off at 2 a.m. Pacific, so the internet has RealAudio if you've got a computer west of the Rockies. You're on the air.
 
 [02:34:52] Caller 111 (Hal):  
 Hi, this is Hal from pound Art Bell. I'm just on the IRC. I'm just wishing you a happy birthday from us down there.

@@ -706,7 +706,7 @@ Well, no, I want to hear the reversals.
 Okay. I'll. So, what do you want me to do?
 
 [00:54:32] Art Bell:  
-Send the reversals to me, on tape. It's not such a good idea grabbing them off real audio because of the quality, you know. So to broadcast it, send it to me on a tape, and I'll broadcast.
+Send the reversals to me, on tape. It's not such a good idea grabbing them off RealAudio because of the quality, you know. So to broadcast it, send it to me on a tape, and I'll broadcast.
 
 [00:54:44] Caller 6 (Ken):  
 Okay, I want to know what Mr. Oates's response is going to be. How about if I and Mr. Oates together, we, I'll.
@@ -2443,7 +2443,7 @@ He was remotely programmed, and I've got all the documents here. I can explain w
 All right, well we'll have to hold it there. We're at the top of the hour. Thanks for all of that info, and we'll have to check with Ed and see what he thinks. We'll be right back. Stay right where you are.
 
 [02:07:06] Art Bell:  
-Good morning, everybody. It's great to be here. We're doing a weird person night, and for that reason, I've got a special weird person line. And I should not forget that if you want to call us from anywhere overseas, from London, from Australia, from New Zealand, from anywhere in Europe, from South America, we've got a toll-free line, a international toll-free line. It will not cost you anything. So if you're sitting there listening to a real audio right now from Audionet in Dallas. Those good people. Anywhere in the world, you can call us by getting hold of the AT&T operator, or getting the AT&T USA direct country code for your country, and then dialing 800-893-0903. That's 800-893-0903. I'm always forgetting to read that. On my weird line, you're on the air. Hello.
+Good morning, everybody. It's great to be here. We're doing a weird person night, and for that reason, I've got a special weird person line. And I should not forget that if you want to call us from anywhere overseas, from London, from Australia, from New Zealand, from anywhere in Europe, from South America, we've got a toll-free line, a international toll-free line. It will not cost you anything. So if you're sitting there listening to a RealAudio right now from AudioNet in Dallas. Those good people. Anywhere in the world, you can call us by getting hold of the AT&T operator, or getting the AT&T USA direct country code for your country, and then dialing 800-893-0903. That's 800-893-0903. I'm always forgetting to read that. On my weird line, you're on the air. Hello.
 
 [02:08:19] Caller 21 (Dave):  
 Hey, Art.

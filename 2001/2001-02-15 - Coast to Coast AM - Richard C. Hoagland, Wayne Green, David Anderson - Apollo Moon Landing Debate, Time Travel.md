@@ -1268,7 +1268,7 @@ Exactly.
 They were gigantic electric fields, very wasteful, very broad, very powerful. They would do the job, but not really very well.
 
 [01:18:27] David Anderson:  
-Not really very well. But as soon as, but when it was discovered that there was a coupling between an electric field and a magnetic field, what we call electromagnetic waves, which are your listeners, many of them are tuning into if they're not getting a real audio feed off your website. Once we discovered that, now I can take in my hand a small battery, a single 9-volt battery, put it in my hand, and power a transmitter that can send electromagnetic waves millions of miles into space.
+Not really very well. But as soon as, but when it was discovered that there was a coupling between an electric field and a magnetic field, what we call electromagnetic waves, which are your listeners, many of them are tuning into if they're not getting a RealAudio feed off your website. Once we discovered that, now I can take in my hand a small battery, a single 9-volt battery, put it in my hand, and power a transmitter that can send electromagnetic waves millions of miles into space.
 
 [01:18:56] Art Bell:  
 You're exactly right.

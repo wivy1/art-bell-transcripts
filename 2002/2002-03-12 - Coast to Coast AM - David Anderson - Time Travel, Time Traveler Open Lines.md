@@ -1517,7 +1517,7 @@ Exactly.
 They were gigantic electric fields, very wasteful, very broad, very powerful. They would do the job, but not really very well.
 
 [01:10:50] David Anderson:  
-Not really very well. But as soon as, but when it was discovered that there was a coupling between an electric field and a magnetic field, what we call electromagnetic waves, which are your listeners, many of them are tuning to if they're not getting a real audio feed off your website.
+Not really very well. But as soon as, but when it was discovered that there was a coupling between an electric field and a magnetic field, what we call electromagnetic waves, which are your listeners, many of them are tuning to if they're not getting a RealAudio feed off your website.
 
 [01:11:06] Art Bell:  
 That's true.

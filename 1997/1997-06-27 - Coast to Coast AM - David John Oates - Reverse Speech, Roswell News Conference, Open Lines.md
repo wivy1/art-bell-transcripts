@@ -149,7 +149,7 @@ Yeah, we've actually had the 30,000 hits in the last couple of weeks, so that's 
 So, in other words, folks, the ones that we cannot play on the air for you here, you will indeed hear there.
 
 [00:18:48] David John Oates:  
-Oh, most definitely. I've got hundreds of reversals on the website. There, it's in real audio format, and you can just click on the icons and listen to them. There's some great ones on Clinton using the classic four letter words.
+Oh, most definitely. I've got hundreds of reversals on the website. There, it's in RealAudio format, and you can just click on the icons and listen to them. There's some great ones on Clinton using the classic four letter words.
 
 [00:19:02] Art Bell:  
 Oh really? Oh yeah. Bill Clinton using that kind of language. Well, you know,

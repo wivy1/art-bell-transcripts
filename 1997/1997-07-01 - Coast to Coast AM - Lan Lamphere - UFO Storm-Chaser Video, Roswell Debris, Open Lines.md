@@ -536,7 +536,7 @@ No, J.C. has not called since he called me when I had a guest on, and was giving
 And I missed it, bummer.
 
 [00:30:26] Art Bell:  
-Yeah. So I think it's up on the website as a real audio file if you have a computer.
+Yeah. So I think it's up on the website as a RealAudio file if you have a computer.
 
 [00:30:31] Caller 7 (Kent):  
 Oh yes, I do.

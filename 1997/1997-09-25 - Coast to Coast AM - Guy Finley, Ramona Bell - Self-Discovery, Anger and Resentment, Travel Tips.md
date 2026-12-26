@@ -2361,7 +2361,7 @@ All you need is a. Well, listen, computers are getting cheaper.
 That's true.
 
 [02:56:31] Art Bell:  
-Now I don't know whether they have web TV over there, but that's really cheap.
+Now I don't know whether they have WebTV over there, but that's really cheap.
 
 [02:56:34] Caller 18 (Dean):  
 Right.

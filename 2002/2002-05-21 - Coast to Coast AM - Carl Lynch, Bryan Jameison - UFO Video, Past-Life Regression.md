@@ -164,7 +164,7 @@ That's good. Hopefully, I can we can figure this thing out together. Hopefully.
 Were there any additional effects that anybody who was near this experienced?
 
 [00:27:54] Carl Lynch:  
-Not that I, no effects. There is a. If you listen to the audio closely, see the downside of the clip that you guys are seeing is the. You know, I had to bring that down to real audio, which is compressed.
+Not that I, no effects. There is a. If you listen to the audio closely, see the downside of the clip that you guys are seeing is the. You know, I had to bring that down to RealAudio, which is compressed.
 
 [00:28:10] Art Bell:  
 Oh, I understand. So you're not- the video itself is going to be really much sharper.

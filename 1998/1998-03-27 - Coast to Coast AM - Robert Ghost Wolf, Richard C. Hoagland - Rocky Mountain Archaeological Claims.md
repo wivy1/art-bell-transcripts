@@ -1963,7 +1963,7 @@ Hello. Hello. Is this me?
 Yep. Only you know that for sure, but it sounds like you.
 
 [02:57:41] Caller 22:  
-Okay. Yeah, I'm just listening to real audio feed on the internet, catching your show that way,
+Okay. Yeah, I'm just listening to RealAudio feed on the internet, catching your show that way,
 
 [02:57:45] Art Bell:  
 I see. Are you also able to see the photographs?

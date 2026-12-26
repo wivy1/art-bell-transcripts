@@ -2135,7 +2135,7 @@ It is, and I thought the audience ought to know. All right, wildcard line. You'r
 I just really thank you for the quality of your work tonight, Art. Thank you. And I have a question. What might I tune? I'm in WAI, and I have lost the current live show. Where might I tune to? And the question for your guest is: If you were able to adapt this to cold fusion and not operating 1 million degrees, might you be able to make the mythical greater than unity engine that would free all of mankind from the energy lords and gods that that really run our society?
 
 [02:51:29] Art Bell:  
-Well, actually, that's a very good question. I cannot tell you where to tune. They go to their morning show, of course, as a natural course of events, caller. If you had a computer, you could listen to us on real audio.
+Well, actually, that's a very good question. I cannot tell you where to tune. They go to their morning show, of course, as a natural course of events, caller. If you had a computer, you could listen to us on RealAudio.
 
 [02:51:39] Caller 9:  
 Oh, and I do, but I don't have a IP provider.

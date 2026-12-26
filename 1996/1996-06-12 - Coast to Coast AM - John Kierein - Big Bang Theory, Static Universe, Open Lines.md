@@ -2119,7 +2119,7 @@ Hi, this is Charles in Madison.
 Hi, Charles.
 
 [02:36:33] Caller 33 (Charles):  
-I'm listening to you on real audio, and I'm chatting on mIRC, and I was wondering if any of the scientists who are working on the Roswell parts had any opinions on what they thought of it, because I'm sure they've tested a lot of different things and what they thought.
+I'm listening to you on RealAudio, and I'm chatting on mIRC, and I was wondering if any of the scientists who are working on the Roswell parts had any opinions on what they thought of it, because I'm sure they've tested a lot of different things and what they thought.
 
 [02:36:48] Art Bell:  
 Well, we're going to get that on the air. What they think is, it is quite anomalous, the bismuth magnesium layered parts, and they think that the conjecture is that it may be some sort of superconductor or some sort of energy gathering device, so that literally the skin of the craft gathered energy, maybe the kind of energy we were talking about earlier tonight as it traveled. That is the conjecture. If you want to see the pure science, it's on my web page. Have you looked there yet?

@@ -500,7 +500,7 @@ Right now, in addition to Art's life, which is issue number two, then we're goin
 It's very interesting. All right, I am looking at a picture that says a time traveler. Is that the right one?
 
 [00:28:38] Bruce Goldberg:  
-Yes, it should be. I don't have my thing on right now. I'm talking to you without a monitor in front of me. But if it- It will say the article is entitled "Time Travelers I Have Met." You see that? Because I have Web TV. I don't have a computer, so you know we have different-
+Yes, it should be. I don't have my thing on right now. I'm talking to you without a monitor in front of me. But if it- It will say the article is entitled "Time Travelers I Have Met." You see that? Because I have WebTV. I don't have a computer, so you know we have different-
 
 [00:28:53] Art Bell:  
 Well, this says "Meet a Time Traveler, Pictures Included."

@@ -1717,7 +1717,7 @@ When the subject is stressed and is emotionally, you know, distraught, the rever
 Okay, but here's my question: If you're reversing the speech, then you're
 
 [02:00:35] Richard C. Hoagland:  
-No, no, no, no. You're reversing what he is saying, and this gets into a whole discourse on how does it work, and for that I'll refer you to the real audio archives of David Oates' programs.
+No, no, no, no. You're reversing what he is saying, and this gets into a whole discourse on how does it work, and for that I'll refer you to the RealAudio archives of David Oates' programs.
 
 [02:00:45] Caller 6 (Sebastian):  
 Okay, well I'll look his thing on that. My other point, then I'll hang up.

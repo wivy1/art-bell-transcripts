@@ -701,7 +701,7 @@ I'll say hello to Silkwood. She's been a real helper in the chat room for me.
 Okay.
 
 [00:49:23] Keith Rowland:  
-Okay. So we do have some chat room up on the web page. It does require the Java type browser, and we have a bulletin board service up there, which is also does work with web TV, by the way. And the web page just keeps on growing and getting bigger and bigger. Well, listen, we got into a little bit of trouble, but yeah, we'll get by.
+Okay. So we do have some chat room up on the web page. It does require the Java type browser, and we have a bulletin board service up there, which is also does work with WebTV, by the way. And the web page just keeps on growing and getting bigger and bigger. Well, listen, we got into a little bit of trouble, but yeah, we'll get by.
 
 [00:49:42] Art Bell:  
 Oh well, hey, trouble's my middle name, and I know yours now too.
@@ -740,13 +740,13 @@ All right, I want to ask your opinion on something because we're both hams, and 
 Yes, I was very impressed with it. I've looked at it at the local stores down here and went into the store and called up our Web page and it looked rather good, and I was real impressed. It was very, very easy to use and fairly fast. Yeah. And I really liked the way it looked.
 
 [00:53:13] Art Bell:  
-Yeah. I mean, before, of course, I advertised anything, they sent it to me, so I've got Web TV here, and gosh, it's using a 33.6 modem. It connects incredibly quickly. It allows me real audio, so you can listen to archive shows, that kind of thing, and it's really all there. Now, obviously, you do get more with a computer, with storage, but Web TV is extremely impressive.
+Yeah. I mean, before, of course, I advertised anything, they sent it to me, so I've got WebTV here, and gosh, it's using a 33.6 modem. It connects incredibly quickly. It allows me RealAudio, so you can listen to archive shows, that kind of thing, and it's really all there. Now, obviously, you do get more with a computer, with storage, but WebTV is extremely impressive.
 
 [00:53:40] Keith Rowland:  
 Mm-hmm. And you know, even as a secondary access to the net, it would still be worthwhile to have it, even if you had a computer. That's right. It does work. It does work very well. The pictures come up nice. The all the links get highlighted in a square box. You sequence down. You know exactly where you're going. Yeah. You click a button. When you click on the images, it automatically centers them up on the screen. I think they've done a real nice job with it.
 
 [00:54:02] Art Bell:  
-So do I. I'm very impressed. And for somebody who's not into computers, and that takes a little while. There's a real love hate relationship between computers and human beings. At least for me, web TV is so simple.
+So do I. I'm very impressed. And for somebody who's not into computers, and that takes a little while. There's a real love hate relationship between computers and human beings. At least for me, WebTV is so simple.
 
 [00:54:18] Keith Rowland:  
 I think what it'll do is it'll get people involved in the net to the point where they're going to save their pennies and buy a real computer in the end.
@@ -785,7 +785,7 @@ There is a couple ways to cure it. Microsoft Internet Explorer seems to be smart
 Mm-hmm. Good. It's good to say that because I'm the same way. You know, I get a new little toy, handheld scanner, something like that, and I will sit there for at least two hours, getting angry and frustrated that I can't do what I want to do before I pick up the manual and read.
 
 [00:56:45] Keith Rowland:  
-Mm-hmm. Yeah, I have a frequently asked questions page also up there that I'm constantly referring people to. It's at it's a link at the bottom of every page, FAQ, and if they click on that, they can get a lot of answers about the website and real audio and transcripts and all the little the typical questions I get. You know, one thing you could do for me, my biggest complaint I get is the guest lineup, and I'd like you to tell them why I don't have a guest lineup for next week.
+Mm-hmm. Yeah, I have a frequently asked questions page also up there that I'm constantly referring people to. It's at it's a link at the bottom of every page, FAQ, and if they click on that, they can get a lot of answers about the website and RealAudio and transcripts and all the little the typical questions I get. You know, one thing you could do for me, my biggest complaint I get is the guest lineup, and I'd like you to tell them why I don't have a guest lineup for next week.
 
 [00:57:12] Art Bell:  
 The reason he doesn't is because I haven't given it to him, because I don't know who's going to be on. Sometimes I know ahead of time who I'm going to schedule. A lot of times, I don't know until an hour before the program whether I'm going to have somebody on, whether I want to have somebody on. In other words, I don't know, so Keith can't know, and that also applies to a lot of things. In fact, even most of the things that go up on the website. For example, I'll get up in the evening, peruse my email, find something absolutely incredible, Send it to Keith about 30 minutes before airtime, and he's in a scramble to get it up there just before airtime. I would say that occurs about 70% of the time, wouldn't you?
@@ -797,16 +797,16 @@ Yes. If there's a phone call here between ten and eleven, it's generally you.
 And generally, you have been in a state where you stay up during the program.
 
 [00:58:08] Keith Rowland:  
-Well, yeah. My work schedule previous to even getting involved with the web page was working late into the night, as a lot of programmers like to do, and so that's how I picked up listening to you. And so it just kind of naturally developed and evolved over time. And so I'm up anyway. And now that we're doing the web page, it's pretty much I stay up the whole duration of the show the best I can. I now tape record the entire show on videotape. I have those instructions on the web page, so that if there's any particular excerpt or special call or a single special event that happens, I can go back through my tape recording and grab it and convert it to real audio and put it on the website. For example, the Area 51 call and when good old J.C. calls and things like that. It's kind of nice to go back and grab those segments and put them up on the website.
+Well, yeah. My work schedule previous to even getting involved with the web page was working late into the night, as a lot of programmers like to do, and so that's how I picked up listening to you. And so it just kind of naturally developed and evolved over time. And so I'm up anyway. And now that we're doing the web page, it's pretty much I stay up the whole duration of the show the best I can. I now tape record the entire show on videotape. I have those instructions on the web page, so that if there's any particular excerpt or special call or a single special event that happens, I can go back through my tape recording and grab it and convert it to RealAudio and put it on the website. For example, the Area 51 call and when good old J.C. calls and things like that. It's kind of nice to go back and grab those segments and put them up on the website.
 
 [00:58:57] Art Bell:  
-All right. When we come back from the bottom of the hour, I have one more thing that I want to address that will keep us from having consistent headaches, and that is real audio. In other words, the archive programs or the ability to listen to the show live on the internet. A lot of people think that we are the ones who are in control of that, and I would like to tell the story so they know what's going on. I'll explain that when we get back, and then we will take some calls for Keith Rowland. So if you have any questions for the master of the web, Keith Rowland, call now. I'm Art Bell, and from the High Desert, you're listening to CBC.
+All right. When we come back from the bottom of the hour, I have one more thing that I want to address that will keep us from having consistent headaches, and that is RealAudio. In other words, the archive programs or the ability to listen to the show live on the internet. A lot of people think that we are the ones who are in control of that, and I would like to tell the story so they know what's going on. I'll explain that when we get back, and then we will take some calls for Keith Rowland. So if you have any questions for the master of the web, Keith Rowland, call now. I'm Art Bell, and from the High Desert, you're listening to CBC.
 
 [01:00:10] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:00:34] Art Bell:  
-All right, coming shortly, the FBI's favorite webmaster Keith Rowland from Mesa, Arizona, once again. If you have questions for Keith, call now. We're going to discuss real audio here in a moment and answer a few questions about that. That will prevent endless email, maybe. Back now to Keith Rowland and subject real audio. What's called real audio, which allows you to listen to my program live on the internet worldwide, or even listen to archived shows. Now, there's a big misunderstanding about who provides real audio and why, when something goes wrong, we can't respond to complaints. Keith.
+All right, coming shortly, the FBI's favorite webmaster Keith Rowland from Mesa, Arizona, once again. If you have questions for Keith, call now. We're going to discuss RealAudio here in a moment and answer a few questions about that. That will prevent endless email, maybe. Back now to Keith Rowland and subject RealAudio. What's called RealAudio, which allows you to listen to my program live on the internet worldwide, or even listen to archived shows. Now, there's a big misunderstanding about who provides RealAudio and why, when something goes wrong, we can't respond to complaints. Keith.
 
 [01:01:20] Keith Rowland:  
 Hi there.
@@ -815,7 +815,7 @@ Hi there.
 Hi.
 
 [01:01:21] Keith Rowland:  
-Well, a couple. Let's get some of the terminology, I guess, out of the way. Real audio is a software program that you can download into your web browser into your computer and allow you to listen to streams of audio coming over your modem and listen to them on your sound card. Right. A company called AudioNet has taken that technology, purchased you know the server software, and have gone out and recruited different sources of material and provide them on the net. So they're like a big provider of programming. They use the RealAudio technology and they provide programming and they've gone and recruited different radio stations from talk to country to rock and roll, put them on the net. They have special programs. They even have some internet-only programs that are available. So it's a really nice way to have access to programming all over the country and all over the world. Sure is. Without having to be, you know, trying to tune it in on your radio. So what happened about? Oh gosh, it must have been a year ago. Several of the radio stations that you were carried on were also on the AudioNet system, and so if you went to the AudioNet site, you could listen to a certain radio station who was carrying you, and we could hear you. So if you didn't have in your own town, you could pick it up that way. Well, as that popularity grew and grew, AudioNet decided. Well, the bandwidth of the signals coming from these radio stations was just not high enough to handle the amount of users, and so probably six months ago, they decided to get their own satellite network feed and provide a direct Art Bell circuit right there on the AudioNet site.
+Well, a couple. Let's get some of the terminology, I guess, out of the way. RealAudio is a software program that you can download into your web browser into your computer and allow you to listen to streams of audio coming over your modem and listen to them on your sound card. Right. A company called AudioNet has taken that technology, purchased you know the server software, and have gone out and recruited different sources of material and provide them on the net. So they're like a big provider of programming. They use the RealAudio technology and they provide programming and they've gone and recruited different radio stations from talk to country to rock and roll, put them on the net. They have special programs. They even have some internet-only programs that are available. So it's a really nice way to have access to programming all over the country and all over the world. Sure is. Without having to be, you know, trying to tune it in on your radio. So what happened about? Oh gosh, it must have been a year ago. Several of the radio stations that you were carried on were also on the AudioNet system, and so if you went to the AudioNet site, you could listen to a certain radio station who was carrying you, and we could hear you. So if you didn't have in your own town, you could pick it up that way. Well, as that popularity grew and grew, AudioNet decided. Well, the bandwidth of the signals coming from these radio stations was just not high enough to handle the amount of users, and so probably six months ago, they decided to get their own satellite network feed and provide a direct Art Bell circuit right there on the AudioNet site.
 
 [01:03:02] Art Bell:  
 So in other words, it comes direct to Dallas. They're in Dallas, I believe, by satellite, and they couple it directly in.
@@ -908,10 +908,10 @@ Yeah, this is Wayne in Austin.
 Hi, Wayne.
 
 [01:11:14] Caller 12 (Wayne):  
-Hi, Art and Keith. I just wanted to say that I visit the website almost every day, and I wanted to thank Keith for putting the link up for the Austin Chat Club. If anybody wants to attend our next meeting, they can go to that link and click on it and find out when our next meeting is. Or if they're in the Austin area, they can call six zero three chat. I wanted to mention that I happen to have web TV, excuse me, Web TV myself, and I have a 52-inch color TV, so it's pretty convenient for that. And being a programmer, I can verify that they did a really outstanding job.
+Hi, Art and Keith. I just wanted to say that I visit the website almost every day, and I wanted to thank Keith for putting the link up for the Austin Chat Club. If anybody wants to attend our next meeting, they can go to that link and click on it and find out when our next meeting is. Or if they're in the Austin area, they can call six zero three chat. I wanted to mention that I happen to have WebTV, excuse me, WebTV myself, and I have a 52-inch color TV, so it's pretty convenient for that. And being a programmer, I can verify that they did a really outstanding job.
 
 [01:11:52] Art Bell:  
-Boy, they really did. I mean, it's just amazing how good Web TV is. All right. Well, thank you very much, and I appreciate the call. East of the Rockies, you're on the air with Keith Rowland. Hi.
+Boy, they really did. I mean, it's just amazing how good WebTV is. All right. Well, thank you very much, and I appreciate the call. East of the Rockies, you're on the air with Keith Rowland. Hi.
 
 [01:12:04] Caller 13:  
 Hi. How are you doing?
@@ -1067,25 +1067,25 @@ Keith, how you doing?
 Yeah, very good.
 
 [01:18:36] Caller 17:  
-Boy, it's wonderful to get through. I can't hardly believe that. All right, I'm listening, and I hear about this web TV. I'm concerned. I'm interested in the applications of this. What do you call the real talk? The
+Boy, it's wonderful to get through. I can't hardly believe that. All right, I'm listening, and I hear about this WebTV. I'm concerned. I'm interested in the applications of this. What do you call the real talk? The
 
 [01:18:52] Art Bell:  
-Web TV, or at least the one I am marketing, gives you real audio. Real audio.
+WebTV, or at least the one I am marketing, gives you RealAudio. RealAudio.
 
 [01:18:59] Caller 17:  
-Real audio.
+RealAudio.
 
 [01:19:00] Art Bell:  
 In other words, you can receive my program.
 
 [01:19:02] Caller 17:  
-Right now, can you do that on the web TV?
+Right now, can you do that on the WebTV?
 
 [01:19:04] Art Bell:  
 Yes. Yes, that's what I just said.
 
 [01:19:06] Caller 17:  
-Okay, now if you did that on web TV, then you could take that down. You could download that, or just record onto a VCR. Then
+Okay, now if you did that on WebTV, then you could take that down. You could download that, or just record onto a VCR. Then
 
 [01:19:12] Art Bell:  
 Sure, that's right. Record your programs. Absolutely.
@@ -1094,7 +1094,7 @@ Sure, that's right. Record your programs. Absolutely.
 Oh boy, that's interesting. That's very.
 
 [01:19:17] Keith Rowland:  
-I would be. I think somebody told me that if you are not touching any keys on the keyboard or something after a certain period of time, it may time out on you, and so you might have to occasionally, you know, do something on the unit. But pretty much it calls up a little real audio window and can access the page. So
+I would be. I think somebody told me that if you are not touching any keys on the keyboard or something after a certain period of time, it may time out on you, and so you might have to occasionally, you know, do something on the unit. But pretty much it calls up a little RealAudio window and can access the page. So
 
 [01:19:36] Art Bell:  
 Listen, we're coming to the top of the hour. You really ought to give us 30 more minutes for calls because these people really want to talk to you.
@@ -1106,7 +1106,7 @@ Okay,
 All right, your call. Let's see if we can do a fast one. West of the Rockies, you're on the air with Keith Rowland. Hi.
 
 [01:19:49] Caller 18:  
-Hey, I want to ask about the malfunction with the real audio server. You touched on it earlier, but I noticed that last November when you were talking about Hale-Bopp, the whole month went away.
+Hey, I want to ask about the malfunction with the RealAudio server. You touched on it earlier, but I noticed that last November when you were talking about Hale-Bopp, the whole month went away.
 
 [01:20:02] Art Bell:  
 Yeah, here we go. See,
@@ -1235,7 +1235,7 @@ And in fact, you might have heard about the Bourbon Street camera we have down h
 Oh yes, I have that bookmarked and check it out all the time.
 
 [01:25:09] Caller 21:  
-My question is about recording off of real audio.
+My question is about recording off of RealAudio.
 
 [01:25:12] Art Bell:  
 Huh.
@@ -1256,7 +1256,7 @@ There's you basically bring up the player, and then if you have the encoder, you
 Oh, okay.
 
 [01:25:36] Keith Rowland:  
-So using the player to play it, and then their encoder to record it back on your hard drive in a real audio format.
+So using the player to play it, and then their encoder to record it back on your hard drive in a RealAudio format.
 
 [01:25:41] Caller 21:  
 Aha!
@@ -1400,13 +1400,13 @@ There are some good software programs out there that are what's called WYSIWYG, 
 Well, that's good. The other thing is, we are always staying on the very cutting edge. I like to think on this program and on the website. So, you know, we're always exploring new territory, and sometimes things go right, and sometimes they don't. That's the way life is. East of the Rockies, you're on the air with Keith Rowland. Hi.
 
 [01:32:14] Caller 25:  
-Yes, I have two questions. With the Netscape browser, can you, with the Web TV, use PointCast Network to get a constant, consistent download of news, sports, and weather items with the Web TV?
+Yes, I have two questions. With the Netscape browser, can you, with the WebTV, use PointCast Network to get a constant, consistent download of news, sports, and weather items with the WebTV?
 
 [01:32:35] Art Bell:  
 I can tell you that yes.
 
 [01:32:36] Caller 25:  
-Oh no problem. Okay. Number two, I'm a blind person and I can't see. Is there any kind of system that the Web TV has to turn text into voice synthesis?
+Oh no problem. Okay. Number two, I'm a blind person and I can't see. Is there any kind of system that the WebTV has to turn text into voice synthesis?
 
 [01:32:46] Art Bell:  
 Oh, that is a good question, and I'm not sure of the answer. Do you know Keith?
@@ -1493,7 +1493,7 @@ Interesting.
 I'm not sure I understand the problem now.
 
 [01:36:00] Caller 29:  
-Well, I thought with that. See, I'm a web TV user, and I've been very happy with the system. No one can exactly figure out what happened, and when I was asking various hacker buddies, they had said that email in itself of itself was not necessarily secure, and that if someone could say figure out your code in general, they could even go into your email and check it.
+Well, I thought with that. See, I'm a WebTV user, and I've been very happy with the system. No one can exactly figure out what happened, and when I was asking various hacker buddies, they had said that email in itself of itself was not necessarily secure, and that if someone could say figure out your code in general, they could even go into your email and check it.
 
 [01:36:23] Art Bell:  
 All right, it's a good question. Security on the net, as well.
@@ -1541,7 +1541,7 @@ Hi, this Curtis San Diego.
 Hi, Curtis.
 
 [01:41:03] Caller 30 (Curtis):  
-I saw the first infomercial on the Web TV. No, I already poured it out. Excuse me. On the Web TV, it was Philips Magnavox. They have one for $269.99.
+I saw the first infomercial on the WebTV. No, I already poured it out. Excuse me. On the WebTV, it was Philips Magnavox. They have one for $269.99.
 
 [01:41:17] Art Bell:  
 Really?
@@ -1562,7 +1562,7 @@ It is.
 But I want to. I think Christmas time. I have a friend that has a computer, so I don't need one right away. But that'll be so cool when you could just sit back on your couch and be able to access all that.
 
 [01:41:58] Art Bell:  
-Well, that moment is now. Thank you very much, Curtis. It is now, and Web TV is here now. And you want to be a little bit careful about which one you buy. The one that we're marketing, for example, as I said, has a port that will allow a color printer to be attached. It has wireless keyboards, that kind of thing. So it's like everything else that you go out and try and buy. You want to be careful and know what you're buying. And a lot of times, or even most times, you get what you pay for. And if a deal appears to be too good to be true, it usually is. So. What we try to do here for you is to sort through the wheat from the chaff, and offer you what we think is a quality product. A wild card line. You're on the air. Hi.
+Well, that moment is now. Thank you very much, Curtis. It is now, and WebTV is here now. And you want to be a little bit careful about which one you buy. The one that we're marketing, for example, as I said, has a port that will allow a color printer to be attached. It has wireless keyboards, that kind of thing. So it's like everything else that you go out and try and buy. You want to be careful and know what you're buying. And a lot of times, or even most times, you get what you pay for. And if a deal appears to be too good to be true, it usually is. So. What we try to do here for you is to sort through the wheat from the chaff, and offer you what we think is a quality product. A wild card line. You're on the air. Hi.
 
 [01:42:58] Caller 31 (Eric):  
 Yeah, Art. I saw something that was kind of odd at the Indy 500 the other day.

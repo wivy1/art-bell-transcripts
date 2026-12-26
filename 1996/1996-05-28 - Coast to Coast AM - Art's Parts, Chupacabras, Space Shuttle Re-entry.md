@@ -876,7 +876,7 @@ Well, I can't get you till 10 o'clock here, and that'll be in about another 36 m
 Right, and then on KHVH in Honolulu, that'll be easier on the ear.
 
 [01:00:11] Caller 16:  
-Yeah, it seems like your your it's hard to get into your real audio sites. It's getting more. You got more people out there buying darn computers, I guess.
+Yeah, it seems like your your it's hard to get into your RealAudio sites. It's getting more. You got more people out there buying darn computers, I guess.
 
 [01:00:20] Art Bell:  
 I guess. I know. I tried to get in there and during Dreamland because it was a repeat this last weekend, and it said the server was full. So
@@ -3340,7 +3340,7 @@ Wait, wait a minute. There is one thing. Do you have a computer?
 No, but I will be getting one soon.
 
 [02:53:33] Art Bell:  
-Well, when you do, you can listen to it on real audio, on your computer.
+Well, when you do, you can listen to it on RealAudio, on your computer.
 
 [02:53:37] Caller 51:  
 And I won't miss a minute.

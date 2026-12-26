@@ -768,10 +768,10 @@ Hi, Art. Calling from Edmonton, Alberta.
 Edmonton, yes, sir.
 
 [01:02:14] Caller 8:  
-You got it. Three quick questions. First of all, Web TV. Do you have a Canadian number?
+You got it. Three quick questions. First of all, WebTV. Do you have a Canadian number?
 
 [01:02:21] Art Bell:  
-Oh, you would ask that. Are you telling me that the Web TV number does not work in Canada?
+Oh, you would ask that. Are you telling me that the WebTV number does not work in Canada?
 
 [01:02:29] Caller 8:  
 I'm not exactly sure about it, but it's possible.
