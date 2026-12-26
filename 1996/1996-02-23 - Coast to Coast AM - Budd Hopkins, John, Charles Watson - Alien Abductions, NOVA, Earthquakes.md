@@ -93,7 +93,7 @@ Exactly.
 That religion, governments, and so forth.
 
 [00:16:18] Budd Hopkins:  
-Exactly, and there's there's lots of reason to want this to be hidden in the closet, firmly out of sight. This is really upsetting. And my take on Carl Sagan, who I've had dealings with, I've appeared with him on a television program, we've exchanged letters and messages and so forth, is that he is really profoundly uneasy about this material. It upsets him. And I think that he's been, he's more or less the key figure on the NOVA program. If it upsets him and if it's truly, truly bothersome to the scientific givens that he's taught for lots and lots of years and so on, then maybe the thing is to try to kill it, to try to hide it, to try to sweep it under the carpet, and I think that's one of the motivating reasons that they've Done this program.
+Exactly, and there's lots of reason to want this to be hidden in the closet, firmly out of sight. This is really upsetting. And my take on Carl Sagan, who I've had dealings with, I've appeared with him on a television program, we've exchanged letters and messages and so forth, is that he is really profoundly uneasy about this material. It upsets him. And I think that he's been, he's more or less the key figure on the NOVA program. If it upsets him and if it's truly, truly bothersome to the scientific givens that he's taught for lots and lots of years and so on, then maybe the thing is to try to kill it, to try to hide it, to try to sweep it under the carpet, and I think that's one of the motivating reasons that they've Done this program.
 
 [00:17:07] Art Bell:  
 Ah, so how much do you know? I complain bitterly all the time about television, and I don't do television, Budd, precisely because I understand what can be left on the floor and that they can come at you with a complete agenda, as they can in newspapers as well, or I suppose even radio. But television is uniquely suited to coming at you with an agenda because no matter what they do with you, they can make it look the way they want it to look when it runs.
@@ -153,7 +153,7 @@ May I stop you and ask you, do you think that that lack of remembrance or the fo
 Well, it's probably a little of each.
 
 [00:26:54] Budd Hopkins:  
-But I do think that there is is a very human built-in device which says I don't want to really remember this. And the the thing was, John wasn't paying too much attention to this. But when we first with that particular incident, but that was the first one we decided to look into, and we explored it first with as much information as he could recall. Then when we did hypnotic regression, out came a pretty disturbing experience, which he can tell you about.
+But I do think that there is is a very human built-in device which says I don't want to really remember this. And the thing was, John wasn't paying too much attention to this. But when we first with that particular incident, but that was the first one we decided to look into, and we explored it first with as much information as he could recall. Then when we did hypnotic regression, out came a pretty disturbing experience, which he can tell you about.
 
 [00:27:25] Art Bell:  
 All right, John, what did you?
@@ -267,7 +267,7 @@ It does sound like Carl Sagan. Yes.
 In In fact, how much of a of part does Sagan play in the program?
 
 [00:40:08] Budd Hopkins:  
-Sagan plays a very major role. I would say he's the the central spokesperson from the point for the point of view of the debunkers, and he comes into the program from time to time. And I have to say, sadly, that as you may know, that on a personal level, he's been extremely ill,
+Sagan plays a very major role. I would say he's the central spokesperson from the point for the point of view of the debunkers, and he comes into the program from time to time. And I have to say, sadly, that as you may know, that on a personal level, he's been extremely ill,
 
 [00:40:30] Budd Hopkins:  
 Right now. Evidently it's a form of cancer and he does not look well on the program. I wish him good health and a recovery. As a matter of fact we exchanged letters about that recently since I was at one point a sufferer of cancer. But despite that, despite my sorrow for his situation, I find him to be in this program intellectually
@@ -461,7 +461,7 @@ But the point is, in terms of built-in methods, it isn't that there isn't any of
 Well as you pointed out john John is certainly good-hearted, and I'm sure he feels like he's been struck on the head by lightning here. In your opinion, will this further? Could this endanger his academic standing, or is that now fairly well settled, despite what Nova may do?
 
 [01:05:54] Budd Hopkins:  
-Oh no, I think that Nova is attempting thing to... Don't forget, the basic evils that they present on the program are myself and John Mack. I mean, we are the ones who have brought this all all about. We are the ones who put this in the heads of totally innocent people. And in fact, it it what what really emerges is that there's two classes of people: are dealing with charlatans, that's John Mack and myself, and mentally ill people, which are the other piece. Gonna be you, June? Yeah, it would be John. That's exactly the the way it boils down. If you read of this of this really, I think, totally dishonest program. Sorry, well, they're out to they're out to harm John as as deeply and and wound him as harshly as they possibly can, and to do the same to me, and to do the same, of course, to the abductee.
+Oh no, I think that Nova is attempting thing to... Don't forget, the basic evils that they present on the program are myself and John Mack. I mean, we are the ones who have brought this all all about. We are the ones who put this in the heads of totally innocent people. And in fact, it it what what really emerges is that there's two classes of people: are dealing with charlatans, that's John Mack and myself, and mentally ill people, which are the other piece. Gonna be you, June? Yeah, it would be John. That's exactly the way it boils down. If you read of this of this really, I think, totally dishonest program. Sorry, well, they're out to they're out to harm John as as deeply and and wound him as harshly as they possibly can, and to do the same to me, and to do the same, of course, to the abductee.
 
 [01:07:01] Art Bell:  
 So, in a sense, John's mistake is going to be mixed in in a careful blend with Budd Hopkins.
@@ -675,7 +675,7 @@ No, I was pretty appalled with the way the major news media groups handled this.
 Yeah.
 
 [01:22:35] Charles Watson:  
-We don't get many of these, and I got in the business because I just I get goosebumps and I I just jump up and down when these things happen. This is what makes me tick. I like earthquakes are what I do. When we get big quakes like this, I just go bananas. I'm gifted where I can get on the the internet and make a bunch of phone calls. I've been in the business long enough where I know a lot of people and start chasing down the leads on what these quakes mean and what they do, and I write about it and try to publish it so that people can see it.
+We don't get many of these, and I got in the business because I just I get goosebumps and I I just jump up and down when these things happen. This is what makes me tick. I like earthquakes are what I do. When we get big quakes like this, I just go bananas. I'm gifted where I can get on the internet and make a bunch of phone calls. I've been in the business long enough where I know a lot of people and start chasing down the leads on what these quakes mean and what they do, and I write about it and try to publish it so that people can see it.
 
 [01:23:11] Art Bell:  
 So why is the mass media, which has reported in the past on quakes of far less magnitude. Ignoring why is the mass media suddenly ignoring these major events? What's going on here, Charles?
@@ -707,7 +707,7 @@ Yeah, it was on the north coast of New Guinea, which is the western half of New 
 What happened? Can you tell the folks out there? I mean, what did this quake do?
 
 [01:25:11] Charles Watson:  
-Well, it was a subduction zone kind of earthquake. A subduction zone is where one plate slides underneath another, or is forced under another. And this one, it was a real complex movement where it it jolted and then, bow, it just jased and it was like a a car that didn't quite start right. You know, it goes pop, pop, pop, pop, pow, pow, pow.
+Well, it was a subduction zone kind of earthquake. A subduction zone is where one plate slides underneath another, or is forced under another. And this one, it was a real complex movement where it it jolted and then, bow, it just jased and it was like a car that didn't quite start right. You know, it goes pop, pop, pop, pop, pow, pow, pow.
 
 [01:25:37] Art Bell:  
 Yeah, right.
@@ -719,7 +719,7 @@ And you could see the aftershocks just flying. There were four magnitude sixes, 
 Holy mackerel! How many?
 
 [01:25:50] Charles Watson:  
-476 magnitude four or greater. There were 26 magnitude five. The people on the ground said the ground was a constant motion. It was near chaos, chaos, or panic on this little island called Biak, which was which took the brunt of the of the the jolt. and the surrounding island of New Guinea was just wiped out. There's tsunami heights are 10 meters tall. That's that's about 33 feet.
+476 magnitude four or greater. There were 26 magnitude five. The people on the ground said the ground was a constant motion. It was near chaos, chaos, or panic on this little island called Biak, which was which took the brunt of the of the jolt. and the surrounding island of New Guinea was just wiped out. There's tsunami heights are 10 meters tall. That's about 33 feet.
 
 [01:26:20] Art Bell:  
 Oh my God!
@@ -767,7 +767,7 @@ Right.
 7.5 is a major earthquake.
 
 [01:28:14] Charles Watson:  
-Yeah, they had a tsunami also. It surged up on shore and it took out a little fishing port. but it was in another remote region. it was centered off the coast. and so the the actual tremors didn't cause any damage, but it was just a tsunami, and it was a localized tsunami. So it was it was actually a mild quake as far as the damage goes. But the the amount of energy release was up in the in the mid seven, seven point five, according to Harvard Geophysical, which I tend to use theirs in comparison to the University of Tokyo and the USGS. Those three. The French are kind of strange when they produce their their moment magnitudes, and I kind of stick with Harvard.
+Yeah, they had a tsunami also. It surged up on shore and it took out a little fishing port. but it was in another remote region. it was centered off the coast. and so the actual tremors didn't cause any damage, but it was just a tsunami, and it was a localized tsunami. So it was it was actually a mild quake as far as the damage goes. But the amount of energy release was up in the in the mid seven, seven point five, according to Harvard Geophysical, which I tend to use theirs in comparison to the University of Tokyo and the USGS. Those three. The French are kind of strange when they produce their moment magnitudes, and I kind of stick with Harvard.
 
 [01:29:03] Art Bell:  
 All right. When Gordon Michael Scallion says the following, that I'm quite confident that in late April, as late as May 10th, we will see, referring to the West Coast, not earthquakes, not just earthquakes. His words, but tectonic plate movement. What does that mean?
@@ -847,7 +847,7 @@ Okay, it's 1-800-852-2960.
 All right, and and on what would you what what do you want from people there?
 
 [01:34:22] Charles Watson:  
-Just their their name and address that they would like to receive the mailing information, and if they have a fax number, just go ahead and send or give the fax numbers. They like we'll send them a trial issue and
+Just their name and address that they would like to receive the mailing information, and if they have a fax number, just go ahead and send or give the fax numbers. They like we'll send them a trial issue and
 
 [01:34:35] Art Bell:  
 Oh really?
@@ -883,7 +883,7 @@ Gordon contacted me in January of 1995, just before I think the earthquake.
 Yes. Yeah.
 
 [01:35:39] Charles Watson:  
-He just got off a a set from Encounters, I believe. What he said, and somebody, you know, he was talking about earthquakes and large magnitudes or something.
+He just got off a set from Encounters, I believe. What he said, and somebody, you know, he was talking about earthquakes and large magnitudes or something.
 
 [01:35:54] Art Bell:  
 I remember that program.
@@ -1009,7 +1009,7 @@ Yeah, yeah. And if you're in a in a building or you have things around you that 
 Really scary. Understates what I felt. Now, to you, you study it. If you're in the middle of it, it's the word you use is exhilarating.
 
 [01:45:57] Charles Watson:  
-Well, for example, I was in I was working in the Tampa Bay area when the Morgan Hill earthquake happened, and that was a five nine to six one earthquake. And I felt the the ground starting to tremble. Was the P wave come through, and I I knew exactly what what it was.
+Well, for example, I was in I was working in the Tampa Bay area when the Morgan Hill earthquake happened, and that was a five nine to six one earthquake. And I felt the ground starting to tremble. Was the P wave come through, and I I knew exactly what what it was.
 
 [01:46:15] Art Bell:  
 Wait, wait, wait, wait. What's a P wave?
@@ -1155,7 +1155,7 @@ Wow!
 And it's putting together a lot of high-speed computers as the waves pass through the earth, and they triangulate and they kind of get an image.
 
 [01:57:38] Art Bell:  
-Let me run past you one of the wilder things that Gordon has talked about. I thought traditional thinking there's there's a couple schools of thought on what's at the core of the earth, magma, or I heard some recent newscasts over the last year or two that said solid iron. That's quite a difference, magma or solid iron. One of the two. Gordon has had visions of magma in the earth, which is beginning to displace, causing what he believes to be coming these major geological events that he believes to be coming. And in effect, as it displaces, if you can think of a spinning a ball, our earth, he's actually saying it's beginning to set up a kind of a wobble. Are you familiar with that?
+Let me run past you one of the wilder things that Gordon has talked about. I thought traditional thinking there's a couple schools of thought on what's at the core of the earth, magma, or I heard some recent newscasts over the last year or two that said solid iron. That's quite a difference, magma or solid iron. One of the two. Gordon has had visions of magma in the earth, which is beginning to displace, causing what he believes to be coming these major geological events that he believes to be coming. And in effect, as it displaces, if you can think of a spinning a ball, our earth, he's actually saying it's beginning to set up a kind of a wobble. Are you familiar with that?
 
 [01:58:26] Charles Watson:  
 Yeah, I spent hours, literally hours, talking Gordon about possibilities. I did a lot of research for free because I needed to understand the.
@@ -1164,7 +1164,7 @@ Yeah, I spent hours, literally hours, talking Gordon about possibilities. I did 
 Is that within the realm of possibility? I mean, none of us I guess really knows.
 
 [01:58:43] Charles Watson:  
-Yeah, that's why I've mentioned the Lydian site just because it is a it's a mystery. It's a different kind of animal. The scientists don't understand quite the mechanism that made it happen. And so, can something like that happen under North America? It's entirely possible, but it may be so remote that it could not happen, or it could happen. You know, who knows? I don't try. I don't do predictions. Okay, I'm just trying to put it out there so everybody else can can make up their mind on on what the the information tells them.
+Yeah, that's why I've mentioned the Lydian site just because it is a it's a mystery. It's a different kind of animal. The scientists don't understand quite the mechanism that made it happen. And so, can something like that happen under North America? It's entirely possible, but it may be so remote that it could not happen, or it could happen. You know, who knows? I don't try. I don't do predictions. Okay, I'm just trying to put it out there so everybody else can can make up their mind on on what the information tells them.
 
 [01:59:16] Art Bell:  
 All right. Well, Gordon has predicted that you're familiar. I know with his earthquake scenario.
@@ -1242,7 +1242,7 @@ Yeah. It's $3. And let me just make sure the volume it is here, so that everybod
 Volume 4, number 3. All right. And they can also get a free example of Seismo-Watch.
 
 [02:03:25] Charles Watson:  
-Yeah, and in that, what there is, there's an order form to get that. If you want, if you want to get a complete subscription, there's also the listing of 1995 earthquakes. I squished them down pretty small in order to get all in one page. But it's but there's a complete listing. They're separated by month and as a total, you know, by month, and for the you know April, August, right, and October were the the big months. Right.
+Yeah, and in that, what there is, there's an order form to get that. If you want, if you want to get a complete subscription, there's also the listing of 1995 earthquakes. I squished them down pretty small in order to get all in one page. But it's but there's a complete listing. They're separated by month and as a total, you know, by month, and for the you know April, August, right, and October were the big months. Right.
 
 [02:03:51] Art Bell:  
 What's it? What's the? What's the number?
@@ -1452,7 +1452,7 @@ Yeah, yeah, the Dixie Valley cliff.
 Oh, sixty-four.
 
 [02:15:28] Charles Watson:  
-You can go over there to the resort over there in Death Valley and look at the the fault scar that's fairly prominent.
+You can go over there to the resort over there in Death Valley and look at the fault scar that's fairly prominent.
 
 [02:15:36] Art Bell:  
 I'm right next to Death Valley.
@@ -1464,7 +1464,7 @@ Yeah, you're just over the hill.
 Yeah, oh, great.
 
 [02:15:41] Charles Watson:  
-And you can see the the scar, and a scar is the it's the displacement between between the two surfaces of the fault movement. So there's some significant displacement that has occurred on that Death Valley fault zone.
+And you can see the scar, and a scar is the it's the displacement between between the two surfaces of the fault movement. So there's some significant displacement that has occurred on that Death Valley fault zone.
 
 [02:15:54] Art Bell:  
 Gee whiz, thanks. Now maybe these are prophetic nightmares, I'm having. Listen, here's another one. One of the arguments against the quickening-that's a term I'm sure you've heard me use-is the fact that we know of more earthquakes because there's equipment that can measure the quakes with great accuracy now. Does Charles know if the frequency and/or magnitude of the quakes actually is increasing, and if so, by how much?
@@ -1500,7 +1500,7 @@ Back in 1960, the the world became the monitoring network around the world got s
 Yeah, but totally if you're sitting on top of it, it feels pretty big.
 
 [02:18:36] Charles Watson:  
-Yeah, but the the damage just outward away from it is relatively minor.
+Yeah, but the damage just outward away from it is relatively minor.
 
 [02:18:41] Art Bell:  
 Right.
@@ -1557,13 +1557,13 @@ Right.
 All right. Well, when he says timeline, I'm not exactly sure what he means. Timeline for what, sir?
 
 [02:19:58] Caller 5:  
-I'm sorry for the for the things. I'd heard. I think Gordon Michael Scallion had talked on a a local radio show here once before, and I was curious about the geography affected in the United States and the timeline. Is is it 1996, Is there now between ninety?
+I'm sorry for the for the things. I'd heard. I think Gordon Michael Scallion had talked on a local radio show here once before, and I was curious about the geography affected in the United States and the timeline. Is is it 1996, Is there now between ninety?
 
 [02:20:18] Art Bell:  
 All right. Well, I can answer in terms of what Gordon is saying. Gordon earlier today left a message for me. If you wish to embrace this information, that in late April through May tenth, Gordon's words, we will see not just quakes but tectonic plate movement. Now, he apparently meant very serious tectonic plate movement. So, that's the timeline Gordon's talking about. Does that help you?
 
 [02:20:50] Caller 5:  
-Right. And I was curious about the the geography affected in the United States. I thought that had been mentioned too, in terms western part of the United States.
+Right. And I was curious about the geography affected in the United States. I thought that had been mentioned too, in terms western part of the United States.
 
 [02:21:02] Art Bell:  
 Well, all right. Again, you're talking about. Thank you for the call. What Gordon is projecting from his visions, and he talked of things that are truly nightmare-frightening things. Glass everywhere. Refugees by the millions pouring out of California into, thank you very much, my area, and a horrible visions of major, major earth changes. He calls them. And I know that you are familiar with what he predicts, Charles. Do you discuss these things with him?
@@ -1608,10 +1608,10 @@ You're right. You know, the television screen thing, where the one brighter than
 He's become very personal.
 
 [02:23:00] Art Bell:  
-Yeah, he's he's talked about seeing water flow in underground, seeing ground shaking violently, seeing different colors, seeing newspaper blow by and grabbing it, trying to grab it, trying to look for signs of date, time.
+Yeah, he's talked about seeing water flow in underground, seeing ground shaking violently, seeing different colors, seeing newspaper blow by and grabbing it, trying to grab it, trying to look for signs of date, time.
 
 [02:23:22] Charles Watson:  
-That's right. Geologic or geographic regions. He's he's done a lot of work on how to how to channel this, and so that he's actually a participant in the in the vision, and that he can see what's going on and try. But sometimes, like one of the times he called me, it was it was really taking him over. I mean, it was really causing him some physical distress.
+That's right. Geologic or geographic regions. He's done a lot of work on how to how to channel this, and so that he's actually a participant in the in the vision, and that he can see what's going on and try. But sometimes, like one of the times he called me, it was it was really taking him over. I mean, it was really causing him some physical distress.
 
 [02:23:49] Art Bell:  
 Yes. Oh, yes.
@@ -1659,7 +1659,7 @@ First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here ag
 Here I am. Morning, everybody. My guest is Charles Watson. He is a consulting geologist in Reno, Nevada. We're talking earthquakes, and we've got another half hour to go. If you've got a question, get it in. Get on the phone. Glad to get you on with Charles. It has been a fascinating morning, and again, I want to pass this along to you. If you want a copy of this program, and I can imagine this is one you want to archive, I'm going to give you the number for that. The first two hours, or the last three hours, or all five hours, Budd Hopkins, and now Charles Watson from Aliens to Earthquakes. The number to get a copy of the program is 1-800-917-4278. That's 1-800-917-4278. Now that's good twenty four hours a day, including right now. Absolutely fresh flowers also has a twenty four hour number, which is good including right now, and I'll give that to you in a moment. Birthdays, anniversaries, special events of any sort, special days. There is no better way to, I guess, memorialize them, mark them, impress somebody than send her absolutely fresh flowers. It is a gigantic shipment of miniature carnations. Comes in a gigantic triangular box. It's the world's best deal on flowers, folks. Name of that tune? It's the world's best deal on flowers. Period. You get a little card inside with your message, your name written in the bottom. They'll fill up the house for weeks if you treat them right. They last a long time because they come with a lot of buds. It's just a gigantic shipment. It's the best deal in town. If you want to think of the nation state as a town. The number to call, toll free, 24 hours a day, is 1-800-562-6438. That's 1-800-562-6438. Absolutely fresh flowers. Hard water. It's a big problem here in Vermont. It's a big problem everywhere. I don't care where you are. If you've got hard water, you've got problems. You're paying more than you have to just to heat the water, putting up with decreased water pressure, poor sudsing, and you've got that ugly white stuff everywhere about your faucets, plugging your showerhead, and that unending toilet bowl ring. Well, my wife and I don't have that problem anymore. About a year and a half ago, we had GMX water conditioning installed in our home. No salt, no filters, no electricity, no maintenance, no hidden ongoing costs. Our water no longer feels hard, and yet all the healthy minerals are still in it. Scientists call it magnetohydrodynamics-a big word for a simple process. GMX even dissolves the scaling you already have and all for just $600. Comes with a ninety-day no hassle money-back guarantee, lifetime warranty. So how can you go wrong? Get ready for water that doesn't feel hard. Just call 1-800-4060-GMX and order today. You won't be sorry. That number is 1-800-4060-GMX. All right, a vacation from politics tonight, folks. Besides a lot of what we're talking about this night, this morning, transcends the near-term political fracas going on in the country. We'll get back to that in due time. “Mr. Bell, I recently downloaded your video program and it works great. By the way, I recently visited the Reno area, and on the news they were talking about Mono Lake and a possible volcanic eruption. Could you please ask Charles what he thinks?” So I'm asking Charles.
 
 [02:35:28] Charles Watson:  
-Yeah, this is the same thing with Mammoth Lake. Mammoth Lake. Mono Lake. Mono is just up the hill from Mammoth. So, and again, it's what we talked about earlier was the activity surges or earthquake swarms, micro earthquake swarms like they had at Mammoth is not uncommon. And so they received three, no, five magnitude threes, or a couple dozen magnitude twos, and about two hundred magnitude ones. Yeah, it was a little robust sequence, but it petered out and it surged again. I think that's on the listing for a couple more threes that occurred. But it's usually related to hydrothermal fluids like hot water circulating because of the magma source. And but the the instruments do show that there is a there are tectonic movements still going on. There's swelling of of the of the caldera.
+Yeah, this is the same thing with Mammoth Lake. Mammoth Lake. Mono Lake. Mono is just up the hill from Mammoth. So, and again, it's what we talked about earlier was the activity surges or earthquake swarms, micro earthquake swarms like they had at Mammoth is not uncommon. And so they received three, no, five magnitude threes, or a couple dozen magnitude twos, and about two hundred magnitude ones. Yeah, it was a little robust sequence, but it petered out and it surged again. I think that's on the listing for a couple more threes that occurred. But it's usually related to hydrothermal fluids like hot water circulating because of the magma source. And but the instruments do show that there is a there are tectonic movements still going on. There's swelling of of the of the caldera.
 
 [02:36:31] Art Bell:  
 Swelling is bad.
@@ -1689,7 +1689,7 @@ That's correct.
 Right when you run out of water.
 
 [02:37:01] Charles Watson:  
-Yeah, yeah. And so what's what's been concerning scientists at the Napa quake is that there has not been a significant number of large or moderate quakes. Well, I mean not large, but moderate quakes, like threes and fours, to relieve that tectonic strain. And so it's been relatively quiet from August till about now. And so this this recent surge that we had is it's a good thing to see. it relieves some stress, but more needs to be relieved.
+Yeah, yeah. And so what's been concerning scientists at the Napa quake is that there has not been a significant number of large or moderate quakes. Well, I mean not large, but moderate quakes, like threes and fours, to relieve that tectonic strain. And so it's been relatively quiet from August till about now. And so this this recent surge that we had is it's a good thing to see. it relieves some stress, but more needs to be relieved.
 
 [02:37:36] Art Bell:  
 So, all right, here's another one for you, and then back to Tom. To your guest: Do you have any information on the Hayward Fault in Northern California? It's supposedly overdue for a big one. This comes from Mark listening to KSFo, which happens to be in San Francisco, so you see the reason for the concern.

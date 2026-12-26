@@ -484,7 +484,7 @@ We moved to Hutchinson, Kansas. My father rented a house until we could find som
 Yes.
 
 [00:31:56] Caller 12 (Beth):  
-And my sister and I lived with our folks. We went. We decided we wanted to go to the movie one evening. So our our folks drove us there, gave us some money, and we got the hour the theater would the movie would be over. Told them they said we'll be back to pick you up. He gave us about a dollar each. We went up to buy the ticket and decided we'd seen the movie, so we went next door and bought a limeade and teen magazine and a comic book. Got a cab and came back home.
+And my sister and I lived with our folks. We went. We decided we wanted to go to the movie one evening. So our folks drove us there, gave us some money, and we got the hour the theater would the movie would be over. Told them they said we'll be back to pick you up. He gave us about a dollar each. We went up to buy the ticket and decided we'd seen the movie, so we went next door and bought a limeade and teen magazine and a comic book. Got a cab and came back home.
 
 [00:32:32] Art Bell:  
 Right.
@@ -1657,7 +1657,7 @@ And while it was spinning, and all the time that I had been concentrating with m
 Yes.
 
 [01:14:14] Caller 43 (Pete):  
-Okay. Ah, this particular mosquito attack was a kind of a prominent thing because these these damn mosquitoes. He was telling me that he'd seen these same types of mosquitoes. They were huge, like helicopters, little miniature ones, of course. But he said that they were a tiger mosquito, and he said, "Yeah, he'd heard about them and seen them." He said they they don't they go right straight for you and zoom in on the blood. They don't hover around a little bit and decide to land somewhere. They just hammer on you. I says, "Yeah, that's that's the thing." Well, two days later, I went to see my son, and my son and I are visiting with each other, and out of the blue, as if that my son had mentally through mental telepathy or something. heard or been in that room somehow or the other started talking about this story that I had told my friend about the mosquitoes and he was laughing about how funny it was and this flat blew my mind because I had not told that to him, I mean, prior to this.
+Okay. Ah, this particular mosquito attack was a kind of a prominent thing because these damn mosquitoes. He was telling me that he'd seen these same types of mosquitoes. They were huge, like helicopters, little miniature ones, of course. But he said that they were a tiger mosquito, and he said, "Yeah, he'd heard about them and seen them." He said they they don't they go right straight for you and zoom in on the blood. They don't hover around a little bit and decide to land somewhere. They just hammer on you. I says, "Yeah, that's that's the thing." Well, two days later, I went to see my son, and my son and I are visiting with each other, and out of the blue, as if that my son had mentally through mental telepathy or something. heard or been in that room somehow or the other started talking about this story that I had told my friend about the mosquitoes and he was laughing about how funny it was and this flat blew my mind because I had not told that to him, I mean, prior to this.
 
 [01:15:22] Art Bell:  
 I'm not sure how all this relates Pete Levitron mosquitoes
@@ -1819,7 +1819,7 @@ Urban myth. Absolute trash.
 Thank God. You you got that out of Playboy, did you?
 
 [01:21:11] Caller 44 (John):  
-No, no, no. Actually, a friend of mine told me that that had happened to some friends of his, and and then I thought the story was so absolutely hilarious. I told it to a couple of other people, and they said, and everybody knew someone who said that that had happened to them in Tijuana or in Baja, or somebody even told me it had happened to them in Detroit.
+No, no, no. Actually, a friend of mine told me that that had happened to some friends of his, and then I thought the story was so absolutely hilarious. I told it to a couple of other people, and they said, and everybody knew someone who said that that had happened to them in Tijuana or in Baja, or somebody even told me it had happened to them in Detroit.
 
 [01:21:36] Art Bell:  
 All right, my friend. Thank you. I'm I am not going to get over that toothbrush story for some time to come. I'm afraid. Well, all right. The stories are improving, degenerating, but improving. God, that was awful. absolutely awful. Urban legend, not a good one either, but sort of sickeningly interesting. That's the category I put it in. All right, we're going to break here and we'll do more truth or trash. It is the July Fourth holiday weekend. Anything goes, obviously.
@@ -2228,7 +2228,7 @@ Yeah, which I wasn't into at all. But whatever. Kind of a long story. I have to 
 Yes.
 
 [01:38:19] Caller 65 (Eric):  
-Okay, so I get there, and I'm not into it at all. My wife and I are looking at getting a guest house somewhere in the hills there. And Rod lives in a gated community, so you know I was upset about not bringing these these flyers that my wife and I had made that say, you know, we're a newly married couple, we want to live in a guest house, saving up to buy a house of our own, blah blah blah.
+Okay, so I get there, and I'm not into it at all. My wife and I are looking at getting a guest house somewhere in the hills there. And Rod lives in a gated community, so you know I was upset about not bringing these flyers that my wife and I had made that say, you know, we're a newly married couple, we want to live in a guest house, saving up to buy a house of our own, blah blah blah.
 
 [01:38:41] Art Bell:  
 Right.
@@ -2246,7 +2246,7 @@ So I say, okay, whatever. So I go out, and as I'm by the pool, I think, this is 
 So far.
 
 [01:39:08] Caller 65 (Eric):  
-Okay. So I'm struggling with this umbrella, and I think, hey, you know, I'll I'll fall into the pool. So I fall into the pool on purpose, so I can you know go home and change my clothes and get these flyers,
+Okay. So I'm struggling with this umbrella, and I think, hey, you know, I'll fall into the pool. So I fall into the pool on purpose, so I can you know go home and change my clothes and get these flyers,
 
 [01:39:24] Art Bell:  
 Right?
@@ -2788,7 +2788,7 @@ He reported that he was hearing a noise, a knocking noise, from down below the c
 Bad.
 
 [01:57:45] Caller 77 (Gary):  
-So, of course, the tower did their thing, gave him clearance. We called our our dispatch back in Philadelphia. He landed the plane. He landed the plane, raced to the gate, stopped at the gate. The police were alerted. They didn't know whether this could possibly be, you know, someone in the belly of the plane or what to do.
+So, of course, the tower did their thing, gave him clearance. We called our dispatch back in Philadelphia. He landed the plane. He landed the plane, raced to the gate, stopped at the gate. The police were alerted. They didn't know whether this could possibly be, you know, someone in the belly of the plane or what to do.
 
 [01:58:11] Art Bell:  
 Well, sure.
@@ -2824,7 +2824,7 @@ The captain wanted to open the casket. You know. A little eerie. Federal law doe
 I understand.
 
 [01:59:18] Caller 77 (Gary):  
-So it's sealed where it's where it's put on the aircraft and and unsealed by whoever picks it up.
+So it's sealed where it's where it's put on the aircraft and unsealed by whoever picks it up.
 
 [01:59:25] Art Bell:  
 Nevertheless, short of any other reason for this knocking noise,
@@ -3649,7 +3649,7 @@ And the motor started losing a little power. We had to had to land rather quickl
 Oh no!
 
 [02:32:07] Caller 99 (Ralph):  
-It's a it's a big one. I mean, it's it's almost the size of a dog's leg. You know,
+It's a it's a big one. I mean, it's almost the size of a dog's leg. You know,
 
 [02:32:13] Art Bell:  
 a frog leg the size of a dog's leg stuck in the air intake.

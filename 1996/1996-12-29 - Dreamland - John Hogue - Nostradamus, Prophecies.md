@@ -435,7 +435,7 @@ No, no, no. That's the only one so far.
 Oh, too bad.
 
 [00:55:15] John Hogue:  
-Oh well. I mean, it's sticks and stones and cliche bones don't disturb me much. And if it does, that's that's something for me to look at. All right. but I was wondering if we maybe it's not the right moment, but you know I am finally on the World Wide Web, and I was wondering if I could say where people could reach me and send their faxes direct.
+Oh well. I mean, it's sticks and stones and cliche bones don't disturb me much. And if it does, that's something for me to look at. All right. but I was wondering if we maybe it's not the right moment, but you know I am finally on the World Wide Web, and I was wondering if I could say where people could reach me and send their faxes direct.
 
 [00:55:43] Art Bell:  
 You may indeed.
@@ -482,7 +482,7 @@ You know, all of those four horses are either at a full gallop right now, or the
 Yes, and then the most important issue is the horse they all ride, the motive force that makes these four dimensions of prophetic unconsciousness, prophetic antichrist, if you will, come into our world. And that breed of horse that they ride is what I call a nightmare unconscious, and that is the lack of humanity in us. You know, we sometimes seem to be, as we said before, machines, animals that talk, as the Suleiman Dede, the Sufi mystic, used to call it. And the thing to understand is this unconsciousness. To understand why we are unconscious? Why this runs our lives? I mean, to go back to your idea of time, you know, we of course need language and we need labels to function in this world. We always will, right? But the way we're trained is we start identifying with these labels to the point that we're ready to go to war for little pieces of cloth on sticks, you know, your religion versus someone else's religion. And it's just amazing how how over time we have allowed ourselves to be completely identified with our labels rather than use them.
 
 [01:02:12] Art Bell:  
-Here's here's Larry in Abilene, Kansas. Larry writes, it may disturb and/or surprise you to know just how many people out there now would support, even look forward to, a civil war in this country. I fit into this category, but let me make it clear, I'm not a war monger or an insurrectionist by nature. Everything's out of control. Our government, our citizenry. I'm ready. Let's go to war.
+Here's Larry in Abilene, Kansas. Larry writes, it may disturb and/or surprise you to know just how many people out there now would support, even look forward to, a civil war in this country. I fit into this category, but let me make it clear, I'm not a war monger or an insurrectionist by nature. Everything's out of control. Our government, our citizenry. I'm ready. Let's go to war.
 
 [01:02:37] John Hogue:  
 Probably a lot of people said that in the Weimar Republic too. After World War One in Germany, there were a lot of people that were really upset with the chaos that came to Germany, and they were thinking it's time for a revolution. Some wore brown shirts and helped Adolf Hitler restore order, and that is a thing to be aware of. Is the Aquarian Age is actually the next 20 centuries? We're going to have to watch out for the Hitlers and the Stalins because those are aspects of the future. I'm, you know, Adolf Hitler was actually quite a good prophet, even though he was quite dark. And he predicted the Cold War a few days before he committed suicide. To a T, he predicted it, and he also talked about the rise of fascism. He would come again in a hundred years by the 2040s, and one could almost see the the danger of that if the whole world behaves like the chaotic Weimar Republic, breaking down and in chaos, people in their unconsciousness will demand order.
@@ -593,7 +593,7 @@ Valley, Nebraska.
 All right. Good. Go ahead.
 
 [01:06:59] Caller 6:  
-I have a couple of questions. And one is, what do you think we should do to prepare for this millennium? I mean, we should listen to our our own intuitions, our dreams, our gut feelings about the future. Or.
+I have a couple of questions. And one is, what do you think we should do to prepare for this millennium? I mean, we should listen to our own intuitions, our dreams, our gut feelings about the future. Or.
 
 [01:07:18] John Hogue:  
 Well, I yes, I would those, and and I would also cultivate the ability to understand, to reflect upon one's habits. You know, why why do I think this way? Why why is it that sometimes people push my buttons and I get emotional? And it's almost I think the most important message could be that each individual listening tonight try to find a way to observe their own thoughts and feelings and emotions without judgment, just breathing and relaxing and just seeing them like a movie, and seeing where they originate from. When you see one image, you push you pull the layer aside and see if there's something underneath that. If you hear a voice that of authority in your mind, see if it has the voice of your father or your mother or your priest or politician. If it doesn't have your voice, then it's probably not your truth. It's borrowed from something else, from someone else.

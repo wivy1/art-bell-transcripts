@@ -30,7 +30,7 @@ I see. All right. Who is Bob Shell? Bob Shell, I guess, is a photo analyst. How 
 Well, I've been involved in photography in one aspect or another for over thirty years now.
 
 [00:02:38] Art Bell:  
-Okay. Kodak, with regard now to the, the alien autopsy thing, Kodak went on Fox and said there was a little square followed by a triangle. This will date the film to either 1927, '47 or '67 regarding the manufacture of the film. Now there is a lot of new information since then, and you're the guy who has got it.
+Okay. Kodak, with regard now to the alien autopsy thing, Kodak went on Fox and said there was a little square followed by a triangle. This will date the film to either 1927, '47 or '67 regarding the manufacture of the film. Now there is a lot of new information since then, and you're the guy who has got it.
 
 [00:03:06] Bob Shell:  
 Yeah, well, it's important to note that on the Fox program, the only Kodak person who was willing to talk to them on camera was Larry Cates, who is, in fact, a salesperson, not a technical person whatsoever.
@@ -51,7 +51,7 @@ Not to detract from Mr. Cates, it's just that that's not what he is.
 In other words, he was not a photo analyst.
 
 [00:03:29] Bob Shell:  
-No, and the real photo analysts from Kodak have not been willing to comment to anybody on camera yet. That's further down the road. The, the coding, as you say, indicates 1927, 1947, or 1967. After the 60s, they changed the coding system so it wouldn't indicate 87. But the film base, the physical material that the film is made out of, was different in those different years. In '27, it was cellulose nitrate, very highly flammable material, which they stopped using later on. In the 40s, it was a type of acetate called acetate propionate, and later after that, in the 50s, they switched to triacetate.
+No, and the real photo analysts from Kodak have not been willing to comment to anybody on camera yet. That's further down the road. The coding, as you say, indicates 1927, 1947, or 1967. After the 60s, they changed the coding system so it wouldn't indicate 87. But the film base, the physical material that the film is made out of, was different in those different years. In '27, it was cellulose nitrate, very highly flammable material, which they stopped using later on. In the 40s, it was a type of acetate called acetate propionate, and later after that, in the 50s, they switched to triacetate.
 
 [00:04:17] Art Bell:  
 All right, now let me just stop you there. It was my understanding that what they gave to Kodak for analysis was not actually imagery, but just part of the leader. Would that be correct?
@@ -147,7 +147,7 @@ If in fact this is a hoax, it's a hoax that was done a few years ago.
 I, I- why not ask you? You have seen, I guess we the audience should now know, you have seen at least 20 minutes of the film that none of the rest of us have yet seen, including apparent scenes of the wreckage. Is that correct?
 
 [00:07:48] Bob Shell:  
-Well, it's, it's scenes of debris. There's, there's no scenes that I have seen of the field where where the thing crashed.
+Well, it's scenes of debris. There's, there's no scenes that I have seen of the field where where the thing crashed.
 
 [00:07:57] Art Bell:  
 Right. I understand.
@@ -219,7 +219,7 @@ Oh yes.
 Why aren't they running it?
 
 [00:09:53] Bob Shell:  
-What Fox has, Fox has the autopsy, which we've seen a small part of. They have this. I think it's about two and a half minutes long of the pieces of the wreckage, and they also have what's, what's been referred to as the tent scene, a scene of one of the aliens lying on a cot or on top of a box. You can't really tell because it's dimly lighted.
+What Fox has, Fox has the autopsy, which we've seen a small part of. They have this. I think it's about two and a half minutes long of the pieces of the wreckage, and they also have what's been referred to as the tent scene, a scene of one of the aliens lying on a cot or on top of a box. You can't really tell because it's dimly lighted.
 
 [00:10:19] Art Bell:  
 Right.
@@ -242,7 +242,7 @@ The reaction to the Fox show was absolutely stupendous, and so much so they had 
 Well, they're going to be doing sequels.
 
 [00:11:29] Art Bell:  
-Sequels, right? What, what in the world is the, the matter with the, the rest of the networks?
+Sequels, right? What, what in the world is the matter with the rest of the networks?
 
 [00:11:37] Bob Shell:  
 They can't use the film. Fox, Fox bought exclusive rights to it.
@@ -371,7 +371,7 @@ I think Stan was more convincing than most of the other experts.
 As a matter of fact, yes.
 
 [00:17:35] Bob Shell:  
-Now I gave his testimony much higher weight than some of the others, because he knows what he's talking about as far as faking something. And as a matter of fact, if you want to see a state-of-the-art fake body, go to see the movie that's playing right now called Prophecy, and then make a comparison because even though that is an expensive production and the, the dead angel that they have in the movie must have cost a bundle to manufacture. He still looks fake, as compared to what's in this film. Right, right.
+Now I gave his testimony much higher weight than some of the others, because he knows what he's talking about as far as faking something. And as a matter of fact, if you want to see a state-of-the-art fake body, go to see the movie that's playing right now called Prophecy, and then make a comparison because even though that is an expensive production and the dead angel that they have in the movie must have cost a bundle to manufacture. He still looks fake, as compared to what's in this film. Right, right.
 
 [00:18:10] Art Bell:  
 All right. Since you know a lot about photography, one of the chief criticisms made during the film was that the photographer kept going in and out of focus. And one man expert claimed at critical moments it would go out of focus. Now we've got a break here at the bottom of the hour, but when I come back, we come back. I want to ask you about that and about lenses and focus and state of the art at that time. So stay right there. My guest is in Washington, D.C. He's Bob Shell. He's a photo analyst. He's actually examined real imagery from the film. He's got a lot to say about it. We'll be right back.
@@ -452,7 +452,7 @@ The first autopsy, I have not myself seen yet. I have talked to quite a few peop
 All right. But- and yet you've seen an additional what, 18 minutes, in which you've seen what you call wreckage.
 
 [00:24:59] Bob Shell:  
-The, the wreckage itself is only about two and a half minutes worth film.
+The wreckage itself is only about two and a half minutes worth film.
 
 [00:25:03] Art Bell:  
 About two and a half minutes.
@@ -577,7 +577,7 @@ Well, that is still not a resolved question.
 Oh really?
 
 [00:30:58] Bob Shell:  
-Whether there are or not nipples. What some people are interpreting as, as a nipple on the left side of the body. There's obviously no visible nipple on the right side of the body. On the left side of the body, it's, it's been interpreted as a nipple.
+Whether there are or not nipples. What some people are interpreting as, as a nipple on the left side of the body. There's obviously no visible nipple on the right side of the body. On the left side of the body, it's been interpreted as a nipple.
 
 But I've looked at it. I've analyzed it on the computer. I've blown it up to giant size. I'm not sure what it is. It's an area where there's some difference in the skin, yes. But whether it's a nipple or whether it's a damaged area of skin or whether it's something else entirely, we just don't know yet.
 
@@ -809,7 +809,7 @@ Well, actually, somebody else had asked me a while back if it had been stored in
 That, that radiation we're all bombarded with all the time.
 
 [00:47:02] Bob Shell:  
-That's, that's why the question about the salt mine.
+That's why the question about the salt mine.
 
 [00:47:04] Art Bell:  
 Uh-huh. Oh, I see.
@@ -942,13 +942,13 @@ But on the other side of the mountains from those plains,
 South about 10 miles southwest of Socorro, in a small dry lake bed, and the dry lake bed has been visited recently, about a month ago, by a colleague of mine who verified that in fact there is a small dry lake bed there, even though it shows up on no maps, not even on USGS maps, and that there's about a 50-foot diameter area where the crash was supposed to be, which has obviously been excavated at some time in the past and filled in with soil from somewhere else.
 
 [00:54:40] Art Bell:  
-Oh. Oh. Gee, you're, you're telling us a lot of new stuff tonight. And again, for the later audience, there were a couple of other things that you suggested earlier that you knew that are not out publicly yet. You've seen 20 minutes, for example, of the film that nobody else has seen, including pieces of debris. Is that a better word? Debris, wreckage, whatever.
+Oh. Oh. Gee, you're telling us a lot of new stuff tonight. And again, for the later audience, there were a couple of other things that you suggested earlier that you knew that are not out publicly yet. You've seen 20 minutes, for example, of the film that nobody else has seen, including pieces of debris. Is that a better word? Debris, wreckage, whatever.
 
 [00:55:04] Bob Shell:  
 Yeah. Debris, wreckage, whatever. When, when, when the thing came down, first of all, the thing came down possibly not by accident, possibly because we shot it down.
 
 [00:55:16] Art Bell:  
-Oh, stop there. The, the, the very large wound on the leg, which was the only very serious wound that I've discerned, and they, they talked about in Fox. They said that that might have been some sort of a missile or projectile or something that would produce that kind of wound. So that would be consistent then with perhaps having shot it down.
+Oh, stop there. The very large wound on the leg, which was the only very serious wound that I've discerned, and they, they talked about in Fox. They said that that might have been some sort of a missile or projectile or something that would produce that kind of wound. So that would be consistent then with perhaps having shot it down.
 
 [00:55:41] Bob Shell:  
 Well, the wound, the wound appears to be from the creature standing too close to an explosion of some sort. The wound goes all the way through the leg. It's a penetrating wound. There's an entry wound about three inches long and about two and a half inches tall on the outer side of the leg. Then there's this enormous chunk of flesh torn out from the inner side of the leg, which suggests an exit wound, possibly a shrapnel piece from an explosion caused this wound.
@@ -963,7 +963,7 @@ Well, when the cameraman was first sent to the site, he was told he was going to
 Ah.
 
 [00:56:25] Bob Shell:  
-And there's there's a fair amount of reason to believe that that's what they thought it was until they got to the crash site. They thought they had downed a Russian spy plane flying over our nuclear facilities. And they got there, and lo and behold, it wasn't a Russian spy plane at all. Something else, quite different.
+And there's a fair amount of reason to believe that that's what they thought it was until they got to the crash site. They thought they had downed a Russian spy plane flying over our nuclear facilities. And they got there, and lo and behold, it wasn't a Russian spy plane at all. Something else, quite different.
 
 [00:56:45] Art Bell:  
 Well, I've always thought, with regard to Major Marcel, Army Air Corps experienced career guy, to not be able to tell the difference between a flying saucer or disc, as he called it, and a weather balloon would be absolutely impossible.
@@ -975,7 +975,7 @@ That's ridiculous from the start. He would have known a weather balloon.
 Sure.
 
 [00:57:06] Bob Shell:  
-The debris that we have the film of this particular crash did not come from the, the craft itself. The craft itself was completely intact, but there was a, a smaller dish on the bottom of the craft, possibly a communications dish.
+The debris that we have the film of this particular crash did not come from the craft itself. The craft itself was completely intact, but there was a smaller dish on the bottom of the craft, possibly a communications dish.
 
 [00:57:22] Art Bell:  
 Oh.
@@ -1056,7 +1056,7 @@ And again, the first autopsy for this audience is clear, isn't it? In other word
 There's no out-of-focus sections because the cameraman wasn't wearing protective gear, and he was able to refocus for the close-ups of the first autopsy. The first autopsy, the doctors or pathologists or whatever they are, are not wearing the protective suits either.
 
 [01:00:24] Art Bell:  
-The blood, the blood. You said obviously it's not color film, but with some care, you can look at a grayscale, can you not, and determine something by the, the, the relative color of the blood. You know, I'm not a photo expert. You are.
+The blood, the blood. You said obviously it's not color film, but with some care, you can look at a grayscale, can you not, and determine something by the relative color of the blood. You know, I'm not a photo expert. You are.
 
 [01:00:41] Bob Shell:  
 There's a team of French researchers right at the moment who are attempting to use a very sophisticated computer program to colorize the film. The way this computer program works is you take things in the scene that you know the colors of, and you, you plug that information into the computer, and it extrapolates the colors of the other things from that.
@@ -1140,7 +1140,7 @@ Well, he kept back these 22 rolls of film because they had problems of one sort 
 Some of the scenes though do seem in video terms. I'm, you know, not much into photography, but I certainly am into video, and they seem white, whited out to me.
 
 [01:08:02] Bob Shell:  
-Well, the, the thing is that, that some of these rolls of film, the photographer intentionally exposed the film at a higher-than-normal rating and processed it specially to push the film speed.
+Well, the thing is that, that some of these rolls of film, the photographer intentionally exposed the film at a higher-than-normal rating and processed it specially to push the film speed.
 
 [01:08:16] Art Bell:  
 I've got you. I've got you.
@@ -1176,7 +1176,7 @@ Well, what they're pulling out in most cases is not something that you can relat
 Right. Correct.
 
 [01:10:42] Bob Shell:  
-And below that, there's two smaller things which may or may not be kidneys. They're, they're taken out too quickly to really tell exactly if that's what they are. There's no sign that I can see from the angles I've seen looking into the cavity of any reproductive organs at all. Whether there are or not lungs, it's hard to determine in the chest cavity. There is what looks like a heart, and then there's a very large organ under that heart, which doesn't correspond to anything that, that we recognize.
+And below that, there's two smaller things which may or may not be kidneys. They're taken out too quickly to really tell exactly if that's what they are. There's no sign that I can see from the angles I've seen looking into the cavity of any reproductive organs at all. Whether there are or not lungs, it's hard to determine in the chest cavity. There is what looks like a heart, and then there's a very large organ under that heart, which doesn't correspond to anything that, that we recognize.
 
 [01:11:13] Art Bell:  
 All right, then this: if the doctors in the first autopsy wore no protective suits, as in the second, were their faces ever visible, sufficiently visible to be able to try to ID them?
@@ -1281,7 +1281,7 @@ Going to tell- I'm going to tell you one reason why I know why, because I do pro
 And I don't really understand that because I've seen nothing in the Bible as I read it that says that God created intelligent human creatures only once, only once on this planet. But it says nothing about other planets.
 
 [01:16:13] Art Bell:  
-That's, that's exactly right, and I react the same way. Nevertheless, some people are challenged to the point of real anger. I know this, Bob. Oh yes, I know it because I've had the calls.
+That's exactly right, and I react the same way. Nevertheless, some people are challenged to the point of real anger. I know this, Bob. Oh yes, I know it because I've had the calls.
 
 [01:16:25] Bob Shell:  
 I've talked to some of them.
@@ -1384,7 +1384,7 @@ All right, look, look, caller- Bob. Here are two things, and maybe you'd want to
 It does seem logical. That was the most sensitive installation in the entire United States at the time. So anything flying into that airspace would have been challenged on the radio for identification several times, and if no identification was forthcoming, if it kept coming into the sensitive area, it would have been shot down. That would have been our normal reaction.
 
 [01:21:35] Art Bell:  
-And again, the wound was consistent with some kind of very close-in blast. The, the leg wound that we saw.
+And again, the wound was consistent with some kind of very close-in blast. The leg wound that we saw.
 
 [01:21:43] Bob Shell:  
 And it's quite possible that if we're dealing with creatures who are totally alien to us, they may not have even conceived of the idea that we would be that hostile, and been totally unprepared for it.
@@ -1420,7 +1420,7 @@ Actually, I'm right next to it. And if something were to overfly it and be chall
 Mm-hmm.
 
 [01:22:57] Art Bell:  
-So, you know, a lot of years have passed, but I'm not sure that much has changed. Bob, stay right where you are. We'll be right back with you. Bob Shell, a photo analyst who's done consulting work for the FBI and a lot of other government organizations, and has closely examined the, the new footage. We'll be right back.
+So, you know, a lot of years have passed, but I'm not sure that much has changed. Bob, stay right where you are. We'll be right back with you. Bob Shell, a photo analyst who's done consulting work for the FBI and a lot of other government organizations, and has closely examined the new footage. We'll be right back.
 
 [01:24:43] Art Bell:  
 Good morning. If you're just joining us, I'm sorry you've missed two very, very important hours. There's more to go.
@@ -1433,7 +1433,7 @@ Back now to Bob Shell in Washington, D.C. Bob, first of all, thank you for hangi
 Oh, I didn't need any sleep anyway.
 
 [01:26:17] Art Bell:  
-Bob, in the Fox presentation, both the first and now the second, any time they took a full body picture of the purported alien, they put in this little digital scratch out where the genitalia would have been. You've obviously studied the, the film that does not have that.
+Bob, in the Fox presentation, both the first and now the second, any time they took a full body picture of the purported alien, they put in this little digital scratch out where the genitalia would have been. You've obviously studied the film that does not have that.
 
 [01:26:38] Bob Shell:  
 Oh yes.
@@ -1460,7 +1460,7 @@ Yeah.
 All right. Then this. "Dear Art, It has been suggested that if there are genitalia, they are female. It's been suggested that one of the masses taken from her abdomen may have been a amniotic sac. The body looked pregnant to me. I'm confused that no one else has suggested pregnancy."
 
 [01:27:47] Bob Shell:  
-The, the, the creature appears female only superficially. I don't believe that it has any sex at all. As far as the idea of pregnancy, none of the pathologists who have looked at the footage have thought that they saw any signs of anything resembling pregnancy. The, the puffed-up abdomen is apparently just postmortem bloated.
+The, the, the creature appears female only superficially. I don't believe that it has any sex at all. As far as the idea of pregnancy, none of the pathologists who have looked at the footage have thought that they saw any signs of anything resembling pregnancy. The puffed-up abdomen is apparently just postmortem bloated.
 
 [01:28:19] Art Bell:  
 Okay, you saw the, or you've talked to people who have seen the first autopsy, the one nobody else has seen. Were they bloated in a similar way? Because you, you said the answer is no. No. Oh my.
@@ -1472,7 +1472,7 @@ That one has a flat abdomen.
 And you were saying that there was actually, or appeared to be, a bandage being put on one of them, indicating obviously you don't put- as I said, you don't put a bandage on a cadaver.
 
 [01:28:43] Bob Shell:  
-Well, that's, that's the interpretation some people have made of the film. It's not my personal interpretation. I really don't know what they're doing. They're doing something to the side of the creature.
+Well, that's the interpretation some people have made of the film. It's not my personal interpretation. I really don't know what they're doing. They're doing something to the side of the creature.
 
 [01:28:54] Art Bell:  
 All right, the phone lines are burning up, so let's try it again. East of the Rockies, you're on the air with Bob Shell.
@@ -1502,7 +1502,7 @@ There's something I was- fascinated me about what you're talking about. What I w
 Okay, that is a very good question. In fact, it coincides with the fax I've got here, Bob. Hangar 18. Do you or your guest know? Well, I've heard about Hangar 18. I was given to understand the ship or a ship is at Hangar 18 or was and is intact, Don in Wilmington, North Carolina.
 
 [01:29:55] Bob Shell:  
-Well, not according to the cameraman. According to the cameraman, the, the entire craft was taken to Wright-Patterson and studied and stored there. And as far as he knows, it's still there. He, he has not commented about Hangar 18 and possibly has no personal knowledge about this, this part of the thing, this whole mythology that's been built up later on.
+Well, not according to the cameraman. According to the cameraman, the entire craft was taken to Wright-Patterson and studied and stored there. And as far as he knows, it's still there. He, he has not commented about Hangar 18 and possibly has no personal knowledge about this, this part of the thing, this whole mythology that's been built up later on.
 
 [01:30:19] Art Bell:  
 All right, I have. I always thought it was mythology, Bob. But I've got a tape of Mike Murphy in at KCMO in Kansas City, who interviewed Barry Goldwater, and in Barry Goldwater's voice, and I played it several times in the last week. Barry Goldwater says he asked Curt LeMay about Wright-Patterson Air Force Base. General LeMay. General LeMay replied to him in four-letter words that nobody can repeat and said, "Don't you dare ever ask me about this again, ever."
@@ -1665,7 +1665,7 @@ Where the fingers attach to the body of your hand,
 That's right.
 
 [01:38:48] Bob Shell:  
-This is more straight across at that point. So if the hand is closed, the fingers tend to not move over towards the thumb as they do in a human hand, but to go straight towards the wrist. The, the, the way the hand is put together is deceptively human in first look, first appearance. But when you look at it closely, it's not the same as our hand.
+This is more straight across at that point. So if the hand is closed, the fingers tend to not move over towards the thumb as they do in a human hand, but to go straight towards the wrist. The way the hand is put together is deceptively human in first look, first appearance. But when you look at it closely, it's not the same as our hand.
 
 [01:39:09] Art Bell:  
 Do you- this is so incredible. Do you feel as though all of this information, as the rest of it comes out, is going to finally blow this thing sky high, or is it going to be absorbed into a culture that has so much information in it now that it's just going to be lost somehow- the noise level?
@@ -1756,7 +1756,7 @@ Oh, I think a lot of people are.
 And so, so then I suppose the government experts must gather and say, "What do we do?" And, and I guess they're doing the only thing they can do is simply keep their mouths shut and, and sit back and watch how this develops. But if the rest of this comes out and is authenticated by people like yourself, as this first part appears to be, it's calling for a social comment. But I mean, do you think that the glue that holds us together will somehow come unglued? Or speculate?
 
 [01:47:30] Bob Shell:  
-I doubt. I doubt that the whole fabric of society will collapse. I think some people will collapse, and we'll have to be gradually eased into the implications that all this has on us. The primary implication I would think being that mankind and humans aren't really the top of the, the ladder, that there's other things above us in the ladder in terms of intelligence and development and evolution and whatever else you want to talk about.
+I doubt. I doubt that the whole fabric of society will collapse. I think some people will collapse, and we'll have to be gradually eased into the implications that all this has on us. The primary implication I would think being that mankind and humans aren't really the top of the ladder, that there's other things above us in the ladder in terms of intelligence and development and evolution and whatever else you want to talk about.
 
 [01:48:02] Art Bell:  
 Well, let me say this: the way this is developing, and I'm following the story. And if the story was beginning to lead me toward this being a fake, then at some point I would drop it, or I'd become disinterested, or I'd expose it as a fake. But the story is going just the other way. Do you- are you inclined to agree with that? In other words, each new thing we find out, much of what you've told us tonight, leads us toward thinking it is genuine. You know, to respond by saying "little men from Mars," give me a break. Go back to regular programming is just a closed mind, a frightened mind.
@@ -1861,7 +1861,7 @@ I was just wondering what you thought about the possibility that this thing coul
 No, it's a pretty good question, Bob. Whether this will be a big ninety-day wonder, and we're all excited about it, and then in ninety days it will just fade and go away.
 
 [01:52:07] Bob Shell:  
-I suspect that, that the average person, you know, who goes- gets up in the morning and eats breakfast and goes to work and does their job and comes home at the end of the day, is not going to be directly affected that much by it. They're still going to go to the same job and still do the same thing and all the rest of that. So, in terms of the basic structure of society, I don't think it's going to change it radically, but the, the emotional aspect of society may change quite a bit. And that's something we can't even guess at the implications at this point.
+I suspect that, that the average person, you know, who goes- gets up in the morning and eats breakfast and goes to work and does their job and comes home at the end of the day, is not going to be directly affected that much by it. They're still going to go to the same job and still do the same thing and all the rest of that. So, in terms of the basic structure of society, I don't think it's going to change it radically, but the emotional aspect of society may change quite a bit. And that's something we can't even guess at the implications at this point.
 
 [01:52:38] Art Bell:  
 Now, on the wild card line, you're on the air with Bob Shell in Washington, D.C. Hello.
@@ -1876,7 +1876,7 @@ Thank you. Where, where are you, ma'am?
 I'm from- I'm the blind lady from San Antone that requested that someone describe the body. And oh yes, I was a photographer when I went blind. I'm fascinated with your guest. My question really doesn't have anything to do with photography, but since he's had such a opportunity to study the film, has he been able to see if anything about the eyes before they started peeling away anything- could he determine what they look like under the lid?
 
 [01:53:19] Art Bell:  
-All right, good question. Thank you. First of all, with regard to what they peeled away, any comments on that, Bob? It's, it's difficult to see, but they obviously pulled some, some things. Some black- it has kind of a biological feel to it because it's sort of- I don't want to say jelly-like, but jelly-like. It's best I can.
+All right, good question. Thank you. First of all, with regard to what they peeled away, any comments on that, Bob? It's difficult to see, but they obviously pulled some, some things. Some black- it has kind of a biological feel to it because it's sort of- I don't want to say jelly-like, but jelly-like. It's best I can.
 
 [01:53:42] Bob Shell:  
 It's a flexible, thin film of some sort.
@@ -1888,7 +1888,7 @@ Exactly.
 There's two possibilities there. The one possibility someone has suggested is this is something that our people put on the eyes to keep them from drying out prior to the autopsy, and that, that is a valid suggestion. Although I can't find anybody in the medical community who knows of a use of a material that looks like what we're seeing in this film.
 
 [01:54:09] Art Bell:  
-Clearly, the, the doctor seems to understand that it is just some sort of covering and just reaches down and plucks it off. Now, right. It was suggested this was not the first autopsy.
+Clearly, the doctor seems to understand that it is just some sort of covering and just reaches down and plucks it off. Now, right. It was suggested this was not the first autopsy.
 
 [01:54:21] Bob Shell:  
 It was not chronologically. It was the second chronologically.
@@ -1921,13 +1921,13 @@ Oh, yeah, I wouldn't be surprised [unclear: if anything.]
 West of the Rockies, you're on the air with Bob Shell.
 
 [01:55:21] Caller 15:  
-Hi. Hi. You know, considering that the way that some of these visitors were sort of smacked around with rifle butts, I think we're kind of fortunate that their friends didn't come back and try to stage some sort of a rescue mission like we did with Scott O'Grady. I would- you know, I really would like to see some more information come out about these boxes and these laptops. They certainly sounded like laptops to me. And you know, it would, it would sure be nice if some of that technology could be brought, brought into, you know, the, the computer world.
+Hi. Hi. You know, considering that the way that some of these visitors were sort of smacked around with rifle butts, I think we're kind of fortunate that their friends didn't come back and try to stage some sort of a rescue mission like we did with Scott O'Grady. I would- you know, I really would like to see some more information come out about these boxes and these laptops. They certainly sounded like laptops to me. And you know, it would, it would sure be nice if some of that technology could be brought, brought into, you know, the computer world.
 
 [01:56:00] Art Bell:  
 Well, how do you know it hasn't?
 
 [01:56:01] Caller 15:  
-Exactly. One thing, as I was watching the film last night, it did seem kind of- it was a little bit hard to follow the flow of it because there was a lot of editing and all like that. But I did notice that the, the, the color, or at least the grayscale of the skin, seemed to change. It was sort of a whitish gray in the beginning, and towards the end, the, the, the face, anyway, seemed to be very much darker than that. And it sort of seemed to me that if this was a hoax, that was a real thoughtful touch. It just, it just lent a whole, a whole lot more credibility to the whole thing.
+Exactly. One thing, as I was watching the film last night, it did seem kind of- it was a little bit hard to follow the flow of it because there was a lot of editing and all like that. But I did notice that the color, or at least the grayscale of the skin, seemed to change. It was sort of a whitish gray in the beginning, and towards the end, the face, anyway, seemed to be very much darker than that. And it sort of seemed to me that if this was a hoax, that was a real thoughtful touch. It just, it just lent a whole, a whole lot more credibility to the whole thing.
 
 [01:56:40] Art Bell:  
 Caller, where are you?
@@ -1945,7 +1945,7 @@ What that is, is what I mentioned earlier- the density variation in the film bec
 You have seen something we have not seen. You have seen the uninterrupted version. Now Fox, of course, cut it up and made it dramatic and did interviews and sort of pieced it out. And a lot of people have complained about that. When you see the film in an uninterrupted version, as you have seen it, does it, does it add credibility or detract credibility? Did Fox take things out that might make people say, "Gee, what a fake"? Or when you see the whole film, are you more impressed?
 
 [01:57:26] Bob Shell:  
-I think you're more impressed, although watching the, the whole autopsy several times, after a while, it gets quite boring because it is an 18-minute sequence.
+I think you're more impressed, although watching the whole autopsy several times, after a while, it gets quite boring because it is an 18-minute sequence.
 
 [01:57:38] Art Bell:  
 I understand.
@@ -2140,7 +2140,7 @@ The winds here, you know, is quite breezy. We understand the storm is pounding A
 A lot of people don't know about the geography in the, in the Caribbean, you say now it's beginning to hit Antigua. How far is Antigua from you?
 
 [02:10:20] Caller 17 (Roy):  
-Antigua is from us probably a hundred miles or more. When I check the, the coordinate, when they started receiving rains early- yes, I mean late yesterday afternoon, which would I say give the storm I think about twelve to sixteen hours away from Saint Thomas Virgin Islands itself. So they are in the more east southeastern Caribbean from us. We are about seventy miles from Puerto Rico, and if you remember Saint Croix, who was hit so hard last time with the storm, they are forty miles to the south from us. I understand they are receiving a little more stronger winds than we are at this present time. However, like I said, is
+Antigua is from us probably a hundred miles or more. When I check the coordinate, when they started receiving rains early- yes, I mean late yesterday afternoon, which would I say give the storm I think about twelve to sixteen hours away from Saint Thomas Virgin Islands itself. So they are in the more east southeastern Caribbean from us. We are about seventy miles from Puerto Rico, and if you remember Saint Croix, who was hit so hard last time with the storm, they are forty miles to the south from us. I understand they are receiving a little more stronger winds than we are at this present time. However, like I said, is
 
 [02:11:09] Art Bell:  
 If the hurricane continues on its present track, how far will it pass from Saint Thomas?
@@ -2180,7 +2180,7 @@ So what they do is just ask most people to stay indoors- their shelters. There a
 Even with good construction, are there a lot of people now trying to get out of the Caribbean?
 
 [02:13:45] Caller 17 (Roy):  
-Well, American Airlines is sending a flight direct to Miami this morning. As they announced, they stop flights. Some people have stopped flights. A lot of people. I haven't been to the airport. It's not a, a helter-skelter. People are preparing, you know. But the airlines are promising a flight to Kennedy and a flight to a Miami airport in the morning. American's one of the biggest airlines we have in here. I think we have a couple others.
+Well, American Airlines is sending a flight direct to Miami this morning. As they announced, they stop flights. Some people have stopped flights. A lot of people. I haven't been to the airport. It's not a helter-skelter. People are preparing, you know. But the airlines are promising a flight to Kennedy and a flight to a Miami airport in the morning. American's one of the biggest airlines we have in here. I think we have a couple others.
 
 But all in all, like I said, is most of the people are calm indoors. Most people went shopping Friday- yesterday. Most of the stores were open yesterday, even though it was Labor Day. And we, I would like to commend all the people who came out to work yesterday, so we could get our gas and oil. And
 
@@ -2188,7 +2188,7 @@ But all in all, like I said, is most of the people are calm indoors. Most people
 I would imagine now a lot of people are boarding up windows, that kind of thing.
 
 [02:14:34] Caller 17 (Roy):  
-Yes, definitely. As a matter of fact, most of the people have already boarded up. There's still a lot of people who haven't done much yet because you know some can't do much for themselves. There's a lot of ladies, and well, the National Guard and the Red Cross and so on will be going around helping people out, evacuating people who have to be evacuated. So you know, some of the people haven't experienced it, and so they kind of don't know what to do. But the, the information coming on the radio is telling you exactly what to do. I think the Weather Channel is also giving some good information as to what to put in your pocket if you have to leave, such as your money, you know, your credit cards or whatever.
+Yes, definitely. As a matter of fact, most of the people have already boarded up. There's still a lot of people who haven't done much yet because you know some can't do much for themselves. There's a lot of ladies, and well, the National Guard and the Red Cross and so on will be going around helping people out, evacuating people who have to be evacuated. So you know, some of the people haven't experienced it, and so they kind of don't know what to do. But the information coming on the radio is telling you exactly what to do. I think the Weather Channel is also giving some good information as to what to put in your pocket if you have to leave, such as your money, you know, your credit cards or whatever.
 
 [02:15:16] Art Bell:  
 Sure.
@@ -2292,7 +2292,7 @@ Yeah, in Saint Thomas, Virgin Islands.
 Saint Thomas, all right.
 
 [02:17:54] Caller 18:  
-The, the wind is kind of heavy. It's blowing the trees. You could tell that the weather is coming. The last time I spoke to someone in Antigua, they say it was raining cats and dogs.
+The wind is kind of heavy. It's blowing the trees. You could tell that the weather is coming. The last time I spoke to someone in Antigua, they say it was raining cats and dogs.
 
 [02:18:05] Art Bell:  
 What are you going to do? Are you going to stay in your home or leave?
@@ -2498,7 +2498,7 @@ Here's something that would shake us up too, because our waterfront is being wor
 Maybe not that much. What about the terrain on the islands? If you get that much, for example, how high above sea level does the island rise?
 
 [02:31:43] Lee Carle:  
-Well, I'm going to use the figure here. I'm sure some purists will correct me, but it's 1,585 feet above sea level is the highest point. That's mountain top, and the, the water comes down through those areas that have been kind of set aside so that it takes it down to the sea.
+Well, I'm going to use the figure here. I'm sure some purists will correct me, but it's 1,585 feet above sea level is the highest point. That's mountain top, and the water comes down through those areas that have been kind of set aside so that it takes it down to the sea.
 
 And in the old days, the, the water would run off. But remember, there's been a lot of construction. Things have changed, so some flooding does take place and some erosion. But for the most part, people who build homes on the side of the hills have taken that into consideration, and by and large, those homes have remained pretty solid.
 
@@ -2985,7 +2985,7 @@ Yes, I know. I listen to you on a regular basis, so I agree with you. It's in th
 Well, I, I feel for you. Are you going to keep calling for as long as you can? And
 
 [02:56:33] Caller 24 (Diana):  
-Oh, yeah. I- well, last night I- when I was calling my brother I called for about two and a half hours before I got through because the, the line would ring once and then it would say all circuits were busy.
+Oh, yeah. I- well, last night I- when I was calling my brother I called for about two and a half hours before I got through because the line would ring once and then it would say all circuits were busy.
 
 [02:56:44] Art Bell:  
 Yes, I bet.
@@ -3134,7 +3134,7 @@ That's great. That's great.
 Okay.
 
 [03:03:03] Caller 26:  
-I was now they, he said he had the gentleman I talked to said he might re-broadcast the the guy that did the thing last night in Dreamland. Is that true or not?
+I was now they, he said he had the gentleman I talked to said he might re-broadcast the guy that did the thing last night in Dreamland. Is that true or not?
 
 [03:03:16] Art Bell:  
 Well, oh, you mean the one that we had Sunday?
@@ -3485,7 +3485,7 @@ Well, that's hard to believe.
 And that photographer not only would his name be known to government, but is a part of his name is part of the public record.
 
 [03:14:09] Art Bell:  
-Well, that's that's hard to believe. I mean, that that was such a big thing to have only one photographer.
+Well, that's hard to believe. I mean, that that was such a big thing to have only one photographer.
 
 [03:14:14] Caller 29 (Ed):  
 There were over fifty cameras involved. But can I quote my reference here to you? It says his he's been interviewed in his book, and he says. Okay,
@@ -3625,7 +3625,7 @@ Okay, there is a passage in the Bible that incidentally is the one that, in my o
 I asked the minister how that, how that connected to aliens, and he said, "Well, if God created life somewhere else, that would mean that Jesus would have to go there, become mortal, and die on the cross the same as he did here, and then he would have to die more than once," and that, as far as he said, is the scriptural basis for it. I don't know if I agree with that or not.
 
 [03:18:11] Art Bell:  
-But, well, I appreciate your open-minded attitude at any rate. And look, we're out of show, we're out of time, we're out of everything. So you're, you're the guy from Florida that gets to tell everybody good night, America.
+But, well, I appreciate your open-minded attitude at any rate. And look, we're out of show, we're out of time, we're out of everything. So you're the guy from Florida that gets to tell everybody good night, America.
 
 [03:18:23] Caller 30:  
 Good night, America.

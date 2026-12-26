@@ -2346,7 +2346,7 @@ Yes.
 And on the left side, it looked like a girl with flowers in her hand, bowing down, kind of sulking.
 
 [02:27:46] Art Bell:  
-Now, do you think that really was, or do you think it was your brain finding? No, I'm serious. Finding form. Right. You know, our our brain wants to make sense out of things, right? Whether it's a cloud pattern or whatever it is, we want to make sense out of it. So sometimes we can see things, or was it clearly that it
+Now, do you think that really was, or do you think it was your brain finding? No, I'm serious. Finding form. Right. You know, our brain wants to make sense out of things, right? Whether it's a cloud pattern or whatever it is, we want to make sense out of it. So sometimes we can see things, or was it clearly that it
 
 [02:28:04] Caller 26:  
 Was clearly that very distinct, very. There's no looking and staring and trying to make something out of it. It was very distinct. Where in the upper right or upper left, there's some kind of animal, and I think in the upper right there was like a face.

@@ -326,7 +326,7 @@ You know, all he can do is he can rely on the blood of Christ and the forgivenes
 Forgiveness, yes, there is always that. But the very process of politics, the very process itself, necessitates compromise.
 
 [00:35:31] Malachi Martin:  
-That's right, it does exactly. That's where the difficulty arises. That's exactly where the difficulty arises. And sometimes both the present Pope and his his big mentor, Cardinal Stefan Wyszyński, who's now dead, who's called the Fox of Europe, and who drew circles around the Soviets in his day, by the way, and they never caught him and they tried to do anything to him, including kill him. But he and the present Pope, as cardinals in Poland long before he became Pope, had to make compromises with the Marxists, otherwise they couldn't have have survived.
+That's right, it does exactly. That's where the difficulty arises. That's exactly where the difficulty arises. And sometimes both the present Pope and his big mentor, Cardinal Stefan Wyszyński, who's now dead, who's called the Fox of Europe, and who drew circles around the Soviets in his day, by the way, and they never caught him and they tried to do anything to him, including kill him. But he and the present Pope, as cardinals in Poland long before he became Pope, had to make compromises with the Marxists, otherwise they couldn't have have survived.
 
 [00:36:02] Art Bell:  
 That must have been a very sad personal time for the Pope.
@@ -661,10 +661,10 @@ And we've had to study it long and hard, and use models in order to discern when
 That's right. If we forsake that, we forsake the the very essence of us.
 
 [01:06:28] Edward A. Dames:  
-I agree. And and when these individuals start to give up their their decision-making ability and turn their minds over to something else, I or it becomes their minds become completely imbued with ego. We lose them.
+I agree. And and when these individuals start to give up their decision-making ability and turn their minds over to something else, I or it becomes their minds become completely imbued with ego. We lose them.
 
 [01:06:41] Malachi Martin:  
-Well, that's that's the beginning of what is called, from my point of view, from my side, possession.
+Well, that's the beginning of what is called, from my point of view, from my side, possession.
 
 [01:06:49] Edward A. Dames:  
 I'm not familiar that much with possession. I have only seen it once or twice in my career. I do want to reiterate one thing, though. The we the majority of people who come to me to learn technical remote viewing are are commonplace individuals that are balanced. They're very interested and enthusiastic, and we can spot individuals who are nowadays. We have to because we've had so many disasters, not so many, but when the disasters occurred in the past, whether on the military team or in the case of one or two civilians, former students, they were real disasters.
@@ -1195,7 +1195,7 @@ That was going to be my next question: a net loss for all of those in the church
 Yes, because I know it's anecdotal to tell you about it, but I was a U.S. chaplain for the U.S. Air Force and with paratroopers in Turkey for a period of my life, and I used to used to go on long trips to the radar domes that the USA maintained around the Black Sea, listening to the Soviet broadcasts. And it was the time when there was great competition about space and missile development. And I remember there were long trips, and the the men, the officers who drove me, always called it an 18 beer trip or a 30 beer 30 beer trip. We had 30 cans of beer because Turkey was terribly hot in summer. Oh yes.
 
 [01:50:09] Malachi Martin:  
-And but I remember talking to them and the chief chaplain with us in Incirlik. We were stationed in Incirlik at the base there in southern Turkey, southeastern Turkey. They, they, the chief chaplain was a Woody. He was a Protestant chaplain, a very decent fellow, married with children, and a very decent man, and very good to me. I was a minor chaplain, and I was a temporary chaplain, by the way. But I remember the men used to say to me, you know, they say, Father, look, having made a confession to me, made the made the confessions in the car, travelling around. If if you were like Woody, if you had a wife and went home at night to your wife and children, we wouldn't tell you all these stupid things. We couldn't, we wouldn't, we wouldn't trust you in the same way. It's not that we distrust Woody. We think he's a great guy, but and some of his his own people, the Protestants in the in the forest here, have a great love for him, but they haven't got the same approach, the same intimacy with him as we have with you, because we know that you are ours, you belong to us in a special way. And I was only a parish priest temporarily and in various parts of my life, because I was generally in scholarly work or diplomatic work or something like that or teaching. But the times I was, the close, the close, the degree of closeness between a pastor and his people, behaving himself, hearing their confessions, serving them, baptizing them, and shaming them when they're sinful or say they're sinful, and helping them to die in God, the closeness is something unbelievable, Arch. It really is, and it's all, I think, influenced by the fact that you are totally at their disposal.
+And but I remember talking to them and the chief chaplain with us in Incirlik. We were stationed in Incirlik at the base there in southern Turkey, southeastern Turkey. They, they, the chief chaplain was a Woody. He was a Protestant chaplain, a very decent fellow, married with children, and a very decent man, and very good to me. I was a minor chaplain, and I was a temporary chaplain, by the way. But I remember the men used to say to me, you know, they say, Father, look, having made a confession to me, made the made the confessions in the car, travelling around. If if you were like Woody, if you had a wife and went home at night to your wife and children, we wouldn't tell you all these stupid things. We couldn't, we wouldn't, we wouldn't trust you in the same way. It's not that we distrust Woody. We think he's a great guy, but and some of his own people, the Protestants in the in the forest here, have a great love for him, but they haven't got the same approach, the same intimacy with him as we have with you, because we know that you are ours, you belong to us in a special way. And I was only a parish priest temporarily and in various parts of my life, because I was generally in scholarly work or diplomatic work or something like that or teaching. But the times I was, the close, the close, the degree of closeness between a pastor and his people, behaving himself, hearing their confessions, serving them, baptizing them, and shaming them when they're sinful or say they're sinful, and helping them to die in God, the closeness is something unbelievable, Arch. It really is, and it's all, I think, influenced by the fact that you are totally at their disposal.
 
 [01:51:47] Art Bell:  
 So then there would be a degree of loss in that area.
@@ -1278,7 +1278,7 @@ Know, it comes down to that, because you ask them why. There was one man to give
 Well, what is the higher reason? In other words, why may a woman not be a priest?
 
 [01:57:50] Malachi Martin:  
-Well, I'll tell you why a woman, a female, God has arranged, as the Church says, that women do not become priests. It's for the very same reason, and I'm not really dodging the question. I'm giving you the reason. It is a very profound reason, and let the time allows us to at least delve into it. Sure. It's this. For instance, Christianity says God the Son became man. Christianity also says, by implication, God the Father could not have become man, and God the Holy Ghost could not have become man. And the reason is this: it's the nature of God, the nature of the Trinity. The Son can be generated, can be born. The Father was never born, and the Holy Ghost was never born. Their natures, their their person, their personalities, are such that they being born in any sense doesn't fit in with their personalities, whereas it does with the Son. He's the Son. He's generated by his Father and his Mother, usually. Now, the basic reason is this: that within creation, as a Catholic sees it traditionally, only a man pictures Will reflect, reproduces the function that Jesus chiefly filled, namely as high priest. A woman does something else. She actually is the source of eternity. She is the source of future generations. She is the source of love and marital bonding. But she is, she is not, she doesn't reproduce at all. Her function is not to reproduce the functions that Christ had as high priest. It's as simple as that, and it's as as as complicated as that. It's a long consideration, and there's deep theological reason buried there, and it's very hard to give it in a few words. But that's the essence of it: that only a male reproduces, and not because he's a male, but because he's a son, he is generated. And the son, Jesus himself, was generated by the Father in eternity, and he was generated in Mary's womb by the Holy Spirit. He reproduces that condition, that origin, that personality of the son, and therefore he can he can reproduce. Therefore, the functions of that son as high priest. That's that's the essence of the theology of priesthood, and of course it doesn't apply to women. Women have a greater, in the eyes of Christian theology, they have a more noble function, and they they conceive.
+Well, I'll tell you why a woman, a female, God has arranged, as the Church says, that women do not become priests. It's for the very same reason, and I'm not really dodging the question. I'm giving you the reason. It is a very profound reason, and let the time allows us to at least delve into it. Sure. It's this. For instance, Christianity says God the Son became man. Christianity also says, by implication, God the Father could not have become man, and God the Holy Ghost could not have become man. And the reason is this: it's the nature of God, the nature of the Trinity. The Son can be generated, can be born. The Father was never born, and the Holy Ghost was never born. Their natures, their their person, their personalities, are such that they being born in any sense doesn't fit in with their personalities, whereas it does with the Son. He's the Son. He's generated by his Father and his Mother, usually. Now, the basic reason is this: that within creation, as a Catholic sees it traditionally, only a man pictures Will reflect, reproduces the function that Jesus chiefly filled, namely as high priest. A woman does something else. She actually is the source of eternity. She is the source of future generations. She is the source of love and marital bonding. But she is, she is not, she doesn't reproduce at all. Her function is not to reproduce the functions that Christ had as high priest. It's as simple as that, and it's as as as complicated as that. It's a long consideration, and there's deep theological reason buried there, and it's very hard to give it in a few words. But that's the essence of it: that only a male reproduces, and not because he's a male, but because he's a son, he is generated. And the son, Jesus himself, was generated by the Father in eternity, and he was generated in Mary's womb by the Holy Spirit. He reproduces that condition, that origin, that personality of the son, and therefore he can he can reproduce. Therefore, the functions of that son as high priest. That's the essence of the theology of priesthood, and of course it doesn't apply to women. Women have a greater, in the eyes of Christian theology, they have a more noble function, and they they conceive.
 
 [02:00:54] Art Bell:  
 You're a very traditional priest, aren't you?
@@ -1434,7 +1434,7 @@ But what I wanted to ask was
 Guess who you think would be the next pope? And I have ventured to guess, or a possible candidate, of the Archbishop of Milan, Carlo M. Martini. And I was wondering if you were familiar with him.
 
 [02:07:49] Malachi Martin:  
-Yes, I know Carlo Martini. He was rector of the last house in which I lived. Oh, he wasn't rector when I was there. Oh, the Pontifical Biblical Institute. Right. Jesuit, a very brilliant man, by the way, and good at his his biblical profession as well as in carding. He has become a front-runner for the papacy.
+Yes, I know Carlo Martini. He was rector of the last house in which I lived. Oh, he wasn't rector when I was there. Oh, the Pontifical Biblical Institute. Right. Jesuit, a very brilliant man, by the way, and good at his biblical profession as well as in carding. He has become a front-runner for the papacy.
 
 [02:08:11] Caller 1:  
 Oh, he's on the side of the of Rome then.
@@ -1686,7 +1686,7 @@ Yes.
 With regard to at least at the microbial stage, the discovery of life on Mars.
 
 [02:19:43] Malachi Martin:  
-That's right. There's there's strong possibility that there was microbial life at that level. There was life.
+That's right. There's strong possibility that there was microbial life at that level. There was life.
 
 [02:19:48] Art Bell:  
 And and and kind of like with where there's smoke there's fire, we may eventually discover that there is life elsewhere. It's not unreasonable.
@@ -1829,7 +1829,7 @@ Oh no, I was just also going to ask you about Adam and some of the other Marian 
 Well, let me tell you about Father Gobbi, as I call him, Gobie or Gobie. Look, the Virgin Mary, from the Gospels and from what we know of her, is a woman of very little words. She is a woman of a lot of actions, but very little words. And there is no, there is no way on the face of God's earth that she could have said all those words that Father Gobbi puts on her lips in his books. And I guess if if Father Gobbi was asked, I'm sure he would say to you, he were asked, no. What I've done is I have clothed her thoughts in human words to make them more intelligible. You understand me? So that not everything is is ipse semper verbis they say in Latin, the very words of Our Lady. You know, I don't. She it would take a lifetime for her to say all that to Father Gobbi. For him to copy it down, you know, from her lips. Number one, number two, as regards Fatima, he is very sound on Fatima, and the Fatima prediction is being worked out at the present moment to our cost. But in the end, in the end, as she said herself to the children, my say, my Immaculate Heart will triumph.
 
 [02:24:20] Caller 5:  
-Now I understand that too. I believe his name is Father Fox. He's he's very close to Fatima. I saw him on a program recently, and he was saying that he got a message to go to Sister Lucy's convent,
+Now I understand that too. I believe his name is Father Fox. He's very close to Fatima. I saw him on a program recently, and he was saying that he got a message to go to Sister Lucy's convent,
 
 [02:24:33] Malachi Martin:  
 Convent,
@@ -1877,7 +1877,7 @@ You betcha.
 Same thing. Just more corruption, more immorality, more brutality, and more real, low-grade villainy. Really,
 
 [02:26:19] Art Bell:  
-That's that's a good, accurate description. East of the Rockies, you're on the air with Doctor Martin. Hello.
+That's a good, accurate description. East of the Rockies, you're on the air with Doctor Martin. Hello.
 
 [02:26:25] Caller 6:  
 Yes, Doctor Martin. Sir.
@@ -2469,7 +2469,7 @@ The sign of Satan is the serpent.
 Okay.
 
 [02:43:38] Malachi Martin:  
-That's the distinction. But we know, as in exorcisms, there are two very distinct beings. Very distinct beings. In fact, every demon is distinct from every other demon, but it's by their functions. So Lucifer sent his his sidekick to to to bring the apple to Eve. Yes, he did. I directed all
+That's the distinction. But we know, as in exorcisms, there are two very distinct beings. Very distinct beings. In fact, every demon is distinct from every other demon, but it's by their functions. So Lucifer sent his sidekick to to to bring the apple to Eve. Yes, he did. I directed all
 
 [02:43:56] Art Bell:  
 That. First time caller line. You're on the air with Dr. Martin. Hi.
@@ -2725,7 +2725,7 @@ Yes. My
 Question is, do you do you feel that the Ark of the Covenant is contained somewhere seven miles beneath the Vatican?
 
 [02:51:28] Malachi Martin:  
-I'll tell you. The Ark of the Covenant did disappear when Jerusalem was captured by the Romans in 132 A.D. Now, and it appears there's there's an arch. The Romans had a habit when they had a big victory, they create they built an archway, you know, and the Arch of Titus is in Rome, and on the Arch of Titus there is a picture, a drawing of the Ark of the Covenant. So far, so good. There is now a story, a legend, an idea, and in fact, somebody has written a novel about it that actually the Ark survived into Christian times and is now finally in the possession of the Vatican down in the secret archives. Now I've never been through all the archives, but I know the Vatican very well, and if there was such a thing as the Ark of the Covenant there, I would know about it. I really would, because I'm a, I was one of the privileged scholars of Judaism in the Vatican itself.
+I'll tell you. The Ark of the Covenant did disappear when Jerusalem was captured by the Romans in 132 A.D. Now, and it appears there's an arch. The Romans had a habit when they had a big victory, they create they built an archway, you know, and the Arch of Titus is in Rome, and on the Arch of Titus there is a picture, a drawing of the Ark of the Covenant. So far, so good. There is now a story, a legend, an idea, and in fact, somebody has written a novel about it that actually the Ark survived into Christian times and is now finally in the possession of the Vatican down in the secret archives. Now I've never been through all the archives, but I know the Vatican very well, and if there was such a thing as the Ark of the Covenant there, I would know about it. I really would, because I'm a, I was one of the privileged scholars of Judaism in the Vatican itself.
 
 [02:52:23] Caller 15:  
 Yeah.

@@ -98,7 +98,7 @@ Most of those people deserve medals because of the long hours, the dedication, t
 All right, tell me this. Having said that about the employees, how could it really be that nobody at NASA knows essentially what you know, or has concluded what you have concluded, or can you not say that?
 
 [00:09:14] Richard C. Hoagland:  
-It's an excellent question, Art, and because I try to stick with evidence and data, let me let me give you some evidence. And we're we're really starting at the back end of the story now because we have much more evidence now that data on the moon, on the structures on the moon, has been withheld than we do on Mars. Mars is still a kind of open question. It's like, did anybody really know, except long after the fact? In terms of the moon, it is clear now, from our three years of inquiry, which we laid out at Ohio State last year, that someone, based on the unmanned robotic probes that were sent to the moon in the early and mid-'60s, before the astronauts went, had to have looked at and analyzed and discovered what was on those pictures, and then directed the specific Apollo missions to acquire key data in such a way that a) there would be new information, and b) the astronauts would not kill themselves.
+It's an excellent question, Art, and because I try to stick with evidence and data, let me let me give you some evidence. And we're really starting at the back end of the story now because we have much more evidence now that data on the moon, on the structures on the moon, has been withheld than we do on Mars. Mars is still a kind of open question. It's like, did anybody really know, except long after the fact? In terms of the moon, it is clear now, from our three years of inquiry, which we laid out at Ohio State last year, that someone, based on the unmanned robotic probes that were sent to the moon in the early and mid-'60s, before the astronauts went, had to have looked at and analyzed and discovered what was on those pictures, and then directed the specific Apollo missions to acquire key data in such a way that a) there would be new information, and b) the astronauts would not kill themselves.
 
 [00:10:07] Art Bell:  
 Okay, well,
@@ -134,7 +134,7 @@ Yep.
 It seems to me, in the discovery of these things, in the discovery process, there would have been a lot of middle-level people involved, wouldn't there?
 
 [00:10:49] Richard C. Hoagland:  
-Not necessarily, because you're you're dealing with a system, and this of course gets into the art of big systems. When you're dealing with an organization that has 400,000 employees and contractors, there's no one individual who can possibly manage that whole thing. And what you do is you break the system up into subcomponents, subsystems, you know, specialties and all that. Each of these people in a kind of a pyramid reports to the guy above him, and those people report to guys above them, and most of these people, by the way, were guys. There were very few women, even in management or technical positions, in the NASA program in the '60s.
+Not necessarily, because you're dealing with a system, and this of course gets into the art of big systems. When you're dealing with an organization that has 400,000 employees and contractors, there's no one individual who can possibly manage that whole thing. And what you do is you break the system up into subcomponents, subsystems, you know, specialties and all that. Each of these people in a kind of a pyramid reports to the guy above him, and those people report to guys above them, and most of these people, by the way, were guys. There were very few women, even in management or technical positions, in the NASA program in the '60s.
 
 If the folks at the top are not telling the folks below them on the pyramid the truth, but the folks down below on the pyramid never question, for an instant, that never enters their mind that the guys up at the top are not telling them the absolute truth, then the guys at the top can get away with it if they can control the flow of information, and that is apparently what has taken place.
 
@@ -192,7 +192,7 @@ And I don't know if you've heard this, but they now claim there's a lot more. Su
 [00:14:39] Richard C. Hoagland:  
 Well, we know that there's a lot of stuff locked up in the soil and in the polar caps in what's called the regolith, or in this term, in this sense, it's really permafrost. If you warm the place up a little bit, more of that stuff is going to thaw and be released into the atmosphere.
 
-In fact, there are some geologists based on the Viking data and previous observations from the Mariner series, and even going back to the terrestrial telescopic data, who think that Mars, like the Earth, goes through long cyclic ice age swings in its climate, and that during warm periods, you know, you can actually get the the surface to thaw out a bit, and the stuff comes out and fills the atmosphere, so the atmosphere goes up and down in pressure and in composition, it changes, and there is more moisture, and if it gets far enough, you actually get enough moisture in the air where where it could rain, but it hasn't rained in probably half a billion years according to these these geologists, so we're not looking at something that drastic, but there are subtle variations, and Viking data actually predicted that those things could possibly occur.
+In fact, there are some geologists based on the Viking data and previous observations from the Mariner series, and even going back to the terrestrial telescopic data, who think that Mars, like the Earth, goes through long cyclic ice age swings in its climate, and that during warm periods, you know, you can actually get the surface to thaw out a bit, and the stuff comes out and fills the atmosphere, so the atmosphere goes up and down in pressure and in composition, it changes, and there is more moisture, and if it gets far enough, you actually get enough moisture in the air where where it could rain, but it hasn't rained in probably half a billion years according to these these geologists, so we're not looking at something that drastic, but there are subtle variations, and Viking data actually predicted that those things could possibly occur.
 
 And I guess now the new Hubble data, new observations made from the Hubble telescope, now that it has been fixed, which you've seen on the Internet, some of those stunning, you know, full disc images in color.
 
@@ -787,7 +787,7 @@ Remember the scene where he's, you know, the theory was Marshal McCloud was brou
 I've seen it.
 
 [00:47:16] Richard C. Hoagland:  
-One of these shows opened up with a line right out of NASA. He's he's shown at the at the Bronx Zoo, famous zoo up here in New York, standing in front of a beaver cage, and the zoo director is looking at him. He says, "Marshal, we asked you to come over because you know you kind of have experience with these critters out there in the West. We have a problem with our beaver. He's really sad, and we can't get him to eat and can't get him to do anything. And, you know, can you help?"
+One of these shows opened up with a line right out of NASA. He's shown at the at the Bronx Zoo, famous zoo up here in New York, standing in front of a beaver cage, and the zoo director is looking at him. He says, "Marshal, we asked you to come over because you know you kind of have experience with these critters out there in the West. We have a problem with our beaver. He's really sad, and we can't get him to eat and can't get him to do anything. And, you know, can you help?"
 
 And Dennis stands there, you know, as McCloud, and looks down at the beaver, and you know, kind of twirls his hat, and he says, "Well, I see your problem. You don't have a BB." And the curator says, "What's a BB?" Dennis draws, "You don't have a backup beaver." Know two Noah.
 
@@ -1035,7 +1035,7 @@ That is why I'm so upset that it hasn't happened, because it should have happene
 So, I mean, what is- what possible explanation?
 
 [01:00:33] Richard C. Hoagland:  
-Brookings said, "This was it." Remember, NASA was founded by President Eisenhower back in 1958. We were at the height of the Cold War. We were incredibly paranoid about the red, the red menace, the Russians, the the commies are coming. You know, we're going to be bombed in our beds, back to the Stone Age, et cetera, et cetera, et cetera.
+Brookings said, "This was it." Remember, NASA was founded by President Eisenhower back in 1958. We were at the height of the Cold War. We were incredibly paranoid about the red, the red menace, the Russians, the commies are coming. You know, we're going to be bombed in our beds, back to the Stone Age, et cetera, et cetera, et cetera.
 
 In that spirit, in '59, literally a few months after NASA was founded, they turned headquarters, NASA headquarters, turned to Brookings and basically said, "Look, assemble a bunch of academics and tell us what to do. Look in the out years, ten, twenty, thirty years, and tell us what are the things we should be looking at. And more important, tell us what the effect might be on American society."
 
@@ -1163,7 +1163,7 @@ All right, when these academics made their recommendations to NASA, and there wa
 But it's become like settled law.
 
 [01:10:21] Richard C. Hoagland:  
-Exactly, and it's become a wondrous excuse. It's like national security. How many incredible sins and and horrible acts have been excused in the name of national security?
+Exactly, and it's become a wondrous excuse. It's like national security. How many incredible sins and horrible acts have been excused in the name of national security?
 
 [01:10:32] Art Bell:  
 Well, it brings up another point. Hazel O'Leary has told us of many of them, and precisely. And so, then why not this?
@@ -2152,7 +2152,7 @@ Why don't you- Why don't- Why don't you give out your fax number? And so your fa
 Oh, thanks. Okay. Well, the Mars mission fax is 201-271-1703. That's 201-271-1703.
 
 [01:57:07] Art Bell:  
-And that's, that's active right now.
+And that's active right now.
 
 [01:57:09] Richard C. Hoagland:  
 That's twenty-four hours a day.
@@ -2385,7 +2385,7 @@ The only other body that we really photographed the hell out of. You can't say t
 You say it.
 
 [02:09:35] Richard C. Hoagland:  
-Is the moon. And the more I started thinking about this, the more I realized that there was something really weird about the moon. It's like we'd been there, but if you start looking in the books, you start looking in the textbooks, you start looking in the magazines, you start looking in the the anniversaries. We've seen the same dumb five pictures that we took of the moon. Now the moon is a huge place. The moon has 15 million square miles, Art.
+Is the moon. And the more I started thinking about this, the more I realized that there was something really weird about the moon. It's like we'd been there, but if you start looking in the books, you start looking in the textbooks, you start looking in the magazines, you start looking in the anniversaries. We've seen the same dumb five pictures that we took of the moon. Now the moon is a huge place. The moon has 15 million square miles, Art.
 
 [02:10:02] Art Bell:  
 Yes, sir.
@@ -2753,7 +2753,7 @@ Geologists who don't work for NASA, who work for private engineering companies, 
 All right, here's the question: Everybody wants to ask, if NASA is everything you say it is, then that's no surprise that they're. That's right. Alright, fine. That's right. So forget NASA. Forget NASA. What about Tom Brokaw? What about?
 
 [02:26:52] Richard C. Hoagland:  
-We're we're building to that. What I am planning is either a major national press conference, and we're looking now at things like dates and timing and funding to do this in Washington, or I may start with a series of quiet briefings of some of my major media colleagues, and basically show them in the company of these key NASA people, who have risen to the top of the radar screen. Mixing our metaphors badly here at dawn, on the East Coast.
+We're building to that. What I am planning is either a major national press conference, and we're looking now at things like dates and timing and funding to do this in Washington, or I may start with a series of quiet briefings of some of my major media colleagues, and basically show them in the company of these key NASA people, who have risen to the top of the radar screen. Mixing our metaphors badly here at dawn, on the East Coast.
 
 [02:27:18] Art Bell:  
 Yes.
@@ -2916,7 +2916,7 @@ Yes. You crash. Now, in the Lunar Module pictures that we have now from Apollo 1
 Yep.
 
 [02:38:38] Richard C. Hoagland:  
-Now we know what he meant. All we have to do is look at the pictures, ladies and gentlemen. We know what he meant. The idea that the astronauts did not know what they were doing, I find inconceivable, given the fact that we've got picture after picture after picture where these key things sticking way up in the sky, suspended by cable. You can see the the cables. You can see the the slope of gravity, like suspension bridges with heavy masses sitting at the bottoms of the center of the catenary curve of the cabling. That's one of the pictures. By the way, I'm going to send you.
+Now we know what he meant. All we have to do is look at the pictures, ladies and gentlemen. We know what he meant. The idea that the astronauts did not know what they were doing, I find inconceivable, given the fact that we've got picture after picture after picture where these key things sticking way up in the sky, suspended by cable. You can see the cables. You can see the slope of gravity, like suspension bridges with heavy masses sitting at the bottoms of the center of the catenary curve of the cabling. That's one of the pictures. By the way, I'm going to send you.
 
 [02:39:08] Art Bell:  
 All right.
@@ -3022,7 +3022,7 @@ And the engineers like Bob Lazar have figured out how they work.
 Right.
 
 [02:44:00] Richard C. Hoagland:  
-That's that's the model. That's the theory. I don't believe it.
+That's the model. That's the theory. I don't believe it.
 
 [02:44:03] Art Bell:  
 I tell you what. Your theory is-

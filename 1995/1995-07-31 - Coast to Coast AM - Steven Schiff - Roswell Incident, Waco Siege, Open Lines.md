@@ -9,7 +9,7 @@ From the high desert and the great American Southwest, radiating from Tahiti and
 
 Now, we are welcoming, let me see, KVNA AM, Flagstaff, Arizona, to the network. Hello, everybody in Flagstaff, big one, 10 kilowatts on 600 from Flagstaff. And that was kind of a little bit of a hole where it was hard to hear down there. Not anymore. WARA AM in Attleboro, Massachusetts. Now, this also is a big one, 5 kW, blazing into Providence, Rhode Island on 1320, Attleboro, Massachusetts, Providence, Rhode Island, welcome, and WAZL in Hazleton, Pennsylvania. How about that, Hazleton, Pennsylvania, 1490 on the dial? Also, welcome to the network as we continue to grow at an outrageous rate. Oh, 200, here we come. There's going to be a big party here in, we think, a few days, actually.
 
-All right, a little bit of untaken care of business, if you will. Let us begin with Roswell once again this evening, because I have Congressman Schiff on the phone. Steven Schiff from New Mexico. Now, for those of you that know about Roswell, you already know about Congressman Schiff. I think the best way to tell the story is to those who don't is to just simply get him on the air and get the the genesis of how all this began. Congressman Schiff, welcome to Coast to Coast AM.
+All right, a little bit of untaken care of business, if you will. Let us begin with Roswell once again this evening, because I have Congressman Schiff on the phone. Steven Schiff from New Mexico. Now, for those of you that know about Roswell, you already know about Congressman Schiff. I think the best way to tell the story is to those who don't is to just simply get him on the air and get the genesis of how all this began. Congressman Schiff, welcome to Coast to Coast AM.
 
 [00:02:47] Steven Schiff:  
 Good morning, Art. Thank you for having me on your program.
@@ -184,7 +184,7 @@ It should not be.
 [00:14:45] Steven Schiff:  
 Exactly. And the GAO agreed with that, and so the GAO went went off to see what they could find. Although I have to tell you, because this was now late, still late 1993, the reason for the delay - we're now a year and a half later - is that this this is a 50-year-old incident, and that by itself means you've got to look in some nooks and crannies.
 
-And I told them I cannot ask you to drop what you're doing to look for records in Roswell. You might have more current requests pending for information from other members of Congress. So what I ask you to do is look for it as you have time. And so to a great extent, that explains the the time frame here. I didn't press them to just drop everything
+And I told them I cannot ask you to drop what you're doing to look for records in Roswell. You might have more current requests pending for information from other members of Congress. So what I ask you to do is look for it as you have time. And so to a great extent, that explains the time frame here. I didn't press them to just drop everything
 
 [00:15:28] Art Bell:  
 Sure.
@@ -268,7 +268,7 @@ This is reading from the Albuquerque Journal article. It said Schiff concluded a
 Newspaper people are so creative.
 
 [00:20:20] Steven Schiff:  
-Well, but in addition to that, let me tell you the, the headlines was, "Schiff: Roswell UFO balloon," which is inaccurate. But let me read the the headlines. Kind of tells you what the rest of the story says.
+Well, but in addition to that, let me tell you the, the headlines was, "Schiff: Roswell UFO balloon," which is inaccurate. But let me read the headlines. Kind of tells you what the rest of the story says.
 
 [00:20:31] Art Bell:  
 All right. Can you hold on to that for a moment, Congressman? We've got one of these network break things we have to do.
@@ -308,7 +308,7 @@ I read the entire report and I saw no conclusion reached.
 [00:23:12] Steven Schiff:  
 I don't think they - I think they were very careful, as I've been not to not to offer one. So, thank you for letting me get all that out there. That have to correct that.
 
-Now here is is what is in the report. The report found two documents from this era that still existed. One was an FBI teletype, and one was it seemed to be like an internal newsletter on the base, sort of a a chatty newsletter. Both of those referred to a balloon with a radar tracking device. That means, I am told, weather balloon. In other words, both those references were to weather balloon. But we we know from what the Air Force told us last year, it wasn't a weather balloon.
+Now here is is what is in the report. The report found two documents from this era that still existed. One was an FBI teletype, and one was it seemed to be like an internal newsletter on the base, sort of a chatty newsletter. Both of those referred to a balloon with a radar tracking device. That means, I am told, weather balloon. In other words, both those references were to weather balloon. But we we know from what the Air Force told us last year, it wasn't a weather balloon.
 
 [00:23:54] Art Bell:  
 So that would have that that would have been earlier cooked stuff for the original cover story.
@@ -376,7 +376,7 @@ I too have a military background, and so I'll ask you this: How likely or how un
 [00:28:21] Steven Schiff:  
 Well, the I I can't really say. This goes back before my military career. The the GAO estimated after talking with the Air Force archivists that the records were in fact destroyed over 40 years ago. The records were probably destroyed, you know, before they said about 1956. So we don't know exactly when. So I don't know how common it was to be destroying records that perhaps shouldn't have been destroyed more than 40 years ago. A major problem, of course, is since the GAO has estimated that they were destroyed decades ago, they have really suggested no way of going further into this. I mean, it's not as if I can just call somebody into a congressional hearing and say, "Why did you destroy these day before yesterday?" It appears that they were destroyed decades ago, and we don't have an answer.
 
-The Air Force implies that the destruction of records during this era was common. The only example they cite was Roswell for the year 1950, but they they and in fact the the batches were in the records were destroyed from late 46 to early 49, and then the Air Force says 1950 was destroyed, and that's their explanation. And I I simply am unable to take it any further.
+The Air Force implies that the destruction of records during this era was common. The only example they cite was Roswell for the year 1950, but they they and in fact the batches were in the records were destroyed from late 46 to early 49, and then the Air Force says 1950 was destroyed, and that's their explanation. And I I simply am unable to take it any further.
 
 [00:29:34] Art Bell:  
 So you're stuck at this point.
@@ -632,7 +632,7 @@ And I don't know if they're all talking about the same thing. I think what maybe
 Hard to imagine he wouldn't be.
 
 [00:46:34] Steven Schiff:  
-I say, assuming this is true, I'm not sure what the what the exactly the why that's a negative, why that why that's an accusation. The White House has talked about, excuse me, not the White House, but the the witnesses have been testifying about. The president has been asked to be kept continually informed, as if to say the president listened, or you know, the information got to the president, and he just stoically sat there, and said nothing at all about it.
+I say, assuming this is true, I'm not sure what the what the exactly the why that's a negative, why that why that's an accusation. The White House has talked about, excuse me, not the White House, but the witnesses have been testifying about. The president has been asked to be kept continually informed, as if to say the president listened, or you know, the information got to the president, and he just stoically sat there, and said nothing at all about it.
 
 So the the witnesses confirm that the White House made an individual request to people keep the president directly informed, and there are witnesses who did that without going through the attorney general. Webb Hubbell, who, who's of course a former person, was a personal associate of the president, and later became briefly, I think, the number three person at the Justice Department, said he would call the White House, not necessarily talk to the president directly, but call the White House and tell them what was what was going on. So I'm not altogether sure how different what Congressman Zeliff is saying is from what the White House is saying.
 
@@ -723,7 +723,7 @@ It's almost like Roswell. It's the reaction that is, you know, making us all ver
 Well, it's been it's been accused that nothing new has come out in the Waco hearings. I disagree with that entirely. I think a number of things have come out. I think some in the government's favor. I think some not in the government's favor. My view is the chips should fall where they may in that regard.
 
 [00:54:40] Art Bell:  
-Are you satisfied, for example, that the the fire was apparently started by the Davidians? It seems like there was quite a bit of weight of evidence to that effect.
+Are you satisfied, for example, that the fire was apparently started by the Davidians? It seems like there was quite a bit of weight of evidence to that effect.
 
 [00:54:50] Steven Schiff:  
 The weight of evidence is - I'd like to come back to Secretary Bentsen and the memo in a second - but the weight of evidence is that the fire started inside, and perhaps in two or three different places almost simultaneously.
@@ -734,7 +734,7 @@ Right.
 [00:55:02] Steven Schiff:  
 The evidence is not that the FBI started the fire. The fact that it started inside and the fact that it started in three different places would give the most logical idea that somebody on the inside deliberately set the fire. But that's not quite the only explanation.
 
-There, there was a a government expert on this said, "Well, this, this fire had to-" This is an arson expert who said, "This had to start with a match." Well, no, it didn't. It had to start with a flame. You do have the fact that these people were heating and lighting with lanterns because their their electricity had been cut off.
+There, there was a a government expert on this said, "Well, this, this fire had to-" This is an arson expert who said, "This had to start with a match." Well, no, it didn't. It had to start with a flame. You do have the fact that these people were heating and lighting with lanterns because their electricity had been cut off.
 
 [00:55:38] Art Bell:  
 Sure.
@@ -754,7 +754,7 @@ About the Altman memo.
 [00:56:37] Steven Schiff:  
 Right. It has to be remembered here that you're dealing with two agencies in two separate departments.
 
-The Bureau of Alcohol, Tobacco, and Firearms, which did the original raid on February 28, is under the Treasury Department. And after that raid failed, and we had in essence a siege, the FBI under the Department of Justice took over the the responsibility, and but but the Treasury Department through ATF had begun it all, and Roger Altman, who was then the number two person at the Treasury Department, on April 15 wrote a memo to his boss, Secretary Bentsen, saying that the the FBI planned for a gas insertion, but explained to him, and he was worried about it. He said, I think the word he used was, "a tragedy could ensue."
+The Bureau of Alcohol, Tobacco, and Firearms, which did the original raid on February 28, is under the Treasury Department. And after that raid failed, and we had in essence a siege, the FBI under the Department of Justice took over the responsibility, and but but the Treasury Department through ATF had begun it all, and Roger Altman, who was then the number two person at the Treasury Department, on April 15 wrote a memo to his boss, Secretary Bentsen, saying that the the FBI planned for a gas insertion, but explained to him, and he was worried about it. He said, I think the word he used was, "a tragedy could ensue."
 
 [00:57:22] Art Bell:  
 Yes.
@@ -774,7 +774,7 @@ But this is all one government, and at the very least, what Secretary Bentsen sh
 Janet Reno, shortly after the Waco incident tragedy, offered to resign. In retrospect, knowing what we now know, and maybe it's a little ahead of time since she'll be on the stand tomorrow, in effect, in front of you, should should the president have accept- you know, with regrets or whatever, accepted that resignation?
 
 [00:59:13] Steven Schiff:  
-Well, people are going to have to answer that for themselves. If it it it depends on what conclusions people come to. If the conclude- excuse me, if conclusions are that this was a a mess and that caused by the government and Janet Reno is responsible, then I guess you could say the president should have accepted a resignation. If to turn it completely around, the government had an an impossibly difficult situation at least at the time the siege began, and all decisions were risky, and Janet Reno acted in good faith and did the best made the best possible choice, then there'd be no reason for such a resignation.
+Well, people are going to have to answer that for themselves. If it it it depends on what conclusions people come to. If the conclude- excuse me, if conclusions are that this was a mess and that caused by the government and Janet Reno is responsible, then I guess you could say the president should have accepted a resignation. If to turn it completely around, the government had an an impossibly difficult situation at least at the time the siege began, and all decisions were risky, and Janet Reno acted in good faith and did the best made the best possible choice, then there'd be no reason for such a resignation.
 
 Now we'll we'll all hear from the attorney general tomorrow. I want to say again that I think the crux of the attorney general's decision was what information were you given that it was based upon?
 
@@ -804,7 +804,7 @@ I can only assume that the Attorney General meant based upon the information I w
 Yeah,
 
 [01:02:16] Steven Schiff:  
-It seems that way. But later this morning, we will hear the testimony. If if I can talk about Waco a little bit more here, I want to say that once again, once again, the the main purpose of the hearings is people can get their own information and make their own decision. I've come to some conclusions, but that doesn't mean that I think everybody should come to the same conclusion I have because they're free to listen to the same testimony.
+It seems that way. But later this morning, we will hear the testimony. If if I can talk about Waco a little bit more here, I want to say that once again, once again, the main purpose of the hearings is people can get their own information and make their own decision. I've come to some conclusions, but that doesn't mean that I think everybody should come to the same conclusion I have because they're free to listen to the same testimony.
 
 [01:02:43] Art Bell:  
 Well, do you care? Do you care to tell us what you-
@@ -844,7 +844,7 @@ Good morning. My guest, my honored guest, is Congressman Steven Schiff. Up now a
 We've discussed Roswell, and now we're going to, in just a moment, get the telephone lines open back right away to Congressman Schiff. You're back on the air again, sir. And you were kind of summarizing two two aspects of Waco.
 
 [01:05:24] Steven Schiff:  
-I know you want to get the call, so let me just give two examples. The first I've given, I think the government had information of potential illegal firearms activity at the at the Branch Davidian compound, which shows me that they weren't just going around looking for an unpopular group to go after by itself. But the the dimensions of the mistakes that were made by the government at that point are much greater than than the Treasury Department report states. The Treasury Department report blames certain supervisors at the scene for having botched the plan. Raid, in my view, the raid was mistake. What has come out to me from these hearings is an overwhelming view that the Bureau of Alcohol, Tobacco, and Firearms got the idea of a military kind of assault on the compound, and even though that was risky to their own agents, even though that was risky to children inside, a child abuse worker from the state of Texas has called that a fatal mistake. They were going to go ahead, come come heck or high water on that. Nothing was going to dissuade them.
+I know you want to get the call, so let me just give two examples. The first I've given, I think the government had information of potential illegal firearms activity at the at the Branch Davidian compound, which shows me that they weren't just going around looking for an unpopular group to go after by itself. But the dimensions of the mistakes that were made by the government at that point are much greater than than the Treasury Department report states. The Treasury Department report blames certain supervisors at the scene for having botched the plan. Raid, in my view, the raid was mistake. What has come out to me from these hearings is an overwhelming view that the Bureau of Alcohol, Tobacco, and Firearms got the idea of a military kind of assault on the compound, and even though that was risky to their own agents, even though that was risky to children inside, a child abuse worker from the state of Texas has called that a fatal mistake. They were going to go ahead, come come heck or high water on that. Nothing was going to dissuade them.
 
 And just one example that demonstrates that is that they got military-type training from the military for their agents for this for this raid by telling the military unit they went to that this was a drug raid, and the reason they had to do that was, this military unit had a this was a special had special operations troops available, but only for training dealing with anti-drug activities.
 
@@ -963,7 +963,7 @@ I was wondering, Congressman Schiff, if you saw the FBI agent today's testimony 
 Well, all right, that that's quite a bit to handle right there. Let's hold it there. The testimony of the FBI agent who said he saw somebody lighting a fire.
 
 [01:16:51] Steven Schiff:  
-I may be, I may be, I may be misrecollecting. I don't, I don't remember being that absolute about it. But the testimony does appear to be that the fire started inside, and and the most reasoned then conclusion is that it was it was it was deliberately set inside. I I I think that's the preponderance of the evidence. I I just have not quite ruled out the possibility that since electricity was cut off and there are lanterns all over, and this this massive assault started on the compound just a few minutes after one vehicle went forward, other another possibility. But I agree that's the that's where the majority of evidence certainly certainly lies. With respect to Roger Altman's memo, You raise a very good point about what what were the alternatives and what were the risks.
+I may be, I may be, I may be misrecollecting. I don't, I don't remember being that absolute about it. But the testimony does appear to be that the fire started inside, and the most reasoned then conclusion is that it was it was it was deliberately set inside. I I I think that's the preponderance of the evidence. I I just have not quite ruled out the possibility that since electricity was cut off and there are lanterns all over, and this this massive assault started on the compound just a few minutes after one vehicle went forward, other another possibility. But I agree that's the that's where the majority of evidence certainly certainly lies. With respect to Roger Altman's memo, You raise a very good point about what what were the alternatives and what were the risks.
 
 I think that that frankly the attorney general had risks under any possible decision that were made. My point about the memo was when you get that, do you throw it away or do you put your number two person in your department, who started this whole situation - now, they're not just bystanders - into touch with the Justice Department? I'm saying that the Treasury Secretary of the Treasury should have passed on the memo to the Attorney General. If the Attorney General wanted to then discount it in her responsibility to make a decision here, then that I think she had the authority to do it, but to just stop it.
 
@@ -983,7 +983,7 @@ Hey, Art. Missed your show last night. We had a mix up at our at KTRH. This is K
 Houston, yes, sir.
 
 [01:18:51] Caller 4 (Kevin):  
-But I'm glad you're on tonight. I just had a general comment. I just I'm worried about the the ability to trust the government on on any any large scale matters such as this or Roswell. I-
+But I'm glad you're on tonight. I just had a general comment. I just I'm worried about the ability to trust the government on on any any large scale matters such as this or Roswell. I-
 
 [01:19:10] Art Bell:  
 Agree. I think that's a very important topic. With, I guess, beginning back, gee, with the Kennedy assassination or the Nixon problems, one after another of our government institutions have sort of fallen in the eyes of the American people to the degree now where three out of four people don't trust the American government, hopefully hearings like these hearings on Waco would restore some of that. Congressman, do you think it will?
@@ -1044,7 +1044,7 @@ Exactly,
 [01:24:11] Steven Schiff:  
 This is not one of the tabloids.
 
-Now, another national newspaper on the following Monday summarized three days of testimony, but really only summarized the the the the the sexual assault on this child, and all of that was calculated, in my judgment, to keep other information from getting into the news media, like for example, the child abuse caseworker from the state of Texas who was familiar with the Davidians who had been out there testified that this raid was a fatal mistake, and her words, I reviewed them enough, and I think I can quote them. "When I saw on television ladders going up at the compound, I knew children were going to die." Now that's testimony that's far more related to this actual incident and what was being investigated by the BATF.
+Now, another national newspaper on the following Monday summarized three days of testimony, but really only summarized the sexual assault on this child, and all of that was calculated, in my judgment, to keep other information from getting into the news media, like for example, the child abuse caseworker from the state of Texas who was familiar with the Davidians who had been out there testified that this raid was a fatal mistake, and her words, I reviewed them enough, and I think I can quote them. "When I saw on television ladders going up at the compound, I knew children were going to die." Now that's testimony that's far more related to this actual incident and what was being investigated by the BATF.
 
 [01:25:01] Art Bell:  
 Nor even the local sheriff in Waco, who said, "You know, they really should have come to me. It didn't all have to happen this way. We know the people out there."
@@ -1068,7 +1068,7 @@ Well, the issue is how did they handle the case when they got the case? And give
 That what Janet Reno said, we're doing it for the children.
 
 [01:26:32] Steven Schiff:  
-Well, you know, the the bottom line for the children was it couldn't have been much worse for them the way it came out.
+Well, you know, the bottom line for the children was it couldn't have been much worse for them the way it came out.
 
 [01:26:40] Art Bell:  
 Well, our government and our people in America are splitting. Will Wac- Will the Waco hearings? Will all the rest of this bring us any closer? Will we be any closer when it's over? Do you guess it's calling for a supposition? But
@@ -1373,7 +1373,7 @@ Well, good. I have to disagree with the previous caller. If he is listening, you
 Yeah, we talk about current events. You know.
 
 [01:57:28] Caller 9 (Susan):  
-Oh, yeah, and I just, I wanted to mention, you know, the, the quake that hit South America, Chile, yesterday.
+Oh, yeah, and I just, I wanted to mention, you know, the quake that hit South America, Chile, yesterday.
 
 [01:57:35] Art Bell:  
 All right, let me read you a couple things. Don't worry about time. I want to read you a couple things. I want to get your reaction to them, ma'am. And I'll begin with this one. “Dear Art, My heart sank today, when I rented a car out to a family traveling to Palm Springs. I've been following the predictive cycle laid out by Gordon Michael Scallion, and he was right on the money, with this latest 7.8 in Peru. Do you have any knowledge of the timetable for the next one? We're all aware that Charlie Liberal stands on shaky ground, Art. I hope Gordon Michael Scallion is wrong.”
@@ -1765,7 +1765,7 @@ I just had a couple of comments to make for what they call themselves, "Doc Demo
 Yep, yep.
 
 [02:19:03] Caller 16:  
-Well, I- America, to me, is one of the greatest countries in the world. It is the greatest country in the world. But any time you have any organization that comes in and takes on the duty of judge, jury, and executioner, I mean, look at O.J. Simpson. He's been on trial for a million years. They have a hard time putting guys in prison or executing people that actually murder people. And here we have a group go down there and take on that entire proceeding, and and the the sentence was obviously death, and all of a sudden they're talking like maybe these people might get out of it. And my big question is this: with all the spin doctoring that goes on, and with all of the the you know how they they do damage control and the mock rehearsals of the examinations,
+Well, I- America, to me, is one of the greatest countries in the world. It is the greatest country in the world. But any time you have any organization that comes in and takes on the duty of judge, jury, and executioner, I mean, look at O.J. Simpson. He's been on trial for a million years. They have a hard time putting guys in prison or executing people that actually murder people. And here we have a group go down there and take on that entire proceeding, and and the sentence was obviously death, and all of a sudden they're talking like maybe these people might get out of it. And my big question is this: with all the spin doctoring that goes on, and with all of the the you know how they they do damage control and the mock rehearsals of the examinations,
 
 [02:19:56] Art Bell:  
 Yes,
@@ -1777,7 +1777,7 @@ What speck of truth can the public expect?
 Well, I'm beginning to think, as the congressman that I had on, that those who believe that it was murder will still think so. Those who think the government was right and Koresh was nuts, and all of it was justified, are still going to think so when it's all over, and, and I, I see this widening, sir. I see this widening gulf between the government and the people. At some point, it's going to reach a critical mass.
 
 [02:20:29] Caller 16:  
-Well, what can we expect then? The average person that sits back and you know just wants to basically do the right thing and and not be involved in any of this the the stuff that we see on CNN where it says that 87% of the the black population of this country is willing to let a murderer go just because he's black.
+Well, what can we expect then? The average person that sits back and you know just wants to basically do the right thing and and not be involved in any of this the stuff that we see on CNN where it says that 87% of the the black population of this country is willing to let a murderer go just because he's black.
 
 [02:20:50] Art Bell:  
 Yeah, yeah. I think that America's institutions, all of them, are facing a crisis of credibility, a very, very serious one. The American people, by the day and by the incident, are becoming more cynical, and I'm telling you, sir, it's really dangerous.
@@ -1941,7 +1941,7 @@ Right.
 And in this case, I think you'll begin to see the fireworks today as we get to the upper part of the political body, meaning Janet Reno.
 
 [02:30:38] Caller 18 (Libertarian Nationalist):  
-Right. Well, hopefully so. Do you have any predictions as to whether or not a a special prosecutor is going to be called for?
+Right. Well, hopefully so. Do you have any predictions as to whether or not a special prosecutor is going to be called for?
 
 [02:30:48] Art Bell:  
 Well, you know who appoints those, right? Don't you?
@@ -2030,10 +2030,10 @@ That's from the movie. Yeah,
 I didn't.
 
 [02:33:13] Art Bell:  
-Actually, it was actually it was an outtake from the movie. Yeah. It really wasn't in the movie, but it was from an outtake. Ignore that one. I'm talking about the the ones that are said to be real. What did you think of those?
+Actually, it was actually it was an outtake from the movie. Yeah. It really wasn't in the movie, but it was from an outtake. Ignore that one. I'm talking about the ones that are said to be real. What did you think of those?
 
 [02:33:25] Caller 19 (Josh):  
-Well, I don't know. The, the head was quite contradictory to what I've seen before. The triangular head and all that. I I didn't notice the eyes very much. I couldn't tell what they looked like.
+Well, I don't know. The head was quite contradictory to what I've seen before. The triangular head and all that. I I didn't notice the eyes very much. I couldn't tell what they looked like.
 
 [02:33:40] Art Bell:  
 You couldn't?
@@ -2498,13 +2498,13 @@ Radio Free America.
 Hello.
 
 [02:56:59] Caller 26 (Woody):  
-Yeah, I don't like it much either, but that's the way it's working. Unfortunately, you know, we we they didn't even ask the questions, Art. You you got to ask the question: Why wasn't Sarah Bain called to testify? The, the jury forewoman in the trial in Santa.
+Yeah, I don't like it much either, but that's the way it's working. Unfortunately, you know, we we they didn't even ask the questions, Art. You you got to ask the question: Why wasn't Sarah Bain called to testify? The jury forewoman in the trial in Santa.
 
 [02:57:14] Art Bell:  
 Well, don't give up the ship yet. This is going to be an important day.
 
 [02:57:17] Caller 26 (Woody):  
-Why wasn't James Bovard, who we might want to have on your program someday, the the journalist from the Wall Street Journal, called to testify? Why wasn't anyone from the state investigators investigating the child abuse and molestation charges called?
+Why wasn't James Bovard, who we might want to have on your program someday, the journalist from the Wall Street Journal, called to testify? Why wasn't anyone from the state investigators investigating the child abuse and molestation charges called?
 
 [02:57:34] Art Bell:  
 Did you did you hear Congressman Schiff earlier?
@@ -2564,12 +2564,12 @@ One thing that really bothers me, and and I haven't heard anybody really comment
 I know, but even even whether whether you're talking about allegations of child abuse or you're talking about possible weapons violations, none of it, none of it justifies all the people killed.
 
 [03:01:27] Caller 27:  
-Not a thing. That's that's the point, and I do not agree with David Koresh. I I don't know him well enough to disagree. All I know is the way our government handled it was, in my opinion, very improper. They're using cop outs, very cheap cop outs that the Republicans seem to be allowing them to get away with, which I don't understand. Being a Republican myself, a moderate to conservative person, I'm very disappointed in the whole process. I don't really truly understand what's going on here. If there was no intention of ever getting to the truth, they should not have put the American people through this, allowing them to believe that the truth was going to come out. Now I listened to you prior to the the hearing starting, and you were a man that sounded very excited that now America is going to know the truth. I shared that same feeling, Art. I thought it's time, but as we've watched the hearings, it's one of the largest farces I've seen pulled on the American people. And even though I am a moderate conservative Republican, I am so disappoint- disappointed in the actions of most of the Republicans involved that I don't see what hopes they have for next year, as far as another sweep such as we had in-
+Not a thing. That's that's the point, and I do not agree with David Koresh. I I don't know him well enough to disagree. All I know is the way our government handled it was, in my opinion, very improper. They're using cop outs, very cheap cop outs that the Republicans seem to be allowing them to get away with, which I don't understand. Being a Republican myself, a moderate to conservative person, I'm very disappointed in the whole process. I don't really truly understand what's going on here. If there was no intention of ever getting to the truth, they should not have put the American people through this, allowing them to believe that the truth was going to come out. Now I listened to you prior to the hearing starting, and you were a man that sounded very excited that now America is going to know the truth. I shared that same feeling, Art. I thought it's time, but as we've watched the hearings, it's one of the largest farces I've seen pulled on the American people. And even though I am a moderate conservative Republican, I am so disappoint- disappointed in the actions of most of the Republicans involved that I don't see what hopes they have for next year, as far as another sweep such as we had in-
 
 [03:02:56] Art Bell:  
 You know, I'm starting- Thank you. I'm starting to care a lot less about them, the Republican hopes, the Democrat hopes, than I am for America. Is that a non-partisan expression for you, or what? I have hopes too, and I share a lot of conservative ideology, but I'm frankly scared to death of where we're headed right now. I really mean that. Scares the hell out of me.
 
-If we're not going to get the truth on Roswell, Waco, Whitewater, if everything has come to the point in America now where political spin, cover up, erase tapes, missing records. In other words, you know we have freedom, supposedly freedom of information. As Congressman Schiff said, the American people have a right to know. But I think it is fair to ask whether we're going to know any more. And I keep coming back to the same point: the gulf between government and the people is getting nothing but wider. And if these hearings end with no clear answers, without the truth having been laid out, then the the degree of danger goes up about three notches. Don't you all see it? Don't you see what it's going to lead to? These are interesting times to be living through, aren't they?
+If we're not going to get the truth on Roswell, Waco, Whitewater, if everything has come to the point in America now where political spin, cover up, erase tapes, missing records. In other words, you know we have freedom, supposedly freedom of information. As Congressman Schiff said, the American people have a right to know. But I think it is fair to ask whether we're going to know any more. And I keep coming back to the same point: the gulf between government and the people is getting nothing but wider. And if these hearings end with no clear answers, without the truth having been laid out, then the degree of danger goes up about three notches. Don't you all see it? Don't you see what it's going to lead to? These are interesting times to be living through, aren't they?
 
 We've got a Category 1 (hopefully it will not move to 2) hurricane with a great deal of moisture moving straight toward southern Florida. Tens of thousands are evacuating. It's going to be a rough season.
 
@@ -2600,7 +2600,7 @@ Yes, it's called New Orleans.
 Yes, sir.
 
 [03:08:10] Caller 28:  
-Yes, you were surprised at Janet Reno refusing to accept any blame for this, acting like she didn't do anything wrong, and and she would you know do the same thing all over again.
+Yes, you were surprised at Janet Reno refusing to accept any blame for this, acting like she didn't do anything wrong, and she would you know do the same thing all over again.
 
 [03:08:21] Art Bell:  
 Yes, sir.
@@ -2656,7 +2656,7 @@ If you don't mind, I'd like to take you to task on your opinion on the death pen
 Okay.
 
 [03:11:26] Caller 29 (Brett):  
-The the reason I say that is because you said giving her life you thought might be more humane because of her circumstances, correct?
+The reason I say that is because you said giving her life you thought might be more humane because of her circumstances, correct?
 
 [03:11:35] Art Bell:  
 Well, that's not quite correct. No, I said actually that her time in prison may be more of an actual hell than death would be, and she might welcome death. It's just my personal view that she was crazy as a loon when she did it.

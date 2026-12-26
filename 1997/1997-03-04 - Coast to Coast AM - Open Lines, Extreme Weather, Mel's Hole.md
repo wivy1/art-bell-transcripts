@@ -2256,7 +2256,7 @@ Okay.
 All right.
 
 [01:53:31] Caller 34 (Ben):  
-Okay. I have seen some crazy stuff out there, and and had weird feelings, but not like that other driver talked about. In my whole life, I've seen two UFOs. One was in San Diego, and and the other, many of them, was in New Mexico. And but what I called about is the cloning business. Yeah. That cloning has been around for a while. A friend of mine is in jail over over his clone. He he made a clone. He did. Yes, of
+Okay. I have seen some crazy stuff out there, and had weird feelings, but not like that other driver talked about. In my whole life, I've seen two UFOs. One was in San Diego, and and the other, many of them, was in New Mexico. And but what I called about is the cloning business. Yeah. That cloning has been around for a while. A friend of mine is in jail over over his clone. He he made a clone. He did. Yes, of
 
 [01:54:00] Art Bell:  
 Himself.
@@ -5284,7 +5284,7 @@ Well, they come in different components and stuff, and we assemble them.
 Oh, I see. I see. I see. I see. Yes. Yes. Yes. Interesting job.
 
 [03:26:02] Caller 74 (Heavy Barrel):  
-Yeah, I I enjoy it. I miss calling you and and talking to you every once in a while.
+Yeah, I I enjoy it. I miss calling you and talking to you every once in a while.
 
 [03:26:07] Art Bell:  
 Well, how do you like? What are your impressions of Korea in general? I mean, it's a pretty big culture shock from Arizona to Korea.

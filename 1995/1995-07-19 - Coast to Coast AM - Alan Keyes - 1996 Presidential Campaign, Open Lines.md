@@ -12,7 +12,7 @@ Hi, everybody, welcome to the program. 5 hours of uninterrupted live, unscreened
 [00:01:13] Art Bell:  
 I have on the line in just a moment, Alan Keyes, presidential candidate, billed as a - actually, it's Ambassador Alan Keyes, former ambassador to the UN, and very much a conservative, a pro-life, moral conservative, he calls himself, and we're going to talk to him about his presidential candidacy.
 
-In some of the material he sent me, says Alan Keyes electrifies the grassroots, and we've got all kinds of straw poll results here from Salt Lake City, Utah, showing Dole ahead, but Keyes second. Dole at 33, Keyes at 20. Chicago conservatives straw poll: Gramm 36, Keyes 35. Clayton County, Georgia: Keyes wins it, 30%, Gramm 26, Dole 15. Fresno, California, May 6: Dole 39, Keyes 31. Wilson, Dornan, Gramm trail. April 8, Oklahoma City: Gramm wins 50%, Keyes number two, Dole and Buchanan follow. So a few key straw poll results, if you'll excuse the the metaphor, and we're going to talk to Alan Keyes, Ambassador Keyes, right now. So let's do it, Ambassador Keyes. Welcome to the program. Hi.
+In some of the material he sent me, says Alan Keyes electrifies the grassroots, and we've got all kinds of straw poll results here from Salt Lake City, Utah, showing Dole ahead, but Keyes second. Dole at 33, Keyes at 20. Chicago conservatives straw poll: Gramm 36, Keyes 35. Clayton County, Georgia: Keyes wins it, 30%, Gramm 26, Dole 15. Fresno, California, May 6: Dole 39, Keyes 31. Wilson, Dornan, Gramm trail. April 8, Oklahoma City: Gramm wins 50%, Keyes number two, Dole and Buchanan follow. So a few key straw poll results, if you'll excuse the metaphor, and we're going to talk to Alan Keyes, Ambassador Keyes, right now. So let's do it, Ambassador Keyes. Welcome to the program. Hi.
 
 [00:02:46] Alan Keyes:  
 Hi.
@@ -132,7 +132,7 @@ Let's see how pro, really pro-life you are. You know, the big test, of course, i
 No abortion. The rape-incest exceptions have no ground in principle. You cannot punish an innocent human being for the sins of one of its parents. And the notion that that you can take the life of an innocent child because the father is guilty of rape is, I think, a travesty of justice.
 
 [00:11:53] Art Bell:  
-What about the psychological survival of the the victim?
+What about the psychological survival of the victim?
 
 [00:11:59] Alan Keyes:  
 Well, I think that you would want to do everything you can, but I think that in the context of that moral universe, you know, the mother also I would would understand that the innocent life of the child is not to be abused for the sake of the father, and I think that that moral balance would, would, you know, properly counsel prevent psychological damage from being permanent.
@@ -196,7 +196,7 @@ I go to pro-life gatherings all the time where all three varieties of pro-life p
 Where do you disagree with Pat Buchanan? I'm not talking now about pro-life. I'm just talking generally. What would be your biggest disagreement with Pat Buchanan?
 
 [00:15:54] Alan Keyes:  
-Well, I think the the biggest disagreement, and one that actually exemplifies a fundamentally different approach, is on the immigration issue, where I am strongly in favor of measures like Proposition 187 that limit illegal immigration and seek to enforce the law so as to maintain the distinction between legal and illegal immigration.
+Well, I think the biggest disagreement, and one that actually exemplifies a fundamentally different approach, is on the immigration issue, where I am strongly in favor of measures like Proposition 187 that limit illegal immigration and seek to enforce the law so as to maintain the distinction between legal and illegal immigration.
 
 But I do not accept the notion that immigration overall is to blame for America's problem, and we need a ban on immigration and so forth and so on, which Pat Buchanan has accepted.
 
@@ -310,7 +310,7 @@ But the mere fact that my children, for instance, are black children, should not
 Well, you use you use the word target. Target how? I mean, how do you target the disadvantage without providing advantage?
 
 [00:26:43] Alan Keyes:  
-But what I'm saying is, when I say target the disadvantage, the the notion that you provide help for people, say scholarship help to people who are from low-income families, I don't think people object to that, and yet that's a form of affirmative action for low-income people, isn't it?
+But what I'm saying is, when I say target the disadvantage, the notion that you provide help for people, say scholarship help to people who are from low-income families, I don't think people object to that, and yet that's a form of affirmative action for low-income people, isn't it?
 
 [00:26:57] Art Bell:  
 It is.
@@ -356,7 +356,7 @@ All right, Ambassador. Before we before we get too much into Whitewater, I recal
 I certainly did. I didn't see the testimony. I heard about it. My wife watched it, and I talked to her just earlier this evening, as I was out doing my campaigning thing.
 
 [00:31:37] Alan Keyes:  
-And I have to say that we're we're looking at an effort, I believe, to distract the the attention of the public from the real issue, because the question of whether David Koresh was, you know, did at some point abuse children does not then solve the question of whether Janet Reno made a correct judgment when they stormed that compound, and in a way that they, I think, could have been reasonably certain was going to result in the destruction of life. Did they have a proper foundation and basis for taking that step?
+And I have to say that we're looking at an effort, I believe, to distract the attention of the public from the real issue, because the question of whether David Koresh was, you know, did at some point abuse children does not then solve the question of whether Janet Reno made a correct judgment when they stormed that compound, and in a way that they, I think, could have been reasonably certain was going to result in the destruction of life. Did they have a proper foundation and basis for taking that step?
 
 [00:32:09] Art Bell:  
 All right.
@@ -454,7 +454,7 @@ Well, yes and no. I think sometimes, I think we can be too impressed with how ti
 All right.
 
 [00:41:59] Alan Keyes:  
-We are a society that has built wonderful computers, and yet we act as if we can't keep our children out of bed with each other. Yet this was a a skill that even the most primitive society mastered several thousand years ago.
+We are a society that has built wonderful computers, and yet we act as if we can't keep our children out of bed with each other. Yet this was a skill that even the most primitive society mastered several thousand years ago.
 
 [00:42:11] Art Bell:  
 Ambassador, time may be immemorial, but but I'm out of it. I'm out of it. We're out of it, and you have to get up early in the morning. We'll, let's do it again, all right?
@@ -475,7 +475,7 @@ This is the CBC Radio Network.
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [00:43:27] Art Bell:  
-The last hour, we interviewed Ambassador and presidential candidate Alan Keyes, and that took up the entire hour. And that wasn't enough time. I could have covered about hundred miles more territory with a man. Certainly, an interesting individual, hanging in, I would say, the the second part of the pack, if you will. Despite some polling information, sort of in a category with, I think, Pat Buchanan, and I don't know even how to assess the race anymore. It's a different straw polls, different polling information tells us all kinds of things. Dole is up, Dole is down. Keyes is up, Keyes is down. Buchanan is hot and catching fire or not? I don't know that I know, and I guess there's just we'll have to wait.
+The last hour, we interviewed Ambassador and presidential candidate Alan Keyes, and that took up the entire hour. And that wasn't enough time. I could have covered about hundred miles more territory with a man. Certainly, an interesting individual, hanging in, I would say, the second part of the pack, if you will. Despite some polling information, sort of in a category with, I think, Pat Buchanan, and I don't know even how to assess the race anymore. It's a different straw polls, different polling information tells us all kinds of things. Dole is up, Dole is down. Keyes is up, Keyes is down. Buchanan is hot and catching fire or not? I don't know that I know, and I guess there's just we'll have to wait.
 
 We are again adding affiliates to the network, going to the 192 mark. There's going to be a big celebration when we hit 200 coming shortly. WAZL in Hazleton, Pennsylvania, and KIOV in Payette, Idaho. Another station in Indiana. So those two stations on the way. 192. So we're you know I don't. It's hard to say because it it goes in big spurts sort of, but it's possible I suppose that we're going to hit 200 within the month, and we will use that as a mark to celebrate. There's no doubt about it. That's awfully big. I don't know how it got so big.
 
@@ -554,7 +554,7 @@ Right, and I'm giving here to give you how to mend it.
 How to mend it?
 
 [01:06:25] Caller 1 (the Economist):  
-Okay, so you have a quota for a government contract on a bid, and you pass by the, the first company, and it's the lowest bid, but it's the best price, and it's owned by a white person. Then you got the second bid, which the government accepts, and it's owned by a minority company. So there's the problem. You don't want to result in all this inefficiency, so you make the, the company who won the bid, the second lowest bidding price, reimburse the first company or compensate them for the amount that they would have had to spend extra. Do you understand what I'm saying?
+Okay, so you have a quota for a government contract on a bid, and you pass by the first company, and it's the lowest bid, but it's the best price, and it's owned by a white person. Then you got the second bid, which the government accepts, and it's owned by a minority company. So there's the problem. You don't want to result in all this inefficiency, so you make the company who won the bid, the second lowest bidding price, reimburse the first company or compensate them for the amount that they would have had to spend extra. Do you understand what I'm saying?
 
 [01:07:03] Art Bell:  
 Where did you study economy?
@@ -657,7 +657,7 @@ Oh, had great impact. It was a great political gain scored by Democrats and show
 Yes, yes, and a lot of people suggest that Cult Awareness is the one that kind of got a... BATF going on all this in the first place. Exactly right. But still, Jerry, it has modified my view of Koresh because my previous view of Koresh definitely was colored by the questioning of the children who survived, and I thought, no, this guy has not been molesting children, but he was.
 
 [01:15:34] Caller 3 (Jerry):  
-Well, I have never, never thought highly of Koresh at any time. It still does not justify an assault on what, on, on the compound, and I...
+Well, I have never, never thought highly of Koresh at any time. It still does not justify an assault on what, on the compound, and I...
 
 [01:15:44] Art Bell:  
 No, it...
@@ -790,7 +790,7 @@ First of all, I wanted to express concern. I haven't heard Leonard call on any t
 Well, that's unknown. You're right. You're also right,
 
 [01:20:13] Caller 5 (Bryce):  
-Leonard. He's, he's ubiquitous. He's on every - he used to be on everywhere. But anyway, I got a question for you, Art.
+Leonard. He's ubiquitous. He's on every - he used to be on everywhere. But anyway, I got a question for you, Art.
 
 [01:20:19] Art Bell:  
 You know, if Leonard has died, you think he's up there?
@@ -1016,7 +1016,7 @@ Maybe you can explain what he didn't seem to be able to, Charles, and that is ho
 Because affirmative action is basically goals, they're not specific specific numbers.
 
 [01:38:41] Art Bell:  
-So, so you mean they're they're goals that may not be enforced in any way whatsoever, correct?
+So, so you mean they're goals that may not be enforced in any way whatsoever, correct?
 
 [01:38:47] Caller 8 (Charles):  
 Well, I think that's true to the extent.
@@ -1610,7 +1610,7 @@ I think that number should be a lot higher because the people doing the poll wer
 [02:14:03] Art Bell:  
 You're probably right, sir. Thank you. I do. I've got a... It's not a real grenade, of course. Maybe it was once. It's got a hole drilled in the bottom of it, but it still looks to all the world like a real grenade. And I don't think there's anything wrong with grenade casings. It's when they're filled with... Well, I guess you can't really have grenades, live grenades, right? I don't think you can. Sure, you can't.
 
-I remember. I'm hesitant to tell this story, but I will. Back in the days when I worked for KDWN in Las Vegas, one day I brought my grenade in, and they were doing a two-person talk show there, and I, I almost can't even remember who the two were. At any rate, I just slid the studio door open, and I rolled this grenade into the room. You know, kind of went tumbling over and over, and came to rest on the floor right in front of the both of them, and it really did elicit quite a reaction. I, I, I really, of course, you don't play those kind of practical jokes anymore. But I did do that, and I've I've done actually worse.
+I remember. I'm hesitant to tell this story, but I will. Back in the days when I worked for KDWN in Las Vegas, one day I brought my grenade in, and they were doing a two-person talk show there, and I, I almost can't even remember who the two were. At any rate, I just slid the studio door open, and I rolled this grenade into the room. You know, kind of went tumbling over and over, and came to rest on the floor right in front of the both of them, and it really did elicit quite a reaction. I, I, I really, of course, you don't play those kind of practical jokes anymore. But I did do that, and I've done actually worse.
 
 I have a sad, sick propensity for enjoying practical jokes, though. Believe me, I've had enough played on me, so there's been proper vengeance. I'm sure. No, I I never never will forget that. Actually, the expression on their faces-well, it just can't. There's not a word picture in radio that can convey it properly. But when you're a talk show host and you see a grenade rolling across your floor, it was really pretty dirty trick.
 
@@ -1996,7 +1996,7 @@ Good morning, Art. How you doing?
 Okay, sir.
 
 [02:27:50] Caller 20 (David):  
-This is David. Morning again. I was listening to Charlie's debate a little bit, and you know, he sounded like he was back in the '60s and '70s. I think they'll never get up to the '90s at all. I was talking to a young man. He was a entrepreneur, and he's he's a black American, and we talked about the affirmative action thing a little bit. And he said it was good for the '60s and '70s, but now there's too many good too many stuff in the books or on the law books to correct that if something does happen into that into that area.
+This is David. Morning again. I was listening to Charlie's debate a little bit, and you know, he sounded like he was back in the '60s and '70s. I think they'll never get up to the '90s at all. I was talking to a young man. He was a entrepreneur, and he's a black American, and we talked about the affirmative action thing a little bit. And he said it was good for the '60s and '70s, but now there's too many good too many stuff in the books or on the law books to correct that if something does happen into that into that area.
 
 [02:28:22] Art Bell:  
 And
@@ -2536,7 +2536,7 @@ It's, I believe, as we say, within the boundary of the law.
 Well, it's yes, it is, but I'll tell you, it's gray area. All right, so anyway, what's on your mind?
 
 [02:51:57] Caller 29:  
-I want to talk about this 14-year-old girl and and her situation of making the accusation against David Koresh.
+I want to talk about this 14-year-old girl and her situation of making the accusation against David Koresh.
 
 [02:52:08] Art Bell:  
 Yes, huh.

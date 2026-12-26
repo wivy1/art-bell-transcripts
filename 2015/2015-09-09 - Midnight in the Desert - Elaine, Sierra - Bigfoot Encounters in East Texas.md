@@ -515,7 +515,7 @@ Oh yeah, and on top of her story, I've had, you know, my own encounters separate
 Boy, for me, I… it ruined the moment.
 
 [00:42:45] Sierra:  
-I'm telling you, I only got out there fast. It was my bathroom, so right. So we had this back bedroom, and I was sleeping back there for some reason. And and I was laying with my head by the window, and this only happened like once. And it was like a snort next to the glass, and I didn't even move. I thought to myself, I'm not even gonna look because it sounded like a horse, and there's no horses anywhere close. And that really scared me. And that was a while back. And then the million candle power was just like she said. Walked out, lit it right up, straight across the road, right through the sidewalk, right across the road to the hay bales, and there he was. And he just looked right at me and just went right down. I thought, no, it had to be a cat, and I thought that was no cat.
+I'm telling you, I only got out there fast. It was my bathroom, so right. So we had this back bedroom, and I was sleeping back there for some reason. And I was laying with my head by the window, and this only happened like once. And it was like a snort next to the glass, and I didn't even move. I thought to myself, I'm not even gonna look because it sounded like a horse, and there's no horses anywhere close. And that really scared me. And that was a while back. And then the million candle power was just like she said. Walked out, lit it right up, straight across the road, right through the sidewalk, right across the road to the hay bales, and there he was. And he just looked right at me and just went right down. I thought, no, it had to be a cat, and I thought that was no cat.
 
 [00:43:32] Art Bell:  
 All right, if you were to describe what you saw, would it come out any differently? I mean, what did you see? Describe what you saw.
@@ -1106,7 +1106,7 @@ Sure. Yeah. Yeah. You find that stuff in the ditches and out in the brush all th
 Sure.
 
 [01:30:04] Caller 7 (Max):  
-You talked a lot about about a lot of scat that you found, and you can tell by the health of the animal by the scat that you're finding. What would you kind of use to describe, you know those those piles that you're finding? What does it look like? I mean, deer pellets, bears, you know, what what composition would you call it?
+You talked a lot about about a lot of scat that you found, and you can tell by the health of the animal by the scat that you're finding. What would you kind of use to describe, you know those piles that you're finding? What does it look like? I mean, deer pellets, bears, you know, what what composition would you call it?
 
 [01:30:25] Elaine:  
 Well, they're different, you know, according to the seasons. Like right now we're getting ready for harvest season, and there are a lot of persimmons down here, and of course what part of the country you're in too. But I've got pictures of all kinds scats. Matter of fact, I found some scats in the garage and baggies that I threw in the fire the other day, but I just take pictures of them still. But they're usually full of whatever's in season. I have acre, a couple acres of berries. They're kind of like loganberries, I guess, and there'll be a pile of scat that's just nothing but berry seeds, just solid berries.
@@ -1826,7 +1826,7 @@ Right?
 Right.
 
 [02:21:02] Elaine:  
-I don't know where he came from, if he's albino or if he came here. I know there's been another sighting in a town nearby that a lady saw a white one, but I couldn't really tell when I looked at him. I don't know if their their eyes are yellow when the light shines on them, and this is the only one I saw. The brown one I saw, I didn't see his eyes, or was that close to him? But I don't know if he was albino or not.
+I don't know where he came from, if he's albino or if he came here. I know there's been another sighting in a town nearby that a lady saw a white one, but I couldn't really tell when I looked at him. I don't know if their eyes are yellow when the light shines on them, and this is the only one I saw. The brown one I saw, I didn't see his eyes, or was that close to him? But I don't know if he was albino or not.
 
 [02:21:33] Art Bell:  
 Okay, caller.

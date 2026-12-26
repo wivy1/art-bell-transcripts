@@ -116,7 +116,7 @@ Well, Paul says, "God is not mocked; whatsoever a man soweth, that shall he also
 Oh,
 
 [00:13:27] Elizabeth Clare Prophet:  
-And they come to an end, and that's why John the Baptist went out into the wilderness and and called them a generation of vipers. Who hath warned you, you know, to to come out here when you have done all these these evil wrongs? So John the Baptist was was challenging them all the way. But what what the children of God have to become is sons of God, and to look for the empowerment of God to ultimately challenge these these fallen ones who move in our midst to control the monies of our institutions of our countries and do manipulate society.
+And they come to an end, and that's why John the Baptist went out into the wilderness and and called them a generation of vipers. Who hath warned you, you know, to to come out here when you have done all these these evil wrongs? So John the Baptist was was challenging them all the way. But what what the children of God have to become is sons of God, and to look for the empowerment of God to ultimately challenge these fallen ones who move in our midst to control the monies of our institutions of our countries and do manipulate society.
 
 [00:14:06] Art Bell:  
 Is there a war going on now?
@@ -194,7 +194,7 @@ Yes, they do not have the skill of locomotion. They have a soul, but they no lon
 They don't reincarnate.
 
 [00:25:23] Elizabeth Clare Prophet:  
-I'm talking about these these individuals in the mansion.
+I'm talking about these individuals in the mansion.
 
 [00:25:27] Art Bell:  
 Yeah, the the in Los Angeles, right? That's what I'm saying. They're literally their spirit or their soul. And by the way, may I ask, is the spirit and the soul the same thing?
@@ -242,7 +242,7 @@ No.
 He talked about the various planes as well, and I was just wondering if you would, but apparently not.
 
 [00:28:51] Elizabeth Clare Prophet:  
-I should get a hold of that book. But getting back to these these individuals in this mansion.
+I should get a hold of that book. But getting back to these individuals in this mansion.
 
 [00:28:58] Art Bell:  
 Yes.
@@ -593,7 +593,7 @@ That's right.
 How do people find out about that?
 
 [01:00:06] Elizabeth Clare Prophet:  
-Well, our our seminar is April twelfth, Saturday, and April thirteenth, Sunday, from one to six p.m. on both days, at the Wyndham Emerald Plaza Hotel in the Crystal Ballrooms one and two. That address is four hundred West Broadway downtown, on West Broadway and Columbia Street in San Diego.
+Well, our seminar is April twelfth, Saturday, and April thirteenth, Sunday, from one to six p.m. on both days, at the Wyndham Emerald Plaza Hotel in the Crystal Ballrooms one and two. That address is four hundred West Broadway downtown, on West Broadway and Columbia Street in San Diego.
 
 [01:00:25] Art Bell:  
 Why have you decided to go back on the circuit? To go back on the air? You've written a book suddenly.
@@ -881,7 +881,7 @@ Well, I I have no desire to be angry with people whatsoever. I have no desire to
 I can tell that. I I meant when they come at you that way.
 
 [01:22:55] Elizabeth Clare Prophet:  
-When they come at me that way, I just listen to what they have to say, and I don't try to change their minds because most people come with a mindset. Yes. And only they can change their mindset. I I pray for them that through the Holy Spirit maybe they may become liberated, and and truly not have this burden where they feel they have to argue religion. I think it's a sin against Jesus Christ to argue religion.
+When they come at me that way, I just listen to what they have to say, and I don't try to change their minds because most people come with a mindset. Yes. And only they can change their mindset. I I pray for them that through the Holy Spirit maybe they may become liberated, and truly not have this burden where they feel they have to argue religion. I think it's a sin against Jesus Christ to argue religion.
 
 [01:23:22] Art Bell:  
 I do too, Elizabeth. We're at the top of an hour. Can you spend one more?
@@ -1415,7 +1415,7 @@ I wouldn't say that it is untrue. I think you and I have differing understanding
 Okay then. Okay, thanks. Anyways, bye.
 
 [01:56:34] Art Bell:  
-Well, thank you. Now that struck me as somebody who didn't really want to listen. His his mind was already made up, and he was just going to try to suggest that you don't properly understand it, Elizabeth. It has been a very rare opportunity, and you have surprised me, and I suspect you've surprised many others. I want to give you a chance, real quickly. If you would tell us again where you're going to be in the near future and when?
+Well, thank you. Now that struck me as somebody who didn't really want to listen. His mind was already made up, and he was just going to try to suggest that you don't properly understand it, Elizabeth. It has been a very rare opportunity, and you have surprised me, and I suspect you've surprised many others. I want to give you a chance, real quickly. If you would tell us again where you're going to be in the near future and when?
 
 [01:57:03] Elizabeth Clare Prophet:  
 Okay, let me tell you right now.
@@ -1562,7 +1562,7 @@ But I, I think reincarnation is certainly a possibility. What about you?
 Well, I mean, I'm, I'm convinced there's reincarnation. I've, I've had some interesting experiences, like with memories and, and especially other countries. You know, I had this vision, a waking vision, laying in bed, of a scene in India, and there was sitar music in my ears. You have to remember, I'm not asleep here; I'm meditating, and I see a scene in a restaurant. And I know nothing about India, but I know where I am, and I've never eaten in an Indian restaurant. That weekend, I made sure to go to one.
 
 [02:04:05] Art Bell:  
-That sounds exactly to me like thank you. What Elizabeth Clare Prophet said started her on this whole path in a sandbox when she was very young. I think what did she say? Six, and suddenly she was in Egypt. Suddenly in Egypt, you know, I don't. I wouldn't necessarily tell you that I can agree or embrace everything that she embraces, but on the other hand, what I did want to do was do what the rest of the media does not do, and that's what we do here. And that is, I'll try and really find out what a person is about, what what they really do believe. And and there are several things that came through with crystal clarity, and that is that she believes in life, are not dead, and that she is not leading a group of people to a self-propelled Armageddon, as would seem to be the case with the with the Heaven's Gate group. We'll be right back.
+That sounds exactly to me like thank you. What Elizabeth Clare Prophet said started her on this whole path in a sandbox when she was very young. I think what did she say? Six, and suddenly she was in Egypt. Suddenly in Egypt, you know, I don't. I wouldn't necessarily tell you that I can agree or embrace everything that she embraces, but on the other hand, what I did want to do was do what the rest of the media does not do, and that's what we do here. And that is, I'll try and really find out what a person is about, what what they really do believe. And there are several things that came through with crystal clarity, and that is that she believes in life, are not dead, and that she is not leading a group of people to a self-propelled Armageddon, as would seem to be the case with the with the Heaven's Gate group. We'll be right back.
 
 [02:06:44] Art Bell:  
 Well, wait till you hear this. This is from Steve in Portland, who always writes "Till the Comet Do Us Part." Does Hillary Clinton listen to Coast to Coast? This is an Associated Press article. Hillary Rodham Clinton today denied administration officials tried to hush up a key figure in the Whitewater investigation by finding him work, calling that suggestion part of a never-ending fictional conspiracy. She said (get this, folks) the fuss over the Whitewater probe reminded her of, quote, "some people's obsession with UFOs and Hale-Bopp comet some days." End quote. Hours later, President Clinton threw back his head and laughed when he heard about his wife's remark, and said, "Did she say that? That's pretty good," he told reporters. Asked if he agreed with Mrs. Clinton's assessment, the president added, "If I didn't, I wouldn't disagree with her in public." I bet you wouldn't. And that reminds me of a an earlier an earlier news story about. It was entitled. It was the Associated Press. It's buried under here. Yeah, here it is. Mrs. Clinton denies hush money. Actually, it does cover the UFO thing in here. Let me read it to you as it came across Reuters. Hillary Rodham Clinton says the Whitewater affair is a never-ending fictional conspiracy pursued by zealous zealous critics, who are a reminder of the UFO cult followers who committed mass suicide. The first lady's colorful remarks were part of a denial of any White House attempt to get hush money to former associate general Webster Hubbell to keep him from telling all he knows. Now, I liked the headline. Mrs. Clinton denies hush money. Would you what what else would you expect? I mean, how else would you read that headline? Mrs. Clinton admits hush money, or yes, we paid him big bucks, or you know, I just of course she denies hush money, and I'm not saying that any hush money was paid. I'm just laughing at the headline, and by the way, I've got some pretty good quotes for you as the show goes on. First time caller line, you're on the air. Hello.
@@ -1646,7 +1646,7 @@ Yes, we had occasion. Bob in Pocatello. We had occasion to to visit the Church U
 You actually went over and visited, huh?
 
 [02:13:23] Caller 18 (Bob):  
-Yeah, yeah. You know, we had made some acquaintances up in the park of some pretty sensitive and talented people, and and their their ranch is oh, of course their property goes up from Gardiner to South Entrance. And I might to this lady was concerned about the buffalo being killed. I might say the state of Montana is doing the killing of the buffalo. And
+Yeah, yeah. You know, we had made some acquaintances up in the park of some pretty sensitive and talented people, and and their ranch is oh, of course their property goes up from Gardiner to South Entrance. And I might to this lady was concerned about the buffalo being killed. I might say the state of Montana is doing the killing of the buffalo. And
 
 [02:13:47] Art Bell:  
 Yeah, I know there's big fight going on about that. They they just sort of wanted to lump her in with that.
@@ -2021,7 +2021,7 @@ Republican Protestant of the Mother Nature variation. That's a new one.
 I think the First Lady has a crush on you, aren't?
 
 [02:44:28] Art Bell:  
-Goodbye, sir. Thank you for the call. Her her remarks are somewhat startling, aren't they? And the president's response, I thought, was very interesting. And he said, in essence, if I disagreed with her, I sure as hell wouldn't say so in public. Now, I didn't hear the president say that. Maybe some of you did. So I would ask you: Was there a big, broad smile on his face when he said that, and a laugh, or did you did you detect an underlying fear, as though were he to publicly disagree with her, there would be real hell to pay in the private part of the White House that night. West of the Rockies, you're on the air. Hi.
+Goodbye, sir. Thank you for the call. Her remarks are somewhat startling, aren't they? And the president's response, I thought, was very interesting. And he said, in essence, if I disagreed with her, I sure as hell wouldn't say so in public. Now, I didn't hear the president say that. Maybe some of you did. So I would ask you: Was there a big, broad smile on his face when he said that, and a laugh, or did you did you detect an underlying fear, as though were he to publicly disagree with her, there would be real hell to pay in the private part of the White House that night. West of the Rockies, you're on the air. Hi.
 
 [02:45:28] Caller 26:  
 Good morning, Art Bell.

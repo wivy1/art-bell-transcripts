@@ -185,7 +185,7 @@ Right. Right. Okay. Glad to tell you privately. I'm trying to hold it as a surpr
 Well, actually, I've kind of renewed my interest in it. My second book, I had a whole couple of chapters on Atlantis and where it would be today, where it is today, from information we got out of the oil exploration files and microfilm from over in Saudi Arabia.
 
 [00:25:50] Stan Deyo:  
-And I just got an email here last week from some guy over in Dubai that I think he listens to your program somehow or another. I don't know how, but he was telling me that you you'd been talking about that, and he knew I'd written about it, and it was somewhere near Saudi Arabia or the Persian Gulf that that I'd stated. And so we've entered into a discourse to try to figure out how to spur some of the Saudi rich houses or the the Bahrainis to let a group come back in and show them where their their national treasure is all of Atlantis there, the whole Saudi Peninsula.
+And I just got an email here last week from some guy over in Dubai that I think he listens to your program somehow or another. I don't know how, but he was telling me that you you'd been talking about that, and he knew I'd written about it, and it was somewhere near Saudi Arabia or the Persian Gulf that that I'd stated. And so we've entered into a discourse to try to figure out how to spur some of the Saudi rich houses or the the Bahrainis to let a group come back in and show them where their national treasure is all of Atlantis there, the whole Saudi Peninsula.
 
 [00:26:22] Art Bell:  
 That would certainly be a national treasure, all right. Well, although I imagine were it to suddenly rise, Stan, there'd probably be a war over people trying to plant flags on it.
@@ -404,7 +404,7 @@ Well, look, we have heard that the certainly the aborigines have a the tribes in
 Really?
 
 [00:37:26] Stan Deyo:  
-Oh yeah, it's quite spooky. I have a friend actually just down the street here who did his PhD on a lot of the tribal mechanisms, and he lived with them and and walked with them for three years. They have they do some incredible things, but they have science or pharmacy that is absolutely astounding. And I remember one time he was telling me about going off with him up to the northwest, up up into the the oh toward the equator, you know, on the top side of Australia near Queensland, and they were walking along, and they were about a day and a half walk from the the coast from the sea, and they were going up there to eat some sea worms, which are quite tart and you know several feet long, and they're gelatinous, kind of a treat.
+Oh yeah, it's quite spooky. I have a friend actually just down the street here who did his PhD on a lot of the tribal mechanisms, and he lived with them and walked with them for three years. They have they do some incredible things, but they have science or pharmacy that is absolutely astounding. And I remember one time he was telling me about going off with him up to the northwest, up up into the the oh toward the equator, you know, on the top side of Australia near Queensland, and they were walking along, and they were about a day and a half walk from the the coast from the sea, and they were going up there to eat some sea worms, which are quite tart and you know several feet long, and they're gelatinous, kind of a treat.
 
 [00:38:14] Art Bell:  
 Yummy,
@@ -476,7 +476,7 @@ Well, the fastest ones are capable of incredible, apparently instantaneous accel
 Wow!
 
 [00:46:03] Stan Deyo:  
-I I have friends who have clocked them in their F/A-18s down here. I have pilots that feed me information from their their data on board, and it's rather spooky. I mean, you think you're in an F-18, F/A-18 that you're you know pretty much kingpin in your airspace, but you lock onto one of these babies and say, "Hey, there it is." Let's go get it, and your wingman and you go zeroing in on it with your flare pods on it, and as soon as your your targeting computer locks onto it. The thing just goes straight up, not sideways. Straight up, hundred thousand feet in 11 seconds. Well, that's that's fairly impressive. When you pack your bags and go home.
+I I have friends who have clocked them in their F/A-18s down here. I have pilots that feed me information from their data on board, and it's rather spooky. I mean, you think you're in an F-18, F/A-18 that you're you know pretty much kingpin in your airspace, but you lock onto one of these babies and say, "Hey, there it is." Let's go get it, and your wingman and you go zeroing in on it with your flare pods on it, and as soon as your your targeting computer locks onto it. The thing just goes straight up, not sideways. Straight up, hundred thousand feet in 11 seconds. Well, that's fairly impressive. When you pack your bags and go home.
 
 [00:46:39] Art Bell:  
 That's right. All right, let's go back to the lines. First time caller line. You're on the air with Stan Deyo in Perth, Australia. Hello.
@@ -553,7 +553,7 @@ And the question is, when the comet Hyakutake was coming overhead. I was looking
 Wow, Stan!
 
 [00:49:07] Stan Deyo:  
-Wow. Well, all I can say is that I firmly believe that we have the ability to transmit and receive telepathically. How far? I have no idea. I can't even control it in myself. It's only sporadically that I've ever had this this thing happen. But so I do believe that it is possible. As far as the the other cultures you're speaking of, I'm still undecided as to whether that is a hoax or by some other beings, or whether it is real. Certainly, there's there's something happening that is out of the human sphere. Whether it's our own governments, whether it is truly extraterrestrials or extra dimensionals or whatever you want to call them, I don't know. I think they exist, but whether this particular group is, I don't know.
+Wow. Well, all I can say is that I firmly believe that we have the ability to transmit and receive telepathically. How far? I have no idea. I can't even control it in myself. It's only sporadically that I've ever had this this thing happen. But so I do believe that it is possible. As far as the the other cultures you're speaking of, I'm still undecided as to whether that is a hoax or by some other beings, or whether it is real. Certainly, there's something happening that is out of the human sphere. Whether it's our own governments, whether it is truly extraterrestrials or extra dimensionals or whatever you want to call them, I don't know. I think they exist, but whether this particular group is, I don't know.
 
 [00:49:56] Art Bell:  
 All right, east of the Rockies, you're on the air with Stan Deyo in Perth, Australia. Where are you, please?
@@ -838,7 +838,7 @@ Ah, well, to begin with, what you-the first question-I think was something to do
 Yes. Yes.
 
 [01:09:59] Stan Deyo:  
-Certainly, I know they used hypnosis on us as teenagers when they were training us at the academy, and after that. So yes, I suppose it's possible. I have used the technique you're talking about as well for a number of years as I go to sleep, and possibly that's that's what keeps it going. I don't know. The magnetic field things-hard for me to say. The crop circle photos that Art has on his on the web page there-the recent ones over at Stonehenge, and the one that looks like a double DNA thing, looks, in my opinion, more like the double DNA thing, like a wave interaction between two nuclear or celestial bodies. It looks more like atoms with waves, probably ninety degrees out of phase or so. Using wave theory, I think that there's a lot more that we can learn from the universe that we're in, a lot more effects and new techniques that we can we can discover. So, unfortunately, I haven't I haven't I haven't done what you're speaking of, so I don't know whether it will work or what will happen. Art, can we?
+Certainly, I know they used hypnosis on us as teenagers when they were training us at the academy, and after that. So yes, I suppose it's possible. I have used the technique you're talking about as well for a number of years as I go to sleep, and possibly that's what keeps it going. I don't know. The magnetic field things-hard for me to say. The crop circle photos that Art has on his on the web page there-the recent ones over at Stonehenge, and the one that looks like a double DNA thing, looks, in my opinion, more like the double DNA thing, like a wave interaction between two nuclear or celestial bodies. It looks more like atoms with waves, probably ninety degrees out of phase or so. Using wave theory, I think that there's a lot more that we can learn from the universe that we're in, a lot more effects and new techniques that we can we can discover. So, unfortunately, I haven't I haven't I haven't done what you're speaking of, so I don't know whether it will work or what will happen. Art, can we?
 
 [01:11:09] Art Bell:  
 All right, wait before we go on. I just received a fax from somebody named Jan in French Polynesia, believe it or not, Stan. It says hi, Art. I've got a question for Stan in Australia. Good grief! This is Tahiti, he says, and several of our outer islands of French Polynesia suffered serious damage this last weekend when four to six meter waves swept through the territory. These high seas came from the Roaring Forties, south of the Austral Islands. Does he know if there were any recent earthquakes in the area that would have caused this reaction? He's been trying to call in and hasn't made it yet.
@@ -1473,7 +1473,7 @@ Yeah. and apparently, what Chief Leon Shenandoah from the Iroquois Confederacy h
 It's weird, but you you must you must remember that many cultures of the Aboriginal Indians and natives and in Africa and here in Australia have this ability to look forward in time. You just can't deny the fact that they see these things.
 
 [01:42:40] Caller 21:  
-In any case, I find it very strange because there are these cultures that say they have the ability to release these these strange forces into the world and create destruction.
+In any case, I find it very strange because there are these cultures that say they have the ability to release these strange forces into the world and create destruction.
 
 [01:42:55] Stan Deyo:  
 I know they do say that. The Aboriginals here talk about getting into long lines and almost circular things with a special pole they have, and they beat on the ground for days, and this is supposed to affect weather downstream somewhere a great deal. And many of the of the older cultures seem to have some sort of a link to the earth environment this way. Whether it works or not is another thing, but certainly they do have that that claim down here as well.
@@ -2412,7 +2412,7 @@ Well, look, if you can, if you, if you can get it, just wound it.
 Well, we're going to bag it. We're going to send it to you.
 
 [02:26:55] Art Bell:  
-I'm going to look forward to that. I'm, I'm waiting for the day when I go to the post office and there's some big cage there rattling back and forth madly, and I'm sure it'll be probably a chupacabra.
+I'm going to look forward to that. I'm waiting for the day when I go to the post office and there's some big cage there rattling back and forth madly, and I'm sure it'll be probably a chupacabra.
 
 [02:27:05] Caller 38 (Chuck):  
 Well, we're going to mail to Art as soon as we bag it. We got to get back out there now and do some hunting.
@@ -2910,7 +2910,7 @@ Now you talk about this quickening a lot, right?
 I do. Yes.
 
 [02:42:56] Caller 43:  
-Okay. First of all, everyone says as you grow older, time seems to speed up. That's true. I know. I'm I'm 25.
+Okay. First of all, everyone says as you grow older, time seems to speed up. That's true. I know. I'm 25.
 
 [02:43:04] Art Bell:  
 That that is true, but I am very cognizant of that fact, and I am not making my observations based on that.
@@ -3231,7 +3231,7 @@ Hey, I just had a comment about that fish in the throat story you read.
 Oh yes.
 
 [02:54:04] Caller 49:  
-Yeah, boy, that's that's about bizarre case of murder suicide, ain't it?
+Yeah, boy, that's about bizarre case of murder suicide, ain't it?
 
 [02:54:09] Art Bell:  
 Well, it's not real. I don't know if a fish can be accused of murder, nor if the man could be accused of suicide for taking a big yawn and getting a fish down his throat.
@@ -3501,7 +3501,7 @@ Hi, this Bob in Pocatello.
 Yo Bob.
 
 [03:04:22] Caller 54 (Bob):  
-Yes. As you're talking about you know light and and the effect of it, you know the photon theory of light is there. You know it's always been a question about that whether or not there's a conflict to the electromagnetic theory and photon theory. But you know, we'll call it Bob's effect. But but if you take a microbalance and out to the electronic microbalance and out to the fifth place on empty pans, light will attract the pan, either pan, either up or down. And
+Yes. As you're talking about you know light and the effect of it, you know the photon theory of light is there. You know it's always been a question about that whether or not there's a conflict to the electromagnetic theory and photon theory. But you know, we'll call it Bob's effect. But but if you take a microbalance and out to the electronic microbalance and out to the fifth place on empty pans, light will attract the pan, either pan, either up or down. And
 
 [03:04:54] Art Bell:  
 Wish I knew you're talking about there. Well, have no idea.
@@ -3660,7 +3660,7 @@ No, and that's why I don't understand the right wing because they just want to k
 Predatory to me, predatory is taking from. Wait a minute. Predatory to me is taking from those who have earned, toiled, made money, and giving it to those who are sitting on their butts. That's predatory.
 
 [03:09:37] Caller 55:  
-No, no, that's not true. It's you know, if you understand the economic conditions, you understand that people are unemployed and with low wages because the people that are controlling the money and and the power in the country are taking too much. They're keeping too much aside for themselves.
+No, no, that's not true. It's you know, if you understand the economic conditions, you understand that people are unemployed and with low wages because the people that are controlling the money and the power in the country are taking too much. They're keeping too much aside for themselves.
 
 [03:09:57] Art Bell:  
 And and so what what the only way to achieve what you want is communism.
@@ -3750,7 +3750,7 @@ But you, you can't use yourself as an example. You have to look at the statistic
 Why can't I use myself as an example? No,
 
 [03:11:59] Caller 55:  
-You can't just take a one incidental case and and apply that to the whole country. You have to look at the statistics.
+You can't just take a one incidental case and apply that to the whole country. You have to look at the statistics.
 
 [03:12:05] Art Bell:  
 Have you got a job?

@@ -541,7 +541,7 @@ And where'd you say you are?
 Houston.
 
 [00:59:01] Art Bell:  
-Ah, Houston. That's right. All right. Thank you very much for the call. Yeah. So, so all it takes is one. Now, I'll tell you, I do, I really do agree with Governor Wilson, but that doesn't make me want to jump on the governor's bandwagon because I really do view the man as the bandwagon kind of guy. As a matter of fact, I am not excited about the next election, which now is 480-some-odd days away, and of course it's well underway. We've got the figures here on how much campaign money has been raised by the various candidates, and I just, I don't know why I'm not very excited about anybody just yet. And I've interviewed several of them. I will interview several more of them. I would love to interview President Clinton, actually. Wonder if I could do that. He probably wouldn't come on the show, huh? I guess he doesn't like to put himself, or maybe he would, in a position where he gets some hard questions. I mean, really hard questions. Because I could ask him. I've, I've got a lot of questions I could ask this. You know, maybe I ought to try. I haven't even tried. Haven't even really thought about it till now.
+Ah, Houston. That's right. All right. Thank you very much for the call. Yeah. So, so all it takes is one. Now, I'll tell you, I do, I really do agree with Governor Wilson, but that doesn't make me want to jump on the governor's bandwagon because I really do view the man as the bandwagon kind of guy. As a matter of fact, I am not excited about the next election, which now is 480-some-odd days away, and of course it's well underway. We've got the figures here on how much campaign money has been raised by the various candidates, and I just, I don't know why I'm not very excited about anybody just yet. And I've interviewed several of them. I will interview several more of them. I would love to interview President Clinton, actually. Wonder if I could do that. He probably wouldn't come on the show, huh? I guess he doesn't like to put himself, or maybe he would, in a position where he gets some hard questions. I mean, really hard questions. Because I could ask him. I've got a lot of questions I could ask this. You know, maybe I ought to try. I haven't even tried. Haven't even really thought about it till now.
 
 Mentally, I can sort of I I get this picture of some Serb general, probably back from the front lines, attacking one of the safe areas, and this little blue-helmeted messenger running up with NATO's latest warning, and the general yawning, pulling the big old cigar out of his mouth, receiving the latest warning, and putting it on this big pile entitled NATO warnings. That may be. That's, I guess, a little cynical, isn't it? Cynical. But I bet it's close to the truth. So once again, we've warned you: attack Gorazde, and we're coming from the air, big time. Do you believe us?
 
@@ -646,7 +646,7 @@ Yes, sir, that's right.
 The cycle, the cycle ending or at least coming by the end of the year, he predicts. Yes.
 
 [01:09:04] Caller 10 (Joseph):  
-Yes, so I'm, I'm, I'm interested to see that now that June is over to look towards December and one last question. You had said something, no, or I had heard something. By this, this was from a militia group in Montana, which which was talking about weather modification, and had even alluded to the fact that the UN had, they had actually had some conferences in the mid-'70s to this fact, and that they have the actual patents. Have you heard anything like this?
+Yes, so I'm interested to see that now that June is over to look towards December and one last question. You had said something, no, or I had heard something. By this, this was from a militia group in Montana, which which was talking about weather modification, and had even alluded to the fact that the UN had, they had actually had some conferences in the mid-'70s to this fact, and that they have the actual patents. Have you heard anything like this?
 
 [01:09:41] Art Bell:  
 Yes, the Boudreux Boudreux weather machine. Sure, sir. Everybody knows about that. The Boudreux Boudreux by golly weather machine. That's old news. East of the Rockies, you're on the air.
@@ -782,7 +782,7 @@ Well, I suppose. I suppose the very broadest sense of the the phrase might inclu
 Mm-hmm. Well, that's what I thought, but I thought I'd ask somebody else to see what they said on it.
 
 [01:17:54] Art Bell:  
-All right. Well, that's that's what I say on it, sir. Otherwise, I guess you could say we are raising we're raising taxes, and we consider it to be an affirmative action. I don't know. Wildcard line, you're on the air.
+All right. Well, that's what I say on it, sir. Otherwise, I guess you could say we are raising we're raising taxes, and we consider it to be an affirmative action. I don't know. Wildcard line, you're on the air.
 
 [01:18:10] Caller 14:  
 Hi. Bell. Excuse me, I turned off my radio there.
@@ -809,7 +809,7 @@ I'm no longer listening to you, and I'll tell you why.
 Then how come you're calling me?
 
 [01:18:37] Caller 14:  
-Because I'll I'll tell you why.
+Because I'll tell you why.
 
 [01:18:40] Art Bell:  
 That's a very affirmative action.
@@ -855,7 +855,7 @@ Now I do listen to your first hour, and I do have my even my pastor listens to y
 Wow.
 
 [01:19:38] Caller 14:  
-So I've, I've got about possibly, maybe 15 people out there listening to you. But now that I have this beloved scanner, it's all your fault. Have a
+So I've got about possibly, maybe 15 people out there listening to you. But now that I have this beloved scanner, it's all your fault. Have a
 
 [01:19:52] Art Bell:  
 Good night. Yeah, thank you very much. I'm not sure how to react to that. It is true. Scanners are a trip, you know. I mean, find out what's going on in your community if you have the guts for it. Now, if you have never listened to the police, for example, and you begin listening to the police, it's gonna, it's really gonna freak you out. I'm not kidding. You have no idea what's going on around you, and frankly, scanners are not good for everybody because maybe there are some things that you don't need to know, that you shouldn't know. That will just, as I said, freak you out to know the crime going on around you. You'll be suddenly aware and uneasy. So it is a mixed bag. But for those who like reality, it's really a trip. And I too love scanners. But it'd be really rude for me to be listening to a scanner as well as illegal while I'm on the air. On the wildcard line, you're on the air. Hello.
@@ -933,7 +933,7 @@ Well, neither have I.
 Maybe it's a little early. Listen, I, I've got to run. We've got a break coming up here. All of them, and I like Pat, probably, Buchanan best of the bunch. But, but still, I mean, I'm just- and why not? Why am I not excited?
 
 [01:24:46] Art Bell:  
-Hey, hey, hey! Good morning, everybody, and welcome into the program. Friday night, Saturday morning, underway. The news in brief: Bosnia. They had the big meeting in London. President said everybody agreed. Russians said Oh no, we didn't. Nevertheless, we are issuing another threat to the Serbs, and it is a threat that if you attack this last safe zone, Garajda, we're going to bomb the hell out of you. And somehow, in my mind, I told the earlier audiences, I picture some Serb general getting this warning delivered by this little guy in a blue helmet, and putting it in a big stack, slowly, just putting it on top of a big stack in a file area named NATO and UN warnings. So, of course, it's not funny, but I'm I'm sorry. I don't. I guess I don't buy it anymore. Anyway, it is the strongest warning we've issued to date. And they say bombing could begin as early as today because the Allies will gather and authorize what was just agreed on. They say so. The Serbs better not mass around Garashda Boy or we're gonna hit ' em hard. Actually, the Serbs are saying, " Who cares?" One of their representatives was on CNN. I was watching yesterday, saying, " So what? We'll open two fronts: one against the Muslims, the other against the international community."So that's where that stands. We talked. We've talked quite a bit about a story from California. One crime, a gun store down in San Diego. One death, a man beaten to death by two bad guys. I guess one white, one black. A one adult, one juvenile, and one surviving widow, who is suing the parents of both of the families of the perpetrators. And the families say it's going to ruin them. One of the kids has been ordered to pay back to or to pay the widow $250,000, and he was crying on the air that he'll have to be working the rest of his life to do that. I felt especially sorry for him. But there is a bill now on the California governor's desk that would eliminate the need for even a civil suit and make it possible for crime victims or widows or widowers to go after the families of juveniles and others young people who commit crimes, go after them financially, take cars, homes, bank accounts, investments, you know, everything. What do you think? Good idea or bad? There are two arguments, both of them fairly profound. One is that parents are responsible for the actions of their children. They have been the architects of the environment that these children have come up in. The other being that no matter how good an environment you provide, some kids go wrong, no matter what. And so, how can you ruin a family because a kid went wrong? Which argument do you prefer? Affirmative action still very much a hot issue, but as you know, the UC Board of Regents voted to end all affirmative action. Jesse Jackson is incensed, saying America's educational system has been hijacked. Do you think they did the right thing? To me, as I've been saying for days now, affirmative action means what it says, affirmative action, and therefore, to have affirmative action, as the president suggested, well, you just can't have what he suggested. He said, “Look, we want to mend it, not end it.” That ought to be his slogan: “Mend it, not end it.” Well, that's impossible. Affirmative action either is or isn't, and if it is, it means preferences, quotas, racism, one way or the other. So the president said, “Well, we don't want quotas and racism and preferences.” Well, then you don't have affirmative action. So you haven't mended it. You have ended it. So, our president has a unique talent, doesn't he, for saying something about a subject without actually saying anything at all, and yet he says it so well that people clap. They clap. Four hundred and seventy-three days left until the election. Gee, I can't wait. But it's underway so far. Phil Gramm has raised over $16 million, almost seventeen actually. Bob Dole thirteen million, Bill Clinton nine million. And I am not excited about any of the candidates. I am simply not excited, and I don't know why. Pat Buchanan. He was interesting, is interesting, and but still, for some reason, I'm not on any bandwagon. I'm no Governor Wilson. O.J. Simpson's attorneys have privately told the judge, and this was just released, on the transcript of one of the millions of zillions of sidebar conferences, that they expect to wrap up their case in about a week and a half. Now, Johnnie Cochran told the judge that I'm telling you that I'm going to finish in a week and a half, according to L.A. TV station, KCAL. Simpson's lawyers have hired a woman defense attorney, to play the part of prosecutor Marcia Clark, and put the defendant through a mock cross examination. So apparently O.J. sat there. Somehow they found a woman, the equivalent—it's hard to imagine—of Marcia Clark. I can almost visually see the newspaper ad, trying to find a woman to match Marcia Clark: “Needed, one mock defense attorney. Intelligent, fast, bitchy, whiny, annoying, to examine our defendant, cross-examine our defendant, O.J. Simpson.” Well, I've also got another fax saying he didn't do so well, so maybe he won't go on the stand. We'll see. It's hard to imagine the defense could be wrapping up its case in a week and a half if O.J. goes on the stand, 'cause I think Marcia'd give him a good two weeks of cross-exam, at least. So I don't know. Susan Smith: New details about the final hours and days before she drowned her children in the lake. First, it is said she tried to drive off a bridge with her children, but it is said one of the children began to cry, so she started the car again and kept going to the lake. Where it is said she released the emergency brake, then thought better and pulled it back up again, then released it again, then jumped out of the car. So they're trying to argue the motive was suicide, and I think they're appealing to people's sense of compassion somehow or another for her, saying that in the final days she was dispensing sex to her ex-husband, who would still come around for it, her stepfather, her boss, and her boss's son, and that she thought of suicide every day. Now, if you were a juror, would this affect your thinking about her fate and whether you would vote for the death penalty or not? Then we did a segment on bathrooms, and I've, I've, I've really had quite a few faxes. I really had a good fax on this subject. It was on, I forget now, Dateline or 20/20 or one of them. You get them all confused after a while. But the bottom line is, a lot of women have had it, and they say the bathroom situation in this country is not equal, and that women don't have enough bathrooms or enough bathroom time. And yeah, here it is. Listen to this. It sounds, frankly, like a threat, and I think it unabashedly really is. The rumored stories about women who are weary and miserable from standing in long restroom lines at restaurants and events are true. This phenomenon has been occurring for five or six years. We have lots of time at that location to complain about this obvious inequity. Well, last weekend, I desperately braved the stronger sex. I invaded their designated territory and stood guard, enabling at least a few of us to use public facilities and then get back to the event we all had paid for. We are not created equal in this regard, as any time and motion study would reveal. Frankly, I believe too many men think we have a bathroom fixation, and it's becoming something to tease us about. Well, it's true. Women do have a fixation on it. We aren't laughing anymore. So, if any architects are listening, please either change this, or prepare for more invasions from women with a purpose. From SMA listening to KEX in Portland. How would you like to be the guy, or person, excuse me, assigned to do a time and motion study? I'll bet if they did a time and motion study on women going to the bathroom, and believe me, I'm far from any expert on it. But they would find much wasted time. And motion. And time primping and standing in front of mirrors and generally using the time not, not effectively. Now that's a very chauvinistic comment. I realize that. But you brought it up, ma'am, in your fax, so I thought that I would, I would go ahead and say it. I mean, we are different. It's true, men and women are different. But with regard to the basic function, I could see a little bit of difference-not a lot. I think the rest of the time is spent, frankly, in front of the mirror. That's what I think. The prospect of women invading men's rooms across America-pretty disquieting, I should say. So, there you have it. Let's go to the phones. East of the Rockies, you're on the air. Hi.
+Hey, hey, hey! Good morning, everybody, and welcome into the program. Friday night, Saturday morning, underway. The news in brief: Bosnia. They had the big meeting in London. President said everybody agreed. Russians said Oh no, we didn't. Nevertheless, we are issuing another threat to the Serbs, and it is a threat that if you attack this last safe zone, Garajda, we're going to bomb the hell out of you. And somehow, in my mind, I told the earlier audiences, I picture some Serb general getting this warning delivered by this little guy in a blue helmet, and putting it in a big stack, slowly, just putting it on top of a big stack in a file area named NATO and UN warnings. So, of course, it's not funny, but I'm sorry. I don't. I guess I don't buy it anymore. Anyway, it is the strongest warning we've issued to date. And they say bombing could begin as early as today because the Allies will gather and authorize what was just agreed on. They say so. The Serbs better not mass around Garashda Boy or we're gonna hit ' em hard. Actually, the Serbs are saying, " Who cares?" One of their representatives was on CNN. I was watching yesterday, saying, " So what? We'll open two fronts: one against the Muslims, the other against the international community."So that's where that stands. We talked. We've talked quite a bit about a story from California. One crime, a gun store down in San Diego. One death, a man beaten to death by two bad guys. I guess one white, one black. A one adult, one juvenile, and one surviving widow, who is suing the parents of both of the families of the perpetrators. And the families say it's going to ruin them. One of the kids has been ordered to pay back to or to pay the widow $250,000, and he was crying on the air that he'll have to be working the rest of his life to do that. I felt especially sorry for him. But there is a bill now on the California governor's desk that would eliminate the need for even a civil suit and make it possible for crime victims or widows or widowers to go after the families of juveniles and others young people who commit crimes, go after them financially, take cars, homes, bank accounts, investments, you know, everything. What do you think? Good idea or bad? There are two arguments, both of them fairly profound. One is that parents are responsible for the actions of their children. They have been the architects of the environment that these children have come up in. The other being that no matter how good an environment you provide, some kids go wrong, no matter what. And so, how can you ruin a family because a kid went wrong? Which argument do you prefer? Affirmative action still very much a hot issue, but as you know, the UC Board of Regents voted to end all affirmative action. Jesse Jackson is incensed, saying America's educational system has been hijacked. Do you think they did the right thing? To me, as I've been saying for days now, affirmative action means what it says, affirmative action, and therefore, to have affirmative action, as the president suggested, well, you just can't have what he suggested. He said, “Look, we want to mend it, not end it.” That ought to be his slogan: “Mend it, not end it.” Well, that's impossible. Affirmative action either is or isn't, and if it is, it means preferences, quotas, racism, one way or the other. So the president said, “Well, we don't want quotas and racism and preferences.” Well, then you don't have affirmative action. So you haven't mended it. You have ended it. So, our president has a unique talent, doesn't he, for saying something about a subject without actually saying anything at all, and yet he says it so well that people clap. They clap. Four hundred and seventy-three days left until the election. Gee, I can't wait. But it's underway so far. Phil Gramm has raised over $16 million, almost seventeen actually. Bob Dole thirteen million, Bill Clinton nine million. And I am not excited about any of the candidates. I am simply not excited, and I don't know why. Pat Buchanan. He was interesting, is interesting, and but still, for some reason, I'm not on any bandwagon. I'm no Governor Wilson. O.J. Simpson's attorneys have privately told the judge, and this was just released, on the transcript of one of the millions of zillions of sidebar conferences, that they expect to wrap up their case in about a week and a half. Now, Johnnie Cochran told the judge that I'm telling you that I'm going to finish in a week and a half, according to L.A. TV station, KCAL. Simpson's lawyers have hired a woman defense attorney, to play the part of prosecutor Marcia Clark, and put the defendant through a mock cross examination. So apparently O.J. sat there. Somehow they found a woman, the equivalent—it's hard to imagine—of Marcia Clark. I can almost visually see the newspaper ad, trying to find a woman to match Marcia Clark: “Needed, one mock defense attorney. Intelligent, fast, bitchy, whiny, annoying, to examine our defendant, cross-examine our defendant, O.J. Simpson.” Well, I've also got another fax saying he didn't do so well, so maybe he won't go on the stand. We'll see. It's hard to imagine the defense could be wrapping up its case in a week and a half if O.J. goes on the stand, 'cause I think Marcia'd give him a good two weeks of cross-exam, at least. So I don't know. Susan Smith: New details about the final hours and days before she drowned her children in the lake. First, it is said she tried to drive off a bridge with her children, but it is said one of the children began to cry, so she started the car again and kept going to the lake. Where it is said she released the emergency brake, then thought better and pulled it back up again, then released it again, then jumped out of the car. So they're trying to argue the motive was suicide, and I think they're appealing to people's sense of compassion somehow or another for her, saying that in the final days she was dispensing sex to her ex-husband, who would still come around for it, her stepfather, her boss, and her boss's son, and that she thought of suicide every day. Now, if you were a juror, would this affect your thinking about her fate and whether you would vote for the death penalty or not? Then we did a segment on bathrooms, and I've really had quite a few faxes. I really had a good fax on this subject. It was on, I forget now, Dateline or 20/20 or one of them. You get them all confused after a while. But the bottom line is, a lot of women have had it, and they say the bathroom situation in this country is not equal, and that women don't have enough bathrooms or enough bathroom time. And yeah, here it is. Listen to this. It sounds, frankly, like a threat, and I think it unabashedly really is. The rumored stories about women who are weary and miserable from standing in long restroom lines at restaurants and events are true. This phenomenon has been occurring for five or six years. We have lots of time at that location to complain about this obvious inequity. Well, last weekend, I desperately braved the stronger sex. I invaded their designated territory and stood guard, enabling at least a few of us to use public facilities and then get back to the event we all had paid for. We are not created equal in this regard, as any time and motion study would reveal. Frankly, I believe too many men think we have a bathroom fixation, and it's becoming something to tease us about. Well, it's true. Women do have a fixation on it. We aren't laughing anymore. So, if any architects are listening, please either change this, or prepare for more invasions from women with a purpose. From SMA listening to KEX in Portland. How would you like to be the guy, or person, excuse me, assigned to do a time and motion study? I'll bet if they did a time and motion study on women going to the bathroom, and believe me, I'm far from any expert on it. But they would find much wasted time. And motion. And time primping and standing in front of mirrors and generally using the time not, not effectively. Now that's a very chauvinistic comment. I realize that. But you brought it up, ma'am, in your fax, so I thought that I would, I would go ahead and say it. I mean, we are different. It's true, men and women are different. But with regard to the basic function, I could see a little bit of difference-not a lot. I think the rest of the time is spent, frankly, in front of the mirror. That's what I think. The prospect of women invading men's rooms across America-pretty disquieting, I should say. So, there you have it. Let's go to the phones. East of the Rockies, you're on the air. Hi.
 
 [01:36:46] Caller 16:  
 Good morning, Art.
@@ -978,7 +978,7 @@ Yeah.
 So anyway, what else do you have?
 
 [01:38:35] Caller 16:  
-Okay, Art. The next thing I'm-I'm a real enthusiast of geography, and always have been. And where I am, at the telephones, I'd like to reach and get a geography book of the states and so forth. I've always been like that.
+Okay, Art. The next thing I'm a real enthusiast of geography, and always have been. And where I am, at the telephones, I'd like to reach and get a geography book of the states and so forth. I've always been like that.
 
 [01:38:51] Art Bell:  
 Yeah.
@@ -1015,7 +1015,7 @@ Yes, Scott.
 Just calling to let you know that about two days ago I uploaded some new Roswell pictures to you, and included in those pictures are two extreme close-ups of the face. And
 
 [01:44:33] Art Bell:  
-I saw. Yeah, I saw. I've already seen them, but the problem with them is that they're distorted too much. The the process of getting close distorts it, almost giving it a fisheye-like appearance.
+I saw. Yeah, I saw. I've already seen them, but the problem with them is that they're distorted too much. The process of getting close distorts it, almost giving it a fisheye-like appearance.
 
 [01:44:49] Caller 17 (Scott):  
 Well, some of them are that way because
@@ -1024,7 +1024,7 @@ Well, some of them are that way because
 That is that is not representative of the original photograph. So
 
 [01:44:54] Caller 17 (Scott):  
-Well, well, not all those are from the original photograph. For example, there's the the close-up of the leg.
+Well, well, not all those are from the original photograph. For example, there's the close-up of the leg.
 
 [01:45:00] Art Bell:  
 That I thought was very good.
@@ -1042,7 +1042,7 @@ Right. Well, well, those photos are are being analyzed by MUFON people right now
 Yeah.
 
 [01:45:26] Caller 17 (Scott):  
-But the I thought that the close-up of the the upper torso where they're cutting into the neck and upper chest cavity was very good. And I was wondering if you're going to include those in your newsletter as well.
+But the I thought that the close-up of the upper torso where they're cutting into the neck and upper chest cavity was very good. And I was wondering if you're going to include those in your newsletter as well.
 
 [01:45:40] Art Bell:  
 No, I don't think so. We're going to include the original five, and if you listen to the interview with Ray Santini, excuse me, Santilli, we have permission only to publish the five, and so that's exactly what we're going to do.
@@ -1184,7 +1184,7 @@ Just a comment about Mr. Clinton. I don't have the audio clips from the 6 o'cloc
 I recall something. I don't know if that was the exact context.
 
 [01:57:11] Caller 19 (Bob):  
-It was very, very, very close to what I just described. Something like that. And of course, now he is on the television the last several days, haranguing against the good old boys in this FBI weekend, you know, scandal kind of thing. Criticizing the federal, well, whoever they were, criticizing the the federal officials.
+It was very, very, very close to what I just described. Something like that. And of course, now he is on the television the last several days, haranguing against the good old boys in this FBI weekend, you know, scandal kind of thing. Criticizing the federal, well, whoever they were, criticizing the federal officials.
 
 [01:57:29] Art Bell:  
 Well, actually, I thought the criticism was rather muted because he said that anybody behaving that way should go find another job. I mean, that was the most the biggest sort of downside to that sort of behavior that he seemed to-
@@ -1425,7 +1425,7 @@ That's right.
 Nightline, perfect example. Every week, three at least three out of the five of their shows are very topical, right to whatever the issue is this week. Not one story this week, any night, was something topical. And here you had Waco, Whitewater, the good old boys conventions, Bosnia. Not one issue was dealt with that it was a major issue this week.
 
 [02:06:55] Art Bell:  
-So they're they're they're presenting something like some old jazz musician or something.
+So they're presenting something like some old jazz musician or something.
 
 [02:07:00] Caller 21 (Jerry):  
 Exactly right, which is rather curious, I thought. And then quickly, specifically into the into the hearings themselves.
@@ -1452,7 +1452,7 @@ Art Bell is taking calls on the wildcard line at 702-727-1295, 702-727-1295. Fir
 Now here again, Art Bell.
 
 [02:08:27] Art Bell:  
-Dear Art, the cheap and simple solution to the bathroom problem: remove all of the mirrors. J. K. in Oregon. Well, that's not a bed. I'll tell you what we could do. You could sure make a study, couldn't you? You could have two ladies' rooms, and in one of them you could remove all of the mirrors, and in the other you could leave them in, and then you could see over a period of time, just like with the little highway counters, how fast they go in and how fast they come out. Maybe we could prove something there. I am suspicious, and I think that our our friend of the facts here a little while ago had it right, of women who go in pairs to the bathroom. Does any woman, any woman out there, wish to try to explain that to all the men out here? Probably not.
+Dear Art, the cheap and simple solution to the bathroom problem: remove all of the mirrors. J. K. in Oregon. Well, that's not a bed. I'll tell you what we could do. You could sure make a study, couldn't you? You could have two ladies' rooms, and in one of them you could remove all of the mirrors, and in the other you could leave them in, and then you could see over a period of time, just like with the little highway counters, how fast they go in and how fast they come out. Maybe we could prove something there. I am suspicious, and I think that our friend of the facts here a little while ago had it right, of women who go in pairs to the bathroom. Does any woman, any woman out there, wish to try to explain that to all the men out here? Probably not.
 
 From Bryn Marie in San Francisco, same subject: bathrooms. I don't suppose you've thought of this, or maybe you have. But it's not as easy for women to perform number one as it is for a man. We have a lot of clothing to undo generally if we're out for an evening function. There's pantyhose involved and so forth. Yeah, I know all that. The reason it takes longer for a woman to perform the same bodily function as a man is we have to get undressed. Believe me, primping has nothing to do with it. Honest. I've had the occasion to be in bathrooms labeled for either or neither gender, and men primp too. Oh yeah. Hardly, Bryn. If I could get away with unzipping one zipper to answer nature's call, I certainly would. Signed, Bryn.
 
@@ -1630,7 +1630,7 @@ No, it's coming along fine.
 What kind of cover you going to have?
 
 [02:16:06] Art Bell:  
-It is being specifically designed for the book by a man, a commercial artist who did live in Tennessee and now lives in Las Vegas. And he sent me a a portrait character as a present. And the publishers who are publishing my book came to visit me about a month ago or more, and they saw this and they said, "My God, what a wonderful book cover!"
+It is being specifically designed for the book by a man, a commercial artist who did live in Tennessee and now lives in Las Vegas. And he sent me a portrait character as a present. And the publishers who are publishing my book came to visit me about a month ago or more, and they saw this and they said, "My God, what a wonderful book cover!"
 
 [02:16:33] Caller 24 (Jim):  
 Yeah, listen, I had a kind of kind of an idea, like maybe you might be interested in putting on the cover. What about you and your wife and your cats?
@@ -1700,7 +1700,7 @@ Tom, quick. Okay, we got the radio off.
 All good. Where are you?
 
 [02:18:26] Caller 25:  
-We're, we're up in Washington.
+We're up in Washington.
 
 [02:18:28] Art Bell:  
 Way up in Washington.
@@ -1792,7 +1792,7 @@ Yes, it was spectacular, quite enjoyable. I hope my phone isn't too bad.
 Phone sounds good.
 
 [02:21:16] Caller 26:  
-Oh, good. It's, it's a portable. A couple comments on the Waco thing, discussions, and my observations are that there's such a polarization, and it annoys me and concerns me, and it's so obvious. I don't. You'll never see this on the evening news, obviously, but it's incredible that they can get anything done on either side, with the bickering and such. But I think some good things will come out of it.
+Oh, good. It's a portable. A couple comments on the Waco thing, discussions, and my observations are that there's such a polarization, and it annoys me and concerns me, and it's so obvious. I don't. You'll never see this on the evening news, obviously, but it's incredible that they can get anything done on either side, with the bickering and such. But I think some good things will come out of it.
 
 And there is a flag in that room, and maybe you can help me with this. That American flag has a gold or yellow fringe around it, and I don't understand that.
 
@@ -1888,7 +1888,7 @@ Yeah, but here's the thing.
 What the president said is impossible.
 
 [02:26:11] Caller 27 (Doctor Democrat):  
-There's there's other elements of concern besides quotas and what have you.
+There's other elements of concern besides quotas and what have you.
 
 [02:26:17] Art Bell:  
 Yeah.
@@ -1915,7 +1915,7 @@ You mean like? You mean like? You mean like no preference, no peace?
 Well, some people feel that way,
 
 [02:26:44] Art Bell:  
-But not most people. That's that's really what you're saying.
+But not most people. That's really what you're saying.
 
 [02:26:47] Caller 27 (Doctor Democrat):  
 No, the fact of the matter is, and they did another poll, you know, between Clinton and Dole, and they asked who could handle affirmative action better. 44% said Clinton, only 36% Dole. So I don't think Dole would consider-
@@ -2040,7 +2040,7 @@ Now, how do you figure that's well?
 Well, see, guys just shake it off, and they're on their way.
 
 [02:31:00] Art Bell:  
-Well, yeah, well, all right. I mean, all right. That's, that's maybe a little something. Yeah, they are annoying. Sometimes you can't find the end. There is no end there. It just keeps turning.
+Well, yeah, well, all right. I mean, all right. That's maybe a little something. Yeah, they are annoying. Sometimes you can't find the end. There is no end there. It just keeps turning.
 
 [02:31:11] Caller 29:  
 Right, or sometimes there's none, and you have to get some from your neighbor, passed under the stall. So that's one idea.
@@ -2351,7 +2351,7 @@ Hey, Art Limbell, why when you thought that both kids in the pipe beating were b
 
 Normally, it has become my practice not to read things that people dare me to read over the air, but I read this because this guy's all wet. You missed the whole point, or you didn't hear it.
 
-The point wasn't what color the kids were who did the beating. The point was, and the controversy was, and the time I spent unwinding it was whether the kids, the kids of any race, it didn't matter whether the victim ought to be able to sue the parents of those children, black, white, or purple. That was the story. As a matter of fact, the only one they they didn't show the white kid; they showed only the black kid, the one who said, "Well, I could have stopped it if I'd wanted to, but I didn't." That's the only one they showed, and I had it in another fax that they were both black. It doesn't matter if they'd both been white; it wouldn't matter. Criminals are criminals are criminals. That's what I guess the truth is, and there there is a fact, and there is a a statistic that clearly shows there is more black crime per capita than white. But that's a totally different argument, and that's also not racist. It's just a fact.
+The point wasn't what color the kids were who did the beating. The point was, and the controversy was, and the time I spent unwinding it was whether the kids, the kids of any race, it didn't matter whether the victim ought to be able to sue the parents of those children, black, white, or purple. That was the story. As a matter of fact, the only one they they didn't show the white kid; they showed only the black kid, the one who said, "Well, I could have stopped it if I'd wanted to, but I didn't." That's the only one they showed, and I had it in another fax that they were both black. It doesn't matter if they'd both been white; it wouldn't matter. Criminals are criminals are criminals. That's what I guess the truth is, and there there is a fact, and there is a statistic that clearly shows there is more black crime per capita than white. But that's a totally different argument, and that's also not racist. It's just a fact.
 
 Again, though, in this particular story, the controversy was with regard to whether or not the survivor of the victim of the kids ought to be able to sue the parents of the kids. And in California, they're prepping to be able to allow that as a matter of fact, automatic thing.
 
@@ -2586,7 +2586,7 @@ I don't know. I couldn't tell you either. Other than to call the town in questio
 
 But I do know this: In modern America, it is said it is now more likely. At one time, if you were going to be murdered, the great likelihood was that the murderer would be somebody that you know. It would be a passion murder. It would be somebody in your family, one of your so-called friends, somebody you know.
 
-In modern America, not only is your likelihood of being murdered greater, but there is a much greater likelihood that it will be somebody you don't know, a complete stranger, for possibly no apparent reason at all, other than you were in the wrong place at the wrong time, and somebody who just didn't give a damn about life took your life. That is the the more likely of the eventualities in modern America. So there is a lot of that kind of thing going on. Absolutely random shootings, and it's Saturday morning. So here's Maria from the High Desert to you.
+In modern America, not only is your likelihood of being murdered greater, but there is a much greater likelihood that it will be somebody you don't know, a complete stranger, for possibly no apparent reason at all, other than you were in the wrong place at the wrong time, and somebody who just didn't give a damn about life took your life. That is the more likely of the eventualities in modern America. So there is a lot of that kind of thing going on. Absolutely random shootings, and it's Saturday morning. So here's Maria from the High Desert to you.
 
 [03:02:48] Art Bell:  
 Good morning, everybody. Good to be here. And what you're hearing here is Cusco, of course. I'm so in love with this particular record. It's about my new favorite, I would guess.
@@ -2973,7 +2973,7 @@ So do I.
 Do all their well?
 
 [03:14:24] Art Bell:  
-I don't know. I don't know if it's sex, you know, but maybe it is. It may be. We have no way of knowing, but yeah, they go there to talk. I'm, I'm sure of it.
+I don't know. I don't know if it's sex, you know, but maybe it is. It may be. We have no way of knowing, but yeah, they go there to talk. I'm sure of it.
 
 [03:14:33] Caller 42 (Derek):  
 You know, a nice thing happened to me today. Before we- before I forget to, to mention it, I was sitting here opening my mail that I hadn't gotten a while, and guess what I found?
@@ -2988,7 +2988,7 @@ A refund check for my Tropez 900DL telephone for 10 bucks.
 Oh, listen. There's nobody like the C. Crane Company.
 
 [03:14:51] Caller 42 (Derek):  
-Oh, they're, they're the best.
+Oh, they're the best.
 
 [03:14:53] Art Bell:  
 Yes, they are.
@@ -3003,7 +3003,7 @@ Thanks, my friend.
 Bye bye now.
 
 [03:15:04] Art Bell:  
-Take care. Yeah, they're really a good company. They're a very, very honorable company. And the thing about C. Crane is that they're, they're in business more because they love the business. And that's why you get such good service. You know, they started that whole trip, so they- the whole idea was to find the best product, no matter who it was, and sell it.
+Take care. Yeah, they're really a good company. They're a very, very honorable company. And the thing about C. Crane is that they're in business more because they love the business. And that's why you get such good service. You know, they started that whole trip, so they- the whole idea was to find the best product, no matter who it was, and sell it.
 
 And so for that reason, they don't form relationships with companies. They don't become, quote, "distributors" and where you have to carry products and that kind of stuff because then you got to carry junk. You want to be able to go out and find and test and sell the best, and you have to remain independent in order to do that.
 
@@ -3052,7 +3052,7 @@ And then I ended up getting an inverted V multi-band shortwave antenna because I
 I would say it is.
 
 [03:16:46] Caller 43 (Pat):  
-And I'm- either I connected the connector to the coaxial improperly, or I find that the, the antenna, the whip antenna, is actually doing a better job.
+And I'm- either I connected the connector to the coaxial improperly, or I find that the antenna, the whip antenna, is actually doing a better job.
 
 [03:16:58] Art Bell:  
 No, no, no, no, no. That would not be true. So you have done something wrong. Now there is a switch on the side of the Satellit 700 that switches between internal and external antenna. Do you know that?
@@ -3091,7 +3091,7 @@ All right, well yeah, well, there you go. So you've got the shield shorting to t
 I tried to separate the two as best I could, but I-
 
 [03:17:47] Art Bell:  
-Yeah, but all it takes is one tiny little strand from the, the coax braid or whatever. What are you using as a feed line? In other words, what, what kind of cables coming in?
+Yeah, but all it takes is one tiny little strand from the coax braid or whatever. What are you using as a feed line? In other words, what, what kind of cables coming in?
 
 [03:18:00] Caller 43 (Pat):  
 52-ohm RF cable.

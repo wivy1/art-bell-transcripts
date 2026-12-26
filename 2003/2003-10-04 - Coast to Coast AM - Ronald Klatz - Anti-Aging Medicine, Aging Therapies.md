@@ -668,7 +668,7 @@ And would I try it? You bet.
 Well, I would presume that you might be in a position to do so if you really wish to. I don't know what your relationship with him is, but that's pretty interesting. How many people do you know? How big the test is?
 
 [01:10:30] Ronald Klatz:  
-Oh well, these are these are pretty small trials. He's he's got you know you know just a couple dozen in in several different trials. But his his data is very interesting. But I mention this to point out that this is how anti-aging drugs are coming into the fore. It's not some guy in the basement working on a black box molecule out of nothing that's never been tested in animals or humans. We're really a conservative lot, but when we find something that works, believe me, we're going to try it, especially if the safety is there.
+Oh well, these are these are pretty small trials. He's he's got you know you know just a couple dozen in in several different trials. But his data is very interesting. But I mention this to point out that this is how anti-aging drugs are coming into the fore. It's not some guy in the basement working on a black box molecule out of nothing that's never been tested in animals or humans. We're really a conservative lot, but when we find something that works, believe me, we're going to try it, especially if the safety is there.
 
 [01:11:02] Art Bell:  
 Well, what are the what are the possibilities? Could a magic bullet be discovered at some point? Could there be that moment of epiphany for some scientist out there? And
@@ -1136,7 +1136,7 @@ Oh my, is right. Well, there's already, you know, if you if you want to have som
 It figures. Let me wait back way up for a question. A lot of people wonder about this, and I'm one of them. Presumably, the good life, the good diet, exercise, all the right things will really get you there. I mean, that's what we're told all our lives by our moms onward. Well, a lot of us wonder about these people who eat nuts and fruit and vegans, and you know, a lot of them just up and drop dead.
 
 [01:41:18] Ronald Klatz:  
-Yes, they do. There, there is that. And the good life, will the clean life? Let's say that. You know, it depends on whether you're a steak lover or not. Whether it's a good life, but the you know the clean a clean life, you know, and and probably manifested best by the Seventh Day Adventists.
+Yes, they do. There, there is that. And the good life, will the clean life? Let's say that. You know, it depends on whether you're a steak lover or not. Whether it's a good life, but the you know the clean a clean life, you know, and probably manifested best by the Seventh Day Adventists.
 
 [01:41:35] Art Bell:  
 They're they're vegetarian mostly, and they do lead lead a very clean life. They have a longer life expectancy to show for it as well.
@@ -1285,7 +1285,7 @@ Yeah, definitely, I'd go for that right now. And it's not even if I knew that th
 Well, that's a good honest answer. I appreciate it, and I can understand then why you would be working as hard as you are working.
 
 [01:52:32] Ronald Klatz:  
-Well, we you know we live in fantastic times, Art. This is great stuff. I mean, if nine eleven hadn't happened, I mean, you know, and the economy was booming along, there would be all this support for all these biotechnologies that you know the entire biomedical revolution is focused almost 100% on anti-aging. Everything that's going on in the laboratories right now in biomedical revolution, whether it be human genomics or protein, you know, the Big Blue Project where they have these supercomputers to figure out how proteins are bending and and work within the body, whether it be brain implants or stem cells or cloning technology or new drugs. Almost 100% of this will yield results for anti-aging purposes.
+Well, we you know we live in fantastic times, Art. This is great stuff. I mean, if nine eleven hadn't happened, I mean, you know, and the economy was booming along, there would be all this support for all these biotechnologies that you know the entire biomedical revolution is focused almost 100% on anti-aging. Everything that's going on in the laboratories right now in biomedical revolution, whether it be human genomics or protein, you know, the Big Blue Project where they have these supercomputers to figure out how proteins are bending and work within the body, whether it be brain implants or stem cells or cloning technology or new drugs. Almost 100% of this will yield results for anti-aging purposes.
 
 [01:53:16] Art Bell:  
 Can you explain to us, Doctor, the advantage, the research advantages, and what we can expect from stem cell, or hope for from stem cell research?
@@ -2058,7 +2058,7 @@ That's a long time, but you know, maybe you know, I'm thinking that 70 years jus
 Right?
 
 [02:33:56] Ronald Klatz:  
-And you know, heck, I've given up. You know, I didn't have much of a youth. I studied hard. I had to put myself through school. I, you know, it's been a rough life for me. I'm not asking for anyone to feel sorry for me, but you know, I'd like to get some of those those years back. So you know, if I could have another 30 years of youth before I hit my middle age or my senior years, I'd be very happy with that. You know, and that's really what anti-aging medicine is about. And let's forget about any longer years. Let's just talk about quality of life. You know, when I was growing up, and you know, I lived on the East Coast. You know, people were old in their fifties. When I was, you know, during the Vietnam War, remember the slogan "Don't trust anyone over thirty."
+And you know, heck, I've given up. You know, I didn't have much of a youth. I studied hard. I had to put myself through school. I, you know, it's been a rough life for me. I'm not asking for anyone to feel sorry for me, but you know, I'd like to get some of those years back. So you know, if I could have another 30 years of youth before I hit my middle age or my senior years, I'd be very happy with that. You know, and that's really what anti-aging medicine is about. And let's forget about any longer years. Let's just talk about quality of life. You know, when I was growing up, and you know, I lived on the East Coast. You know, people were old in their fifties. When I was, you know, during the Vietnam War, remember the slogan "Don't trust anyone over thirty."
 
 [02:34:35] Art Bell:  
 Yeah, that's right.

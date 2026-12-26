@@ -382,7 +382,7 @@ My prediction is in the last quarter of the year, George Bush, in an effort to i
 That's interesting, but see embassies have to be ambassadors to something.
 
 [00:32:28] Caller 9 (Tommy):  
-Well, it'll be the place where alien life can come without having their little flying saucers confiscated, their their bodies bisected, or just tearing the daylights out of everybody on Earth.
+Well, it'll be the place where alien life can come without having their little flying saucers confiscated, their bodies bisected, or just tearing the daylights out of everybody on Earth.
 
 [00:32:43] Art Bell:  
 All right, so in other words, they are ambassadors to life that would be approaching Earth.
@@ -1176,7 +1176,7 @@ Huh. Great. Well, you just had to add that, didn't you? All right. Look, your pr
 Okay. Thanks. Happy New Year.
 
 [01:26:15] Art Bell:  
-Happy New Year to you. What I will hope, because I realize and have realized for a long time that global warming is inevitable. I've seen the process underway, as you all well know. And I guess I have to hope that whatever effect it has produces more rainfall in the desert. Now that certainly is a distinct possibility, because as I mentioned, if the temperatures here, you know, went up significantly, it would become unlivable. If for a couple of weeks during the summer we can get temperatures that approach one hundred and sixteen degrees or so, and that's kind of on on the edge of, you know, what people can stand and live with. And of course we live with it with air conditioning, but if you were to push that up another 10 degrees, you're really talking about an uninhabitable place. So this is one of those places that's kind of on the edge. Some shorelines are going to experience erosion because of rising sea levels. Other areas will experience temperature differentials, and we're in just one of those you know edgy kind of areas where we couldn't stand very much. Let's go to let's see east of the Rockies, I guess, and John in the Bronx, New York.
+Happy New Year to you. What I will hope, because I realize and have realized for a long time that global warming is inevitable. I've seen the process underway, as you all well know. And I guess I have to hope that whatever effect it has produces more rainfall in the desert. Now that certainly is a distinct possibility, because as I mentioned, if the temperatures here, you know, went up significantly, it would become unlivable. If for a couple of weeks during the summer we can get temperatures that approach one hundred and sixteen degrees or so, and that's kind of on the edge of, you know, what people can stand and live with. And of course we live with it with air conditioning, but if you were to push that up another 10 degrees, you're really talking about an uninhabitable place. So this is one of those places that's kind of on the edge. Some shorelines are going to experience erosion because of rising sea levels. Other areas will experience temperature differentials, and we're in just one of those you know edgy kind of areas where we couldn't stand very much. Let's go to let's see east of the Rockies, I guess, and John in the Bronx, New York.
 
 [01:27:36] Caller 30 (John):  
 Hi, Airyn. Welcome to the United States, and Art, welcome back home.
@@ -1419,7 +1419,7 @@ Yeah, Bud. Bud's the name.
 I believe. Yeah, that was a ding, Bud from Michigan. Extremely rough year for U.S. automakers. More layoffs. All right.
 
 [01:39:23] Caller 35 (Bud):  
-Yeah, yeah, I'm. I'm predicting they're going to take another hit, man. I mean these these cars, they're pumping them out every day, and there ain't nobody out there to buy all these cars, and they're just it's getting worse. And Toyota's, you know, really hurt in America because they're building a real good car, and American, you know, they're they just don't they don't take pride in their stuff no more.
+Yeah, yeah, I'm. I'm predicting they're going to take another hit, man. I mean these cars, they're pumping them out every day, and there ain't nobody out there to buy all these cars, and they're just it's getting worse. And Toyota's, you know, really hurt in America because they're building a real good car, and American, you know, they're they just don't they don't take pride in their stuff no more.
 
 [01:39:43] Art Bell:  
 Well, you know, I saw a recent news story indicating that the American automobile industry was supposed to make a comeback this year. So, but you could be right.
@@ -2451,7 +2451,7 @@ Do you feel like it would be a terrorist action? In other words, it's not anothe
 I don't feel that it is a terrorist action. I think it's a country.
 
 [02:34:17] Art Bell:  
-That would seem to be insane, because if if we determined that a nation state launched a chemical attack on on a U.S. city, we would, without question, I think, retaliate with nuclear weapons, and we have so many that we would turn whoever it is into dust.
+That would seem to be insane, because if if we determined that a nation state launched a chemical attack on a U.S. city, we would, without question, I think, retaliate with nuclear weapons, and we have so many that we would turn whoever it is into dust.
 
 [02:34:36] Caller 57 (Rusty):  
 A huge parking lot.

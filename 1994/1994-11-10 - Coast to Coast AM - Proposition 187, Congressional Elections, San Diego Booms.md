@@ -8,9 +8,9 @@ From the High Desert and the Great American Southwest. I bid you all good evenin
 
 We were going to have a guest this evening, but I think I got the date wrong. I called the hotel in in Las Vegas where my guest was supposed to be, and my guest is not even due to check in for a couple of days, so I think my guest is on next week, and it's going to be an interesting appearance. It's on a virtual reality, perhaps even the darker aspect of virtual reality. My guest is going to be next week, I guess, from Penthouse magazine, and they're doing a really strange thing with virtual reality and computers, and so that'll be next week, next Thursday, I guess, not this Thursday.
 
-Now, tomorrow night we are going to have a guest. Tomorrow night is going to be a fascinating night. If you have been one of those people curious about the new diseases, you're going to not want to miss Lindsey Williams. Lindsey will be here talking about all the bad stuff - stuff you heard about on 48 Hours, 60 Minutes from the CDC, strep A - you know, the bug that eats your face. New diseases that may pop up, like the one that killed so many so quickly in Africa, AIDS, other diseases, new diseases that we don't even know about - that no doubt are coming. So that'll be tomorrow evening at this time, and I guess we'll have our our guest from Penthouse next week. You guys know me-I'm liable to do anything.
+Now, tomorrow night we are going to have a guest. Tomorrow night is going to be a fascinating night. If you have been one of those people curious about the new diseases, you're going to not want to miss Lindsey Williams. Lindsey will be here talking about all the bad stuff - stuff you heard about on 48 Hours, 60 Minutes from the CDC, strep A - you know, the bug that eats your face. New diseases that may pop up, like the one that killed so many so quickly in Africa, AIDS, other diseases, new diseases that we don't even know about - that no doubt are coming. So that'll be tomorrow evening at this time, and I guess we'll have our guest from Penthouse next week. You guys know me-I'm liable to do anything.
 
-All right, this is, since we do have a guest tomorrow night. This is going to be kind of more like a Friday night, Saturday, and there are a lot of people off, as a matter of fact, on on Friday anyway, aren't there? So, so maybe it is more, even more than I think, very much like Friday night, Saturday morning. Anyway, good to have you.
+All right, this is, since we do have a guest tomorrow night. This is going to be kind of more like a Friday night, Saturday, and there are a lot of people off, as a matter of fact, on Friday anyway, aren't there? So, so maybe it is more, even more than I think, very much like Friday night, Saturday morning. Anyway, good to have you.
 
 We're getting new affiliates. We've got a new affiliate coming Monday in Liberal, Kansas. As a matter of fact, if I can find it, I really ought to talk to you about that right now. What happened is my little clipboard fell down before the program, and I had to pick it up. Here it is: KSCB in Liberal, Kansas, and we're going to be welcoming them aboard on the fourteenth of October, October fourteenth, and I think that's. Let's see if today is the tenth. Yeah, that'll be just early next week. Also, another one, WJTN AM in Jamestown, New York, will be joining us, and we've got yet another New York affiliate on the way. I think I'll have the call letters in the next day or so, and so the network continues to build at a rapid, very rapid clip.
 
@@ -22,7 +22,7 @@ Now, let's look at what's going on. It's in the courts right now, as you know. A
 
 Now, in California, I don't think there is any question about the damage. The Urban Institute estimates that in seven key Western states here in the Southwest, mostly, get this now, the cost of educating 641,000 children here illegally is $3.1 billion. $3.1 billion. Incarcerating 21,000 illegal immigrants, which is the number we've gotten in the pokey, will, will cost 400, or is costing $471 million for a great grand total of $3,571 million. California's share of that, according to the Urban Institute, is $1,668 million. That's what, that's what California has to pay.
 
-Now, in my opinion, and without question, crowded classrooms, overburdened facilities, budgets in meltdown absolutely constitute real and documentable damage. Therefore, it is my firm view that 187 should be and will be tested in the courts. Do not despair of the the injunction, the temporary restraining order against 187. We should want it to be tested, ladies and gentlemen, because you see, ultimately, it is not the job of these states to enforce immigration rules and regulation in law. It is the job of the federal government. And in effect, as this winds its way up to the U.S. Supreme Court, it's my view that it will be held to be constitutional. That it will be held that the equal protection clause does not apply. Absolutely, does not apply, and that it is damaging severely, even California's budget, California's educational system, and I believe that it's going to be held to be fully and absolutely constitutional.
+Now, in my opinion, and without question, crowded classrooms, overburdened facilities, budgets in meltdown absolutely constitute real and documentable damage. Therefore, it is my firm view that 187 should be and will be tested in the courts. Do not despair of the injunction, the temporary restraining order against 187. We should want it to be tested, ladies and gentlemen, because you see, ultimately, it is not the job of these states to enforce immigration rules and regulation in law. It is the job of the federal government. And in effect, as this winds its way up to the U.S. Supreme Court, it's my view that it will be held to be constitutional. That it will be held that the equal protection clause does not apply. Absolutely, does not apply, and that it is damaging severely, even California's budget, California's educational system, and I believe that it's going to be held to be fully and absolutely constitutional.
 
 A one Hispanic protester yesterday in Texas worried that all all of this might be coming to Texas, and he was on TV NBC yesterday yelling, quote, "We give millions and millions of dollars to dictators while our Mexican children are going to be kicked out of school." End quote. So, if 187, in your opinion, is constitutional, and in my opinion, 187 is indeed a constitutional. As a matter of fact, it is the job actually of the federal government to do all of this. Then you should not fear or be angry about a court test. It's absolutely inevitable. Only thing is, I think we're going to win. And when I say win, in effect, it's going to order the federal government to damn well start doing their job. So that's my view of things. You may have some comments on 187. I'm sure you do. Everybody seems to.
 
@@ -110,7 +110,7 @@ You're damn right.
 And I think people need to really let Senator Dole know that that we want the new Congress, the new Senate, to vote on this important issue, also to get it out of fast track. So if there are some bad things in there that we can't amend them, and you know, and work on it because there's no hurry on it, we don't have to implement it till July '95.
 
 [00:28:47] Art Bell:  
-You are correct again. The same Time magazine article I read said the reason that Bill Clinton is in such a hurry for GATT is that the real spendable income of the average U.S. citizen was reduced by something in the order of about $200 this last year, and you see it goes to the the reason why I think this president is in so much trouble. They say the economy is okay, but individually, people in the country don't feel okay, and it's because, in fact, they are not okay. They're just, they're barely treading water and maybe losing a little bit of ground, and that's the real truth, and that's the reason that Mr. Clinton wants to hurry GATT on along.
+You are correct again. The same Time magazine article I read said the reason that Bill Clinton is in such a hurry for GATT is that the real spendable income of the average U.S. citizen was reduced by something in the order of about $200 this last year, and you see it goes to the reason why I think this president is in so much trouble. They say the economy is okay, but individually, people in the country don't feel okay, and it's because, in fact, they are not okay. They're just, they're barely treading water and maybe losing a little bit of ground, and that's the real truth, and that's the reason that Mr. Clinton wants to hurry GATT on along.
 
 [00:29:34] Caller 1 (Bryce):  
 Well, I also think that GATT is is promoted by the major multinationals, and there's a lot of big money behind it pushing it.
@@ -184,7 +184,7 @@ Yeah,
 What he'll look at the poll numbers. Forget it. I think he'll drop the Democrats because he wants to make himself -
 
 [00:32:02] Art Bell:  
-Well, he did, look, he did make one, thank you for the call, very snide remark yesterday. He suggested that with the current makeup of Congress, the the idea of term limits, which are mainly forwarded by Republicans, according to the president, beginning to look better and better to him every day.
+Well, he did, look, he did make one, thank you for the call, very snide remark yesterday. He suggested that with the current makeup of Congress, the idea of term limits, which are mainly forwarded by Republicans, according to the president, beginning to look better and better to him every day.
 
 [00:32:51] Art Bell:  
 Toll-free line, you're on the air. Good morning.
@@ -492,7 +492,7 @@ Oh yes. Oh, I can see. All right, John. Thank you. I can see you're going to be 
 It's going to be on new diseases, new and awful diseases. What might be coming? There was a CDC press conference not long ago, and they said, for whatever reason that they believe it, that major new and terrible diseases are coming. Some people charge it is from the over-prescribing of antibiotics and other drugs that these little bugs are now beginning to learn to get around, and certain strains are beginning to come out now. Pretty scary stuff that are resistant to any form of cure that we have. There was a recent thing in India about the plague and how resistant it was. There's all kinds of pretty awful things on the horizon, and we're going to talk about all of that tomorrow morning. And it sounds right down John's alley. So he's going to go into the military and hopes to work with biological agents. Ah, it's the American dream. We'll be back.
 
 [00:44:18] Art Bell:  
-Good morning. Remember that toll-free line at this hour and for the next two hours is restricted for people east of the Rockies. Then it opens for everybody. That number is 1-800-618-8255. All right. We're talking about a number of things this morning. 187, and whether or not you think it is constitutional. If you think it is constitutional, then don't be afraid of a court test. Let it be. It is the federal government's job to enforce our borders and our immigration policies. Let me repeat that. Breathe my lips. It is the federal government's policy of responsibility to enforce our border and our immigration rules and regulations and laws, and if 187 is ruled to be constitutional, that in effect is going to say the federal government is not and must do its job, and that is preferable to Arizona, New Mexico, Utah, Nevada, Washington, Oregon, all of these other states that will be affected having to pass their own laws, no doubt with different application in each state. That's why we have a federal government to enforce policies that have to do with international borders and that kind of thing. So we don't have to have the various states or the several states doing it. And, and as I also said, in Texas, where it was ruled they must educate illegal aliens under the equal protection clause. That was only because the the people who were seeking to have them tossed out did not show harm. In California, there's all kinds of harm to be shown. I believe it is constitutional and will pass and should. And when I say pass, I mean the legal test, which inevitably is going to get.
+Good morning. Remember that toll-free line at this hour and for the next two hours is restricted for people east of the Rockies. Then it opens for everybody. That number is 1-800-618-8255. All right. We're talking about a number of things this morning. 187, and whether or not you think it is constitutional. If you think it is constitutional, then don't be afraid of a court test. Let it be. It is the federal government's job to enforce our borders and our immigration policies. Let me repeat that. Breathe my lips. It is the federal government's policy of responsibility to enforce our border and our immigration rules and regulations and laws, and if 187 is ruled to be constitutional, that in effect is going to say the federal government is not and must do its job, and that is preferable to Arizona, New Mexico, Utah, Nevada, Washington, Oregon, all of these other states that will be affected having to pass their own laws, no doubt with different application in each state. That's why we have a federal government to enforce policies that have to do with international borders and that kind of thing. So we don't have to have the various states or the several states doing it. And, and as I also said, in Texas, where it was ruled they must educate illegal aliens under the equal protection clause. That was only because the people who were seeking to have them tossed out did not show harm. In California, there's all kinds of harm to be shown. I believe it is constitutional and will pass and should. And when I say pass, I mean the legal test, which inevitably is going to get.
 
 On the subject of President Clinton, yesterday I was wondering whether he was going to be conciliatory, or whether the president was going to continue to doggedly pursue his own agenda. Well, there are all kinds of surveys out this morning that show the American people indeed voted on Tuesday as a referendum on the Clinton administration, and President Clinton yesterday came out and showed his true colors. He defended in sort of a long, rambling Fidel Castro-style address, and only in the sense I'm not likening him to Fidel in any way, except the long, rambling kind of defense of his policies that Fidel does. That President Clinton did yesterday. Long, rambling. I don't think we. I think we were on the right track. He said he doesn't see anything wrong with what he was doing. In other words, he didn't get the message. Didn't get the message. So we're talking about that a little bit. Some shakers down in San Diego. Just all kinds of things.
 
@@ -537,7 +537,7 @@ Well, so to speak.
 So to speak.
 
 [00:49:06] Caller 8:  
-Yes. Anyway, I'd like to make a comment here. I think the elections are really a big statement on on responsibility and accountability with our government.
+Yes. Anyway, I'd like to make a comment here. I think the elections are really a big statement on responsibility and accountability with our government.
 
 [00:49:20] Art Bell:  
 Well, somebody called in just before the news with what I thought was a rather provocative question. They said, "Look, this is indeed a was a referendum on the president's job, and the the the grade is a failing grade on the first two years." While we don't have votes of confidence in this country, and the president is entitled to stay in office for two more years, the caller asked, "Should he be asked to resign?"
@@ -1710,7 +1710,7 @@ Why? Yes. I mean, what do we look like, Democrats?
 Well, I don't know. I mean, there are certainly several ideological differences between the two parties.
 
 [01:45:08] Art Bell:  
-Well, I, there sure are, and I think that the the ideological purity of the Republicans is makes it makes the Democrats look silly. I mean, they just thrive on hypocrisy.
+Well, I, there sure are, and I think that the ideological purity of the Republicans is makes it makes the Democrats look silly. I mean, they just thrive on hypocrisy.
 
 [01:45:20] Caller 29 (Bill):  
 Well,
@@ -1885,7 +1885,7 @@ The lady was talking about from Arkansas was talking about that we're able to ca
 Yes.
 
 [01:55:39] Caller 32 (Richard):  
-Huh. Okay, that and there's a report called the Laffey Report. Comes out once a month. He's been on this theme for quite a while. Anyway, the the new bills are all coated with magnetic ink, like the checks are.
+Huh. Okay, that and there's a report called the Laffey Report. Comes out once a month. He's been on this theme for quite a while. Anyway, the new bills are all coated with magnetic ink, like the checks are.
 
 [01:55:59] Art Bell:  
 Really? Have you seen the new bills? I've never been able to talk to anybody who's seen them.
@@ -1905,7 +1905,7 @@ Well, we are having you know a very large problem with forgery of $100 bills. Th
 It's leaked out a couple of times, but in the Bekaa Valley of Lebanon, southern Lebanon, they are, and perhaps in Iran as well, it's thought, knocking out high quality forgeries of $100 bills. So we're going to have to do something.
 
 [01:56:49] Caller 32 (Richard):  
-Yeah, that's that's what he mentions too. But then he he and Ron Paul, Ron Paul is another you know former congressman from Texas who just puts out a a report too, and he's been on that team for a long time. When he was in Congress, he was on the committee that had to do with the banking committee about the money, and there were well plans for new money.
+Yeah, that's that's what he mentions too. But then he he and Ron Paul, Ron Paul is another you know former congressman from Texas who just puts out a report too, and he's been on that team for a long time. When he was in Congress, he was on the committee that had to do with the banking committee about the money, and there were well plans for new money.
 
 [01:57:14] Art Bell:  
 Yes, well there are plans for new money. Thank you.
@@ -1925,7 +1925,7 @@ I think even though the president may wield his veto pen, I think there are prob
 Yeah, well,
 
 [01:58:23] Caller 33 (Dennis):  
-That's right. I mean, in some in some districts, that still it'll still sell. You know, some of the urban districts and so forth about well, they're cutting away all our good federal programs and so on. But I think I think it'll put a I think this past election put a real scare a lot of a lot of Democratic congressmen. The Senate has the majority. I mean, they. the Republicans have majorities in both houses, and I think if it takes a an override, I think, I suspect the Republicans may have the the frightened votes on the Democratic side to do it.
+That's right. I mean, in some in some districts, that still it'll still sell. You know, some of the urban districts and so forth about well, they're cutting away all our good federal programs and so on. But I think I think it'll put a I think this past election put a real scare a lot of a lot of Democratic congressmen. The Senate has the majority. I mean, they. the Republicans have majorities in both houses, and I think if it takes a an override, I think, I suspect the Republicans may have the frightened votes on the Democratic side to do it.
 
 [01:58:58] Art Bell:  
 Well, it could be, but you know, traditionally vetoes very hard to override, and he could make it very difficult. Now, the one thing we do have, of course, are the committee ships. We have the head. We're going to head these committees. For example, your Jesse Helms there is going to head foreign relations, and foreign relations. And I very much doubt that Jesse would be in the category of a friend, a person friendly to the UN, the one world order.
@@ -2462,7 +2462,7 @@ All all of the Roger aliens.
 What are those?
 
 [02:25:29] Caller 42 (Bob):  
-Well, you know the, the people, the followers, and, and the-oh, the people that are kind of backed by Roger Ailes. I just like to call them aliens. Roger aliens.
+Well, you know the people, the followers, and, and the-oh, the people that are kind of backed by Roger Ailes. I just like to call them aliens. Roger aliens.
 
 [02:25:39] Art Bell:  
 I see.
@@ -2576,7 +2576,7 @@ here. Well, it shouldn't have to happen, sir. One eighty-seven will be tested in
 Absolutely, and I think they're in for a very big surprise. I really believe that.
 
 [02:29:20] Art Bell:  
-So do I, sir. Thank you. I agree with you. Well, okay, we're just about down here at the bottom of the hour here. You know, that was obviously that was obviously Democrat, very frustrated, very angry, and I think that's the way it's coming out. They're just going to get angry, and they're going to get facetious and bitter, and we're going to be hearing a lot of that. This election on Tuesday really just knocked the the stuffing right out of a lot of them, and I guess we should be compassionate about that.
+So do I, sir. Thank you. I agree with you. Well, okay, we're just about down here at the bottom of the hour here. You know, that was obviously that was obviously Democrat, very frustrated, very angry, and I think that's the way it's coming out. They're just going to get angry, and they're going to get facetious and bitter, and we're going to be hearing a lot of that. This election on Tuesday really just knocked the stuffing right out of a lot of them, and I guess we should be compassionate about that.
 
 [02:30:56] Art Bell:  
 Well, it absolutely is. If you'd like to send a fax, by the way, you can do so at area code 702-727-8499. Let me give you that again. I don't give it out very frequently. It's my fax number, area code 702-727-8499. On the toll free line, you're on the air. Hi.
@@ -3100,7 +3100,7 @@ All right, Barb. I'll look for it.
 Trade all kinds of trade disputes. Oh, Rush Limbaugh made me smile two nights ago. He said, when Ross Perot leaves and cleans out his desk, Someone needs to remind him to be sure to pick up his stamps.
 
 [02:53:05] Art Bell:  
-Thanks for the call, Barb. Yeah, you know he was involved in the the postal allegations of scandal and all that, which is yet to be unwound. Maybe it will now properly unwind, along with a lot of other investigations.
+Thanks for the call, Barb. Yeah, you know he was involved in the postal allegations of scandal and all that, which is yet to be unwound. Maybe it will now properly unwind, along with a lot of other investigations.
 
 Nobody's calling for a witch hunt, but I'll tell you something. That that investigation of Whitewater was a flat sham. It was an absolute sham. They could only go into what was it, 4 or 5% of the allegations about Whitewater. It was a sham, a Democrat sham, and they controlled it. And now there's going to be a real investigation, and by God, there ought to be. I mean, what can be more suspicious than than than a whitewash? And it was absolutely a whitewash. So I don't know whether it's going to go anywhere, but at least now we'll have a chance to really find out, huh? Thank you, Al D'Amato. Wildcard line, you're on the air.
 
@@ -3693,7 +3693,7 @@ So, but then you went back to those Republicans anyway, didn't you?
 You better believe it.
 
 [03:11:19] Art Bell:  
-All right, thanks, Don. Well, then that sort of makes the argument there. You see, it's not some people will vote on a single issue, but not everybody. And it's just like Gingrich. I'm really ticked off at Gingrich and always will be about the vote on the crime bill. That was a big old sellout. But you know, there's going to be other issues and other fights, and it may well be that I will choose to be on Mister Gingrich's side on on some other issue. I don't have any choice about the matter. I mean, if it's a matter of deep philosophical belief and I'm in agreement, I'm not going to walk away from him and join some Democrat over on the other side. I mean, let's have some common sense here.
+All right, thanks, Don. Well, then that sort of makes the argument there. You see, it's not some people will vote on a single issue, but not everybody. And it's just like Gingrich. I'm really ticked off at Gingrich and always will be about the vote on the crime bill. That was a big old sellout. But you know, there's going to be other issues and other fights, and it may well be that I will choose to be on Mister Gingrich's side on some other issue. I don't have any choice about the matter. I mean, if it's a matter of deep philosophical belief and I'm in agreement, I'm not going to walk away from him and join some Democrat over on the other side. I mean, let's have some common sense here.
 
 On the toll-free line, you're on the air. Hi. No, you're not. On the on the on the wildcard line, you are on the air. Hello.
 
@@ -3759,7 +3759,7 @@ Maybe they think that, José. Thank you. I don't know. I don't know. I don't kno
 
 Now Mexico ought to understand nationalism. God knows they're nationalistic enough themselves. They ought to understand nationalism, and they ought to understand that a people like ourselves have every right to control our borders. And I don't know why they wouldn't understand that. Maybe they're taking it personally and they think that it's racist. Well, it's not. It absolutely is not. It's only common sense. It's nationalism. It's a protection of that which we have, and trying to give it to American citizens, not non-citizens. I mean, this is really, honestly, just common sense.
 
-If our, if the Mexican people were not in our school systems in Southern California, there would be more money to spend on on the American students that are there. There'd be more books. There'd be more classrooms. There'd be more personal attention from the teachers. In other words, there'd be more for American citizens. And to me, the Mexicans ought to understand that.
+If our, if the Mexican people were not in our school systems in Southern California, there would be more money to spend on the American students that are there. There'd be more books. There'd be more classrooms. There'd be more personal attention from the teachers. In other words, there'd be more for American citizens. And to me, the Mexicans ought to understand that.
 
 On the toll-free line, you're on the air. Hi.
 
@@ -3788,7 +3788,7 @@ Well, I'll tell you, they did the same thing about Pete Wilson. They said they'r
 Yes, I know.
 
 [03:15:51] Caller 60:  
-It just-it really ticked me off because somehow or the, the media is becoming a larger and larger factor. And what I'll give you another example.
+It just-it really ticked me off because somehow or the media is becoming a larger and larger factor. And what I'll give you another example.
 
 [03:16:01] Art Bell:  
 Well, no, no, no, no, no, no, no, no, no, sir, no. You see, you don't need to be ticked off because no matter what the media did, it didn't come out that way. So they didn't drive the result, did they?
@@ -3850,7 +3850,7 @@ That is, I think it'll stand up like like you.
 Oh yeah, it'll pass constitutional muster.
 
 [03:17:56] Caller 61 (Trent):  
-Oh, it'll have. There might be a little bit of problems with the, the higher-ups in education, but as far as teachers are concerned, I think teachers back it more than not.
+Oh, it'll have. There might be a little bit of problems with the higher-ups in education, but as far as teachers are concerned, I think teachers back it more than not.
 
 [03:18:06] Art Bell:  
 You know, well, who cares?
@@ -3925,7 +3925,7 @@ To what end?
 Well, because you get the magnetic strips and whatnot.
 
 [03:19:57] Art Bell:  
-Yeah, magnetic strips have got to be passed right in front of the the scanner.
+Yeah, magnetic strips have got to be passed right in front of the scanner.
 
 [03:20:04] Caller 62 (Bob):  
 Well, how would they do it with the with the you know the currency?
@@ -3973,7 +3973,7 @@ But
 Well, surprise, surprise, sir.
 
 [03:21:30] Caller 63:  
-Kind of mixed feelings, you know. I mean, I've heard some names called tonight on, on Tom Foley. You know, he was a hell of a guy. Did a lot for apple growers and Boeing workers and stuff like that. But I guess people forget it just because he gun ban. I I don't know. You know, I'm kind of mixed on a lot of it. You know, we knock a guy out like
+Kind of mixed feelings, you know. I mean, I've heard some names called tonight on Tom Foley. You know, he was a hell of a guy. Did a lot for apple growers and Boeing workers and stuff like that. But I guess people forget it just because he gun ban. I I don't know. You know, I'm kind of mixed on a lot of it. You know, we knock a guy out like
 
 [03:21:47] Art Bell:  
 You know. You know what I think killed Foley? I think he is suing with regard to term limits ticked off a lot of people. I think it made some people angry that, frankly, weren't even in favor of term limits. They just got angry when he turned around and seemingly said, "Hey, screw you guys! We're going to take this thing to court." Term limits, don't be silly. That made a lot of people angry.
@@ -4005,7 +4005,7 @@ Oh, I think so.
 And I mean, yeah, I know, and I think so too. But there's, you know, these things I've mentioned here, and like the guy in Palmer, Alaska, you know, who said we shouldn't have them. You know, the time when these things came up, Republicans didn't want them the first time around.
 
 [03:23:22] Art Bell:  
-Well, the the only thing that the difference, for example, might be the Republicans would be less inclined to extend the period of unemployment and extend it and extend it and extend it the way the Democrats are inclined to do, but taking away unemployment insurance. No.
+Well, the only thing that the difference, for example, might be the Republicans would be less inclined to extend the period of unemployment and extend it and extend it and extend it the way the Democrats are inclined to do, but taking away unemployment insurance. No.
 
 [03:23:41] Caller 63:  
 Well, just okay. I know I got to get you going, but can I ask you one question on that?

@@ -68,7 +68,7 @@ Right, exactly, and it. One one fellow, the publisher of Starlog magazine, Kerry
 But to remake this, to remake something as classic as this, some decision made. I should tell you, I had an unsolicited call last night during an open line session where somebody said I just got back from seeing the Time Machine. So I asked him, "What do you think?" He said, "Oh, totally excellent." He said, "I said, did it? As you know, I haven't seen it yet. Did it? You know, sort of go true to form of the original movie?" He said, "Yes, but with much better special effects." And so he just really gave it a total thumbs up last night.
 
 [00:10:23] Arnold Leibovit:  
-Well, that's wonderful. It was a tough decision, Art. I actually didn't want to remake the movie? In the very beginning, we had talked about. I had talked to Mrs. Pal about this at length. We were. I was very, very aware of the love that the people have for the original movie, and and it really is a classic. Certainly, there's elements today that are flawed when you look at it, but it had a charm and and an innocence in that day, which was quite extraordinary. And Mrs. Pal and I basically said, you know, maybe we shouldn't redo it. She was concerned about revenue that she might lose because she's in her, you know, she was in her 80s at that time. Now she's in her 90s.
+Well, that's wonderful. It was a tough decision, Art. I actually didn't want to remake the movie? In the very beginning, we had talked about. I had talked to Mrs. Pal about this at length. We were. I was very, very aware of the love that the people have for the original movie, and it really is a classic. Certainly, there's elements today that are flawed when you look at it, but it had a charm and an innocence in that day, which was quite extraordinary. And Mrs. Pal and I basically said, you know, maybe we shouldn't redo it. She was concerned about revenue that she might lose because she's in her, you know, she was in her 80s at that time. Now she's in her 90s.
 
 [00:11:09] Art Bell:  
 Not a time to lose your money.
@@ -272,7 +272,7 @@ Well, there's you have designers, model makers, things of that sort, and there w
 There was really serious machining that went into it. I mean, it's amazing.
 
 [00:24:11] Arnold Leibovit:  
-Yeah, I think Matt Sweeney did the machining of it and made it. And I mean, as I said, it's a finely tuned scientific instrument. What it looks like is almost like a telescope. If you buy a telescope or a sextant, it has all the little markings, and you look at it. It's everything is real all over it, and you have the the design and so forth. In fact, they they went to a lot of trouble to research the kinds of accurate scientific equipment that was available during the turn of the century, and they found an abacus that's an actual computer that existed back at the turn of the century. It's just the most amazing thing, and it's right up there on the machine. They incorporated this old, real science into that 1890s machine.
+Yeah, I think Matt Sweeney did the machining of it and made it. And I mean, as I said, it's a finely tuned scientific instrument. What it looks like is almost like a telescope. If you buy a telescope or a sextant, it has all the little markings, and you look at it. It's everything is real all over it, and you have the design and so forth. In fact, they they went to a lot of trouble to research the kinds of accurate scientific equipment that was available during the turn of the century, and they found an abacus that's an actual computer that existed back at the turn of the century. It's just the most amazing thing, and it's right up there on the machine. They incorporated this old, real science into that 1890s machine.
 
 [00:24:57] Art Bell:  
 Oh, that's neat. That's neat, folks. You got to see the photograph again of Arnold sitting in the machine. It's a really good one. The second one is the one you want to click on. Really, it's absolutely excellent. Listen, through all this, and I have no idea what your views, you know, of time travel were prior to doing the movie. But I wonder if the movie provoked deep thought on the subject for you.
@@ -323,7 +323,7 @@ Well, that's a pretty neat theory. I mean, I'm happy with that. I'm okay with th
 Well, you really do think like a filmmaker. A thousand different stories, and you're right. You're absolutely correct. You could have a new universe every week,
 
 [00:30:00] Arnold Leibovit:  
-Right? Exactly, it fits in perfectly. You know, if I could just get those people to archive their their stories and send them to me, you know, maybe they would be fodder for some interesting story film project. There is a movie that I'm working on, which is the next project that I'm doing. It's a sci-fi. You kind of hinted at it. It's a sci-fi romance project that I'm doing. I'm going to direct it, and it has a time travel component to it.
+Right? Exactly, it fits in perfectly. You know, if I could just get those people to archive their stories and send them to me, you know, maybe they would be fodder for some interesting story film project. There is a movie that I'm working on, which is the next project that I'm doing. It's a sci-fi. You kind of hinted at it. It's a sci-fi romance project that I'm doing. I'm going to direct it, and it has a time travel component to it.
 
 [00:30:32] Art Bell:  
 Does it?
@@ -917,10 +917,10 @@ Yep. Oh, yeah.
 Not the heart. The heart is like a little child gently tugging at your sleeve.
 
 [01:13:15] Art Bell:  
-Well, you see, I've always been told that you know the Fs that you mentioned are in the center part of our brain, our reptile center part of the brain, and that the you know the the outer part of the brain, the front part of the brain, the frontal lobe, is engaged in the higher, higher aspects of. But you're telling me some of this is really the heart.
+Well, you see, I've always been told that you know the Fs that you mentioned are in the center part of our brain, our reptile center part of the brain, and that the you know the outer part of the brain, the front part of the brain, the frontal lobe, is engaged in the higher, higher aspects of. But you're telling me some of this is really the heart.
 
 [01:13:40] Paul Pearsall:  
-Not only that, certainly heart and brain are connected. The heart's energy, the heart speaks to the brain. The the old theory in medicine was the brain is in charge of everything, the brain runs everything.
+Not only that, certainly heart and brain are connected. The heart's energy, the heart speaks to the brain. The old theory in medicine was the brain is in charge of everything, the brain runs everything.
 
 [01:13:50] Art Bell:  
 Right.
@@ -1183,7 +1183,7 @@ Finally, doing what you're doing, what I'm doing, open this up for discussion. A
 All right, hold tight, Doctor. We'll be right back. Doctor Paul Pearsall is my guest, and we're talking about people who have received organs. Specifically, we're talking mostly about the heart, and more than just organs have come along. Now you've just got to ask what that means about us, and obviously the answer is a whole lot more than we ever thought. Remarkable stuff.
 
 [01:27:33] Art Bell:  
-My guest is Dr. Paul Pearsall, and I suggest you stay right where you are. Gary in Westland, Michigan says, "Are you know those of us who are old enough to know know the heart thinks this is why we've had so many hit songs that contain the word heart. Go back and listen to the oldies." Well, I don't have to. I listen to them all the time, and you are exactly correct. Well, okay. Once again, Doctor Paul Pearsall, Doctor, just a quick question: Why do we have these? What is the rationale behind the laws that protect the the donor and the recipient, or the recipient from information about the donor? Why do they do that? What's the rationale?
+My guest is Dr. Paul Pearsall, and I suggest you stay right where you are. Gary in Westland, Michigan says, "Are you know those of us who are old enough to know know the heart thinks this is why we've had so many hit songs that contain the word heart. Go back and listen to the oldies." Well, I don't have to. I listen to them all the time, and you are exactly correct. Well, okay. Once again, Doctor Paul Pearsall, Doctor, just a quick question: Why do we have these? What is the rationale behind the laws that protect the donor and the recipient, or the recipient from information about the donor? Why do they do that? What's the rationale?
 
 [01:28:23] Paul Pearsall:  
 Well, I think probably everybody, each state, probably has their own reasons that these laws evolved and they vary. But I think the idea is that that donation may lead to the family that is going to get this heart coming back and asking for something more or more acquaintance and intimacy to the donor family than that donor family may want.
@@ -1222,7 +1222,7 @@ They go out to the restaurant and they get the call that every parent dreads. Ru
 Oh my God!
 
 [01:30:20] Paul Pearsall:  
-How this happened was the nurse went to the phone just for a few moments. You know this this drowning reflex in children, and he had drowned. They donated the heart to another boy. Didn't want to have anything to do with this. They were so hurt, understandably, and at least his heart was given to someone else. Later on, a few years later, the mother said, "I really wish I could see the recipient." I believe there was a picture of this reunion and one of the articles that I had published actually, but this woman is a physician now, so she goes to meet the the recipient family and sees the little boy who has her son's heart beating in his chest.
+How this happened was the nurse went to the phone just for a few moments. You know this this drowning reflex in children, and he had drowned. They donated the heart to another boy. Didn't want to have anything to do with this. They were so hurt, understandably, and at least his heart was given to someone else. Later on, a few years later, the mother said, "I really wish I could see the recipient." I believe there was a picture of this reunion and one of the articles that I had published actually, but this woman is a physician now, so she goes to meet the recipient family and sees the little boy who has her son's heart beating in his chest.
 
 [01:30:58] Art Bell:  
 Right.
@@ -1351,7 +1351,7 @@ Sure.
 All three times that I had died, I saw my grandmother in Hawaii, and they call the word tūtū. There she is in her wheelchair, saying clear to me as could possibly be each time, pointing to her heart, which is why she died, her heart, saying, "Go back, you must tell them. Go back, you must tell them." Every time I went through this, I saw her. The surgeons, when I was in for surgery for this cancer, said even under anesthesia, which is bizarre, coming out of this, you would say, "Grandma, tell them what." Grandma, tell them what. So I've had that experience over and over again.
 
 [01:38:28] Art Bell:  
-Do you remember the context in which in which you saw her? I mean, was can you compare the the reality that's around you right now as you're on the phone with me with the experience you had with your grandmother? In other words, was she solid? Were you in a place you did not recognize? Were you in a setting you did recognize? How did you? How did this manifest?
+Do you remember the context in which in which you saw her? I mean, was can you compare the reality that's around you right now as you're on the phone with me with the experience you had with your grandmother? In other words, was she solid? Were you in a place you did not recognize? Were you in a setting you did recognize? How did you? How did this manifest?
 
 [01:38:54] Paul Pearsall:  
 All three times, and again, this is my solo experience. It was not like where I sit now, we talk. You and I talked about nonlocality.
@@ -1495,7 +1495,7 @@ Interesting. I guess that's mild. Good enough. Yes. You know, then that brings u
 Uh-huh. Sometimes donors are really nasty people who get hit by cars, or you know, shot because they were involved in something awful, or you know, who knows why people. And then, and and so, have you run into any cases where the effects, the transference, whatever it is, the consciousness that's transferred is is not welcome because the person who made the donation wasn't a good person?
 
 [01:54:40] Paul Pearsall:  
-Sometimes, and it's interesting. Before I answer your question completely, this controversy really came up because they were in some states contemplating that prisoners who had committed pretty bad crimes, if they would donate an organ - not the heart, of course - but an organ, could buy time off their their sentence or avoid the death sentence. Then the question became: Would you want the kidney of a mass murderer, for example? Well, when you talk to people who are dying, they'll say, "Give me a kidney."
+Sometimes, and it's interesting. Before I answer your question completely, this controversy really came up because they were in some states contemplating that prisoners who had committed pretty bad crimes, if they would donate an organ - not the heart, of course - but an organ, could buy time off their sentence or avoid the death sentence. Then the question became: Would you want the kidney of a mass murderer, for example? Well, when you talk to people who are dying, they'll say, "Give me a kidney."
 
 [01:55:12] Art Bell:  
 Yes.
@@ -1961,7 +1961,7 @@ Yeah, well, I'm in Ohio right now. I've worked in operating rooms for about eigh
 Right.
 
 [02:31:20] Caller 1:  
-You know they shut the machine down, we leave, and then they get the liver and the kidneys and all that. Well, we were done about 2, 3 in the morning, shut the room down and shut the OR down, locked it up, and we go into the lounge and we're eating our lunch. Well, about fifteen minutes later, this is a a donor story. It's a little different than what you've been talking about tonight.
+You know they shut the machine down, we leave, and then they get the liver and the kidneys and all that. Well, we were done about 2, 3 in the morning, shut the room down and shut the OR down, locked it up, and we go into the lounge and we're eating our lunch. Well, about fifteen minutes later, this is a donor story. It's a little different than what you've been talking about tonight.
 
 [02:31:45] Art Bell:  
 That's right.
@@ -2201,7 +2201,7 @@ Since I'm doing a lot of the research, there's not been enough of that kind. But
 You bet,
 
 [02:40:58] Paul Pearsall:  
-And a lot of cells. Yes, the the effect does seem to be more profound, more profound. But you're going to have cynics now say, well, that's because the surgery surgery was more radical. They were sicker people. You know, there's arguments for it, but the answer is absolutely unequivocally yes. I had a patient the other day, who had a new liver, just to show you. We're talking about the heart, and this was the most calm, gentle woman prior to her surgery. She had to leave the room when her husband watched football; it was too violent. She got the liver of a boxer. Now she's a pro wrestling, boxing, violent sports fan. So it shows you it's not just the heart.
+And a lot of cells. Yes, the effect does seem to be more profound, more profound. But you're going to have cynics now say, well, that's because the surgery surgery was more radical. They were sicker people. You know, there's arguments for it, but the answer is absolutely unequivocally yes. I had a patient the other day, who had a new liver, just to show you. We're talking about the heart, and this was the most calm, gentle woman prior to her surgery. She had to leave the room when her husband watched football; it was too violent. She got the liver of a boxer. Now she's a pro wrestling, boxing, violent sports fan. So it shows you it's not just the heart.
 
 [02:41:36] Art Bell:  
 That's amazing. All right, east of the Rockies, you're on the air with Doctor Pearsall. Where are you, please?

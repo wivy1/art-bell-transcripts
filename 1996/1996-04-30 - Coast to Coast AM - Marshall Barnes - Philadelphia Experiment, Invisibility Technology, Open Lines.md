@@ -46,7 +46,7 @@ No.
 All right. What in the world got you interested in the Philadelphia experiment, Marshall?
 
 [00:05:15] Marshall Barnes:  
-See. To avoid the long version of the story, basically just the fact that the experiment seemed to be possible. I think that's one of the things that attracts people to it anyway, because the the basic idea of the concept of invisibility goes back a long way into ancient history. I mean, like you know, the idea of like you know being able to be invisible to hide from your enemies and all that kind of stuff. You know, in fact, the military various military forces throughout history have used various forms of cloaking, camouflage, and all kinds of stuff to to attempt you know one form of invisibility or another. So, but aside from that,
+See. To avoid the long version of the story, basically just the fact that the experiment seemed to be possible. I think that's one of the things that attracts people to it anyway, because the basic idea of the concept of invisibility goes back a long way into ancient history. I mean, like you know, the idea of like you know being able to be invisible to hide from your enemies and all that kind of stuff. You know, in fact, the military various military forces throughout history have used various forms of cloaking, camouflage, and all kinds of stuff to to attempt you know one form of invisibility or another. So, but aside from that,
 
 [00:05:56] Art Bell:  
 It's an attractive idea. The military, of course, Obviously, if you can be invisible in the military, you can be invincible.
@@ -118,7 +118,7 @@ Yeah, exactly.
 So, what do you know about the technical aspects of it? was there. Al Bielek, when I had him on, talked about a revolving magnetic field, electromagnetic field that was produced on the Eldridge. Does that seem correct to you?
 
 [00:10:43] Marshall Barnes:  
-Yeah. The key, the key thing to this whole idea. Okay, first of all, is what you got. What your audience has to realize is that, like I mentioned before, about the history of invisibility and camouflage and that kind of stuff. At the time that World War II was going on, everyone, the Allies and the Nazis, were using all kinds of crazy camouflage things on their boats. For example, I have seen photographs, and when I'm talking about this kind of stuff, I'm talking about things I have seen. I can back up every statement I'm going to make here. That's That's fine. Not anecdotal, kind of you know, like hearsay stuff.
+Yeah. The key, the key thing to this whole idea. Okay, first of all, is what you got. What your audience has to realize is that, like I mentioned before, about the history of invisibility and camouflage and that kind of stuff. At the time that World War II was going on, everyone, the Allies and the Nazis, were using all kinds of crazy camouflage things on their boats. For example, I have seen photographs, and when I'm talking about this kind of stuff, I'm talking about things I have seen. I can back up every statement I'm going to make here. That's fine. Not anecdotal, kind of you know, like hearsay stuff.
 
 [00:11:19] Art Bell:  
 I understand.
@@ -130,7 +130,7 @@ I've actually seen photographs of German boats that were painted, for example, w
 I see.
 
 [00:11:42] Marshall Barnes:  
-Okay. They also, also the United States Navy used to do something called dazzle paint patterns, where they would paint the the battleships and I know all the pictures I've seen were in black and white. I've never seen it in color, but I mean, some of these boats and oddly enough, you don't normally see them in any of the World War II movies or anything like that, but some of these boats look like you know something from like the Beatles' Magical Mystery Tour. I mean, crazy patterns, wild, like hallucinatory, weird optical looking thing. And what they did, what the reason they were doing this, is so when you were looking out on the horizon and see these things, sometimes you wouldn't even know what the heck you were looking at, or you wouldn't be able to tell exactly what the what the correct distance was, or whether what kind of ship it was, or whether it was a ship or not, just you know some rocks or whatever.
+Okay. They also, also the United States Navy used to do something called dazzle paint patterns, where they would paint the battleships and I know all the pictures I've seen were in black and white. I've never seen it in color, but I mean, some of these boats and oddly enough, you don't normally see them in any of the World War II movies or anything like that, but some of these boats look like you know something from like the Beatles' Magical Mystery Tour. I mean, crazy patterns, wild, like hallucinatory, weird optical looking thing. And what they did, what the reason they were doing this, is so when you were looking out on the horizon and see these things, sometimes you wouldn't even know what the heck you were looking at, or you wouldn't be able to tell exactly what the what the correct distance was, or whether what kind of ship it was, or whether it was a ship or not, just you know some rocks or whatever.
 
 [00:12:30] Art Bell:  
 All right, so obviously both sides were into optical illusion, a psyops kind of deal.
@@ -181,7 +181,7 @@ About dielectric breakdown of the air and disturbance of the water. Talking abou
 All right. Now I want to. I'm a slight bit of a technical person, so I want to ask you here. Al Bielek talked about a magnetic field, strong magnetic fields, and rotating RF fields. Now that made some sense to me at the time. Very intense rotating RF fields. Do you think that was part of it?
 
 [00:15:31] Marshall Barnes:  
-Oh sure. The exact nature of what was in this field, for example, aside from the fact that we're they were talking about pulsing magnetic resonance. All right. And there isn't a there isn't a fact I believe called refraction, or no, there's it's another name for it's a resonant something else. I can't think of it right off the top of my head right now. But anyway, what happens is it causes certain things to happen in vapors, for example, to it causes the vapor to start to have like a mirror-like effect, and it will actually reflect light back like it's on a mirror or something. And these are the kind of things that you're going to run into, which is what they were trying to do when you start messing around with things like this. So everything about the story, in terms of you know what they were trying to do, it matches up with you if you look at the physics texts about it. In fact, as a matter of fact, most of the material that backs up the story of the Philadelphia experiment, I found in a college physics book called Physics Volume One by Richard Wolfson and J. M. Pasha or Pasachoff, and you know it's pretty amazing. In fact, on the cover of this book, it has a a photograph, a full color photograph from Sandia National Laboratories, and what it's showing is this particle accelerator kind of a device in that's sitting in water, and it's causing a dielectric breakdown of the air near the surface of the water, and it's and it's giving you the same effects that were supposed to be part of the first stages of the Philadelphia experiment. So we can see for our own eyes, you know, if you have this book, you know, you can you can look at this and see exactly the same kind of things that witnesses of the Philadelphia experiment claimed that they were they were seeing.
+Oh sure. The exact nature of what was in this field, for example, aside from the fact that we're they were talking about pulsing magnetic resonance. All right. And there isn't a there isn't a fact I believe called refraction, or no, there's it's another name for it's a resonant something else. I can't think of it right off the top of my head right now. But anyway, what happens is it causes certain things to happen in vapors, for example, to it causes the vapor to start to have like a mirror-like effect, and it will actually reflect light back like it's on a mirror or something. And these are the kind of things that you're going to run into, which is what they were trying to do when you start messing around with things like this. So everything about the story, in terms of you know what they were trying to do, it matches up with you if you look at the physics texts about it. In fact, as a matter of fact, most of the material that backs up the story of the Philadelphia experiment, I found in a college physics book called Physics Volume One by Richard Wolfson and J. M. Pasha or Pasachoff, and you know it's pretty amazing. In fact, on the cover of this book, it has a photograph, a full color photograph from Sandia National Laboratories, and what it's showing is this particle accelerator kind of a device in that's sitting in water, and it's causing a dielectric breakdown of the air near the surface of the water, and it's and it's giving you the same effects that were supposed to be part of the first stages of the Philadelphia experiment. So we can see for our own eyes, you know, if you have this book, you know, you can you can look at this and see exactly the same kind of things that witnesses of the Philadelphia experiment claimed that they were they were seeing.
 
 [00:17:11] Art Bell:  
 All right. Well, one big part of the Philadelphia experiment, no matter how much of the rest of the time travel you either believe or don't believe, is that this incredible field produced? Maybe maybe they forgot about the biological effects, but we are we are electrical beings.
@@ -229,7 +229,7 @@ Top of the morning, everybody. Ever really want to know what happened with the P
 Back now to Marshall Barnes in Ohio. Marshall, I'm going to tell you a little story about a fellow named Mad Man Marcum, and you you tell me whether you think he's so mad because this relates. As a young fellow in or near Kansas City, Missouri, that I interviewed, I don't know, a couple of years ago now, and this young fellow had built a Jacob's ladder, a small scale model of a Jacob's ladder, you know, voltage running up, and he took a little screw, just a little metal screw, and he threw it through the center of this Jacob's ladder, and he claimed the little screw disappeared for a second, and then reappeared, actually going invisible for a second, and so the madman part of Marcum said, "Aha!" And he went out and appropriated, stole giant transformers from the power company. And he was in the middle of hooking these transformers up to the main line voltage coming in off the. He actually hooked it up and dimmed out the whole city. Well, they caught him for stealing the transformers, and he went to the pokey. And that's where the madman part of this comes from. But could such a thing occur?
 
 [00:23:01] Marshall Barnes:  
-Maybe. you know, I'd I'd love to see somebody try it again. I mean, that's one of the things that that I did. I didn't. I haven't messed around with like actual electrical voltages or anything like that. But what I did do I tested the theory about refraction of light because the the key to the whole Philadelphia experiment thing for me that I found where I made my major breakthrough was this one portion of the book where the scientist talks about that if they didn't do it correctly they'd end up with an unsteady mirage effect and an uneven refraction of light
+Maybe. you know, I'd love to see somebody try it again. I mean, that's one of the things that that I did. I didn't. I haven't messed around with like actual electrical voltages or anything like that. But what I did do I tested the theory about refraction of light because the the key to the whole Philadelphia experiment thing for me that I found where I made my major breakthrough was this one portion of the book where the scientist talks about that if they didn't do it correctly they'd end up with an unsteady mirage effect and an uneven refraction of light
 
 [00:23:35] Art Bell:  
 Right
@@ -343,7 +343,7 @@ And some people say it was dematerialized. It didn't dematerialize. What is theo
 Well, my my my threshold my threshold is pretty high, but Al Bielek at times lost me, and yet it sure seems like a lot of this was real. It seems like there was something really to this Philadelphia experiment, and so it occurred.
 
 [00:36:47] Marshall Barnes:  
-Right now, and that's that's the problem. See, and because I know both these guys, you know, and I've hung out with Preston Nichols on a number of occasions, and but from being an objective researcher, where I have to deal with facts, and see, I'll even risk my life to get facts because I'm on both. Do work as a special civilian investigator, and you know, I'm out there most of the time doing the you know the Fox Mulder thing, you know, which is a whole nother shit, probably. But the thing about it is, I'm interested in verifiable facts that I can deal with, because otherwise you're left with nothing. And the interesting thing, the reason why I got into the Montauk Project story to begin with is because you had these guys who were claiming that certain things were going on, and they didn't seem to understand why they were happening, what the special significance was. And I knew already; I had been already working on and studying the concepts that come from what they call the new physics, the idea of between the link of reality and consciousness, and parallel universes, and all that stuff. And this is what the Montauk Project sounded like. But it didn't sound like to me that you know Preston Nichols, at least the way it was written out in the book, understood the significance of some of the things that he was describing. That what he was describing jives with all the other weird projects that I've been running into that allegedly dealt with the same kind of material. But he was totally ignorant.
+Right now, and that's the problem. See, and because I know both these guys, you know, and I've hung out with Preston Nichols on a number of occasions, and but from being an objective researcher, where I have to deal with facts, and see, I'll even risk my life to get facts because I'm on both. Do work as a special civilian investigator, and you know, I'm out there most of the time doing the you know the Fox Mulder thing, you know, which is a whole nother shit, probably. But the thing about it is, I'm interested in verifiable facts that I can deal with, because otherwise you're left with nothing. And the interesting thing, the reason why I got into the Montauk Project story to begin with is because you had these guys who were claiming that certain things were going on, and they didn't seem to understand why they were happening, what the special significance was. And I knew already; I had been already working on and studying the concepts that come from what they call the new physics, the idea of between the link of reality and consciousness, and parallel universes, and all that stuff. And this is what the Montauk Project sounded like. But it didn't sound like to me that you know Preston Nichols, at least the way it was written out in the book, understood the significance of some of the things that he was describing. That what he was describing jives with all the other weird projects that I've been running into that allegedly dealt with the same kind of material. But he was totally ignorant.
 
 [00:38:12] Art Bell:  
 Well, to be fair though, he may not have known what
@@ -487,7 +487,7 @@ No, the closest thing to that that I've heard is that they there was some kind o
 All right.
 
 [00:46:39] Marshall Barnes:  
-He had gone to Caltech. I mean, I can say, I mean, because I'm, you know, I can see him going back and forth. But I do know that his his actual base of operations was was in Princeton.
+He had gone to Caltech. I mean, I can say, I mean, because I'm, you know, I can see him going back and forth. But I do know that his actual base of operations was was in Princeton.
 
 [00:46:49] Art Bell:  
 All right. It was said that there were dire warnings given by Tesla as this experiment continued. Do you believe that to be true?
@@ -517,7 +517,7 @@ I want to see if we can do it again. You know, that's what I want to do.
 Well, what about the what what about the potential biological problems?
 
 [00:48:22] Marshall Barnes:  
-Well, I mean, obviously we would take safeguards, and again I said I'm not talking about doing something that's on a large scale. We would do something like like let's see if we can make a a pop can, you know, into those a bowl that way. You know, I'm saying as opposed to like you know a whole destroyer or something like that. So, but we would obviously take precautions. There's no question about that, particularly because we know that working with those kind of electromagnetic magnetic field can be dangerous.
+Well, I mean, obviously we would take safeguards, and again I said I'm not talking about doing something that's on a large scale. We would do something like like let's see if we can make a pop can, you know, into those a bowl that way. You know, I'm saying as opposed to like you know a whole destroyer or something like that. So, but we would obviously take precautions. There's no question about that, particularly because we know that working with those kind of electromagnetic magnetic field can be dangerous.
 
 [00:48:47] Art Bell:  
 All right, wildcard line, you're on the air with Marshall Barnes. Hi.
@@ -538,13 +538,13 @@ Yeah. Okay. Now, the depression of water. Yes. In fact, all the all the witness 
 All right, thank you very much, Marshall. What do we know about the eyewitnesses? What is the best eyewitness testimony regarding Philadelphia?
 
 [00:50:31] Marshall Barnes:  
-Well, that's that's where things get really goofy, so to speak, and that's what the skeptics like to latch onto. The skeptic, all the skeptics have done has basically attacked the witnesses and indulged in character assassination. And basically, my whole thing though is that you know we're talking about a time in history where you didn't have Star Trek, you didn't have Star Wars, you didn't have all the kinds of sci-fi things that we have seen. How
+Well, that's where things get really goofy, so to speak, and that's what the skeptics like to latch onto. The skeptic, all the skeptics have done has basically attacked the witnesses and indulged in character assassination. And basically, my whole thing though is that you know we're talking about a time in history where you didn't have Star Trek, you didn't have Star Wars, you didn't have all the kinds of sci-fi things that we have seen. How
 
 [00:50:56] Art Bell:  
 Many witnesses are there, Marshall?
 
 [00:50:57] Marshall Barnes:  
-I mean, you're talking about Carlos Allende, who was the main primary witness, he was only the main one. Unless you want to start include Al Bielek, you know. But Carlos Allende was the main one. But William Moore says that there was another. There's the other individuals, like this guy by name is Silverman, who was actually a sailor on the boat. There's the the guy who he gave the pseudonym to of Reinhardt, Dr. Reinhardt, who supposedly actually was one the scientist that worked on part of the experiment. You have all these kind of people, which are impossible to track down, or they're already dead. For example, Carlos Allende, he died a couple years ago. But the thing about it is, Carlos Allende never never changed his story. Carlos Allende never tried to really make any money off his story. He never did a movie the week. He never did a book. He never did lecture tours. He didn't capitalize on any way. He was a recluse most of the time, and a lot of times he talked about he was afraid of what the Navy might do to him. Okay, so you've got a guy who's never seen any of the kind of things that we've seen in terms of optical effects, yet he describes accurately what kind of visual effects would happen if you try to do this experiment. To me, that's that's incredible. I mean, what are the odds that he's gonna if he was was a hoax that he's gonna make the stuff up and accurately describe exactly what would have happened if it would have worked?
+I mean, you're talking about Carlos Allende, who was the main primary witness, he was only the main one. Unless you want to start include Al Bielek, you know. But Carlos Allende was the main one. But William Moore says that there was another. There's the other individuals, like this guy by name is Silverman, who was actually a sailor on the boat. There's the guy who he gave the pseudonym to of Reinhardt, Dr. Reinhardt, who supposedly actually was one the scientist that worked on part of the experiment. You have all these kind of people, which are impossible to track down, or they're already dead. For example, Carlos Allende, he died a couple years ago. But the thing about it is, Carlos Allende never never changed his story. Carlos Allende never tried to really make any money off his story. He never did a movie the week. He never did a book. He never did lecture tours. He didn't capitalize on any way. He was a recluse most of the time, and a lot of times he talked about he was afraid of what the Navy might do to him. Okay, so you've got a guy who's never seen any of the kind of things that we've seen in terms of optical effects, yet he describes accurately what kind of visual effects would happen if you try to do this experiment. To me, that's incredible. I mean, what are the odds that he's gonna if he was was a hoax that he's gonna make the stuff up and accurately describe exactly what would have happened if it would have worked?
 
 [00:52:14] Art Bell:  
 I
@@ -694,7 +694,7 @@ All right, Wildcard Line, you're on the air with Marshall Barnes. Hello.
 Yes, I guess I take exception to the fact that perhaps that ship moved from the space where it was at because if it did, how could it end up back in the same space as when your previous callers identified? The fact is is there is no absolute space in the universe. It's the same way if you're playing ping pong on a train, the ball bounces back and forth on the table. If you're standing off to the side of the train, the ping pong ball is going to move 40 feet in a matter of seconds or so. If you were able to look at it, now, how would one do the math to come back to the very same virtual space that one occupied previously? If you have changed from that space, if you ask me, something like that to occur as a result of an EMF rotating, whatever you described it, however you described it, how could you get back into the same place?
 
 [01:04:20] Marshall Barnes:  
-Well, I mean, if you want to be picky about it, I mean, I didn't say it was exact same spot, you know. And there's been some discussion. For example, is the guy from Australia, not Standale, but can't remember the guy's name right off the top of my head. But he's had he he talked about that how you could calculate certain things having to do with the arc of the Earth and all this kind of stuff. There's there's a certain kind of geometry that he talked about that would have been involved that would enable something like that to take place.
+Well, I mean, if you want to be picky about it, I mean, I didn't say it was exact same spot, you know. And there's been some discussion. For example, is the guy from Australia, not Standale, but can't remember the guy's name right off the top of my head. But he's had he he talked about that how you could calculate certain things having to do with the arc of the Earth and all this kind of stuff. There's a certain kind of geometry that he talked about that would have been involved that would enable something like that to take place.
 
 [01:04:51] Art Bell:  
 So it wouldn't necessarily be the precise same space.
@@ -787,7 +787,7 @@ Yeah, Art. This is Brian from Puyallup.
 Hi, Brian.
 
 [01:08:56] Caller 10 (Brian):  
-I was in the Navy for some time, and I had a lot of friends that were in the intelligence community in the Navy, and spent a lot of time on aircraft carriers. And I had a lot of them tell me that there was ways of pumping RF through the ship. I don't know; they had a a maze of tubes that were kind of square, gray tubes they had on the ship that they said could actually change the configuration of the ship as it would appear on radar. Not, you know, not we didn't disappear or anything like that, of course. But, but they said that they had ways that they could pump RF through the ship to where it would change the configuration, where it would end up looking like four or five different boats, or it would look like a trawler or a cargo ship.
+I was in the Navy for some time, and I had a lot of friends that were in the intelligence community in the Navy, and spent a lot of time on aircraft carriers. And I had a lot of them tell me that there was ways of pumping RF through the ship. I don't know; they had a maze of tubes that were kind of square, gray tubes they had on the ship that they said could actually change the configuration of the ship as it would appear on radar. Not, you know, not we didn't disappear or anything like that, of course. But, but they said that they had ways that they could pump RF through the ship to where it would change the configuration, where it would end up looking like four or five different boats, or it would look like a trawler or a cargo ship.
 
 [01:09:38] Art Bell:  
 When was this? When was this?
@@ -814,7 +814,7 @@ Right.
 And the Germans used to do similar kind of things. Well, they would take. They actually had phony smokestacks that they would burn oil in, so that it would make like a destroyer look like it was some other kind of a ship. Right. So, oh yeah, I mean, the whole camouflage and like you know fooling people about what you really are thing. I mean, they were they they were that's that's been around, and and that's why the Philadelphia experiment as an optical thing was just the next logical step. They already done everything else you could think of.
 
 [01:11:01] Art Bell:  
-All right, I I appreciate that. That's that's exactly right. I mean, I think you lay out a very good case that they had proprietary interest in taking this as far as they could take it, and if they didn't take it this far, then they were being neglectful, and something's wrong. So they had to have. So I agree with you. I'm sure they're lying about it.
+All right, I I appreciate that. That's exactly right. I mean, I think you lay out a very good case that they had proprietary interest in taking this as far as they could take it, and if they didn't take it this far, then they were being neglectful, and something's wrong. So they had to have. So I agree with you. I'm sure they're lying about it.
 
 [01:11:25] Marshall Barnes:  
 Here's the other thing about Art. Guess what? Okay, the next phase in World War II was, you know, we're going to be fighting the Japanese in the Pacific, right? Now the Japanese didn't have radar. They only had was optical stuff. So if we could make our ships invisible, they couldn't hit us at all. They wouldn't even have. They wouldn't even have to worry about radar. I mean, that would have taken out the opportunity of kamikazes and the whole nine yards. Because all, in fact, I got that from Lieutenant Commander Range, who was a public affairs officer for the Navy, a guy who doesn't believe in the Philadelphia Experiment, but basically backed up everything I was thinking because he told me histories that made sense with what I figured what was going on.
@@ -1048,7 +1048,7 @@ Right.
 So all in all, you're convinced all of this is real, and you're going to lay out all this evidence at Columbus State Community College. Yeah,
 
 [01:19:58] Marshall Barnes:  
-Not only that, I even have a documentary I produced called "The Quantum Quantum Conspiracy" from the Philadelphia experiments. A videotape. It's got the video footage of our experiments with light on it. It goes into the background of the Montauk Project and all this other stuff that's associated with it, and what it all means for what's going on right now and what's going to happen in the future, and I'm also got a book that I'm finishing up now, which should be I've got a couple publishers interested in it. We haven't locked the the deal down on that yet, but it will be also coming out as an audio book, and it's called The Case for the Philadelphia Experiment.
+Not only that, I even have a documentary I produced called "The Quantum Quantum Conspiracy" from the Philadelphia experiments. A videotape. It's got the video footage of our experiments with light on it. It goes into the background of the Montauk Project and all this other stuff that's associated with it, and what it all means for what's going on right now and what's going to happen in the future, and I'm also got a book that I'm finishing up now, which should be I've got a couple publishers interested in it. We haven't locked the deal down on that yet, but it will be also coming out as an audio book, and it's called The Case for the Philadelphia Experiment.
 
 [01:20:31] Art Bell:  
 Well, do you expect a big crowd for your address?
@@ -1213,7 +1213,7 @@ Yes.
 And they threatened you with what?
 
 [01:33:37] Caller 14:  
-With my wife, basically. They took me to a a building, the inside of the vehicle. I could not see where I was going, and so I I haven't been in here since. There's just no way. I don't know what happened
+With my wife, basically. They took me to a building, the inside of the vehicle. I could not see where I was going, and so I I haven't been in here since. There's just no way. I don't know what happened
 
 [01:33:55] Art Bell:  
 To him. How long ago did this happen?
@@ -1228,7 +1228,7 @@ And he hasn't been back. You haven't seen him or heard from him since.
 No, and I'm really good friends with his father, and we talk about it all the time, and we just don't know what the hell to do.
 
 [01:34:12] Art Bell:  
-All right. Well, I appreciate the story, and I don't know what the hell to do with that either. Somebody who disappears, then he gets threatened. That's that's really weird. Wildcard line, you're on the air.
+All right. Well, I appreciate the story, and I don't know what the hell to do with that either. Somebody who disappears, then he gets threatened. That's really weird. Wildcard line, you're on the air.
 
 [01:34:27] Caller 15:  
 Hi. I guess I'm never going to try hang gliding.
@@ -1321,7 +1321,7 @@ Now I I'm not
 Look, sir. Look at
 
 [01:37:36] Caller 16:  
-Doubting Thomas on on everything.
+Doubting Thomas on everything.
 
 [01:37:37] Art Bell:  
 No, that's fine. You can be as doubting as you wish. I hold on a moment now. Pause. Take a deep breath. I thought Marshall laid a pretty damn good piece of groundwork with regard to the government's interest in doing such a thing or trying to do such a thing, beginning way back in the war, in the Second World War. I mean, there's absolutely no question the government would try it.
@@ -1855,7 +1855,7 @@ Hey, that idiot needs to realize something.
 What's that?
 
 [02:09:35] Caller 27:  
-Greed is not what's what's running these these companies. They're employees that get paychecks that make money from oil companies, from tobacco companies, and little guys like me that don't make over thirty or forty thousand dollars a year. We have the right in this great country to buy stock in those companies and make some profit ourselves.
+Greed is not what's running these companies. They're employees that get paychecks that make money from oil companies, from tobacco companies, and little guys like me that don't make over thirty or forty thousand dollars a year. We have the right in this great country to buy stock in those companies and make some profit ourselves.
 
 [02:09:53] Art Bell:  
 That's right. And they have a duty to see to it that, if they can, that that you're enriched for your investment.
@@ -2065,7 +2065,7 @@ Yeah, I mean, if Mexico could buy them spot price and make money, and I mean, th
 Well, that's why this whole investigation is going to, like all the others they've ever had, when the price of oil goes up, they have an investigation goes nowhere.
 
 [02:16:25] Caller 31:  
-Yeah, yeah. As far as the the guy that called in the other night and said that you didn't do a good job interviewing interviewing Mr. Mitchell.
+Yeah, yeah. As far as the guy that called in the other night and said that you didn't do a good job interviewing interviewing Mr. Mitchell.
 
 [02:16:34] Art Bell:  
 Yes. Well, he didn't like the fact, if you recall, that I I I should have, he said, called Mr. Mitchell a liar.
@@ -2461,7 +2461,7 @@ Oh, my Comet.
 Yeah.
 
 [02:33:35] Art Bell:  
-Well, I heard a screech out of the other room here about twenty minutes ago that sounded like a chupacabra. And so they're they're having fun in there, chasing each other around the house like ponies.
+Well, I heard a screech out of the other room here about twenty minutes ago that sounded like a chupacabra. And so they're having fun in there, chasing each other around the house like ponies.
 
 [02:33:48] Caller 36 (Andy):  
 Okay. Have we gotten- have we gotten Comet anywhere near you?
@@ -2602,7 +2602,7 @@ Okay, listen to me for a sec. All right,
 I'm listening.
 
 [02:38:43] Caller 38 (Clay):  
-All right. First of all, the proper name of it is the shofar. It is the horn, and there's only-it's only-it's made. It's a very religious thing that the Jews do to make it. There's there's only one kind, you know, and and they're hard to get a hold of. But I know a guy who's got one, and I'm a sound man and a and a musician. I do my own recording, so I can get you I think a really good pristine one. No,
+All right. First of all, the proper name of it is the shofar. It is the horn, and there's only-it's only-it's made. It's a very religious thing that the Jews do to make it. There's only one kind, you know, and and they're hard to get a hold of. But I know a guy who's got one, and I'm a sound man and a and a musician. I do my own recording, so I can get you I think a really good pristine one. No,
 
 [02:39:11] Art Bell:  
 I'm not. I'm not an expert in this field, but in the movies where they represent it as Gabriel's horn blowing,
@@ -2644,7 +2644,7 @@ All right,
 go ahead.
 
 [02:40:27] Caller 38 (Clay):  
-It's it's the trumpet that the priest blew every time a trumpet was sounded in the Old Testament. It was blown when the walls of Jericho Jericho came down, which, by the way, archaeologists have discovered at the ruins of Jericho that those walls didn't just collapse into a bunch of pieces; they descended vertically intact, so that the tops of the walls are flush with the ground level. For thousands of years, they've used it to cast demons out of people who were so afflicted.
+It's the trumpet that the priest blew every time a trumpet was sounded in the Old Testament. It was blown when the walls of Jericho Jericho came down, which, by the way, archaeologists have discovered at the ruins of Jericho that those walls didn't just collapse into a bunch of pieces; they descended vertically intact, so that the tops of the walls are flush with the ground level. For thousands of years, they've used it to cast demons out of people who were so afflicted.
 
 [02:40:52] Art Bell:  
 Right. Did you see the movie The Rapture?
@@ -3082,7 +3082,7 @@ And I do have one discrepancy with it. I mean, I kind of believe in believing be
 Well, would you have believed more or less if you had seen the yeti suddenly appear?
 
 [02:56:59] Caller 46 (Jim):  
-Well, It depends. Like for me, from just being a viewer on TV, you know, I just kind of, you know, at first you just kind of laugh at it, you know, thinking maybe it's a little bit of a hoax. But I guess maybe in their shoes, if I was just out there in the woods and something, if I seen something like that, you know, I'd probably believe it. But but as far as on TV, and like I said, I saw no tracks. I just saw where that yeti was just sitting in that one spot. But there was no tracks where he went up or down the trail, and their their trail had came like within one foot of where the yeti was. How'd
+Well, It depends. Like for me, from just being a viewer on TV, you know, I just kind of, you know, at first you just kind of laugh at it, you know, thinking maybe it's a little bit of a hoax. But I guess maybe in their shoes, if I was just out there in the woods and something, if I seen something like that, you know, I'd probably believe it. But but as far as on TV, and like I said, I saw no tracks. I just saw where that yeti was just sitting in that one spot. But there was no tracks where he went up or down the trail, and their trail had came like within one foot of where the yeti was. How'd
 
 [02:57:40] Art Bell:  
 You like to hear that out in the woods?
@@ -3136,7 +3136,7 @@ Just wondering what you think about our President, Mr. Clinton, trying to microm
 Well, he's right. It's the only way it can really be. You can affect the price. It's all supply and demand.
 
 [02:58:39] Caller 48:  
-Well, yeah, I know, but he's he's talking about selling off what
+Well, yeah, I know, but he's talking about selling off what
 
 [02:58:42] Art Bell:  
 Twelve million barrels. I know he'll do a hell of a lot more to lower the price than any Justice Department investigation is ever going to do. Well,
@@ -3337,7 +3337,7 @@ Thank you.
 Okay, thank you.
 
 [03:08:38] Art Bell:  
-Bye-bye. I think that had more to do with devils within than without, and that's that's pretty sad. There is nothing I can think of that it would be more frightening than losing control of yourself. You ever thought about that? Really frightening. First time caller line, you're on the air.
+Bye-bye. I think that had more to do with devils within than without, and that's pretty sad. There is nothing I can think of that it would be more frightening than losing control of yourself. You ever thought about that? Really frightening. First time caller line, you're on the air.
 
 [03:09:02] Caller 51 (Tom):  
 Hi, Art. This is Tom from Phoenix. How are you this evening?

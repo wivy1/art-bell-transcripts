@@ -864,7 +864,7 @@ Oh right, John. Did you see the one of the sightings? The fellow had the returni
 No, but I've heard about that case. Or one similar to it.
 
 [01:25:25] Art Bell:  
-Yeah, let's talk a little bit about that. I've got a break coming up, so stand by, John. We'll we'll do that.
+Yeah, let's talk a little bit about that. I've got a break coming up, so stand by, John. We'll do that.
 
 [01:25:30] John Lear:  
 Just an aviator, a naval aviator's question because I want to answer that.

@@ -223,13 +223,13 @@ I will leave Wednesday, and by next Sunday, hopefully I will have some, I think,
 And for those listeners who are not up to date, Eli Hronich, who I have interviewed and have done updates on the continuing loss of his animals to the strange phenomena, had his up to his fifteenth mutilation this past week, and another rancher not far from his ranch has had two and a mysterious death of a third animal, bringing the total of rancher the mutilations in that Angel Fire, Estanola area of New Mexico, up around Taos, since May 14th to at least seven cases that we've worked on, and we've heard that half a dozen other ranchers have had mutilations which they have not reported, so this is equivalent to the phenomenon last year in Alabama that my new documentary, Strange Harvest, 1993, is about, when they had over thirty reports of animal mutilations in northeastern Alabama in a short period of time. Also.
 
 [00:16:02] Art Bell:  
-Okay, I know you're you're very busy, Linda, but if you could possibly get that tape off to me before you take off for New Mexico, I sure would appreciate it. All right. All right, and the the other thing is, Linda, a lot of people here listening to this program would like to write to you, so take a deep breath and give us your address slowly.
+Okay, I know you're very busy, Linda, but if you could possibly get that tape off to me before you take off for New Mexico, I sure would appreciate it. All right. All right, and the the other thing is, Linda, a lot of people here listening to this program would like to write to you, so take a deep breath and give us your address slowly.
 
 [00:16:21] Linda Moulton Howe:  
 Okay. It is Linda Moulton Howe at Post Office Box 538 in Huntingdon Valley, Pennsylvania, English spelling H U N T I N G D as in dog O N Huntingdon Valley, Pennsylvania, and the ZIP code is 19006. And for those of you who have faxes, I'm happy to also get faxes at area code two one five four nine one nine eight four two.
 
 [00:17:00] Art Bell:  
-Wonderful, Linda. Thank you. Good luck in New Mexico. Take care. All right. All right. Bye bye. That's Linda Moulton Howe, and she will be coming to us from New Mexico next week, next Sunday on the program, so you're not going to want to miss that. Boy, there's a lot going on. I've never heard audio tapes. I've never heard audio tapes with that much solid witness evidence on them. That was good, very good. All right, I want you to listen to me for a moment. If you have any savings, if you have investments, if you have money, you've got to hear this. Listen to me very carefully. Our money, the U.S. dollar, is in some trouble. It has been going down and down compared to the yen. The bond market has been in a devastating downward slide. There are problems on the horizon. Our government has said they will issue a new money. They announced that now two months ago. One for use inside the U.S. One for use outside the United States. So if you have some extra money, we are suggesting that you convert some of it to gold. It just makes sense. Gold always delivers. It's always there. It retains its value. Way back in the 30s, had you an ounce of gold in the form of a gold coin, and you held that money until now, then and now you would be able to buy a fine wool suit with that gold. It's the best way I can think of to explain it, and of course twenty dollars now wouldn't begin to buy you a fine suit. If you had a twenty dollar bill, it would buy you today what you can get today for twenty dollars. But the the gold would still get you the fine wool suit. That's the best way to explain how gold holds its value. So, call North American Trading and let them tell you all about gold, and they will. They've got a free newsletter. All you've got to do is call them in the morning. Make that Tuesday morning, I guess, at 1-800-877-9799. That number again, 1-800-877-9799. In just a moment, Doctor Bruce Goldberg. Doctor Goldberg, right after the break, at the bottom of the hour, let me tell you a little bit about Doctor Goldberg. He graduated from Southern Connecticut State College in June of 1970, earned B.A. degree in biology and chemistry, attended the University of Maryland School of Dentistry, receiving his Doctor of Dental Surgery degree May of 1974. Upon completion of a general practice residency program in dentistry, he set up both a general dental and hypnosis practice in Baltimore, where he practiced until 1989. Doctor Goldberg moved his hypnotherapy practice to Los Angeles in 1989, and then retired from dentistry. At that point, in 1984, Doctor Goldberg received an M.S. degree in counseling psychology from Loyola College. The American Society of Clinical Hypnosis trained Doctor Goldberg in the techniques and clinical applications of hypnosis in January of 1975. This organization trains only licensed dentists, physicians, and psychologists in the use of hypnosis.
+Wonderful, Linda. Thank you. Good luck in New Mexico. Take care. All right. All right. Bye bye. That's Linda Moulton Howe, and she will be coming to us from New Mexico next week, next Sunday on the program, so you're not going to want to miss that. Boy, there's a lot going on. I've never heard audio tapes. I've never heard audio tapes with that much solid witness evidence on them. That was good, very good. All right, I want you to listen to me for a moment. If you have any savings, if you have investments, if you have money, you've got to hear this. Listen to me very carefully. Our money, the U.S. dollar, is in some trouble. It has been going down and down compared to the yen. The bond market has been in a devastating downward slide. There are problems on the horizon. Our government has said they will issue a new money. They announced that now two months ago. One for use inside the U.S. One for use outside the United States. So if you have some extra money, we are suggesting that you convert some of it to gold. It just makes sense. Gold always delivers. It's always there. It retains its value. Way back in the 30s, had you an ounce of gold in the form of a gold coin, and you held that money until now, then and now you would be able to buy a fine wool suit with that gold. It's the best way I can think of to explain it, and of course twenty dollars now wouldn't begin to buy you a fine suit. If you had a twenty dollar bill, it would buy you today what you can get today for twenty dollars. But the gold would still get you the fine wool suit. That's the best way to explain how gold holds its value. So, call North American Trading and let them tell you all about gold, and they will. They've got a free newsletter. All you've got to do is call them in the morning. Make that Tuesday morning, I guess, at 1-800-877-9799. That number again, 1-800-877-9799. In just a moment, Doctor Bruce Goldberg. Doctor Goldberg, right after the break, at the bottom of the hour, let me tell you a little bit about Doctor Goldberg. He graduated from Southern Connecticut State College in June of 1970, earned B.A. degree in biology and chemistry, attended the University of Maryland School of Dentistry, receiving his Doctor of Dental Surgery degree May of 1974. Upon completion of a general practice residency program in dentistry, he set up both a general dental and hypnosis practice in Baltimore, where he practiced until 1989. Doctor Goldberg moved his hypnotherapy practice to Los Angeles in 1989, and then retired from dentistry. At that point, in 1984, Doctor Goldberg received an M.S. degree in counseling psychology from Loyola College. The American Society of Clinical Hypnosis trained Doctor Goldberg in the techniques and clinical applications of hypnosis in January of 1975. This organization trains only licensed dentists, physicians, and psychologists in the use of hypnosis.
 
 Doctor Goldberg has appeared on a lot of television and radio shows throughout the country. He's conducted live past life regressions on Donahue, Oprah, Joan Rivers, Regis, Kathie Lee, and other CNN stations. Throughout through lectures, television, and radio appearances, and newspaper articles, including interviews in Time and the Washington Post, he's been able to educate many people as to the benefits of hypnosis. He's conducted more than 30,000 past life regressions and future life progressions since 1975, and none of his patients have ever been harmed through the use of these techniques. In addition, Dr. Goldberg distributes cassette tapes to teach people self-hypnosis and guide them into past and future lives. Dr. Goldberg gives lectures and seminars on hypnosis and regression and progression therapy as well. He is also a consultant to corporations, attorneys, and the local network media.
 
@@ -259,7 +259,7 @@ Look, a lot of people, even though we warned them and promoted your movie, don't
 [00:25:01] Bruce Goldberg:  
 Well, one of the criticisms that not only my work but but my colleagues have had over the years is that even though the clinical cases are very dramatic and very impressive, and of course that's my main purpose, people come to my Los Angeles office not to document lives but to solve clinical issues. But they say, well, why? But can you prove it? Can you, can you substantiate with evidence?
 
-And what I did was I had a case that was approached me by a producer who wanted to do a movie for CBS, and and I said that okay, so I went to my files, and it was a patient of mine that I worked with on the East Coast, who I regressed her into 46 lives, and number 46 was a life that she lived in Buffalo, New York, as a woman who was, shall we say, a a very disturbed woman, if you will, a woman who was unhappily married, and she was having numerous affairs on her husband, and finally she met up with the wrong guy at the wrong time, and he murdered her on May 17, 1927, Buffalo. Her name was Grace Doze, and she gave me about three dozen facts and trends, which were very specific, including her last name, where she lived, her mother's maiden name, her husband's occupation, where he worked, etc.
+And what I did was I had a case that was approached me by a producer who wanted to do a movie for CBS, and and I said that okay, so I went to my files, and it was a patient of mine that I worked with on the East Coast, who I regressed her into 46 lives, and number 46 was a life that she lived in Buffalo, New York, as a woman who was, shall we say, a very disturbed woman, if you will, a woman who was unhappily married, and she was having numerous affairs on her husband, and finally she met up with the wrong guy at the wrong time, and he murdered her on May 17, 1927, Buffalo. Her name was Grace Doze, and she gave me about three dozen facts and trends, which were very specific, including her last name, where she lived, her mother's maiden name, her husband's occupation, where he worked, etc.
 
 And I did initial research just to check on the validity of this, and of course the newspapers report murders the last couple hundred years or so. You'll always read about some, even if you're a Jane Doe. And in fact, they did have this case where the name was checked out, and a few facts were checked out. So I then just did the initial research, and then I turned it over to CBS themselves, and they had an independent researcher verify the other material. As it turned out, out of about the three dozen facts she gave, not only were every one of them verified, with the exception of two. Two of the facts that that she gave were in dispute, which of course was a problem, but not a big problem. And the two facts were: she said that she was 32 years old when she was murdered, and she was not looking forward to her 33rd birthday, and that her son's name was was Cliff. Now the newspaper report said she was 30 years old, and they said that her son's name was Chester Jr. Chester being her husband, her husband's first name.
 
@@ -289,7 +289,7 @@ In fact, I tell you, I had an interesting confrontation. I was doing an intervie
 Right.
 
 [00:29:28] Bruce Goldberg:  
-And the the host of the show, who's an old friend of mine, his name is Tom Bauerle. You may know him. And Tom says, you know, I did some research, doctor. I have a little. I have a person on the line I want, I want you to speak to. And I said, sure. Now, what he said was that the Department of Public Health said that for $10, anybody can walk in there and get the birth certificate of anyone, including Governor Cuomo.
+And the host of the show, who's an old friend of mine, his name is Tom Bauerle. You may know him. And Tom says, you know, I did some research, doctor. I have a little. I have a person on the line I want, I want you to speak to. And I said, sure. Now, what he said was that the Department of Public Health said that for $10, anybody can walk in there and get the birth certificate of anyone, including Governor Cuomo.
 
 [00:29:46] Art Bell:  
 Right.
@@ -352,7 +352,7 @@ I see.
 And the very first patient I decided to test this on was a was a friend of mine. She was a graduate student at Florida State University in social work, and she went into nine different lives, which I thought was interesting.
 
 [00:35:13] Art Bell:  
-Well, now, now, now, wait a minute. You said you decided to test it on one of your patients. What made you? Was it the the earlier research you had done? I mean, what culminated in hey, I know hypnosis. I'm going to try this, and I'm going to see if there's anything to it. What? That must have been quite a step.
+Well, now, now, now, wait a minute. You said you decided to test it on one of your patients. What made you? Was it the earlier research you had done? I mean, what culminated in hey, I know hypnosis. I'm going to try this, and I'm going to see if there's anything to it. What? That must have been quite a step.
 
 [00:35:30] Bruce Goldberg:  
 Actually, it really wasn't. I'll tell you why. I'll tell you why that wasn't such a big quantum leap. The quantum leap was take was was was deciding to do the hypnosis for dental purposes and to use it in my practice, which is what the American Society trained me to use it for.
@@ -436,7 +436,7 @@ Oh my!
 And that was actually quite a reliable study.
 
 [00:45:25] Art Bell:  
-I I've yeah I've heard of this, and and so you're telling me that was a real study.
+I I've yeah I've heard of this, and so you're telling me that was a real study.
 
 [00:45:30] Bruce Goldberg:  
 Oh yeah, oh yeah. MacDougall was a very very qualified man.
@@ -535,7 +535,7 @@ But basically, what we say we can photograph it. We can weigh it. We can. We can
 For some people, doctor, it is.
 
 [00:50:17] Bruce Goldberg:  
-It is, but not for scientists. Okay. All right. The lay public, you know, there's there's a flat-earth society too. Yeah. I'm not a member. You know, I don't have a card. Anyway, so the so the presence of the soul is important because it does actually show that there is a life after death. And of course, things like the documented cases and other things that we can do just only add to the data.
+It is, but not for scientists. Okay. All right. The lay public, you know, there's a flat-earth society too. Yeah. I'm not a member. You know, I don't have a card. Anyway, so the so the presence of the soul is important because it does actually show that there is a life after death. And of course, things like the documented cases and other things that we can do just only add to the data.
 
 What happens in between lives is very interesting. You mentioned a very good, a very dear friend and a very qualified man, Ray Moody, who of course termed the the term near-death experience.
 
@@ -583,7 +583,7 @@ Not really. A judgment to me is when, like, you are bad, evil. You go to hell. Y
 Well, but maybe we are in the end required to, in effect, judge ourselves.
 
 [00:55:44] Bruce Goldberg:  
-Well, you could always say, judge ye not, lest ye be judged. But what I'm saying is that there isn't the the idea of somebody, some you know, white-bearded, white-bearded person with a pointing finger, so to speak.
+Well, you could always say, judge ye not, lest ye be judged. But what I'm saying is that there isn't the idea of somebody, some you know, white-bearded, white-bearded person with a pointing finger, so to speak.
 
 [00:55:56] Art Bell:  
 Yeah.
@@ -920,7 +920,7 @@ But I have something else to bring up too, just to show you where people are com
 All right. Why don't we go ahead and tell them, first of all, how do we get your book? How do we get your tapes?
 
 [01:31:34] Bruce Goldberg:  
-Okay. But the the older book, Past Lives, Future Lives, is a Ballantine book. It's available anywhere. And the new book, The Search for Grace, is hot off the press, so it might not be in the stores or the malls for a few weeks yet. But they can always contact 1-800-KARMA-4-U or 1-800-527-6248. And if you call my number, and that number will even be open tomorrow, I'll be able to. I'll be happy to send you information about the various tapes, about the books. You can order the books directly from me if they're not in your bookstore, and you can get them autographed that way.
+Okay. But the older book, Past Lives, Future Lives, is a Ballantine book. It's available anywhere. And the new book, The Search for Grace, is hot off the press, so it might not be in the stores or the malls for a few weeks yet. But they can always contact 1-800-KARMA-4-U or 1-800-527-6248. And if you call my number, and that number will even be open tomorrow, I'll be able to. I'll be happy to send you information about the various tapes, about the books. You can order the books directly from me if they're not in your bookstore, and you can get them autographed that way.
 
 And you can also get some more information. I'll be doing on October 1 in Los Angeles. I'll be doing a workshop on taking people into future lives at the at Marina del Rey, and I'll be happy to send them specific information about that and upcoming an upcoming speaking engagement.
 
@@ -976,7 +976,7 @@ Hi, Art. This is Jennifer from Joshua Tree, California.
 Hi, Jennifer.
 
 [01:34:35] Caller 6 (Jennifer):  
-I did miss the first part of the show, so I hope the questions I have haven't already been discussed. But I wanted to ask Dr. Goldberg when you're on the the astral plane, is there any danger?
+I did miss the first part of the show, so I hope the questions I have haven't already been discussed. But I wanted to ask Dr. Goldberg when you're on the astral plane, is there any danger?
 
 [01:34:50] Bruce Goldberg:  
 Oh yeah, that's no, that is a good question, Jennifer. Basically, you are when you're on the astral plane, you have what's called a silver cord, and there is no danger of you really dying. People in near-death experiences, the only time they actually die is, of course, when they medically for medical reasons will trans- will, will expire. But when you're having a near-death experience naturally, without being as as a result of a heart attack or something medical, you are perfectly safe.
@@ -992,7 +992,7 @@ Perfectly safe. And like I say, the out-of-body experience tape is is a very com
 And have you had some experiences that that that have you had out-of-body experiences that you can recall, Jennifer, that you're referring to?
 
 [01:36:02] Caller 6 (Jennifer):  
-No, no. Well, actually, there there was one experience, and and I don't know if you would call it an astral thing, but I did have one experience where I was doing some pretty heavy thinking about nature and and the earth, and I felt, you know, I had my eyes closed, and I felt like I had just zoomed away from the earth and and saw everything in kind of a a different way.
+No, no. Well, actually, there there was one experience, and I don't know if you would call it an astral thing, but I did have one experience where I was doing some pretty heavy thinking about nature and and the earth, and I felt, you know, I had my eyes closed, and I felt like I had just zoomed away from the earth and and saw everything in kind of a different way.
 
 [01:36:27] Bruce Goldberg:  
 Well, that that's what you but that that's what you're describing. What you're describing isn't— that's one of the characteristics of a near-death experience. You you may not have heard the earlier caller who was watching an eclipse on on their rooftop.
@@ -1260,7 +1260,7 @@ Irvine, yes, Joyce.
 [01:51:56] Caller 13 (Joyce):  
 Yes, I'm having a good time listening to the show tonight. I had attended one of Doctor Goldberg's seminars at the Whole Life Expo in Los Angeles a couple of years ago, and he took the group through a past life as well as a future life progression. And I didn't remember too much about the past life, but the future life progression had a profound effect on me.
 
-And just the information coming through was very clear dates, and he asked us to get the date and to get our names and the situation that was occurring, and the the emotional impact, what what it brought up, applied to the situation that I was in in my present lifetime.
+And just the information coming through was very clear dates, and he asked us to get the date and to get our names and the situation that was occurring, and the emotional impact, what what it brought up, applied to the situation that I was in in my present lifetime.
 
 [01:52:38] Bruce Goldberg:  
 Did you also see the parallel frequencies or the other options?
@@ -1278,7 +1278,7 @@ And I did do that, and I picked the one that was the highest,
 Right?
 
 [01:52:51] Caller 13 (Joyce):  
-That I saw as the highest, and I can't say that I've really seen a a big physical or mental change in this lifetime. Just more of a spiritual shift in in attitude.
+That I saw as the highest, and I can't say that I've really seen a big physical or mental change in this lifetime. Just more of a spiritual shift in in attitude.
 
 [01:53:03] Bruce Goldberg:  
 See, that that's the point that you say future lives. You really were referring to age progression in this life, I assume.
@@ -1347,7 +1347,7 @@ Could memories of a past life be just memories of a progenitor or ancestor that 
 [01:55:06] Bruce Goldberg:  
 Or suggestibility? It's a very good question, and I hear it a lot. We call that the genetic lineage theory. But let me tell you the problem here.
 
-The problem with the genetic lineage theory is that number one, Ivy, who is Grace, who was Grace Doze in a past life, and this was documented by CBS, was not in any way related genetically to Grace Doze. In fact, about less than one half of one percent of any of the regression I've ever done has anybody ever stayed in the same family, but more importantly, from my undergraduate background in biochemistry, the the chromosome or DNA dies or is becomes dust when the physical body- There's no way the DNA can reincarnate because it actually it's like having a cell die. This is actually deoxyribonucleic acid, but it's actually it's impossible for the chromosomes to survive death.
+The problem with the genetic lineage theory is that number one, Ivy, who is Grace, who was Grace Doze in a past life, and this was documented by CBS, was not in any way related genetically to Grace Doze. In fact, about less than one half of one percent of any of the regression I've ever done has anybody ever stayed in the same family, but more importantly, from my undergraduate background in biochemistry, the chromosome or DNA dies or is becomes dust when the physical body- There's no way the DNA can reincarnate because it actually it's like having a cell die. This is actually deoxyribonucleic acid, but it's actually it's impossible for the chromosomes to survive death.
 
 [01:55:54] Art Bell:  
 Well, but but in a way it does, though. I mean the DNA is the messenger, but the message survives.

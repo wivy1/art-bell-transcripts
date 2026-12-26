@@ -409,7 +409,7 @@ And anyway, I've read two in particular, which really seem to talk talk about th
 Yes.
 
 [00:35:07] Caller 6 (Wes):  
-And I was just curious if I sent you some questions that would kind of that were drawn from the the both of those books, if if you might just kind of look over them sometime and and see what you think. They're kind of interesting. It's really I find.
+And I was just curious if I sent you some questions that would kind of that were drawn from the the both of those books, if if you might just kind of look over them sometime and see what you think. They're kind of interesting. It's really I find.
 
 [00:35:17] Art Bell:  
 Look, if they're good questions, how about if I just ask Malachi when I have him back on?

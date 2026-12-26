@@ -65,7 +65,7 @@ Well, let me let me just for you and for the listeners who have not heard, let m
 Invented the Laserium.
 
 [00:02:05] Whitley Strieber:  
-Yeah, he's he's a good one.
+Yeah, he's a good one.
 
 [00:02:08] Chuck Shramek:  
 Okay,
@@ -97,7 +97,7 @@ And they try to debunk it with that, and you know, the obvious, quick answer: it
 Yeah,
 
 [00:04:33] Chuck Shramek:  
-Yeah. There is, there is, there is a star there, but a couple, a couple of things. I went back, re-imaged the area, and there's, and I saw the star, and it's, it's very dim there. Another thing is, is the pictures I took the the 161 pictures. Some of they vary in exposure anywhere from one to five seconds. I was snapping all sorts of different times on there. In every case, that thing, the companion, is the same size, and a star would have grown in size. The the why
+Yeah. There is, there is, there is a star there, but a couple, a couple of things. I went back, re-imaged the area, and there's, and I saw the star, and it's very dim there. Another thing is, is the pictures I took the the 161 pictures. Some of they vary in exposure anywhere from one to five seconds. I was snapping all sorts of different times on there. In every case, that thing, the companion, is the same size, and a star would have grown in size. The the why
 
 [00:05:10] Whitley Strieber:  
 Would a star have grown in size?
@@ -142,7 +142,7 @@ I could hardly find it.
 Chuck, let me ask you this: was the com? Was there enough? Is there enough cometary motion in these pictures for the perspective against the starfield to have changed at all?
 
 [00:07:16] Chuck Shramek:  
-I've I've thought of that and just done some rough figures in my head. It's it probably only moved a couple of pixels, and I don't think it would be anything definitive, but it might show up.
+I've thought of that and just done some rough figures in my head. It's it probably only moved a couple of pixels, and I don't think it would be anything definitive, but it might show up.
 
 [00:07:29] Whitley Strieber:  
 Have you tried to image it again,
@@ -154,7 +154,7 @@ The comet?
 Yeah. Oddly,
 
 [00:07:35] Chuck Shramek:  
-That's another odd aspect of my story, Whitley. And and I I was so driven to get out there night after night after night. I mean, for months I was out there. And and it's almost as if my job's over, and I haven't I have not gone back out and imaged the comet. Another factors is that where I live here, the comet window of opportunity was getting shorter and shorter and shorter. That's right. I know the twenty minutes or so in that picture was taken.
+That's another odd aspect of my story, Whitley. And and I I was so driven to get out there night after night after night. I mean, for months I was out there. And it's almost as if my job's over, and I haven't I have not gone back out and imaged the comet. Another factors is that where I live here, the comet window of opportunity was getting shorter and shorter and shorter. That's right. I know the twenty minutes or so in that picture was taken.
 
 [00:08:03] Whitley Strieber:  
 Yeah.
@@ -223,7 +223,7 @@ No, I've I've not heard it, and you know that was one of the first thoughts that
 And it it shows an object every bit as bright. Maybe you're a better judge of this than I am. I'm just a layman, but I look at it, and to me, it looks like two objects of equal size and brightness.
 
 [00:11:45] Chuck Shramek:  
-It's pretty unmistakable, and and I have enough experience. And of course, if you even see the star, you can see the star background there, and it's literally within 10 minutes. The thing was there, and 10 minutes later, it wasn't there, and the separation on on the nucleus to that eye, you're talking about a distance there that is probably comparable to the from the Earth to the Moon, or maybe at least half that distance. So that's a,
+It's pretty unmistakable, and I have enough experience. And of course, if you even see the star, you can see the star background there, and it's literally within 10 minutes. The thing was there, and 10 minutes later, it wasn't there, and the separation on on the nucleus to that eye, you're talking about a distance there that is probably comparable to the from the Earth to the Moon, or maybe at least half that distance. So that's a,
 
 [00:12:14] Whitley Strieber:  
 And
@@ -1009,7 +1009,7 @@ Hi. I was. My name's Jessica, and I'm from Pierce, California.
 Hi, Jessica. Hi.
 
 [01:10:00] Caller 14 (Jessica):  
-I was wondering for Whitley more about visitations. So we're we're actually off the comet. I've had them ever since I was little kid, ever since I can remember. Fortunately, I don't remember anything bad about them. But I was wondering more with you, do these things, do these visitations come more on your doing or their doing, because I don't seem to have any control over it.
+I was wondering for Whitley more about visitations. So we're actually off the comet. I've had them ever since I was little kid, ever since I can remember. Fortunately, I don't remember anything bad about them. But I was wondering more with you, do these things, do these visitations come more on your doing or their doing, because I don't seem to have any control over it.
 
 [01:10:37] Whitley Strieber:  
 Well, it has always been absolutely out of my control until the past about two years and three years, and it's become much more in my control now. And it now they show up in the context of responding to specific needs and questions that are articulated in one way or another by me, and they don't show up at other times in my life, at least very rarely. Like for example, in 1994, I probably had 50 or 60 encounters. in 1996. So far, I've had four, and each one of them has been extremely conscious and has started when I was awake. It's been very, very different from the way it was in the past. It's much less automatic and arbitrary. It's gradually focusing into a relationship, slowly but surely, and it's beginning to be functional as a relationship.

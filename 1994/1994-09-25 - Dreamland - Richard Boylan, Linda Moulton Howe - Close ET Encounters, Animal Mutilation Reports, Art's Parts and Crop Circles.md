@@ -161,7 +161,7 @@ In a moment, we'll connect with Doctor Boylan taking an exam. Doctor Boylan, are
 Oh, yes, Art. Hi, and hello to all our listeners out there.
 
 [00:18:08] Art Bell:  
-It's, it's good to have you back. We interviewed you, I think, long ago, didn't we, in Area 2000? We're doing that program.
+It's good to have you back. We interviewed you, I think, long ago, didn't we, in Area 2000? We're doing that program.
 
 [00:18:16] Richard Boylan:  
 I think that may- yeah. Well, it happened. We're certainly happy to be back and certainly have some updated findings to share with everybody.
@@ -212,11 +212,11 @@ Right.
 [00:21:36] Richard Boylan:  
 Well, subsequent to that, 47 years later, the Air Force a couple Fridays ago, said that they lied the last 47 years, that it wasn't a balloon with a radar target dangling from the bottom of it. It was a balloon with a high-altitude particle sniffer hanging from the bottom of it to detect if the Russians had recently set off nuclear weapons tests. That's right. Two problems with that. Well, three actually.
 
-The first one is that several years ago, Air Force General DuBose went public and said that we, we concocted the, the weather balloon story to cover up the fact that we we had to get that disc and those dead bodies out of there. We need to buy time. We need money. Everybody crawling all over the place, so we put out the weather balloon story.
+The first one is that several years ago, Air Force General DuBose went public and said that we, we concocted the weather balloon story to cover up the fact that we we had to get that disc and those dead bodies out of there. We need to buy time. We need money. Everybody crawling all over the place, so we put out the weather balloon story.
 
 The second problem with it is that, as I understand, the Russians did not begin atomic bomb testing until 1949, so it didn't make much sense to be setting up a detector for tests in 1947.
 
-The third reason is that I have been told by a Central Intelligence Agency agent in Sacramento, who also carries office of Naval Investigation credentials that I've seen personally for myself, who told me that there were two crashes in New Mexico. One, indeed, the Roswell saucer, which they retrieved and and the dead occupants inside, extraterrestrials, and another one farther to the west in New Mexico, where again the military special unit to retrieve the the downed UFO and its occupants. Only one of them was alive, and this extraterrestrial was taken into custody and detained and lived for several years.
+The third reason is that I have been told by a Central Intelligence Agency agent in Sacramento, who also carries office of Naval Investigation credentials that I've seen personally for myself, who told me that there were two crashes in New Mexico. One, indeed, the Roswell saucer, which they retrieved and and the dead occupants inside, extraterrestrials, and another one farther to the west in New Mexico, where again the military special unit to retrieve the downed UFO and its occupants. Only one of them was alive, and this extraterrestrial was taken into custody and detained and lived for several years.
 
 So those are the three reasons why I don't think the Air Force balloon hoax number two is any better of an explanation than Air Force balloon hoax number one was.
 
@@ -236,7 +236,7 @@ Okay, I think there's two things going on here. One of which is that the Governm
 By the way, Doctor, where does it go from here? Does it now close down because of their explanation? Oh-
 
 [00:25:04] Richard Boylan:  
-Oh, no, no, no. Let me pursue this. So now we've got two, and and I understand there's a third congressperson going to join this. The GAO, I have gotten- Senator Feinstein was kind enough to send a report from the national- and an international security expert for the the Government Accounting Office saying that he is now getting full cooperation from the agencies involved, and I understand from a usually well-informed source that they've gotten nine feet of documents from a Department of Defense documents cache in the Midwest related to this, and are now poring through those. So there's there's pressure because the truth is going to come out on Roswell.
+Oh, no, no, no. Let me pursue this. So now we've got two, and and I understand there's a third congressperson going to join this. The GAO, I have gotten- Senator Feinstein was kind enough to send a report from the national- and an international security expert for the the Government Accounting Office saying that he is now getting full cooperation from the agencies involved, and I understand from a usually well-informed source that they've gotten nine feet of documents from a Department of Defense documents cache in the Midwest related to this, and are now poring through those. So there's pressure because the truth is going to come out on Roswell.
 
 If anybody still needs to be convinced, the second thing is that I think what is going on here is an extremely sophisticated disinformation psychological warfare project, and here's what I mean by that. If if you were in the shoes of the cover-up folks in the government on the UFO matter, and if you knew that forces were at work as they are with the GAO and so forth, and all these witnesses to Roswell whose depositions have been taken by this Washington, D.C., law firm and all ready to go the minute Congress holds hearings, and people are working on having congressional hearings, if you knew that all this excrement was in the fan, so to speak, and it's all going to come tumbling out, then how how do you do damage control?
 
@@ -270,7 +270,7 @@ Oh, let me put it a little starkly.
 Yes.
 
 [00:30:12] Richard Boylan:  
-Here's, here's as stark as I can put it. The UFO cover-up is the largest single and longest-lasting psychological warfare project in the history of the world. It is- the most money's been spent on it, and it has been directed at the- internally at the American public by its own governmental agencies.
+Here's as stark as I can put it. The UFO cover-up is the largest single and longest-lasting psychological warfare project in the history of the world. It is- the most money's been spent on it, and it has been directed at the- internally at the American public by its own governmental agencies.
 
 [00:30:36] Art Bell:  
 Well, that's stark enough. Listen, before we leave Roswell, which we will, you said there was a second crash. What can you tell us about that?
@@ -291,7 +291,7 @@ Huh. Ah, fascinating. All right, you've written a book called Close Extraterrest
 Well, hundred cases now, plus 30. 131 is going to walk in this week, and these are ones I've talked to at length, not just quick phone calls or quarter conversations. But-
 
 [00:32:31] Art Bell:  
-Well, you're you're a very bright guy with very impressive credentials, and so my question, I think, is meaningful. Through all this research, this is sort of a cover statement. Have you concluded absolutely, without question, in your own mind, this is real, we are being visited, they are here, or have been here, or are coming? What have you concluded?
+Well, you're a very bright guy with very impressive credentials, and so my question, I think, is meaningful. Through all this research, this is sort of a cover statement. Have you concluded absolutely, without question, in your own mind, this is real, we are being visited, they are here, or have been here, or are coming? What have you concluded?
 
 [00:32:55] Richard Boylan:  
 Well, to answer that, we have to go to a couple of levels. Using in my research the traditional approaches of the behavioral and social sciences, which are to gather a number of cases and look for statistical patterns in them that- and the causes for those results. And this is inductive research for the technical-minded among you.
@@ -314,7 +314,7 @@ Yeah, and the Donna Bassett infiltration. I've had a couple of those folks who w
 How do you weed them out?
 
 [00:34:28] Richard Boylan:  
-Over time, they expose themselves. Some are obvious. You know, I've been at psychological counseling for 23 years, and I can pretty well spot people who are not in, you know, good contact with reality, or seem overly driven with an exotic agenda that doesn't line up with known facts. In a few cases, people can, who, you know, have some other problems going on in their life, can can pass a ET experience on and be somewhat hard to detect for a while because it's hard to tell whether the oddness is coming from other experiences in their life or from their ET experience. But soon enough they trip themselves up because their their accounts don't line up with what we are now getting to be a fairly clear profile of how ET contacts go. They make up just the wrong kinds of little details and elements, and they kind of give themselves away that their stories are of human manufacture and not of actual experience.
+Over time, they expose themselves. Some are obvious. You know, I've been at psychological counseling for 23 years, and I can pretty well spot people who are not in, you know, good contact with reality, or seem overly driven with an exotic agenda that doesn't line up with known facts. In a few cases, people can, who, you know, have some other problems going on in their life, can can pass a ET experience on and be somewhat hard to detect for a while because it's hard to tell whether the oddness is coming from other experiences in their life or from their ET experience. But soon enough they trip themselves up because their accounts don't line up with what we are now getting to be a fairly clear profile of how ET contacts go. They make up just the wrong kinds of little details and elements, and they kind of give themselves away that their stories are of human manufacture and not of actual experience.
 
 Of my research sample, if we may say, I was- last time I took a, a measurement- 89% of the folks were psychologically sound, normal, outstanding people. They include people like a Republican political figure, a business person, somebody who works for the phone company, a housewife, artist, state workers, and and people from all cross sections of life. Media journalists, former intelligence officers, former military officers.
 
@@ -342,7 +342,7 @@ First of all, they're coming to a psychologist. Some of them have expressed, and
 While we're on that subject, that's very interesting, Doctor. I want to ask you this: Number one, what percentage of your colleagues do you think would have somebody perhaps hauled off for telling such a story?
 
 [00:37:47] Richard Boylan:  
-Well, that's that's hard to say. I have some inkling from some of the people I've talked to, for whom I was not the first mental health professional they've talked to. In, in, I would say, eight or nine cases at least, out of the hundred thirty people I talked to, another psychologist, psychiatrist, whatever, and got the raised eyebrow or got the fancy explanation about how they were distorting something, that it was actually some trauma childhood that their mind has twisted around, or it's just a dream, or, or real nervousness and shifting in the chair to where this person got so upset by the uncomfortableness of the therapist that they shut right down and changed the subject. They didn't want to push it any farther. Maybe they felt the next step was going to be the butterfly net.
+Well, that's hard to say. I have some inkling from some of the people I've talked to, for whom I was not the first mental health professional they've talked to. In, in, I would say, eight or nine cases at least, out of the hundred thirty people I talked to, another psychologist, psychiatrist, whatever, and got the raised eyebrow or got the fancy explanation about how they were distorting something, that it was actually some trauma childhood that their mind has twisted around, or it's just a dream, or, or real nervousness and shifting in the chair to where this person got so upset by the uncomfortableness of the therapist that they shut right down and changed the subject. They didn't want to push it any farther. Maybe they felt the next step was going to be the butterfly net.
 
 [00:38:39] Art Bell:  
 Exactly. So, doctor, I got a letter this week from a physician back in the Midwest, and I won't go into any more detail than that. But he was concerned, came to me, wrote to me, because he has now had three people come to him with these experiences, and he's just a regular doctor, physician, and doesn't know what to do. So I thought I would ask you: What should he do?
@@ -391,9 +391,9 @@ And he put his head in at the corner of the house and rubbed his pants. He was s
 
 The being left him, led him across their yard and down the hill to the spaceship, which was had a lead gray appearance, and they got inside the craft and then were put on a metal table and and so forth with a kind of examination with a long white metal tube used as a kind of scanning device right across its body. Some other procedures and after this he was there was a injection of some liquid put into his spine and then a couple other beings came into this internal room in the UFO. They were seated at a bunch of controls. He could see out his yard outside the window of this craft.
 
-They then took out a book and and told him this was the book of truth that he had known its contents but had forgotten it. It looked like a bunch of kind of Chinese type of letters. He couldn't understand that very wiggly lines of text. And but the somehow the idea about what the book had to say burst into his head, even though he obviously didn't know how to read this language, and he got that it was about the contents, about the need and the laws of balance in the universe, the love of all living things, dangers coming for the earth, and coming changes, and so forth. And he was then told that when he reached 33 years of age, which was a long way off for a grade school age boy, that he would have a greater understanding of events, and that for now he need not bother to consciously remember this experience.
+They then took out a book and told him this was the book of truth that he had known its contents but had forgotten it. It looked like a bunch of kind of Chinese type of letters. He couldn't understand that very wiggly lines of text. And but the somehow the idea about what the book had to say burst into his head, even though he obviously didn't know how to read this language, and he got that it was about the contents, about the need and the laws of balance in the universe, the love of all living things, dangers coming for the earth, and coming changes, and so forth. And he was then told that when he reached 33 years of age, which was a long way off for a grade school age boy, that he would have a greater understanding of events, and that for now he need not bother to consciously remember this experience.
 
-He was told a sort of a parting message from the extraterrestrials. They took his book of instruction, or book of truth, and turned it over. There's a bright orange symbol that looked like a sun, except it's the rays or arms of fire that were coming off the central circle of this sun-like symbol, rotated in a to in a direction to the left, I believe. And he's told we should remember this symbol. And then the place a tool is placed in his ear and squeezed, and he got a stomach reaction, like some energy of balance had been shifted in his body, and then he was left out of the craft and out in the fields, and and he went home. When he got in there, his entire family, including his mother, were sitting in front of the television set. And even though many hours had gone by since since the incident, his mother asked him if he had had fun playing in the woods, and he said yes, and everybody acted as though nothing had happened, even though he was late for dinner and had an unexplained absence.
+He was told a sort of a parting message from the extraterrestrials. They took his book of instruction, or book of truth, and turned it over. There's a bright orange symbol that looked like a sun, except it's the rays or arms of fire that were coming off the central circle of this sun-like symbol, rotated in a to in a direction to the left, I believe. And he's told we should remember this symbol. And then the place a tool is placed in his ear and squeezed, and he got a stomach reaction, like some energy of balance had been shifted in his body, and then he was left out of the craft and out in the fields, and he went home. When he got in there, his entire family, including his mother, were sitting in front of the television set. And even though many hours had gone by since since the incident, his mother asked him if he had had fun playing in the woods, and he said yes, and everybody acted as though nothing had happened, even though he was late for dinner and had an unexplained absence.
 
 When he got done coming out of this experience, all that he consciously remembered as a child was these kind of, kind of trash canny looking kinds of metallic vehicles coming out of this turbulent sky and clouds, and then walking home late for dinner. When we got together and used some hypnosis to remove the block of what happened in between, then the rest of the details of this story came tumbling out.
 
@@ -479,12 +479,12 @@ Certainly the Maya high culture and of astronomy and numeric sciences, you know,
 Exactly. So your view then of their presence is one of custodial care and watching over the human race.
 
 [01:01:56] Richard Boylan:  
-Well, not so much custodial. What I'm touched by by the extraterrestrials in the main. There may be a few renegades here and there, but the vast, vast, vast majority of them who operate in a loosely confederated way. Have have approached us with a great deal of respect for our intelligence, for our our free will, for our right to develop.
+Well, not so much custodial. What I'm touched by by the extraterrestrials in the main. There may be a few renegades here and there, but the vast, vast, vast majority of them who operate in a loosely confederated way. Have have approached us with a great deal of respect for our intelligence, for our free will, for our right to develop.
 
 Gradually, in the modern era, we've seen a program of gradualistic exposure of their presence. In 1947, we started seeing some saucers. In the '50s, there were reports of UFOs landing. People getting extraterrestrials getting out, walking around. In the '60s, we started having extraterrestrial contact with humans. Betty and Barney Hill.
 
 [01:02:51] Art Bell:  
-All right, we're we're at about a break point here, Doc.
+All right, we're at about a break point here, Doc.
 
 [01:02:53] Richard Boylan:  
 Yeah, and you know, the '70s we started having close encounters. The '80s we had videotape of them, and now in the '90s, all hell is breaking loose. We have flaps all over the place, right over Sacramento, where I am. Last night there was a slow-moving green light with
@@ -649,7 +649,7 @@ I I was up at a national forest fire lookout station with binoculars up by Bowma
 Well, he's gone now, but it certainly sounds similar. The entire vehicle lit up.
 
 [01:08:29] Richard Boylan:  
-Yeah. Well, there's some very strange stuff going on. Beale. Beale is a, you know, a highly classified base. The cover story is that, you know, they used to keep the Blackbird SR-71 reconnaissance spy plane there before they sent them down to Holloman, and now they're, they're going back and using the U-2s. Well, there are U-2s there, but that doesn't make a whole lot of sense. There are strong indications from folks who have seen activity there that the Aurora, the plane that isn't supposed to exist, is, is being operated out of there, and there may be even more classified material going on.
+Yeah. Well, there's some very strange stuff going on. Beale. Beale is a, you know, a highly classified base. The cover story is that, you know, they used to keep the Blackbird SR-71 reconnaissance spy plane there before they sent them down to Holloman, and now they're going back and using the U-2s. Well, there are U-2s there, but that doesn't make a whole lot of sense. There are strong indications from folks who have seen activity there that the Aurora, the plane that isn't supposed to exist, is, is being operated out of there, and there may be even more classified material going on.
 
 There are persistent UFO sightings in the general area, and it may not be an accident that this space surveillance base, that by way of various technologies, pulls down information from the edge of space about what's going on from that vantage point, is also a place of a lot of UFO sightings.
 
@@ -675,7 +675,7 @@ Yes. In the 7:30 hour, Doctor Boylan, he asked Doctor Boylan a question. He said
 Well, that, that was all right. That was kind of a composite question. I was simply trying to ask you what you have concluded, Doctor. In other words, are they really here? And so, let's get specific. Are they here among us on an everyday basis?
 
 [01:10:31] Richard Boylan:  
-All I can tell you is from my, my research and from unimpeachable sources that I am in contact with. That's, that's a little tricky question. There's no doubt that they are here making, in the sense that extraterrestrials are making physical and intense telepathic communication contacts with human beings every day in great numbers. My own personal estimate, based on my work and Robert Durant's research and the Roper poll, which I think it exaggerates the count. I've broken it by a factor of four down. But using kind of a composite of those sources, I estimated that there are 3,000 extraterrestrial contacts a day going on in the United States alone per day. Per day, and, and certainly the rest of the world is having its own fair share as well.
+All I can tell you is from my, my research and from unimpeachable sources that I am in contact with. That's a little tricky question. There's no doubt that they are here making, in the sense that extraterrestrials are making physical and intense telepathic communication contacts with human beings every day in great numbers. My own personal estimate, based on my work and Robert Durant's research and the Roper poll, which I think it exaggerates the count. I've broken it by a factor of four down. But using kind of a composite of those sources, I estimated that there are 3,000 extraterrestrial contacts a day going on in the United States alone per day. Per day, and, and certainly the rest of the world is having its own fair share as well.
 
 Now, in addition to not all of these are physical showing up where a person is pulled to the side of the road and gets out of the car and meets an individual, or somebody pops up in their bedroom. Some of these are mental contacts where intense amounts of information are dumped in their head during telepathic communications, often during the, the night hours.
 
@@ -870,7 +870,7 @@ Hi, how are you?
 Fine. Where are you, sir?
 
 [01:36:02] Caller 9:  
-Well, gentlemen, I'm, I'm, I'm talking to you through the miracle of Clear Channel Radio. I'm listening KSTP out of Minneapolis, and I'm about 30 miles east of Dickinson, North Dakota, on Highway 94.
+Well, gentlemen, I'm talking to you through the miracle of Clear Channel Radio. I'm listening KSTP out of Minneapolis, and I'm about 30 miles east of Dickinson, North Dakota, on Highway 94.
 
 [01:36:15] Art Bell:  
 Wow, it is a miracle. All right. Well, you're on with the doctor. Go ahead.
@@ -888,7 +888,7 @@ I don't know.
 Think so.
 
 [01:36:44] Caller 9:  
-Yeah. The, the first question is earlier in the conversation you made reference to the Revelation, and I wondered to your thoughts about the great deception as this relates to the emergence, if you will, of ETs and the announcements that are forthcoming. And secondly, in speaking with some of the spiritual people that I and my wife are associated with, they've indicated a spiritual transition in the general population of the world, and I wondered, I wondered your thoughts on that.
+Yeah. The first question is earlier in the conversation you made reference to the Revelation, and I wondered to your thoughts about the great deception as this relates to the emergence, if you will, of ETs and the announcements that are forthcoming. And secondly, in speaking with some of the spiritual people that I and my wife are associated with, they've indicated a spiritual transition in the general population of the world, and I wondered, I wondered your thoughts on that.
 
 [01:37:22] Art Bell:  
 All right, let's do it. First Contact, that motion picture, so many other motion pictures, part of a plan to get us ready?
@@ -994,7 +994,7 @@ All right, Canadian-oriented questions, Doctor.
 Yeah. Well, as far as sharing, yes, the U.S. and Canada are strong partners. I would think the U.S.-U.K. is almost as tight a bond, but clearly the sharing of UFO information has gone already beyond that, with the U.S.S.R., now Russia, and France and Italy and other NATO partners, and that will continue and escalate as things break out in the open. There's already a worldwide network among the industrialized nations of a joint policy among the intelligence communities, et cetera of shared UFO information and and enforcement of adequate cover-up.
 
 [01:47:11] Richard Boylan:  
-In terms of cooperation, I think we're going to see a breakout well beyond the U.S. As the, as the global aspects of the ET presence become known, it'll be quite clear that the only appropriate response to the ET ambassadors is going to be a group that can speak for Earth and not just make it an American event. And I think we will see a demand by all the countries of the world that a, a worldwide representative group engage the ETs in dialogue.
+In terms of cooperation, I think we're going to see a breakout well beyond the U.S. As the, as the global aspects of the ET presence become known, it'll be quite clear that the only appropriate response to the ET ambassadors is going to be a group that can speak for Earth and not just make it an American event. And I think we will see a demand by all the countries of the world that a worldwide representative group engage the ETs in dialogue.
 
 [01:47:45] Art Bell:  
 Doctor, you haven't plugged your books, and I'm going to make you do it.

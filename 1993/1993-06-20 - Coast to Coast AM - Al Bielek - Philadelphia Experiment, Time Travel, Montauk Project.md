@@ -1541,7 +1541,7 @@ Thomas E. Bearden is going through that also and derides the fact that the origi
 You may have some texts that show the original. I am not familiar with every book that's around, but nonetheless, they normally teach the truncated version developed by Heaviside in 1875, which was an attempt to simplify those equations and make them more understandable.
 
 [02:30:40] Art Bell:  
-All right, all right. Well, you're you're over my head. Good morning, out of state. You're on the air with Al Bielek in Phoenix.
+All right, all right. Well, you're over my head. Good morning, out of state. You're on the air with Al Bielek in Phoenix.
 
 [02:30:46] Caller 19:  
 Hi, I need to know all I can find out about Nikola Tesla. I think he's one of the greatest people that ever lived, and I really want to know all I can.

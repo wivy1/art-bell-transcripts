@@ -394,7 +394,7 @@ Yeah.
 And so it begins to take over your life, and whatever private moments you have, are really going to be few and far between.
 
 [00:32:10] Willie Nelson:  
-Yeah, and I think that's a decision that we make when we get into business that we're in, we give up our our private life. That's whether we wanted to or not, or whether we say we're going to or not. It's immaterial because you do.
+Yeah, and I think that's a decision that we make when we get into business that we're in, we give up our private life. That's whether we wanted to or not, or whether we say we're going to or not. It's immaterial because you do.
 
 [00:32:27] Art Bell:  
 No, I made that deal with myself. I mean, I I knew what I was getting into.
@@ -1978,7 +1978,7 @@ That's right.
 So once it gets to the point where our government is more well armed than we are, we're screwed anyway. So you better figure out a way to vote them out because you can't whip them.
 
 [01:39:16] Art Bell:  
-Yeah, and more and more people are getting apathetic. They're getting the feeling that they can't change anything, and they're getting cynical. Willie, even I'm getting a little cynical sometimes about politics, and and that turns them away from voting. And it just seems like some kind of vicious cycle, and and it's beginning to spawn these people with guns.
+Yeah, and more and more people are getting apathetic. They're getting the feeling that they can't change anything, and they're getting cynical. Willie, even I'm getting a little cynical sometimes about politics, and and that turns them away from voting. And it just seems like some kind of vicious cycle, and it's beginning to spawn these people with guns.
 
 [01:39:37] Willie Nelson:  
 I know it, and like Catch Twenty Two, you're damned if you do and you're damned if you don't. But I still believe that there is a peaceful solution. There's got to be because

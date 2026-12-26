@@ -160,7 +160,7 @@ Yes, I was instructed, and I was told to send this message to the Earth with lov
 And probably by the end of this night, if the listeners out there will hang with us, they'll feel very well fed.
 
 [00:13:06] Art Bell:  
-Well, all right. How can you be sure these these changes are positive? I mean, from my point of view, for example, here in Nevada, I don't feel very positive about it. I'm to be in the Bay of Harmony.
+Well, all right. How can you be sure these changes are positive? I mean, from my point of view, for example, here in Nevada, I don't feel very positive about it. I'm to be in the Bay of Harmony.
 
 [00:13:21] Lori Toye:  
 Yeah, you know, when I first worked with this map, I thought literally this was going to happen. I was really afraid, and I thought, "Oh my gosh, I've got to warn people." That was my consciousness when I first started working with it. And who wouldn't think that?
@@ -402,7 +402,7 @@ Absolutely, absolutely, and and just let it happen and and that's sort of hopele
 
 And and that's part of the process that we feel we really help with here at I Am America is that we feel right now all the choices that we make in living our lives make a difference in the overall scheme of things.
 
-Now, what I'm proposing here is that our thoughts and our feelings create reality. And when you live in fear, you create more fear. When you live with love, you create more love. Now that's that's pretty profound to think that our thoughts alone might avert a tremendous catastrophe and cataclysm or an asteroid impacting and hitting the planet.
+Now, what I'm proposing here is that our thoughts and our feelings create reality. And when you live in fear, you create more fear. When you live with love, you create more love. Now that's pretty profound to think that our thoughts alone might avert a tremendous catastrophe and cataclysm or an asteroid impacting and hitting the planet.
 
 But I think this is the purpose of these prophecies, and that's why people are getting these prophecies now, because if they're sent with love, you would think that they are sent as a warning, so that we can do something to either avert the changes or assist in a gentle change, so that we don't have to go through death and destruction, but yet make a choice.
 
@@ -532,12 +532,12 @@ Well, a lot of the audience is going to mix this up with religion, and I'm not s
 Well, of course, I view it.
 
 [00:38:40] Art Bell:  
-You're you're coming at this from sort of a new age perspective.
+You're coming at this from sort of a new age perspective.
 
 [00:38:43] Lori Toye:  
 I truly am, and I'm probably coming at it in a in in working at a blend of philosophy and science, and then also spirituality. I wouldn't call it religion; I call it spirituality.
 
-It's kind of interesting. I've I've had to work so many different angles with this to reach people with the message, and and one way when we start talking about love, in this it's a whole other place for people to view the planet, and and they're thinking, gosh, I mean, if I just start loving, you know, my neighbor and that kind of stuff, but we can start changing collective consciousness. Well, yes, you certainly can, and I think that this is something that is an evolution.
+It's kind of interesting. I've had to work so many different angles with this to reach people with the message, and and one way when we start talking about love, in this it's a whole other place for people to view the planet, and and they're thinking, gosh, I mean, if I just start loving, you know, my neighbor and that kind of stuff, but we can start changing collective consciousness. Well, yes, you certainly can, and I think that this is something that is an evolution.
 
 For instance, now I'm not going to get into Darwin, although we could get into it later, but years and years and years ago, and I'm going to share a little bit of what what is our what is myth or storytelling, as I understand it from the background that I have, is that mankind was asexual. And mankind was like this primal glob ooze.
 
@@ -908,7 +908,7 @@ Yeah, and you know, it's interesting because I have studied a lot of the differe
 Very interesting. So was I, Lori.
 
 [01:01:15] Lori Toye:  
-Were you? Great. And and I love religions. I think they're they're fantastic and beautiful. I love their rituals. But what I have discovered in studying the Eastern religions is is that we're all saying the same thing? We're all saying the same thing.
+Were you? Great. And and I love religions. I think they're fantastic and beautiful. I love their rituals. But what I have discovered in studying the Eastern religions is is that we're all saying the same thing? We're all saying the same thing.
 
 [01:01:36] Caller 3:  
 All right. You said that you were a professional woman earlier in the day, earlier in the show. What type of professional woman were you?
@@ -1007,7 +1007,7 @@ All right, Lori, I'm going to ask you to hold on while we do another bottom of t
 To talk with Art Bell, first-time callers dial 702-727-1222. 702-727-1222. This is Coast to Coast AM on the CBC Radio Network,
 
 [01:08:13] Art Bell:  
-And we're talking about prophecy. My guest is Lori Toye, and she has had a vision. She has been asked to bring us her her vision in the form of a map, depicting the way things may be, might be, but according to Lori, don't have to be. It's intriguing. It's I am America, or as I keep saying, what's left of America if all of this happens. Lori, are you there?
+And we're talking about prophecy. My guest is Lori Toye, and she has had a vision. She has been asked to bring us her vision in the form of a map, depicting the way things may be, might be, but according to Lori, don't have to be. It's intriguing. It's I am America, or as I keep saying, what's left of America if all of this happens. Lori, are you there?
 
 [01:08:45] Lori Toye:  
 Yes, I'm here.
@@ -1016,7 +1016,7 @@ Yes, I'm here.
 Hi. Hi. All right. Let's continue with the telephones if we can and see what people have to say. I notice Lori, some people are downright ticked off. They get either very threatened by what you're saying, or because because it clashes with their philosophy or their religion, they don't want to hear it.
 
 [01:09:07] Lori Toye:  
-Well, one thing I've noticed about this information, it's like garlic. You know, you're you're walking down the street and you smell this fantastic restaurant, and either you're like turned off, you want nothing to do with it, get out of my space,
+Well, one thing I've noticed about this information, it's like garlic. You know, you're walking down the street and you smell this fantastic restaurant, and either you're like turned off, you want nothing to do with it, get out of my space,
 
 [01:09:22] Art Bell:  
 Or you're attracted,
@@ -1171,7 +1171,7 @@ Right, that's what the prophecy state.
 [01:18:15] Lori Toye:  
 Also, what this caller, this gentleman, was just speaking about, were the series of islands in California. The Sierra Madres forming a series of islands, as I understood it.
 
-These these prophecies are real catalyzing, and and what they do, what I've noticed is that they make you afraid. There's just no two ways about it.
+These prophecies are real catalyzing, and and what they do, what I've noticed is that they make you afraid. There's just no two ways about it.
 
 But what happens in the process of dealing with fear, and and this has happened for me personally, is that I have moved to a place of learning to deal with fear, and also moved to a point where fear is not that big of a part of my life anymore, and and that's been my experience in working with this type of material.
 
@@ -1709,7 +1709,7 @@ No, because of no, no, no, absolutely not. I find them to be narrow-minded becau
 Oh, okay. And I guess I would be considered narrow-minded. Okay. Because and I do not believe that the New Age movement it can be tolerated, but as far as being a truth, I don't believe so, because when you, Lori, Lori, say that we are divine, that is very blasphemous. So thank you very much.
 
 [01:45:12] Art Bell:  
-Thank you, ma'am. Yeah, that's that's the difference. Again, I said somebody delineated rather well earlier, and that does seem to be the difference, Lori.
+Thank you, ma'am. Yeah, that's the difference. Again, I said somebody delineated rather well earlier, and that does seem to be the difference, Lori.
 
 And it's what the religious folks object to-the divinity they think is not within themselves at all, or anywhere near themselves, but on up there.
 
@@ -1751,7 +1751,7 @@ And I really do feel that this map is a generalization of what could happen. I t
 Well, may I respectfully submit, ma'am, that that if you believe your prophecies, you ought to be living on the other side of the line.
 
 [01:47:25] Lori Toye:  
-It might be a good idea. Our our purpose and intent in coming here was to live in what is known as the vortex, or the sacred city. We wanted to be here and to be part of that, and and that is why we live here.
+It might be a good idea. Our purpose and intent in coming here was to live in what is known as the vortex, or the sacred city. We wanted to be here and to be part of that, and that is why we live here.
 
 [01:47:40] Art Bell:  
 All right, sir.
@@ -1787,7 +1787,7 @@ Oh, this summer. This summer. This summer.
 [01:49:04] Lori Toye:  
 But I want to talk about something that's very important. Collective consciousness can change those things, and in fact, we've proven that.
 
-there was quite an energy going towards California around the first of May of last year, and a lot of people who are doing this kind of work had made predictions that that an earthquake was going to hit and and start everything out in California, around the Los Angeles area.
+there was quite an energy going towards California around the first of May of last year, and a lot of people who are doing this kind of work had made predictions that that an earthquake was going to hit and start everything out in California, around the Los Angeles area.
 
 I checked in and discovered that there was too an energy that was happening at that time. That yes, there could be some type of cataclysmic earthquake.
 
@@ -2091,7 +2091,7 @@ Whether we want to work those in a harmony or not, that's another thing. We, I h
 Is the only one. Now, my observation is of what Lori has brought to us in prophecy, what the Bible says, what different religions say. All of it seems to parallel very closely in terms of the events that everybody believes will occur. We just seem to violently disagree about the power behind them.
 
 [02:02:56] Lenard Toye:  
-Sure, absolutely. You know, and I understand people's you know objections and their opinions, and they're they're totally justified by what they know and what they believe.
+Sure, absolutely. You know, and I understand people's you know objections and their opinions, and they're totally justified by what they know and what they believe.
 
 But I would like you to just consider a couple of things.
 
@@ -2141,7 +2141,7 @@ So from that basis, she she has a very strong faith in many many things.
 So then, when she had this vision and these prophecies, and she came to you and said, "Hey, hon, let's sell the house." I'm real curious how that settled on you.
 
 [02:06:58] Lenard Toye:  
-Well, we'll we'll go back a little further. We'll go back a little further.
+Well, we'll go back a little further. We'll go back a little further.
 
 One of the things that I'm going to fess up to is that I have what many many people would call an affliction, and just as the oh I would say the artists of old would see glowing lights around people.
 

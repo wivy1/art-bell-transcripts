@@ -2204,7 +2204,7 @@ I first read about him in ’94, but you know, they replayed last weekend the Br
 thank you.
 
 [03:09:50] Caller 15:  
-But I've wanted to ask Michio Kaku his thoughts on this. But when you really think about it, it would explain so much of the phenomenon, and you know things that happen, experiences like out-of-body experiences. Basically, I guess his theory is that us, so to speak, you know, our our consciousness is actually not here; it's in another place, and we're kind of sort of plugged in via our brains into this reality. And when you think about it, so little is known about how our brain actually stores information.
+But I've wanted to ask Michio Kaku his thoughts on this. But when you really think about it, it would explain so much of the phenomenon, and you know things that happen, experiences like out-of-body experiences. Basically, I guess his theory is that us, so to speak, you know, our consciousness is actually not here; it's in another place, and we're kind of sort of plugged in via our brains into this reality. And when you think about it, so little is known about how our brain actually stores information.
 
 [03:10:33] Art Bell:  
 Very little.
@@ -2681,7 +2681,7 @@ In terms of being able that being that our blueprints being a link to an astral 
 Yes.
 
 [03:32:08] Caller 21 (Andrew):  
-You mentioned some very fascinating things, and I just wanted to give you a little bit of insight into and thought in terms of our our life is spent probably half of it dreaming in that state. So it's very interesting to think that there's a good part of our lives that have a lot of connection.
+You mentioned some very fascinating things, and I just wanted to give you a little bit of insight into and thought in terms of our life is spent probably half of it dreaming in that state. So it's very interesting to think that there's a good part of our lives that have a lot of connection.
 
 [03:32:27] Art Bell:  
 Oh no, you're absolutely right. I mean, look at the percentage of time that we are sleeping.

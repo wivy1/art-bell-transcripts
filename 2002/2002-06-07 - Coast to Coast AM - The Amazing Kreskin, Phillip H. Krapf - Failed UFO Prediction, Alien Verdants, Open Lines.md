@@ -1087,7 +1087,7 @@ Well, give the guy a break. He's new.
 Oh, I I know. I just...
 
 [01:20:08] Art Bell:  
-Listen, I have listened to many hosts fill in on this program, and we've had some good ones and some not so good ones and some mediocre ones and you know whole range. I just think I just I just think that George, basically, gets it, and you know so, to me that's really important because I frankly, I haven't said that of too many of the rest of them. Their their approach has been one way or another, but they don't quite get what the program's all about. George gets it, so give him cut him some slack, and I think you'll find out. I think you'll find out.
+Listen, I have listened to many hosts fill in on this program, and we've had some good ones and some not so good ones and some mediocre ones and you know whole range. I just think I just I just think that George, basically, gets it, and you know so, to me that's really important because I frankly, I haven't said that of too many of the rest of them. Their approach has been one way or another, but they don't quite get what the program's all about. George gets it, so give him cut him some slack, and I think you'll find out. I think you'll find out.
 
 [01:20:47] Caller 4 (Jason):  
 I just enjoy hearing you because you're knowledgeable about all kinds of things, and I just enjoy your kind of interviews.

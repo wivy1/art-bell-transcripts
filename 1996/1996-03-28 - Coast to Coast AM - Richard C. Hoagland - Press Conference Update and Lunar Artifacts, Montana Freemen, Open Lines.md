@@ -2389,7 +2389,7 @@ Yeah, it's that series, but I don't think the guy realized what he had, and you 
 Well, you bring back memories to me, my friend.
 
 [02:41:31] Caller 22:  
-Well, I love old radios, and that's what I do. I collect old radios, and that's that's just stuff. But I hear you always talk about. I'm going to have to talk to you sometime. Of course, I can't give my call letters over the air, but.
+Well, I love old radios, and that's what I do. I collect old radios, and that's just stuff. But I hear you always talk about. I'm going to have to talk to you sometime. Of course, I can't give my call letters over the air, but.
 
 [02:41:42] Art Bell:  
 Well, please don't. But

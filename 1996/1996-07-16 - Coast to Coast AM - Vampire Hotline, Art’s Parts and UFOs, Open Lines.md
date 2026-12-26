@@ -382,7 +382,7 @@ And we were really bored today. We're kind of slow, so I had a tape ball, and ab
 Well, it sounds more like a concentration meditation.
 
 [00:55:23] Caller 7 (Josh):  
-Yeah, that's that's along the lines of what it is.
+Yeah, that's along the lines of what it is.
 
 [00:55:26] Art Bell:  
 Yeah,
@@ -844,7 +844,7 @@ It's not like it used to be.
 No, no. Now it's just a real big party town, and we're waiting for you to come here.
 
 [01:16:38] Art Bell:  
-Well, I'm, I'm, I'm going to be doing that.
+Well, I'm going to be doing that.
 
 [01:16:40] Caller 13 (Robert):  
 You said you're going to come down from Montego on one of these years. You got
@@ -964,7 +964,7 @@ The seduction business? No, that's like the somebody else that knew more mention
 Yes.
 
 [01:20:36] Caller 15:  
-Yeah, that's that's an entirely different level of being. Well, what what is it? A vampire wants blood, but it always happens on the astral plane.
+Yeah, that's an entirely different level of being. Well, what what is it? A vampire wants blood, but it always happens on the astral plane.
 
 [01:20:47] Art Bell:  
 All right, slow up. Did you actually?
@@ -1024,7 +1024,7 @@ I wouldn't call it a seduction. Some people are just out there wanting to give t
 Oh, oh my goodness! I hadn't thought of that aspect. But in other words,
 
 [01:22:48] Caller 15:  
-Oh yes, there's there's many ways when you get desperate.
+Oh yes, there's many ways when you get desperate.
 
 [01:22:51] Art Bell:  
 In other words, if you're really in need, you you just order up a pint of whole, type O, whatever.
@@ -2281,7 +2281,7 @@ Probably.
 Probably.
 
 [02:18:28] Art Bell:  
-You know what's what's the guest's idea?
+You know what's the guest's idea?
 
 [02:18:29] Caller 29 (Rex):  
 The person's name is V two.
@@ -2446,7 +2446,7 @@ You were a baby,
 yeah.
 
 [02:21:08] Art Bell:  
-Boy, talk about something the social service agencies would. Anyway, so you're you're now how old?
+Boy, talk about something the social service agencies would. Anyway, so you're now how old?
 
 [02:21:17] Caller 30 (Job):  
 I'm twenty-one.
@@ -3034,7 +3034,7 @@ Ordered my steaks rare and noticed I felt somewhat better, you know, but not rea
 Well, what I'm asking you now is, in all that time to your present age, have you ever revisited the the same feeling that you had?
 
 [02:45:20] Caller 38:  
-I sometimes miss the feeling that I got with the transfusion. Yes, I, you know, began to slowly but surely realize. Well, that must be a vampire, and and it was not a blood mismatch like I had been talked into believing it was because I wouldn't have felt so great after I had it.
+I sometimes miss the feeling that I got with the transfusion. Yes, I, you know, began to slowly but surely realize. Well, that must be a vampire, and it was not a blood mismatch like I had been talked into believing it was because I wouldn't have felt so great after I had it.
 
 [02:45:38] Art Bell:  
 But I mean, what I'm really asking is, haven't you ever wanted to go out and acquire some?
@@ -3618,7 +3618,7 @@ Yes.
 These people in dealing with theoretical physics and stuff like that can automatically look at certain a certain group of people and say, "Well, these people are full of crap," because it's simply.
 
 [03:13:52] Art Bell:  
-But that doesn't mean it's so. That doesn't mean it's so. Thanks for the call, but look, you know, the PhDs don't know everything. The degree'd people don't know everything, and and I have no idea what in the world makes you think that four or eight or twelve years of formal education gives one The wisdom to declare that whatever else they hear is a bunch of crap-that is the kind of elitist BS that keeps a lot of eyes closed out there. Now, no, I have no way of knowing how many of these people were serious. Some of them sounded very serious. And half of what I did, I did for entertainment. Half of what I did, I did seriously. So, no, thank you. I don't want to go to the next 20th Century Fox level, which is what you were apparently dangling in front of me and telling me if I just do it your way, I'll end up at-I don't want to end up at 20th Century Fox. I don't want to be on TV. If I want to do any of that, I'd have already done a long time ago. I'm doing. You see, I know that I'm doing what I was meant to do, what I love doing. This, I don't want to do anything else. I do not wish to be part of the Peter Principle, which absolutely assures somebody will eventually, given enough a blind ambition, rise past their level of competence. No, I don't want to do that. So, I very much enjoy what I'm doing, and I think it is very presumptuous and elitist of you to suggest that why anybody with enough formal education would declare these people full of crap. That sort of myopic thinking is what gets us in trouble. Wildcard line, you're on the air.
+But that doesn't mean it's so. That doesn't mean it's so. Thanks for the call, but look, you know, the PhDs don't know everything. The degree'd people don't know everything, and I have no idea what in the world makes you think that four or eight or twelve years of formal education gives one The wisdom to declare that whatever else they hear is a bunch of crap-that is the kind of elitist BS that keeps a lot of eyes closed out there. Now, no, I have no way of knowing how many of these people were serious. Some of them sounded very serious. And half of what I did, I did for entertainment. Half of what I did, I did seriously. So, no, thank you. I don't want to go to the next 20th Century Fox level, which is what you were apparently dangling in front of me and telling me if I just do it your way, I'll end up at-I don't want to end up at 20th Century Fox. I don't want to be on TV. If I want to do any of that, I'd have already done a long time ago. I'm doing. You see, I know that I'm doing what I was meant to do, what I love doing. This, I don't want to do anything else. I do not wish to be part of the Peter Principle, which absolutely assures somebody will eventually, given enough a blind ambition, rise past their level of competence. No, I don't want to do that. So, I very much enjoy what I'm doing, and I think it is very presumptuous and elitist of you to suggest that why anybody with enough formal education would declare these people full of crap. That sort of myopic thinking is what gets us in trouble. Wildcard line, you're on the air.
 
 [03:16:00] Caller 50 (Dave Pinhead):  
 Yeah, hi, Art. This is Dave Pinhead in Sacramento.

@@ -80,7 +80,7 @@ Mm-hmm. I just opened the book randomly and I came upon a couple of pictures of 
 A very pristine. You couldn't say there's nothing gory about.
 
 [00:07:17] Art Bell:  
-Oh no no no no no. But this this is real stuff. I mean that's right. These are real pictures, and the book is filled with them. And for example, the crop circles. Boy, there are some incredibly well-detailed pictures of crop circles in here. Really well detailed. So everybody should know that's what they will get. I'm, I'm kind of giving them a hint because we've got a big surprise for the audience, don't we?
+Oh no no no no no. But this this is real stuff. I mean that's right. These are real pictures, and the book is filled with them. And for example, the crop circles. Boy, there are some incredibly well-detailed pictures of crop circles in here. Really well detailed. So everybody should know that's what they will get. I'm kind of giving them a hint because we've got a big surprise for the audience, don't we?
 
 [00:07:40] Linda Moulton Howe:  
 Well, yes, and I want you to announce the surprise, but so that people will also understand that with the crop circles is the first presentation ever of the work of the biophysicist Dr. Levengood, who we've had on Area 2000, and the work that he has done, in which he concludes that there are fundamental changes in the biophysical and biochemical structure of the plants that cannot be hoaxed. You can't change the molecular structure of a plant simply by walking on it. Something is affecting the molecular structure.
@@ -229,7 +229,7 @@ I have a man who came to me three months ago, wanted me to participate in a prog
 
 So I think what what this is coming down to is is that at the end of this century, right now, and Glimpses of Other Realities is just one indication that we are we are definitely living on a planet in a universe that seems to be more complicated and has parts to it that we have not been able, as a society, a global society, to discuss in a kind of open way. That the universe may be different than we were taught.
 
-I think we're we're in a revolution. We're not alone. There are other dimensions. Quantum physicists are saying that. And the next century, who knows? We may actually access some other dimensional reality.
+I think we're in a revolution. We're not alone. There are other dimensions. Quantum physicists are saying that. And the next century, who knows? We may actually access some other dimensional reality.
 
 [00:19:22] Art Bell:  
 So then, with this book, somebody could follow all of your investigations and come to some of the same conclusions independently that you did.
@@ -244,7 +244,7 @@ So it's $39.95. $39.95. It's a big book. I should tell you all. This is a big bo
 
 And now I've got a big surprise for all of you, for fifty lucky people out there. Thanks to the Bigelow Foundation. If you call the Bigelow Foundation at nine o'clock in the morning, not before everybody, everybody starts calling early. Nine o'clock. They won't give you a book before nine o'clock.
 
-If you call them in the morning, there are fifty books to be given to the first fifty callers. That's really nice, isn't it, Linda? That's that's a big giveaway.
+If you call them in the morning, there are fifty books to be given to the first fifty callers. That's really nice, isn't it, Linda? That's a big giveaway.
 
 [00:20:58] Linda Moulton Howe:  
 Yeah. Yeah. I, I am grateful that the Bigelow Foundation is there and that they can do this because I would welcome feedback from those 50 people who get this book. I really would like to know.
@@ -951,7 +951,7 @@ However, I do think that there is a first of all a gigantic resilience in the in
 But what I think we must recognize is the amount of destruction that can come from our from our unwillingness to get serious. The amount of destruction is is truly awesome, and it is it is coming. All the trends are very ugly, so we must you know sit up, take stock, pay attention, and get down to business.
 
 [01:20:39] Art Bell:  
-Would you like to see a great public uprising demanding to know the answer on on UFOs? If that could be generated, would you think a good idea?
+Would you like to see a great public uprising demanding to know the answer on UFOs? If that could be generated, would you think a good idea?
 
 [01:20:49] Michael Lindemann:  
 Yes, I would. I think I think symbolically it's extremely important, and I think it can actually happen. In a certain sense, it is occurring, and it's occurring at a very small scale now, but it's beginning to build.
@@ -1287,7 +1287,7 @@ Oh, by the way, I don't want to let this one get away. There were connections an
 [01:43:12] Michael Lindemann:  
 You know, it it's a mystery. What can I say? I thought his appointment was strange.
 
-I was most interested to see what would come out in hearings because Inman does have a reputation as something of a loose cannon. Actually, he's he's a quirky kind character, although he's very well connected.
+I was most interested to see what would come out in hearings because Inman does have a reputation as something of a loose cannon. Actually, he's a quirky kind character, although he's very well connected.
 
 It's hard to know why exactly, except that maybe his very deep, covert connection to some of these extraordinary realities gave him the impression that the heat he might take in the Senate during the confirmation would just be very, very difficult and embarrassing. And he took, in effect, the easy way out by making himself look like a fool.
 

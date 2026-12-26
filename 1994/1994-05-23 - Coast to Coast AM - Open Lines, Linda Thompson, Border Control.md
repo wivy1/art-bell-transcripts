@@ -1646,7 +1646,7 @@ Yeah. Yeah.
 Yes.
 
 [01:17:24] Caller 21:  
-Yeah. Well, for a Democrat, I'm very liberal Democrat, but I am against. I'm not against smoking at all. I mean, what is the biggest? What is what is this? What is that? My own party is turning on, on, on smokers.
+Yeah. Well, for a Democrat, I'm very liberal Democrat, but I am against. I'm not against smoking at all. I mean, what is the biggest? What is what is this? What is that? My own party is turning on smokers.
 
 I stand up for the American smokers' rights, because, I mean, if you I mean, if you look at more people smoke, and smoke and smoke, and you know, look at the Indians, they smoke, you know, it doesn't kill them. You know, I don't believe that secondhand smoke wash.
 
@@ -2462,7 +2462,7 @@ Oh, I better hadn't call me on that. I don't. I haven't read about it.
 I haven't read about it, huh? Randy Weaver, you don't know about that? You're not even well enough informed that you know what happened up in Idaho. You mean?
 
 [01:51:59] Caller 33:  
-I haven't been following it. He's he's been armed up there for quite a while, hasn't he?
+I haven't been following it. He's been armed up there for quite a while, hasn't he?
 
 [01:52:03] Art Bell:  
 Randy Weaver?
@@ -2518,7 +2518,7 @@ Really,
 [01:53:15] Caller 33:  
 First rate.
 
-Listen, Mister, I called. I hope you don't mind me changing over here, but this something's been bothering me. I want to talk to you about. I don't really understand how this, how our Federal Reserve system works. You know, the independence of the Fed, but I do know that our economy was starting to pick up, and people were starting to get jobs again. And now they've they've shut this economy down with these
+Listen, Mister, I called. I hope you don't mind me changing over here, but this something's been bothering me. I want to talk to you about. I don't really understand how this, how our Federal Reserve system works. You know, the independence of the Fed, but I do know that our economy was starting to pick up, and people were starting to get jobs again. And now they've shut this economy down with these
 
 [01:53:37] Art Bell:  
 No
@@ -2674,7 +2674,7 @@ Yep,
 [02:00:48] Caller 36 (Sam):  
 Yep. Yeah, listening to oh Linda, of course I sure a lot in heart and spirit with what she's saying, but I think that what we're really seeing is just total. We're at a critical mass where we're about to implode on ourselves. I mean, you look at the Federal Reserve, you look at the Clintons, you look at everything going about, and it's almost at a point just to jump ship and each man for himself. I'm afraid that's what's going to happen.
 
-Only because you know you have educational system just falling to pieces and all that, and I don't know what to say other than just Americans to try and keep as much together and try to keep the faith in the country. But there's got to be something bigger and better, which you know that's got to be God Almighty. But you know that's that's where we're all left with.
+Only because you know you have educational system just falling to pieces and all that, and I don't know what to say other than just Americans to try and keep as much together and try to keep the faith in the country. But there's got to be something bigger and better, which you know that's got to be God Almighty. But you know that's where we're all left with.
 
 [02:01:43] Art Bell:  
 All right, sir. Well, it's not such a bad thing to be left with. Thank you very much. On the wild card line, you're on the air. Good morning.
@@ -3365,7 +3365,7 @@ Hello, Art, and I'm calling from Reno.
 Reno, yes.
 
 [02:18:32] Caller 43:  
-And I have a news blackout. I want to ask you about, and then another news item. Let's see. Two Sundays ago on our ABC News, about four, four o'clock, five o'clock, and six o'clock in the morning, they did a blackout, a news blackout, about a a city or small town in South Africa where the whole town was burned up by the federal troops.
+And I have a news blackout. I want to ask you about, and then another news item. Let's see. Two Sundays ago on our ABC News, about four, four o'clock, five o'clock, and six o'clock in the morning, they did a blackout, a news blackout, about a city or small town in South Africa where the whole town was burned up by the federal troops.
 
 [02:19:09] Art Bell:  
 I hadn't heard about this.
@@ -3972,7 +3972,7 @@ For the first time, well, I was absolutely intrigued. I couldn't believe it.
 Yes.
 
 [02:43:32] Caller 51 (Greta):  
-The next morning, I came into my store. When I opened up my store, my first customer was a Hawaiian lady, and we started to talk story about their Hawaiian gods and the gods of India, and then I mentioned your show, and I'm telling about the the life after. And she stood there and looked at me. She touched my arm and she says, " It's true, Greta. I've been there. I died when I was 23.
+The next morning, I came into my store. When I opened up my store, my first customer was a Hawaiian lady, and we started to talk story about their Hawaiian gods and the gods of India, and then I mentioned your show, and I'm telling about the life after. And she stood there and looked at me. She touched my arm and she says, " It's true, Greta. I've been there. I died when I was 23.
 
 [02:43:55] Art Bell:  
 Many
@@ -4112,7 +4112,7 @@ KENI Anchorage, Alaska.
 Yes, indeed.
 
 [02:50:00] Caller 53:  
-The fellow that called a few minutes ago was worried about his guns and destructed being turned into destructive devices, made me think of the the crime bill that's presently before Congress, and of course the negotiations going on between the two houses at the moment as to what will the ultimate end be with regards to the ban on the so-called assault weapons.
+The fellow that called a few minutes ago was worried about his guns and destructed being turned into destructive devices, made me think of the crime bill that's presently before Congress, and of course the negotiations going on between the two houses at the moment as to what will the ultimate end be with regards to the ban on the so-called assault weapons.
 
 [02:50:28] Art Bell:  
 Yes.

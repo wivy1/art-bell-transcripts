@@ -971,7 +971,7 @@ Long distance minutes.
 Yes, sir.
 
 [00:53:19] Art Bell:  
-We've got. You mean like phone phone cards like that? Yes, sir. Uh huh. Well, that's that's the idea. Thank you. long distance minutes, huh? I just thought it'd be cool. Somebody called up. Some guy called up and said, "Man, you never advertise anything for 20 bucks or less." And I thought, well, there'd be a good business. Call it twenty bucks or less, and do a whole lot of research and come up with a whole bunch of good stuff for 20 bucks or less. And so, you know, people are working on it. I'm getting a lot of email and faxes, and someone's going to make a lot of money. East of the Rockies, you're on the air. Hi. No, you're not. West of the Rockies, you're on the air. Good morning. Hello.
+We've got. You mean like phone phone cards like that? Yes, sir. Uh huh. Well, that's the idea. Thank you. long distance minutes, huh? I just thought it'd be cool. Somebody called up. Some guy called up and said, "Man, you never advertise anything for 20 bucks or less." And I thought, well, there'd be a good business. Call it twenty bucks or less, and do a whole lot of research and come up with a whole bunch of good stuff for 20 bucks or less. And so, you know, people are working on it. I'm getting a lot of email and faxes, and someone's going to make a lot of money. East of the Rockies, you're on the air. Hi. No, you're not. West of the Rockies, you're on the air. Good morning. Hello.
 
 [00:54:00] Caller 13:  
 Hello.
@@ -1376,7 +1376,7 @@ Hi, this is Salim from United Arab Emirates.
 Ah, from the United Arab Emirates, yes. On
 
 [01:13:44] Caller 18 (Salim):  
-Emirates, yeah. I'm, I'm, I'm a. I've been listening to you for two years in, in Denver. I'm, I'm studying in Denver. And where, where I really enjoy your show.
+Emirates, yeah. I'm, I'm, I'm a. I've been listening to you for two years in, in Denver. I'm studying in Denver. And where, where I really enjoy your show.
 
 [01:13:55] Art Bell:  
 Yes, sir. Where are you now? You're back now in the United Arab Emirates.
@@ -1384,7 +1384,7 @@ Yes, sir. Where are you now? You're back now in the United Arab Emirates.
 [01:13:58] Caller 18 (Salim):  
 Yeah, I'm back.
 
-Yeah, I'm, I'm back for summer here.
+Yeah, I'm back for summer here.
 
 [01:14:00] Art Bell:  
 I see.
@@ -1542,7 +1542,7 @@ Hello there, Vern.
 I was wondering when somebody was some authority is going to have the. I'm kind of nervous, but when somebody was some authority is going to have the balls to say that mosquitoes can spread AIDS.
 
 [01:19:31] Art Bell:  
-Well, I would say that. Thank you, Vern. That when they discover that to be a scientific truth, they would have no problem saying that, or maybe they would. I don't know. That mosquitoes can spread AIDS. I always thought that it would be so. Why would it not be so? Mosquitoes take blood from one person, and they don't exactly deposit it in the other, but surely a bit of that blood could mix with the next victim of the bite. So, I've always thought it possible. Yet I think there is not yet scientific proof. But I mean, how do they know? I mean, if somebody comes down with AIDS, minus a lifestyle difficulty, homosexuality, or IV drug use or something like that. I think the tendency, even if a person says, "Well, I'm not homosexual," or " I'm not an IV drug user," the tendency is to say, "Well, I bet they were." So, how would we know? That's that's the real question. How would we know? East of the Rockies, you're on the air.
+Well, I would say that. Thank you, Vern. That when they discover that to be a scientific truth, they would have no problem saying that, or maybe they would. I don't know. That mosquitoes can spread AIDS. I always thought that it would be so. Why would it not be so? Mosquitoes take blood from one person, and they don't exactly deposit it in the other, but surely a bit of that blood could mix with the next victim of the bite. So, I've always thought it possible. Yet I think there is not yet scientific proof. But I mean, how do they know? I mean, if somebody comes down with AIDS, minus a lifestyle difficulty, homosexuality, or IV drug use or something like that. I think the tendency, even if a person says, "Well, I'm not homosexual," or " I'm not an IV drug user," the tendency is to say, "Well, I bet they were." So, how would we know? That's the real question. How would we know? East of the Rockies, you're on the air.
 
 [01:20:39] Caller 21 (Kevin):  
 Hello.
@@ -2381,7 +2381,7 @@ I have no idea. I just.
 I think everybody is in their own way.
 
 [01:52:28] Art Bell:  
-There's there's a little bit of it in everybody.
+There's a little bit of it in everybody.
 
 [01:52:31] Caller 36:  
 Right, but the reason I'm calling is
@@ -2504,7 +2504,7 @@ Okay, you don't want to miss Graham Hancock tomorrow.
 I won't. And he had that one Japanese fellow on there, and I came in on just part of that one. Something that was supposed to be on TV on Fox that you were encouraging everybody to watch.
 
 [01:58:32] Art Bell:  
-Well, Japanese fellow, not Norio Hayakawa. Yeah, I think it was him. All right, well, yes, that was the Gordon Cooper thing. No, Dannion Brinkley told us about that, so I'm not sure what you're talking about. But anyway, oh, on Fox, not on on UPN. So now I'm really not sure. I appreciate your call, though, sir. I've had so many guests, so many appearances, so many references to TV shows that I guess I don't know anymore. They say Mount Vesuvius is getting ready to go. There is now a plan, scientists plan, to detonate high explosives on Mount Vesuvius. Can you imagine that? I mean, you think about that a little bit. Of all the cool or uncool plans anybody could have, packing Mount Vesuvius with high explosives seems like a really poor idea. There's about, well, there's about 600,000 people now, at least half million, under Mount Vesuvius. And if they cause this thing to go, what are they going to say?
+Well, Japanese fellow, not Norio Hayakawa. Yeah, I think it was him. All right, well, yes, that was the Gordon Cooper thing. No, Dannion Brinkley told us about that, so I'm not sure what you're talking about. But anyway, oh, on Fox, not on UPN. So now I'm really not sure. I appreciate your call, though, sir. I've had so many guests, so many appearances, so many references to TV shows that I guess I don't know anymore. They say Mount Vesuvius is getting ready to go. There is now a plan, scientists plan, to detonate high explosives on Mount Vesuvius. Can you imagine that? I mean, you think about that a little bit. Of all the cool or uncool plans anybody could have, packing Mount Vesuvius with high explosives seems like a really poor idea. There's about, well, there's about 600,000 people now, at least half million, under Mount Vesuvius. And if they cause this thing to go, what are they going to say?
 
 I mean, what could you say to a half million lavid people? is that is there such a word? Lovid. Wildcard line, you're on the air.
 
@@ -4927,7 +4927,7 @@ Ah, that I can't tell you. It's on the UPN network. The devil, let him think you
 Radio Free America.
 
 [03:12:59] Art Bell:  
-Hey, you know who's who's coming tomorrow?
+Hey, you know who's coming tomorrow?
 
 [03:13:02] Caller 197:  
 Graham.
@@ -5302,7 +5302,7 @@ That's right. It's all
 all computer. That would aggravate me. And about the church, you know, they can burn all the buildings, but the church stands.
 
 [03:21:46] Art Bell:  
-Well, that's that's right. But still, you're talking about a very divisive thing. I'm telling you, you burn. I can't think of anything that would drive somebody to violence more than burning their church. And I've got a lot of respect for those people that have just, in effect, turned the other cheek. Because I don't think I could do that. First time caller line, you're on the air.
+Well, that's right. But still, you're talking about a very divisive thing. I'm telling you, you burn. I can't think of anything that would drive somebody to violence more than burning their church. And I've got a lot of respect for those people that have just, in effect, turned the other cheek. Because I don't think I could do that. First time caller line, you're on the air.
 
 [03:22:07] Caller 204:  
 Yeah, Art. Happy birthday! Hey, look at Glen Canyon water release. That was sixty thousand cubic feet per second. I looked up my bill. I do five hundred per month. At that rate, that for water released equated to something like twelve million housing units. I just can't believe the cost of that. I looked at my rate. It equated about six point seven billion. They lost generating power, and also they had filtration.

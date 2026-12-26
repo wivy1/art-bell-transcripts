@@ -309,7 +309,7 @@ Well, I think that it is, and why we excuse it is because our society is in fact
 So what do you propose to do?
 
 [00:31:20] Art Bell:  
-That is a that is a a fault or a benefit of capitalism. I don't know what which the answer is, but it is a true statement. I don't deny it.
+That is a that is a fault or a benefit of capitalism. I don't know what which the answer is, but it is a true statement. I don't deny it.
 
 [00:31:28] Caller 3:  
 So what do you propose to do about it?
@@ -589,7 +589,7 @@ Well, yeah, but I mean, the boss is a big guy.
 Yeah.
 
 [00:48:53] Art Bell:  
-All right, thank you very much for the call. Thanks, bye. I, I don't know. I'm searching my feelings about it. I am so intrigued by it, and so pulled to it. That's why we're doing Dreamland. Dreamland is kind of a, a pet of mine because these are areas that I'm really struggling with, and I have been for years. And there are areas that are fascinating to me. There must be something after this life. On balance, I believe there is. It's evidence certainly that demands a verdict, isn't it? All of these areas, things that we don't know about, things that we may not know about only because of the great noise level of the day every day. But that doesn't mean they're not there. On the toll-free line, you're on the air. Hi. Hello there. Going once, twice, gone. On the first-time caller line, you're on the air. Good morning.
+All right, thank you very much for the call. Thanks, bye. I, I don't know. I'm searching my feelings about it. I am so intrigued by it, and so pulled to it. That's why we're doing Dreamland. Dreamland is kind of a pet of mine because these are areas that I'm really struggling with, and I have been for years. And there are areas that are fascinating to me. There must be something after this life. On balance, I believe there is. It's evidence certainly that demands a verdict, isn't it? All of these areas, things that we don't know about, things that we may not know about only because of the great noise level of the day every day. But that doesn't mean they're not there. On the toll-free line, you're on the air. Hi. Hello there. Going once, twice, gone. On the first-time caller line, you're on the air. Good morning.
 
 [00:50:00] Caller 7 (Jerry):  
 Art.
@@ -634,7 +634,7 @@ They are. It's kind of like their. I believe that their spirits are immortal, as
 And yet, sir, a lot of the angels that appear to people come as visions of the departed relatives and so forth.
 
 [00:51:06] Caller 7 (Jerry):  
-Yeah, and there's there's a lot of it to me that is a mystery, as it is with you.
+Yeah, and there's a lot of it to me that is a mystery, as it is with you.
 
 [00:51:11] Art Bell:  
 Yes,
@@ -1026,7 +1026,7 @@ Yes,
 And Buddhism has the same kind of things, and American Indians have the same kind of things. I think you know all all the traditional religions point to that that kind of de evolution. I don't think evolution's ever been proven. The one thing that people people seem to be getting into. Well, the one guy that wrote the book Genesis Revisited.
 
 [01:10:44] Art Bell:  
-Well, that's kind of depressing. I mean, we're getting dumber. We're getting less civilized. We're getting less, and that's that's depressing.
+Well, that's kind of depressing. I mean, we're getting dumber. We're getting less civilized. We're getting less, and that's depressing.
 
 [01:10:55] Caller 12 (Bryce):  
 Well, not not really.
@@ -1053,7 +1053,7 @@ Well, all this talk about, you know, beings from other planets and yes, and all 
 Right.
 
 [01:12:12] Caller 12 (Bryce):  
-See, I think that human life is a gift. I think it's a miracle. And all the religions all agree on this one thing that the human being is above the angels and above any spiritual beings, and is equal to God as far as within us there's something that's so equal to God, or remarkable, or a spark of God that is so incredible that I don't believe all that stuff. You know, it's just I think we've we've been given something and that that is you know fantastic. You know.
+See, I think that human life is a gift. I think it's a miracle. And all the religions all agree on this one thing that the human being is above the angels and above any spiritual beings, and is equal to God as far as within us there's something that's so equal to God, or remarkable, or a spark of God that is so incredible that I don't believe all that stuff. You know, it's just I think we've been given something and that that is you know fantastic. You know.
 
 [01:12:51] Art Bell:  
 Well, I don't necessarily believe it nor disbelieve it. I'm trying to figure out what the real truth is. I appreciate your call, though. I've got to run. Okay, all right. Take care. I'm just I'm trying to figure it all out, and so many of us are. And I don't see how anybody can come to any firm conclusions, one way or the other. I mean, either absolutely yes or absolutely no. How can you do that without absolute proof? I can't. On the wild card line, you're on the air. Hello.
@@ -1526,10 +1526,10 @@ No.
 Well, this is what was said.
 
 [01:39:08] Art Bell:  
-Okay, what I heard is that we are concluding based on the studies we're doing now that Saddam did use chemical warfare. That's that's what I've heard.
+Okay, what I heard is that we are concluding based on the studies we're doing now that Saddam did use chemical warfare. That's what I've heard.
 
 [01:39:18] Caller 19:  
-Oh, this wasn't exactly the way it came over our our news here.
+Oh, this wasn't exactly the way it came over our news here.
 
 [01:39:22] Art Bell:  
 I see. I've not yet heard that Saddam has admitted he did this.
@@ -1675,7 +1675,7 @@ Yes.
 You know that that that's a very conservative idea.
 
 [01:45:21] Art Bell:  
-It is. It really is, and I've I've been a fan of it for a long, long time.
+It is. It really is, and I've been a fan of it for a long, long time.
 
 [01:45:25] Caller 21 (Tony):  
 Yeah. So that that's what I would define a new temper.
@@ -1738,7 +1738,7 @@ Well, I mean, you personally might not be, but I mean, let's face it, the policy
 No, it's not.
 
 [01:47:57] Caller 22 (Charlie Liberal):  
-Well, we obviously disagree on that. Just like you, just just like you say, our our policies are socialist.
+Well, we obviously disagree on that. Just like you, just just like you say, our policies are socialist.
 
 [01:48:02] Art Bell:  
 Well, you call you call names. Well, let me hear you document it. What is selfish about conservative ideology?
@@ -1750,7 +1750,7 @@ Oh no! Oh, not supporting med a health care for working people who don't have it
 Well, we could, but I would say that conservatives are merely not stupid.
 
 [01:48:26] Caller 22 (Charlie Liberal):  
-No, I would say that they're merely protecting their own. But like I say, we disagree on that. Obviously, that's why you're an extremist, and I'm not. But anyway, let me just say on the the gun thing, I do agree with you on the thing in the where's it St Louis.
+No, I would say that they're merely protecting their own. But like I say, we disagree on that. Obviously, that's why you're an extremist, and I'm not. But anyway, let me just say on the gun thing, I do agree with you on the thing in the where's it St Louis.
 
 [01:48:41] Art Bell:  
 St Louis.
@@ -1762,13 +1762,13 @@ But I honestly don't believe that it's gone far enough, which is what the proble
 Well, isn't that like saying the end justifies the means, Charlie?
 
 [01:49:09] Caller 22 (Charlie Liberal):  
-In that situation, yes, these people don't have freedom anyway. You can't go if you're afraid to go outside your house at six o'clock in the evening, and you're you're basically a prisoner in your own home. You don't have freedom to begin with.
+In that situation, yes, these people don't have freedom anyway. You can't go if you're afraid to go outside your house at six o'clock in the evening, and you're basically a prisoner in your own home. You don't have freedom to begin with.
 
 [01:49:22] Art Bell:  
 Gee, no, Charlie. I'm curious. Why would you say the end justifies the means here? But when you look at something like support of the contras and anti-communist activity, Then all of a sudden, why the end does not justify the means? Because the means is anti-communist.
 
 [01:49:38] Caller 22 (Charlie Liberal):  
-Situation: the people would be less free under either one of those governments. They're both scuzz buckets. But I'm saying these people, these people need to be. These people are living in a state of siege in these in these urban dwellings, and they need to be protected. And I think that's what the law enforcement and government means to do, even if we have to get past the the gun owners. Excuse me, gun nuts.
+Situation: the people would be less free under either one of those governments. They're both scuzz buckets. But I'm saying these people, these people need to be. These people are living in a state of siege in these in these urban dwellings, and they need to be protected. And I think that's what the law enforcement and government means to do, even if we have to get past the gun owners. Excuse me, gun nuts.
 
 [01:50:01] Art Bell:  
 So, if that means a virtual police state, case raw.
@@ -2143,10 +2143,10 @@ Well, I'm with you, and if I
 Entertain it as a theory, and you know, I can say, okay, that's a possibility, but I still can't get my conscious mind to say, okay.
 
 [02:01:20] Art Bell:  
-And I wouldn't, I wouldn't, if I were you, if I were in your wheelchair, so to speak, I'd, I'd be fighting right to the end, trying to do something about it.
+And I wouldn't, I wouldn't, if I were you, if I were in your wheelchair, so to speak, I'd be fighting right to the end, trying to do something about it.
 
 [02:01:27] Caller 25 (Ron):  
-So that's exactly what I'm doing. I would hope that maybe if you come across any connections on your Dreamland show, get somebody on there who's, who's an expert on psychic healings and psychic surgery and stuff like that, because I, I can't. All the research I've done, I've talked to people all over the world. I can't find anybody that's ever been healed of this. I can find cancer patients day and night, even AIDS patients or whatever, cataracts, you know, kidney stones, all that kind of stuff. You can find healings with that kind of stuff, but never any with paraplegia or quadriplegia.
+So that's exactly what I'm doing. I would hope that maybe if you come across any connections on your Dreamland show, get somebody on there who's an expert on psychic healings and psychic surgery and stuff like that, because I, I can't. All the research I've done, I've talked to people all over the world. I can't find anybody that's ever been healed of this. I can find cancer patients day and night, even AIDS patients or whatever, cataracts, you know, kidney stones, all that kind of stuff. You can find healings with that kind of stuff, but never any with paraplegia or quadriplegia.
 
 [02:01:53] Art Bell:  
 All right, I've got to run, but I really appreciate your call. Thank you.
@@ -2213,7 +2213,7 @@ And Larry appeared genuinely a bit perplexed by this. He said-
 Well, you know, it's getting to the point where he's been perplexed about this almost too many times because I've had other people call who have done exactly what you've done. I don't understand why he continues to be perplexed.
 
 [02:06:31] Caller 26:  
-Well, Art, he's he's going to appear again. I think next Thursday he's slated to appear. He's still making that prediction that Clinton will be out by May 30th or June 1st.
+Well, Art, he's going to appear again. I think next Thursday he's slated to appear. He's still making that prediction that Clinton will be out by May 30th or June 1st.
 
 [02:06:45] Art Bell:  
 And gee, it's getting a little close.
@@ -2292,7 +2292,7 @@ But this gentleman was investigating a lot of the, I guess you'd say, the allega
 Right.
 
 [02:13:12] Caller 27:  
-I got the strong impression from the gentleman that he, although he agreed with her that that the government is quite heavy-handed in many cases, and that he was grateful for her work in the Big Lie video. He also pointed out the fact that whenever anybody, particularly anybody who was sympathetic with Linda Thompson's aims as far as being anti-big government, anti-tyranny, would point out technical flaws, most notably the the supposed flame shooting out of the out of the tank turret.
+I got the strong impression from the gentleman that he, although he agreed with her that that the government is quite heavy-handed in many cases, and that he was grateful for her work in the Big Lie video. He also pointed out the fact that whenever anybody, particularly anybody who was sympathetic with Linda Thompson's aims as far as being anti-big government, anti-tyranny, would point out technical flaws, most notably the supposed flame shooting out of the out of the tank turret.
 
 [02:13:49] Art Bell:  
 Yes.
@@ -2377,7 +2377,7 @@ That's very true. And if you have that problem, then maybe you should shut your 
 Yeah, basically, I agree with that.
 
 [02:18:37] Caller 28:  
-And also on the Denny's thing, I think that that the only way you really can talk to companies like this is to hit them in the pocket, and because the only thing they really look at is the bottom line or the profit, and if you hit them there, then that's that's what they recognize. I wanted to ask you, how does it feel to be a new Democrat?
+And also on the Denny's thing, I think that that the only way you really can talk to companies like this is to hit them in the pocket, and because the only thing they really look at is the bottom line or the profit, and if you hit them there, then that's what they recognize. I wanted to ask you, how does it feel to be a new Democrat?
 
 [02:18:59] Art Bell:  
 Well, I don't concede that our agreement in those areas makes me one. I rather would like to believe it makes him a conservative.
@@ -2473,13 +2473,13 @@ When I was a boy, I read a book called "Looking Backward" by Edward Bellamy. Did
 No.
 
 [02:22:28] Caller 29 (Leonard):  
-Well, it's one you should read. It's a wonderful story about a utopia that came about by everybody reverting to socialism and everybody worked together in socialism, and they had a utopia on Earth. It was a beautiful story, but the only thing wrong with it is it doesn't take into account the human nature, the fallen nature of man. And if we were angels, we could have a utopia on Earth, but we are not angels, and and that's the result.
+Well, it's one you should read. It's a wonderful story about a utopia that came about by everybody reverting to socialism and everybody worked together in socialism, and they had a utopia on Earth. It was a beautiful story, but the only thing wrong with it is it doesn't take into account the human nature, the fallen nature of man. And if we were angels, we could have a utopia on Earth, but we are not angels, and that's the result.
 
 [02:22:55] Art Bell:  
 I share that view, basically. That's right.
 
 [02:22:58] Caller 29 (Leonard):  
-This healthcare plan is the reason for it is the abolition of private property. It's the power to destroy, and the the excuse for it is the healthcare plan. Healthcare would be fine, but the the power to destroy us with this thing is is that there's an attorney that's gone through that healthcare program with fine tooth comb, and you ought to see what he's dug out of it.
+This healthcare plan is the reason for it is the abolition of private property. It's the power to destroy, and the excuse for it is the healthcare plan. Healthcare would be fine, but the power to destroy us with this thing is is that there's an attorney that's gone through that healthcare program with fine tooth comb, and you ought to see what he's dug out of it.
 
 [02:23:22] Art Bell:  
 I have.
@@ -2527,7 +2527,7 @@ Well, that that's great, but we're not on KGO.
 I thought that's what he said.
 
 [02:24:36] Art Bell:  
-But well, no, that's that's where brother Ray serves.
+But well, no, that's where brother Ray serves.
 
 [02:24:39] Caller 30:  
 Okay. Well, anyway, I wanted to talk about the liberal and conservative, and I, with a great amount of sophistication, kind of put the conservative in the socially irresponsible category.
@@ -2677,7 +2677,7 @@ Yes.
 And I expanded it in there, and it's exactly what Linda says it is. It's fire, and you can see smoke. You can see the flame.
 
 [02:31:23] Art Bell:  
-Well, it may well be fire, but what we're being told is that if you view the rest of the film, Linda cuts it at that point. She cuts it, and there's about a 40-minute jump, I'm told, to the next scene, which is of the building enveloped in fire. Now, if you continue with the tank backing out, I'm told by a lot of people who seem to know that you would see the the wallboard on there. Indeed, it was burning. So that's that's different than a flame throwing tank.
+Well, it may well be fire, but what we're being told is that if you view the rest of the film, Linda cuts it at that point. She cuts it, and there's about a 40-minute jump, I'm told, to the next scene, which is of the building enveloped in fire. Now, if you continue with the tank backing out, I'm told by a lot of people who seem to know that you would see the wallboard on there. Indeed, it was burning. So that's different than a flame throwing tank.
 
 [02:31:53] Caller 31:  
 Well, I'm not necessarily say it's a flame throwing tank.
@@ -2716,7 +2716,7 @@ Well, I would think that you would still see something there because you can see
 Yeah. Not not necessarily, sir. If that wallboard was on fire, then you would see the fire. It would appear as fire, and it did appear as fire.
 
 [02:32:31] Caller 31:  
-Well, I know, but there's enough of the video there that, as I watched it, you can you can watch the the flame kind of curl back underneath the tank, and you don't see anything else burning at that point. It kind it kind of dissipates at that point, and and that's just before she does cut away from it. And now I'm not saying anything about her editing or anything like that because I can't you know without having seen all the footage that was available for her to be utilizing for that.
+Well, I know, but there's enough of the video there that, as I watched it, you can you can watch the flame kind of curl back underneath the tank, and you don't see anything else burning at that point. It kind it kind of dissipates at that point, and that's just before she does cut away from it. And now I'm not saying anything about her editing or anything like that because I can't you know without having seen all the footage that was available for her to be utilizing for that.
 
 [02:33:00] Art Bell:  
 Of course,
@@ -2829,7 +2829,7 @@ Kodiak, Alaska. Hi, Dave.
 Yeah. Hi. I tore open the Revelation seals in 1989, and I'd like to tell you where they are. They're in the San Bernardino Main Branch Library, San Bernardino, California. They're in the Old Testament in art and the New Testament in art.
 
 [02:38:40] Art Bell:  
-And wait a minute. You tore. Well, you tore. You're saying you tore open the the seals. All seven seals? All seven of them?
+And wait a minute. You tore. Well, you tore. You're saying you tore open the seals. All seven seals? All seven of them?
 
 [02:38:47] Caller 33 (Dave):  
 Yes, I took.
@@ -2929,7 +2929,7 @@ Yes.
 Yes. And. I think this is going to be a question of he's going to do the right thing for wrong reasons.
 
 [02:42:38] Art Bell:  
-That's that's probably correct. Yes. Yeah. He's gonna it's going to be a bitter pill though, considering the criticisms he made of George Bush.
+That's probably correct. Yes. Yeah. He's gonna it's going to be a bitter pill though, considering the criticisms he made of George Bush.
 
 [02:42:49] Caller 34 (Stan):  
 Well, that's still in keeping with his agenda. I mean, he did that. He criticized George Bush about his Haiti policy.

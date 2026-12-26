@@ -13,7 +13,7 @@ Now, the news, and there's a lot of it. Over the weekend, the main subject, of c
 
 There are thousands of Muslim refugees on the run. The UN has all but so far given up. The West, including us, as in US, is, has no idea what we can do next. So, really, it could not be worse. There are atrocities. There's genocide going on. And I think, and I have always thought that it's our fault, some of it. We should never have embargoed arms. Why in the world, in the world, would we want these people to be slaughtered? Why does it seem to be in our interest? And I can only imagine. I mean, nations do things, don't they, that are in their interest somehow or another. And why is it in our interest to allow this slaughter to go on? We won't let them protect themselves. It's damn near too late. But in the category of what we ought to do, it seems to me, is obvious. Bob Dole's got the right answer: arm the Bosnians. And the critics out there say that will be the Americanization of the war. Well, not necessarily. We armed the Mujahideen, the Afghan rebels, and there was not the Americanization of the war. We didn't have troops over there, so why would we of necessity have them in Bosnia?
 
-Anyway, here's a fax on the subject, dear Art. until recently, I was of the belief that America could not and should not be the the world's policeman. But now I'm not so sure. Seeing on a nightly basis the horrible things that are going on in Bosnia has forced me to ask the question: Where do we draw the line? The film clips on TV seem to get worse each night. Which atrocity captured on film will be the one that finally pushes public opinion to the side of the U.S. involvement in Bosnia? I grew up thinking that America was more than just another country. That as a nation we were strong enough, honorable enough, and determined enough to do things in the world that other countries could not do. We have the power and will to get the, get to the moon, but we cannot seem to muster the will to keep genocide from happening. Just a few thousand miles from our own border, it seems our country has become a nation of individuals. We become so busy in our own lives that we have little time for our own children. We don't even know the names of our next door neighbors. But does this mean we shouldn't get involved when evil forces are torturing people by the tens of thousands?
+Anyway, here's a fax on the subject, dear Art. until recently, I was of the belief that America could not and should not be the world's policeman. But now I'm not so sure. Seeing on a nightly basis the horrible things that are going on in Bosnia has forced me to ask the question: Where do we draw the line? The film clips on TV seem to get worse each night. Which atrocity captured on film will be the one that finally pushes public opinion to the side of the U.S. involvement in Bosnia? I grew up thinking that America was more than just another country. That as a nation we were strong enough, honorable enough, and determined enough to do things in the world that other countries could not do. We have the power and will to get the, get to the moon, but we cannot seem to muster the will to keep genocide from happening. Just a few thousand miles from our own border, it seems our country has become a nation of individuals. We become so busy in our own lives that we have little time for our own children. We don't even know the names of our next door neighbors. But does this mean we shouldn't get involved when evil forces are torturing people by the tens of thousands?
 
 So, it is an argument. I know. But I think the argument is stronger on the side of non-involvement. At least that's my assessment, and I am not an isolationist. But this is their war, and they're bound and determined to fight it, one way or the other, with or without weapons. If we have any culpability, it seems to me it is this arms embargo. How cruel, how unusual, how immoral to keep guns out of the hands of those who are otherwise being mowed down. And that's what happens when you don't have guns, and the other guy does. There's no great mystery. Except, why is it in our apparent national interest, he asks again, to allow this to go on.
 
@@ -293,7 +293,7 @@ All right, thank you. Next week on Dreamland, Max the Crystal Skull. Max the Cry
 
 Oh, by the way, I wanted to go out of my way to say thank you to whoever it was, and I should have your name, who sent me the Whale Kaboom film. Do you remember that? It was a story in Oregon that occurred many years ago, and a big old whale washed up on shore in Oregon, and the job to dispose of the whale fell to the Oregon State Highway Department, and I suppose they sat around over a couple of beers trying to figure out what they were going to do with the whale.
 
-The story said they could only figure the Highway Department because highways are big and whales are big. Anyway, they had to figure out what to do with it, so they got all this dynamite. All this- it's a story right out of the the turkeys falling out of the helicopter, thrown out of the helicopter on WKRP. They got all this dynamite and blew this whale into smithereens. Only they weren't quite smithereens. See, they figured blow it into small pieces and the seagulls would eat it up. Well, it blew into pieces. In fact, the explosion was absolutely spectacular. Unfortunately, one of the pieces was big enough to come down and crush an automobile. The spectators took off for their lives as whale blubbers blattered them into the sand. And somebody else called me and said, "Oh, this story is not true. It's an old myth or something." Oh no, I have a beautifully clear, wonderfully funny in retrospect videotape of the whole occurrence. So whoever sent me the tape called “Whale Kaboom,” thank you. It's glorious. I shall keep it forever and treasure it.
+The story said they could only figure the Highway Department because highways are big and whales are big. Anyway, they had to figure out what to do with it, so they got all this dynamite. All this- it's a story right out of the turkeys falling out of the helicopter, thrown out of the helicopter on WKRP. They got all this dynamite and blew this whale into smithereens. Only they weren't quite smithereens. See, they figured blow it into small pieces and the seagulls would eat it up. Well, it blew into pieces. In fact, the explosion was absolutely spectacular. Unfortunately, one of the pieces was big enough to come down and crush an automobile. The spectators took off for their lives as whale blubbers blattered them into the sand. And somebody else called me and said, "Oh, this story is not true. It's an old myth or something." Oh no, I have a beautifully clear, wonderfully funny in retrospect videotape of the whole occurrence. So whoever sent me the tape called “Whale Kaboom,” thank you. It's glorious. I shall keep it forever and treasure it.
 
 You Can't imagine. It looked like something out of Star Wars when this whale went up. It was unbelievable. And then these big splats start coming down. And they showed a photograph of the car totally crushed by one piece of whale flab. It was unbelievable. We'll be right back.
 
@@ -355,7 +355,7 @@ I called about what's happening on the 50th anniversary recognitions of what hap
 Yes,
 
 [00:39:32] Caller 5 (Jerry):  
-you know our our two local papers, very liberal over the weekend, were discussing the explosion at the Trinity site in New Mexico and how horrible it was, and you know how it has changed our world for the worse, and didn't really give a two sided story, but they did bring up one one important point that I noticed, and that was that papers have now been released from the Japanese government that they were ready to kill the 150 thousand plus prisoners of war if we had had invaded Japan. In addition to the estimated two to three million casualties that would have been suffered by both sides, I think that alone warrants the dropping of the bomb.
+you know our two local papers, very liberal over the weekend, were discussing the explosion at the Trinity site in New Mexico and how horrible it was, and you know how it has changed our world for the worse, and didn't really give a two sided story, but they did bring up one one important point that I noticed, and that was that papers have now been released from the Japanese government that they were ready to kill the 150 thousand plus prisoners of war if we had had invaded Japan. In addition to the estimated two to three million casualties that would have been suffered by both sides, I think that alone warrants the dropping of the bomb.
 
 [00:40:09] Art Bell:  
 I'm a strong supporter of it today, always have been. I agree. There would have been hundreds of thousands of U.S. casualties. And Jerry, I'll tell you something. I think the psychology then is applicable today under certain conditions, and I'll talk about that after the top of the hour, Jerry. I've got to run. We have news. Thank you very much. That's Jerry in Minneapolis from KSTP. I can't believe we're going to have KSTP and WSTP. That's really pretty cool. Anyway,
@@ -745,7 +745,7 @@ Well, you know, I just don't know what to tell you about that. I made my best sh
 [01:03:45] Caller 12 (Nomad):  
 Ah, well, I have something for the listeners out there, or even for you. This is really confusing because I don't even know what it is.
 
-My five-year-old brother suffers some, some... this really weird thing. He'll, he'll get up at night sometimes.
+My five-year-old brother suffers some, some... this really weird thing. He'll get up at night sometimes.
 
 [01:04:00] Art Bell:  
 Yep.
@@ -995,7 +995,7 @@ Yeah. Okay, my brother had a problem like this. Okay, and it's what some doctors
 Right.
 
 [01:11:08] Caller 15:  
-Sometimes, sometimes they'll they'll recognize, you know, like their family. Sometimes not. My brother would would stand in the hall and he just have this look like he was staring straight at the face of evil itself, pointing at the corner of the wall. You know, and he was just speechless, just totally terrified. He grew out of it. He hasn't done in the last couple years.
+Sometimes, sometimes they'll recognize, you know, like their family. Sometimes not. My brother would would stand in the hall and he just have this look like he was staring straight at the face of evil itself, pointing at the corner of the wall. You know, and he was just speechless, just totally terrified. He grew out of it. He hasn't done in the last couple years.
 
 [01:11:33] Art Bell:  
 Are you sure that's not a convenient term that we adults use to explain things away? In other words, it went away, so he or she grew out of it. How how the hell do we know they weren't seeing something? Well, you've got a very good point there.
@@ -1061,7 +1061,7 @@ I work at night. I listen to it at work, and then I go home and go to bed.
 Yes.
 
 [01:13:57] Caller 16 (Kevin):  
-That I've, I've had nightmares about UFOs.
+That I've had nightmares about UFOs.
 
 [01:14:01] Art Bell:  
 Oh
@@ -1109,7 +1109,7 @@ Yeah.
 Either they're on the one hand going to be friendly or they're going to regard us as. humans,
 
 [01:15:05] Caller 16 (Kevin):  
-there's there's friendly ones and there's there's distrusting mischievous ones, you know.
+there's there's friendly ones and there's distrusting mischievous ones, you know.
 
 [01:15:12] Art Bell:  
 Well, maybe they'll regard us as food. Nah. Yum yum yum. I'm not too worried about that, but you think you would not be a tasty morsel?
@@ -1495,7 +1495,7 @@ Does it?
 Yeah, it's kind of a scary way to think, but yeah, I- you know, we're kind of the biggest parasite here. I believe as far as you know we. There's a lot of us that just don't care.
 
 [01:37:11] Art Bell:  
-Well, there's there's some to me, Wendy. Thank you.
+Well, there's some to me, Wendy. Thank you.
 
 There's a middle ground between, between the general biblical view that the Earth and its resources are here to be used, and we're put here to be used by man, and therefore we should use them, not worry about it. And the environmentalists and tree huggers who are worried about, I am to some degree an environmentalist. I mean, nobody in their right mind wants dirty air. They don't want to have to breathe dirty air, and there's a lot of dirty air around. You don't want your water polluted, right? No, of course you don't. You don't want a lot of things fouled in the environment in which you live. That only makes common sense. That doesn't mean that you protect every last ant that walks down the pavement. But it does mean that you're aware of your environment and try to do things to maintain it as best you can.
 
@@ -1560,7 +1560,7 @@ Well, I didn't get a very- you know, you see a really good movie, and at the end
 Yeah.
 
 [01:40:12] Caller 22 (Wayne):  
-And I kind of got that kind of feeling that after this one because of well, you know, the black guy that's on there, he's he's portrayed as a as a racist against white people, and or white people messed up black people.
+And I kind of got that kind of feeling that after this one because of well, you know, the black guy that's on there, he's portrayed as a as a racist against white people, and or white people messed up black people.
 
 [01:40:29] Art Bell:  
 Well, now don't tell us the whole plot.
@@ -1985,7 +1985,7 @@ Listening to KCMO.
 You betcha.
 
 [01:57:12] Caller 28 (Ken):  
-I wanted to comment on arming Bosnia. I really think that's the, the thing to do. Get the UN out. Let them fight their own fight. And I'm hoping that Clinton- I mean, he's been against it so long he can't back out now. So maybe he'll just to save face, let it go through, not veto it, you know, and just let it happen.
+I wanted to comment on arming Bosnia. I really think that's the thing to do. Get the UN out. Let them fight their own fight. And I'm hoping that Clinton- I mean, he's been against it so long he can't back out now. So maybe he'll just to save face, let it go through, not veto it, you know, and just let it happen.
 
 [01:57:41] Art Bell:  
 Well, maybe. But every time it's mentioned, he brings up the word veto.
@@ -2173,7 +2173,7 @@ Yeah, and one other thing. I agree very much. We should arm the Bosnians.
 All right, sir. Look, on that note, and so do I. We're in agreement. I've got to go. I have no choice. The clock is the clock is the clock. We'll be right back.
 
 [02:03:37] Art Bell:  
-Good morning, everybody. Here in the middle of the night, we're going to do something a little odd in about twenty-five or thirty minutes. We're going to call England, London, and talk to Ray Santilli, who is the, the possessor of the Roswell footage, of which now there is much mythology, much confusion, and alarm, and all kinds of emotions surround this film and the stills that have come from it.
+Good morning, everybody. Here in the middle of the night, we're going to do something a little odd in about twenty-five or thirty minutes. We're going to call England, London, and talk to Ray Santilli, who is the possessor of the Roswell footage, of which now there is much mythology, much confusion, and alarm, and all kinds of emotions surround this film and the stills that have come from it.
 
 And so we're trying. We're going to try to get to the bottom of some of it by talking to the man himself. I love doing that. It's kind of spontaneous. I knew that I would be doing it, but I had no idea this morning. And I talked to Santilli about 35 minutes ago in London, and he said, "Sure, let's do it in about an hour." So we'll try.
 
@@ -2388,7 +2388,7 @@ Yeah, we've got the photographs, and this, and we have this short little article
 I'll give you my fax number.
 
 [02:19:25] Caller 33:  
-Three pages. Okay. I'm. You know, we're we're interested in this too. We're just thinking that this might. I'd like to hear the guest. I'm sure he's been confronted with some of this. Maybe he has a certain opinion about it.
+Three pages. Okay. I'm. You know, we're interested in this too. We're just thinking that this might. I'd like to hear the guest. I'm sure he's been confronted with some of this. Maybe he has a certain opinion about it.
 
 [02:19:44] Art Bell:  
 Maybe so.
@@ -2485,7 +2485,7 @@ You know, there was the thing. The things about this film that seems to have bot
 I wonder why.
 
 [02:27:44] Ray Santilli:  
-God knows. The other the other reason is that you know these creatures are quite muscly, and you know people have got this perceived idea of what an ET or an alien should look like, and you know this doesn't comply. Yes. And not only that, all the creatures that were recovered were female. You know, they were as I said before, they were quite muscly, and you know it's just a it's a it's a strange curiosity. I mean, that's the only way you can really describe the the film.
+God knows. The other the other reason is that you know these creatures are quite muscly, and you know people have got this perceived idea of what an ET or an alien should look like, and you know this doesn't comply. Yes. And not only that, all the creatures that were recovered were female. You know, they were as I said before, they were quite muscly, and you know it's just a it's a it's a strange curiosity. I mean, that's the only way you can really describe the film.
 
 [02:28:11] Art Bell:  
 Well, let me tell you this, Ray, and maybe it hit you the same way. I guess you have not been you're not a ufologist. You've not been following this kind of thing at all.
@@ -2494,7 +2494,7 @@ Well, let me tell you this, Ray, and maybe it hit you the same way. I guess you 
 Never seen a UFO or a ghost in my
 
 [02:28:23] Art Bell:  
-So when I first saw the stills, Ray, I was shocked, and I was-I guess-I was very impressed because, frankly, it is my idea. You know, you hear of the little Greys, and you hear the the light people, and the big beings, and the Nordics, and all the rest of it. And this is sort of almost human, but to me, obviously not human. And I thought it was all the more impressive because of that.
+So when I first saw the stills, Ray, I was shocked, and I was-I guess-I was very impressed because, frankly, it is my idea. You know, you hear of the little Greys, and you hear the light people, and the big beings, and the Nordics, and all the rest of it. And this is sort of almost human, but to me, obviously not human. And I thought it was all the more impressive because of that.
 
 [02:28:51] Ray Santilli:  
 Yeah, maybe. I mean, you know, it's an interesting thing because you know you look at these creatures, and they are obviously very, very muscly. I mean, they've got very well-developed muscle tone. And you know, if these creatures are out there abducting people or whatever, you can-you'd understand why people wouldn't be able to move once they're in the grip of one of these people. I mean, you know, it's a very, it's just a very curious looking creature. Yeah, I don't know. I mean, there are many descriptions about what these creatures should look like, and I just don't know where this sits amongst them all because I'm not an expert on the subject. It's just a, it just is a very strange piece of film.
@@ -2550,7 +2550,7 @@ Okay, okay, that's very important. Now I had not heard that before. Kodak has no
 So
 
 [02:33:08] Ray Santilli:  
-Kodak released an official press statement three days ago because or four days ago because they've analysed the film both in Hollywood, in London, and in Europe, and they've they've come up with the film was manufactured in 1927, 47, or 67. Unfortunately, they used the same code sequence every 20 years, which meant that even they were unable using you know the the regular technology to hand to date the film exactly.
+Kodak released an official press statement three days ago because or four days ago because they've analysed the film both in Hollywood, in London, and in Europe, and they've come up with the film was manufactured in 1927, 47, or 67. Unfortunately, they used the same code sequence every 20 years, which meant that even they were unable using you know the the regular technology to hand to date the film exactly.
 
 So what they've, what we've now done is that there's apparently another test, which is a chemical test, which involves the destruction of one frame. So that's going, that that will be attempted next, and hopefully we'll be able to pinpoint the year exactly.
 
@@ -2704,7 +2704,7 @@ Yeah. I mean, I really have no answer to that. And
 It's a very good point. I don't see how you could determine the material either.
 
 [02:39:29] Ray Santilli:  
-Yeah. I mean, that's an incredible observation. And you know, if if you have noticed something that we haven't, then you know that's that's very interesting.
+Yeah. I mean, that's an incredible observation. And you know, if if you have noticed something that we haven't, then you know that's very interesting.
 
 [02:39:38] Art Bell:  
 All right. Thank you very much. West of the Rockies, you're on the air with Ray Santilli in London. Hi.
@@ -2754,7 +2754,7 @@ Hi.
 Do you feel in a strange position that here you are, somebody who's never had anything to do with UFOs or ufology, and yet you may turn out to be the man who came up with the smoking gun?
 
 [02:40:57] Ray Santilli:  
-I don't know. It's an interesting scenario, but it's very hard because, as mentioned earlier, I have no particular love for the subject of UFOs or all the paranormal. We are a commercial company, so we're in it for commercial reasons. However, if you know something comes from it and it benefits, you know, the UFO community or people in general somehow, then fine. However, you know, there's also the other arguments of saying that the footage could be so controversial that it causes nothing but more infighting and and dispute amongst the you know people in various religions. So, I mean, I don't know. It's too deep a subject for me to have an opinion on. I'm afraid.
+I don't know. It's an interesting scenario, but it's very hard because, as mentioned earlier, I have no particular love for the subject of UFOs or all the paranormal. We are a commercial company, so we're in it for commercial reasons. However, if you know something comes from it and it benefits, you know, the UFO community or people in general somehow, then fine. However, you know, there's also the other arguments of saying that the footage could be so controversial that it causes nothing but more infighting and dispute amongst the you know people in various religions. So, I mean, I don't know. It's too deep a subject for me to have an opinion on. I'm afraid.
 
 [02:41:39] Art Bell:  
 How's it affected you? Now,
@@ -2938,7 +2938,7 @@ Yeah.
 I mean, it's unbelievable.
 
 [02:51:17] Art Bell:  
-I know. Thank, thank you very much. See, that's that's a universal reaction. It's really, really interesting because the ufology community, the people deeply into this now for years, originally seemed to be very much in doubt. Thought, oh no, it's a fake, because these creatures did not seem to fit into the the category that they had in mind. You know, the greys. Why isn't it a grey? Why isn't it a creature of light or a Nordic or one of the many, many that have been talked about? And it seemed, and and so their reaction was predictable.
+I know. Thank, thank you very much. See, that's a universal reaction. It's really, really interesting because the ufology community, the people deeply into this now for years, originally seemed to be very much in doubt. Thought, oh no, it's a fake, because these creatures did not seem to fit into the category that they had in mind. You know, the greys. Why isn't it a grey? Why isn't it a creature of light or a Nordic or one of the many, many that have been talked about? And it seemed, and and so their reaction was predictable.
 
 But when I saw the photos, I went, "Holy smokes!" Actually, that's not quite what I said, but you get the idea. East of the Rockies, you're on the air.
 
@@ -3030,7 +3030,7 @@ Yeah. All right.
 I don't know what makes them think they're going to get good answers today, but maybe they do have new files. Maybe there are some surprises. We shall see.
 
 [02:54:12] Caller 40 (Kip):  
-Well, it's, it's about like the Waco incident, in Ruby Ridge, so...
+Well, it's about like the Waco incident, in Ruby Ridge, so...
 
 [02:54:16] Art Bell:  
 Well, that'll be beginning Wednesday. It's going to be a very rough week for the administration. Believe me.
@@ -3188,7 +3188,7 @@ And I wanted to comment on the Roswell photos on the internet.
 Yes, sir.
 
 [02:58:58] Caller 43 (Danny):  
-That I've seen. I, I, well, I didn't find them all that compelling. I think it's too tough to judge just by the pictures alone on whether they're a hoax or whether they're authentic. I think what will decide for me one way or the other is when I see the actual film and what all the the film has in it. Whether it has the entire autopsy on it, and also I'm not sure if I read it correctly on the net, but is there footage of the actual wreckage?
+That I've seen. I, I, well, I didn't find them all that compelling. I think it's too tough to judge just by the pictures alone on whether they're a hoax or whether they're authentic. I think what will decide for me one way or the other is when I see the actual film and what all the film has in it. Whether it has the entire autopsy on it, and also I'm not sure if I read it correctly on the net, but is there footage of the actual wreckage?
 
 [02:59:33] Art Bell:  
 No.
@@ -3224,7 +3224,7 @@ When I when I first saw that, I was like, wow, this is great. Yeah. And then I t
 Well, there you are. That's, I think, that's what convinced me on these, and I'm pretty convinced. I'm, it's that this met my personal expectation of what an alien really might look like, more so than the little grays or all the traditional explanations what aliens look like. I think that's why I'm interested.
 
 [03:00:59] Caller 43 (Danny):  
-Well, I, I felt it was kind of, I don't know, anticlimactic. I guess I was, I was hoping for something more, alien, more alien. Yeah, I mean, I just thought that the, the, the body itself looks. I mean, it's, it's, it's just like, I mean, there's, I mean, pardon, but no genitalia, no nipples or anything like that. I mean, and I mean they're aliens.
+Well, I, I felt it was kind of, I don't know, anticlimactic. I guess I was, I was hoping for something more, alien, more alien. Yeah, I mean, I just thought that the body itself looks. I mean, it's, it's, it's just like, I mean, there's, I mean, pardon, but no genitalia, no nipples or anything like that. I mean, and I mean they're aliens.
 
 [03:01:23] Art Bell:  
 Well, I know, but all right, sir. Thank you. But see, first of all, it's a female, so that was not obvious in the photograph. Second of all, I would think you would find that compelling the other way around. Shouldn't there be nipples? Should the eyes be that large? They're nearly double size. No, the ear is that small. No, six digits on each hand and each foot. I mean, give me a break. I found that I, my assessment of these photographs is that. Well, I guess I guess that's what makes the world go round.
@@ -3457,7 +3457,7 @@ There we go. That's it. My mind went blank. And the more I listened to those two
 Well, so-called, yes. Oh. They're really at opposite ends of what anybody could call Republican. Pat Buchanan at one end. I would say Arlen Specter, along with Pete Wilson, at the other end.
 
 [03:17:35] Caller 47 (Dave):  
-You know, I think those two are Democrats. The way they talk like Democrats, they rebut as Democrats. I I don't know why they even got an R in front of their their logo when they when they talk on on the TV like that. That was really amazing.
+You know, I think those two are Democrats. The way they talk like Democrats, they rebut as Democrats. I I don't know why they even got an R in front of their logo when they when they talk on on the TV like that. That was really amazing.
 
 [03:17:48] Art Bell:  
 Yeah, Specter did come off sounding like a Democrat.

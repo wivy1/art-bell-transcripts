@@ -467,7 +467,7 @@ Well, is the first of all the descriptions is certainly accurate. That's the kin
 Right,
 
 [00:53:40] David Jacobs:  
-Right. I and I agree with that. And I I did the same thing actually in The Threat and and I've I've written articles. I'm sorry, in Secret Life, I did the same thing. I inferred from their gross morphology, you know, how they they might eat or get fuel and whether they breathe air and that sort of stuff. And I did the same thing in The Threat with more information. And I do think that that's a legitimate thing to do. And I'm glad that people are doing it to tell you the truth, because it's time to begin to deal with the data that's already on hand. We've collected a tremendous amount of information, as have other researchers, and and we've been putting out the information semi regularly anyway. And we have to start taking stock of exactly what we have. And I and so I think that Hamilton is certainly on the right mental track.
+Right. I and I agree with that. And I I did the same thing actually in The Threat and and I've I've written articles. I'm sorry, in Secret Life, I did the same thing. I inferred from their gross morphology, you know, how they they might eat or get fuel and whether they breathe air and that sort of stuff. And I did the same thing in The Threat with more information. And I do think that that's a legitimate thing to do. And I'm glad that people are doing it to tell you the truth, because it's time to begin to deal with the data that's already on hand. We've collected a tremendous amount of information, as have other researchers, and we've been putting out the information semi regularly anyway. And we have to start taking stock of exactly what we have. And I and so I think that Hamilton is certainly on the right mental track.
 
 [00:54:33] Art Bell:  
 All right, hybrids, hybrids, hybrids. If they're living among us now, any inference that we can draw about their presence with regard to motive, any but either one of you have any idea why they would be living among us?
@@ -913,7 +913,7 @@ Yes. So so the point is, is that these? I think a lot of these feelings are simp
 Well, that's why I I asked with regard to this rosy future and things being better and this wonderful feeling that people describe. I talk to them, I hear it all the time. How can we be sure if they can impart one feeling, you know, the strong maternal get over where you are and who's looking at you feeling? Go ahead and feed that baby. That's pretty good. Then, then why not impart the future is going to be wonderful? But you know, it might not be our future that's wonderful. It might be theirs.
 
 [01:41:04] David Jacobs:  
-Yeah, exactly. And that's and that's what a lot of people feel that that the future is going to be wonderful, but they're sort of confused about for who and for what and all that. But but there's there's something else, and that is that there's there's another procedure here that that I might as well just kind of strictly address, and that is an extremely effective procedure, both effective and affective. It accomplishes what it needs to do, and it has tremendous influence on people as well. That is to say that there's an egg taking procedure, and and virtually all women go through this at one time or another. Even women, obviously, with hysterectomies and and having people have their ovaries removed, since they're abductees for all their lives. Before that, they've had these experiences, so they've all had it one way or another. And they take eggs in a specific way; it's usually intravaginally and all that. But in fact, they can stimulate sexual sexual arousal, and we've we've heard this many many many many times, much to the abductees embarrassment, and this and this goes all the way up to to peak arousal, so to speak, to the peak moment
+Yeah, exactly. And that's and that's what a lot of people feel that that the future is going to be wonderful, but they're sort of confused about for who and for what and all that. But but there's there's something else, and that is that there's there's another procedure here that that I might as well just kind of strictly address, and that is an extremely effective procedure, both effective and affective. It accomplishes what it needs to do, and it has tremendous influence on people as well. That is to say that there's an egg taking procedure, and virtually all women go through this at one time or another. Even women, obviously, with hysterectomies and and having people have their ovaries removed, since they're abductees for all their lives. Before that, they've had these experiences, so they've all had it one way or another. And they take eggs in a specific way; it's usually intravaginally and all that. But in fact, they can stimulate sexual sexual arousal, and we've we've heard this many many many many times, much to the abductees embarrassment, and this and this goes all the way up to to peak arousal, so to speak, to the peak moment
 
 [01:42:15] Art Bell:  
 To climax, yeah,
@@ -1429,7 +1429,7 @@ All right.
 They were. Go ahead. Describe them.
 
 [02:33:12] Caller 1 (Peggy):  
-Okay. They they had these long brown hooded. I guess it looked like a robe or something. Went all the way down to their feet. And looked like a one piece garment, hood, and they they their their lower bodies were like heavier than their upper body. They were like I don't know like large behind and thighs, and they moved like their their knees were permanently bent. So instead of like walking, they kind of shuffled and and you know like rolled from side to side.
+Okay. They they had these long brown hooded. I guess it looked like a robe or something. Went all the way down to their feet. And looked like a one piece garment, hood, and they they their their lower bodies were like heavier than their upper body. They were like I don't know like large behind and thighs, and they moved like their knees were permanently bent. So instead of like walking, they kind of shuffled and and you know like rolled from side to side.
 
 [02:33:48] Art Bell:  
 Yes.
@@ -1597,7 +1597,7 @@ Yes, and supposedly a lot of the debris from the Roswell incident was taken to C
 That may well be. How does this fit fit in with a possible abduction of yourself?
 
 [02:39:14] Caller 2 (Mary):  
-In in Fort Worth, Texas. Well, it's it started with my mother. And she she said that little people came down the hallway and came into her her bedroom.
+In in Fort Worth, Texas. Well, it's it started with my mother. And she she said that little people came down the hallway and came into her bedroom.
 
 [02:39:29] Art Bell:  
 She told you this.

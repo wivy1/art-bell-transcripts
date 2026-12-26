@@ -1097,7 +1097,7 @@ Yes.
 And I can remember walking down the street with him one day when he said those two people who passed just were involved in a murder, and I kind of looked at him strangely and said, " Wow, how do you know? And he said, " Oh, my my angels told me," because I think he was trying to deflect from any sense that he had particular abilities in this direction. But he he did have the gift of discernment, which has come out in stories that people have told me about when he heard their confessions and so forth.
 
 [01:12:29] Art Bell:  
-There is no question that he had some sort of gift. I wonder, and it's a strange thing to wonder, Father, but I wonder if in fact he did have a gift that some of us would would call in the paranormal realm, but because of his background and because of his his devotion to the church, he would just naturally attribute to something something from God.
+There is no question that he had some sort of gift. I wonder, and it's a strange thing to wonder, Father, but I wonder if in fact he did have a gift that some of us would would call in the paranormal realm, but because of his background and because of his devotion to the church, he would just naturally attribute to something something from God.
 
 [01:13:02] Rama P. Coomaraswamy:  
 Well, I think he certainly had the ability to perceive things that we would normally call paranormal.
@@ -2162,7 +2162,7 @@ Good morning.
 Father, I was just wondering, since you were a surgeon for quite many years, if you'd ever heard of any of the MRI studies on the schizophrenics, where they actually, when they hear the voices, it's actually active in the part of their brain where, like you and I are talking right now. Whereas, you know, if I think in my brain of like my mother's voice or art's voice or anyone else's voice, it's in the frontal part of the brain which accesses memories. And since I'm a police officer, I see this sort of thing all the time. And well, I can also vouch for the fact that there's evil out there. I've stared it in the face. But I was I was mainly curious if you'd heard about that MRIs.
 
 [02:12:41] Rama P. Coomaraswamy:  
-Oh yes, in fact, the psychiatric literature is full of reports about MRI studies on on schizophrenics, and it might interest you to know that the Cappadocian Fathers had a theory about schizophrenia, and they thought it was in the linings of the ventricles, and that's where the very name comes from, because those are called the the frenia, and schizophrenia. They thought the illness lay in that location, so they didn't have MRIs, but they knew something was wrong.
+Oh yes, in fact, the psychiatric literature is full of reports about MRI studies on schizophrenics, and it might interest you to know that the Cappadocian Fathers had a theory about schizophrenia, and they thought it was in the linings of the ventricles, and that's where the very name comes from, because those are called the the frenia, and schizophrenia. They thought the illness lay in that location, so they didn't have MRIs, but they knew something was wrong.
 
 [02:13:21] Art Bell:  
 Well, that's amazing. Caller,
@@ -2356,7 +2356,7 @@ Yes. Hi, Father. I just want to know, with the exception of using a sixth sense 
 I would, I would be inclined to answer no. Nevertheless, I think there are There's something like a sixth sense when you come up against evil, where something just tells you to avoid it.
 
 [02:24:54] Art Bell:  
-Well, Father, there was a Supreme Court justice commenting on on obscenity, and well, maybe it wasn't obscenity. I guess pornography, and he said something like he cannot define it legally, but he knows it when he sees it. I think that's an excellent answer to the question. West of the Rockies, you're on the air with Father Coomaraswamy.
+Well, Father, there was a Supreme Court justice commenting on obscenity, and well, maybe it wasn't obscenity. I guess pornography, and he said something like he cannot define it legally, but he knows it when he sees it. I think that's an excellent answer to the question. West of the Rockies, you're on the air with Father Coomaraswamy.
 
 [02:25:20] Caller 30 (Jeff):  
 Hi, this is Jeff from Marysville, Yuba City, California.

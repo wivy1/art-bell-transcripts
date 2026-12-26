@@ -133,7 +133,7 @@ There's a lot to find out about a man named David Scott. So let's go find it out
 Thank you, Art. I'm happy to be here.
 
 [00:17:38] Art Bell:  
-That's, that's, that's quite an introduction. I'm glad you sent that to me. I was kind of curious about what approach you were going to take, David. You are convinced, are you not, there is a life that follows this one, some sort of consciousness?
+That's quite an introduction. I'm glad you sent that to me. I was kind of curious about what approach you were going to take, David. You are convinced, are you not, there is a life that follows this one, some sort of consciousness?
 
 [00:17:55] David Scott:  
 Oh, yes, there's most certainly a life after this existence here on Earth. Most certainly.
@@ -172,7 +172,7 @@ Well, we go to—it depends, Art. When you, when you die, you'll—for instance,
 Absolutely.
 
 [00:20:23] David Scott:  
-And she experienced the, the opportunity to go to a plane of existence that is far higher than what others have described in their experiences. She says she actually met Christ and was permitted to tour around the universe, so to speak, and see all the creations of God.
+And she experienced the opportunity to go to a plane of existence that is far higher than what others have described in their experiences. She says she actually met Christ and was permitted to tour around the universe, so to speak, and see all the creations of God.
 
 And in that, in that setting there, she was able to, as she called it, a life review. And this is the interesting thing that I thought was fascinating, because it's just not her that was relating this story about the life review. It was many others, where she said that not only does she have the opportunity to see her life, but she had the opportunity to view it from the perspective of the individual that she was relating with at the time.
 
@@ -249,7 +249,7 @@ Right.
 Now, where do ghosts fit in? Are ghosts people that simply have not gone to any spirit realm at all, and are somehow trapped here, or is in fact this earth a spirit realm?
 
 [00:29:05] David Scott:  
-Yes, that's- that's very true. This- this Earth itself is a spirit realm. You see, as it's described, if you remember when Mike was on your radio show, he talked about Life in the World Unseen where Hugh Benson described that in concentric circles around the Earth are realms of spirituality.
+Yes, that's very true. This- this Earth itself is a spirit realm. You see, as it's described, if you remember when Mike was on your radio show, he talked about Life in the World Unseen where Hugh Benson described that in concentric circles around the Earth are realms of spirituality.
 
 [00:29:28] Art Bell:  
 That's right.
@@ -302,7 +302,7 @@ Is it matter in the sense it is energy?
 Well, energy is matter. Matter is energy. You know, but the thing is that the soul, the spirit, is actually a refined- is refined matter, and it vibrates at a higher frequency than your physical body. If you consider everything around you is one huge vibration, everything in the universe vibrates at some sort of level, and as I've discovered, and as are related in Life in the World Unseen and Heavenly Ways of Earth's Graduates, they- they talk a great deal about the vibrational level of an individual. And so, yes, when a spirit leaves the body, you're actually losing matter from the body. So, yes, I would say it could be measured.
 
 [00:33:22] Art Bell:  
-That's- that's remarkable. Hold that thought, David. I'll come right back to you. That's one.
+That's remarkable. Hold that thought, David. I'll come right back to you. That's one.
 
 David, back now to David Scott, and we were discussing the nature of the soul, and you're saying it is matter in effect, and it vibrates.
 
@@ -1249,7 +1249,7 @@ Yes, it does.
 Yes.
 
 [01:37:08] Art Bell:  
-Oh. Yes. Oh, that's- that's something new. And then its own vibration, as does our soul, you said?
+Oh. Yes. Oh, that's something new. And then its own vibration, as does our soul, you said?
 
 [01:37:17] David Scott:  
 That's correct. When you consider that everything is composed of matter, including us, each particle of matter inherits automatically the light of Christ or the light of our Heavenly Father.
@@ -1319,7 +1319,7 @@ St. Louis.
 St. Louis. All right, great. So where is their free choice? They are chemically predestined.
 
 [01:41:45] David Scott:  
-Well, we're- we're starting to get into a realm where I haven't the wisdom to address that question.
+Well, we're starting to get into a realm where I haven't the wisdom to address that question.
 
 [01:41:51] Art Bell:  
 I- I appreciate you saying that. Surely we cannot know it all, but it is, it is a very good question, isn't it?
@@ -1418,7 +1418,7 @@ And yet, though, sir, people have described the operating room revival efforts.
 Those things all, those things all focused on what's happening, the people, and what's significant. I believe these experiences happen for a reason. The divine creator is, is doing all of this and wants us to- to be enlightened as much as we're able to. You know, these little experiments that we do to try to break it down and figure it out intellectually are really insignificant, and he wants us to focus on the spiritual things.
 
 [01:47:04] Art Bell:  
-All right, that's, that's a very good answer, a very good answer, and it's simply because- Do you accept that, David, as- as an answer, a reason why people might not see a neon sign? It is simply insignificant and not relevant to what the person is experiencing.
+All right, that's a very good answer, a very good answer, and it's simply because- Do you accept that, David, as- as an answer, a reason why people might not see a neon sign? It is simply insignificant and not relevant to what the person is experiencing.
 
 [01:47:19] David Scott:  
 Well, I wish I had thought of it.

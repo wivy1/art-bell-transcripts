@@ -316,7 +316,7 @@ Yeah.
 That's quite a thought. That's my question. That's all.
 
 [00:38:58] Art Bell:  
-Well, that's my answer, and that's that's all there too. That is what the Constitution says would occur. First-time caller line, you're on the air. Hi.
+Well, that's my answer, and that's all there too. That is what the Constitution says would occur. First-time caller line, you're on the air. Hi.
 
 [00:39:07] Caller 10 (Jim):  
 Hi, how you doing?
@@ -673,7 +673,7 @@ You did. What did you see?
 What it was was, it's like a smooth tunnel, and well, it's that's that's a poor way to describe it. What it it's very strange. It's like a Just a pass between two mountains, and it's no more than a hundred yards long.
 
 [00:57:53] Art Bell:  
-Well, that's that's the entrance. What were the beings like?
+Well, that's the entrance. What were the beings like?
 
 [00:57:57] Caller 15 (Sean):  
 I didn't see anything like that. All we saw, all we saw, was a blue flash of light, and we saw something come through, and we got out of the mountains pretty fast because there's a lot of horror stories and folk stories from all the people around there of all the different things that happen to the people. They get caught by there, and one of the particular stories was there was a farmer, and he was continually having problems, I guess, because he farmed near the area and they were taking his sheep and scaring off his farm hands, so he set up posse's to go after them.
@@ -1872,7 +1872,7 @@ And so, what it would take was just a close inner circle of people, all brought 
 All right, sir. All right, listen on the air. But even 12 people that would expand. But even 12 people who would sit there and agree to cover up the fact that Americans had been killed by accident or worse yet, intentionally by some faction in the military. Well, I'll tell you that takes one active imagination.
 
 [02:17:06] Art Bell:  
-Once again, here I am. Well, go figure. I'm, I'm always inevitably going to be wrong. I said they wouldn't show movies like this in flight. Here I am wrong. “Art, in response to your random thought, I think the other movie you were talking about was Wesley Snipes' Passenger 57.” Yup, that was it. All right. He goes on. “I thought it was amusing. You brought out the thought of playing it as an in-flight movie because my cousin came to visit us, saw it on their way up. She commented, said it wasn't exactly the kind of thing you want to be watching while you're on a plane.” I'll be a son of a gun. I, I would have bet Executive Decision, for example, or Passenger 57. Now, you just wouldn't want to see that when you're on an airplane, and I would have thought for sure that airline censors would have prevented it as an in-flight movie, but I guess not. Be like showing the Poseidon Adventure on a cruise ship experience.
+Once again, here I am. Well, go figure. I'm always inevitably going to be wrong. I said they wouldn't show movies like this in flight. Here I am wrong. “Art, in response to your random thought, I think the other movie you were talking about was Wesley Snipes' Passenger 57.” Yup, that was it. All right. He goes on. “I thought it was amusing. You brought out the thought of playing it as an in-flight movie because my cousin came to visit us, saw it on their way up. She commented, said it wasn't exactly the kind of thing you want to be watching while you're on a plane.” I'll be a son of a gun. I, I would have bet Executive Decision, for example, or Passenger 57. Now, you just wouldn't want to see that when you're on an airplane, and I would have thought for sure that airline censors would have prevented it as an in-flight movie, but I guess not. Be like showing the Poseidon Adventure on a cruise ship experience.
 
 [02:18:09] Art Bell:  
 All right, here we go again. Prepare thyself, east of the Rockies. You're on the air.
@@ -2950,13 +2950,13 @@ The what I was wanting to ask you something I've been bothering myself and thoug
 First time callers, area 702-727-1222.
 
 [03:05:21] Caller 56 (Keith):  
-Here, that might change a little bit with all the million dollar jocks, but me and how every time Charlie calls you, he's he's paying for the line.
+Here, that might change a little bit with all the million dollar jocks, but me and how every time Charlie calls you, he's paying for the line.
 
 [03:05:30] Art Bell:  
 No, every time Charlie calls, we're paying for the call because he uses the government phone.
 
 [03:05:37] Caller 56 (Keith):  
-That's right. That's what. Yeah, that's that's the point. So you know, oh, you think he's using the government phone at work? Hell yes. Instead of Comal. That's because I guess that's not going to do me any good because he works.
+That's right. That's what. Yeah, that's the point. So you know, oh, you think he's using the government phone at work? Hell yes. Instead of Comal. That's because I guess that's not going to do me any good because he works.
 
 [03:05:50] Art Bell:  
 He works, sir, for the U.S. Customs Service, and he's awake at this hour because he's working. So that tells you he's. You don't think he's running out to a phone booth, dude?

@@ -194,7 +194,7 @@ Yes.
 That's an unknown phenomenon. It was not expected by astronomers, and no one has produced an explanation that has gained any scientific consensus.
 
 [00:21:45] Art Bell:  
-Okay, Dave, what are we suggesting here? That that planetary close calls or planetary close passes did these these various catastrophic things to the surfaces of these planets? Is that the idea?
+Okay, Dave, what are we suggesting here? That that planetary close calls or planetary close passes did these various catastrophic things to the surfaces of these planets? Is that the idea?
 
 [00:21:59] Dave Talbott:  
 That's the basic idea, and that's a fundamental Velikovsky idea, Art. I don't know if anybody in the history of science, let's say in the history of modern science, ever proposed such a thing: that the planetary system itself was unstable in historical times; that planets moved on irregular courses; that planets engaged each other in celestial combat, so to speak, and with devastating results, not just on the surfaces of the planets, but in Velikovsky's argument, mankind witnessed such cataclysms; civilizations were devastated, and a collective memory of those events was perpetuated in the form of ancient myth.
@@ -209,7 +209,7 @@ That's the fundamental claim of Velikovsky. I believe that completely. I pursued
 If locally it was so totally disruptive, with the orbits perturbing all over the place and close calls or even hits, something had to come along and straighten all that out in view of the present alignment.
 
 [00:24:00] Dave Talbott:  
-Well, there is a challenge for anyone working within the Velikovskian tradition as to how to explain dynamically a transition from a catastrophic solar system to a very peaceful and quiet and very regular solar system. And there are physicists who are working diligently in that area. I have to emphasize, Art, I am not a physicist myself, and I have pretty much focused my own attention on the ancient records. But the question you ask is indeed a very valid question, and is being actively discussed now. I do firmly believe, from what I've been able to pick up on these issues theoretically. That the answers are there. That we don't have to go outside of present understanding and so on to come to see how that kind of a transition was made. But the the dramatic claim of all of the Velikovskian researchers is that the solar system was only a few thousand years ago very unstable.
+Well, there is a challenge for anyone working within the Velikovskian tradition as to how to explain dynamically a transition from a catastrophic solar system to a very peaceful and quiet and very regular solar system. And there are physicists who are working diligently in that area. I have to emphasize, Art, I am not a physicist myself, and I have pretty much focused my own attention on the ancient records. But the question you ask is indeed a very valid question, and is being actively discussed now. I do firmly believe, from what I've been able to pick up on these issues theoretically. That the answers are there. That we don't have to go outside of present understanding and so on to come to see how that kind of a transition was made. But the dramatic claim of all of the Velikovskian researchers is that the solar system was only a few thousand years ago very unstable.
 
 [00:25:11] Art Bell:  
 Precisely, because that would be the age of of that of that myth. So that was not long ago at all.
@@ -217,7 +217,7 @@ Precisely, because that would be the age of of that of that myth. So that was no
 [00:25:16] Dave Talbott:  
 Oh, I would say. Well, Velikovsky. Let's start with his own thesis. He claimed in 1500 BC there was a near collision of the Earth with a comet-like Venus, and he also postulated a couple of subsequent catastrophes involving the planet Mars.
 
-There are issues among catastrophists relative to chronology and dating. I personally have my doubts about the more recent catastrophes claimed by Velikovsky. I tend to think that the the catastrophes with which the ancient mythical traditions are concerned were immediately prehistoric. That means they occurred just prior to the rise of civilization, and the primary activity of the builders of civilization really was was a reflection of these events in many many different ways that we can talk about.
+There are issues among catastrophists relative to chronology and dating. I personally have my doubts about the more recent catastrophes claimed by Velikovsky. I tend to think that the catastrophes with which the ancient mythical traditions are concerned were immediately prehistoric. That means they occurred just prior to the rise of civilization, and the primary activity of the builders of civilization really was was a reflection of these events in many many different ways that we can talk about.
 
 [00:26:18] Art Bell:  
 All right, let me ask you this: I've had a couple of recent guests on Dreamland who have felt that there are- that there is one, perhaps two, rogue planets that from time to time return and will come very close to Earth, causing a terrible catastrophe, a reversal, well, if not a reversal, at least a pole change, on which we would move- the pole would move several degrees, and in other words, a polar shift. And I wonder if that fits into any of his theories, Velikovsky.
@@ -377,7 +377,7 @@ Therefore, the tradition of the ancient central sun, the superior sun, the best 
 
 These forms behaving in very specific ways, and the history of that sun god, including the birth of the great comet Venus, which was mythically that central animating star appearing in the center of Venus, that its going forth as the great comet Venus was the exhalation or the departure of the sun god's own heart soul as a great comet, as the great fiery serpent dragon, and then there follows a period of incredible catastrophe, remembered as Cosmic Night, the wars of the gods, tremendous upheavals, and then a regeneration of the sky in a in a substantially transformed order. 
 
-And this great comet Venus is just raging across the sky as this as this mother goddess figure with flaming disheveled hair, or as a a flaming serpent battling other powers in the sky. But that cometary figure was before this episode, the star Venus, seen in the center of the sun and worshipped around the the world as the Great Mother. And that was the original identity of the planet Venus as the central luminous heart soul of the original universal monarch.
+And this great comet Venus is just raging across the sky as this as this mother goddess figure with flaming disheveled hair, or as a flaming serpent battling other powers in the sky. But that cometary figure was before this episode, the star Venus, seen in the center of the sun and worshipped around the world as the Great Mother. And that was the original identity of the planet Venus as the central luminous heart soul of the original universal monarch.
 
 [00:49:48] Art Bell:  
 All right. If that was the order of things, is there any suggestion what mixed up the order of things, turned it into a comet, realigned everything? Is there any suggestion in Velikovsky about?
@@ -452,7 +452,7 @@ Very good, sir.
 Yeah, I was interested. I heard you talking about how Venus may have entered the solar system as a comet, and I was going to say that might explain why it rotates the sun in the opposite direction of the rest of our solar system.
 
 [00:57:27] Dave Talbott:  
-Yes, the physicists who have expressed an interest in this subject, and there are some very well-trained, very competent engineers and physicists and astronomers with a strong interest in this subject. They do emphasize the anomalous rotation of Venus. It rotates reverse from the other planets, and very very slowly. That's one of a list of anomalies about Venus and so on that are very noteworthy and and have gained a lot of attention from the Velikovskys.
+Yes, the physicists who have expressed an interest in this subject, and there are some very well-trained, very competent engineers and physicists and astronomers with a strong interest in this subject. They do emphasize the anomalous rotation of Venus. It rotates reverse from the other planets, and very very slowly. That's one of a list of anomalies about Venus and so on that are very noteworthy and have gained a lot of attention from the Velikovskys.
 
 [00:57:59] Caller 1:  
 I've often wondered if there could be a series of planets on the opposite side of the sun that rotate possibly in the same gravitational plane or maybe in another gravitational plane of the sun and maybe as you know different planes of the sun rotate in opposite directions and and at different speeds I believe or maybe not at different speeds but they they rotate in opposite directions and they rotate separately.
@@ -476,7 +476,7 @@ I'm in Burden, Kansas.
 All right. Okay. Go ahead. You're on the air, sir. Go ahead.
 
 [00:59:01] Caller 2:  
-Yes, I read Velikovsky in the early '70s, and at at that time, I just from my understanding of Velikovsky, I made some predictions myself that have subsequently been proven by science, like the hole in the center of the galaxy. One of the predictions that I involved was the was that the solar system travels through the galactical plane. And a couple of weeks ago, on Art Bell's message from Mary, he described a wave coming across. Well, this would this this would this this would fit into the prediction that I made about the galactical plane having a a wave. Do you know anything about this? And has your studies led you to believe anything in this in this regard?
+Yes, I read Velikovsky in the early '70s, and at at that time, I just from my understanding of Velikovsky, I made some predictions myself that have subsequently been proven by science, like the hole in the center of the galaxy. One of the predictions that I involved was the was that the solar system travels through the galactical plane. And a couple of weeks ago, on Art Bell's message from Mary, he described a wave coming across. Well, this would this this would this this would fit into the prediction that I made about the galactical plane having a wave. Do you know anything about this? And has your studies led you to believe anything in this in this regard?
 
 [01:00:03] Dave Talbott:  
 I'm all ears when anyone starts talking about that, but they'll have to teach me on this subject. I just I have no training in these areas. I've been so completely preoccupied with sifting through the ancient material and reconstructing the primary themes around the world that I have not had the time, except for more accidental discourse with astronomers and physicists that are pursuing the Velikovskian areas of research. It would be nice to sort of have a Velikovskian physicist, for example, sitting alongside me here because these questions are very fascinating, and I'm sorry I just I have no nothing that I could say to add to your comments.
@@ -512,10 +512,10 @@ I believe that configuration can be reconstructed down to a surprising level of 
 
 It's just that we've tried to interpret that story by reference to our sky today, and none of the story or none of the aspects of the story make any sense in reference to our sky today.
 
-Now, Sitchin is really coming from a completely different vantage point, and I and I really don't have an an opinion other than this. I do feel that his approach to Mesopotamian gods that I did observe in a and I cannot recall the name of this particular book. I did feel that he was not representing the context in which those figures are actually presented in historical sources. He was not representing those contexts properly, but but beyond that, I don't have anything anything to observe on that.
+Now, Sitchin is really coming from a completely different vantage point, and I and I really don't have an opinion other than this. I do feel that his approach to Mesopotamian gods that I did observe in a and I cannot recall the name of this particular book. I did feel that he was not representing the context in which those figures are actually presented in historical sources. He was not representing those contexts properly, but but beyond that, I don't have anything anything to observe on that.
 
 [01:03:08] Caller 3:  
-Well, his his theory is that he got this information by decoding ancient records way way back, maybe 30,000 years ago.
+Well, his theory is that he got this information by decoding ancient records way way back, maybe 30,000 years ago.
 
 [01:03:18] Dave Talbott:  
 Yes.
@@ -664,7 +664,7 @@ You even see the same indications of myths of the central sun and so on, and ass
 And it would be so big, it would be visible from the to the north, even from the southern hemisphere countries.
 
 [01:09:35] Dave Talbott:  
-No, no, I'm saying that they wouldn't have seen it from the southern hemisphere. The, the accounts, the mythology, the symbolism would have originated in that hemisphere where it was visible, but there was apparently substantial migration southward of those images and symbols.
+No, no, I'm saying that they wouldn't have seen it from the southern hemisphere. The accounts, the mythology, the symbolism would have originated in that hemisphere where it was visible, but there was apparently substantial migration southward of those images and symbols.
 
 For example, at Cusco, in, I think, in Peru, the, the temple to the former superior sun god has an opening to the north, which was noted by Zelia Nuttall in her pioneering work on the origins of civilization, and she claimed that that myth of the former polar luminary was carried southward. In other words, the myth originated in the northern hemisphere. That's very interesting. This is why we, we have such extraordinary parallels in the myths of this ancient sun god, the cultural hero, and so on, from Alaska to Peru.
 
@@ -680,7 +680,7 @@ Velikovsky claimed that the great plagues of Egypt, the plagues of the Exodus, a
 And directly associated with Moses in the migration through the desert.
 
 [01:12:03] Dave Talbott:  
-Yes, and, and he claimed that there was an event remembered as the parting of the Red Sea that was caused by the tidal forces of Venus and, and the, the plagues of Egypt, the great wind and the earthquake and so on, and perhaps even the descent of vermin were related to this Venus cometary catastrophe.
+Yes, and, and he claimed that there was an event remembered as the parting of the Red Sea that was caused by the tidal forces of Venus and, and the plagues of Egypt, the great wind and the earthquake and so on, and perhaps even the descent of vermin were related to this Venus cometary catastrophe.
 
 Now I'm in a little bit of an ambiguous position here because my own research led a little in a different direction, and I tended to reinterpret some of these things on a in a non Velikovskyan way, well Velikovskyan in the fundamental sense, but not Velikovskyan in the specific sense that he was interpreting those stories, so I think, out of respect for Velikovsky, we we need to acknowledge that it was he who claimed that manna had descended from a-
 
@@ -890,7 +890,7 @@ This is a breakthrough kind of international event happening in the Portland are
 All right, go ahead and give the phone number.
 
 [01:23:29] Dave Talbott:  
-It's 503-643-5863. And please call between ten o'clock in the morning and four o'clock in the afternoon, and we'll give you full details on the the symposium.
+It's 503-643-5863. And please call between ten o'clock in the morning and four o'clock in the afternoon, and we'll give you full details on the symposium.
 
 [01:23:44] Art Bell:  
 All right, area code 503-643-5863.
@@ -916,13 +916,13 @@ All right.
 [01:24:47] Dave Talbott:  
 Well, the twelve signs of the zodiac, I personally believe, are late, sir. But the astronomical or celestial origins of the great myths of the world, I have no doubt of that.
 
-The first expressions of the religions were intimately tied to these great mythical traditions. The religions were entirely cosmic in their original orientations, and I mentioned earlier the the myth of the original superior sun god. And those religions venerated or worshipped that ancient celestial power around the world. There really is no question on that, and I'd be happy to talk further on that if there's any specific questions that anybody has in that area.
+The first expressions of the religions were intimately tied to these great mythical traditions. The religions were entirely cosmic in their original orientations, and I mentioned earlier the myth of the original superior sun god. And those religions venerated or worshipped that ancient celestial power around the world. There really is no question on that, and I'd be happy to talk further on that if there's any specific questions that anybody has in that area.
 
 [01:25:33] Art Bell:  
 Well, what would be the best example you could give us of of that tracing some of the modern religions?
 
 [01:25:38] Dave Talbott:  
-Well, let's just take the ancient Egyptians because they are so ancient and they're so well expressive of the the origins of civilization and the profound orientation to the sky. The original sun god, Atum-Ra, is remembered as as having presided over a golden age. He is remembered as the prototype of kings in the sky, organizing a celestial kingdom that became the the model, the exemplary kingdom in the sky that was the model for the kingdom on earth. But that figure eventually fades into the background. The end of the the age of Atum- Atum-Ra really is characterized by overwhelming catastrophes and wars of the gods.
+Well, let's just take the ancient Egyptians because they are so ancient and they're so well expressive of the origins of civilization and the profound orientation to the sky. The original sun god, Atum-Ra, is remembered as as having presided over a golden age. He is remembered as the prototype of kings in the sky, organizing a celestial kingdom that became the model, the exemplary kingdom in the sky that was the model for the kingdom on earth. But that figure eventually fades into the background. The end of the the age of Atum- Atum-Ra really is characterized by overwhelming catastrophes and wars of the gods.
 
 Now that myth is really universal. You see the same thing in the age of Cronos, for example, which is remembered as the golden age. And Cronos was the prototype of kings in the sky. The end of the age of Cronos meant the birth of catastrophe, the wars of the gods, the clash of the Titans, and so on. Well, Cronos was, of course, the Greek name of the planet Saturn.
 
@@ -932,7 +932,7 @@ The Greek ostracon also identified the Egyptian sun god Ra as the planet Saturn.
 All right, to the phone lines. On the toll-free line, you're on the air with Dave Talbott.
 
 [01:27:11] Caller 13 (Dave):  
-Yeah, this is Dave in Wichita. I was wondering if Dave has studied any of the ancient Eastern philosophies in regard to the the advent of celestial catastrophes on Earth.
+Yeah, this is Dave in Wichita. I was wondering if Dave has studied any of the ancient Eastern philosophies in regard to the advent of celestial catastrophes on Earth.
 
 [01:27:26] Dave Talbott:  
 Oh yeah.
@@ -1001,7 +1001,7 @@ But this is an interest. This is a field in which the interest has been very hig
 Do you expect there to be discoveries in modern astronomy or science, any other field of science, which will begin to verify Velikovsky?
 
 [01:33:59] Dave Talbott:  
-Well, I really do, and and I think anybody who would take a fair look at the the direction of Space Age discovery would have to say that the image of the solar system presented by modern science today is much more Velikovskyan in appearance than it ever was in the vicinity of 1950 when Velikovsky published Worlds in Collision. I mean, everything that we have learned about the planets as the result of Space Age discovery, has emphasized recent geological activity.
+Well, I really do, and I think anybody who would take a fair look at the direction of Space Age discovery would have to say that the image of the solar system presented by modern science today is much more Velikovskyan in appearance than it ever was in the vicinity of 1950 when Velikovsky published Worlds in Collision. I mean, everything that we have learned about the planets as the result of Space Age discovery, has emphasized recent geological activity.
 
 [01:34:35] Art Bell:  
 All right, Dave. On that note, we've got a pause here at the bottom of the hour. Dave Talbott is my guest, the works of Velikovsky and beyond.
@@ -1124,7 +1124,7 @@ Have you seen Generations yet?
 No, not yet.
 
 [01:44:18] Dave Talbott:  
-Well, Art, he just mentioned the the concept of alignment, and and there is an ancient mythical concept that is very crucial here, and it's fundamental to the entire reconstruction that I'm offering, and that is the myth of the Great Conjunction. The the myth is that the planets stood in line during the mythical Golden Age.
+Well, Art, he just mentioned the concept of alignment, and and there is an ancient mythical concept that is very crucial here, and it's fundamental to the entire reconstruction that I'm offering, and that is the myth of the Great Conjunction. The the myth is that the planets stood in line during the mythical Golden Age.
 
 There was an alignment or conjunction of planets of a different sort than we see today. Today it's a very tentative and ephemeral alignment, and very remote from us. But the planetary system that I am proposing we experienced so dramatically just a few thousand years ago involved a sustained conjunction of Saturn and Jupiter. The two bodies were moving on synchronous orbit, so we could not even see Jupiter.
 
@@ -1218,7 +1218,7 @@ The the reason why I say the body we call sun was there is that that configurati
 
 That crescent pointed west, so to speak, and was descending as the sky darkened and that configuration grew bright. It was directly below, as the configuration was most spectacular and bright. Then, as the crescent rose to the right, the sky was surrounding it was brightening, and so the configuration faded. And as the crescent was above, that was the period of diminished light of that spectacular configuration, and I throw this out as a test for anyone.
 
-Investigate ancient symbols of the crescent and its relationship to the daily cycle. It will make that symbolism will make no sense in terms of any behavior of our little crescent moon today or anything of that sort. You will see a direct relationship between the positions of that crescent, and it might be just depicted as a pure crescent, or it might be presented as the horns of a bull, or the twin peaks of a great cosmic mountain, or a ship sailing around the the sky. The positions of that crescent form in relationship to the daily cycle are those positions that would be predicted by any theory that puts the planet Saturn at the pole, illuminated by the sun, so that the earthbound observer saw a crescent on that body turning as the Earth's axis turned.
+Investigate ancient symbols of the crescent and its relationship to the daily cycle. It will make that symbolism will make no sense in terms of any behavior of our little crescent moon today or anything of that sort. You will see a direct relationship between the positions of that crescent, and it might be just depicted as a pure crescent, or it might be presented as the horns of a bull, or the twin peaks of a great cosmic mountain, or a ship sailing around the sky. The positions of that crescent form in relationship to the daily cycle are those positions that would be predicted by any theory that puts the planet Saturn at the pole, illuminated by the sun, so that the earthbound observer saw a crescent on that body turning as the Earth's axis turned.
 
 [01:51:55] Art Bell:  
 All right, very little amount of time here, Dave. On the wildcard line, you're on the air with Dave Talbott. Hi.

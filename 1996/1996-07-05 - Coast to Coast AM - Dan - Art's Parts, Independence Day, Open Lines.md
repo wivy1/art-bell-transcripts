@@ -505,7 +505,7 @@ It was flown across the border, and we gave we the military gave the aircraft ba
 Right.
 
 [00:47:05] Dan:  
-Now, in most cases, it was tube type electronics, and they were very easy to figure out and determine their their purpose. But that-that's an example of the type of reverse engineering is to figure out what they did, bandwidth performance if it was jamming equipment and things of that nature.
+Now, in most cases, it was tube type electronics, and they were very easy to figure out and determine their purpose. But that-that's an example of the type of reverse engineering is to figure out what they did, bandwidth performance if it was jamming equipment and things of that nature.
 
 [00:47:22] Art Bell:  
 Sure, sure. So that was the conventional kind of work you did. Did you back engineer anything, shall we say, more exotic?
@@ -1311,7 +1311,7 @@ That's true. That's very true, especially repeated viewing. Okay, well, you have
 All right, thank you for the call, and have a good morning. That's one test. I'm not a person who, you know, generally watches a movie more than once. Ramona does. She'll do that all the time. Occasionally, though, if a movie is really really good, I will watch it more than once. And I've had quite a few people in their personal review of ID4 say they're going back tomorrow. So when you start to hear that, you know it's got to be something. Anyway, we're going to break here at the bottom of the hour. I'm Art Bell, and you are listening to the most unpredictable radio program on the air. It's called Coast to Coast AM. Day to day, never the same, and that's exactly the way I like it, and apparently it's the way you like it too. Glad you're here. We'll be right back.
 
 [01:41:22] Art Bell:  
-Well, everybody, are you having a nice weekend, a holiday, a good long holiday weekend? We're here live, in case any of you are wondering. This is not a repeat. We're here live, and we will, by the way, be here live Sunday with Dreamland as well. Coming this Sunday should be interesting. Curt Sutherly, author of *Strange Encounters: UFOs, Aliens and Monsters Among Us*. Ah, that'll be fun. I like monsters. I really like monsters. Anyway, here is a fax typical of that which I've received regarding the second hour interview this morning. It's really typical from Dick in Hawaii. Who do you consider the best actor of our time? Robert De Niro, Sean Penn, Nicolas Cage-they're all great. I doubt any of them could call you as an act and have the same underlying quiver of fear that I heard in your caller Dan tonight. Dan came across as totally legit. The guy was scared to death, and I don't know any any actor who can fake that tone of absolute fear. That was not some guy calling Art Bell to put over a hoax. I believe the guy, and I wish him luck. Typical. Thank you. That's that's Dick in Hawaii. Anyway, back to the lines. First-time caller line, you're on the air. Good morning. Hello. Hello.
+Well, everybody, are you having a nice weekend, a holiday, a good long holiday weekend? We're here live, in case any of you are wondering. This is not a repeat. We're here live, and we will, by the way, be here live Sunday with Dreamland as well. Coming this Sunday should be interesting. Curt Sutherly, author of *Strange Encounters: UFOs, Aliens and Monsters Among Us*. Ah, that'll be fun. I like monsters. I really like monsters. Anyway, here is a fax typical of that which I've received regarding the second hour interview this morning. It's really typical from Dick in Hawaii. Who do you consider the best actor of our time? Robert De Niro, Sean Penn, Nicolas Cage-they're all great. I doubt any of them could call you as an act and have the same underlying quiver of fear that I heard in your caller Dan tonight. Dan came across as totally legit. The guy was scared to death, and I don't know any any actor who can fake that tone of absolute fear. That was not some guy calling Art Bell to put over a hoax. I believe the guy, and I wish him luck. Typical. Thank you. That's Dick in Hawaii. Anyway, back to the lines. First-time caller line, you're on the air. Good morning. Hello. Hello.
 
 [01:43:04] Caller 14 (David):  
 Is Art Bell?
@@ -1611,7 +1611,7 @@ And that's something that anybody out there who's considering something like tha
 Great. I wanted to hear you say that because I agree with you that that publicity and public attention is the best protection.
 
 [01:53:44] Art Bell:  
-That's that's what I think. I you know this is something I thought over before I ever began going public with all this in the first place. It began to scare the hell out of me.
+That's what I think. I you know this is something I thought over before I ever began going public with all this in the first place. It began to scare the hell out of me.
 
 [01:53:53] Caller 20:  
 Well, good for you. I mean, not that you were scared, but that you put yourself on the line and step forward because publicity, I think, is its own protection.
@@ -1809,7 +1809,7 @@ Well, look, his safety is guaranteed by the fact a that he went public, b that h
 Well, Art, God bless you for doing that. Second thing, I have seen the movie ID Four in Bennett's Day, the inferences that they have with Roswell, it is just unreal. It's just the movie is just it is an e-ticket. That's the best way to put it. So
 
 [02:01:01] Art Bell:  
-Well, that's that's what most people are saying. I would say eight out of ten people that call are raving about it, and two of them inevitably will call up and go, "Boy, I really hated it. Boy, what a foul movie." Well, I don't think so. It's breaking every record, and for a good reason.
+Well, that's what most people are saying. I would say eight out of ten people that call are raving about it, and two of them inevitably will call up and go, "Boy, I really hated it. Boy, what a foul movie." Well, I don't think so. It's breaking every record, and for a good reason.
 
 [02:01:16] Caller 23 (Cliff):  
 Okay. All right. Well, Art, I just wanted to call in, and I the man sounded so scared, and I.
@@ -2136,7 +2136,7 @@ Osaka. And what pray tell are you doing in Japan?
 I'm on business over here, but I had heard your show the other night on voter fraud, and I had a couple of firsthand experiences to see how it was done a number of years ago. And there's only one way I think you could really intimidate and stop voter fraud, and that would be for to impound a grand jury before the election, with the express purpose and notice to the public that the ballot boxes would be subpoenaed and the programmers for the computers would be subpoenaed and they would be questioned, and I would put a cold shoulder on it. But I can give you a couple of concrete examples that I have firsthand knowledge of. Early in the 1960s or 70s, when I just got out of the Navy, I was down working out of college, and I had the summer down in Southern California, and I was going with a girl who was in the soap operas, the showbox serials in the afternoon. 14 years my senior, and she was a close friend of the editor of the LA paper. The night after the election, at the first time that Alan Cranston got elected, he told us at dinner, her and I, that he had watched the Republican opponent get voted out or counted out. That's the first time I heard the phrase. And what they were doing was taking the ballots from his stack. And the last four months, Cranston upped it to $1,000, and he said he needed the money because he brought a new house.
 
 [02:19:07] Art Bell:  
-Well, that's that's more of the same kind of stuff we've been hearing. Are you still there?
+Well, that's more of the same kind of stuff we've been hearing. Are you still there?
 
 [02:19:14] Caller 28:  
 Yeah, I'm still here.
@@ -2246,7 +2246,7 @@ He was forced to resign, and we were
 We weren't in Cambodia Laos either.
 
 [02:23:49] Caller 29:  
-That's that's a fact. After he was forced to resign, two other people, two members of my team, had gotten out and decided they were going to go public with it, and they go NSA found out about it. Pressure.
+That's a fact. After he was forced to resign, two other people, two members of my team, had gotten out and decided they were going to go public with it, and they go NSA found out about it. Pressure.
 
 [02:24:04] Art Bell:  
 There's some changes going underway right now. There was a 60-minute segment on it, and a lot of the people who were involved in those forays are going to now receive recognition. Coming a little late, but better late than never, I suppose.
@@ -2672,7 +2672,7 @@ Well, yeah, and we're all rolling right along with you, and it's quite an advent
 It does, yes.
 
 [02:38:44] Caller 35 (Mike):  
-And it's getting very serious, and I think those those predictions of some other guests you've had about things coming to light yet this year around November or so.
+And it's getting very serious, and I think those predictions of some other guests you've had about things coming to light yet this year around November or so.
 
 [02:38:56] Art Bell:  
 Yes, sir.

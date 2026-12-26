@@ -23,7 +23,7 @@ As a result of Wednesday's broadcast, a new witness has now come forward to KFOR
 
 So there is everything as I had it up until little before broadcast time, and I've got you know a million other faxes about this.
 
-A lot of other networks are now aware of it. CNN was aware of the story, waiting for confirmation. AP wire service and others waiting for confirmation. ABC New York not aware but looking into it. Local NBC affiliate was interested in another town, but they also are investigating. And on and on and on. So we seem to be the the driving force behind the story now, going beyond KFOR. Others I understand have touched on it as well, including Chuck Harder now, and Lopati and some others. So the story is now beginning to break out of the first stages.
+A lot of other networks are now aware of it. CNN was aware of the story, waiting for confirmation. AP wire service and others waiting for confirmation. ABC New York not aware but looking into it. Local NBC affiliate was interested in another town, but they also are investigating. And on and on and on. So we seem to be the driving force behind the story now, going beyond KFOR. Others I understand have touched on it as well, including Chuck Harder now, and Lopati and some others. So the story is now beginning to break out of the first stages.
 
 There you've got a kind of a chronology, and I thought, oh boy, this sounds like really sounds like a plan. I mean, what television station would not want their story told? It's an important story, very important.
 
@@ -52,7 +52,7 @@ Correct.
 All right, Mike. Spill your guts. No, I- look, first, let me ask you straight out: Is this an FBI plant story?
 
 [00:11:36] Mike:  
-Absolutely not, Art. Let me let me let me just clear the air. How it could not be. Jayna Davis and myself have been starting this investigation back shortly thereafter the bombing. Basically, after we gathered information, our our primary surveillance tape, which we took, we went to the FBI. The FBI debriefed us and questioned us for about four and a half hours. We turned everything over at that time: videotapes, names, addresses, everything.
+Absolutely not, Art. Let me let me let me just clear the air. How it could not be. Jayna Davis and myself have been starting this investigation back shortly thereafter the bombing. Basically, after we gathered information, our primary surveillance tape, which we took, we went to the FBI. The FBI debriefed us and questioned us for about four and a half hours. We turned everything over at that time: videotapes, names, addresses, everything.
 
 [00:12:06] Art Bell:  
 Can you tell us what, in essence, was on the tapes? Now, remember, the larger audience in the nation has not seen the KFOR report. So, what do- what did you have that you turned over?
@@ -90,7 +90,7 @@ Yes, sir. We were taking surveillance tape of his daily activities. See what he 
 Okay.
 
 [00:13:30] Mike:  
-Once we and we kind of stumbled onto him in a kind of ironic way, but anyway, once we took the videotapes of this gentleman, we we were looking at him, and and Jayna Davis and myself were looking at the videotapes, and we kind of got a chill because of the the look. John, our possible John Doe No. 2, has very striking features, very striking features, and we thought, well, we have to go on with this. We're trying to help in any way we can, help solve this crime if we can. If not, we'd like to be told we're wasting our time and get on down the road because we both have other things to do. If that not be the case-
+Once we and we kind of stumbled onto him in a kind of ironic way, but anyway, once we took the videotapes of this gentleman, we we were looking at him, and and Jayna Davis and myself were looking at the videotapes, and we kind of got a chill because of the look. John, our possible John Doe No. 2, has very striking features, very striking features, and we thought, well, we have to go on with this. We're trying to help in any way we can, help solve this crime if we can. If not, we'd like to be told we're wasting our time and get on down the road because we both have other things to do. If that not be the case-
 
 [00:14:07] Art Bell:  
 Mike, did these striking features resemble the FBI's composite?
@@ -385,7 +385,7 @@ That's correct.
 What? How credible are they, Mike?
 
 [00:29:58] Mike:  
-I tell you, in my personal opinion, they're, they're very credible. In my professional opinion, they're, they're excellent witnesses. Just for instance, the, the young lady that was on the- I'm sure you haven't seen it, but the young lady that came on tonight's show at 10 o'clock, show after the NBA playoffs here, she came to the news channel. She saw it. If you saw the picture of the John Doe No. 2 lookalike, you would understand how she picked him out, even though his face was mosaiced out.
+I tell you, in my personal opinion, they're very credible. In my professional opinion, they're excellent witnesses. Just for instance, the young lady that was on the- I'm sure you haven't seen it, but the young lady that came on tonight's show at 10 o'clock, show after the NBA playoffs here, she came to the news channel. She saw it. If you saw the picture of the John Doe No. 2 lookalike, you would understand how she picked him out, even though his face was mosaiced out.
 
 [00:30:24] Art Bell:  
 Okay, so you're verifying the second fax that I've got here about the lady who came to KFOR, another witness, and also has now identified-
@@ -397,7 +397,7 @@ Yes, sir. And another witness who was also questioned by the FBI.
 All right, then. Several. It's hard to know which direction to go. First, why? I guess my first question is, the FBI seemed inclined to pick up anybody early on who, even as you pointed out, remotely drove sort of vehicle or whatever, so why haven't they picked this guy up?
 
 [00:31:05] Mike:  
-Art, that's my question itself. I imagine, in the wisdom of the FBI, that they're probably doing an in-depth investigation in which they feel that, you know, safe to maybe find out who his associates might be or what have you. I think, you know, there's, there's underlying factors here that, that you're still not made aware of, and the public still not made aware of it and won't be, that I and Jayna are aware of. So there, there, you know, trust my judgment, and there is reasoning.
+Art, that's my question itself. I imagine, in the wisdom of the FBI, that they're probably doing an in-depth investigation in which they feel that, you know, safe to maybe find out who his associates might be or what have you. I think, you know, there's underlying factors here that, that you're still not made aware of, and the public still not made aware of it and won't be, that I and Jayna are aware of. So there, there, you know, trust my judgment, and there is reasoning.
 
 [00:31:30] Art Bell:  
 All right, then let me ask something and you can react to it how you wish. In the beginning, in the first hours after the bombing, clearly the reports were that this was a foreign connection in all likelihood. You know they had seen some foreigners, and everybody, of course, immediately expect- suspected Iraq or Iran or some country like that behind it, and that's what the large news organizations went with. Then all of a sudden, the story took a different direction suddenly, and they all had- we all had, because I did some of that reporting, egg on our faces, and it was as though, oh boy, you know, we should be apologizing for even automatically suspecting foreign involvement like this. A lot of egg on a lot of faces, and the story took a whole new turn.
@@ -405,7 +405,7 @@ All right, then let me ask something and you can react to it how you wish. In th
 Now, what you're reporting seems to point right back again to the possibility, at least, of foreign involvement. Could that account for the hesitation and so forth the FBI seems to be displaying now?
 
 [00:32:37] Mike:  
-In my opinion, I'd say my opinion is without a doubt. I mean, the gentleman that was arrested in, in London is an Oklahoma City native, and he was apologized. You know, the president apologized to him, so he's of Middle Eastern descent. So I would say they would. You know, my opinion, they're, they're going forward cautiously, and I don't blame them for-
+In my opinion, I'd say my opinion is without a doubt. I mean, the gentleman that was arrested in, in London is an Oklahoma City native, and he was apologized. You know, the president apologized to him, so he's of Middle Eastern descent. So I would say they would. You know, my opinion, they're going forward cautiously, and I don't blame them for-
 
 [00:32:59] Art Bell:  
 That. Well, yeah, I understand the political pressure. Now, what do you think? And this is just a guess, I'm sure, on your part, Mike, or maybe you know. KFOR is a reputable mainstream Channel Four NBC News affiliate there in the city where the bombing took place.
@@ -509,21 +509,21 @@ I am, sir. That's story of my life.
 I think. Yeah, I bet. What do they want us to know?
 
 [00:38:31] Mike:  
-Basically where we're going. Just something that, that needs to be- I need to, to let you know. And as far as validity, as far as credibility, each photo lineup that we did with these individuals, each photo lineup was taped from the beginning, the, the moment we started talking to them, through the whole setup.
+Basically where we're going. Just something that, that needs to be- I need to, to let you know. And as far as validity, as far as credibility, each photo lineup that we did with these individuals, each photo lineup was taped from the beginning, the moment we started talking to them, through the whole setup.
 
 [00:38:52] Art Bell:  
 So you've got videotape even of these witnesses doing the-
 
 [00:38:56] Mike:  
-Oh, yes, sir. Yes, sir. And we did not talk to these witnesses off camera to ensure credibility, to ensure the, the stability of the photo lineup. Say okay, and we taped it from the beginning to we left. Once, once they identified them, we even taped stowing the pictures, putting the pictures away completely from beginning to out the door, the camera was running full time, and that is being turned over to the FBI too. As to there's no question of a tainted witness, a possibility of a tainted witness, and most of ours that I, that I probably didn't tell you.
+Oh, yes, sir. Yes, sir. And we did not talk to these witnesses off camera to ensure credibility, to ensure the stability of the photo lineup. Say okay, and we taped it from the beginning to we left. Once, once they identified them, we even taped stowing the pictures, putting the pictures away completely from beginning to out the door, the camera was running full time, and that is being turned over to the FBI too. As to there's no question of a tainted witness, a possibility of a tainted witness, and most of ours that I, that I probably didn't tell you.
 
-I know I told you we double sourced it, but our Jayna and I triple sourced it. You know, you know, sometimes four and five times we would source something to make sure we're, we're on track.
+I know I told you we double sourced it, but our Jayna and I triple sourced it. You know, you know, sometimes four and five times we would source something to make sure we're on track.
 
 [00:39:44] Art Bell:  
 Can you characterize for me now? Obviously, I mean, here you are delivering some very heavy information to the FBI, even though they're pretty stoic guys. I know quite a few agents myself, and they're pretty stoic. You must have been able to discern some sort of reaction from them, from surprise to great interest to no interest to, we'll take this information only if we have to. I mean, characterize for me, if you would, the way they communicated with you.
 
 [00:40:17] Mike:  
-Basically, Art, any contact you might have had with the FBI, when I call, they're there. I have no problems getting them on the phone. When I leave a message or Daniel leaves a message, they're back with us within 15, 20 minutes, probably max. They're, they're, they're kind to us. They're nice. Anything we have, we give to them. They ask if we have anything. We'll tell them we're going to get this.
+Basically, Art, any contact you might have had with the FBI, when I call, they're there. I have no problems getting them on the phone. When I leave a message or Daniel leaves a message, they're back with us within 15, 20 minutes, probably max. They're kind to us. They're nice. Anything we have, we give to them. They ask if we have anything. We'll tell them we're going to get this.
 
 If, for instance, one of- we were asked if we could place our John Doe No. 2 lookalike with McVeigh at the onset, towards beginning stages of the investigation,
 
@@ -575,7 +575,7 @@ He was the only vehicle. This vehicle that he was observed driving, or she, she 
 Wow.
 
 [00:43:03] Mike:  
-And was going at a high rate of speed, and according to her testimony, which was the whole interview, everything was taped from start to finish, so there's no question on what was spoken between whatever you know was what hit her. Is why are you so angry, and where are you going so fast? And there's, there's a problem here. There's an obvious problem, and that's what her own words, her own, you know, information she volunteered to us on her feelings.
+And was going at a high rate of speed, and according to her testimony, which was the whole interview, everything was taped from start to finish, so there's no question on what was spoken between whatever you know was what hit her. Is why are you so angry, and where are you going so fast? And there's a problem here. There's an obvious problem, and that's what her own words, her own, you know, information she volunteered to us on her feelings.
 
 [00:43:35] Art Bell:  
 Wow! All right. Well, here's where we're going to have to leave it for the top of the hour, Mike. Relax. You've got probably about seven or eight minutes, and if you want to do any communicating in that time with Jayna, I know you did tell us Jayna is listening to this right now, isn't she?
@@ -999,10 +999,10 @@ Well, Mike, there have been a lot of people who have been after me with the same
 Let me try this question, Mike. What is your opinion of the bomb, of the bomb or bombs theories? In other words, two blasts 10 seconds apart, Bob from Roswell, New Mexico. Have you touched on that aspect of it at all?
 
 [01:13:14] Mike:  
-To be honest with you, Art, I I haven't even wanted to go that aspect, for this simple reason: we're we're not doing the investigation to find out you know the the details of it. We're just wanting to you know there is a missing at least you know it was reported the FBI's reported their latest report was they're looking for three to five individuals is what they last reported here in Oklahoma City, and you know one of them being this John Doe No. 2, which you know that's that's the only track we're going on, Art. We're not going anywhere else.
+To be honest with you, Art, I I haven't even wanted to go that aspect, for this simple reason: we're we're not doing the investigation to find out you know the the details of it. We're just wanting to you know there is a missing at least you know it was reported the FBI's reported their latest report was they're looking for three to five individuals is what they last reported here in Oklahoma City, and you know one of them being this John Doe No. 2, which you know that's the only track we're going on, Art. We're not going anywhere else.
 
 [01:13:46] Art Bell:  
-All right, so the the audience then would be well advised to confine their questions to you, to your investigation of who you'd believe to be John Doe No. 2, which is a totally non-trivial matter considering what we think we know about him. Wild Card Line two. You're on the air with Mike. Hi.
+All right, so the audience then would be well advised to confine their questions to you, to your investigation of who you'd believe to be John Doe No. 2, which is a totally non-trivial matter considering what we think we know about him. Wild Card Line two. You're on the air with Mike. Hi.
 
 [01:14:04] Caller 5:  
 Good morning, Mike and Art. I'm in Las Vegas, Nevada, and I threw away my sketches of John Doe No. 2 about three weeks ago when I heard that they had found and questioned the suspected John Doe No. 2 and found that he was- just happened to be renting some other equipment or doing some other business at the rental place at the same time that McVeigh was running the truck.
@@ -1103,7 +1103,7 @@ First off, I also would like to say I salute your fidelity to professionalism. T
 All right, well, let's take them one at a time. Okay. The genesis of their relationship. Can you comment on that at all?
 
 [01:20:26] Mike:  
-I- no, sir, I can't. At this point, I will tell you that is actively part of our investigation. We're we're trying to track that down. We're working diligently at it, and you know that's of course more detailed and as far as the investigative standpoint and time consuming than it was to do surveillance on this gentleman. So-
+I- no, sir, I can't. At this point, I will tell you that is actively part of our investigation. We're trying to track that down. We're working diligently at it, and you know that's of course more detailed and as far as the investigative standpoint and time consuming than it was to do surveillance on this gentleman. So-
 
 [01:20:46] Art Bell:  
 Yeah, that's deeper background. Okay. Okay.
@@ -1217,7 +1217,7 @@ Sure, and if he's not guilty, why flee? And you know who knows? You know who who
 Do you think that the FBI's, in fact, telling you to go ahead and broadcast? I mean, Channel Four to go ahead and broadcast might have been, from their point of view, a good idea because John Doe No. 2 suspect, if he did see the broadcast, would probably pack his bags and begin heading for parts unknown.
 
 [01:27:25] Mike:  
-You know, we're we're assuming this man has a television set. I mean, you kind of have to know a little bit more of the the investigation.
+You know, we're assuming this man has a television set. I mean, you kind of have to know a little bit more of the investigation.
 
 [01:27:32] Art Bell:  
 If if not, maybe he's got a radio, huh?
@@ -1309,7 +1309,7 @@ And they said-
 [01:39:52] Mike:  
 They said, "Do it." They said they had no objections to them airing the show or airing any of the pieces. Before each piece is put on the air. The FBI is contacted and let know you know what is going to be put and you know give them a chance to say, "Hey, don't put that on the air. It might screw up an investigation," or "You guys are completely on you know on the wrong track."
 
-And, and one thing you have to realize here are your your your your listeners have to realize is the news station that's doing this. You know the ratings, Nielsen ratings, just came in. They swept it in Oklahoma City. They're number one in every category at every time, so you're you're dealing with the highest credibility as far as media in town, and they have that reputation. They are not going to put something that is not you know dead solid that they don't feel and back 100%.
+And, and one thing you have to realize here are your your your your listeners have to realize is the news station that's doing this. You know the ratings, Nielsen ratings, just came in. They swept it in Oklahoma City. They're number one in every category at every time, so you're dealing with the highest credibility as far as media in town, and they have that reputation. They are not going to put something that is not you know dead solid that they don't feel and back 100%.
 
 [01:40:43] Art Bell:  
 Okay then, Mike. Again, and we've got to retrench this one too. Having said what you just said about their credibility, it brings back the question. My God, this is the NBC affiliate radio station in the very city where the bombing occurred, breaking a story saying, "Look, there's here. We think we have John Doe No. 2. We think there's an international connection. We think that he fought in the war against America. We think all of this," and, and not one major network - NBC, CBS, and so forth - has yet picked it up. Or now you've got a list of those who have now picked up the story, and it's beginning to grow. Read that list again. Who's picked it up now?
@@ -1424,7 +1424,7 @@ So do you do you think, Mike? There is then then obviously there is a John Doe N
 Well, the last- one of the latest reports. I don't know if it's the last report. You got to think it's three in the morning here. My mind is getting weak, but one of the latest reports from the FBI was the fact that they were looking for three to five individuals, possibly. So, there's there's really no telling how many people are actually involved in this thing. It's kind of scary to even try to put it together. To be honest with you.
 
 [01:47:26] Art Bell:  
-Well, the the further you go, Mike, the more foreign it seems to get. Is that a fair statement?
+Well, the further you go, Mike, the more foreign it seems to get. Is that a fair statement?
 
 [01:47:33] Mike:  
 It's fair to say that the only thing really fair to say, Art, to be honest with you, would be the fact that the guy we are looking at is of Iraqi descent. Period.
@@ -1457,7 +1457,7 @@ The first of all, I was wondering if Mike thought there was still possibly any s
 Anything on the date?
 
 [01:48:29] Mike:  
-You know, it's-it's all I hear is coincidence. I mean, our investigation - the date has absolutely nothing to do with it. Whether it had been that day, Christmas Eve, it-it-it's tempting to take that date and assume that there's a reason for that date, and there might be, but-
+You know, it's all I hear is coincidence. I mean, our investigation - the date has absolutely nothing to do with it. Whether it had been that day, Christmas Eve, it-it-it's tempting to take that date and assume that there's a reason for that date, and there might be, but-
 
 [01:48:47] Art Bell:  
 But you don't know.
@@ -1501,7 +1501,7 @@ And right now, the truth, as your investigation has shown, is leading in a very,
 [01:53:24] Mike:  
 I tell you, it's beyond strong. It's as far as we're going on our investigation, Art. You just do the investigation and keep an unbiased, you know, objective view. And then, you know, after a day, you're looking and you're looking at all your sources. And as an investigator, I kind of I kind of have to step back once in a while and regroup in my thoughts and my thinking for this.
 
-I just it's hard to imagine that if if this if our John Doe No. 2 lookalike ends up being arrested and charged for this and say ultimately convicted for this, I don't want to convict the man, but I'm you know, what who's to say? Then the just the the scope and and the the reality is just starting to set in. Not only with myself, but with Jayna Davis, because we've been able to source so many things on this that we have to catch ourselves and really grab on and realize that we're, you know, either way this goes, if it goes by the wayside, it was a hell of an investigation, and we we were very thorough. Fine, if it goes the way, you know, it it looks to be going to me, then you know, I just can't imagine the scope,
+I just it's hard to imagine that if if this if our John Doe No. 2 lookalike ends up being arrested and charged for this and say ultimately convicted for this, I don't want to convict the man, but I'm you know, what who's to say? Then the just the scope and and the reality is just starting to set in. Not only with myself, but with Jayna Davis, because we've been able to source so many things on this that we have to catch ourselves and really grab on and realize that we're, you know, either way this goes, if it goes by the wayside, it was a hell of an investigation, and we we were very thorough. Fine, if it goes the way, you know, it it looks to be going to me, then you know, I just can't imagine the scope,
 
 and you know, I was trying to compare it to something, you know, relative to this, and the only thing I can almost think of would be like the Bernstein and Woodward Watergate deal, I mean, and I would think this is a hell of a lot higher in scope, you know. Personally, in my mind,
 
@@ -1583,7 +1583,7 @@ I don't know. I think the scope of the investigation is, is wider than just him.
 So in other words, they might be waiting for him to, to make contact and lead them further down the trail,
 
 [01:57:42] Mike:  
-Or in their own investigation, possibly find you know the brains behind it, what have you, and go from there. That's, that's all I can think on that.
+Or in their own investigation, possibly find you know the brains behind it, what have you, and go from there. That's all I can think on that.
 
 [01:57:48] Art Bell:  
 All- and, caller, the last question was about a shipment of ammonium nitrate.
@@ -1658,7 +1658,7 @@ I can tell you. I know as of early in morning, as of yesterday early morning til
 Up until about 5:30.
 
 [02:00:24] Mike:  
-That's, that's when I personally pulled off surveillance.
+That's when I personally pulled off surveillance.
 
 [02:00:27] Caller 13:  
 Okay, just wondered. Had a visitor in the shop where I work yesterday, and-
@@ -1670,7 +1670,7 @@ All right, ma'am. Well, the answer is obviously- apparently not who you thought 
 Hello, I'm calling from San Diego. Two quick questions. First, Mike, KFOR-TV has a homepage on the World Wide Web, on the Internet, Harvard has not been updated since May 29. Is there any chance that you know of that some of this material you've been generating, even the transcripts of the broadcasts in question, will be put up there anytime soon for a worldwide audience?
 
 [02:01:03] Mike:  
-I- to be honest with you, that's, that's out of my realm. I have no idea. I'm just a little lonely PI that does the surveillance and investigation. As far as the news end, I don't handle any of that.
+I- to be honest with you, that's out of my realm. I have no idea. I'm just a little lonely PI that does the surveillance and investigation. As far as the news end, I don't handle any of that.
 
 [02:01:13] Art Bell:  
 Mike, has it basically been you and Jayna, or do you have people that work for you? Has it been even a further group effort than we're aware of?
@@ -1740,7 +1740,7 @@ I'm curious about the status of the brown pickup truck. Do you know where it is,
 All right. Can you tell the story of the brown pickup truck, and then tell us what you know, Mike, about where it might be now.
 
 [02:03:55] Mike:  
-Certainly, I can tell you that within minutes after the, the bombing on April 19th, there was an all-points bulletin put out, which was broadcast on KFOR-TV for a brown pickup, late model, smoked windows, tinted windows, and a smoke-colored bug screen, with at least two Middle Eastern-looking male occupants. That went on for a few hours. Then, for some reason, it was taken off the APB. There were numerous, you know, over scanner traffic. You hear numerous people being pulled over in brown trucks. It kind of disappeared after a day or so. It kind of fell off the media.
+Certainly, I can tell you that within minutes after the bombing on April 19th, there was an all-points bulletin put out, which was broadcast on KFOR-TV for a brown pickup, late model, smoked windows, tinted windows, and a smoke-colored bug screen, with at least two Middle Eastern-looking male occupants. That went on for a few hours. Then, for some reason, it was taken off the APB. There were numerous, you know, over scanner traffic. You hear numerous people being pulled over in brown trucks. It kind of disappeared after a day or so. It kind of fell off the media.
 
 Then it was kind of brought back into the picture when they originally- the media or the FBI originally started investigating Fortier and said his truck, that cream-colored one, had ammonium nitrate in it, and then it was kind of thrust back into the picture. So that made us wonder, and we went back and we, we, we went from there. We don't know where the truck's at. I personally don't. I know Jayna doesn't know.
 
@@ -1870,7 +1870,7 @@ I found Pat Robbins. I never watch him. I stopped at the channel.
 All right, I've got to go. I'm sorry. She's just not making her point quickly enough, Mike. We're running out of time here, and I just- I don't know how to thank you. It's been a very difficult several days for me, and I can only imagine many weeks now for yourself and for Jayna. Is there anything you want to tell everybody out there as we wind this up?
 
 [02:10:39] Mike:  
-Yes, I do. Basically, just to remember, it's, it's not a- it's not a country issue. It's not a nationality issue. It's an issue of a crime. We're not- not for people not to look at it as, as, you know, you know, somebody from another country possibly you know could be involved in this. It's, it's not that. It's, it's just about justice. Period. And no matter who might be, like I said earlier, Art, if it was my neighbor, it wouldn't matter to me. I mean, it's, it's, it's nothing but, but about the truth.
+Yes, I do. Basically, just to remember, it's, it's not a- it's not a country issue. It's not a nationality issue. It's an issue of a crime. We're not- not for people not to look at it as, as, you know, you know, somebody from another country possibly you know could be involved in this. It's, it's not that. It's just about justice. Period. And no matter who might be, like I said earlier, Art, if it was my neighbor, it wouldn't matter to me. I mean, it's, it's, it's nothing but, but about the truth.
 
 And I wanted to come on the show because some comments were made and some things were being made that were, were untrue. And I thought, well, if you're going to go ahead and talk about it, you might as well talk about the truth because that's how things get twisted out. And you're the only talk show that we've talked in depth, you know, period, about, and, and I think your listeners would appreciate that.
 
@@ -1890,7 +1890,7 @@ Newt is in New Hampshire, as I suggested. He was. Is he a candidate? Nobody know
 
 The Chinese are very upset with Taiwan because of the visit of Taiwan's president. Oh, the Chinese are really upset. They said, quote, "A belligerent act, a wanton wound inflicted on China," almost calling it an act of war. Basically, our State Department said, "Oh, come on." I mean, back to the Chinese, said, "Oh, come on," you know. It was just a private visit, not a state visit. Even if Taiwanese TV portrayed it as a state visit, it was not.
 
-So there's there's more in the news, but what we've had on in the last three hours is so so large in in its scope that I think that you're going to probably want to comment on that, and I'm going to allow you to do so. I'm going to hold some more of this material for the remainder of the show. We're getting a late start on just Open Lines, and so start we shall.
+So there's more in the news, but what we've had on in the last three hours is so so large in in its scope that I think that you're going to probably want to comment on that, and I'm going to allow you to do so. I'm going to hold some more of this material for the remainder of the show. We're getting a late start on just Open Lines, and so start we shall.
 
 [02:17:51] Art Bell:  
 Wildcard line, you're on the air. Good morning.
@@ -2271,9 +2271,9 @@ Yes.
 So I don't know that that's the answer to the question. It's just my guess.
 
 [02:38:24] Caller 25 (Charles):  
-Right. Yeah, I remember dropping them the leaflet, part of psyops, and that's, that's pretty interesting.
+Right. Yeah, I remember dropping them the leaflet, part of psyops, and that's pretty interesting.
 
-The other question that I had was yesterday, I guess a couple days ago, on your show, we were talking about the, the reason that they, the government had allowed the news media to broadcast about the downed pilot in Bosnia, and we said that we- and I found it hard to believe that they would even let something like that out.
+The other question that I had was yesterday, I guess a couple days ago, on your show, we were talking about the reason that they, the government had allowed the news media to broadcast about the downed pilot in Bosnia, and we said that we- and I found it hard to believe that they would even let something like that out.
 
 [02:38:54] Art Bell:  
 Well, I- that makes two of us, and it's not just that it was let out, sir. The Pentagon made public the information that they were getting the signal, and it, it was, to me-
@@ -2299,7 +2299,7 @@ Hi, Art. I've been trying to get through all evening. This is Steve from Norman,
 Hello, Steve.
 
 [02:40:06] Caller 26 (Steve):  
-I sent the original fax there to you, and I kind of feel slightly responsible for some of the contents of it. There, I wish I could have gotten through when Mike was there. What I was going on, part of that, was some of the stuff that was found in the Brad Edwards report that just followed the the other report by Jayna Davis.
+I sent the original fax there to you, and I kind of feel slightly responsible for some of the contents of it. There, I wish I could have gotten through when Mike was there. What I was going on, part of that, was some of the stuff that was found in the Brad Edwards report that just followed the other report by Jayna Davis.
 
 [02:40:22] Art Bell:  
 Well, let's see. You just, I presume you heard. all three hours of Mike. Yeah, sure. Did you regard him as a credible individual? Do you think—
@@ -2338,7 +2338,7 @@ I think,
 which is already.
 
 [02:42:36] Art Bell:  
-Oh, I really want to thank you for this question. Yeah. Well, all right, thanks. Look, what? Jeez, I think that I would leave the other response to Mr. Benson. I'm sure that you know if this present line proves out, Mr. Benson will have some time to think about the whole thing himself. Whether he can then convey his thoughts honestly in a cartoon that would tell the story to everybody else, only Mister Benson would know that. So you know that's that's way out on a speculative edge. And I have no more to say about it than that. We'll let Mister Benson handle that for himself. Call toll free 1-800-618-8255. Okay, wait a minute. Hold it. Hold it. Hold. We don't allow last names on the air. No, that's not my name. Yep. Give me just your first name.
+Oh, I really want to thank you for this question. Yeah. Well, all right, thanks. Look, what? Jeez, I think that I would leave the other response to Mr. Benson. I'm sure that you know if this present line proves out, Mr. Benson will have some time to think about the whole thing himself. Whether he can then convey his thoughts honestly in a cartoon that would tell the story to everybody else, only Mister Benson would know that. So you know that's way out on a speculative edge. And I have no more to say about it than that. We'll let Mister Benson handle that for himself. Call toll free 1-800-618-8255. Okay, wait a minute. Hold it. Hold it. Hold. We don't allow last names on the air. No, that's not my name. Yep. Give me just your first name.
 
 [02:43:47] Caller 27 (Ken):  
 Ken.
@@ -2587,7 +2587,7 @@ Well, now, that's- you know, that's what I told- the, the facts are that it wasn
 Clinton wants to get this meeting at a senior citizens rally. That could get pretty ugly.
 
 [02:57:01] Art Bell:  
-Well, that'd be all right. That'd be all right. I'd, I'd love seeing both in a forum where-
+Well, that'd be all right. That'd be all right. I'd love seeing both in a forum where-
 
 [02:57:05] Caller 30:  
 They- it'd be a setup.
@@ -2660,7 +2660,7 @@ But I mean, you look at you got, you got Dole, who's another- who's basically an
 Well, Charles, I wouldn't, I wouldn't rule that one out.
 
 [02:59:27] Caller 31 (Charlie Liberal):  
-I- well, and also on this, on this thing with the the bombing, I, I don't know. I think there's a- there might be a slight chance that there's something international, but I don't know. You look at- you- I just can't see. Maybe you can help me on this. How, how would, how would the Iraqis make contact with the militias, and help me with that? How would that work exactly?
+I- well, and also on this, on this thing with the bombing, I, I don't know. I think there's a- there might be a slight chance that there's something international, but I don't know. You look at- you- I just can't see. Maybe you can help me on this. How, how would, how would the Iraqis make contact with the militias, and help me with that? How would that work exactly?
 
 [02:59:54] Art Bell:  
 Oh, well, all right, Charles. I'll try and help you with that. How would they do that? Well, let us imagine. How could that be done? Gosh, that would sure be impossible, wouldn't it? There would be no way that an Iraqi operative could get into America undetected. Oh, well, you know, the borders are like barriers of solid steel, so it's unimaginable that an Iraqi operative could make it across our borders. So I guess, I guess you're right, Charles. That, that certainly rules out the possibility there could have been any contact between an American and an Iraqi operative. Gosh, Charles, you make such profound arguments.
@@ -2704,7 +2704,7 @@ Okay.
 But he did. I did not support GATT. Okay.
 
 [03:01:28] Caller 32 (Mike):  
-Now, now, here's the point that people are making to me, which I think makes some sense. The, the reason I voted for Perot last time, and the reason I support Buchanan, has a lot to do with what I perceive is happening to the American economy and the American social fabric as a result of loss of good jobs.
+Now, now, here's the point that people are making to me, which I think makes some sense. The reason I voted for Perot last time, and the reason I support Buchanan, has a lot to do with what I perceive is happening to the American economy and the American social fabric as a result of loss of good jobs.
 
 [03:01:50] Art Bell:  
 Put in a nutshell, yeah. Put in a nutshell, you are supporting isolationism.
@@ -2727,7 +2727,7 @@ For the sake of the conversation, that little factory we're talking about that m
 Well, I, I think I know where you're leading with this.
 
 [03:02:41] Art Bell:  
-Oh, no, it's, it's a fair question.
+Oh, no, it's a fair question.
 
 [03:02:43] Caller 32 (Mike):  
 No, I mean, it's a fair question, and, and, and I think you can't do anything. I, I think that, you know, you can't just prohibit a factory from moving.
@@ -2739,7 +2739,7 @@ That's right.
 You know, okay, and I see your point there.
 
 [03:02:54] Art Bell:  
-All right, the alternative point is don't encourage the factory to move. Now, I'm, I'm with you there, and these, these, these little quasi-government organizations that seem to be encouraging American factories to move elsewhere ought to be shot in the can.
+All right, the alternative point is don't encourage the factory to move. Now, I'm with you there, and these, these, these little quasi-government organizations that seem to be encouraging American factories to move elsewhere ought to be shot in the can.
 
 [03:03:07] Caller 32 (Mike):  
 Right. Well, you see, the business as usual climate in Washington is not going to change significantly under Newt. And, and what I mean by that is we've got to take into account the media blitz that's going to occur if Newt runs for president. They're going to link him as strongly as they possibly can with the multinational corporations, with GOPAC. They're going to smear him to death.
@@ -2757,7 +2757,7 @@ I know, sir. You're, you're absolute- Look, you're absolutely right. But do you 
 I, I think, I think you're absolutely right on that. But, but what I, what I fear will happen is that as soon as Newt decides to run, Ross Perot is going to be able to get up on a stump and proclaim, "Look, all the things I said about- talked about in the last election have occurred. I'm right, and here we've got two internationalists running for president. The American people do not have a choice. They have no protection against this. This plan-"
 
 [03:04:24] Art Bell:  
-All right. Look- all right. Look, I've got to go. It's a very good call. You're absolutely correct. I'm sure that that would be Perot's reaction. The, the end result might be, we'd have three running, and another likely 43% victory. It could easily occur, sir. Could easily occur. God, what a nightmare, huh?
+All right. Look- all right. Look, I've got to go. It's a very good call. You're absolutely correct. I'm sure that that would be Perot's reaction. The end result might be, we'd have three running, and another likely 43% victory. It could easily occur, sir. Could easily occur. God, what a nightmare, huh?
 
 So I don't know. All I say is, watch the man Gingrich Sunday. See what you think of him yourself. We're in a long period now of comparing and looking at men and trying to make decisions, and that's what this is all about. So that's an opportunity to see him. See him for yourself. See what you think.
 
@@ -3111,7 +3111,7 @@ Well, you know, people in reporting it, but no, not debate. I've heard Newt say 
 Ah, well, we, we could hope it would turn into a debate now. If it did, now, now, now, that would be something to behold.
 
 [03:21:29] Caller 40 (Joe):  
-Oh, yes, it would, and I think something is going to happen. They just kind of find some sort of neutral ground and they'll they'll talk about Medicare. But first of all, if he runs, which I think he will, he's going to win. There's just there's no doubt about it.
+Oh, yes, it would, and I think something is going to happen. They just kind of find some sort of neutral ground and they'll talk about Medicare. But first of all, if he runs, which I think he will, he's going to win. There's just there's no doubt about it.
 
 [03:21:43] Art Bell:  
 Well, I, as you know, I share that view with you, but we are in a distinct minority now. I read the polls like everybody else does.

@@ -144,7 +144,7 @@ I just wonder if there's a million reasons why they would keep it secret, sir. S
 Well, but if if they threaten and say, if we find out you did this, we will destroy you. And what other thing would the government have?
 
 [00:28:00] Art Bell:  
-Here's here's how you're going to know. Do you remember? Do you remember over in in Iraq when they were tying people to targets?
+Here's how you're going to know. Do you remember? Do you remember over in in Iraq when they were tying people to targets?
 
 [00:28:09] Caller 1 (Jim):  
 Yeah.
@@ -375,7 +375,7 @@ Yeah,
 And it was rather frightening. And they told her to knock off trying to get duplicates of them. That yeah, they're all the ones he had lost.
 
 [00:35:42] Art Bell:  
-Yep, they're oh, I see. All right, well, thank you. They're usually all the same. They've been to my home too, and they all have about the same demeanor. They're too cool, you know. They've all got dark suits and dark glasses. That's not just a movie thing. They really do it. They've got dark suits and dark glasses. and they all have a certain government. I'm real cool kind of attitude about them. Just part of the job, I guess. So if you've ever had government agents around you, you know what I'm talking about. Spooks, CIA, DIA, military intelligence types-they're all about the same. Secret Service, FBI, FBI-they have a particular look. There's sort of a look to FBI guys. They have-they're about two notches cleaner. Their their hair is a little bit shorter. You can FBI's pretty easy to spot.
+Yep, they're oh, I see. All right, well, thank you. They're usually all the same. They've been to my home too, and they all have about the same demeanor. They're too cool, you know. They've all got dark suits and dark glasses. That's not just a movie thing. They really do it. They've got dark suits and dark glasses. and they all have a certain government. I'm real cool kind of attitude about them. Just part of the job, I guess. So if you've ever had government agents around you, you know what I'm talking about. Spooks, CIA, DIA, military intelligence types-they're all about the same. Secret Service, FBI, FBI-they have a particular look. There's sort of a look to FBI guys. They have-they're about two notches cleaner. Their hair is a little bit shorter. You can FBI's pretty easy to spot.
 
 [00:37:14] Art Bell:  
 East of the Rockies, you are on the air. Hi.
@@ -564,7 +564,7 @@ Right.
 All right. Right. My general line when somebody asks me about this is, you know, what two people do in the privacy of their own bedroom is their own damn business, and I'm not about to go barging in. If they keep their hand off my knee, it's cool.
 
 [00:41:46] Caller 8 (Jeff):  
-Which, which I respect your opinion about that very much. That's that's a good one to have. But but what really what I'm what I was calling to say is with your opinion on on extraterrestrials and all that kind of stuff.
+Which, which I respect your opinion about that very much. That's a good one to have. But but what really what I'm what I was calling to say is with your opinion on on extraterrestrials and all that kind of stuff.
 
 [00:41:59] Art Bell:  
 Same deal. They keep their hand off my knee. It's cool.
@@ -635,7 +635,7 @@ Why why could not our beloved Creator create something somewhere else?
 Well, he could, and the answer is sir. The answer is he could, but but the people who worship want to think that they are the only ones that were created. Right,
 
 [00:47:02] Caller 9:  
-But I mean that's that's kind of an angle on it, sir. You know,
+But I mean that's kind of an angle on it, sir. You know,
 
 [00:47:06] Art Bell:  
 Well it's an angle. I
@@ -970,7 +970,7 @@ So you could use a couple of magnets strapped to your ankles, huh?
 Right. Wouldn't know anything if I didn't listen to you all night long. By the way, that man that called a while ago, that gave you the stuff, I remember him calling you several weeks ago. I know you must have recognized his voice.
 
 [00:58:15] Art Bell:  
-I did. Okay. I mean, that's that's all a bunch of baloney. I mean, do I care if people come to Pahrump? It's a beautiful town. Let them come.
+I did. Okay. I mean, that's all a bunch of baloney. I mean, do I care if people come to Pahrump? It's a beautiful town. Let them come.
 
 [00:58:26] Caller 13 (Ann):  
 No, I just was. I guess all of us are a little concerned about you.
@@ -1595,7 +1595,7 @@ You miss the alternative to holding your nose and voting for Bob Dole.
 Oh no! Wait a minute. No, no, I did watch some of it. I'm sorry, I did watch some of it. As a matter of fact, but when I watched, I watched for about an hour and a half, and it was all procedural stuff early on. You know, in the in the the nominating process, and it was it was kind of boring. You know, they were just
 
 [01:20:59] Caller 23 (Chris):  
-Right. Well, Harry Browne's acceptance speech just converted me right straight to libertarian. He's he's backing everything that the Republicans said they were going to do and didn't, and all the things that need to be done.
+Right. Well, Harry Browne's acceptance speech just converted me right straight to libertarian. He's backing everything that the Republicans said they were going to do and didn't, and all the things that need to be done.
 
 [01:21:15] Art Bell:  
 Well,
@@ -2528,7 +2528,7 @@ Charlie, there's been so damn much attrition with the Democrats lately. You're l
 Well, a, there's the the Republicans right now are are no longer concerned about whether they're going to win the presidency or not. They're worried about whether they're going to keep control of Congress. Well, you are. The bottom line.
 
 [01:57:33] Art Bell:  
-You are. Yeah, you are right about that. Thanks, Charles. He's right about that. The campaign right now is going so poorly. I mean, I I couldn't script it to go any more poorly for Bob Dole. The latest today is that Bob Dole will now no longer seek to reverse the assault weapons ban. He's given up on that one. So there you are, and he weakly says, "Well, a bunch of those guns are now available anyway." So he will not attempt to reverse that that ban. You know, by the time they're done, that is Bill Clinton stealing what few ideas Bob Dole has had, and Bob Dole compromising toward the left. There's going to be absolutely no difference whatsoever between those two guys, except their age. That's that's going to be all that's left.
+You are. Yeah, you are right about that. Thanks, Charles. He's right about that. The campaign right now is going so poorly. I mean, I I couldn't script it to go any more poorly for Bob Dole. The latest today is that Bob Dole will now no longer seek to reverse the assault weapons ban. He's given up on that one. So there you are, and he weakly says, "Well, a bunch of those guns are now available anyway." So he will not attempt to reverse that that ban. You know, by the time they're done, that is Bill Clinton stealing what few ideas Bob Dole has had, and Bob Dole compromising toward the left. There's going to be absolutely no difference whatsoever between those two guys, except their age. That's going to be all that's left.
 
 [02:00:27] Art Bell:  
 West of the Rockies, you're on the air. Hi.

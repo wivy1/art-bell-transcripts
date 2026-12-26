@@ -27,7 +27,7 @@ Good morning.
 I wanted to comment. I did write down the date and the program time and everything, and I also taped it. And there was nothing from Gordon Michael on it.
 
 [00:24:41] Art Bell:  
-That's that's the way I got it. So I don't know what's going on. Maybe they shifted the date that he's going to be on. I will contact the Matrix Institute in the morning and see what they know.
+That's the way I got it. So I don't know what's going on. Maybe they shifted the date that he's going to be on. I will contact the Matrix Institute in the morning and see what they know.
 
 [00:24:51] Caller 1:  
 Yeah, probably a quick program changer. Also, did you happen to see or catch anything of Charlie Rose's show with George Carlin?
@@ -252,7 +252,7 @@ Well, what I'm saying is that those kind of incidents that breed the Freemen of 
 No, it is not.
 
 [00:31:44] Caller 4 (Bill):  
-And that's that's all my point. I don't I don't agree with them. I think they're too extreme, but by the same token, I can see what they're responding to. It isn't that they're just responding to thin air.
+And that's all my point. I don't I don't agree with them. I think they're too extreme, but by the same token, I can see what they're responding to. It isn't that they're just responding to thin air.
 
 [00:31:56] Art Bell:  
 That's fair. Is it a circumstance that is going to spiral out of control? I guess is the question. In other words, I've said for a long time that the government, the ATF, the IRS, even the FBI, to a lesser degree, have got some hot dogs in their organization that are doing the kinds of things you talked about,
@@ -402,7 +402,7 @@ Oh, those are going out all the
 Time, and it's pure nonsense because I talked to my brother. It was the militia leaders. Well,
 
 [00:38:09] Art Bell:  
-That's what I mean about feeding the the paranoia. That's what
+That's what I mean about feeding the paranoia. That's what
 
 [00:38:13] Caller 5 (Ed):  
 We want to call it. Let's not feed the paranoia. Let's make sure people understand.
@@ -896,7 +896,7 @@ What you're getting at.
 Yeah. what exactly is your take on what they're doing?
 
 [01:14:04] Caller 13:  
-Well, I really don't know what they're doing. I don't know if they know what they're doing. He, he, you know, he got he got in with some of the wrong people, and I think that he. he had an identity crisis, and he got mixed up with a bunch of people that he shouldn't have. I don't know what he's what he plans on, you know, starting a revolution or whatnot, or what he's got going on in his his thick little skull. And I'm not too happy about anything that's going on up there.
+Well, I really don't know what they're doing. I don't know if they know what they're doing. He, he, you know, he got he got in with some of the wrong people, and I think that he. he had an identity crisis, and he got mixed up with a bunch of people that he shouldn't have. I don't know what he's what he plans on, you know, starting a revolution or whatnot, or what he's got going on in his thick little skull. And I'm not too happy about anything that's going on up there.
 
 [01:14:32] Art Bell:  
 How's your family trying to communicate to him? I'm sure you have.
@@ -998,7 +998,7 @@ It's not a bad check, exactly, and it is not. And I have a number of copies of t
 Well, somebody somebody must have had trouble cashing a check because that's one of the charges,
 
 [01:20:24] Caller 14 (Steve):  
-Right? Well, I would assume that the the government doesn't like these things coming back to them, and so they're kind of upset that this is taking place, when in fact they are, they are liens, and the liens have been declared valid. They are a common-law type of lien, and that is the other thing that they really want to do. They want to get back to the common law as opposed to statutory law.
+Right? Well, I would assume that the government doesn't like these things coming back to them, and so they're kind of upset that this is taking place, when in fact they are, they are liens, and the liens have been declared valid. They are a common-law type of lien, and that is the other thing that they really want to do. They want to get back to the common law as opposed to statutory law.
 
 [01:20:50] Art Bell:  
 No driver's licenses, printing up your own plates, no paying of income tax.
@@ -1052,7 +1052,7 @@ That's what I heard.
 And trying to arrange bond for one of the Freemen here, so they have written at least one check that I know of here in Bozeman, Montana, that was drawn on a on a fraudulent account.
 
 [01:23:37] Art Bell:  
-Okay, that's that's a specific. Beyond that, no driver's licenses, no license plates, no paying federal income tax.
+Okay, that's a specific. Beyond that, no driver's licenses, no license plates, no paying federal income tax.
 
 [01:23:47] Caller 15:  
 Well, that's what the check was. There was one of the of the Freemen that live in the county here had been cited on numerous traffic violations. no license plates, like what you say, and fake driver's license or no driver's license or whatsoever, and they did in fact pass a bad check or attempt to to post his bond here in this county.
@@ -1061,7 +1061,7 @@ Well, that's what the check was. There was one of the of the Freemen that live i
 Well, what is your attitude about what they're doing? Simple, straightforward. They are breaking the law.
 
 [01:24:22] Caller 15:  
-Well, yes. You know, I feel that everyone has the right to their own views and to voice their their views. But when you step out on the on the other side and threaten violence against law enforcement officers or anyone of authority, then that's stepping over over the line.
+Well, yes. You know, I feel that everyone has the right to their own views and to voice their views. But when you step out on the on the other side and threaten violence against law enforcement officers or anyone of authority, then that's stepping over over the line.
 
 [01:24:44] Art Bell:  
 What makes this so damn touchy is that there are all these militia groups now, and all of these anti-government or even anti-law enforcement organizations that are kind of on the edge. And I'm not talking about the mainline militias now, but groups that might be inclined to come to the aid of these people. And there's always the possibility of a, you know, of a violent confrontation. And it looks to me like the government, the FBI, law enforcement, is going out of their way to try to avoid that. Maybe even too far out of their way. I don't know. I think that we just can't allow this kind of thing to go on. And yet things are very sensitive today. Buildings are blowing up in our country. People are very upset with the government for some good cause. But I just fear what's going to happen, and I think getting out the truth about what's going on here will prevent such a problem.
@@ -1115,7 +1115,7 @@ Well, I'm on a less liberal note. On a more something, maybe I can be a little c
 Oh, it's a cool idea. So, in other words, if I need some money, I could create the Bank of Art Bell and then write write checks.
 
 [01:31:20] Caller 16 (Anson):  
-Because they don't understand why, like their their farms will start to go down, the prices you know go up, whatever. They can't make enough money on their ranches, and then so they go in to get loans, and they get their loans. They default, and the government ends up taking away part of the ranches and things. And it kind of confuses them. They start to get, you know, pretty upset about this. And they, so they just, I think they get in their minds that if anybody can just make up a bank, you know, if the banks can just do this to them, then they don't have to go through those banks. They'll make up their own bank. So they decide, well, I have a bank, you know, and it's based on my potato crop this year, and this potato crop's worth about, you know, $300. So that's how much I have in my bank, and and I can write a check out on that.
+Because they don't understand why, like their farms will start to go down, the prices you know go up, whatever. They can't make enough money on their ranches, and then so they go in to get loans, and they get their loans. They default, and the government ends up taking away part of the ranches and things. And it kind of confuses them. They start to get, you know, pretty upset about this. And they, so they just, I think they get in their minds that if anybody can just make up a bank, you know, if the banks can just do this to them, then they don't have to go through those banks. They'll make up their own bank. So they decide, well, I have a bank, you know, and it's based on my potato crop this year, and this potato crop's worth about, you know, $300. So that's how much I have in my bank, and and I can write a check out on that.
 
 [01:31:57] Art Bell:  
 Interesting.
@@ -1214,7 +1214,7 @@ The good old boy system votes the people in and out.
 I see. So we have nothing to do with the people that are
 
 [01:36:16] Caller 18 (Wayne):  
-In power. Very little, very little, huh? If you were to put in a third party candidate, and the good old boy system does not like it, do you think the the electoral college is going to put them in?
+In power. Very little, very little, huh? If you were to put in a third party candidate, and the good old boy system does not like it, do you think the electoral college is going to put them in?
 
 [01:36:31] Art Bell:  
 Yes,
@@ -1415,7 +1415,7 @@ That's true.
 All right, go ahead.
 
 [01:43:40] Caller 19:  
-The notes that I have, the three pages I have, they were just as he described it to me. So it's not in an order. So if if you don't understand something, you know, you have to just throw it in because I want to give it to you the way that he gave it to me. First of all, when the Mr. Schweitzer and the Judge Richard Anderson got into it, they got into a technical wording situation, and of course, the common law does not have anything at all close to resemble what the that the judge was using, the court system that they were using, so they got into quite a feud. And one of the things that the common law does, they have to ask the people who are in the back of the court, who are their peers, if it's all right to do certain things, and it required them to nod or say yes and no. And during this, the first man to be kicked out was Dan Peterson's son, who happened to be the biggest guy there. When he was nodding, they must have decided that the judge had to get back control of the court, so he started throwing these people out. The first one to go was Dan, Dan's son, or Dan Peterson's son, Dan, and whose mother happens to be in the building under siege at this time, and so he got thrown out. And then my friend, he was nodding, and pretty soon six FBI agents who were in the courtroom. I guess there was about a hundred of them in the courtroom, giving them all kind of bad looks and stuff. They come over and immediately escorted, physically escorted my friend out of the courtroom. The other friend of mine, who is named, who has the one that you were talking about earlier, who had been taken from the Gallatin County Jail or thrown in the Gallatin County Jail for not paying his driver's license or not having a driver's license stuff. He was on the way over to well, he was headed east, and the Livingston Highway Patrol picked him up, and somewhere between the time that the Highway Patrol picked him up and the court hearing yesterday, he got the hell beat out of him. I'm not sure if he got a broken arm or not, but that's that's what I've heard. And then in the courtroom today, when also again when they handled the same man out who had been negligent on the traffic ticket, they beat the hell out of him in the courtroom.
+The notes that I have, the three pages I have, they were just as he described it to me. So it's not in an order. So if if you don't understand something, you know, you have to just throw it in because I want to give it to you the way that he gave it to me. First of all, when the Mr. Schweitzer and the Judge Richard Anderson got into it, they got into a technical wording situation, and of course, the common law does not have anything at all close to resemble what the that the judge was using, the court system that they were using, so they got into quite a feud. And one of the things that the common law does, they have to ask the people who are in the back of the court, who are their peers, if it's all right to do certain things, and it required them to nod or say yes and no. And during this, the first man to be kicked out was Dan Peterson's son, who happened to be the biggest guy there. When he was nodding, they must have decided that the judge had to get back control of the court, so he started throwing these people out. The first one to go was Dan, Dan's son, or Dan Peterson's son, Dan, and whose mother happens to be in the building under siege at this time, and so he got thrown out. And then my friend, he was nodding, and pretty soon six FBI agents who were in the courtroom. I guess there was about a hundred of them in the courtroom, giving them all kind of bad looks and stuff. They come over and immediately escorted, physically escorted my friend out of the courtroom. The other friend of mine, who is named, who has the one that you were talking about earlier, who had been taken from the Gallatin County Jail or thrown in the Gallatin County Jail for not paying his driver's license or not having a driver's license stuff. He was on the way over to well, he was headed east, and the Livingston Highway Patrol picked him up, and somewhere between the time that the Highway Patrol picked him up and the court hearing yesterday, he got the hell beat out of him. I'm not sure if he got a broken arm or not, but that's what I've heard. And then in the courtroom today, when also again when they handled the same man out who had been negligent on the traffic ticket, they beat the hell out of him in the courtroom.
 
 [01:46:11] Art Bell:  
 In the courtroom,
@@ -1439,7 +1439,7 @@ Man is a very God-fearing man. I could not understand. He doesn't. He's not a vi
 So for no reason they beat him. That's amazing. In a courtroom too, you wouldn't think they would do that.
 
 [01:46:48] Caller 19:  
-Yes, it's very scary. That's that's why these other people are afraid to come out. Also, Schweitzer had a big strawberry on the side of his face. I'm not sure where a side it was, but he had a big strawberry on his face too.
+Yes, it's very scary. That's why these other people are afraid to come out. Also, Schweitzer had a big strawberry on the side of his face. I'm not sure where a side it was, but he had a big strawberry on his face too.
 
 [01:47:00] Art Bell:  
 You don't think there's any possibility that they provoked any of this?
@@ -1526,7 +1526,7 @@ Well, relatively, yes. There's a couple things you should understand, probably a
 All right.
 
 [01:51:19] Caller 20 (Murph):  
-Here's my take on it, anyway. This is this has been going on for years and years. It started when land values depreciated and whatnot. Some of these people around here have gotten into trouble. There's been there was an epidemic and still is, quite frankly, of displaced ranchers and farmers. And what I think has happened is that, yeah, you're talking third and fourth generation farmers and ranchers and landowners. This is their way of life. These are these are most these guys are local, local boys, and and the they got themselves into way too much debt, and what you know their their lives were, their lifestyles and their lives and everything they've ever done was in jeopardy. And what are you going to do? And I think what what happened then beyond that is that and there and there's still there's still quite a few freemen sprinkled around that aren't necessarily part of this compound.
+Here's my take on it, anyway. This is this has been going on for years and years. It started when land values depreciated and whatnot. Some of these people around here have gotten into trouble. There's been there was an epidemic and still is, quite frankly, of displaced ranchers and farmers. And what I think has happened is that, yeah, you're talking third and fourth generation farmers and ranchers and landowners. This is their way of life. These are these are most these guys are local, local boys, and and the they got themselves into way too much debt, and what you know their lives were, their lifestyles and their lives and everything they've ever done was in jeopardy. And what are you going to do? And I think what what happened then beyond that is that and there and there's still there's still quite a few freemen sprinkled around that aren't necessarily part of this compound.
 
 [01:52:23] Art Bell:  
 Understood.
@@ -2064,7 +2064,7 @@ Excuse me. I've got a huge newsflash for you. You take out your wallet. You take
 Exactly.
 
 [02:16:13] Caller 24 (Bob):  
-Hold on! Hold on! Let me finish here. That's the exact same model that they're using, and that's why the the government is doing it. It's not that they're choosing their money. Excuse me. Did you know that they just raided the the Civil Rights Task Force for these commercial liens because judges have been upholding
+Hold on! Hold on! Let me finish here. That's the exact same model that they're using, and that's why the government is doing it. It's not that they're choosing their money. Excuse me. Did you know that they just raided the the Civil Rights Task Force for these commercial liens because judges have been upholding
 
 [02:16:30] Caller 25 (Jim):  
 Liens? The the Freemen's lien.
@@ -2465,7 +2465,7 @@ We've had people get tickets for thirty-seven in a thirty-five mile an hour zone
 [02:29:38] Art Bell:  
 Well, there's a lot of reasons you get tickets. All right, gentlemen, thank you. Look, I'm sorry, but I I just really can't follow that at all. There are laws. Yes, you're supposed to signal sufficiently before you make a turn. This is to prevent somebody from bumping into you, or conversely, it is to prevent somebody coming in the opposite direction from banging into you. Now I realize it is a letter of a law. You're also not supposed to make what are called rolling stops, which is not really a stop at all. Means you roll up to a stop sign, you kind of observe or think there is nobody coming in the opposite direction, so you don't stop, you keep going, you get a ticket. Tough. Those are the rules of the road. Thank God there are rules of the road. There's enough people getting slaughtered out there right now. You know if everybody went to court and argued that, well I turned on my turn signal. Well when the law says you should have had it on a hundred feet earlier to protect the lives of either people behind you or people coming in the opposite direction, then damn it, that's the law, and I'm sorry, I'm sorry, I don't have a problem with that. Under what circumstances can I not be arrested when I'm following the law? How about that? See, that's the problem I've got with these so-called put it in quotes patriot groups. Everything is taken out to the absolute extreme. Well, there's a reason for the law. There's a reason why you're supposed to signal a hundred feet before you turn. There's a reason that you're not supposed to go rolling through stop signs. And in each case, it does not necessarily include just your welfare.
 
-You know, I challenge this whole concept of I'm a patriot. I don't have to follow the laws of this land. By God, they're not constitutional. Why should I signal a hundred feet before I turn? I am a law unto myself. We are a law unto ourselves. We don't have to do that kind of thing. It's not constitutional. If I want to roll through stop signs, I'm an individual. I make that choice because I am the law. What a bunch of crap! I'm sorry, but I believe that. What a bunch of absolute unadulterated crap! There are laws and rules that are made for the safety and welfare of the people that are ministered to by the elected representatives of the people. And you may not like it, but that's the way it is. This is not a pure democracy; it is a republic, a representative republic. And if you don't like it, then don't pick up a gun. Go pick up a ballot. Go, go, find yourself somebody to lobby. Get a bunch of people together. Get some money. Get some power. Change what you don't like. But I, I just, I can't abide this. You know, I'm, I'm a patriot. I make up my own rules. What's a patriot? Well, thankfully, he had at least admitted why you can be a patriot if you follow the rules and pay your taxes. Thank goodness. West of the Rockies, you're on the air.
+You know, I challenge this whole concept of I'm a patriot. I don't have to follow the laws of this land. By God, they're not constitutional. Why should I signal a hundred feet before I turn? I am a law unto myself. We are a law unto ourselves. We don't have to do that kind of thing. It's not constitutional. If I want to roll through stop signs, I'm an individual. I make that choice because I am the law. What a bunch of crap! I'm sorry, but I believe that. What a bunch of absolute unadulterated crap! There are laws and rules that are made for the safety and welfare of the people that are ministered to by the elected representatives of the people. And you may not like it, but that's the way it is. This is not a pure democracy; it is a republic, a representative republic. And if you don't like it, then don't pick up a gun. Go pick up a ballot. Go, go, find yourself somebody to lobby. Get a bunch of people together. Get some money. Get some power. Change what you don't like. But I, I just, I can't abide this. You know, I'm a patriot. I make up my own rules. What's a patriot? Well, thankfully, he had at least admitted why you can be a patriot if you follow the rules and pay your taxes. Thank goodness. West of the Rockies, you're on the air.
 
 [02:33:08] Caller 26:  
 Hello.
@@ -2621,7 +2621,7 @@ Well, then, on what basis are you suggesting the American people have rejected t
 On the basis that that what you're what you're advocating is called is called a constitutional monarchy and democracy, because in this country, the people gather into convention and create enumerated powers for the government, and they are. We have elected delegates that go to convention, and then they come home and live with those laws that they passed. When we elected these legislative representatives, they go in and create rules and regulations underneath these enumerated powers, and that's what a republic is.
 
 [02:37:06] Art Bell:  
-Ah, sir. Well, then you could knock me over with a feather. Here, I thought Congress actually debated and passed laws that then went to the president and became signed and then became laws. You mean that's that's incorrect?
+Ah, sir. Well, then you could knock me over with a feather. Here, I thought Congress actually debated and passed laws that then went to the president and became signed and then became laws. You mean that's incorrect?
 
 [02:37:21] Caller 27 (Kevin):  
 Only under enumerated powers, they only have have limited scope of what they can do. That was the whole reason why we had the revolution. There was two gentlemen in Parliament named Pitt and Burke who were trying to come up with the consent theory for the British Parliament around 1775. Okay, and that was that a government was based on voluntary individual consent.
@@ -2639,7 +2639,7 @@ Look, I don't care what they did or do in England.
 No, this was the basis of our law. This was the primary reason for the American Revolution was because we rejected the constitutional monarch.
 
 [02:38:04] Art Bell:  
-We rejected taxation without representation is what we rejected, and that's why we had a a revolution. That's why we rebelled against English law, and then we wrote our own constitution, our own constitution. So forget England. Let's begin at the beginning of what we are now, and we are still a representative democracy. We are a republic. See this? This is what worries the hell out of me about what's going on out there right now. There are people running around thinking they are the law. The law is not constitutional. Law doesn't apply them. They are the law. There is nobody that has any right to tell me that I've got to turn on a turn signal a hundred hundred feet before I turn, screw them! I'm doing it my way. Well, the laws and the regulations, the laws enumerated and the regulations under them, are there for not just your safety, but for the other guy's safety as well. And I happen to believe in them. West of the Rockies, you're on the air.
+We rejected taxation without representation is what we rejected, and that's why we had a revolution. That's why we rebelled against English law, and then we wrote our own constitution, our own constitution. So forget England. Let's begin at the beginning of what we are now, and we are still a representative democracy. We are a republic. See this? This is what worries the hell out of me about what's going on out there right now. There are people running around thinking they are the law. The law is not constitutional. Law doesn't apply them. They are the law. There is nobody that has any right to tell me that I've got to turn on a turn signal a hundred hundred feet before I turn, screw them! I'm doing it my way. Well, the laws and the regulations, the laws enumerated and the regulations under them, are there for not just your safety, but for the other guy's safety as well. And I happen to believe in them. West of the Rockies, you're on the air.
 
 [02:39:20] Caller 28:  
 Hey, Art.
@@ -2705,7 +2705,7 @@ Really? Where are you?
 In Portland.
 
 [02:40:59] Art Bell:  
-Portland. And you have elk meat there? Yeah, I see. Yeah, no, that's that's all right I appreciate the offer but I'm pretty much a hamburger guy steak beef beef in general some pork product.
+Portland. And you have elk meat there? Yeah, I see. Yeah, no, that's all right I appreciate the offer but I'm pretty much a hamburger guy steak beef beef in general some pork product.
 
 [02:41:17] Caller 28:  
 Oh, I see. Also, one other question: When is Hale-Bopp supposed to be coming through?

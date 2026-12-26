@@ -290,7 +290,7 @@ We went to walk over to the Food City, heading straight west, straight down Glen
 Okay.
 
 [00:38:19] Caller 5 (Daryl):  
-There was a haze around it. There was like hazy rays of light going down to the ground. They were just like white. It was there for about 20 seconds. The light kind of tipped up a little bit and then just disappeared in like a cloud of smoke or whatever, you know. There were there were no clouds that there were no clouds whatsoever, and the the cloud just kind of.
+There was a haze around it. There was like hazy rays of light going down to the ground. They were just like white. It was there for about 20 seconds. The light kind of tipped up a little bit and then just disappeared in like a cloud of smoke or whatever, you know. There were there were no clouds that there were no clouds whatsoever, and the cloud just kind of.
 
 [00:38:56] Art Bell:  
 Do you think

@@ -2006,7 +2006,7 @@ I believe he gave this example that so many people can on our planet right now c
 The collective consciousness.
 
 [02:57:48] Gary E. Schwartz:  
-Yes. Okay. Well, let me tell you what what the the living energy systems or the living energy universe would say. All of us are constantly, as we said, sending out information into space. We're like miniature stars. So this information is going everywhere. And by the way, you can record electromagnetic signals coming from the body from a distance. So we know that this is a physical fact. Now, if all of that information is like it's so to speak holographic, meaning it's it's it's containing the complex information that defines each of us. It's as if energetically we are leaving seeds everywhere, and therefore potentially we're we're we're like little Johnny Appleseeds. We're leaving our histories wherever we go, and therefore it's very plausible that we could be receiving Joan you know Joan of Arc and Jonas Salk and and all kinds of individuals simultaneously. That's why the quote reincarnation idea becomes more difficult to argue from the point of view of an energy perspective because there's no way to put all that energy back into a single individual. So instead of what you what you what you would one would posit is that your prime energy, so to speak.
+Yes. Okay. Well, let me tell you what what the living energy systems or the living energy universe would say. All of us are constantly, as we said, sending out information into space. We're like miniature stars. So this information is going everywhere. And by the way, you can record electromagnetic signals coming from the body from a distance. So we know that this is a physical fact. Now, if all of that information is like it's so to speak holographic, meaning it's it's it's containing the complex information that defines each of us. It's as if energetically we are leaving seeds everywhere, and therefore potentially we're we're we're like little Johnny Appleseeds. We're leaving our histories wherever we go, and therefore it's very plausible that we could be receiving Joan you know Joan of Arc and Jonas Salk and and all kinds of individuals simultaneously. That's why the quote reincarnation idea becomes more difficult to argue from the point of view of an energy perspective because there's no way to put all that energy back into a single individual. So instead of what you what you what you would one would posit is that your prime energy, so to speak.
 
 [02:59:04] Art Bell:  
 Yeah, I've got a break in here.
@@ -2216,7 +2216,7 @@ oh I see
 the spirit that has been hanging around the other person, and that is why that spirit know or that is why they know so much about that person.
 
 [03:14:27] Gary E. Schwartz:  
-It's very very interesting question, and what's interesting about the the little bit of work that has come up in the work that we've done is that different mediums seem to be to be differentially sensitive to that. So that for example, if you would the more conservative mediums tend to receive brief periods of information, mostly about people's physically deceased people. Whereas other mediums tend to pick up other kinds of information, including quote their guides and other individuals who are above and beyond just people in their physical life. Now, of course, it's more difficult to validate scientifically when a medium says that I'm I'm sensing your your guide and he's Chinese and he's two thousand years old. That becomes somewhat more difficult to corroborate than if if a medium says I'm seeing your deceased mother and she's got you know curly brown hair and she's and she called you you know my darling. You know, all of which can be confirmed.
+It's very very interesting question, and what's interesting about the little bit of work that has come up in the work that we've done is that different mediums seem to be to be differentially sensitive to that. So that for example, if you would the more conservative mediums tend to receive brief periods of information, mostly about people's physically deceased people. Whereas other mediums tend to pick up other kinds of information, including quote their guides and other individuals who are above and beyond just people in their physical life. Now, of course, it's more difficult to validate scientifically when a medium says that I'm I'm sensing your your guide and he's Chinese and he's two thousand years old. That becomes somewhat more difficult to corroborate than if if a medium says I'm seeing your deceased mother and she's got you know curly brown hair and she's and she called you you know my darling. You know, all of which can be confirmed.
 
 [03:15:36] Art Bell:  
 Have you looked at the phenomenon of Ouija boards?
@@ -2282,10 +2282,10 @@ Yes.
 On the island of Okinawa, and that particular sect is mainly ancestor worship.
 
 [03:18:10] Gary E. Schwartz:  
-It's very, very interesting. There's a group that we've been doing research with here at the University of Arizona called Johrei, which also comes from Japan, and they too also have a very strong belief in ancestral connections, and they literally have twice a year where they have meetings where all the ancestors supposedly come together, and it would be extremely fascinating to look at individual differences in people's religious beliefs and the extent to which that has impact on, on the kind of communication.
+It's very, very interesting. There's a group that we've been doing research with here at the University of Arizona called Johrei, which also comes from Japan, and they too also have a very strong belief in ancestral connections, and they literally have twice a year where they have meetings where all the ancestors supposedly come together, and it would be extremely fascinating to look at individual differences in people's religious beliefs and the extent to which that has impact on the kind of communication.
 
 [03:18:39] Art Bell:  
-I would think you would find a, a gigantic correlation.
+I would think you would find a gigantic correlation.
 
 [03:18:44] Gary E. Schwartz:  
 I think it's a wonderful question.
@@ -2315,7 +2315,7 @@ That's a really wonderful question.
 It is, yes.
 
 [03:19:22] Gary E. Schwartz:  
-Linda calls the DNA the the dynamic. Let me get this dynamic noetic antenna. DNA, and yes, we posit that DNA is a particularly potentially powerful antenna system that allows us to receive information.
+Linda calls the DNA the dynamic. Let me get this dynamic noetic antenna. DNA, and yes, we posit that DNA is a particularly potentially powerful antenna system that allows us to receive information.
 
 [03:19:39] Art Bell:  
 Remarkable. Doctor, uh, there has not been enough time to do this in nearly the detail we should have done it. So obviously you will be back, I hope, one day.

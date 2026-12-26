@@ -4457,7 +4457,7 @@ People automatically want to treat clones differently.
 Sir, you're get, sir, you're getting into religious and philosophical areas that you're not qualified to be in now.
 
 [03:35:54] Caller 87 (Tim):  
-No, no, I'm talking about something that's just a basic idea: is that you don't walk down the street and start treating people as slaves. Why would a clone be any different? It's a it's a normal person. It just happens to look like somebody else. It just happens to look and and be an identical twin to somebody else. It doesn't make that clone any less of a person with any less rights.
+No, no, I'm talking about something that's just a basic idea: is that you don't walk down the street and start treating people as slaves. Why would a clone be any different? It's a it's a normal person. It just happens to look like somebody else. It just happens to look and be an identical twin to somebody else. It doesn't make that clone any less of a person with any less rights.
 
 [03:36:15] Art Bell:  
 With one little manipulation of DNA, you can create something that would essentially be a slave. Yes, you can.

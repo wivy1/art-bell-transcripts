@@ -3314,7 +3314,7 @@ Yeah, really quick, all the way across the sky. Yeah, this one moving very fast 
 About. Well, you saw apparently what a lot of people saw, my friend.
 
 [02:52:59] Caller 58 (Jay):  
-Very interesting. Well, the another thought I had was your little mouse cat food thing is that your people who wouldn't wouldn't particularly want to get it for their cats because their cats would be bringing it up and and leaving it on their doorstep and everything instead of eating it.
+Very interesting. Well, the another thought I had was your little mouse cat food thing is that your people who wouldn't wouldn't particularly want to get it for their cats because their cats would be bringing it up and leaving it on their doorstep and everything instead of eating it.
 
 [02:53:16] Art Bell:  
 Ah, you've got a good point there. Thank you.
@@ -3851,7 +3851,7 @@ Oh well, no, I've been trying all night. the technology bit that you were talkin
 Yes.
 
 [03:16:11] Caller 66 (Mary):  
-I wish a lot of times people would think about what their technology is going to do before they do it. I mean, like nuclear power, waste products-they still don't have a safe way of disposing their their waste.
+I wish a lot of times people would think about what their technology is going to do before they do it. I mean, like nuclear power, waste products-they still don't have a safe way of disposing their waste.
 
 [03:16:25] Art Bell:  
 Oh, I know. We we have waste that will be.
@@ -4055,7 +4055,7 @@ I also want to tell you, Art, that I think the best way that we cannot or would 
 Yes, sir.
 
 [03:23:38] Caller 70 (Chris):  
-Is if we just respond to each to each instant from the highest part of our our being, and and maybe then we can just take all the changes and know that we will be unconditionally just fine.
+Is if we just respond to each to each instant from the highest part of our being, and and maybe then we can just take all the changes and know that we will be unconditionally just fine.
 
 [03:23:51] Art Bell:  
 Well, if we can get enough people to do that, maybe the changes will slow.

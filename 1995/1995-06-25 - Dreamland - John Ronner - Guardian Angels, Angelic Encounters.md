@@ -399,7 +399,7 @@ Oh, I think it's a classic story. I really appreciate the fact that he took the 
 Wouldn't it almost be necessary on occasion they would disguise themselves in a form that we would understand so as not to totally throw the person off?
 
 [00:44:12] John Ronner:  
-Yeah, I'm glad you brought that up because I forgot to touch on that. Right, the what we've what the the crane operator feels was an angel in this case disguised himself as a carpenter in whites, and yet there was no hard hat on his head. And oftentimes there are anomalous little things like this.
+Yeah, I'm glad you brought that up because I forgot to touch on that. Right, the what we've what the crane operator feels was an angel in this case disguised himself as a carpenter in whites, and yet there was no hard hat on his head. And oftentimes there are anomalous little things like this.
 
 In a typical angel-in-disguise story, you might find yourself broken down on a deserted road. The helper tends to appear out of nowhere at a critical moment. You didn't notice him coming, and then disappear again at another critical moment. You when your attention is diverted. Once the assistance is rendered, another little key feature of this, which happened in this incident, is other people never see the helper, just the person who needs to see him. It's a it's a widespread it's reported on a widespread level there, and it's the skeptics have a hard time with this one, but it's pretty common out there, and it's I guess to get a handle on this, it's very much.
 

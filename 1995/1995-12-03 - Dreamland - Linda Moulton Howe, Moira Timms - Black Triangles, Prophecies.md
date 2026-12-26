@@ -218,13 +218,13 @@ Not quite related
 To this. All right. Anyway, your work has been pretty wide ranging, hasn't it? In other words, you've looked at almost all prophecy you've been able to look at, and have you found a commonality between the prophets, between what science you've looked at, the Hopi, the Mayan prophecy, the Babylonian, all of them? Is there any commonality?
 
 [00:27:01] Moira Timms:  
-Oh yes, yes. Really, the the thing that is most amazing, and I guess it's not really news right now, but it it was news when it was discovered, was that it didn't matter what prophecy had been issued when and where and to whom. Basically, the major prophecies were saying the same things. They were just different historical times, different cultural contexts, you know. And so, the prophecies that I examined are not necessarily the predictions that somebody's aunt in Boise, Idaho, would make, you know, that kind of thing.
+Oh yes, yes. Really, the thing that is most amazing, and I guess it's not really news right now, but it it was news when it was discovered, was that it didn't matter what prophecy had been issued when and where and to whom. Basically, the major prophecies were saying the same things. They were just different historical times, different cultural contexts, you know. And so, the prophecies that I examined are not necessarily the predictions that somebody's aunt in Boise, Idaho, would make, you know, that kind of thing.
 
 [00:27:35] Art Bell:  
 Yes.
 
 [00:27:35] Moira Timms:  
-But more like the authentic, traditional prophecies from important world cultures that have had these, you know, guidelines since the year dot. And so, when I hear an individual making a prediction, I don't pay as much attention as something that is consistent with what the the ancient people said. So, in talking of the similarities, I think it would be conspicuous to say that all of them said there would come a time and there'd be an event that would kick off a whole prophecy cycle, and after that there would be a number of things that would happen, the kind of things we're seeing happen in the world right now, and then there would be a culmination of this cycle, and after that there would be a big event, and they didn't spell out exactly what that was, but there were, you know, allusions to what it might be in New World Age, the end of the world, you know, this kind of thing.
+But more like the authentic, traditional prophecies from important world cultures that have had these, you know, guidelines since the year dot. And so, when I hear an individual making a prediction, I don't pay as much attention as something that is consistent with what the ancient people said. So, in talking of the similarities, I think it would be conspicuous to say that all of them said there would come a time and there'd be an event that would kick off a whole prophecy cycle, and after that there would be a number of things that would happen, the kind of things we're seeing happen in the world right now, and then there would be a culmination of this cycle, and after that there would be a big event, and they didn't spell out exactly what that was, but there were, you know, allusions to what it might be in New World Age, the end of the world, you know, this kind of thing.
 
 [00:28:29] Art Bell:  
 Yes.
@@ -350,7 +350,7 @@ Yes, and so I think a lot of children feel that way. It's a very insecure place 
 I get what you're saying, but your conclusions seem to be contrary to that sort of little bit of light at the end of the tunnel. In other words, your conclusions, as you've studied the various prophecy, seems to all point in the same direction. I don't. I hate to use the word irreversibly, but irreversibly.
 
 [00:42:32] Moira Timms:  
-Well, there is something coming online. We are moving very fast towards something extraordinary in the historical sense. I agree. And all the people who speculate on on it. Kind of get to the point where they can't really verbalise what it is, but you get the sense of excitement. And
+Well, there is something coming online. We are moving very fast towards something extraordinary in the historical sense. I agree. And all the people who speculate on it. Kind of get to the point where they can't really verbalise what it is, but you get the sense of excitement. And
 
 [00:42:51] Art Bell:  
 That's right.
@@ -737,7 +737,7 @@ My view now of where this change is headed, or what this change is about, or whe
 Oh yes, it does.
 
 [01:16:20] Art Bell:  
-That's that's the way I feel, and
+That's the way I feel, and
 
 [01:16:22] Moira Timms:  
 I'm I think that's a good analogy,
@@ -764,7 +764,7 @@ Back up
 To it. We we
 
 [01:16:58] Moira Timms:  
-Got thrown out. Yes. Nice. Vanished. So, what this means is we have free will, and the the point of the whole exercise is to get back to the place we left and qualify for godhood, And so, the fact that the world doing the things it does and the people behaving the way they do has absolutely nothing to do with God. He says, if you want to do it this way, do it and learn by your own mistakes.
+Got thrown out. Yes. Nice. Vanished. So, what this means is we have free will, and the point of the whole exercise is to get back to the place we left and qualify for godhood, And so, the fact that the world doing the things it does and the people behaving the way they do has absolutely nothing to do with God. He says, if you want to do it this way, do it and learn by your own mistakes.
 
 [01:17:30] Art Bell:  
 It's called free will.
@@ -959,7 +959,7 @@ I'll try and be succinct, Julia. It is a fact that the magnetic field of the of 
 Let me ask this, Moira. Do you believe that the pole change, when it occurs, is a slow, gradual process from a mortal point of view, or is it an instantaneous process?
 
 [01:33:00] Moira Timms:  
-Historically, it's been an instantaneous process, and so what I'm thinking, and this is pure speculation, of course, if everybody acted appropriately for one day, you know, whatever that means, that would create incredible change on the planet, right? I believe what we do collectively influences this kind of thing. I think there's a misunderstood connection between, you know, human consciousness and geophysical realities. So I would suggest that if we could all do it right or improve the way we do things, then it could be a gradual process, because it is a process that needs to occur to recur periodically. On the other hand, if we continue to screw up the way we have, it could be entirely catastrophic, and so we don't really know. But anyway, when I was talking about a change in our relationship to the sun, this was related to the fact that the sunspotting cycle has also been irregular, and since I think 75, there have been more sunspots than usual. So these solar storms that periodically recur have been out of phase and more intense. And it's a scientific fact that sunspotting does affect human consciousness in various measurable ways. So this all has to do with this evolutionary shift that we're we're embarked upon.
+Historically, it's been an instantaneous process, and so what I'm thinking, and this is pure speculation, of course, if everybody acted appropriately for one day, you know, whatever that means, that would create incredible change on the planet, right? I believe what we do collectively influences this kind of thing. I think there's a misunderstood connection between, you know, human consciousness and geophysical realities. So I would suggest that if we could all do it right or improve the way we do things, then it could be a gradual process, because it is a process that needs to occur to recur periodically. On the other hand, if we continue to screw up the way we have, it could be entirely catastrophic, and so we don't really know. But anyway, when I was talking about a change in our relationship to the sun, this was related to the fact that the sunspotting cycle has also been irregular, and since I think 75, there have been more sunspots than usual. So these solar storms that periodically recur have been out of phase and more intense. And it's a scientific fact that sunspotting does affect human consciousness in various measurable ways. So this all has to do with this evolutionary shift that we're embarked upon.
 
 [01:34:20] Art Bell:  
 All right, we don't have a lot of time, so let's see how many calls we can get in. East of the Rockies, you're on the air with Moira Timms. Hi.

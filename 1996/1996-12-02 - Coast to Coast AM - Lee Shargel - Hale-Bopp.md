@@ -127,7 +127,7 @@ Them. No, I can't tell you where they came from.
 And what do they show?
 
 [00:07:43] Lee Shargel:  
-They show very, very clear pictures taken over several hours of the comet. And as it's, it's kind of hard to explain over the telephone, but let me just say this:
+They show very, very clear pictures taken over several hours of the comet. And as it's kind of hard to explain over the telephone, but let me just say this:
 
 [00:07:56] Art Bell:  
 Do the best you can.
@@ -235,7 +235,7 @@ Yes, because that gravity wave is pushing very, very high amounts of radiation a
 So you don't think a thing's wrong with that door?
 
 [00:11:51] Lee Shargel:  
-No. When they get back, it'll it'll work fine.
+No. When they get back, it'll work fine.
 
 [00:11:56] Art Bell:  
 These images that you have of Hale-Bopp, they show a companion.
@@ -502,7 +502,7 @@ They're going to believe it.
 They're going to call Art Bell. That's what they're going to do.
 
 [00:28:38] Art Bell:  
-All right, thank you. Or what's going to happen when nothing happens? And that's that's possible. I have to allow that's possible. Look, I'm just a talk show host, but I have I don't know how many people now like you, Doctor, who are saying the things that you're saying, and I just can't ignore it. Plus, I've got this hard data that's beginning to come from the astronomical community. Well, I guess I shouldn't say hard data until I really get it. Your photographs included, but I've got all of these astronomers who are quietly saying, "Oh yeah, something's going on."
+All right, thank you. Or what's going to happen when nothing happens? And that's possible. I have to allow that's possible. Look, I'm just a talk show host, but I have I don't know how many people now like you, Doctor, who are saying the things that you're saying, and I just can't ignore it. Plus, I've got this hard data that's beginning to come from the astronomical community. Well, I guess I shouldn't say hard data until I really get it. Your photographs included, but I've got all of these astronomers who are quietly saying, "Oh yeah, something's going on."
 
 [00:29:14] Lee Shargel:  
 But Oh no!

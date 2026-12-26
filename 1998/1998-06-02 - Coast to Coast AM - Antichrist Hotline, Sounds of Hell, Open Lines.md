@@ -3883,7 +3883,7 @@ Bill Clinton is not. Ken Starr is not going to win.
 All vice presidents have to wait, and what is it they're waiting for? Come on, out with it. I mean, what are vice presidents waiting for? Let's.
 
 [02:37:57] Caller 41:  
-He's waiting to come into power, and the thing of it is, is his his father was a senator years ago, setting it all up, you know, and then Bill Clinton won by just a fraction, only because Perot entered and he won by a third. Otherwise, Clinton would have never got in there; it would have been the Republican.
+He's waiting to come into power, and the thing of it is, is his father was a senator years ago, setting it all up, you know, and then Bill Clinton won by just a fraction, only because Perot entered and he won by a third. Otherwise, Clinton would have never got in there; it would have been the Republican.
 
 [02:38:13] Art Bell:  
 Well, then, how do you account for his re-election?

@@ -168,7 +168,7 @@ You know, I never realized you were a PhD, and I've had your bios, and all this 
 There you go.
 
 [00:25:48] Art Bell:  
-All right, Doctor Sauder. Before we get into the the strict topic of underground tunnels and bases, we've had many times a fellow named Gordon Michael Scallion on. I presume you've heard him.
+All right, Doctor Sauder. Before we get into the strict topic of underground tunnels and bases, we've had many times a fellow named Gordon Michael Scallion on. I presume you've heard him.
 
 [00:26:05] Richard Sauder:  
 Sure.
@@ -195,7 +195,7 @@ No doubt.
 No.
 
 [00:27:32] Richard Sauder:  
-And I guess the the thing to do would be to scramble and hope that you're on top of the pile of rubble, and not only begin. Not only. I guarantee you, I'm not going to make a move to Southern California anytime soon.
+And I guess the thing to do would be to scramble and hope that you're on top of the pile of rubble, and not only begin. Not only. I guarantee you, I'm not going to make a move to Southern California anytime soon.
 
 [00:27:48] Art Bell:  
 Underground bases and tunnels. What in the world got you interested in such a thing, anyway?
@@ -255,7 +255,7 @@ A certain amount of it, not all of it by any means, but some of it, particularly
 Figures. If the rest of us fry, at least the phone company survives, huh?
 
 [00:34:56] Richard Sauder:  
-Yeah, you know, that's ironic. I once was asked that in a talk, as if we're Richard. You know, don't you want the phone to work in the event of a a nuclear strike? And I said, well, I suppose, but isn't it awfully ironic that, you know, I would be dead and my phone would still be functioning? So what would be the point
+Yeah, you know, that's ironic. I once was asked that in a talk, as if we're Richard. You know, don't you want the phone to work in the event of a nuclear strike? And I said, well, I suppose, but isn't it awfully ironic that, you know, I would be dead and my phone would still be functioning? So what would be the point
 
 [00:35:16] Art Bell:  
 Of even leaving a message on your answering machine?
@@ -291,7 +291,7 @@ So I'm willing to entertain the possibility that some of these more unusual stor
 
 Now, I have talked with a number of people now, who have alleged to have been abducted and taken to underground facilities, and they may be telling the truth about being abducted and being taken to underground facilities. Now, whether or not they were abducted by these alleged extraterrestrials or aliens, be they of the reptilian, human, or little gray persuasion, is another story.
 
-I know that there are many techniques of mind control, some of them which your average hypnotist is familiar with and and may be very adept at, which can induce in people a frame of mind, especially under frightening or unusual circumstances, which may make them believe that something is happening to them, which is not happening in precisely the way that they are led to believe that it is occurring.
+I know that there are many techniques of mind control, some of them which your average hypnotist is familiar with and may be very adept at, which can induce in people a frame of mind, especially under frightening or unusual circumstances, which may make them believe that something is happening to them, which is not happening in precisely the way that they are led to believe that it is occurring.
 
 [00:38:30] Art Bell:  
 All right, let's let's leave the UFO aspect of it at that. Even if the audience doesn't, when we take calls, I want to ask you about something very real. It's called Project HAARP up in Alaska, and I have photographs of the antenna arrays, and it's incredible, absolutely incredible. HAARP is getting ready to go.
@@ -301,7 +301,7 @@ It has two stated scientific objectives that I am aware of. One is to a irradiat
 [00:39:28] Richard Sauder:  
 Yes, as a matter of fact, I am. As a third purpose, which I'll briefly touch on too, but I'm holding a little clipping here from Aviation Week & Space Technology, the September 26, 1994 issue. On page 11, they had a little one-paragraph entry with the heading of "Weird Science," and it deals with precisely this, Project HAARP, and they say that it would provide earth-penetrating tomography over most of the northern hemisphere. Such a capability would permit the detection and precise location of tunnels, shelters, and underground hardened military facilities. So here's verification from a very mainstream establishment journal that indeed that is exactly one of the purposes.
 
-Now I want to come back to that in a minute, but I want to touch on the on the third purpose, which I have heard discussed and bandied about in some other circles, which appears to be. to be in the process of charging up the the ionosphere with this incredible amount of radio frequency electromagnetic energy. The intent seems to be to repel a layer of radioactively charged particles that is slowly settling closer and closer to the Earth's surface. This layer, as I understand it, occurred in the 1950s and 1960s when there was high-altitude nuclear testing by the United States. In particular, I'm not sure if the Soviets did.
+Now I want to come back to that in a minute, but I want to touch on the on the third purpose, which I have heard discussed and bandied about in some other circles, which appears to be. to be in the process of charging up the ionosphere with this incredible amount of radio frequency electromagnetic energy. The intent seems to be to repel a layer of radioactively charged particles that is slowly settling closer and closer to the Earth's surface. This layer, as I understand it, occurred in the 1950s and 1960s when there was high-altitude nuclear testing by the United States. In particular, I'm not sure if the Soviets did.
 
 [00:41:07] Art Bell:  
 You're saying that you're really saying they're trying to repair something they essentially broke.
@@ -510,7 +510,7 @@ A few years ago, back in the '70s, I read a book called The Hollow Earth. Yes. A
 All right, thank you.
 
 [00:58:37] Richard Sauder:  
-Yeah, sure. The hollow earth theory has been around for many years. It's had many different proponents and and a number of different formulations. Essentially, it it holds that the earth is hollow, that there is an outer shell of maybe several hundred miles or maybe a couple thousand miles of thickness, and that inside there is another habitable realm, much as we know on the surface, which with some kind of internal sun. On the face of it, it seems like a nice bit of science fiction.
+Yeah, sure. The hollow earth theory has been around for many years. It's had many different proponents and a number of different formulations. Essentially, it it holds that the earth is hollow, that there is an outer shell of maybe several hundred miles or maybe a couple thousand miles of thickness, and that inside there is another habitable realm, much as we know on the surface, which with some kind of internal sun. On the face of it, it seems like a nice bit of science fiction.
 
 I I don't presume to know the truth of this matter, not having ever been inside the earth and not knowing anyone who has, nevertheless-
 
@@ -540,7 +540,7 @@ Sure.
 What would happen? Well, I guess it's a two-parter. First of all, what is the deepest tunnel going down hole? I guess you'd call it that. Anybody has that you're aware of, Doug?
 
 [01:00:46] Richard Sauder:  
-Well, the the mining industry, for example, in South Africa, their gold mines is much just 3 miles underground.
+Well, the mining industry, for example, in South Africa, their gold mines is much just 3 miles underground.
 
 [01:00:52] Art Bell:  
 3 miles. Yeah. That's still not very far, is it?
@@ -618,7 +618,7 @@ Maybe they have.
 Oh, that's a good point. Maybe they have.
 
 [01:03:51] Richard Sauder:  
-The the rumor that you will hear again on the fringes of ufology, and which has been whispered to me in strictest confidence on the condition that I don't talk about it.
+The rumor that you will hear again on the fringes of ufology, and which has been whispered to me in strictest confidence on the condition that I don't talk about it.
 
 [01:04:00] Art Bell:  
 Wait, wait, wait, wait a minute, Richard. Hold it. I know good hooks when I hear them.
@@ -799,7 +799,7 @@ Yeah, Art.
 Yes.
 
 [01:17:33] Caller 3:  
-Listen, you guys are talking about subjects here, and as the government, you're- you're opening the field up, and as the government hears you, they're going to constantly be watching and hearing you guys.
+Listen, you guys are talking about subjects here, and as the government, you're opening the field up, and as the government hears you, they're going to constantly be watching and hearing you guys.
 
 [01:17:43] Art Bell:  
 So who cares?
@@ -873,7 +873,7 @@ I'm in Ohio.
 All right.
 
 [01:21:10] Caller 4:  
-The the question I had was, and this may be a question that you you covered earlier in the show and I didn't catch. On a TV show I saw on NBC, NBC, they had an an abductee on there, and he was taken to an underground base. And some information that he got while the abductee was down there is that there the aliens and the the military were both getting ready for something, but he did not know what that something was. Could you shed any light on that? No,
+The question I had was, and this may be a question that you you covered earlier in the show and I didn't catch. On a TV show I saw on NBC, NBC, they had an abductee on there, and he was taken to an underground base. And some information that he got while the abductee was down there is that there the aliens and the the military were both getting ready for something, but he did not know what that something was. Could you shed any light on that? No,
 
 [01:21:53] Art Bell:  
 Doctor Sauder.
@@ -905,7 +905,7 @@ Oh, my, it's my middle name, so don't worry about it. All right, from Princeton,
 A series of underwater lakes and streams. Of course there is. I- I live in the desert. If it wasn't for underground water, sir, I- I couldn't live here.
 
 [01:24:57] Caller 5 (Owen):  
-Well, I mean, I'm- I'm serious. Is it as diverse as it sounds? I mean, is it?
+Well, I mean, I'm serious. Is it as diverse as it sounds? I mean, is it?
 
 [01:25:03] Art Bell:  
 Well, yeah, that's a good question. I suppose. Is it as diverse as it sounds? In other words, is the underground rife with large bodies of moving water?
@@ -929,7 +929,7 @@ Yeah.
 There is whether you want to talk about the weather, geologic activity, sociological activity, crime, jitteriness. There's sort of a building, anticipatory crescendo headed toward something and speeding up. And I don't know what else to call it, so I've called it the quickening.
 
 [01:26:49] Richard Sauder:  
-Well, let me say that that there may be a biological basis for this, and and we may be sensing what is actually happening on a molecular and cellular level in our bodies.
+Well, let me say that that there may be a biological basis for this, and we may be sensing what is actually happening on a molecular and cellular level in our bodies.
 
 I'll give an example of what I mean. There was a little news item that appeared in the Albuquerque, New Mexico paper a couple of weeks ago, indicating that biological research teams that have gone into the vicinity of Chernobyl in Russia, where the nuclear disaster occurred back in the 1980s, have discovered that the mice there have mutated so quickly under the pressure or the impact of the extreme radioactive contamination of their environment that the native rice mice in the Chernobyl region have had such a great change in their DNA that their DNA is now different from other related species of mice, so much different that it varies from the DNA of related species of mice more than the DNA of mice differs from the DNA of rats. Wow! That's in 10 years.
 
@@ -971,7 +971,7 @@ And the following comes from Marc Davenport, who of course is himself a research
 One is from John Rhodes himself, a researcher and previous guest on Dreamland. "Art, please ask Richard about the use of gravity anomaly maps in determining the location of underground facilities. I've used them in my own research and found them invaluable. Hi to Richard." What do you think?
 
 [01:32:41] Richard Sauder:  
-Sure, I think you have to use what works, and looking for geophysical anomalies is- is certainly one- one way you can approach this. I have not to this point. I, being a social scientist, have taken a a slightly different tack in my in my research, social scientists are very prone to just going right to the government documents and looking for information.
+Sure, I think you have to use what works, and looking for geophysical anomalies is- is certainly one- one way you can approach this. I have not to this point. I, being a social scientist, have taken a slightly different tack in my in my research, social scientists are very prone to just going right to the government documents and looking for information.
 
 By training and by inclination, that's what we do, and that's what I did. And I dug up quite a lot of, as it turned out. I, by no means, wish to say that this is the only way to approach the issue. There's more than one way to skin a cat.
 
@@ -979,7 +979,7 @@ By training and by inclination, that's what we do, and that's what I did. And I 
 Well, there's more than one way to skin a researcher too. And if a congressman cannot get to the bottom of what happened at Roswell, I wonder. You say you you've obtained a lot of information from the government. They must send it out by accident because it
 
 [01:33:40] Richard Sauder:  
-It it is. I I haven't gotten the juicy stuff, believe me. I've gotten the believing that someone in there, in their divine wisdom, determined that the the great unwashed masses could could could get that you know focus their eyeballs on if if they ever got around to ungluing themselves from the O.J. Simpson trial and actually going to a library and reading what's there, which is my case. So yeah, unfortunate. That's the case.
+It it is. I I haven't gotten the juicy stuff, believe me. I've gotten the believing that someone in there, in their divine wisdom, determined that the great unwashed masses could could could get that you know focus their eyeballs on if if they ever got around to ungluing themselves from the O.J. Simpson trial and actually going to a library and reading what's there, which is my case. So yeah, unfortunate. That's the case.
 
 [01:34:12] Art Bell:  
 You- you- you've wounded me, Richard. I'm a talk show host. I do a regular talk show during- during the week. I have to watch the O.J. Simpson.
@@ -1047,7 +1047,7 @@ No, I didn't know that. I, I am familiar with the Goldstone facility. Never visi
 What, what can you tell us about what's there? Does this relate some way in some way to an underground facility?
 
 [01:43:21] Caller 6 (Ariel):  
-Well, I was not privy to the facilities in particular as far as any subterranean. But I was kind of wondering if he had come up on any kind of information in reference to that. If you will look at the map, I see the perimeter just right across the the way from Fort Irwin, but you also see that Fort Irwin is surrounded by various military installations and is up on a higher elevation level than the Los Angeles Basin.
+Well, I was not privy to the facilities in particular as far as any subterranean. But I was kind of wondering if he had come up on any kind of information in reference to that. If you will look at the map, I see the perimeter just right across the way from Fort Irwin, but you also see that Fort Irwin is surrounded by various military installations and is up on a higher elevation level than the Los Angeles Basin.
 
 [01:43:55] Art Bell:  
 I get the- I get feeling that you're trying to tell us something that you can't quite tell us all the way. Is that about right?
@@ -1079,7 +1079,7 @@ Would they run to the phone and call the Art Bell show, or would they simply pul
 [01:45:55] Richard Sauder:  
 I'd go for option B. I'm, I'm, I'm not at all inspired by the various cover-ups, not only with respect to Roswell, but other things that we've seen in the post-World War II period. I, I just don't believe that we'd be likely to hear much about it. My guess is that there could easily be other tunnel systems out there, perhaps of very ancient origin, and it's just dismaying.
 
-I, I, I hope that you'll have Richard C. Hoagland on soon to talk about his latest findings on the Moon. He's been passed a, a very high resolution infrared photograph from the Clementine mission, which has now had a very high degree of secrecy clamped on it. But it appears that the Moon is probably riddled with huge artificial structures.
+I, I, I hope that you'll have Richard C. Hoagland on soon to talk about his latest findings on the Moon. He's been passed a very high resolution infrared photograph from the Clementine mission, which has now had a very high degree of secrecy clamped on it. But it appears that the Moon is probably riddled with huge artificial structures.
 
 [01:46:55] Art Bell:  
 Not only that,
@@ -1191,7 +1191,7 @@ Wow, what story!
 There's a gentleman named William Corliss who's written a book, a series of books about anomalies of all kinds.
 
 [01:57:15] Art Bell:  
-But, but the, the size of a magnetic anomaly to pull a car backwards up a hill is almost unimaginable. It would have to be strong and very localized.
+But, but the size of a magnetic anomaly to pull a car backwards up a hill is almost unimaginable. It would have to be strong and very localized.
 
 [01:57:22] Richard Sauder:  
 Yeah, evidently they're around the planet here and there. There are nodal points or, or junctions, if you will, of conjunctions of energies, of forces that produce some unusual effects. And I don't have a good explanation for them, but I have read similar accounts. I have read references to this place in Florida before. We live on an unusual planet, and everything you taught in freshman chemistry 101, 102 does not necessarily rigorously hold in every case at every time. The universe is a strange place.

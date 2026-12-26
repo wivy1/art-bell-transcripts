@@ -416,7 +416,7 @@ We're trying to fix the part we can with record supply coming online and record 
 Mother Nature kicking up trouble again Tuesday. 80 mile per hour winds raking parts of Utah. Dave Eccleson of Utah Power, which had more than 60,000 customers without juice.
 
 [00:56:26] Dave Eccleson:  
-25 poles were blown over. The the poles were broken off about 2 feet above the ground, which indicates a very violent wind.
+25 poles were blown over. The poles were broken off about 2 feet above the ground, which indicates a very violent wind.
 
 [00:56:35] Jim Chenevey:  
 This is CBS News.

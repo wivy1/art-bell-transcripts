@@ -33,7 +33,7 @@ Mm-hmm.
 And do you remember the craft in Close Encounters? It, it is, was very much as you have described with the lights.
 
 [00:02:46] Louis Turi:  
-It was basically, I'd say, the road was about at that specific place. I'd say about the road was about about thirty feet long, and the, the flying saucer at both sides of the road could have gone easy forty or fifty feet each side of the roads. It was huge.
+It was basically, I'd say, the road was about at that specific place. I'd say about the road was about about thirty feet long, and the flying saucer at both sides of the road could have gone easy forty or fifty feet each side of the roads. It was huge.
 
 [00:03:02] Art Bell:  
 Yes, that's huge.
@@ -41,7 +41,7 @@ Yes, that's huge.
 [00:03:03] Louis Turi:  
 Then they turned the lights on again. My brother stuck in the car didn't come out. They turned the lights on again, and as they came, they took off.
 
-The only thing again that was different is when we arrive at the discotheque. When we usually arrive at the discotheque, we have a few groupies here. You know, we have the staff there cleaning, the barman, you know, getting everything organized about to start. They were full light. The the discotheque was full. Discotheque was packed. And my brother had a long face. It's incredible.
+The only thing again that was different is when we arrive at the discotheque. When we usually arrive at the discotheque, we have a few groupies here. You know, we have the staff there cleaning, the barman, you know, getting everything organized about to start. They were full light. The discotheque was full. Discotheque was packed. And my brother had a long face. It's incredible.
 
 [00:03:36] Art Bell:  
 Well, what had he said to you after after the incident? I'm sure that even in the car, he had been looking out at least. So-
@@ -79,7 +79,7 @@ The one craft that I saw, I shall never, ever forget. And while I can tell the s
 Minutes here before the top of the hour, Doctor Turi. What psychic powers do you have?
 
 [00:05:28] Louis Turi:  
-I actually send certified mail to the Seismological Institute and giving exact date for earthquakes, tornado, and so forth. And as a matter of fact, the the earthquake that just happened, I signed you Earth Tribulation Report, and you have these dates today. I'm expecting another one tomorrow, by the way.
+I actually send certified mail to the Seismological Institute and giving exact date for earthquakes, tornado, and so forth. And as a matter of fact, the earthquake that just happened, I signed you Earth Tribulation Report, and you have these dates today. I'm expecting another one tomorrow, by the way.
 
 But later on, with your permission, I'd like to ask your listeners to make some notes because I'm going to give four dates for the next three months. The next three months, April, May, and June. I'm going to give four dates for all the people to realize the value of what these ET's contact have done to my psyche.
 
@@ -1189,7 +1189,7 @@ Okay, basically this, this is a combination of both. When you have negative ener
 Now, California, especially California, there is a lot of people out there that are constantly like to battery, generating a lot of negative energy, so combined with the interstellar order imposed by God, this thought process is building to the point of making this place imperable.
 
 [01:10:39] Art Bell:  
-Oh, thank you very much. All right, stand by, Doctor. You know, there's an interesting comment. The negative energy coming from the people in California may soon make it uninhabitable. That's, that's fascinating. We'll be back.
+Oh, thank you very much. All right, stand by, Doctor. You know, there's an interesting comment. The negative energy coming from the people in California may soon make it uninhabitable. That's fascinating. We'll be back.
 
 This is CBC. Faxed in, Doctor. Are you ready?
 
@@ -1232,7 +1232,7 @@ Excuse me, religious war inside the United States?
 [01:12:20] Louis Turi:  
 Yes, there going to be some. Once the dragon's head- and once the dragon's head under the sign of Pisces, that's going to produce some serious stress on the religious front. Sad enough, there going to be more killing, more, more disruption with war against abortion dilemma that would go out of hand.
 
-Then on top of that, you have to keep in mind that the next two years are going to be taken care by the planet Mars, which is the planet of war. So indeed, we're going to some serious trouble here unless we get to understand what's going on and start to use diplomacy in every area. The thing that's going to- that really worries me most is the the attack, so to speak, of the police force against the young generation, which is going to get out of hand. We're talking about a gang generation now.
+Then on top of that, you have to keep in mind that the next two years are going to be taken care by the planet Mars, which is the planet of war. So indeed, we're going to some serious trouble here unless we get to understand what's going on and start to use diplomacy in every area. The thing that's going to- that really worries me most is the attack, so to speak, of the police force against the young generation, which is going to get out of hand. We're talking about a gang generation now.
 
 [01:13:10] Art Bell:  
 Across America, in places like New Orleans and other cities, there is much violence. Young people killing young people.

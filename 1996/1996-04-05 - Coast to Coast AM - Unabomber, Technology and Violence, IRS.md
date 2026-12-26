@@ -190,7 +190,7 @@ I thought maybe you'd like to.
 That is, that is cute. Do by all means send in the 87¢. They're probably not kidding. The way our government works, there would be agents. There would be agents with chains and locks, and you'd go in, and for 87¢, you'd lose your business.
 
 [00:30:21] Caller 3:  
-Exactly. Well, I drive a truck. It's worth about $100,000, and they'd they'd probably seize it.
+Exactly. Well, I drive a truck. It's worth about $100,000, and they'd probably seize it.
 
 [00:30:26] Art Bell:  
 They put a chain around it so you couldn't open the door. All right. Thank you very much for the call. 87¢. People are obviously beginning to sit down and do their taxes. I got another one over here, and I'll read you here in a bit. But I find that at about this time of year, I begin encountering very unhappy people as they as they begin to do their taxes. First time caller line, you're on the air.
@@ -510,7 +510,7 @@ Butter treatment.
 What butter treatment?
 
 [00:49:23] Caller 9:  
-You take the butter and rub it on the paws of the the front paws.
+You take the butter and rub it on the paws of the front paws.
 
 [00:49:28] Art Bell:  
 Oh yeah.
@@ -591,7 +591,7 @@ I do no, no. One Dreamland a week is what you get.
 Well, I appreciate. I work third shift in a factory by myself at night, and it keeps me up. I really enjoy it.
 
 [00:51:21] Art Bell:  
-I appreciate it, my friend. Take care. Of course, we touch on a lot of those topics here, but one Dreamland show is once a week is enough. That keeps me busy a total of six nights a week. That's quite a schedule. Therefore, all I have left is my Saturdays, except when we have an occasional holiday, and such is going to be the case this Sunday. Being Easter, I will not be here for Dreamland. But I'm going to tell you what we are going to do. We're going to repeat the Travis Walton interview. Now, Travis Walton is probably the most famous abduction case. It was the one that brought on a HBO movie. You may recall. Well, if you want the real story of what happened with Travis Walton, we'll have him. We'll have his his boss. You recall from the movie they were out doing contract work and cutting lumber, and there's quite a story in this. And so, his boss and Travis Walton, both on Dreamland this coming Sunday. Don't miss it. West of the Rockies, you're on the air.
+I appreciate it, my friend. Take care. Of course, we touch on a lot of those topics here, but one Dreamland show is once a week is enough. That keeps me busy a total of six nights a week. That's quite a schedule. Therefore, all I have left is my Saturdays, except when we have an occasional holiday, and such is going to be the case this Sunday. Being Easter, I will not be here for Dreamland. But I'm going to tell you what we are going to do. We're going to repeat the Travis Walton interview. Now, Travis Walton is probably the most famous abduction case. It was the one that brought on a HBO movie. You may recall. Well, if you want the real story of what happened with Travis Walton, we'll have him. We'll have his boss. You recall from the movie they were out doing contract work and cutting lumber, and there's quite a story in this. And so, his boss and Travis Walton, both on Dreamland this coming Sunday. Don't miss it. West of the Rockies, you're on the air.
 
 [00:52:49] Caller 11 (Ann):  
 Hi.
@@ -813,7 +813,7 @@ Sure,
 And practice, and at first you're hitting all the wrong notes, and then slowly you start to be able to play, you know, Mary had a little lamb or something, and it takes a long time to become a you know.
 
 [01:03:44] Art Bell:  
-No, that's that's a very very good analogy. I I just wonder if one who is particularly gifted or adept, one who could play in front of a gigantic audience in New York, you know, at a major something or another, if that level of player might be able to affect the thinking of another.
+No, that's a very very good analogy. I I just wonder if one who is particularly gifted or adept, one who could play in front of a gigantic audience in New York, you know, at a major something or another, if that level of player might be able to affect the thinking of another.
 
 [01:04:06] Caller 13:  
 I will tell you that I've that I've discussed it with people. I've heard that that has been tried and in some cases has been effective. I can't tell you from a personal experience that. I can tell you that from my experience, I was about as psychic as a stone before I tried this. But I'm a very curious person, and I'm just a normal person, you know.
@@ -849,7 +849,7 @@ Yes.
 Okay. Let me explain a couple of things about that.
 
 [01:06:54] Art Bell:  
-They're going to close his his business up for 87¢.
+They're going to close his business up for 87¢.
 
 [01:06:58] Caller 14 (Dan the Man):  
 Right. Yeah, something something like that. I mean, for that you just pay the 87¢ and let it go. But for other people that have a little bit more of a problem, okay, this is the way it goes. First off, any levies that you get from the IRS have to be registered with the Secretary of State. Okay, and if you check, most of them will will not be. Right. As a matter of fact, none of them will be registered with the Secretary of State.
@@ -1052,7 +1052,7 @@ I just thought that was interesting. That hasn't been an aspect of the study tha
 Do you think I'll ask you, as I did the other gentleman, that remote viewing extended could be remote control?
 
 [01:15:58] Caller 18:  
-I don't think so. I mean, I think there's enough question right now as to whether this really exists from a phenomenological standpoint. So, I think if you want to talk about remote control, there's there's enough propaganda. You look at the propaganda we did during World War II, or even during the Gulf War. There's already kinds of remote control through dropping leaflets over somebody, stuff like that. That
+I don't think so. I mean, I think there's enough question right now as to whether this really exists from a phenomenological standpoint. So, I think if you want to talk about remote control, there's enough propaganda. You look at the propaganda we did during World War II, or even during the Gulf War. There's already kinds of remote control through dropping leaflets over somebody, stuff like that. That
 
 [01:16:23] Art Bell:  
 Is not exactly what I meant.
@@ -1330,7 +1330,7 @@ Yeah, well, you know, police officers are humans, and it just seems kind of kind
 I know that. And how many videotapes do we see of cops helping little old ladies across the street?
 
 [01:37:03] Caller 23 (Jim):  
-Well, that's correct. You know, I mean, you know, over the years I've had a few good experiences, and that's what keeps me in the business. Is that the the people out there? Most of them generally like police officers. But then again, you know, the same person you stop them on traffic and going to write them a ticket, their attitude changes awful drastically because they're going to have to pay some fines out.
+Well, that's correct. You know, I mean, you know, over the years I've had a few good experiences, and that's what keeps me in the business. Is that the people out there? Most of them generally like police officers. But then again, you know, the same person you stop them on traffic and going to write them a ticket, their attitude changes awful drastically because they're going to have to pay some fines out.
 
 [01:37:22] Art Bell:  
 No, I don't. You know, I'm a little heavy on the pedal there, and I've been given my share of speeding tickets. And I've always been, with one exception, I've always been in the wrong, and knew that he had me cold, and I accepted the ticket graciously, and usually at the end, even though I kick myself for doing it, he hands me the ticket. I say thank you.
@@ -1725,7 +1725,7 @@ You've got you've got something going on in the background. The reason I leave t
 Actually, I have somebody on conference.
 
 [01:57:43] Art Bell:  
-That's that's what one of the problems was. Don't do that.
+That's what one of the problems was. Don't do that.
 
 [01:57:46] Caller 30:  
 Okay, and I have a what if for you.
@@ -2343,7 +2343,7 @@ Possibly. I mean, what do I know?
 Well, I don't know. I just thought that was interesting, and I I called you a few years ago and I'm chronically mentally ill and I didn't know how to answer when you said referring to the Mensa article about offing, so to speak, the mentally ill to preserve the gene pool. I didn't know how to answer that, but what I I have an answer for it, and what I think is that you would Mensa or whoever would do would have to off 30% of the country.
 
 [02:27:34] Art Bell:  
-That's that's exactly correct. According to the psychiatric association, it is, I believe, one in four at least who are considered to have some degree of mental illness. I remember the discussion of the Mensa article. Yes, I recall that. So, be a lot of people gone. First time caller line, you're on the air. Hello.
+That's exactly correct. According to the psychiatric association, it is, I believe, one in four at least who are considered to have some degree of mental illness. I remember the discussion of the Mensa article. Yes, I recall that. So, be a lot of people gone. First time caller line, you're on the air. Hello.
 
 [02:27:55] Caller 42:  
 Good morning.
@@ -2355,7 +2355,7 @@ Good morning.
 I have a question. I what do you what is your opinion of the upheaval of like new information about Roswell?
 
 [02:28:04] Art Bell:  
-Well, we don't know yet. As you know, the the piece, the crash piece, Huh, is being investigated now. They're going to do more detailed testing on it.
+Well, we don't know yet. As you know, the piece, the crash piece, Huh, is being investigated now. They're going to do more detailed testing on it.
 
 [02:28:16] Caller 42:  
 Did you hear about? Someone told me about that they're going to release some statements more about it.
@@ -2559,7 +2559,7 @@ And the reactor that was covered in concrete is thought to be very dangerous, an
 Yes.
 
 [02:36:10] Art Bell:  
-Yeah, that's a very good program. That's that's come to be a better and better program.
+Yeah, that's a very good program. That's come to be a better and better program.
 
 [02:36:15] Caller 44 (G H):  
 Also, another comment. I have heard you speak of the sperm count being lowered in the male population.
@@ -2691,7 +2691,7 @@ All the things we're hearing now. So
 That's correct.
 
 [02:46:27] Caller 46 (Tim):  
-So it's just a matter, and and our founding fathers would have been jailed, and and they would have gone down in history as a bunch of Timothy McVeighs had they lost the the Revolutionary War.
+So it's just a matter, and and our founding fathers would have been jailed, and they would have gone down in history as a bunch of Timothy McVeighs had they lost the the Revolutionary War.
 
 [02:46:40] Art Bell:  
 Actually, if you look at those who penned the Declaration of Independence, you'll find that many of them ended up hung, swinging from trees, and ruined financially, and had their careers and lives destroyed.

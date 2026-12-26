@@ -145,7 +145,7 @@ Clickers. Actually, I'd like to interview him.
 Well, it's I think it's quite a thing because they are. He claims that most of the gophers they they arrive in the truck after their transport through the tube a little bit dazed. They said little dazed.
 
 [00:27:05] Art Bell:  
-All right, now so how do they prevent gopher pileup? In other words, if one gopher comes flying through at 300 miles an hour and hits the foam, I've got that part, and he lives. He's he's little dazed or has a heart attack or whatever. Then the second gopher fires at 300 miles an hour. How come he doesn't land on top of the first gopher at 300 miles an hour? Now that'd be a mess.
+All right, now so how do they prevent gopher pileup? In other words, if one gopher comes flying through at 300 miles an hour and hits the foam, I've got that part, and he lives. He's little dazed or has a heart attack or whatever. Then the second gopher fires at 300 miles an hour. How come he doesn't land on top of the first gopher at 300 miles an hour? Now that'd be a mess.
 
 [00:27:24] Caller 2:  
 Well, they they go about the gopher colonies the with this truck, and they're not scooping up gophers you know by the by the large numbers. They find a gopher trail or a gopher tunnel, and they put the hose down the tunnel, and they'll scoop one or two up, and then they, you know, have to spot them again, and they move the truck over to the next.
@@ -439,7 +439,7 @@ Thank you very much. Take care. Oh, yes, I'm very pleased about that, and and I 
 So you might enjoy a little bit of the real thing. I don't know why. I guess I'm like everybody else. I kind of like this dumb song.
 
 [00:42:45] Art Bell:  
-This is actually the real, the real Macarena, and it is catchy. All right, here's here's a fax from Montgomery, Alabama. It says, " Hey, Art, a man walks into an antique store and begins looking around. All of a sudden, he spies a huge brass rat in the corner. He falls in love with it instantly. So he takes it to the cashier. The old grizzly cashier says, ' The rat, eh? Yeah, how much?' Replies our friend, ' Well, 5 bucks for the rat, but $200 for the story.' He replies. So the customer obviously says, " Well, I'll just take the rat, forget the story." He leaves the store, his precious brass rat tucked under his arm. Soon, he begins to notice that a few rats are following him. So he walks a few more blocks, and the number of rats behind him is increased. This continues until there are virtually millions and millions of rats behind him. Afraid of this mass following, the man runs to the sea and throws his brass rat in. All of the rats plunged in after it and met their watery, twitching deaths. The man ran back to the antique store. Of course, the old cashier was chuckling to himself. So, do you now want the story? No, the man says. But have you have you got any brass Democrats? East of the Rockies, you're on the air. Hello.
+This is actually the real, the real Macarena, and it is catchy. All right, here's a fax from Montgomery, Alabama. It says, " Hey, Art, a man walks into an antique store and begins looking around. All of a sudden, he spies a huge brass rat in the corner. He falls in love with it instantly. So he takes it to the cashier. The old grizzly cashier says, ' The rat, eh? Yeah, how much?' Replies our friend, ' Well, 5 bucks for the rat, but $200 for the story.' He replies. So the customer obviously says, " Well, I'll just take the rat, forget the story." He leaves the store, his precious brass rat tucked under his arm. Soon, he begins to notice that a few rats are following him. So he walks a few more blocks, and the number of rats behind him is increased. This continues until there are virtually millions and millions of rats behind him. Afraid of this mass following, the man runs to the sea and throws his brass rat in. All of the rats plunged in after it and met their watery, twitching deaths. The man ran back to the antique store. Of course, the old cashier was chuckling to himself. So, do you now want the story? No, the man says. But have you have you got any brass Democrats? East of the Rockies, you're on the air. Hello.
 
 [00:44:27] Caller 7 (Bruce):  
 Hey, how you doing?
@@ -745,7 +745,7 @@ Actually, it scares me.
 How can how can you know that he won't go to the vampires and identify the werewolves?
 
 [00:59:24] Caller 10 (Maja):  
-That's that's what scares me. This guy was not a vampire, but he he was able to pick us and some vampires, and it. Well,
+That's what scares me. This guy was not a vampire, but he he was able to pick us and some vampires, and it. Well,
 
 [00:59:31] Art Bell:  
 Think of his incredible bargaining position.
@@ -790,7 +790,7 @@ No, I'd probably get a request for counseling.
 Well, have you considered that perhaps that might be a productive avenue?
 
 [01:00:14] Caller 10 (Maja):  
-Well, I have actually thought about that because this has kind of weirded me out when I found out about it. Because there's there's two ways you can become one of the breed, as we call ourselves.
+Well, I have actually thought about that because this has kind of weirded me out when I found out about it. Because there's two ways you can become one of the breed, as we call ourselves.
 
 [01:00:28] Art Bell:  
 And how does one become a werewolf?
@@ -2061,7 +2061,7 @@ Well, you're sweet. Thank you, dear. Good night. All right, good night. That is 
 Figure you need a little adrenaline. Just about this time of the morning, they do it. Pointer Sisters. You know how I like them. Good morning, everybody, and welcome back to Coast to Coast AM. I'm Art Bell, and I've got a word here about aliens in Vermont. It's a follow-up fax to that phone call of just a little while ago about the whole sky there.
 
 [02:05:39] Art Bell:  
-Art, I've spent much time in a small town called Danby, nestled here in the Green Mountains near Manchester, Vermont. I have yet to see an alien here, but I assure you, Vermonters are practical, freedom-loving, hunting-type folks. I'm sure they'd consider aliens game, something to be slung over the car hood like a good deer catch. I don't think they'd they'd want aliens hiding in their territory. If they didn't bring one home for dinner, they'd go to the other extreme and fight for alien freedom. Ha! Actually, the alien theory might explain someone we used to hire to cut our fields. We called him the Mad Mower because of the intricate paths he drew through the grass, a Vermont version of crop circles. Yikes! And then there was this just a little bit earlier. Art first, it was the Chupacabra, the goat sucker. Then Dick Morris, the toe sucker, toe cobra. Now it's the groundhog sucker, the ground cabra. On page 1 of the San Jose Mercury for the 9th of September, there's an article on how a Denver, Colorado company called Dog Gone uses a truck-mounted vacuum cleaner to suck prairie dogs out of their holes at get this, 300 miles per hour. Perhaps these folks might take care of your rabbits and ground squirrels. As a follow-up to that, somebody has sent me an entire article showing the insidious machine, and the headline is Slurp! There goes another prairie dog. Slurp, mind you, slurp. You imagine traveling at 300 miles an hour through a tube into a net. I could just listen to this all night. I absolutely love the Pointer Sisters. I mean, listen to this excitement! Come on! All of them, daughters of a preacher man. Hi there, East of the Rockies. You're on the air. Hello.
+Art, I've spent much time in a small town called Danby, nestled here in the Green Mountains near Manchester, Vermont. I have yet to see an alien here, but I assure you, Vermonters are practical, freedom-loving, hunting-type folks. I'm sure they'd consider aliens game, something to be slung over the car hood like a good deer catch. I don't think they'd want aliens hiding in their territory. If they didn't bring one home for dinner, they'd go to the other extreme and fight for alien freedom. Ha! Actually, the alien theory might explain someone we used to hire to cut our fields. We called him the Mad Mower because of the intricate paths he drew through the grass, a Vermont version of crop circles. Yikes! And then there was this just a little bit earlier. Art first, it was the Chupacabra, the goat sucker. Then Dick Morris, the toe sucker, toe cobra. Now it's the groundhog sucker, the ground cabra. On page 1 of the San Jose Mercury for the 9th of September, there's an article on how a Denver, Colorado company called Dog Gone uses a truck-mounted vacuum cleaner to suck prairie dogs out of their holes at get this, 300 miles per hour. Perhaps these folks might take care of your rabbits and ground squirrels. As a follow-up to that, somebody has sent me an entire article showing the insidious machine, and the headline is Slurp! There goes another prairie dog. Slurp, mind you, slurp. You imagine traveling at 300 miles an hour through a tube into a net. I could just listen to this all night. I absolutely love the Pointer Sisters. I mean, listen to this excitement! Come on! All of them, daughters of a preacher man. Hi there, East of the Rockies. You're on the air. Hello.
 
 [02:07:54] Caller 27 (Cindy):  
 Hello, Art. This is Cindy in Kansas City, Missouri.
@@ -2094,7 +2094,7 @@ Great. Let me tell you a little story of something kind of odd that happened to 
 Okay.
 
 [02:08:29] Caller 27 (Cindy):  
-Okay. I was at home with my husband, and we had kind of an argument. And it was raining outside, and I grabbed my umbrella and I went down the street to a new fountain that they had just built. And on the ground around the fountain, they have these these bricks.
+Okay. I was at home with my husband, and we had kind of an argument. And it was raining outside, and I grabbed my umbrella and I went down the street to a new fountain that they had just built. And on the ground around the fountain, they have these bricks.
 
 [02:08:47] Art Bell:  
 Yeah.
@@ -2397,7 +2397,7 @@ Yeah, he's been a very good ex-president. And why he didn't show up at the Democ
 Well, you got that right, buddy. But what upsets me, though, when Reagan got in there, this country went downhill, everybody said, "Oh, it went up hill."
 
 [02:18:47] Art Bell:  
-Well, it depends on on your point of view. Some people some people see a hill, some people see you know a valley.
+Well, it depends on your point of view. Some people some people see a hill, some people see you know a valley.
 
 [02:18:54] Caller 30 (John):  
 Well, I I seen the economy go way down.
@@ -2692,7 +2692,7 @@ Had the power. That's the reason they got the money.
 What's that?
 
 [02:31:45] Caller 32 (Socialist from Kansas City):  
-They had the power. That that's the reason they got the money. And I got news for you, buddy. The Democratic Party was not not a party of the left. They never have been. Thanks to these Southern Democrats, these bow weevils, we've always had had a cadre of conservatives all throughout the Democratic Party. That's that's a plot too, you know.
+They had the power. That that's the reason they got the money. And I got news for you, buddy. The Democratic Party was not not a party of the left. They never have been. Thanks to these Southern Democrats, these bow weevils, we've always had had a cadre of conservatives all throughout the Democratic Party. That's a plot too, you know.
 
 [02:32:04] Caller 33 (Ben):  
 Really?

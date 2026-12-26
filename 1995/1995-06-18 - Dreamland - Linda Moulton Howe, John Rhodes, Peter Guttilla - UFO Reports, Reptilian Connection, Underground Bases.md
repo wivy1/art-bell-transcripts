@@ -346,7 +346,7 @@ Oh, you will?
 Oh, sure.
 
 [00:31:34] Art Bell:  
-All right. You know, I'll tell you, John. I'm right in the middle of writing a book, and I'd be glad to give you credit. So, if you want to include permission to publish it, I'll I'll stick it in there.
+All right. You know, I'll tell you, John. I'm right in the middle of writing a book, and I'd be glad to give you credit. So, if you want to include permission to publish it, I'll stick it in there.
 
 [00:31:45] John Rhodes:  
 I don't think there will be a problem.
@@ -433,7 +433,7 @@ But yes, the the serpent actually exemplifies both the positive and negative rel
 
 We look at first of all that the the Japanese and the Chinese revere the serpent or the snake as and the dragon as being something very benevolent, while at the same time we're told through our own religions that the being who stood in the Garden of Eden, and remember, it was the only reference in the Holy Bible that that we could even talk to animals was that of a reptilian, and this reptilian was smart enough to start teaching us.
 
-And when you look at the connections between the the Sumerian texts talking about Enlil or E, having being a divine being from an extraterrestrial being who was involved with the genetic manipulation of man, and he lived in a supposedly he lived in a place called Snake Marsh, and he was the one that that had taken a branch of the mammalian man and mixed it with some of the reptilian being, and the place where he lived, of course, was Snake Marsh, like I said. But you could think of a a place where snakes live as a den, and then we come back to looking at the biblical explanation in Genesis where they talk about the reptilian being in a place called Eden and giving man knowledge.
+And when you look at the connections between the the Sumerian texts talking about Enlil or E, having being a divine being from an extraterrestrial being who was involved with the genetic manipulation of man, and he lived in a supposedly he lived in a place called Snake Marsh, and he was the one that that had taken a branch of the mammalian man and mixed it with some of the reptilian being, and the place where he lived, of course, was Snake Marsh, like I said. But you could think of a place where snakes live as a den, and then we come back to looking at the biblical explanation in Genesis where they talk about the reptilian being in a place called Eden and giving man knowledge.
 
 [00:39:33] Art Bell:  
 Huh, Eden.
@@ -597,7 +597,7 @@ What, John? John, all right. I'm sorry to stop you again, but what about the gig
 Yes, but at the same time, even paleontologists today, some paleontologists are starting to think twice as to whether all the dinosaurs back in the and in the age of the dinosaurs were in fact cold-blooded.
 
 [00:55:27] Art Bell:  
-Oh, you're right. I've heard that. You're you're absolutely right. That's been some of the later news. I'm sorry I didn't recall that. Thank you.
+Oh, you're right. I've heard that. You're absolutely right. That's been some of the later news. I'm sorry I didn't recall that. Thank you.
 
 [00:55:35] John Rhodes:  
 And according to Dale Russell, who's a scientist, anthropological scientist with the Canadian National Museum of Natural Science in Canada, he said that a dinosaur by the name of Stenonychosaurus inequalis, if it had not undergone such a catastrophic change as apparently took place and killed out the dinosaur age, that because of its brain-to-body mass ratio, which was extremely close to those of primitive mammals, and the fact that it was bipedal, that if it had been allowed to evolve as the as the dominant species that it was heading towards being, that nowadays it would have resembled that of a walking, talking, what we consider through looking at the abduction report, reptilian being.
@@ -680,7 +680,7 @@ Right?
 Wouldn't that? They're doing a lot of studies now about electromagnetic fields and how they affect us. And when I say that, I mean even radio, television, and microwave transmission. Would this be? Do you see a connection? In other words, if we are receptors, then it seems to me that sort of energy might be received and/or might be affecting us.
 
 [01:04:37] John Rhodes:  
-Right. Well, there's there's so many forms of energy that we're aware of, but I believe that there are so many forms of more subtle energies that we're not aware of, and I think we catch the full spectrum.
+Right. Well, there's so many forms of energy that we're aware of, but I believe that there are so many forms of more subtle energies that we're not aware of, and I think we catch the full spectrum.
 
 Yeah, I think it's very unhealthy to live around power lines. As a matter of fact, they say that when people go into caves or cave systems or underground, there's a natural insulation there provided for them, so they're not no longer walking on the surface as just regular human antennas.
 
@@ -730,10 +730,10 @@ To some degree, in some parts of her notes, it does.
 It does.
 
 [01:06:56] Caller 1:  
-I've I've went and bought a particular book on cryptic writing from past centuries, trying to decipher some of the information.
+I've went and bought a particular book on cryptic writing from past centuries, trying to decipher some of the information.
 
 [01:07:05] Art Bell:  
-All right, all right, all right. Listen, on, on the air, John. It's a good opportunity. If somebody like that or anybody else wants to get hold of you, or maybe you've, have you written a book, John?
+All right, all right, all right. Listen, on the air, John. It's a good opportunity. If somebody like that or anybody else wants to get hold of you, or maybe you've, have you written a book, John?
 
 [01:07:17] John Rhodes:  
 Well, no, the book's in the works. I've just made a recent. I mean, we'll get into a little bit more if you want. But-
@@ -837,7 +837,7 @@ All I could say is that-
 Do you want her to contact you?
 
 [01:16:18] John Rhodes:  
-Well, yeah. I mean, she's more than welcome to contact me, as well as I invite absolutely anybody out there whatsoever who may have information regarding any experiences or any other information regarding the reptilians or reptiles or any sort of contact or abduction to contact me and and send me a copy of the information. I'd really appreciate it. That way it would enable me to be able to get a little better perspective on what's going on.
+Well, yeah. I mean, she's more than welcome to contact me, as well as I invite absolutely anybody out there whatsoever who may have information regarding any experiences or any other information regarding the reptilians or reptiles or any sort of contact or abduction to contact me and send me a copy of the information. I'd really appreciate it. That way it would enable me to be able to get a little better perspective on what's going on.
 
 [01:16:44] Art Bell:  
 Here's a quick -
@@ -849,7 +849,7 @@ This is Talk 102.
 crazy question because we're about at the top of the hour. People, a lot of people, when they are abducted, some have actually reported underground experiences. Others have reported that they are in the interior of something. Now, I wonder if it could be, John, that in many times they are not in a craft at all, but in some sort of underground structure.
 
 [01:17:07] John Rhodes:  
-Excellent point. That's an excellent point, and I think the best thing we could do is try and get to that at the top after the top of the hour because that's that's an area in all itself. I can tell you that, in the very few experiences that I personally have had that I can consciously remember, was one in particular in which I was sitting in a craft that was like the interior of a Hopi Indian or Pueblo Indian kiva.
+Excellent point. That's an excellent point, and I think the best thing we could do is try and get to that at the top after the top of the hour because that's an area in all itself. I can tell you that, in the very few experiences that I personally have had that I can consciously remember, was one in particular in which I was sitting in a craft that was like the interior of a Hopi Indian or Pueblo Indian kiva.
 
 [01:17:31] Art Bell:  
 All right, hold that thought. We'll be right back to you. I want to remind everybody our bulletin board service is up with 5 nodes.
@@ -887,7 +887,7 @@ And when I initially read this article, I started a four-year search to see if t
 You know, John, this is also interesting because there have been reports, rumors, myths, whatever you want to call it, some of them fairly substantial, that there's something going on in the Grand Canyon that some area of it has been cordoned off to the public. Nobody's allowed to go near it. Nobody knows what it is. Have you have you heard those reports?
 
 [01:22:01] John Rhodes:  
-Well, they they justify it by saying it's just dangerous. However, I can tell you that I mean honestly, after four years of research, I have finally located that exact same location where Kinkaid had walked into the cave and found the Egyptian mummies, the metal that nobody could explain where it came from, the hieroglyphics that were that looked like they were from central Yucatán, but not, and the the cat-sized net. And then, like I said, they said that there was enough room for 50,000 people to live in.
+Well, they they justify it by saying it's just dangerous. However, I can tell you that I mean honestly, after four years of research, I have finally located that exact same location where Kinkaid had walked into the cave and found the Egyptian mummies, the metal that nobody could explain where it came from, the hieroglyphics that were that looked like they were from central Yucatán, but not, and the cat-sized net. And then, like I said, they said that there was enough room for 50,000 people to live in.
 
 But the question is this: is that if there were in fact 50,000 people in the Grand Canyon, there is no evidence on the surface of that area, that 50,000 people ever walked that area.
 
@@ -1104,7 +1104,7 @@ Yes, sir.
 I've studied reptiles for many years, and one of the things about reptiles that's rather interesting is that the male's genitalia are located in many species, most species, on both sides of the tail. There are two, and they have very unique shape in such a manner that they will uniquely fit the female of that species and no other. There was a comment earlier about rape of abductees, and it seems to me that this would be one interesting way to try to validate those.
 
 [01:40:07] John Rhodes:  
-Well, that's an interesting point you're bringing up. I don't know the particulars of what you're talking about as regards to the the sexual genitalia of the reptile as opposed to the human being. That's something that I haven't really looked into, so I couldn't give you an informative opinion on that.
+Well, that's an interesting point you're bringing up. I don't know the particulars of what you're talking about as regards to the sexual genitalia of the reptile as opposed to the human being. That's something that I haven't really looked into, so I couldn't give you an informative opinion on that.
 
 [01:40:23] Caller 4:  
 Well, for no other reason that most reptiles have two, that ought to be an interesting cross-check. And the fact that these things are very oddly shaped, very, very oddly shaped.
@@ -1124,7 +1124,7 @@ All right, here's a fax for you. “Yes, the primitive brain positioned on top o
 The great developmental divide between the reptile and the higher vertebrates is the affection of the parent for the young. The reptile and lower animal classes abandon the egg or young upon discharge. The reptile does not protect, feed, or care for its young. The higher vertebrates, beyond and above reptilian biological divide, care for the young in varying degrees.”
 
 [01:42:13] John Rhodes:  
-That- that I couldn't have said it better myself. And that that fax, the person that sent that fax, and it's right on target. This possibly explains the the large amount of abductions with people where they're being made to hold the children, because if it's in fact the case the that they are looking at our affection for children as they apparently are doing, you know, through abductions where these ladies are made to hold the babies.
+That- that I couldn't have said it better myself. And that that fax, the person that sent that fax, and it's right on target. This possibly explains the large amount of abductions with people where they're being made to hold the children, because if it's in fact the case the that they are looking at our affection for children as they apparently are doing, you know, through abductions where these ladies are made to hold the babies.
 
 [01:42:39] Art Bell:  
 Yes. Oh yes.
@@ -1154,7 +1154,7 @@ Yes, this is Michael in Wichita, Kansas.
 Hi, Michael.
 
 [01:43:25] Caller 5 (Michael):  
-And I have a material comment about blackouts in the the coast, both coasts, and if that has anything to do with Project HAARP that I've heard related to on your show before.
+And I have a material comment about blackouts in the coast, both coasts, and if that has anything to do with Project HAARP that I've heard related to on your show before.
 
 [01:43:36] Art Bell:  
 Okay, I would answer that. I think not. I don't know that for sure, but I don't think the blackouts relate to HAARP. They occurred actually prior to HAARP's beginning its activity. So I will leave that one there. First time caller line, you're on the air with John Rhodes. Hi.
@@ -1204,7 +1204,7 @@ It appears from what I've been able to see that, as far as tectonic plate shift 
 You ever heard that report?
 
 [01:47:16] John Rhodes:  
-Yeah, I'd heard the report. I mean, did they drill through the the ceiling of hell?
+Yeah, I'd heard the report. I mean, did they drill through the ceiling of hell?
 
 [01:47:22] Art Bell:  
 I mean, well, that's the obvious implication.
@@ -1251,7 +1251,7 @@ I understand.
 I do enjoy your shows.
 
 [01:48:11] Art Bell:  
-Okay, well then maybe maybe one night we'll plan ahead and on a Friday night, Saturday morning you can go get a nap on Friday and we'll we'll do a show.
+Okay, well then maybe maybe one night we'll plan ahead and on a Friday night, Saturday morning you can go get a nap on Friday and we'll do a show.
 
 [01:48:20] John Rhodes:  
 I think that could be possible.

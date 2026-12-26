@@ -144,7 +144,7 @@ How is it living with that name, by the way?
 Oh, it it's difficult, but I've learned to live with it.
 
 [00:19:25] Glenn Campbell:  
-Now the the interesting thing is I'm giving him some hell because he has to answer all those UFO questions.
+Now the interesting thing is I'm giving him some hell because he has to answer all those UFO questions.
 
 [00:19:31] Art Bell:  
 Now, do you think occasionally they say, "What about Area 51?"
@@ -202,7 +202,7 @@ The question is, if you see a light in the sky and it's maybe not earthly, where
 I agree.
 
 [00:21:33] Glenn Campbell:  
-The the avenue that I approach is that if any of this is happening, the the government certainly knows more than we do. The Air Force, for example, must have the cameras and the and the tracking ability to to keep track of whatever is going through our atmosphere.
+The avenue that I approach is that if any of this is happening, the government certainly knows more than we do. The Air Force, for example, must have the cameras and the and the tracking ability to to keep track of whatever is going through our atmosphere.
 
 [00:21:49] Art Bell:  
 But I take it no matter how hard you knocked on their door up there, I mean nobody came out in uniform and said, "Well, we the government are now ready to meet with you, Glenn Campbell, and we'll tell you what we know." That never happened.
@@ -223,7 +223,7 @@ And the tools that I use are simply first of all to collect the open information
 Well, I take it when you moved into your trailer and you began to establish you know some sort of relationship with the locals, you would talk to people. Do they talk about it much up there, or are they very closed-mouthed about it?
 
 [00:23:15] Glenn Campbell:  
-Well, the locals there in Rachel, the the vast majority don't have any connection to the base. This this town is only twenty miles from the base, but as far as they're concerned, this could be a million miles away. It's like a small town anywhere. People are concerned with their their local affairs, and it's only when the outsiders came, people from Las Vegas, came with the UFO interest, that anybody down there noticed anything.
+Well, the locals there in Rachel, the vast majority don't have any connection to the base. This this town is only twenty miles from the base, but as far as they're concerned, this could be a million miles away. It's like a small town anywhere. People are concerned with their their local affairs, and it's only when the outsiders came, people from Las Vegas, came with the UFO interest, that anybody down there noticed anything.
 
 [00:23:39] Glenn Campbell:  
 I think that most most of the interest is is coming from Las Vegas. Most of the workers to this base come from Las Vegas. What you get up there is simply having access at that time to a hill where you could see the base.
@@ -232,13 +232,13 @@ I think that most most of the interest is is coming from Las Vegas. Most of the 
 Right, right. But occasionally, I think you will admit things would pop over the hill, and so the locals in Rachel must have been treated to occasional shows of this and that, and there must be a lot of local stories.
 
 [00:24:08] Glenn Campbell:  
-Unfortunately, no. The the majority of the stories that I hear come from, frankly, from outsiders who are looking to the sky. As figure, if you are living in a small town, you go about your daily business, you go to sleep at night, you keep your eyes down, and you don't notice things.
+Unfortunately, no. The majority of the stories that I hear come from, frankly, from outsiders who are looking to the sky. As figure, if you are living in a small town, you go about your daily business, you go to sleep at night, you keep your eyes down, and you don't notice things.
 
 [00:24:26] Art Bell:  
 Well, that's true.
 
 [00:24:27] Glenn Campbell:  
-The work the the local people there have lots of stories of F-117 the the stealth fighter flying over before this was made public, and the B-2 flying over. The this community I see is no different from any other rural community. You have believers, you have disbelievers. The real stories are not coming from there. The more interesting stories are coming from people who claim to have worked there or worked in some capacity in this restricted zone.
+The work the local people there have lots of stories of F-117 the the stealth fighter flying over before this was made public, and the B-2 flying over. The this community I see is no different from any other rural community. You have believers, you have disbelievers. The real stories are not coming from there. The more interesting stories are coming from people who claim to have worked there or worked in some capacity in this restricted zone.
 
 [00:24:55] Art Bell:  
 All right, let's. Yeah, let's go. I was going to say, let's go back to Bob Lazar. You've had plenty of opportunity to review his story. How do you feel about it?
@@ -302,7 +302,7 @@ Some of the better photographs that we have of Area 51, unfortunately, seem to h
 [00:29:35] Glenn Campbell:  
 Indeed, this is the main issue here. I think, no matter what your attitude toward UFOs may be, the question is, should the government have a base that doesn't exist that that the Russians can see but they cannot be acknowledged to the American people?
 
-This is a very serious accountability issue and one of the major issues that I am pursuing. I think that I came here interested in the UFO phenomena, but what I came to see that the real issue is are these human issues of government accountability and and human philosophy that really have we have to get over before we can get to the UFO problem.
+This is a very serious accountability issue and one of the major issues that I am pursuing. I think that I came here interested in the UFO phenomena, but what I came to see that the real issue is are these human issues of government accountability and human philosophy that really have we have to get over before we can get to the UFO problem.
 
 [00:30:12] Art Bell:  
 All right. Well, let's let's consider something and its probability, Glenn. The F-117 was developed at least in part or or the majority of it up in that area, correct?
@@ -320,7 +320,7 @@ Assembled here. Yes.
 Right. It's now been the F-117 wing is gone. I think to New Mexico or someplace or another. And is it not fair to imagine or project that if the F-117 is now an operational aircraft, a very black project, but it's now operation. I mean, it's out there. It's like on the product off the production line and flying. Then, with the annexation of additional lands around there, that means the base is definitely still active. So they must be a generation or maybe two or more ahead of the F-117. We can only imagine what that might be. It's
 
 [00:31:06] Glenn Campbell:  
-Very hard to speculate along those lines. That they certainly we don't have any baseline information on what, for example, the the traffic of workers was during this F-117 program. So it's hard to say now whether there are more workers going in there now or last.
+Very hard to speculate along those lines. That they certainly we don't have any baseline information on what, for example, the traffic of workers was during this F-117 program. So it's hard to say now whether there are more workers going in there now or last.
 
 Right now, I live in Las Vegas, overlooking a terminal where all of the workers fly into Groom Lake, and we see between seven and eight hundred people per day flying in and out.
 
@@ -340,7 +340,7 @@ It is logical, but a generation, for example, in aviation terms, might not be to
 All right, Bob Lazar, the physicist you talked about, specified there was an area south of Area 51 called I think it was S-4, wasn't it?
 
 [00:32:38] Glenn Campbell:  
-That is correct, and it's a very good place to put a secret saucer base, whether you're fictionalizing one or creating a real one, because this is a place where you simply cannot go, where you simply cannot see. You look at satellite images, for example, the Russian satellite image, and you see nothing there. But Bob Lazar describes something that's built into the hillside that where you wouldn't see anything. I've I've talked to former workers who who don't laugh off the Bob Lazar story because when they were there, although they were compartmentalized, they knew that there was some project going all going on across the hill over in this area, and this area was referred to as S-4.
+That is correct, and it's a very good place to put a secret saucer base, whether you're fictionalizing one or creating a real one, because this is a place where you simply cannot go, where you simply cannot see. You look at satellite images, for example, the Russian satellite image, and you see nothing there. But Bob Lazar describes something that's built into the hillside that where you wouldn't see anything. I've talked to former workers who who don't laugh off the Bob Lazar story because when they were there, although they were compartmentalized, they knew that there was some project going all going on across the hill over in this area, and this area was referred to as S-4.
 
 [00:33:18] Art Bell:  
 That's it. Well, as you know, a lot of people who work there live in the Pahrump area, and commute as well. Now, there are a lot of people who over coffee or in a private moment will sort of give you a wink and a nod and maybe a little more, indicating that they know damn well something was going on up there and is going on up there, but they won't talk about it.
@@ -360,13 +360,13 @@ All right, we will explore that option with Glenn Campbell in just a moment. Tha
 We're pressed for time, Glenn. We're back. What have you been told that's more than a wink and a nod?
 
 [00:34:18] Glenn Campbell:  
-Well, the question is from the Bob Lazar story. Where did those craft come from? And I put together from various sources a, a, a folklore, a, a story that says that we have been in contact with aliens since the 1950s, and perhaps in the next hour I can talk some more about that.
+Well, the question is from the Bob Lazar story. Where did those craft come from? And I put together from various sources a folklore, a story that says that we have been in contact with aliens since the 1950s, and perhaps in the next hour I can talk some more about that.
 
 [00:34:41] Art Bell:  
 Well, do you - you said you use the word folklore?
 
 [00:34:46] Glenn Campbell:  
-Ah, now this is where I differ from many other researchers. Okay, I try to collect the whole story as one unit, and I don't go off and try to check each individual detail. I look for the coherence of the story, and this is a, a different approach. This is saying that I want to spend a lot of time with a lot of people, learn what the story is that they're telling me, and eventually connections will come together that will either prove it true or false. That's why I don't say this is 100% truth. I say this is a mystery that's worthy of exploration.
+Ah, now this is where I differ from many other researchers. Okay, I try to collect the whole story as one unit, and I don't go off and try to check each individual detail. I look for the coherence of the story, and this is a different approach. This is saying that I want to spend a lot of time with a lot of people, learn what the story is that they're telling me, and eventually connections will come together that will either prove it true or false. That's why I don't say this is 100% truth. I say this is a mystery that's worthy of exploration.
 
 [00:35:22] Art Bell:  
 If I were to, you know, throw you up against the wall and say, look, you've been studying this area longer than anybody else and closer. Do you believe there are these kinds of craft up there or not? What would you? How would you?
@@ -415,7 +415,7 @@ I'm in the same position that you are. I I just don't know. Now the point that I
 Correct.
 
 [00:41:42] Glenn Campbell:  
-And that's the sort of thing you can track down much more easily than you can track down the object itself. If you are out in the desert and you see something unusual, what can you do? But if there's a human link to it, that's that's the sort of thing you can explore.
+And that's the sort of thing you can track down much more easily than you can track down the object itself. If you are out in the desert and you see something unusual, what can you do? But if there's a human link to it, that's the sort of thing you can explore.
 
 [00:41:56] Art Bell:  
 Well, I've never seen any UFOs before. Oh, I've seen lights. I guess most of us have, but Glenn, this was close. It was very close. There was no mistaking then nor now what I saw as I described to you. Close enough so that you know you could see the actual substance of the craft, and it was just a dead triangle. No, it couldn't have been an F-117 or anything like that. And it was gigantic. Now, doggone it, I saw it. I've never seen any other, and I, I, I don't know if I would like to see one again. But I,
@@ -433,7 +433,7 @@ I can sense that.
 Yeah, it did. It did change me. It did because I now know we're either generations ahead of where we say we are right now, or we're being visited. One of the two is true.
 
 [00:42:46] Glenn Campbell:  
-And the whole thing that really fascinates me, and and how I differ from others, is that I'm not looking at the objects in the sky. I am more interested in you and your reaction, and and how humanity reacts to this whole phenomena. Because I think this is key to whether whether and how the truth comes out is how we are willing to respond to it. How whether humanity has the the maturity to respond to it and absorb it into our worldview.
+And the whole thing that really fascinates me, and and how I differ from others, is that I'm not looking at the objects in the sky. I am more interested in you and your reaction, and and how humanity reacts to this whole phenomena. Because I think this is key to whether whether and how the truth comes out is how we are willing to respond to it. How whether humanity has the maturity to respond to it and absorb it into our worldview.
 
 [00:43:14] Art Bell:  
 My guess is no,
@@ -459,7 +459,7 @@ I don't... Nothing I see indicates that the aliens are in are evil in any way, a
 Let's center back on Area 51. In your Area 51 Viewer's Guide, right on - I don't know, page 1 or page 2. Page 1, I think it says, "Warning: Freedom Ridge and White Sides are now closed." And you warn people you go up into these areas, and you're going to get arrested. Is that right?
 
 [00:44:31] Glenn Campbell:  
-It's a great danger because the the border is very, very poorly marked. These, by the way, are the hills that people used to climb up to look down on on the secret base. What you saw in the distance was looked like an average Air Force base. It's not much different from Nellis, looking down on Nellis Air Force Base.
+It's a great danger because the border is very, very poorly marked. These, by the way, are the hills that people used to climb up to look down on on the secret base. What you saw in the distance was looked like an average Air Force base. It's not much different from Nellis, looking down on Nellis Air Force Base.
 
 [00:44:49] Art Bell:  
 Well, except that it's not supposed to be there,
@@ -506,7 +506,7 @@ There remain number of distant mountains that you can climb to again see the bas
 But if you're willing to take this hike, you can see the base, and it might be a better viewpoint in some ways than the Freedom Ridge viewpoint because whenever anyone was in Freedom Ridge, the guards would report right back that someone's there, and as they say, watch dog goes into effect, meaning that they will call off secret aircraft and suppress operations while you're there.
 
 [00:47:21] Art Bell:  
-Huh. So they've they've annexed that now, correct? In other words, you can no longer go up there. And one can only wonder if operations, really secret stuff, or even the saucers, have been transferred elsewhere. Then then then why are they doing that?
+Huh. So they've annexed that now, correct? In other words, you can no longer go up there. And one can only wonder if operations, really secret stuff, or even the saucers, have been transferred elsewhere. Then then then why are they doing that?
 
 [00:47:37] Glenn Campbell:  
 We you can certainly speculate endlessly about where the saucers have been transferred if they have been. Again, Area 51, the base itself, the physical hangars that you see in these photos, this is almost has always been exclusively a a conventional conventional base. That Bob Lazar says that he says there is nothing at Area 51. He saw his stuff south of Area 51.
@@ -517,13 +517,13 @@ Now, as for whether the the stuff has been moved, sure, you can move it. You can
 All right. For the less adventurous, I doubt I'd hike up for a couple of. There is the Black Mailbox, and where is that? And on what road? And if people wanted to find it, go to infamous Black Mailbox. You might tell him about that.
 
 [00:48:49] Glenn Campbell:  
-Well, this is yeah. I call it a sacred site, a religious site. There is a a mailbox, a rancher's mailbox, on this lonely Highway 375. Where because this is the only landmark in a very long stretch of empty highway, this is where the UFO believers gather to look for UFOs. I personally try to stay away from that because it's become such a social a social center, and I believe that the government, if it is at all wise, would not put on a display for people who just happen to show up. But this is the place where the true believers go and to look for UFOs. And as I say, when they're looking for, they see them, because there's a lot of light in the sky that could be ambiguous.
+Well, this is yeah. I call it a sacred site, a religious site. There is a mailbox, a rancher's mailbox, on this lonely Highway 375. Where because this is the only landmark in a very long stretch of empty highway, this is where the UFO believers gather to look for UFOs. I personally try to stay away from that because it's become such a social a social center, and I believe that the government, if it is at all wise, would not put on a display for people who just happen to show up. But this is the place where the true believers go and to look for UFOs. And as I say, when they're looking for, they see them, because there's a lot of light in the sky that could be ambiguous.
 
 [00:49:36] Art Bell:  
 When is a good time to go? I'm sure you get that question all the time.
 
 [00:49:40] Glenn Campbell:  
-Again and again, and I come right back to the the fact. I think that the moment that Bob Lazar came forward with his story, saying that the UFOs are real, I think they would have changed their operations in such a way that they're not going to put them on display for tourists. So I think that no time is a good time. It's a fascinating area. It's a great place to to gaze at the stars because you have no light pollution up there, and you can see things for a hundred miles that you just can't see in the big city. But I don't think you should go there expecting to see UFOs.
+Again and again, and I come right back to the fact. I think that the moment that Bob Lazar came forward with his story, saying that the UFOs are real, I think they would have changed their operations in such a way that they're not going to put them on display for tourists. So I think that no time is a good time. It's a fascinating area. It's a great place to to gaze at the stars because you have no light pollution up there, and you can see things for a hundred miles that you just can't see in the big city. But I don't think you should go there expecting to see UFOs.
 
 [00:50:16] Art Bell:  
 What kind of security people? I mean, if if you violated this, went up to Freedom Ridge, had a camera with you, and so forth, and they closed in on you, are these plainclothes people who meet you? Some security service, or what can tell us about that?
@@ -535,7 +535,7 @@ These are camouflage-clad security guys with no name tags, no insignia.
 Really,
 
 [00:50:39] Glenn Campbell:  
-The best information is that they work for a government contractor, EG&G. But they won't, will not identify themselves. They will not identify who they work, who they work for. And if you try to approach them, they'll they'll certainly run away. It's a very curious phenomenon.
+The best information is that they work for a government contractor, EG&G. But they won't, will not identify themselves. They will not identify who they work, who they work for. And if you try to approach them, they'll certainly run away. It's a very curious phenomenon.
 
 However, if you stick your big toe across that line, you're suddenly going to find a whole lot of them surrounding you, and they they will not be gentle. Generally, this means face down in the dirt, and
 
@@ -602,7 +602,7 @@ From the Kingdom of Nye. You're hearing Dreamland with Art Bell. To participate 
 Now to Glenn Campbell, a fax from Dick in Honolulu. Glenn, great show. Please tell Glenn thanks for his great Desert Rat online newsletter. It is very well written and it's entertaining. Please ask Glenn to tell us more about is Jarod, the alleged worker, like Bob Lazar, who tells of working on the UFO simulator. Just before we do that, give out your web address for the internet junkies out there and tell them how to get your Area 51 Viewer's Guide.
 
 [00:56:14] Glenn Campbell:  
-Okay, the the web address is I can I will give out this long address, but if anyone doesn't write it down, you can usually find my page simply by looking for any UFO page and jumping through it to find mine.
+Okay, the web address is I can I will give out this long address, but if anyone doesn't write it down, you can usually find my page simply by looking for any UFO page and jumping through it to find mine.
 
 [00:56:26] Art Bell:  
 Rather than giving the actual address, what I think that's a better way to go. Give us a keyword when you get to the web search.
@@ -632,7 +632,7 @@ And from there, you will find all sorts of fascinating information about Area 51
 God, it's such a wonderful- really available for free?
 
 [00:57:15] Glenn Campbell:  
-That's the way the the web works. Information was meant to be free.
+That's the way the web works. Information was meant to be free.
 
 [00:57:20] Art Bell:  
 Area 51 Viewer's Guide. That is not free. You published that, correct?
@@ -666,13 +666,13 @@ That's good. All right, I'm going to ask you a question that you really don't ha
 [00:59:10] Glenn Campbell:  
 I, well, there's a whole spectrum. There, there are some. I have been visited by a number of aliens, space aliens, in fact, that that come from that will tell me that they come from all different star systems, from Draconis, from the Pleiades, from various planets here on in our solar system. And my inclination is to say they've got a screw loose, but I stop short of that. I say that really how I evaluate a person is on their human human skills, and most of these aliens don't have those human skills.
 
-But there is a great spectrum. There are very reliable people who I can tell after talking with shortly that what they're saying has great credibility. There's the rest of the majority of people, for example, who report things to me, I have to take with a grain of salt because I don't know them. I don't understand their their mental processes. This is something you have to get involved with as a UFO researcher. You have to understand the people that you are talking to and and how their perception works.
+But there is a great spectrum. There are very reliable people who I can tell after talking with shortly that what they're saying has great credibility. There's the rest of the majority of people, for example, who report things to me, I have to take with a grain of salt because I don't know them. I don't understand their mental processes. This is something you have to get involved with as a UFO researcher. You have to understand the people that you are talking to and and how their perception works.
 
 [01:00:17] Art Bell:  
 Well, that was very diplomatic. Would you say fifty-fifty or
 
 [01:00:22] Glenn Campbell:  
-As I say, well, let's say there's there's 2% who are real loons,
+As I say, well, let's say there's 2% who are real loons,
 
 [01:00:27] Art Bell:  
 Oh, okay.
@@ -731,7 +731,7 @@ Okay, but not necessarily the in the 2% of loonies. Certainly,
 No. I would regard him as the 2% of people who are reliable.
 
 [01:02:55] Art Bell:  
-Well, that's that's pretty strong.
+Well, that's pretty strong.
 
 [01:02:57] Glenn Campbell:  
 But again, I talked to him just as another human being, I'm interested in the story. I'm interested in collecting the story, working out the details, and seeing how they mesh with other stories that I know.
@@ -742,7 +742,7 @@ And I call this folklore. I call this collecting like you collect any an old ran
 Roswell, etc.
 
 [01:03:37] Glenn Campbell:  
-Roswell, etc. Maybe there's some that we don't know about that we're we're effectively covered up. If any of that is true, if we recovered hardware, what happened then? And this is where Jarod's story picks up.
+Roswell, etc. Maybe there's some that we don't know about that we're effectively covered up. If any of that is true, if we recovered hardware, what happened then? And this is where Jarod's story picks up.
 
 He says that in fact there were, we did make, we picked up hardware, we picked up bodies, and we also picked up a few live ones, a few live aliens. And these resulted. These were the. This was the basic story that resulted in our a portion of our government having contact with the aliens. So it makes a great story, true or false. It makes a great story that could make its way into Hollywood at some point, you know.
 
@@ -826,7 +826,7 @@ Oh, you're talking about the Aurora.
 Yeah. All right, that's a good one. What about it? Is the Aurora real?
 
 [01:07:19] Glenn Campbell:  
-Ah, there's there's there's another big UFO story. I don't know if it's real. What we're talking about is a hypersonic aircraft, presumably the fastest the world. Mach, anywhere from Mach 4 to Mach 7. That was supposedly under development by the by the Air Force to replace the SR-71, which was mysteriously retired earlier in the nineties.
+Ah, there's another big UFO story. I don't know if it's real. What we're talking about is a hypersonic aircraft, presumably the fastest the world. Mach, anywhere from Mach 4 to Mach 7. That was supposedly under development by the by the Air Force to replace the SR-71, which was mysteriously retired earlier in the nineties.
 
 The question is, does the government have such a plane? And to this day, I do not know. There was there was certainly a project in the works to build such a plane. Whether it got off the ground, whether it was flown at Groom Lake, I just don't know.
 
@@ -840,13 +840,13 @@ It would, but what makes me skeptical of this is if we're talking about solely h
 While we're on the subject of budgets and very expensive aircraft, the report on the B-2 the other day was pretty pathetic from the GAO. It said the B-2 failed tests regarding whether it would be shot down, failed tests regarding whether it was even stealth. In other words, it can be seen on radar, and general generally failed most of its tests according to the GAO.
 
 [01:08:52] Glenn Campbell:  
-This is an indictment of how our black budget aircraft development works. It is the sort of thing that, all UFOs aside, the reason that you cannot let the government do anything it wants with money, it has to be held accountable as the project is proceeding to make sure that the the taxpayer gets it it the bang for its buck and these billions that we're spending. I think this is a symptom of exactly the the sort of thing that we're we're trying to to change here to get more accountability.
+This is an indictment of how our black budget aircraft development works. It is the sort of thing that, all UFOs aside, the reason that you cannot let the government do anything it wants with money, it has to be held accountable as the project is proceeding to make sure that the taxpayer gets it it the bang for its buck and these billions that we're spending. I think this is a symptom of exactly the the sort of thing that we're we're trying to to change here to get more accountability.
 
 [01:09:21] Art Bell:  
 Of course, on the other hand, the F-117 is generally considered to be a big success.
 
 [01:09:26] Glenn Campbell:  
-Indeed, but the, the fact that it was secret, the fact that it was non-existent, did that, was that really necessary? Did that give us the edge?
+Indeed, but the fact that it was secret, the fact that it was non-existent, did that, was that really necessary? Did that give us the edge?
 
 [01:09:35] Art Bell:  
 Getting down to the nitty gritty, well, the F-117 certainly has, and did in the Iraq War.
@@ -907,12 +907,12 @@ He was sitting in the audience, just observing.
 Yes. Now, I I knowing Bob, I would think that he would regard that as is pretty ridiculous. Bob is a very nuts and bolts guy. He'll say, "This is what I experienced, and this is all I know."
 
 [01:12:21] Art Bell:  
-Right, and he refuses. I'm one of the lucky few that has been able to interview Bob Lazar, and you're you're quite correct. The moment anybody gets off into the deep end, Bob will stop and say, "Look, I don't know anything about that. I don't even want to speculate about it. Here's what I did." As you said, he's a nuts-and-bolts kind of guy. To me, that's always made him quite believable. You you sort of stay away from these social UFO. I don't want to use the word cults, but
+Right, and he refuses. I'm one of the lucky few that has been able to interview Bob Lazar, and you're quite correct. The moment anybody gets off into the deep end, Bob will stop and say, "Look, I don't know anything about that. I don't even want to speculate about it. Here's what I did." As you said, he's a nuts-and-bolts kind of guy. To me, that's always made him quite believable. You you sort of stay away from these social UFO. I don't want to use the word cults, but
 
 [01:12:56] Glenn Campbell:  
 I think I want to stay away, separate what is the evidence from what is the interpretation of the evidence. Bob Lazar's story is evidence. It's either false evidence or true evidence.
 
-But upon this, people have have piled their their whole belief systems and piled on their whole baggage that they want to believe the things that they want to believe. And I think Bob is right in just sticking with the facts. But you've got a million different interpretations of those facts that are really muddying the waters more than anything else.
+But upon this, people have have piled their whole belief systems and piled on their whole baggage that they want to believe the things that they want to believe. And I think Bob is right in just sticking with the facts. But you've got a million different interpretations of those facts that are really muddying the waters more than anything else.
 
 [01:13:29] Art Bell:  
 It really it really brushes up against almost for some being a religion, doesn't it? In other words, they want to believe in this so much.
@@ -1155,7 +1155,7 @@ Okay. My name is Mike, and I'm calling from Lexington, Kentucky.
 Lexington, Kentucky. Okay, Mike.
 
 [01:23:03] Caller 7 (Mike):  
-Yes, I'm a little bit confused on the the secrecy aspect of this. What what can you legally view and not get into trouble? Can you can you take a hot air balloon up with a telescope and look, or-
+Yes, I'm a little bit confused on the secrecy aspect of this. What what can you legally view and not get into trouble? Can you can you take a hot air balloon up with a telescope and look, or-
 
 [01:23:15] Glenn Campbell:  
 Well, as I say that there are these mount- there are these mountaintops very distant, but technically you can view the base from a legal vantage point by climbing up to the top of an 8,000-foot mountain.
@@ -1164,9 +1164,9 @@ Well, as I say that there are these mount- there are these mountaintops very dis
 Well, his question is a good one, though. Suppose you went just outside the airspace that they have closed off, and you took a hot air balloon.
 
 [01:23:35] Glenn Campbell:  
-Yes, you could do that, but you have you'll have to be a good distance away, a thirteen miles away before you you restrict you'll hit the the unrestricted airspace. And yes, you could do that. You can fly a small plane. People have done this by fly a small Cessna along the border.
+Yes, you could do that, but you have you'll have to be a good distance away, a thirteen miles away before you you restrict you'll hit the unrestricted airspace. And yes, you could do that. You can fly a small plane. People have done this by fly a small Cessna along the border.
 
-However, in a Cessna or in a balloon, you're you're dealing with a lot of shaking, a lot of forces, and generally, it's not going to be very satisfying, especially if you have to use a telephoto lens to see anything at the base. No one's tried it, so no one has really done anything seriously in this in this realm.
+However, in a Cessna or in a balloon, you're dealing with a lot of shaking, a lot of forces, and generally, it's not going to be very satisfying, especially if you have to use a telephoto lens to see anything at the base. No one's tried it, so no one has really done anything seriously in this in this realm.
 
 [01:24:11] Art Bell:  
 All right. So there you go, Kentucky. Maybe you'll be the first. First-time caller line. You're on the air with Glenn Campbell. Hi.
@@ -1193,12 +1193,12 @@ That's it. You're on the air. No screeners. Go ahead.
 Okay. My question to Glenn is what he thinks about Phil Klass. Some people feel as though he is actually a tool of the government in the fact that he refuses to believe in there is any kind of activity and is very adamant in saying the government is not hiding or covering up anything as far as UFOs.
 
 [01:24:50] Art Bell:  
-Oh, it's a very good question. And and on the Larry King show the other night, once again they brought forth the specter of Mr. Klass, who, Glenn, I would almost I've had him on the show and we've done debates. I would almost put him in the category of the the cult of non-believers.
+Oh, it's a very good question. And and on the Larry King show the other night, once again they brought forth the specter of Mr. Klass, who, Glenn, I would almost I've had him on the show and we've done debates. I would almost put him in the category of the cult of non-believers.
 
 [01:25:09] Glenn Campbell:  
 Indeed, I know him. I know him fairly well. We exchange newsletters, in fact, and I find his newsletter very very interesting and very amusing. But Mr. Klass, I don't believe that he is a government agent. I believe that he is pursuing a viewpoint that he believes in, and his viewpoint excludes any human testimony, it's saying that if a human told you that he saw a light in the sky, or a human told you he was abducted by aliens, you have to discount it because humans are unreliable. That is his basic viewpoint, and it has a certain validity.
 
-You have to understand how this man thinks, and I think that intellectually you have to deal with his his objections. They they are are generally well grounded.
+You have to understand how this man thinks, and I think that intellectually you have to deal with his objections. They they are are generally well grounded.
 
 [01:25:54] Art Bell:  
 But what about, same category, named Carl Sagan?
@@ -1257,14 +1257,14 @@ Well, this is very similar to the explanations that are given by Bob Lazar and a
 Oh, really?
 
 [01:27:39] Glenn Campbell:  
-That there is well, I don't. I'm not a physicist. I'm afraid I don't fully understand it. But there's there's some something to do with the electrical electrical field around the craft that somehow manipulates gravity. Bob Lazar also talks about these gravity amplifiers. I think that if I were a little bit smarter in this field, I could integrate it together a little bit better.
+That there is well, I don't. I'm not a physicist. I'm afraid I don't fully understand it. But there's some something to do with the electrical electrical field around the craft that somehow manipulates gravity. Bob Lazar also talks about these gravity amplifiers. I think that if I were a little bit smarter in this field, I could integrate it together a little bit better.
 
 But it's not something to be completely dismissed. That maybe electricity, some aspect of electrical fields that we don't understand, that could affect gravity.
 
 [01:28:12] Caller 9 (Bob):  
 Well, I think the interesting thing about it is that evidently Brown could never get anyone to buy his invention, and but supposedly, and energy was a problem. Supposedly, he went over to the French, and he attached some big, long, for want of a better term, like an extension cord and plugged in a lot of power to this thing, and they actually got it going off the ground and kind of flying around, you know, remotely on this kind of this tether or this umbilical cord.
 
-So, I think the the thing about Lazar, if I understand, is he says that there's this element from some other planet that produces this tremendous amount of energy, and and that seems to be the limiting factor. That-
+So, I think the the thing about Lazar, if I understand, is he says that there's this element from some other planet that produces this tremendous amount of energy, and that seems to be the limiting factor. That-
 
 [01:28:53] Art Bell:  
 What element was that? Element
@@ -1407,7 +1407,7 @@ I'm calling from Oklahoma City, Oklahoma.
 Yes, sir.
 
 [01:37:33] Caller 13:  
-I just want to say, when one looks at statistically from the the amount of stars in the universe, the concept that there is some other form of intelligent life in the planet is, to me, statistically highly likely. I I don't feel that that that there's a that there's like a an impossibility that UFOs exist. I think that it's quite possible by statistical analysis.
+I just want to say, when one looks at statistically from the amount of stars in the universe, the concept that there is some other form of intelligent life in the planet is, to me, statistically highly likely. I I don't feel that that that there's a that there's like a an impossibility that UFOs exist. I think that it's quite possible by statistical analysis.
 
 And I think that as far as the the technological advancements that are going to be made, I think that they are predominantly made by the military. They're predominantly discovered by the military. Unfortunately, ever since the atomic weapons and the public cannot look for will not be able to look forward to total openness on on issues of leading edge technology. That's all I've got to say. Thank you.
 
@@ -1483,7 +1483,7 @@ How are you doing? Did you receive my fax from last - well, not really my fax, b
 I, I'm sorry. I, well, I think I do recall something. Anyway, do you have a question for our guests?
 
 [01:40:10] Caller 15 (the Professor):  
-Oh yeah. Okay. Well, as you know, I've I've been investigating the UFO phenomenon for some time now, Art. I believe me and you've spoke on it a number of times. A lot of people have heard me talking with you on the radio, and they say, "Is that you?"
+Oh yeah. Okay. Well, as you know, I've been investigating the UFO phenomenon for some time now, Art. I believe me and you've spoke on it a number of times. A lot of people have heard me talking with you on the radio, and they say, "Is that you?"
 
 Mr. Glenn Campbell, about three months ago, I got I took down a lot of the Desert Rats and studied them.
 
@@ -1528,7 +1528,7 @@ Yeah.
 Call it what you like.
 
 [01:41:41] Art Bell:  
-All right, well, all right, thank you. We'll we'll go ahead and call it that. And that is generally the religious view, isn't it, Glenn? That is -
+All right, well, all right, thank you. We'll go ahead and call it that. And that is generally the religious view, isn't it, Glenn? That is -
 
 [01:41:50] Glenn Campbell:  
 Well, indeed. I haven't explored Satan at all. I don't really know.
@@ -1647,7 +1647,7 @@ I wouldn't disagree with that at all. Thanks, Fritz. George Knapp, a guest here 
 Glenn, John has said some things, though, about the aliens that go beyond, I'm sure, where you would be willing to go. And John actually does connect it and does think it possible they are evil entities. Really has moved in that direction in the last few years. Certainly. And you agree with that assessment of where he's gone?
 
 [01:45:31] Glenn Campbell:  
-Again, I don't make those interpretations. I'm like Bob Lazar. I stick to the facts, and I think Bob would probably agree with me that he doesn't have that inclination to say they're they're good or evil.
+Again, I don't make those interpretations. I'm like Bob Lazar. I stick to the facts, and I think Bob would probably agree with me that he doesn't have that inclination to say they're good or evil.
 
 [01:45:44] Art Bell:  
 But John has actually come to the point where he firmly believes they're evil. Number one and number two will finally dispense the advice: Something awful is going to happen. Just lead your life, love your family, enjoy the time you have left. Stand, stand by, Glenn. I'll be right back to you. He's made statements of that sort on my program. It's pretty chilling stuff, and it's particularly chilling because he says it with a certain very calm kind of resignation that would chill you if you heard it. And on that note, we'll be right back.
@@ -1694,7 +1694,7 @@ All right, the address for that or the free catalog, catalog. All right, is
 Publications relating to Area 51. Just drop me a line at Area 51 Research Center in Rachel, Nevada, 89001. All you really have to remember is that ZIP code 89001, and I'll send you the catalog.
 
 [01:47:42] Art Bell:  
-All right. Well, that's that's a great offer. All right. East of the Rockies, you're on the air with Glenn Campbell. Hi.
+All right. Well, that's a great offer. All right. East of the Rockies, you're on the air with Glenn Campbell. Hi.
 
 [01:47:48] Caller 18:  
 Yes, I'm calling from Columbia, Missouri. I'm a sixteen-year-old science student here, and I have a couple topics I'd like to discuss.

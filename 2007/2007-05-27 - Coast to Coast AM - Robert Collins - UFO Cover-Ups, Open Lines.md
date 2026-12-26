@@ -696,7 +696,7 @@ We'd have to do is knock down some concrete walls.
 Huh? Knock down some concrete walls and a heavily protected.
 
 [00:55:31] Robert Collins:  
-It would take civil engineering a couple days to knock down those walls to prove that those those tunnels and those vaults are there.
+It would take civil engineering a couple days to knock down those walls to prove that those tunnels and those vaults are there.
 
 [00:55:39] Art Bell:  
 How do you know they're there?
@@ -708,7 +708,7 @@ Oh, because they've been seen on radar. I work. I don't. I don't work by myself.
 Really?
 
 [00:56:11] Robert Collins:  
-Yes, he lost his security clearance over it. And these drawings, plus what's been seen on, on radar imaging, which I didn't get to see, but but my friend did, who works there.
+Yes, he lost his security clearance over it. And these drawings, plus what's been seen on radar imaging, which I didn't get to see, but but my friend did, who works there.
 
 [00:56:26] Art Bell:  
 You have these drawings now, Robert?

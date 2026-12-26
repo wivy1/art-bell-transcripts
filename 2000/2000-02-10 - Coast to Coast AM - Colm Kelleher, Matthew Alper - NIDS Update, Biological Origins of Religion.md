@@ -14,7 +14,7 @@ Good evening, Art. Good to be back.
 Great to have you on. Well, gee, where to begin? Since we last talked, of course, there was this incredible sighting in Illinois, and I had the officers on the air and very dramatic. And I guess you all got involved in that and sent some people out to Illinois.
 
 [00:03:22] Colm Kelleher:  
-Yeah, that was a very interesting case. We were really impressed with the the way the guys got on your show, and and they were very articulate and exact in their descriptions of this very large crowd.
+Yeah, that was a very interesting case. We were really impressed with the way the guys got on your show, and and they were very articulate and exact in their descriptions of this very large crowd.
 
 [00:03:36] Art Bell:  
 Pretty gutsy stuff, actually, for a cop.
@@ -56,7 +56,7 @@ Where the fourth police officer picked it up through binoculars at about 10,000 
 Did any witnesses report sound?
 
 [00:06:54] Colm Kelleher:  
-Two of them reported a very barely audible hum. One of the police officers actually shut off his lights, shut off his his vehicle engine, and shut everything down so that he could actually get out of his vehicle and listen to it. And he said that there was no sound, and that as close as the object came to him was about a thousand feet in his estimation. Now, one of the interesting things about it was the ability, apparently, to accelerate to extremely high speeds, which it did from Lebanon to about Shiloh, and apparently it covered that gap in a very very short time. We're talking seconds, several miles, and several in a few seconds.
+Two of them reported a very barely audible hum. One of the police officers actually shut off his lights, shut off his vehicle engine, and shut everything down so that he could actually get out of his vehicle and listen to it. And he said that there was no sound, and that as close as the object came to him was about a thousand feet in his estimation. Now, one of the interesting things about it was the ability, apparently, to accelerate to extremely high speeds, which it did from Lebanon to about Shiloh, and apparently it covered that gap in a very very short time. We're talking seconds, several miles, and several in a few seconds.
 
 [00:07:41] Art Bell:  
 So, I'm sure you've done some calculations, or somebody did. How fast would it have been going?
@@ -82,7 +82,7 @@ Well, yeah, we do have to remember these figures are approximate. A couple of se
 Even if you took it by half.
 
 [00:09:16] Colm Kelleher:  
-Yeah. Either way, it's very very fast. The other thing that that seems to be puzzling, if if we're talking about a a secret stealth black military program that that is flying a blimp, is that the craft was literally festooned with blinding lights. According to at least two of the police officers, the lights were extremely bright. It was traveling at about a thousand feet, so that's very very low.
+Yeah. Either way, it's very very fast. The other thing that that seems to be puzzling, if if we're talking about a secret stealth black military program that that is flying a blimp, is that the craft was literally festooned with blinding lights. According to at least two of the police officers, the lights were extremely bright. It was traveling at about a thousand feet, so that's very very low.
 
 [00:09:45] Art Bell:  
 Our military wouldn't do that. I mean, if it's a stealth aircraft and you're flying over populated areas of the U.S., albeit some of them sparsely, you wouldn't put blinding lights on the craft, would you?
@@ -97,10 +97,10 @@ I understand. Even the Chicago Sun Times did one.
 Yeah, and and the St. Louis Post-Dispatch. All of these media stories were objective, and I think a lot of the reason for that was was the fact that these police officers were the eyewitnesses.
 
 [00:11:16] Art Bell:  
-However, two things have occurred. Those police officers have taken a lot of ribbing from their colleagues. Absolutely. Number one. Number two, the cops at CSICOP have taken off after them, which is also not a surprise. CSICOP being the I don't know what they are. They're an organization of debunkers. That's what I say. And so they've taken off after the the officers as well, saying I think their first, according to Davenport, their first offering was that it was a delusional episode.
+However, two things have occurred. Those police officers have taken a lot of ribbing from their colleagues. Absolutely. Number one. Number two, the cops at CSICOP have taken off after them, which is also not a surprise. CSICOP being the I don't know what they are. They're an organization of debunkers. That's what I say. And so they've taken off after the officers as well, saying I think their first, according to Davenport, their first offering was that it was a delusional episode.
 
 [00:11:55] Colm Kelleher:  
-Well, we think that the delusional episode is probably not not tenable at all because of the the quality of the eyewitnesses. It's what really became apparent when we went through the transcripts and we listened to the officers talking, was that these these guys were waiting for something to show up. It was like they were sitting there in observer mode.
+Well, we think that the delusional episode is probably not not tenable at all because of the quality of the eyewitnesses. It's what really became apparent when we went through the transcripts and we listened to the officers talking, was that these guys were waiting for something to show up. It was like they were sitting there in observer mode.
 
 [00:12:17] Art Bell:  
 Sure.
@@ -130,7 +130,7 @@ Well, we have concluded number one that the that those officers did see an objec
 Would it be your view, Colm, that you know? I understand that we have secret programs. I we all live near Area 51 here, where they do a lot of the secret stuff. So I understand that. I mean, we have reasons to have ongoing black budget programs. I'm sure I'm comfortable with that. If the government would come back and say, "Yes, we understand the sightings of these objects, but it's a matter of national security," that might be all right. But they're saying, "Oh no, we've never seen, nor do we know anything about, or have any object of this sort in our arsenal." Period. End of story.
 
 [00:16:28] Colm Kelleher:  
-Yeah. well, it it there does seem to be a an inconsistency there with the way this the numbers of reports that we've got for the last several weeks seems to mitigate against a a military program in that the the craft is taking these enormous risks in crashing. Yeah,
+Yeah. well, it it there does seem to be a an inconsistency there with the way this the numbers of reports that we've got for the last several weeks seems to mitigate against a military program in that the craft is taking these enormous risks in crashing. Yeah,
 
 [00:16:52] Art Bell:  
 I mean, if they do have it, they're flying it like idiots.
@@ -160,7 +160,7 @@ Thank you.
 Okay, so there we are with what went on in Illinois. What else has NIDS been doing?
 
 [00:22:03] Colm Kelleher:  
-Well, I just wanted to finish that the Illinois thing also happened on two subsequent nights. That the original one with the four police officers was on the the morning of the fifth.
+Well, I just wanted to finish that the Illinois thing also happened on two subsequent nights. That the original one with the four police officers was on the morning of the fifth.
 
 [00:22:17] Art Bell:  
 Right.
@@ -172,7 +172,7 @@ Well, on the night of the sixth, and the we have four separate eyewitnesses who 
 Really?
 
 [00:22:33] Colm Kelleher:  
-Then we've got another four who who talked about exactly the same thing on the night of the seventh and into the the early morning of the eighth.
+Then we've got another four who who talked about exactly the same thing on the night of the seventh and into the early morning of the eighth.
 
 [00:22:42] Art Bell:  
 Well, see, now that's dumb and dumber because again, if it was our government, assuming they were dumb enough to fly it once in front of witnesses, then you get the mainstream press running stories on it because cops saw it. You certainly wouldn't come back in successive days and do it again.
@@ -190,7 +190,7 @@ The alternative is definitely pretty interesting.
 Yeah, it's either got to be. I've gone over this a million times. Somebody or somebodies from elsewhere, or else when, or some other dimension. Any one of the above would be really interesting. Yeah.
 
 [00:24:12] Colm Kelleher:  
-Well, we had a really going from the very very large to the very very small. We had another interesting case that we came up with recently, and it was in Utah, in that same area where the the infamous ranch is. But this was not actually on the ranch; it was in the in the same area, because the ranch is located in an area that has probably for the last 50 years has had literally hundreds and possibly thousands of different different sightings. But this one happened in in the morning on in November, 11 a.m. in the morning, when the rancher was just beside a water trough, he was just filling it with his his hose when he noticed something brightly lit in the sky. It was moving pretty quickly down towards where he was sitting, right on the.
+Well, we had a really going from the very very large to the very very small. We had another interesting case that we came up with recently, and it was in Utah, in that same area where the infamous ranch is. But this was not actually on the ranch; it was in the in the same area, because the ranch is located in an area that has probably for the last 50 years has had literally hundreds and possibly thousands of different different sightings. But this one happened in in the morning on in November, 11 a.m. in the morning, when the rancher was just beside a water trough, he was just filling it with his hose when he noticed something brightly lit in the sky. It was moving pretty quickly down towards where he was sitting, right on the.
 
 [00:25:00] Art Bell:  
 Since we have not identified where this is, Colm, how far from the ranch?
@@ -202,13 +202,13 @@ This would be within a mile or two.
 A mile or two. Okay. Well, then it's reasonable to conclude that the anomalous occurrences at the ranch would not necessarily stop at the this specific ranch's property line.
 
 [00:25:18] Colm Kelleher:  
-Well, the it's very reasonable to conclude that, especially because there's a very well documented history going actually right back to the 1940s, of a lot of phenomena in that area within a 30-mile radius of that that particular property. So the the general area in northern eastern Utah has been host to very intense phenomena.
+Well, the it's very reasonable to conclude that, especially because there's a very well documented history going actually right back to the 1940s, of a lot of phenomena in that area within a 30-mile radius of that that particular property. So the general area in northern eastern Utah has been host to very intense phenomena.
 
 [00:25:48] Art Bell:  
 So
 
 [00:25:49] Colm Kelleher:  
-This this event was the the rancher spotted something very bright in the sky. It came down to within 50 feet of his head. It was about 6 inches long, 4 inches wide, and about one inch high.
+This this event was the rancher spotted something very bright in the sky. It came down to within 50 feet of his head. It was about 6 inches long, 4 inches wide, and about one inch high.
 
 [00:26:03] Art Bell:  
 Yikes!
@@ -268,7 +268,7 @@ Well, one of the things we've we we focused our first two or three years of our 
 Right.
 
 [00:30:40] Colm Kelleher:  
-And by and large, they're completely away from the cities and away from the main highways, so that may be a reason. It may be a lack of interest in publicity, where multiple generations are are experiencing these these interactions with UFOs.
+And by and large, they're completely away from the cities and away from the main highways, so that may be a reason. It may be a lack of interest in publicity, where multiple generations are are experiencing these interactions with UFOs.
 
 [00:31:04] Art Bell:  
 This is such a mystery.
@@ -286,7 +286,7 @@ Well, we've got pretty reliable testimony, as I mentioned, going back to the 194
 Colm, as you know, Dr. Steven Greer has an organization that is trying to make contact with whatever it is that we're talking about here. Has NIDS done anything like that, or considered a project of that sort in actually trying to make initiate a contact? I know we talked about the mother and the child a little bit, and the fact they left the ranch for their safety. But other than that, have you given any thought to an attempt to initiate contact?
 
 [00:32:46] Colm Kelleher:  
-Well, one of the one of the things that we've noticed at on the the ranch is that there's been a preponderance of events that are completely irreproducible. In other words, they happen only once, and that could be construed as a form of entrainment or even communication. So we have been grappling with the brainstorming, essentially, on the interpretation of a lot of these things. And one of the interpretations is, if if there's a group of people in observer mode and they're kept completely on their toes and they're always exposed to something new, that does constitute a form of entrainment or or communication.
+Well, one of the one of the things that we've noticed at on the ranch is that there's been a preponderance of events that are completely irreproducible. In other words, they happen only once, and that could be construed as a form of entrainment or even communication. So we have been grappling with the brainstorming, essentially, on the interpretation of a lot of these things. And one of the interpretations is, if if there's a group of people in observer mode and they're kept completely on their toes and they're always exposed to something new, that does constitute a form of entrainment or or communication.
 
 [00:33:34] Art Bell:  
 Yes.
@@ -666,7 +666,7 @@ Words as they're spoken. I've got the spirit of that. Can you cite even one case
 And
 
 [01:09:42] Art Bell:  
-Was a a deep believer? a very spiritual person who who suddenly lost it when they hit their head.
+Was a deep believer? a very spiritual person who who suddenly lost it when they hit their head.
 
 [01:09:49] Matthew Alper:  
 Okay, well this this not not that, but this is what I've heard. And as a matter of fact, one of the first people to notify me, and he heard about me through a friend who had listened to me on your radio show.
@@ -675,7 +675,7 @@ Okay, well this this not not that, but this is what I've heard. And as a matter 
 Right.
 
 [01:10:03] Matthew Alper:  
-And his his name is Doctor Sadwin, and he was the chief of neuropsychiatry at Graduate Hospital at University of Pennsylvania, which is like a top ten school.
+And his name is Doctor Sadwin, and he was the chief of neuropsychiatry at Graduate Hospital at University of Pennsylvania, which is like a top ten school.
 
 [01:10:12] Art Bell:  
 Sure.
@@ -705,7 +705,7 @@ In us. And you believe in a soul?
 Yes, sir, I do. I believe, and I and I believe that we have a soul that exists after physical death. I believe that very strongly.
 
 [01:12:26] Matthew Alper:  
-Okay. Well, one of the things I'd like to eventually discuss later on is I sent you that the neurophysiology of the soul, and this is a new addition to the book where I discuss actually the the parts of the brain responsible for self identity. Well,
+Okay. Well, one of the things I'd like to eventually discuss later on is I sent you that the neurophysiology of the soul, and this is a new addition to the book where I discuss actually the parts of the brain responsible for self identity. Well,
 
 [01:12:44] Art Bell:  
 Explain explain it.
@@ -1074,7 +1074,7 @@ Okay, this is this should be like right up your alley. This is like you know, sc
 This man was an atheist.
 
 [01:34:34] Matthew Alper:  
-Well, he was no. He was actually he was an agnostic. He he he had no formed opinion in his beliefs. That's how he stated it. He had his first religious experience, his first contact with God. He felt the first presence of God in his life. And it's probably as much as it might be dormant in my own brain, or by the fact that my logical centers have overwhelmed it. If if I put on the same helmet and pointed it at that same place, I would have that that same experience. And I've even had experiences in my life during times of crisis or anxiety where I actually felt that draw of believing in something, and I felt it like a drug, like an like like like an an opiate, you know, coming over me, and it was like, wow, what a sensation! And I thought to myself, wow, should I let myself go with this, or you know, and and given what I had known, I said, you know, I don't think I should because I don't want to go there. I'd rather I'd rather pull back, and I pulled myself away from that sensation. I said I resisted it. Now, a religious person would say I resisted God. Yes,
+Well, he was no. He was actually he was an agnostic. He he he had no formed opinion in his beliefs. That's how he stated it. He had his first religious experience, his first contact with God. He felt the first presence of God in his life. And it's probably as much as it might be dormant in my own brain, or by the fact that my logical centers have overwhelmed it. If if I put on the same helmet and pointed it at that same place, I would have that that same experience. And I've even had experiences in my life during times of crisis or anxiety where I actually felt that draw of believing in something, and I felt it like a drug, like an like like like an opiate, you know, coming over me, and it was like, wow, what a sensation! And I thought to myself, wow, should I let myself go with this, or you know, and and given what I had known, I said, you know, I don't think I should because I don't want to go there. I'd rather I'd rather pull back, and I pulled myself away from that sensation. I said I resisted it. Now, a religious person would say I resisted God. Yes,
 
 [01:35:44] Art Bell:  
 That's what I was about to say. Are you sure? Since I mean, wouldn't science demand that you go ahead and cross that threshold so that you can logically dissemble it and?
@@ -1104,7 +1104,7 @@ They're totally junkies. Religion's the opiate of the masses. Sure, why let go?
 It has another important. This is kind of on the sidetrack, but it's a very important aspect. It has a societal function. In other words, if people believe there is a creator and that there is a life following this one in which you will be accountable for things you have done in this life, then you are to some degree your your actions and the way you interact with society is to some degree controlled. Correct.
 
 [01:37:29] Matthew Alper:  
-Yeah, it it has it's multi-purpose as are most of our cognitive traits. I think the the predominant reason that we possess a spiritual function is to allow our species to cope with our awareness of death. We're the only self-conscious animal, and through that self-conscious awareness, we became the only animal aware of our own mortalities. That's why I believe was the was the strongest reason that prompted natural selection to to modify our brains in such a way. But it also is utilized to play a role in our social organization.
+Yeah, it it has it's multi-purpose as are most of our cognitive traits. I think the predominant reason that we possess a spiritual function is to allow our species to cope with our awareness of death. We're the only self-conscious animal, and through that self-conscious awareness, we became the only animal aware of our own mortalities. That's why I believe was the was the strongest reason that prompted natural selection to to modify our brains in such a way. But it also is utilized to play a role in our social organization.
 
 [01:38:02] Art Bell:  
 Okay, but if Matthew Alper's book suddenly went to number one on the New York Times bestseller list, it was embraced suddenly by millions of people. Wouldn't we have a Mad Max society on our hands?
@@ -1176,7 +1176,7 @@ I interview a lot of scientists here on the air.
 And a lot of them, when I pin them down, and I do it all the time, I say, "Do you believe in in the God, the God of the Bible?" Long pause. "No." So a lot of men of hard science...
 
 [01:47:13] Matthew Alper:  
-But but if you but if you ask them, if you ask them if there's a creator and if they believe in a soul, a lot of them will. I think the majority of them will because they still possess a spiritual function. They might, because of their training and in logic, they might have, you know, abandoned the, you know, their their conventional religions. But most of them will still tell you if you ask people if you want to get to the heart of someone's beliefs, even if they deny a god. Say, do you believe that your conscious experience, that your actions are just the stirrings of an organic machine that you have no control over, or do you believe in free will? Do you believe that there's a force in you that gives you the, you know, the right and ability to make choices? most people will be very reluctant to forfeit their soul. To say, "Nope, I'm just a chance combination of atoms," you know, being thrust through the whirlwind of time. Consciousness is a hallucination that has no bearing on the infinite, eternal world, and I am not immortal.
+But but if you but if you ask them, if you ask them if there's a creator and if they believe in a soul, a lot of them will. I think the majority of them will because they still possess a spiritual function. They might, because of their training and in logic, they might have, you know, abandoned the, you know, their conventional religions. But most of them will still tell you if you ask people if you want to get to the heart of someone's beliefs, even if they deny a god. Say, do you believe that your conscious experience, that your actions are just the stirrings of an organic machine that you have no control over, or do you believe in free will? Do you believe that there's a force in you that gives you the, you know, the right and ability to make choices? most people will be very reluctant to forfeit their soul. To say, "Nope, I'm just a chance combination of atoms," you know, being thrust through the whirlwind of time. Consciousness is a hallucination that has no bearing on the infinite, eternal world, and I am not immortal.
 
 [01:48:19] Art Bell:  
 All right, let's try this out on you, just for the fun of it, Matthew. Here you are contemplating how your book's doing. After the show tonight, maybe.
@@ -1692,7 +1692,7 @@ Well, maybe Matthew does.
 Oh.
 
 [02:18:32] Matthew Alper:  
-Yeah, the the same force that programmed us to believe in Jesus. It's the same impulse. It's just been manifested over and over in a number of variations. Jesus is just one of them.
+Yeah, the same force that programmed us to believe in Jesus. It's the same impulse. It's just been manifested over and over in a number of variations. Jesus is just one of them.
 
 [02:18:44] Caller 4 (Rob):  
 My comment would be, I think you're a very hurt and lonely man. I think. Wow, free so psycho now. I think God didn't deliver on something that you wanted. And besides writing a book and making some some ducats there. Okay,

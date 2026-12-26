@@ -82,7 +82,7 @@ We have him on videotape.
 Oh, and and he admits this on videotape.
 
 [00:07:55] Kevin Randle:  
-Yes, he does. See, that's, that's where this story has, has diverged from your normal UFO story, is that there are a large number of witnesses, and a lot of them who are in positions of power in 1947. We can demonstrate it by the records of who they were, and we have those statements on audio and videotape.
+Yes, he does. See, that's where this story has, has diverged from your normal UFO story, is that there are a large number of witnesses, and a lot of them who are in positions of power in 1947. We can demonstrate it by the records of who they were, and we have those statements on audio and videotape.
 
 [00:08:15] Art Bell:  
 All right. Down in New Mexico, Representative Schiff there, of course, has started the GAO investigation. I guess looking at the paper trail and the money trail and trying to figure out what really happened. Because of course, if it was transported up to Ohio, to Wright-Patt in Ohio, there would be record of the flight expenditures, I'm sure, and all kinds of things and ways to track it. What's going on with that investigation?
@@ -138,7 +138,7 @@ Heel, heel, like the heel of a shoe.
 Okay.
 
 [00:12:31] Kevin Randle:  
-They saw a, a craft that was fifth. I'm sorry, 25 to 30 feet long, 15 to 20 feet wide, impacted in a slope about 40 miles northwest of Roswell.
+They saw a craft that was fifth. I'm sorry, 25 to 30 feet long, 15 to 20 feet wide, impacted in a slope about 40 miles northwest of Roswell.
 
 There was one body, one of the flight crew, laying outside the craft, up against the cliff. One body that was outside the craft, near it, and there were three bodies located inside the craft.
 
@@ -243,7 +243,7 @@ Because meteorites are not picked up on radar, and B, if we track this thing bas
 Oh, they definitely don't do that, right?
 
 [00:21:00] Kevin Randle:  
-And see, what's, what's interesting is they say the case from Nevada is dated using the Greenwich Mean Time,
+And see, what's interesting is they say the case from Nevada is dated using the Greenwich Mean Time,
 
 [00:21:08] Art Bell:  
 Local time. Do we have any craft on the ground, bodies, evidence, physical evidence of that?
@@ -371,7 +371,7 @@ There is no doubt in my mind that Roswell was extraterrestrial, and it's based o
 And I think we need to convince the journalistic community and the scientific community that this is an area that deserves further attention. It's not the realm of the weirdo or the nutcase, but it's something that clearly happened, and we've got the eyewitness testimony to prove it. Now we must move on to finding better documentation for it.
 
 [00:32:43] Art Bell:  
-All right, fine. So we've we've established all this. The government probably knows about it, probably is covering it up, and here we sit like like a person with a can of some of the fine tuna that I sell, turning it over and over without a can opener, trying to figure out how to get it open. So, how do we get the can open?
+All right, fine. So we've established all this. The government probably knows about it, probably is covering it up, and here we sit like like a person with a can of some of the fine tuna that I sell, turning it over and over without a can opener, trying to figure out how to get it open. So, how do we get the can open?
 
 [00:33:02] Kevin Randle:  
 Well, as I said, one of the ways we get it open is is to convince the media to look into it and start pressing it. If we cannot convince the media, we'll never be able to create the pressure for Congress to act. If if we can blow it off by saying, "Well, you know, it's just it's just a bunch of kooks, and we don't have to worry about it," or "I'm too sophisticated to believe in this stuff," we're never going to get anywhere.
@@ -393,10 +393,10 @@ If the news got out that indeed the ETs are here, that perhaps it leads back tow
 Well, I agree, I agree, but I think that one of the things we have to remember is if they announced that we had aliens from 1947 on, we've got a cushion of some sort. It's not affected me adversely since 1947. Why does it suddenly affect me now? If they landed at the Pentagon tomorrow, we do not have that cushion. I think the level of panic would be would be that much higher.
 
 [00:35:42] Art Bell:  
-All right. Well, what- Right. But what about what about all of the years of reports of abductions? You know, if those are true, Kevin, that would seem to suggest that we are aware of what's going on, or maybe we've made a deal with the aliens or whatever it is, and and they'd be very unlikely to reveal something like that.
+All right. Well, what- Right. But what about what about all of the years of reports of abductions? You know, if those are true, Kevin, that would seem to suggest that we are aware of what's going on, or maybe we've made a deal with the aliens or whatever it is, and they'd be very unlikely to reveal something like that.
 
 [00:36:02] Kevin Randle:  
-Oh, absolutely correct, and that may be part of our problem, or they haven't figured out the the codes, if you will, of of the of the spacecraft. They don't know how to make it work yet. They don't know how to create the metal.
+Oh, absolutely correct, and that may be part of our problem, or they haven't figured out the codes, if you will, of of the of the spacecraft. They don't know how to make it work yet. They don't know how to create the metal.
 
 If we- we, we have descriptions of metal at the at the debris field at Roswell that when you picked it up and and you folded up into a ball, it would unfold itself without a sign sign of a crease. What does that do to the body shop? The next time you have a fender-bender in the car, you back up and the fender repairs itself. So there are all kinds of questions that that need to be addressed about what would be the ramifications after we learn the truth.
 
@@ -448,7 +448,7 @@ Ah.
 Mike Lindemann is going to be there as well, talking about some of his research, and Don Schmitt, my partner from the center, is going to be there. So there's three of us. It'll be-
 
 [00:39:42] Art Bell:  
-Oh, that's wonderful. I've, I've interviewed Michael Lindemann, and he is a great guy, and he's going to be there too. So again-
+Oh, that's wonderful. I've interviewed Michael Lindemann, and he is a great guy, and he's going to be there too. So again-
 
 [00:39:48] Kevin Randle:  
 Absolutely, yes.
@@ -551,7 +551,7 @@ That's kind.
 Yeah. Oh, well, actually, I was just curious about something. Your guest had mentioned earlier, and I don't know if you picked up on this, but he mentioned something to the effect that most people know today that the moonshot was just a Hollywood production.
 
 [00:46:57] Kevin Randle:  
-No, I didn't say that. What I said was there are people today who believe that the, the moonshots that are landing on the moon were nothing more than a Hollywood production. It's a very small number of people, but there are people who believe that.
+No, I didn't say that. What I said was there are people today who believe that the moonshots that are landing on the moon were nothing more than a Hollywood production. It's a very small number of people, but there are people who believe that.
 
 [00:47:09] Caller 1:  
 Oh, okay. I'm sorry, I misunderstood you. Well, anyway, I'll get to my question. Do we know where these aliens came from, at all? Or, you know, is it basically we're just - the ships crashed and the government got the technology, but they don't care where they came from?
@@ -608,13 +608,13 @@ Not, not really. No, my undergraduate degree was in anthropology, but my area of
 
 But I know that I have seen the theories that have been presented lately about how the pyramids were constructed in Egypt, and the theories that they're being presented seem to make some sense about how, how they did it. And I know that they just uncovered not too long ago the remains of the city at the base of one of the major pyramids, that suggest that it was not the slave labor we've been led to believe, but actually a public works project, if you will.
 
-So there's, there's evidence that needs to be looked at and examined, and I think that we need to take a skeptical eye to all the evidence and look at it rationally and try to determine whether or not the explanations being offered make sense to us, rather than reject them out of hand.
+So there's evidence that needs to be looked at and examined, and I think that we need to take a skeptical eye to all the evidence and look at it rationally and try to determine whether or not the explanations being offered make sense to us, rather than reject them out of hand.
 
 [00:50:21] Art Bell:  
 Okay, Kevin, have you looked at all at the work of Richard C. Hoagland with respect to Mars and the structures on Mars and the mathematical similarities to, to the pyramids here on Earth, and now his latest work with regard to the Moon? Have you looked at all that?
 
 [00:50:41] Kevin Randle:  
-I've, I've, I've heard, I've heard him on the radio, and I, and I've read his book because I found it fascinating, and I think that the, the face on Mars, for example, I mean, there, there is an, an area where it demands that we take another look at it.
+I've, I've, I've heard, I've heard him on the radio, and I, and I've read his book because I found it fascinating, and I think that the face on Mars, for example, I mean, there, there is an, an area where it demands that we take another look at it.
 
 Unfortunately, I, I like to joke about the reason we don't know more about it is because the aliens blew up the, blew up the Mars, Mars Observer, so we wouldn't have the answers and could question it longer. But I think that the, his work is very interesting.
 
@@ -642,7 +642,7 @@ Right.
 [00:52:21] Kevin Randle:  
 And, and how do you explain a nail being pulled out of a block of granite, for crying out loud, if the nail wasn't dropped as the granite was forming millions of years ago, which would be suggestive of that?
 
-There's the, the tracks of the human and the dinosaur that they have in the bed, the, the riverbeds in Texas. And I've heard, I've heard theories that seem plausible, that the, the dinosaur walked through the place, the, the area solidified. Later on, it softened up, and then a human walked through it and left his footprint. So it looks like the, the footprints of a human with the footprints of a dinosaur, or was another type of dinosaur that had a human-looking footprint.
+There's the, the tracks of the human and the dinosaur that they have in the bed, the, the riverbeds in Texas. And I've heard, I've heard theories that seem plausible, that the dinosaur walked through the place, the area solidified. Later on, it softened up, and then a human walked through it and left his footprint. So it looks like the footprints of a human with the footprints of a dinosaur, or was another type of dinosaur that had a human-looking footprint.
 
 You know, there are interesting things that I think we need to look at without an idea to, "Well, it can't possibly be. Therefore, it is not."
 
@@ -650,7 +650,7 @@ You know, there are interesting things that I think we need to look at without a
 All right. What about the source of criticism of Carl Sagan in this AP story I read you about abductions? Have you looked at the abduction phenomenon? And if so, what kind of credibility do you think it has?
 
 [00:53:22] Kevin Randle:  
-I think that there is some good credibility to the abduction phenomenon. I also think there is some very poor research that's been done. If you go back and you read some of the earlier works on abductions, you see that the, the technician or the hypnotherapist has asked very leading questions and has led the witness in a lot of directions. We know from our, our current studies about the false memory syndrome, where you can actually induce memories in people by trying to convince them that, that events took place. So our, our, our level of research as researchers must increase and must improve so that those kind of criticisms can't be directed at us.
+I think that there is some good credibility to the abduction phenomenon. I also think there is some very poor research that's been done. If you go back and you read some of the earlier works on abductions, you see that the technician or the hypnotherapist has asked very leading questions and has led the witness in a lot of directions. We know from our, our current studies about the false memory syndrome, where you can actually induce memories in people by trying to convince them that, that events took place. So our, our, our level of research as researchers must increase and must improve so that those kind of criticisms can't be directed at us.
 
 But I did it - I looked at one of the abduction cases from 1973. I looked at it in 1976. And the thing that's always bothered me about this is a number of people from the same family abducted, and the oldest daughter said that she thought the abduction took place at one o'clock in the morning, but the mother told me that they had filed a police report because they, they thought there was somebody messing with the house, some kind of an intruder, although I hesitate to use that term. And I went and found the police report. The police report had been filed at 12:40 a.m.
 
@@ -828,7 +828,7 @@ This is Gary from Kennewick.
 From Kennewick, Washington. Yes.
 
 [01:01:47] Caller 6 (Gary):  
-Anyway, like the guy was talking before said, "Where was it coming from?" I heard several guys talking before. You know, the, the polar shift, that these guys may be from inside Earth.
+Anyway, like the guy was talking before said, "Where was it coming from?" I heard several guys talking before. You know, the polar shift, that these guys may be from inside Earth.
 
 [01:02:04] Art Bell:  
 Well, or from Earth at some prior civilization, yes.
@@ -1297,7 +1297,7 @@ The only thing I know is what the conventional wisdom is that it was supposedly 
 You know, but you know, when you have mass sightings and you write it off as war jitters, that's like talking about swamp gas.
 
 [01:23:54] Kevin Randle:  
-Oh, absolutely correct. And I haven't, I haven't really looked into that. I'm, I'm saying that's all I know about -
+Oh, absolutely correct. And I haven't, I haven't really looked into that. I'm saying that's all I know about -
 
 [01:23:58] Art Bell:  
 I see.
@@ -1403,9 +1403,9 @@ Now, what brought this on? Well, a whole raft of things brought it on. The 911 t
 
 Now, the evidence. Are you ready for even more changes? Remember the bloody ski mask? Doesn't exist. They've got a blue ski cap they might have found there, but not a ski mask. No blood on it. Remember the bloody clothing yesterday? Yesterday's story was supposed to be in the washing machine in his house? Well, the LAPD has thus far had no comment on that evidence at all. Remember the supposed army entrenching tool that was found as the murder weapon? L.A. Times, Daily News, rather, reported that LAPD denies it. No entrenching tool, no murder weapon. Remember the report of blood in the golf bag? LAPD now denies it. Not true. Remember the report of scratches on Simpson's hand? Incredibly, Shapiro denies it. Not even a scratch. Maybe just one little mark where he had a broken glass. Nothing more, they say, than paper cuts. Paper cuts. Credible. Remember the concealed hand? The hand under the bag, all the way to Chicago? The flight attendant now denies she ever said anything like that, and in fact the passenger who sat all that time with O.J. also didn't see it. Then of course there's Garcetti, one of the prosecutors who said, well, he wouldn't be surprised. Last Sunday on Brinkley, he wouldn't be surprised to see a confession forthcoming from O.J.
 
-The pre-trial hearing, in other words, the prosecution of O.J. is now going to go forward, but I don't know where it's going to go. Where's the meat? Where's the evidence? There'll be a pre-trial hearing on Thursday. Can he possibly get a fair trial? I'm beginning to wonder if, in fact, he can. You know, in, in a lot of cases, they say, well, it's going to be hard, but oh, we'll get a jury. And they got one for Rodney King. Maybe they're going to get one for O.J. But I, I just don't see how this man can get a fair trial anywhere in the Western Hemisphere. And I'm not even so sure we could change the venue to Europe and get a fair trial. Do you think he actually might beat the charge? Might beat it? On Thursday, in this pre-trial hearing, they will decide whether or not there is enough evidence to even bring him to trial. And I guess I've got to ask, where indeed is the evidence? Remember the groundskeeper? There is another one. Kaelin, I think his name is. Kato Kaelin. He's going to testify for O.J., not against O.J. So what's going to happen on Thursday? Well, I'll tell you, the prosecution had better have it, its evidence together, or that judge could set O.J. free. Might have to set him free. Without a DNA test against Simpson, do they have any case at all? I'm beginning to wonder. And so, what began at the, the beginning of the week as what seemed like overwhelming evidence against O.J., we end the week with anything but overwhelming evidence. In fact, a question in my mind about whether even they even have enough evidence to bound him over, hold him over for trial.
+The pre-trial hearing, in other words, the prosecution of O.J. is now going to go forward, but I don't know where it's going to go. Where's the meat? Where's the evidence? There'll be a pre-trial hearing on Thursday. Can he possibly get a fair trial? I'm beginning to wonder if, in fact, he can. You know, in, in a lot of cases, they say, well, it's going to be hard, but oh, we'll get a jury. And they got one for Rodney King. Maybe they're going to get one for O.J. But I, I just don't see how this man can get a fair trial anywhere in the Western Hemisphere. And I'm not even so sure we could change the venue to Europe and get a fair trial. Do you think he actually might beat the charge? Might beat it? On Thursday, in this pre-trial hearing, they will decide whether or not there is enough evidence to even bring him to trial. And I guess I've got to ask, where indeed is the evidence? Remember the groundskeeper? There is another one. Kaelin, I think his name is. Kato Kaelin. He's going to testify for O.J., not against O.J. So what's going to happen on Thursday? Well, I'll tell you, the prosecution had better have it, its evidence together, or that judge could set O.J. free. Might have to set him free. Without a DNA test against Simpson, do they have any case at all? I'm beginning to wonder. And so, what began at the beginning of the week as what seemed like overwhelming evidence against O.J., we end the week with anything but overwhelming evidence. In fact, a question in my mind about whether even they even have enough evidence to bound him over, hold him over for trial.
 
-And have you heard the latest? Now, O.J.'s very capable attorney is aided by none other than Alan Dershowitz and Melvin Belli. That's right, Melvin Belli, actively involved. Boy, what a character he is, Melvin. Something else, very effective. So is Dershowitz. It's, it's almost the equivalent of a, of the hand of the creator coming down on O.J.'s legal defense team side or something. It's unbelievable the power of the attorneys on his side, and I'm frankly beginning to wonder where they are with this case. So that's where the O.J. Simpson story sits this morning, and it is nothing other than incredible. So if you have comments, they're welcome, of course.
+And have you heard the latest? Now, O.J.'s very capable attorney is aided by none other than Alan Dershowitz and Melvin Belli. That's right, Melvin Belli, actively involved. Boy, what a character he is, Melvin. Something else, very effective. So is Dershowitz. It's almost the equivalent of a, of the hand of the creator coming down on O.J.'s legal defense team side or something. It's unbelievable the power of the attorneys on his side, and I'm frankly beginning to wonder where they are with this case. So that's where the O.J. Simpson story sits this morning, and it is nothing other than incredible. So if you have comments, they're welcome, of course.
 
 Then the economy. Brace yourself. There is more severe trouble for the dollar on the world currency markets. Big trouble yesterday, folks. It's beginning to cause a domino effect that is knocking down dominoes on Wall Street. It may require yet another interest rate hike. Wall Street doesn't like that idea one bit. And the Dow fell 62 points yesterday. 140 points since Monday. Not good. The dollar is falling against other currencies, despite the best efforts of the central banks of the world. They've been intervening, buying dollars. It has not helped. The dollar has continued to plunge near the 100-yen mark, for example, right now. Not good. So my question, despite Greenspan's statement the other day about the relative health of the U.S. economy, I know there are a lot of you out there that watch all of this very carefully, and I would ask you this morning: Where are we going? What have we got here? How serious is this? When you have a currency fall unchecked by even central bank intervention, you've got something fairly serious going on. So where do you all think this is going? Another interest rate hike, Wall Street crash, currency devaluation. What's going on here?
 
@@ -1484,7 +1484,7 @@ Yes, all right.
 Man has got to go, doesn't he? Got to go. Pretty lippy. Three hours a day. He's got to go, along with the First Amendment.
 
 [01:50:29] Art Bell:  
-Absolutely, on a Saturday morning, and unlike newspapers that bury it on the last page, if I made a mistake, I'll put it right here on the front page. I think I said that the, the attorneys are now working on the side of O.J. were Alan Dershowitz and Melvin Belli. I probably meant to say Alan Dershowitz and F. Lee Bailey, and it is a pretty close association because I heard - so it was F. Lee Bailey, I guess, not Melvin Belli. Seems like Melvin ought to be involved though. F. Lee Bailey, I think, consults now, they said, on a daily basis. Isn't that what they said? So, that's being very closely involved indeed with the case.
+Absolutely, on a Saturday morning, and unlike newspapers that bury it on the last page, if I made a mistake, I'll put it right here on the front page. I think I said that the attorneys are now working on the side of O.J. were Alan Dershowitz and Melvin Belli. I probably meant to say Alan Dershowitz and F. Lee Bailey, and it is a pretty close association because I heard - so it was F. Lee Bailey, I guess, not Melvin Belli. Seems like Melvin ought to be involved though. F. Lee Bailey, I think, consults now, they said, on a daily basis. Isn't that what they said? So, that's being very closely involved indeed with the case.
 
 Here is from St. Louis Deadline, Dateline St. Louis, a Prodigy internet story. President Clinton, in an airborne live radio interview Friday, heatedly lashed out at Rush Limbaugh and other conservative radio talk show hosts, accusing them of quote, "a constant unremitting drumbeat of cynicism," end quote, in a phone call to a St. Louis talk radio station MOX, it is, from Air Force One. Clinton also took on evangelical Christian broadcasters, mentioning Jerry Falwell by name. Said, quote, "Remember Jesus threw the money changers out of the temple. Didn't try to take over the job of the money changers," Clinton said.
 
@@ -1593,13 +1593,13 @@ And asked her, "Who are you talking to?"
 I will say this. On the basis of the telephone calls, there's a lot of screaming and yelling, but there's no a thumping and a hitting. Not any that I was able to hear.
 
 [01:57:25] Caller 21 (James):  
-And then you hear, like, this, this knock where he sounds like he's closer and he's supposed, supposed to be checking a, a bedroom door to see who's behind it or something.
+And then you hear, like, this, this knock where he sounds like he's closer and he's supposed, supposed to be checking a bedroom door to see who's behind it or something.
 
 [01:57:32] Art Bell:  
 Yeah.
 
 [01:57:33] Caller 21 (James):  
-And I just think that the whole thing, you're going to find out, it's some kind of a, a setup.
+And I just think that the whole thing, you're going to find out, it's some kind of a setup.
 
 [01:57:38] Art Bell:  
 The phone calls prove they had a bad marriage. It proves that they fought like, like cats and dogs, and that there may have been a lot going on. What it does not prove is that O.J. Simpson killed Nicole Simpson and Mr. Goldman.
@@ -1644,7 +1644,7 @@ Yes.
 And what I have found, which really scares me about my generation, which is pretty screwed up at the time, is the general attitude is that they believe with basically what Clinton says, are pretty much anti-religious, very socialist.
 
 [02:00:04] Art Bell:  
-I, I kind of felt sorry for the talk host on KMOX. I don't know who it was, but the president jumped all over his stuff. I mean, the, the poor guy simply asked Clinton about the thievery - or, the, maybe it shouldn't be called thievery - souvenir hunting of the White House staff while they were on board this aircraft carrier, right?
+I, I kind of felt sorry for the talk host on KMOX. I don't know who it was, but the president jumped all over his stuff. I mean, the poor guy simply asked Clinton about the thievery - or, the, maybe it shouldn't be called thievery - souvenir hunting of the White House staff while they were on board this aircraft carrier, right?
 
 [02:00:25] Caller 22 (Otis):  
 Right. Well, you know -
@@ -1668,7 +1668,7 @@ Yeah.
 Interesting things.
 
 [02:00:51] Art Bell:  
-I agree with you. Know - you know what the White House said later? The White House said, "Oh no," and they had this thing where he was shouting. They said he wasn't angry. He was just having to shout over the, the aircraft noise going on or something or another. Baloney. This guy was was crawling out of his skin.
+I agree with you. Know - you know what the White House said later? The White House said, "Oh no," and they had this thing where he was shouting. They said he wasn't angry. He was just having to shout over the aircraft noise going on or something or another. Baloney. This guy was was crawling out of his skin.
 
 [02:01:07] Caller 22 (Otis):  
 Right. Well, I saw video footage on that just probably about an hour ago, and the hosts of the show were looking at each other in amazement, like, "I can't believe this is happening."
@@ -1701,7 +1701,7 @@ That's a switch on terms.
 Probably bunk right next to Falwell.
 
 [02:01:48] Caller 22 (Otis):  
-Well, it's, it's interesting. It's, it's kind of scary. There are a number of people that, you know - well, I was in Chicago about three weeks ago with a bunch of people, mid-twenties. Most of them are going to law school, and what really surprised me - we got into a lot of political discussions while we were out on the town, and of the 25 people I happened to be out with at the time, twenty-two of them basically said that they were socialist and they thought that it would be okay to give up their rights. And that scares me because that's a predominant attitude amongst the twenty-something generation.
+Well, it's interesting. It's kind of scary. There are a number of people that, you know - well, I was in Chicago about three weeks ago with a bunch of people, mid-twenties. Most of them are going to law school, and what really surprised me - we got into a lot of political discussions while we were out on the town, and of the 25 people I happened to be out with at the time, twenty-two of them basically said that they were socialist and they thought that it would be okay to give up their rights. And that scares me because that's a predominant attitude amongst the twenty-something generation.
 
 [02:02:30] Art Bell:  
 Well, I thought a lot of what the president had to say yesterday was very chilling indeed, because it feels like a precursor to either regulation or legislation that would attempt to silence such critics.
@@ -1911,7 +1911,7 @@ No, he's he's not he's not coming in with it.
 Well, I agree with you there.
 
 [02:14:57] Art Bell:  
-It's it's as dead as as George Washington.
+It's as dead as as George Washington.
 
 [02:15:01] Caller 26 (Richard):  
 Well, that's good. But you know, my suggestion is they tax everybody on everything on a sin tax on cigarettes and property tax. Why don't they put a tax by the people on sports events? Our biggest revenue that we got in the whole United States is sports event. Started out in junior high, tax them one quarter per ticket, okay, and then high school, 50¢ per ticket, college and junior college, 75¢ per ticket.
@@ -2406,16 +2406,16 @@ How about how about the Masons?
 Oh, I don't know. The Masons are charming. They have that sort of that that sort of peacock 18th, 17th century flair that I think is is rather amusing, especially in a monarchy.
 
 [02:36:45] Art Bell:  
-Glad you're amused. So they'll they'll be all right.
+Glad you're amused. So they'll be all right.
 
 [02:36:47] Caller 33 (Monarchist):  
-They'll they'll be allowed to persist, but I would say this much, and you'll you'll probably say, well, this is horrible. This strikes at the very the very bedrock, the very foundation of our country. I say this, Art. Has our society truly become edified in the last 40 years through freedom of speech? Are we really that much better off than we were, say, for example?
+They'll be allowed to persist, but I would say this much, and you'll probably say, well, this is horrible. This strikes at the very the very bedrock, the very foundation of our country. I say this, Art. Has our society truly become edified in the last 40 years through freedom of speech? Are we really that much better off than we were, say, for example?
 
 [02:37:06] Art Bell:  
 What about what about arresting what about arresting Rush?
 
 [02:37:10] Caller 33 (Monarchist):  
-I think actually I would like to make Rush my sort of party sycophant. He could be the court jester in my court. He's—he's got a flair for language—
+I think actually I would like to make Rush my sort of party sycophant. He could be the court jester in my court. He's got a flair for language—
 
 [02:37:17] Art Bell:  
 Well, that's a— that was not very kind.
@@ -2439,7 +2439,7 @@ Well, I suppose it is fascist. But let me put this this to you: the lie of democ
 Well, be careful what you wish for, because Bill Clinton may figure he's that one man.
 
 [02:38:10] Caller 33 (Monarchist):  
-Oh, sir... let me say one addendum. I think you're wasting too much time with Bill. I think the man is a pot-bellied moderate politician. He has very, you know, he's he's typical of his boomer generation. He wants to advance his own career. I don't think he really cares who he steps on. But I don't think he's some sort of sinister, nasty, mannequin-you know, evil politician that you give him credit for being. I don't think he's that smart. I really don't. In fact, if you take what he said about Romulus in Rome the other day, if he's a Rhodes scholar, it certainly says something for Rhodes scholarship.
+Oh, sir... let me say one addendum. I think you're wasting too much time with Bill. I think the man is a pot-bellied moderate politician. He has very, you know, he's typical of his boomer generation. He wants to advance his own career. I don't think he really cares who he steps on. But I don't think he's some sort of sinister, nasty, mannequin-you know, evil politician that you give him credit for being. I don't think he's that smart. I really don't. In fact, if you take what he said about Romulus in Rome the other day, if he's a Rhodes scholar, it certainly says something for Rhodes scholarship.
 
 [02:38:39] Art Bell:  
 Thank you very much for the call.
@@ -2618,7 +2618,7 @@ Hi, Jim.
 A couple days ago, I was listening to Rush's show, and he was saying how it was pretty much driven by his opinion.
 
 [02:50:04] Art Bell:  
-Yeah, that's, that's correct.
+Yeah, that's correct.
 
 [02:50:06] Caller 37 (Jim):  
 His agenda.
@@ -2921,7 +2921,7 @@ I first of all like to say it's very bad- very too bad about that airplane that 
 No, the crew is dead. No, nobody on the ground was killed, though.
 
 [03:02:00] Caller 40 (Nathan):  
-Then I hope their their families are all right and and everything of that nature.
+Then I hope their families are all right and and everything of that nature.
 
 [03:02:04] Art Bell:  
 And generally, if a B-52 comes down in any sort of populated area, anybody generally on the ground does not live through the experience.
@@ -3169,7 +3169,7 @@ Sangean, yes.
 Sangean, can you hook it up to a computer? I read about it where you can get, like, the weather satellite reports and stuff that they fax.
 
 [03:12:32] Art Bell:  
-The, the answer is, of course, yes.
+The answer is, of course, yes.
 
 [03:12:35] Caller 43:  
 Okay, all I needed to know. Okay, thank you.
@@ -3403,14 +3403,14 @@ Police state empowerment bill, and it will empowerment a police state quite a bi
 Well, if it dies, it's not going to die because it's a police state bill. It's going to die because there are things in it that the Republicans will not swallow and will not allow, and it will be talked to death.
 
 [03:19:33] Caller 45:  
-Well, so far, a couple of appointments have been have been made in the committee that have have they have not been able to do the, the committee appointments of, well, they, they just haven't met, and fortunately, and it's very good news that it's not out of committee yet.
+Well, so far, a couple of appointments have been have been made in the committee that have have they have not been able to do the committee appointments of, well, they, they just haven't met, and fortunately, and it's very good news that it's not out of committee yet.
 
 [03:20:05] Art Bell:  
 No, and in the way things are going, it may not get out. Thank you.
 
 The president's crime bill is in trouble. The president's health care bill, as he's described it, in absolutely impossible trouble. And these things ought to be in trouble. We don't want them passed. So this is good news.
 
-And what you heard the president do yesterday with regard to the Republicans, the religious right, Rush Limbaugh, that was sort of a, a flashpoint expression of frustration at these things not going through. He needed somebody to blame. Falwell's a good whipping boy. Rush Limbaugh's a good whipping boy. A conservative talk show is a good whipping boy. That's fine. It's just that we need to watch carefully that it is not something more ominous than that. You heard a severe presidential temper yesterday. It could be manifested next in regulatory action or some sort of presidential action with regard to talk shows. That would not be good.
+And what you heard the president do yesterday with regard to the Republicans, the religious right, Rush Limbaugh, that was sort of a flashpoint expression of frustration at these things not going through. He needed somebody to blame. Falwell's a good whipping boy. Rush Limbaugh's a good whipping boy. A conservative talk show is a good whipping boy. That's fine. It's just that we need to watch carefully that it is not something more ominous than that. You heard a severe presidential temper yesterday. It could be manifested next in regulatory action or some sort of presidential action with regard to talk shows. That would not be good.
 
 A couple of notes here, very quickly. Time is rapidly escaping, I'm sorry to say, and this program is nearly over. I will be back Sunday, this coming, on many of these same stations, with Dreamland, and this Sunday's Dreamland features Doctor Bruce Maccabee, who is one of the greats when it comes to scientific investigation of UFO evidence. So don't you dare miss that, Doctor Bruce Maccabee, coming this Sunday on Dreamland. It'll be a hot one, beginning at seven o'clock Pacific time.
 

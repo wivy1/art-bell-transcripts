@@ -10,7 +10,7 @@ Several other problems, and it really does not make sense that something that wo
 Well, anyway, it may be theatrics, it may be disinformation, or we may be at the first beginnings of the crack in the history of this contact or intrusion by some other non-human intelligence on our planet.
 
 [00:00:49] Art Bell:  
-Well, I'm, I'm going to hope for the latter.
+Well, I'm going to hope for the latter.
 
 [00:00:52] Linda Moulton Howe:  
 And in- along those lines, I reported last Sunday that a woman who had a very close friend who worked in the Central Intelligence Agency as an engineer said that in 1987 that agency was developing, using alien technology that they had studied and recovered from crash disks, that they were trying to develop a technology that could- would make it possible to have aerial vehicles, planes or other, disappear or become invisible by affecting the cones and rods in the human eye.
@@ -138,7 +138,7 @@ What happened now?
 It disappeared, just like the first one.
 
 [00:05:53] Linda Moulton Howe (recording):  
-Okay, tell me. You're looking at the second helicopter, and tell me what's, what's happening while you're watching it.
+Okay, tell me. You're looking at the second helicopter, and tell me what's happening while you're watching it.
 
 [00:05:59] Daniel (recording):  
 It flies straight over us and then goes towards where the trees are.
@@ -171,7 +171,7 @@ Interesting.
 Artist. Wow, Linda, that really was something.
 
 [00:06:48] Linda Moulton Howe:  
-I know because this is a, a family in Denver, right out in their yard, who all of them see two large black helicopters simply blink out right in front of them. And what I think also is interesting is that they all agreed that simultaneously the loud sound would pop out immediately. And I wonder? Question mark Is this U.S. military technology or is this some sort of alien device in disguise?
+I know because this is a family in Denver, right out in their yard, who all of them see two large black helicopters simply blink out right in front of them. And what I think also is interesting is that they all agreed that simultaneously the loud sound would pop out immediately. And I wonder? Question mark Is this U.S. military technology or is this some sort of alien device in disguise?
 
 [00:07:19] Art Bell:  
 It's got to be one of the two, I would guess.
@@ -620,7 +620,7 @@ That is correct. And while on that point, one thing I would say: we are one tele
 Right.
 
 [00:45:35] Peter Davenport:  
-If they're older than that, we strongly prefer that people submit their their reports in writing to our address in Seattle.
+If they're older than that, we strongly prefer that people submit their reports in writing to our address in Seattle.
 
 [00:45:44] Art Bell:  
 All right, Peter. Since you deal with what is occurring now, maybe you can tell us: Are we in a current flurry of UFO reports? I'm sure it's cyclical. You get a lot of reports, then fewer, then a lot, then fewer. What kind of cycle are we in right now?
@@ -829,7 +829,7 @@ They're government's newest and finest equipment. I wrote it down just to make s
 All right. Well, that sounds a little paranoid, and a lot of people are paranoid about the black helicopters and about a lot of things that come and go in our skies that we can't identify. What do you say to that, Peter?
 
 [01:00:06] Peter Davenport:  
-Well, I don't know what the interaction between these ships and our government may be. I have no idea at this point. Again, we're, we're sort of out of my league on this one. We perform a very simple service here at the center. We're a clearinghouse for information. We don't do that much analysis. Although I spend a great deal of my time thinking on these matters, but I'd rather not conjecture.
+Well, I don't know what the interaction between these ships and our government may be. I have no idea at this point. Again, we're sort of out of my league on this one. We perform a very simple service here at the center. We're a clearinghouse for information. We don't do that much analysis. Although I spend a great deal of my time thinking on these matters, but I'd rather not conjecture.
 
 [01:00:32] Art Bell:  
 Well, that's good. First-time caller line, you're on the air with Peter Davenport. Well, whoops, would have been. Wild card line. You're on the air with Peter Davenport. Hi.
@@ -1020,7 +1020,7 @@ It just doesn't make an ounce of sense to me that if it is our military that is 
 Hey, Peter, what if they came to you? What if, what if the Feds came to you and said, "Look, these are U.S. experimental aircraft. These are official state secrets. It's a matter of national security, Mr. Davenport. We want you to back off."
 
 [01:10:39] Peter Davenport:  
-That is a good question, Art. I feel a, a very serious responsibility to my country, most of all to my fellow countrymen.
+That is a good question, Art. I feel a very serious responsibility to my country, most of all to my fellow countrymen.
 
 [01:10:49] Art Bell:  
 Would you back off?
@@ -1375,7 +1375,7 @@ Good to talk to you again. Hello, Peter.
 Good evening.
 
 [01:32:09] Caller 18 (Steve):  
-Well, my comment, my question is that it doesn't matter what you turn on the TV today, cartoons, regular programming, commercials for tacos. We're just inundated with images of, you know, flying saucers. They're, they're, they're being portrayed in, in good, bad, just comical situations. I mean, everything.
+Well, my comment, my question is that it doesn't matter what you turn on the TV today, cartoons, regular programming, commercials for tacos. We're just inundated with images of, you know, flying saucers. They're being portrayed in, in good, bad, just comical situations. I mean, everything.
 
 [01:32:34] Peter Davenport:  
 I've noticed the same. I, I like your observation.
@@ -1476,7 +1476,7 @@ You know, that's another good question. Some people are sending us some good que
 That's my question.
 
 [01:38:18] Peter Davenport:  
-One phenomenon I have observed over the last six months is that members of local press are fascinated with this. In many cases, most cases, they love to cover it. They're calling me all the time. Members of the downtown press, the people who need hairspray to report the news, are- they can't be less interested in this subject. It is a fascinating phenomenon. I don't understand it. It's happened on a number of occasions. We've, we've tried to get some good, hard-nosed, factual information into the big-time press, and they just yawn and turn the other way. I don't understand it.
+One phenomenon I have observed over the last six months is that members of local press are fascinated with this. In many cases, most cases, they love to cover it. They're calling me all the time. Members of the downtown press, the people who need hairspray to report the news, are- they can't be less interested in this subject. It is a fascinating phenomenon. I don't understand it. It's happened on a number of occasions. We've tried to get some good, hard-nosed, factual information into the big-time press, and they just yawn and turn the other way. I don't understand it.
 
 [01:38:55] Art Bell:  
 All right, east of the Rockies, you're on the air with Peter Davenport. Hi.

@@ -677,7 +677,7 @@ I'm sorry. It's called stochastic resonance or SR.
 Okay. All right. You're now a lawyer. Are you going to use your law degree in this area anywhere?
 
 [01:08:09] Bart Kosko:  
-You know, Art, my law degree is something I use largely for scholarly purposes. For example, working with the law school to set up a course on statistics and other types of uncertainty. I want to help bridge scientists on the one hand and lawyers and judges on the other. Scientists need to learn a lot more about the law, especially intellectual property. And my experience that lawyers and judges need a great deal more about law. And and so it's more along those lines. An occasional incidental practice. And I did work, as you said at the outset, for the district attorney.
+You know, Art, my law degree is something I use largely for scholarly purposes. For example, working with the law school to set up a course on statistics and other types of uncertainty. I want to help bridge scientists on the one hand and lawyers and judges on the other. Scientists need to learn a lot more about the law, especially intellectual property. And my experience that lawyers and judges need a great deal more about law. And so it's more along those lines. An occasional incidental practice. And I did work, as you said at the outset, for the district attorney.
 
 [01:08:41] Art Bell:  
 Ah yes. It says you worked recently as a bar certified law clerk for the L.A. district attorney's office. What do you do?
@@ -713,7 +713,7 @@ Well, almost. Almost the Edwards rule. This in television is largely accurate he
 Well, on the other hand, if you're so you're saying that you should do that, keep your mouth shut, get an attorney, even if you're innocent as new new driven snow, you can still get yourself in trouble. Or if you're really innocent, is it okay to say, look, no, I'll talk to you. What do you want to know? I didn't do a thing. So let's talk.
 
 [01:14:13] Bart Kosko:  
-My main advice on anything where your life or liberty or property could be at risk is to get an attorney immediately on anything, but specifically on criminal law matters. Certainly not advising people how to evade the law. I hope the cops win the majority of cases here, but I do think it's a case that even an innocent person or bystander, someone could could snap a trap on themselves or at least create a lot of hassles in life they don't need. The first order, it's a very complex legal proceeding that started there, and even if you are a lawyer, you still need another lawyer who's objective and and can help you with the process.
+My main advice on anything where your life or liberty or property could be at risk is to get an attorney immediately on anything, but specifically on criminal law matters. Certainly not advising people how to evade the law. I hope the cops win the majority of cases here, but I do think it's a case that even an innocent person or bystander, someone could could snap a trap on themselves or at least create a lot of hassles in life they don't need. The first order, it's a very complex legal proceeding that started there, and even if you are a lawyer, you still need another lawyer who's objective and can help you with the process.
 
 [01:14:47] Art Bell:  
 Bart, let me ask you about this. You know, we're drifting sideways here, but that's all right. Last week there was a lead story on the Associated Press news about the death penalty.
@@ -1009,7 +1009,7 @@ Great.
 It well it cuts that way. On the other hand, you if you and I are having a quantum communication, if we're talking a quantum channel, because of the nature of entanglement, we'll be able to detect in many cases whether anybody eavesdrops on us through very strange. To think about the quantum effects is this action at a distance that seems impossible when things are entangled and and so computationally, if there are mathematical type algorithms that we just don't have fast enough computers to solve, quantum computing has the promise to solve those. But it's been real tough delivering on that. On the other hand, there's comparatively simple nanotechnology, which, with the help of the carbon nanotube, is making great strides. There are many patents on using carbon nanotubes as different types of transistors. A lot of companies working on that. We're all waiting to see. We hear a lot of promises, and they've been used in different devices. But a nanotube looks like rolled-up chicken wire, with at the intersections of chicken wire carbon atoms there. So it's like diamond. It's a big molecule.
 
 [01:44:43] Art Bell:  
-All of this so far sounds great for the military. I mean, they'll crack codes, and and maybe it's great for the terrorists. I don't know.
+All of this so far sounds great for the military. I mean, they'll crack codes, and maybe it's great for the terrorists. I don't know.
 
 [01:44:50] Bart Kosko:  
 But what about turn it around? We cannot crack terrorist codes now if they use publicly available encryption. In many cases, you could run all those underground computers at Fort Meade at the National Security Agency, and so I understand it. Still won't crack a lot of it.
@@ -1381,7 +1381,7 @@ Dr. Kosko, a lot of your concepts are over my head, and this is a college gradua
 In particular, the brain interface, the chip-neuron interface. A lot of work on it, especially in the hippocampus.
 
 [02:27:55] Caller 8 (Bart):  
-Do you foresee any hope for a person like me who is in dire need of difficult open heart surgery? Yet I'm not able to have it because of other complications. It would be too much of a strain on other parts of my body, which the heart has depleted their their ability to function correctly, like my liver. So I'm faced with this dilemma, and you and I'm looking for any. I'm casting about for some kind of hope somewhere. If I can hang on for another 5 or 10 years and not die in between, do you see any possibility of that?
+Do you foresee any hope for a person like me who is in dire need of difficult open heart surgery? Yet I'm not able to have it because of other complications. It would be too much of a strain on other parts of my body, which the heart has depleted their ability to function correctly, like my liver. So I'm faced with this dilemma, and you and I'm looking for any. I'm casting about for some kind of hope somewhere. If I can hang on for another 5 or 10 years and not die in between, do you see any possibility of that?
 
 [02:28:29] Art Bell:  
 Yeah, that's a very good question. A lot of people, of course, in a very similar position. So medically and with nanotechnology and any other developments that are going on, how much hope for people who can hang for another five years or so?

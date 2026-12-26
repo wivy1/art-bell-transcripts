@@ -110,7 +110,7 @@ Oh no, you know I'm not a big fan of out of band people doing that. No,
 You think it's wrong.
 
 [00:06:11] Wayne Green:  
-We we don't like the the government the way it restricts us on things.
+We we don't like the government the way it restricts us on things.
 
 [00:06:17] Art Bell:  
 Right.
@@ -128,7 +128,7 @@ Well,
 And and you know what?
 
 [00:06:27] Wayne Green:  
-No, I've I've thought a good deal about this, particularly in the work that I've done up here with the Economic Development Commission, and you know what is the need for the government, and we do have certain reasons why we have to have government.
+No, I've thought a good deal about this, particularly in the work that I've done up here with the Economic Development Commission, and you know what is the need for the government, and we do have certain reasons why we have to have government.
 
 [00:06:41] Art Bell:  
 Yes, sir. As
@@ -185,7 +185,7 @@ Yes, sir. I get a lot of faxes just like that. But you see, going to Macedonia a
 Well, orders are orders.
 
 [00:08:22] Art Bell:  
-Well, lawful orders are lawful orders, and I consider Michael New to have been lawful. And and certainly putting people in gas chambers, civilians, is not lawful order. Setting fire to villages in in Vietnam is not a lawful order.
+Well, lawful orders are lawful orders, and I consider Michael New to have been lawful. And certainly putting people in gas chambers, civilians, is not lawful order. Setting fire to villages in in Vietnam is not a lawful order.
 
 [00:08:36] Wayne Green:  
 Well, then that's a matter of subjective choice. He didn't think that that was a lawful order.
@@ -257,7 +257,7 @@ Yeah,
 I know. Which I've done a lot of times, and I've operated from some very weird places.
 
 [00:13:08] Art Bell:  
-Well, I've operated from Okinawa as KR6BK for about a decade and had a blast going down in the CW band and all that. But we're we're going to glaze over eyes out there again. How hard is it, Wayne, to become a ham now?
+Well, I've operated from Okinawa as KR6BK for about a decade and had a blast going down in the CW band and all that. But we're going to glaze over eyes out there again. How hard is it, Wayne, to become a ham now?
 
 [00:13:25] Wayne Green:  
 Well, like rolling off a log, I think is the cliche for that? They have a no-code ham license.
@@ -581,7 +581,7 @@ Well, it isn't so much that as I know I'm right, and this is fun, and you're goi
 That's right.
 
 [00:38:01] Wayne Green:  
-And I've I've guided. I don't think I go to a hamfest anywhere where a lot of people don't come up to me and said, Hey, I took your advice, and boy, am I making money.
+And I've guided. I don't think I go to a hamfest anywhere where a lot of people don't come up to me and said, Hey, I took your advice, and boy, am I making money.
 
 [00:38:12] Art Bell:  
 Well, it's the truth. It is. It is an opening to I said a good old boy system and it is still that and but that's not the reason to get into it it's just a sort of a side benefit a big one albeit but a side benefit ham radio is just plain old fun and there's teletype there's television I'm an advocate of fast-scan television I love it there's repeaters.
@@ -599,7 +599,7 @@ No, I had a lot of fun with that. A little story. When I got word that King Huss
 Did you really?
 
 [00:39:05] Wayne Green:  
-Yeah, and so I got a telegram back saying, "Yeah, sure, come on over." So I went over to Jordan and sat down with King Hussein for two weeks in the palace and operated JY1 and showed him how to do it. And in the meantime, I also worked thousands and thousands of stations so that he would have less of a a load of people trying to knock him off the air, trying you know, looking for a contact with Jordan because Jordan hadn't been on the air in years.
+Yeah, and so I got a telegram back saying, "Yeah, sure, come on over." So I went over to Jordan and sat down with King Hussein for two weeks in the palace and operated JY1 and showed him how to do it. And in the meantime, I also worked thousands and thousands of stations so that he would have less of a load of people trying to knock him off the air, trying you know, looking for a contact with Jordan because Jordan hadn't been on the air in years.
 
 [00:39:35] Art Bell:  
 Right,
@@ -882,7 +882,7 @@ Yeah, because EMFs also are harmful, and I don't know if you've read much about 
 I've heard that from a lot of people.
 
 [00:58:43] Wayne Green:  
-Right. Well, there's several. There's there's a couple of really good books out on that, and of course, as I say, I recommend. Oh, one of the best books that I read recently is called "Maximize Immunity" by Doctor Bruno Comby, and a French doctor, and he has changed my way of eating completely. So, but there are a whole bunch of these books, and I've got a, as I say, a list of 49 books that I recommend, and some of them are exciting. For instance, I have one book that explains how you can communicate with animals, and I don't mean just simple communication. I mean in depth.
+Right. Well, there's several. There's a couple of really good books out on that, and of course, as I say, I recommend. Oh, one of the best books that I read recently is called "Maximize Immunity" by Doctor Bruno Comby, and a French doctor, and he has changed my way of eating completely. So, but there are a whole bunch of these books, and I've got a, as I say, a list of 49 books that I recommend, and some of them are exciting. For instance, I have one book that explains how you can communicate with animals, and I don't mean just simple communication. I mean in depth.
 
 [00:59:25] Art Bell:  
 Really?
@@ -946,7 +946,7 @@ He found it took about 30 volts, 35 volts, which is just a few of these little, 
 Right?
 
 [01:04:40] Wayne Green:  
-And put a couple of contacts on the legs, and then he put a switch in there to switch the polarity back and forth so that it wouldn't polarize. And tried this on some people, and I wrote about this about a year ago, and have distributed pamphlets on how to build this little, very simple contraption. And I have had many, many reports of success of saving people's lives that had AIDS. It also seems to work on Epstein-Barr and herpes, and we don't know how much else. But as I say, it's very simple to do, and this fellow that came up with the idea has documented several hundred cures of people in the last stages of AIDS. I have not, and he has not heard of one case yet that has failed where people have used this. So I'm kind of encouraged about that, and think that this is certainly something that should be tested by medical science. And I realize that this is going to be catastrophic for the medical industry because they're looking for something that they can sell as to to cure this, looking for a a pharmaceutical that that they can sell and make millions and millions or billions of dollars, of course. And here is something that costs maybe 25¢ per person to cure it, and that is just something that is not of great interest to the medical industry. A ham friend of mine who is the head of a research hospital in Canada is quite interested in developing and experimenting with this. And I went up there and visited him and saw his hospital, and it's a fabulous place, looks like a Hyatt Regency. And they, I believe, will be going ahead and doing some research on this. But they're not as controlled by the AMA and the pharmaceutical industry as the the FDA, as the American system is.
+And put a couple of contacts on the legs, and then he put a switch in there to switch the polarity back and forth so that it wouldn't polarize. And tried this on some people, and I wrote about this about a year ago, and have distributed pamphlets on how to build this little, very simple contraption. And I have had many, many reports of success of saving people's lives that had AIDS. It also seems to work on Epstein-Barr and herpes, and we don't know how much else. But as I say, it's very simple to do, and this fellow that came up with the idea has documented several hundred cures of people in the last stages of AIDS. I have not, and he has not heard of one case yet that has failed where people have used this. So I'm kind of encouraged about that, and think that this is certainly something that should be tested by medical science. And I realize that this is going to be catastrophic for the medical industry because they're looking for something that they can sell as to to cure this, looking for a pharmaceutical that that they can sell and make millions and millions or billions of dollars, of course. And here is something that costs maybe 25¢ per person to cure it, and that is just something that is not of great interest to the medical industry. A ham friend of mine who is the head of a research hospital in Canada is quite interested in developing and experimenting with this. And I went up there and visited him and saw his hospital, and it's a fabulous place, looks like a Hyatt Regency. And they, I believe, will be going ahead and doing some research on this. But they're not as controlled by the AMA and the pharmaceutical industry as the the FDA, as the American system is.
 
 [01:06:48] Art Bell:  
 So then, what you're telling is, is this will be given a good test, and may or not, it is going to get a test.
@@ -1240,7 +1240,7 @@ Okay.
 And let's see.
 
 [01:22:50] Art Bell:  
-That's that's a good title. Books you're crazy if you don't read. Be a good title for a list.
+That's a good title. Books you're crazy if you don't read. Be a good title for a list.
 
 [01:22:59] Wayne Green:  
 Well, it takes me a little time because I've got 49 books here, and I just I just ran into a review of the 50th.

@@ -247,7 +247,7 @@ And I also wanted to ask you why did you bring up the 12th planet to Ed Dames th
 Nibiru. Yeah, Nibiru. Yeah.
 
 [00:33:09] Caller 3:  
-Yeah, it it's the the whole thing's been freaking me out for a couple weeks.
+Yeah, it it's the whole thing's been freaking me out for a couple weeks.
 
 [00:33:14] Art Bell:  
 Well, you know, people say, God, what trash, what baloney, what tabloid stuff. But you know what? abcnews.com has a big story about it. There is something apparently. There was a story about it in an Australian newspaper.
@@ -393,7 +393,7 @@ Well, you know, Cheetah has a long tail because that helps them steer.
 But the kind of tail that you would need as a human to actually be a stabilizing influence in in flight and a brake is a pretty pretty ugly thing to think about.
 
 [00:39:11] Caller 7 (Monteen):  
-Yeah, and different raptors have like the the accipiters have a real long tail because they're forest dwelling raptors and so they need to negotiate through the trees.
+Yeah, and different raptors have like the accipiters have a real long tail because they're forest dwelling raptors and so they need to negotiate through the trees.
 
 [00:39:20] Art Bell:  
 Well, all right. If if if you could get wings that would allow flight, would you be willing to go for a tail?
@@ -405,7 +405,7 @@ Hell yeah.
 Oh, okay.
 
 [00:39:29] Caller 7 (Monteen):  
-Yeah, and you can even imp the feathers and the the wing and tail feathers if they break off because the shafts are hollow. You just carve out a piece of bamboo and get a donor feather and you're good to go.
+Yeah, and you can even imp the feathers and the wing and tail feathers if they break off because the shafts are hollow. You just carve out a piece of bamboo and get a donor feather and you're good to go.
 
 [00:39:40] Art Bell:  
 Pretty neat.
@@ -837,7 +837,7 @@ Right. I mean that that's you know just a passive piece of hardware.
 Right. Let's talk about an active device.
 
 [01:15:56] Seth Shostak:  
-An active probe. It's not so easy. What you really want, as they say at NASA, you really want one of those tricorders that Captain Kirk had. You want one of those devices that somehow can sense that there's life nearby. And how would you do that? How would you find, for example, if you had one of these probes, say, on our moon? I suppose the aliens would put one on our moon. Let's turn it back around again. What would they look for on Earth? How would they know that? Well, hey, something interesting is happening on this planet. It's time to send information back to the mother world. There are a lot of things you could just sort of sit around and wait for television or something like that. That would be pretty easy to pick up from the moon, of course. But you could do better than that. You could have something that looked at our atmosphere and looked at the elements in our atmosphere. There's a lot of oxygen in our atmosphere. Everybody knows that. But what you might not realize is that two billion years ago there wasn't very much oxygen in our atmosphere. That's all the result of photosynthesis. So if you find a lot of oxygen, you know, might want to notify the the mother world that hey, you know, there's plant life down there.
+An active probe. It's not so easy. What you really want, as they say at NASA, you really want one of those tricorders that Captain Kirk had. You want one of those devices that somehow can sense that there's life nearby. And how would you do that? How would you find, for example, if you had one of these probes, say, on our moon? I suppose the aliens would put one on our moon. Let's turn it back around again. What would they look for on Earth? How would they know that? Well, hey, something interesting is happening on this planet. It's time to send information back to the mother world. There are a lot of things you could just sort of sit around and wait for television or something like that. That would be pretty easy to pick up from the moon, of course. But you could do better than that. You could have something that looked at our atmosphere and looked at the elements in our atmosphere. There's a lot of oxygen in our atmosphere. Everybody knows that. But what you might not realize is that two billion years ago there wasn't very much oxygen in our atmosphere. That's all the result of photosynthesis. So if you find a lot of oxygen, you know, might want to notify the mother world that hey, you know, there's plant life down there.
 
 [01:17:05] Art Bell:  
 That's right.
@@ -915,7 +915,7 @@ That wasn't that much money, really, was it?
 No, it was. It amounted to about three cents per taxpayer per year.
 
 [01:21:59] Seth Shostak:  
-So I can't say that that's a whole lot of money. It didn't impress my neighbor when he heard he was going to save three cents, and his his next door neighbor was going to be out of a job. Yes. But as it turned out, I wasn't because of the generosity of some people who have given and continue to give the institute money so that we can continue the research. But I think that the small number of people is a consequence of that funding. But really, my point is this: the number of people that are involved in SETI is really quite small. It's a very highly technical exercise, of course, and it's based on our best astronomical and, for that matter, physical knowledge. We do the best experiment we can based on what we know about the universe and what we know about how to build instrumentation. There are far more people, of course, involved in looking into claims that you know the aliens are afoot in the land or buzzing the countryside and so forth. And so it seems a little odd that they would say, "Well, we've got thousands of people that are doing that, but you two dozen people who are doing this other thing should really stop what you're doing and do what we're doing."
+So I can't say that that's a whole lot of money. It didn't impress my neighbor when he heard he was going to save three cents, and his next door neighbor was going to be out of a job. Yes. But as it turned out, I wasn't because of the generosity of some people who have given and continue to give the institute money so that we can continue the research. But I think that the small number of people is a consequence of that funding. But really, my point is this: the number of people that are involved in SETI is really quite small. It's a very highly technical exercise, of course, and it's based on our best astronomical and, for that matter, physical knowledge. We do the best experiment we can based on what we know about the universe and what we know about how to build instrumentation. There are far more people, of course, involved in looking into claims that you know the aliens are afoot in the land or buzzing the countryside and so forth. And so it seems a little odd that they would say, "Well, we've got thousands of people that are doing that, but you two dozen people who are doing this other thing should really stop what you're doing and do what we're doing."
 
 [01:23:03] Art Bell:  
 No, I'm not an advocate of that at all. I'm not at all. I think that what you're doing is very, very, very important and may yet yield results. Although SETI began in 1960. Now that's four decades of looking real hard, and still you have not heard anything that you call a sustainable Wow signal. How far through it are you, and is there now reason to be discouraged?
@@ -1047,7 +1047,7 @@ In other words, the pulsar, in its way, illuminated the fact that they were ther
 Yeah, because the pulsar is such a regular clock, it's easy to detect very slight irregularities in that clock. The clock was slowing. One of these pulsars had a clock that was kind of slowing up for a while, and then speeding up, and then slowing down, and then speeding up. And the explanation for that was that there were some planets encircling that pulsar. But in fact, we know that at least five or six percent of all stars have planets. So you know, there are at least tens of billions of planets just in our galaxy. I mean, we know all that. So what we don't know is how many of them might have life.
 
 [01:35:19] Art Bell:  
-Well, of course we didn't know it for sure until, as you pointed out, just a few years ago. But now, it seems to me the the calculations, the math, can change a little bit with the knowledge of the last, say, five years. Before that, we had to imagine planets. Now we know they're there.
+Well, of course we didn't know it for sure until, as you pointed out, just a few years ago. But now, it seems to me the calculations, the math, can change a little bit with the knowledge of the last, say, five years. Before that, we had to imagine planets. Now we know they're there.
 
 [01:35:36] Seth Shostak:  
 That's right. We do. We know that there are other worlds. It's just not, you know, a bunch of guys saying, "Oh, well, you know, planets are probably a dime a dozen." I mean, now we know what the price is.
@@ -1179,7 +1179,7 @@ Oh, I see, and then come back and see if...
 Huh.
 
 [01:42:12] Seth Shostak:  
-The the idea is really quite simple. I mean, if you have a telecommunications satellite or a local radar or something like that, that signal will be so strong that you'll pick it up no matter where you point your antenna.
+The idea is really quite simple. I mean, if you have a telecommunications satellite or a local radar or something like that, that signal will be so strong that you'll pick it up no matter where you point your antenna.
 
 [01:42:23] Art Bell:  
 Right.
@@ -1341,7 +1341,7 @@ Yeah. Well, needless to say, I think that it would distract me a little bit. I g
 Yes.
 
 [01:53:01] Seth Shostak:  
-It's because the computers are actually much better than you would be. These these signals are buried deep in the noise, right? The computers can average out the noise and find signals that you don't see with your eye and you wouldn't hear with your ears. And as it turned out, this signal was not it. But you know, in terms of what would happen if we found it right here, that's that's another misconception of the films.
+It's because the computers are actually much better than you would be. These signals are buried deep in the noise, right? The computers can average out the noise and find signals that you don't see with your eye and you wouldn't hear with your ears. And as it turned out, this signal was not it. But you know, in terms of what would happen if we found it right here, that's that's another misconception of the films.
 
 [01:53:24] Art Bell:  
 Would the show be ending?
@@ -1497,7 +1497,7 @@ Yep.
 Why would it not apply to what you're doing?
 
 [02:02:44] Seth Shostak:  
-Well, I think it's kind of the nature of evidence. I mean, if if something happens in you know on somebody's ranch in New Mexico and you somehow scoop up all the evidence and cart it away, right? Then maybe you could keep that secret. I mean, I don't think that aliens have been kept secret from Roswell, but that's my opinion, and I know other people don't agree. But I mean, I admit that it's possible that if you scoop up all that evidence and bury it somewhere, maybe nobody would ever know. But if you're talking about finding a signal in space, as we've already talked about tonight, the the way you would prove that it was truly ET is you'd call up some other observatory, and you'd have them listen. So now you know there's staff at two observatories that know about this signal, and that second observatory, by the way, might not even be in the United States. In fact, it probably wouldn't be. So you know.
+Well, I think it's kind of the nature of evidence. I mean, if if something happens in you know on somebody's ranch in New Mexico and you somehow scoop up all the evidence and cart it away, right? Then maybe you could keep that secret. I mean, I don't think that aliens have been kept secret from Roswell, but that's my opinion, and I know other people don't agree. But I mean, I admit that it's possible that if you scoop up all that evidence and bury it somewhere, maybe nobody would ever know. But if you're talking about finding a signal in space, as we've already talked about tonight, the way you would prove that it was truly ET is you'd call up some other observatory, and you'd have them listen. So now you know there's staff at two observatories that know about this signal, and that second observatory, by the way, might not even be in the United States. In fact, it probably wouldn't be. So you know.
 
 [02:03:33] Art Bell:  
 So they might talk.
@@ -1557,7 +1557,7 @@ Yeah, Well. Yes. But I mean, also, and it's not all that far away, really. I mea
 Well, I. You know, we should look it up. That, as I recall, I looked it up once, and I thought it was the wrong kind of star. But in any case, let's just short circuit all that, since I don't know the number off the top of my head. But I can assure you that essentially all the stars that are decent candidates-that is to say, that they're not so big that they're going to burn up and blow up-you know, in just a few million years, which wouldn't be very good for any inhabitants. Those are the ones we've been checking out. And so, the bottom line there is, if we find the aliens, they're not going to be so close by. They're going to be at least hundreds of light years away, and maybe a thousand. But even if it's only hundreds of light years, you know, how much money would you be willing to spend to set up a transmitting station that's going to take hundreds, maybe thousands of years to get a reply? That's pretty pretty tedious.
 
 [02:07:06] Art Bell:  
-Right. But I don't think Zeta Reticuli is really that far away, and I wonder if they've done any work in the southern hemisphere on on that.
+Right. But I don't think Zeta Reticuli is really that far away, and I wonder if they've done any work in the southern hemisphere on that.
 
 [02:07:16] Seth Shostak:  
 Well, we've done. We've been in the southern hemisphere. We observed down at the radio telescope in Parkes in 1995. That's in fact where we began Project Phoenix. We looked at 200 of the nearest stars in the southern hemisphere. So if it's one of those, we've checked it out. In fact, speaking of films, you may have seen the movie The Dish.
@@ -1647,7 +1647,7 @@ Right.
 They would know that there's life here. They wouldn't yet know there's intelligent life unless they were very, very close and they picked up some of our early radar or television. And
 
 [02:19:31] Art Bell:  
-So, so in other words, even with all the radio radiation we have, even the the radar and all the rest of it, there would not be enough, strong enough for them to conclude there was life based. In other words, if the whole situation were reversed, and SETI were looking back toward Earth from God knows how far, I don't know, say an equal distance to what you're generally looking at right now.
+So, so in other words, even with all the radio radiation we have, even the radar and all the rest of it, there would not be enough, strong enough for them to conclude there was life based. In other words, if the whole situation were reversed, and SETI were looking back toward Earth from God knows how far, I don't know, say an equal distance to what you're generally looking at right now.
 
 [02:19:57] Seth Shostak:  
 Right. No, they wouldn't know about it, but not so much that the signals are weak. Although they are pretty weak. Although our military radars are not so weak. The real problem is that if they're 100 light years away, the signals haven't gotten to them yet. That's the problem. We we we just kind of an expanding shell of information about humans that's reaching out into space, and of course it's moving out at the speed of light. But it's only been doing that for fifty, sixty, seventy years. You can work that out. That means about every every day or so, the information about our existence washes over yet another star system. So you know we're telling yet another couple of stars this week that we're here, but it's only a couple. It's going to be a while before we've told you know a few million stars that we're here.
@@ -1662,7 +1662,7 @@ Well, it's a possibility. I mean, got to admit it. It is a possibility. I think 
 It is. It certainly would be profound. Of course, it would.
 
 [02:21:35] Seth Shostak:  
-I mean, to know that you're the only kid on the block is simultaneously indeed depressing and important to know. I actually wouldn't draw that conclusion if we did this for, say, another fifty or a hundred years and didn't find something. The conclusion I would probably draw, if I were around to draw it, is not that we're alone, but that we're somehow barking up the wrong tree. That we are using the wrong kind of physics, the wrong kind of technology. You know that that could be. Physics changes. A hundred fifty years ago, you wouldn't be using radio to hunt for cosmic company because you didn't know anything about it. So, you know, maybe a hundred years from now, we'll have found something else. I mean, that's always possible. But I don't think I would give up on on their existence.
+I mean, to know that you're the only kid on the block is simultaneously indeed depressing and important to know. I actually wouldn't draw that conclusion if we did this for, say, another fifty or a hundred years and didn't find something. The conclusion I would probably draw, if I were around to draw it, is not that we're alone, but that we're somehow barking up the wrong tree. That we are using the wrong kind of physics, the wrong kind of technology. You know that that could be. Physics changes. A hundred fifty years ago, you wouldn't be using radio to hunt for cosmic company because you didn't know anything about it. So, you know, maybe a hundred years from now, we'll have found something else. I mean, that's always possible. But I don't think I would give up on their existence.
 
 [02:22:25] Art Bell:  
 Well, the Big Bang occurred conservatively. How how long ago?
@@ -1727,7 +1727,7 @@ Well, I got to tell you, Mister Shostak.
 Show stack. Show stack.
 
 [02:24:39] Caller 9 (Gordon):  
-Excuse me. Number one, on on the moon itself, there's a large contingency. of ET presence that are waiting for this event in two zero zero three, and they have been.
+Excuse me. Number one, on the moon itself, there's a large contingency. of ET presence that are waiting for this event in two zero zero three, and they have been.
 
 [02:24:52] Art Bell:  
 What what event?
@@ -1811,7 +1811,7 @@ Ken from Winnipeg, Manitoba.
 Yes, sir.
 
 [02:28:19] Caller 10 (Ken):  
-Yeah, I'm on CJOB. I was going to ask about the the basics of life, actually.
+Yeah, I'm on CJOB. I was going to ask about the basics of life, actually.
 
 [02:28:27] Art Bell:  
 The the what?
@@ -1823,7 +1823,7 @@ The basics of life.
 Oh, the basics of life. Yes.
 
 [02:28:32] Caller 10 (Ken):  
-We we base everything on on water and air, right?
+We we base everything on water and air, right?
 
 [02:28:38] Art Bell:  
 Ah, yes.
@@ -1964,7 +1964,7 @@ There was one in Great Britain at Chilbolton.
 Chilbolton Observatory. And it had like a little man.
 
 [02:40:22] Art Bell:  
-Oh, it was. It was. Hey, listen. It was the. It was allegedly the the signal that SETI once sent sent out, it was allegedly the answer to that, and there were very clear photographs at Chilbolton, Doctor.
+Oh, it was. It was. Hey, listen. It was the. It was allegedly the signal that SETI once sent sent out, it was allegedly the answer to that, and there were very clear photographs at Chilbolton, Doctor.
 
 [02:40:42] Seth Shostak:  
 Yeah, well, indeed, and in fact, we discussed this on your show, Art.
@@ -2023,13 +2023,13 @@ How do they go about decipher the signal? How do they break it down? Do they use
 Yeah, it's a very, it's a very good question. Once, once you discover the fact that you had an ET signal, doctor, I remember the movie Contact, and they there were sort of layered aspects to the signal, and they found subcarriers and all kinds of things that were carrying additional information. Is that likely?
 
 [02:43:10] Seth Shostak:  
-Well, I think if we get a signal, it probably will have a message on it. Now, mind you, might not be a message intended for us. It might be some sort of internal communication. It might be, you know, an attempt to send sell magazine subscriptions in their home planetary system. Who knows? Who knows what the message might be? But Lewis, the the problem is that it's very difficult to actually receive the message to get those bits, because if you think of a television signal, right? There's a lot of power in a television signal in a very narrow spectral component of that signal. In other words, at one spot on the dial, there's about a third of the power is in what's called the carrier. But the picture and sound, the part that you're really interested in, that's spread over five megahertz of band. And it it would take the bottom line here is that it would take an instrument ten thousand times as big as anything we have to actually see the message. So our job is to simply find that carrier, find that they're on the air, find that their transmitter is turned on. If we find that, then we can think about building this huge instrument would be required to go back and see the message, and at that point you could start worrying about decoding.
+Well, I think if we get a signal, it probably will have a message on it. Now, mind you, might not be a message intended for us. It might be some sort of internal communication. It might be, you know, an attempt to send sell magazine subscriptions in their home planetary system. Who knows? Who knows what the message might be? But Lewis, the problem is that it's very difficult to actually receive the message to get those bits, because if you think of a television signal, right? There's a lot of power in a television signal in a very narrow spectral component of that signal. In other words, at one spot on the dial, there's about a third of the power is in what's called the carrier. But the picture and sound, the part that you're really interested in, that's spread over five megahertz of band. And it it would take the bottom line here is that it would take an instrument ten thousand times as big as anything we have to actually see the message. So our job is to simply find that carrier, find that they're on the air, find that their transmitter is turned on. If we find that, then we can think about building this huge instrument would be required to go back and see the message, and at that point you could start worrying about decoding.
 
 [02:44:20] Art Bell:  
-Well, all right, but even when you consider the carrier, as I recall, the first contact in the movie Contact, it was pulsing prime numbers. Would that be a a reasonable a mathematical communication that could be done with the carrier itself?
+Well, all right, but even when you consider the carrier, as I recall, the first contact in the movie Contact, it was pulsing prime numbers. Would that be a reasonable a mathematical communication that could be done with the carrier itself?
 
 [02:44:39] Seth Shostak:  
-Well, you could do that. That's sort of like Morse code. You know, any ham knows that you can take a a carrier, you know, just essentially a a pure tone, and just turn it on and off with your hand there and make Morse code. And if they were doing that, you might pick up some of that. They'd have to have a really slow fist. They'd have to be sending the those characters really slowly for.
+Well, you could do that. That's sort of like Morse code. You know, any ham knows that you can take a carrier, you know, just essentially a pure tone, and just turn it on and off with your hand there and make Morse code. And if they were doing that, you might pick up some of that. They'd have to have a really slow fist. They'd have to be sending the those characters really slowly for.
 
 [02:44:59] Art Bell:  
 Yeah, but the likelihood that the equivalent of Morse would have invented something like that elsewhere is very slim. But but prime numbers are prime numbers, and
@@ -2080,7 +2080,7 @@ East of the Rockies, you're on the air with Dr. Shostak. Hello.
 Yes. Hello, Dr. Shostak. Hello. I was curious. You were a couple of things. One, I've been participating in the SETI@home situation. Is that related at all to your project, or is that a totally separate operation?
 
 [02:47:48] Seth Shostak:  
-Yeah. Well, in fact, it is. It is a separate project. Although we have supported the guys at the University of California, Berkeley, who are doing the SETI@home project, we have supported their data gathering. And as a matter of fact, the equipment that gathers the data that you process there on that screensaver at home is located, you know, like 15 feet away from me on the other side of the wall here. It's a big relay rack full of electronics, and it's collecting some data off this telescope. Most of the time, those data are then sent back to Berkeley and then distributed. Some fraction of it is distributed via the the web to people who are doing those data processing. And although the data aren't terribly sensitive because of the way they've been gathered, because millions of people are processing those data, it's very carefully looked at. I mean, that's you know that's a fine tooth comb extraordinaire. So it's a very interesting experiment. It's not our experiment. It's one of the other dozen guys.
+Yeah. Well, in fact, it is. It is a separate project. Although we have supported the guys at the University of California, Berkeley, who are doing the SETI@home project, we have supported their data gathering. And as a matter of fact, the equipment that gathers the data that you process there on that screensaver at home is located, you know, like 15 feet away from me on the other side of the wall here. It's a big relay rack full of electronics, and it's collecting some data off this telescope. Most of the time, those data are then sent back to Berkeley and then distributed. Some fraction of it is distributed via the web to people who are doing those data processing. And although the data aren't terribly sensitive because of the way they've been gathered, because millions of people are processing those data, it's very carefully looked at. I mean, that's you know that's a fine tooth comb extraordinaire. So it's a very interesting experiment. It's not our experiment. It's one of the other dozen guys.
 
 [02:48:44] Art Bell:  
 Even though the source is the same,
@@ -2101,7 +2101,7 @@ Yes, I think I am. This is the idea that the sun has a companion star, which the
 Yes, it is. I was wondering. You know, I'd been hearing on the show about the planet supposedly that's coming in on us, and I never heard mention of the Nemesis Theory. And I thought that was pretty well researched, demonstrating the Periodic infall of extraterrestrial material, causing various mass extinctions through geologic time, and so. And I thought it was kind of odd that nobody had mentioned it that I'd heard.
 
 [02:50:31] Seth Shostak:  
-I think that there are two points there worth keeping in mind. One is that the the whole idea that you need a nemesis star out there to make these recurring extinctions. I think that that's a little bit questionable because you look in the geological record and you say, well, you know, when did these extinctions occur? That's really hard because you're talking about digging up you know a few bones here and a few bones there, and it's sometimes hard to be very precise about exactly when the extinctions were. You know that the dinos were wiped out 65 million years ago, and you know that there was a Permian extinction. You know a couple, but to say that well, every 26 million years there's been an extinction. I don't think that the data for that are really all that good.
+I think that there are two points there worth keeping in mind. One is that the whole idea that you need a nemesis star out there to make these recurring extinctions. I think that that's a little bit questionable because you look in the geological record and you say, well, you know, when did these extinctions occur? That's really hard because you're talking about digging up you know a few bones here and a few bones there, and it's sometimes hard to be very precise about exactly when the extinctions were. You know that the dinos were wiped out 65 million years ago, and you know that there was a Permian extinction. You know a couple, but to say that well, every 26 million years there's been an extinction. I don't think that the data for that are really all that good.
 
 [02:51:09] Art Bell:  
 Not enough proof. All right.

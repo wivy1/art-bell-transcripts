@@ -233,7 +233,7 @@ I probably ought to send you a copy, shouldn't I?
 You You really ought to. Yes. You have viewed part of the film, is that right?
 
 [00:13:19] Kevin Randle:  
-I have seen about eight or nine minutes of the film. I've seen part of the autopsy. I have seen them arranging debris in a tent or something like that. So I've I've seen parts of the film, and I've of course seen all the photographs that have been circulating.
+I have seen about eight or nine minutes of the film. I've seen part of the autopsy. I have seen them arranging debris in a tent or something like that. So I've seen parts of the film, and I've of course seen all the photographs that have been circulating.
 
 [00:13:34] Art Bell:  
 Sure, I I'd I'd like your take on first the photographs. You've seen them. Do they pretty well coincide with what you saw in the movie, or did you see a different segment?
@@ -277,7 +277,7 @@ Now, I'm not a pathologist, so the autopsy, when they they showed the creature l
 That may be. Dr. Milroy, the pathologist who viewed the film, suggested when he saw the skull apart that he did see a brain, though blurry. It clearly did not seem to be, he said, a human brain.
 
 [00:16:18] Kevin Randle:  
-Well, the the interesting thing is I've talked to a number of doctors who've seen the stills and they've studied the stills and they said the instrumentation by the by the body is not the instrumentation you'd expect at a at an autopsy. There was a Bunsen burner in in one of the photographs, and there's some test tubes, and you would think these are not things that would be there at an autopsy. The instrumentation should be different. There was no scale hanging down. The, the table didn't look like a normal autopsy table. It was - there were no drains or anything like that on it. So there's still some questions that have to be answered about this film. There's some intriguing aspects of it, but as I say, we've we've got it. We've got to look at it with a skeptical eye.
+Well, the the interesting thing is I've talked to a number of doctors who've seen the stills and they've studied the stills and they said the instrumentation by the by the body is not the instrumentation you'd expect at a at an autopsy. There was a Bunsen burner in in one of the photographs, and there's some test tubes, and you would think these are not things that would be there at an autopsy. The instrumentation should be different. There was no scale hanging down. The, the table didn't look like a normal autopsy table. It was - there were no drains or anything like that on it. So there's still some questions that have to be answered about this film. There's some intriguing aspects of it, but as I say, we've got it. We've got to look at it with a skeptical eye.
 
 [00:16:56] Art Bell:  
 All right, well, let's do that. I'm going to be speaking apparently with Mr. Santilli. Other than who photographed it, what else would you most like to ask Ray if you could ask him?
@@ -289,7 +289,7 @@ What I would like to do, I think what's critical is we get a number of experts i
 But I mean, any other questions for Ray Santilli?
 
 [00:17:20] Kevin Randle:  
-I think we we need to establish the precise date, the precise location of the crash, as identified from the materials. Is is President Truman in the film? Those rumors have circulated around that Truman is in the film. He's on he's in part of the autopsy. He's he's on the debris field. Is he in fact in the film?
+I think we we need to establish the precise date, the precise location of the crash, as identified from the materials. Is is President Truman in the film? Those rumors have circulated around that Truman is in the film. He's on he's in part of the autopsy. He's on the debris field. Is he in fact in the film?
 
 [00:17:43] Art Bell:  
 All right, we'll ask.
@@ -359,13 +359,13 @@ But so you've done you you began with sort of hard, tough stuff, encyclopedia ty
 [00:23:05] James R. Lewis:  
 Right, right, yeah, and and I took my background in religious studies, and a lot of the what's central to a lot of religions is afterlife beliefs, so I brought that together with a lot of the contemporary interest in in the afterlife, with the kind of near-death experiences that Raymond investigates, and just tried to bring together together everything.
 
-It's - I think what's happened is that a lot of the population now, the baby boom generation, has reached a point in their lives where they're they're like over the hill. They're looking down the slope.
+It's - I think what's happened is that a lot of the population now, the baby boom generation, has reached a point in their lives where they're like over the hill. They're looking down the slope.
 
 [00:23:45] Art Bell:  
 That's right. That's right.
 
 [00:23:48] James R. Lewis:  
-And and as a consequence, there's there's a renewed interest in the afterlife. And if you go into any large bookstore now, you'll find quite a number of new, brand new books on on the afterlife.
+And and as a consequence, there's a renewed interest in the afterlife. And if you go into any large bookstore now, you'll find quite a number of new, brand new books on on the afterlife.
 
 [00:24:02] Art Bell:  
 Okay, well we'll come back to the details. But as a man who has collated all you know this great body of evidence and sounds very articulate and intelligent, I'm asking you honestly, are you convinced there is one?
@@ -581,7 +581,7 @@ Right, but I don't think that our ordinary-
 People who crash in high places with lots of snow and mountains have ended up. normal people with cannibalism.
 
 [00:37:34] James R. Lewis:  
-Well, cannibalism is one thing, because you're you're eating the body of someone who's passed on.
+Well, cannibalism is one thing, because you're eating the body of someone who's passed on.
 
 [00:37:40] Art Bell:  
 You're right, of course.
@@ -615,7 +615,7 @@ What do other cultures do, and is it successful?
 [00:40:50] James R. Lewis:  
 Well, structurally, not in terms of what's said, but in terms of structure, it's not totally dissimilar from Western exorcism.
 
-In in China, you bring in your local Taoist priest traditionally, who would address the spirit, would talk to it, and would demand that spirit leaves the person. Maybe, maybe at first they would try to persuade them, and then if they refuse, they would demand, and then there's like a fight between the will of the spirit and the will of the Taoist priest, and some of the familiar phenomena, even like objects around the you know falling off shelves or moving around the room, and the person will even get very very heavy, and the bed will sink down, which is recorded in Western exorcisms, and there's there's all this very dramatic kind of phenomena that are that are associated with this battle of wills,
+In in China, you bring in your local Taoist priest traditionally, who would address the spirit, would talk to it, and would demand that spirit leaves the person. Maybe, maybe at first they would try to persuade them, and then if they refuse, they would demand, and then there's like a fight between the will of the spirit and the will of the Taoist priest, and some of the familiar phenomena, even like objects around the you know falling off shelves or moving around the room, and the person will even get very very heavy, and the bed will sink down, which is recorded in Western exorcisms, and there's all this very dramatic kind of phenomena that are that are associated with this battle of wills,
 
 [00:41:57] Art Bell:  
 Doctor. How do we even get evidence of what goes on in an exorcism, for example, does the church not hold these records very carefully and closely? How do we ever get insight?
@@ -800,7 +800,7 @@ Yes.
 Well, I don't. A lot of the the little accoutrements of magic vary across from one culture to another. I mean, I don't think that those things are what's effective. Like some people believe that if you take a certain kind of a substance from the earth and a certain, say, a certain verbal formula, that that's effective. I think that to the extent that there is a that there is magic, I think it in terms of the will of the individual magician.
 
 [00:58:22] Art Bell:  
-Okay, okay, we're we're at a break point. We've got a break here, and that's where we'll pick up because that provokes a wonderful question. We'll be back. This is Dreamland.
+Okay, okay, we're at a break point. We've got a break here, and that's where we'll pick up because that provokes a wonderful question. We'll be back. This is Dreamland.
 
 [00:58:35] Unknown Speaker 4 (recording):  
 Talk 102.
@@ -1128,7 +1128,7 @@ Where would one look up look up the particulars on that? Is there like a book?
 Well, I'll tell you what. I thought I'm one of the afternoon tabloid shows. Oh, copy or one of those deals. But St. Louis University has a a well-respected Catholic theology seminary there, so I might just go to the, the theology department and ask around about it.
 
 [01:23:16] Art Bell:  
-Boy, that's a good start. That's that's something. Thank you very much, St. Louis, Missouri.
+Boy, that's a good start. That's something. Thank you very much, St. Louis, Missouri.
 
 Art Bell and guest. This is a fax. Dave from Redwood City says, Robert Monroe was definitely on the right track. I've had some of the same experiences. The power of will is awesome, but only if your will is allowed. Rudolf Steiner best explains it. The theory of dimensions, belief systems, and vibrational frequencies is the key to the whole process.
 
@@ -1224,7 +1224,7 @@ Something real.
 Something real. I mean, that's again talking about my personal belief system tonight. But-
 
 [01:28:29] Art Bell:  
-Well, that's fine because you're you're a guy who's studied all this more than we have.
+Well, that's fine because you're a guy who's studied all this more than we have.
 
 [01:28:33] James R. Lewis:  
 And, and I think that, you know, the- what you were saying is that when you see something that doesn't meet your expectations, it reinforces the sense that it that it may actually be a real experience.
@@ -1281,7 +1281,7 @@ That- it's, it's, it's not what I would call universal, but it's something that 
 That seems to be so outside what somebody would normally imagine that it's a good example, I think, of adding to the credibility of this whole field of study. It just is not something you would expect to emanate from somebody's imagination. They would relate to things of this world, not of another.
 
 [01:31:19] James R. Lewis:  
-And it's interesting that you find even a few cases of that back in the 19th century where they, you know, people will start talking about lifetime they had on a different planet. There's there's even a few few recorded 19th-century cases of that in the Spiritism, which is a French variant on spiritualism. And unlike American spiritualists who denied reincarnation, the spiritists believed in reincarnation. And some some of the spiritists claimed that that they could remember lives on on other planets.
+And it's interesting that you find even a few cases of that back in the 19th century where they, you know, people will start talking about lifetime they had on a different planet. There's even a few few recorded 19th-century cases of that in the Spiritism, which is a French variant on spiritualism. And unlike American spiritualists who denied reincarnation, the spiritists believed in reincarnation. And some some of the spiritists claimed that that they could remember lives on on other planets.
 
 [01:31:58] Art Bell:  
 Is that something embraced by the Native American belief system?
@@ -1302,7 +1302,7 @@ Well, I'm still here.
 Probably not the easiest two and a half hours you've ever done.
 
 [01:35:36] James R. Lewis:  
-Oh, no, you're a- you're- you're a very good interviewer. I've, I've, I've been on radio programs where I'm discussing the cult issue because I don't believe that cults brainwash people, and I get in arguments, and those kind of shows are much more draining.
+Oh, no, you're a- you're- you're a very good interviewer. I've been on radio programs where I'm discussing the cult issue because I don't believe that cults brainwash people, and I get in arguments, and those kind of shows are much more draining.
 
 [01:35:52] Art Bell:  
 Uh-huh. All right, west of the Rockies, you're on the air with Dr. Lewis.
@@ -1341,7 +1341,7 @@ Oh, well, I don't put it in terms of good and bad.
 No?
 
 [01:36:20] Caller 9 (Joanne):  
-No. Well, I'd, I'd say it's, it's good.
+No. Well, I'd say it's good.
 
 [01:36:25] Art Bell:  
 Of course you would.
@@ -1416,7 +1416,7 @@ All right, ma'am.
 I'm muted. Three different types of spirits.
 
 [01:39:12] Art Bell:  
-All right. I'll, I'll leave it at that. I don't- I don't deal with people leave their radios on. East of the Rockies, you're on the air with Dr. Lewis. Hello.
+All right. I'll leave it at that. I don't- I don't deal with people leave their radios on. East of the Rockies, you're on the air with Dr. Lewis. Hello.
 
 [01:39:22] Caller 11 (Bob):  
 This is Bob from Wheeling, West Virginia.
@@ -1474,7 +1474,7 @@ I'm, I'm not understanding you, sir. I'm sorry.
 People who that like woman who called in before and talked about
 
 [01:40:47] Art Bell:  
-Okay, well, I'm, I'm sorry. I have to move on. On the first-time caller line, you're on the air with Doctor Lewis.
+Okay, well, I'm sorry. I have to move on. On the first-time caller line, you're on the air with Doctor Lewis.
 
 [01:40:55] Caller 13:  
 Hi, are Doctor Lewis?

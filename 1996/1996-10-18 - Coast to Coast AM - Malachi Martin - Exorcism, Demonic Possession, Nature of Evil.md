@@ -706,7 +706,7 @@ Well, no, but they have died of heart attack. They've died of some form of inter
 Well, out a window or a heart attack, it's dead.
 
 [01:38:02] Malachi Martin:  
-Oh, it's dead. But the point is that the experience is everybody in the room suddenly knows. You don't even look at each other. You know, especially if you've done exorcism before with the same team. You know, this is it. We're now in that presence. And the point is this: here's the point I want to drive home. It's a confrontation, not a series of prayers of pious wishes and of deliverance and healing invocations. No, no, no. This is a confrontation between the exorcist's will and the possessing demon or the harassing demon. And thereby, then there comes the conversation, because the exorcist has to find out the name, what the demon calls himself. We want to speak about himself. It's not himself or herself, as we all know. But anyway, what their name is, and the name is usually a reflection of their function, of what their their function is as an evil spirit, and you have to get them to admit that. There are certain rules. You never answer a question put to you by the possessed person. You're always fling a question back at them.
+Oh, it's dead. But the point is that the experience is everybody in the room suddenly knows. You don't even look at each other. You know, especially if you've done exorcism before with the same team. You know, this is it. We're now in that presence. And the point is this: here's the point I want to drive home. It's a confrontation, not a series of prayers of pious wishes and of deliverance and healing invocations. No, no, no. This is a confrontation between the exorcist's will and the possessing demon or the harassing demon. And thereby, then there comes the conversation, because the exorcist has to find out the name, what the demon calls himself. We want to speak about himself. It's not himself or herself, as we all know. But anyway, what their name is, and the name is usually a reflection of their function, of what their function is as an evil spirit, and you have to get them to admit that. There are certain rules. You never answer a question put to you by the possessed person. You're always fling a question back at them.
 
 [01:39:12] Art Bell:  
 How do you know when you are speaking with that demon?
@@ -808,7 +808,7 @@ I mean, for instance, the husband or the wife or the boy, the friend or the son 
 Sue the priest.
 
 [01:47:47] Malachi Martin:  
-Yeah, yeah, yeah, for having put their their relative through an experience that caused them to have a heart attack, caused them to have a coronary, whatever. has happened.
+Yeah, yeah, yeah, for having put their relative through an experience that caused them to have a heart attack, caused them to have a coronary, whatever. has happened.
 
 [01:48:01] Art Bell:  
 What would happen, Doctor, to the soul of the person who would die under such circumstances?
@@ -943,7 +943,7 @@ Don't don't bother. I I don't choose to be here.
 I know. I know. Well, that that's what happens with most of us. Our place of living is imposed on us. But in any case, you have to apply to the local bishop for an exorcist.
 
 [02:09:43] Caller 1 (Eva):  
-Now you say that a person who is truly possessed is aware of it and and has made a deal.
+Now you say that a person who is truly possessed is aware of it and has made a deal.
 
 [02:09:52] Malachi Martin:  
 Well, put it like this: Yes, with conditions and restrictions. That's true of anybody who's possessed, partially possessed.
@@ -1186,7 +1186,7 @@ Then there are spiritual seances of the same kind, channeling, waiting for the s
 Doctor, we talked about earlier the quickening. You talked about an increase in possession or exorcisms of 800%. 800%. In how many? In what? In what span of time have we seen this increase?
 
 [02:22:05] Malachi Martin:  
-Since about 1969 to 1989, in that time, it's a funny thing. A lot of things have happened in that time in the world and in the Church of Rome, my church, about which I've just written that book, Windswept House. and it's all a lot of it is negative. There's a lot of negativity, and and there's been a lot of bloodshed in that time, by the way, and there's been a lot of environmental damage, and surely Lucifer, who wants the death of the human race, will use any means, especially radiation, to destroy human hopes and human life.
+Since about 1969 to 1989, in that time, it's a funny thing. A lot of things have happened in that time in the world and in the Church of Rome, my church, about which I've just written that book, Windswept House. and it's all a lot of it is negative. There's a lot of negativity, and there's been a lot of bloodshed in that time, by the way, and there's been a lot of environmental damage, and surely Lucifer, who wants the death of the human race, will use any means, especially radiation, to destroy human hopes and human life.
 
 [02:22:52] Art Bell:  
 Ah, when when we come back after the bottom of this hour, I would like to ask you whether we are approaching the final days. I want to ask you about the rapture.
@@ -1327,7 +1327,7 @@ It is. That these main leaders or apostles or leaders in the world are ailing. I
 Well, he's right about that. Mother Teresa, of course, is ailing. The Pope.
 
 [02:37:59] Malachi Martin:  
-Yeah, the Pope is ailing very much, very much. In fact, within 12 months we may have a new Pope, for all we know. And Boris Yeltsin is ailing, but he's not the only one. There's there's something happening, and you know, in human history, if you look at it really cohesively, you'll find that no era ends with a plunk like that, and the next one starts. They always dovetail, and our past era is now dovetailing with a new era, which is a bit frightening, quite frankly.
+Yeah, the Pope is ailing very much, very much. In fact, within 12 months we may have a new Pope, for all we know. And Boris Yeltsin is ailing, but he's not the only one. There's something happening, and you know, in human history, if you look at it really cohesively, you'll find that no era ends with a plunk like that, and the next one starts. They always dovetail, and our past era is now dovetailing with a new era, which is a bit frightening, quite frankly.
 
 [02:38:30] Art Bell:  
 Many things are beginning to happen: volcanoes erupting, the ozone thinning, that's right. Animals beginning to mutate. It seems like all of this is increasing in in its occurrence. That's right. Increasing. It is,
@@ -1378,7 +1378,7 @@ I didn't mean to be weak at all. It's Jesus Christ.
 Okay,
 
 [02:40:02] Caller 4:  
-That's that's good. The second question is, I am denominationally speaking more of the Protestant tradition, and I would ask you, can a non-Catholic, without the Pope's authorisation, do exorcism?
+That's good. The second question is, I am denominationally speaking more of the Protestant tradition, and I would ask you, can a non-Catholic, without the Pope's authorisation, do exorcism?
 
 [02:40:15] Malachi Martin:  
 I've never come across one yet.
@@ -1435,7 +1435,7 @@ You... Sounds like you...
 You can't you can't expel these demons except in His name.
 
 [02:41:49] Caller 4:  
-That's that's affirming to hear you say that. I would like to just read two scriptures, Art, that are... One of them is one of my favorite verses in this area. Another one that just...
+That's affirming to hear you say that. I would like to just read two scriptures, Art, that are... One of them is one of my favorite verses in this area. Another one that just...
 
 [02:41:59] Art Bell:  
 I would prefer you don't do that. I thank you for the call, sir. But it is possible, then, doctor, that somebody, a lay person, could successfully do an exorcism?
@@ -1600,7 +1600,7 @@ Yes, they can.
 You have many books. You've been a very prolific writer.
 
 [03:08:51] Malachi Martin:  
-Sixteen, and I have one at the present moment called "Windswept House," which is about the present condition of the of the Church of Rome and of the present pope, and what's going to happen shortly to both, because people may not realize it, because of the flourishing condition of the church. Apparently, we are in deep crisis in the Roman Catholic Church. And I'm-I'm a priest. I say mass every morning. I baptize babies. I hear confession, etc. So I'm-I'm a traditional priest. But I know we're in deep doo doo, in deep trouble. And this book is about-that's my latest book. But it's only-it's the 16th book I've written.
+Sixteen, and I have one at the present moment called "Windswept House," which is about the present condition of the of the Church of Rome and of the present pope, and what's going to happen shortly to both, because people may not realize it, because of the flourishing condition of the church. Apparently, we are in deep crisis in the Roman Catholic Church. And I'm a priest. I say mass every morning. I baptize babies. I hear confession, etc. So I'm a traditional priest. But I know we're in deep doo doo, in deep trouble. And this book is about-that's my latest book. But it's only-it's the 16th book I've written.
 
 [03:09:31] Art Bell:  
 It's called Windswept House.
@@ -1735,7 +1735,7 @@ Art, I got a question for you, and I also one for Doctor Martin. If I remember c
 That's right.
 
 [03:13:01] Caller 6 (Bill):  
-Okay, that's that's all I wanted to know about that. But...
+Okay, that's all I wanted to know about that. But...
 
 [03:13:03] Art Bell:  
 That's all I'm willing to say.
@@ -2008,7 +2008,7 @@ Yes, I've read about this.
 Oh,
 
 [03:34:00] Malachi Martin:  
-I'm not all current with it. I don't know how far they've got. I don't know really what's what's been done, but I know there's something being done of that nature.
+I'm not all current with it. I don't know how far they've got. I don't know really what's been done, but I know there's something being done of that nature.
 
 [03:34:09] Art Bell:  
 Would you be surprised if there is something very ancient found there?
@@ -2290,7 +2290,7 @@ The Nazis, the Nazis in the death camps, seeking to develop the perfect mind con
 The middle plateau.
 
 [03:49:00] Malachi Martin:  
-I mentioned that once. That middle plateau is the plateau on which evil spirits work, and they use every paranormal, a paranormal power that they can, that's latent in human beings and can be evinced, can be used, and is very dangerous and volatile. It's the natural glycerin of the soul; it can blow it up. It's a very dangerous thing because you let loose. You let loose something amongst human beings as a group that's that's destructive in in the extreme and oh completely immoral. There's no ethic. There's no moral. There's no rule at all.
+I mentioned that once. That middle plateau is the plateau on which evil spirits work, and they use every paranormal, a paranormal power that they can, that's latent in human beings and can be evinced, can be used, and is very dangerous and volatile. It's the natural glycerin of the soul; it can blow it up. It's a very dangerous thing because you let loose. You let loose something amongst human beings as a group that's destructive in in the extreme and oh completely immoral. There's no ethic. There's no moral. There's no rule at all.
 
 [03:49:42] Art Bell:  
 No, I believe that as well. I believe that as well. But it is real, isn't it?

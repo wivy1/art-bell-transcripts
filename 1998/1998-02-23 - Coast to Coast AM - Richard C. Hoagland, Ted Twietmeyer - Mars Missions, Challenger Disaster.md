@@ -2129,7 +2129,7 @@ Madam, except this memo was issued before the budget itself was actually publish
 Okay, Richard, we are out of time. So it's sort of last word time here. If you have anything you want to tell the audience here at the end.
 
 [02:48:10] Richard C. Hoagland:  
-Well, the main thing is, if you want to know the truth, please read what we have written and watch what we have said on on videotape. And there's an 800 number that will allow you to do that. Simply call 1-888-338-8581, and the truth is out there, and we're after it.
+Well, the main thing is, if you want to know the truth, please read what we have written and watch what we have said on videotape. And there's an 800 number that will allow you to do that. Simply call 1-888-338-8581, and the truth is out there, and we're after it.
 
 [02:48:32] Art Bell:  
 All right. And other than that, of course, if everybody would please do as requested, who has access to a fax machine? That's almost everybody nowadays. In fact, Dan Goldin, Ted Koppel, and John Holliman those fax numbers are on the Enterprise Mission website. Just in case you didn't catch them, you can always go to a library and get on a computer and go to my website and jump over. All right,

@@ -902,7 +902,7 @@ Professor. What would it take to get together a group of scientists, appropriate
 My experience in the response that I've gotten from those scientists who have seen my report indicates that reputable and solid scientists could be brought together in a conference to do just what you're talking about, if such a conference were funded, and I don't think it would take a huge amount of money to fund a conference like that. It would be in the order of tens of thousands of dollars, but it wouldn't be millions. It would be within the range of any philanthropist who would be willing to put forward those kind of funds.
 
 [01:34:48] Art Bell:  
-Well, other than doing this program, that is my connection with the Bigelow Foundation, but that is certainly the kind of work and the kind of thing that they're they're funding. And I wonder if you've discussed it with the foundation, or whether they've come to you, or perhaps that's something that should be done.
+Well, other than doing this program, that is my connection with the Bigelow Foundation, but that is certainly the kind of work and the kind of thing that they're funding. And I wonder if you've discussed it with the foundation, or whether they've come to you, or perhaps that's something that should be done.
 
 [01:35:07] Stanley McDaniel:  
 Well, perhaps that's something that should be done. Let me just put it that way, and I'd be happy myself to talk to anyone, or they could talk to the researchers on that topic. But I really do think. Let me say, Art, that you pinpointed just what I thought of.

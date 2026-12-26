@@ -556,7 +556,7 @@ Yeah.
 Is the answer.
 
 [00:28:43] Joyce Murphy:  
-Well, I'm, you know, there's there's all things like that. I've raised kids,
+Well, I'm, you know, there's all things like that. I've raised kids,
 
 [00:28:46] Art Bell:  
 Yeah,
@@ -2523,7 +2523,7 @@ And yeah, but the implication of what he said is that because somebody doesn't l
 No, you just don't like your children passing out for no unknown reason, especially with rashes and bruises and no answers.
 
 [02:14:15] Art Bell:  
-Well, nobody would like that. I appreciate the call, sir. But see, there's there's two ways that people tend to look at this. One is the government did it. The other is somebody out of their minds did it as some sort of protest. Either way, both of them would be out of their minds, as far as I'm concerned. Absolutely out of their minds. How do our children get into the middle of this? Is that what it was in Oklahoma City when they bombed the Murrah building? How do you redress government wrongs by killing children? Twisted minds out there, west of the Rockies, you're on the air. Hi.
+Well, nobody would like that. I appreciate the call, sir. But see, there's two ways that people tend to look at this. One is the government did it. The other is somebody out of their minds did it as some sort of protest. Either way, both of them would be out of their minds, as far as I'm concerned. Absolutely out of their minds. How do our children get into the middle of this? Is that what it was in Oklahoma City when they bombed the Murrah building? How do you redress government wrongs by killing children? Twisted minds out there, west of the Rockies, you're on the air. Hi.
 
 [02:15:02] Caller 29 (Fred):  
 Good morning.

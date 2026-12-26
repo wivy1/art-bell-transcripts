@@ -1619,7 +1619,7 @@ I think George heard me in Florida when I when I discovered what I was looking a
 Well, when do you do you have any sense of the source in China? You probably wouldn't. I mean, is it another guy like you?
 
 [01:38:09] Clif High:  
-No, no, we know we know precisely where it's going. We know where because of the Chinese. By the way, the way they approached it was to have their their spiders use other than SMT, other than usual email connections. See, mine used to email me the data back. theirs doesn't use email; it sends it back through a regular IP channel, and so had certain clues as to where it was going. And so we actually found the place in central China where it was headed to, which turned out to be a military city.
+No, no, we know we know precisely where it's going. We know where because of the Chinese. By the way, the way they approached it was to have their spiders use other than SMT, other than usual email connections. See, mine used to email me the data back. theirs doesn't use email; it sends it back through a regular IP channel, and so had certain clues as to where it was going. And so we actually found the place in central China where it was headed to, which turned out to be a military city.
 
 [01:38:40] Art Bell:  
 Really?
@@ -1877,7 +1877,7 @@ Right.
 And it's and it's not from you know when you step back and look at it from the long wave economic perspective, it's not at all dissimilar to the period that happened in the late 1920s. If you recall, radio was the new technology of the 1920s, and
 
 [01:57:29] George Ure:  
-When the country ran into a huge economic mess in the 1930s in the depression, one of the things the government did was slapped regulations on use of radio, and and that was all embodied in the Communications Act of 1933.
+When the country ran into a huge economic mess in the 1930s in the depression, one of the things the government did was slapped regulations on use of radio, and that was all embodied in the Communications Act of 1933.
 
 [01:57:47] Clif High:  
 Which resulted in several thousand radio companies being condensed into relatively few.

@@ -164,7 +164,7 @@ It's very, isn't it? Yeah,
 You were aware of that, Doug Ruby. Doug Ruby years ago I interviewed and he was doing something similar. Only he rotated, if I recall correctly, the crop circles. He actually did it on a phonograph and found they were 3D. And it made some progress in that area, and I'm sure you've heard of Doug Ruby.
 
 [00:20:03] Charles Maxwell:  
-Yes, I have indeed. Yes, and in fact, we reached out to Mr. Ruby because it was so similar his method of articulating these these shapes. Well, as you say, what he was doing, he was spinning them very fast, and they were kind of-you were getting the illusion of solid shapes there.
+Yes, I have indeed. Yes, and in fact, we reached out to Mr. Ruby because it was so similar his method of articulating these shapes. Well, as you say, what he was doing, he was spinning them very fast, and they were kind of-you were getting the illusion of solid shapes there.
 
 [00:20:20] Art Bell:  
 That's right.
@@ -635,7 +635,7 @@ Yeah, I always, yeah, I always found that very fascinating because I think music
 Well, music is sort of math, right?
 
 [01:08:32] Charles Maxwell:  
-Yeah, it's about periods, and so it's yes, you can have, and and in fact, there there is. I've mentioned this man before. John Martineau wrote a book called "The Little Book of Coincidences," Tom, that you might find very interesting about the things like the fact that Venus is described in the sky as an almost complete pentagon every eight years, and you get these really lovely, stunningly beautiful geometries when you describe the relationship of the orbits of Mars to Earth and Mercury to Mars. And he's done all these in this book by Wooden Press, a little book of coincidences, so you can see those those periods and those orbitals, and they're amazing. They're so you know, again, it looks like just really impressive, cohesive geometry.
+Yeah, it's about periods, and so it's yes, you can have, and and in fact, there there is. I've mentioned this man before. John Martineau wrote a book called "The Little Book of Coincidences," Tom, that you might find very interesting about the things like the fact that Venus is described in the sky as an almost complete pentagon every eight years, and you get these really lovely, stunningly beautiful geometries when you describe the relationship of the orbits of Mars to Earth and Mercury to Mars. And he's done all these in this book by Wooden Press, a little book of coincidences, so you can see those periods and those orbitals, and they're amazing. They're so you know, again, it looks like just really impressive, cohesive geometry.
 
 [01:09:22] Caller 1 (Tom):  
 Well, thank you, Charles, and thank you, Art. I hope your daughter's feeling a lot better.
@@ -671,7 +671,7 @@ Oh, goodness me! I think that as long as you know we get across the point that w
 I know.
 
 [01:15:06] Charles Maxwell:  
-You know what I mean. We're trying to work with observational data, and and our model is the electrical universe. So we contend that there's actually a lot of electricity out there and a lot of plasma. And this is David Talbott's wonderful work that kind of turned me onto this. But this idea that curvature, spacetime, the Einsteinian relativistic model-it's got all kinds of problems. And when you really look at who's making the advances, who makes the major inventions, Marconi's, the Tesla's, the Edison's-these are electrical engineers working in the real world with electricity.
+You know what I mean. We're trying to work with observational data, and our model is the electrical universe. So we contend that there's actually a lot of electricity out there and a lot of plasma. And this is David Talbott's wonderful work that kind of turned me onto this. But this idea that curvature, spacetime, the Einsteinian relativistic model-it's got all kinds of problems. And when you really look at who's making the advances, who makes the major inventions, Marconi's, the Tesla's, the Edison's-these are electrical engineers working in the real world with electricity.
 
 [01:15:41] Art Bell:  
 Oh yes,
@@ -1081,7 +1081,7 @@ It's not that hard. That's a lot of money.
 I know it is a lot of money, but it's not that hard. If you start building something like he was talking about, trust me, you can in a blink of an eye you can go through one hundred and fifty grand.
 
 [01:34:47] Caller 8:  
-I mean, just I'll just speak on on behalf of the majority, and the whole thing is that it just seems like it's a circle, and the only crop circle that's been created is the one that he's created, and he's probably running around in it because I mean, it just come on, Art. I mean, there's you know real stuff out there, but this guy's blowing smoke. I just I can't. Maybe
+I mean, just I'll just speak on behalf of the majority, and the whole thing is that it just seems like it's a circle, and the only crop circle that's been created is the one that he's created, and he's probably running around in it because I mean, it just come on, Art. I mean, there's you know real stuff out there, but this guy's blowing smoke. I just I can't. Maybe
 
 [01:35:12] Art Bell:  
 I mean he blew a hundred and fifty grand of his own smoke.
@@ -1123,7 +1123,7 @@ Well, my argument was near-death experiences.
 It's a good one.
 
 [01:36:25] Caller 9 (Chelsea):  
-So you have Dr. Raymond Moody wrote "Life After Life," and he did extensive studies interviewing dozens-I don't know how many people-but quite a number of people that died and came back, and they all had very similar stories about seeing a being of light, of loving white light, and some of them called it Jesus. Some of it, some of them called it God. Some of them didn't say it was God, but there was definitely a presence there, and the thing that was really, really convinced me was that after they had very vivid experiences, even though their their brains were shut off and their hearts weren't beating, they described it as more real than this existence.
+So you have Dr. Raymond Moody wrote "Life After Life," and he did extensive studies interviewing dozens-I don't know how many people-but quite a number of people that died and came back, and they all had very similar stories about seeing a being of light, of loving white light, and some of them called it Jesus. Some of it, some of them called it God. Some of them didn't say it was God, but there was definitely a presence there, and the thing that was really, really convinced me was that after they had very vivid experiences, even though their brains were shut off and their hearts weren't beating, they described it as more real than this existence.
 
 [01:37:25] Art Bell:  
 Chelsea, did you watch a recent program called Proof?
@@ -1234,7 +1234,7 @@ That's really weird.
 I I don't. I'm sorry, Steve. I don't have. Yeah, I don't have a theory for you. The ones they catch on camera are pretty much baloney, in my opinion. But seeing one with your bare eyes beats me.
 
 [01:43:01] Caller 11 (Steve):  
-And the strangest thing of it is, it was like twenty years before. This happened like four years ago, I think. But a fellow that I became friends with, where I worked, about twenty years prior to this, was telling me that he was going home one day, and this was like in the middle of the afternoon. And he was describing what I saw-an orb-and I didn't know whether he was making it up or what, because I didn't know him that well at the time. And until I saw one, and I'm going through my mind when I saw it, I'm going through, I'm thinking different things on on what it could be, and then all of a sudden it dawned on me: this is what it is. And the light that it gave out was unlike any kind of light I've ever observed, it didn't like when it was passing behind trees. It didn't light up any. The trees should have been lit up. The leaves, the surface of the garage roof should have had some kind of light.
+And the strangest thing of it is, it was like twenty years before. This happened like four years ago, I think. But a fellow that I became friends with, where I worked, about twenty years prior to this, was telling me that he was going home one day, and this was like in the middle of the afternoon. And he was describing what I saw-an orb-and I didn't know whether he was making it up or what, because I didn't know him that well at the time. And until I saw one, and I'm going through my mind when I saw it, I'm going through, I'm thinking different things on what it could be, and then all of a sudden it dawned on me: this is what it is. And the light that it gave out was unlike any kind of light I've ever observed, it didn't like when it was passing behind trees. It didn't light up any. The trees should have been lit up. The leaves, the surface of the garage roof should have had some kind of light.
 
 [01:44:02] Art Bell:  
 I'm gonna make a guess, Steve. That what you saw was a plasma ball, and that's all it is is a guess. But light that would exist, perpetuate itself like that sounds to me like a plasma ball, and they do have them. Scientists don't fully understand them. It's another one of those things that's just plain weird. But we know they do exist, and they move in ways that make no sense, and they pop in and out of existence. Sometimes associated with thunderstorms, sometimes not. So I wish I could tell you more, but that's kind of what I know.

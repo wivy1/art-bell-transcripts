@@ -161,7 +161,7 @@ Absolutely no idea what will happen when Yeltsin, when Yeltsin's government fall
 Oh boy! So that that that
 
 [00:16:04] Whitley Strieber:  
-Would create if there was suddenly someone with the Romanov blood declaring a a new czardom and saying there would be a constitutional monarchy, the picture would change again. I mean, who knows what's going to happen there?
+Would create if there was suddenly someone with the Romanov blood declaring a new czardom and saying there would be a constitutional monarchy, the picture would change again. I mean, who knows what's going to happen there?
 
 [00:16:18] Art Bell:  
 All right, and all of that aside, there are also very strong rumors that Iran, possibly others, have obtained old Soviet nuclear devices. What's your best information on that one?
@@ -231,7 +231,7 @@ Hundreds of thousands of people seeing them. Yes.
 [00:21:39] Whitley Strieber:  
 Well, yeah, and video being taken that that as I say, that can't be disputed. And in fact, over Colorado just recently, there's been a a UFO, huge UFO, sighted. 
 
-And an interesting thing, by the way, is that the the some of these old stellar calendars that operate on the 26,000-year cycle of the precession of the equinoxes are indicating a major change of the age taking place. In some cases, two thousand and five is the year; in others, 2012. I think five or six of those calendars do that. And of course, the our stellar calendar, which is the zodiac, is changing from Pisces to Aquarius. Is starting just really the the most significant part of the change began a couple of weeks ago when Uranus, shortly followed by Pluto, entered Aquarius to remain there for the duration. I mean, for a very long time. And what's interesting is that there is a math, is a mathematical study that's been done of the rate at which human knowledge is increasing, and human knowledge will will is dou will be doubling daily by the by the year 2010, I think, and will reach the infinite in 2012. Just on the mathematical statistics.
+And an interesting thing, by the way, is that the the some of these old stellar calendars that operate on the 26,000-year cycle of the precession of the equinoxes are indicating a major change of the age taking place. In some cases, two thousand and five is the year; in others, 2012. I think five or six of those calendars do that. And of course, the our stellar calendar, which is the zodiac, is changing from Pisces to Aquarius. Is starting just really the most significant part of the change began a couple of weeks ago when Uranus, shortly followed by Pluto, entered Aquarius to remain there for the duration. I mean, for a very long time. And what's interesting is that there is a math, is a mathematical study that's been done of the rate at which human knowledge is increasing, and human knowledge will will is dou will be doubling daily by the by the year 2010, I think, and will reach the infinite in 2012. Just on the mathematical statistics.
 
 [00:23:07] Art Bell:  
 That's incredible.
@@ -243,7 +243,7 @@ Yeah. Now, what does that mean? Well, all it adds up to is really something very
 I'm with you, Whitley. Animals have instincts. I believe that human beings either had them at one time and to some degree do, or are now developing them. I can't tell which. I'm a mere mortal, but a lot of us can feel it. You know, you can feel something about to happen. The other foot, oh yeah, the other shoe about to come down.
 
 [00:24:07] Whitley Strieber:  
-Yeah, I've been feeling that very strongly since I first had my encounters in in with with the visitors, because there's been a I had a a real quickening of that take place in 1989, too, and then again in 1994 when I started writing Breakthrough, and then again just recently there've been some like the finishing of The Secret School was accompanied by the biggest physical encounter I've had with non-human beings in years.
+Yeah, I've been feeling that very strongly since I first had my encounters in in with with the visitors, because there's been a I had a real quickening of that take place in 1989, too, and then again in 1994 when I started writing Breakthrough, and then again just recently there've been some like the finishing of The Secret School was accompanied by the biggest physical encounter I've had with non-human beings in years.
 
 [00:24:46] Art Bell:  
 Can you describe? Would you describe that?
@@ -263,7 +263,7 @@ Well, that's what I was going to ask. You mean an actual physical sneezing, eyes
 [00:26:23] Whitley Strieber:  
 Oh, absolutely. I mean, it woke me up out of sleep. Eyes burning, swollen, nearly closed. Unable to breathe. Both nostrils closed. Sneezing like crazy, and and at the point where it felt like the sneezes were going to blow out my eardrums because everything else was sealed up. 
 
-And I staggered off into the bathroom to get a get a antihistamine, and and then went to bed in another room because I did not want to bother my wife with all of this all of this noise. I mean, that was really. I sounded like a backfiring truck. I lay down on the bed. A second later, I saw one of these familiar faces peering in the doorway of the room, and I thought, " Well, that's a surprise." And what then happened was that I was plunged forward. The whole book, Secret School, is about moving through time and about experiences. And you'll find if you talk to people who are inside the the witness experience a lot recently, everybody in the whole experience is beginning to realize that they have moved through time, they can move through time, they've been taken back and forth in time. And so, people outside who aren't on the witness hotline, so to speak, or in the witness underground, wouldn't know this. But in fact we are. This is what we're really beginning to deal with now.
+And I staggered off into the bathroom to get a get a antihistamine, and and then went to bed in another room because I did not want to bother my wife with all of this all of this noise. I mean, that was really. I sounded like a backfiring truck. I lay down on the bed. A second later, I saw one of these familiar faces peering in the doorway of the room, and I thought, " Well, that's a surprise." And what then happened was that I was plunged forward. The whole book, Secret School, is about moving through time and about experiences. And you'll find if you talk to people who are inside the witness experience a lot recently, everybody in the whole experience is beginning to realize that they have moved through time, they can move through time, they've been taken back and forth in time. And so, people outside who aren't on the witness hotline, so to speak, or in the witness underground, wouldn't know this. But in fact we are. This is what we're really beginning to deal with now.
 
 [00:27:48] Art Bell:  
 What can you tell us about the nature of time? I. It's been one of my favorite topics all my life.
@@ -332,7 +332,7 @@ Sometime in the late '80s. I think. I think it did too. I think you're absolutel
 We're going to whatever is next.
 
 [00:33:28] Whitley Strieber:  
-But here's here's the thing about time, and about it becoming hyperconscious and getting to the point where human the human mind exits time. Does that mean that we then go back across time and rebuild ourselves, and we learn how to to shift between parallel universes into the one where we want to center our attention into the one that's the most acceptable for us. Exactly what happens, I don't know, but I do know this: that the changes that are going to take place are far more fundamental than just Earth changes. I am talking about a change of mind so great that it it becomes possible for human beings to gain control over the physical environment with the mind. That the mind is about to make a gigantic evolutionary leap.
+But here's the thing about time, and about it becoming hyperconscious and getting to the point where human the human mind exits time. Does that mean that we then go back across time and rebuild ourselves, and we learn how to to shift between parallel universes into the one where we want to center our attention into the one that's the most acceptable for us. Exactly what happens, I don't know, but I do know this: that the changes that are going to take place are far more fundamental than just Earth changes. I am talking about a change of mind so great that it it becomes possible for human beings to gain control over the physical environment with the mind. That the mind is about to make a gigantic evolutionary leap.
 
 [00:34:29] Art Bell:  
 I was going to say evolutionary leap.
@@ -350,7 +350,7 @@ Other people in the in the encounter experience have had this. He talks about it
 Same vision, different words.
 
 [00:35:23] Whitley Strieber:  
-Same vision, different words. We're we're coming. We're we're getting somewhere, and I am not at all pessimistic about the human race. I think that the old the old car is going to shake and rattle a lot in the next 25 or 30 years. But this is a case of someone being born here, not somebody dying.
+Same vision, different words. We're coming. We're getting somewhere, and I am not at all pessimistic about the human race. I think that the old the old car is going to shake and rattle a lot in the next 25 or 30 years. But this is a case of someone being born here, not somebody dying.
 
 [00:35:46] Art Bell:  
 Well, having said all that, there are people like Scallion, as you know, who predict earth changes that they too say could be very positive out on the other end. But along the way, all that shaking is going to cause a lot of human misery. So. Well,
@@ -470,7 +470,7 @@ I know you are. Well, they found out already that a lot of that thing out there 
 Boy, you know about the recent autopsy video? Do the creatures depicted therein look familiar to you?
 
 [00:44:59] Whitley Strieber:  
-I'll tell you. There's one thing about, just very succinctly, one thing and only one is familiar. That is the the covers over the eyes that are removed. Yes, I've seen humanoids with eyes just like that. They were so striking to me, I had a painting made of myself with eyes like that. Because of course I didn't realize they were contact lenses. I thought they were the eyes. And that painting is on the cover of Report on Communion. And I described some of those beings in Breakthrough that I saw.
+I'll tell you. There's one thing about, just very succinctly, one thing and only one is familiar. That is the covers over the eyes that are removed. Yes, I've seen humanoids with eyes just like that. They were so striking to me, I had a painting made of myself with eyes like that. Because of course I didn't realize they were contact lenses. I thought they were the eyes. And that painting is on the cover of Report on Communion. And I described some of those beings in Breakthrough that I saw.
 
 [00:45:28] Art Bell:  
 Okay, next step.
@@ -521,13 +521,13 @@ But yeah. But another thing, though, and don't forget this: there are people wit
 How likely is it that we are confusing altogether beings from another place with beings from another time?
 
 [00:48:25] Whitley Strieber:  
-It's of course possible, and since the visitors have have a completely breathtaking command of movement through time, who knows where they come from in terms of time? However, with regard to this Roswell footage, until the the chemicals themselves are not just the film, not just the the type of film is identified, but the chemicals are dated to that to that period. It's not certain that it's genuine. I would say that it's about an 80% chance that it's genuine, but the 20% is a big 20% because there are people out there with the resources and the motivation to go to the trouble of counterfeiting that film on empty celluloid, absolutely counterfeiting it from the get.
+It's of course possible, and since the visitors have have a completely breathtaking command of movement through time, who knows where they come from in terms of time? However, with regard to this Roswell footage, until the chemicals themselves are not just the film, not just the type of film is identified, but the chemicals are dated to that to that period. It's not certain that it's genuine. I would say that it's about an 80% chance that it's genuine, but the 20% is a big 20% because there are people out there with the resources and the motivation to go to the trouble of counterfeiting that film on empty celluloid, absolutely counterfeiting it from the get.
 
 [00:49:22] Art Bell:  
 Right. I will give you without question that they have the resources. Let me question you about the motivation. In other words, why would they do that?
 
 [00:49:33] Whitley Strieber:  
-They would do that to first convince the world that put out the the film, the the thing that was put out, which was a hugely rated thing that was incredibly convincing to the public, and then reveal it to be a fraud to pull the rug out from under the whole UFO thing.
+They would do that to first convince the world that put out the film, the thing that was put out, which was a hugely rated thing that was incredibly convincing to the public, and then reveal it to be a fraud to pull the rug out from under the whole UFO thing.
 
 [00:49:50] Art Bell:  
 It would do that, at least in in part, if not full.
@@ -542,7 +542,7 @@ I know. Why not make it something look like one of the Grays?
 I've seen them many times. They don't look like that at all.
 
 [00:50:10] Art Bell:  
-That's right. No, I've wondered about the same thing, and the the sort of uncomfortable similarity to a human being in so many ways, and yet enough subtle differences to give you the heebie-jeebies when you first saw it. So, yeah, very interesting. All right, look, you said in older books that the visitors showed you something-a box with a red button on it, maybe, or something like that. Yeah, you-you couldn't remember what they said it was for, but we're told that it was important that you would remember when the time comes. Is that true? And do you remember what the mission was or what?
+That's right. No, I've wondered about the same thing, and the sort of uncomfortable similarity to a human being in so many ways, and yet enough subtle differences to give you the heebie-jeebies when you first saw it. So, yeah, very interesting. All right, look, you said in older books that the visitors showed you something-a box with a red button on it, maybe, or something like that. Yeah, you-you couldn't remember what they said it was for, but we're told that it was important that you would remember when the time comes. Is that true? And do you remember what the mission was or what?
 
 [00:50:47] Whitley Strieber:  
 They've never lied to me about a thing like that yet, and I've often been very greatly surprised when the answers came. I don't know yet. I don't have an answer for that one. I would like to know.
@@ -578,7 +578,7 @@ Well, I met him a few weeks ago, and he turns out to be really brilliant. Oh man
 That's right.
 
 [00:52:29] Whitley Strieber:  
-That that the the methodology by which the pyramid of Giza was built is unknown. That the means by which the sarcophagus in that pyramid was was hollowed out, they used a drill press with an 8 ton weight to core that sarcophagus. We've got the cores. The angle of declension on those cores indicates the presence of an 8 ton drill press. There's a big problem with that. This was this was an early Iron Age thing. They did not know how to make any any kind of metal that could withstand an 8 ton press against granite.
+That that the methodology by which the pyramid of Giza was built is unknown. That the means by which the sarcophagus in that pyramid was was hollowed out, they used a drill press with an 8 ton weight to core that sarcophagus. We've got the cores. The angle of declension on those cores indicates the presence of an 8 ton drill press. There's a big problem with that. This was this was an early Iron Age thing. They did not know how to make any any kind of metal that could withstand an 8 ton press against granite.
 
 [00:53:08] Art Bell:  
 So really, a lot of what he says underscores a lot of what you're saying, and vice versa. Oh
@@ -590,7 +590,7 @@ Yeah, he's onto something. I'm sure of it.
 Okay, he said, you know about Hale-Bopp, the comet out there. Yeah, beyond Jupiter. He said, yeah, he said he thought Hale-Bopp is not the twelfth planet, but it is a harbinger of its coming.
 
 [00:53:31] Whitley Strieber:  
-Well, it's an interesting phenomenon, Hale-Bopp, because it's going to be a a major comet, apparently, and cometary passages are associated also with great change, especially when the comets are unknown, as this one indeed was. It came, it seems to have come out of nowhere. I do not view the universe as being as accident at all, I don't think this. I don't think that the Earth-Moon planetary system was even created by accident, simply because of the fact that. And I'm only speaking now from the standpoint of statistical analysis. The likelihood of a system like this coming about is so small that it's almost it's a vanishing point. 
+Well, it's an interesting phenomenon, Hale-Bopp, because it's going to be a major comet, apparently, and cometary passages are associated also with great change, especially when the comets are unknown, as this one indeed was. It came, it seems to have come out of nowhere. I do not view the universe as being as accident at all, I don't think this. I don't think that the Earth-Moon planetary system was even created by accident, simply because of the fact that. And I'm only speaking now from the standpoint of statistical analysis. The likelihood of a system like this coming about is so small that it's almost it's a vanishing point. 
 
 Because you see, we don't live just on the Earth. We live in a machine that's built of the Earth and the Moon together. The Moon's rotating around the Earth in the direction it does, and with just the right amount of gravitational pull on the on the Earth, is what slows the rotation-driven winds of this planet down to the point where life can exist. If there was no moon, we would have a continuous three hundred mile an hour maelstrom going on around this planet. There would be no no no higher life forms on Earth.
 
@@ -707,7 +707,7 @@ Yeah. One pass. Terence McKenna told me the same thing that this listener is tel
 An altered state.
 
 [01:04:56] Whitley Strieber:  
-Or an altered state. I do know one thing: that that the whole way this country deals with drugs is is nuts. It's crazy. We're we're in loony land when it comes to that. We have not figured out how to deal with these substances. But these substances are so powerful, and many of them are so new, or so new to this society, that it's not surprising that we don't deal very well with it.
+Or an altered state. I do know one thing: that that the whole way this country deals with drugs is is nuts. It's crazy. We're in loony land when it comes to that. We have not figured out how to deal with these substances. But these substances are so powerful, and many of them are so new, or so new to this society, that it's not surprising that we don't deal very well with it.
 
 [01:05:19] Whitley Strieber:  
 Yes, give us time.
@@ -787,7 +787,7 @@ Well, then what are you doing on a radio show? All right, Well, I get where this
 Yeah, I do too.
 
 [01:09:47] Whitley Strieber:  
-I will say this about the the issue of implants. There's now, I think one of the MUFON groups, maybe it was the Houston MUFON, has videotaped the removal of implants from a couple of people. And there's a an individual out on the west coast who had the removal of an implant in him videotaped. So yeah, in a very practical way, these things apparently do exist, and and occasionally can be found. Usually when they obstruct a person's functioning somehow, when they're not there, not you know they're not hidden well enough, they can be removed. The connection between this and the occult, though, and I do want to address this just for a minute. Good. I mean, there's there's obvious the guy that was calling has got fundamentalist Christian beliefs.
+I will say this about the issue of implants. There's now, I think one of the MUFON groups, maybe it was the Houston MUFON, has videotaped the removal of implants from a couple of people. And there's a an individual out on the west coast who had the removal of an implant in him videotaped. So yeah, in a very practical way, these things apparently do exist, and and occasionally can be found. Usually when they obstruct a person's functioning somehow, when they're not there, not you know they're not hidden well enough, they can be removed. The connection between this and the occult, though, and I do want to address this just for a minute. Good. I mean, there's there's obvious the guy that was calling has got fundamentalist Christian beliefs.
 
 [01:10:33] Art Bell:  
 Yeah, it was obvious.
@@ -873,7 +873,7 @@ There's some kind of connection.
 Yeah, absolutely. All right. Again, returning to some of Mr. Hoagland's theories, you know, what he's found the Cydonia region on Mars. Now, newer findings on the moon, the existence of these 500,000-year-old ruins would seem to tie in with exactly what you're saying about a past sophisticated civilization here on Earth.
 
 [01:17:32] Whitley Strieber:  
-Oh, yeah. Lots of evidence. The first of all, the the face on Mars is is absolutely central to my own encounter experience. It's in the new book that I just finished, The Secret School. It starts with my relationship to the face on Mars, and in 1985, Dick Hoagland and Dr. John Gliedman showed me the pictures that Vince DiPietro and Greg Molenaar had created out of the out of the digital data from the Viking Orbiter and that face staring up from Cydonia was a stunning thing, and I embraced that immediately. And I gave Brian O'Leary and Mark- Dr. Mark Carlotto money to do a more complete study of it. Dr. Carlotto is a is an imaging expert, and I think everyone knows that Brian is the former Mars was going to be the Mars astronaut. And they did the study that led to the even more detailed photograph of the face that shows almost like teeth in the mouth and so forth. They published their results in the Journal of the British Interplanetary Society, and they proved conclusively, at least, that the face is definitely an anomalous object and should be studied further.
+Oh, yeah. Lots of evidence. The first of all, the face on Mars is is absolutely central to my own encounter experience. It's in the new book that I just finished, The Secret School. It starts with my relationship to the face on Mars, and in 1985, Dick Hoagland and Dr. John Gliedman showed me the pictures that Vince DiPietro and Greg Molenaar had created out of the out of the digital data from the Viking Orbiter and that face staring up from Cydonia was a stunning thing, and I embraced that immediately. And I gave Brian O'Leary and Mark- Dr. Mark Carlotto money to do a more complete study of it. Dr. Carlotto is a is an imaging expert, and I think everyone knows that Brian is the former Mars was going to be the Mars astronaut. And they did the study that led to the even more detailed photograph of the face that shows almost like teeth in the mouth and so forth. They published their results in the Journal of the British Interplanetary Society, and they proved conclusively, at least, that the face is definitely an anomalous object and should be studied further.
 
 [01:18:53] Art Bell:  
 And yet, as Mr. Hoagland is quick to point out, NASA goes out of its way to avoid any further look at the Cydonia region.
@@ -1013,7 +1013,7 @@ Yeah. Yes.
 And in light of the things on Mars and on the Moon, did you see any correlations between the statement at the end of Transformation and the ancient language thing?
 
 [01:27:22] Whitley Strieber:  
-Oh, at the end of Transformation, there's a statement in. I believe Betty Luca had had uttered some words that she heard the visitors saying, and I discovered that these were Gaelic, in the in the old Gaelic Irish language, and they meant, "Children of the northern peoples, you wander in eternal darkness." And this is a very old, ancient language. I mean, it's a, it's, and and many of the words in it are very prototypical of the. You could be talking about language that's that's one of the very oldest of human languages. So yeah, there could be some kind of connection.
+Oh, at the end of Transformation, there's a statement in. I believe Betty Luca had had uttered some words that she heard the visitors saying, and I discovered that these were Gaelic, in the in the old Gaelic Irish language, and they meant, "Children of the northern peoples, you wander in eternal darkness." And this is a very old, ancient language. I mean, it's a, it's, and and many of the words in it are very prototypical of the. You could be talking about language that's one of the very oldest of human languages. So yeah, there could be some kind of connection.
 
 [01:28:05] Art Bell:  
 Incredible. Well, Whitley, it sounds like Whitley Strieber is really back in top form, and we're glad to have you back.

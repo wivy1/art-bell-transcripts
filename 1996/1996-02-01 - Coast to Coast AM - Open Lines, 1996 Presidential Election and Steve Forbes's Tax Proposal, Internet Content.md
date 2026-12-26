@@ -71,7 +71,7 @@ I don't know. Because we're adventuresome, sometimes really stupid.
 It's more stupid than adventuresome.
 
 [00:22:10] Art Bell:  
-Well, sometimes, many times now, more and more actually lately, science is getting out ahead of our ability to manage it. And they're right, right. And you know, they're they're introducing new things. They're killing rabbits with designer viruses, and one of these days, we're going to design ourselves a web we can't get out of.
+Well, sometimes, many times now, more and more actually lately, science is getting out ahead of our ability to manage it. And they're right, right. And you know, they're introducing new things. They're killing rabbits with designer viruses, and one of these days, we're going to design ourselves a web we can't get out of.
 
 [00:22:28] Caller 1:  
 That's what's going to happen. What if if you could say what it was? What do you think it would be? What do you think is going to be our demise?
@@ -113,7 +113,7 @@ Yes, sir.
 Frigid Jimmy, and I'm the guy that called the other night and on Fast Blast and asked for some Steely Dan bumper music, by the way.
 
 [00:24:21] Art Bell:  
-Oh, that's right. And I'm-I'm looking into that.
+Oh, that's right. And I'm looking into that.
 
 [00:24:25] Caller 2 (Frigid Jimmy):  
 Cool. Okay. I had. Well, first of all, before I ask my question, I just want to say the FX Wave is a total groove.
@@ -290,7 +290,7 @@ Hi, Art. This is Joe. I'm calling from Evanston, Illinois.
 Hi, Joe.
 
 [00:30:35] Caller 3 (Joe):  
-Yeah. Well, I just I had a a funny story. I wanted to let you know about it. I'm originally from Milwaukee, and I'm down here at school at Northwestern, and I just had a a funny story about a football sportscast, but I don't think got much national attention. But it was one of the funniest things I've ever seen on live TV.
+Yeah. Well, I just I had a funny story. I wanted to let you know about it. I'm originally from Milwaukee, and I'm down here at school at Northwestern, and I just had a funny story about a football sportscast, but I don't think got much national attention. But it was one of the funniest things I've ever seen on live TV.
 
 [00:30:54] Art Bell:  
 What was it?
@@ -353,7 +353,7 @@ No, Nightline airs here, unfortunately, after I go on the air.
 Oh, okay.
 
 [00:32:41] Art Bell:  
-So I always get to miss it. Thank you very much for the call, and I appreciate it. I understand it portrayed Hillary as quite the the shrew. Would that be accurate? I didn't see it, so I don't know. I got a bunch of faxes about it, though.
+So I always get to miss it. Thank you very much for the call, and I appreciate it. I understand it portrayed Hillary as quite the shrew. Would that be accurate? I didn't see it, so I don't know. I got a bunch of faxes about it, though.
 
 What do you think Hillary's like in private with Bill? You think she's a wild one? Think she pushes him around? I suspect so. I mean, you can sort of look at her face, and you can see it in there. It's kind of like you're going to do exactly what I tell you to do, or else. And then you look at Bill Clinton, and you look at his face, and it's kind of like, " Yep, I'm going to do exactly what she says." But I mean, I could be all wrong. East of the Rockies, you're on the air. Hi.
 
@@ -765,7 +765,7 @@ Yep. Yep.
 It could happen again or go beyond.
 
 [00:51:59] Caller 7:  
-Yep. Anything. Who knows? It just the monthly charts don't don't look like that, but it's you know they're they're ready for big outbreaks. So. Okay.
+Yep. Anything. Who knows? It just the monthly charts don't don't look like that, but it's you know they're ready for big outbreaks. So. Okay.
 
 [00:52:08] Art Bell:  
 I appreciate the call. All right. We'll be right back.
@@ -804,7 +804,7 @@ Well, that's the way to do it.
 You bet. I can't get KFYI. I'm not far from Phoenix, but because the AM.
 
 [00:54:08] Art Bell:  
-Well, you're you're probably in a weird area for direction.
+Well, you're probably in a weird area for direction.
 
 [00:54:11] Caller 8:  
 Yeah, I'm about 60 miles out of Phoenix, and the AM power goes down. But I find you on the skip wherever you are.
@@ -975,7 +975,7 @@ Since the House passed that bill, my insurance premium has gone to 300%.
 Wow. Well, how could it not? I mean, if people are allowed not to get insurance until they need, it's like saying you don't have to have car insurance. But listen, if you get into a terrible accident, you go down to the Allstate or whoever, and they're forced to sell you insurance and pay off on the accident. I don't think so.
 
 [01:00:47] Caller 10 (Forrest):  
-Well, that's that's what they're doing here. We've got a morning talk show that comes on directly after yours does.
+Well, that's what they're doing here. We've got a morning talk show that comes on directly after yours does.
 
 [01:00:55] Art Bell:  
 Right
@@ -1085,7 +1085,7 @@ The Bell Witch is a well documented paranormal phenomenon that occurred back in 
 Yes, sir.
 
 [01:05:50] Caller 11 (Jeff):  
-It was a entity which was called by the common folks the Bell Witch, although was not a human entity by any means. There's been different theories. One that it was actually a dispossessed demon. One that it was possibly even an alien entity. But you know, it goes along the lines. If you believe that, basically, that if you have superior technology, it appears like to be as magic to those who you know don't understand it or whatever. But there's there's lots of documentation about it.
+It was a entity which was called by the common folks the Bell Witch, although was not a human entity by any means. There's been different theories. One that it was actually a dispossessed demon. One that it was possibly even an alien entity. But you know, it goes along the lines. If you believe that, basically, that if you have superior technology, it appears like to be as magic to those who you know don't understand it or whatever. But there's lots of documentation about it.
 
 And the reason I want to bring it up to you is I remember way back during your Halloween show, you made a mention that if there was a haunted house that someone knew that was very well documented, a very haunted house that you would like to know. And I can't remember whether you said you'd just like to visit there one day, or whether you'd actually like to do a show from there one day, or whatever. Well, there's not a house involved with the Bell Witch legend anymore.
 
@@ -1336,7 +1336,7 @@ And the name is Marvin.
 Hi, Marvin.
 
 [01:20:19] Caller 14 (Marvin):  
-And the hemorrhagic fever in that, I was wondering what would doom us. And the only thing that I can think of that would really be a a sore spot is if the oceans themselves caught some of the diseases and moved completely through our sea life.
+And the hemorrhagic fever in that, I was wondering what would doom us. And the only thing that I can think of that would really be a sore spot is if the oceans themselves caught some of the diseases and moved completely through our sea life.
 
 [01:20:38] Art Bell:  
 Well, the ocean is necessary to life.
@@ -1424,7 +1424,7 @@ Bob Dole does. He just does not have the passion. I think a lot of the American 
 You're
 
 [01:23:33] Caller 15 (Tony):  
-Correct. Dole just, you know, he's he's too monotone.
+Correct. Dole just, you know, he's too monotone.
 
 [01:23:38] Art Bell:  
 Well, so far, let me tell you what it really is. You remember the fondness that we all have for Walter Cronkite?
@@ -1460,7 +1460,7 @@ Koppel was trying to say, “Oh, what do you know about Bosnia? What do you know
 Sure,
 
 [01:24:39] Caller 15 (Tony):  
-You know, and so he he has an idea of what's going on, just you know, beside money. You know, and I don't like the idea of the way they're attacking him because he's a rich person. This is a capitalist country. You know, everybody has a right to, to earn as much as they can and and go with it. And it's not right for for.
+You know, and so he he has an idea of what's going on, just you know, beside money. You know, and I don't like the idea of the way they're attacking him because he's a rich person. This is a capitalist country. You know, everybody has a right to, to earn as much as they can and go with it. And it's not right for for.
 
 [01:24:58] Art Bell:  
 But there is there is it. Yes, wait, wait, wait, wait, wait, wait, wait, wait, wait. There is a valid question to be asked, and I'm dealing with it myself, trying to.
@@ -1933,7 +1933,7 @@ Doesn't work.
 What doesn't work?
 
 [01:40:19] Caller 20 (Jim):  
-She, he doesn't work, the, the retired attorney.
+She, he doesn't work, the retired attorney.
 
 [01:40:22] Art Bell:  
 What? What? Oh, he doesn't work.
@@ -2360,7 +2360,7 @@ All that
 I'm not sure. We need to know more about this.
 
 [01:55:42] Caller 24 (Gary):  
-Absolutely, but as I said, the earned income tax credit is an excellent idea. It's an incentive to work, and you get more if you have children, and if you can pay for child care, that means you're earning more money, and that's that's what we're trying to improve.
+Absolutely, but as I said, the earned income tax credit is an excellent idea. It's an incentive to work, and you get more if you have children, and if you can pay for child care, that means you're earning more money, and that's what we're trying to improve.
 
 [01:55:53] Art Bell:  
 I've got you.
@@ -2537,7 +2537,7 @@ Well, I would say I would say if you honestly if you honestly sit there and you 
 Well, that's what of course that's what you really mean, and you're you're and I can always tell when I'm hitting the mark because you come in here sort of with a higher tone of voice, all concerned, laughing it off, three octaves higher than you. No,
 
 [02:03:45] Caller 26 (Charlie):  
-You want to know you want to know the the candidate that the Clinton people fear most. This is what every political expert in the country is saying is Lamar Alexander.
+You want to know you want to know the candidate that the Clinton people fear most. This is what every political expert in the country is saying is Lamar Alexander.
 
 [02:03:54] Art Bell:  
 Well, that may be so.
@@ -2591,13 +2591,13 @@ Yeah, it looks pretty damn good to you. Unfortunately, there aren't a lot of peo
 No, that's not true, Charlie. The average family making around 40 grand would pay less, not more.
 
 [02:05:36] Caller 26 (Charlie):  
-Well, I think what I think what you have to do is you'll you'll look at the guy, Steve Forbes, and start to use common sense and realize that Bob Dole is is the better candidate.
+Well, I think what I think what you have to do is you'll look at the guy, Steve Forbes, and start to use common sense and realize that Bob Dole is is the better candidate.
 
 [02:05:48] Art Bell:  
 He's not, Charlie.
 
 [02:05:49] Caller 26 (Charlie):  
-Well, I think he's he's going to be your nominee, and unfortunately, what's going what's what Forbes is going to do is he's instead of Bob Dole wrapping up the nomination early, he's going to have to fight this Forbes guy. He's going to end up spending a lot of money, and he's going to end up getting the nomination all beat up. That is what is gonna happen.
+Well, I think he's going to be your nominee, and unfortunately, what's going what's what Forbes is going to do is he's instead of Bob Dole wrapping up the nomination early, he's going to have to fight this Forbes guy. He's going to end up spending a lot of money, and he's going to end up getting the nomination all beat up. That is what is gonna happen.
 
 [02:06:07] Art Bell:  
 Well, that might happen. That is the political process. Thank you very much for the call. Yeah, I do not mind telling you, I am now in the, what, 38% bracket. 17 looks good. But even if I were in the next lower bracket, 17% would look good, and that would encompass most of America's middle class. I'm not completely sold on the idea yet, but I am interested in it and in Forbes. And there is more to Forbes than just the flat tax. More and more, we're beginning to hear more and more, and the polls are going up, not down. I found out something about Charlie. The more he is concerned about an issue, the higher the octave of his voice. Have you noticed? when he's now he's he's trying to protect Bob Dole, and I and I know why, and you know why, and now he's saying things like, " Well, the only thing Forbes is going to do is going to beat up Bob Dole. Then he's going to be the nominee, and he's going to be even weaker against Clinton." What? You've got to read between the trolley lines, and in between the lines, it's oh, maybe the Republicans have a candidate. oh, maybe there is somebody who could beat Bill Clinton. Maybe there's another Ronald Reagan. Nothing, nothing scares the left like the possibility of another Ronald Reagan. West of the Rockies, you're on the air. Hello.
@@ -3064,7 +3064,7 @@ Okay. Well, I have the cash prices too for all the, you know, whether it's bulli
 Right. Well, it's all right now. The, you know, gold is going up, and I'm trying to figure out why. Well,
 
 [02:29:33] Caller 31 (Barb):  
-Here's here's an explanation in this morning's Wall Street. If you want to pick it up.
+Here's an explanation in this morning's Wall Street. If you want to pick it up.
 
 [02:29:36] Art Bell:  
 Yeah, sure.
@@ -3105,7 +3105,7 @@ They've been printing it in the basement, so to speak, and now it's not going to
 [02:30:47] Art Bell:  
 Well, I don't know. I'm a little bit cynical about the whole thing, Barb. Thank you very much for the call. Good to hear from you again.
 
-I I'm not sure whether the rise. I don't think I can attribute the rise in the price of gold to production limits in production. I don't believe that. I believe that the rise in the price of gold is because there's a lot of nervousness with regard to the underlying economy. Even though, as a general rule, when the market rises rapidly, gold falls because people are investing in the market. They're not scared. They're jumping into the market. But now we have a situation where the market is rising and the price of gold is rising. And unlike Barb, I think I believe that there are a lot of people out there, enough apparently, who believe there's an underlying problem. It's not to say our economy is a total disaster, but they're worried about the debt and the new money, and they ought to be. And whatever changes that's going to bring, gold would would sort of abridge the the gap to the other side, as it were, and I think that accounts for the rise in gold. Production may have something to do with it, but that's a big hike. Wildcard line, you're on the air.
+I I'm not sure whether the rise. I don't think I can attribute the rise in the price of gold to production limits in production. I don't believe that. I believe that the rise in the price of gold is because there's a lot of nervousness with regard to the underlying economy. Even though, as a general rule, when the market rises rapidly, gold falls because people are investing in the market. They're not scared. They're jumping into the market. But now we have a situation where the market is rising and the price of gold is rising. And unlike Barb, I think I believe that there are a lot of people out there, enough apparently, who believe there's an underlying problem. It's not to say our economy is a total disaster, but they're worried about the debt and the new money, and they ought to be. And whatever changes that's going to bring, gold would would sort of abridge the gap to the other side, as it were, and I think that accounts for the rise in gold. Production may have something to do with it, but that's a big hike. Wildcard line, you're on the air.
 
 [02:32:16] Caller 32:  
 Ah yes. Good morning, Art.
@@ -3153,7 +3153,7 @@ Say you
 Might want to have some silver around.
 
 [02:34:26] Art Bell:  
-No, that's right. I'm sure you do. Thank you very much. That's well said. If things really went to hell, gold would be the coin of the realm, or whatever it is we had left. Gold has survived through the ages and will continue to. For as long as man has been trading with man, gold has been it. Now, don't translate that to mean I think we ought to go back to the gold standard. We are past that now. But I still believe in gold, for the individual, for your own protection. Turning into a big, big free commercial for North American Trading here, but it really is true. North American Trading or anybody else. It's, it's a safety thing. Now, when you buy gold coins, there are several ways you can buy them. You can buy them for their numismatic value, a very high quality uncirculated gold coin, or you can buy kind of a scungy coin. And personally, for those who just want to hold gold, that's what I recommend. Buy a scungy coin. Doesn't matter. An ounce of gold is an ounce of gold, unless you are most particularly interested in the numismatic or collectible value. What you really want is an ounce of gold. Are you following me? So, if you buy kind of a scungy coin, you're going to buy it at very close to or just above the actual price of an ounce of gold. You'll get a little bit of numismatic value, but basically you're getting an ounce of gold. Are we tracking here? First-time caller line, you're on the air. Hi.
+No, that's right. I'm sure you do. Thank you very much. That's well said. If things really went to hell, gold would be the coin of the realm, or whatever it is we had left. Gold has survived through the ages and will continue to. For as long as man has been trading with man, gold has been it. Now, don't translate that to mean I think we ought to go back to the gold standard. We are past that now. But I still believe in gold, for the individual, for your own protection. Turning into a big, big free commercial for North American Trading here, but it really is true. North American Trading or anybody else. It's a safety thing. Now, when you buy gold coins, there are several ways you can buy them. You can buy them for their numismatic value, a very high quality uncirculated gold coin, or you can buy kind of a scungy coin. And personally, for those who just want to hold gold, that's what I recommend. Buy a scungy coin. Doesn't matter. An ounce of gold is an ounce of gold, unless you are most particularly interested in the numismatic or collectible value. What you really want is an ounce of gold. Are you following me? So, if you buy kind of a scungy coin, you're going to buy it at very close to or just above the actual price of an ounce of gold. You'll get a little bit of numismatic value, but basically you're getting an ounce of gold. Are we tracking here? First-time caller line, you're on the air. Hi.
 
 [02:36:19] Caller 33:  
 Hi, Art. I had a plan for you there. How about a 10 for individuals, which would not be taxed on food, medical, you know, medical needs, medical supplies, etc. And a 20 on corporations and a 30 tariff flat across the board on all products imported into the U.S.
@@ -3180,7 +3180,7 @@ Well, that that would be fine, but but it has a lot of long-term benefits. I mea
 Percent. No, it doesn't.
 
 [02:37:43] Caller 33:  
-Well, since we're running a deficit already, even if we lost the foreign trade, you're looking at seven hundred billion right there, according to the U. S. You know what's what's been published, in the in the seven hundred billion range. Okay, even if you lost that, since we're running a deficit, you would, you know, you're still gonna. I mean, the U.S. consumer is such that there is a fair amount of people out there would be willing to pay the 30%. So you wouldn't really lose all that. I mean, you would only lose probably about 25% of it.
+Well, since we're running a deficit already, even if we lost the foreign trade, you're looking at seven hundred billion right there, according to the U. S. You know what's been published, in the in the seven hundred billion range. Okay, even if you lost that, since we're running a deficit, you would, you know, you're still gonna. I mean, the U.S. consumer is such that there is a fair amount of people out there would be willing to pay the 30%. So you wouldn't really lose all that. I mean, you would only lose probably about 25% of it.
 
 [02:38:18] Unknown Speaker 4:  
 No,
@@ -3196,7 +3196,7 @@ We began as little villages. We traded with each other. We were enriched by it. 
 Look, North American Trading sells gold coins for the most part, silver as well, but mostly gold.
 
 [02:40:13] Art Bell:  
-And I've been preaching about the new money, about the economy, about the price of gold for a long time now. Now, all of a sudden, the people that took my advice are significantly richer because the price of gold has gone up. You're making money, aren't you? Well, I'd I'd bet that it's going to go up more. It's a bet. It's an investment, but gold is a pretty safe bet, you know. Let's go to the first-time caller line. You're on the air. Good morning.
+And I've been preaching about the new money, about the economy, about the price of gold for a long time now. Now, all of a sudden, the people that took my advice are significantly richer because the price of gold has gone up. You're making money, aren't you? Well, I'd bet that it's going to go up more. It's a bet. It's an investment, but gold is a pretty safe bet, you know. Let's go to the first-time caller line. You're on the air. Good morning.
 
 [02:41:02] Art Bell:  
 First-time caller line, you're on the air.
@@ -3307,7 +3307,7 @@ Okay, got the radio.
 Right.
 
 [02:44:15] Caller 35:  
-Okay, what my concern is, as I'm an internet provider in Seattle. Okay. Okay. Here's here's the basic problem. The bill is calling for forms of censorship that are technologically impossible to implement. I understand the desire to keep this material out of children, and I don't think that's an unreasonable desire. But the internet was developed for many years when it was just available to government and academia and the military.
+Okay, what my concern is, as I'm an internet provider in Seattle. Okay. Okay. Here's the basic problem. The bill is calling for forms of censorship that are technologically impossible to implement. I understand the desire to keep this material out of children, and I don't think that's an unreasonable desire. But the internet was developed for many years when it was just available to government and academia and the military.
 
 [02:44:45] Art Bell:  
 Right.
@@ -3331,7 +3331,7 @@ So
 They cannot. They cannot. No, no. You're not at risk. If they technologically cannot prove that you knowingly-that's an important word-and that's in the bill-that you knowingly allowed the passage of this or encouraged it even, then they would prosecute you. They can't do that.
 
 [02:46:06] Caller 35:  
-But here's here's the problem. There's something like IRC. Now, by having IRC on the system,
+But here's the problem. There's something like IRC. Now, by having IRC on the system,
 
 [02:46:11] Art Bell:  
 Yeah,
@@ -3397,7 +3397,7 @@ Oh, I think society has an interest, even even beyond the parents, if they're un
 One of the things you have to look at is that culturally, different cultures have really different views.
 
 [02:48:55] Art Bell:  
-Yes, and our our culture, sir.
+Yes, and our culture, sir.
 
 [02:48:57] Caller 35:  
 But but our country is not a mixture of different cultures.
@@ -3453,7 +3453,7 @@ But in IRC, you don't have a delay, and you would really ruin the spontaneity be
 I know how it works.
 
 [02:50:52] Caller 35:  
-Okay, so there's there's problems that I don't see a good solution for there. Without saying that parents have to be involved with what their children's doing. All right,
+Okay, so there's problems that I don't see a good solution for there. Without saying that parents have to be involved with what their children's doing. All right,
 
 [02:51:01] Art Bell:  
 Let me let me give you a parallel. All right, okay. A better parallel in the amateur radio, ham radio world.
@@ -3577,7 +3577,7 @@ I think you know most everybody I've talked to on the net and through the IRC an
 That would require some kind of identification. If you can use pseudonyms and handles, how can you identify a minor from an adult?
 
 [02:57:19] Caller 37 (Mark):  
-Well, the the adult what they what the program does this particular software what it does is that the the parent loads it into the system.
+Well, the adult what they what the program does this particular software what it does is that the parent loads it into the system.
 
 [02:57:30] Art Bell:  
 Ah, wait a minute, hold it, slow up right there.
@@ -3589,7 +3589,7 @@ Yeah,
 The parent loads it into the system. So, in other words, it requires parental intervention.
 
 [02:57:40] Caller 37 (Mark):  
-Yeah, the the parent, you know, the and and there are some kids. I mean, like kids learn so much about computers and schools nowadays and everything.
+Yeah, the parent, you know, the and and there are some kids. I mean, like kids learn so much about computers and schools nowadays and everything.
 
 [02:57:48] Art Bell:  
 Exactly. All right. Why do we have a movie rating system? Why do we not allow children to go into X-rated movies?
@@ -3601,7 +3601,7 @@ Well, it's the same reason why we wouldn't want them getting passed on either ei
 Right.
 
 [02:58:20] Caller 37 (Mark):  
-Are are actually interfacing through areas and finding out that it is a minor and then getting it loaded onto their their email, and and that that's really disturbing as well. But that I mean the thing with the software is one way that it can be done. I agree that you know there there can be regulation so that that that is against the law as it is with sending it through the mail or any other way.
+Are are actually interfacing through areas and finding out that it is a minor and then getting it loaded onto their email, and and that that's really disturbing as well. But that I mean the thing with the software is one way that it can be done. I agree that you know there there can be regulation so that that that is against the law as it is with sending it through the mail or any other way.
 
 [02:58:46] Art Bell:  
 Sure.
@@ -3631,7 +3631,7 @@ That's right.
 Okay, so so short of that, you're not going to be prosecuted. And I think that man who just had on we had on, who's a internet provider, is overreacting.
 
 [02:59:34] Caller 37 (Mark):  
-Possibly so, but there are the thing about it is I've read a lot about this particular bill that's been going through, and there's a lot of discussion about it on the net, and the actual bill itself is up on the net, you know, and the full thing. But one of the things is is that there are other aspects to that particular bill that do cause problems with ISP, the the service providers, and also they've set it up now so that they can survey in any locality a thousand telephone or data links at any given time from a remote area.
+Possibly so, but there are the thing about it is I've read a lot about this particular bill that's been going through, and there's a lot of discussion about it on the net, and the actual bill itself is up on the net, you know, and the full thing. But one of the things is is that there are other aspects to that particular bill that do cause problems with ISP, the service providers, and also they've set it up now so that they can survey in any locality a thousand telephone or data links at any given time from a remote area.
 
 [03:00:13] Art Bell:  
 Right.

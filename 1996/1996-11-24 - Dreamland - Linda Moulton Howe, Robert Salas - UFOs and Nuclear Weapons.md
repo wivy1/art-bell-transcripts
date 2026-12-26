@@ -44,7 +44,7 @@ Yes. That Air Force has been on record, and I've got copies of what they have st
 Well, why do you think they chose a policy of lying about it?
 
 [00:04:35] Robert Salas (recording):  
-Well, that's that's a good question, and I think I I can't answer it. I'd like to have the the government answer. I'd like to have the Air Force answer why they're covering these incidents up, and because I think the public has a right to know. Right. They have a right to know that there's very strange and unexplained things that have happened involving UFOs, which are obviously not of this planet.
+Well, that's a good question, and I think I I can't answer it. I'd like to have the the government answer. I'd like to have the Air Force answer why they're covering these incidents up, and because I think the public has a right to know. Right. They have a right to know that there's very strange and unexplained things that have happened involving UFOs, which are obviously not of this planet.
 
 [00:05:13] Linda Moulton Howe (recording):  
 And the manufacturer of the missiles? did they go over them, and and did they have any explanation for how this could have

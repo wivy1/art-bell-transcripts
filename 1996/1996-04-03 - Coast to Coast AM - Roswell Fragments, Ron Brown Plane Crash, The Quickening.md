@@ -244,7 +244,7 @@ Right? Right. I've seen, I've seen and read about that as well. You know, regard
 Well, I don't either. Sorry about the death of Ron Brown. They were going to try to do some rebuilding and get some money injected into the area, so that's tragic. But we are due to leave, and they say we will be out on time. And it is my firm opinion when we leave Bosnia, the fighting is going to resume.
 
 [00:19:43] Caller 4:  
-One other foreign policy comment, you know, regarding the the beating of the aliens, you know, it strikes me that you know we have due process here, and and the fact that we apply it to individuals who are not necessarily U.S. citizens says something about us as a nation. I mean, we seem to be somewhat schizophrenic in that we're a nation of immigrants or descendants of immigrants, and really the American dream is you know bettering bettering our lives. The situation. We we obviously need to do something, but you know I think that due process is important, and I agree with your statements regarding that.
+One other foreign policy comment, you know, regarding the beating of the aliens, you know, it strikes me that you know we have due process here, and and the fact that we apply it to individuals who are not necessarily U.S. citizens says something about us as a nation. I mean, we seem to be somewhat schizophrenic in that we're a nation of immigrants or descendants of immigrants, and really the American dream is you know bettering bettering our lives. The situation. We we obviously need to do something, but you know I think that due process is important, and I agree with your statements regarding that.
 
 [00:20:25] Art Bell:  
 I'm glad. Thank you very much for the call. A lot of people don't. They're virtually faxing me and saying, "Boy, did they get what they deserved? Boy, is that going to send a cool message down to Mexico? Come to America, you'll be beaten." Yeah, we definitely need a message, but I don't think that is the one that we wish sent. Now, somebody sent me an interesting fax, and I'm willing to acknowledge they're absolutely right. Dear Art, Here's an experiment. Let's load up an old pickup truck with about 21 white guys. Then let's crash through the Mexican border, race around at a hundred miles an hour, refusing to stop for the policia, and see what happens. Bet you'd have a hard time coming up with volunteers. And if that's not fun enough, let's try it in Israel. Yeah, but I guess the whole point is, this is not Mexico. It's not even Israel. It's America. Back we go west of the Rockies. You're on the air. Hi.
@@ -313,7 +313,7 @@ Yeah, just saying, don't panic your little head just because we've agreed a coup
 Thank you. Thank you.
 
 [00:29:39] Caller 6 (Charlie Liberal):  
-I just say that, but our our principles and our laws are superior, and they should not ever ever be compromised. Because the thing is, once you start compromising our laws, it's like unraveling a thread. And once you start unraveling that thread, who knows where it's going to stop? And unfortunately, I think a lot of people look at these guys. Yeah, they were Mexicans. Yeah, they were breaking the law. But you have to look at it this way too. If those, if you know something, these guys in Montana-they're pointing guns at police off at peace officers. They're disrespecting the law. And if you say that if these people should be beaten because they're disrespecting the law, then we should go in there and do what we got to do to these Montana guys because they're because they're doing the same thing. Because you know you have to even things out. To me, that's absolutely right. If you're going to say the other one's right, if they're both wrong and they're both wrong, but let's not let's not start unraveling our laws and saying maybe we should be more like those guys in Mexico.
+I just say that, but our principles and our laws are superior, and they should not ever ever be compromised. Because the thing is, once you start compromising our laws, it's like unraveling a thread. And once you start unraveling that thread, who knows where it's going to stop? And unfortunately, I think a lot of people look at these guys. Yeah, they were Mexicans. Yeah, they were breaking the law. But you have to look at it this way too. If those, if you know something, these guys in Montana-they're pointing guns at police off at peace officers. They're disrespecting the law. And if you say that if these people should be beaten because they're disrespecting the law, then we should go in there and do what we got to do to these Montana guys because they're because they're doing the same thing. Because you know you have to even things out. To me, that's absolutely right. If you're going to say the other one's right, if they're both wrong and they're both wrong, but let's not let's not start unraveling our laws and saying maybe we should be more like those guys in Mexico.
 
 [00:30:36] Art Bell:  
 Look, Charles, I wouldn't be any more in favor of the FBI or anybody else who would catch one of the suspects in Montana and beat the hell out of them.
@@ -385,7 +385,7 @@ Look, I don't want to see a war start on either side. There has been no fatality
 Yeah, well, I definitely think they're handling this different than they would have, you know, because of what happened at Waco.
 
 [00:36:33] Art Bell:  
-They are, and a short of one fatigue-clad loony up in Michigan, the rest of the the rest of the militias are staying away and urging everybody else to stay away. And even the militias, even the militias, are saying this is not Waco, this is not Ruby Ridge, it's not the same. And let's not go in.
+They are, and a short of one fatigue-clad loony up in Michigan, the rest of the rest of the militias are staying away and urging everybody else to stay away. And even the militias, even the militias, are saying this is not Waco, this is not Ruby Ridge, it's not the same. And let's not go in.
 
 [00:37:02] Caller 7 (Mister Nomad):  
 Yeah, I'm glad they're taking that stance and kind of figure that out.
@@ -540,7 +540,7 @@ You know, there's nothing wrong with that. I mean, a lot of our crops, no doubt,
 You're saying I don't pay enough for food.
 
 [00:44:18] Art Bell:  
-I have no idea what you pay for food, but whatever it is you're paying, I'm saying you're you're paying for food that has been picked in most cases by illegal aliens. How about that?
+I have no idea what you pay for food, but whatever it is you're paying, I'm saying you're paying for food that has been picked in most cases by illegal aliens. How about that?
 
 [00:44:28] Caller 9:  
 Right. Let's let's put this landowner, this this fruit grower, this vegetable grower that that's using this, and and it's building a big ranch house. I might add, and and goblin, he's making plenty of money. Let's put him in jail. This would dry up. You know it would. Another thing, you got me going last week. You calling yourself an environmentalist? You know, environmental protection is common sense. You know it is, and it makes sense. We've got to do something to save this earth, and and here you come along calling yourself an environmentalist. You know that is just disgusting.
@@ -753,7 +753,7 @@ Oh well, man. You can hold on through the break, there.
 Well, I'll tell you what. You hold on. We'll be back.
 
 [01:00:56] Art Bell:  
-Hi, everybody. Good morning. I'm Art Bell. And one thing I'm going to have to struggle to do is to understand English thrown at me with a big accent. But that's the way it is, and I'll I'll continue to try to do my best. That was interesting. Call from the Philippines. Our international line is available by calling your USA direct access number in whatever country you're in, then 800-893-0903, 800-893-0903.
+Hi, everybody. Good morning. I'm Art Bell. And one thing I'm going to have to struggle to do is to understand English thrown at me with a big accent. But that's the way it is, and I'll continue to try to do my best. That was interesting. Call from the Philippines. Our international line is available by calling your USA direct access number in whatever country you're in, then 800-893-0903, 800-893-0903.
 
 [01:04:29] Art Bell:  
 Thank you for holding. You're back on the air. Hello.
@@ -924,7 +924,7 @@ Oh, I see.
 Some some of these guys are just yeah, shoot them all, take names later, kind of thing.
 
 [01:15:27] Art Bell:  
-Well, there's there's all kinds of radio out there, isn't there? And that's what makes the world go round.
+Well, there's all kinds of radio out there, isn't there? And that's what makes the world go round.
 
 [01:15:34] Caller 13 (Chris):  
 Well, I just want to say thank you and let you know that you are well appreciated here in Nashville.
@@ -975,7 +975,7 @@ You hear us on a Sony Walkman. I'll bet you probably hear us out of WOAI in San 
 Yeah, 1200 out of San Antonio, and when they fade out, I couldn't pick you up on 740, I believe, out of Houston.
 
 [01:18:42] Art Bell:  
-Oh, that would be right. Yes. Well, we're we're sure glad to have you. How is life in Belize? And other than staying warm, what do you do down there?
+Oh, that would be right. Yes. Well, we're sure glad to have you. How is life in Belize? And other than staying warm, what do you do down there?
 
 [01:18:50] Caller 14 (Bob):  
 Well, I'm snowbirding, and life is nice and slow and relaxed and very peaceful, really. The bad winter up north has also been down here, so the tourist season hasn't been too good down here. But hey, I don't mind it being on a tropical paradise island, paying $8 a night rent.
@@ -1353,7 +1353,7 @@ That's my problem right now.
 Huh. That that's what I'm currently working on, and another problem, for that matter, is that I don't have really a scientific background.
 
 [01:38:36] Art Bell:  
-Well, if you were to get the the larger model working, would you take a flight in it, or would you you and your wife both take a flight in it?
+Well, if you were to get the larger model working, would you take a flight in it, or would you you and your wife both take a flight in it?
 
 [01:38:47] Caller 19 (Scott):  
 That's something we can't even really discuss at this point, you know, because right now I'm looking at 20 or 30 years down the road.
@@ -1524,13 +1524,13 @@ He thought it was, you know, kind of unfortunate and everything. But he said it 
 Which he ultimately did.
 
 [01:46:48] Caller 20:  
-Yeah. What do you think about that? Is is that the only way that a person? I mean, was he right about that? Is that really the only way that a a person can who has something to say can get his message out to do something outrageously ridiculous like that? Or, or if you were, if there are other madmen listening out there right now, could you give them advice on how to communicate with the public and and and not have to kill a bunch of people in the process.
+Yeah. What do you think about that? Is is that the only way that a person? I mean, was he right about that? Is that really the only way that a person can who has something to say can get his message out to do something outrageously ridiculous like that? Or, or if you were, if there are other madmen listening out there right now, could you give them advice on how to communicate with the public and and and not have to kill a bunch of people in the process.
 
 [01:47:21] Art Bell:  
 Well, you're presently on 258 radio stations, right, right this minute, all across the country and throughout the world on the internet. How many people did you kill to get on?
 
 [01:47:35] Caller 20:  
-That's that's a very good point. Of course, he would probably say, "Well, it's not like being in the New York Times or the Washington Post, and not like having it all to yourself, where you can, you know, say anything you want to say without being challenged and so forth."
+That's a very good point. Of course, he would probably say, "Well, it's not like being in the New York Times or the Washington Post, and not like having it all to yourself, where you can, you know, say anything you want to say without being challenged and so forth."
 
 [01:47:51] Art Bell:  
 That's true. That's true. It's not quite the same, but there are.
@@ -1556,7 +1556,7 @@ And if you have a like right now, I guess you have a computer.
 I have several.
 
 [01:48:18] Caller 20:  
-Computer doesn't have the the real audio or something.
+Computer doesn't have the real audio or something.
 
 [01:48:23] Art Bell:  
 No, I have RealAudio on my computer.
@@ -1604,7 +1604,7 @@ That's really something.
 Watch me moving around.
 
 [01:49:46] Caller 20:  
-Okay, thanks a lot. I hope if there are any madmen that they'll they'll call in on this show instead of doing what the last one did.
+Okay, thanks a lot. I hope if there are any madmen that they'll call in on this show instead of doing what the last one did.
 
 [01:49:53] Art Bell:  
 Many madmen call me, sir.
@@ -1928,7 +1928,7 @@ Oh yeah, I've watched it on both CNN stations. Just simultaneously, I've been ch
 What do you think about all the publicity your state is getting now?
 
 [02:20:55] Caller 25 (James):  
-Well, again, you know, I've heard a lot of people on other stations, and you got it. Montana people are are the actual ones. Well, his relatives turned him in, but as far as the Freemen is, it was the the people of Montana that turned these guys in, and they don't like the the publicity, and they don't like the mess cases. They want to have a nice, peaceful place in Montana.
+Well, again, you know, I've heard a lot of people on other stations, and you got it. Montana people are are the actual ones. Well, his relatives turned him in, but as far as the Freemen is, it was the people of Montana that turned these guys in, and they don't like the publicity, and they don't like the mess cases. They want to have a nice, peaceful place in Montana.
 
 [02:21:20] Art Bell:  
 I don't blame I don't blame them. I understand the latest from the Freemen is they will turn themselves in. They say, as long as a grand jury created by their own court system will be the ones to judge them.
@@ -1952,7 +1952,7 @@ Can I comment real quick on the on the Southern California thing?
 Sure.
 
 [02:21:53] Caller 25 (James):  
-Okay. The the thing is about I heard on the factor earlier tonight, and it got me upset because they said that that they got what they deserve. Well, now all of them, as reported on the TV, are now up to six months allowed to stay in this country until this thing is resolved.
+Okay. The thing is about I heard on the factor earlier tonight, and it got me upset because they said that that they got what they deserve. Well, now all of them, as reported on the TV, are now up to six months allowed to stay in this country until this thing is resolved.
 
 [02:22:12] Art Bell:  
 Well, that's because they are material witnesses in a crime.
@@ -2054,7 +2054,7 @@ And I felt pretty safe here. Although lately, I've heard that the ancients somew
 That's all you need is a volcano right underneath. I suppose if you're in the Mammoth area.
 
 [02:32:29] Caller 26 (Marilyn):  
-No, we're we're several hundred miles from there.
+No, we're several hundred miles from there.
 
 [02:32:31] Art Bell:  
 Well, that's good.
@@ -2063,7 +2063,7 @@ Well, that's good.
 Yeah.
 
 [02:32:32] Art Bell:  
-But you're you're saying there may be a volcano underneath you now.
+But you're saying there may be a volcano underneath you now.
 
 [02:32:35] Caller 26 (Marilyn):  
 Dormant, yeah.
@@ -2402,7 +2402,7 @@ Right, exactly. Right.
 All I'm saying is that we can control who comes and goes.
 
 [02:43:56] Caller 15 (Bowman):  
-Exactly. That the the word illegal keeps the the difference between the conservatives and the the liberals. I think, and we have to maintain that concept of law.
+Exactly. That the the word illegal keeps the difference between the conservatives and the liberals. I think, and we have to maintain that concept of law.
 
 [02:44:06] Art Bell:  
 Yes, I I quite agree. I'm going to have to leave the line, though. There's something horribly wrong with your phone, sir. Yes, I did misspeak, and I didn't even bother responding to Doc Barry, who jumped on it and said, "Double hypocrisy." Now we need people who will come from Mexico and do jobs here that others will not do, and it need not - they need not be illegal. They can be legal. We can have a program that allows them in, and we can know who comes and goes. What's the matter with that concept? West of the Rockies, you're on the air. Hello. Hello there. Goodbye. Wildcard line, you're on the air. Good morning.

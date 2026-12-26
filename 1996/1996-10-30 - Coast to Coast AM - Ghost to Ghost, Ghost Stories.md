@@ -1359,7 +1359,7 @@ On the bus, they're not large adult handprints that mean you know somebody might
 How did you have the guts to try it?
 
 [01:11:04] Caller 15:  
-Just because everybody has and nobody's ever been harmed, you know, this is the thing. It's they're not harmful ghosts. They're they're like looking out for your welfare, you know, your benefit.
+Just because everybody has and nobody's ever been harmed, you know, this is the thing. It's they're not harmful ghosts. They're like looking out for your welfare, you know, your benefit.
 
 [01:11:14] Art Bell:  
 I understand.
@@ -1371,7 +1371,7 @@ And it's really creepy. I thought, you know, okay, yeah, sure, but I've heard ab
 That is a- no. That's a remarkable story.
 
 [01:11:38] Caller 15:  
-Yeah, well, it's it's in the history books for many years. My mother had seen a couple of programs since this is Halloween week, and it's been shown on TV locally and also on some nationwide news.
+Yeah, well, it's in the history books for many years. My mother had seen a couple of programs since this is Halloween week, and it's been shown on TV locally and also on some nationwide news.
 
 [01:11:54] Art Bell:  
 Well, I really appreciate you're telling us the story. San Antonio, San Antonio is a very rich old history, so I am not surprised.

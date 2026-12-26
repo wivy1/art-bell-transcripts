@@ -41,7 +41,7 @@ We got a heads up that, in fact, Mission to Mars, which no one had heard anythin
 I bet your ears grew larger than Clinton's nose.
 
 [00:03:29] Richard C. Hoagland:  
-Well, you know, think of them kind of like Spock ears. You know, they get really pointy at this stuff. So, one of our our efforts turned up a very good guy, a very you know stalwart person who believes in you know truth just in the Canadian way, because he happens to work for a major Canadian newspaper. His name is David Giammarco.
+Well, you know, think of them kind of like Spock ears. You know, they get really pointy at this stuff. So, one of our efforts turned up a very good guy, a very you know stalwart person who believes in you know truth just in the Canadian way, because he happens to work for a major Canadian newspaper. His name is David Giammarco.
 
 [00:03:46] Art Bell:  
 Yes.

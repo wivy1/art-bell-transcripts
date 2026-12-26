@@ -536,7 +536,7 @@ See.
 And you just, like I said, you slowly cut back and you just, you know, you smoke up. Who knows? Maybe by a couple in a couple months, you'd be depending how much you cut back, how fast you cut back, you'd be down to maybe a couple three cigarettes a day.
 
 [00:48:41] Art Bell:  
-Well, that's that's a good idea. Thank you. It's as good as any other.
+Well, that's a good idea. Thank you. It's as good as any other.
 
 I told the earlier audience, you know, I was going to try the patch. I did, and it made me sick as a dog. Oh boy, did I get sick! Just didn't work. I mean, it did. I didn't want a cigarette, but I didn't want anything else either. I was like a zombie, kind of nauseated, dizzy. Finally, went into bed. This was Sunday prior to Dreamland. Went into bed and just laid down. I was, oh man, I felt terrible. Finally, took it off. And what I concluded was that the cigarette that I smoke is ridiculed by real smokers. You know, I won't tell you what it is, but it has the lowest nicotine on the market, and I think the patch had too much, and it poisoned me. So I was trying to think of all kinds of things to do, but you can't cut patches because then you ruin the time release mechanism of them. So I'm going to have to get some lower-powered patches. I guess suckers are expensive.
 
@@ -555,7 +555,7 @@ I had a comment about the prisoner that you mentioned in Oklahoma.
 Does that make any sense?
 
 [00:50:02] Caller 8:  
-Well, I was wondering. I wonder if the the prison was actually afraid of any possible legal ramifications that the the family of the prisoner might, like, say, sue or something like that, because the prison let the prisoner take his own life. Do you think there's any possibility in that?
+Well, I was wondering. I wonder if the prison was actually afraid of any possible legal ramifications that the family of the prisoner might, like, say, sue or something like that, because the prison let the prisoner take his own life. Do you think there's any possibility in that?
 
 [00:50:25] Art Bell:  
 I guess it just doesn't make sense.
@@ -689,7 +689,7 @@ Well, they- the author really stated that in certain countries in Europe where t
 Well, maybe, but the active or controversial addictive substance is nicotine.
 
 [00:55:00] Caller 11 (Digger):  
-Well, that's the the thing they're complaining about as being addictive. But I don't think they've ever shown any correlation between heart trouble, cancer, nicotine. Nor have they ever, as far as I know, ever proved one case conclusively caused by smoking. Only say that a higher percentage of people who smoke have these diseases. Now, that could be their lifestyle. That's only partly involved with smoking.
+Well, that's the thing they're complaining about as being addictive. But I don't think they've ever shown any correlation between heart trouble, cancer, nicotine. Nor have they ever, as far as I know, ever proved one case conclusively caused by smoking. Only say that a higher percentage of people who smoke have these diseases. Now, that could be their lifestyle. That's only partly involved with smoking.
 
 [00:55:24] Art Bell:  
 Well, that's true.
@@ -967,7 +967,7 @@ But at night, if I left the door open into the silly bathroom, had one of these 
 [01:09:38] Art Bell:  
 Well, that's the sign of a grateful cat, sir. Yes. The problem I'm having is that my big cat, my 16 or 17- Actually, he's lost about a pound, maybe two, because this new little cat of mine's chasing him all over the house. He's never had to exercise so much, and he hates her. I mean, he hates her guts. I think he wishes her dead. And they fight, and then at other times they sort of halfway tolerate each other, but more often than not they fight. And so I don't know what to do about it. He's even angry at me for bringing her into the house.
 
-Now she's a lover. She'll- she'll come up and she'll- she'll actually hug you. It's a dog on a single saw. Climb up and hug you around the neck. She will purr. She loves human beings. She even loves him. She tries to lick him. He bites her. It's really pathetic, and obviously he is spoiled. And I don't know whether he's- you know, he's got to work this out. It's a big psychological problem. East of the Rockies, you're on the air. Good morning.
+Now she's a lover. She'll- she'll come up and she'll actually hug you. It's a dog on a single saw. Climb up and hug you around the neck. She will purr. She loves human beings. She even loves him. She tries to lick him. He bites her. It's really pathetic, and obviously he is spoiled. And I don't know whether he's- you know, he's got to work this out. It's a big psychological problem. East of the Rockies, you're on the air. Good morning.
 
 [01:10:49] Caller 16:  
 Good morning, hi. How are you doing?
@@ -1801,7 +1801,7 @@ Yeah.
 Later on, I wanted to learn gymnastics like my sisters, and they didn't offer it. So I went to the girls' club and asked them if I could take it, and they refused to let me join them because they said I was a boy. See. And so that really annoyed me. So now I get annoyed when women, like, rant and rave about how, how you know, how cheated they are by organizations when you know I myself as a child had to deal with the same thing. I wanted to learn something that they had to offer, and they refused me because of my sex.
 
 [01:42:41] Art Bell:  
-That was my exact point. My exact point. It's- it's unfair.
+That was my exact point. My exact point. It's unfair.
 
 [01:42:48] Caller 26:  
 I agree. I think that men should have some. I mean, there is a time and a place for racist to commit. I mean, excuse me for the worst sexist can make and stuff. But I mean, everyone needs their space at some point, and sometimes men need a place to gather, just like women do.
@@ -3010,7 +3010,7 @@ But anyhow, Dad was in New Mexico. We didn't. We. I think my mother thought he w
 Right.
 
 [02:38:03] Caller 42:  
-He he died in his 90s, a little over a year ago. Sharp as a tack, like everybody in my family is. We live forever, and we we keep our minds. We lose our bodies. Our drives. We keep our minds. Dad had told me about 20 years ago, when we were talking with some of his his buddies, some Navy buddies. All of them were physicians, as he was. That there was an awful lot to it. The subject came up. He was at the autopsy. Now I don't know if he performed it because he didn't tell me that. But
+He he died in his 90s, a little over a year ago. Sharp as a tack, like everybody in my family is. We live forever, and we we keep our minds. We lose our bodies. Our drives. We keep our minds. Dad had told me about 20 years ago, when we were talking with some of his buddies, some Navy buddies. All of them were physicians, as he was. That there was an awful lot to it. The subject came up. He was at the autopsy. Now I don't know if he performed it because he didn't tell me that. But
 
 [02:38:40] Art Bell:  
 He told you he saw it?

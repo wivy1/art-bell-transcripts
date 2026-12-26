@@ -338,7 +338,7 @@ And his parents came from several states away to visit the next month, and we di
 All right, this was in 1987, and this kind of launched you into an investigation of the entire phenomenon.
 
 [00:24:33] Karla Turner:  
-Exactly, it launched us into looking into what had gone on in his past. In the process of the the investigation with Barbara Bartholic, I was also questioned about anomalous past events myself, and turned up things I had consciously always remembered, but had never accounted for in any particular way.
+Exactly, it launched us into looking into what had gone on in his past. In the process of the investigation with Barbara Bartholic, I was also questioned about anomalous past events myself, and turned up things I had consciously always remembered, but had never accounted for in any particular way.
 
 And we began looking into things in my past, and then we began having a series of current encounters, intruders, whatever you would like to call it. People vary on how they feel about it, but we certainly felt intruded upon. And this involved my husband and myself, and my son, who lived in a different place- he was a graduate student in college- his fiancée and his roommate. And this was an ongoing series of intense events for well over a year before things finally calmed down.
 
@@ -404,7 +404,7 @@ It's very difficult, though, for a hard scientist to swallow it. But it- neverth
 [00:30:07] Karla Turner:  
 Well, I'll- in just a moment, when we have a break, I'll pull out a little statement that I had put together trying to deal with how do we approach this phenomena. What are our options? And I'll share that with you after our next break.
 
-But one thing we have- whatever one's approach may have been to this phenomenon in the past, there seems to have been such an acceleration of activity in all phases of it since the- I would say 1986 was just a starting point, although, you know, that's- that's very vague. There's been such an intense increase in activity. I think it has chipped and hammered away at everyone's preconceptions about this phenomenon.
+But one thing we have- whatever one's approach may have been to this phenomenon in the past, there seems to have been such an acceleration of activity in all phases of it since the- I would say 1986 was just a starting point, although, you know, that's very vague. There's been such an intense increase in activity. I think it has chipped and hammered away at everyone's preconceptions about this phenomenon.
 
 [00:30:46] Art Bell:  
 How long do you think we have been visited on this earth?
@@ -428,7 +428,7 @@ Well, it's limited to what one recalls under hypnosis to begin with, and then el
 Well, you false memory.
 
 [00:31:58] Karla Turner:  
-Uh huh. The, the basis of false memory syndrome, as far as I have seen it presented, is that in hypnotic regressions, ideas are implanted and elaborated, and thereafter are counted as real.
+Uh huh. The basis of false memory syndrome, as far as I have seen it presented, is that in hypnotic regressions, ideas are implanted and elaborated, and thereafter are counted as real.
 
 [00:32:10] Art Bell:  
 Yes, that's correct.
@@ -511,7 +511,7 @@ Yes, I sure am.
 Good. All right. So perhaps we are some sort of transitional generation, and we're all slowly becoming aware of this. That would also, by the way, be validated by the interest in programs like this one. And it is, it is amazing how much interest there is.
 
 [00:36:27] Karla Turner:  
-Yes, there is. This is part of a lot of people's awareness as they've studied this in the last few years. You know, I think I had a real advantage not knowing anything about the entire field or history of ufology when we were thrust right into the middle of it and being able, having been trained through my academic work, to assess and gather data, to analyze trends and historical perspective and context in different areas of activity, I was able to take in rather quickly, through a great deal of work, the, the history that, at least, that was in print, of all the different studies and approaches to this field in a fairly short amount of time. So I was able to get an overview.
+Yes, there is. This is part of a lot of people's awareness as they've studied this in the last few years. You know, I think I had a real advantage not knowing anything about the entire field or history of ufology when we were thrust right into the middle of it and being able, having been trained through my academic work, to assess and gather data, to analyze trends and historical perspective and context in different areas of activity, I was able to take in rather quickly, through a great deal of work, the history that, at least, that was in print, of all the different studies and approaches to this field in a fairly short amount of time. So I was able to get an overview.
 
 And one of the things that stood out was this acceleration of change after a certain point in the modern time. There seemed to have been sort of a status quo for centuries. If you look at the work of Jacques Vallée and others who, who've delved into the legends, the myths, the religious lore, the historical records, in fact, from ages before ours, and see that there were these intermittent accounts that fall within the realm of the UFO phenomena.
 
@@ -599,7 +599,7 @@ Well, they're doing a variety of things with us, and this is what makes it hard,
 In fact, one of the more common things that I began to run into when I was making connections with many other cases of abduction reports was a phenomenon that some people call being vacuumed, where you are in a totally normal physical energy state, and then as if a switch were thrown, and a vacuum sucks all your energy out. You totally are without any energy. It's more than exhaustion. When it's happened to me, I couldn't even move my lips to talk, and it, it took a, you know, fifteen, twenty minutes of recovery time to regain energy. So they certainly are taking energy in some way.
 
 [00:44:42] Art Bell:  
-All right, I've, I've talked to a lot of people who call up who think they have been abducted or tampered with in some way, and they have awakened in the middle of the night to a paralyzed state. Is that a common report?
+All right, I've talked to a lot of people who call up who think they have been abducted or tampered with in some way, and they have awakened in the middle of the night to a paralyzed state. Is that a common report?
 
 [00:44:57] Karla Turner:  
 Sure, it's a common report. They either wake paralyzed or become that way soon after perceiving entities or a light in the room. 
@@ -714,7 +714,7 @@ For instance, and as I talk about this in Taken, one woman was shown at one poin
 By the way, is it your view that those who start out with a very strong religious faith attribute their experience to some sort of religious occurrence?
 
 [00:54:12] Karla Turner:  
-I think they may tend to, and I think that tendency is greatly amplified by the programming of the aliens themselves. They'll take on whatever guise works or follow whatever procedure really accomplishes their their program.
+I think they may tend to, and I think that tendency is greatly amplified by the programming of the aliens themselves. They'll take on whatever guise works or follow whatever procedure really accomplishes their program.
 
 [00:54:25] Art Bell:  
 Let me take it from their point of view for a second. Why, why do you think that these beings are not connected, connected to what we think of as traditional religion in some way? A lot of religious people will say, well, these are devils or they're angels or they're spirits, and this is not an area we should be even looking into.
@@ -775,7 +775,7 @@ That's very interesting, Doctor. I did a series of interviews with a friend of m
 Yes, I've heard Mr. Lear speak on a number of, a couple of occasions back in the '80s.
 
 [00:58:49] Art Bell:  
-Huh. Mr. Lear, in latter interviews, and I'm going to do another one, I hope, with him soon, referred to the human body as a vessel for the soul. That the, the aliens regard our bodies as a vessel for the soul. Have you heard him say that?
+Huh. Mr. Lear, in latter interviews, and I'm going to do another one, I hope, with him soon, referred to the human body as a vessel for the soul. That the aliens regard our bodies as a vessel for the soul. Have you heard him say that?
 
 [00:59:07] Karla Turner:  
 I've not heard him say that, but I have heard a number of abductees who have reported being told that and having that lesson stressed to them by the aliens, and I think there is a reason for that.
@@ -824,7 +824,7 @@ Going back to what we were talking about even earlier, if these interloping farm
 I'm afraid I do. All right,
 
 [01:01:38] Karla Turner:  
-And then this being what they propose to do, the, the purpose of this, it inevitably having its own reactions thereafter in the species. What might have led up to the transition that we're maybe making to a new level of intelligence, an additional perceptive intelligence.
+And then this being what they propose to do, the purpose of this, it inevitably having its own reactions thereafter in the species. What might have led up to the transition that we're maybe making to a new level of intelligence, an additional perceptive intelligence.
 
 And if that were the case, and you knew that your cows were waking up in this manner, wouldn't it be one of the things you would want them to very much believe? Something you would want to instill in them very deeply to de-emphasize the value of their physical nature and physical existence. Wouldn't, if this is a product you are using in some way, wouldn't you want it to not have placing, be placing a great emphasis on its physical nature?
 
@@ -840,7 +840,7 @@ Right.
 It's very, it's very unsettling, disturbing thought, though, for an awful lot of people.
 
 [01:03:00] Karla Turner:  
-I, it is. It's for me too. But, but when you start looking at the, the straight data, the real reports, not being censored, not being doctored in any way, you have to consider how do we account for all of this stuff? And we see over and over that they take from us, that they manipulate our understanding and screen our understanding of what they're doing with us. And they're doing a great deal of physical work with us, which seems to be also transgenerational. We've seen that as an ongoing genetic sort of program, perhaps.
+I, it is. It's for me too. But, but when you start looking at the straight data, the real reports, not being censored, not being doctored in any way, you have to consider how do we account for all of this stuff? And we see over and over that they take from us, that they manipulate our understanding and screen our understanding of what they're doing with us. And they're doing a great deal of physical work with us, which seems to be also transgenerational. We've seen that as an ongoing genetic sort of program, perhaps.
 
 And if we were waking up to the fact of our being used, our being a resource, certainly they would not want us to be overly attached to our physical existence if they're using it.
 
@@ -1037,7 +1037,7 @@ All right, I- I do agree, but Dr. Turner, I- I've got to admit I'm one of the on
 Wish I could give you a beautiful picture. I just don't have one.
 
 [01:14:54] Art Bell:  
-Oh no, I'm not asking you to do that. I'm- I'm- I'm just saying that my reaction to it, and I deal with this material all the time. My reaction is kind of an uncomfortable one.
+Oh no, I'm not asking you to do that. I'm just saying that my reaction to it, and I deal with this material all the time. My reaction is kind of an uncomfortable one.
 
 [01:15:03] Karla Turner:  
 In what sense, are?
@@ -1187,7 +1187,7 @@ Yeah, there seems to be a lot of getting getting down to business with their pro
 Right, and from my experiences, it has almost been the perception that I hold some kind of rank there, and I am, I guess, have a higher status than others in there.
 
 [01:22:08] Karla Turner:  
-Well, I will tell you that there have been a number of abductees who have been told at some point in their experiences or made to believe that they too are working in some conjunction with the the aliens and are special and have a higher rank. So that is not the first I've heard of that.
+Well, I will tell you that there have been a number of abductees who have been told at some point in their experiences or made to believe that they too are working in some conjunction with the aliens and are special and have a higher rank. So that is not the first I've heard of that.
 
 [01:22:25] Caller 6 (Dee):  
 And I was wondering if anyone has had any experience of being shown a laser weapons system that they have been given the chemical formula for the gas.
@@ -1375,7 +1375,7 @@ Doctor Turner, are you familiar with the term Nephilim?
 No. Yes, I am. In the works of Sitchin, and in some references to possible ancient or to ancient documents.
 
 [01:32:43] Caller 11 (Radio Free America):  
-Actually, it only happens- It's only, it's only in the Bible twice, in Genesis and in Numbers, and it refers to a, a race that was on the earth that before the flood and then after the flood, and a lot of biblical scholars believe that angels at the time before the flood of Noah had had intercourse with with women.
+Actually, it only happens- It's only, it's only in the Bible twice, in Genesis and in Numbers, and it refers to a race that was on the earth that before the flood and then after the flood, and a lot of biblical scholars believe that angels at the time before the flood of Noah had had intercourse with with women.
 
 [01:33:15] Karla Turner:  
 I'm familiar with that scenario.
@@ -1664,7 +1664,7 @@ Have there been records of cures after abductions?
 Oh, certainly. Yes, of different kinds of either illnesses or chronic conditions or diseases. But as often as there have been cures, there have been reports of physical harm or after effects on the person after the abduction. Sometimes very serious. Sometimes not so serious.
 
 [01:53:59] Art Bell:  
-See, the, the problem for any scientist is this whole damn thing is so random. Exactly. It's so random. You keep trying to put your finger on something. Well, they're more from here or more of this type, or they're looking for this or they're looking for that. But it seems to be utterly random. How frustrating!
+See, the problem for any scientist is this whole damn thing is so random. Exactly. It's so random. You keep trying to put your finger on something. Well, they're more from here or more of this type, or they're looking for this or they're looking for that. But it seems to be utterly random. How frustrating!
 
 [01:54:16] Karla Turner:  
 And even more frustrating when we count on certain things that we take for granted in everything else we deal with is when you realize that also we may none of us have ever actually seen. I mean, this is possible. We have never actually seen what these things really look like, given their capabilities.
@@ -1700,7 +1700,7 @@ Hi, Dr. Turner. I wanted to talk about an off the wall possibility, and that's t
 Well, that's a theory that I've heard expressed before. I mean, maybe it is off the wall. I, I think that we would have to then redefine what we call bringing into being because these things are photographed, videotaped, leave landing traces, permanent ones are on radar. They have a real physicality. If we're creating that, then we might as well call ourselves gods.
 
 [01:56:01] Caller 19 (Mark):  
-I wanted to ask a question about what you said. You said that you thought the the beings were more concerned with the the physical rather than the the spiritual or mental. Could you explain that in more detail?
+I wanted to ask a question about what you said. You said that you thought the beings were more concerned with the physical rather than the the spiritual or mental. Could you explain that in more detail?
 
 [01:56:13] Karla Turner:  
 Right. I think their agenda, unfortunately, is not a primarily spiritual program as they would have us think sometimes, and as we would ourselves like to believe sometimes, that they are here simply, far say, assisting us through an inevitable transition phase of some catastrophe, are assisting us to make the transition psychically and spiritually to the next dimension or level. Things like this are reported very frequently. I don't think that explanation is covered by or covers the data in the very physical procedures that are as much a part of this as anything else that these beings do.
@@ -1729,7 +1729,7 @@ All right, sir, we don't have a lot of time. So -
 [01:58:10] Caller 20:  
 Okay. Well, I think it's on the same line as parapsychology, Meher Baba, and astrology, and astral bodies, auroras, tarot cards, witchcraft, and magic. I'm sorry, this is a sudden surprise. I've been trying for about an hour to get through.
 
-I think that this kind of stuff that she's talking about and represents just pretty much sets the stage for what's to come. I don't think, if I may say, Satan wants a, a world that doesn't believe in religion. I think he wants a world that believes in supernaturalism.
+I think that this kind of stuff that she's talking about and represents just pretty much sets the stage for what's to come. I don't think, if I may say, Satan wants a world that doesn't believe in religion. I think he wants a world that believes in supernaturalism.
 
 [01:58:45] Art Bell:  
 All right, sir. I'm sorry, but we're going to have to stop it there. Dr. Turner, we are out of time.

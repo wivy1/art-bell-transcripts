@@ -141,7 +141,7 @@ I think my experience now, after being in this field for 15 years and meeting so
 Gordon, is it your view that the gift that you have is exactly that and relatively unique to you, or do you think that you've somehow simply developed what all of us may have?
 
 [00:12:08] Gordon-Michael Scallion:  
-I think that the - I think the gift was given to all of us by our creator, and I think what happens is is that depending on how you're wired, we have to get in here to to astrology and other belief systems, but in a capsule, I can only explain my rationale from what I've been through, and and it was that each of us come wired a certain way, and and it's like we all have these abilities. Some of us can can do it more easily. I've met people, for example, who are what I would consider extraordinary intuitive. I mean, these people are are so gifted, and yet I know them personally, and they'll never use that that gift because there's there's some part of their their background that just will not let them use that gift. And so I think it has to do with how we're moving through life, and I think once we recognize that that this is not a negative thing, that that this can be used for good and for service to our to our brothers and sisters, then I think it flourishes. It kind of blossoms.
+I think that the - I think the gift was given to all of us by our creator, and I think what happens is is that depending on how you're wired, we have to get in here to to astrology and other belief systems, but in a capsule, I can only explain my rationale from what I've been through, and and it was that each of us come wired a certain way, and and it's like we all have these abilities. Some of us can can do it more easily. I've met people, for example, who are what I would consider extraordinary intuitive. I mean, these people are are so gifted, and yet I know them personally, and they'll never use that that gift because there's some part of their background that just will not let them use that gift. And so I think it has to do with how we're moving through life, and I think once we recognize that that this is not a negative thing, that that this can be used for good and for service to our to our brothers and sisters, then I think it flourishes. It kind of blossoms.
 
 [00:13:18] Art Bell:  
 When did you turn the corner from being frightened of it, which certainly would have been my reaction, to trying to mull over what was happening to you, to the point where you said, "Aha, I guess I've got a gift," and we're going to start using this positively? What? Where did you turn that corner?
@@ -253,7 +253,7 @@ All right, that helps us judge what we're going to hear. That's incredible. That
 Right.
 
 [00:23:47] Art Bell:  
-And I'm not going to read them. I'll I'll allow you to to go ahead and give us the highlights or the stuff that's really important to know.
+And I'm not going to read them. I'll allow you to to go ahead and give us the highlights or the stuff that's really important to know.
 
 [00:23:56] Gordon-Michael Scallion:  
 Okay. Probably would be helpful is to is to get an overview, view of the year first, like a little capsule. 1995 is going to be perhaps the most dynamic year. It's obviously already started that way from a geophysical point of view, but there's a lot more dynamics coming this year.
@@ -288,7 +288,7 @@ Yeah.
 Yeah. When you see these things, when you see wind and rain and flooding and tornadoes, do you see them vividly as one of us would observe a movie, or in what manner do they, do they be apparent - become apparent to you?
 
 [00:27:24] Gordon-Michael Scallion:  
-They they come one of three ways. One is that it'll it'll it'll occur in a dream state, which is a lucid dream, and I can see it in full detail and and because it's lucid, I can actually interact with it.
+They they come one of three ways. One is that it'll occur in a dream state, which is a lucid dream, and I can see it in full detail and and because it's lucid, I can actually interact with it.
 
 The other way is I see it as I see it consciously. It'll just snap into my mind wherever I happen to be, and it's kind of like watching three television screens. There's usually three three visions showing some aspects of the same scene.
 
@@ -330,7 +330,7 @@ Right.
 Fascinating. One more question: When you see, for example, flooding, high winds, all the rest of that sort of thing, how are you able to identify when it will be and where it is?
 
 [00:31:18] Gordon-Michael Scallion:  
-That's probably the most difficult thing. But I've I've had some help along the way. Usually, what I do is I look for some things. I've trained myself to look for details, and that's why I wait three three visions. Like the first detail, I might be able to tell.
+That's probably the most difficult thing. But I've had some help along the way. Usually, what I do is I look for some things. I've trained myself to look for details, and that's why I wait three three visions. Like the first detail, I might be able to tell.
 
 I'll give you an example. You know, the recent the Japan quake that occurred in Kobe.
 
@@ -380,9 +380,9 @@ I really believe the we're not talking about the San Andreas fault now flipping.
 For example?
 
 [00:35:41] Gordon-Michael Scallion:  
-I've been predicting for two years that we're going to have a birth of a new volcano in California, Mammoth Lakes. There's indications now that something is going on there. There's there's enough geologists working in that area right now trying to figure out what's causing all the trees to die and things that are going on. If that should become a reality, that's a signal, and and we would, you know, if all of a sudden we start seeing on the news that this this volcano is beginning to break the ground, starting to come out with some venting and some steaming, then then within probably within weeks we would see the quake.
+I've been predicting for two years that we're going to have a birth of a new volcano in California, Mammoth Lakes. There's indications now that something is going on there. There's enough geologists working in that area right now trying to figure out what's causing all the trees to die and things that are going on. If that should become a reality, that's a signal, and and we would, you know, if all of a sudden we start seeing on the news that this this volcano is beginning to break the ground, starting to come out with some venting and some steaming, then then within probably within weeks we would see the quake.
 
-Another warning sign I've been given kind of a a sequence scenario. The scenario was that a quake would hit in Japan first. This would be within within a period of about two weeks. We would see four quakes in the world in specific places with magnitudes that would be greater than seven. The sequence was that it would happen first in Japan. The next sequence would be is that we would see something that would occur in the Indian Ocean, someplace. The third sequence would be is it would go back to Japan, and then the fourth sequence is is that it would hit the west coast of the United States, and specifically here, I've I've targeted Palm Springs, but I really see this almost as a fracture in the in the in the ground. So I see it much larger than that.
+Another warning sign I've been given kind of a a sequence scenario. The scenario was that a quake would hit in Japan first. This would be within within a period of about two weeks. We would see four quakes in the world in specific places with magnitudes that would be greater than seven. The sequence was that it would happen first in Japan. The next sequence would be is that we would see something that would occur in the Indian Ocean, someplace. The third sequence would be is it would go back to Japan, and then the fourth sequence is is that it would hit the west coast of the United States, and specifically here, I've targeted Palm Springs, but I really see this almost as a fracture in the in the in the ground. So I see it much larger than that.
 
 So if this sequence starts now, this sequence may have begun, but my sense is is that at least I'm hopeful that this quake will come later in the year rather than earlier, because I haven't had any visions since the Japan quake, other than more quakes in Japan. So those are those are two scenarios to watch for that would be early warning signs. Yes, if the sequence starts of the of the fourth, these things will all occur within a matter of two to three weeks.
 
@@ -549,7 +549,7 @@ Yes. Twelve new ones, yes. And I guess there have been a lot of studies with reg
 [00:54:26] Gordon-Michael Scallion:  
 Yes, what we're going to see is a Pinatubo itself was responsible for changing weather more than a half a degree, and so we saw a major change in the amount of usable light just from one volcano.
 
-The ones that I see occur around the world. Some of them are smoldering now. That, some defructful eruption. Others will be quiet. The kind of fallout that I see is going to cause. There'll be one particular case. There'll be three days of total darkness, pretty much globally, and then some. Some amazing. It'll it'll be called a miracle. No one will really know what happened. But all of a sudden, the third day, the blackness will go away, and the sun will come out again.
+The ones that I see occur around the world. Some of them are smoldering now. That, some defructful eruption. Others will be quiet. The kind of fallout that I see is going to cause. There'll be one particular case. There'll be three days of total darkness, pretty much globally, and then some. Some amazing. It'll be called a miracle. No one will really know what happened. But all of a sudden, the third day, the blackness will go away, and the sun will come out again.
 
 So we go through that, but I don't see it as a nuclear winter. But we do change our weather patterns. Some countries, we we end up having a dust bowl repeat itself here in the United States as a result of it, and so this this happens in ninety six ninety seven time frame is when the results of all this will happen. But we'll start to see the volcanoes here.
 
@@ -575,7 +575,7 @@ I did what I could do, but I know that that the possibilities are that when some
 What about the way man will treat man during this time, Gordon? In other words, with even minor disturbance, Los Angeles generally breaks into riots and people are doing each other harm and violence. With the kind of changes you're talking about, what will the social implications be?
 
 [00:58:16] Gordon-Michael Scallion:  
-In many cities, we're going to see martial law. We'll all we'll see the National Guard first, and and then next, then we'll we'll see the military, and this will occur.
+In many cities, we're going to see martial law. We'll all we'll see the National Guard first, and and then next, then we'll see the military, and this will occur.
 
 We're also going to see the best of people. We're going to see people do extraordinary things, and people open their doors. We're going to see the best and the worst of us during these conditions.
 
@@ -799,7 +799,7 @@ But on the other side, there are people taking risks. More and more people takin
 For example, this book called "The Fire Officer's Guide to Disaster Control." It's an example of what can happen to capable authors when they take a risk. The Fire Officer's Guide to Disaster Control, in its first edition, was one of the most often used training manuals for fire departments around America. In 1992, the authors Kramer and Bahme brought out a second edition, in which Bahme, in particular, an attorney and a well-known author and educator, took an enormous risk personally and professionally. He put in this popular training manual for fire officers a chapter, a subchapter, a portion of a chapter, in which he dared to say that the UFO phenomenon is absolutely real and could pose detrimental impacts on society, and therefore, it was high time for fire departments around the country to recognize that they could not hide from the possibility that there would be UFO events in which the fire department would be the first line of defense.
 
 [01:23:32] Art Bell:  
-God, I bet he took a flash fire of criticism, Michael. We're at the top of the hour, so relax, get get another cup of coffee or whatever it is you're you're drinking, and we'll be back to you in just a very few moments. Michael Lindemann is my guest from the 2020 Group. This is Dreamland.
+God, I bet he took a flash fire of criticism, Michael. We're at the top of the hour, so relax, get get another cup of coffee or whatever it is you're drinking, and we'll be back to you in just a very few moments. Michael Lindemann is my guest from the 2020 Group. This is Dreamland.
 
 [01:24:08] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
@@ -844,7 +844,7 @@ Yes.
 What comments do you have?
 
 [01:25:22] Michael Lindemann:  
-Well, I I would have to comment like this. Number one, there is a strong likelihood of major earthquakes along the west coast of the United States. That's that's simply a fact. Very straightforward scientific organization known as the Southern California Earthquake Study Council or whatever it's called, Earthquake Center- just the other day predicted an 86% chance of a quake measuring seven plus within the next 25 years. Now, of course, that's extremely tame compared to what Gordon-Michael Scallion is saying.
+Well, I I would have to comment like this. Number one, there is a strong likelihood of major earthquakes along the west coast of the United States. That's simply a fact. Very straightforward scientific organization known as the Southern California Earthquake Study Council or whatever it's called, Earthquake Center- just the other day predicted an 86% chance of a quake measuring seven plus within the next 25 years. Now, of course, that's extremely tame compared to what Gordon-Michael Scallion is saying.
 
 [01:25:55] Art Bell:  
 Yes,
@@ -864,7 +864,7 @@ On the other hand, the redrawing of the map of the United States has no preceden
 All right. Having said that, Michael, I'm telling you I don't get nervous that easily, particularly about this kind of thing. But with what just occurred in Japan and a long trail of recent earthquakes, something is going on.
 
 [01:28:32] Michael Lindemann:  
-Well, there is a great deal of seismic activity on the planet, and I, you know, I started by saying that that that is true and that is predictable. Therefore, we can say there is likely to be additional seismic activity. I myself am not particularly happy about living in Southern California. I have no plans to be here much longer. That's that's a fact.
+Well, there is a great deal of seismic activity on the planet, and I, you know, I started by saying that that that is true and that is predictable. Therefore, we can say there is likely to be additional seismic activity. I myself am not particularly happy about living in Southern California. I have no plans to be here much longer. That's a fact.
 
 [01:28:53] Art Bell:  
 As one who studies human behavior,
@@ -1193,7 +1193,7 @@ There are underground laboratories which are needed, which are built specificall
 Another reason is underground bases are used for the storage of sensitive materials, currencies, sensitive chemicals, and so forth, as well as underground nuclear waste. There are many reasons to build these bases.
 
 [01:52:55] Art Bell:  
-Michael, a sociological question here. I had a guest last week talking about underground bases, and what he basically said was he's he's opposed to them. He's opposed to the secrecy surrounding them. He's opposed to the entire concept of them. And as far as he's concerned, it makes a nuclear conflict the more likely. What would be your view of that?
+Michael, a sociological question here. I had a guest last week talking about underground bases, and what he basically said was he's opposed to them. He's opposed to the secrecy surrounding them. He's opposed to the entire concept of them. And as far as he's concerned, it makes a nuclear conflict the more likely. What would be your view of that?
 
 [01:53:21] Michael Lindemann:  
 I would say that there was throughout the period of the Cold War a a fabulous conceit. Let me put it that way: that they - that, that, that an elite group of people numbering some tens of thousands would ride out any conceivable disaster, and that because they knew they could do that, they took risks which today appear to be totally insane. I do believe we have at least gotten almost out of that mentality, but there are certainly people who still believe it, and there are certainly people still preparing for it. Art, we are not out of the woods.

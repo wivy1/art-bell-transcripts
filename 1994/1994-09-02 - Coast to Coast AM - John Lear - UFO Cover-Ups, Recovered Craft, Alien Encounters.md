@@ -303,7 +303,7 @@ That supposedly crashed, and we sent one of our. They have the recovery teams wi
 All right, and then the first official meeting in 1954, supposedly between Eisenhower and the aliens at Muroc Dry Lake, is that correct?
 
 [00:27:33] John Lear:  
-Yeah, and as ridiculous as this may sound, there's there's very good evidence that that did occur, and Muroc was the original name of Edwards Air Force Base. It was later named after Edwards, who I think crashed in a flying wing there, but it was called Muroc. And Eisenhower was vacationing at the time at Palm Springs, and he was called to Edwards by the military. And the press was given the story that he had to attend a an emergency session with a dentist as the cover, but in fact this is when the meeting occurred, and Eisenhower essentially told these people that the world was not ready to see them or be aware of them, and that's where that's where it stood until the Holloman encounter of 1964.
+Yeah, and as ridiculous as this may sound, there's very good evidence that that did occur, and Muroc was the original name of Edwards Air Force Base. It was later named after Edwards, who I think crashed in a flying wing there, but it was called Muroc. And Eisenhower was vacationing at the time at Palm Springs, and he was called to Edwards by the military. And the press was given the story that he had to attend a an emergency session with a dentist as the cover, but in fact this is when the meeting occurred, and Eisenhower essentially told these people that the world was not ready to see them or be aware of them, and that's where that's where it stood until the Holloman encounter of 1964.
 
 But later the dentist was interviewed and said no, he didn't have an appointment with me. So the cover story was started to unravel.
 
@@ -553,7 +553,7 @@ No, just head wounds. In the report, it was said that they died of head wounds.
 Head wounds. Again, that's a lot of relatives who are going to be requiring explanations and that sort of thing. How was it all explained?
 
 [00:52:53] John Lear:  
-Well, now remember, this is this is just you know speculation of how they handled it. We've we've realized now that that most of the people that get in this program do not have relatives for one reason or another. Either they're orphans, or or their or their family is passed away, or whatever. And it's essential that this kind of thing happen or kind of go this way because they don't want to have to take the time to explain away the death of a relative.
+Well, now remember, this is this is just you know speculation of how they handled it. We've realized now that that most of the people that get in this program do not have relatives for one reason or another. Either they're orphans, or or their or their family is passed away, or whatever. And it's essential that this kind of thing happen or kind of go this way because they don't want to have to take the time to explain away the death of a relative.
 
 [00:53:21] Art Bell:  
 So the people, the people who do these things are screened specially for this kind of work, which includes not specially-
@@ -689,7 +689,7 @@ All right, back now to John Lear. John,
 Yeah.
 
 [01:04:33] Art Bell:  
-All right, we're we're getting up toward the modern day here, but first let us look at 1987, and particularly the Gulf Breeze sightings because that's still going on, John. It's still going on. We're getting photographs. There have been recent photographs. One, which is a very [unclear] picture. A lot of people are following up on that right now, and the same gentleman at Gulf Breeze continually seeing these craft. What is your assessment of what happened at Gulf Breeze?
+All right, we're getting up toward the modern day here, but first let us look at 1987, and particularly the Gulf Breeze sightings because that's still going on, John. It's still going on. We're getting photographs. There have been recent photographs. One, which is a very [unclear] picture. A lot of people are following up on that right now, and the same gentleman at Gulf Breeze continually seeing these craft. What is your assessment of what happened at Gulf Breeze?
 
 [01:05:07] John Lear:  
 Well, I first heard about it in 1987 when the Channel Four, I believe it was down there, put out the documentary, and it had Ed Walters' film that he took out the back door of this craft, hovering behind the tree line there, just over the tree line, and it was tremendously interesting.
@@ -1650,7 +1650,7 @@ Mr. Lear, I want to thank you on behalf of everyone listening for coming on the 
 Well, thank you.
 
 [01:59:14] Caller 14 (Jim):  
-You seem to be hitting everything right on. For people that call up, they read a book, or they're real religious. They obviously haven't been following some of the stuff covered on the show, the cover-up, the military involvement, politics, everything. You seem to be right on. I respect the fact that you don't want to go into the religion aspect because I've I've read a little bit. I think of what you what you've outlined there in a couple of different a couple of different books. But again, the astronauts, the whole thing of keeping quiet, people can't understand why the why aren't they talking about this and that this stuff really is happening.
+You seem to be hitting everything right on. For people that call up, they read a book, or they're real religious. They obviously haven't been following some of the stuff covered on the show, the cover-up, the military involvement, politics, everything. You seem to be right on. I respect the fact that you don't want to go into the religion aspect because I've read a little bit. I think of what you what you've outlined there in a couple of different a couple of different books. But again, the astronauts, the whole thing of keeping quiet, people can't understand why the why aren't they talking about this and that this stuff really is happening.
 
 I'm getting announcements on our station here in KSD that say this is a warning. This is not the views of this this station. That's it is shocking. It's very shocking.
 
@@ -1954,7 +1954,7 @@ Yes, sir.
 How you doing? I want to know if you could tell me anything more about the alien picture, and could you tell Mister Lear about that experience that you had? And could you possibly tell me the internet number and how I could get that off the internet when you finally do send that up?
 
 [02:16:01] Art Bell:  
-All right, I will. Thank you. Yeah, he's right, John. I have a young man who has what he believes is an alien creature, the body of an alien creature, which is now dried. It's pretty good size. It's very hard to describe, John. I've got very good 35-millimeter photographs of it, and I've got a videotape of it as well. I'm getting them scanned and put up on on internet, probably by the middle of next week.
+All right, I will. Thank you. Yeah, he's right, John. I have a young man who has what he believes is an alien creature, the body of an alien creature, which is now dried. It's pretty good size. It's very hard to describe, John. I've got very good 35-millimeter photographs of it, and I've got a videotape of it as well. I'm getting them scanned and put up on internet, probably by the middle of next week.
 
 The thing looks the closest I can come, John, is it almost looks bat-like, but it's not a bat. It's pretty good size. It's a couple of feet tall, two or three feet tall, and it is very, very weird. Now, without seeing it, it would be impossible for you to comment. But it supposedly came from Puerto Rico, where there's been quite a quite a bit of UFO activity, hasn't there?
 
@@ -2294,7 +2294,7 @@ No comment.
 All right. If it's not too late in the show, could you ask John about my guess concerning cattle mutilations? Remember, I guessed the mutilations were to garner the components of a medium used to proliferate recombinant DNA research.
 
 [02:30:08] John Lear:  
-Well, I think yeah, that's that's speculation. What it's all about.
+Well, I think yeah, that's speculation. What it's all about.
 
 [02:30:12] Art Bell:  
 Dear John, since 1988, that year to the present, around- round balls of light have been hovering above my house day and night. This is not a hoax. I've been videotaping these round balls of light during the night hours hovering above my house with only a- within only a half block at the very most. Since 1989, I've been videotaping them and I've got these videotapes. What would you suggest somebody with evidence of this sort does?
@@ -2622,7 +2622,7 @@ Yeah. No. Oh, Charles Fort. Charles Fort, yeah.
 Yeah, I've read a lot of his stuff.
 
 [02:45:13] Caller 33:  
-Yeah, that's that's what I meant. It seems that when you talked about, I want to, I'd like you to expand upon a little bit, is when he's referred to that somehow humans are considered to be containers,
+Yeah, that's what I meant. It seems that when you talked about, I want to, I'd like you to expand upon a little bit, is when he's referred to that somehow humans are considered to be containers,
 
 [02:45:26] Art Bell:  
 Vessels. Even I've heard that word. Where where are you calling from, ma'am?
@@ -3022,7 +3022,7 @@ All right, good. On the, uh, toll-free line, you're on the air. Good morning.
 Hi, Vancouver, Canada calling. Art, great show. Hello, John. Um, I don't really know too much about UFOs, so I might... this might be a real basic question, but, um, can you tell me about navigation, uh, of these craft and what, what they'd be built of? What kind of, uh, compounds are...
 
 [03:03:49] John Lear:  
-It's my understanding that the that the the material that they're made out of is more or less a grown material. They've been able to compact and compact the atom to such a tight state that it's almost indestructible. We've seen that many times where a saucer will crash into sand and be at a forty five degree angle impact, but there's little or no damage at all.
+It's my understanding that the that the material that they're made out of is more or less a grown material. They've been able to compact and compact the atom to such a tight state that it's almost indestructible. We've seen that many times where a saucer will crash into sand and be at a forty five degree angle impact, but there's little or no damage at all.
 
 As far as the navigation, I don't know how that works. I just know how the propulsion works.
 
@@ -3140,7 +3140,7 @@ But is that really possible, or or do you think maybe that was more like a refle
 Certainly possible. A very good friend of mine, one morning, was-
 
 [03:07:24] Art Bell:  
-John. We'll we'll have to hold the rest of this, I guess. So stay right where you are. We'll be right back to you. You're listening to the CBC Radio Network.
+John. We'll have to hold the rest of this, I guess. So stay right where you are. We'll be right back to you. You're listening to the CBC Radio Network.
 
 [03:07:33] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255. 1-800-618-TALK. First time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
@@ -3203,7 +3203,7 @@ It's very interesting, and I ordered the photographs myself from NASA, and I'm l
 All right, very good. Yeah, I have a lot of the pictures. I also have the videotapes. The presentation was very captivating, and you would think that it would be breaking in the news, but not so far, John.
 
 [03:11:31] John Lear:  
-No, really, they're just just not interested. And as far as his work on on Mars, I told him that that Bob Lazar had seen in his briefing the Cydonia region photos that weren't accessible to the public, and there was definite doors and windows and construction on those pyramids in the Cydonia region.
+No, really, they're just just not interested. And as far as his work on Mars, I told him that that Bob Lazar had seen in his briefing the Cydonia region photos that weren't accessible to the public, and there was definite doors and windows and construction on those pyramids in the Cydonia region.
 
 [03:11:53] Art Bell:  
 All right, on the toll free line, you're on the air with John Lear. Good morning.
@@ -3227,7 +3227,7 @@ I got a couple questions for John. One is: Is he familiar with Bill Meier, Billy
 Yeah, I heard that.
 
 [03:12:54] Caller 43 (Bob):  
-And why? Apparently, they came and offered their their help to the American leadership at one time or another, and it wasn't accepted. Well, I'm just kind of wondering-is that just because they weren't giving, they weren't offering technology?
+And why? Apparently, they came and offered their help to the American leadership at one time or another, and it wasn't accepted. Well, I'm just kind of wondering-is that just because they weren't giving, they weren't offering technology?
 
 [03:13:15] John Lear:  
 Yeah, weapons.
@@ -3378,7 +3378,7 @@ I have two questions. First of all, what does your guest think of George Adamski
 All right, hold it there. Let's get a response, John.
 
 [03:19:18] John Lear:  
-Well, George Adamski reported everything exactly as it happened. He was reported to be a hoaxer, but no, all that stuff happened to him. The photos were analyzed by friends of mine who had very good analyzing equipment, and it was true. There was one picture of him looking outside of a saucer, and and that was true.
+Well, George Adamski reported everything exactly as it happened. He was reported to be a hoaxer, but no, all that stuff happened to him. The photos were analyzed by friends of mine who had very good analyzing equipment, and it was true. There was one picture of him looking outside of a saucer, and that was true.
 
 Hale had a very interesting background. There was an alien that talked to that guy and led him in some of his research endeavors, and he has a very very interesting history.
 

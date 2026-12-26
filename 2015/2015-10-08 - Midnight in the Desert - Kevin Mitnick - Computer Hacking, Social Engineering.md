@@ -752,7 +752,7 @@ And what I used to do is use what we call the social engineering attack. I'd cal
 Right?
 
 [00:55:44] Kevin Mitnick:  
-Right. So what had happened is I had the frame tech you know trace these connections out, and I realized the wiretaps weren't on me; they were on this private investigation company called TelTech Investigations. And so I was so ecstatic because I was so worried that I was being wiretapped, but it turned out to be on on some other target. So I went home that night and I told my dad we're having dinner, and I said, "Hey, Dad, I was checking to see if we had any wiretaps on the line, you know, over you know normal conversation over dinner." And my dad looks at me like I'm some nut, like I'm living in some like spy novel. That you know, none of this is true. It's like a figment of my imagination that was quite funny. And then I tell him, well, luckily it wasn't on us, Dad. But there, it's kind of funny. It's on this PI firm called Teltec. And then what had happened is he goes, wait a second, I know the manager. He lives in this building. He's a friend of mine. So a guy named Mark. So he invited them over, and I told him the story. And then immediately they offered me a job, and my job was to find out who was wiretapping them and why.
+Right. So what had happened is I had the frame tech you know trace these connections out, and I realized the wiretaps weren't on me; they were on this private investigation company called TelTech Investigations. And so I was so ecstatic because I was so worried that I was being wiretapped, but it turned out to be on some other target. So I went home that night and I told my dad we're having dinner, and I said, "Hey, Dad, I was checking to see if we had any wiretaps on the line, you know, over you know normal conversation over dinner." And my dad looks at me like I'm some nut, like I'm living in some like spy novel. That you know, none of this is true. It's like a figment of my imagination that was quite funny. And then I tell him, well, luckily it wasn't on us, Dad. But there, it's kind of funny. It's on this PI firm called Teltec. And then what had happened is he goes, wait a second, I know the manager. He lives in this building. He's a friend of mine. So a guy named Mark. So he invited them over, and I told him the story. And then immediately they offered me a job, and my job was to find out who was wiretapping them and why.
 
 [00:56:44] Art Bell:  
 Well, you already knew, right?
@@ -1154,7 +1154,7 @@ If people don't do this, they're not going to get infected.
 Yeah, I get all that. My question was, if you are infected with this and they want money, is there a way to get around it and get your system back, or do you have to pay?
 
 [01:21:27] Kevin Mitnick:  
-Well, I actually had a client call me that was infected with malware and infected with this ransomware. Yes. And what the ransom was five hundred bucks. So I told the client, I said it's much cheaper just to pay the ransom, and that's exactly what they did. They got all their files back. Wow. You know, in some cases, it depends on on how much the ransom is, and what people really need to do is start backing up their data. I mean, if they back it up and you know secure that backup, then even if they get infected with ransomware, they could just restore the files and be done with it.
+Well, I actually had a client call me that was infected with malware and infected with this ransomware. Yes. And what the ransom was five hundred bucks. So I told the client, I said it's much cheaper just to pay the ransom, and that's exactly what they did. They got all their files back. Wow. You know, in some cases, it depends on how much the ransom is, and what people really need to do is start backing up their data. I mean, if they back it up and you know secure that backup, then even if they get infected with ransomware, they could just restore the files and be done with it.
 
 [01:22:00] Art Bell:  
 Okay, so there might be a way around it, but it might be too expensive depending on how much.
@@ -1607,7 +1607,7 @@ That's quite interesting. Well, you know, I prefer I like the area of security t
 I have a pretty wide background in the field of security, and I actually was just interested in areas of emerging software or companies that you feel have the biggest area for potential growth.
 
 [01:53:52] Kevin Mitnick:  
-Well, I, you know, again, with potential growth, I always look at you know companies that have you know recently IPO'd. I'm trying to. I don't really want to mention the names of companies to be honest with you on on the air. But one area that you might want to you know consider you know researching or focusing on that, and it's a problem that hasn't been solved, is the problem of malware. Pretty much, it's not hard for any reasonable skilled attacker to bypass any of the antivirus products that are out on the market, and some of the other products that have spun up you know by other companies could be bypassed as well. So there's not there hasn't been a solve yet to solve the issue of malware. So that might be some area that you might be interested in focusing on. That's you know still emerging. Yeah. Well, at least companies are trying to figure out ways to solve the problem.
+Well, I, you know, again, with potential growth, I always look at you know companies that have you know recently IPO'd. I'm trying to. I don't really want to mention the names of companies to be honest with you on the air. But one area that you might want to you know consider you know researching or focusing on that, and it's a problem that hasn't been solved, is the problem of malware. Pretty much, it's not hard for any reasonable skilled attacker to bypass any of the antivirus products that are out on the market, and some of the other products that have spun up you know by other companies could be bypassed as well. So there's not there hasn't been a solve yet to solve the issue of malware. So that might be some area that you might be interested in focusing on. That's you know still emerging. Yeah. Well, at least companies are trying to figure out ways to solve the problem.
 
 [01:54:47] Art Bell:  
 I'm all for that.
@@ -1703,7 +1703,7 @@ You bet.
 Two quick questions. One is, I keep my passwords in a file, and I cut and paste them in instead of typing them in. Will that help with keyloggers?
 
 [02:00:43] Kevin Mitnick:  
-Well, I mean, if some attacker has a keylogger on on your system, they've obviously could do much more than just simply keylogging. So they could probably just open up the file. I think it's a bad idea to simply have an Excel spreadsheet or a text file and cut and paste. Okay. And the key. Let me finish. The other issue is I think it's much better rather than you choosing your own passwords that you use a password manager. You know, there's free ones like KeePass and Password Safe, for example. And that way you randomly generate passwords for all the different you know sites that you're visiting, for example, and then you protect that with a master password. But again, if there's malware that ends up on your machine, the attacker could steal the database, keylog your master password, and it's game over. If you're, you know, if you're, yeah. So, so there you go.
+Well, I mean, if some attacker has a keylogger on your system, they've obviously could do much more than just simply keylogging. So they could probably just open up the file. I think it's a bad idea to simply have an Excel spreadsheet or a text file and cut and paste. Okay. And the key. Let me finish. The other issue is I think it's much better rather than you choosing your own passwords that you use a password manager. You know, there's free ones like KeePass and Password Safe, for example. And that way you randomly generate passwords for all the different you know sites that you're visiting, for example, and then you protect that with a master password. But again, if there's malware that ends up on your machine, the attacker could steal the database, keylog your master password, and it's game over. If you're, you know, if you're, yeah. So, so there you go.
 
 [02:01:37] Caller 5 (Mike):  
 Well, thank you. The second question is: Has anybody, either maliciously or trying to impress you, tried to hack you or your company?
@@ -1979,7 +1979,7 @@ All right, to the phones and Clearwater, Florida, probably.
 My name is Stan, and I'm interested in knowing if he could tell me if Snort is effective in deterring any type of infection, or what would he recommend?
 
 [02:18:11] Kevin Mitnick:  
-Well, Snort is good for you know. Basically, Snort is like an intrusion detection system. You know, it's essentially free, I believe, open source, and it basically is a signature based system. So, basically, if you're running Snort on on a network, you could detect when a when any of the signatures that are currently being used are triggered as some sort of attack. But that's not going to really problem. What
+Well, Snort is good for you know. Basically, Snort is like an intrusion detection system. You know, it's essentially free, I believe, open source, and it basically is a signature based system. So, basically, if you're running Snort on a network, you could detect when a when any of the signatures that are currently being used are triggered as some sort of attack. But that's not going to really problem. What
 
 [02:18:40] Caller 10 (Stan):  
 One problem is that I've tried to get information from all type of sources, and say, for instance, like Geek Squad tells me that you have to go out and try to find the tech, and you're not going to be able to do that. They tell me, who would I be able to find? What are you trying to do? What are you trying to accomplish? All right,
@@ -2006,7 +2006,7 @@ Either that, or get a razor blade, lay it out. Use a hundred dollar bill.
 Yeah, it's kind of a complex question for this type of question.
 
 [02:19:36] Art Bell:  
-Yeah, it obviously is. Yes. Hello there on on the phone. You're on with Kevin. Hello. Hello. Yes, there you are.
+Yeah, it obviously is. Yes. Hello there on the phone. You're on with Kevin. Hello. Hello. Yes, there you are.
 
 [02:19:50] Caller 11:  
 Yes, Mister Bell, Mister Mitnick. I was just curious if you were familiar with any of James Bamford's work, particularly the Shadow Factory. Now they have their. At least they used to have their yearly trade show at Crystal City by Fort Meade.

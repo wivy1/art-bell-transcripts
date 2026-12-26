@@ -116,7 +116,7 @@ Actually, the beginnings of that report were were really started years ago when 
 Right.
 
 [00:08:02] Edward A. Dames:  
-It entered Martian orbit in 1989. You might remember that there are photos floating around of a a female cosmonaut holding a picture what was allegedly the last photograph that Phobos Phobos 2 snapped in orbit around Mars, and this was in an elongated bright object. Our our work, we spent a lot of professional technical remote viewing time on this, and what you see in that report is a representative of our best our best job.
+It entered Martian orbit in 1989. You might remember that there are photos floating around of a a female cosmonaut holding a picture what was allegedly the last photograph that Phobos Phobos 2 snapped in orbit around Mars, and this was in an elongated bright object. Our work, we spent a lot of professional technical remote viewing time on this, and what you see in that report is a representative of our best our best job.
 
 [00:08:40] Art Bell:  
 So you were commissioned by the Russians.
@@ -170,7 +170,7 @@ Well, that's not what the report said. And in fact, we in the United States, DOD
 Rocket? It
 
 [00:14:56] Edward A. Dames:  
-Was a Titan IV rocket that had a spy satellite sitting on top sitting on top of it, a very sophisticated spy satellite. So this seems to be going on in our in our own neck of the woods. Also, in some cases, the Hubble certainly is up there. It has not been interfered with. Other communication satellites have not either. But we stand by our report vis a vis these these robotic like vehicles on Mars. There is a command and control element from beneath the Martian surface that did direct that that final coup de grâce. We're going to produce a subsequent report on that agency or whatever it is. I'm not suggesting that it's living. It may be another machine like cell, but we'll find out.
+Was a Titan IV rocket that had a spy satellite sitting on top sitting on top of it, a very sophisticated spy satellite. So this seems to be going on in our in our own neck of the woods. Also, in some cases, the Hubble certainly is up there. It has not been interfered with. Other communication satellites have not either. But we stand by our report vis a vis these robotic like vehicles on Mars. There is a command and control element from beneath the Martian surface that did direct that that final coup de grâce. We're going to produce a subsequent report on that agency or whatever it is. I'm not suggesting that it's living. It may be another machine like cell, but we'll find out.
 
 [00:15:43] Art Bell:  
 Major, are you familiar with another remote viewer named Courtney Brown?
@@ -200,7 +200,7 @@ We're technological types of guys.
 Major, hold tight. We'll be right back. This is CBC. Back now to Major Ed Dames. A major. What do we know about this intelligence? I'm not going to say biological or machine. Do we know whether it is friendly or not so friendly?
 
 [00:17:12] Edward A. Dames:  
-Well, I can only judge by the behavior and. and use our our own analytical terms. It, I'm my company is not in the business about of making assessments and those in terms of in those terms.
+Well, I can only judge by the behavior and. and use our own analytical terms. It, I'm my company is not in the business about of making assessments and those in terms of in those terms.
 
 [00:17:31] Art Bell:  
 No, I understand. In other words, you do specific jobs, and you were commissioned by the Russians to find out what happened.
@@ -296,7 +296,7 @@ We're constantly busy. We're particularly busy after having after having done th
 All right, well, I bet here are some typical questions. Somebody faxed me, and I'll bet this is what a lot of people are asking you. For example, how are applicants screened? What criterion is there for acceptance?
 
 [00:29:04] Edward A. Dames:  
-We are many times we take people on a first come first serve basis. Lately, we've been so inundated with training requests that that's been difficult to do, and we really don't have a screening process. We like to to get a good cross section of disciplines and occupations. Every you know, from people who are aerospace engineers and scientists to people who run construction businesses. That's that's what we prefer to do. To have the skills out and about, distributed amongst various professions and disciplines.
+We are many times we take people on a first come first serve basis. Lately, we've been so inundated with training requests that that's been difficult to do, and we really don't have a screening process. We like to to get a good cross section of disciplines and occupations. Every you know, from people who are aerospace engineers and scientists to people who run construction businesses. That's what we prefer to do. To have the skills out and about, distributed amongst various professions and disciplines.
 
 [00:29:42] Art Bell:  
 All right. Do you recommend or require something like the Monroe Gateway Course or any other course as a prerequisite for taking your course, or do you prefer that they have nothing?
@@ -461,7 +461,7 @@ We're in a lot of trouble. We are in a lot of trouble, particularly with regard 
 Just dead water.
 
 [00:45:01] Edward A. Dames:  
-Just dead water. Well, because many of the organisms that live in the water, their their eggs and the developmental stages are exposed to much at very shallow depths, limnologically speaking, to very high levels of ultraviolet. That that's where it'll become most noticeable.
+Just dead water. Well, because many of the organisms that live in the water, their eggs and the developmental stages are exposed to much at very shallow depths, limnologically speaking, to very high levels of ultraviolet. That that's where it'll become most noticeable.
 
 [00:45:19] Art Bell:  
 Well, dead water, widespread dead water, would lead to dead people.
@@ -578,7 +578,7 @@ Hi. I'd like to ask Mr. Dames a question, if possible.
 All right.
 
 [00:51:45] Caller 4 (Susan):  
-I didn't find out till your show that I guess I've been remote viewing. I always thought I was just a clairvoyant, but I have astrally projected and I have seen a facility on Mars. It's underground, of course. Well, not far underground. There's a door. You know, there's there's lots of things, and I'm wondering if he could tell us if any of his people have seen
+I didn't find out till your show that I guess I've been remote viewing. I always thought I was just a clairvoyant, but I have astrally projected and I have seen a facility on Mars. It's underground, of course. Well, not far underground. There's a door. You know, there's lots of things, and I'm wondering if he could tell us if any of his people have seen
 
 [00:52:08] Art Bell:  
 That. All right, Major. is astral projection or you know out of body a form of remote viewing or connected to remote viewing?
@@ -608,7 +608,7 @@ No, we won't do it. That's called in the old days it was industrial espionage. T
 Something we do. No, it isn't something you do. All right, I've got a fax here, and it says during a previous interview, you said some of your people had looked back to the time of Jesus and had seen that he did exist. The person sending the fax would like to know what Jesus looked like: tall, short, dark, red hair. What What Jesus looked like? It's an interesting question and a great cliffhanger, even if you don't have the answer. So, Major, stay right there. We'll be back to you in a moment. From the high desert, you're listening to Major Ed Dames, PSI TECH's Ed Dames. He is a remote viewer. When we come back, we will ask him about Jesus. Stay right where you are. Back now to Major Dames, Major. With regard to Jesus, people need to know that remote viewing is not confined necessarily to contemporary events as they occur, but you can actually look back, or I guess forward in time. In this case, back, you did go back and look at Jesus. You said he did exist. What can you tell us of Jesus, if anything?
 
 [00:56:53] Edward A. Dames:  
-All I can say is that we used the the event of Calvary as a as a training target for day five of our training, because we're attempting to install the skills in our trainees that deal with emotions, high-level aesthetic impacts such as pathos, grief, anger. So one of our training targets in that in day four and five is Calvary, and when we work that particular target, we get an event where three people, three men, are crucified, and I I do not have descriptions on any of the three men except that one appears to be, for all intents and purposes, a supernatural type of entity, and that's that's all I can tell you. We've never sketched the individual. We're the reason we use that particular event as training. Once again, is just to make sure that trainees are able to pick up on higher level aesthetics. That's all.
+All I can say is that we used the the event of Calvary as a as a training target for day five of our training, because we're attempting to install the skills in our trainees that deal with emotions, high-level aesthetic impacts such as pathos, grief, anger. So one of our training targets in that in day four and five is Calvary, and when we work that particular target, we get an event where three people, three men, are crucified, and I I do not have descriptions on any of the three men except that one appears to be, for all intents and purposes, a supernatural type of entity, and that's all I can tell you. We've never sketched the individual. We're the reason we use that particular event as training. Once again, is just to make sure that trainees are able to pick up on higher level aesthetics. That's all.
 
 [00:58:02] Art Bell:  
 All right, then let us go the other way, and then we'll go back to the phones. Having looked at that event, have you ever a faxer wants to know used looked at the devil as a target, the devil of the Bible as a target, and if not, the faxer says I can certainly understand why not.
@@ -794,7 +794,7 @@ I think in the in the long term, storing food may not be the way to go. Although
 In other words, the old thing versus giving a fellow a fish or teaching him how to fish. If you can grow food, you may make it.
 
 [01:13:18] Edward A. Dames:  
-I think we're going to have to do that. We might have to do it as communities at the community level. But we're going to have to start growing our our own food and not depending upon massive crop crop production the way that we have in the in the last six or seven decades.
+I think we're going to have to do that. We might have to do it as communities at the community level. But we're going to have to start growing our own food and not depending upon massive crop crop production the way that we have in the in the last six or seven decades.
 
 [01:13:36] Art Bell:  
 So this food problem produced by a weather problem is a fairly near term event.
@@ -1082,7 +1082,7 @@ And I was wondering if either you or your guest had been listening to Paul Harve
 Well, you know what we're talking about, then, Major. I had not heard that story, but I take her on her word that Paul Harvey did report on it. That's an amazing story. Again, we come back to the. I think the Chupacabra. There is something out there, Major. There's
 
 [01:35:17] Edward A. Dames:  
-Something that that is that esoteric in nature. We we can pin it down. We'll take some work, but a report like this, that this is an actual event, would would be a very attractive thing for my company to do. This is the kind of enigma and the kind of serious event that we would turn our attention to. I would drop our our ongoing Chupacabra work if this were a real event that police agencies could not solve.
+Something that that is that esoteric in nature. We we can pin it down. We'll take some work, but a report like this, that this is an actual event, would would be a very attractive thing for my company to do. This is the kind of enigma and the kind of serious event that we would turn our attention to. I would drop our ongoing Chupacabra work if this were a real event that police agencies could not solve.
 
 [01:35:54] Unknown Speaker 3:  
 Wow.
@@ -1331,7 +1331,7 @@ It hasn't happened.
 Well, actually, it has happened, but in in my memory prior to that, it had not happened. There was a very great deal of damage in parts of Arizona, and it was due to 120 mile an hour winds, and when I heard that, I remembered what you said. Now, now somebody else writes: When the major was last on your show, you asked him what he saw regarding earth changes, earthquakes. There was a long pause before he answered. " Quote: Beyond all that, humans are more durable. We appear to undergo some changes." Then he expanded on the durability of future generations and stated, in terms of earth changes, only what my company stands by. In other words, high winds and other atmospheric, geological changes he previously discussed. It appeared to me from the major's long pause and comment regarding human durability that he was specifically sidestepping the earthquake question, Major.
 
 [01:57:04] Edward A. Dames:  
-That was not what I was pausing about in terms of human durability. The the pause was because it appears that there's a genetic change in humans, and I don't know what the source of that genetic change is. That was the cause for pause in terms of earthquakes. We're not perceiving and and describing anything that is outside of the norm. Yes, we get some big quakes here and there, but I think statistically, no no greater frequency and no greater magnitudes than we have
+That was not what I was pausing about in terms of human durability. The the pause was because it appears that there's a genetic change in humans, and I don't know what the source of that genetic change is. That was the cause for pause in terms of earthquakes. We're not perceiving and describing anything that is outside of the norm. Yes, we get some big quakes here and there, but I think statistically, no no greater frequency and no greater magnitudes than we have
 
 [01:57:48] Art Bell:  
 Now. All right, Major, we have twice now noted shifts in the magnetic north. This has occurred twice on my program, and I have had literally hundreds of faxes of people who have noted for hours, or in one case a full day, a shift in magnetic north-a significant one, ten to fifteen degrees-and we can literally track it across from Hawaii to the Caribbean. In other words, that shift with respect to magnetic north is in a different direction as you as you travel naturally, but that there has been a shift in magnetic north. Do you know anything at all about this? A
@@ -1613,7 +1613,7 @@ I think. Also, the gentleman was asking about cognitive difficulties.
 Yes.
 
 [02:17:36] Edward A. Dames:  
-No, except for dyslexia. We've had several dyslexics go through, and we can accommodate that. There's there's a couple of things we have to do to to correct the effects, particularly in sketching. Sometimes, for instance, in cardinal directions, when we get into higher stages, and we have to locate things, the dyslexic will often cardinal directions out of phase by 90 degrees. They'll rotate north to east or something like that. The
+No, except for dyslexia. We've had several dyslexics go through, and we can accommodate that. There's a couple of things we have to do to to correct the effects, particularly in sketching. Sometimes, for instance, in cardinal directions, when we get into higher stages, and we have to locate things, the dyslexic will often cardinal directions out of phase by 90 degrees. They'll rotate north to east or something like that. The
 
 [02:18:06] Unknown Speaker 5:  
 The
@@ -1643,7 +1643,7 @@ Jimmy Jimmy Hoffa.
 Jimmy Hoffa. We have not looked at. I assume. I don't know. Cement shoes or whatever. That would be a good training target, and I would deign to do that as a training target and get back with you.
 
 [02:18:36] Art Bell:  
-Rumor has it that he's he's in a football stadium there in New Jersey somewhere.
+Rumor has it that he's in a football stadium there in New Jersey somewhere.
 
 [02:18:41] Edward A. Dames:  
 That that would be something that we could do in training. A fairly easy target that a beginning trainee could handle, and we could get back with you on that one.
@@ -1712,7 +1712,7 @@ Thank you. I'm. This is this is really unusual. I had just gotten information la
 No, I'm going to just guess that the major will say that that mind course might be a good gateway to what he does. Major,
 
 [02:22:54] Edward A. Dames:  
-Actually, that's that's a good answer. Art is anything that allows one to recognize that there's another aspect of one's consciousness that does not come into play during normal waking hours is a good start for my course.
+Actually, that's a good answer. Art is anything that allows one to recognize that there's another aspect of one's consciousness that does not come into play during normal waking hours is a good start for my course.
 
 [02:23:07] Art Bell:  
 All right. See, if I listen to you long enough, I can begin to get some of it. West of the Rockies, you're on the air with Major Ed Dames.

@@ -92,7 +92,7 @@ Yep. Now we could have started tooting horns at any time, including right at tha
 Right. Of course.
 
 [00:11:14] Roger Leir:  
-So. specimens were very carefully taken in the manner which they should be taken, which wasn't done in the O.J. case, and we we sent these these sterile specimens to a very let's say world famous genetic researcher who I can't mention his name.
+So. specimens were very carefully taken in the manner which they should be taken, which wasn't done in the O.J. case, and we we sent these sterile specimens to a very let's say world famous genetic researcher who I can't mention his name.
 
 [00:11:39] Art Bell:  
 That's right. Yeah, that's right.
@@ -398,7 +398,7 @@ You can't argue with that.
 That is a big. That is a big difference. Wow.
 
 [00:33:22] Roger Leir:  
-And and how many mothers do you talk to that tell you you know their their child has done this or said this and they don't know where it because they look at them
+And and how many mothers do you talk to that tell you you know their child has done this or said this and they don't know where it because they look at them
 
 [00:33:30] Art Bell:  
 So then doctor maybe all of these alien abductions and this interaction between aliens and humans I mean so many researchers think it's for genetic purposes favoring them or favoring us but genetic because of the examination of reproduction, reproductive organs, that kind of thing. The cows, all of that, the genetics there. All of this perhaps could be to our benefit in the sense that right before our very eyes, they're changing us.
@@ -1592,7 +1592,7 @@ Well, I think it depends on a couple things. I think it depends. I don't want th
 Well, I don't know a lot of them that say it would be neat, but I do know a lot of them who get really angry. They send me emails, and oh boy, I'm telling you, we are toying with concepts given directly by Lucifer.
 
 [01:34:35] Michael Heiser:  
-Right. Well, here, here, like I've always come on the on the show and called myself the Equal Opportunity Offender. So here we go. That's because I agree with you, and and I do think that the scenario painted in Brookings, is is real.
+Right. Well, here, here, like I've always come on the on the show and called myself the Equal Opportunity Offender. So here we go. That's because I agree with you, and I do think that the scenario painted in Brookings, is is real.
 
 [01:34:49] Art Bell:  
 Me too.

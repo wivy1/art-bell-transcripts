@@ -79,7 +79,7 @@ Oh yes.
 [00:34:21] Caller 1 (Miriana):  
 A couple of things. I wanted to respond to the gentleman that called yesterday from Hawaii, and he was seemed thoroughly confused as to why Serbia doesn't want the UN to leave in Bosnia. There's three basic reasons. They get indirect help with ethnic cleansing.
 
-They go into a town and say, "You know, you get these people out of here, or we'll shoot them." They get food and medicine either by hijacking the trucks or the UN gives them a percentage of what they get. And most importantly, as far as long as the UN is there, they don't get bombed. So that's basically it in a nutshell. I don't know if that's that's too simple. I mean, a major.
+They go into a town and say, "You know, you get these people out of here, or we'll shoot them." They get food and medicine either by hijacking the trucks or the UN gives them a percentage of what they get. And most importantly, as far as long as the UN is there, they don't get bombed. So that's basically it in a nutshell. I don't know if that's too simple. I mean, a major.
 
 [00:34:56] Art Bell:  
 Well, you gave me lots of good, solid reasons, and all of them are true.
@@ -109,7 +109,7 @@ Does. What he'll do is he'll just get tell the Europeans not to ask, okay, or cr
 Well, I bet you he's already telling them please don't ask.
 
 [00:35:40] Caller 1 (Miriana):  
-Don't ask. On this is a change of subject, but on, on, on your Alien Line, thank you. I was trying for days to get it in, but one person called in and it piqued my curiosity. You can answer this off the air. He asked you if they are, if some of them were real, and whether you thought they were, and you said a few of them really gave you the heebie-jeebies.
+Don't ask. On this is a change of subject, but on your Alien Line, thank you. I was trying for days to get it in, but one person called in and it piqued my curiosity. You can answer this off the air. He asked you if they are, if some of them were real, and whether you thought they were, and you said a few of them really gave you the heebie-jeebies.
 
 [00:36:01] Art Bell:  
 I did say that.
@@ -181,7 +181,7 @@ I've got 20 cans of salmon, chum salmon.
 You put 20, 20 cans of salmon on the back porch?
 
 [00:39:26] Caller 3 (Jerry):  
-No, they're, they're in the, in the storage room.
+No, they're in the, in the storage room.
 
 [00:39:30] Art Bell:  
 Oh, I see.
@@ -269,7 +269,7 @@ That was one of her choices.
 Would you have any idea who the dad is?
 
 [00:45:36] Caller 4 (Nomad):  
-Oh, I'm, I'm a very good friend of the dad. Yeah,
+Oh, I'm a very good friend of the dad. Yeah,
 
 [00:45:39] Art Bell:  
 Very good friend of yours, huh?
@@ -296,7 +296,7 @@ Uh-huh.
 But he, you know, he didn't-
 
 [00:46:13] Art Bell:  
-No, no, no, no, no. You're missing my point. Not her dad. I'm, I'm sure he'd be upset. No, the, the dad of the, the father of the child, as it were.
+No, no, no, no, no. You're missing my point. Not her dad. I'm, I'm sure he'd be upset. No, the dad of the father of the child, as it were.
 
 [00:46:24] Caller 4 (Nomad):  
 Oh, oh, oh, okay. Well, he, you know, is taking responsibility for it. Kind of had a talk with him about a couple of weeks ago.
@@ -415,7 +415,7 @@ Yeah. And my family has mice living around our house.
 Mice. Mice. Well, then you need a cat living under your house.
 
 [00:50:00] Caller 6 (Shannon):  
-Well, we we have four cats, but they're living right next to where the where the the dog we have lives, and so the cats won't go in there and get the mice.
+Well, we we have four cats, but they're living right next to where the where the dog we have lives, and so the cats won't go in there and get the mice.
 
 [00:50:11] Art Bell:  
 Well, what good are they?
@@ -617,7 +617,7 @@ Well, I get to it from a connection, a local host connection. You know, I call u
 But I mean, once on the, is it on the web?
 
 [01:14:05] Caller 9 (Paul):  
-Well, actually, the the group is on Internet Relay Chat, which is the Internet.
+Well, actually, the group is on Internet Relay Chat, which is the Internet.
 
 [01:14:09] Art Bell:  
 IRC.
@@ -662,7 +662,7 @@ Okay.
 Okay.
 
 [01:14:57] Art Bell:  
-Thank you. Because we have several main groups that come in. So, in order not to have to say it too many times, I'll just I'll retell the story at one o'clock, and that should take care of matters. So, if you're dying of curiosity to hear the cat story, I'll tell it one more time at one a.m. I may even provide a demonstration. We'll we'll see. I've been thinking about that.
+Thank you. Because we have several main groups that come in. So, in order not to have to say it too many times, I'll just I'll retell the story at one o'clock, and that should take care of matters. So, if you're dying of curiosity to hear the cat story, I'll tell it one more time at one a.m. I may even provide a demonstration. We'll see. I've been thinking about that.
 
 West of the Rockies, you're on the air.
 
@@ -781,7 +781,7 @@ Ah. Okay.
 And I take the jar as far away from the house as I can and turn it loose.
 
 [01:18:36] Caller 11 (Kevin):  
-I thought maybe you had a a little mouse trap, a non non harming mouse trap that you that you use.
+I thought maybe you had a little mouse trap, a non non harming mouse trap that you that you use.
 
 [01:18:44] Art Bell:  
 No, the ones that are the ones are outside. I don't care. Let them be outside.
@@ -813,7 +813,7 @@ Take care. What an ugly thought. You imagine waking up in the middle of the nigh
 East of the Rockies, you're on the air. Hi.
 
 [01:19:31] Caller 12:  
-Hi. Yeah, I'm- I'm in Hutchinson, Kansas.
+Hi. Yeah, I'm in Hutchinson, Kansas.
 
 [01:19:35] Art Bell:  
 That sounds like a good place.
@@ -858,7 +858,7 @@ It would be a great way to promote ham radio. It would be a lot of fun. The peop
 Okay. Yeah. Just want to say it sounds like a great idea, and I'm a big fan of your show and of Dreamland. I try to catch it whenever I can.
 
 [01:20:46] Art Bell:  
-Thank you. I'm- I'm a fan too.
+Thank you. I'm a fan too.
 
 [01:20:48] Caller 12:  
 Okay.
@@ -883,9 +883,9 @@ And I'd like to talk about the base closing situation that Bill Clinton finds hi
 Ah, what a dilemma.
 
 [01:21:35] Caller 13:  
-Okay, well, here's the way. Here's what I think of it, and then I'll tell you what I think he should do. I think that if he goes ahead and manipulates it and gets the the civilian jobs there in California, and actually changes the decision. It will not hurt him in other states because the people who are against him are already going to vote against him because you know the gays in the military, he's a communist, he's a draft dodger, the GATT and NAFTA. They got ten, they got many reasons to vote against him already. So he's not going to pick up any that way.
+Okay, well, here's the way. Here's what I think of it, and then I'll tell you what I think he should do. I think that if he goes ahead and manipulates it and gets the civilian jobs there in California, and actually changes the decision. It will not hurt him in other states because the people who are against him are already going to vote against him because you know the gays in the military, he's a communist, he's a draft dodger, the GATT and NAFTA. They got ten, they got many reasons to vote against him already. So he's not going to pick up any that way.
 
-He will, he might have an effect in California and the competing base that was closed between McClellan was the one in San Antonio, this Kelly Air Force Base, and he's already lost Texas to the Republican, probably Pat Buchanan. So he gains enough, he he gains everything by going ahead and doing his little deal and and trying to do what he's going to do to get the jobs in California.
+He will, he might have an effect in California and the competing base that was closed between McClellan was the one in San Antonio, this Kelly Air Force Base, and he's already lost Texas to the Republican, probably Pat Buchanan. So he gains enough, he he gains everything by going ahead and doing his little deal and trying to do what he's going to do to get the jobs in California.
 
 But here's the suggestion I have for Bill Clinton.
 
@@ -893,7 +893,7 @@ But here's the suggestion I have for Bill Clinton.
 Real quick.
 
 [01:22:32] Caller 13:  
-Okay, get these other bases, the empty ones, and put barbed wire on them. Get some helicopters, paint them black, and then round up the the nuts that call into some of these talk radio shows and and make their self-fulfilling promises.
+Okay, get these other bases, the empty ones, and put barbed wire on them. Get some helicopters, paint them black, and then round up the nuts that call into some of these talk radio shows and make their self-fulfilling promises.
 
 [01:22:44] Art Bell:  
 Well, yeah, but sir, remember, you might be the first to hear the whirling blades. We'll be right back.
@@ -1037,7 +1037,7 @@ Because America's mood has changed, and we no longer are so frustrated. We we ye
 I think the- I think the- well, I know it. It beat Pocahontas, and everybody thought that was going to do it.
 
 [01:41:01] Caller 15 (Pete):  
-Yeah. Hey, you know, I use one of those live traps, those those plastic ones where the mouse goes in and the door shuts.
+Yeah. Hey, you know, I use one of those live traps, those plastic ones where the mouse goes in and the door shuts.
 
 [01:41:07] Art Bell:  
 Yeah.
@@ -1108,7 +1108,7 @@ Well, I believe that permission to do that can be obtained. Oh, so you know, if 
 Oh, I'd love it.
 
 [01:43:39] Art Bell:  
-Yeah, I mean, I would just take the audio from the the transceiver over here and wire it right into my board, so you guys could really hear it.
+Yeah, I mean, I would just take the audio from the transceiver over here and wire it right into my board, so you guys could really hear it.
 
 [01:43:47] Caller 16 (John):  
 Yeah. Oh, I was wondering if I want to go back and get my license, do I have to retake the test? Or
@@ -1302,7 +1302,7 @@ Then this is the system that the government would use to communicate.
 Well, that's great. So you just said it all, and we don't need to do a show on it. You just told us.
 
 [01:49:27] Caller 19 (Dennis):  
-Well, the the problem is that that there's not much information about how we would how we can access the system.
+Well, the problem is that that there's not much information about how we would how we can access the system.
 
 [01:49:36] Art Bell:  
 So okay, how do we do it?
@@ -1317,7 +1317,7 @@ Yes, they do.
 They've got receivers that go down to a hundred hertz.
 
 [01:49:55] Caller 19 (Dennis):  
-Well, the the man that I talked to said that they didn't have anything.
+Well, the man that I talked to said that they didn't have anything.
 
 [01:49:58] Art Bell:  
 Yeah. Well,
@@ -1338,10 +1338,10 @@ Mother Earth makes sounds.
 Well, yeah, I knew they made sounds, but I didn't know that they had anything.
 
 [01:50:16] Art Bell:  
-Well, they don't officially sell it. I probably shouldn't have even mentioned it, but they've they've got it. As a matter of fact, I've got one here. The Earth makes very interesting sounds, almost embarrassing sounds, would would be how I'd phrase it. What do you think about that?
+Well, they don't officially sell it. I probably shouldn't have even mentioned it, but they've got it. As a matter of fact, I've got one here. The Earth makes very interesting sounds, almost embarrassing sounds, would would be how I'd phrase it. What do you think about that?
 
 [01:50:37] Caller 19 (Dennis):  
-Well, I think that's, that's very interesting, but and I will call C. Crane back and and see if I can talk to someone who knows more.
+Well, I think that's very interesting, but and I will call C. Crane back and and see if I can talk to someone who knows more.
 
 [01:50:46] Art Bell:  
 Well, you talk to Bob Crane. Try and get Bob Crane himself if you want to talk about that. All right.
@@ -1353,7 +1353,7 @@ Okay. Thank you.
 All right. Thank you very much for the call. How low can you go? We'll be back and we'll find out here shortly.
 
 [02:00:46] Art Bell:  
-And for all of you who are just joining us, good morning. Good to be with you. I'm Art Bell, and there are a lot of stations in the last couple of hours that came online. By now, everybody who's going to be there pretty much is there. So I feel obligated to tell this story one more time. I got my cat, folks. As you know, yesterday morning the the trap had not worked, and we had chicken, actually barbecued chicken in there. I mean, we're talking good chicken here. Chicken I would like to have, but it didn't work. He didn't come out, and didn't come out, and didn't come out, and didn't come out, and even after the show, I would keep checking about every half hour. It was useless.
+And for all of you who are just joining us, good morning. Good to be with you. I'm Art Bell, and there are a lot of stations in the last couple of hours that came online. By now, everybody who's going to be there pretty much is there. So I feel obligated to tell this story one more time. I got my cat, folks. As you know, yesterday morning the trap had not worked, and we had chicken, actually barbecued chicken in there. I mean, we're talking good chicken here. Chicken I would like to have, but it didn't work. He didn't come out, and didn't come out, and didn't come out, and didn't come out, and even after the show, I would keep checking about every half hour. It was useless.
 
 Finally, at eleven o'clock in the morning, he wasn't even talking to us. Right at eleven o'clock in the morning, we brought the trap inside, and what we did is we smeared a little Port Chatham tuna juice at the beginning of the trap, and then put a full can of tuna at the rear of the trap. That was at about eleven o'clock in the morning. Well, I slept until about seven, I think, this evening. Got up shortly before seven, actually, about quarter to seven, and about five minutes before I got up, quap, the door shuts and we've got Ghost. Now, quite a victory, I would say. I'm exceptionally pleased about this.
 
@@ -1361,13 +1361,13 @@ Ghost is now still in the trap. What we did is we brought, you know, the trap ha
 
 Now, when I go into a commercial break, I will try something. I will go and get Ghost and bring him in here for a moment, and see if we can get him to talk to you. Talking is not exactly what I would describe what he does. He he hasn't been hissing. He hissed once at me. Mostly, it's just meowing, and he's a beautiful cat. He's only about two months old. I knew that about two months old, and he's kind of orange and white, and has beautiful blue eyes. This is a pretty kitten. So anyway, there it is. The story of Ghost. We've got him, and or her. Actually, I don't know yet, and I I don't have the body parts to try and find out right now.
 
-So we're we're talking about a low-frequency receiver in the last hour. Somebody said, guess what, Art? It's in the catalog. So if you've got a C. Crane catalog, you can look for the Earth-listening receiver in there. I guess, and they do have it.
+So we're talking about a low-frequency receiver in the last hour. Somebody said, guess what, Art? It's in the catalog. So if you've got a C. Crane catalog, you can look for the Earth-listening receiver in there. I guess, and they do have it.
 
 Now let me catch you up on a little bit of the news that we're talking about. The big story is what the president is to do? Oh, what is the president to do? It's such a quandary for him. I, I feel emotional pain. Yes, I feel his pain when I think about the problem that he's got with McClellan Air Force Base. You see, the base closing commission said close it. Presidents do not interfere with what this commission does. They never have until now. On the one hand, if the president closes the base, even with some mixed up promises to somehow try to keep the jobs in California, the California voters are going to be really ticked off at him, and that's not good because in order to be reelected, this president must carry California. Even Senator Dianne Feinstein said it absolutely. She said absolutely he cannot win the presidency without California. So the president is in a pickle. If he closes the base, he could lose California and the presidency. One-way ticket back to Little Rock.
 
 If he interferes and orders the base to stay open, he could. He will be seen by the rest of the country as a man doing something purely political against the nation's best nature to save his own pathetic political hide.
 
-Now, I do have some sympathy with the position that he's in. I mean, he is a politician, and and I'll try to be fair here. Governor Wilson, also I understand, favors keeping the base open. I mean, this is a political world, and if you're a Californian, you've got to favor it, I guess. But the prez, you know, the buck stops there, and I figure he's going to lose either way. Keeps it open. Everybody else is angry. Sees him as a political dog. If he closes the base, everybody in California is angry. Sees him as a mean-spirited Democrat, and doesn't vote for him, and he gets booted out of office. So, oh, what is he to do? I surely I feel his pain, and I wonder if you do too. And the question is, what do you think he will do? And it's an awfully good question.
+Now, I do have some sympathy with the position that he's in. I mean, he is a politician, and I'll try to be fair here. Governor Wilson, also I understand, favors keeping the base open. I mean, this is a political world, and if you're a Californian, you've got to favor it, I guess. But the prez, you know, the buck stops there, and I figure he's going to lose either way. Keeps it open. Everybody else is angry. Sees him as a political dog. If he closes the base, everybody in California is angry. Sees him as a mean-spirited Democrat, and doesn't vote for him, and he gets booted out of office. So, oh, what is he to do? I surely I feel his pain, and I wonder if you do too. And the question is, what do you think he will do? And it's an awfully good question.
 
 The Unabomber has sent a Berkeley University professor a letter that he received from- Well, he's responded to a letter he got from the Unabomber. Tom Tyler said in an open letter to the Unabomber, published in the San Francisco Chronicle, that he shares the Unabomber's concerns about modern American life, but that violence makes people resist change. And I wonder how many of you share the Unabomber's concern about modern scientific technological American life, the Internet, television, movies, pollution. We've got it. Deforestation. We've got it. How many of you would express deep concern, and would would actually say that you share the Unabomber's feelings on this, if not his action?
 
@@ -1518,7 +1518,7 @@ Thank you.
 [02:17:50] Art Bell:  
 Take care. I don't know. It's like talking about the desecration of the flag. It depends on the intent of the person doing it, right? What do they intend? What do they mean by it? Or the burning of the American flag?
 
-I heard stats the other day that there have been that they know of, like two or three at the most, flag burnings in the last couple of years. People are not burning a lot of flags, and so I I don't know about this constitutional amendment. I mean, it sounds good, and maybe if it was a big problem, it would go through, but it really isn't. I mean, two or three flags a year by some nutball case. Just don't know if that means we need an amendment. I don't know if the size of the problem justifies the the remedy being suggested.
+I heard stats the other day that there have been that they know of, like two or three at the most, flag burnings in the last couple of years. People are not burning a lot of flags, and so I I don't know about this constitutional amendment. I mean, it sounds good, and maybe if it was a big problem, it would go through, but it really isn't. I mean, two or three flags a year by some nutball case. Just don't know if that means we need an amendment. I don't know if the size of the problem justifies the remedy being suggested.
 
 [02:21:24] Art Bell:  
 Okay, here we go. This should be interesting. I'm going to lift the- Here we go. Hello, buddy. Hi, Kitty. Now I don't know whether you can hear this guy or not. I have no idea whether it's coming over the coming over the air.
@@ -1762,7 +1762,7 @@ Hi, Art. Happened to be in my ham shack listening to your show. Some answers. Us
 
 Yes, that's right. It's what I wanted to do, but I guess you could also consider it related to program production. So I don't know. It looks to me like it would be okay, but you ought to read the rule yourself.
 
-Well, I already knew. Thank you, John, in Portland, that it was kind of a gray area, and that's why I was saying if there's anybody in the FCC out there, you guys do listen and gals, send me a fax and let me know whether you think it's cool or not. All I want to do is do an interesting program on ham radio, and instead of the usual talk about it, which I think bores people, and since I operate right next to my ham station, I thought, you know, I could just wire the output of the transceiver right here into the board and actually bring the broad, bring the the audio up so that you could hear it as I hear it, and the people I talk to for demonstration purposes would know they're on the air, being broadcasted nationwide. So, bearing all that in mind, I wonder, I wonder if it's legal.
+Well, I already knew. Thank you, John, in Portland, that it was kind of a gray area, and that's why I was saying if there's anybody in the FCC out there, you guys do listen and gals, send me a fax and let me know whether you think it's cool or not. All I want to do is do an interesting program on ham radio, and instead of the usual talk about it, which I think bores people, and since I operate right next to my ham station, I thought, you know, I could just wire the output of the transceiver right here into the board and actually bring the broad, bring the audio up so that you could hear it as I hear it, and the people I talk to for demonstration purposes would know they're on the air, being broadcasted nationwide. So, bearing all that in mind, I wonder, I wonder if it's legal.
 
 [02:46:40] Art Bell:  
 Wildcard line, you're on the air. Hello.
@@ -1815,7 +1815,7 @@ Yes, I think other than other than farm subsidies, it may be corporate welfare. 
 So tell me, Charlie, now the president is in a bit of a pickle here, and what do you think he ought to do? Should he go and close it, and just the consequences in California be damned?
 
 [02:48:42] Caller 25 (Charlie Liberal):  
-Well, the politically correct thing to do would be to keep it open, and, but the, the morally correct thing to do would be simply to, to - you know something? You could close all these military bases and use that money, because if you're going to use -
+Well, the politically correct thing to do would be to keep it open, and, but the morally correct thing to do would be simply to, to - you know something? You could close all these military bases and use that money, because if you're going to use -
 
 I'll tell you what. If I were to call your show and say, "You know what? We need some make-work programs like like Franklin Roosevelt had just putting people to work and just paying them money," if I called and said that, you'd be the first person to disagree with me and yet a lot of these unnecessary bases that's exactly what that is, exactly what it is. And so if you're going to do that, why not just take the money and say-
 
@@ -1890,7 +1890,7 @@ Our national security is going to be completely screwed if they start making mov
 Well, that's exactly right. And so, what you try to do is you hold it, sir. You try to walk a fine line, and you try to prevent that by allowing them to, to expand dramatically economically, and you try and sort of keep them on that fine line and say, don't do this and don't do that, or you're going to ruin your chances economically. And you try to hope that will have an influence on them. I, I don't see what else you do. What would you do?
 
 [03:04:55] Caller 26:  
-Well, goodness. I mean, I'm, I'm a rather hawkish dove, a hawkish left winger, but I'm no fan of China. But I, I personally, I'd have withdrawn their most favored nation trading status long ago.
+Well, goodness. I mean, I'm a rather hawkish dove, a hawkish left winger, but I'm no fan of China. But I, I personally, I'd have withdrawn their most favored nation trading status long ago.
 
 [03:05:15] Art Bell:  
 Well, maybe, maybe, sir, maybe. All right, thank you. Maybe you would have, but there would go your influence. Look, I'm not entirely unsympathetic to this decision by the president, being a difficult one. It is. There's no easy answer here. China is a power. China cannot be ignored. It's a nuclear power. China is soon to be an economic power that would scare the hell out of you if you ever saw it. China does things on a scale that, frankly, for most Americans, it's just unimaginable. If you ignore China, you definitely do it at your own peril.
@@ -2131,7 +2131,7 @@ Over the base or over Pakistan? I think Pakistan is, is the more, more dangerous
 Well, you're right. Actually, it's the same kind of decision in a lot of ways. No matter which way you go, your goose is cooked.
 
 [03:16:14] Caller 28:  
-Well, I, I don't think he has the, the, the testicular fortitude to make a proper decision either way. I think he'll, he'll waffle and, and slide back and forth, trying to make everybody happy.
+Well, I, I don't think he has the testicular fortitude to make a proper decision either way. I think he'll waffle and, and slide back and forth, trying to make everybody happy.
 
 [03:16:25] Art Bell:  
 All right. So then, what, one day, 10 or 20 years from now, when Iran has lobbed an atomic weapon onto the East Coast somewhere, somebody will reach back and remember and blame Clinton for ignoring it.
@@ -2662,7 +2662,7 @@ They do. huh. S-sounding words. huh. Spirit. Well. Okay, you know, I mean, what 
 You could try your spirit.
 
 [03:44:10] Art Bell:  
-I'll tell you what. We'll we'll do it in spirit.
+I'll tell you what. We'll do it in spirit.
 
 [03:44:13] Unknown Speaker 5:  
 Got
@@ -2717,7 +2717,7 @@ Beautifully, and she's just a baby because she still has blue eyes. Her eyes wil
 Well, that makes sense.
 
 [03:45:55] Caller 35:  
-Yeah, so he'll he'll get along just beautifully with her.
+Yeah, so he'll get along just beautifully with her.
 
 [03:45:59] Art Bell:  
 Oh, we'll see. Oh, but but I do think you're right. I think my cat is going to love it. They'll be buddies.
@@ -2804,7 +2804,7 @@ No, no, no, thank you.
 Other than Ghost, you know, you know,
 
 [03:49:14] Art Bell:  
-You know, if there were 100 people in a room, not a one of them would agree on anything. I'm convinced of it. It wouldn't matter what I called my cat. If I let's say that I called it what the the lady said a little while ago, Spirit.
+You know, if there were 100 people in a room, not a one of them would agree on anything. I'm convinced of it. It wouldn't matter what I called my cat. If I let's say that I called it what the lady said a little while ago, Spirit.
 
 [03:49:29] Caller 37:  
 Yeah.
@@ -2867,7 +2867,7 @@ Good morning, Art. This is the Bob in Las Vegas.
 Bob in Las Vegas.
 
 [03:51:00] Caller 39 (Bob):  
-I've been pins and needles here all night. Did did the poor cat get to eat the the tuna that you left there to catch him?
+I've been pins and needles here all night. Did did the poor cat get to eat the tuna that you left there to catch him?
 
 [03:51:11] Art Bell:  
 No, you know what happened? Just before I could get the cat, a big dog ate it.

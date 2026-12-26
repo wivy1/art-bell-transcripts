@@ -609,7 +609,7 @@ You can imagine. This has been a mystery since 1821. So it wasn't until just rec
 All right, all right. So anyway, after it kills Mr. Bell, then you would think its job is done, right? Well,
 
 [01:06:57] Neal Sibley:  
-Now the family was afraid that it would turn its wrath completely on the daughter, but it began to, actually, it started sort of cutting her some slack as John Bell became bedridden, and and then it began to be nice to her. Really. It began to reassure her that it would not, it would not harm her.
+Now the family was afraid that it would turn its wrath completely on the daughter, but it began to, actually, it started sort of cutting her some slack as John Bell became bedridden, and then it began to be nice to her. Really. It began to reassure her that it would not, it would not harm her.
 
 [01:07:17] Art Bell:  
 Really.
@@ -1232,7 +1232,7 @@ Really?
 And of course, we haven't got to the things that that I encountered. I encountered enough myself to know this thing is real. Forget the history books. What I encountered, it. It really, really is going to start getting weird here.
 
 [01:39:03] Art Bell:  
-All right, that's fine. I know that's. Well, we are the home of weird. You know, I'll tell you something though, Neal and I believe this is true, of Ouija boards, which I do not discuss, of other artifacts of the paranormal, even discussion of the paranormal and the kind of things we're talking about right now, and the and and therefore in the listening audience, the consideration of these these things, and I want to scare the hell out of my listeners, but I believe the consideration of these things, the mental processes that you go through as you're listening to the kind of story you're telling us right now, or or even being in the area and being involved directly in some way in this story, as in writing a screenplay, what it does, Neal, is it opens doors, like Ouija boards, like other things.
+All right, that's fine. I know that's. Well, we are the home of weird. You know, I'll tell you something though, Neal and I believe this is true, of Ouija boards, which I do not discuss, of other artifacts of the paranormal, even discussion of the paranormal and the kind of things we're talking about right now, and the and and therefore in the listening audience, the consideration of these things, and I want to scare the hell out of my listeners, but I believe the consideration of these things, the mental processes that you go through as you're listening to the kind of story you're telling us right now, or or even being in the area and being involved directly in some way in this story, as in writing a screenplay, what it does, Neal, is it opens doors, like Ouija boards, like other things.
 
 [01:39:58] Neal Sibley:  
 I'm gonna close that door for you.

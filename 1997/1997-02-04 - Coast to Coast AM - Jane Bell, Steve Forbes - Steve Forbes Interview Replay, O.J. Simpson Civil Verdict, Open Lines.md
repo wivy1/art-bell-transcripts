@@ -1427,7 +1427,7 @@ Not cool.
 Okay, but you know, I was just wondering, you know, with free speech and all, it'd be kind of nice to hear what-
 
 [01:17:38] Art Bell:  
-Well, there's free speech, and then there's there's real trouble, and you can't. It's not like you can't advocate murder, sir, on the air.
+Well, there's free speech, and then there's real trouble, and you can't. It's not like you can't advocate murder, sir, on the air.
 
 [01:17:46] Caller 19 (Dave):  
 Okay, well, good enough. I appreciate that.
@@ -1534,7 +1534,7 @@ Hi.
 Hi.
 
 [01:20:22] Caller 21 (Dean):  
-You know, Mom has art. Yeah, Mom has a lovely voice. She sounds like the sweetest person. You listen a lot to Art. I'd like to know what's your favorite subject. He covers so many things. I've listened to Art for a long time, and he's he's gotten rather rather upset with stuff like Gulf War syndrome and looks like some kind of conspiracy that, but with aliens and all the different subjects, what do you like the best?
+You know, Mom has art. Yeah, Mom has a lovely voice. She sounds like the sweetest person. You listen a lot to Art. I'd like to know what's your favorite subject. He covers so many things. I've listened to Art for a long time, and he's gotten rather rather upset with stuff like Gulf War syndrome and looks like some kind of conspiracy that, but with aliens and all the different subjects, what do you like the best?
 
 [01:20:55] Art Bell:  
 All right. Is there a question? What do you like?
@@ -3213,7 +3213,7 @@ Oh, okay.
 Don't listen to your radio. Turn it off.
 
 [02:16:01] Caller 50:  
-Oh, I should turn it off. Okay. I just wanted to get your opinion on, on bullets, on ammunition. I think that, a really solid place to start with, you know, with a, you know, I know that we have way too many weapons being produced every single day, and I know that the country is, you know, we're we all have the basic right, as granted to us in the Constitution the the right to bear arms and protect our ourselves and our loved ones. And what my point is, is that I think that people should be able to keep guns in their houses or in their cars, you know, albeit, you know, if only to protect themselves. But I don't believe that people should be able to walk around in public, you know, or or have guns in in a in any hidden fashion in any way. And I think that people who even possess guns in in their own automobiles, I think they should have a special tag on on their license plate or something so that people would know that this particular person.
+Oh, I should turn it off. Okay. I just wanted to get your opinion on bullets, on ammunition. I think that, a really solid place to start with, you know, with a, you know, I know that we have way too many weapons being produced every single day, and I know that the country is, you know, we're we all have the basic right, as granted to us in the Constitution the the right to bear arms and protect our ourselves and our loved ones. And what my point is, is that I think that people should be able to keep guns in their houses or in their cars, you know, albeit, you know, if only to protect themselves. But I don't believe that people should be able to walk around in public, you know, or or have guns in in a in any hidden fashion in any way. And I think that people who even possess guns in in their own automobiles, I think they should have a special tag on their license plate or something so that people would know that this particular person.
 
 [02:17:12] Art Bell:  
 Well, I don't know how bright an idea that is because if you had a notice on your car, wouldn't people then break into your car to get your gun when you were not not in the car?
@@ -4878,7 +4878,7 @@ My God, we have 12,000 cheetahs left in the wild. We have the rhino on the verge
 Yeah, I know.
 
 [03:14:31] Caller 76:  
-And that's that's my major fear. The environmental movement has gotten has been so maligned by those who would profiteer off of exploitation.
+And that's my major fear. The environmental movement has gotten has been so maligned by those who would profiteer off of exploitation.
 
 [03:14:43] Art Bell:  
 Well, some of it is the fault of the environmentalists themselves because they have many times gone off the deep end. I agree with you. We have a severe environmental problem, but some of the criticism is justified because they've gone too far and they've many times picked up causes that were frankly asinine, and that does their cause harm because there is a real environmental problem.

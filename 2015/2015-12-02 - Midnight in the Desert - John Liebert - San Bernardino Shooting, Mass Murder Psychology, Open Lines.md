@@ -1037,7 +1037,7 @@ I know, but that's like 1% of the country. Oh,
 You mean in terms of population factor in Japan? Very tiny.
 
 [01:41:07] John Liebert:  
-Yeah, it's very small. Other than that, they're all Japanese and tourists, and so you've got you know, like the Society Islands, you've got symmetry and you know a synergistic population. Our population, for better for worse, is you know I mean it's almost like a national mission today to be diverse. I mean, look what's going on in our university campuses. You can't you can't go onto the University of California campus or Harvard campus and give a lecture on on turning back the clock and reducing the diversity on campus. I mean, you get you know you get run off the campus, and so for better or for worse, you know our population is not synergistic. We're moving in the other direction.
+Yeah, it's very small. Other than that, they're all Japanese and tourists, and so you've got you know, like the Society Islands, you've got symmetry and you know a synergistic population. Our population, for better for worse, is you know I mean it's almost like a national mission today to be diverse. I mean, look what's going on in our university campuses. You can't you can't go onto the University of California campus or Harvard campus and give a lecture on turning back the clock and reducing the diversity on campus. I mean, you get you know you get run off the campus, and so for better or for worse, you know our population is not synergistic. We're moving in the other direction.
 
 [01:42:14] Art Bell:  
 So you think it's our individuality that is the culprit?

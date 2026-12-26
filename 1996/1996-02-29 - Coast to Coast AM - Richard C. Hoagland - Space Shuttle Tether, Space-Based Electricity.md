@@ -106,7 +106,7 @@ More efficiently.
 More efficiently-and these points occur at a certain place on Earth, which is well,
 
 [00:06:23] Richard C. Hoagland:  
-They occur on any planet or around any planet because it turns out that you can take the the physics of the world we know, electromagnetism, gravity, nuclear forces, and all that, and put them into these original Maxwell equations and mix them liberally with a few other mathematicians like Coxeter and others, that Bucky Fuller turns out to have been a big fan of, which you'll find in the references to *Monuments of Mars*. And if you stir properly and look at them with the right kind of glasses, you wind up with a set of predictions that say that certain bizarre events that are inexplicable by current physics are very neatly and adequately explained and predicted by a hyperdimensional, multidimensional, Maxwellian classical physical view of the world. When I say the world, I mean reality, which is from here to Alpha Centauri, here to Andromeda, here to the farthest galaxy we know.
+They occur on any planet or around any planet because it turns out that you can take the physics of the world we know, electromagnetism, gravity, nuclear forces, and all that, and put them into these original Maxwell equations and mix them liberally with a few other mathematicians like Coxeter and others, that Bucky Fuller turns out to have been a big fan of, which you'll find in the references to *Monuments of Mars*. And if you stir properly and look at them with the right kind of glasses, you wind up with a set of predictions that say that certain bizarre events that are inexplicable by current physics are very neatly and adequately explained and predicted by a hyperdimensional, multidimensional, Maxwellian classical physical view of the world. When I say the world, I mean reality, which is from here to Alpha Centauri, here to Andromeda, here to the farthest galaxy we know.
 
 [00:07:21] Art Bell:  
 All right, that will bring us then, because of time, to the satellite.
@@ -257,7 +257,7 @@ Or the NOAA satellite. All right. The second example, which is the far out one, 
 Right.
 
 [00:16:00] Richard C. Hoagland:  
-All right. So the basic rule of thumb here is, the farther up you are, the slower you're going to move in orbit around the Earth. Now, the 12 miles connecting, you know, separating the shuttle and the tethers, tethered satellites, meant that the the satellite would want to move slower, right?
+All right. So the basic rule of thumb here is, the farther up you are, the slower you're going to move in orbit around the Earth. Now, the 12 miles connecting, you know, separating the shuttle and the tethers, tethered satellites, meant that the satellite would want to move slower, right?
 
 [00:16:16] Art Bell:  
 Correct.
@@ -272,7 +272,7 @@ So these satellites, but they're connected by this wire, right?
 So the satellite would trail.
 
 [00:16:26] Richard C. Hoagland:  
-Exactly. So what happens is it's kind of a happy medium, there's some kind of averaging going on. So there's going to be a force in the tether. All right, the the shuttle is pulling the the satellite along, you know, faster than its higher orbit would normally allow, and the the tether satellite is slowing the shuttle down a little bit, so it's moving a little slower at that 12-mile altitude than the than the lower orbit would allow.
+Exactly. So what happens is it's kind of a happy medium, there's some kind of averaging going on. So there's going to be a force in the tether. All right, the shuttle is pulling the satellite along, you know, faster than its higher orbit would normally allow, and the tether satellite is slowing the shuttle down a little bit, so it's moving a little slower at that 12-mile altitude than the than the lower orbit would allow.
 
 [00:16:51] Art Bell:  
 It's actually putting a drag on the shuttle, right?
@@ -413,7 +413,7 @@ Well, I heard they didn't have enough fuel to get to it.
 [00:29:16] Richard C. Hoagland:  
 Well, that's not true. Not true. The reason is that well, it it depends on what it did after it cut loose, and that has to do back to the thrusters and the depleted fuel, you know, the nitrogen and all that. Apparently, it accelerated by its lonesome after it left the shuttle. You know, normally you'd think that it would be like a slingshot, where if I'm, you know, twirling a stone around and I let go of the rope, the stone will fly off at a tangent at a given velocity. Sure.
 
-Well, the normal separation rate of the satellite and the tether from the shuttle was supposed to be a few feet per second. Instead, we wound up with a situation where the the separation rate of the shuttle and the tether and the satellite was 250 miles per hour.
+Well, the normal separation rate of the satellite and the tether from the shuttle was supposed to be a few feet per second. Instead, we wound up with a situation where the separation rate of the shuttle and the tether and the satellite was 250 miles per hour.
 
 [00:30:03] Art Bell:  
 Wow.
@@ -449,7 +449,7 @@ When it went through the ring plane of Saturn and the plasma wave experiment fro
 Yes.
 
 [00:31:04] Richard C. Hoagland:  
-Let me read to you. You know, since we're skipping around, let me read to you from the official mission history published by NASA back in 1982, which is on your board, by the way. If people want to read all this stuff, you know, the description of what happened to the satellite, the physics, and everything, there are two releases that are going to be on, on, on our website and are all over the world on the internet. Simply use my name as a way to find them, or the Mars mission, or tethered satellite, or any combination of those key words.
+Let me read to you. You know, since we're skipping around, let me read to you from the official mission history published by NASA back in 1982, which is on your board, by the way. If people want to read all this stuff, you know, the description of what happened to the satellite, the physics, and everything, there are two releases that are going to be on our website and are all over the world on the internet. Simply use my name as a way to find them, or the Mars mission, or tethered satellite, or any combination of those key words.
 
 [00:31:35] Art Bell:  
 We have links between my web page and yours, right?

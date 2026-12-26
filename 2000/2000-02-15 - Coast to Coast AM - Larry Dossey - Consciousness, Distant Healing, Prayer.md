@@ -12,7 +12,7 @@ Heartaches, teardrops. That was my day yesterday. Today will be better. Coming u
 
 Author of seven books, actually very prolific, including Time, a… Space, Time, and Medicine, Beyond Illness, Recovering the Soul: A Scientific and Spiritual Search, Meaning and Medicine, Healing Words, *Prayer Is Good Medicine*, *Be Careful What You Pray For; You Just Might Get It*. And his most recent, *Reinventing Medicine*.
 
-Now, reinventing medicine is an interesting book. In this book, he offers scientific evidence for the infinite, non-local nature of the mind. What does that mean? Well, in other words, our mind-it is conventionally thought-is totally local. In other words, everything that is around us, what we see, what we hear, I suppose our genetic makeup and our environment, all of that, but only that. In this book, he outlines the non-local nature of the mind, suggesting the mind can reach out in space and time beyond the brain and body. Pretty unusual view. In this view, the mind can insert information into the world. such as in distant healing and prayer, and the mind can acquire information from the world, as in remote viewing, premonitions, and dreams. That's a lot of conventional background for such a a rebel-like view. So, coming up in a moment, Dr. Larry Dossey. All right, here from actually, I don't know where he is. Dr. Dossey, welcome to the program.
+Now, reinventing medicine is an interesting book. In this book, he offers scientific evidence for the infinite, non-local nature of the mind. What does that mean? Well, in other words, our mind-it is conventionally thought-is totally local. In other words, everything that is around us, what we see, what we hear, I suppose our genetic makeup and our environment, all of that, but only that. In this book, he outlines the non-local nature of the mind, suggesting the mind can reach out in space and time beyond the brain and body. Pretty unusual view. In this view, the mind can insert information into the world. such as in distant healing and prayer, and the mind can acquire information from the world, as in remote viewing, premonitions, and dreams. That's a lot of conventional background for such a rebel-like view. So, coming up in a moment, Dr. Larry Dossey. All right, here from actually, I don't know where he is. Dr. Dossey, welcome to the program.
 
 [00:05:10] Larry Dossey:  
 Well, it's great to be with you, and I'm in Santa Fe, New Mexico.
@@ -54,7 +54,7 @@ Did you, by any chance, catch the show I did last week with Matthew Alper? Or I?
 No, I did not.
 
 [00:07:53] Art Bell:  
-You didn't. All right. Matthew Alper wrote a book called "The God Part of the Brain." In it, he suggests, and he makes a very powerful argument that the greatest fear that man has is what fear of death. Greatest fear we have collectively, I guess, is of death, and that the brain, our brains, cannot cope with that fear, and as a result, through the process of evolution, our brain has developed a a portion of it which demands virtually wires us to believe in something, and it's a very interesting argument of, and that that is the only way that we overcome the fear of death by inventing a creator, inventing an afterlife, inventing life beyond the mere physical that we now experience.
+You didn't. All right. Matthew Alper wrote a book called "The God Part of the Brain." In it, he suggests, and he makes a very powerful argument that the greatest fear that man has is what fear of death. Greatest fear we have collectively, I guess, is of death, and that the brain, our brains, cannot cope with that fear, and as a result, through the process of evolution, our brain has developed a portion of it which demands virtually wires us to believe in something, and it's a very interesting argument of, and that that is the only way that we overcome the fear of death by inventing a creator, inventing an afterlife, inventing life beyond the mere physical that we now experience.
 
 [00:08:45] Larry Dossey:  
 I'm familiar with that data, Art, and as a matter of fact, there is there are a few people out there now who are beginning to explore areas of the brain that may mediate what we call spiritual or transcendental experiences.
@@ -147,7 +147,7 @@ That would fit the requirement for some people in that area. There are others, h
 All right, let's get down to brass tacks. When we talk about non-local activity of the brain, the mind, or the soul, whatever you want to call it, we're talking about something real. Really being able to leave the body, for example. Really being able to have precognition. We could go rolling through a whole litany of things that seem impossible with what we know conventionally. What is the best evidence that that these things really are happening?
 
 [00:24:16] Larry Dossey:  
-The evidence which I really like are, you know, those those wonderful double-blind, randomized, prospective, controlled experiments that medical scientists do to, for example, test the effect of a new medication. As it's turned out, you can use that same study design art to test the effects of your intentions at a distance, your wishes, your thoughts, and what is commonly called prayer. this has actually been done in study after study in the past few years with positive results. I think there's no way that one can look at this evidence in an even-handed way and easily dismiss it.
+The evidence which I really like are, you know, those wonderful double-blind, randomized, prospective, controlled experiments that medical scientists do to, for example, test the effect of a new medication. As it's turned out, you can use that same study design art to test the effects of your intentions at a distance, your wishes, your thoughts, and what is commonly called prayer. this has actually been done in study after study in the past few years with positive results. I think there's no way that one can look at this evidence in an even-handed way and easily dismiss it.
 
 [00:25:00] Art Bell:  
 Prayer.
@@ -169,7 +169,7 @@ And you went to their VA hospital, which is one of their major teaching hospital
 
 And so, if you volunteered for this prayer study, here's what would happen: if you were randomized, in other words, assigned unknown to you by chance to this so-called intervention group, which would receive these prayers, overnight you would be on the receiving end of more prayer than you probably ever received in your life. Dr. Krucoff and his team would solicit prayer for you from prayer groups from around the world, as far away as Nepal. There are many different religions that are represented as far as the prayers.
 
-The bottom line of this randomized double-blind study, in which no one knows who's receiving the prayer and who isn't, the the bottom line is that the people receiving this these healing intentions or prayer have a 50 to 100% fewer side effects than people who are just treated ordinarily conventionally.
+The bottom line of this randomized double-blind study, in which no one knows who's receiving the prayer and who isn't, the bottom line is that the people receiving this these healing intentions or prayer have a 50 to 100% fewer side effects than people who are just treated ordinarily conventionally.
 
 [00:26:47] Art Bell:  
 How how much of a test has been done? How how much of a sample has been?
@@ -201,7 +201,7 @@ I think what you were doing, Art, is an uncontrolled experiment, which has been 
 Here, here,
 
 [00:30:01] Larry Dossey:  
-And so I think we're just going to have to take a deep breath in my profession, in particular, and sort of lighten up and just say, "Look, we've we've misunderstood what consciousness is capable of doing." Here's the evidence. We're not justified any longer in ignoring this, particularly since this can make the difference in life and death in sick people. I mean, if this were just a a trivial outcome, I suppose that you could make a case that well, this is just too difficult. I don't want to go there. It's too challenging. But when people's lives and health are concerned, I think we are obligated ethically and morally to take this on.
+And so I think we're just going to have to take a deep breath in my profession, in particular, and sort of lighten up and just say, "Look, we've we've misunderstood what consciousness is capable of doing." Here's the evidence. We're not justified any longer in ignoring this, particularly since this can make the difference in life and death in sick people. I mean, if this were just a trivial outcome, I suppose that you could make a case that well, this is just too difficult. I don't want to go there. It's too challenging. But when people's lives and health are concerned, I think we are obligated ethically and morally to take this on.
 
 [00:30:42] Art Bell:  
 I agree with you, but I started having concerns. You know, I was getting emails and faxes from people who say things like, "Oh, there's a horrid hurricane headed for Florida or North Carolina." Concentrate on having people change the course of this thing.
@@ -215,7 +215,7 @@ And that's when I stopped because I thought, I don't know what the hell I'm doin
 [00:31:24] Larry Dossey:  
 Well, I share your hesitation about this. As a matter of fact, I share it so much I wrote a book about this. called " Be Careful What You Pray For," and the the thrust of that book was to say, listen, there are some great unknowns here. We are not smart enough to try to micromanage the universe by our own agendas.
 
-And my contention in that book was that even though we're ignorant and we we we should really be careful, that doesn't mean we have to give up our power. And I rationalize this in this way: I think that there's a way to use our intentions and our wishes and our thoughts and our prayers by putting our our wishes and thoughts and so on in the hands of a superior wisdom. In other words, I think it's probably better to say, well, when it comes to the weather, I have the power to influence it, but I'm not going to try to dictate how the universe ought to behave. I'm just going to say, may the best thing happen in this situation, may the best outcome prevail, or when it comes to prayer, I might pray, may Thy will be done. So I instigate an outcome, but I don't tell the world what to do. I share your hesitation in doing that.
+And my contention in that book was that even though we're ignorant and we we we should really be careful, that doesn't mean we have to give up our power. And I rationalize this in this way: I think that there's a way to use our intentions and our wishes and our thoughts and our prayers by putting our wishes and thoughts and so on in the hands of a superior wisdom. In other words, I think it's probably better to say, well, when it comes to the weather, I have the power to influence it, but I'm not going to try to dictate how the universe ought to behave. I'm just going to say, may the best thing happen in this situation, may the best outcome prevail, or when it comes to prayer, I might pray, may Thy will be done. So I instigate an outcome, but I don't tell the world what to do. I share your hesitation in doing that.
 
 [00:32:43] Art Bell:  
 Then of course, it begs this question too, and that is, while I've seen these things happen, I have no question about it. I know they happen. I know it can be done. I don't know how it's being done. In other words, is this Message or prayer, if you want to call it that, being received by a creator who is answering in some affirmative manner, or is it simply millions of minds and and as you have pointed out, the a power of consciousness that we have that doesn't have anything to do with God other than the fact that it might be God given that we can utilize, or is it intervention, divine intervention, the answering of prayers?
@@ -251,7 +251,7 @@ In other words, the same double-blind testing that that's being used now to achi
 I
 
 [00:36:09] Art Bell:  
-Don't know what that would say to the the groups. Do you?
+Don't know what that would say to the groups. Do you?
 
 [00:36:12] Larry Dossey:  
 Well, let me just sort of suggest how complicated this really is. Back in 1988, the first published prayer study, which used utilized a double-blind controlled methodology, was published out of San Francisco General Hospital and the University of California, San Francisco School of Medicine by a researcher named Dr. Randolph Byrd. Dr. Byrd was a born-again Christian, and he selected and solicited prayer only from born-again Christians in this infamous study,
@@ -266,7 +266,7 @@ Well, the thing worked, and so this suggested to people that boy, you know, born
 Right.
 
 [00:36:59] Larry Dossey:  
-Well, the the field developed so that now Buddhists have been recruited, right? Yeah. Buddhism is not even a theistic religion,
+Well, the field developed so that now Buddhists have been recruited, right? Yeah. Buddhism is not even a theistic religion,
 
 [00:37:06] Art Bell:  
 Right?
@@ -344,7 +344,7 @@ All right, hold on, Doctor. Top of the hour already. Doctor Larry Dossey is my g
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:41:18] Art Bell:  
-Good morning, everybody. Doctor Larry Dossey is here, a conventional researcher into the unconventional. An interesting and very, very difficult topic from a lot of points of view, and I suppose I'm not making it easy with the questions I'm asking. We'll get back to Doctor Dossey in a moment. All right. Once again, Doctor Larry Dossey, M.D., and he has he's written so many books. The latest one, Reinventing Medicine, but he's gone down a kind of a a non-traditional path in looking at consciousness and really a whole lot more than just consciousness. But that's where we've been going so far.
+Good morning, everybody. Doctor Larry Dossey is here, a conventional researcher into the unconventional. An interesting and very, very difficult topic from a lot of points of view, and I suppose I'm not making it easy with the questions I'm asking. We'll get back to Doctor Dossey in a moment. All right. Once again, Doctor Larry Dossey, M.D., and he has he's written so many books. The latest one, Reinventing Medicine, but he's gone down a kind of a non-traditional path in looking at consciousness and really a whole lot more than just consciousness. But that's where we've been going so far.
 
 I've got a fax I would like to read you, doctor. It says, "I I put an offer in for a vacant condo in San Diego tonight, and later the agent called and said that by California law, they had to divulge to me that within the past year, someone living there had died there. That California law says that such information has to be given if a death occurred in a prospective condo or home within a three-year period. Now they say it was not a violent death. Art, would you move into a condo that had a death in it within the past year? Would your guest move into a condo where somebody had died in the past year, or would the consciousness of the late person remain there as some sort of entity?"
 
@@ -357,7 +357,7 @@ You know, I I think that if we were to try to look at the implications of the st
 But isn't there a distinction between non-local, in other words, an artifact of an active living brain, and then what we talk about broadly when we talk about the other side. I mean, there there may be a kind of a leap there that you've got to make.
 
 [00:45:05] Larry Dossey:  
-Well, for me, I don't struggle with what the the other side looks like. For example, I'm not concerned about whether the personality is carried over. That for me is irrelevant. I think that if there is a universal wisdom that can provide for continuation of consciousness in some form following death, I will leave it up to that wisdom to take care of the petty details. And so that's basically where my deliberation comes to a screeching halt.
+Well, for me, I don't struggle with what the other side looks like. For example, I'm not concerned about whether the personality is carried over. That for me is irrelevant. I think that if there is a universal wisdom that can provide for continuation of consciousness in some form following death, I will leave it up to that wisdom to take care of the petty details. And so that's basically where my deliberation comes to a screeching halt.
 
 [00:45:37] Art Bell:  
 Gotcha.
@@ -575,7 +575,7 @@ Back when I first wrote a book about this in '93, a book called " Healing Words,
 Well, since I've been small, I've heard stories that a lot of times when somebody's partner dies, they die very shortly thereafter. That would seem to imply, if you gathered enough statistical evidence to prove that, that people can kill themselves virtually, psychologically, or with their own consciousness, they can will themselves to die, causing some failure of the body, or conversely, heal themselves. I've heard so many stories about that as well. So, can we heal ourselves and kill ourselves?
 
 [01:06:33] Larry Dossey:  
-I think this has been shown beyond any doubt. There is a huge body of data looking at the the death rates in the first year of the after the passage of the spouse.
+I think this has been shown beyond any doubt. There is a huge body of data looking at the death rates in the first year of the after the passage of the spouse.
 
 [01:06:47] Art Bell:  
 Yes.
@@ -587,7 +587,7 @@ And in every study that's ever been done in the Western world, except one study 
 Wow.
 
 [01:07:05] Larry Dossey:  
-This has been called the broken heart syndrome. There is some fabulous research in this area, and really, I don't think this raises many eyebrows. You know, there's also that thing of a death at the they call completion death deaths where people seem to sign off when their their job is done.
+This has been called the broken heart syndrome. There is some fabulous research in this area, and really, I don't think this raises many eyebrows. You know, there's also that thing of a death at the they call completion death deaths where people seem to sign off when their job is done.
 
 [01:07:25] Art Bell:  
 That's right.
@@ -631,7 +631,7 @@ Well, science must say that that's just bunk. I mean, they have to say it's bunk
 [01:09:31] Larry Dossey:  
 Sure, it does. You know, the skeptics look at that Jefferson event, and the typical skeptical response is, " Well, Jefferson had a one in three hundred and sixty-five chances of dying on July fourth. What's so special about that?"
 
-as it turns out, Art, he wasn't the only president who died on that particular day. Up the road, John Adams, the second president of the United States, also died on July 4th, the 50th anniversary of the signing of the Declaration of Independence. But that does not impress the you know the the skeptics who just aren't prepared to go there.
+as it turns out, Art, he wasn't the only president who died on that particular day. Up the road, John Adams, the second president of the United States, also died on July 4th, the 50th anniversary of the signing of the Declaration of Independence. But that does not impress the you know the skeptics who just aren't prepared to go there.
 
 [01:10:06] Art Bell:  
 No, to those people, you have to come at them with the Duke type studies, and even then, I would imagine there's still some consternation and disbelief. And well, we've got to do a lot more testing. The sample's not big enough. I'm sure I could you know sound just like they do.
@@ -646,10 +646,10 @@ It. If they don't
 Like it. Well, I, how where do you go from where you are now in the pursuit of this? Are there more tests, more Duke type studies ahead? What what's ahead?
 
 [01:10:56] Larry Dossey:  
-Yeah, there really are some interesting studies going on right now, which I think will just put some more nails in the coffin of this idea that the brain just stays that the mind just stays home in the brain. We're adding more data points to this art, you know, gradually, and what we're doing is, I think, getting close to the day where it becomes so obvious that we've just got to reconceptualize consciousness that the the paradigm will just flip, and then we'll look back on it and say something like, you know, well, what was the problem? That's where we are. We're doing more and more good studies. There's no turning back in this. I think there's already too much data. It's not going to go away. It's becoming more and more abundant, and it's a terribly exciting time because I think for the very first time in human history, we do have empirical evidence that consciousness extends beyond the brain and the body, and the implication being that it outlives the death of the body.
+Yeah, there really are some interesting studies going on right now, which I think will just put some more nails in the coffin of this idea that the brain just stays that the mind just stays home in the brain. We're adding more data points to this art, you know, gradually, and what we're doing is, I think, getting close to the day where it becomes so obvious that we've just got to reconceptualize consciousness that the paradigm will just flip, and then we'll look back on it and say something like, you know, well, what was the problem? That's where we are. We're doing more and more good studies. There's no turning back in this. I think there's already too much data. It's not going to go away. It's becoming more and more abundant, and it's a terribly exciting time because I think for the very first time in human history, we do have empirical evidence that consciousness extends beyond the brain and the body, and the implication being that it outlives the death of the body.
 
 [01:11:54] Art Bell:  
-How much evidence is there that it eclipses? And we were talking about time earlier that that it eclipses not just the the physical manifestations we've talked about, but but time itself.
+How much evidence is there that it eclipses? And we were talking about time earlier that that it eclipses not just the physical manifestations we've talked about, but but time itself.
 
 [01:12:11] Larry Dossey:  
 Well, let me give an example of a paper that was published just this January in a journal of which I serve as executive editor, a journal called Alternative Therapies in Health and Medicine. This was published by a professor and research director at the Institute of Transpersonal Psychology in Palo Alto, Dr. William Braud, and he looked at all of the experiments that have been done on living things, from human beings to bacteria and test tubes, in which there was something that he calls a backward time displaced retro temporal influence. Now that yeah,
@@ -924,7 +924,7 @@ Your sister died of a brain hemorrhage. Is that what you said?
 Brain, brain tumor, a brain tumor.
 
 [01:32:42] Larry Dossey:  
-Well, I think that where we get into real trouble where we try to simplify and trivialize the origins of illness. I think that without question, there are psychological causes. There are certainly physical causes. There are environmental causes. There are certainly genetic causes. Now, in any given illness, I defy anyone to be able to define those explicitly. I think that in most diseases, the the origin of the disease is pretty much a mystery, and we're stuck trying to do the best we can as far as understanding where it came from. I think a lot of metaphysical mischief is done by making people feel guilty for getting sick. I think that this begins as a tremendous insight, namely that the mind does make a difference in health, but it's often carried to ridiculous extremes, and so you heap a lot of sense of guilt on families and so on for perpetrating illness. I think we need to take a deep breath and back off and look at this again.
+Well, I think that where we get into real trouble where we try to simplify and trivialize the origins of illness. I think that without question, there are psychological causes. There are certainly physical causes. There are environmental causes. There are certainly genetic causes. Now, in any given illness, I defy anyone to be able to define those explicitly. I think that in most diseases, the origin of the disease is pretty much a mystery, and we're stuck trying to do the best we can as far as understanding where it came from. I think a lot of metaphysical mischief is done by making people feel guilty for getting sick. I think that this begins as a tremendous insight, namely that the mind does make a difference in health, but it's often carried to ridiculous extremes, and so you heap a lot of sense of guilt on families and so on for perpetrating illness. I think we need to take a deep breath and back off and look at this again.
 
 I have made a study of the diseases killed the great saints and mystics throughout history, let me tell you, that's not a pretty sight. Some of those people die from horrible diseases, including cancer and brain tumors. These people are highly spiritual. They're God-realized. They pray enough. They pray right. And if these people die of brain tumors and worse, then that ought to say something about the rest of us. You can be highly spiritual and have it all going for you psychologically, and still die of some pretty awful diseases.
 
@@ -1075,7 +1075,7 @@ Let me give you the data.
 Okay.
 
 [01:44:47] Larry Dossey:  
-Currently, three fourths of the medical schools in the country have courses in alternative therapies. Now, that's not saying that they're jumping up and down cheering this on. A lot of them have developed these courses because the students have gone to the dean's office and banged on the door and said, you know, we we want this. But that really is a a major start. I mean, 10 years ago this was dead in the water. So I think this is a generational thing, though, Art. I mean, we're not going to see modern medicine, you know, coming on board overnight. But I am extremely hopeful that as these young doctors really become comfortable with these modalities, we're going to see this trickle down to the doctor's office near you. So I think that there's no turning back in this. The data is too strong. There's too much of it, and we we really have made some great gains in the past four or five years.
+Currently, three fourths of the medical schools in the country have courses in alternative therapies. Now, that's not saying that they're jumping up and down cheering this on. A lot of them have developed these courses because the students have gone to the dean's office and banged on the door and said, you know, we we want this. But that really is a major start. I mean, 10 years ago this was dead in the water. So I think this is a generational thing, though, Art. I mean, we're not going to see modern medicine, you know, coming on board overnight. But I am extremely hopeful that as these young doctors really become comfortable with these modalities, we're going to see this trickle down to the doctor's office near you. So I think that there's no turning back in this. The data is too strong. There's too much of it, and we we really have made some great gains in the past four or five years.
 
 [01:45:50] Art Bell:  
 All right, I really have not given you a proper opportunity to plug your latest book. Reinventing Medicine is your latest book. What is this book about?
@@ -1111,7 +1111,7 @@ Yes,
 What does to affect these? Correct.
 
 [01:49:30] Larry Dossey:  
-Actually, the the most popular way is to use images and visualizations that have to do with relaxed experiences and very pleasant experiences that you've had. For instance, if you want to warm your hands, you might imagine that you're sitting in front of a fire with people you love, and it's Christmas or something like that, and it's chilly outside. You know, build up a wonderfully colorful image for yourself, and enter that as totally as you can. And so, the first time or two you try this, you feel pretty silly, but then something amazing happens. Your body begins to come along and respond in the way that you image, and then you get so good at this so quickly. Most people do within five or six sessions, that it's like taking the training wheels off the bicycle. You don't need those gadgets anymore. You develop an inner sensitivity toward being relaxed or tense, so that you just do it automatically.
+Actually, the most popular way is to use images and visualizations that have to do with relaxed experiences and very pleasant experiences that you've had. For instance, if you want to warm your hands, you might imagine that you're sitting in front of a fire with people you love, and it's Christmas or something like that, and it's chilly outside. You know, build up a wonderfully colorful image for yourself, and enter that as totally as you can. And so, the first time or two you try this, you feel pretty silly, but then something amazing happens. Your body begins to come along and respond in the way that you image, and then you get so good at this so quickly. Most people do within five or six sessions, that it's like taking the training wheels off the bicycle. You don't need those gadgets anymore. You develop an inner sensitivity toward being relaxed or tense, so that you just do it automatically.
 
 [01:50:27] Art Bell:  
 Okay, so once you had the training wheels come off, how did you apply that to your migraines?
@@ -1152,7 +1152,7 @@ But even if you would, would it be helpful to, or how would you go about researc
 [01:51:58] Larry Dossey:  
 Well, Dr. Roger Nelson at Princeton is doing this, for example. He has something called random event generators, which seem to respond by becoming less random and more organized in terms of spitting out ones or zeros. Usually, they spit out equal numbers of ones or zeros, and when people entrain their minds and become aligned emotionally, the darn things begin to respond less chaotically and less randomly. And so, what he's done is to run these things when vast numbers of people come together in some sort of emotional alignment.
 
-For example, he's run them during the World Cup of soccer. He ran them when the millennium changed. He runs them during the Academy Awards, you know, which a high percentage of the world's population watches. And during these moments, when people come together, he hypothesizes in a sort of emotional alignment, these things began to become less random and less chaotic. This is indirect evidence that when large numbers of people do and train themselves in a certain framework, a mental framework, then the the physical world changes.
+For example, he's run them during the World Cup of soccer. He ran them when the millennium changed. He runs them during the Academy Awards, you know, which a high percentage of the world's population watches. And during these moments, when people come together, he hypothesizes in a sort of emotional alignment, these things began to become less random and less chaotic. This is indirect evidence that when large numbers of people do and train themselves in a certain framework, a mental framework, then the physical world changes.
 
 [01:53:14] Caller 7 (Jeremy):  
 That explains why the U.S. wins so many wars, I suppose.
@@ -1193,7 +1193,7 @@ Exactly.
 New age.
 
 [01:56:01] Caller 8:  
-My family, even though they tried to, I went to a Catholic school and the nuns the whole bit, and I rejected you know the whole concept of Jesus and you know I was Matthew Alper, you know I, and pretty much when I was exposed to this, I was confronted in such a manner that I could not deny it. My father-I mean, he thought I lost my mind. I mean, my father went to the seminary and he couldn't even accept this. And you know, being an attorney, you know, he's pretty hardline. But you know, they read about it here and there, and they start coming around a little bit. But more importantly, I wanted to mention briefly the the contrails here are like daily, very heavy, every day for God knows how long. And I and I treat people all the time for upper respiratory things and you know all types of like fibromyalgia symptoms, and they don't know where it's coming from, and they're you know usually healthy people, and I can't go telling them, oh yeah, by the way, it's the contrails, you know.
+My family, even though they tried to, I went to a Catholic school and the nuns the whole bit, and I rejected you know the whole concept of Jesus and you know I was Matthew Alper, you know I, and pretty much when I was exposed to this, I was confronted in such a manner that I could not deny it. My father-I mean, he thought I lost my mind. I mean, my father went to the seminary and he couldn't even accept this. And you know, being an attorney, you know, he's pretty hardline. But you know, they read about it here and there, and they start coming around a little bit. But more importantly, I wanted to mention briefly the contrails here are like daily, very heavy, every day for God knows how long. And I and I treat people all the time for upper respiratory things and you know all types of like fibromyalgia symptoms, and they don't know where it's coming from, and they're you know usually healthy people, and I can't go telling them, oh yeah, by the way, it's the contrails, you know.
 
 [01:56:53] Art Bell:  
 Well,
@@ -1583,7 +1583,7 @@ Well, because he also has the ability to override. It's very complicated.
 It really is. I mean, the scientific results, and I don't mean to really, I don't want to argue with your faith at all, but it would suggest that you don't have to believe in Christ or God as we believe in Him here in the Western world to have the same effect, to to heal, to do whatever it is.
 
 [02:15:22] Caller 15:  
-Well, no, no, and I agree with you. These these things can be achieved through the through the power of man. It's like you with your experiments that you've done with the weather.
+Well, no, no, and I agree with you. These things can be achieved through the through the power of man. It's like you with your experiments that you've done with the weather.
 
 [02:15:34] Art Bell:  
 Sure.
@@ -1613,13 +1613,13 @@ Well, yeah, it's a failure to follow what the book says. I mean, just the fact t
 Yeah, but why would the name matter?
 
 [02:16:44] Caller 15:  
-Why? Yep. Well, the the book states oh, probably three or four hundred times that that he he went through the effort to give us his name.
+Why? Yep. Well, the book states oh, probably three or four hundred times that that he he went through the effort to give us his name.
 
 [02:16:57] Art Bell:  
 But you know that just doesn't. I'm sorry, that's not logical to me. Maybe you can make it logical to me. But if by whatever name you pray to him and you're sincere and you love him, not using the name, then, would he really reject your pleas or your prayers based on the fact that you weren't saying his name right?
 
 [02:17:25] Caller 15:  
-Well, no, no. I mean, you you could be in the wrong. You could be using the wrong name and still have your prayers answered, but that doesn't mean that when you come into a understanding of truth that you that you you should accept this truth and follow it. See, the thing about the about Buddha, you know, Muslim, all these other religions, the the fact that the Bible has prophecies in it that have been fulfilled and very accurately.
+Well, no, no. I mean, you you could be in the wrong. You could be using the wrong name and still have your prayers answered, but that doesn't mean that when you come into a understanding of truth that you that you you should accept this truth and follow it. See, the thing about the about Buddha, you know, Muslim, all these other religions, the fact that the Bible has prophecies in it that have been fulfilled and very accurately.
 
 [02:17:59] Art Bell:  
 Well, there are other religions, sir. I appreciate your call that have had prophecy fulfilled very accurately as well. I don't know. We're off into territory that really tomorrow night it would be better served tomorrow night. A wild card line. You're on the air. Hi.
@@ -1811,7 +1811,7 @@ Touch subjects that nobody else wants to mess with.
 I know.
 
 [02:25:38] Caller 19 (Christopher):  
-Wants to mess with, but your last caller about healing. I, I'm not a healer or anything, but I, I've been called to to set up this place to to do that here in Southern Colorado, and and it would be a really great thing to have, like he suggested, having a a board, kind of a thing for healers. That a way you know we could we could weed them out.
+Wants to mess with, but your last caller about healing. I, I'm not a healer or anything, but I, I've been called to to set up this place to to do that here in Southern Colorado, and and it would be a really great thing to have, like he suggested, having a board, kind of a thing for healers. That a way you know we could we could weed them out.
 
 [02:26:09] Art Bell:  
 And well, it may come to that someday, but we're still pretty far away from that because, despite all the discussion, for example, on this show and other open-minded forums, we're still a long ways away.
@@ -1826,7 +1826,7 @@ For a lot of people it is, but I'm talking about the medical scientific establis
 I think the mainstream is going more spiritual now.
 
 [02:26:42] Art Bell:  
-It is. Oh, that is definitely the direction. There's no question about it. But I'm afraid that the establishment, the the current establishment in science and medicine, is even though they may have a program in a college, Even though Duke may be doing studies, and even though in 75% of the higher institutions of learning in medicine, there may be some sort of attention paid to this, it's still, believe me, on the back burner compared to where it needs to be, based on what we think it can do. West of the Rockies, you're on the air. Hi.
+It is. Oh, that is definitely the direction. There's no question about it. But I'm afraid that the establishment, the current establishment in science and medicine, is even though they may have a program in a college, Even though Duke may be doing studies, and even though in 75% of the higher institutions of learning in medicine, there may be some sort of attention paid to this, it's still, believe me, on the back burner compared to where it needs to be, based on what we think it can do. West of the Rockies, you're on the air. Hi.
 
 [02:27:20] Caller 20:  
 Yes, Opel.
@@ -2182,7 +2182,7 @@ And December 20th of '99, just before Christmas, I decided to have surgery. The 
 Yeah.
 
 [02:37:45] Caller 24 (Terry):  
-And I belong to a church, and my my parents, my dad's a deacon in the church, and I had the the church to pray for me.
+And I belong to a church, and my my parents, my dad's a deacon in the church, and I had the church to pray for me.
 
 [02:37:57] Art Bell:  
 Right.
@@ -2283,7 +2283,7 @@ And where's the young bucks that are out bringing home the bacon? You know, they
 That's right.
 
 [02:40:57] Caller 26:  
-You know, and and you you go on with this concept here, you know, how the the guys who had a better concept about death weren't as depressed as much, so they were better providers and and and better breeders, you know.
+You know, and and you you go on with this concept here, you know, how the guys who had a better concept about death weren't as depressed as much, so they were better providers and and and better breeders, you know.
 
 [02:41:12] Art Bell:  
 Listen, before we go any further down this trail, which we shouldn't anyway. The show is over. Tell everybody out there good night.

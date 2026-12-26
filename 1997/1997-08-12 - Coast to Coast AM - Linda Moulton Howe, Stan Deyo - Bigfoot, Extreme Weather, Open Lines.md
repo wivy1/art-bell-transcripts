@@ -230,7 +230,7 @@ It was just one simple little message. Said objects in Mir are closer than they 
 In what respect?
 
 [00:36:57] Art Bell:  
-Haven't you ever seen that little thing on on the rearview mirror of a car that say objects in mirror are close may be closer than they or are closer than they appear to be?
+Haven't you ever seen that little thing on the rearview mirror of a car that say objects in mirror are close may be closer than they or are closer than they appear to be?
 
 [00:37:08] Caller 2:  
 Yeah, on the door mirrors.
@@ -2933,7 +2933,7 @@ Nah, I think he died. I think he died.
 Well, then.
 
 [02:48:17] Caller 26:  
-And if he's not dead, so what? I don't care. I don't care. His his music lives on.
+And if he's not dead, so what? I don't care. I don't care. His music lives on.
 
 [02:48:22] Art Bell:  
 All right, let's let's just imagine for a second he's not dead.

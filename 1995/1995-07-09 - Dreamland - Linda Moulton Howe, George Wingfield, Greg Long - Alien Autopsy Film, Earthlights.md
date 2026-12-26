@@ -255,7 +255,7 @@ Yeah, that's right.
 And it involves when you say is you say orange UFOs is one way you put it. Are they orange craft, do you believe, or orange balls of light or energy, or what do you think it is you're studying?
 
 [00:33:47] Greg Long:  
-Well, the way to answer that question is to step back and and look at the history of UFO sightings in the modern era, and look at the amount of data that's been gathered over this near 50-year period. You know, currently the Center for UFO Studies has over 200,000 reports. The MUFON UFO Network has likely as many. And of course, private investigators have their own files, and we have files of information in other countries. There is a massive body of data to be analyzed, and the UFO subject is really very complex and varied. And if you look at the data, just doing a broad survey, you'll notice that we have different shapes of objects, not only objects that are lights, but objects that look like craft, if you will, or technological, you know, machines.
+Well, the way to answer that question is to step back and look at the history of UFO sightings in the modern era, and look at the amount of data that's been gathered over this near 50-year period. You know, currently the Center for UFO Studies has over 200,000 reports. The MUFON UFO Network has likely as many. And of course, private investigators have their own files, and we have files of information in other countries. There is a massive body of data to be analyzed, and the UFO subject is really very complex and varied. And if you look at the data, just doing a broad survey, you'll notice that we have different shapes of objects, not only objects that are lights, but objects that look like craft, if you will, or technological, you know, machines.
 
 [00:34:37] Art Bell:  
 Yes.
@@ -336,7 +336,7 @@ Break? Yeah, good.
 All right, so from the original forty-seven sightings to the Indian reservation to more investigation and more interest and photographs, and so where are we?
 
 [00:44:07] Greg Long:  
-Well, the the activity on the reservation that was recorded by Bill Vogel and his fire lookout and others was very very intense during the 1970s, starting in late 1960s and picking up and increasing through 1972, 1975, 76. UFOs became almost a nightly affair on the reservation.
+Well, the activity on the reservation that was recorded by Bill Vogel and his fire lookout and others was very very intense during the 1970s, starting in late 1960s and picking up and increasing through 1972, 1975, 76. UFOs became almost a nightly affair on the reservation.
 
 The-the amount of documentation that Bill Vogel has, which was substantial, doesn't come to reflect the number of sightings that were there. When I went up to the reservation studying this year after year, I had so many leads to follow I could never possibly pursue all of them. In fact, I once thought what I really needed was about a half a dozen researchers and a few a few full time secretaries to keep track of it.
 
@@ -634,7 +634,7 @@ Oh, before as well.
 [01:12:53] Greg Long:  
 Oh, yeah, before and after them as well. I guess I should have qualified that earlier. It's a lag time of about six to nine months typically, which is what Persinger is talking about, where these balls of light will be observed and then there is an earthquake.
 
-We do know that there are earthquake lights, and this is well documented. There was a a flurry of earthquake activity in Japan in the 1960s, and a number of photographs were taken of glows of light which were emanating from the the surface of the earth. These were typically described as being like an overturned bowl or a half circle of light.
+We do know that there are earthquake lights, and this is well documented. There was a a flurry of earthquake activity in Japan in the 1960s, and a number of photographs were taken of glows of light which were emanating from the surface of the earth. These were typically described as being like an overturned bowl or a half circle of light.
 
 There's been been a lot of literature that's been compiled over the last 50 or 60 years. There's a researcher that was named Galli in Italy who compiled a large catalog of observations of ball of light and luminous and kind of phenomena in Italy, which also was earthquake proof.
 
@@ -711,7 +711,7 @@ But objects that are hovering and then shooting off at high speed or in some dir
 All right, back again for a second to the earthquakes because I have a question. How deep is your database of information to suggest a correlation between the two?
 
 [01:18:21] Greg Long:  
-Well, it's deep in the respect that there are many cases where these balls of light or other lights. Again, the balls of light are really the the signature that you're looking for in correlating lights with earthquakes. But in some cases, I have flashes of light and sparkles and bursts of light and that kind of thing.
+Well, it's deep in the respect that there are many cases where these balls of light or other lights. Again, the balls of light are really the signature that you're looking for in correlating lights with earthquakes. But in some cases, I have flashes of light and sparkles and bursts of light and that kind of thing.
 
 But there is an interesting pattern where many of these balls of light are seen around mountains, and you know mountains are caused by the up thrusting of rock from the earth, and that up thrusting is caused by plates that are moving one against the other one. So if you look at particular geographic areas and look at the landscape, look at the topography, and look at what is being observed there, there is on the face of it at least a correlation.
 
@@ -819,7 +819,7 @@ Interesting, because Greg, I've been hearing reports lately that scientists have
 Yeah, certainly. There's a famous case called the Val Johnson case, in which a sheriff's deputy in I think it was Minnesota or Michigan in the in the late 1970s saw a ball of light which was suspended over a highway, and this thing came hurtling at him and hit struck his automobile, and he became unconscious for a period of time. And the car was studied by the Center for UFO Studies working with General Motors, and they looked at the windshield and a bent antenna and chips of paint that were burnt off of the of the car and that kind of thing. And certainly, is possible that you can generate some kind of ball or or beam of energy and disable you know engines and people.
 
 [01:31:30] Art Bell:  
-That's that's really something. I suppose that ball lightning though would have a great deal of EMF energy contained in it, wouldn't it?
+That's really something. I suppose that ball lightning though would have a great deal of EMF energy contained in it, wouldn't it?
 
 [01:31:43] Greg Long:  
 Yes, it would.
@@ -892,7 +892,7 @@ Yes, I am.
 Have you been tempted, Greg, in your years of investigation, or maybe it's happened? I'm sure it has. From moving to a an investigation of what seemed to be lights or lights in the sky or balls or whatever they are, to so many reports of objects, I I ask that because of my own experience. I mean, Greg, what I saw wasn't a ball light. There was no mistaking what it was. Well, I mean, there was, but it was something. It was either technology that we don't even hint at that we have, or it was from somewhere else. That's what I saw.
 
 [01:39:29] Greg Long:  
-Yeah, I know what you're saying because they they were looking looking at it. One of them is is lights, you know, lights in the sky and balls of light and and that kind of thing. And of course the the structured objects and that and that sort of thing. Yeah, I guess I would say I have been tempted in that. It's hard to make a connection between the two, and yet in cases where balls of light might have been seen in concentrated areas like Yakima, there have also been in some cases structured objects that have been observed.
+Yeah, I know what you're saying because they they were looking looking at it. One of them is is lights, you know, lights in the sky and balls of light and and that kind of thing. And of course the structured objects and that and that sort of thing. Yeah, I guess I would say I have been tempted in that. It's hard to make a connection between the two, and yet in cases where balls of light might have been seen in concentrated areas like Yakima, there have also been in some cases structured objects that have been observed.
 
 You know, in my study, I did uncover sightings that these fire lookouts had of some silver shaped cigars and disc shaped objects, and so you have to ask yourself whether these are definitely two distinct phenomena. One of them natural, and one of them that is manufactured. You know, either on this planet or from another one. And it's very frustrating because when I hear of sightings such as yourself and others others have of boomerangs and triangles and this kind of thing, you tend to want to think. Well, they must be manned by someone. They must be from some other planet.
 

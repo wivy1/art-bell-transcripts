@@ -163,7 +163,7 @@ I think it's a it's a choice that each of us has to see which which one do we wa
 Well, it's very admirable, but again, I go back to my, I suppose, doomsday scenario, and that is that I see a social slide underway. And if I had to predict one of the outcomes you just talked about, based on present trends, I don't think I'd be very hopeful.
 
 [00:16:39] John Hogue:  
-It is a question I deal with for two decades in my own personal life as well. I mean, I've I've seen about every every angle on doomsday that I think that exists out there in different different cultures. I have also, in the first half of this book, probably, arguably, have written the most terrifying scenarios on Doomsday.
+It is a question I deal with for two decades in my own personal life as well. I mean, I've seen about every every angle on doomsday that I think that exists out there in different different cultures. I have also, in the first half of this book, probably, arguably, have written the most terrifying scenarios on Doomsday.
 
 However, I've also, in my work, discovered equal number of prophecies that counterbalance the doomsday, often from the same people, which indicates to me that there is clearly a choice, and that personal responsibility for the future is definitely the hidden message, the key, and of course, it is very scary, and the change is scary, and-
 
@@ -171,7 +171,7 @@ However, I've also, in my work, discovered equal number of prophecies that count
 John, I've talked to alien abductees, I've talked to prophets on this program of various sorts, and almost all of them will say the same thing: this is one possible future. It does not have to be this way. Nevertheless, as I said, when I look at trends, I see it headed the wrong way at the moment. What are the- what's the negative side? What's the downside? What sort of end scenarios do you see?
 
 [00:18:11] John Hogue:  
-Well, the main- now that the dust of the Cold War is off the prophetic crystal ball, and we can review the prophecies of Armageddon a second time. One thing I observe is that the Cold War scenario never had much weight. In fact, it was one of the last warnings before Armageddon that Russia and America become friends before China and with a Middle Eastern consortium of terrorist nations wage perhaps a a war that's not east and west, but the northern nations versus the southern nations, and this war would be waged over ecological stresses and the breakdown of what are called super systems.
+Well, the main- now that the dust of the Cold War is off the prophetic crystal ball, and we can review the prophecies of Armageddon a second time. One thing I observe is that the Cold War scenario never had much weight. In fact, it was one of the last warnings before Armageddon that Russia and America become friends before China and with a Middle Eastern consortium of terrorist nations wage perhaps a war that's not east and west, but the northern nations versus the southern nations, and this war would be waged over ecological stresses and the breakdown of what are called super systems.
 
 That's the sustainability of foods, the sustainability of political structures, of economy. All these things being sorely stressed by having far too many people on the planet, far too much pollution on the planet, and the stress of the way we live our lives. And these are actually the major factors beyond religious and political stresses that will cause World War III. And the two windows for it are between now and 1999, and if it does not happen, then that even if we have all these wonderful treaties with everybody, and it seems like we really passed into the new millennium of peace, if we don't deal right now in the next 10 years with our ecological situations and our sustainability of these super systems, they will break down on us by the 2020s, and you will have the third world war then. So-
 
@@ -248,7 +248,7 @@ Yes, that was the one off the Kuril Islands. Yes.
 [00:26:04] Art Bell:  
 You're not going to believe this, John, but I called that about eight hours before it occurred, and I did so here on the air. I said there is going to be a very large earthquake somewhere in the next few hours, or at most couple of days, and I got off the air, you know, at 4 a.m. Pacific time, and went took a little nap. When I woke up, my fax machine was full of faxes saying, "My God, we don't believe it." And I really did call that one.
 
-And the way I did it, John, was not because it came to me suddenly, but I've I've learned that we have when we have sun eruptions, when we have flares, solar flares, we typically have earthquakes. And we were having a massive solar flare that night, and so I stuck my neck out on the air and I said, "We're going to have a big, big earthquake in the next few hours." And sure enough, John, there it was.
+And the way I did it, John, was not because it came to me suddenly, but I've learned that we have when we have sun eruptions, when we have flares, solar flares, we typically have earthquakes. And we were having a massive solar flare that night, and so I stuck my neck out on the air and I said, "We're going to have a big, big earthquake in the next few hours." And sure enough, John, there it was.
 
 [00:27:00] John Hogue:  
 Well, you know, there's been a lot of ancient study, even in China, about earthquake science concerning not only looking at objective symptoms of things in the cosmos and our local atmosphere, solar system that might influence that, but also in the way animals behave, the way that there seems to be an electromagnetic wave of energy that some sensitive people feel before an earthquake. I know I've had a few experiences of that, and growing up in Southern California, I've weathered a few whoppers like the Sylmar quake.
@@ -444,7 +444,7 @@ However, another possibility, and perhaps one of the reasons why so many of the 
 John, must have forced you to do a lot of thinking about the nature of time.
 
 [00:51:45] John Hogue:  
-Absolutely. I mean, that's, that's one of my core passions about all of this. I always love a good time travel story. I mean, when I was a little kid, I saw, you know, The Time Machine, and I ran off and read the book by H. G. Wells, and I love, I have a passion for that.
+Absolutely. I mean, that's one of my core passions about all of this. I always love a good time travel story. I mean, when I was a little kid, I saw, you know, The Time Machine, and I ran off and read the book by H. G. Wells, and I love, I have a passion for that.
 
 [00:52:03] Art Bell:  
 A couple of questions for you, faxed in: "Dear Art, will you please ask John who he was referring to regarding recent prophets, which he described as startlingly accurate?"
@@ -796,7 +796,7 @@ Greetings, John Hogue. A question: Are there any prophecies concerning people be
 [01:21:11] John Hogue:  
 Well, one concerning Osho again, actually just recently before he died, said that many of the great masters and adepts and bodhisattvas-that's you know people devotees that are dedicated their many lives to helping humanity grow and kind of hurdle over this most difficult passage that we'll probably ever see-are are among us today, and perhaps that again is another reason why some people authentically are experiencing something angelic and attributing that label to it.
 
-But there's there's a lot of energy and a lot of forces, and a lot of souls in the world right now trying to help this world move through this. And I would add that we we have you know 5.5 billion souls actually in Earth bodies right now.
+But there's a lot of energy and a lot of forces, and a lot of souls in the world right now trying to help this world move through this. And I would add that we we have you know 5.5 billion souls actually in Earth bodies right now.
 
 [01:22:05] Art Bell:  
 Yes.
@@ -826,7 +826,7 @@ Well, I could not agree more, and I am afraid that if we're waiting Rome's chang
 John, here's another one: Iran's recent agreement with Russia will be the hook predicted in Ezekiel 37 and 38, which will bring Gog down into Israel and start the beginning of the last days. That's from Dennis in Missoula, Montana.
 
 [01:24:25] John Hogue:  
-The, the indications for Armageddon are that many of the final steps towards that are there, including the fact that peace will be at hand in the Middle East. That it will appear that the Arab and the Jew have found a way to live in harmony in the Middle East.
+The indications for Armageddon are that many of the final steps towards that are there, including the fact that peace will be at hand in the Middle East. That it will appear that the Arab and the Jew have found a way to live in harmony in the Middle East.
 
 Other indications are that this will happen around the time when the Euphrates dries up. There are times in the last few years when the Atatürk Dam project, a big, huge water hydraulic project in Turkey, which is the headwaters to the Euphrates, has cut off the flow of the Euphrates by 75% at times. The Middle East has a very serious problem with water shortage.
 
@@ -910,7 +910,7 @@ Hi, Brian.
 Hi. I was wondering, what did you con-? What was your conjecture about how Nostradamus came by his prognostications?
 
 [01:29:23] John Hogue:  
-Well, he claims that it was a gift of his progenitors, his is genetic, hereditary. He also said that his son wouldn't have the gift; that it would die with him. Essentially, that's that's his claim.
+Well, he claims that it was a gift of his progenitors, his is genetic, hereditary. He also said that his son wouldn't have the gift; that it would die with him. Essentially, that's his claim.
 
 [01:29:41] Art Bell:  
 All right. All right. Thank you. Thank you very much for the call. On the wild card line, you're on the air with John Hogue. Good morning.
@@ -928,7 +928,7 @@ I'd like to ask your guest, what does the Nostradamus prediction say will be the
 Chico. All right.
 
 [01:30:00] Caller 2 (Sam):  
-And if he's ever read the book I mentioned to you last week called The Protocols of the Elders of Zion, in which the Zionist group that wrote the book say that a a descendant of the of King David will rule the world.
+And if he's ever read the book I mentioned to you last week called The Protocols of the Elders of Zion, in which the Zionist group that wrote the book say that a descendant of the of King David will rule the world.
 
 [01:30:15] John Hogue:  
 Well, there is a common hope of many prophetic traditions, Judeo-Christian, Judaic, the Hindu, the Muslim, all are waiting for a certain Messianic figure that is going to rule the world.
@@ -974,7 +974,7 @@ And seven years after that, it's called the seven-year tribulation, and that's w
 Oh yeah, Armageddon. I think that's when the Western nations and the Asian army, the 200 million-man army, will come marching across the Middle East and cross the Euphrates River, and they'll try to prevent the Lord from returning, and he'll wipe them out and set up the Millennium Kingdom.
 
 [01:33:57] Art Bell:  
-All right, John. That's that's a lot to comment on.
+All right, John. That's a lot to comment on.
 
 [01:33:59] John Hogue:  
 Yes, I'll essentially for a long something very significant happening in our time. I'm going to dedicate almost a whole book to it in a few years.
@@ -1039,7 +1039,7 @@ All right, or perhaps even a better example would be Bangladesh or one of those 
 I lived it. We go, we go running over there and feed them, and we feed them to the to the point that they're ready to multiply. They have very little else to do other than sex. It's a great enjoyment. They do lots of that, and so in the end, our action, really, if you get down and dirty about it, causes the extended suffering of many more.
 
 [01:40:20] John Hogue:  
-Yes, you see, it's like we do things halfway, and and it's very much a symptom of unconscious reactions to things. Even even when people in their hearts and in their sincerity reach out to help, it's like we have there's because we are not fully conscious of the consequences of our responsibilities. It seems that we, in our good, there's a hidden curse, and sometimes in our evil actions there may be a hidden virtue.
+Yes, you see, it's like we do things halfway, and it's very much a symptom of unconscious reactions to things. Even even when people in their hearts and in their sincerity reach out to help, it's like we have there's because we are not fully conscious of the consequences of our responsibilities. It seems that we, in our good, there's a hidden curse, and sometimes in our evil actions there may be a hidden virtue.
 
 It's, it's- I guess I've lived too long in the East, and I basically have lived quite a lot of my time in India in the last decade, and and Thailand and other places in the East, and I feel when living with the people in the East that they have a very different way of looking at things. More, I wouldn't say amoral because we've attributed that word to be negative. I would say more transmoral. There's certain where you kind of the watcher of good and evil, but not the good and evil.
 
@@ -1077,7 +1077,7 @@ The answer is, he needs to read your book.
 [01:43:44] John Hogue:  
 Well, the answer I would also say is that often people say, "Well, it says in Scripture this and that," and I often interrupt and say, "Oh, you mean Buddhist Scripture?" "No, no, I mean in scripture." And I go, "Oh, yo, you mean the, the Quran?" "No, no." And it's just like what I try to expose in my work is the kind of the blinders that every group have.
 
-I mean, I've I've talked to the Hal Lindseys of nearly every mainstream religion, and they have, with as much conviction and sincerity, showed me how their prophecies are right and the Christian prophecies are wrong, and vice versa. And so, this this kind of single-pointed fixation of each dogmatic point of view of each religion is something that really has to be examined in the coming years.
+I mean, I've talked to the Hal Lindseys of nearly every mainstream religion, and they have, with as much conviction and sincerity, showed me how their prophecies are right and the Christian prophecies are wrong, and vice versa. And so, this this kind of single-pointed fixation of each dogmatic point of view of each religion is something that really has to be examined in the coming years.
 
 [01:44:31] Art Bell:  
 You could hear the edge of almost anger in his voice.
@@ -1540,7 +1540,7 @@ Mike from Milwaukie, Oregon.
 Hello, Mike.
 
 [02:17:58] Caller 13 (Mike):  
-Yes, Jesus Christ said he was the the way, the truth, and the life. And
+Yes, Jesus Christ said he was the way, the truth, and the life. And
 
 [02:18:03] John Hogue:  
 Muhammad.
@@ -2071,7 +2071,7 @@ Well, it's based on the Garden of the World, which has been interpreted since th
 Or the Garden State, New Jersey.
 
 [02:56:18] John Hogue:  
-Yeah, and and also the fact that well, the potential the the quatrain numbering of 97 could mean 1997 as a window around that time. But New City could also apply. There's there's a the latitude 45 is where this city is supposed to be. And when I look at a good map of the world, there's only one major city that even comes close to exactly being under latitude 45, and that's Belgrade in Serbia. And in fact, the northern new suburb, Novi Beograd, New Belgrade, New City, if you like, is even closer. So I threw out in The New Revelations, the new interpretations, saying, you know, all New York City interpretations aside, maybe it's talking about Belgrade.
+Yeah, and and also the fact that well, the potential the quatrain numbering of 97 could mean 1997 as a window around that time. But New City could also apply. There's there's a the latitude 45 is where this city is supposed to be. And when I look at a good map of the world, there's only one major city that even comes close to exactly being under latitude 45, and that's Belgrade in Serbia. And in fact, the northern new suburb, Novi Beograd, New Belgrade, New City, if you like, is even closer. So I threw out in The New Revelations, the new interpretations, saying, you know, all New York City interpretations aside, maybe it's talking about Belgrade.
 
 [02:57:09] Art Bell:  
 Maybe it is. Do you believe that within the next year, this world will turn on its axis, causing massive changes?
@@ -2208,7 +2208,7 @@ Yeah,
 And and you'll open them up in that way.
 
 [03:05:01] John Hogue:  
-Yes, I mean in a way, it's been an uphill battle, even with Millennium Book of Prophecy. I mean, I've I've probably got one of the most terrifying examinations of Doomsday, but I have 350 pages of alternatives.
+Yes, I mean in a way, it's been an uphill battle, even with Millennium Book of Prophecy. I mean, I've probably got one of the most terrifying examinations of Doomsday, but I have 350 pages of alternatives.
 
 I I don't think there are many books, if any books, out there at this moment that try so exhaustively with hundreds of prophecies to show that there is creative alternatives to the future. They've been there working in the prophecy business for centuries, but because of the mindset, most people are fixated on the negative.
 
@@ -2216,7 +2216,7 @@ I I don't think there are many books, if any books, out there at this moment tha
 Well, but I'm no different than they are. You've mentioned several times now this most terrifying version of Doomsday. What, what is it?
 
 [03:05:44] John Hogue:  
-Well, simply what I've done in the book is I've I've changed, updated the Four Horsemen of the Apocalypse and changed the allegory to the four hell riders of Doomsday, and I've updated it.
+Well, simply what I've done in the book is I've changed, updated the Four Horsemen of the Apocalypse and changed the allegory to the four hell riders of Doomsday, and I've updated it.
 
 The first hell- basically, what I've done is taken groups of Doomsday predictions into four dimensions in this cycle. The trailblazer is overpopulation. Basically, she's the human breeding urge run amuck, and she's the trailblazer because almost all the problems that can lead to a third world war are based on too many mouths to feed, too many thirsts to quench.
 

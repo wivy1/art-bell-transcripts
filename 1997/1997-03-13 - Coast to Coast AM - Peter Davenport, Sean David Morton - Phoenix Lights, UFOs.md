@@ -1359,7 +1359,7 @@ Well, one of the things that Richard Nixon said, I think prophetically, was that
 What happened to the age of Aquarius?
 
 [02:54:06] Sean David Morton:  
-It's coming, but all I can tell you is that there's there are three paths to this, and and there is a polarization that is occurring where there is the there is the gang of people who are headed towards darkness and and despair because that's what they've created. Another gang of people that really don't care one way or another, sort of the sheep that kind of sit on the middle of the fence.
+It's coming, but all I can tell you is that there's there are three paths to this, and and there is a polarization that is occurring where there is the there is the gang of people who are headed towards darkness and despair because that's what they've created. Another gang of people that really don't care one way or another, sort of the sheep that kind of sit on the middle of the fence.
 
 [02:54:25] Art Bell:  
 It's a big bunch, yeah.

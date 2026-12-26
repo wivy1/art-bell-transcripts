@@ -326,7 +326,7 @@ I'm sorry, billion with a B.
 [00:25:27] Michael Cremo:  
 Billion with a B. This is a grooved metallic sphere that was found in South Africa by miners. They're mining near a town called Ottosdal in South Africa, a mineral called pyrophyllite. And when the miners go into these deposits, they're finding perfectly round metal spheres. And this metal is very hard. It's so hard that you can't even scratch it with a steel point, which means it's about as hard as diamonds. And some of these, one of these spheres in particular, had three parallel grooves going around its equator. And no one has come up with a natural explanation for how these things could have been formed.
 
-Now, a lot of them are kept in a natural history museum in a little town called Klerksdorp in South Africa, and the - Roelf Marx, who was the curator there, sent us some photographs of these objects, which you can see some in our book. But the, the, the mineral deposits in which these things are found, in which the miners found them, are over two billion years old. Now, so that's taking us back quite far.
+Now, a lot of them are kept in a natural history museum in a little town called Klerksdorp in South Africa, and the - Roelf Marx, who was the curator there, sent us some photographs of these objects, which you can see some in our book. But the mineral deposits in which these things are found, in which the miners found them, are over two billion years old. Now, so that's taking us back quite far.
 
 [00:26:50] Art Bell:  
 Sure is.
@@ -523,7 +523,7 @@ Well, still, it's incredible, Michael. When-
 Of course it is. That's why, that's why I, I wrote this book. It is incredible. It is shocking, and I think people need to know about it.
 
 [00:50:01] Art Bell:  
-But it is saying that all of these organizations and all of these scientists, instead of being devoted to a search for the the truth, you're charging are devoted to maintaining a cover-up.
+But it is saying that all of these organizations and all of these scientists, instead of being devoted to a search for the truth, you're charging are devoted to maintaining a cover-up.
 
 [00:50:16] Michael Cremo:  
 That's right, and this is going on in many areas.
@@ -582,7 +582,7 @@ In another field, this Dr. John Mack, who's a psychiatrist at Harvard University
 He's been a guest on the program.
 
 [00:53:27] Michael Cremo:  
-Right. Now, here's what's happened to him recently. We've received some communication from his his attorneys, who have told us that he is- of course, you know what he does. He has investigated reports of alien abductions of people under hypnosis,
+Right. Now, here's what's happened to him recently. We've received some communication from his attorneys, who have told us that he is- of course, you know what he does. He has investigated reports of alien abductions of people under hypnosis,
 
 [00:53:45] Art Bell:  
 And
@@ -612,7 +612,7 @@ That's correct.
 And what procedure is that?
 
 [00:54:46] Michael Cremo:  
-He has until, according to the communications I saw, he has until March 15th to offer a a defense. And I think researchers around the country who are sympathetic to him are being asked to write to the administration, the- of Harvard University, in support of him.
+He has until, according to the communications I saw, he has until March 15th to offer a defense. And I think researchers around the country who are sympathetic to him are being asked to write to the administration, the- of Harvard University, in support of him.
 
 [00:55:12] Art Bell:  
 I'm so sorry to hear about that. I'm so sorry to hear about that. I thought we had taken a step forward, and this sounds like one, maybe two, to the, the rear.
@@ -675,7 +675,7 @@ All right. Well, all I can say is you should, sir, share the source with us. We'
 Now, Michael Cremo, Michael, here is yet another fax: "Your guest's theory on the origin of man is nearly identical to the descriptions by Randolph Winters in his book on the Pleiadians." That's from Richard in- I'm sorry, from John in Richland, Washington. Now, Michael, does that sound familiar to you? Do you know about Randolph Winters?
 
 [00:59:20] Michael Cremo:  
-I'm not familiar with all the details of his his idea. What I will say is, I think one of the characteristics of what I'm presenting is that it is not unique. You know, I- as I've said, it's something that you will find mentioned in channeled communications. You will find it mentioned in, you know, this idea of the cosmic hierarchy. Of- and as I said, practically every cultural and spiritual tradition that's ever existed.
+I'm not familiar with all the details of his idea. What I will say is, I think one of the characteristics of what I'm presenting is that it is not unique. You know, I- as I've said, it's something that you will find mentioned in channeled communications. You will find it mentioned in, you know, this idea of the cosmic hierarchy. Of- and as I said, practically every cultural and spiritual tradition that's ever existed.
 
 [00:59:53] Art Bell:  
 How much, how much credibility do you give to channelers, Michael?
@@ -842,7 +842,7 @@ Yes, sure. And you have the Institute of Noetic Sciences. You have many individu
 Well, I thought so too. But hearing about Professor Mack makes me wonder, and maybe you're underestimating the resistance that the traditional scientific community will put up. It will be stiff, it will be strong, and it will virtually ridicule people like yourself and, and John Mack and others.
 
 [01:09:14] Michael Cremo:  
-Well, these are the, the standard tactics. The first, the first line of defense is to try to ignore something. When you can no longer try to ignore something, then you ridicule it.
+Well, these are the standard tactics. The first, the first line of defense is to try to ignore something. When you can no longer try to ignore something, then you ridicule it.
 
 [01:09:26] Art Bell:  
 Ah, that's right.
@@ -851,7 +851,7 @@ Ah, that's right.
 And then, and then, if that doesn't work, then you get the heavier kinds of suppression. I think we have to look and see what would happen in the case of communism, for example. Right up to the last minute, they were in charge. They were still in charge, but there was so much going on underground and around the sides that eventually the, the system collapsed, even though right up to the last minute-
 
 [01:09:57] Art Bell:  
-So you're, you're saying traditional science, traditional science will collapse the way communism did, all at once, nearly with no warning. [unclear: Jum] boom, the fences come down. Is that right?
+So you're saying traditional science, traditional science will collapse the way communism did, all at once, nearly with no warning. [unclear: Jum] boom, the fences come down. Is that right?
 
 [01:10:10] Michael Cremo:  
 Because there are so many people who do not believe in it anymore. There are so many cracks in the consensus. There are so many independent scholars investigating these things and counter- And as I said, so many organized attempts by scholars who, who are a little bit more independent to investigate these subjects, so I think the combined weight of that will eventually bring about a collapse of the current paradigm, the current consensus.
@@ -895,7 +895,7 @@ On the, on the, on the surface of the Earth at all. Maybe there would have been 
 Michael, what about-
 
 [01:12:35] Michael Cremo:  
-Those prints are there. And we did a computer analysis of them. We, we found that the, the shape of that print did not deviate in the slightest from a modern human shoeprint.
+Those prints are there. And we did a computer analysis of them. We, we found that the shape of that print did not deviate in the slightest from a modern human shoeprint.
 
 [01:12:46] Art Bell:  
 Michael, what about the possibility that that print was somehow, somehow put in that older rock in more recent times? How do you discount that possibility?
@@ -1131,7 +1131,7 @@ Where I might disagree with some of these accounts is that it's been going on mu
 Could you give me a couple of examples of where you think they may have interfered, in effect, with human history?
 
 [01:27:07] Michael Cremo:  
-Oh, if you look at the whole history of the human race, you'll see many accounts of divine interventions. Practically, the, the origin of every religion on this planet is attributed to some kind of intervention from some extraterrestrial source.
+Oh, if you look at the whole history of the human race, you'll see many accounts of divine interventions. Practically, the origin of every religion on this planet is attributed to some kind of intervention from some extraterrestrial source.
 
 [01:27:28] Art Bell:  
 All right. Well, then here's a hell of a question for you, Michael. Okay. If if everything went to hell in a handbasket in Russia, which frankly is very unstable right now, with as you know, at least 30,000 deliverable nuclear weapons, and somebody over there went out of their mind and did the unthinkable and launched their weapons against us. If there would ever be a moment for intervention, that would be it. Would you think the launch and the war would be successful, in other words, in ending the human race, or would there be intervention?

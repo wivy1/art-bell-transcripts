@@ -65,7 +65,7 @@ It. Yes, and so I went outside, helped him unload a couple boxes of debris, and 
 Right. But of course, you only had pieces of a far greater puzzle. Oh yeah,
 
 [00:05:11] Jesse Marcel Jr.:  
-Yeah. There was far too much of it to do anything like that with, and and certainly there wasn't anything that could be construed as electronic. You know, no electrical wires or the other components. Bill,
+Yeah. There was far too much of it to do anything like that with, and certainly there wasn't anything that could be construed as electronic. You know, no electrical wires or the other components. Bill,
 
 [00:05:23] Art Bell:  
 How would you describe it as as just sort of well? We've heard many things: beams with what appear to be hieroglyphics on them, or portions of beams. Or can you recall the nature of what was there?
@@ -476,7 +476,7 @@ I want to say yes.
 If I'm thinking of myself as your dad, and if I had found one thing, and and apparently when your dad came home, was he really excited?
 
 [00:27:18] Jesse Marcel Jr.:  
-Yeah, that I do recall. He was excited, and and obviously you know he was excited enough to to go a little bit out of his way to go by the house and wake us up. So yes, he was enthusiastic over this thing.
+Yeah, that I do recall. He was excited, and obviously you know he was excited enough to to go a little bit out of his way to go by the house and wake us up. So yes, he was enthusiastic over this thing.
 
 [00:27:31] Art Bell:  
 Okay, well if he had that level of enthusiasm, and then they gave him no doubt some very stern talk about look, this never happened,
@@ -524,7 +524,7 @@ No? This has been since that time.
 Since that time, so it really did affect you then, and for the years that immediately followed that, it wasn't something that picked up later in life.
 
 [00:29:50] Jesse Marcel Jr.:  
-No, no, because I always took it to be what it was, and and I've always had my eyes to the sky. I will say I've never seen a UFO or a flying saucer. I'll keep looking.
+No, no, because I always took it to be what it was, and I've always had my eyes to the sky. I will say I've never seen a UFO or a flying saucer. I'll keep looking.
 
 [00:30:01] Art Bell:  
 Oh, I've seen one. It was a big triangular sucker. It came about 150 feet above me. I'm out here near the test area they call Dreamland. So,
@@ -2448,7 +2448,7 @@ I was listening to it on your web page, and it sounds the same.
 I'm sorry?
 
 [02:08:35] Caller 23:  
-I was listening to it on on the web page that you have on the internet.
+I was listening to it on the web page that you have on the internet.
 
 [02:08:39] Art Bell:  
 Listening to what?

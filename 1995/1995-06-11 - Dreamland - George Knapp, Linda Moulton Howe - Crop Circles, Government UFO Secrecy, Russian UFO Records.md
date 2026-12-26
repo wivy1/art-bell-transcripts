@@ -254,7 +254,7 @@ And so you might want to start a little before that and kind of carry us through
 Well, I was with KLAS-TV here in Las Vegas for 10 years, general reporter, general assignment reporter, then investigative reporter, then anchorman. I left for three years to pursue the UFO stuff full time, producing documentaries, and recently returned to KLAS in March, and I'm back as an anchor in the one of our evening newscasts. I'm also doing investigative reporting and twice-weekly commentaries, but I've always kept a hand in the UFO stuff on many fronts.
 
 [00:16:36] Art Bell:  
-I'm - I'm curious, George. Since you've been such a mainline journalist for so many years, when you began to look into the UFO business, I know you you produced UFOs: The Best Evidence, which is one of the best things ever done on the subject. And how did how did Channel Eight react then when all of this was thought of in not quite the friendly light that it is today?
+I'm curious, George. Since you've been such a mainline journalist for so many years, when you began to look into the UFO business, I know you you produced UFOs: The Best Evidence, which is one of the best things ever done on the subject. And how did how did Channel Eight react then when all of this was thought of in not quite the friendly light that it is today?
 
 [00:17:03] George Knapp:  
 Well, there was some trepidation going in, but I think they had enough confidence in me to to know that I would treat it seriously and fairly, and and so they were very supportive. It's my other colleagues in journalism that didn't seem to to care for us covering this. It's interesting. I've been - I've been chastised on an ongoing basis. It's really never stopped by - mainly by the newspapers, but other TV and radio stations here in Las Vegas as well. They just can't seem to stand the fact that someone would take this stuff seriously. So they have a lot of fun at my expense.
@@ -263,9 +263,9 @@ Well, there was some trepidation going in, but I think they had enough confidenc
 I know. I experienced the very same thing since I do a regular weekday show, and I've always let it just sort of run off my back like water off a duck's back. And I I hope you've managed to do the same thing.
 
 [00:17:48] George Knapp:  
-Oh, of course. And and a lot of it comes with the territory. You're in the public eye, so you can expect to take some shots. The the problem, the thing that bothers me about it is that most of the people taking the shots have never given done a a whit of research into the topic, they haven't even driven down the road to Area 51 to check out what might be going on there. They have no idea of the breadth and depth of information that's available in the field for anyone who wants to take the trouble to look at it.
+Oh, of course. And a lot of it comes with the territory. You're in the public eye, so you can expect to take some shots. The problem, the thing that bothers me about it is that most of the people taking the shots have never given done a whit of research into the topic, they haven't even driven down the road to Area 51 to check out what might be going on there. They have no idea of the breadth and depth of information that's available in the field for anyone who wants to take the trouble to look at it.
 
-You know, I've been featured in a couple of editorial cartoons in the local newspaper here. One that showed some - showed me with a butterfly net chasing UFO. Another one that that showed me as - they had alien extraterrestrial hitmen coming to Earth to get me, and the the two ETs were trying to decide which gasoline pump was me. The media columnist here in town had some fun. He said that people were rushing home to see my UFO reports nightly. Not that they were interested in aliens, but that they wanted to see if I would go bull goose loony right there on the set, my eyes bulging and and foam coming out of my mouth.
+You know, I've been featured in a couple of editorial cartoons in the local newspaper here. One that showed some - showed me with a butterfly net chasing UFO. Another one that that showed me as - they had alien extraterrestrial hitmen coming to Earth to get me, and the the two ETs were trying to decide which gasoline pump was me. The media columnist here in town had some fun. He said that people were rushing home to see my UFO reports nightly. Not that they were interested in aliens, but that they wanted to see if I would go bull goose loony right there on the set, my eyes bulging and foam coming out of my mouth.
 
 [00:18:52] Art Bell:  
 Well, I could trade cartoons with you. I had one done of me that was really awful.
@@ -301,9 +301,9 @@ Which is pretty funny.
 Yeah, that - that's a - that is - that has some humor in it. And usually in twelve or twenty four or forty eight hours, you start to be able to begin begin to see the humor, George. UFOs: The Best Evidence. If you were to try to describe that very thorough report, somebody who had never seen it, and you were to hit the high points, what would you say to them?
 
 [00:20:31] George Knapp:  
-Well, this was back in 1989, which, according to according to my media colleagues, that was the year that I went insane. We produced a ten-part series and then a two-hour documentary for Channel Eight. It really traced the development of ufology. It looked at the major issues in ufology, but the central focus of it and the the part that drew the most attention was the look at Area 51, the allegations by former workers out there that we had had alien technology being tested in the desert, and and the reaction to it was incredible. I mean, not a day goes by even now, five five years later, six years later, when I don't get someone who's just seen a bootlegged copy of the tape call me up to get an update on it.
+Well, this was back in 1989, which, according to according to my media colleagues, that was the year that I went insane. We produced a ten-part series and then a two-hour documentary for Channel Eight. It really traced the development of ufology. It looked at the major issues in ufology, but the central focus of it and the part that drew the most attention was the look at Area 51, the allegations by former workers out there that we had had alien technology being tested in the desert, and the reaction to it was incredible. I mean, not a day goes by even now, five five years later, six years later, when I don't get someone who's just seen a bootlegged copy of the tape call me up to get an update on it.
 
-I've since produced some other tapes using the same topic, a three-part set that that does much the same thing. It doesn't concentrate so much on Area 51, but looks at looks at how ufology has been treated by science and journalism, examines the the government cover-up, which I believe is still ongoing, and a lot of the main issues in ufology.
+I've since produced some other tapes using the same topic, a three-part set that that does much the same thing. It doesn't concentrate so much on Area 51, but looks at looks at how ufology has been treated by science and journalism, examines the government cover-up, which I believe is still ongoing, and a lot of the main issues in ufology.
 
 [00:21:38] Art Bell:  
 The government just released some new information about some sort of craft that they actually have developed that I believe they use for surveillance. I don't think it's a manned craft, but it looks like a saucer. Have you heard anything about that?
@@ -431,7 +431,7 @@ There are numerous documents that refer to national security threats from UFOs, 
 
 Even in England, I was there last summer to investigate the crop circle phenomenon. We interviewed some people from their Ministry of Defense, and they say that they monitor UFOs because of the potential national security implications. Now they deny that they monitor crop circle activity, but admit that they do watch UFOs which may be hovering around in crop circle area.
 
-The Russian government obviously thinks that UFOs are a threat to security, or at least they're they're a concern about security. The French government admits that it's had the UFO study going on for years. The Belgian government has been investigating UFOs openly. It's only our government that seems to say that UFOs aren't a threat.
+The Russian government obviously thinks that UFOs are a threat to security, or at least they're a concern about security. The French government admits that it's had the UFO study going on for years. The Belgian government has been investigating UFOs openly. It's only our government that seems to say that UFOs aren't a threat.
 
 [00:41:01] Art Bell:  
 Let me give you a good analogy, or see if you think this is a good analogy. You know about the recent Ebola breakout in Zaire?
@@ -464,7 +464,7 @@ In other words, we ought to at least be able to know what the Russians already k
 Exactly.
 
 [00:43:01] Art Bell:  
-George, there have been a lot of reports that the nature of what's being done at Area 51 has changed, and a lot, a lot of the the saucers, if they were there, have been moved. Do you know anything about that?
+George, there have been a lot of reports that the nature of what's being done at Area 51 has changed, and a lot, a lot of the saucers, if they were there, have been moved. Do you know anything about that?
 
 [00:43:19] George Knapp:  
 I do. I've been in contact with some congressional personnel over the past couple of years who've been very helpful to me. People who have security clearances to go into that base. I can't give you their names, on the condition that that was the condition given to me to get the information. I briefed two people in the past year and a half who have gone out to Area 51, looked around. In fact, they took helicopter flights over what's known as S-4, the area where Bob Lazar said saucers were housed in hangars built into the side of a mountain. If those hangars were there, and I just- I believe that Bob is telling the truth, they're not there anymore.
@@ -490,7 +490,7 @@ Back when Area 2000 was going on, and I was trekking between Las Vegas and Pahru
 
 It didn't fly, George. It wasn't flying. Flight takes speed, you know, for aerodynamic lift. This thing floated above us, just silently, about 150 feet. And George, we stood there and we watched it float out across the Pahrump Valley. And you know, the hairs on the back of my neck were standing up. It's the only sighting I've had.
 
-Then, the next week, some lady sent me a a newspaper clipping from the Pahrump paper saying that a number of people had seen this craft, but that Nellis Air Force Base said, well, there was a secret mission which did overfly the Pahrump Valley. This was in the paper, and that it was a C-130 aircraft. What an insult! I've I've flown in C-130s. They're noisy as hell, George. It would have rattled my teeth at 150 feet. This was no C-130, and that story was an insult.
+Then, the next week, some lady sent me a a newspaper clipping from the Pahrump paper saying that a number of people had seen this craft, but that Nellis Air Force Base said, well, there was a secret mission which did overfly the Pahrump Valley. This was in the paper, and that it was a C-130 aircraft. What an insult! I've flown in C-130s. They're noisy as hell, George. It would have rattled my teeth at 150 feet. This was no C-130, and that story was an insult.
 
 [00:47:30] George Knapp:  
 Well, I've heard similar stories about nearly identical craft from all over the world. Belgians were seeing that. Russians have seen that triangular craft. The Hudson Valley in New York area has seen that triangular craft. I was in Alabama a year and a half ago. I have witnesses on videotape who have described the same thing floating along, completely silent, huge craft.
@@ -538,7 +538,7 @@ Well, I withhold judgment on the remote viewing and psychic approach to it. You 
 
 I see no indication that the government is going to come clean on it. Perhaps shows like yours and perhaps some of the things that I've done are doing the government's work for it, in essence, informing the public because they can't. I think the government has painted itself into a corner and it really doesn't know how to get out of it.
 
-I've also been told by congressional investigators that when and if this all comes spilling out, that people are going to go to jail because obviously a lot of money has been spent perpetuating the cover-up. Probably a lot of money has been taken from legitimate black budget projects and and put into this stuff. So it's entirely likely that maybe the cover-up is perpetuated because people are covering their butts.
+I've also been told by congressional investigators that when and if this all comes spilling out, that people are going to go to jail because obviously a lot of money has been spent perpetuating the cover-up. Probably a lot of money has been taken from legitimate black budget projects and put into this stuff. So it's entirely likely that maybe the cover-up is perpetuated because people are covering their butts.
 
 [00:54:02] Art Bell:  
 All right, one place then it hasn't been working so well - that is, a cover-up - is Mexico. I've had a lot of guests on the sightings in Mexico. George, hundreds of thousands of people have been seeing serious UFOs, and I've got some of the photographs in Mexico. Are you aware of that story?
@@ -761,7 +761,7 @@ Actually, they were an operational fighter wing. I recall reading that in the ne
 Well, this is before. This was when they still said they didn't even exist at Tonopah.
 
 [01:04:50] George Knapp:  
-Well, that's, that's probably it. Could be it.
+Well, that's probably it. Could be it.
 
 [01:04:52] Caller 4 (Ed):  
 Could be. You know, I I was observing them when they didn't exist, but I was just wondering where Area 51 was.
@@ -797,7 +797,7 @@ Yes, Wendy.
 And I had a question for your guest. I was wondering if he could tell me when he thinks the government is going to acknowledge the existence of UFOs.
 
 [01:05:33] George Knapp:  
-I don't think that they'll ever do it. I think the only way that they would do it is if they were forced by some event, an event from whatever the intelligence is that's behind the UFO phenomenon, or or indisputable proof that's that's garnered by people in the private sector. Because as we mentioned, I think they've they've done a lot of sneaky stuff that would get them in a lot of trouble.
+I don't think that they'll ever do it. I think the only way that they would do it is if they were forced by some event, an event from whatever the intelligence is that's behind the UFO phenomenon, or or indisputable proof that's garnered by people in the private sector. Because as we mentioned, I think they've done a lot of sneaky stuff that would get them in a lot of trouble.
 
 I think it's also possible that maybe they have a reason for not coming clean with us, maybe maybe there really is some dark side to this. Maybe we really would panic in the streets if the whole truth came out. And it may also be that the government, although they have more information than us, they don't have the complete picture themselves.
 
@@ -807,7 +807,7 @@ It seems to me, especially within the last 10 years, like we've almost been in a
 [01:06:36] George Knapp:  
 Well, I'd agree with you, and Art and I discussed it a little bit earlier. That, whether or not there really is a program like that, it sure seems like it.
 
-And and you know, the more research I've done into this, is the more sympathetic I become to the government's position. I mean, I don't appreciate some of the tactics that they've used over the years, but it could very well be they're in in possession of some really sensitive information about a a phenomenon that that really would disrupt society, that would really shake us right to our our bones, our roots, or whatever, and and they don't know what to do with it.
+And and you know, the more research I've done into this, is the more sympathetic I become to the government's position. I mean, I don't appreciate some of the tactics that they've used over the years, but it could very well be they're in in possession of some really sensitive information about a phenomenon that that really would disrupt society, that would really shake us right to our bones, our roots, or whatever, and and they don't know what to do with it.
 
 [01:07:07] Art Bell:  
 You would think this would be a matter of gigantic international contention. In other words, if there are weapons possibilities in the technology, and you have to imagine there would be a big race between the U.S. and any other power to get hold of and develop that technology.

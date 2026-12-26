@@ -1250,7 +1250,7 @@ Long time no talk to.
 It has been a while, hasn't it?
 
 [01:10:56] Caller 17 (Coyote):  
-Yeah, well, you know, it's, it's one of those things when, when they shut you down, you're shut down for a while, and then you just kind of light back up and go.
+Yeah, well, you know, it's one of those things when, when they shut you down, you're shut down for a while, and then you just kind of light back up and go.
 
 [01:11:04] Art Bell:  
 Well, how did they shut- What do you mean shut down?
@@ -1277,7 +1277,7 @@ Yeah,
 Keeps us young. Anyway, I think Paula Jones is probably, oh, as, as honest and true as a, as a real dark Nevada night. Same in Colorado. I think she's right on.
 
 [01:11:39] Art Bell:  
-Well, she gave me more that impression than that of a, a hustler of some kind who wanted money, or, you know, I think she, she really did give me the impression she wanted her good name back.
+Well, she gave me more that impression than that of a hustler of some kind who wanted money, or, you know, I think she, she really did give me the impression she wanted her good name back.
 
 [01:11:53] Caller 17 (Coyote):  
 Exactly. I mean that honorable American thing, you know, that the only thing that truly matters is your honor.
@@ -1307,7 +1307,7 @@ She hasn't had a chance to see it yet.
 Oh, darn.
 
 [01:12:24] Art Bell:  
-I've got it on tape, though. She'll see it. It's, it's very good point.
+I've got it on tape, though. She'll see it. It's very good point.
 
 [01:12:26] Caller 17 (Coyote):  
 You know, I, I, I agree with you. You know, the woman's point of view is, is incredibly insightful.
@@ -1319,7 +1319,7 @@ Well, they can see through things. I mean, for example, when a woman cries, you 
 Your intellect might have been doing.
 
 [01:12:47] Art Bell:  
-That's, that's right.
+That's right.
 
 [01:12:49] Caller 17 (Coyote):  
 Yeah, I, I don't know. I just- there's something about the gal. I mean, she, she seems to be, you know, wholesome farm, farm kind of girl.
@@ -1708,7 +1708,7 @@ Good morning, everybody. This is Coast to Coast AM. It's talk radio as it comes 
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
 
 [01:27:11] Art Bell:  
-Boy, is it ever! Hi, everybody. I'm Art Bell. Welcome to the program. For those stations joining us at this hour, I will update the news that we've been talking about. Of course, of course, the Paula Jones interview on Primetime Live with Sam Donaldson has been one great center of attention, and basically that boils down to: was she the little country gal she seemed to be, and by the way, which I I buy her to be, or was she doing a great job of acting, and is she out to get the president? So we'll we'll continue with that and the discussion about Korea and the day's happenings with the peanut farmer in the North Korean capital talking to the president and seemingly getting concessions that amount to nearly peace in our time. So we'll get back to all that, but right now, back to a caller who has kindly waited through the newscast. And would you reintroduce yourself, please?
+Boy, is it ever! Hi, everybody. I'm Art Bell. Welcome to the program. For those stations joining us at this hour, I will update the news that we've been talking about. Of course, of course, the Paula Jones interview on Primetime Live with Sam Donaldson has been one great center of attention, and basically that boils down to: was she the little country gal she seemed to be, and by the way, which I I buy her to be, or was she doing a great job of acting, and is she out to get the president? So we'll continue with that and the discussion about Korea and the day's happenings with the peanut farmer in the North Korean capital talking to the president and seemingly getting concessions that amount to nearly peace in our time. So we'll get back to all that, but right now, back to a caller who has kindly waited through the newscast. And would you reintroduce yourself, please?
 
 [01:28:07] Don Ecker:  
 Sure, Art. This is Don Ecker. I'm the director of research for UFO Magazine, which is published out of Los Angeles.
@@ -1726,7 +1726,7 @@ As I as I did say, now I want to say it again, since a lot of new stations are h
 Bruce Cornet.
 
 [01:29:31] Art Bell:  
-That's that's right, and it's it's quite impressive.
+That's right, and it's quite impressive.
 
 [01:29:34] Don Ecker:  
 Yeah, I have I have this also, but you have to remember that Cornet is once again working from these photographs that Hoagland himself digitally enhanced. And what I'm saying is that he is going to have to be willing to have independent sources verify this information.
@@ -1741,7 +1741,7 @@ I saw some of these photographs this past weekend.
 Yes, and
 
 [01:29:59] Don Ecker:  
-and I've got to tell you that although some of them appeared, shall we say, strange, I was not able to see what I've had a number of people tell me that heard your broadcast originally with him. Some of these fantastic structures, as they were described. Now this this coming weekend, you you know, I have a a satellite program on the cable radio network.
+and I've got to tell you that although some of them appeared, shall we say, strange, I was not able to see what I've had a number of people tell me that heard your broadcast originally with him. Some of these fantastic structures, as they were described. Now this this coming weekend, you you know, I have a satellite program on the cable radio network.
 
 [01:30:22] Art Bell:  
 Yes, I do.
@@ -1804,7 +1804,7 @@ Well, maybe it's not true. I mean, you know, listen, don't believe everything yo
 Oh, okay. Well, I just I just want to let people out there know that any of the news sources that I've been in touch with say that there is no murder weapon that people.
 
 [01:32:22] Art Bell:  
-Yeah, that's right. the The report from the the guy in Kentucky was that he had heard they had found a murder weapon in Chicago, I believe.
+Yeah, that's right. the The report from the guy in Kentucky was that he had heard they had found a murder weapon in Chicago, I believe.
 
 [01:32:29] Caller 21 (Mark):  
 Right, but they haven't even. They're still pretty quiet about what's going on in Chicago.
@@ -1819,10 +1819,10 @@ Oh yeah, just like everybody else. Yeah, my only one comment on would be that, I
 sounds like you're starting to feel like he did it.
 
 [01:32:57] Caller 21 (Mark):  
-I'm I'm bent in that way because of the reports about how he had beat her up pretty good the first time.
+I'm bent in that way because of the reports about how he had beat her up pretty good the first time.
 
 [01:33:07] Art Bell:  
-Yeah, that that's that's a problem. I agree, and the the evidence does The reported evidence that we know about does seem to be leading in a very convincing direction.
+Yeah, that that's that's a problem. I agree, and the evidence does The reported evidence that we know about does seem to be leading in a very convincing direction.
 
 [01:33:17] Caller 21 (Mark):  
 A little more distressing news here in Reno. We're in the middle of a massive child search. We lost a three and a half year old girl out of her home.
@@ -1831,7 +1831,7 @@ A little more distressing news here in Reno. We're in the middle of a massive ch
 Oh, out of her out of out of her home.
 
 [01:33:28] Caller 21 (Mark):  
-Her mother went to take a shower and she was gone. When she got back, they decided to to look around for about 24 hours before calling police. Now it's it's been about 36 hours. Three and a half years old. They think she's been kidnapped. So when the when dawn breaks here in Reno, we're me and a bunch of people are going to go out and volunteer and try to find this girl. Hopefully, she hasn't been kidnapped.
+Her mother went to take a shower and she was gone. When she got back, they decided to to look around for about 24 hours before calling police. Now it's been about 36 hours. Three and a half years old. They think she's been kidnapped. So when the when dawn breaks here in Reno, we're me and a bunch of people are going to go out and volunteer and try to find this girl. Hopefully, she hasn't been kidnapped.
 
 [01:33:53] Art Bell:  
 Good good luck. Good luck.
@@ -1852,7 +1852,7 @@ I’m sure they will. I’m sure they will.
 Gonna be a big one … we don’t find her.
 
 [01:34:08] Art Bell:  
-Thank you for the news, sir. There's a there's some breaking news for all of you. That will be a national story. If a three and a half year old has been taken from her home in Reno while her mother was taking a shower. Sick. This is really, really a sick, sick society. Sometimes. This will be a follow up to the the awful case, of course, in California. And I'm sure it will have national coverage. Really sick. Hi, on the wild card line, you're on the air. Hello.
+Thank you for the news, sir. There's a there's some breaking news for all of you. That will be a national story. If a three and a half year old has been taken from her home in Reno while her mother was taking a shower. Sick. This is really, really a sick, sick society. Sometimes. This will be a follow up to the awful case, of course, in California. And I'm sure it will have national coverage. Really sick. Hi, on the wild card line, you're on the air. Hello.
 
 [01:34:50] Caller 22:  
 Good morning, Art.
@@ -2023,7 +2023,7 @@ The police said that the cuts on his hand were probably caused by a knife and no
 That's a problem.
 
 [01:43:38] Caller 23 (Doctor Democrat):  
-Right. I mean, everything. They just got mountains and mountains of evidence, and I understand they're about ready to close the the investigation and make an arrest. So we'll have to wait and see what happens there.
+Right. I mean, everything. They just got mountains and mountains of evidence, and I understand they're about ready to close the investigation and make an arrest. So we'll have to wait and see what happens there.
 
 [01:43:50] Art Bell:  
 Yes,
@@ -2032,7 +2032,7 @@ Yes,
 but anyhow, I think President Clinton is doing an outstanding job. You know, you guys keep criticizing that you know Carter shouldn't have been a Jimmy Carter was the wrong guy to send over to North Korea and everything else. He's doing an outstanding job. You're criticizing the economy.
 
 [01:44:06] Art Bell:  
-No, what what I have said, Doc. Thank you for the call. Is that Warren Christopher would have been the right guy to send over? I don't know where you come up with this losing face business. I really don't. You're you're all wrong anyway, Doc. They, I think that clearly, if you look at this, if we jump on it, we are being duped. Look at what they're doing, folks. They're saying we withdraw from the international regime. We're going to kick out your inspectors, and we're going to disconnect your equipment. Well, that isn't what we're supposed to be negotiating about in the first place. It's a it's a a reactor refueling that took place previously. We want them to explain what they did with the plutonium that we know they have. What do you think they're doing with that plutonium? making cute little piles of plutonium. Well, they're making bombs with that plutonium. That's what they're doing, and what they're doing right now is what they've been doing right along. They're stalling, and this is another very artful stall. They say they're going to take something away. They say, "Gee, if we just keep talking at a high level, we're going to give these things back and let your inspectors stay and the cameras stay." So then, what they achieve out of this is another stall. That's that's what this is. Peace in our time. Yeah, peace in our time. Yes, sure. Let's do that. Let's just bring the Nobel Prize forward and give it to Jimmy Carter now. Why wait? On the toll-free line, you're on the air. Hello.
+No, what what I have said, Doc. Thank you for the call. Is that Warren Christopher would have been the right guy to send over? I don't know where you come up with this losing face business. I really don't. You're all wrong anyway, Doc. They, I think that clearly, if you look at this, if we jump on it, we are being duped. Look at what they're doing, folks. They're saying we withdraw from the international regime. We're going to kick out your inspectors, and we're going to disconnect your equipment. Well, that isn't what we're supposed to be negotiating about in the first place. It's a it's a a reactor refueling that took place previously. We want them to explain what they did with the plutonium that we know they have. What do you think they're doing with that plutonium? making cute little piles of plutonium. Well, they're making bombs with that plutonium. That's what they're doing, and what they're doing right now is what they've been doing right along. They're stalling, and this is another very artful stall. They say they're going to take something away. They say, "Gee, if we just keep talking at a high level, we're going to give these things back and let your inspectors stay and the cameras stay." So then, what they achieve out of this is another stall. That's what this is. Peace in our time. Yeah, peace in our time. Yes, sure. Let's do that. Let's just bring the Nobel Prize forward and give it to Jimmy Carter now. Why wait? On the toll-free line, you're on the air. Hello.
 
 [01:45:51] Caller 24 (Marilyn):  
 Hi. You wanted a woman to call up.
@@ -2218,7 +2218,7 @@ I see.
 Well,
 
 [01:54:05] Art Bell:  
-I'm I'm going to have to halt this one as well.
+I'm going to have to halt this one as well.
 
 [01:54:07] Caller 25 (Don):  
 Okay, I just think it's ridiculous.
@@ -2254,7 +2254,7 @@ Oh.
 But you should get up here and see this park sometime.
 
 [01:55:43] Art Bell:  
-Well, maybe I'll be bring a a big bag of rabbits with me and.
+Well, maybe I'll be bring a big bag of rabbits with me and.
 
 [01:55:48] Caller 26 (Sean):  
 We got plenty of those.
@@ -3487,7 +3487,7 @@ Yeah,
 And that boy put up such a terrific fight.
 
 [02:47:45] Art Bell:  
-That's- that's what they said. Yes, he really did fight.
+That's what they said. Yes, he really did fight.
 
 [02:47:48] Caller 38:  
 It was another strong person.
@@ -4129,7 +4129,7 @@ This is Charlie in California.
 Yes.
 
 [03:17:31] Caller 48 (Charlie):  
-Speaking of O.J. Simpson, here's- here's the problem that I have in this case. This is not a heat-of-passion homicide. If the evidence is accurate, you're talking about- because I heard on the news just the last hour, you're talking about ski mask found, gloves found. This is a lying-in-wait- a lying-in-wait double homicide.
+Speaking of O.J. Simpson, here's the problem that I have in this case. This is not a heat-of-passion homicide. If the evidence is accurate, you're talking about- because I heard on the news just the last hour, you're talking about ski mask found, gloves found. This is a lying-in-wait- a lying-in-wait double homicide.
 
 [03:17:55] Art Bell:  
 That doesn't mean it's not a crime of passion, Charlie. I think you're dead wrong. I think it absolutely- if it is, if it is his crime, then it is going to turn out to be one of passion. I guarantee it.

@@ -536,7 +536,7 @@ And I think if the Kokomo Hum is really the government digging underground holes
 Burrowing in, right?
 
 [00:52:07] Caller 9 (Cheryl):  
-Exactly. The gentleman that mentioned Father Malachi. Yes. I have listened to you for a number of years and remember, you know, his conversations with you, and and I hope you've kept all those tapes because I think you can can look back at some of the things he said. And when the third secret of Fátima came up, it was clear that it was a deeply disturbing thing to him, and you could almost sense that he wanted to be able to tell you and your public what it was truly about, but you know he said that he could not.
+Exactly. The gentleman that mentioned Father Malachi. Yes. I have listened to you for a number of years and remember, you know, his conversations with you, and I hope you've kept all those tapes because I think you can can look back at some of the things he said. And when the third secret of Fátima came up, it was clear that it was a deeply disturbing thing to him, and you could almost sense that he wanted to be able to tell you and your public what it was truly about, but you know he said that he could not.
 
 [00:52:39] Art Bell:  
 I know. Do you remember when he said there was deep corruption and evil within the Catholic Church?
@@ -560,7 +560,7 @@ Yes.
 And he said, "Then it's worse than that."
 
 [00:53:26] Caller 9 (Cheryl):  
-I remember that, and and I hope at some point if we get down the road and find out that this is something that's true, that you'll be able to rebroadcast those or at least parts of them.
+I remember that, and I hope at some point if we get down the road and find out that this is something that's true, that you'll be able to rebroadcast those or at least parts of them.
 
 [00:53:35] Art Bell:  
 Well, certainly with respect to what he said, that does not fit what the church announced about third secret. Does no, not even close.
@@ -1328,7 +1328,7 @@ Would maybe you could go then hit the road and find the people that you know, yo
 That's true.
 
 [01:27:43] Art Bell:  
-Right. Okay. Thank you. I liked our our dictator a little while ago. You know, the fellow form a band, be the general, sweep across the U.S. and knock over everything in his in his wake until he finally got his way. First time caller line, you're on the air. Hello. Hello. Wildcard line, actually.
+Right. Okay. Thank you. I liked our dictator a little while ago. You know, the fellow form a band, be the general, sweep across the U.S. and knock over everything in his in his wake until he finally got his way. First time caller line, you're on the air. Hello. Hello. Wildcard line, actually.
 
 [01:28:09] Caller 20 (Trevor):  
 Hey. Hi, Art.
@@ -1442,7 +1442,7 @@ Exactly.
 And I think most of the population of the world would, once this broke, would just be at a point of just absolute panic, it'd be hard to
 
 [01:31:32] Art Bell:  
-Survive that. Yeah, you do. Yeah, you do agree, don't you, that the government would and may be now burrowing down deep in the ground, preparing an area for who knows, maybe a few million people even. And so the government would certainly go down there because they dug the hole, and and then they would invite some of us, huh?
+Survive that. Yeah, you do. Yeah, you do agree, don't you, that the government would and may be now burrowing down deep in the ground, preparing an area for who knows, maybe a few million people even. And so the government would certainly go down there because they dug the hole, and then they would invite some of us, huh?
 
 [01:31:51] Caller 21:  
 Well, I think they'd, you know, scientists, doctors, and maybe they'd do a small lottery for average folks to get a few regular people down in there as well.
@@ -2552,7 +2552,7 @@ But the last girl said she'd last only five or ten minutes.
 Yeah, but maybe she didn't hear the part about the gun.
 
 [02:22:10] Art Bell:  
-Well, I did ask about that, and and she did say she'd have a gun. And it seems like everybody. How about you? Would you have a gun?
+Well, I did ask about that, and she did say she'd have a gun. And it seems like everybody. How about you? Would you have a gun?
 
 [02:22:16] Caller 34 (Ray):  
 I'd have at least what I already own.

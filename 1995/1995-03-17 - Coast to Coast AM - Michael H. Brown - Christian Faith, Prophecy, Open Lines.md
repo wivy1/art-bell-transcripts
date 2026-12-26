@@ -41,7 +41,7 @@ Ah, no, but he's still on our TV screens.
 Yeah, he still, he still pops up, doesn't he?
 
 [00:04:23] Art Bell:  
-Yeah, he sells. I think he's selling Doritos with the, the ex-governor of Texas.
+Yeah, he sells. I think he's selling Doritos with the ex-governor of Texas.
 
 [00:04:28] Michael H. Brown:  
 Instead of selling some of the things that were sold here.
@@ -57,7 +57,7 @@ I wrote a book on the Mafia. I wrote another book on the environment. I wrote a 
 Used to write magazine stories, and then about five years ago went into full-time research into what I would call, I guess, Christian phenomena, for lack of a better term. In other words-
 
 [00:05:57] Art Bell:  
-Okay, we'll get to that. I don't want to leave your early work for just a second. We've got plenty of time. Radio is such a luxury, Michael. The Love Canal thing. I've, I've read and heard so much about that. I can only imagine, and would love to have you tell us a little of what it was like when that story was breaking.
+Okay, we'll get to that. I don't want to leave your early work for just a second. We've got plenty of time. Radio is such a luxury, Michael. The Love Canal thing. I've read and heard so much about that. I can only imagine, and would love to have you tell us a little of what it was like when that story was breaking.
 
 But then to jump to the end of it for a second, I saw a piece not very long ago that seemed to suggest that a big mistake had been made, and that really people did not have - shouldn't have moved away from Love Canal, and that it just cost a whole bunch of money and wasted a bunch of money, and the whole thing was for naught. I'm sure you've seen those pieces.
 
@@ -137,7 +137,7 @@ That'll do. All right, so let's find out then. How in the world do we get from t
 [00:13:11] Michael H. Brown:  
 Well, in nineteen- I was born a Catholic. I fell away from the faith, I guess, around late junior high, in junior high school and high school. Certainly in college, even though I went to a Jesuit university in New York City, and for years afterwards, I was in, I guess you'd call it, the- that fast track in the Upper East Side of Manhattan, and with no time certainly for Sunday Mass or anything of the sort, which was kind of considered superstition.
 
-But in 1983, in the middle of writing that mafia book, by the way, I had a series of experiences that, to me, indicated that there was actually a a force of evil in the world. Not just- I used to think, I think a lot of us think of evil as a generic term, something that means negative, people who do what's not right, criminals and so forth. But, you know, to think in terms of actual evil force, a devil, real, real evil-
+But in 1983, in the middle of writing that mafia book, by the way, I had a series of experiences that, to me, indicated that there was actually a force of evil in the world. Not just- I used to think, I think a lot of us think of evil as a generic term, something that means negative, people who do what's not right, criminals and so forth. But, you know, to think in terms of actual evil force, a devil, real, real evil-
 
 [00:14:15] Art Bell:  
 The devil.
@@ -209,7 +209,7 @@ Not that the head twists around in the back, and not that there's pea soup flyin
 [unclear: Nor] he made a jump and lived at the end. Yeah. Do you think that's what you saw in your dream? Was it a manifestation of evil, of the devil, or of yourself, or the evil within you, or what was it?
 
 [00:19:28] Michael H. Brown:  
-Combination. I think it was showing me literally that the devil was at my door. That, you know, when you brush against evil, it leaves something behind. And all of us fool around with evil forces when we basically- I don't want to be preachy. That's that's for others to do. But I'm not very good at it. But that that's that's what happens when we sin. We, we start to- and we do this as a society too. You can become possessed as a society.
+Combination. I think it was showing me literally that the devil was at my door. That, you know, when you brush against evil, it leaves something behind. And all of us fool around with evil forces when we basically- I don't want to be preachy. That's for others to do. But I'm not very good at it. But that that's that's what happens when we sin. We, we start to- and we do this as a society too. You can become possessed as a society.
 
 [00:19:55] Art Bell:  
 We begin to invite him in. Listen, we got a break right here. We'll be right back to you, Michael. Michael Brown is my guest. More in a moment.
@@ -276,7 +276,7 @@ Do you think it would be easier, or is it as easy to accept that there is a God 
 [00:27:16] Michael H. Brown:  
 God is more subtle than the devil is. The devil kind of comes crashing around.
 
-I think all we have to do is look around us right now in American society to see to see the footprints of old Slewfoot. I mean, not not to be facetious about this, but there are a lot of manifestations right now. You turn on MTV, and it's like peering into a witch's coven. I mean, there's there's satanic symbology throughout our musical culture right now, and and witchcraft rites, and there's there's a lot of stuff going on everywhere. Whether it's the crime rate, the criminal justice system, which is turning out to be very interesting right now, isn't it? And-
+I think all we have to do is look around us right now in American society to see to see the footprints of old Slewfoot. I mean, not not to be facetious about this, but there are a lot of manifestations right now. You turn on MTV, and it's like peering into a witch's coven. I mean, there's satanic symbology throughout our musical culture right now, and and witchcraft rites, and there's a lot of stuff going on everywhere. Whether it's the crime rate, the criminal justice system, which is turning out to be very interesting right now, isn't it? And-
 
 [00:27:56] Art Bell:  
 Oh, yes.
@@ -373,11 +373,11 @@ And we can discuss that later if you want. But-
 Yes, indeed. A lot of the prophets I talk to, again, and I talk to many of them, seem to suggest that prophecy is not a done deal. Scallion said it. Others have said it. That there are many possible courses or roads that we could, or realities or dimensions, or however you want to phrase it, that we can move down, and that we we don't have to move down the one toward the big disaster.
 
 [00:35:33] Michael H. Brown:  
-That's that's true. We believe that from the Catholic perspective, also. We see we're told that now. I know that there are a lot of non-Catholics who who have all kinds of misgivings about apparitions that we claim come from the Virgin Mary, and I I understand some of their complaints and considerations and so forth.
+That's true. We believe that from the Catholic perspective, also. We see we're told that now. I know that there are a lot of non-Catholics who who have all kinds of misgivings about apparitions that we claim come from the Virgin Mary, and I I understand some of their complaints and considerations and so forth.
 
 But I've been to a lot of these places from, like you said, the former Soviet Union to Medjugorje to South America, and I at some of these places, the Virgin Mary gives secrets that seem to pertain to future events, and sometimes she is she directly prophesies, and this is what she says: this is exactly what she says that these are events that will come if we continue what we're doing now.
 
-There's always that if. They're conditional prophecies. They they can be changed, just like in the Bible, prophecies could be changed. When Jonah warned Nineveh, it was if Nineveh did not repent, it would be destroyed, and Nineveh at least initially did repent, wasn't destroyed. I think we're we're at the same place right now.
+There's always that if. They're conditional prophecies. They they can be changed, just like in the Bible, prophecies could be changed. When Jonah warned Nineveh, it was if Nineveh did not repent, it would be destroyed, and Nineveh at least initially did repent, wasn't destroyed. I think we're at the same place right now.
 
 [00:36:41] Art Bell:  
 Yes.
@@ -514,7 +514,7 @@ Yes, sir.
 And that's because they are seeing things like this. Some people are seeing UFOs like you did. Some people are going to Medjugorje like I did. Some people are having experiences with angels. Other people are having dreams or are noticing that weird things happen with Ouija boards.
 
 [00:51:42] Art Bell:  
-But Michael, yours was clearly spiritual. Mine was such a gray area. I saw a craft, something that almost could not have been of this earth, and so I'm left wondering, out in the middle of nowhere, what it was. But your experience was kind of spiritual and and seemed very clear.
+But Michael, yours was clearly spiritual. Mine was such a gray area. I saw a craft, something that almost could not have been of this earth, and so I'm left wondering, out in the middle of nowhere, what it was. But your experience was kind of spiritual and seemed very clear.
 
 [00:52:03] Michael H. Brown:  
 I know, and I've run into people, including a brother of mine, who saw this craft pretty low in the sky, not not too much higher than a house, go over and said it was enormous one time years ago. And again, you think, gee, it seems mechanical, doesn't it? And but but you don't know what this type of phenomena. Again, maybe it was. How do I know what you saw? How do I know? I know from the type of person you are that you saw something, but, you know, I couldn't, I couldn't pretend to know and explain exactly what it is you saw, what a lot of people have seen. But I do know that the descriptions of quite a few of these cases reeks of spiritual phenomena.
@@ -582,7 +582,7 @@ And there's something about the hitchhiker saying the horns are about to blow, o
 Gabriel's trumpet.
 
 [00:56:26] Art Bell:  
-That's, that's right.
+That's right.
 
 [00:56:27] Michael H. Brown:  
 That's why I call my, my new book The Trumpet of Gabriel.
@@ -603,7 +603,7 @@ I don't. I don't know what is going on. You know, it's a classic case. Whether i
 Oh.
 
 [00:56:49] Michael H. Brown:  
-You know, and claimed to have picked picked up the hitchhiker who you know says Gabriel the the trumpet is approaching Gabriel's lip or Gabriel is lifting a trumpet to his lip, or Christ is coming soon, or whatever, and then, as you know, disappears from the back seat of a car.
+You know, and claimed to have picked picked up the hitchhiker who you know says Gabriel the trumpet is approaching Gabriel's lip or Gabriel is lifting a trumpet to his lip, or Christ is coming soon, or whatever, and then, as you know, disappears from the back seat of a car.
 
 [00:57:06] Art Bell:  
 Right.
@@ -730,7 +730,7 @@ Three years ago.
 I appreciate the story, sir. There's one for you.
 
 [01:09:19] Michael H. Brown:  
-And you hear that quite frequently, especially when they describe the eyes. Of course, it sounds like the the classic descriptions of an age manifestation of an angel or something of that type.
+And you hear that quite frequently, especially when they describe the eyes. Of course, it sounds like the classic descriptions of an age manifestation of an angel or something of that type.
 
 [01:09:30] Art Bell:  
 Angels are real.
@@ -831,7 +831,7 @@ Something big is about to happen,
 And you- and as in 2010, you wouldn't necessarily say it's something wonderful.
 
 [01:15:41] Michael H. Brown:  
-Well, at Medjugorje, the Virgin Mary gave these six visionaries nine or ten secrets, depending on some of them had- have ten secrets, some have nine. And these these secrets pertain to events coming to the world, or at least some of the secrets do. And I interviewed one of the visionaries named Mirjana, who who said that the first three secrets she was given have to do with events that will come as warnings to mankind, along with some kind of great miracle.
+Well, at Medjugorje, the Virgin Mary gave these six visionaries nine or ten secrets, depending on some of them had- have ten secrets, some have nine. And these secrets pertain to events coming to the world, or at least some of the secrets do. And I interviewed one of the visionaries named Mirjana, who who said that the first three secrets she was given have to do with events that will come as warnings to mankind, along with some kind of great miracle.
 
 And she says that when the first secret unfolds, a lot of people will just- and a lot of the media will just explain it away as a natural event. It'll be some type of, well, I take it to be some type of disaster or catastrophe on a regional scale. And we'll hear about it, we'll see it, but we won't, everyone won't experience it at once. And then she says that another event will come, and this time it'll be a lot harder for the scientists and for the media to just ignore it.
 
@@ -878,7 +878,7 @@ Okay, the Illuminati. And everything I've ever heard about this has never- I mea
 All right, let's ask.
 
 [01:19:12] Michael H. Brown:  
-Well, you know, I don't think you can really prove it. There's, again, a lot of these things operate in a different, quite frankly, a different dimension. But there, yeah, you know, there are organizations that have been very humanistic and, quite frankly, anti-Christian with that are based in some of the ancient mystery religions like the Egyptian stuff we mentioned earlier, and now they're considered just kind of like social clubs. But some movers and shakers in the banking world and government and so forth belong just for political purposes, and yet seems tied into organizations that in the past have bankrolled people like Vladimir Lenin and of course the one who brought communism to full force in the Soviet Union. So I think there's there's something to it.
+Well, you know, I don't think you can really prove it. There's, again, a lot of these things operate in a different, quite frankly, a different dimension. But there, yeah, you know, there are organizations that have been very humanistic and, quite frankly, anti-Christian with that are based in some of the ancient mystery religions like the Egyptian stuff we mentioned earlier, and now they're considered just kind of like social clubs. But some movers and shakers in the banking world and government and so forth belong just for political purposes, and yet seems tied into organizations that in the past have bankrolled people like Vladimir Lenin and of course the one who brought communism to full force in the Soviet Union. So I think there's something to it.
 
 Quite frankly, the one who wrote about this was Pat Robertson in a book called The New World Order. So I think there's something behind it, but I'm no expert at it.
 
@@ -901,7 +901,7 @@ All right, this may be a good way to launch into this hour. "Dear Art, I'm a Chr
 Charlotte, up in Portland, Michael. Oh, wait a minute. Let's press the button. Michael, there you are.
 
 [01:23:24] Michael H. Brown:  
-Yeah, I don't know. I really don't know anything about gemstones and all that. But it it makes me a little bit wary because it gets into all this crystal New Age-type things, and I, I don't know. I mean, I guess I'm Christian enough that what I- if I'm going to wear something, it's going to be a cross, a crucifix. But I I really don't know. It's, it's something that may make him feel anxious because it's tied into- some of it can be tied into the occult.
+Yeah, I don't know. I really don't know anything about gemstones and all that. But it it makes me a little bit wary because it gets into all this crystal New Age-type things, and I, I don't know. I mean, I guess I'm Christian enough that what I- if I'm going to wear something, it's going to be a cross, a crucifix. But I I really don't know. It's something that may make him feel anxious because it's tied into- some of it can be tied into the occult.
 
 Again, this gets back to ancient pagan practices, and you know they they call it New Age, but it's old age in a new in a new bottle. It's just a rehashed occultism, and we have to be careful.
 
@@ -927,7 +927,7 @@ Yes, exactly. I called into a talk show about a week ago, and when I mentioned t
 
 As, as much as I don't want to sound like a preacher or what have you, I think the more you get into the Word of God, the more He reveals to you the spiritual things, those spiritual mysteries that you can begin to see spiritually the things that are happening, the things that are Antichrist.
 
-You mention evil evil demons and and devils. Well, there is only one devil, and he has a host of demons that he dispatches to do all of his his demonic activities. Also, the angels are there to combat those. That's also a warfare going on as we speak, as we talk. There, there may be angels sitting right by you listening, and just big airway that you have or belt. It's great because he wants his word. God wants his word to get out to as many people as possible.
+You mention evil evil demons and and devils. Well, there is only one devil, and he has a host of demons that he dispatches to do all of his demonic activities. Also, the angels are there to combat those. That's also a warfare going on as we speak, as we talk. There, there may be angels sitting right by you listening, and just big airway that you have or belt. It's great because he wants his word. God wants his word to get out to as many people as possible.
 
 [01:25:58] Art Bell:  
 Okay, I hope that's what we're doing. It. She touched on the Antichrist, and I meant to ask you about that, Michael. The Antichrist. Who is he? Is he around now? Is he due to be around soon? What's the deal?
@@ -975,7 +975,7 @@ That's right.
 [01:31:47] Michael H. Brown:  
 And right now we know what happened. It degenerated into a hideous conflict. Well, you have the same ethnic mix in the former republics of the Soviet Union, the same ethnic hostilities, but on a much greater level.
 
-And so I'm especially interested in the fact that all of these apparitions in the Soviet Union began on the first anniversary of Chernobyl, and and the and I'm also interested in the fact, and this is a coincidence, that the word Chernobyl is a Ukrainian word for a a bitter herb called that we would translate as being wormwood. And if you look in the Book of Revelation, wormwood has a lot of implications.
+And so I'm especially interested in the fact that all of these apparitions in the Soviet Union began on the first anniversary of Chernobyl, and and the and I'm also interested in the fact, and this is a coincidence, that the word Chernobyl is a Ukrainian word for a bitter herb called that we would translate as being wormwood. And if you look in the Book of Revelation, wormwood has a lot of implications.
 
 [01:32:27] Art Bell:  
 Yes, it does. Wow. What again? What is striking to me, and you can't appreciate this because you did not. I had to send you the interview I had with Gordon Michael Scallion. You two are traveling down exactly the same roads, giving exactly the same warnings. It's just that you're coming from a Christian perspective, and he was coming from pure prophecy, if you will, not connected, at least in his mind. Well, maybe it was. You two, though, are going down such a similar road that it's frightening.
@@ -1148,7 +1148,7 @@ Here's the fax. My wife has been following the apparitions for some time now. Sh
 [01:45:25] Michael H. Brown:  
 That's - I think that that's true in some regard. At least things have been postponed. Now that seventh secret at Medjugorje, was it the seventh or eighth that was lessened? There occurred - that's been reported now several years back. So again, pointing out that these can be conditional prophecies.
 
-However, I think if you take things in its totality, we've got a long way to go if we're going to prevent, like I said, major purifications from coming. But I like that fact because it shows that there's there's hope. There's a lot of hope. We can we can pray our way out of this.
+However, I think if you take things in its totality, we've got a long way to go if we're going to prevent, like I said, major purifications from coming. But I like that fact because it shows that there's hope. There's a lot of hope. We can we can pray our way out of this.
 
 [01:46:03] Art Bell:  
 All right, let's see if you like this one. It's reported in the English translation of the Bible that Jesus instructed his followers to love your enemy. If Satan is the enemy, how does your guest interpret that?
@@ -1186,7 +1186,7 @@ Therefore, Michael, what is a psychiatrist doing?
 In my opinion, not too much. They're collecting. They're collecting big paychecks.
 
 [01:48:47] Art Bell:  
-Huh. But simply tampering about and stirring the the evil pot, basically.
+Huh. But simply tampering about and stirring the evil pot, basically.
 
 [01:48:53] Michael H. Brown:  
 Look, look at their success rate. I mean, I gladly compare the success rate of a deliverance minister or an exorcist with that of a psychiatrist or a psychotherapist.
@@ -1742,7 +1742,7 @@ That's what's wrong with America. We're debating whether we want the police or t
 That's right.
 
 [02:38:07] Caller 19 (Leonard):  
-And it doesn't matter which you have. If they have God and they're trying to save lives, they're good. If they've got the devil and they're trying to kill lives, they're bad. And the same thing is true with everything else in America. The Bible is like the steering wheel. It's the moral steering wheel by which God rules America. And when we lose the steering wheel, it's like the the Susan B. Smith. The the car runs into the lake without the Bible or without the steering wheel, either one.
+And it doesn't matter which you have. If they have God and they're trying to save lives, they're good. If they've got the devil and they're trying to kill lives, they're bad. And the same thing is true with everything else in America. The Bible is like the steering wheel. It's the moral steering wheel by which God rules America. And when we lose the steering wheel, it's like the the Susan B. Smith. The car runs into the lake without the Bible or without the steering wheel, either one.
 
 [02:38:37] Art Bell:  
 All right. Well, a lot of us, Leonard, would say that the car is now in the lake and the water is pouring through the windows. And they're knocking on the door in New Orleans. How's that? I could almost go preach on Sunday with some of that.
@@ -2070,7 +2070,7 @@ But see, this, this is what, you know. My feeling is that you cheapen life, you 
 Well, I guess I understand preaching against abortion. You know, that just makes common sense. But why preach against that which will prevent that choice-
 
 [02:49:02] Caller 25:  
-And also, too, and I think it was the city of Orange. They found a newborn infant in a cardboard box. I mean, the, the woman, she gave birth, just put the baby in a box, put a blanket over it. This guy thought it was like trash, and he went to pick it up. It was so heavy, he picked the- you know, pulled the blanket back, and there was newborn infant dead.
+And also, too, and I think it was the city of Orange. They found a newborn infant in a cardboard box. I mean, the woman, she gave birth, just put the baby in a box, put a blanket over it. This guy thought it was like trash, and he went to pick it up. It was so heavy, he picked the- you know, pulled the blanket back, and there was newborn infant dead.
 
 [02:49:21] Unknown Speaker 4:  
 God.
@@ -2079,7 +2079,7 @@ God.
 So-
 
 [02:49:23] Art Bell:  
-Yeah. All right. Thank you very much for the, the call. It was better when you were telling jokes. Yeah. Apparently, the story- this morning story about New Orleans is true. Gosh, what's happening in New Orleans? What is happening in New Orleans? I'm sure people down there, just, you know, they walk out in the morning and get their paper or turn on the radio, and they're just shaking their heads.
+Yeah. All right. Thank you very much for the call. It was better when you were telling jokes. Yeah. Apparently, the story- this morning story about New Orleans is true. Gosh, what's happening in New Orleans? What is happening in New Orleans? I'm sure people down there, just, you know, they walk out in the morning and get their paper or turn on the radio, and they're just shaking their heads.
 
 East of the Rockies, you're on. Whoops, would have been on the air. West of the Rockies, you're on the air. Good morning.
 
@@ -2115,7 +2115,7 @@ All right, all right. Look, that really is a good question, and I really will fi
 
 Do you think the average Chinese or Thai individual, or Indian, or Muslim, or whoever they are, do you think that they have the same feeling of the quickening underway, the knocking on the door, the acceleration of events? And it's not- It- I don't think it can be denied.
 
-I mean, look at again this morning's story from New Orleans. Somebody in a truck intentionally runs into a crowd for no discernible reason, killing and injuring a lot of people. It's, it's somewhat reminiscent of the lady who drove up on the sidewalk in Reno. You remember that? No discernible reason, and people are doing more things of a criminal nature, immoral, unexplainable, inexplicable, and there's more and more and more of it.
+I mean, look at again this morning's story from New Orleans. Somebody in a truck intentionally runs into a crowd for no discernible reason, killing and injuring a lot of people. It's somewhat reminiscent of the lady who drove up on the sidewalk in Reno. You remember that? No discernible reason, and people are doing more things of a criminal nature, immoral, unexplainable, inexplicable, and there's more and more and more of it.
 
 And how? Just tell me, how do you explain that? Well, I- I've listened to many of you, and the way you do explain it, what do you think people around the world are saying? In other parts of the world, people who study other disciplines and religions, do they feel the same quickening? We'll be right back.
 
@@ -2274,7 +2274,7 @@ Yes, and it, it, it's, it's [unclear: discerning and brightening]. But you know,
 [03:02:23] Art Bell:  
 All right, ma'am, I have got to run, but thank you.
 
-Well, look, I'm, I'm going to say this again. The three hours that we spent with Michael Brown, I thought were particularly interesting, particularly disturbing, if you, if you were listening carefully to the parallels with that which Scallion had to say. I mean, there were right down the line. So, coming from a, a secular perspective, one who really did not associate himself with God as, as Michael Brown would explain God or Michael Brown's God, but yet both of these men, very insightful in their own way, even brilliant, really had the same thing to say if you were listening carefully.
+Well, look, I'm going to say this again. The three hours that we spent with Michael Brown, I thought were particularly interesting, particularly disturbing, if you, if you were listening carefully to the parallels with that which Scallion had to say. I mean, there were right down the line. So, coming from a, a secular perspective, one who really did not associate himself with God as, as Michael Brown would explain God or Michael Brown's God, but yet both of these men, very insightful in their own way, even brilliant, really had the same thing to say if you were listening carefully.
 
 So you all, as usual, with what I give you on the air, take it for what you will, make of it what you will, dismiss it if you wish. I think that taken together, they are not so easily dismissed. The knocking is getting louder.
 
@@ -2317,7 +2317,7 @@ I mean, on the 49-meter band, just one meter band.
 I know.
 
 [03:04:41] Caller 30:  
-And what you should do is tell people just when you're, you're, you're pushing one product, tell them, get the catalog because I got an AC adapter.
+And what you should do is tell people just when you're pushing one product, tell them, get the catalog because I got an AC adapter.
 
 [03:04:52] Art Bell:  
 No, no, no, no, no! Don't do that now. Look, it's not catalog time, and catalogs are all out. We'll tell you when to order catalogs.

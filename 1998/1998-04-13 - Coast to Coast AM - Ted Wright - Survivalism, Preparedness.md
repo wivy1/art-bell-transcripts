@@ -2579,7 +2579,7 @@ Yes.
 Yeah, this is Goldie from Courtenay, BC, and I was wondering if what you thought of Jerry Springer and his producers. Do you think that they're aliens? Because who else would let that kind of crap on TV?
 
 [02:37:05] Art Bell:  
-Well, I don't know. I don't watch Jerry Springer. I understand Jerry of recent days has made a vow to stop having. They have physical fights on that program, and he said he's going to try and stop that. I've never. I think I saw it on on some CNN coverage, and you know they showed a little bit of Springer. I don't watch that stuff. I don't watch it. East of the Rockies, you're on the air. Hello. Hello. Turn your radio off, please.
+Well, I don't know. I don't watch Jerry Springer. I understand Jerry of recent days has made a vow to stop having. They have physical fights on that program, and he said he's going to try and stop that. I've never. I think I saw it on some CNN coverage, and you know they showed a little bit of Springer. I don't watch that stuff. I don't watch it. East of the Rockies, you're on the air. Hello. Hello. Turn your radio off, please.
 
 [02:37:36] Caller 24:  
 Oh yeah, okay, I got you. All right, Art Bell.

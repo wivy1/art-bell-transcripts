@@ -964,7 +964,7 @@ $5 trillion number they're
 Kicking around
 
 [01:08:16] Art Bell:  
-All right, five trillion. But see, here's, here's the way I look at it. This thing we call the government is not some - it's really not some shadowy entity. In other words, the government is us, so to speak. And I
+All right, five trillion. But see, here's the way I look at it. This thing we call the government is not some - it's really not some shadowy entity. In other words, the government is us, so to speak. And I
 
 [01:08:28] Caller 13 (JV):  
 Think that's a little idealistic.
@@ -1105,7 +1105,7 @@ I know, but you know, they look. It's what liberals do.
 Yeah.
 
 [01:15:22] Art Bell:  
-You know, it's what liberals do. I'm, I'm used to it. I'm used to being attacked.
+You know, it's what liberals do. I'm used to it. I'm used to being attacked.
 
 [01:15:26] Caller 14 (Bob):  
 Yeah. Let me ask you one. Let me suggest one thing about this flag burning business.

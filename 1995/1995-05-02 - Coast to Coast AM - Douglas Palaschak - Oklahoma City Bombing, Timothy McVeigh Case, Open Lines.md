@@ -68,7 +68,7 @@ Exactly. I think that's true. And that doesn't mean he should have been taken to
 Are you serious? Well, actually, I- well, with regard to the earlier charges, perhaps as a matter of fact, they were saying he was within five or ten minutes of being released.
 
 [00:09:13] Douglas Palaschak:  
-Yes, that's, that's why I understand on those charges.
+Yes, that's why I understand on those charges.
 
 [00:09:16] Douglas Palaschak:  
 Yes.
@@ -80,7 +80,7 @@ But then, obviously, when they began to make the connection to the Oklahoma bomb
 Well, it shortened the game up. Otherwise, we probably would have spent weeks or months or years. He would have been in hiding and maybe forever. You know, we learned from the, from the '60s that some of these people hide out for 20 years.
 
 [00:09:37] Art Bell:  
-All right. Well, look, they will have, I believe, and I'm, I'm speculating a little, so we can have this discussion, but they will have eyewitnesses who will identify Mr. McVeigh as buying the, the fertilizer. They've got a one-ton receipt for fertilizer with Mr. McVeigh's fingerprints on it. Mr. McVeigh was seen, I believe, at the scene and caught on security cameras either in or leaving the Ryder van.
+All right. Well, look, they will have, I believe, and I'm speculating a little, so we can have this discussion, but they will have eyewitnesses who will identify Mr. McVeigh as buying the fertilizer. They've got a one-ton receipt for fertilizer with Mr. McVeigh's fingerprints on it. Mr. McVeigh was seen, I believe, at the scene and caught on security cameras either in or leaving the Ryder van.
 
 Now, I'm really interested in how somebody like you- you are an attorney practicing in California?
 
@@ -380,7 +380,7 @@ Yes.
 Huh. So then, I guess if I were the prosecuting attorney, I would say, if it's a message of that sort, you want to send, why did you choose to blow up the building at nine o'clock in the morning when there were innocent children in a daycare center there?
 
 [00:26:38] Douglas Palaschak:  
-You know, the real question there is, why would these people, who know they're in a controversial job, these people were at Waco. They know there's there's people who hate them. I'm talking about the people who work for the BATF and the other- the DEA, I believe, was also. Why did they bring their children to work with them? Good God! If you're going to be in a dangerous, if you're going to go to war, don't bring your kids with you.
+You know, the real question there is, why would these people, who know they're in a controversial job, these people were at Waco. They know there's people who hate them. I'm talking about the people who work for the BATF and the other- the DEA, I believe, was also. Why did they bring their children to work with them? Good God! If you're going to be in a dangerous, if you're going to go to war, don't bring your kids with you.
 
 [00:26:56] Art Bell:  
 All right, east of the Rockies, you're on the air with Douglas. Hello. Hello. Yes, sir. You're on the air. Where are you calling from?
@@ -490,7 +490,7 @@ Pennsylvania. I- Of course, it goes without saying that Mr. McVeigh deserves a f
 Have an answer for that.
 
 [00:31:12] Caller 6 (Kathy):  
-And what about the the older people who were going to the Social Security office? Do you think they thought they were going to a dangerous place?
+And what about the older people who were going to the Social Security office? Do you think they thought they were going to a dangerous place?
 
 [00:31:18] Douglas Palaschak:  
 They should blame that on the on the DEA and the BATF. If they're once again, if these people that are going to be engaged in warfare against the American people, and I contend they are, then they ought to be in a separate building where they don't endanger innocent civilians, so that when somebody, when Tim, like Timothy McVeigh, who decides to strike back against the people who struck at him, strikes back, these people won't have their children.
@@ -544,7 +544,7 @@ I don't think it'll ever come to that. Whoever defends him, if he's indigent, wi
 Mm-hmm. But let's say that that he chose to have an attorney other than one that was appointed by the court, and he said, "Douglas, I accept your offer." And for all I know, he can hear this now. Most of America can hear this now. So then, would you go defend him without fee?
 
 [00:33:25] Douglas Palaschak:  
-I don't know if I can afford to defend him without a fee, but I would certainly consider it. I'm not saying that I wouldn't, on principle. I'm saying that I don't know if any of us can work afford to work without being paid. But I'm telling you, Art, it's not going to come to that. If you know, if they can't find an attorney who wants to take his case in Oklahoma. They may have to look out of Oklahoma City. And I'm telling you, if he can't afford an attorney, it will be paid for. That that choice that you're you're putting up before me never has to be made, unless you're just testing to see the seriousness of my conviction.
+I don't know if I can afford to defend him without a fee, but I would certainly consider it. I'm not saying that I wouldn't, on principle. I'm saying that I don't know if any of us can work afford to work without being paid. But I'm telling you, Art, it's not going to come to that. If you know, if they can't find an attorney who wants to take his case in Oklahoma. They may have to look out of Oklahoma City. And I'm telling you, if he can't afford an attorney, it will be paid for. That that choice that you're putting up before me never has to be made, unless you're just testing to see the seriousness of my conviction.
 
 [00:34:02] Art Bell:  
 I am. I am. That's right. I am. Now, if they came to you and said, "Fine, we can't find anybody in Oklahoma to defend him," and I'll bet there's a good chance they won't be able to. I and they have to go out of state. And they offered you the job. I take it you'd be ready.
@@ -574,7 +574,7 @@ What really strikes me and struck other people is the day we watched television 
 [00:35:32] Caller 7 (Alex):  
 Right, but the thing is that, like Art has said, one does not justify the other. So because he sat home in his television and was watching what was going on in Waco, then he thought, "Aha! I know what will what will redeem the lives of those people. I'll just go to Oklahoma City and blow up this building." And I mean, it just doesn't make sense.
 
-One does not justify the other, nor does one. I mean, it's just unconscionable that we're we're trying to rationalize these actions this-I mean-I understand that there are other people who think like him out there. I do understand that, but that we're trying to almost condone it, saying, "Well, okay," but by locating these people elsewhere, we can avoid the murders of of innocent people and children. That way, only the the culpable parties will be killed.
+One does not justify the other, nor does one. I mean, it's just unconscionable that we're trying to rationalize these actions this-I mean-I understand that there are other people who think like him out there. I do understand that, but that we're trying to almost condone it, saying, "Well, okay," but by locating these people elsewhere, we can avoid the murders of of innocent people and children. That way, only the culpable parties will be killed.
 
 [00:36:21] Art Bell:  
 All right, Douglas. Question for you. Let's say that you represented Mister McVeigh. Let's say the trial ensued, and you either got him off or got him off on some sort of technicality. Would you celebrate that?
@@ -662,7 +662,7 @@ Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. 
 [00:41:06] Art Bell:  
 Yes, it is. Good morning, everybody. Those of you joining us at this hour, we've had an incredible hour, and I think we're about to have another. I've got a guest. He is a practicing attorney at law in California, in Ventura. Douglas Palaschak is his name. For the purposes of this program, as you call in, Douglas will do the job. You need only call him Douglas.
 
-Now, Douglas is saying that he would like the opportunity to defend Timothy McVeigh in court with regard to the the trial that no doubt will be coming up because of the bombing in Oklahoma City. Douglas feels that Mr. McVeigh is a prisoner of war, and should have so stated when he was apprehended. If you have questions about Douglas's wish to defend McVeigh, or about what a trial is likely to be like, or what position you think Mr. Douglas Palaschak should take or will take, then my lines are open. In this case, I turn him over to you, all of you. Douglas, are you there?
+Now, Douglas is saying that he would like the opportunity to defend Timothy McVeigh in court with regard to the trial that no doubt will be coming up because of the bombing in Oklahoma City. Douglas feels that Mr. McVeigh is a prisoner of war, and should have so stated when he was apprehended. If you have questions about Douglas's wish to defend McVeigh, or about what a trial is likely to be like, or what position you think Mr. Douglas Palaschak should take or will take, then my lines are open. In this case, I turn him over to you, all of you. Douglas, are you there?
 
 [00:42:31] Douglas Palaschak:  
 Yes, I am.
@@ -680,18 +680,18 @@ So you think Timothy McVeigh, oh, is aligned with the abortion?
 No, I don't think he's saying that. I think, or are you, caller?
 
 [00:43:29] Caller 9:  
-Well, I don't think that they're part of the same group in any way. But when when our country broke down, when we started killing people over a political difference of opinion, that's when it started about a year ago. And it's the same type, these these right wingers.
+Well, I don't think that they're part of the same group in any way. But when when our country broke down, when we started killing people over a political difference of opinion, that's when it started about a year ago. And it's the same type, these right wingers.
 
 [00:43:46] Douglas Palaschak:  
 Well, tell me your question again. I don't quite understand. I see. I understand where you're coming from. I don't understand what you're asking of me.
 
 [00:43:56] Caller 9:  
-Okay, the the civil war that you talk about is is it is it not greater in scope than you're talking about? It's not just over Waco. It's a breakdown in our country in political debate. Yeah.
+Okay, the civil war that you talk about is is it is it not greater in scope than you're talking about? It's not just over Waco. It's a breakdown in our country in political debate. Yeah.
 
 [00:44:11] Douglas Palaschak:  
 Well, the difference I see between Waco is when you shoot somebody in an abortion clinic-that's maybe one person-but in Waco, we're talking tens of people, and in Oklahoma City, we're talking hundreds. So that's more of a magnitude, and it certainly grabs people's attention. People's attention.
 
-Yeah, I think there's a lot of problems with the federal government- the things that Art talks about every night: high taxes, invasion of your rights, and trying to shut down talk radio, trying to shut down speech. A president that just wants to completely ignore Waco and pretend it didn't happen. Yeah, there's some real problems. I think the biggest problem is this big channel of money that is going from each of us to the government in the forms of in the form of income taxes. Yeah, there's there's a lot of problems. Yeah, but when you talk in terms of war, though, that really didn't look like a war until you had a big explosion like that.
+Yeah, I think there's a lot of problems with the federal government- the things that Art talks about every night: high taxes, invasion of your rights, and trying to shut down talk radio, trying to shut down speech. A president that just wants to completely ignore Waco and pretend it didn't happen. Yeah, there's some real problems. I think the biggest problem is this big channel of money that is going from each of us to the government in the forms of in the form of income taxes. Yeah, there's a lot of problems. Yeah, but when you talk in terms of war, though, that really didn't look like a war until you had a big explosion like that.
 
 [00:44:58] Caller 9:  
 And did he not say in court the other day that he considered himself a prisoner of war?
@@ -742,7 +742,7 @@ Well, sir, isn't it true that that when when we go in the military, we take an o
 Yes, the question you've posed is is a dilemma at its worst. Yeah, what if the president violated the Constitution? Yeah, I think that's true. I don't know exactly what oath you take. I've never been in the military, but if you say that's the oath you take, I guess that's the way it goes.
 
 [00:46:09] Caller 10:  
-That's that's the oath we take, and in Special Forces, we- some of us specialize in psychological operation. And the federal building in Oklahoma City is one of the standard training scenarios for a psychological operation in the United States.
+That's the oath we take, and in Special Forces, we- some of us specialize in psychological operation. And the federal building in Oklahoma City is one of the standard training scenarios for a psychological operation in the United States.
 
 [00:46:29] Douglas Palaschak:  
 I think, you know what? I was just waiting for you to say that maybe this was a psychological operation and the United States government blew up that building.
@@ -765,7 +765,7 @@ All right, that-that's a very, very interesting direction. Is that a direction t
 [00:46:53] Douglas Palaschak:  
 Absolutely. I'll tell you why. I, I also have a background in engineering and I have been looking into explosives just from a scientific point of view, of course. And I was, I was amazed that explosives of that nature could do that much damage. I don't know for sure if they ruined the steel structure, but gosh, like was eight floors up or something? I- that really surprised me. I'm not saying it couldn't be done, but we would certainly have to have an expert witness to compute the forces and the distance and recreate it, sort of like accident reconstruction, see if it could have been done.
 
-Well, I don't want to be an alarmist and say that the federal government was in on it. I have no evidence, but I've, I've heard people talk about this, and it certainly is something we'd want to check out.
+Well, I don't want to be an alarmist and say that the federal government was in on it. I have no evidence, but I've heard people talk about this, and it certainly is something we'd want to check out.
 
 [00:47:42] Art Bell:  
 Well, that's what I said. You would explore that as a defense.
@@ -867,7 +867,7 @@ And instead they have said, "How much money can you give me this year?" Because 
 Oh, yeah.
 
 [00:51:17] Douglas Palaschak:  
-Both on the left and the right, we've we've gone from from the from the left back to the right in this election with the with the Republicans winning, and still the government's out of step with mainstream America.
+Both on the left and the right, we've gone from from the from the left back to the right in this election with the with the Republicans winning, and still the government's out of step with mainstream America.
 
 [00:51:26] Caller 11 (Brad):  
 I don't think it's partisan based. I think it's all across. Like you said, Republicans, Democrats, moderates, liberals, conservatives, everybody.
@@ -997,7 +997,7 @@ Back now to Douglas. Sorry, we were discombobulated.
 Okay, I'm here.
 
 [00:58:09] Art Bell:  
-We're, we're back on, and here comes somebody from east of the Rockies. You're on the air with Douglas. Where are you calling from, please?
+We're back on, and here comes somebody from east of the Rockies. You're on the air with Douglas. Where are you calling from, please?
 
 [00:58:16] Caller 14 (Head Banger):  
 Ah, Houston, Texas. It's the head- This is the Head Banger from Houston.
@@ -1057,7 +1057,7 @@ Good morning. Douglas Palaschak is my guest. He is a practicing California attor
 A couple of faxes, some good, some bad, depending on your point of view. The first, I would like you to react to. It is from another attorney practicing in Orange County. He says, "Good God! As a member of the California Bar, I apologize for the impression Douglas made. Please do not judge all California attorneys by his rantings. While McVeigh does deserve competent legal representation, I question whether Douglas can provide that. Now that I think about it, perhaps we should all chip in and pay him to represent Mister McVeigh, thereby assuring Mister McVeigh his just due." From Jim, an attorney in Orange County. You want to respond to that criticism?
 
 [01:01:48] Douglas Palaschak:  
-I don't understand what his criticism is. Am I not good enough or too good for McVeigh? Speak of ranting, he really isn't saying one thing. He's just making a little joke. It's a snide comment. It's, it's the legal pie in the face. I don't think it deserves response.
+I don't understand what his criticism is. Am I not good enough or too good for McVeigh? Speak of ranting, he really isn't saying one thing. He's just making a little joke. It's a snide comment. It's the legal pie in the face. I don't think it deserves response.
 
 [01:02:03] Art Bell:  
 All right.
@@ -1197,7 +1197,7 @@ Hey, good morning, Art. What's going on? Yeah, I just wanted to ask Doug a quick
 No, I stated earlier, had McVeigh come in to ask me, should I bomb the building? I would say no. You should work within the system.
 
 [01:09:30] Caller 19:  
-Yeah, because I was just saying, you know, there's there's lots of ways you could go about this. And aside from that, in a point of view of taking this type of action, personally, from my limited knowledge of the military, I think he could have done it in a more precise way to to cause less pain, heartache, death, all that other stuff.
+Yeah, because I was just saying, you know, there's lots of ways you could go about this. And aside from that, in a point of view of taking this type of action, personally, from my limited knowledge of the military, I think he could have done it in a more precise way to to cause less pain, heartache, death, all that other stuff.
 
 [01:09:47] Douglas Palaschak:  
 I think several people have expressed that. I think that's probably true. Yes.
@@ -1549,7 +1549,7 @@ Okay. We'll leave it at that. West of the Rockies, you're on the air with Dougla
 Yes, sir. Number one, our Constitution provides ways, both the ballot box and the court system, to correct any wrongs that we perceive in the government. Number two, the problem that occurred with Randy Weaver, with David Koresh and his followers, were the result of their criminal activities. Admittedly, there were innocent people that died in both cases. Their blood is upon the heads of the criminals, not the federal government. Number two, those the federal.
 
 [01:26:29] Art Bell:  
-Well, this hold on. This would be number three. So hold number three for a moment, because number two was a good point. How do you respond to that, Douglas? The blood of those people is not on the federal agents who may have mistakenly shot a woman with a baby in her arms, or the the siege at Waco. But the the the real blood is on the hands of those people who committed criminal acts. How do you respond to that?
+Well, this hold on. This would be number three. So hold number three for a moment, because number two was a good point. How do you respond to that, Douglas? The blood of those people is not on the federal agents who may have mistakenly shot a woman with a baby in her arms, or the siege at Waco. But the real blood is on the hands of those people who committed criminal acts. How do you respond to that?
 
 [01:26:53] Douglas Palaschak:  
 I respond that both of these alleged notorious, terrible crimes that justified killing were weapons violations. As I recall, I know Koresh's was a weapons violation. I believe Weaver was charged with some sort of oh, 12-gauge sawed-off shotgun.
@@ -1831,13 +1831,13 @@ Like you treat a regular prisoner of war.
 Well, then it's a regular war.
 
 [01:41:57] Douglas Palaschak:  
-Well, it's not. Well, okay. Well, you can say that if you want to. I use the word de facto because, just as you have some problems saying there's there's really a war.
+Well, it's not. Well, okay. Well, you can say that if you want to. I use the word de facto because, just as you have some problems saying there's really a war.
 
 [01:42:08] Art Bell:  
 Well, either there is or there isn't, caller.
 
 [01:42:10] Douglas Palaschak:  
-No, no, it's not that clear. The the question is, what do we do with this guy? I say you can't kill him, and at the same time, you're just going to turn him loose for something like this. Maybe there's something in some middle ground somewhere.
+No, no, it's not that clear. The question is, what do we do with this guy? I say you can't kill him, and at the same time, you're just going to turn him loose for something like this. Maybe there's something in some middle ground somewhere.
 
 [01:42:21] Art Bell:  
 Well, maybe, caller, are you there?
@@ -1891,7 +1891,7 @@ Okay. First of all, I'd like to say that as far as the subject of war was concer
 All right. So you're on the air. Let's have it.
 
 [01:43:02] Caller 31 (Lynn):  
-All right. There's three points here that I have. The first one, you know, I'd like to tell Mr. Douglas, I guess, that that as far as his his defense of this fellow is concerned, I have the way he's approaching it. I have more respect for him than than I do Simpson's lawyers. He, he apparently is approaching it from the standpoint that at least if the guy is guilty, he's going to defend the guy and try to explain why the guy did it, rather than to say that he didn't do it at all.
+All right. There's three points here that I have. The first one, you know, I'd like to tell Mr. Douglas, I guess, that that as far as his defense of this fellow is concerned, I have the way he's approaching it. I have more respect for him than than I do Simpson's lawyers. He, he apparently is approaching it from the standpoint that at least if the guy is guilty, he's going to defend the guy and try to explain why the guy did it, rather than to say that he didn't do it at all.
 
 Then there's another point I'd like to cover in a minute, dealing with something you said, Art, later- earlier, about your uneasiness about attorneys and the way they do certain things. I- yeah, yes, yeah, yes, yes, yes.
 
@@ -1953,7 +1953,7 @@ Oh, to the degree that somebody would be justified in not putting a license plat
 [01:47:34] Douglas Palaschak:  
 I think I'll backtrack a little bit on that one. There are there are reasons for and against driving rules, but I'm saying in California, it's you you can see it's getting way out of hand.
 
-Just this year, they're towing cars left and right. I get calls every couple of weeks from somebody who's had their car towed for some silly reason, and they're using that just to make money for the the police and and these fines and everything.
+Just this year, they're towing cars left and right. I get calls every couple of weeks from somebody who's had their car towed for some silly reason, and they're using that just to make money for the police and and these fines and everything.
 
 [01:48:01] Art Bell:  
 You know, Douglas, you seem to have the strength of convictions of the president you criticize so much. As far as I'm concerned.
@@ -1996,7 +1996,7 @@ I can answer that. I have no reason of knowing why Simpson's lawyers are doing w
 
 Before Gideon gave us the right to have appointed lawyers, we didn't have that right in many cases. So many of the rights that we take for granted now were hammered out in just a sort of situation where we really didn't know what to do. And I'm trying to figure out some sort of a solution here for this guy.
 
-By all conventional theories and wisdom, he should be receive the death penalty. And I'm thinking, gosh, you know, he's trying to bring a resolution to the injustice in Waco. Here's a guy who thinks he was fighting injustice, and I'm thinking there's a way we can keep from killing another human being. I have real problems with the death penalty, anyway. So that's that's why I'm doing what I'm doing.
+By all conventional theories and wisdom, he should be receive the death penalty. And I'm thinking, gosh, you know, he's trying to bring a resolution to the injustice in Waco. Here's a guy who thinks he was fighting injustice, and I'm thinking there's a way we can keep from killing another human being. I have real problems with the death penalty, anyway. So that's why I'm doing what I'm doing.
 
 As for getting publicity or anything, frankly, I don't think there's going to be any because I think they'll get somebody in Oklahoma to do the case from another county or somewhere, and they'll move it out of state or something. And
 
@@ -2010,7 +2010,7 @@ Yes, and I'd love to do this case.
 Anything else, Leilani?
 
 [01:50:37] Caller 33 (Leilani):  
-Yeah, you know, it really baffles me because I'm listening to a lawyer who's playing a a lot of heavy psychology on the society that that we have today, and so I'm still curious where he stands on that that whole issue.
+Yeah, you know, it really baffles me because I'm listening to a lawyer who's playing a lot of heavy psychology on the society that that we have today, and so I'm still curious where he stands on that that whole issue.
 
 Because, you know, we are in so much conflict nowadays between the the evil who just do for evil and the folks that are trying to get by, and those who are working for a cause, and and get so frustrated and angry at the system, and and everything that's going on in Western society that they want to vent out, and you know, where are those of us that that are trying to be so much more humble and loving? We're kind of caught in the middle here, and so I'm still trying to understand where you're standing on this. Maybe it sounds moral. I don't know, but
 
@@ -2047,7 +2047,7 @@ That's disbarred.
 I had a different. My answer to that was that I would not defend.
 
 [01:53:35] Caller 34 (Chris):  
-I don't want to talk to you. You mean you you you don't have a clue, man? You're just doing this to further your career. You you know, you're you're just a punk.
+I don't want to talk to you. You mean you you you don't have a clue, man? You're just doing this to further your career. You you know, you're just a punk.
 
 [01:53:43] Art Bell:  
 All right, more pie. You want to respond to what substance there was there?
@@ -2170,13 +2170,13 @@ That doesn't mean I think Douglas has presented what would be any sort of decent
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:01:57] Art Bell:  
-It absolutely is. Good morning, everybody. Wow, what a three hours! If you would like to order copies of the the show you just heard, which may turn out to be historic - dear Art, just as you went off the air at one o'clock Pacific, well, that that must be another time zone. Anyway, some minutes ago, you said, to paraphrase, " We're doing some serious talk radio, and we're going to keep doing it until they," in quotes, " stop us." Given your disgust with conspiracy theories, may I ask you, sir, exactly who are they? Are they the government? Given your First Amendment right to say whatever you want, there surely is no danger they will take that right away from you, is there?
+It absolutely is. Good morning, everybody. Wow, what a three hours! If you would like to order copies of the show you just heard, which may turn out to be historic - dear Art, just as you went off the air at one o'clock Pacific, well, that that must be another time zone. Anyway, some minutes ago, you said, to paraphrase, " We're doing some serious talk radio, and we're going to keep doing it until they," in quotes, " stop us." Given your disgust with conspiracy theories, may I ask you, sir, exactly who are they? Are they the government? Given your First Amendment right to say whatever you want, there surely is no danger they will take that right away from you, is there?
 
 So you see, he's trying to accuse me of not believing in conspiracies, and, sir, I would say to you that I do not dismiss - number one, I do not dismiss all conspiracies. I simply do not leap to them as my first line of intellectual investigation, as so many of you out there seem to do. Moreover, I consider our threat, the threat to our First Amendment rights, to be fairly substantial. I consider our threat to our Second Amendment rights to be fairly substantial. Ditto Fourth Amendment rights. So I don't think there's any conspiracy about it. Was that a long enough pause for that to sink in? I think it's just happening. And why is it happening? Well, it's the chicken and egg theory.
 
 There's a lot of lawlessness going on. There are a lot of sick, sick people out there, like Mr. McVeigh, should he be the one who committed that act, who think they're killing in the name of correcting some injustice in a government whose very basis is set up to redress those kind of things properly and within the system. So, do I leap to conspiracies? No, I don't. Do I do I take a good practical look at what's occurring? Yes, our rights are being eroded. No, it's not some grand conspiracy.
 
-America is not any longer a moral place. America is not any more any longer, what it once was, ladies and gentlemen. And it was once great. And if we're moving away from greatness, it's not because of what government's doing. It's because of we are government. Don't you understand? We are government. Each individual person in America, if this is going to work, is government. We are. We're all part of the same. You're all in the same pool here, you know. So we're we're beginning to get to the point where we're out of control. We're lawless. The government, by definition, should be stepping in. It is their job to step in and prevent the innocent, the killing of innocent civilians. Their job to prevent people from raping and robbing banks and doing things that, as a civilized society, we we know we must have laws against. So the government is reacting. There's a danger it may overreact, but they're reacting properly, in my opinion. Not everything they've done is proper. That's for doggone sure, and that includes Waco and Ruby Ridge.
+America is not any longer a moral place. America is not any more any longer, what it once was, ladies and gentlemen. And it was once great. And if we're moving away from greatness, it's not because of what government's doing. It's because of we are government. Don't you understand? We are government. Each individual person in America, if this is going to work, is government. We are. We're all part of the same. You're all in the same pool here, you know. So we're beginning to get to the point where we're out of control. We're lawless. The government, by definition, should be stepping in. It is their job to step in and prevent the innocent, the killing of innocent civilians. Their job to prevent people from raping and robbing banks and doing things that, as a civilized society, we we know we must have laws against. So the government is reacting. There's a danger it may overreact, but they're reacting properly, in my opinion. Not everything they've done is proper. That's for doggone sure, and that includes Waco and Ruby Ridge.
 
 Anyway, I did find it curious the president officially named Larry Potts as the FBI's brand new deputy director, the very man who is now in charge of the Oklahoma City bombing. Incredibly, the same man who was just censured, which is a very serious thing in the FBI, for his role in the Randy Weaver siege, in which Mr. Weaver's wife was indeed shot with a baby in her arms. And he was involved in Waco. This man is not considered to be a friend of militias.
 
@@ -2286,7 +2286,7 @@ Yes, ma'am.
 The guest you had on earlier, I think, had the substance of character, something close to Cream of Wheat.
 
 [02:16:32] Art Bell:  
-Well, wasn't that interesting, wasn't it? I mean, it was. It was quite remarkable to listen to the, the, the way the interview went. If you got to hear it from the beginning, ah, and the way he began to change as the interview went on, I I found that remarkable, and actually a trait that is very close to the one our president demonstrates all the time. Isn't it true?
+Well, wasn't that interesting, wasn't it? I mean, it was. It was quite remarkable to listen to the way the interview went. If you got to hear it from the beginning, ah, and the way he began to change as the interview went on, I I found that remarkable, and actually a trait that is very close to the one our president demonstrates all the time. Isn't it true?
 
 [02:17:00] Caller 41:  
 It is true. I wanted to comment that the change of venue for Mr. McVeigh needs to go clear out of the Great Plains states, because those of us who have the roots of our lives here felt the attack upon the people of Oklahoma. Is attack upon all of us.
@@ -2308,7 +2308,7 @@ Good morning. I've got a story here on Bo Gritz on a statement allegedly made by
 
 I must tell you, ladies and gentlemen, I'm beginning to feel a heavy weight of sadness. You know it. I really mean that because you know what I'm afraid is occurring is exactly what I was afraid of. I'm afraid that we are almost in a war with ourselves. Do you see how close it is? Did you listen to this guest I had on? He shared views with McVeigh. Did you listen to this guest? There's a lot of people around like that right now, and I'm telling you, there's going to be a war. And I'm beginning to feel as though what the lady said a little while ago, the one who talked about escalation, is right. You know, maybe that's what we've got on our hands here, the beginning of it. And if that's true, that's really sad. Oh God, that's sad.
 
-Are you really ready to lose your country? You people out there that are calling yourself patriots, you people, and I know there's more of you. You people that will blow up buildings, if the government knocks on your door to investigate or with a with a legal search warrant, you're going to start shooting at them. That's going to mean a war, and a quickly escalating war, and that could easily begin be the the beginning of the end of this country. Don't you know that? Don't you realize what you're risking? Haven't you really thought about it? Can you stand back from your extremist views for two seconds and realize what you're about to perpetrate? I think I'm talking to a lot of people out there right now who are some of these people, and I'm telling you, man, rethink your position.
+Are you really ready to lose your country? You people out there that are calling yourself patriots, you people, and I know there's more of you. You people that will blow up buildings, if the government knocks on your door to investigate or with a with a legal search warrant, you're going to start shooting at them. That's going to mean a war, and a quickly escalating war, and that could easily begin be the beginning of the end of this country. Don't you know that? Don't you realize what you're risking? Haven't you really thought about it? Can you stand back from your extremist views for two seconds and realize what you're about to perpetrate? I think I'm talking to a lot of people out there right now who are some of these people, and I'm telling you, man, rethink your position.
 
 Do a little travel, get a life, find out what the rest of the world is like. Travel's good for you in that regard. Try going to a few other countries where they really don't have the freedoms that we still have, despite the real erosion that is occurring. Go find out what it's like in a land where you don't have freedom of travel or movement, or where they can arrest you and take you down, beat the holy hell out of you until you confess to something that you didn't commit. Try visiting one of those countries before you decide to take to arms to try to change this one into God knows what.
 
@@ -2490,7 +2490,7 @@ Hi, Art. Let me turn my radio off. First of all, I heard bits and pieces of that
 Ma'am, there's there's there's more of them than not. I mean, they have-
 
 [02:30:36] Caller 44:  
-Look, our our country, we feel a lot of us is heading in that oppressive direction.
+Look, our country, we feel a lot of us is heading in that oppressive direction.
 
 [02:30:41] Art Bell:  
 Yeah.
@@ -2583,7 +2583,7 @@ Yeah, the these people talking about the you're I'm with you a hundred percent t
 You know, I really think that's true. I honestly believe it is. I'm getting ready to go back to the Far East, and I've been to Europe and South America and all over the world, and I've seen a lot of countries. Some of them actually very nice countries, but none of them, none of them, with the freedoms that we enjoy, they have no idea what they're risking.
 
 [02:34:12] Caller 45:  
-No, they don't. And you know, most of these people that are complaining, all they have to do is go get a job. There's there's there's hundreds of jobs in the newspaper for them to work in Europe and in the other countries. There's no no opportunities that they have.
+No, they don't. And you know, most of these people that are complaining, all they have to do is go get a job. There's hundreds of jobs in the newspaper for them to work in Europe and in the other countries. There's no no opportunities that they have.
 
 [02:34:30] Art Bell:  
 Yeah,
@@ -2916,7 +2916,7 @@ You didn't know that, did you?
 Well, I respect you even more.
 
 [03:01:01] Art Bell:  
-I wasn't trying to earn that by the statement. I was simply telling you the the truth. I voted for Perot.
+I wasn't trying to earn that by the statement. I was simply telling you the truth. I voted for Perot.
 
 [03:01:06] Caller 50:  
 Okay.
@@ -3042,7 +3042,7 @@ That's true.
 I think that the only thing that this vast majority of people see - we're like a sleeping giant - and I think a very small portion was all it took to throw out a lot of people in Congress a couple of years ago or last year, and it was just a very small percentage of the voting public did that.
 
 [03:07:47] Art Bell:  
-Yeah, but the, the, the thing that scares me and that bothers me is it would take in- indeed a very tiny percentage of the people. What are we? 260 million people in America now, right?
+Yeah, but the thing that scares me and that bothers me is it would take in- indeed a very tiny percentage of the people. What are we? 260 million people in America now, right?
 
 [03:07:59] Caller 52 (Brian):  
 Correct.
@@ -3169,7 +3169,7 @@ Art?
 Yes.
 
 [03:14:27] Caller 55:  
-Two things. Alabama should be the new venue for the, the bombers trial. Why Alabama? They just reinstated, as of today, chain gangs.
+Two things. Alabama should be the new venue for the bombers trial. Why Alabama? They just reinstated, as of today, chain gangs.
 
 [03:14:41] Art Bell:  
 Really?

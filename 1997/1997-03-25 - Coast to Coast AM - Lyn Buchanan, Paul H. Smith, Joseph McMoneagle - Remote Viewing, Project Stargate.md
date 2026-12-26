@@ -65,7 +65,7 @@ Well, this is Paul. At least in my experience, you can't do it in the in the way
 Okay. For example, Saddam Hussein. Could you target Saddam Hussein and come up with his mood, his intentions, his in other words, what could you come up with regarding Saddam Hussein? I suppose it would apply to anybody, but he'd be certainly a difficult target.
 
 [00:15:38] Lyn Buchanan:  
-Right. This is Lyn. We did, in fact, do exactly that to come up with plans and intentions, to come up with background psychological information such as moods, logical ability, his his outlook on life, philosophy, and so forth. Mainly plans and intentions, and this can be done. However, like Paul says, it's not a thing where you you know put the envelope to your head and say the answer is. It's
+Right. This is Lyn. We did, in fact, do exactly that to come up with plans and intentions, to come up with background psychological information such as moods, logical ability, his outlook on life, philosophy, and so forth. Mainly plans and intentions, and this can be done. However, like Paul says, it's not a thing where you you know put the envelope to your head and say the answer is. It's
 
 [00:16:16] Art Bell:  
 A all right, but you said.
@@ -179,7 +179,7 @@ There was one instance in the database where he got 100% correct.
 So it can be done.
 
 [00:24:56] Joseph McMoneagle:  
-One one. This is Joe. I I'd like to say something about the accuracy. I I've been working for over 13 years with the cognitive sciences lab in California. That that's the original founders of the original research in remote viewing, and we we have collected statistics on on dozens of remote viewers, what I would call world class remote viewers. Generally speaking, on an average, a very good remote viewer can be expected to make contact with a target site about 60 to 65% of the time, and out of the information they provide, the accuracy of the information will run anywhere from 35 to 88%. Now, there there are times when a good remote viewer will get 100% or near 100% quality remote viewing, but those are extremely rare. And when someone establishes their their sort of history over a long period of time, say 10 to 19 years, that that's the kind of percentages you can expect.
+One one. This is Joe. I I'd like to say something about the accuracy. I I've been working for over 13 years with the cognitive sciences lab in California. That that's the original founders of the original research in remote viewing, and we we have collected statistics on on dozens of remote viewers, what I would call world class remote viewers. Generally speaking, on an average, a very good remote viewer can be expected to make contact with a target site about 60 to 65% of the time, and out of the information they provide, the accuracy of the information will run anywhere from 35 to 88%. Now, there there are times when a good remote viewer will get 100% or near 100% quality remote viewing, but those are extremely rare. And when someone establishes their sort of history over a long period of time, say 10 to 19 years, that that's the kind of percentages you can expect.
 
 [00:25:59] Art Bell:  
 Are those percentages increased with a team?
@@ -491,7 +491,7 @@ I agree. Where this is Joe, where where he essentially wants to hold all the mar
 Is it possible, gentlemen, to view into the future or the past?
 
 [00:57:20] Paul H. Smith:  
-This is Paul. Yes, as a matter of fact, the past is easier to do. The future is a little bit harder, but it it it is it can be done. It has been done a lot, and and continues to be done. I suspect many of the training sites we had at the old unit involved past, well, retrocognition, if you will, viewing events in the past, and it worked very well. It worked as well as real time.
+This is Paul. Yes, as a matter of fact, the past is easier to do. The future is a little bit harder, but it it it is it can be done. It has been done a lot, and continues to be done. I suspect many of the training sites we had at the old unit involved past, well, retrocognition, if you will, viewing events in the past, and it worked very well. It worked as well as real time.
 
 [00:57:53] Art Bell:  
 Wow.
@@ -791,7 +791,7 @@ You there are two. We're opening up a new portion of the webpage for the control
 Ah, let me see. Yes, it is.
 
 [01:33:09] Lyn Buchanan:  
-Okay, there is another as well, and it's the older one for those who don't have graphics capabilities or don't want the graphics capabilities. You know, because they're overseas and and want the faster transmission. There is another one which is www.
+Okay, there is another as well, and it's the older one for those who don't have graphics capabilities or don't want the graphics capabilities. You know, because they're overseas and want the faster transmission. There is another one which is www.
 
 [01:33:28] Art Bell:  
 Right.
@@ -854,7 +854,7 @@ Well, dangerous to the psyche of the remote viewer. In other words, that you mig
 This is Lyn. Can I jump in here for a second? Yes. For each person, when you establish a sort of contact between your conscious and subconscious mind, sometimes there are things that your subconscious and conscious have been waiting for 20 years to say to each other. And there's a period of time, generally, when a person gets very sensitive, very reactive to things, fly off the handle easily, and so forth. But that gets over with. Any real danger that comes to a person, I think, is basically caused by the fact that the subconscious is harboring a danger that is then let loose. I have never had any, or even actually known any person who has had a remote viewing session where the session itself or the target itself had a had a danger to the viewer. I think what you carry into the learning process for remote viewing may be a danger to you, but that danger has been there all along anyway.
 
 [01:40:20] Joseph McMoneagle:  
-I I'd like to add something to that, Lyn. I I this is Joe. I I agree with what Lyn and Paula both said. I've never had a bad experience in remote viewing, but I would like to underscore the fact that this is a very interesting experience: remote viewing or being psychic. And there are a lot of people that that are on the edge to start with, and when they're exposed to the changes, the rather radical changes in their their beliefs or their constructs, it can be very undermining or damaging to the psyche. And there is evidence that a lot of people do sort of step off the edge and lose touch with reality. In other words, they become pretty much involved or are caught up in the the irrationality of it, or the they lose their stability or their ability to deal skeptically with the material and
+I I'd like to add something to that, Lyn. I I this is Joe. I I agree with what Lyn and Paula both said. I've never had a bad experience in remote viewing, but I would like to underscore the fact that this is a very interesting experience: remote viewing or being psychic. And there are a lot of people that that are on the edge to start with, and when they're exposed to the changes, the rather radical changes in their beliefs or their constructs, it can be very undermining or damaging to the psyche. And there is evidence that a lot of people do sort of step off the edge and lose touch with reality. In other words, they become pretty much involved or are caught up in the the irrationality of it, or the they lose their stability or their ability to deal skeptically with the material and
 
 [01:41:18] Art Bell:  
 What's going on. Have any of you, while remote viewing any target, ever sensed or felt or understood there was another remote viewer in the area, so to speak? In other words, met another remote viewer.
@@ -1109,7 +1109,7 @@ So
 There is some information on Lyn's website about my company, but that's about the extent of it right now.
 
 [02:06:31] Lyn Buchanan:  
-And Paul is beginning to teach too, so he may want to give people his his number where he can be contacted. Or,
+And Paul is beginning to teach too, so he may want to give people his number where he can be contacted. Or,
 
 [02:06:40] Art Bell:  
 All right.
@@ -2353,7 +2353,7 @@ We
 Well, he's probably retired by now.
 
 [03:29:03] Lyn Buchanan:  
-We worked a case not too long ago, last year sometime that had been closed for nine years, and and on the results of our our session, Mel, Dave, and I worked on this. The results of our session, the case was reopened, and they've been
+We worked a case not too long ago, last year sometime that had been closed for nine years, and and on the results of our session, Mel, Dave, and I worked on this. The results of our session, the case was reopened, and they've been
 
 [03:29:28] Art Bell:  
 Finding I hear some some new evidence. So do that, ma'am. Well,

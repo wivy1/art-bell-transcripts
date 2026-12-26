@@ -81,7 +81,7 @@ Did you say 9.1?
 9.1, 1957. Okay.
 
 [00:07:49] Art Bell:  
-That's that's a big earthquake.
+That's a big earthquake.
 
 [00:07:51] Charles Watson:  
 Yeah, yeah. That's the 64, the Great Alaska earthquake, measured 9.2. These are moment magnitudes.
@@ -168,7 +168,7 @@ Oh yeah. Oh well, following April and May, I can say that definitely we're in an
 Yikes!
 
 [00:12:09] Charles Watson:  
-And that's that's impressive. That's really impressive.
+And that's impressive. That's really impressive.
 
 [00:12:13] Art Bell:  
 What does history tell you about what will happen next? Will this be followed by something toward Japan in Southeast Asia or the Indian Ocean, South America, here?
@@ -177,7 +177,7 @@ What does history tell you about what will happen next? Will this be followed by
 What I you know that that's really hard to say. You know, you look at some where I've looked at some of the data, and it says that sometimes it gets you know seismicity starts ringing like a bell. The planet starts popping them off right and left, but other times, Art, it just gets quiet again, and it's just, it's just like the twig breaks and the and the forest gets quiet. but other times it's like a herd of buffaloes running through.
 
 [00:12:57] Art Bell:  
-And that's that's this moment. Ah, when will we get to the point? Do you think we'll ever get to the point, Charles? Where you know, as we get a weather forecast, as problematic as it might be regarding correctness for any given time, we'll get an earthquake forecast.
+And that's this moment. Ah, when will we get to the point? Do you think we'll ever get to the point, Charles? Where you know, as we get a weather forecast, as problematic as it might be regarding correctness for any given time, we'll get an earthquake forecast.
 
 [00:13:16] Charles Watson:  
 I hope so. I'm looking for that. I think that there's a real good potential. There's some cutting edge scientists working on a lot of different avenues for doing this. I think that the larger database we can put together, the more frequency. I mean, people are right on my tails. I mean, I'm well.
@@ -216,7 +216,7 @@ I mean a a centimeter surge really isn't a whole lot, but but what happened was 
 That, that's nothing. People feel though, because
 
 [00:15:50] Charles Watson:  
-No, no, it's a real slow, perceptible process. But you talk to geologists, and they'll-they'll look at these gauges and monitors, and just like it's happening in almost real time, just jump up and down. But it takes a couple days to actually occur.
+No, no, it's a real slow, perceptible process. But you talk to geologists, and they'll look at these gauges and monitors, and just like it's happening in almost real time, just jump up and down. But it takes a couple days to actually occur.
 
 [00:16:04] Art Bell:  
 Huh? Would you say that that leads you to believe there might be seismic activity, or just the opposite-that there is movement, so it won't launch?
@@ -528,7 +528,7 @@ Yeah. Yeah. It's been interesting following the news on on volcanoes. It's hard 
 Huh?
 
 [00:32:34] Charles Watson:  
-And that's that's now become almost a weekly report, in which is now available from the Alaska Volcano Observatory.
+And that's now become almost a weekly report, in which is now available from the Alaska Volcano Observatory.
 
 [00:32:40] Art Bell:  
 What kind of causal relationship is there? Is there one between volcanic action and earthquakes? Do we know for sure, or do we guess?
@@ -564,7 +564,7 @@ Oh yeah,
 I hadn't read any. That was just a guess. In the
 
 [00:34:22] Charles Watson:  
-No, they call it cascade theory, and and it's kind of like a zipper happening. Is that the fault kind of zips? You know, it it kind of chugs and goes, and one quake kind of spurs on the next quake, that spurs on the next quake that that gets the big one going, and and after a while, after it's all over and done with, you've got 300 miles of rupture.
+No, they call it cascade theory, and it's kind of like a zipper happening. Is that the fault kind of zips? You know, it it kind of chugs and goes, and one quake kind of spurs on the next quake, that spurs on the next quake that that gets the big one going, and and after a while, after it's all over and done with, you've got 300 miles of rupture.
 
 [00:34:44] Art Bell:  
 Yeah.
@@ -702,10 +702,10 @@ Oh, now wait a minute! Now
 Clinton's not the whole government.
 
 [00:55:50] Art Bell:  
-Wait a minute. The fish rots from the top. We all know that. So he's he's up there, and surely he is the guy who shapes policy with regard to how they're going to deal with this. There's no question about that.
+Wait a minute. The fish rots from the top. We all know that. So he's up there, and surely he is the guy who shapes policy with regard to how they're going to deal with this. There's no question about that.
 
 [00:56:00] Caller 3 (Doc):  
-No, the Justice Department does. So what I'm saying is, they're afraid. Even the media is afraid that if they come out and say that all these fires were racist motivated, they're afraid of an escalation, obviously, and they're they're scared to death that the blacks might retaliate against white racist groups.
+No, the Justice Department does. So what I'm saying is, they're afraid. Even the media is afraid that if they come out and say that all these fires were racist motivated, they're afraid of an escalation, obviously, and they're scared to death that the blacks might retaliate against white racist groups.
 
 [00:56:19] Art Bell:  
 Well, deal with what I said earlier, and I said if it's a conspiracy, it's a hell of a lot easier to deal with, more easy, more simple to deal with than if it is a general movement. I mean, that's really frightening. And the White House, so then, is suggesting it's a general thing and not specifically a conspiracy.
@@ -738,7 +738,7 @@ Well, were these, in fact, only people who had had access to the White House, or
 I had heard on the radio today that they included Republicans that were not actively involved in the White House and did not have business.
 
 [00:58:36] Art Bell:  
-Well, then they're in trouble. If that's going to be true, they're in trouble. But I can't say that I've heard that except from you right now. So if that's true, they're really in trouble, and the congressional investigations will be a big problem for them. But let's see if anybody else can confirm that fact. Just sort of a general enemies list with a lot of names in there that would have no relevance to somebody who needed a security clearance for the White House. Interesting. I say, let's dust those those papers. Let's get some prints, some latent. First time caller line, you're on the air. Hi. Turn it off. Yeah,
+Well, then they're in trouble. If that's going to be true, they're in trouble. But I can't say that I've heard that except from you right now. So if that's true, they're really in trouble, and the congressional investigations will be a big problem for them. But let's see if anybody else can confirm that fact. Just sort of a general enemies list with a lot of names in there that would have no relevance to somebody who needed a security clearance for the White House. Interesting. I say, let's dust those papers. Let's get some prints, some latent. First time caller line, you're on the air. Hi. Turn it off. Yeah,
 
 [00:59:19] Caller 5 (Valerie):  
 I'm talking to my husband.
@@ -957,7 +957,7 @@ Yeah.
 Yeah.
 
 [01:06:54] Caller 6:  
-Well, it's it's a living, but everybody has to something, right?
+Well, it's a living, but everybody has to something, right?
 
 [01:07:00] Art Bell:  
 Well, that's right. I was just saying, you know, during an earthquake, I would think being down in a mine would be probably not the first place you choose to be.
@@ -975,7 +975,7 @@ And
 I've enjoyed doing it.
 
 [01:07:21] Caller 6:  
-Oh, I'm sure you have. And I'd like to just say that it's it's it's been really a good good show, and I'm going to continue listening to it. But as let me get a little bit further here now. As far as I'm Freeman up there in Montana, I think they made a very big mistake down in Waco. I was down there about that time too, working on the Dart system, and they blew that. Now they're going from one extreme to the other. Now they're letting these people up there just shovel crap in the United States government's face.
+Oh, I'm sure you have. And I'd like to just say that it's been really a good good show, and I'm going to continue listening to it. But as let me get a little bit further here now. As far as I'm Freeman up there in Montana, I think they made a very big mistake down in Waco. I was down there about that time too, working on the Dart system, and they blew that. Now they're going from one extreme to the other. Now they're letting these people up there just shovel crap in the United States government's face.
 
 [01:08:10] Art Bell:  
 Well, I guess I agree with you, and I thank you for the call. And it's getting to that point with a lot of people. And when you talk to people in Montana, they're about fed up. You know, they want this settled. Now, if the FBI is listening, which I know they are, that that is a truth. I mean, the people, the American people, I've talked to, with the exception of some, but not many, are getting to the point where they think this has gone too far. Just has gone too far, and it could go on for months and months more. And it ought not. These people are in violation of the law. And no matter what else you think, if you were to cut a bunch of hot checks, if you were to threaten with violence or death, public officials, I'm telling you right now, they'd come get you. And they wouldn't involve themselves in a big standoff. They'd just come get you, and do whatever it took to get you. And you know, I understand their hesitancy, and I understand why, but I think time grows short and tempers are growing short. West of the Rockies, you're on the air.
@@ -1206,7 +1206,7 @@ Well, the Aleutian chain has had they had a 7.9 quake, and it's been followed up
 Any major, any major damage in any big city, Anchorage, you know?
 
 [01:16:32] Art Bell:  
-No, no, no, no, no. This is the Aleutian chain out between Alaska and Russia. Okay. And so, with the exception of the guys on Adak, who don't seem to be talking, it's it's uninhabited. But this much geologic activity is very interesting to those of us who follow this kind of thing.
+No, no, no, no, no. This is the Aleutian chain out between Alaska and Russia. Okay. And so, with the exception of the guys on Adak, who don't seem to be talking, it's uninhabited. But this much geologic activity is very interesting to those of us who follow this kind of thing.
 
 [01:16:52] Caller 10:  
 Yes,
@@ -1305,7 +1305,7 @@ Okay. And this group caught my attention about oh eight or nine years ago, if I 
 All right. What would you state their basic belief to be?
 
 [01:19:35] Caller 10:  
-Their their belief is based on if you go back into Genesis and you find the the 13 tribes of Israel. Okay. It's really quite simple If you start from there, and there, where all of these you know children-Benjamin, Levi-okay,
+Their belief is based on if you go back into Genesis and you find the the 13 tribes of Israel. Okay. It's really quite simple If you start from there, and there, where all of these you know children-Benjamin, Levi-okay,
 
 [01:19:51] Art Bell:  
 we can't afford to go through the whole thing.
@@ -1474,7 +1474,7 @@ Tallmadge, Ohio. Yeah, little suburb between Cleveland and somewhere else.
 Oh, very good. Cleveland and the cows. All right.
 
 [01:28:33] Caller 13:  
-Yeah. Yeah. These these white supremacist dudes. I'll tell you what. I don't know what you know. God, if God is love, no one is supreme, but the man who gave us love. You know what can you say?
+Yeah. Yeah. These white supremacist dudes. I'll tell you what. I don't know what you know. God, if God is love, no one is supreme, but the man who gave us love. You know what can you say?
 
 [01:28:47] Art Bell:  
 Well, I don't know. I I can't, I can't figure out this whole movement. It just the whole movement doesn't make
@@ -1693,7 +1693,7 @@ Well, I just wanted to tell you something that excited more. I've been meaning t
 Not very well, but well. But let's hear it. I'll try.
 
 [01:37:31] Caller 16 (the Reverend):  
-Okay. I just want to say thank you. First off, for opening my mind so much, and you've-you've really influenced me in the direction to move in my life. Being a young man at 24, and at first, you know, I-I the first with the quickening. You know, I wasn't even aware of it until I started listening to your show, and now I see evidence of it all over, and including my life personally. I personally am going through some spiritual quickening, which I really don't understand. But you know, it's been improving my relationship with what I perceive as God and increasing my understanding, and a lot of that has to do with you. A lot of it has to do with you know other things too. But I've decided to put you in the honored position as my hero.
+Okay. I just want to say thank you. First off, for opening my mind so much, and you've really influenced me in the direction to move in my life. Being a young man at 24, and at first, you know, I-I the first with the quickening. You know, I wasn't even aware of it until I started listening to your show, and now I see evidence of it all over, and including my life personally. I personally am going through some spiritual quickening, which I really don't understand. But you know, it's been improving my relationship with what I perceive as God and increasing my understanding, and a lot of that has to do with you. A lot of it has to do with you know other things too. But I've decided to put you in the honored position as my hero.
 
 [01:38:20] Art Bell:  
 Oh my!
@@ -1988,7 +1988,7 @@ I want to talk to you for a second about cyber snobbery. That's what I call it. 
 
 It's kind of like with amateur radio. We get people involved in ham radio by getting one of the early licenses, a no-code license or a novice license or something that is relatively easy to get in the beginning and easy to use and doesn't require you to be a rocket scientist to participate and so it brings people into the hobby just the way AOL and some of the other services bring people into cyberspace and then they move on from there 
 
-but why is this why is there this great rivalry and and a very nasty one at that in the cyber world right now I call it cyber snobbery and there's there's hatred that spews from these people whatever it is they're on is the right thing and everything else is wrong and or if not evil it's an interesting phenomenon, cyber snobbery. I'm going to call it. West of the Rockeries, Rockeries, Rockies. You're on there. Hi.
+but why is this why is there this great rivalry and and a very nasty one at that in the cyber world right now I call it cyber snobbery and there's hatred that spews from these people whatever it is they're on is the right thing and everything else is wrong and or if not evil it's an interesting phenomenon, cyber snobbery. I'm going to call it. West of the Rockeries, Rockeries, Rockies. You're on there. Hi.
 
 [02:00:03] Caller 20 (Aaron):  
 Hey, Art. It's Aaron from Melrose, California.
@@ -2787,7 +2787,7 @@ Okay. I had friends at one time that were racist, and now find themselves in jai
 Why feel? Why is purity, or how is purity determined by skin color?
 
 [02:34:50] Caller 32:  
-I don't understand their thinking. You know, actually, they're kind of infantile in their thinking. the people that I knew at least. Now these these other racists that stand up and they're all truly smart, you know, but they really don't know what they're talking about because being pure has nothing to do with color, you know. Christians, if you're a true Christian, you do not believe in separation or different colors, you know, one another hating each other, you know, stuff like that.
+I don't understand their thinking. You know, actually, they're kind of infantile in their thinking. the people that I knew at least. Now these other racists that stand up and they're all truly smart, you know, but they really don't know what they're talking about because being pure has nothing to do with color, you know. Christians, if you're a true Christian, you do not believe in separation or different colors, you know, one another hating each other, you know, stuff like that.
 
 Because the Christian faith is about love, you know, for one another, and it goes directly through the race line.
 
@@ -3155,7 +3155,7 @@ Study Japanese.
 Then too, well, nor do the Japanese study English. You missed my point entirely. My point is, in general intelligence tests, the Orientals as a group score higher than whites.
 
 [02:55:08] Caller 38 (Steve):  
-Well, that's that's probably correct.
+Well, that's probably correct.
 
 [02:55:11] Art Bell:  
 Yes, it is.
@@ -3458,7 +3458,7 @@ Watson.
 [03:08:13] Art Bell:  
 Let's continue with this for a moment, shall we? The Kevorkian business-I'm no great fan of Kevorkians-that's for sure. And I don't think his way is the way. I think what he's doing is trying to create a debate. He certainly accomplished that. I do think that my life is my own. And toward the end, if I decided that I wasn't going to-well, look at our Medicare budget. Everybody's out there freaking out over Medicare right now. One third of the total, $200 billion yearly expenditure in Medicare is spent in the last 10 days of anybody's life. The last 10 days, keeping them awake, many times not even awake, not conscious, but alive, ticking, drawing like the chupacabra draws blood from a goat. The money from the family and the heirs and the estate, and keeping them alive for what? 
 
-Now, I think it should be a person's choice. You want to spend all your money to stay alive a few more days? That's fine. You go right ahead and do it. I might make a different choice, and I'm not even saying I would, but I would say, don't try and stand in my way, or you might be tread upon as you try, and and certainly the government shouldn't. If I decide that I'm going to end my life because I'm in horrible mind wracking pain, or even if I decide that my life has lost its usefulness and I wish to end it, I know you might say I'm wrong, but I don't. I don't care. It's my life. It's not yours. It's not President Clinton's. It's not the the want to be President Dole's. It's my life for whatever that's worth, and I will make that decision. Simple as that. 
+Now, I think it should be a person's choice. You want to spend all your money to stay alive a few more days? That's fine. You go right ahead and do it. I might make a different choice, and I'm not even saying I would, but I would say, don't try and stand in my way, or you might be tread upon as you try, and certainly the government shouldn't. If I decide that I'm going to end my life because I'm in horrible mind wracking pain, or even if I decide that my life has lost its usefulness and I wish to end it, I know you might say I'm wrong, but I don't. I don't care. It's my life. It's not yours. It's not President Clinton's. It's not the the want to be President Dole's. It's my life for whatever that's worth, and I will make that decision. Simple as that. 
 
 There's a lot of libertarian in me, conservative economically. to some degree, politically, but more of a libertarian. There's a lot of libertarian in me, and this is one area where it really comes out. Nobody stands in my way. Now, if they, if society wants to debate this and come up with a way for it to be done, that where there's safeguards in place, that's how it ought to be done, not Kevorkian's way. But what he is doing is promoting a debate, and I guess it's time we had one. West of the Rockies, you're on the air. Hi.
 
@@ -3487,13 +3487,13 @@ Yes, and you know, having having seen my father involved, both as you know, he w
 I know this is. You're absolutely right about that. This is a different problem. Yeah. It's the same old thing, but it's something new.
 
 [03:12:37] Caller 43 (Edward):  
-Yes, and you know what's what's bothered me greatly of late is the the fact that that I can't see any innate source. I cannot find the source of the agitation. Right. But there is. There's a lot of it happening. I can't blame it on the media, but it almost. You know, I'm not a conspiratorialist at all. Somebody is agitating it beyond what you know. These these militia types are generally disorganized. I mean.
+Yes, and you know what's what's bothered me greatly of late is the the fact that that I can't see any innate source. I cannot find the source of the agitation. Right. But there is. There's a lot of it happening. I can't blame it on the media, but it almost. You know, I'm not a conspiratorialist at all. Somebody is agitating it beyond what you know. These militia types are generally disorganized. I mean.
 
 [03:13:08] Art Bell:  
 Yeah.
 
 [03:13:08] Caller 43 (Edward):  
-I I know of where I speak. You know, as a as a child, I. fired automatic weapons that were being manufactured for the KKK. I mean, this is how radical some of the people that I saw. But I knew it was wrong then. But these these guys are not very well organized yet. What we see and what we constantly hear about now is is more organized, as if it's being agitated a lot.
+I I know of where I speak. You know, as a as a child, I. fired automatic weapons that were being manufactured for the KKK. I mean, this is how radical some of the people that I saw. But I knew it was wrong then. But these guys are not very well organized yet. What we see and what we constantly hear about now is is more organized, as if it's being agitated a lot.
 
 [03:13:38] Art Bell:  
 I I think your point. Look, I really take your point to heart, sir, and hope everybody else listening does too. I tend to agree. This is not your granddad's racism. This is something new. What do I mean by that? Racism is racism. Well, not exactly. This is born of some new center. This is born of some new. This is not the old Southern racism, segregation. This is something new. This this is a new kind of hatred, and it's hard to even, frankly, put into words. Because I don't know where it comes from. Maybe some of you can help. But whatever it is, there is a new source for it. 

@@ -613,7 +613,7 @@ But even even with a number of nations endorsing the treaty, the actual carbon d
 Well, I mean it's true. At one time, not very long ago, the United States was the leading and one of the only truly industrialized nations. And now, well, some years ago, I visited China, and that'll scare you to death. I mean, they've got 40 miles of factories I drove past, and semis going back and forth, and the air would would make our air look pristine. It was awful.
 
 [00:58:30] Jim Motavalli:  
-And Art, it's interesting to point out that their their air is that bad without private cars. But now they're switching to. In Shanghai, they've actually banned bicycles in the central city.
+And Art, it's interesting to point out that their air is that bad without private cars. But now they're switching to. In Shanghai, they've actually banned bicycles in the central city.
 
 [00:58:40] Art Bell:  
 Really?
@@ -745,7 +745,7 @@ Well, couldn't you say, Art, that in one sense we have found the weapons of mass
 Do you feel that is true?
 
 [01:09:20] Jim Motavalli:  
-Well, I think that our burning oil and our burning fossil fuels in the form of oil and and coal are the major contributors to this.
+Well, I think that our burning oil and our burning fossil fuels in the form of oil and coal are the major contributors to this.
 
 [01:09:30] Art Bell:  
 Well, what is your view of the Iraq War? Do you believe that we are there because of oil?
@@ -823,7 +823,7 @@ Well, consider how much of us eat seafood, and we're used to having tuna fish sa
 Right.
 
 [01:13:14] Jim Motavalli:  
-These animals are on the same food chain as the phytoplankton, and already, if you take if you take these these delicious seafood dishes, for instance, they are very much affected by this, and we're already, they're already very heavily hit by overfishing because we have factory fishing fleets under many different flags that have driven populations of these popular food fish into very drastic declines. An example of that is the codfish, for which we've had to close the Georges Bank fishery largely because these factory fishing ships are so effective at catching every last fish. We've had to stop fishing there to let that fishery recover. So you've already got this situation where many of these populations of fish are stressed. Now we're taking away their food supply and phytoplankton and krill and all these things may look like tiny little inconsequential things, but that's what whales eat.
+These animals are on the same food chain as the phytoplankton, and already, if you take if you take these delicious seafood dishes, for instance, they are very much affected by this, and we're already, they're already very heavily hit by overfishing because we have factory fishing fleets under many different flags that have driven populations of these popular food fish into very drastic declines. An example of that is the codfish, for which we've had to close the Georges Bank fishery largely because these factory fishing ships are so effective at catching every last fish. We've had to stop fishing there to let that fishery recover. So you've already got this situation where many of these populations of fish are stressed. Now we're taking away their food supply and phytoplankton and krill and all these things may look like tiny little inconsequential things, but that's what whales eat.
 
 [01:14:22] Art Bell:  
 And so, if the whales disappear, so what?
@@ -1119,7 +1119,7 @@ Right, and that's where you see spikes in West Nile virus. That's coming out of 
 Well, certainly, you've got to admit, in the last few years, we've had these strange emerging viruses that seem to have just sort of come out of nowhere or China or whatever. But I mean, suddenly they're boom, they're there.
 
 [01:34:39] Jim Motavalli:  
-And some of them, and I'm not saying everything is caused by global warming. Some of the things are caused certain by the way we live today. We travel around very frequently. We ride airplanes, we take boats, we carry species from one part of the world to another. Our our planes and our boats carry species to parts of the world where they had not been before. This creates new interactions between people and plants and diseases, and that's one of the things that spread these emerging plagues, as you might call them, all around the world.
+And some of them, and I'm not saying everything is caused by global warming. Some of the things are caused certain by the way we live today. We travel around very frequently. We ride airplanes, we take boats, we carry species from one part of the world to another. Our planes and our boats carry species to parts of the world where they had not been before. This creates new interactions between people and plants and diseases, and that's one of the things that spread these emerging plagues, as you might call them, all around the world.
 
 [01:35:17] Art Bell:  
 Well, if you take a quick walk around the world, which I know you've done in your book, describe to me, sort of continent by continent, if you're able to, what effects are likely or probable as we continue here?
@@ -1961,7 +1961,7 @@ Aren't we just a few good forest fires, whether they come from Al Qaeda terroris
 Okay, Jim. The fire.
 
 [02:41:45] Jim Motavalli:  
-I'm not quite sure how he means that. Yes, we are burning up our our rainforests at a huge rate. One of the things you can see from space is the clouds in Brazil.
+I'm not quite sure how he means that. Yes, we are burning up our rainforests at a huge rate. One of the things you can see from space is the clouds in Brazil.
 
 [02:41:57] Art Bell:  
 I know the astronauts are always commenting on it.
@@ -2030,7 +2030,7 @@ At the Yellowstone National Park, a large volcanic magma intrusion is raising th
 You're talking about an intriguing technology that I have a lot of interest in. I mentioned much earlier in the show that I was in Switzerland visiting Swiss Re, but I also visited some Swiss scientists that were tying into geothermal energy there. And you wouldn't think of a cold country like Switzerland being able to tap into geothermal energy, but it's pretty much below all of us. We all know that the Earth has a molten core, and countries like Iceland, for instance, get majority of their heating from geothermal. And I think this is one of the energy sources of the future. As to generating hydrogen from it, I'd like to know more about that. I have not seen that proposed, but it's definitely a potential technology.
 
 [02:45:50] Art Bell:  
-Did you you know it's really coincidental that you mentioned Swiss Re because I read the story from Reuters about Swiss Re and the way they feel right now about climate change and they're well I don't want to say scared to death, but basically they're worried that they could end up out of business as a result of what's about to come. And when the insurance companies worry, we should worry. And and it's strange that you would have visited them. This story was let's see Wednesday March third eleven forty p.m. Reuters.
+Did you you know it's really coincidental that you mentioned Swiss Re because I read the story from Reuters about Swiss Re and the way they feel right now about climate change and they're well I don't want to say scared to death, but basically they're worried that they could end up out of business as a result of what's about to come. And when the insurance companies worry, we should worry. And it's strange that you would have visited them. This story was let's see Wednesday March third eleven forty p.m. Reuters.
 
 [02:46:21] Jim Motavalli:  
 Yeah, well I was in Switzerland a couple months ago, and that was one of the highlights of my tour, I would say, visiting Swiss Re.

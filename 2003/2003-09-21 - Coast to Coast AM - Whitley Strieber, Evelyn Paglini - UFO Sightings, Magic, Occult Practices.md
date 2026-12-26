@@ -307,7 +307,7 @@ Well, that's what they think. Any, anyway, you know, one thing they don't own, t
 Yeah.
 
 [00:29:41] Art Bell:  
-But the military can't begin to control them, and and I don't think they ought to be shooting at them.
+But the military can't begin to control them, and I don't think they ought to be shooting at them.
 
 [00:29:49] Whitley Strieber:  
 Well, I think that they found. I mean, this is now. This isn't anything that I've. I I don't have any. I am not privy to any secret knowledge. Unfortunately, I wish I was. But I feel that what they have done over the years is that they've discovered two things, three things. One, this is happening at a very low kind of level; it smolders, it doesn't burn. Two, they can get the visitors to move off by like flying at them and stuff. And three, they really can't control them, and they don't know what they're doing. So that all adds up to: if you see a lot of them around, you put up a plane or two, and they'll go away. And you, above all, you don't tell the public about it because it's weird and it's scary, and they can't do anything about. So that's.
@@ -1992,7 +1992,7 @@ Thank you for calling. And Evelyn, she said, " Everything happens for a reason, 
 Yes, you can.
 
 [02:17:02] Art Bell:  
-So then, so then, it's not like we're little puppets being yanked on by strings from above or wherever, and and things are just going to unfold the way they're going to unfold. They can be affected, and that's what magic is all about.
+So then, so then, it's not like we're little puppets being yanked on by strings from above or wherever, and things are just going to unfold the way they're going to unfold. They can be affected, and that's what magic is all about.
 
 [02:17:19] Evelyn Paglini:  
 That is correct. And if you remain absent, then you are going to be like a feather blown in the wind.
@@ -2646,7 +2646,7 @@ Ah. Ah, magic. Well, any final words for the potentials out there, Evelyn?
 That for the average person, don't fear it. Get acquainted with it. Use it. stay in balance. It will improve your life. It will open up so many doors, and it will raise your spiritual awakening.
 
 [02:48:11] Art Bell:  
-And make you a better person, and and it really can do material things for you as well. It can enrich you or send you down the road to fame or whatever it is you, I guess, desire, huh?
+And make you a better person, and it really can do material things for you as well. It can enrich you or send you down the road to fame or whatever it is you, I guess, desire, huh?
 
 [02:48:21] Evelyn Paglini:  
 You can bring into the physical plane of existence that which you desire. But remember, all power has a price to be paid.

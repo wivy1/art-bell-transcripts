@@ -366,7 +366,7 @@ That
 Is absolutely. the UN
 
 [00:37:30] Caller 3:  
-Has just been. Rolf Ekéus says recently said that these these claims have been false, and these are the most hostile people who seldom get any attention on our media.
+Has just been. Rolf Ekéus says recently said that these claims have been false, and these are the most hostile people who seldom get any attention on our media.
 
 [00:37:40] Art Bell:  
 Oh, I'm sorry. Goodbye. Total load. It's just not true. There have been recorded very well documented examples of the Iraqi nuclear and biological programs, which were well underway during the last war and have been going ever since, full tilt. I might add, at the expense of the Iraqi people who have not been eating at times when we've allowed them to sell oil. That money has not gone where it was intended. It was gone toward the manufacture of weapons of mass destruction, which are specifically designed to kill us Israelis and and us, as in the U.S. So, you're just flat out wrong about that. And I understand your bias. You hate all the powers that be, the military-industrial complex, which we were warned about by Eisenhower, and the power structure in this country and every other country that is attempting to wage a war on terrorism. And I understand exactly where you're coming from. It's just a load. That's all. Total load. West of the Rockies. You're on the air.
@@ -976,7 +976,7 @@ Well, I'll tell you what. Your heart's pounding, and you know it's dangerous, an
 Well, you've got to know when you press that switch. This could be this could be it.
 
 [01:13:23] Ky Michaelson:  
-The end. The end. The end. And you know, we were talking about the other rocket a little bit ago. One of the main things you have to have is stability once that it launches. Like all the military and stuff like that, or NASA, all their rockets, they all have these small guidance rockets and gyros and things that stabilize. And our our premier space shot 2002, for an example, that rocket's going to go 500 miles an hour in just under a half a second. Those g forces that you need, you know, to actually stabilize that rocket, those g forces would kill you. That's the bottom line.
+The end. The end. The end. And you know, we were talking about the other rocket a little bit ago. One of the main things you have to have is stability once that it launches. Like all the military and stuff like that, or NASA, all their rockets, they all have these small guidance rockets and gyros and things that stabilize. And our premier space shot 2002, for an example, that rocket's going to go 500 miles an hour in just under a half a second. Those g forces that you need, you know, to actually stabilize that rocket, those g forces would kill you. That's the bottom line.
 
 [01:14:00] Art Bell:  
 So in other words, you've got to be able to. That's what the problem was for the fellow in Oregon. He was very worried about this launch phase.
@@ -1116,7 +1116,7 @@ Oh yeah, well yeah. Something happened. Something happened. In fact, if if you g
 So who do you have to get permission from to do something like that?
 
 [01:23:02] Ky Michaelson:  
-Well, you know, all the way you have to go through the highest echelon of the. You know, I mean, we've done a lot of things that. I mean, we've had to, you know, drop some money here and there to do things, and and the insurance is really the big thing-is getting the insurance.
+Well, you know, all the way you have to go through the highest echelon of the. You know, I mean, we've done a lot of things that. I mean, we've had to, you know, drop some money here and there to do things, and the insurance is really the big thing-is getting the insurance.
 
 [01:23:17] Art Bell:  
 No, drop money here and there.
@@ -1518,7 +1518,7 @@ So I'd have to record it for later playback.
 Yeah, I'd love to have you come out there.
 
 [01:53:57] Art Bell:  
-All right, you got a deal. I'll contact you off air and and I'll bring my rig up there.
+All right, you got a deal. I'll contact you off air and I'll bring my rig up there.
 
 [01:54:02] Ky Michaelson:  
 Yeah, we'll if you I mean we'll put it whatever you want on board. Oh, that's one of the things.
@@ -2544,7 +2544,7 @@ Don't you find I've broken a few things, and it's it really it's very disconcert
 Yeah. Boy, if now that I'm talking about, I feel every break in my body.
 
 [02:46:33] Art Bell:  
-You see, there you are, and and so you know when a rainstorm approaches, you just must be a total wreck.
+You see, there you are, and so you know when a rainstorm approaches, you just must be a total wreck.
 
 [02:46:37] Ky Michaelson:  
 Yeah, getting out of bed in the morning. You know, some of the the worst injuries that I have that's still bothering me are my broken toes.

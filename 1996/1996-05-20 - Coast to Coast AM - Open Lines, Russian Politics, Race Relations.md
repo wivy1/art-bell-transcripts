@@ -157,7 +157,7 @@ Well, there is a gay activist who has a a weekly talk show here,
 And
 
 [00:29:21] Caller 2 (Buzz the Radio Spy):  
-That's that's his view from the gay community, and from the gay acquaintances that a gay and lesbian acquaintances that I have, that's that seems to be what they want from the more moderate end. Just give us our rights, leave us alone, quit picking on us, and we'll leave you alone.
+That's his view from the gay community, and from the gay acquaintances that a gay and lesbian acquaintances that I have, that's that seems to be what they want from the more moderate end. Just give us our rights, leave us alone, quit picking on us, and we'll leave you alone.
 
 [00:29:40] Art Bell:  
 Well, I've always been more or less a buzz and advocate of that anyway. You know, as long as people leave me alone, I'm inclined to leave them alone.
@@ -1488,7 +1488,7 @@ Well, if you- first of all, the scores for university admissions are a good indi
 Yeah, that's a good one. Why?
 
 [01:33:00] Caller 23 (Douglas):  
-There's there's there's another problem besides intelligence. Genetic behavior comprises many factors, but the Asians tend to be genetically predisposed to herd instinct, which means they tend to be communist, which means they're not individualist. One of the things that made this country great is individualism. In fact, the primacy of the individual is what distinguishes our government from many other governments. That is, although most governments say what is best for the group is what we shall have, in this country we say, well, it's good to do what's best for the group, but we're not going to cut out the individual. That's what makes the white race genetically better than Asians, who may score on the average higher on the SAT scores. But I submit that that they don't score on the average higher. What we see is that the higher scores are from Asians because they flood the market, and there's a bias because the brighter Asians come to this country. So it's a skewed distribution.
+There's another problem besides intelligence. Genetic behavior comprises many factors, but the Asians tend to be genetically predisposed to herd instinct, which means they tend to be communist, which means they're not individualist. One of the things that made this country great is individualism. In fact, the primacy of the individual is what distinguishes our government from many other governments. That is, although most governments say what is best for the group is what we shall have, in this country we say, well, it's good to do what's best for the group, but we're not going to cut out the individual. That's what makes the white race genetically better than Asians, who may score on the average higher on the SAT scores. But I submit that that they don't score on the average higher. What we see is that the higher scores are from Asians because they flood the market, and there's a bias because the brighter Asians come to this country. So it's a skewed distribution.
 
 [01:34:14] Art Bell:  
 Caller,
@@ -1509,7 +1509,7 @@ Given some time, if you ask me, and to come back tomorrow night with a solution 
 All right, fine. Then let's move on to the second one. Blacks and Hispanics and other races are intermarrying with whites. What would you do about that?
 
 [01:35:19] Caller 23 (Douglas):  
-It's a difficult situation when you have freedom. People have to be free to do what they want. Here's here's here's a way to handle that, though. The way to handle that is to correct a couple of the problems that our forefathers gave us, and actually they didn't give us this problem. You know, they're brighter than me. You correct that by turning this into a meritocracy rather than a democracy, and that is you allow people to vote by how intelligent they are, and that makes sense. Take somebody like I don't know somebody whose intelligence you admire, who's widely admired for their intelligence. Maybe they should get more votes than a person who is developmentally disabled. Wait
+It's a difficult situation when you have freedom. People have to be free to do what they want. Here's a way to handle that, though. The way to handle that is to correct a couple of the problems that our forefathers gave us, and actually they didn't give us this problem. You know, they're brighter than me. You correct that by turning this into a meritocracy rather than a democracy, and that is you allow people to vote by how intelligent they are, and that makes sense. Take somebody like I don't know somebody whose intelligence you admire, who's widely admired for their intelligence. Maybe they should get more votes than a person who is developmentally disabled. Wait
 
 [01:35:58] Art Bell:  
 A minute, you're acting disabled. You didn't respond to my question. My question was, how do you stop the racial mixture that's going on?
@@ -2253,7 +2253,7 @@ Everybody's a constitutionalist.
 Well, and I tell you, I've had a lot of spiritual growth myself in recent years, four years ago, my my 16-year-old son was killed in an accident. Sorry. And from that, though, I have gained so much knowledge of the other side, the spirit world, and what what true unconditional love is. And I think Brad Steiger was talking how there is more good in the world, which welcomes more evil and more hate. And I think as there is more love in the world, there's also more hatred in the world.
 
 [02:11:49] Art Bell:  
-I believe there is. Thanks, Art. Thank Thank you, my friend. Take care. The amount of hatred in the world gives me actually. It gives me sorrow. I-that's all I can say. I'm sad about it. I won't even say I'm angry about it. The proper emotion is sadness. Just sad about it. Now, maybe on a different day, I'll-I'll feel a little better. I don't know, but listening to this just makes me sad. Doesn't even make me angry. It just makes me very, very sad because I know we're-we're going west of the Rockies. You're on the air. Hello.
+I believe there is. Thanks, Art. Thank Thank you, my friend. Take care. The amount of hatred in the world gives me actually. It gives me sorrow. I-that's all I can say. I'm sad about it. I won't even say I'm angry about it. The proper emotion is sadness. Just sad about it. Now, maybe on a different day, I'll feel a little better. I don't know, but listening to this just makes me sad. Doesn't even make me angry. It just makes me very, very sad because I know we're-we're going west of the Rockies. You're on the air. Hello.
 
 [02:12:34] Caller 35 (Leonard):  
 Yeah, this is Leonard. I'm calling from Anchorage.
@@ -2384,7 +2384,7 @@ Well, Art, you know, there are people out there that make big bucks when they fi
 Maybe it's money. I don't know. It's hatred, and it's building. And I just maybe it is money. Maybe it seems like money is at the bottom of most stuff, but
 
 [02:21:46] Caller 35 (Leonard):  
-It tells art. And if you look at the bottom line, it's all about money. And if folks would take time to really try and and add direction to what they do with their time, their effort, and and their enthusiasm, they would realize, you know, that you know this kind of a thing. I mean, that's no way to spend time. I mean, because it's something that's it's not infinite. I mean, we don't have all the time in the world. But when you're young, like the young fellow that called in earlier from Oregon, I mean, he thinks and believes that you know he's right. But when he sees the the the blood and guts that will have to be spilled as a result of that philosophy that he's expounding, he'll change his mind. He'll have a different idea.
+It tells art. And if you look at the bottom line, it's all about money. And if folks would take time to really try and add direction to what they do with their time, their effort, and and their enthusiasm, they would realize, you know, that you know this kind of a thing. I mean, that's no way to spend time. I mean, because it's something that's it's not infinite. I mean, we don't have all the time in the world. But when you're young, like the young fellow that called in earlier from Oregon, I mean, he thinks and believes that you know he's right. But when he sees the the the blood and guts that will have to be spilled as a result of that philosophy that he's expounding, he'll change his mind. He'll have a different idea.
 
 [02:22:44] Art Bell:  
 Yeah,
@@ -2467,7 +2467,7 @@ And
 He had mentioned the name of Yahweh. Well, I I worship that name, and it's been it's been how can I say it? Linked to white supremacist groups, and it it's discouraging because we have an assembly, and on outside of our assembly, we have the name of Yahweh on it, and we were getting eggs and all this stuff at us, and we're not racist. We love every race. That's just I guess disheartening, and for those out there that those skinheads, I believe, biblically, salvation is of the Jews, and a Jew is not one of the flesh, but one of the heart, and there will be people from every nation, all tongues, and all kindreds to make the kingdom. And Yeshua or Jesus, he was, he was a Jew. All
 
 [02:26:04] Art Bell:  
-Right, sir. Thank you. Yeah. Well, I suppose when it all comes down. It'll it'll all run red in the same puddle. I wonder if that'll mean anything to anybody. Used to the Rockies, you're on the air. Hello.
+Right, sir. Thank you. Yeah. Well, I suppose when it all comes down. It'll all run red in the same puddle. I wonder if that'll mean anything to anybody. Used to the Rockies, you're on the air. Hello.
 
 [02:26:29] Caller 39 (Adrian):  
 Hello. My name is Adrian. I'm in Oklahoma.
@@ -2583,7 +2583,7 @@ I was just listening to Elizabeth Dribble there.
 Yes,
 
 [02:31:35] Caller 41:  
-Goes to show what anybody can do when they open up a book. Anyway, what's what's the deal, Art? With the I didn't catch all of your show, and you're talking about something. You have a link to your link on your page going to something about UFOs now. What was that about? I missed it.
+Goes to show what anybody can do when they open up a book. Anyway, what's the deal, Art? With the I didn't catch all of your show, and you're talking about something. You have a link to your link on your page going to something about UFOs now. What was that about? I missed it.
 
 [02:31:50] Art Bell:  
 Look, all right, just go take a look at it. Go to my web page. Go to Eon-4.
@@ -2765,7 +2765,7 @@ Intolerance. The liberal fanatic liberal agenda. And we have absolutely no civil
 Very little.
 
 [02:37:21] Caller 44:  
-Our our moral standards are below gutter level. I mean, you can go on and on, and that's what's happened. There is no there's total ignorance, which then definitely then you cannot tolerate through ignorance.
+Our moral standards are below gutter level. I mean, you can go on and on, and that's what's happened. There is no there's total ignorance, which then definitely then you cannot tolerate through ignorance.
 
 [02:37:39] Art Bell:  
 All right. Well, I I appreciate your call. I don't disagree with you. I don't know about the timeline. I just know that in the last few years, and I mean very few two, three, four, maybe even five, the situation has been worsening. The tolerance lessening. East of the Rockies, you're on the air.

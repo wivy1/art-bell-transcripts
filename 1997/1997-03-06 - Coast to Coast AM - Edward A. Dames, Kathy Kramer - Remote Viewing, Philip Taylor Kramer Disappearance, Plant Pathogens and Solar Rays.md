@@ -304,7 +304,7 @@ That is the kind of thing I mean, as well as others, and that I don't want to go
 That makes sense, Kathy.
 
 [00:30:30] Kathy Kramer:  
-In in in a in a logical way, it does. But the last you know, each response we get from them, they change their story. And and my brother, I don't know. See, I don't know. There's so many ways that this can go. That's one of the things that's so tormenting about it, because of my brother's involvement in different things, because of the reference to O.J. Simpson and the 911 call, because of being in Iron Butterfly, because of the number of business involvements that he had, and and because of his behavior the last few weeks before he disappeared, was it mental illness? It's enough to drive you crazy. And so, you know, what you're saying, I I just it's a curious thing to me that that you know the level of clearance that he had is irrelevant. I worked over right near LAX, and you could go to lounges over there and hear people talking about this stuff.
+In in in a in a logical way, it does. But the last you know, each response we get from them, they change their story. And and my brother, I don't know. See, I don't know. There's so many ways that this can go. That's one of the things that's so tormenting about it, because of my brother's involvement in different things, because of the reference to O.J. Simpson and the 911 call, because of being in Iron Butterfly, because of the number of business involvements that he had, and because of his behavior the last few weeks before he disappeared, was it mental illness? It's enough to drive you crazy. And so, you know, what you're saying, I I just it's a curious thing to me that that you know the level of clearance that he had is irrelevant. I worked over right near LAX, and you could go to lounges over there and hear people talking about this stuff.
 
 [00:31:31] Edward A. Dames:  
 Well, let's get back to the basics. The basics are that that your brother was involved in a relationship. He knew the people he knew. He knew the people that were in the van with him, and one of those people pulled the trigger on him in his own car, transported the body to Montana. That is what we stand. My company stands by. We have other information, but the information will have to pass to you as and and law enforcement officials privately.
@@ -391,7 +391,7 @@ Oh my goodness! That that was my goodbye to my homies, UFO community here in Los
 Why?
 
 [00:38:35] Edward A. Dames:  
-Oh, it it I think that MUFON particularly has accomplished its goals. In fact, it accomplished its goals years ago. It's turned from an objective, investigative, field reporting agency to a group of conspiracy theorists who have lost their their ability to reason. I think, in my mind, and I wanted to close up some loose ends. I've been purported to have said a number of different things over the years, and I wanted to give this representative slice of the Mufoners a chance to to ask me some questions so that I might clear my good name. And
+Oh, it it I think that MUFON particularly has accomplished its goals. In fact, it accomplished its goals years ago. It's turned from an objective, investigative, field reporting agency to a group of conspiracy theorists who have lost their ability to reason. I think, in my mind, and I wanted to close up some loose ends. I've been purported to have said a number of different things over the years, and I wanted to give this representative slice of the Mufoners a chance to to ask me some questions so that I might clear my good name. And
 
 [00:39:14] Art Bell:  
 They did, and I'll tell you, Ed, as you know, and I certainly know, rumors spread very quickly, get distorted beyond what they began as, and oh, they've had me dead and a member of the Trilateral Commission, and so I know exactly what you've suffered, Ed. Relax, we've got the news coming up, and we'll be right back. Ed Dames, Major Ed Dames, PSI TECH Ed Dames is my guest. We'll be right back.
@@ -421,7 +421,7 @@ I'd love to respond. In fact, I've been trying to get a hold of Mr. Amazing Rand
 And a lot of money. It's a lot of money.
 
 [00:45:08] Edward A. Dames:  
-Well, yeah, it's a lot of money, but I mean, you know, very frankly, we we could turn this into a media event and make as much money off off of the media as we could, you know, relieving Mr. Randi of his mill. So it's not just the money. It's proving this is a very very important technology. If PSI TECH fails and technical remote viewing is found to be ineffective, we've set back our cause probably another hundred years, and we don't have a hundred years left. So we we do it for the fun and for the validation. So I would love to talk with Mr. Randi. Can you call him up right now and and we'll talk with him?
+Well, yeah, it's a lot of money, but I mean, you know, very frankly, we we could turn this into a media event and make as much money off off of the media as we could, you know, relieving Mr. Randi of his mill. So it's not just the money. It's proving this is a very very important technology. If PSI TECH fails and technical remote viewing is found to be ineffective, we've set back our cause probably another hundred years, and we don't have a hundred years left. So we we do it for the fun and for the validation. So I would love to talk with Mr. Randi. Can you call him up right now and we'll talk with him?
 
 [00:45:48] Art Bell:  
 Well, does he want to do that? No, he doesn't want to do that, Ed. He's he's in I think he's in Florida.
@@ -604,7 +604,7 @@ I think about October fifteenth sticks in my name. I have to go to sticks in my 
 Okay.
 
 [01:09:21] Edward A. Dames:  
-But as you know, they're still putting Humpty Dumpty back together again in a warehouse, and it's that kind. We we think that they'll do that. They the NTSB has requested an additional seventeen million from Congress, which I think they got, and they're going to put the aircraft back together again. And I'm sure the results will will reflect our our own results.
+But as you know, they're still putting Humpty Dumpty back together again in a warehouse, and it's that kind. We we think that they'll do that. They the NTSB has requested an additional seventeen million from Congress, which I think they got, and they're going to put the aircraft back together again. And I'm sure the results will will reflect our own results.
 
 [01:09:45] Art Bell:  
 So you believe there will be some sort of relatively definitive answer from the NTSB about what actually did occur?
@@ -754,7 +754,7 @@ Is we bracket the target using landmarks, and the landmarks don't have to be emo
 So in other words, the audience needs to understand there is not some magic date that suddenly drifts in front of your eyes. That is not the way it's done.
 
 [01:28:37] Edward A. Dames:  
-No. Now psychics can sometimes, natural psychics will sometimes have that occur to them, but we are not psychics. We're remote viewers. So now we get into how we will pinpoint a specific day and hour. We've got to use a physical reference point because the abstract ideas have no tangible value. It's very and we don't know where we are in time without referencing to something tangible. So For instance, the idea of calendrical time, March 8th, 1997, has no meaning in the collective unconscious. So we've got to look at physical reference points. So, the best way to do that is to use an orrery, and an orrery is an ancient began as a medieval astrolabe. You remember those those brass devices that were white clockworks that showed, in a Copernican sense, the position of the of the heavenly bodies. Well, there are modern day components software that show the positions of the heavenly bodies on two dimensions on your computer screen.
+No. Now psychics can sometimes, natural psychics will sometimes have that occur to them, but we are not psychics. We're remote viewers. So now we get into how we will pinpoint a specific day and hour. We've got to use a physical reference point because the abstract ideas have no tangible value. It's very and we don't know where we are in time without referencing to something tangible. So For instance, the idea of calendrical time, March 8th, 1997, has no meaning in the collective unconscious. So we've got to look at physical reference points. So, the best way to do that is to use an orrery, and an orrery is an ancient began as a medieval astrolabe. You remember those brass devices that were white clockworks that showed, in a Copernican sense, the position of the of the heavenly bodies. Well, there are modern day components software that show the positions of the heavenly bodies on two dimensions on your computer screen.
 
 [01:29:41] Art Bell:  
 Sure.
@@ -1105,7 +1105,7 @@ Yes, we're very anthropocentric. We're very human-oriented thinking that we're o
 And and because of this barrier, that you see, out not very far before or right around two thousand, you you simply can't tell us how we're going to fare. You can tell us in the short term, how we can live, and survive, and survive, but you can't tell us, can you, long term, about our children's survival?
 
 [01:57:09] Edward A. Dames:  
-I'll say one thing, Art, and that is that our our children and their children will be here with another race, and they will rebuild the planet together. There will be another race that's here after this specific event that I'm talking about, this discontinuity, and together, a la alienation, they will rebuild the planet.
+I'll say one thing, Art, and that is that our children and their children will be here with another race, and they will rebuild the planet together. There will be another race that's here after this specific event that I'm talking about, this discontinuity, and together, a la alienation, they will rebuild the planet.
 
 [01:57:34] Art Bell:  
 I wonder if a future generation of Earth dwellers will thank whoever is sending this little package our way, or curse them and think of them now as we do the Nazis with their death camps? How will history, do you suppose, view what is going to occur, Ed?
@@ -1665,7 +1665,7 @@ Okay.
 [02:32:05] Edward A. Dames:  
 But I wanted to talk to you about them. Again, when we're when we're looking at the survivors on barren wasteland, they have these vats full of chlorella. Chlorella is an algae, and I mentioned that this this plant pathogen that's going to spread like wildfire and sweep through continents, taking out land plants, green plants. Luckily, based upon our work, it is not going to affect plants in the sea, most of which are algae, brown, blue-green, blue and green. We're very lucky because they make up majority of the phytoplankton, the first 200 feet generally of the of the ocean that produce a great deal of the oxygen that we breathe. So we're quite lucky in that regard. But what do we do for food? Well, in these tanks, the substance of which people were eating is chlorella. Chlorella is an algae. It's been around on Earth for about two and a half billion years. It was here when the ozone layer was little or nothing. That means it loves UV. It thrives in high sun, high a lot of sunlight and high levels of ultraviolet radiation, And it Thrives under the conditions, those conditions where mammals and many other many other animals and plants will die. So that's a good thing because those are the kinds of conditions we're entering. Don't go out in the sun. But this particular algae has all of the vital amino acids that we require as human beings, and it's very healthy to boot. It tastes like something terrible. I mean, it's bland as can be, as those healthful food aficionados are already aware. I just tried the stuff to see what it would be like after having discovered that this is what people are surviving on. It is first a food supplement, and then it becomes a staple. And as as this doctor who faxed you the letter mentioned, it is extremely easy to grow. It is a fresh water algae, and it is indeed the kind of pond scum and the algae you see in your aquarium once in a while if You don't clean it.
 
-And in concentration, and when prepared and dried and and and prepared a certain way that that commercial companies prepare it now very well. I might add, when it's eaten, it can be used solely as a food source, nothing else, and it's going to be, and it'll be the thing that saves us. We'll survive only because we'll weather the storm only because this this algae will be become our our food. It'll become green algae cakes. Will become the money of the future, the lingua franca, because you can't eat gold.
+And in concentration, and when prepared and dried and and and prepared a certain way that that commercial companies prepare it now very well. I might add, when it's eaten, it can be used solely as a food source, nothing else, and it's going to be, and it'll be the thing that saves us. We'll survive only because we'll weather the storm only because this this algae will be become our food. It'll become green algae cakes. Will become the money of the future, the lingua franca, because you can't eat gold.
 
 [02:35:02] Art Bell:  
 No, you can't eat gold.
@@ -2415,7 +2415,7 @@ Okay. Get a hold of your AT&T operator. Yep. And tell them the number is 800-893
 Well, no, no. Now you're really confusing me. Okay. You you got the AT&T operator who said you couldn't do it, but then you got another number putting you through to another AT&T operator who could do it. Is that right?
 
 [03:16:44] Caller 22 (Rog):  
-No, the other way around. She put me through to her her supervisor, and she as well said that they can't do that. They cannot connect me with an AT&T operator.
+No, the other way around. She put me through to her supervisor, and she as well said that they can't do that. They cannot connect me with an AT&T operator.
 
 [03:16:51] Art Bell:  
 Yeah, but oh, I see. So you had to call that number to get an AT&T operator. When you finally did, she was then able to connect you to that 800 line.

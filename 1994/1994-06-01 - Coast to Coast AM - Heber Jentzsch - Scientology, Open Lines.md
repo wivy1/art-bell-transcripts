@@ -88,7 +88,7 @@ And I think we sort of approach it from the Buddhist tradition, which is you und
 That's fine. I think I appreciate that. What happens to us when we die, Reverend?
 
 [00:09:54] Heber Jentzsch:  
-Well, we come back, Art, and you know that's that's an interesting concept. I don't not not reincarnation, where the concept people come back as animals or whatever other things. Man, you know, a spiritual being comes back in a body and lives again.
+Well, we come back, Art, and you know that's an interesting concept. I don't not not reincarnation, where the concept people come back as animals or whatever other things. Man, you know, a spiritual being comes back in a body and lives again.
 
 Now, you know, I realize that that sort of goes against a lot of the Western tradition, but it's certainly something which has been billions of people have followed for years and years in the Eastern tradition. So it's more, it's more in the Eastern tradition. You live again, and one has more than one life, and of course, that's kind of interesting too. Because I, again, Mr. Hubbard found this with Dianetics back in 1950, and he he said, " Well, this is a phenomena that people talk about having lived before."
 
@@ -118,7 +118,7 @@ I had worked for the church. Oh, let's see. By that time, I had been a full time
 No, no little puffs of smoke rising from Scientology headquarters or anything. I take it, in other words, you don't you don't have that sort of a pomp and circumstance.
 
 [00:13:21] Heber Jentzsch:  
-No, it's funny you mentioned that. I guess not. You know, it's just we're we're hardworking folks, and you know, we recognize that. No, I see what you're saying. No, I when you said the puffs of smoke, you know, I live here in L.A. and we've had riots and everything else and earthquakes. And I, for a second, I just shifted my attention. But I see what you're saying. No, there's no papal bull there. There's no no such thing. It's not a not something like that. I missed the humor for a second, but no, no, no. People who are in Scientology hold positions of trust based on their competence and their long long years of service.
+No, it's funny you mentioned that. I guess not. You know, it's just we're hardworking folks, and you know, we recognize that. No, I see what you're saying. No, I when you said the puffs of smoke, you know, I live here in L.A. and we've had riots and everything else and earthquakes. And I, for a second, I just shifted my attention. But I see what you're saying. No, there's no papal bull there. There's no no such thing. It's not a not something like that. I missed the humor for a second, but no, no, no. People who are in Scientology hold positions of trust based on their competence and their long long years of service.
 
 [00:14:02] Art Bell:  
 Okay,
@@ -950,7 +950,7 @@ President Clinton is now in Rome, first stop in a European tour commemorating D-
 
 Body bag journalism is what they're calling it in Miami. In Miami, where there's lots of violence and not so many tourists these days, Miami hotels and, as a matter of fact, a chain of seven and many more have now decided to block, get this, block local newscasts that show violence in that city, because it's scaring away the tourists. Now there is one station in Miami now showing what's called family-sensitive news. And my question for you is: Would you like your local station to adopt family-sensitive news, and/or would you like your cable company, or your hotel, if you're in a hotel, to block a newscast that that would show all of this violence? Recalling Senator Bradley's remark, if you think violence among the young is bad now, just wait till you see what's coming.
 
-Paula Jones, Paula Jones, Paula Jones sounds like it ought to be a song, doesn't it? Well, Paula Jones has decided to go on the talk show circuit, TV talk shows. Maybe we could get Paula Jones on this program. Would you like that? To tell her story, she says she's going to go out now to all the talk shows and tell her story. She, of course, is the former Arkansas state employee charging Bill Clinton with sexual harassment. You think he did it? Do you even care? That's that's big news, you know. All the surveys are showing. Survey shows the American people don't care about Paula Jones or Gennifer Flowers or who knows legions of others.
+Paula Jones, Paula Jones, Paula Jones sounds like it ought to be a song, doesn't it? Well, Paula Jones has decided to go on the talk show circuit, TV talk shows. Maybe we could get Paula Jones on this program. Would you like that? To tell her story, she says she's going to go out now to all the talk shows and tell her story. She, of course, is the former Arkansas state employee charging Bill Clinton with sexual harassment. You think he did it? Do you even care? That's big news, you know. All the surveys are showing. Survey shows the American people don't care about Paula Jones or Gennifer Flowers or who knows legions of others.
 
 Now two men, two men, mind you, have filed a federal court lawsuit in Tampa, Florida. Happened yesterday, charging Ms. Jones, or that her lawsuit, that is, interferes with Bill Clinton's contract to serve the American people. The suit seeks $27 million in punitive damages from Jones. So she better she better get on TV. She better, I suppose had better get out there quickly and raise as much money as she can, for if that kind of a judgment went against her, she would owe as $27 million.
 
@@ -2379,7 +2379,7 @@ You take care.
 Take her easy.
 
 [02:39:07] Art Bell:  
-Bye. That's that's our Dreamland. Those Dreamland T-shirts are incredible. The artwork was done by Dave Archer, who does Star Trek, and has done Star Trek: The Next Generation. And man, they're beautiful, absolutely beautiful. And they're also selling like hotcakes. I understand. The Dreamland T-shirt. On the toll-free line, you're on the air. Hello.
+Bye. That's our Dreamland. Those Dreamland T-shirts are incredible. The artwork was done by Dave Archer, who does Star Trek, and has done Star Trek: The Next Generation. And man, they're beautiful, absolutely beautiful. And they're also selling like hotcakes. I understand. The Dreamland T-shirt. On the toll-free line, you're on the air. Hello.
 
 [02:39:35] Caller 33 (Will):  
 Hello. This is Will, Fairbanks.
@@ -2870,7 +2870,7 @@ Oh well,
 CIA, you know.
 
 [02:56:43] Caller 37:  
-Well, whatever. You know, if you do, you're you're a blessing to the agency.
+Well, whatever. You know, if you do, you're a blessing to the agency.
 
 [02:56:50] Caller 37:  
 So anyway, I was thinking about gun control, and my mother told me something I never forget. We was discussing. We was watching this Bill Donohue thing, and one of our sheriffs from Arizona is challenging the Brady Bill, and she said something to me. It really struck home. She said, you know, they gripe about the gun that fires the bullet, but not the finger, not the person with the finger pulls the trigger.
@@ -2966,7 +2966,7 @@ Another cluster? Huh?
 Yeah. My daughter had just four days ago. Her roommate has a little boy, and she was going to expose him to the measles, chickenpox, and I told her, " No, don't.
 
 [03:00:00] Art Bell:  
-No, I wouldn't choose this. Boy, Oh, boy, that's that's really something.
+No, I wouldn't choose this. Boy, Oh, boy, that's really something.
 
 [03:00:04] Caller 38 (Marie):  
 Oh, and I talked to her tonight. She was very glad she hadn't. It goes in through staph infections on your skin.
@@ -3245,7 +3245,7 @@ No, I'm sorry.
 You're not okay.
 
 [03:09:47] Caller 41:  
-It is to me. That's that's why I'm asking. Give me a brief rundown on.
+It is to me. That's why I'm asking. Give me a brief rundown on.
 
 [03:09:51] Art Bell:  
 Well, it is apparently some mutated or virulent form of a bacterial agent that we all have with us, and somehow it changes, and then when it does, it be, it eats, it will eat the fat and the muscle of the human body within 24 hours.
@@ -3314,7 +3314,7 @@ Oh, that was actually the staph infection.
 That was a staph infection, and it doesn't come in clusters. But what happens is that every once in a while they have a statistical cluster.
 
 [03:13:50] Art Bell:  
-Statistical? Yeah, that's that's right. That's what they're calling it-a statistical cluster.
+Statistical? Yeah, that's right. That's what they're calling it-a statistical cluster.
 
 [03:13:55] Caller 42:  
 Right, and so you know, every once in a while it pops up in clusters, but usually it pops up in single cases. And in most cases, it's usually diagnosed as blood poisoning. And actually, there is no such thing as actual blood poisoning. It's a staphylococcus infection. And so you know, it's been around for years and years. It's just that in most cases, it doesn't get you know as well publicized.
@@ -3660,7 +3660,7 @@ Well, your dad had what seems to be vanishing wisdom, my friend. I've got to go;
 
 Welfare for the world, boy! I'll tell you what-they want a revolution. Try implementing something like that.
 
-That makes me so angry that I'm-I'm afraid to actually talk very much about this.
+That makes me so angry that I'm afraid to actually talk very much about this.
 
 But I'll look into it more, and we'll talk more tomorrow morning. Welfare for the world.
 

@@ -1161,7 +1161,7 @@ Somebody's been watching the Matrix a little too much, perhaps.
 Well, maybe.
 
 [01:32:32] Brian Greene:  
-Look again. It's sort of like the God question. How can anyone ever rule out the existence of God? We can't. How could anyone truly rule out that we might literally, right now, be in the Matrix and everything that we're doing right now is fake? It's just stimulation, electrical stimulation of our brains, and we're all floating in pods, and our our energy is being used by other mechanical beings. Is that possible? Yeah. Could the moon be made of cheese? Yeah, you have to admit a lot of things are possible. But is it likely?
+Look again. It's sort of like the God question. How can anyone ever rule out the existence of God? We can't. How could anyone truly rule out that we might literally, right now, be in the Matrix and everything that we're doing right now is fake? It's just stimulation, electrical stimulation of our brains, and we're all floating in pods, and our energy is being used by other mechanical beings. Is that possible? Yeah. Could the moon be made of cheese? Yeah, you have to admit a lot of things are possible. But is it likely?
 
 [01:33:04] Art Bell:  
 No.

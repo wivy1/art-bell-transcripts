@@ -7,7 +7,7 @@
 [00:00:19] Art Bell:  
 From the High Desert and the Great American Southwest. I bid you all a great Friday night, Saturday morning, or perhaps Sunday night, Monday morning, as the case may be, and welcome to the best in live overnight talk radio, emanating from the High Desert and radiating to the West toward the Hawaiian and Tahitian islands. As a matter of fact, we found out a lot. Oh, we had a lot of fun yesterday. I'll tell you about that here in a minute. And then east toward the Caribbean, actually to the Caribbean and the U.S. Virgin Islands. South, we believe into Central South America, and north to the pole. This is Coast to Coast AM. I'm Art Bell. Good morning.
 
-During the last, oh, I don't know, forty-five minutes to hour of the show yesterday, I thought I would just have some fun. You know, you got to do that every now and then. So I opened up an international line, and I'm going to do that. I'm going to do that in about an hour. Again, I'm going to open an international line, and last night in the last hour of the show we heard from Japan, Johnston Island, all the way from I'm trying to recall now. Seems like it was Holland or Norway, I guess Norway, and we heard of course from Canada and Mexico and a couple of other points in Okinawa in the Pacific. So it was just kind of fun. DXing, it's called radio AM DXing, and I have no idea what conditions are like out there from an ionospheric point of view this morning, but we're going to find out because at about midnight I'm going to open up the international line and see what happens. It should be a lot of fun. WOAI, for example, from San Antonio, Texas, reaches well. I was in Mazatlan, and they were about the strongest thing on the dial in Mazatlan. And if you look at that on a map, you'll see how far down she is. And so that ought to be a lot of fun. And we'll do that. We'll do that in the next hour. So while I don't know much, and it does depend on the ionosphere, it tends to be good in the winter because we don't have so many thunderstorms going on usually. Usually, and so the the ionosphere or signals bouncing from the ionosphere are heard more easily. Obviously, since there is not so much static now. Of course, lately the weather has been bizarro, and there have been thunderstorms and tornadoes at times in the winter when there should not be. And the weather, I'm sorry to say, is still in the top of the news. It just keeps coming. Those areas that you'll recall got hit with ice and snow. You saw the pictures. Are now melting and badly flooding. Other areas already pounded are getting it again. The Northeast is flooding all the way from West Virginia to Pennsylvania to North Carolina. It's awful. In New York, and I don't know a lot of people are going to like this one. I guess. In New York, high winds actually blew down part of the dome of the UN General Assembly building. That's how high the winds were there. Near Buffalo, New York, cars were being swept away by water. Washington D.C. is flooding. It is bitter cold in the Midwest. That continues. 44 degrees, minus 44. Fargo, North Dakota, about one and a half feet more of snow, and minus 80 with wind. Minus 80 degrees. We've been hearing Minnesota temperatures that went down yesterday to minus 90 degrees. That is dangerously cold, and authorities are telling people you better stay home. You better not go out. If you do, you could die. In other words, it could be fatal. Chicago at midday yesterday was sixty-one degrees. Today it's ten degrees. So I'm trying to figure this weather thing out. Winter not yet halfway over, even. There was a terrible fire at an apartment building in Chicago. My guess is, if you watch the news or are glued to it as I am, one fireman caught a nine-year-old child falling from the fifth floor in midair. Heroic indeed, lucky beyond belief. He actually, as she fell, as she went by, he he caught her in midair. Now you wouldn't think they'd be able to find a political aspect in the cold weather and the government shutdown with regard to a fire, you know, a tragedy. And yet, oh, they've done it. U.S. Secretary of Housing Henry Cisneros has said the fire is because the government is shut down because there should have been building inspections and weren't. In other words, he did everything but say that fire was a Republican fire. The mayor of Chicago doesn't believe that at all. Richard Daley accused the administration of trying to take political advantage of a tragedy, and you know it does seem a little that way, doesn't it? This, as usual, insightful from Scott up in Butte Creek, Oregon. Hi, Art. So Henry Cisneros is blaming the Republicans for the fire in Chicago that killed four. That's a bigger reach than that brave firefighter made in catching a little girl. Maybe these people think before they open their mouths. It really is. It really is sickening, which is kind of like the quickening politically that they would make a comment of that sort. I mean, it really, really is reprehensible as far as I'm concerned. Now look, Friday morning, Saturday, Saturday night, Friday, Friday night, Saturday morning. We try and do things a bit differently here in that we are more open, and if you guys want to go to the wild side more than normal, that's possible. It's okay. In Chechnya, or in the Chechenian situation in Turkey, the crisis has ended peacefully. The hostages are free. Turkish government said it didn't make any concessions to the gunmen, nor did they attack them. In Moscow, it worked out a bit differently. A village was leveled in Russia. It was leveled by elite Russian troops, who were very angry at the politicians for allowing the rebels to dig in for four days, who are very hurt, having taken many casualties. The elite Russian troops complained their radios did not work; they couldn't even talk to each other. They did manage to kill 180 rebels with relentless rocket launches, multiple rocket launchers, tanks, and so forth and so on, a Janet Reno-sized force. Nevertheless, 150 escaped, and including the leader of the Chechen rebels, and made it back to Chechnya. I'll tell you something: this isn't over. The Moscowites fear the worst-that there'll be some sort of nuclear or biological or something or another that'll happen to them, and it may. Boris Yeltsin was attacked relentlessly in the Russian press for his handling of this. Meanwhile, back in Washington, our president says, " Well, he's trying to give Yeltsin wide latitude in dealing with terrorism because quote, this is Bill Clinton because quote, Russia is fundamentally a democracy." End quote. Now, how would you characterize that statement by our president? Russia is fundamentally a democracy.
+During the last, oh, I don't know, forty-five minutes to hour of the show yesterday, I thought I would just have some fun. You know, you got to do that every now and then. So I opened up an international line, and I'm going to do that. I'm going to do that in about an hour. Again, I'm going to open an international line, and last night in the last hour of the show we heard from Japan, Johnston Island, all the way from I'm trying to recall now. Seems like it was Holland or Norway, I guess Norway, and we heard of course from Canada and Mexico and a couple of other points in Okinawa in the Pacific. So it was just kind of fun. DXing, it's called radio AM DXing, and I have no idea what conditions are like out there from an ionospheric point of view this morning, but we're going to find out because at about midnight I'm going to open up the international line and see what happens. It should be a lot of fun. WOAI, for example, from San Antonio, Texas, reaches well. I was in Mazatlan, and they were about the strongest thing on the dial in Mazatlan. And if you look at that on a map, you'll see how far down she is. And so that ought to be a lot of fun. And we'll do that. We'll do that in the next hour. So while I don't know much, and it does depend on the ionosphere, it tends to be good in the winter because we don't have so many thunderstorms going on usually. Usually, and so the ionosphere or signals bouncing from the ionosphere are heard more easily. Obviously, since there is not so much static now. Of course, lately the weather has been bizarro, and there have been thunderstorms and tornadoes at times in the winter when there should not be. And the weather, I'm sorry to say, is still in the top of the news. It just keeps coming. Those areas that you'll recall got hit with ice and snow. You saw the pictures. Are now melting and badly flooding. Other areas already pounded are getting it again. The Northeast is flooding all the way from West Virginia to Pennsylvania to North Carolina. It's awful. In New York, and I don't know a lot of people are going to like this one. I guess. In New York, high winds actually blew down part of the dome of the UN General Assembly building. That's how high the winds were there. Near Buffalo, New York, cars were being swept away by water. Washington D.C. is flooding. It is bitter cold in the Midwest. That continues. 44 degrees, minus 44. Fargo, North Dakota, about one and a half feet more of snow, and minus 80 with wind. Minus 80 degrees. We've been hearing Minnesota temperatures that went down yesterday to minus 90 degrees. That is dangerously cold, and authorities are telling people you better stay home. You better not go out. If you do, you could die. In other words, it could be fatal. Chicago at midday yesterday was sixty-one degrees. Today it's ten degrees. So I'm trying to figure this weather thing out. Winter not yet halfway over, even. There was a terrible fire at an apartment building in Chicago. My guess is, if you watch the news or are glued to it as I am, one fireman caught a nine-year-old child falling from the fifth floor in midair. Heroic indeed, lucky beyond belief. He actually, as she fell, as she went by, he he caught her in midair. Now you wouldn't think they'd be able to find a political aspect in the cold weather and the government shutdown with regard to a fire, you know, a tragedy. And yet, oh, they've done it. U.S. Secretary of Housing Henry Cisneros has said the fire is because the government is shut down because there should have been building inspections and weren't. In other words, he did everything but say that fire was a Republican fire. The mayor of Chicago doesn't believe that at all. Richard Daley accused the administration of trying to take political advantage of a tragedy, and you know it does seem a little that way, doesn't it? This, as usual, insightful from Scott up in Butte Creek, Oregon. Hi, Art. So Henry Cisneros is blaming the Republicans for the fire in Chicago that killed four. That's a bigger reach than that brave firefighter made in catching a little girl. Maybe these people think before they open their mouths. It really is. It really is sickening, which is kind of like the quickening politically that they would make a comment of that sort. I mean, it really, really is reprehensible as far as I'm concerned. Now look, Friday morning, Saturday, Saturday night, Friday, Friday night, Saturday morning. We try and do things a bit differently here in that we are more open, and if you guys want to go to the wild side more than normal, that's possible. It's okay. In Chechnya, or in the Chechenian situation in Turkey, the crisis has ended peacefully. The hostages are free. Turkish government said it didn't make any concessions to the gunmen, nor did they attack them. In Moscow, it worked out a bit differently. A village was leveled in Russia. It was leveled by elite Russian troops, who were very angry at the politicians for allowing the rebels to dig in for four days, who are very hurt, having taken many casualties. The elite Russian troops complained their radios did not work; they couldn't even talk to each other. They did manage to kill 180 rebels with relentless rocket launches, multiple rocket launchers, tanks, and so forth and so on, a Janet Reno-sized force. Nevertheless, 150 escaped, and including the leader of the Chechen rebels, and made it back to Chechnya. I'll tell you something: this isn't over. The Moscowites fear the worst-that there'll be some sort of nuclear or biological or something or another that'll happen to them, and it may. Boris Yeltsin was attacked relentlessly in the Russian press for his handling of this. Meanwhile, back in Washington, our president says, " Well, he's trying to give Yeltsin wide latitude in dealing with terrorism because quote, this is Bill Clinton because quote, Russia is fundamentally a democracy." End quote. Now, how would you characterize that statement by our president? Russia is fundamentally a democracy.
 
 [00:09:39] Art Bell:  
 How would you characterize that statement? Guess you could try and make that argument. It seems poor timing to make that argument after after what just occurred to that village and the women and children and everybody else. I mean, they just massively, frontally attacked and leveled that village without respect to the hostages, without a whole lot of negotiation. They did not wait nearly so long as our government did at Waco. And so Bill Clinton's response is, " Well, they're fundamentally a democracy, so we've got to give them latitude in going after these terrorists." It's a weird world, huh?
@@ -70,7 +70,7 @@ Just too bad. One thing's too bad. You can't come back and tell us.
 Well, why don't we all go there?
 
 [00:29:46] Art Bell:  
-All right. Well, we will. Thank you very much. Except, oh, I'm getting more faxes from people who claim to be immortal. You know, it's a doggedest thing you've ever heard. People claiming to be immortal. There are more of them than you can know, and either they are there are a whole bunch of liars out there, and and I know this is going to give plenty of fodder to those who like throwing snowballs at me. But maybe there is something to it. Maybe there are some people out there. I mean, I've I've had some very serious, very serious faxes. People who claim they've been here for hundreds of years, or thousands, thousands in some cases, and I just somehow it got brought up one night, and then I began to get the faxes, and I'm not sure what to make of it. Either there are some very articulate, credible-sounding people who absolutely claim to be immortal, or are there are some very articulate, credible-sounding congenital liars out there, and I have no way of knowing which. But I, I really do mildly suspect there may be something to it, and there may be some of those out there that don't simply don't age. That too is a fascinating topic. East of the Great Rockies, you're on the air.
+All right. Well, we will. Thank you very much. Except, oh, I'm getting more faxes from people who claim to be immortal. You know, it's a doggedest thing you've ever heard. People claiming to be immortal. There are more of them than you can know, and either they are there are a whole bunch of liars out there, and and I know this is going to give plenty of fodder to those who like throwing snowballs at me. But maybe there is something to it. Maybe there are some people out there. I mean, I've had some very serious, very serious faxes. People who claim they've been here for hundreds of years, or thousands, thousands in some cases, and I just somehow it got brought up one night, and then I began to get the faxes, and I'm not sure what to make of it. Either there are some very articulate, credible-sounding people who absolutely claim to be immortal, or are there are some very articulate, credible-sounding congenital liars out there, and I have no way of knowing which. But I, I really do mildly suspect there may be something to it, and there may be some of those out there that don't simply don't age. That too is a fascinating topic. East of the Great Rockies, you're on the air.
 
 [00:31:23] Caller 2:  
 Hi. Hi.
@@ -115,7 +115,7 @@ Like to the kangaroos.
 And somebody called yesterday and said, " Well, you know, that doesn't mean it's going to jump to a human. No, it doesn't mean it. But in fact, I said, remember, the hantavirus did jump to humans.
 
 [00:32:11] Caller 2:  
-Right, right, and also what? Now, what was that about the the telescope thing? I missed the first part of your show tonight.
+Right, right, and also what? Now, what was that about the telescope thing? I missed the first part of your show tonight.
 
 [00:32:20] Art Bell:  
 No, there's no, no, no, no, no. The Galileo,
@@ -316,7 +316,7 @@ I was curious to see what what brand name you did smoke, or can you announce tha
 I, you know, I could. I, but I'm not gonna. I don't want to mention a brand name. But I'll tell you this: I believe they claim to have the lowest tar and nicotine of any brand made, a lot of people, you know. Sometimes I'll give them one of my cigarettes, and they puff on it and they give it back. They say this isn't even a cigarette.
 
 [00:38:24] Caller 4 (Rick):  
-Yeah, Mr. Prediction Show, I wanted to give you a prediction about the guy with the the orangutan bone marrow.
+Yeah, Mr. Prediction Show, I wanted to give you a prediction about the guy with the orangutan bone marrow.
 
 [00:38:33] Art Bell:  
 Oh, what would you have predicted?
@@ -557,7 +557,7 @@ Well, we do the rest of the world. We don't have the militia, and we don't have 
 I'm beginning to this. I'm beginning to conclude this is a very anti-American call.
 
 [00:54:55] Caller 6:  
-Well, no, it's not anti-American, but we're we're just kind of thinking that militia tos kind of means like strength in numbers, right? And being spread so thin apart, we like we can't get the groups together to have the militia. So we're basically we can't have them. So we don't have them, and the other thing we don't have is all this hysteria about the weather, which is well, right now. Let's see here, for example.
+Well, no, it's not anti-American, but we're just kind of thinking that militia tos kind of means like strength in numbers, right? And being spread so thin apart, we like we can't get the groups together to have the militia. So we're basically we can't have them. So we don't have them, and the other thing we don't have is all this hysteria about the weather, which is well, right now. Let's see here, for example.
 
 [00:55:24] Art Bell:  
 All right, how is the weather in the Arctic, sir?
@@ -584,10 +584,10 @@ Well, wait a minute, wait a minute, wait a minute, hold it, hold it. When you sa
 Yeah, it doesn't. Well, it's not really, really totally dark. You can see, you can see the red horizon to the south of us.
 
 [00:56:46] Art Bell:  
-That's that's as much light as you get, huh?
+That's as much light as you get, huh?
 
 [00:56:49] Caller 6:  
-Yeah, and in now, but in the summertime we get nothing but daylight, so it's well worth it, I guess. We don't dare go outside though at this time of year. But anyway, these these four drunken Muskox counters here have come to the conclusion that when this year here comes the anti-American part.
+Yeah, and in now, but in the summertime we get nothing but daylight, so it's well worth it, I guess. We don't dare go outside though at this time of year. But anyway, these four drunken Muskox counters here have come to the conclusion that when this year here comes the anti-American part.
 
 [00:57:08] Art Bell:  
 Yeah, sure.
@@ -653,7 +653,7 @@ Ah, that's funny. A lot of Americans go to Mexico to have fun.
 Ah, not so many nowadays. Not as I used to, you know, twenty, thirty years ago.
 
 [01:00:02] Art Bell:  
-Tell me something. I I visited Mazatlan, as you may have heard if you listen. Yeah, I was there about six months ago. And the the people I talked to in Mazatlan felt that a revolution would come in Mexico. That it was probably inevitable. What are your feelings about that?
+Tell me something. I I visited Mazatlan, as you may have heard if you listen. Yeah, I was there about six months ago. And the people I talked to in Mazatlan felt that a revolution would come in Mexico. That it was probably inevitable. What are your feelings about that?
 
 [01:00:23] Caller 7 (Jim):  
 It's quite a question. I've been living in Mexico for about 35 years now. The situation isn't really very good. I would say that at least 50% of Mexicans are in a very, very poor situation, close to starvation. It's pretty bad, but Mexicans are sort of a noble type, you know. They're not a fighting type. If this was Europe or Argentinos, I mean, something probably would be done about it. The big problem here is the two problems actually: ignorance and corruption. You know, ignorance allows corruption, and that's the way it goes.
@@ -839,13 +839,13 @@ Well, I I haven't seen a lot about it in the news or anything. Rabbit viruses ar
 Right.
 
 [01:10:07] Stan Deyo:  
-We have millions and millions of rabbits in the the outback, and they try to get rid of them as a plague.
+We have millions and millions of rabbits in the outback, and they try to get rid of them as a plague.
 
 [01:10:12] Art Bell:  
 Right. Oh, I understand.
 
 [01:10:15] Stan Deyo:  
-I to be honest, I haven't picked up a newspaper in a few weeks. I've been kind of busy doing some other things. But I haven't seen it on the news breaks on the the television any mention about the virus. So I'll pay closer attention. If I find out something, I'll tell you.
+I to be honest, I haven't picked up a newspaper in a few weeks. I've been kind of busy doing some other things. But I haven't seen it on the news breaks on the television any mention about the virus. So I'll pay closer attention. If I find out something, I'll tell you.
 
 [01:10:29] Art Bell:  
 I would very, very much appreciate that. Maybe the next time we talk, you will have found out something because it is definitely going on. But I'll tell you.
@@ -1250,7 +1250,7 @@ So there was some cloud cover at the time, and it was there were like beams, alm
 Right.
 
 [01:25:34] Caller 10 (John):  
-And meantime, they're trying to reel in the the thermistor V-fin and you know get it back on board to see what happened. And a target appeared on the radar, which at that time was about 4 miles behind us, so about a mile behind the array we were towing. And it was a big target. It looked, you know, like almost the size of a super tanker would show up at that distance on our radar.
+And meantime, they're trying to reel in the thermistor V-fin and you know get it back on board to see what happened. And a target appeared on the radar, which at that time was about 4 miles behind us, so about a mile behind the array we were towing. And it was a big target. It looked, you know, like almost the size of a super tanker would show up at that distance on our radar.
 
 [01:25:59] Art Bell:  
 Yes.
@@ -1340,7 +1340,7 @@ we like to use the more highfaluting term staterooms.
 Staterooms, okay.
 
 [01:31:25] Paul Niskanen:  
-They're they're very comfortable. A typical ship that many people have been on might be one hundred and thirty, one hundred and forty square feet, which is pretty compact. Most of these rooms are going to be very close to 200 square feet.
+They're very comfortable. A typical ship that many people have been on might be one hundred and thirty, one hundred and forty square feet, which is pretty compact. Most of these rooms are going to be very close to 200 square feet.
 
 [01:31:38] Art Bell:  
 So they're way above the industry standard.
@@ -1388,7 +1388,7 @@ Well, you can go by yourself. It's always fun to travel with someone if you if y
 All right. A lot of people will probably sit out there and say, " Well, it sounds wonderful. Doesn't leave till August 3rd. Why do I have to be concerned about booking or talking to anybody about it now? It's August 3rd. That's a long ways..."
 
 [01:34:00] Paul Niskanen:  
-Well, that's, that's, that's a legitimate question, Art. The season in Scandinavia, when it's really pleasant to travel, goes from late May until the end of August, so that's a pretty short travel season for such a popular area of the world. These that gives each cruise each cruise line maybe six or seven cruises each year.
+Well, that's a legitimate question, Art. The season in Scandinavia, when it's really pleasant to travel, goes from late May until the end of August, so that's a pretty short travel season for such a popular area of the world. These that gives each cruise each cruise line maybe six or seven cruises each year.
 
 [01:34:22] Art Bell:  
 Ah,
@@ -1460,7 +1460,7 @@ Yes,
 but I might get a wild hair and want to go to Moscow. Could I make a side trip to Moscow if I if I have the guts?
 
 [01:36:40] Paul Niskanen:  
-There will be a side trip offered. It's it's by flight that you'll you'll board a plane and fly to Moscow, have a full day of sightseeing there, and then be brought right back by plane back to the ship.
+There will be a side trip offered. It's by flight that you'll board a plane and fly to Moscow, have a full day of sightseeing there, and then be brought right back by plane back to the ship.
 
 [01:36:54] Art Bell:  
 Yeah, I think I might have to do that. But
@@ -1505,7 +1505,7 @@ Helsinki, Finland.
 Helsinki was at one time controlled by the Swedes, and then for a hundred years controlled by the Russians. So, it's a mixture of architecture, a very friendly place, and a very beautiful city. And it'll be fun after Saint Petersburg to come out to this modern, friendly city.
 
 [01:39:20] Art Bell:  
-And when you get to cities like this, you can either I should tell everybody, go for the traditional sightseeing tours of the truly beautiful places, or you can go out and find the nightlife. Or you know, it's it's kind of like you're not tied to any sort of tour. You can you can go out and venture venture on your own.
+And when you get to cities like this, you can either I should tell everybody, go for the traditional sightseeing tours of the truly beautiful places, or you can go out and find the nightlife. Or you know, it's kind of like you're not tied to any sort of tour. You can you can go out and venture venture on your own.
 
 [01:39:41] Paul Niskanen:  
 Exactly. In most of the places we'll be visiting, Art, the ship pulls right up into the center of the city, so it's your hotel that you haven't had to change to pack and unpack again. Your hotel pulls right up into the city, and you can walk ashore and do everything on your own if that's what is your fancy.
@@ -1550,7 +1550,7 @@ And then probably about four in the morning, it'll start getting light again.
 Really, so there's a lot to see.
 
 [01:41:33] Paul Niskanen:  
-That's nice. Yeah. And then we'll be a whole day in Stockholm. From Stockholm, and we've got. We'll we'll provide for everyone taking part. We'll provide really good documentation and information about the trip that they can read about beforehand.
+That's nice. Yeah. And then we'll be a whole day in Stockholm. From Stockholm, and we've got. We'll provide for everyone taking part. We'll provide really good documentation and information about the trip that they can read about beforehand.
 
 [01:41:49] Art Bell:  
 Right.
@@ -1583,7 +1583,7 @@ Ah, itself is an interesting place. It was a seaside resort for people in the so
 What's I'm curious. What's happened to it since the change?
 
 [01:44:14] Paul Niskanen:  
-Well, it's it's been, if anything, improved in terms of facilities. It's a very picturesque part of northern Germany, and it's well worth a visit on its own. But this is the port for people to go visit Berlin.
+Well, it's been, if anything, improved in terms of facilities. It's a very picturesque part of northern Germany, and it's well worth a visit on its own. But this is the port for people to go visit Berlin.
 
 [01:44:32] Art Bell:  
 Berlin,
@@ -2573,7 +2573,7 @@ Oh, come on, now! I mean, after all those years, and she still looks the same. H
 Well, the only time I thought about it, we we would go to carnival, you know, where they guess your weight and your age. She will always mystify him with her age, and I'm a big man, and I will always mystify him with my weight because I they guess me 185, I'm 210.
 
 [02:27:16] Art Bell:  
-All right, sir. Well, I I appreciate the call. That's a that's kind of an intriguing story. I don't know why, but I believe it. See, there's there's something to this immortality business. I don't know what, but something to it. First, Noah, on our immortal slash alien line, you're on the air.
+All right, sir. Well, I I appreciate the call. That's a that's kind of an intriguing story. I don't know why, but I believe it. See, there's something to this immortality business. I don't know what, but something to it. First, Noah, on our immortal slash alien line, you're on the air.
 
 [02:27:35] Caller 21:  
 Hi there. How you doing?
@@ -3099,7 +3099,7 @@ I
 Was Ray Ray Briem. I think had a pretty good relationship with Mr. Pozner, and and interviewed him ongoing for a number of years. And I never did get the opportunity, but I would I would I would enjoy that.
 
 [02:43:48] Caller 27 (Tim):  
-Well, I was I was traveling across country one evening about seven eight years ago, and listening to a talk show, and there was a gentleman that was interviewing him, and I've I've only listened to you for about a year that I know of. Pretty okay, but I thought maybe I had. No,
+Well, I was I was traveling across country one evening about seven eight years ago, and listening to a talk show, and there was a gentleman that was interviewing him, and I've only listened to you for about a year that I know of. Pretty okay, but I thought maybe I had. No,
 
 [02:44:03] Art Bell:  
 A pretty good chance that was Ray Briem, and for a short period of time, I I don't know how long. Ray was syndicated from KABC, and then that ended. So I bet that's what you heard.
@@ -3138,7 +3138,7 @@ I had two things. Had nothing to do with your show so far, other than.
 Well, this is open lines. You do what you want.
 
 [02:45:02] Caller 28:  
-You're you're attracting some pretty unintelligent life forms, I'd say. But I had a rumor from I'm in Alaska, I'm in Fairbanks, from people in the North Slope, and I had heard that they're using the HAARP system to mess up the weather.
+You're attracting some pretty unintelligent life forms, I'd say. But I had a rumor from I'm in Alaska, I'm in Fairbanks, from people in the North Slope, and I had heard that they're using the HAARP system to mess up the weather.
 
 [02:45:17] Art Bell:  
 We've heard that. We've heard the same thing.
@@ -3168,7 +3168,7 @@ Right.
 Okay.
 
 [02:45:44] Art Bell:  
-All right, sir. I appreciate the the call. I'm not sure on the life form scale, where that call placed you. We'll let the audience be the judge of that. On my alien immortal line, you're on the air.
+All right, sir. I appreciate the call. I'm not sure on the life form scale, where that call placed you. We'll let the audience be the judge of that. On my alien immortal line, you're on the air.
 
 [02:46:00] Caller 29 (Matt):  
 Art Bell?
@@ -3189,7 +3189,7 @@ No, I'm married to. Well, I don't know if you would call her an incarnate or a r
 Okay. Why are you unsure?
 
 [02:46:17] Caller 29 (Matt):  
-Well, because I don't know where you would draw the line between immortal and reincarnate. The physical plane that we know of being a a point at which you start.
+Well, because I don't know where you would draw the line between immortal and reincarnate. The physical plane that we know of being a point at which you start.
 
 [02:46:31] Art Bell:  
 So, so I mean, this is a person you're married to, right?
@@ -3225,7 +3225,7 @@ Well, unfortunately, it doesn't happen enough. But and she also knows I work as 
 Yeah,
 
 [02:47:24] Caller 29 (Matt):  
-And she'll she'll be able to tell when I get hurt, if I get you know anything that's extremely painful, like you know large lacerations that require stitches.
+And she'll be able to tell when I get hurt, if I get you know anything that's extremely painful, like you know large lacerations that require stitches.
 
 [02:47:36] Art Bell:  
 Right,
@@ -3306,13 +3306,13 @@ It's going to be, and I already gave the date. Huh. and I I can't tell you yet t
 Okay, it just happens to be my birthday, and I was wondering: are you going to be selling books at the book signing?
 
 [02:49:45] Art Bell:  
-Well, we're we're yet deciding on that, and I don't know.
+Well, we're yet deciding on that, and I don't know.
 
 [02:49:54] Caller 30 (Scott):  
 Okay. I don't know. My wife was going to get me a book for my birthday, and I wanted To know if I should order it in advance.
 
 [02:49:59] Art Bell:  
-Okay, I think maybe what we're going to do is to pre-sell the books with a with a very special little secret mark on them, and and then allow people to bring those books. But whether they'll be sold at on the spot or not is up in the air right now. So all of this is in the formulation stage, and we'll let you know.
+Okay, I think maybe what we're going to do is to pre-sell the books with a with a very special little secret mark on them, and then allow people to bring those books. But whether they'll be sold at on the spot or not is up in the air right now. So all of this is in the formulation stage, and we'll let you know.
 
 [02:50:26] Caller 30 (Scott):  
 Okay. Well, I'm looking forward to meeting you.
@@ -4145,7 +4145,7 @@ Oh, oh!
 But I can tell you this. Remember this phone call, because in a few years my mission will begin, and everyone will know who I am.
 
 [03:18:12] Art Bell:  
-Ah, oh, that will be ominous sounding to the the religious people out there. We will remember your call, though, sir.
+Ah, oh, that will be ominous sounding to the religious people out there. We will remember your call, though, sir.
 
 [03:18:21] Caller 37 (Don):  
 I will say my name is Don. That's not my name.

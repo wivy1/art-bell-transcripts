@@ -2060,7 +2060,7 @@ Do you worry at all, Jay, that were you to begin attacking the military, there w
 No, you know, I don't want to talk on this line too long because I'm afraid I'm going to be traced.
 
 [02:13:32] Art Bell:  
-No, you won't be traced, not by me. I promise you. We've got no caller ID here, despite my jokes, and and you're not going to be traced. You're not going to be traced. I look. This is in the major media now, anyway. Here it is in the Associated Press, Jay. So it's not like it's a big secret anymore. Once it hits the AP, it's out. So
+No, you won't be traced, not by me. I promise you. We've got no caller ID here, despite my jokes, and you're not going to be traced. You're not going to be traced. I look. This is in the major media now, anyway. Here it is in the Associated Press, Jay. So it's not like it's a big secret anymore. Once it hits the AP, it's out. So
 
 [02:13:57] Caller 27 (Jay):  
 Correct, but they don't know our agenda.
@@ -3116,7 +3116,7 @@ Well, you know, there is a cord of similarity between the three groups: Weaver, 
 Well, there's standoffs. That's the similarity. Beyond that, I don't I don't see that the people at Waco, nor do I see that what occurred up at Ruby Ridge, it's not the same. I mean, here we've got people that are clearly, simply, in my opinion, thugs violating the law and writing hot checks and scheming and trying to do by sleight of hand what they couldn't do with sweat of the brow.
 
 [03:04:48] Caller 33 (Bob):  
-Well, what they're doing is much the same as what the government has done, with sleight of hand and and what's called sophistry in language and legalities.
+Well, what they're doing is much the same as what the government has done, with sleight of hand and what's called sophistry in language and legalities.
 
 [03:04:58] Caller 33 (Bob):  
 Another thing is all three groups.

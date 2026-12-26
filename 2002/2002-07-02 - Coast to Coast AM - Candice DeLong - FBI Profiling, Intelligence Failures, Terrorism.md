@@ -1778,7 +1778,7 @@ Thank you, Art.
 No, all right, Candice. You know, I I have questions about Flight 800, too, myself. I
 
 [02:46:51] Candice DeLong:  
-The the it's my understanding there was absolutely no evidence whatsoever recovered, and and the plane was almost 100% recovered. That's why the man in charge of the investigation, Jim Kallstrom, was adamant that the that no findings be made until all as much of the plane of all of the plane, if possible, was recovered. There's no indication whatsoever that an explosive device went into that plane. What a lot of people saw burning in the sky-that was a projectile-was a part of the plane shooting from the plane down to the water. So, if you looked across the dark sky and you saw a glowing projectile and just lasted a matter of seconds before it was in the water, it could have been interpreted as something going from the ground level up to the plane, as opposed to the something when the plane exploded the gas tanks. That's how they've determined it happened, and a piece of the plane shooting down to the ocean. I know there was another rumor.
+The the it's my understanding there was absolutely no evidence whatsoever recovered, and the plane was almost 100% recovered. That's why the man in charge of the investigation, Jim Kallstrom, was adamant that the that no findings be made until all as much of the plane of all of the plane, if possible, was recovered. There's no indication whatsoever that an explosive device went into that plane. What a lot of people saw burning in the sky-that was a projectile-was a part of the plane shooting from the plane down to the water. So, if you looked across the dark sky and you saw a glowing projectile and just lasted a matter of seconds before it was in the water, it could have been interpreted as something going from the ground level up to the plane, as opposed to the something when the plane exploded the gas tanks. That's how they've determined it happened, and a piece of the plane shooting down to the ocean. I know there was another rumor.
 
 [02:47:55] Art Bell:  
 Well, we a lot a lot of bad things have happened, Candice, and a lot of times we attributed to, in the case of planes, pilot error or mechanical difficulties or a million different things that that could be said, and one has to wonder how many terrorist originated things have occurred that have been attributed to something else, and nobody really came out and get took credit for doing it, or that credit never became public.
@@ -1820,7 +1820,7 @@ Two taped interviews are good enough for me.
 Your your book is Special Agent: My Life on the Front Lines as a Woman in the FBI. How's your book doing?
 
 [02:50:25] Candice DeLong:  
-Well, thanks to you and and your interview last August, it went into bestseller status on Amazon right away, and the paperback just came out about three weeks ago. It's doing well.
+Well, thanks to you and your interview last August, it went into bestseller status on Amazon right away, and the paperback just came out about three weeks ago. It's doing well.
 
 [02:50:38] Art Bell:  
 That's because I think people want to read about people like yourself.

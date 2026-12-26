@@ -382,7 +382,7 @@ Was during the height of the Cold War.
 But I mean, would that result, for example, in a judge coming back out stern-faced and and accepting a national security kind of answer?
 
 [00:33:15] Richard C. Hoagland:  
-Well, if that were to happen, if that were to happen, and again, you know, I'm obviously not a legal expert here, and we really should be asking Peter these questions, right? I I think it's going to depend on the case he makes on Monday morning, and we know there are ten thousand plus witnesses. Heck, the head of the Republican committee there in Phoenix, when Frances Barwood was on her her campaign to become Secretary of State, stood up in an open meeting when she was discussing the issue and admitted that he had seen it.
+Well, if that were to happen, if that were to happen, and again, you know, I'm obviously not a legal expert here, and we really should be asking Peter these questions, right? I I think it's going to depend on the case he makes on Monday morning, and we know there are ten thousand plus witnesses. Heck, the head of the Republican committee there in Phoenix, when Frances Barwood was on her campaign to become Secretary of State, stood up in an open meeting when she was discussing the issue and admitted that he had seen it.
 
 [00:33:44] Art Bell:  
 Oh, there's no lack of witnesses. So the
@@ -566,7 +566,7 @@ Sure.
 This was about 25 years ago, and it was not uncommon 25 years ago to find the intensive care units filled with people who were in their 50s and 60s. In fact, even a few 40 year olds with heart disease, stroke, cancers, lung diseases were quite prominent. I lived in the East Coast, and there was there was still coal miners' lung and coal miner inhalation problems. You know, at that time, today, if you go into most intensive care units, it's rare to find people in there who are under the age of sixty. Most of the intensive care unit occupants are in their seventies and their eighties today. A few in their sixties, but not a lot. And so, what we're seeing is we're seeing this ratcheting upward of the diseases of aging. And I think it's very important that we understand that because when the American Academy of Anti Aging Medicine began its message to the public, the message was that aging was not inevitable. That what we consider to be natural aging may in fact simply be a constellation of degenerative diseases that ultimately lead, or degenerative metabolic function that ultimately lead to disease and finally to death. And when we start talking that way, I mean, we raised the we raised the hairs on the back of a lot of our scientific colleagues' neck and took a lot of heat from the media.
 
 [00:49:08] Art Bell:  
-Okay, but this is where I have a hard time understanding this. I know that we have conquered many diseases. We probably have a cleaner environment in which to live, he says. In one way, in other words, we have vitamins. We do things that we didn't do way back then. Things that have extended our lives to the the point you just mentioned a moment ago, the average lifespan.
+Okay, but this is where I have a hard time understanding this. I know that we have conquered many diseases. We probably have a cleaner environment in which to live, he says. In one way, in other words, we have vitamins. We do things that we didn't do way back then. Things that have extended our lives to the point you just mentioned a moment ago, the average lifespan.
 
 [00:49:38] Ronald Klatz:  
 Right.
@@ -587,7 +587,7 @@ Just, just follow me for this train of thought for a second.
 Yes.
 
 [00:50:49] Ronald Klatz:  
-If you can accept the the the popularly held notion in this fossil record that that man in one form or another has been around for 3.2 million years, well, for 3.1 million of those years, life expectancy for mankind was only about 20 years of age. Our, you know, our cousins the Neanderthals and Neanderthals and caveman and early man rarely lived beyond the age of twenty-five or twenty-six. As a matter of fact, the oldest bones that have been excavated from Neanderthal graveyards were was a woman at age 46.
+If you can accept the popularly held notion in this fossil record that that man in one form or another has been around for 3.2 million years, well, for 3.1 million of those years, life expectancy for mankind was only about 20 years of age. Our, you know, our cousins the Neanderthals and Neanderthals and caveman and early man rarely lived beyond the age of twenty-five or twenty-six. As a matter of fact, the oldest bones that have been excavated from Neanderthal graveyards were was a woman at age 46.
 
 [00:51:25] Art Bell:  
 Okay, but they were exposed to the elements. They oh, they killed each other. They. I mean, there's a million reasons why they died early.
@@ -623,7 +623,7 @@ Exactly. Double, double, double again, double again, double again. They don't kn
 But our cells in an in an undiseased human being, they know when to quit. They're told when to quit.
 
 [00:54:12] Ronald Klatz:  
-Yeah, that's right. The but the cancer cells have lost the ability to control their their growth, and one of the controls that is lost. There are several control mechanisms, but one of them is that cancer cells produce telomerase, which is an enzyme that keeps these telomeres growing and growing and growing, so they don't stop the process of cellular growth. Now there are some other cells within the body that produce telomerase. Sperm cells are are some. Some other some other cells of the gut are immortalized. but most of our cells have a finite amount of this telomere. That as it shortens and shortens and shortens, it stops the growth. It it stops the ability of cells to reproduce. However, as exciting as that is, and as interesting as that is, nobody has died yet because they ran out of telomeres.
+Yeah, that's right. The but the cancer cells have lost the ability to control their growth, and one of the controls that is lost. There are several control mechanisms, but one of them is that cancer cells produce telomerase, which is an enzyme that keeps these telomeres growing and growing and growing, so they don't stop the process of cellular growth. Now there are some other cells within the body that produce telomerase. Sperm cells are are some. Some other some other cells of the gut are immortalized. but most of our cells have a finite amount of this telomere. That as it shortens and shortens and shortens, it stops the growth. It it stops the ability of cells to reproduce. However, as exciting as that is, and as interesting as that is, nobody has died yet because they ran out of telomeres.
 
 [00:55:07] Art Bell:  
 So it's a complex thing, no doubt. We're in the middle of unraveling the human genome. I think they're due to be done with it. I don't know in the next few years or
@@ -680,13 +680,13 @@ That's absolutely correct, Art. As a matter of fact, there's every reason to bel
 You know, a lot of people think that doctors like yourself think of themselves as gods. Do you?
 
 [01:01:45] Ronald Klatz:  
-No, no, no. God's much brighter than we are. I know too many doctors. Let me tell you that they're not. We're not as bright as we'd like to think we are, and unfortunately, most of us know that that's that's quite the case. Most of us are pretty humble about what we do, but the exciting, the most exciting thing in medicine right now is not HMO medicine, is not all the problems with malpractice and how you know the legal profession has has in my at least in my humble opinion, you know, ruined the the profession of medicine. The exciting thing is the future of medicine, which is anti-aging, which is the biomedical revolution, which is the potential for a cure for almost all degenerative diseases that we live with, and we they're so prevalent that we think of them as natural when in fact they are not natural. By the way, those five those five home runs that I that I talked about earlier that you know we didn't quite get to those five different ways, and one of which could you know achieve immortality. Yes, is genetic engineering, nanotechnology, stem cell transplants or micro cell transplants, hormone replacement therapy and advanced growth factors, cellular repair.
+No, no, no. God's much brighter than we are. I know too many doctors. Let me tell you that they're not. We're not as bright as we'd like to think we are, and unfortunately, most of us know that that's that's quite the case. Most of us are pretty humble about what we do, but the exciting, the most exciting thing in medicine right now is not HMO medicine, is not all the problems with malpractice and how you know the legal profession has has in my at least in my humble opinion, you know, ruined the profession of medicine. The exciting thing is the future of medicine, which is anti-aging, which is the biomedical revolution, which is the potential for a cure for almost all degenerative diseases that we live with, and we they're so prevalent that we think of them as natural when in fact they are not natural. By the way, those five those five home runs that I that I talked about earlier that you know we didn't quite get to those five different ways, and one of which could you know achieve immortality. Yes, is genetic engineering, nanotechnology, stem cell transplants or micro cell transplants, hormone replacement therapy and advanced growth factors, cellular repair.
 
 [01:03:04] Art Bell:  
 What? Wait a minute, stop. I'm sorry. What stem cell?
 
 [01:03:08] Ronald Klatz:  
-Okay, stem cells are the progenitor cells of our body. They're the early cells that create the heart tissue, that create the the nerve tissue, that create the GI tissue.
+Okay, stem cells are the progenitor cells of our body. They're the early cells that create the heart tissue, that create the nerve tissue, that create the GI tissue.
 
 [01:03:22] Art Bell:  
 Are they Are they the cells that are located at the top of the spine near the brain?
@@ -848,7 +848,7 @@ Well, let's just hope that it is up to me who gets the pills, Art.
 Well, that's a whole separate. That's another argument altogether. Yeah.
 
 [01:15:06] Ronald Klatz:  
-But what has happened in the first world countries that you know the the population growth is not a problem in the first world countries. The U.S., Germany, Italy, Britain, Scandinavia, the first world nations have zero population growth. Actually, have negative population growth. I believe the reproductive rate in Italy right now is like one point four per couple. In the U.S. is something like one point eight per couple.
+But what has happened in the first world countries that you know the population growth is not a problem in the first world countries. The U.S., Germany, Italy, Britain, Scandinavia, the first world nations have zero population growth. Actually, have negative population growth. I believe the reproductive rate in Italy right now is like one point four per couple. In the U.S. is something like one point eight per couple.
 
 [01:15:32] Art Bell:  
 Yeah, that's for natives.
@@ -872,13 +872,13 @@ You have more money. You have better access to education, to healthcare, et cete
 Right.
 
 [01:15:57] Ronald Klatz:  
-So smaller families mean higher quality of life. In the third world, it's just the opposite. The more children you have, the the better chance you have of being taken care of when you grow old.
+So smaller families mean higher quality of life. In the third world, it's just the opposite. The more children you have, the better chance you have of being taken care of when you grow old.
 
 [01:16:07] Art Bell:  
 Right.
 
 [01:16:07] Ronald Klatz:  
-The more there hands there are to to to work the fields or to work the the streets and to raise money for the family.
+The more there hands there are to to to work the fields or to work the streets and to raise money for the family.
 
 [01:16:14] Art Bell:  
 Absolutely.
@@ -890,7 +890,7 @@ So as anti aging medicine, the technology of anti aging medicine filters down fr
 Well, maybe so, but Doctor Howard, if Doctor Klatz had the pills right now, would you recommend to him that he evenly distribute those pills everywhere, including India and Bangladesh and you know wherever?
 
 [01:16:52] Vernon A. Howard:  
-Well, I think even prior to that is the the question of access to the medical technologies.
+Well, I think even prior to that is the question of access to the medical technologies.
 
 [01:17:01] Art Bell:  
 Oh yes.
@@ -920,7 +920,7 @@ Well, I think this is very hard. I don't have answers to these questions, but I 
 In some states, they have, for terminal patients, they have almost a triage kind of system, and committees of doctors and others will decide at times when plugs are pulled and procedures are not done because of the progression of disease or whatever. Will there be similar committees at some point, maybe even very early on, who would decide where the benefits of anti-aging would be applied first?
 
 [01:18:18] Vernon A. Howard:  
-That seems likely, because if the technology drives the the need, then some decisions will have to have to be made. Now, just how they will be made, I I can't possibly know, but that such decisions will be made seems almost certain.
+That seems likely, because if the technology drives the need, then some decisions will have to have to be made. Now, just how they will be made, I I can't possibly know, but that such decisions will be made seems almost certain.
 
 [01:18:41] Art Bell:  
 Mandatory. I mean, if if it
@@ -953,7 +953,7 @@ But I have to disagree with this. Now, you know what Doctor Howard hasn't told y
 Well, most of the media is spineless, Doctor.
 
 [01:19:32] Ronald Klatz:  
-Yes, that's why you're here. And I'm glad you have quite a strong backbone, Art. I think you're doing a service to humanity and and certainly to your listeners. And I I commend you for that. But Doctor Howard is at Tufts University, and he can tell you more about his credentials there. But Tufts is taking a very is taking a very bold step and creating a dialogue to look at the social implications of anti-aging and ageless society in a number of symposia that will be held over the next several years, which Doctor Vernon Howard will be chairing.
+Yes, that's why you're here. And I'm glad you have quite a strong backbone, Art. I think you're doing a service to humanity and certainly to your listeners. And I I commend you for that. But Doctor Howard is at Tufts University, and he can tell you more about his credentials there. But Tufts is taking a very is taking a very bold step and creating a dialogue to look at the social implications of anti-aging and ageless society in a number of symposia that will be held over the next several years, which Doctor Vernon Howard will be chairing.
 
 [01:20:12] Art Bell:  
 All right, listen. The two of you have a point of disagreement. We're at the top of the hour. Both of you hold on. We'll come back and find out exactly what that really is. Well, I'll tell you, academics when they disagree with each other, it's like listening to senators disagree. I'm Art Bell, and this is Coast to Coast AM.
@@ -1016,7 +1016,7 @@ Well, I have a hard time arguing that point with you, Art. Okay, let me just mak
 Sure.
 
 [01:29:39] Ronald Klatz:  
-And so the last ten years of your life or fifteen years of your life are not the golden age. They're really the the geriatric age, where you're taking about nine different prescription medications each year to take care of your arthritis and your degenerative diseases of aging.
+And so the last ten years of your life or fifteen years of your life are not the golden age. They're really the geriatric age, where you're taking about nine different prescription medications each year to take care of your arthritis and your degenerative diseases of aging.
 
 And we, as a nation, under that scenario will become a nation of nursing homes by the year 2025 because the baby boomers are retiring in mass come the year 2011, and by the year 2025 there'll be two 65-year-olds for every young teenager in America, and and forget about America being a superpower because we'll be a geriatric power. We have two choices: we either change aging as we know it, and we have the technology to do it. It's called anti-aging medicine, or we embrace geriatric medicine and we start building nursing homes at a prodigious rate, like the Manhattan Project, because God only knows that we're going to need them.
 
@@ -1249,7 +1249,7 @@ Did you hear the little song I played coming into this short people?
 That's right.
 
 [01:47:27] Art Bell:  
-All right, derise of short people. There will come a time with the work that you're doing when designer children will absolutely be possible. It may even come before the the big breakthrough in anti-aging.
+All right, derise of short people. There will come a time with the work that you're doing when designer children will absolutely be possible. It may even come before the big breakthrough in anti-aging.
 
 [01:47:42] Ronald Klatz:  
 It's already here, Art. There are no more short people, or very few short people. Human growth hormone over the last 30 years, has virtually eliminated dwarfism and midgetism. As a matter of fact, you'd be hard pressed to cast for the Wizard of Oz today because there are no more Munchkins.
@@ -1294,7 +1294,7 @@ We said it earlier. We said earlier, and I think the best synthesis of these dis
 No, but you may be you may be squinting real hard.
 
 [01:50:27] Ronald Klatz:  
-Well, perhaps. But you know, these issues are in fact discussed. It doesn't slow us down. It doesn't stop the science, but we still talk about the philosophy, and we're really concerned about it. But the best answer that I've heard so far is is that democracy democratization of this technology, you know, the the the the technology in the greatest number of hands is the only equitable way of proceeding. So if you're trying to lock this stuff up in a closet somewhere, it won't stay there.
+Well, perhaps. But you know, these issues are in fact discussed. It doesn't slow us down. It doesn't stop the science, but we still talk about the philosophy, and we're really concerned about it. But the best answer that I've heard so far is is that democracy democratization of this technology, you know, the technology in the greatest number of hands is the only equitable way of proceeding. So if you're trying to lock this stuff up in a closet somewhere, it won't stay there.
 
 [01:51:04] Art Bell:  
 So then you're talking life and death. Fine. Then your answer is everybody gets the pills.
@@ -1342,7 +1342,7 @@ I know, and you have more experience in this realm than I do. But I've heard.
 Well, I'm told that the guy who invented the carburetor that gets a thousand miles or whatever it is, he's dead. You know, he's a lump in the desert somewhere.
 
 [01:52:53] Ronald Klatz:  
-Yeah, it it is kind of scary that the you know the the implications. So far, I haven't had to knock on the door by anyone in black suits, but I expect that'll be coming sooner than later.
+Yeah, it it is kind of scary that the you know the implications. So far, I haven't had to knock on the door by anyone in black suits, but I expect that'll be coming sooner than later.
 
 [01:53:03] Art Bell:  
 Yeah, so do I, and and and I suspect that they will take you to someone who will talk to you about who gets the pill.
@@ -1938,7 +1938,7 @@ The only catch is we would like to link it to enlightenment, so that it becomes 
 Yes. Well. All right. Then this question: How do your guests feel that religion and spirituality will be affected by the existence or the use of anti-aging technology? Will there be a backlash by the traditional mainstream religions? So will be people become more spiritual, or would they tend to become less so? Doctor Howard, this is your your yeah, right.
 
 [02:46:53] Vernon A. Howard:  
-This is asking me to be a prophet, not not merely a philosopher. Well, I think it will vary greatly from one religion or even subset of religion to another. Some may become really quite wrapped up in the natural unnatural distinction, like one of the earlier questioners on on the issue of contraception. Others may see it as I hinted in the comment a while back, as an opportunity for increased spirituality, in the sense that one needn't feel so rushed at life, one needn't feel the the kind of desperation that I think drives people either to fanatical extremes on the one hand, or to grotesque extremes of materialism on the other.
+This is asking me to be a prophet, not not merely a philosopher. Well, I think it will vary greatly from one religion or even subset of religion to another. Some may become really quite wrapped up in the natural unnatural distinction, like one of the earlier questioners on on the issue of contraception. Others may see it as I hinted in the comment a while back, as an opportunity for increased spirituality, in the sense that one needn't feel so rushed at life, one needn't feel the kind of desperation that I think drives people either to fanatical extremes on the one hand, or to grotesque extremes of materialism on the other.
 
 [02:47:48] Art Bell:  
 Yes.
@@ -2209,7 +2209,7 @@ Deprenyl is was originally developed. Well, it is marketed in the United States 
 Why has it been banned?
 
 [03:09:41] Ronald Klatz:  
-No, no. The the the thing that the the caller is calling about is a liquid form, yes, which is being marketed outside, you know, by mail order.
+No, no. The thing that the caller is calling about is a liquid form, yes, which is being marketed outside, you know, by mail order.
 
 [03:09:52] Art Bell:  
 Oh, yeah, that's what he's talking about.
@@ -2269,7 +2269,7 @@ Yeah, I'm here too. I'm just waiting. Okay. Well, the new thing is is GHB, which
 Why is it called the date rape drug? I mean, what does it do?
 
 [03:12:41] Ronald Klatz:  
-Well, if you take it and in very large quantities, like tablespoon quantities, yes, with alcohol, it does make you drowsy and tipsy and sleepy, and apparently some individuals have induced their dates to take enough of this stuff to make them drowsy and tipsy, and their friends have claimed that they had date rape occur to them. I see, but it's very hard to mask the the unpleasant flavor of this particular substance, and it's and literally an average individual would have to take a tablespoon or more in alcohol. But it's it made a really good media story, and it was blown way out of proportion, and so much so that the federal government enacted by act of Congress has reclassified this substance as controlled, a controlled substance.
+Well, if you take it and in very large quantities, like tablespoon quantities, yes, with alcohol, it does make you drowsy and tipsy and sleepy, and apparently some individuals have induced their dates to take enough of this stuff to make them drowsy and tipsy, and their friends have claimed that they had date rape occur to them. I see, but it's very hard to mask the unpleasant flavor of this particular substance, and it's and literally an average individual would have to take a tablespoon or more in alcohol. But it's it made a really good media story, and it was blown way out of proportion, and so much so that the federal government enacted by act of Congress has reclassified this substance as controlled, a controlled substance.
 
 [03:13:00] Art Bell:  
 Wow, I never did know the story behind that. West of the Rockies, you're on the air with Doctor Klatz and Doctor Howard.
@@ -2293,7 +2293,7 @@ I do have a number of books, but there's a danger of confusing me with another V
 Oh, I see. I understand.
 
 [03:13:53] Vernon A. Howard:  
-I'm a scholar and a teacher, and he fancied himself a a counselor to the stars, meaning the Hollywood stars. And I've never had a I've had many star students, but never a Hollywood star in my class.
+I'm a scholar and a teacher, and he fancied himself a counselor to the stars, meaning the Hollywood stars. And I've never had a I've had many star students, but never a Hollywood star in my class.
 
 [03:14:05] Caller 8:  
 Well, I was assuming that's probably who you were.

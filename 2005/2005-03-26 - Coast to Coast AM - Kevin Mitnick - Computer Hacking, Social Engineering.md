@@ -830,7 +830,7 @@ Social Security number, which also there's there's sites out there, primarily fo
 God, but it costs you a lot of money to prove it wasn't you.
 
 [01:14:49] Kevin Mitnick:  
-Well, well, time, and as we know, time equates to money. And what what the biggest headache is, and I'm sure there's people in your audience that have also been victimized by this is is having your credit profile changed negatively and then going back to these bureaus. I'm talking about TransUnion, Equifax, and Experian, and getting them to correct it. It's really time consuming process, and and the burden of proof shifts on you.
+Well, well, time, and as we know, time equates to money. And what what the biggest headache is, and I'm sure there's people in your audience that have also been victimized by this is is having your credit profile changed negatively and then going back to these bureaus. I'm talking about TransUnion, Equifax, and Experian, and getting them to correct it. It's really time consuming process, and the burden of proof shifts on you.
 
 [01:15:17] Art Bell:  
 Yes.
@@ -848,7 +848,7 @@ To the issuers, the card issuers, but but at the end of the day, we're all payin
 How severe is it? I wonder how much money they're having to pony up every year to pay off, you know, the frauds and things.
 
 [01:16:11] Kevin Mitnick:  
-Well, you know what's interesting? I was just at a at an event in New York. I spoke at an event, and and the heads of a lot of the major major credit card companies were there.
+Well, you know what's interesting? I was just at a at an event in New York. I spoke at an event, and the heads of a lot of the major major credit card companies were there.
 
 [01:16:22] Art Bell:  
 Right.
@@ -1172,7 +1172,7 @@ And the contest was how far, you know, the distance to, you know, you basically 
 Oh my God.
 
 [01:35:42] Kevin Mitnick:  
-51 miles, and they were doing this all. I guess they, I don't know if they drove up to like Mount Potosi or something, but I mean, they they actually got that distance. So these these guys that basically hitchhiked all the way to Vegas to go this, you know, hacker convention won the contest.
+51 miles, and they were doing this all. I guess they, I don't know if they drove up to like Mount Potosi or something, but I mean, they they actually got that distance. So these guys that basically hitchhiked all the way to Vegas to go this, you know, hacker convention won the contest.
 
 [01:36:00] Art Bell:  
 Oh my God. Oh, that's so frightening, and and yet and it's all our convenience versus security, isn't it? In other words,
@@ -1316,7 +1316,7 @@ You're talking about cyber warfare.
 I'm talking about the whole schmear national security. I'm talking about everything. Our government has to have agents that are as smart or smarter than the hackers because this is a war, isn't it?
 
 [01:44:38] Kevin Mitnick:  
-Right. I mean, we we obviously have that the United States government has you know they have red teams that are used to essentially protect our our government systems, but that they also have offensive teams that are used to break into our foreign enemy systems. Yes. And I don't know where they recruit the people on these teams from I presumably people that have a lot of motivation and desire and skills in this area, which means they were probably hackers in the past. But it's definitely known that they do this. That were both offensive and defensive because other countries like Korea and China. I don't know if you recall, remember when the Chinese aircraft was downed by U.S.
+Right. I mean, we we obviously have that the United States government has you know they have red teams that are used to essentially protect our government systems, but that they also have offensive teams that are used to break into our foreign enemy systems. Yes. And I don't know where they recruit the people on these teams from I presumably people that have a lot of motivation and desire and skills in this area, which means they were probably hackers in the past. But it's definitely known that they do this. That were both offensive and defensive because other countries like Korea and China. I don't know if you recall, remember when the Chinese aircraft was downed by U.S.
 
 [01:45:23] Art Bell:  
 I absolutely do. Sure, I do.
@@ -1406,7 +1406,7 @@ Right. Exactly.
 The government did your PR campaign.
 
 [01:53:17] Kevin Mitnick:  
-The government did the PR campaign, which I absolutely had no control of, and and a lot of people know my name today because of it. But I rather be known today based on my my my knowledge and my skills rather than based on that I was a you know a hacker of the of you know a hacker of a decade ago.
+The government did the PR campaign, which I absolutely had no control of, and a lot of people know my name today because of it. But I rather be known today based on my my my knowledge and my skills rather than based on that I was a you know a hacker of the of you know a hacker of a decade ago.
 
 [01:53:37] Art Bell:  
 Yeah, but you know it, and I know it, Kevin. On your tombstone, if they were telling the truth, they'd say Kevin the Hacker Mitnick. I mean, people get typecast, and you definitely are
@@ -2183,7 +2183,7 @@ Yeah.
 And so, is it as safe as going to a teller?
 
 [02:27:46] Kevin Mitnick:  
-Well, there's always the chance that, well, if you're using internet banking, you're using static passwords, and and it's possible for an attacker to get your static passwords. They can cause you some difficulties, but I I'd have to be you know I'm curious about the legal the legalities involved. If someone were to obtain your password and commit fraud,
+Well, there's always the chance that, well, if you're using internet banking, you're using static passwords, and it's possible for an attacker to get your static passwords. They can cause you some difficulties, but I I'd have to be you know I'm curious about the legal the legalities involved. If someone were to obtain your password and commit fraud,
 
 [02:28:08] Art Bell:  
 Yes.

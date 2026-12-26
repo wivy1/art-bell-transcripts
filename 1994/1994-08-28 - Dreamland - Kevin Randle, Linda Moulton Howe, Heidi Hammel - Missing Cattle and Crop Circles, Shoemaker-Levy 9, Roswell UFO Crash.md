@@ -108,13 +108,13 @@ And somebody with like a normal telescope, let's say a four-inch Dynascope refle
 [00:11:51] Heidi Hammel (recording):  
 Someone with a small telescope who knows what to look for can probably still see them. It's a little bit harder than it was a month ago, though, and here's why. A month ago, these features were very localized. They were spots, and it's easy to see a dark spot. But when you then take that spot and you spread it out, as it's happening, its contrast drops quite a bit. And so, if you don't know where to look, it's not as easy to see the spots.
 
-So it's, it's a question of how familiar a person is with Jupiter. If they know where Jupiter normally does not have dark band here, and they see the band, then they know that's from the impact site. But it doesn't have these very obvious big dark blotches like it did a month ago.
+So it's a question of how familiar a person is with Jupiter. If they know where Jupiter normally does not have dark band here, and they see the band, then they know that's from the impact site. But it doesn't have these very obvious big dark blotches like it did a month ago.
 
 [00:12:43] Linda Moulton Howe (recording):  
 So the most outstanding remaining mystery is, why was the substance black where these impacts were?
 
 [00:12:54] Heidi Hammel (recording):  
-Yeah, that's, that's one of the questions. Another question that we're all still very curious about is how deep did these pieces really penetrate before they exploded?
+Yeah, that's one of the questions. Another question that we're all still very curious about is how deep did these pieces really penetrate before they exploded?
 
 [00:13:08] Linda Moulton Howe (recording):  
 Right.
@@ -186,7 +186,7 @@ Do you, do you get reports of them? In other words, I'm sure very much like we d
 Oh, absolutely, absolutely. People from all over. In fact, up in Portland, Oregon, I was working with John Kirby and Don Newman up there, and the first time we ever met with them, they told us a number of stories about black helicopters, and I confess they just make no sense to me at all.
 
 [00:18:28] Art Bell:  
-Well, all right, I don't know what to do about that or say about that. It's, it's just kind of an ongoing thing, and a lot of people are, use the street term, kind of freaked out about it, Kevin. And they-
+Well, all right, I don't know what to do about that or say about that. It's just kind of an ongoing thing, and a lot of people are, use the street term, kind of freaked out about it, Kevin. And they-
 
 [00:18:40] Kevin Randle:  
 Oh, absolutely.
@@ -194,7 +194,7 @@ Oh, absolutely.
 [00:18:41] Art Bell:  
 They feel these things are somehow flying around up there with- even though we don't have reports of harm coming to anybody, somehow people feel they're trying to do harm to them.
 
-All right, Kevin, stand by. We'll take a break here at the bottom of the hour. It'll be about four minutes, and we'll come back and find out if we can really get the truth about the UFO crash at Roswell, which again is considered to be the, the incident here on Earth with perhaps the best documentation to prove that they really have or are here- have been here or are here. We'll be back.
+All right, Kevin, stand by. We'll take a break here at the bottom of the hour. It'll be about four minutes, and we'll come back and find out if we can really get the truth about the UFO crash at Roswell, which again is considered to be the incident here on Earth with perhaps the best documentation to prove that they really have or are here- have been here or are here. We'll be back.
 
 [00:19:23] Unknown Speaker 1:  
 Two FM.
@@ -327,7 +327,7 @@ All right. Well, then that means the craft broke up in the air. It-
 The problem we have with that is that it looked like an intact craft was found on the impact site. We have a debris field and, and the debris- the wide range of debris. You don't have the wide range of debris you'd have if the thing broke up in the air. You, you have some metallic debris, you have some wires, things like that. But if an airplane broke up in the air, you'd have a lot of other stuff, and you don't have that on the debris field.
 
 [00:26:58] Art Bell:  
-Yeah, but that was a gigantic debris field, and how much of that kind of stuff could any craft lose and and still be basically intact to impact anywhere else?
+Yeah, but that was a gigantic debris field, and how much of that kind of stuff could any craft lose and still be basically intact to impact anywhere else?
 
 [00:27:09] Kevin Randle:  
 Yeah, that's a very good question, and we simply don't have the answer to that question. What we know is we have a debris field, and that was described by a number of people. Mac Brazel telling his son, his son talking about that. We have General Exon, for example, told us about two distinct sites: the one closer to Roswell, the debris field.
@@ -975,7 +975,7 @@ Right.
 It was merely her perception of how it reformed itself. And what was the other question? I- I-
 
 [01:14:15] Art Bell:  
-No, I'm sorry. He's he's gone now.
+No, I'm sorry. He's gone now.
 
 [01:14:17] Kevin Randle:  
 And you don't remember either?
@@ -1014,13 +1014,13 @@ Well, I actually remember the other question. You want to know what they looked 
 Yeah, that's- oh, that's right, that's right.
 
 [01:15:20] Kevin Randle:  
-But, but what, what was the, the time travel aspect? The time travel aspect, I think, is one that is, is fascinating, but it leads to all kinds of additional problems, and I think that it's probably unlikely that that's what, what we're dealing with here is, are time traveling. It's just, it's just one of the possibilities, and I think there's a very remote, very remote possibility that's, that's what we're dealing with here. What else would you like to know?
+But, but what, what was the time travel aspect? The time travel aspect, I think, is one that is, is fascinating, but it leads to all kinds of additional problems, and I think that it's probably unlikely that that's what, what we're dealing with here is, are time traveling. It's just, it's just one of the possibilities, and I think there's a very remote, very remote possibility that's what we're dealing with here. What else would you like to know?
 
 [01:15:48] Art Bell:  
 Where you think they would be from?
 
 [01:15:49] Kevin Randle:  
-Then- oh, I- there is nothing that we have that gives us a clue based on, on the evidence that we got from Roswell and what the witnesses could tell us about it. The only clue that I've ever heard that, that suggests anything, of course, was the Betty Hill star map that suggested Zeta 1, Zeta 2 Reticuli, and I don't think that's a, a real good clue. It's, it's an interesting clue, but I don't think it's a very good one. So we really don't know where they're from.
+Then- oh, I- there is nothing that we have that gives us a clue based on, on the evidence that we got from Roswell and what the witnesses could tell us about it. The only clue that I've ever heard that, that suggests anything, of course, was the Betty Hill star map that suggested Zeta 1, Zeta 2 Reticuli, and I don't think that's a, a real good clue. It's an interesting clue, but I don't think it's a very good one. So we really don't know where they're from.
 
 The question becomes: Is- if you can travel interstellar distances, does the length of, of the, of the trip become relevant? In other words, is it as easy to travel eight or ten light years as it would be a hundred light years or two hundred light years? And if that's the case, then of course it could be from practically anywhere.
 
@@ -1044,13 +1044,13 @@ I think Len Stringfield has done some work that suggested they had a big heart-l
 Still, somehow it's nice to think of them as, by human standards, kind of glass-jawed. In other words, we could take one swipe at them and probably knock them across the room and break several bones.
 
 [01:18:16] Kevin Randle:  
-And the question that I like to speculate on is, what is- if, if, if you're an alien race and you want to introduce yourself to another civilization, what is the most non-threatening way of doing it? And of course, it's with a crashed ship and dead bodies because it proves that you're fallible. And of course, the, the problem with that theory is, well, they tried it in New Mexico. It was covered up by the government. Why didn't they try it somewhere else where it couldn't have been covered up by the government?
+And the question that I like to speculate on is, what is- if, if, if you're an alien race and you want to introduce yourself to another civilization, what is the most non-threatening way of doing it? And of course, it's with a crashed ship and dead bodies because it proves that you're fallible. And of course, the problem with that theory is, well, they tried it in New Mexico. It was covered up by the government. Why didn't they try it somewhere else where it couldn't have been covered up by the government?
 
 [01:18:40] Art Bell:  
 I see that.
 
 [01:18:40] Kevin Randle:  
-Yeah, there's, there's interesting areas to speculate in, but it doesn't really get us very far. So we're, we're dealing with information specifically about the craft, crashed craft, and the bodies. And when we start doing some of the other work, we're, we're getting into areas of speculation.
+Yeah, there's interesting areas to speculate in, but it doesn't really get us very far. So we're dealing with information specifically about the craft, crashed craft, and the bodies. And when we start doing some of the other work, we're getting into areas of speculation.
 
 [01:18:56] Art Bell:  
 All right, Kevin, very good. Back to the phone lines on the wild card line. You're on the air with Kevin Randle. Good evening.
@@ -1087,7 +1087,7 @@ And then Don would be out there by himself with me, just saying, "Well, if I was
 And that's exactly what they're doing. So time, time taking care of a lot for them.
 
 [01:21:25] Kevin Randle:  
-Yeah, I think so. And again, this brilliantly orchestrated cover story that they started, and, and the curtain of ridicule that they've, they've pushed down on, on UFO sighters works wonders for us. We did the Chicago Tribune, for example.
+Yeah, I think so. And again, this brilliantly orchestrated cover story that they started, and, and the curtain of ridicule that they've pushed down on, on UFO sighters works wonders for us. We did the Chicago Tribune, for example.
 
 [01:21:41] Art Bell:  
 No, we're going to have to hold it there, Kevin. We'll come back to that point. It does work wonders. There is no question. This is Dreamland on a Sunday evening. I'm Art Bell. More in a moment.
@@ -1245,7 +1245,7 @@ Yes.
 Uh-huh. Is there any indication that really occurred?
 
 [01:33:04] Kevin Randle:  
-No, none. That that is like the reunion that Jesse Marcel was at. That was created to build a framework for the film and and provide information in the film.
+No, none. That that is like the reunion that Jesse Marcel was at. That was created to build a framework for the film and provide information in the film.
 
 [01:33:14] Art Bell:  
 All right. Well, it is important to know where they took dramatic license.
@@ -1538,7 +1538,7 @@ And and LeMay, of course, was a four star general and and told him he wasn't ent
 Uh huh. Okay, I was aware of that.
 
 [01:50:32] Kevin Randle:  
-Carter, Carter was not told he couldn't have the information. I believe Carter was convinced that he shouldn't talk about the information, and and that was why there was nothing more that came from Carter. But as the president, you have the power to get anywhere you want in the government.
+Carter, Carter was not told he couldn't have the information. I believe Carter was convinced that he shouldn't talk about the information, and that was why there was nothing more that came from Carter. But as the president, you have the power to get anywhere you want in the government.
 
 [01:50:50] Caller 22:  
 That was my understanding. That's why I was wondering it when you mentioned, well, the government. You know, who exactly are we talking about here that that's withholding this information? If someone as high up as the president is trying to gain access,

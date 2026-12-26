@@ -119,7 +119,7 @@ And we had things like deer clustering around a house with a whole herd of deer 
 Really.
 
 [00:09:58] Jim Berkland:  
-And we had seagulls lining up in parks like troops on on parade in row and file, rank and file.
+And we had seagulls lining up in parks like troops on parade in row and file, rank and file.
 
 [00:10:06] Art Bell:  
 Now you also follow lost dog reports, don't you?
@@ -347,7 +347,7 @@ So The sun causing a great disturbance in the upper atmosphere might also affect
 Oh gosh, yes.
 
 [00:24:37] Art Bell:  
-And then they've been also talking about a connection lately, a geological connection to. I know it sounds strange, but to the upper atmosphere, and they've been tracking these these pulses of energy that go way out into the upper atmosphere during a lightning storm. It's really weird. I guess you've heard some about that.
+And then they've been also talking about a connection lately, a geological connection to. I know it sounds strange, but to the upper atmosphere, and they've been tracking these pulses of energy that go way out into the upper atmosphere during a lightning storm. It's really weird. I guess you've heard some about that.
 
 [00:24:55] Jim Berkland:  
 And from the space shuttle, the photographs there are incredible.
@@ -605,7 +605,7 @@ Well, it's preferable to have an eight on the San Andreas, out by Palmdale or Pa
 Yes,
 
 [00:36:52] Jim Berkland:  
-Than a seven in the Los Angeles Basin, just because everything is like a bowl of jelly, and there are so many additional fault lines that can be triggered into action. That's that's one thing that geologists used to sort of laugh at. They said, " Oh, earthquakes are all independent events, except for the occasional foreshock and a lot of aftershocks the big quakes. We recognized that, but but a quake in Southern California has nothing to do with the big one in Northern California a week later.
+Than a seven in the Los Angeles Basin, just because everything is like a bowl of jelly, and there are so many additional fault lines that can be triggered into action. That's one thing that geologists used to sort of laugh at. They said, " Oh, earthquakes are all independent events, except for the occasional foreshock and a lot of aftershocks the big quakes. We recognized that, but but a quake in Southern California has nothing to do with the big one in Northern California a week later.
 
 [00:37:20] Art Bell:  
 Right. There is, however, the possibility of a domino kind of effect.
@@ -939,7 +939,7 @@ Yes. Well, I have a feeling the fax here, unsigned, other than a real geologist 
 Well, I'm a fellow in the Geological Society of America. I've been a member since 1959, and I am a member of the Seismological Society of America, the Earthquake Engineering Research Institute, the Pacific, the Peninsula Geological Society, the American Association for the Advancement of Science, and I founded the Saber Society, which was a inner. professional group. I operated for about 18 years here, based at San Jose State University. I take my science very seriously, and I find that if you close your mind, you're no longer a scientist.
 
 [01:05:07] Art Bell:  
-Well, there's there's a lot of closed minds in the scientific community because there's a lot of careers and theorems and so forth that are at stake. You know, complete changes, really, a paradigm changes, and and people just don't want to give up their careers.
+Well, there's a lot of closed minds in the scientific community because there's a lot of careers and theorems and so forth that are at stake. You know, complete changes, really, a paradigm changes, and and people just don't want to give up their careers.
 
 [01:05:24] Jim Berkland:  
 Well, let me read my first paragraph of my last newsletter. Hello, folks. With this July issue, we have wrapped up six and a half years of unique communication in matters seismic. You get the information straight from my head and hands, without any attempts at obfuscation, double talk, or interference from what I call the ego sphere—that world-encompassing band of arrogant static from high science, where initiative is stifled, cronyism is encouraged, and facts are fudged in the interest of protecting budgets or behind.
@@ -999,7 +999,7 @@ Thank you.
 I really appreciate it. I grew up near the San Andreas Fault, north end San Bernardino, and then at age 13, I moved to Alaska and commercial fish in Prince William Sound and seeing a lot of the the destruction, the aftermath from the 64 earthquake, and I have a question. I'm still in the fishing industry. I live here in Avila Beach, fairly close to Parkfield, and I was wondering, is there any changes in regards to like sea mammals or fish before an earthquake?
 
 [01:07:36] Jim Berkland:  
-Absolutely, absolutely. For example, in the three weeks prior to our Loma Prieta quake, at Ocean Beach in San Francisco, there were two beaked whales, baby beaked whales, that washed ashore, and these things were about nine feet long. They were alive, and they'd never seen live ones before. It's extremely rare. They brought them over to Marine World, and they tried to give them ground up fish food, and and they were trying to nurse from the fingers of the keepers, and so they realized these were younger than they thought, and they brought in milk, and they survived for oh, just a couple of weeks. But they died, I believe, before the earthquake itself. While these these rare beasts were being taken care of at Marine World, another rare pygmy sperm whale washed up to Santa Cruz Beach, and that they brought down to the Monterey Aquarium, where they were taking care of that. That did last past the time of the earthquake. But just the the existence and washing up of these critters alive would have been newsworthy, even if the quake hadn't followed. So the strongest quake since 1906 in the Bay Area is accompanied by this extremely rare of marine mammal beaching. The worst case of marine mammal beaching in the history of California was in late January of 1971, and you know what happened on February 9th of 1971, on the day of the eclipse of the moon, we got the San Fernando earthquake, and there were 200 dolphins that had beached on San Clemente Island in late January.
+Absolutely, absolutely. For example, in the three weeks prior to our Loma Prieta quake, at Ocean Beach in San Francisco, there were two beaked whales, baby beaked whales, that washed ashore, and these things were about nine feet long. They were alive, and they'd never seen live ones before. It's extremely rare. They brought them over to Marine World, and they tried to give them ground up fish food, and they were trying to nurse from the fingers of the keepers, and so they realized these were younger than they thought, and they brought in milk, and they survived for oh, just a couple of weeks. But they died, I believe, before the earthquake itself. While these rare beasts were being taken care of at Marine World, another rare pygmy sperm whale washed up to Santa Cruz Beach, and that they brought down to the Monterey Aquarium, where they were taking care of that. That did last past the time of the earthquake. But just the the existence and washing up of these critters alive would have been newsworthy, even if the quake hadn't followed. So the strongest quake since 1906 in the Bay Area is accompanied by this extremely rare of marine mammal beaching. The worst case of marine mammal beaching in the history of California was in late January of 1971, and you know what happened on February 9th of 1971, on the day of the eclipse of the moon, we got the San Fernando earthquake, and there were 200 dolphins that had beached on San Clemente Island in late January.
 
 [01:09:08] Caller 2 (Dave):  
 Wow,
@@ -1136,7 +1136,7 @@ And you do make my day. My day job kind of tough to to get to, Art.
 Sorry about that.
 
 [01:17:32] Caller 4:  
-That's okay. Anyway, I have three questions, but a comment first. Just a little additional piece of corroborative evidence to support your tidal theory. Throughout California, I have done some geophysical measurements with gravity meters, and you know, just to corroborate your Theory on it, the effect that the tidal forces have, we do have to correct for the tidal forces in our gravity meters because gravity is not a constant. But that's that's just one little piece of evidence that you know adds to your theory. My main questions are this: you know, the San Andreas tectonics have occurred really for the last twenty nine thirty million years, based on the evidence.
+That's okay. Anyway, I have three questions, but a comment first. Just a little additional piece of corroborative evidence to support your tidal theory. Throughout California, I have done some geophysical measurements with gravity meters, and you know, just to corroborate your Theory on it, the effect that the tidal forces have, we do have to correct for the tidal forces in our gravity meters because gravity is not a constant. But that's just one little piece of evidence that you know adds to your theory. My main questions are this: you know, the San Andreas tectonics have occurred really for the last twenty nine thirty million years, based on the evidence.
 
 [01:18:15] Jim Berkland:  
 Yes,
@@ -1298,7 +1298,7 @@ The quake.
 Yeah, yeah, and I was just wondering, what would be the conditions to have that hit right? I know we felt some, like in southern Colorado, when they've had minor ones, and along the Wasatch Fault. Well,
 
 [01:29:48] Jim Berkland:  
-I thought you were especially ripe back in 1982-83 when the Salt Lake was filling rapidly and spilling out into the the Great Salt Desert, the Bonneville Salt Flats, because you were unloading the mountains. The snow was melting and coming down and filling the valley, loading the valley, and the mountains are moving up and the valleys dropping down along the Wasatch Fault. And this was abetting that. This was helping it. Now it hasn't had a major earthquake on that fault since probably 1600 something, and that was at the end of what's called the Little Ice Age, when there was a lot more precipitation, and I'm sure Lake Bonneville was at a higher higher stand at that time too. So it may have had an effect then, but it didn't seem to have much of an effect this time. There was a about a five magnitude quake out by the airport there in 1982 in I think September, and that may be all that the see the maximum stresses whatever you you impose on on a fault line if the fault line is not ready to fail and it it can only yield the energy that's stored up on it. So if you've just had a big earthquake on a fault and you happen to have the greatest tides in a thousand years, you're not going to get a great earthquake. It's already been relieved. So I'm not concerned, for example, about the Southern San Andreas Fault in the South Peninsula, this area.
+I thought you were especially ripe back in 1982-83 when the Salt Lake was filling rapidly and spilling out into the the Great Salt Desert, the Bonneville Salt Flats, because you were unloading the mountains. The snow was melting and coming down and filling the valley, loading the valley, and the mountains are moving up and the valleys dropping down along the Wasatch Fault. And this was abetting that. This was helping it. Now it hasn't had a major earthquake on that fault since probably 1600 something, and that was at the end of what's called the Little Ice Age, when there was a lot more precipitation, and I'm sure Lake Bonneville was at a higher higher stand at that time too. So it may have had an effect then, but it didn't seem to have much of an effect this time. There was a about a five magnitude quake out by the airport there in 1982 in I think September, and that may be all that the see the maximum stresses whatever you you impose on a fault line if the fault line is not ready to fail and it it can only yield the energy that's stored up on it. So if you've just had a big earthquake on a fault and you happen to have the greatest tides in a thousand years, you're not going to get a great earthquake. It's already been relieved. So I'm not concerned, for example, about the Southern San Andreas Fault in the South Peninsula, this area.
 
 [01:31:15] Caller 5:  
 Yeah, because it releases pretty regularly.
@@ -1319,7 +1319,7 @@ My mother works at the mental health institute.
 Huh.
 
 [01:31:29] Caller 5:  
-Here in town, and she's she's always saying it gets pretty pretty particularly scary right around the full moon.
+Here in town, and she's always saying it gets pretty pretty particularly scary right around the full moon.
 
 [01:31:35] Jim Berkland:  
 Yes, you talk to sheriffs and medical people, maternity wards,
@@ -1450,7 +1450,7 @@ It can't happen here. We've heard that before. Yeah,
 And it did.
 
 [01:38:21] Jim Berkland:  
-Yes, yeah. Again, skepticism is the word of the day. We every earthquake is unique, and every earthquake is a learning experience, and our our safety measures are about ten years behind Mother Nature. We came up with the the Field Act, which in California is the probably the the single greatest safety act in seismic matters that ever occurred. And it followed the Long Beach earthquake of 1933, which occurred on March 10th on the day of the eclipse of the moon. And in researching that a few years ago in some old newspapers, I saw some startling information.
+Yes, yeah. Again, skepticism is the word of the day. We every earthquake is unique, and every earthquake is a learning experience, and our safety measures are about ten years behind Mother Nature. We came up with the the Field Act, which in California is the probably the the single greatest safety act in seismic matters that ever occurred. And it followed the Long Beach earthquake of 1933, which occurred on March 10th on the day of the eclipse of the moon. And in researching that a few years ago in some old newspapers, I saw some startling information.
 
 [01:39:07] Art Bell:  
 They
@@ -2297,7 +2297,7 @@ if you order, send me a self-addressed stamped envelope, and if you can give me 
 Right. Oh, great! I will. That sounds great.
 
 [02:29:15] Art Bell:  
-All right, and we'll we'll give out that address again right now. While we're thinking about it, you would send a self-addressed stamped envelope to Jim Berkland, B-E-R-K-L-A-N-D. Jim Berkland, and the address is
+All right, and we'll give out that address again right now. While we're thinking about it, you would send a self-addressed stamped envelope to Jim Berkland, B-E-R-K-L-A-N-D. Jim Berkland, and the address is
 
 [02:29:28] Jim Berkland:  
 fourteen ninety two seven East Hills Drive, San Jose, California, and the zip is nine five one two seven. There's nothing special about that. You know, fourteen ninety two seven. You don't put any slashes in there. It's just easier to remember.
@@ -2444,7 +2444,7 @@ It's seldom the only bismuthinite is the only mineral I ever heard of that had b
 Well, it will be soon. There's a lot of things I can't talk about related to that right now. Okay, well, I just wanted to get your input on that. West of the Rockies, you're on the air with Jim Berkland. Hi.
 
 [02:36:59] Art Bell:  
-All right, I have a friend who's been calling me over the years, an old gentleman in Las Vegas, who's fascinated with earthquakes, Jim. He built, he hung a kind of a plumb from the ceiling on on a long piece of oh I don't know something or another wire or filament of some sort or another. Put a weight down there and put a a circle around it, and so that when there would be movement, this would come out and touch the edge and complete an electrical circuit and set off alarms. And and he in fact is able to tell when earthquakes occur because any small amount of movement moves it to the ring. The alarms go off. He knows an earthquake's going on within hundreds of miles.
+All right, I have a friend who's been calling me over the years, an old gentleman in Las Vegas, who's fascinated with earthquakes, Jim. He built, he hung a kind of a plumb from the ceiling on a long piece of oh I don't know something or another wire or filament of some sort or another. Put a weight down there and put a a circle around it, and so that when there would be movement, this would come out and touch the edge and complete an electrical circuit and set off alarms. And and he in fact is able to tell when earthquakes occur because any small amount of movement moves it to the ring. The alarms go off. He knows an earthquake's going on within hundreds of miles.
 
 [02:37:46] Jim Berkland:  
 I have one on my wall, a small device like that, set up for the Peru scare back about 15 years ago.
@@ -2635,7 +2635,7 @@ Hoagland's nineteen point five degrees. There's no getting around it.
 Yes.
 
 [02:44:36] Art Bell:  
-Oh, you would you like to comment on on Mr. Hoagland's nineteen point five?
+Oh, you would you like to comment on Mr. Hoagland's nineteen point five?
 
 [02:44:41] Jim Berkland:  
 Yeah. In fact, I called him when I suddenly noticed that the giant crater in Yucatán is at 19.5 degrees, and none of his publications have talked about that. And he says, "Now that is interesting."

@@ -322,7 +322,7 @@ Well, I have two things that I'm suggesting to people in my book, Jet Smart. And
 All right. Suppose I'm on an airplane and I buzz you and you come over and smile at me and ask how you can help and I say, "I would like full utilization of this aircraft's air system." Right. What do you do then? Do you go and call the pilot?
 
 [00:29:28] Diana Fairechild:  
-Well, the first thing is not to ring the call button for that because the flight attendants are totally overworked and and exhausted themselves because they're breathing that same air. So the best would be if she happens to be passing your seat or if you get up and you know go back where she's setting up or doing something and say, could you ask the pilot for full utilization of air, please? You know, have understanding when you ask and realize the flight attendants are suffering even more than the passengers because they're working, you know, so aerobically. So then the flight attendant will probably call the pilot, or tell the purser, the chief flight attendant. The purser may be wanting the only one to be to be the only one to talk to the pilot. But in any case, most probably the pilots will know pretty quickly that somebody asked for full utilization of air, and then you can notice if the air conditioning gets louder, and you start feeling better. One of the symptoms of hypoxia, which is lack of oxygen to the brain, is that you can't think clearly. Like you mentioned the other night with the glue, you know, and you really can't think clearly when you don't have enough oxygen in your brain. So you'll notice that you're hypoxic if if you're reading that same paragraph, you know, for 20 minutes or something. But you just don't get beyond it in that magazine, or can't figure out something in your crossword puzzle.
+Well, the first thing is not to ring the call button for that because the flight attendants are totally overworked and exhausted themselves because they're breathing that same air. So the best would be if she happens to be passing your seat or if you get up and you know go back where she's setting up or doing something and say, could you ask the pilot for full utilization of air, please? You know, have understanding when you ask and realize the flight attendants are suffering even more than the passengers because they're working, you know, so aerobically. So then the flight attendant will probably call the pilot, or tell the purser, the chief flight attendant. The purser may be wanting the only one to be to be the only one to talk to the pilot. But in any case, most probably the pilots will know pretty quickly that somebody asked for full utilization of air, and then you can notice if the air conditioning gets louder, and you start feeling better. One of the symptoms of hypoxia, which is lack of oxygen to the brain, is that you can't think clearly. Like you mentioned the other night with the glue, you know, and you really can't think clearly when you don't have enough oxygen in your brain. So you'll notice that you're hypoxic if if you're reading that same paragraph, you know, for 20 minutes or something. But you just don't get beyond it in that magazine, or can't figure out something in your crossword puzzle.
 
 [00:31:05] Art Bell:  
 Well, you're probably in that condition if you're even really enjoying the airline magazine that's there at all. No, anyway, I don't really- I'm just angry. I'm very angry.
@@ -845,7 +845,7 @@ You know when you're- but you report to the airport 2 hours before takeoff, of c
 What are the statistics regarding stewardesses? I won't ask about pilots because they have the rare air, apparently. But stewardesses getting sick. There must be somebody must keep statistics.
 
 [00:59:00] Diana Fairechild:  
-No, nobody's really taking care of this right now. OSHA doesn't watch out. The FAA seems to neglect flight attendants, and in my opinion, the union seems to be focusing on other things. So nobody's really watching out. I mean, I get contacted all the time by one stewardess. Recently contacted me. She got TB, and she knows she got it on the plane, but she can't prove it. Can't get any compensation. And and there's a report recently out of Finland of breast and bone marrow cancer among flight attendants, which is I think double or triple the normal population.
+No, nobody's really taking care of this right now. OSHA doesn't watch out. The FAA seems to neglect flight attendants, and in my opinion, the union seems to be focusing on other things. So nobody's really watching out. I mean, I get contacted all the time by one stewardess. Recently contacted me. She got TB, and she knows she got it on the plane, but she can't prove it. Can't get any compensation. And there's a report recently out of Finland of breast and bone marrow cancer among flight attendants, which is I think double or triple the normal population.
 
 [00:59:41] Art Bell:  
 Attributed to what do you think?
@@ -1146,7 +1146,7 @@ Yeah, and it was bad. Yeah, for a long time. It might go back to that caller who
 Yeah.
 
 [01:16:30] Art Bell:  
-Well, you know what I think. I think that your idea. Now, now listen to me, everybody. Every aircraft has at least a minimum of four oxygen bottles on board. And after you're airborne, if you don't like the air, Diana says you can request one of these oxygen bottles. And after you're airborne, they can't charge extra for it. They've got to give it to you. And as a protest, if you don't like the air, if they don't fix the air and and turn on everything they've got to to provide clean air, ask for an oxygen bottle as a protest.
+Well, you know what I think. I think that your idea. Now, now listen to me, everybody. Every aircraft has at least a minimum of four oxygen bottles on board. And after you're airborne, if you don't like the air, Diana says you can request one of these oxygen bottles. And after you're airborne, they can't charge extra for it. They've got to give it to you. And as a protest, if you don't like the air, if they don't fix the air and turn on everything they've got to to provide clean air, ask for an oxygen bottle as a protest.
 
 [01:17:01] Diana Fairechild:  
 You have to be sick.
@@ -1491,7 +1491,7 @@ You know, he told me that I won't be able to go out there until the accident's b
 Oh, no, no, wait a minute! Ooh, you have a sort of lab. What kind of lab?
 
 [01:37:13] Mel Waters:  
-Well, I I work or working in the alternative health field here and on on the property, and that's one of the reasons. And this can all come out now. I imported some plant life from northern Nevada. They were Native American plants that the Indians used there for treatment of various illnesses, mostly cold and flu.
+Well, I I work or working in the alternative health field here and on the property, and that's one of the reasons. And this can all come out now. I imported some plant life from northern Nevada. They were Native American plants that the Indians used there for treatment of various illnesses, mostly cold and flu.
 
 [01:37:38] Art Bell:  
 Yeah.
@@ -2265,7 +2265,7 @@ Yeah, I was. Any negative, fearful emotion, I had it there. I mean, I was shakin
 What do you think about the idea of you're not even going out, but sending the media out?
 
 [02:19:09] Mel Waters:  
-I you know I I could do that as in terms of you know saying I think there's something interesting going on over there and you know send them out there and and what I assume that'll happen is if they did go, if they thought it was a valid story, they'll say look we're conducting military exercises on on this land here and there's nothing for you to see you know and and I think that'll be it. Again, this guy was very clear to me. He said, look, I asked him. I said, "Look, I suppose you don't want me to talk to anybody about this," and he said, "Hey, no one's going to believe anyway. You know, you can tell them anything you want. You know, why? Why are they going to believe you?"
+I you know I I could do that as in terms of you know saying I think there's something interesting going on over there and you know send them out there and and what I assume that'll happen is if they did go, if they thought it was a valid story, they'll say look we're conducting military exercises on this land here and there's nothing for you to see you know and and I think that'll be it. Again, this guy was very clear to me. He said, look, I asked him. I said, "Look, I suppose you don't want me to talk to anybody about this," and he said, "Hey, no one's going to believe anyway. You know, you can tell them anything you want. You know, why? Why are they going to believe you?"
 
 [02:19:49] Art Bell:  
 All right. Well, you know, first time caller line, you're on the air with Mel. Hello.
@@ -3336,7 +3336,7 @@ Well, yeah, we should be readily to find out if they're there or not. And then a
 that's what I told him. He called me over. Well, I called him actually over the weekend after he sent me his second fax, and he was really shaken. And I said, " Look, bud, I got you into this, maybe, but at this point, your best bet is to be public. Your safest place is to be public."
 
 [03:14:23] Caller 34 (John):  
-Yeah, that's that's that's his only hope there. And then the third thing is that I've heard of these these holes that the information that I've received. I've heard this since I was a child. Is that these are actually tunnels that are dug by you by the UFOs and they go clear through to the center of the Earth, and the UFOs use these holes because there's a rotation. The center of the Earth has its own rotation.
+Yeah, that's that's that's his only hope there. And then the third thing is that I've heard of these holes that the information that I've received. I've heard this since I was a child. Is that these are actually tunnels that are dug by you by the UFOs and they go clear through to the center of the Earth, and the UFOs use these holes because there's a rotation. The center of the Earth has its own rotation.
 
 [03:14:58] Art Bell:  
 Yep.

@@ -251,7 +251,7 @@ Well, and as one person said, that we weren't going to pass any bill on campaign
 Well, that's what I wanted to ask you about next: is secrecy, of a great interest to us, the kinds of things we talk about on this program. Secrecy. Our government thrives on secrecy. Ridiculous things are kept secret, and maybe very important things are kept secret from us. And a lot of us think that when a president is elected, should he be something of an oddity, a very unlikely occurrence? He's taken into a room where the facts of life are explained to him, or someday perhaps her, and and then you know the secrets continue. What could you do about that?
 
 [00:29:54] Heather Anne Harder:  
-Well, just don't buy into the game. The number of secrets that a person has in their life, that a relationship within itself, or within the between the government and its people, is directly proportioned to the dysfunction of that relationship or that government. And and we have to come to a time where the the numbers of secrets and the number of agencies dealing with secrets has to be reduced, dismantled, so the American people really can become a viable force within this country. And there's information in this country that's classified beyond the level of president. And I want to know who has the power to classify something beyond the level.
+Well, just don't buy into the game. The number of secrets that a person has in their life, that a relationship within itself, or within the between the government and its people, is directly proportioned to the dysfunction of that relationship or that government. And we have to come to a time where the the numbers of secrets and the number of agencies dealing with secrets has to be reduced, dismantled, so the American people really can become a viable force within this country. And there's information in this country that's classified beyond the level of president. And I want to know who has the power to classify something beyond the level.
 
 [00:30:32] Art Bell:  
 Do you know that? Do you know that for sure?
@@ -277,7 +277,7 @@ Stephen, anything before the top of the hour?
 [00:31:52] Stephen Bassett:  
 Hit the nail on the head. We have, in spite of our great wealth and enormous political and military power, we've got a serious dysfunctional situation going on, almost like a cancer, an imbalance between the the three main branches of government and this vast intelligence complex. The Constitution was not written with that in mind. It was written with checks and balances to adjust between those three branches: judiciary, and executive and legislature.
 
-They didn't envision this huge military-industrial complex with huge intelligence segments. The balance of power shifted so significantly in certain areas that major issues, not the least of which is an extraterrestrial issue, are considered off limits for certain presidents. Some, if they are deemed worthy, we think are briefed. Others are not. This is about as bad a thing that could happen to a a nation otherwise healthy as you can imagine. And if we don't get people up on the stage with these standard candidates bringing up those kinds of ideas, and there's many others that Dr. Harder has on her on her website, which you are not going to see in the campaign, we can talk about those later. Unless those kind of ideas get up on those stages, this game is going to keep going on and going on until maybe something very unpleasant happens.
+They didn't envision this huge military-industrial complex with huge intelligence segments. The balance of power shifted so significantly in certain areas that major issues, not the least of which is an extraterrestrial issue, are considered off limits for certain presidents. Some, if they are deemed worthy, we think are briefed. Others are not. This is about as bad a thing that could happen to a nation otherwise healthy as you can imagine. And if we don't get people up on the stage with these standard candidates bringing up those kinds of ideas, and there's many others that Dr. Harder has on her on her website, which you are not going to see in the campaign, we can talk about those later. Unless those kind of ideas get up on those stages, this game is going to keep going on and going on until maybe something very unpleasant happens.
 
 [00:33:02] Art Bell:  
 Do you agree, Doctor Harder, that some presidents have been briefed on things that others have not?
@@ -413,13 +413,13 @@ Well, certainly that's that. There's a money issue there that any woman could re
 Okay, well, let's ask her about this, Dr. Harder. In what way do you think a woman's worldview differs from that of a man?
 
 [00:50:03] Heather Anne Harder:  
-Oh, I think in almost every capacity. I think we look at issues differently. We've been cultured differently. I think our priorities are different. I agree with Stephen that I think that women are are just prepared in life to handle things differently. It's been shown in just the the brain research and how we think and how we react to things. It's been shown in just the priorities we have in the world. I think we're much more people centered. I think there's much less, much more cooperation and intuition and nurturing built into a woman than there are men, which are much more competitive in nature, much more aggressive, much more outwardly dominating. I mean, I think that the whole way we've been reared affects the way we handle the world.
+Oh, I think in almost every capacity. I think we look at issues differently. We've been cultured differently. I think our priorities are different. I agree with Stephen that I think that women are are just prepared in life to handle things differently. It's been shown in just the brain research and how we think and how we react to things. It's been shown in just the priorities we have in the world. I think we're much more people centered. I think there's much less, much more cooperation and intuition and nurturing built into a woman than there are men, which are much more competitive in nature, much more aggressive, much more outwardly dominating. I mean, I think that the whole way we've been reared affects the way we handle the world.
 
 [00:50:51] Art Bell:  
 Do you think a woman president would be less likely to get us into a war?
 
 [00:50:56] Heather Anne Harder:  
-I think the the history shown a woman can lead in war, but I don't think they would go there as quickly. I think they would look for every kind of alternative, every kind of way of peacefully negotiating a settlement before we moved and used aggression to stop aggression. But I don't think a woman would call it peace if she's using bombs and and bullets and body bags. And that's what our current politicians do. And as long as we're calling war peace, we will never know peace.
+I think the history shown a woman can lead in war, but I don't think they would go there as quickly. I think they would look for every kind of alternative, every kind of way of peacefully negotiating a settlement before we moved and used aggression to stop aggression. But I don't think a woman would call it peace if she's using bombs and and bullets and body bags. And that's what our current politicians do. And as long as we're calling war peace, we will never know peace.
 
 [00:51:25] Stephen Bassett:  
 Another way to look at it is we, with that worldview, sharing the stage, we would we would have policy. We would stop having these war on drugs, war on poverty, war on crime. This concept that we have to be at war with our own people and our own nation. This is an extremely male dominated concept. We've got to move away from that. This is Heidi. It's not a war. It's a it's a pattern of policies toward the common good. Women are orientated toward coalition, communication. They are less territorial, less predatory, less violent. All right. They have been out of the game, and they've got to get in the game.
@@ -575,7 +575,7 @@ And should go the distance, but not if he's not going to level. And and one of t
 Well, we've got the audience that'll do it. I guarantee that it'll be interesting to see what occurs. I poor Senator McCain has enough troubles right now, though, as you well know, he's involved in this big, stupid brouhaha about abortion and what he would do or not do with his daughter.
 
 [01:05:48] Richard C. Hoagland:  
-No, but this is distraction. John McCain says he wants to reform the electoral process. He wants to take the soft money out, make it more streamlined, make it more direct, so that undue influence is not exerted. He wants to streamline the the defense establishment, the military industrial complex. Well, it starts with telling the truth and the big truths. I mean, you had Nick Begich on the other night,
+No, but this is distraction. John McCain says he wants to reform the electoral process. He wants to take the soft money out, make it more streamlined, make it more direct, so that undue influence is not exerted. He wants to streamline the defense establishment, the military industrial complex. Well, it starts with telling the truth and the big truths. I mean, you had Nick Begich on the other night,
 
 [01:06:10] Art Bell:  
 Right?
@@ -684,12 +684,12 @@ Yeah. Let me let me make one one one one more little point here, and then Steve,
 Where we have had extraordinary success is in appealing through this program, coast to coast, to ordinary people who, frankly, when it comes down to it, are extraordinary. And it's those people that, if they don't care, nothing will happen. But if they do care, a lot can happen. So there's no way, Peter, we could organize this because we can't fund x number of people to sit at town meetings in New Hampshire. It's got to be real people on the ground who live in New Hampshire who give a damn about these questions, who take the things from the web. We've got the web to work with. Our job is to prepare people so when they go into the meetings, they know what they're talking about, and that's what tonight is all about.
 
 [01:17:14] Stephen Bassett:  
-One other thing is that that you know Peter and and Richard and myself are so busy that sometimes we forget to keep each other kind of abreast of what we're doing. And the fact is is that that for the last two months I have been gearing up to make this campaign the the focus of X-PPAC, and the Get Out the Questions campaign 2000 is in fact going to be X-PPAC's chief program.
+One other thing is that that you know Peter and and Richard and myself are so busy that sometimes we forget to keep each other kind of abreast of what we're doing. And the fact is is that that for the last two months I have been gearing up to make this campaign the focus of X-PPAC, and the Get Out the Questions campaign 2000 is in fact going to be X-PPAC's chief program.
 
 And I've already sent. I'm in the process of sending a fax to every single office of the House and Senate members, including their home district offices, which number approximately 1500, as well as the 535 offices in Warren's 2000, telling them. I actually sent these questions to them, telling them to expect to be asked these questions. There is already a site up on the X-PPAC site about this. There's going to be a lot more. It's going to be talked about in the radio. So, in fact, there is going to be, and is starting right now, an effort to try to organize this into a cohesive concept that people can can get involved. But I also want to point out that a number of organizations that are high on a single issue, in fact, do hire people to stalk candidates. They they follow them around and they they ask them certain questions, and that could be done here if the money was there. But yet, there's something about this issue I think really requires that people, without being part of say a specific organization and certainly being paid, go and get up on and take these microphones and finally put these issues to the candidates, which who have not had to respond for virtually the last 50 years.
 
 [01:18:44] Richard C. Hoagland:  
-Well, given that Art has 500 affiliates all over the country, well represented now east of the Mississippi, big stations out of Boston and New York and Springfield and you know where I used to hang my hat, and given the the commitment of the Bell audience to asking good questions, I have no doubt that in the next seven days, six days, a lot of people are going to go to these town meetings. You're going to see by simply watching NBC, CBS, or ABC or CNN, you're going to see some very baffled reporters as to why questions are suddenly being aimed at important things like secrecy, national security, the military-industrial complex, leveling with the American people on major sightings. Whereas Harder said a few minutes ago, more people in a Gallup poll think that UFOs exist than think they're going to get a social security check.
+Well, given that Art has 500 affiliates all over the country, well represented now east of the Mississippi, big stations out of Boston and New York and Springfield and you know where I used to hang my hat, and given the commitment of the Bell audience to asking good questions, I have no doubt that in the next seven days, six days, a lot of people are going to go to these town meetings. You're going to see by simply watching NBC, CBS, or ABC or CNN, you're going to see some very baffled reporters as to why questions are suddenly being aimed at important things like secrecy, national security, the military-industrial complex, leveling with the American people on major sightings. Whereas Harder said a few minutes ago, more people in a Gallup poll think that UFOs exist than think they're going to get a social security check.
 
 [01:19:31] Art Bell:  
 But even all that given, again, I said, well, I'm really serious about this audience. What you've got to do is what they do. You've got to lie. In other words, even in the TV shows where they roam the audience, believe me, they pre-screen the people so that they know what question they're going to get. So why tell them you want to talk about campaign finance, and then when you get the microphone in your hand, they can't stop you. I'm very serious about that. We'll have to come up with some UFO campaign finance questions, and we can do that.
@@ -798,7 +798,7 @@ That was
 Anyway. The Monica Lewinsky story broke, and everything else came to a screeching halt. And not getting better. Would that? God, wouldn't that have been the ideal time for the president to do something very diversionary, like reveal something that would grab the headlines?
 
 [01:27:45] Stephen Bassett:  
-Is, and I know that I think Peter may not remember this, but Dick certainly does. Sent a whole bunch of faxes that were sent in to the top people in the White House, even even including Hillary and her her chief of staff, making that exact suggestion. And the faxes basically stated that there were people, and I think you know who we're talking about, that would come to Washington immediately and meet with the president if he wanted to bring that issue into play to try to stop this this endless nonsense that was going on. I mean, it's a certain amount of self interest there.
+Is, and I know that I think Peter may not remember this, but Dick certainly does. Sent a whole bunch of faxes that were sent in to the top people in the White House, even even including Hillary and her chief of staff, making that exact suggestion. And the faxes basically stated that there were people, and I think you know who we're talking about, that would come to Washington immediately and meet with the president if he wanted to bring that issue into play to try to stop this this endless nonsense that was going on. I mean, it's a certain amount of self interest there.
 
 We did get, you know, there was an acknowledgement, I think, from the president that that that information was received because the day after the State of the Union, he made a UFO statement. That was the famous statement about Social Security, the one that actually Dr. Harder referred.
 
@@ -806,7 +806,7 @@ We did get, you know, there was an acknowledgement, I think, from the president 
 Oh yes.
 
 [01:28:29] Stephen Bassett:  
-So we actually made that point. You see, that was the the second unprecedented event after the president survives the trial of impeachment, still has a substantial number of months left. And as you know, we were on the show talking about the idea that this may be his legacy. Take this as your legacy. We're ready to help you. Here it is. Take it. Sure. What we didn't know is about the same time, Hillary Clinton was already doing the background discussions with respect to running for the Senate. And so suddenly we have a new unprecedented situation where the spouse of a sitting president is going to run for a major office. And if that president decided to go in the directions we wanted to go, you can bet your bottom dollar it would be a major blow to their campaign.
+So we actually made that point. You see, that was the second unprecedented event after the president survives the trial of impeachment, still has a substantial number of months left. And as you know, we were on the show talking about the idea that this may be his legacy. Take this as your legacy. We're ready to help you. Here it is. Take it. Sure. What we didn't know is about the same time, Hillary Clinton was already doing the background discussions with respect to running for the Senate. And so suddenly we have a new unprecedented situation where the spouse of a sitting president is going to run for a major office. And if that president decided to go in the directions we wanted to go, you can bet your bottom dollar it would be a major blow to their campaign.
 
 [01:29:09] Art Bell:  
 Yeah, but Stephen, imagine this. I mean, even if the president had said, " Look, there are things that I'm afraid even I don't know about this subject. The whole thing would have come unzipped. He would have weakened it.
@@ -1081,7 +1081,7 @@ No, no, no, no, no. At least of my problems. Believe me, for this, but you know,
 Yes.
 
 [01:54:12] Stephen Bassett:  
-A lot of them would say, "Well, we get some water." The correct answer to that question is, when the barn's on fire, the first thing you get is a bucket. The X-PPAC is intended to be a bucket. So far, people have put $1,700 in that bucket, and we greatly appreciate that they have done that. X-PPAC needs about $100,000 to really do some serious paradigm busting. If the public wants that to happen, then they'll fill that bucket up, and that's really what it's all about. But X-PPAC is going to have projects going on. It's going to be involved in the USBI. It's going to be certainly pressing this campaign issue and getting the the questions out there and in front of these candidates, and I think this is going to be a very very interesting year.
+A lot of them would say, "Well, we get some water." The correct answer to that question is, when the barn's on fire, the first thing you get is a bucket. The X-PPAC is intended to be a bucket. So far, people have put $1,700 in that bucket, and we greatly appreciate that they have done that. X-PPAC needs about $100,000 to really do some serious paradigm busting. If the public wants that to happen, then they'll fill that bucket up, and that's really what it's all about. But X-PPAC is going to have projects going on. It's going to be involved in the USBI. It's going to be certainly pressing this campaign issue and getting the questions out there and in front of these candidates, and I think this is going to be a very very interesting year.
 
 [01:54:53] Art Bell:  
 Yeah, I think that's a fun project. I I will actually watch the debates in hopes of somebody out there doing the you know the right thing.
@@ -1096,7 +1096,7 @@ Right.
 And I'm inclined now to believe it's going to occur in the first year of the next presidency, toward the end of the first year, there's a lot of reasons for that. So it's going to be fascinating to see who's right. I'll settle for you the one.
 
 [01:55:36] Art Bell:  
-Stephen, as always, thank you, and I think the the whole concept of getting questions into the campaign is really dynamite.
+Stephen, as always, thank you, and I think the whole concept of getting questions into the campaign is really dynamite.
 
 [01:55:43] Stephen Bassett:  
 Always great to be on your show, Art, and good luck. And I'll now turn on the radio here and find out what the bomb is.
@@ -1349,7 +1349,7 @@ All right, we're going to finish up what Richard is dropping on us about the Pol
 And then he has graciously consented to stick around and take phone calls if you want to ask Richard C. Hoagland a question. We're going to get to that shortly. so stay right where you are. Richard C. Hoagland. Richard, Okay, so we've got the Mars, the Mars Lander spacecraft that was was declared lost officially by NASA on January seventeenth.
 
 [02:08:35] Art Bell:  
-Now, now we have a a private company that thinks it's received signals.
+Now, now we have a private company that thinks it's received signals.
 
 [02:08:44] Richard C. Hoagland:  
 Yeah, well, we have two links on our site and on your site. The first one is to MSNBC. The second one I just got up is from the San Jose Mercury News, which is, you know, is the great paper there in Silicon Valley.
@@ -1428,7 +1428,7 @@ All right. Now you-that's why I did in the last half hour the setup on UHF signa
 Yes.
 
 [02:12:12] Richard C. Hoagland:  
-Because if the Stanford dish is looking at Mars when the Mars Polar Lander is supposed to be in view, yes, meaning it's in the southern hemisphere with that hemisphere turned toward Earth, right? And the lander is really on the other side of the planet, approaching one of the limbs, because the the time that you would listen is when the spacecraft is near the horizon.
+Because if the Stanford dish is looking at Mars when the Mars Polar Lander is supposed to be in view, yes, meaning it's in the southern hemisphere with that hemisphere turned toward Earth, right? And the lander is really on the other side of the planet, approaching one of the limbs, because the time that you would listen is when the spacecraft is near the horizon.
 
 [02:12:34] Art Bell:  
 If it came down where they thought it came down,
@@ -1540,7 +1540,7 @@ Well, but maybe there that's not their only source of funding, and maybe NASA is
 Let me ask you a follow-up question, and that is: Let's assume for a second that we do make contact with the Mars lander. Obviously, they're going to try then, in some way, to command it, to orient the X band dish toward Earth properly. Is that in fact what would occur, or what what would be next if we hear a weak signal and fall down and can't get up, or whatever?
 
 [02:19:16] Richard C. Hoagland:  
-On well, here is the official party line: They say that even if this is Cook now, even if a signal does arrive from the lander, there is little hope that any science data could be gleaned from the spacecraft because Of the weakness of the UHF signal, they're assuming that the primary signal, the the primary transmitter is kaput.
+On well, here is the official party line: They say that even if this is Cook now, even if a signal does arrive from the lander, there is little hope that any science data could be gleaned from the spacecraft because Of the weakness of the UHF signal, they're assuming that the primary signal, the primary transmitter is kaput.
 
 [02:19:37] Art Bell:  
 Yeah.
@@ -1609,7 +1609,7 @@ In other words, if they if they sent their signal when it was ostensibly in view
 It would explain why they got a positive tonight, and it would explain why they're freaked out and why this guy barely called me because he frankly was afraid that he would he would be you know outed that I would talk about him on the air. I had to spend a half an hour assuring him that my days at Cronkite and on I have learned how to keep sources confidential and private, and no one would ever find out how we got this information.
 
 [02:22:45] Art Bell:  
-Okay, so the the information from him consists of the fact that they did earlier this afternoon. This afternoon, get a positive signal, another signal, yep on UHF, another weak signal of the same type, yep,
+Okay, so the information from him consists of the fact that they did earlier this afternoon. This afternoon, get a positive signal, another signal, yep on UHF, another weak signal of the same type, yep,
 
 [02:23:00] Richard C. Hoagland:  
 And that it appeared to be muffled like it was from underground. Now this guy is not a technical guy.
@@ -1763,7 +1763,7 @@ Right.
 Okay. All right. Well,
 
 [02:31:14] Richard C. Hoagland:  
-The answer to that one is again you have to differentiate between the official policy and the sneaky manipulations of a tiny group who are are manipulating everybody, including the the rest of NASA. This is not official policy. This is a small handful of people who just change frequencies and computer codes so that even the honest folks that they are dealing with don't know that they're the ones behind the cover-up.
+The answer to that one is again you have to differentiate between the official policy and the sneaky manipulations of a tiny group who are are manipulating everybody, including the rest of NASA. This is not official policy. This is a small handful of people who just change frequencies and computer codes so that even the honest folks that they are dealing with don't know that they're the ones behind the cover-up.
 
 [02:31:41] Art Bell:  
 All right, we're
@@ -1948,7 +1948,7 @@ Now, what do you mean by that?
 It's like they they get everyone to to go to the mission to Mars to.
 
 [02:39:12] Art Bell:  
-Oh, I see. Oh, I see. All right. Why all the diversions? Why all of the the concentration on Mars? Well, the obvious answer is it's closer.
+Oh, I see. Oh, I see. All right. Why all the diversions? Why all of the concentration on Mars? Well, the obvious answer is it's closer.
 
 [02:39:21] Richard C. Hoagland:  
 Well, there's also an even more obvious answer. It's livable. Venus is Earth-sized, but its atmosphere is a thousand degrees Fahrenheit. It's a hundred times the surface pressure of the air that we're breathing tonight, and it's mostly carbon dioxide. Venus is the closest approximation of hell that we're going to find in this dimension.
@@ -1980,7 +1980,7 @@ Just go straight to the question for Richard.
 Okay. Richard, with the good guys in NASA, how likely is it though that they could get the information out if they find it, if this little cadre that's in there finds out that they're doing it?
 
 [02:41:09] Richard C. Hoagland:  
-I think that what we're seeing in the last several days are deliberate leaks by the good guys. I mean, I think the story in the Denver Post. I think the the fact that they were able to politically get an actual test, meaning uplink commands to the lander, and then the guys at Stanford listening at the right time, and then this call tonight was just too amazingly timed to be coincidence.
+I think that what we're seeing in the last several days are deliberate leaks by the good guys. I mean, I think the story in the Denver Post. I think the fact that they were able to politically get an actual test, meaning uplink commands to the lander, and then the guys at Stanford listening at the right time, and then this call tonight was just too amazingly timed to be coincidence.
 
 [02:41:32] Art Bell:  
 All right, Richard, what can they have it do? What can they try? Let's assume that they confirm they've got UHF weak contact. We can we can pump out lots of RF from Earth. We can get commands to it. What can they command to do and try and resurrect the mission in some manner?

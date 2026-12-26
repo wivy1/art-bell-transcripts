@@ -85,7 +85,7 @@ All right. I ain't used to listen to you. I've been catching a few of your shows
 Me too.
 
 [00:11:32] Caller 2 (Benjamin Baron):  
-I was listening yesterday, and I was hearing you guys talking about nuclear power and and energy stuff like that.
+I was listening yesterday, and I was hearing you guys talking about nuclear power and energy stuff like that.
 
 [00:11:39] Art Bell:  
 That's correct. Yes.

@@ -571,7 +571,7 @@ No, it's not a good bill.
 Well, then why did he sign it?
 
 [01:08:59] Caller 14:  
-Because something has to be done. There are good parts of the bill. It sets up provisions to track down deadbeat dads. Let's talk about what the president can do to help raise a child in our society. Not okay. Not only can he modify the impact of these Republicans. You know they don't give a anything. They're pushing us into a third world, pushing these people into poverty like this. And you talk about drugs and crime and everything. You know that's the breeding ground for it. What's what's your Republican president going to do to help these people climb out of the ghetto? Well, no problem with them. They got some cheap labor, right?
+Because something has to be done. There are good parts of the bill. It sets up provisions to track down deadbeat dads. Let's talk about what the president can do to help raise a child in our society. Not okay. Not only can he modify the impact of these Republicans. You know they don't give a anything. They're pushing us into a third world, pushing these people into poverty like this. And you talk about drugs and crime and everything. You know that's the breeding ground for it. What's your Republican president going to do to help these people climb out of the ghetto? Well, no problem with them. They got some cheap labor, right?
 
 [01:09:40] Art Bell:  
 The best thing, look, the best thing to help anybody climb out of the ghetto or climb out of poverty is a job, is work. That is the best thing, and that is what will ultimately bring them out of it, and what will trap them into it forever is the continuing and building welfare state. You see, I finally dragged it out of him. No, he doesn't think it's a good bill. No, he would not have signed it. But his president, the pinnacle of compassion, signed the bill. I wonder. I wonder how he really reconciles that. First-time caller line, you're on the air. Hello.
@@ -1690,7 +1690,7 @@ Really stupid. I would not. Anybody kissing a boa constrictor is sick. They've g
 You ever see these women on stage? Unbelievable!
 
 [02:21:53] Art Bell:  
-I've got to go back into Las Vegas and see ’em. I mean, they're they're just like you're hearing them right now on stage. Incredible! All right, that's it from SciTech Major Dames. All right, okay, tomorrow night. I'd like to go on as early as possible. How does eleven o'clock sound? He says he would very much enjoy answering listeners' questions. Concentrating on that, I'm all for it. So, the absolutely amazing Major Dames tomorrow night here, and then this: Art, great to have you back from vacation. Sounds like you had a great time. I did. Just got a fresh look at your web page. Wow, Keith has really done a lot with it. He has. Sure, it's a lot of work. You have no idea how much work it is. It looks fantastic. I enjoyed browsing through the hundreds of interesting photos. Didn't even get to see them all, but I'll be back. Actually, jumped on the internet to grab your fax number. As you can see, I now have it. On a more serious note, I saw that photograph. You're right, Art. If that isn't some sort of projectile missile, then what the hell is it? Ah, that's right. That's why I've got it up there. I mean, under any other circumstance, you could say, you know, it's an unknown object. But here we've got a photograph taken at the time, in the place, in the direction of interest with regard to TWA 800. Now, I'm not saying it's a missile. I'm not saying it took that plane down. I'm just saying it's a pretty big coincidence. You take a look. Let me know what you think. We spent the whole day working on that. The good people at Hard Copy tried to get their version released to us, and it just was not to be. But they spent a lot of time and effort trying to get that done. Then we found it on the MSNBC side and put up links to that. So, I mean, take a look at it. I really think it's important. I think this is something that people should see, and at least try to sort of begin thinking in their own minds about whether it could have been a missile that brought this plane down. It is evidence that demands a look see, at least, not definitive, but important. East of the Rockies, you're on the air. Hello. Hello.
+I've got to go back into Las Vegas and see ’em. I mean, they're just like you're hearing them right now on stage. Incredible! All right, that's it from SciTech Major Dames. All right, okay, tomorrow night. I'd like to go on as early as possible. How does eleven o'clock sound? He says he would very much enjoy answering listeners' questions. Concentrating on that, I'm all for it. So, the absolutely amazing Major Dames tomorrow night here, and then this: Art, great to have you back from vacation. Sounds like you had a great time. I did. Just got a fresh look at your web page. Wow, Keith has really done a lot with it. He has. Sure, it's a lot of work. You have no idea how much work it is. It looks fantastic. I enjoyed browsing through the hundreds of interesting photos. Didn't even get to see them all, but I'll be back. Actually, jumped on the internet to grab your fax number. As you can see, I now have it. On a more serious note, I saw that photograph. You're right, Art. If that isn't some sort of projectile missile, then what the hell is it? Ah, that's right. That's why I've got it up there. I mean, under any other circumstance, you could say, you know, it's an unknown object. But here we've got a photograph taken at the time, in the place, in the direction of interest with regard to TWA 800. Now, I'm not saying it's a missile. I'm not saying it took that plane down. I'm just saying it's a pretty big coincidence. You take a look. Let me know what you think. We spent the whole day working on that. The good people at Hard Copy tried to get their version released to us, and it just was not to be. But they spent a lot of time and effort trying to get that done. Then we found it on the MSNBC side and put up links to that. So, I mean, take a look at it. I really think it's important. I think this is something that people should see, and at least try to sort of begin thinking in their own minds about whether it could have been a missile that brought this plane down. It is evidence that demands a look see, at least, not definitive, but important. East of the Rockies, you're on the air. Hello. Hello.
 
 [02:24:29] Caller 35 (Luke):  
 Hello.
@@ -2507,7 +2507,7 @@ Well, that's that's a that's a very good thing to say of him, and I'm sure when 
 Thank you so much.
 
 [02:53:05] Art Bell:  
-Thank you. Take care. Yeah, I try not to dwell on race problems, and I think that's that's one answer that we dwell on it too damn much, and that ends up causing problems. You know, there's a little bit of out of sight, out of mind kind of psychology at work here. I'm not saying it shouldn't be discussed when it is a problem. Heaven knows we've done that, but not to dwell on it all the time. First time caller line, you're on the air.
+Thank you. Take care. Yeah, I try not to dwell on race problems, and I think that's one answer that we dwell on it too damn much, and that ends up causing problems. You know, there's a little bit of out of sight, out of mind kind of psychology at work here. I'm not saying it shouldn't be discussed when it is a problem. Heaven knows we've done that, but not to dwell on it all the time. First time caller line, you're on the air.
 
 [02:53:40] Caller 44 (Carl):  
 Yes. Good morning, Art. This is Carl in KOMO Province.
@@ -2819,7 +2819,7 @@ Hello.
 I'm in Southworth, Washington.
 
 [03:10:51] Art Bell:  
-Oh, that's that's where you are.
+Oh, that's where you are.
 
 [03:10:52] Caller 48 (Sean):  
 Yes, sir.
@@ -2867,7 +2867,7 @@ Sure
 You know we have individuals that call all the time and say hey we got this Minority, if you will, living in our neighborhood, doing what this gentleman does for a living, of collecting the narcotics, putting people away, but they're wanting us to be there all the time.
 
 [03:12:01] Art Bell:  
-Well, you can't be, and that's that's why I tell people, look, if somebody is breaking through your window or a door, and you pick up the phone and you call nine one one, by the time you have dialed and begun to report your location, name, if you can even get it all out, how long is it going to take that person to get from the broken window or door to you? Yeah,
+Well, you can't be, and that's why I tell people, look, if somebody is breaking through your window or a door, and you pick up the phone and you call nine one one, by the time you have dialed and begun to report your location, name, if you can even get it all out, how long is it going to take that person to get from the broken window or door to you? Yeah,
 
 [03:12:22] Caller 48 (Sean):  
 We

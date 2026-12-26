@@ -455,7 +455,7 @@ Incredible colors and shifting
 Shimmering I know I've seen it I lived in Alaska and we've got listeners all over Alaska so they're probably in for a pretty good treat, huh?
 
 [00:23:16] Richard C. Hoagland:  
-Our our harp watchers up there are going to have one heck of a treat.
+Our harp watchers up there are going to have one heck of a treat.
 
 [00:23:20] Art Bell:  
 Now the question is, how about before we get to the shuttle, how about how far south might it come? That's what they were talking about.

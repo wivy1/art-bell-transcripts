@@ -32,7 +32,7 @@ Well, they hire me just for that time, but I don't testify. And they may find so
 Is yeah, but your science is not quite as clear as, say, DNA work or blood work, is it? In other words, there's a little bit more wiggle room in in trying to present a case for self defense, or at least many times you would think there would be not quite as exact a science.
 
 [00:06:17] Alexander Jason:  
-Well, I'm surprised to hear you say that, Art, but you're quite right. You're very perceptive. Most people don't understand to that to that level, but yes, you are right. There is more, as you say, wiggle room. There's more room for adjustment, you might say, for presenting things in different ways. And it's very difficult, and it's a constant struggle to remain objective. I don't want to be someone for hire. I really try to maintain my integrity, and sometimes it's very difficult, and sometimes you get clients who say, "I don't want you to say that." When we're into trial, and they say, "Well, they might ask me, ' What if the other side asks you this or that?'" I say, "Well, I'll say this or this." So I don't want you to say that. I said, "Well, then you better hope he doesn't ask me the question." Doesn't ask me the question because I'm going to have to answer it that way. But that it's very difficult. But that's that's how I approach it.
+Well, I'm surprised to hear you say that, Art, but you're quite right. You're very perceptive. Most people don't understand to that to that level, but yes, you are right. There is more, as you say, wiggle room. There's more room for adjustment, you might say, for presenting things in different ways. And it's very difficult, and it's a constant struggle to remain objective. I don't want to be someone for hire. I really try to maintain my integrity, and sometimes it's very difficult, and sometimes you get clients who say, "I don't want you to say that." When we're into trial, and they say, "Well, they might ask me, ' What if the other side asks you this or that?'" I say, "Well, I'll say this or this." So I don't want you to say that. I said, "Well, then you better hope he doesn't ask me the question." Doesn't ask me the question because I'm going to have to answer it that way. But that it's very difficult. But that's how I approach it.
 
 [00:07:04] Art Bell:  
 So a constant ethical fight, and I'm sure you're fighting constantly to take the high ground as best you can.
@@ -329,7 +329,7 @@ I saw as I didn't see anything wrong with what the police did, and this may be c
 Yeah.
 
 [00:29:19] Alexander Jason:  
-That's that's his problem. I'll tell you, as a former policeman, now I'm out of the game, the police business. But a lot of times people will run away from policemen and not stop, especially in cars. And I'll tell you, the most scary things that I would do as a policeman was not being shot at, was not going to dark buildings, knowing there's an armed guy inside, and so on.
+That's his problem. I'll tell you, as a former policeman, now I'm out of the game, the police business. But a lot of times people will run away from policemen and not stop, especially in cars. And I'll tell you, the most scary things that I would do as a policeman was not being shot at, was not going to dark buildings, knowing there's an armed guy inside, and so on.
 
 [00:29:37] Art Bell:  
 Traffic stops.
@@ -395,7 +395,7 @@ Didn't happen, and that's a myth anyway. There weren't that many gunfights in th
 That's true. All right, let's take another case. Recently, there-I don't know whose report it was-it was all over the news. There was advice to the American people: when you're on the highway, when you're driving down the street, when you're on the freeway, don't look at the person next to you, because looking at them might start something. In other words, don't even glance at them. Now, let's take a case more and more frequent these days. I'm sorry to say, where you're on the road, somebody next to you, for whatever reason, flips you the finger. You flip back, and it deteriorates from there. Both cars stop. The guy in the other car starts coming at you with a tire iron or a piece of pipe or something or another, you've got a gun. What then?
 
 [00:35:19] Alexander Jason:  
-Now, bear in mind this interesting example. When you're on the street in your car or walking down the street and you have a gun, either legally or illegally carrying the gun, there's a whole different set of criteria going to be used to judge whether you're what you have done is justified. And you have to be really careful on the street. In your house, the police and and the whole legal system is generally very sympathetic to you, no matter what happens. If you're in your home and someone who doesn't belong there comes there, you're in pretty good shape generally.
+Now, bear in mind this interesting example. When you're on the street in your car or walking down the street and you have a gun, either legally or illegally carrying the gun, there's a whole different set of criteria going to be used to judge whether you're what you have done is justified. And you have to be really careful on the street. In your house, the police and the whole legal system is generally very sympathetic to you, no matter what happens. If you're in your home and someone who doesn't belong there comes there, you're in pretty good shape generally.
 
 [00:35:51] Art Bell:  
 Okay.
@@ -419,7 +419,7 @@ And I followed him off here and he flipped me the bird and then when we pulled u
 Suppose somebody tries to carjack you. You stop at a light. A lot of that going on these days. You know, somebody sticks a gun or a knife towards you and tells you to get out of the car.
 
 [00:37:35] Alexander Jason:  
-Well, you said some very important words. If the suspect had a gun or a knife, now, now something's different here. You are, you are by definition being threatened, but with deadly force. If someone sticks a gun in your face, points a gun at you, you can generally use a gun in self-defense, and there won't be any question about it. If the guy has a gun, when he's down there with a gun. Now, bear in mind also, sometimes people will pull a gun, and this is one thing that the anti-gun people never, never understand. They try to equate the number of murders or a number of homicides committed with guns, and and divide that by the number of guns and the number of accidents, and say you're at risk for even having a gun, more at risk for having an accidental shooting than a self-defense shooting. But guns can be used very effectively now every day without a shot being fired. You just say, hey, you come any closer, I'm going to shoot you.
+Well, you said some very important words. If the suspect had a gun or a knife, now, now something's different here. You are, you are by definition being threatened, but with deadly force. If someone sticks a gun in your face, points a gun at you, you can generally use a gun in self-defense, and there won't be any question about it. If the guy has a gun, when he's down there with a gun. Now, bear in mind also, sometimes people will pull a gun, and this is one thing that the anti-gun people never, never understand. They try to equate the number of murders or a number of homicides committed with guns, and divide that by the number of guns and the number of accidents, and say you're at risk for even having a gun, more at risk for having an accidental shooting than a self-defense shooting. But guns can be used very effectively now every day without a shot being fired. You just say, hey, you come any closer, I'm going to shoot you.
 
 [00:38:29] Art Bell:  
 Yeah, you never hear about that.
@@ -566,7 +566,7 @@ That's what happened many times in that in the L.A. riots, which which was cause
 Are there areas in our major cities, Los Angeles, San Francisco, Chicago, and you're being heard in all of these and many more, where the police, for all practical purposes, will not go.
 
 [00:56:17] Alexander Jason:  
-No, not really. The police, most police are are very dedicated, conscientious people, and you hear about that. Oh, police won't even go in there. Oh, they will. Sometimes they won't go in without a backup guy by themself. Won't go in, and that's that's just being prudent. But I don't think there's any place that police will definitely not go in. If it's that bad, then they'll get forty guys together and go in there and and straighten it out. So it isn't that bad. But that's generally a myth.
+No, not really. The police, most police are are very dedicated, conscientious people, and you hear about that. Oh, police won't even go in there. Oh, they will. Sometimes they won't go in without a backup guy by themself. Won't go in, and that's just being prudent. But I don't think there's any place that police will definitely not go in. If it's that bad, then they'll get forty guys together and go in there and and straighten it out. So it isn't that bad. But that's generally a myth.
 
 [00:56:44] Art Bell:  
 Where gangs control turf absolutely in neighborhoods, that sort of thing.
@@ -695,7 +695,7 @@ Well, it sounds like you did you did the right thing. You handled it correctly. 
 All right, let's move away from the gun for a second.
 
 [01:06:54] Alexander Jason:  
-One other thing, Art. When people talk about training, they always say, "All you need training." You know, you can hurt yourself. Well, yeah, training in how to handle the gun, how to shoot it, and how to safeguard it is important. But the thing that's never mentioned is when you can use it and when you cannot use it. That's just a strangely taboo subject. But that's that's what I'm really interested in. But I think the other side is is important, as the officer said.
+One other thing, Art. When people talk about training, they always say, "All you need training." You know, you can hurt yourself. Well, yeah, training in how to handle the gun, how to shoot it, and how to safeguard it is important. But the thing that's never mentioned is when you can use it and when you cannot use it. That's just a strangely taboo subject. But that's what I'm really interested in. But I think the other side is is important, as the officer said.
 
 [01:07:18] Art Bell:  
 No, I think it's a very good point. Art, please ask your guest about using a baseball bat on an intruder in your home. Also, I once heard an expert on self defense recommend using an oven cleaner spray as on an intruder's face. In other words, I guess a baseball bat can be, if it kills, a deadly weapon as can a gun. But is there a distinction?
@@ -749,7 +749,7 @@ The Black Talon is a hollow is a particularly good design of a hollow point bull
 Yeah, but I just don't understand the psychology here. In other words, if you have a gun and you have bullets in it, and you have to use it to defend yourself with deadly force, then you want it to be as deadly as possible. And I don't see how you get kinder, gentler, more gentle bullets. Yeah,
 
 [01:11:14] Alexander Jason:  
-Well, you're absolutely right, isn't it silly? I said, well, these bullets are are very damaging, or they're very hurtful. Well, yes, that's what they're supposed to do. Yes, that's kind of a general idea. We had Clinton who said something like, "Wow, we shouldn't have bullets like this around." Well, okay, what kind of bullets do we have? Blanks. Well, what's what's the alternative? Oh, it's just silliness that the press jumps on, and the average the the public don't understand these issues. They'll read the headlines and and agree with it. It's very silly, as you pointed out.
+Well, you're absolutely right, isn't it silly? I said, well, these bullets are are very damaging, or they're very hurtful. Well, yes, that's what they're supposed to do. Yes, that's kind of a general idea. We had Clinton who said something like, "Wow, we shouldn't have bullets like this around." Well, okay, what kind of bullets do we have? Blanks. Well, what's the alternative? Oh, it's just silliness that the press jumps on, and the average the the public don't understand these issues. They'll read the headlines and and agree with it. It's very silly, as you pointed out.
 
 [01:11:39] Art Bell:  
 Yes, all right, good. Wildcard line, you're on the air with Alex Jason. Hi.
@@ -815,7 +815,7 @@ Now this this is a situation where it gets very this is very technical because h
 Yeah.
 
 [01:13:48] Alexander Jason:  
-I think I would be in trouble. Now, this you better check local laws. But I wanted to mention some to to your listeners before we all come back to it. But how they can find out about this, these kind of laws and things. But that's that's a bad idea. You don't bring a gun out unless your life is threatened or someone's life is.
+I think I would be in trouble. Now, this you better check local laws. But I wanted to mention some to to your listeners before we all come back to it. But how they can find out about this, these kind of laws and things. But that's a bad idea. You don't bring a gun out unless your life is threatened or someone's life is.
 
 [01:14:06] Art Bell:  
 Okay, but his question was, what are his rights to self-defense once I have pointed a gun at him?
@@ -899,7 +899,7 @@ Well, not really. In terms of if your life is in danger, it doesn't have to be. 
 Yeah,
 
 [01:17:57] Alexander Jason:  
-That's that's necessary. He's threatening you with a knife, says I want to kill you, and he's towards you. You can take out a 12 gauge shotgun. That's not equal, but you can you can use that if that's the the situation.
+That's necessary. He's threatening you with a knife, says I want to kill you, and he's towards you. You can take out a 12 gauge shotgun. That's not equal, but you can you can use that if that's the the situation.
 
 [01:18:07] Caller 3:  
 If you have a protection trained German Shepherd, I know not everybody does, but you know, would you rather you could use that instead of taking somebody's?
@@ -959,7 +959,7 @@ Even in the situation at home, for example, somebody is breaking into the home. 
 Yes, not not legally, but not in terms of the the statutes, but in terms of human nature, yes, they are. But remember, at home, a man and a woman, anybody, if you're in your home, you are a sacred person, and generally the law respects that. So if you're home, running your business, someone's breaking in, you're in very good grounds for using deadly force. If you can say that you, you can show that your life was threatened. You felt that your life was threatened. A person in your situation would have a reasonable fear. Like that.
 
 [01:23:29] Art Bell:  
-And once again, on on your videotapes, you interview criminals who break into homes, and they say their their greatest fear is somebody inside having a gun.
+And once again, on your videotapes, you interview criminals who break into homes, and they say their greatest fear is somebody inside having a gun.
 
 [01:23:39] Alexander Jason:  
 That's right. That's they describe what happens when, how they felt, and what happens when they encounter people like that, and they they don't forget that. Even one guy said went to this house and it had a little sticker on the door said this house protected by Smith & Wesson. He said so. I thought first there might be guns in there, but I thought nah, better not because if there's a guy in there, he'll probably shoot me. So he went on to the house next door.
@@ -1040,7 +1040,7 @@ Yes. Whether or not the person's killed or not, if you kill them, you're probabl
 Well, yes, but the presumption of that question is that is what you're doing. Now it goes back to what this caller said about the kneecap shot. In other words, if you're a good enough shot that you could disable him by taking out his knee, should you do that or should you shoot to kill?
 
 [01:32:30] Alexander Jason:  
-Well, you really you really shouldn't define it that way because in a real emergency event where you're going to use deadly force, you're lucky to hit the guy at all, and you should aim for the center of mass, not because that's the most deadly spot, is that gives you the best hit probability, because you're going to be very nervous, things are moving quickly, he's maybe moving, you're moving, you just want to get some shots there to stop him from attacking you or stop him from doing what he's doing, to prevent him from shooting you or stabbing you or whatever he's trying to do, and that is you just you just shoot. You don't you don't think about I'm going to wound him, I'm going to kill him. And if you do, if you if you have that presence of mind, don't say that. When the police get there, you say I shot him. You know, I don't know where I hit him in the knee, whatever. You don't say. You know, I thought I just hit him in the knee because I knew I know that I can kill him. So I thought that then it sounds like you're you're some kind of nut. This is kind of weird. Where you're picking your shots and stuff. Just the guy threatened my life and I shot him.
+Well, you really you really shouldn't define it that way because in a real emergency event where you're going to use deadly force, you're lucky to hit the guy at all, and you should aim for the center of mass, not because that's the most deadly spot, is that gives you the best hit probability, because you're going to be very nervous, things are moving quickly, he's maybe moving, you're moving, you just want to get some shots there to stop him from attacking you or stop him from doing what he's doing, to prevent him from shooting you or stabbing you or whatever he's trying to do, and that is you just you just shoot. You don't you don't think about I'm going to wound him, I'm going to kill him. And if you do, if you if you have that presence of mind, don't say that. When the police get there, you say I shot him. You know, I don't know where I hit him in the knee, whatever. You don't say. You know, I thought I just hit him in the knee because I knew I know that I can kill him. So I thought that then it sounds like you're some kind of nut. This is kind of weird. Where you're picking your shots and stuff. Just the guy threatened my life and I shot him.
 
 [01:33:26] Art Bell:  
 The great. What about the great? Remember the great case? I can't remember the guy's name just offhand right now. It'll come back to me. The subway in New York. Hey,
@@ -1052,7 +1052,7 @@ Bernhard Goetz.
 Thank you. The Goetz case. How did you look at that one? I mean, he was he claims he was threatened with whatever it was-a screwdriver, something or another, knife, whatever.
 
 [01:33:44] Alexander Jason:  
-Yes. Now here's a guy who really got himself into trouble by talking. Instead of just saying, "They threatened me. They came around me. They were surrounding me. They pulled a screwdriver, and and I knew they were going to stab me, and I shot them." He said he told the whole story. He was a man. He was fed up. He'd been beaten up before. He'd been threatened. He was fed up, and he told the police on on videotape. And I saw some of that work. And I I hated these guys. And after I shot the one guy, I said, "Oh, you need another one, buddy. And how about you? You don't look hurt that bad." Yeah. That's what really hurt him.
+Yes. Now here's a guy who really got himself into trouble by talking. Instead of just saying, "They threatened me. They came around me. They were surrounding me. They pulled a screwdriver, and and I knew they were going to stab me, and I shot them." He said he told the whole story. He was a man. He was fed up. He'd been beaten up before. He'd been threatened. He was fed up, and he told the police on videotape. And I saw some of that work. And I I hated these guys. And after I shot the one guy, I said, "Oh, you need another one, buddy. And how about you? You don't look hurt that bad." Yeah. That's what really hurt him.
 
 [01:34:15] Art Bell:  
 Sunk his case.
@@ -1261,7 +1261,7 @@ Well, the gentleman, you're totally correct in stating that velocity is not the 
 No, no, no, no. What I'm, excuse me. What I'm asking is, what is the controversy between these two gentlemen mentioned? Between you, Jason, and the other gentleman.
 
 [01:50:25] Alexander Jason:  
-Well, the other, the Evan Marshall is. There really isn't a controversy. I don't know. I guess there's still people believe in that stuff. But he says that he went around and wrote down and collected data on shootings and in situations where someone fell over immediately after being shot, and other in times when they didn't, and saying the the most effective bullets are the ones that make people fall over. Well, people people fall over for all sorts of reasons. People faint when when a gun is pointed at them. They faint when they're when they're shot at and missed. There's a wide reaction, a wide variety of reaction to being shot, and it depends on on all sorts of things, and attributing it to the bullet and then the velocity of the bullet is complete nonsense. So not only is it nonsense to begin with, his his supposed data is completely fraudulent. It's all made up. I don't have time to really explain it to you, but that's my opinion.
+Well, the other, the Evan Marshall is. There really isn't a controversy. I don't know. I guess there's still people believe in that stuff. But he says that he went around and wrote down and collected data on shootings and in situations where someone fell over immediately after being shot, and other in times when they didn't, and saying the the most effective bullets are the ones that make people fall over. Well, people people fall over for all sorts of reasons. People faint when when a gun is pointed at them. They faint when they're when they're shot at and missed. There's a wide reaction, a wide variety of reaction to being shot, and it depends on all sorts of things, and attributing it to the bullet and then the velocity of the bullet is complete nonsense. So not only is it nonsense to begin with, his supposed data is completely fraudulent. It's all made up. I don't have time to really explain it to you, but that's my opinion.
 
 [01:51:16] Caller 7 (Kevin):  
 All right. In your in your judgment about a specific handgun load and its ability to to deliver the the wanted effect, of course, stopping power. What do you base your data on, or or what's the data that you base your?
@@ -1396,7 +1396,7 @@ And there I have another tape I just mentioned because we have so many law enfor
 Good. Here's somebody who is a martial arts teacher, and he asks what he has to do before he gets involved physically with somebody. In other words, is it true we've always heard that your hands are deadly weapons when you're trained as a martial artist?
 
 [02:01:21] Alexander Jason:  
-No, generally that's that's just a bunch of bull. Really, it's it just matters if your life is threatened. Now, if you if you if you're fighting or about to fight somebody of your own size and he's unarmed and you pull a gun out and shoot him, you have you're going to have to demonstrate to the police and maybe to a jury why you felt your life was threatened and try to convince them that they would feel the same way if they were in that situation. So whether or not you're a karate expert makes you a little bit more a little bit more difficult to define yourself as a helpless victim, but slightly. But now let's say you're being attacked by a guy who's a karate expert. Well, how do you know that he's a karate expert? He told you that. If you've seen him twist the heads off three other people on his way towards you, yes, you could probably you could get away with that and say that he's threatening my life. I really felt the fear of my life.
+No, generally that's just a bunch of bull. Really, it's it just matters if your life is threatened. Now, if you if you if you're fighting or about to fight somebody of your own size and he's unarmed and you pull a gun out and shoot him, you have you're going to have to demonstrate to the police and maybe to a jury why you felt your life was threatened and try to convince them that they would feel the same way if they were in that situation. So whether or not you're a karate expert makes you a little bit more a little bit more difficult to define yourself as a helpless victim, but slightly. But now let's say you're being attacked by a guy who's a karate expert. Well, how do you know that he's a karate expert? He told you that. If you've seen him twist the heads off three other people on his way towards you, yes, you could probably you could get away with that and say that he's threatening my life. I really felt the fear of my life.
 
 [02:02:14] Art Bell:  
 Yes.
@@ -1589,7 +1589,7 @@ Be impractical. So there are vests and there are vests. Now, the vests that stop
 Being a big game hunter, I you know a lot of people say you you need the big bullet, but you know my magnum in that little bullet, you know I kill elk regular, and I have no problem. Sure. My other comment is with handguns and the shotgun. I think Art is kind of partial to the shotgun, and I am as well. I have no use for handguns, and that probably upsets a lot of people. I think they hurt people. I mean, myself for my home security, I'll take my 10 gauge double barrel. We'll call it short barrel, and not sawed off because sawed off is not legal. Four and a quarter inch buckshot. I mean, you don't have to aim it. All you have to do is point. Shoots through walls.
 
 [02:13:33] Alexander Jason:  
-Well, that could be a hazard too, Kenneth. If you're shooting through walls, and could be somebody, good person on the other side, one of your family members or something. I'm not against what you're saying. I'm fine. But if you like that gun, that's that's a hell of a gun. But I hope you don't deny me the right to have a .22 if that's what I wanted.
+Well, that could be a hazard too, Kenneth. If you're shooting through walls, and could be somebody, good person on the other side, one of your family members or something. I'm not against what you're saying. I'm fine. But if you like that gun, that's a hell of a gun. But I hope you don't deny me the right to have a .22 if that's what I wanted.
 
 [02:13:50] Caller 11 (John):  
 You know, .22
@@ -1604,7 +1604,7 @@ You know.
 So the fact of the matter is, I believe the .22 is the weapon of choice for professional assassins. Is that true or a myth?
 
 [02:14:03] Alexander Jason:  
-It's generally a myth in that there are very few professional assassins, so it's really hard to say what they're what what what they get trained on in school, whatever their their equipment load, because there's so few. The 22 was effective, and for that sort of thing, because you could make it subsonic. Yes, silencer is not really effective on a weapon unless it's a subsonic round. That the bullet itself goes less, a velocity's less than the speed of sound. Otherwise, it makes a sonic crack. So for that reason, you could take a 22, and 22 could also be very small. And for assassin, you could get right close to somebody. So you don't really need a big bullet if you're going to have proper placement right in the head. So it can work, but it's not. It's not really like anybody shot in the head with a 22 has to have been assassinated.
+It's generally a myth in that there are very few professional assassins, so it's really hard to say what they're what what what they get trained on in school, whatever their equipment load, because there's so few. The 22 was effective, and for that sort of thing, because you could make it subsonic. Yes, silencer is not really effective on a weapon unless it's a subsonic round. That the bullet itself goes less, a velocity's less than the speed of sound. Otherwise, it makes a sonic crack. So for that reason, you could take a 22, and 22 could also be very small. And for assassin, you could get right close to somebody. So you don't really need a big bullet if you're going to have proper placement right in the head. So it can work, but it's not. It's not really like anybody shot in the head with a 22 has to have been assassinated.
 
 [02:14:48] Art Bell:  
 All right, Wildcard Line, you're on the air with Alex Jason in San Francisco. Hi, where are you?
@@ -1751,7 +1751,7 @@ Yeah.
 Or, or do you mean to hurt us
 
 [02:20:39] Alexander Jason:  
-In your home? It's a different story. You're, you're justified generally in doing something like that. But let me explain something. There's jury instructions. Every state has them. If you find them in the library, you can look this kind of stuff up. They're very specific.
+In your home? It's a different story. You're justified generally in doing something like that. But let me explain something. There's jury instructions. Every state has them. If you find them in the library, you can look this kind of stuff up. They're very specific.
 
 [02:20:50] Art Bell:  
 Yeah, you were going to read one as a matter of fact.

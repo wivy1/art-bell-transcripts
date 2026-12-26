@@ -1979,7 +1979,7 @@ All right.
 So whatever he was making, nobody has somebody came out with that technology.
 
 [02:54:13] Art Bell:  
-That technology is out. Yes, you bet it is. Those those algorithms are out now, and they're used in compression of video and all kinds of things for current technology like the streaming video that you can see. Right,
+That technology is out. Yes, you bet it is. Those algorithms are out now, and they're used in compression of video and all kinds of things for current technology like the streaming video that you can see. Right,
 
 [02:54:27] Caller 15:  
 and his dad said something about it. That technology came out. They might have known where he was.

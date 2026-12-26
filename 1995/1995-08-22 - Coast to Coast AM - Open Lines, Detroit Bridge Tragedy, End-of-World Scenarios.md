@@ -94,7 +94,7 @@ Yeah. All right. Well, that, you know. All right. I'll take that. It is true tha
 
 These guys who preach and preach and preach, and I've got to tell you, there's been a couple of instances in my own life. Naturally, I'm not going to name anybody, but I mean, people have been real preachy, preachy, preachy, preachy. You know, you've got to follow God's way, they'll say, and and it's almost annoying to be preached to the way some of them do.
 
-Very high and mighty on morals. I'll tell you, some of these people, and and this is the truth, and I don't care whether you believe it or not, have turned out to be thieves, cokeheads. Low class. I mean, I just it it is the most. And I was the one who got preached to. I got preached to by these lowlifes. Turned out to be lowlifes. And you want to hear something even weirder? After they were caught stealing and and more, they kept on preaching. You know, preaching preaching to me. I I actually flipped my top at a situation a few years ago, which I won't go into. But you know, and not it's not necessary that I I do. I'm sure you take my meaning.
+Very high and mighty on morals. I'll tell you, some of these people, and this is the truth, and I don't care whether you believe it or not, have turned out to be thieves, cokeheads. Low class. I mean, I just it it is the most. And I was the one who got preached to. I got preached to by these lowlifes. Turned out to be lowlifes. And you want to hear something even weirder? After they were caught stealing and and more, they kept on preaching. You know, preaching preaching to me. I I actually flipped my top at a situation a few years ago, which I won't go into. But you know, and not it's not necessary that I I do. I'm sure you take my meaning.
 
 So from that, in that spirit, I understand exactly what you were saying, sir. East of the Rockies, you're on the air.
 
@@ -158,7 +158,7 @@ Well, I worked with the postal service. I see a lot of the religious tracts come
 [00:30:27] Art Bell:  
 Yeah, I know, I know. I look, sir. Thank you.
 
-I take it right down to my personal life. I told you, there's a couple people, maybe even three, in my life that have been that way. I mean, you almost can't be around them because they're so damn preachy about morality. And I'll be damned if they're not the ones who turned out to be thieves, dirty dealers, totally screwing over their their neighbor and their business associates. Every opportunity they got. In other words, the lowest of the low and the preachiest of the of the people I've ever known. It's a, you know, there there are a lot of people, and I don't mean to disparage them, who are quietly moral and quietly ethical, and I applaud. But I'm telling you, look out for the ones that make a lot of noise. At least that is my personal experience. West of the Rockies, you're on the air,
+I take it right down to my personal life. I told you, there's a couple people, maybe even three, in my life that have been that way. I mean, you almost can't be around them because they're so damn preachy about morality. And I'll be damned if they're not the ones who turned out to be thieves, dirty dealers, totally screwing over their neighbor and their business associates. Every opportunity they got. In other words, the lowest of the low and the preachiest of the of the people I've ever known. It's a, you know, there there are a lot of people, and I don't mean to disparage them, who are quietly moral and quietly ethical, and I applaud. But I'm telling you, look out for the ones that make a lot of noise. At least that is my personal experience. West of the Rockies, you're on the air,
 
 [00:31:29] Caller 3:  
 Carson, California.
@@ -238,7 +238,7 @@ Well, there you are.
 This is just only the second time it it rang, and it probably only redial twelve, thirteen times.
 
 [00:33:48] Art Bell:  
-Well, it's like, it's kind of like a, a lottery.
+Well, it's like, it's kind of like a lottery.
 
 [00:33:54] Caller 4 (Mark):  
 This is Mark in Albany, Georgia.
@@ -343,7 +343,7 @@ I, I'm from Texas.
 I can I can almost tell.
 
 [00:38:15] Caller 6:  
-Oh, really? That much? Okay. On the, the divorce in the state of Texas, it's a community property state.
+Oh, really? That much? Okay. On the divorce in the state of Texas, it's a community property state.
 
 [00:38:24] Art Bell:  
 Right.
@@ -382,7 +382,7 @@ Well, that part we may never know about, but I mean, well -
 I don't necessarily mean physically. I mean, being around her.
 
 [00:39:28] Art Bell:  
-That's, that's right. I mean, I my attitude is more power to him. And frankly, at eighty nine with a billion, I might do it myself.
+That's right. I mean, I my attitude is more power to him. And frankly, at eighty nine with a billion, I might do it myself.
 
 [00:39:34] Caller 6:  
 Yes.
@@ -474,7 +474,7 @@ You know, there's your family values, man. You're Mr. Wilson from California. He
 No, I'm Mr. Wilson.
 
 [00:49:35] Caller 7:  
-He ballyhoos stopping these illegal immigrants coming into the country. But do you think he'll put any of these people that are hiring illegal immigrants in jail? No, sir. They're the big money boys. They want this cheap labor. You know, you could end that illegal immigration if there wasn't any jobs for these people. But there's going to be some cheap jobs. You know that. See, your whole Republican Party is just, you know, it's it's just fraught with hypocrisy.
+He ballyhoos stopping these illegal immigrants coming into the country. But do you think he'll put any of these people that are hiring illegal immigrants in jail? No, sir. They're the big money boys. They want this cheap labor. You know, you could end that illegal immigration if there wasn't any jobs for these people. But there's going to be some cheap jobs. You know that. See, your whole Republican Party is just, you know, it's just fraught with hypocrisy.
 
 [00:50:04] Art Bell:  
 By the way,
@@ -627,7 +627,7 @@ No, it's my answering machine. Sorry.
 I see. All right. It must really grind on you to hear some guy call and say, " You know what? Rang twice, and I got right through."
 
 [00:57:40] Caller 8:  
-Yeah, actually, it does. Because I used to deliver late at night, and I'd like pull over to the side and find a telephone and try to, you know, get through, but never worked. And now I did. The reason the the I've got eleven months pent up here. Just the one thing I wanted to say is, listening to all these stories about the the law, the the people not caring about human life and things like that. I was reading a little something about like the Susan Smith trial, and I was curious exactly when did murder become okay under certain circumstances? Because they said I was listening to the jury. They said that they didn't give her the death sentence because they they you know there were extenuating circumstances. you know.
+Yeah, actually, it does. Because I used to deliver late at night, and I'd like pull over to the side and find a telephone and try to, you know, get through, but never worked. And now I did. The reason the the I've got eleven months pent up here. Just the one thing I wanted to say is, listening to all these stories about the law, the people not caring about human life and things like that. I was reading a little something about like the Susan Smith trial, and I was curious exactly when did murder become okay under certain circumstances? Because they said I was listening to the jury. They said that they didn't give her the death sentence because they they you know there were extenuating circumstances. you know.
 
 [00:58:19] Art Bell:  
 Yeah, I wouldn't have voted for death.
@@ -840,7 +840,7 @@ None. It's greed, sir.
 Okay. Thank you.
 
 [01:05:42] Art Bell:  
-Is that it? No, he's listening to himself. That's greed. No, it's it's the printing. It's the distribution. It's the whole thing. That's all. We'll be right back.
+Is that it? No, he's listening to himself. That's greed. No, it's the printing. It's the distribution. It's the whole thing. That's all. We'll be right back.
 
 [01:06:58] Art Bell:  
 Before we get into the serious news, good morning, those stations that join us at this hour. You know those stations that actually join us at this hour, you guys ought to call those stations and ask them to carry the beginning of the program at eleven eleven o'clock Pacific time. Because you've missed a lot, and I don't - I can only sort of recap.
@@ -1043,7 +1043,7 @@ Call us toll free at 1-800-618-8255. I think so.
 They said that in Frank's home state of Massachusetts, that Armey actually could have been charged with some kind of hate speech.
 
 [01:24:51] Art Bell:  
-Hate speech. Oh, that's, that's exactly correct. I think it is correct. Yes.
+Hate speech. Oh, that's exactly correct. I think it is correct. Yes.
 
 [01:24:56] Caller 13 (Libertarian Nationalist):  
 So, if somebody could be charged for calling somebody else a name, I would certainly think that people who are urging three thugs to attack a woman and then to urge her to jump off a bridge, knowing what state of mind the woman must have been in, could certainly face some sort of.
@@ -1172,13 +1172,13 @@ Well, yeah, you can you can discern the trend that society is deteriorating, but
 No, I'm not. Actually, you're wrong. I'm not talking about - as a matter of fact, I'm not ascribing, Charlie, and I really mean this. I'm not ascribing anything to it. I'm not saying it's biblical. I'm not saying it's religious. I'm not saying it's Armageddon. I'm not saying anything. I'm simply giving you an observation from having done this talk show for as long as I've done it, and I think it is an accurate observation.
 
 [01:33:08] Caller 15 (Charlie):  
-Think I think it's an observation, but I think the clarity there because I think most of the people who call into your talk show and talk about the end of the earth, they're talking about human extinction. They're not talking about society deteriorating. They're talking about humans being gone. And I think those those people who say that are wrong. Now, as far as there being violence in the streets, riots, disorder, in a totally different society in a few years, yeah, it's possible. But I think it could go either way. Right now, I think we're right on the brink of going either way, and I think I think that's going to depend on a lot of factors.
+Think I think it's an observation, but I think the clarity there because I think most of the people who call into your talk show and talk about the end of the earth, they're talking about human extinction. They're not talking about society deteriorating. They're talking about humans being gone. And I think those people who say that are wrong. Now, as far as there being violence in the streets, riots, disorder, in a totally different society in a few years, yeah, it's possible. But I think it could go either way. Right now, I think we're right on the brink of going either way, and I think I think that's going to depend on a lot of factors.
 
 [01:33:41] Art Bell:  
 If it did turn into a Mad Max kind of world, Charlie, what would you do?
 
 [01:33:46] Caller 15 (Charlie):  
-What would I do? I don't know. It depends on it. I certainly - let's put it this way: if it came down either protecting civilization or protecting myself, I'm going to protect myself, and you'll you'll have a lot of people call. You know, if there's a some type of imminent danger, you'll have people calling in saying how civilized they'd be. Let me tell you something.
+What would I do? I don't know. It depends on it. I certainly - let's put it this way: if it came down either protecting civilization or protecting myself, I'm going to protect myself, and you'll have a lot of people call. You know, if there's a some type of imminent danger, you'll have people calling in saying how civilized they'd be. Let me tell you something.
 
 [01:34:08] Art Bell:  
 Would you use that service revolver? I mean, you're always calling for gun control, and I - you tell me you carry a gun, right?
@@ -1292,7 +1292,7 @@ So. so what? Now there was no major extinction two million years ago of animal s
 I I don't see. I'm sorry, I don't see how the asteroid or comet or anything else that's plowed into Mother Earth proves alien intervention. Now, now maybe I've missed something here.
 
 [01:38:00] Caller 17 (Jim):  
-Yeah, yeah, the, the, the asteroid that killed the dinosaurs 65 million years ago was a large asteroid. This one is probably larger, but there were no major extinctions after this.
+Yeah, yeah, the asteroid that killed the dinosaurs 65 million years ago was a large asteroid. This one is probably larger, but there were no major extinctions after this.
 
 [01:38:09] Art Bell:  
 Well maybe maybe there was no major life two million years ago.
@@ -1359,7 +1359,7 @@ How do you think the people of Seattle feel about that?
 I have no idea, but I would think.
 
 [01:40:46] Art Bell:  
-Well, I'm - I'm going to find out. Are you sure it's true? Do you, do you swear on your TV guide? It's true.
+Well, I'm going to find out. Are you sure it's true? Do you, do you swear on your TV guide? It's true.
 
 [01:40:52] Caller 18 (Shiloh):  
 I saw it on the news, not the TV guide.
@@ -1380,7 +1380,7 @@ Like, see the comet.
 The comet. Yes.
 
 [01:41:13] Caller 18 (Shiloh):  
-Say it was a a spaceship.
+Say it was a spaceship.
 
 [01:41:16] Art Bell:  
 Say it was.
@@ -1649,7 +1649,7 @@ Look, I'm glad we got to hear from the sociopath from Kansas City. It sounds lik
 Ooh, he did sound sour.
 
 [02:00:11] Caller 23 (Radio Free America):  
-No, he's yeah, he but he he cracks me up. Hey, that Noah's Ark story quite interesting, especially your caller last night, who seems to know a little about what's going on over there and the the sonic reading that he was talking about.
+No, he's yeah, he but he he cracks me up. Hey, that Noah's Ark story quite interesting, especially your caller last night, who seems to know a little about what's going on over there and the sonic reading that he was talking about.
 
 [02:00:27] Art Bell:  
 Ah, that's why I let that call go on for a bit. That was a good call.
@@ -1961,7 +1961,7 @@ Oh, well, I'm holding this open for Seattle.
 Well, I guess we'll have to try again.
 
 [02:17:23] Art Bell:  
-All right, thank you. Couple more Seattle's. I mean, I, I sort of halfway think people are screwing with me here a little bit. It's, it's just one of those things that couldn't be true. On my Seattle line, you're on the air. Hello.
+All right, thank you. Couple more Seattle's. I mean, I, I sort of halfway think people are screwing with me here a little bit. It's just one of those things that couldn't be true. On my Seattle line, you're on the air. Hello.
 
 [02:17:41] Caller 28 (Bill):  
 Yes, this is Bill from Ventura.
@@ -2292,7 +2292,7 @@ No, no. I know, I know, I know, I know, I know, I want you,
 Radio Network.
 
 [02:30:49] Art Bell:  
-Well, it certainly is. And here is my schedule. I just went and looked this morning. I believe that I will be on the KCMO Morning Show at about 9:30 Midwest time, Central time, I think they call it. 7:30 my time. Then Thursday, I'll be on WSDR in Sterling, Illinois. WSDR, be on their morning show. Then Friday, I'll be on KFYI's morning show down in Phoenix. You know, we're going to talk a little bit about the Roswell thing there because it'll be coming up. I'm I'm wondering how our society is going to absorb this whole Roswell autopsy film. It's a very interesting question. It will depend, of course, on how they present it. If it's with a wink and nod and a chuckle, maybe it'll just roll over everybody. If it is presented seriously, there, there may be an impact on society. Art, the horrendous things that are taking place in our current world makes one wonder if somehow, as a species, we are thinning out our own overpopulation problems? Maybe. Perhaps there is a kind of species consciousness that works within the balance of nature, and this is simply man's way of keeping that balance in check. Sort of a lemming kind of deal, right? Or perhaps our world is but a mere image of Sodom and Gomorrah, old boy. Remember, there were many atrocities taking place there - from open murders, child molestation, homosexuality, bestiality, stealing. Are we doomed to repeat the past because we did not learn from history? But just like in Sodom and Gomorrah, remember, God sent His messengers to collect and rescue the few godly people from that place before God utterly destroyed it. Something to think about, Carol K F Y I.
+Well, it certainly is. And here is my schedule. I just went and looked this morning. I believe that I will be on the KCMO Morning Show at about 9:30 Midwest time, Central time, I think they call it. 7:30 my time. Then Thursday, I'll be on WSDR in Sterling, Illinois. WSDR, be on their morning show. Then Friday, I'll be on KFYI's morning show down in Phoenix. You know, we're going to talk a little bit about the Roswell thing there because it'll be coming up. I'm wondering how our society is going to absorb this whole Roswell autopsy film. It's a very interesting question. It will depend, of course, on how they present it. If it's with a wink and nod and a chuckle, maybe it'll just roll over everybody. If it is presented seriously, there, there may be an impact on society. Art, the horrendous things that are taking place in our current world makes one wonder if somehow, as a species, we are thinning out our own overpopulation problems? Maybe. Perhaps there is a kind of species consciousness that works within the balance of nature, and this is simply man's way of keeping that balance in check. Sort of a lemming kind of deal, right? Or perhaps our world is but a mere image of Sodom and Gomorrah, old boy. Remember, there were many atrocities taking place there - from open murders, child molestation, homosexuality, bestiality, stealing. Are we doomed to repeat the past because we did not learn from history? But just like in Sodom and Gomorrah, remember, God sent His messengers to collect and rescue the few godly people from that place before God utterly destroyed it. Something to think about, Carol K F Y I.
 
 Well, could be. Could be that if they discover it is indeed the Ark on Ararat, that people will begin to do some deep thinking. In other words, at one point previously, God saved those who were in the Ark, sort of drowned everybody like so many ants in a bucket with a bucket of water tossed on them. I mean, that's about exactly what it amounted to, right? So if they find the Ark up there, and that's true, this couldn't provoke a lot of very deep thought, isn't it? Because what was done once certainly could be done again. History and, and Sodom and Gomorrah. Well, anyway, East of the Rockies, you're on the air. Good morning.
 
@@ -2327,7 +2327,7 @@ Really, though, which do you prefer, "Dogs and Cats Revisited" or, or "How the E
 Let's go with the latter.
 
 [02:34:44] Caller 33:  
-Okay. Well, you know the the theory on global warming, the depletion of the ozone. First of all,
+Okay. Well, you know the theory on global warming, the depletion of the ozone. First of all,
 
 [02:34:52] Art Bell:  
 Yes.
@@ -2423,7 +2423,7 @@ Are they going to actually show a good portion of it, or are they just going to 
 I think a pretty good portion.
 
 [02:37:50] Caller 34 (Steve):  
-Huh. That's going to be interesting then. Are you, are you, or your show, or anybody affiliated with you, going to be? in the? Are you going to be making the the videotape itself available to the public?
+Huh. That's going to be interesting then. Are you, are you, or your show, or anybody affiliated with you, going to be? in the? Are you going to be making the videotape itself available to the public?
 
 [02:38:06] Art Bell:  
 Well, no. The owner of the copyright who gave us permission to publish Santilli is already making it available. You can get a video or something.
@@ -2627,7 +2627,7 @@ Now the only thing that I find surprising in that Detroit fiasco is that popcorn
 Yeah,
 
 [02:47:08] Caller 37:  
-I volunteer for a child abuse hotline about four times a month, and the the rancid, disgusting pus of behavior I hear it just it saps me.
+I volunteer for a child abuse hotline about four times a month, and the rancid, disgusting pus of behavior I hear it just it saps me.
 
 [02:47:17] Art Bell:  
 Okay, here's here's another one. I mean, I mean, these are just all over the place this morning. Listen to this. Hi, Art. Here's a local news story you may want to comment on. A local man with learning disabilities is being tried for the child rape of his 15-year-old daughter. However, the girl is refusing to testify. She does not want him convicted. So, the judge has thrown her in juvenile detention, and/or under house arrest until she takes the stand. It's been about a week so far, and she is still not willing to testify. Dale, listening to KVI slash Coma.
@@ -3099,7 +3099,7 @@ I think it is. You look at products that come from Washington State that go all 
 I can only see it topped off with a rotating giant statue of Vanna White.
 
 [03:12:07] Caller 43:  
-Yeah, that's that's about as far as they could go with it. That's probably the only way they can top it, so to say, I guess.
+Yeah, that's about as far as they could go with it. That's probably the only way they can top it, so to say, I guess.
 
 [03:12:13] Art Bell:  
 Well, maybe they painted it all up there with water soluble paint, and God knows you get lots of rain in Seattle.

@@ -240,7 +240,7 @@ Is there work being done on on the ability to produce a directed pulse of the ki
 The whole field of directed energy has, in fact, been looked at for several decades, and pulse power is one of the systems in there. Of course, we have lasers and particle beams. We have been able to get power levels up. You can do some things in directionality. It's a fairly sophisticated and difficult task.
 
 [00:28:45] Art Bell:  
-However, of the weapons, I'm trying to get a sense of how much you know that you can't talk about. So, of the weapons that we're able to talk about, and and considering your field of knowledge in its totality, what percentage can you not talk about?
+However, of the weapons, I'm trying to get a sense of how much you know that you can't talk about. So, of the weapons that we're able to talk about, and considering your field of knowledge in its totality, what percentage can you not talk about?
 
 [00:29:07] John B. Alexander:  
 I would say less than 5%.
@@ -476,7 +476,7 @@ Oh, they've done that.
 Yeah. I've also seen it done, and I forget whether it was at Los Alamos or White Sands or somewhere or another. They actually showed on television a demonstration of a missile blown up in mid-flight in the atmosphere from the ground.
 
 [00:57:43] John B. Alexander:  
-Again, you can do this. The less air you have, the better. We estimated that at ground level. I used to work in one of my jobs in the chief of advanced systems concept. They had all of the directed energy systems that the army was working on at the time from a technology perspective. And we looked at lasers. We always wanted a laser weapon as an air defense system. I mean, that was going to be the ideal deep magazine you could dwell on planes and move it about quickly and whatnot. And it turns out that at about three kilometers, the amount of energy that is needed to push any further is starts rising almost exponentially. And it just got to where you couldn't do it if you're operating anywhere near sea level. Higher altitudes, you can get a little bit farther. That's that's why an airborne system, where you're above most of Earth's atmosphere, does make sense.
+Again, you can do this. The less air you have, the better. We estimated that at ground level. I used to work in one of my jobs in the chief of advanced systems concept. They had all of the directed energy systems that the army was working on at the time from a technology perspective. And we looked at lasers. We always wanted a laser weapon as an air defense system. I mean, that was going to be the ideal deep magazine you could dwell on planes and move it about quickly and whatnot. And it turns out that at about three kilometers, the amount of energy that is needed to push any further is starts rising almost exponentially. And it just got to where you couldn't do it if you're operating anywhere near sea level. Higher altitudes, you can get a little bit farther. That's why an airborne system, where you're above most of Earth's atmosphere, does make sense.
 
 [00:58:42] Art Bell:  
 What doesn't make sense to me is you tell me we can use lasers in space and make lateral shots at ICBMs. It might be, for example, in in the boost phase, and and bring them down. And we are not doing that, or at least publicly, we're not doing it.
@@ -886,10 +886,10 @@ That's quite true. We know very little, for example, about Mexico, and we may ha
 I, I think we do. I think that is something Americans would do a lot better to know about. Certainly Mexico, as well as everything that's going on around it, we just refuse to take the time to do that.
 
 [01:50:56] Art Bell:  
-What is that? Where is that going to lead for us? That egocentric attitude on our part, which I agree with you, we certainly have. I've done a great deal of travel, and that'll that'll pull it out of you quickly. But should this continue, what will it eventually lead to?
+What is that? Where is that going to lead for us? That egocentric attitude on our part, which I agree with you, we certainly have. I've done a great deal of travel, and that'll pull it out of you quickly. But should this continue, what will it eventually lead to?
 
 [01:51:22] John B. Alexander:  
-Well, I think it tends to lead towards a sense of isolationism, and and we see that continually. Another piece of this is our very short-term focus, be it in business, economics, in government. We expect immediate fixes to short-term problems, and I think the the problems of the world today are terribly complex. I don't think we understand yet the implications of the population explosion, I don't think we understand what is happening in the world as far as social structures. We are watching already the devolution of many nation states, such as former Soviet Union, former Yugoslavia. You see these happening in Africa, just all over the world. You see organizations breaking up. And in my estimation, what you're going to see in the future are social structures that align along belief system as opposed to geography. And I don't think we understand the impact of other people's belief systems Nearly well enough.
+Well, I think it tends to lead towards a sense of isolationism, and we see that continually. Another piece of this is our very short-term focus, be it in business, economics, in government. We expect immediate fixes to short-term problems, and I think the the problems of the world today are terribly complex. I don't think we understand yet the implications of the population explosion, I don't think we understand what is happening in the world as far as social structures. We are watching already the devolution of many nation states, such as former Soviet Union, former Yugoslavia. You see these happening in Africa, just all over the world. You see organizations breaking up. And in my estimation, what you're going to see in the future are social structures that align along belief system as opposed to geography. And I don't think we understand the impact of other people's belief systems Nearly well enough.
 
 [01:52:43] Art Bell:  
 Well, I've had occasion to do some interesting travel in the last few years. I went into Communist China, up into Canton, some other areas, and I think the American people, if they really realize economically what was going on in China right now, scare the hell out of them. They don't have the slightest idea of the scale of economic activity that's gearing up in China right now. No idea at all. Yeah,
@@ -1778,7 +1778,7 @@ A spinning singularity. Because if it's not spinning, in other words, the black 
 I've never heard anybody suggest you could actually move through a black hole. I've heard heard it suggested that you could skirt carefully about the event horizon of a black hole, and perhaps achieve travel in time. But I mean, this is all theoretical.
 
 [03:01:54] Caller 19 (Dave):  
-Well, theoretical, but actually going back to the hypothesis that that Einstein had made prior to a black hole actually ever having been discovered, and I'm surprised that you hadn't heard of the concept of a spinning or rotating singularity, because under the under the theories that Einstein had had set forth, you're you're actually talking about, or it's hinted at, that you would move into an alternate universe while traversing time at the same time.
+Well, theoretical, but actually going back to the hypothesis that that Einstein had made prior to a black hole actually ever having been discovered, and I'm surprised that you hadn't heard of the concept of a spinning or rotating singularity, because under the under the theories that Einstein had had set forth, you're actually talking about, or it's hinted at, that you would move into an alternate universe while traversing time at the same time.
 
 [03:02:33] Art Bell:  
 All right. Well, it's entirely possible. Thank you. I I have no idea. I am not your basic time travel expert. I'm not sure there any that anybody is. Mr. Gibbs, lately. By the way, I guess people are beginning to receive the time travel catalog because I've got a copy of it here. I've got a copy from Stephen Gibbs, the time travel catalog, shows a little diagram of his device, the hyperdimensional resonator. Operation procedures, the STM spacetime modulator, and an order form at the back. So it is, you know, I've got a fax copy of it here, but here it is the time travel catalog. So I guess people are beginning to receive them. Let me know, east of the Rockies. You're on the air. Hello,
@@ -2072,7 +2072,7 @@ It is.
 I was going to read one of your kind of books for you.
 
 [03:14:57] Art Bell:  
-All right, well, I'll, I'll get it and get it on the air for you. Uh huh. I'll get it on the air for you.
+All right, well, I'll get it and get it on the air for you. Uh huh. I'll get it on the air for you.
 
 [03:15:02] Caller 22:  
 Love you.
@@ -2330,7 +2330,7 @@ I can imagine how that would occur too. In a in a dense release, it would be lik
 So they immediately flopped a classification on top of this thing, and it was used quite a bit during the Gulf War to black out parts of Baghdad and so forth.
 
 [03:22:08] Art Bell:  
-That's fascinating, and it makes absolute sense. Thank you very much. You might want to use something, of course, longer than chaff. Chaff would, it seems to me, act like a fuse and just go. But if you were to release something heavier that would lay across lines, or collectively, perhaps chaff would would do the job. I don't know, but I can see how you would short out lines from a release from an air. That's that's very interesting. East of the Rockies, you're on the air. Hi.
+That's fascinating, and it makes absolute sense. Thank you very much. You might want to use something, of course, longer than chaff. Chaff would, it seems to me, act like a fuse and just go. But if you were to release something heavier that would lay across lines, or collectively, perhaps chaff would would do the job. I don't know, but I can see how you would short out lines from a release from an air. That's very interesting. East of the Rockies, you're on the air. Hi.
 
 [03:22:49] Caller 27 (Jerry):  
 Yeah, this is Jerry in St. Louis.

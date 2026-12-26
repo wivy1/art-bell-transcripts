@@ -205,7 +205,7 @@ I'll do that.
 Government interference.
 
 [00:30:08] Art Bell:  
-All right, take care. Yeah, just leave it to me. Parts from outer space, demon seeds. I keep telling people I expect to go to the post office, and and find some special cage with iron bars, waiting for me, thrashing around, no doubt, in the back of the post office, and the guy will rush forward and hand it to me, and inside there is going to be you know what, a chupacabra. So if one shows up, if one's captured. I'm sure some demented person will send it to me. East of the Rockies, you're on the air. Hello,
+All right, take care. Yeah, just leave it to me. Parts from outer space, demon seeds. I keep telling people I expect to go to the post office, and find some special cage with iron bars, waiting for me, thrashing around, no doubt, in the back of the post office, and the guy will rush forward and hand it to me, and inside there is going to be you know what, a chupacabra. So if one shows up, if one's captured. I'm sure some demented person will send it to me. East of the Rockies, you're on the air. Hello,
 
 [00:30:52] Caller 4 (Steve):  
 Art. Steve from South Dakota.
@@ -633,7 +633,7 @@ We're also located at Purdue. We have four centers here for materials. We have a
 Okay, so you guys-if anybody should be able to come up with somebody who's doing this research, you all
 
 [00:52:56] James Payne (recording):  
-Should. Yeah, that's that's our job to keep the DoD informed on what research is going on in materials.
+Should. Yeah, that's our job to keep the DoD informed on what research is going on in materials.
 
 [00:53:04] Linda Moulton Howe:  
 So there are some slices, Art, of some of the conversations.
@@ -2555,7 +2555,7 @@ I have heard nobody even pause to mention to him when he says he wants 14 years 
 Well, you haven't even heard very much comment about his recommendation for two years of college for people who maintain a certain grade point average, and the reason is because the American people know it's baloney in the first place, and it's not going to happen.
 
 [02:11:03] Caller 46:  
-Well, but there's there's an awful hard point in there too about the the whole concept because he's mentioned that they'll get $1,500 per year, but that is only the tip of the iceberg. You talked about how he financed that, but he hasn't.
+Well, but there's an awful hard point in there too about the the whole concept because he's mentioned that they'll get $1,500 per year, but that is only the tip of the iceberg. You talked about how he financed that, but he hasn't.
 
 [02:11:20] Art Bell:  
 I'm trying to tell you, it's not going to happen.
@@ -3427,7 +3427,7 @@ I'm on the wagon all like crazy every time I listen to the show.
 Right.
 
 [02:38:42] Caller 60 (Alan):  
-But listen, I don't want to tie you up too much. I just wanted to say hi and and just find out how mom was. I heard how the kitty's doing, but I haven't heard much about mom.
+But listen, I don't want to tie you up too much. I just wanted to say hi and just find out how mom was. I heard how the kitty's doing, but I haven't heard much about mom.
 
 [02:38:49] Art Bell:  
 Mom's fine. Thank you very much for the call. If Mother Nature decides whether it comes out the way Major Dames suggested or not, to turn our farm belt into a desert, my position was that I think going down to a deep aquifer and trying to pump water up to sustain the land as the rain normally would have will be a futile effort. Wildcard line, you're on the air. Hello.

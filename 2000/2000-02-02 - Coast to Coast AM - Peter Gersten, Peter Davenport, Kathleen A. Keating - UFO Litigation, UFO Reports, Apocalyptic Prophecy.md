@@ -985,7 +985,7 @@ And the guy said, "Hi," you know, and he kept walking back and forth with his ha
 Yes.
 
 [01:03:00] Kathleen A. Keating:  
-And the the guy stuck out. I mean, we live in ranch country, and here's this guy.
+And the guy stuck out. I mean, we live in ranch country, and here's this guy.
 
 [01:03:05] Art Bell:  
 Yeah, we had to tell people you're in Nebraska, aren't you?
@@ -1171,7 +1171,7 @@ Right.
 The harvesting of souls. That's where ufology sort of begins to mix in with, oh, I don't know, sort of a general unspecified spiritualism and traditional Catholicism and the kind of stuff you're talking about right now. But it it really the harvesting of souls isn't all off the mark, is it?
 
 [01:10:17] Kathleen A. Keating:  
-No, it isn't. No, it isn't. And with the UFOs and people talking about the rapture, you can you you don't have to be too on top of it to see what's going to happen. You've got the Protestants saying we're all going to be raptured. You've got the UFOs that are basically transports that people are looking at, and I do believe that they're out there. I don't believe they come from another planet. I do believe they are demonic in nature, and I think that these UFOs are going to facilitate the Antichrist's plan in his takeover because they can manipulate. They can do wonders in the heavens, as the Bible proclaims will happen. You know, even in the early 1800s at La Salette, France, those visionaries were told that all the the prodigies in the sky would be performed by these UFOs.
+No, it isn't. No, it isn't. And with the UFOs and people talking about the rapture, you can you you don't have to be too on top of it to see what's going to happen. You've got the Protestants saying we're all going to be raptured. You've got the UFOs that are basically transports that people are looking at, and I do believe that they're out there. I don't believe they come from another planet. I do believe they are demonic in nature, and I think that these UFOs are going to facilitate the Antichrist's plan in his takeover because they can manipulate. They can do wonders in the heavens, as the Bible proclaims will happen. You know, even in the early 1800s at La Salette, France, those visionaries were told that all the prodigies in the sky would be performed by these UFOs.
 
 [01:11:09] Art Bell:  
 Okay, that's the big schism we have here. I talked to Professor Leo Sprinkle last night, and he kind of took on the work of another who has said that these beings are in fact-he didn't say demonic; demonic was not the word used-but not friendly, not interested in our best interests.
@@ -1398,7 +1398,7 @@ That's the only way it's supposed to happen.
 How could a coup happen?
 
 [01:25:49] Kathleen A. Keating:  
-They are trying to force the Holy Father out, either through retirement because of his incapacitation, that he supposedly can't do his his job. And you can see by his health and how he how he comes across that he he looks like a feather to blow him over.
+They are trying to force the Holy Father out, either through retirement because of his incapacitation, that he supposedly can't do his job. And you can see by his health and how he how he comes across that he he looks like a feather to blow him over.
 
 [01:26:07] Art Bell:  
 Yeah.
@@ -1642,7 +1642,7 @@ It would, and we're going to feel a sense at that time, art, in that week before
 About dawn.
 
 [01:39:41] Kathleen A. Keating:  
-About dawn. It will happen. It's been said that there will be like a white mist that will come over the earth, and that as the the mist goes clear around the globe, the warning will start in each country, and we will be held in this warning time for eight days. Until everybody accepts God as the Creator, until everybody sees what they have done to God through their sins, that we will be held in this this horrible time. 
+About dawn. It will happen. It's been said that there will be like a white mist that will come over the earth, and that as the mist goes clear around the globe, the warning will start in each country, and we will be held in this warning time for eight days. Until everybody accepts God as the Creator, until everybody sees what they have done to God through their sins, that we will be held in this this horrible time. 
 
 There'll be terrible thunder and lightning and earthquakes. Some have said that the earthquakes will last 20 minutes. If you can imagine that, I mean, 20 seconds is bad enough, but 20 minutes. We're expecting, according to prophecy, several prophets, that there's going to be a major earthquake in the center of the United States.
 
@@ -1706,13 +1706,13 @@ Yes and no, but it's a debate as to how many people are going to go where.
 And so your instruction is to the people who would like to end up in the better place.
 
 [01:45:13] Kathleen A. Keating:  
-Yes, and I think we all would if we knew what was waiting for us. And but we're all going to get a glimpse of that in the warning. We're all going to see what hell is like because we're going to feel an intense heat when we we see our sins the way God sees us. Not with any well, I did that because of this, or I wasn't thinking when I did that, or I was young. You know, we're not going to have any excuses during the warning. We're going to see it exactly the way it is, and we're going to see what we deserve. And and it's a very terrifying experience to to witness hell, but we're going to see it. But God's giving this time for us to change.
+Yes, and I think we all would if we knew what was waiting for us. And but we're all going to get a glimpse of that in the warning. We're all going to see what hell is like because we're going to feel an intense heat when we we see our sins the way God sees us. Not with any well, I did that because of this, or I wasn't thinking when I did that, or I was young. You know, we're not going to have any excuses during the warning. We're going to see it exactly the way it is, and we're going to see what we deserve. And it's a very terrifying experience to to witness hell, but we're going to see it. But God's giving this time for us to change.
 
 [01:45:54] Art Bell:  
 Do you have any idea or concept of what hell is?
 
 [01:45:57] Kathleen A. Keating:  
-I do. I've done a lot of research into it and talked to a lot of people that you know, like Father Martin, that that have the the theological concept of hell.
+I do. I've done a lot of research into it and talked to a lot of people that you know, like Father Martin, that that have the theological concept of hell.
 
 [01:46:10] Art Bell:  
 I interviewed, and I it will be indelibly imprinted on my mind for all of my life. This young girl named Sarah. I don't know if you've been a follower of the show or not.
@@ -2047,7 +2047,7 @@ So, in other words, you will see it as clearly as the sighted.
 I believe that Art, I really do. I don't think God's going to leave anybody out of this one.
 
 [02:05:30] Caller 3:  
-And I have a question about the Antichrist. Do you? Could you tell me? Like Jeane Dixon had mentioned that the Antichrist was born around 62. Do you think the the person that you saw was around between their 30s and 40s?
+And I have a question about the Antichrist. Do you? Could you tell me? Like Jeane Dixon had mentioned that the Antichrist was born around 62. Do you think the person that you saw was around between their 30s and 40s?
 
 [02:05:48] Kathleen A. Keating:  
 Yes, very definitely. There are some visionaries that think he's older, but the consensus is of the 500 visionaries that that I've been involved with believe he's in his 30s,
@@ -2461,7 +2461,7 @@ But now all we hunt and gather is nickels and dimes.
 All right, it's a good point. The coin changers, you know, he's really right. Per capita, the Vatican certainly is richer than we are. As as a nation in totality, certainly we are the richest nation in the world. But the Vatican Is, for its size per capita, the richest nation in the world.
 
 [02:27:49] Kathleen A. Keating:  
-Absolutely, and I think that's part of what has to be. I think it's the target, of course, for people that want to take it over, because of that money and because of their their. It's just incredible the the power that they actually have.
+Absolutely, and I think that's part of what has to be. I think it's the target, of course, for people that want to take it over, because of that money and because of their their. It's just incredible the power that they actually have.
 
 [02:28:05] Art Bell:  
 So, the Vatican, the very place that Catholics look to, is the very place that now has within it evil.
@@ -2479,7 +2479,7 @@ And I totally respect him. I think there are people around him that are absolute
 And those are the people that Father Malachi Martin worried were going to kill him. No, no, those may be the people that Father Malachi Martin was talking about if he really said, "I was pushed."
 
 [02:28:50] Kathleen A. Keating:  
-That could be. That could be. I don't know. Again, I don't know if that's true, but it certainly makes sense because it wasn't the first time. But those people are very, very strong. Their their group is is so entrenched that they've got a lot of connections and a lot of things they can do to people.
+That could be. That could be. I don't know. Again, I don't know if that's true, but it certainly makes sense because it wasn't the first time. But those people are very, very strong. Their group is is so entrenched that they've got a lot of connections and a lot of things they can do to people.
 
 [02:29:09] Art Bell:  
 Kathleen, I always at this juncture in the program, I know you're in Nebraska. You're a time zone or two away.
@@ -2500,7 +2500,7 @@ You are, huh?
 You bet.
 
 [02:29:23] Art Bell:  
-All right, then, so be it. My guest is Kathleen Keating. She is an acquaintance, was an acquaintance of the former Father Malachi Martin, who I'm sure you heard interviewed many, many times right here. She'll be back for a final hour about the final warning. In a moment, the the group called Abba, this group, just turned down $1 billion to get back together again and have a world tour.
+All right, then, so be it. My guest is Kathleen Keating. She is an acquaintance, was an acquaintance of the former Father Malachi Martin, who I'm sure you heard interviewed many, many times right here. She'll be back for a final hour about the final warning. In a moment, the group called Abba, this group, just turned down $1 billion to get back together again and have a world tour.
 
 [02:29:59] Art Bell:  
 You imagine that turning down $1 billion. Why do you think they did it?
@@ -2664,7 +2664,7 @@ No, in fact, they come off very positive.
 Exactly.
 
 [02:40:03] Kathleen A. Keating:  
-There are a lot of stories about healings and and benevolence and so forth. They they don't have the the the disparity there of oh geez, it was a horrible experience. You're going to see a lot of that. In fact, I I really think that you're going to see these UFOs and the creatures in them have a have a cure for AIDS. I think you're going to see that. I think they're going to come and they're going to win your friendship. But you know, you don't catch. flies with vinegar, you know.
+There are a lot of stories about healings and and benevolence and so forth. They they don't have the disparity there of oh geez, it was a horrible experience. You're going to see a lot of that. In fact, I I really think that you're going to see these UFOs and the creatures in them have a have a cure for AIDS. I think you're going to see that. I think they're going to come and they're going to win your friendship. But you know, you don't catch. flies with vinegar, you know.
 
 [02:40:35] Art Bell:  
 So it'll all be a deception.
@@ -2783,13 +2783,13 @@ He rested. Yes, but in those days, he after doing after creating the trees and t
 That's right.
 
 [02:43:22] Caller 11 (Steve):  
-And I mean, people. I'm always open to you know something else, like maybe Satan put those those fossils there. But
+And I mean, people. I'm always open to you know something else, like maybe Satan put those fossils there. But
 
 [02:43:30] Kathleen A. Keating:  
 No, no, no. They were here. I mean, the Earth was here thousands of hundreds of thousands of years before man was, and you had creatures like the Cro-Magnon and whatever, and they were here. And but they did not develop into Adam and Eve.
 
 [02:43:42] Kathleen A. Keating:  
-The creation belief is that God did create two human beings with souls. There were beings beforehand that didn't have souls, but Adam and Eve were they were given a soul, and and the creation process of the birds and whatever was over a thousand years per day according to the Bible.
+The creation belief is that God did create two human beings with souls. There were beings beforehand that didn't have souls, but Adam and Eve were they were given a soul, and the creation process of the birds and whatever was over a thousand years per day according to the Bible.
 
 [02:44:02] Art Bell:  
 As you would believe, Kathleen, that animals do not have souls.
@@ -2891,7 +2891,7 @@ Yes, they say that God knows what's in a man's heart.
 That's right.
 
 [02:46:23] Caller 12 (Gabriel):  
-But also this, all that's been talked about, Art, and I think you'll find this interesting about the the so-called anomalies, okay? And everything that's been going on has been handed down by the church for over 2,000 years. And any other church came about after the Reformation and Henry VIII. So there's the history, and the church has never hidden anything. The mystical body of Christ has never changed. Do you agree? But the people inside the church have changed. Correct.
+But also this, all that's been talked about, Art, and I think you'll find this interesting about the so-called anomalies, okay? And everything that's been going on has been handed down by the church for over 2,000 years. And any other church came about after the Reformation and Henry VIII. So there's the history, and the church has never hidden anything. The mystical body of Christ has never changed. Do you agree? But the people inside the church have changed. Correct.
 
 [02:46:58] Kathleen A. Keating:  
 The church itself, the magisterium of the church, has never changed.
@@ -3086,13 +3086,13 @@ I'm from Montreal,
 Montreal, Canada. All right.
 
 [02:55:12] Caller 15:  
-Yeah. I want to know if there's some bishop from USA who can have access to to be the the next pope.
+Yeah. I want to know if there's some bishop from USA who can have access to to be the next pope.
 
 [02:55:21] Kathleen A. Keating:  
 There are several candidates for the next pope. They've mentioned Cardinal in Africa, Arinze, and I mentioned before Cardinal Martini, but they're now talking about perhaps a bishop from Puerto Rico.
 
 [02:55:36] Caller 15:  
-Oh, so the because I don't know. Again, I think the Pope will not last the the the year, and maybe could be replaced by somebody from USA. I think it's what I foresee.
+Oh, so the because I don't know. Again, I think the Pope will not last the year, and maybe could be replaced by somebody from USA. I think it's what I foresee.
 
 [02:55:53] Art Bell:  
 Is there any candidate being considered from the United States at all that you're aware of, Kathleen?
@@ -3116,7 +3116,7 @@ Good morning. This is Bill in Burbank again. Art, how are you?
 Okay, Bill, you're going to have to yell at us. You're not very loud.
 
 [02:56:40] Caller 16 (Bill):  
-Oh, I'm sorry. I'll talk a little bit louder. I've been listening with to this show with much interest, but I'm confused about the Antichrist and what Jesus the Christ might have had to say about him, because I I have a problem with all of the the fear and and awesomeness of the the whole topic tonight because I don't remember anything attributed to Jesus that was of that flavor, that tone, that left that message. If you know what I mean. In all of your years of researching this and speaking with various theologians and and biblical biblical scholars, has anyone ever brought anything to your attention that could be attributed to Jesus?
+Oh, I'm sorry. I'll talk a little bit louder. I've been listening with to this show with much interest, but I'm confused about the Antichrist and what Jesus the Christ might have had to say about him, because I I have a problem with all of the fear and and awesomeness of the whole topic tonight because I don't remember anything attributed to Jesus that was of that flavor, that tone, that left that message. If you know what I mean. In all of your years of researching this and speaking with various theologians and and biblical biblical scholars, has anyone ever brought anything to your attention that could be attributed to Jesus?
 
 [02:57:24] Kathleen A. Keating:  
 Referring to the Antichrist.

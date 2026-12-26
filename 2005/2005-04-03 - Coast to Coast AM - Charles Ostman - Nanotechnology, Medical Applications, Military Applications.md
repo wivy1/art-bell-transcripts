@@ -594,7 +594,7 @@ So in that context, there's over 1,000 companies now producing something to do w
 There you go. That's what I said. It's happening now. But let's back up, Charles. There are a lot of people. Honestly, you're going to have to do the 101.
 
 [00:50:11] Charles Ostman:  
-That's fine. No, no, I'm happy to do it. So this is my version of how I see nanotechnology to be, the simplest possible sort of Occam's razor approach would be: it's the precise manipulation of matter at the molecular scale of interaction. And what that means is, our our attempt or our hope is to be able to get molecules, individual molecules, to sort of move about and assemble themselves in some kind of useful way. And in fact, nature has been doing this for billions of years. We're just trying to, in a sense, copy a little bit from what nature has been doing all along and see if we can do a.
+That's fine. No, no, I'm happy to do it. So this is my version of how I see nanotechnology to be, the simplest possible sort of Occam's razor approach would be: it's the precise manipulation of matter at the molecular scale of interaction. And what that means is, our attempt or our hope is to be able to get molecules, individual molecules, to sort of move about and assemble themselves in some kind of useful way. And in fact, nature has been doing this for billions of years. We're just trying to, in a sense, copy a little bit from what nature has been doing all along and see if we can do a.
 
 [00:50:42] Art Bell:  
 How does how does man move a molecule?
@@ -1877,7 +1877,7 @@ The basic idea is that he was paralyzed in a knife fight in the year 2001, as I 
 Yes.
 
 [02:10:00] Charles Ostman:  
-And the idea was that he can now think commands to his computer that controls his his body functions, his movements, that kind of thing.
+And the idea was that he can now think commands to his computer that controls his body functions, his movements, that kind of thing.
 
 [02:10:08] Art Bell:  
 Really?

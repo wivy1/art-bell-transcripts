@@ -1066,7 +1066,7 @@ He was he was shown the door early.
 I see.
 
 [01:27:09] George Carlin:  
-But but they were both very funny. My mother, who I did have in my life as a youngster, my mother could come home from work riding the bus in New York City, and she could tell you a story that happened. Something happened on the bus, and she could do three or four voices of the people, and she'd improve everything they said, and she'd always have a punchline, a great punchline. So there's a genetic strain, and and particularly I think the Irish have have a gift to that. And so I have pretty much I couldn't help it. I found that it got me a lot of attention and approval as a as a youngster. I lived kind of a lonesome life, which I enjoyed. But
+But but they were both very funny. My mother, who I did have in my life as a youngster, my mother could come home from work riding the bus in New York City, and she could tell you a story that happened. Something happened on the bus, and she could do three or four voices of the people, and she'd improve everything they said, and she'd always have a punchline, a great punchline. So there's a genetic strain, and particularly I think the Irish have have a gift to that. And so I have pretty much I couldn't help it. I found that it got me a lot of attention and approval as a as a youngster. I lived kind of a lonesome life, which I enjoyed. But
 
 [01:27:45] Art Bell:  
 What about school? I mean, were you like that in school? Because I got in a lot of trouble.
@@ -1132,7 +1132,7 @@ Oh my! I mean, it's-it's. I think it's very limiting. I think the belief in God 
 But you think there is something. In other words, there is some sort of order, and that means there has to be something, right?
 
 [01:29:50] George Carlin:  
-Well, I wouldn't say I think it. I'd say it would not surprise me. You know, I'm a questioner, and I'm in some ways credulous too. And it just seems, though, as if that there is there is a kind of order that we can't explain, that is, you know, beyond our our ken. Well, how how can we ever expect, as this lowly clay that rose to this level, to understand something that that beyond? I'd rather just stand here and wonder and not try to put a name on it.
+Well, I wouldn't say I think it. I'd say it would not surprise me. You know, I'm a questioner, and I'm in some ways credulous too. And it just seems, though, as if that there is there is a kind of order that we can't explain, that is, you know, beyond our ken. Well, how how can we ever expect, as this lowly clay that rose to this level, to understand something that that beyond? I'd rather just stand here and wonder and not try to put a name on it.
 
 [01:30:25] Art Bell:  
 Do you wonder about after you die, whether there will be anything or nothing?
@@ -1291,7 +1291,7 @@ And I don't know if it's a function of age or intellect. You know, all of our in
 Yeah.
 
 [01:40:07] George Carlin:  
-And and I love that. I really don't like the entanglements because people are a lot of people are just they drag you down with their their agendas and their things that are on their minds and what they're concerned with-they-they seem to have a lot of frivolous things they care about, and I don't care for all that worldly stuff.
+And and I love that. I really don't like the entanglements because people are a lot of people are just they drag you down with their agendas and their things that are on their minds and what they're concerned with-they-they seem to have a lot of frivolous things they care about, and I don't care for all that worldly stuff.
 
 [01:40:23] Art Bell:  
 I know. Well, there's a problem with celebrity, and I've-I've had a real problem dealing with that, George. Sure. You never really exactly know why people want to be your friend, and unfortunately, a lot of times it has to do with your celebrity, and
@@ -1411,7 +1411,7 @@ I mean, that really is a good question. If it was a if things evolved,
 But they evolved to the left and to the right, not always in a straight line. I mean, there are branches. Obviously, there are what four hundred different. I don't know how many species of mammals, and they all came after the reptiles were destroyed by this presumed comet or asteroid sixty-five million years ago. the ferret. There was something like a ferret-like animal, I believe, it was about the largest mammal. And then we've arisen since from that point out into separate directions, left and right and forward. But some of these species hit a dead end, and some don't. Some some of them are viable. The chimpanzee, the ape, the great apes are are viable, but there aren't many primates. That's true.
 
 [01:48:52] Art Bell:  
-I'll tell you something you can think about disaster-wise. This is a good one. A lot of scientists now, Israeli scientists, really bright guys, think that it was not a big bolide that killed off all the dinosaurs. They think that the sun went through a cyclical time and through this immense radiation suddenly, and and we now know stars do that every now and then. What is a stable star will throw this immense radiation and virtually sterilize every living thing on the planet.
+I'll tell you something you can think about disaster-wise. This is a good one. A lot of scientists now, Israeli scientists, really bright guys, think that it was not a big bolide that killed off all the dinosaurs. They think that the sun went through a cyclical time and through this immense radiation suddenly, and we now know stars do that every now and then. What is a stable star will throw this immense radiation and virtually sterilize every living thing on the planet.
 
 [01:49:24] George Carlin:  
 Well, does does that explain the iridium level? Because that's the
@@ -1636,7 +1636,7 @@ Ah, yeah, the light dome. Yep. Well, I'm over here under the light dome, Art, an
 Well, you get sixty-five miles away from that city, and you will see stars. You'll see the Milky Way from one side, all the way to the other side of the horizon.
 
 [01:56:44] George Carlin:  
-Well, I drive home from here every time I leave here, and I leave here four or five times a year, and I drive back to Los Angeles, and I always stop a couple of times out in the middle of everywhere, and and take a good look. I do know about the about the names of about sixty five stars. I I have to be up to snuff on them. Sometimes I get a little rusty, and I probably drop down to forty or so. But I love the sky. I love. I call it my backyard. I think of it as as something unchanging that I can find it from Cleveland. I can find it from Manila, and and it's regular and predictable. And I know my stars and I know my constellations. So I love it, and I know what you mean when you refer to that Milky Way.
+Well, I drive home from here every time I leave here, and I leave here four or five times a year, and I drive back to Los Angeles, and I always stop a couple of times out in the middle of everywhere, and take a good look. I do know about the about the names of about sixty five stars. I I have to be up to snuff on them. Sometimes I get a little rusty, and I probably drop down to forty or so. But I love the sky. I love. I call it my backyard. I think of it as as something unchanging that I can find it from Cleveland. I can find it from Manila, and and it's regular and predictable. And I know my stars and I know my constellations. So I love it, and I know what you mean when you refer to that Milky Way.
 
 [01:57:28] Art Bell:  
 Have you ever seen anything in that great sky that you cannot explain?
@@ -1678,7 +1678,7 @@ Yes, that's right.
 And that planet will come back, and you have to wonder what those who created with us would. I mean, look at California for example. Now this may be a little lighthearted, but when I was young, it was the coolest thing to go to California, and I did. I got up and I left and I went to California, and it was great. Today, when I go to California, I am appalled. I am absolutely appalled. I mean, what has happened to that golden state, that once great place to go to? It is regulated to death, taxed to death. It's a disaster. It's a social disaster. I mean, you can go and spend a little time in a lot of cities in California, and you can count the muzzle flashes. You know.
 
 [02:00:45] George Carlin:  
-Yes, and it's just ugly. It's ugly to the eye, from the air, from the ground. There are too many humans to begin with everywhere. There are certainly too many of them packed into the population centers of California. I live in Southern California. The one thing I can say that I have good about my existence there is I live in Venice, down on those little canals, and I hear the ducks every night or in the middle of the morning. And at least I'm close to the ocean, and I'm a little bit away from the sound of traffic, and it's like a small oasis, but I agree with you, and and I think it's true of most everywhere. Too many people, too much acquisition of goods, too many people hunting money and position and possessions. Everyone wants a salad shooter. Everyone wants a pair of sneakers with lights in them. Everyone wants a shirt with the number of some foolish basketball player on the back of it. And we've been bought off. We've been bought off with all these gadgets and toys. But two things I think that happened to this species that are irreversible and that destroyed us are the belief in a man in the sky. That's the sky god, as Gore Vidal calls him. The belief in the sky god who who keeps a scorecard on us, and has a burning pit of hell for some of us, and the other is the pursuit of goods, commerce, rampant consumerism. The next HBO show I do is called The Great American Cattle Drive. But the American cattle are not being prepared for market in order to be sold. They're there for buying. They're there to do the buying. Get them to the mall. Get these suckers to the mall. Put them on the internet. Get them buying from e-commerce. Get them in the mall. It's just it's just repulsive and disgusting. And it's one of the reasons I quit this species. It's one of the reasons I backed off and said, wait a minute, that's you over there, folks. This is me over here. I'll go my way, and if it costs me something, fine. I'll pay whatever price it is.
+Yes, and it's just ugly. It's ugly to the eye, from the air, from the ground. There are too many humans to begin with everywhere. There are certainly too many of them packed into the population centers of California. I live in Southern California. The one thing I can say that I have good about my existence there is I live in Venice, down on those little canals, and I hear the ducks every night or in the middle of the morning. And at least I'm close to the ocean, and I'm a little bit away from the sound of traffic, and it's like a small oasis, but I agree with you, and I think it's true of most everywhere. Too many people, too much acquisition of goods, too many people hunting money and position and possessions. Everyone wants a salad shooter. Everyone wants a pair of sneakers with lights in them. Everyone wants a shirt with the number of some foolish basketball player on the back of it. And we've been bought off. We've been bought off with all these gadgets and toys. But two things I think that happened to this species that are irreversible and that destroyed us are the belief in a man in the sky. That's the sky god, as Gore Vidal calls him. The belief in the sky god who who keeps a scorecard on us, and has a burning pit of hell for some of us, and the other is the pursuit of goods, commerce, rampant consumerism. The next HBO show I do is called The Great American Cattle Drive. But the American cattle are not being prepared for market in order to be sold. They're there for buying. They're there to do the buying. Get them to the mall. Get these suckers to the mall. Put them on the internet. Get them buying from e-commerce. Get them in the mall. It's just it's just repulsive and disgusting. And it's one of the reasons I quit this species. It's one of the reasons I backed off and said, wait a minute, that's you over there, folks. This is me over here. I'll go my way, and if it costs me something, fine. I'll pay whatever price it is.
 
 [02:02:49] Art Bell:  
 Well, you're rich. I mean, you could quit now and never work another day in your life, right?
@@ -1798,7 +1798,7 @@ And even though it's wrong,
 Hubris.
 
 [02:16:28] Art Bell:  
-Hubris. Yeah, that would be something. And and I think we're fully capable of it.
+Hubris. Yeah, that would be something. And I think we're fully capable of it.
 
 [02:16:34] George Carlin:  
 Oh
@@ -1927,7 +1927,7 @@ Have
 Shot you a long time ago.
 
 [02:23:58] George Carlin:  
-Listen, this is the best thing we've come up with. I admit that. It's a grudging admittance because I like having my little attitudes, you know. But I'm not dishonest, and this is the best we've done. The best we've come up with. I just wish that that the ability to refine it and to make it better were more viable. Were more available to us. It seems as though there are a lot of, and a lot of it is that money, that that political money, the interests that control things, and that's the way it is. You know, when they talk about conspiracies, and and one of the things I enjoy on your show is when people talk about the government, and and I'm talking about your guests who talk about whether or not the government and certain agencies and certain aspects of government have have covered things up. And I always, I have thought for a long time, not always obviously, but that you know they've tried to, to make it so that the belief in the conspiracy makes you somehow outside the norm, that that you're a kook, that you're a conspiracy buff. They say he's a conspiracy buff.
+Listen, this is the best thing we've come up with. I admit that. It's a grudging admittance because I like having my little attitudes, you know. But I'm not dishonest, and this is the best we've done. The best we've come up with. I just wish that that the ability to refine it and to make it better were more viable. Were more available to us. It seems as though there are a lot of, and a lot of it is that money, that that political money, the interests that control things, and that's the way it is. You know, when they talk about conspiracies, and and one of the things I enjoy on your show is when people talk about the government, and I'm talking about your guests who talk about whether or not the government and certain agencies and certain aspects of government have have covered things up. And I always, I have thought for a long time, not always obviously, but that you know they've tried to, to make it so that the belief in the conspiracy makes you somehow outside the norm, that that you're a kook, that you're a conspiracy buff. They say he's a conspiracy buff.
 
 [02:25:04] Art Bell:  
 George, they lie their asses off.
@@ -2359,7 +2359,7 @@ Well, the thing about words is that they're arbitrary designations, and they fre
 Yes, you are.
 
 [02:43:32] George Carlin:  
-I'm trying to rush, but but it has to do with superstition. It is not a reality. The two most uncompromising forces in human experience are going to the bathroom and having sex, and these are the two things that are obscene. Not the taking of human life, but but these two things are considered obscene, and and these are the most irrepressible forces in nature.
+I'm trying to rush, but but it has to do with superstition. It is not a reality. The two most uncompromising forces in human experience are going to the bathroom and having sex, and these are the two things that are obscene. Not the taking of human life, but but these two things are considered obscene, and these are the most irrepressible forces in nature.
 
 [02:43:56] Art Bell:  
 That's what Howard Stern gets in trouble for.

@@ -41,16 +41,16 @@ Right.
 That that's what takes place in the center of the sun, not just on the surface of sun, but in the center of the sun, and that's fusion. So, in other words, anyone who can create fusion on a tabletop could, in fact, create a second industrial revolution. Now, this of course has to be verified in other laboratories, and it has to be watched very carefully. There are already some naysayers who say that perhaps there was contamination involved. But this group at the Oak Ridge National Laboratory claims that neutrons, which are of course nuclear radiation, neutrons were coming out of acetone.
 
 [00:03:32] Art Bell:  
-Yeah, they measured it, right? They measured the the radiation.
+Yeah, they measured it, right? They measured the radiation.
 
 [00:03:35] Michio Kaku:  
-Yeah, they measured the neutron radiation coming out, and neutrons are the the telltale signal signal that a nuclear reaction, not a chemical reaction, but a nuclear reaction, is taking place. Now, of course, chemists and physicists were burned once back in the 1990s when Pons and Fleischmann announced that they had fusion in a glass of water.
+Yeah, they measured the neutron radiation coming out, and neutrons are the telltale signal signal that a nuclear reaction, not a chemical reaction, but a nuclear reaction, is taking place. Now, of course, chemists and physicists were burned once back in the 1990s when Pons and Fleischmann announced that they had fusion in a glass of water.
 
 [00:03:54] Art Bell:  
 Well, they're over in Europe still working. Over in Europe still working on that.
 
 [00:03:57] Michio Kaku:  
-Yeah, and maybe they did, maybe they didn't. But the the question is, it has to be reproducible on demand. If you have a Toyota or a Chevy and you turn on the ignition switch, you want to make damn sure that that engine turns on with your cold fusion device inside your engine.
+Yeah, and maybe they did, maybe they didn't. But the question is, it has to be reproducible on demand. If you have a Toyota or a Chevy and you turn on the ignition switch, you want to make damn sure that that engine turns on with your cold fusion device inside your engine.
 
 [00:04:11] Art Bell:  
 That's right.
@@ -95,7 +95,7 @@ Dead planets.
 They're probably dead planets. When we go into outer space in the future and visit some of these planets, we may find radioactive atmospheres.
 
 [00:10:35] Art Bell:  
-When the When the Berlin Wall came down and the Soviet Union collapsed, we all went hooray, you know, and they moved the the doomsday clock back many minutes, and we thought it was all over. Well, gee, just the other day, the Bulletin of Atomic Scientists moved the clock forward an unprecedented two minutes in reaction to the 911 affair, what's going on in the Middle East, the war in Afghanistan, and the whole mess. So in this race right now, it seems like we've just taken about two steps to the rear.
+When the When the Berlin Wall came down and the Soviet Union collapsed, we all went hooray, you know, and they moved the doomsday clock back many minutes, and we thought it was all over. Well, gee, just the other day, the Bulletin of Atomic Scientists moved the clock forward an unprecedented two minutes in reaction to the 911 affair, what's going on in the Middle East, the war in Afghanistan, and the whole mess. So in this race right now, it seems like we've just taken about two steps to the rear.
 
 [00:11:06] Michio Kaku:  
 That's right. We're talking about the proliferation of nuclear weapons and nuclear materials. Nuclear materials are proliferating every which way. A lot of it from the former Soviet Union. There, for example, 4.4 pounds of highly enriched uranium that are missing from the Russian stockpile, and no matter how many times we ask the Russians to account for all their enriched uranium, there's 4 pounds of unaccounted-for enriched uranium that's missing.
@@ -134,7 +134,7 @@ That's right.
 Doctor, hold on. We're at the bottom of the hour. Dr. Michio Kaku is my guest.
 
 [00:12:54] Art Bell:  
-Well, I made a sort of a a slip there, and I said nuclear physicist. Certainly, is not that. But you were given the opportunity to be that, weren't you?
+Well, I made a sort of a slip there, and I said nuclear physicist. Certainly, is not that. But you were given the opportunity to be that, weren't you?
 
 [00:13:04] Michio Kaku:  
 That's right. When I was about to initiate my doctoral work, Edward Teller, the father of the hydrogen bomb, who was sort of a mentor of mine in high school and when I was at Harvard, made a very strong push for me to go to the Livermore National Laboratories or the Los Alamos Laboratories, and he pretty much offered me a fellowship to study at Livermore.
@@ -158,7 +158,7 @@ And the explosion takes place in stages, a microsecond by microsecond.
 Right.
 
 [00:14:13] Michio Kaku:  
-And he was sort of appealing to me as a as an intellectual challenge to the whole process of creating nuclear weapons and an intellectual puzzle, a challenge to create the the largest bang per buck, basically. And I personally was more interested in the biggest bang of all, that is the Big Bang, the creation of the universe.
+And he was sort of appealing to me as a as an intellectual challenge to the whole process of creating nuclear weapons and an intellectual puzzle, a challenge to create the largest bang per buck, basically. And I personally was more interested in the biggest bang of all, that is the Big Bang, the creation of the universe.
 
 [00:14:34] Art Bell:  
 Yes.
@@ -374,7 +374,7 @@ It doesn't mean you can send tomorrow's. You can get tomorrow's Wall Street Jour
 Well, there's a catch, but suppose right now we can't do anything with it, though we know it, we can't do anything with it. But as we make advances in quantum computers, what promise might be ahead there?
 
 [00:25:25] Michio Kaku:  
-Yeah, that's going to be the the immediate application. Some people will say, well, what's in it for me? I mean, am I going to get better color television? Am I going to get better cable television out of this?" And in some sense, the answer is yes. In the next several years, we're going to be building more and more complicated quantum computers. Okay. Now, the reason why we're doing this is because Silicon Valley will eventually become a Rust Belt. In about 15 to 20 years, you may want to pull your stock out of Silicon Valley, because the power of silicon will be exhausted in about 15 to 20 years. Moore's law will collapse. This means that every Christmas, your toys are not going to be twice as powerful as they were the previous Christmas.
+Yeah, that's going to be the immediate application. Some people will say, well, what's in it for me? I mean, am I going to get better color television? Am I going to get better cable television out of this?" And in some sense, the answer is yes. In the next several years, we're going to be building more and more complicated quantum computers. Okay. Now, the reason why we're doing this is because Silicon Valley will eventually become a Rust Belt. In about 15 to 20 years, you may want to pull your stock out of Silicon Valley, because the power of silicon will be exhausted in about 15 to 20 years. Moore's law will collapse. This means that every Christmas, your toys are not going to be twice as powerful as they were the previous Christmas.
 
 [00:26:08] Art Bell:  
 Oh no!
@@ -506,7 +506,7 @@ Well, immediately we're talking about cracking codes. That's why the CIA has inv
 Wow!
 
 [00:33:16] Michio Kaku:  
-Now a quantum computer can begin to approach those speeds. Okay, and that's why some people say that in 20 years, when Moore's law finally collapses for good, perhaps it's a good thing because then we won't have robots that put humans in zoos and and we're now behind bars and we have to dance every time a robot throws peanuts at us.
+Now a quantum computer can begin to approach those speeds. Okay, and that's why some people say that in 20 years, when Moore's law finally collapses for good, perhaps it's a good thing because then we won't have robots that put humans in zoos and we're now behind bars and we have to dance every time a robot throws peanuts at us.
 
 [00:33:38] Art Bell:  
 Yes.
@@ -674,7 +674,7 @@ So that's the difference. Remember, a computer is a Turing machine based on zero
 Okay, but here's the problem that I see. If the internet is to one day attain some sort of consciousness, if that might be possible, because it becomes essentially a gigantic neural network. Neural network. Okay, fine. Learning. Okay, fine. The whole concept, as I understood it, of the creation of the internet, which was originally done by scientists like yourself and the government for passing information back and forth, is that you could knock out this part of it, or you could knock out that part of it, like slicing a brain in half, and it would keep on going. You know, it would just, it would be the Energizer Bunny of the world. It would keep on. You couldn't kill it. And so, when you're talking about introducing this this Asimov chip or whatever it is, that there would never be harm to humans, how could you turn off something that cannot be turned off?
 
 [00:44:33] Michio Kaku:  
-Well, that's a very good question. First of all, the the internet was created to fight a nuclear war. Okay. Right. Many of my friends helped to build the internet. I've been on the internet ever since it was first started. And the reason why your email is divided up into so many pieces and then reassembled at the other end, in part, is because if Los Angeles or New York are atomized by the Russians in a nuclear war, your email would still go through.
+Well, that's a very good question. First of all, the internet was created to fight a nuclear war. Okay. Right. Many of my friends helped to build the internet. I've been on the internet ever since it was first started. And the reason why your email is divided up into so many pieces and then reassembled at the other end, in part, is because if Los Angeles or New York are atomized by the Russians in a nuclear war, your email would still go through.
 
 [00:44:56] Art Bell:  
 That's right.
@@ -686,7 +686,7 @@ Bypass New York. Bypass the rubble of Los Angeles.
 It would find a neural pathway and go
 
 [00:45:01] Michio Kaku:  
-And go right. That's why the the internet was constructed to be very hardy and resistant to a nuclear attack.
+And go right. That's why the internet was constructed to be very hardy and resistant to a nuclear attack.
 
 [00:45:07] Art Bell:  
 Right.
@@ -722,7 +722,7 @@ Well, that's the problem. We're going to be very dependent on it. Whole cities, 
 Yeah.
 
 [00:46:59] Michio Kaku:  
-And we can't unplug it because then we'll unplug the the sewage system and the power supplies and and everything that makes our cities work, right? So, but again, you know, in my book, Visions, I address this problem, but I also say that this is decades away, and as we lay the groundwork of the internet, let us keep some of this in mind.
+And we can't unplug it because then we'll unplug the sewage system and the power supplies and and everything that makes our cities work, right? So, but again, you know, in my book, Visions, I address this problem, but I also say that this is decades away, and as we lay the groundwork of the internet, let us keep some of this in mind.
 
 [00:47:20] Art Bell:  
 Well, let me tell you something, Doctor. I interviewed a man last week, a scientist in Great Britain, who is having a chip transplanted into the neural network of his arm. That
@@ -749,7 +749,7 @@ You're kidding.
 This has been done already. It was done in Germany at the Max Planck Institute. We can actually take messages out of the neuron of a squid and then process it and send Windows back in the in the in the neuron of a squid, which are quite visible.
 
 [00:48:55] Art Bell:  
-Yeah yeah, that's incredible, Doctor. We're at the bottom of the hour. Hold on, Doctor Michio Kaku, one of the world's greatest theoretical physicists, is my guest, and we'll be right back. I'm Art. Very interesting. E Mu, somebody calling himself E Mu in Philadelphia says, "Squid can run Windows." Is it Windows 98, NT or XP? And what happens when it crashes? No, by the way, does the Justice Department know about all of this? Doctor, I want to ask you about and see if this fits into what we've been talking about. Princeton has been doing this really interesting experiment in which they have placed all kinds of computers at different locations around the world. They call them eggs, and these computers are spitting out random numbers. They are random number generators, or at least I guess as close as you can get, random number generators. Now, these eggs, as they call them, feed all the information back to a mainframe computer at Princeton. They're not talking a lot about this, but Doctor, I've seen some graphs of what happened in New York on September 11th, and an interesting phenomena occurred. They sort of they have they have a graph that shows these eggs reporting the you know the the randomness as sort of a a line on a graph, and then about four hours prior to the 9/11 event, the graph began to take up off out of the noise level, and the the randomness began to become non-random to the point where when the event occurred, it went right off the chart, and then slowly went back down again, and they have been charting world events and looking at the the results of these eggs, they call them, reporting, and they've had many many instances of correlating world events with the sudden non the stopping of the normal randomness that the eggs would be reporting. What do you think they might be seeing?
+Yeah yeah, that's incredible, Doctor. We're at the bottom of the hour. Hold on, Doctor Michio Kaku, one of the world's greatest theoretical physicists, is my guest, and we'll be right back. I'm Art. Very interesting. E Mu, somebody calling himself E Mu in Philadelphia says, "Squid can run Windows." Is it Windows 98, NT or XP? And what happens when it crashes? No, by the way, does the Justice Department know about all of this? Doctor, I want to ask you about and see if this fits into what we've been talking about. Princeton has been doing this really interesting experiment in which they have placed all kinds of computers at different locations around the world. They call them eggs, and these computers are spitting out random numbers. They are random number generators, or at least I guess as close as you can get, random number generators. Now, these eggs, as they call them, feed all the information back to a mainframe computer at Princeton. They're not talking a lot about this, but Doctor, I've seen some graphs of what happened in New York on September 11th, and an interesting phenomena occurred. They sort of they have they have a graph that shows these eggs reporting the you know the the randomness as sort of a a line on a graph, and then about four hours prior to the 9/11 event, the graph began to take up off out of the noise level, and the the randomness began to become non-random to the point where when the event occurred, it went right off the chart, and then slowly went back down again, and they have been charting world events and looking at the results of these eggs, they call them, reporting, and they've had many many instances of correlating world events with the sudden non the stopping of the normal randomness that the eggs would be reporting. What do you think they might be seeing?
 
 [00:51:26] Michio Kaku:  
 Well, I haven't heard about this experiment. However, there have been some experiments done at the Princeton Mechanical Engineering Department where they've tried to see whether or not human consciousness or people's thinking
@@ -788,7 +788,7 @@ However, other people have not been able to reproduce it, and that's the key. Sc
 Sure.
 
 [00:52:43] Michio Kaku:  
-So these these experiments done at Princeton, showing that thinking or people's feelings can influence the motion of steel balls, has not been duplicated in other laboratories around the world. That's not to say that they didn't find something. It's just to show you that it's a very ephemeral effect, and it's quite difficult to reproduce. So I would believe it if you could get other random computers with random number generators to hook up to show you that that different kinds of catastrophic events can influence seemingly random motions.
+So these experiments done at Princeton, showing that thinking or people's feelings can influence the motion of steel balls, has not been duplicated in other laboratories around the world. That's not to say that they didn't find something. It's just to show you that it's a very ephemeral effect, and it's quite difficult to reproduce. So I would believe it if you could get other random computers with random number generators to hook up to show you that that different kinds of catastrophic events can influence seemingly random motions.
 
 [00:53:18] Art Bell:  
 Well, the interesting aspect of that graph, and it would really knock your socks off to see it, is not so much that it went off the charts when the event occurred. It's that it began going off the charts four hours prior to the event.
@@ -842,7 +842,7 @@ Well, I think that there's nothing technically preventing it. There are technica
 Sure.
 
 [00:56:30] Michio Kaku:  
-Well, the the spinal cord is a million times worse than that. These are microscopic cables, and it'll take quite a while before we can begin the process of figuring out which neuron connects to which muscle in which part of the brain, and it's a question of deciphering it. Okay. Now, of course, you can stimulate one part of the body, and then that stimulates a part of the brain, right? But how you how you trace that with your instruments is extremely difficult. So the question of cyborgs, okay, has there's nothing in principle that prevents you from having a cyborg like in Terminator 2. Okay, by the way, one restriction to cyborgs is the the human skeletal system. You can create a human arm that's mechanical that is perhaps a hundred times more powerful than our arm, or a human leg that can run much faster than our leg, like in the Bionic Man.
+Well, the spinal cord is a million times worse than that. These are microscopic cables, and it'll take quite a while before we can begin the process of figuring out which neuron connects to which muscle in which part of the brain, and it's a question of deciphering it. Okay. Now, of course, you can stimulate one part of the body, and then that stimulates a part of the brain, right? But how you how you trace that with your instruments is extremely difficult. So the question of cyborgs, okay, has there's nothing in principle that prevents you from having a cyborg like in Terminator 2. Okay, by the way, one restriction to cyborgs is the human skeletal system. You can create a human arm that's mechanical that is perhaps a hundred times more powerful than our arm, or a human leg that can run much faster than our leg, like in the Bionic Man.
 
 [00:57:24] Art Bell:  
 Yes.
@@ -884,7 +884,7 @@ Then you would have to hook up the neurons, and of course, hooking up neurons is
 Yes.
 
 [00:59:33] Michio Kaku:  
-So if you could somehow get rid of the rejection mechanism by drugs, suppress it, then in principle you may be able to hook up the neurons. But then of course the the coding of the neurons could be slightly different. We have to match the neurons to make sure there's a compatibility between the neurons of a human and the neurons of an animal. Okay. So and then we would have to learn how to wiggle it. We would be like children learning how to walk.
+So if you could somehow get rid of the rejection mechanism by drugs, suppress it, then in principle you may be able to hook up the neurons. But then of course the coding of the neurons could be slightly different. We have to match the neurons to make sure there's a compatibility between the neurons of a human and the neurons of an animal. Okay. So and then we would have to learn how to wiggle it. We would be like children learning how to walk.
 
 [01:00:00] Art Bell:  
 But would it be possible for a new—once you had done some work—for new neural pathways to actually develop?
@@ -908,7 +908,7 @@ That's conceivable. I mean, if he can again suppress the immune system, B have t
 So, so then it's not impossible though that that neuron pathways could could begin to form. That that was kind of basically my question.
 
 [01:01:16] Michio Kaku:  
-That's right. In fact, on a stroke victim, this was done in Atlanta, Georgia, last year. A stroke victim had a neuron. I mean, a a piece of wire placed in the brain. The nerves grew into the the glass bead, which had wires coming out, the wires was hooked to a laptop, and the person, by thinking, was able to move the cursor on a laptop.
+That's right. In fact, on a stroke victim, this was done in Atlanta, Georgia, last year. A stroke victim had a neuron. I mean, a piece of wire placed in the brain. The nerves grew into the glass bead, which had wires coming out, the wires was hooked to a laptop, and the person, by thinking, was able to move the cursor on a laptop.
 
 [01:01:38] Art Bell:  
 Oh, I just read that.
@@ -1518,7 +1518,7 @@ Mm hmm. Well, I haven't heard about that. However, Jupiter is an enormous emitte
 Well, the scientists who just took another look at it apparently they saw this back in the 70s and sort of just passed by it and came back and took another look at it here recently, and they were using words like beacon, and they mentioned E.T. Really interesting.
 
 [01:41:39] Michio Kaku:  
-Who knows? You know, we have the Galileo space probe probe orbiting around Jupiter, and we have the capability of monitoring it, so we'd be able to pick up radiation. Even though of course the Galileo spacecraft is slowly degrading with time, we had the ability to to monitor the radiation there, and you know the next missions could be focused on Europa, a moon of Jupiter. So it would be very important that we know exactly what the the fields of Jupiter are. If we put a probe on Europa to look for the possibility of fish or worms that can swim inside the oceans of Europa,
+Who knows? You know, we have the Galileo space probe probe orbiting around Jupiter, and we have the capability of monitoring it, so we'd be able to pick up radiation. Even though of course the Galileo spacecraft is slowly degrading with time, we had the ability to to monitor the radiation there, and you know the next missions could be focused on Europa, a moon of Jupiter. So it would be very important that we know exactly what the fields of Jupiter are. If we put a probe on Europa to look for the possibility of fish or worms that can swim inside the oceans of Europa,
 
 [01:42:18] Art Bell:  
 I believe that there's been some thinking that under Europa, not only might there be water beneath the ice, but there might be volcanic heating. And we know that volcanic venting at the deepest levels of our own ocean, why this amazing life surrounds it?

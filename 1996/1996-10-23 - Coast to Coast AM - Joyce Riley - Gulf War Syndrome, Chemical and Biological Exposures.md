@@ -794,7 +794,7 @@ Yes, I am.
 All right, I want to move through some calls here, if we can. On the first time caller line, you're on the air with Joyce Riley. Good morning.
 
 [01:19:17] Caller 3 (Bob):  
-Hi, Joyce. My name is Bob, and I'm in Southern Oregon, and I'm a Gulf War vet. And since I've been back, my wife's been having some really weird symptoms. She's been having incapacitating headaches with numbness of the hands, and her her feet and ankle joints have been really sore to the point where she could barely walk. And I was wondering if I could be asymptomatic and a carrier.
+Hi, Joyce. My name is Bob, and I'm in Southern Oregon, and I'm a Gulf War vet. And since I've been back, my wife's been having some really weird symptoms. She's been having incapacitating headaches with numbness of the hands, and her feet and ankle joints have been really sore to the point where she could barely walk. And I was wondering if I could be asymptomatic and a carrier.
 
 [01:19:44] Art Bell:  
 Well, that's a good question. That that's a terribly good question, Joyce.
@@ -809,7 +809,7 @@ No, no, not not not yet.
 That's one thing we're finding among the the females. At least about 50% of them. But yes, the swollen painful joints. Yes, that definitely is a symptom of the stasis.
 
 [01:20:25] Art Bell:  
-All right, Joyce. I hate to bring this up, but I keep seeing these these parallels to AIDS to the HIV virus because it's now thought that people can carry the HIV virus, infecting others, and yet not come down with AIDS themselves.
+All right, Joyce. I hate to bring this up, but I keep seeing these parallels to AIDS to the HIV virus because it's now thought that people can carry the HIV virus, infecting others, and yet not come down with AIDS themselves.
 
 [01:20:44] Joyce Riley:  
 Well, I think at this point I need to tell you something very important that probably is very difficult early on for anyone to accept, and especially with all that everyone has heard right now. But according to Dr. Nicholson, the reason we are seeing the similarity between the mycoplasma incognitus and the AIDS virus is because, according to him, and he is a Nobel Prize nominee, 40% of the HIV envelope gene was injected deep into the nucleus of the Mycoplasma. So what we are seeing among Gulf War veterans is an AIDS-related AIDS-type illness in which they eventually will have the wasting away, but they do not seroconvert with the ELISA test or the Western blot test to AIDS. They do not turn positive for AIDS. They get all the symptoms of AIDS.
@@ -863,7 +863,7 @@ Okay, it's Gulf War thirty-five oh six, Highway Six South, number one one seven,
 All right, and what you want from them? Might as well say it right now. Is when they were there. You want their symptoms? You want to know what unit they were in? Anything else?
 
 [01:23:33] Joyce Riley:  
-Their phone number and address, so I can contact them if need be, because a lot of the troops are trying to find each other now. But that's that's basically what I need. Just a little bit about their story, and I will send them the video and the information.
+Their phone number and address, so I can contact them if need be, because a lot of the troops are trying to find each other now. But that's basically what I need. Just a little bit about their story, and I will send them the video and the information.
 
 [01:23:45] Art Bell:  
 Joyce, how are you financing all this?
@@ -914,7 +914,7 @@ And. not generally recognized that we were going into Laos and Cambodia, which w
 Yes,
 
 [01:25:39] Caller 5 (Fred):  
-And several occasions, our troops on the ground, our mercenaries on the ground, and our our special forces on the ground would get into a very sticky situation. And we'd go into an area, and you being in the Air Force, I think you might know about a substance. I don't know the technical name, but we used to call it
+And several occasions, our troops on the ground, our mercenaries on the ground, and our special forces on the ground would get into a very sticky situation. And we'd go into an area, and you being in the Air Force, I think you might know about a substance. I don't know the technical name, but we used to call it
 
 [01:26:00] Art Bell:  
 Sawdust. No, I don't. I don't sawdust. What was it?
@@ -1055,7 +1055,7 @@ Joyce, how could it be held secret or away from the mainstream press that 67% of
 Well, just like fifteen thousand can die, and no one knows that because they are told, "Oh, well, people just have birth defects." Now, here is the tragedy of this,
 
 [01:36:00] Art Bell:  
-But not at that rate, Joyce. Not at that rate, and that's that's easily documentable when you're talking about sick Gulf War vets and 67%. That's over two thirds having deformed children. That's that's incredible.
+But not at that rate, Joyce. Not at that rate, and that's easily documentable when you're talking about sick Gulf War vets and 67%. That's over two thirds having deformed children. That's incredible.
 
 [01:36:12] Joyce Riley:  
 Now we're not talking about massive deformities. We're talking of some type of a congenital deformity. It may be a urinary tract deformity. It may be a club foot. We're not talking about Goldenhar in every child. Please don't misunderstand that. But Dr. Betty Mekdeci of Orlando, Florida, has started the Gulf War Baby Registry. There is a 1-800 number that exists. You can contact Dr. Mekdeci about information on the Gulf War babies. The tragedy is Dan Rather is not telling you about it, so it doesn't exist to the American people.
@@ -1088,7 +1088,7 @@ Yeah, we had those. What they did was they told us that the fact that the Iraqis
 Oh my.
 
 [01:38:04] Caller 8 (Peter):  
-Yeah, good cover, huh? Well, anyways, they told us we were supposed to be getting a series of three shots. We only got two for some odd reason, and we were also told that you know we would be going into an area that could possibly be infected with anthrax, but the shots were voluntary. You know, they were armed people, but you know, nobody in my unit refused. another thing I wanted to ask Joyce is here is an odd thing. I've got some good buddies who came down with some really severe symptoms of this. I was in the same place at the same time. Like I said, I spent a month in Kuwait. Was all over the country, and and I was in Riyadh and Dharan for Scud missile attacks. And I'm other than some mild flu symptoms that last couple months. I'm pretty much asymptomatic, and wonder if she's run across that. Now another thing I'm wondering too
+Yeah, good cover, huh? Well, anyways, they told us we were supposed to be getting a series of three shots. We only got two for some odd reason, and we were also told that you know we would be going into an area that could possibly be infected with anthrax, but the shots were voluntary. You know, they were armed people, but you know, nobody in my unit refused. another thing I wanted to ask Joyce is here is an odd thing. I've got some good buddies who came down with some really severe symptoms of this. I was in the same place at the same time. Like I said, I spent a month in Kuwait. Was all over the country, and I was in Riyadh and Dharan for Scud missile attacks. And I'm other than some mild flu symptoms that last couple months. I'm pretty much asymptomatic, and wonder if she's run across that. Now another thing I'm wondering too
 
 [01:39:00] Art Bell:  
 Will hold it. One thing at a time. Okay,

@@ -386,7 +386,7 @@ Oh, it well certainly it fell appreciably, and it's really quite a story. I ende
 What are we on the cusp of losing?
 
 [00:50:02] Craig Winn:  
-Well, in the business world, Art, you've got a really a runaway train. You've have corporate boards who meet in person maybe twice a year, who know almost nothing about the companies that they're making decisions on behalf of. You've got these professional managers who are paid, in some cases, ten times more than they're worth. Principally interested in what they can do in the short term to increase the value of their stock options and and really line their own pockets. They have no conception of the value of money and waste it. You've got this form of accounting, this accrual-based accounting, which we're
+Well, in the business world, Art, you've got a really a runaway train. You've have corporate boards who meet in person maybe twice a year, who know almost nothing about the companies that they're making decisions on behalf of. You've got these professional managers who are paid, in some cases, ten times more than they're worth. Principally interested in what they can do in the short term to increase the value of their stock options and really line their own pockets. They have no conception of the value of money and waste it. You've got this form of accounting, this accrual-based accounting, which we're
 
 [00:50:47] Art Bell:  
 Is this is this a new perversion of capitalism or has it you know has it always been this way?
@@ -671,7 +671,7 @@ And those words were, we have been ordered to wipe the infidels out to the last.
 So, in other words, from their point of view, believe or die.
 
 [01:14:10] Craig Winn:  
-It's either believe or die. And so I was in the position that really everyone that's in a position of political power in America or in a position of responsibility within the journalistic community should be in, which is since since what they told me is not all that different from what we hear in their their press releases to the media, you really need to know are they quoting these things correctly in context incorrectly? If they are, then in fact their religion is corrupting them. If they're taking these things out of context and quoting them incorrectly, then the argument should be made that they are corrupting their religion, and that and that we need to find out what where this form of corruption is, and that's really what I went to find. I was convinced that they were corrupting their religion, and I wanted to find out what kind of modern day prophet, if you will, they were following, who had somehow corrupted what was otherwise a loving and peaceful. Well,
+It's either believe or die. And so I was in the position that really everyone that's in a position of political power in America or in a position of responsibility within the journalistic community should be in, which is since since what they told me is not all that different from what we hear in their press releases to the media, you really need to know are they quoting these things correctly in context incorrectly? If they are, then in fact their religion is corrupting them. If they're taking these things out of context and quoting them incorrectly, then the argument should be made that they are corrupting their religion, and that and that we need to find out what where this form of corruption is, and that's really what I went to find. I was convinced that they were corrupting their religion, and I wanted to find out what kind of modern day prophet, if you will, they were following, who had somehow corrupted what was otherwise a loving and peaceful. Well,
 
 [01:15:12] Art Bell:  
 Prior to your meeting with them, you had studied Islam, had you not?
@@ -755,7 +755,7 @@ But since really knowing what Muhammad was like and what he said, and understand
 They would be so. You're suggesting they would be so morally offended by a proper interpretation that they simply wouldn't move in that direction.
 
 [01:20:03] Craig Winn:  
-Yes, and I and I wouldn't even use the word interpretation. You don't need to interpret these these things.
+Yes, and I and I wouldn't even use the word interpretation. You don't need to interpret these things.
 
 [01:20:07] Art Bell:  
 By
@@ -935,7 +935,7 @@ Stolen
 As in nationalized. Stolen is
 
 [01:37:53] Craig Winn:  
-Nationalized. They were they were taken from American shareholders without any compensation. By and when you say nationalized, it's a very different thing calling an Islamic country a nation versus calling France or or England a nation. These are all countries that are the private property of the ruling thug. Whether they call themselves a prince or they call themselves president, they're all warlords that are over these these lines that have been drawn in the sand by the Brits, by the way, following World War One, when the the Muslims fought their brethren, the Turks, and the Brits promised that they would reward the warlords that fought on their side with fiefdoms, and that's essentially how we got these countries.
+Nationalized. They were they were taken from American shareholders without any compensation. By and when you say nationalized, it's a very different thing calling an Islamic country a nation versus calling France or or England a nation. These are all countries that are the private property of the ruling thug. Whether they call themselves a prince or they call themselves president, they're all warlords that are over these lines that have been drawn in the sand by the Brits, by the way, following World War One, when the the Muslims fought their brethren, the Turks, and the Brits promised that they would reward the warlords that fought on their side with fiefdoms, and that's essentially how we got these countries.
 
 [01:38:38] Art Bell:  
 So then you would have our military take back the oil.
@@ -980,7 +980,7 @@ They're mercenaries. They're doing it for the money.
 Yes,
 
 [01:40:26] Craig Winn:  
-And the same thing is true with all these jihadists that have gone into Iraq to take shots at our our men, but the reason that we are so vulnerable there is we've got our men walking down the streets of Baghdad and other cities, and you know you might as well put a target on and say shoot me. Now to surround a a a facility that's out in the middle of the desert versus trying trying to to walk through the streets and to and to enter people's homes is you know is a millionfold different in terms of vulnerability and difficulty.
+And the same thing is true with all these jihadists that have gone into Iraq to take shots at our men, but the reason that we are so vulnerable there is we've got our men walking down the streets of Baghdad and other cities, and you know you might as well put a target on and say shoot me. Now to surround a a a facility that's out in the middle of the desert versus trying trying to to walk through the streets and to and to enter people's homes is you know is a millionfold different in terms of vulnerability and difficulty.
 
 [01:40:57] Art Bell:  
 All right, but I guarantee you, we're we're not going to go marching into Saudi Arabia and surround the oil fields and take them without a fight, or Syria, or I don't know Iran or any anywhere you want to talk about.
@@ -1034,7 +1034,7 @@ No. And by the way, all intelligence reports confirm that. Tenet, in his open ad
 And even when we did, he didn't.
 
 [01:44:24] Craig Winn:  
-Yes, and you know what was really the more important question than than does he have them was the fact that it was a lose lose scenario, and you never enter lose lose scenarios. If he had them and and was willing to use them, he would have used them on our troops as we were in his backyard. Absolutely. And if we and if he did that, we would have lost tens of thousands of our best young men and women. And Saddam Hussein's head is not worth that many men and women. And if he did not use them, then it proved absolutely that there was no chance he was going to use them on American soil, and so he was not a clear and present danger. That was untrue. And even if he was, we should not have gone there because the price for his head would have been too high.
+Yes, and you know what was really the more important question than than does he have them was the fact that it was a lose lose scenario, and you never enter lose lose scenarios. If he had them and was willing to use them, he would have used them on our troops as we were in his backyard. Absolutely. And if we and if he did that, we would have lost tens of thousands of our best young men and women. And Saddam Hussein's head is not worth that many men and women. And if he did not use them, then it proved absolutely that there was no chance he was going to use them on American soil, and so he was not a clear and present danger. That was untrue. And even if he was, we should not have gone there because the price for his head would have been too high.
 
 [01:45:14] Art Bell:  
 Well, all right, let's stop there. He was not a clear and present danger. Iraq was not a clear and present danger. I, I'm absolutely buy into that. Now we're still looking for the weapons of mass destruction. I don't think they've turned up yet. Actually, not one. I'm Art Bell from the High Desert, where we hope it'll be drier soon. You're listening to Coast to Coast AM. In for the great George Noory. Stay right where you are.
@@ -1211,7 +1211,7 @@ Yes. In fact, when I talk with the Mossad, they they believe as I do that it's a
 Yeah, isn't a dirty bomb the most likely?
 
 [01:59:10] Craig Winn:  
-Well, the dirty bomb is the easiest, and and we have misreported the nature of a dirty bomb. A dirty bomb is not going to be made with barium, you know, like the stuff you use for enemas. It's, it's going to have cobalt-60 and strontium-90. It's what is going to be comprised of. That's the daughter.
+Well, the dirty bomb is the easiest, and we have misreported the nature of a dirty bomb. A dirty bomb is not going to be made with barium, you know, like the stuff you use for enemas. It's, it's going to have cobalt-60 and strontium-90. It's what is going to be comprised of. That's the daughter.
 
 [01:59:27] Art Bell:  
 Folks, you better listen very carefully to this because he's right. The American public don't understand the implications of a real dirty bomb. Man, I have heard this played down in the American media as you wouldn't believe. When we were worried about it not too long ago, really worried about it, they huffed and they huffed and they said, "Oh, a dirty bomb would kill," you know, to be very localized, it wouldn't be a real problem. Tell them the truth, Craig.
@@ -1508,7 +1508,7 @@ I've been listening to Craig all night. I heard him the last time he was on this
 In what manner is he doing that?
 
 [02:17:43] Caller 9 (Michael):  
-It's very difficult to penetrate his his argument. The problem is this: religion is the bottom line. We need a world forum that will settle the issue of religion once and for all.
+It's very difficult to penetrate his argument. The problem is this: religion is the bottom line. We need a world forum that will settle the issue of religion once and for all.
 
 [02:18:02] Art Bell:  
 Well, yeah, but wait, just one moment.
@@ -1727,7 +1727,7 @@ Sure, am. You know, the after I wrote *Tea with Terrorists*, which almost everyt
 Makes sense. Yeah. And so I
 
 [02:33:37] Craig Winn:  
-Wrote a book called *Prophet of Doom* that I'll release here in probably another four or five weeks. It's in its final editing stage right now. That takes these these four books of Sunnah, these these collections of hadith, and puts them together with the Quran, reorders the Quran so it's in chronological order, infuses it with the context that it otherwise lacks, and explains it, just like the first translators of *Mein Kampf* said, "Here's what Hitler has to say." But every time he said something that was untrue, it held Hitler accountable. So I've actually taken all of these scriptures and put them together in one book.
+Wrote a book called *Prophet of Doom* that I'll release here in probably another four or five weeks. It's in its final editing stage right now. That takes these four books of Sunnah, these collections of hadith, and puts them together with the Quran, reorders the Quran so it's in chronological order, infuses it with the context that it otherwise lacks, and explains it, just like the first translators of *Mein Kampf* said, "Here's what Hitler has to say." But every time he said something that was untrue, it held Hitler accountable. So I've actually taken all of these scriptures and put them together in one book.
 
 [02:34:10] Art Bell:  
 There was another guy who did something just like this, you know, and he got put on a list, a hit list, actually. Aren't you all concerned about that?

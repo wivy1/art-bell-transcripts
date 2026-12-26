@@ -63,7 +63,7 @@ Yes, sir. And I'm an over-the-road truck driver. I don't get to listen to you ve
 That would have been a physicist.
 
 [00:22:55] Caller 1:  
-A physicist. Yes, sir. And if if you could be so kind as to describe it to me, I've I've talked to a couple of people and they've never heard of it before. And I understand Toyota is the one that's involved in it now.
+A physicist. Yes, sir. And if if you could be so kind as to describe it to me, I've talked to a couple of people and they've never heard of it before. And I understand Toyota is the one that's involved in it now.
 
 [00:23:12] Art Bell:  
 I recall a guest. I have so many on. I'm sorry, but I recall a guest, yes, saying that I believe it was Wayne. As a matter of fact, I think it was Wayne Green who said that Toyota is doing a lot of research into cold fusion right now. Yes, uh huh.
@@ -191,7 +191,7 @@ Three three six.
 Yep.
 
 [00:31:16] Caller 3:  
-I want to tell you one thing that I have seen, and the big one in California, that it will happen on a time when the children are home with their families, and the weather will be fair. It'll be kind of crisp and cold. I've seen that. I've seen green grass growing in different areas, which may mean it's in the winter months that we have fairer weather here. I have foreseen this so many times, and the the visions I've seen are so horrendous that I don't even want to tell the general public too much because I don't want to frighten them. But many people will survive it too. There's going to be a lot of volcanic eruptions, a lot of volcanic activity around the San Andreas Fault. Volcanoes will rise.
+I want to tell you one thing that I have seen, and the big one in California, that it will happen on a time when the children are home with their families, and the weather will be fair. It'll be kind of crisp and cold. I've seen that. I've seen green grass growing in different areas, which may mean it's in the winter months that we have fairer weather here. I have foreseen this so many times, and the visions I've seen are so horrendous that I don't even want to tell the general public too much because I don't want to frighten them. But many people will survive it too. There's going to be a lot of volcanic eruptions, a lot of volcanic activity around the San Andreas Fault. Volcanoes will rise.
 
 [00:32:06] Art Bell:  
 Well, these things are already occurring to some degree, ma'am. I'm going to have to run. Thank you very much. I have followed Mr. Scallion's predictions very carefully, with respect to Etna and Vesuvius, most specifically. You recall earlier in the year, those of you who listened earlier in the year, that he made very specific prophecy regarding Vesuvius and Etna, and both of them are rumbling and smoking and getting ready to go, according to scientists. They've got voluntary evacuation called for below Vesuvius right now. Etna's been shaken like crazy. There has been activity, recent volcanic activity in the Caribbean, that he predicted, and now this one is the big fax, as far as I'm concerned. He is obviously suggesting the large quake scenario is now underway. That's his belief, if I'm reading this correctly. And if you think I'm reading it incorrectly, you let me know. We'll do it again next hour. East of the Rockies, you're on the air.
@@ -458,7 +458,7 @@ No, no, I mentioned that last night. That is going to occur in Las Vegas, I thin
 Oh.
 
 [00:51:49] Art Bell:  
-Okay, so we'll we'll get it done. I'm sure one of these days.
+Okay, so we'll get it done. I'm sure one of these days.
 
 [00:51:52] Caller 8:  
 One of the things you were talking about last night, you don't really have any love for rabbits.
@@ -533,7 +533,7 @@ Yeah, but see, also, but I feel like that's irrelevant because it comes to a poi
 But sir, but sir, sir, you are confusing, sir. You're confusing the way you say no. You don't do it as a member of the military service. You get out of the military service. You run for office. You call your congressman. You get the U.S. out of the treaty that you don't like. You don't join the military where you where you swear to obey lawful orders.
 
 [00:54:49] Caller 9 (Rob):  
-Yeah, but you don't get the same people that put us in the mess we're in to get us out of it. The the people that the people that fired at the British soldiers in Lexington were breaking the law, but they got our country, they got the people, the colonists out from under the king's rule.
+Yeah, but you don't get the same people that put us in the mess we're in to get us out of it. The people that the people that fired at the British soldiers in Lexington were breaking the law, but they got our country, they got the people, the colonists out from under the king's rule.
 
 [00:55:04] Art Bell:  
 Look, if Michael New wants to do it the way he's doing it, that's fine. He can do it, and he will get exactly what you get when you disobey orders in the military: a court martial. So he will get his day in court.
@@ -688,7 +688,7 @@ Calm down? Muslims are. Are they going to come down? How do I know? No, they're 
 [01:09:29] Caller 12 (Joe):  
 What about?
 
-Do you think that they'll they'll spread their own terrorists? You know, like maybe mortar their own troops, mortar some of our troops, and then put some Serb scarfs down and braids down and stuff, and blame it on the Serbs?
+Do you think that they'll spread their own terrorists? You know, like maybe mortar their own troops, mortar some of our troops, and then put some Serb scarfs down and braids down and stuff, and blame it on the Serbs?
 
 [01:09:43] Art Bell:  
 Yes, I think so. Yes. Do I think that one faction will do something and try to blame it on the other? Yes. Don't have to be a brain surgeon to figure that one out. So obviously there's going to be trouble. I do agree with the factsor a little while ago. Once we go over there, once our military moves and we get people there, anybody who shoots at us had better be ready to be buried on the spot. As far as I'm concerned, that's the way we better react. That's the only way we can react. And it'll probably be an overreaction, but we're going to have to do that, and we're going to have to. And by God, we better be ready to do it, not just with words, but with deeds. So anybody taking a pot shot at, and it's going to happen at us over there, had better learn very quickly that they will die. You know, I don't know of any other way to put it. Wild card line, you're on the air.
@@ -754,7 +754,7 @@ Not really.
 Well, yeah, it is. This is why, like, I subscribe to two different electronics magazines. I don't know what they are saying for no reason, or I'm hit with the overwhelming desire to like solder things.
 
 [01:11:31] Art Bell:  
-Now you've you've confused me. I don't know what the two have to do with each other. Why do you subscribe to electronic magazines when you have no idea what they mean?
+Now you've confused me. I don't know what the two have to do with each other. Why do you subscribe to electronic magazines when you have no idea what they mean?
 
 [01:11:39] Caller 13:  
 I don't. I don't know why. I'll just be sitting there going, " What do I have this magazine for?" They keep coming to my house.
@@ -793,7 +793,7 @@ I think so too.
 All right, thanks, dear. Without love, why all of this would not be tolerable, would it? Without love, there would not be a great reason to exist, save for existing and moving through your actions on a daily basis. no love is a very important component in life, huh? Wildcard line, you're on the air.
 
 [01:12:53] Caller 14:  
-Yes, Art, I disagree with you on this thing about this serviceman who's who's refused to wear any UN decorations and
+Yes, Art, I disagree with you on this thing about this serviceman who's refused to wear any UN decorations and
 
 [01:13:01] Art Bell:  
 Things. Based based based on what?
@@ -904,7 +904,7 @@ Well, I certainly would not consider that to be a legitimate or lawful reason to
 Yeah, from the news report, it sounded like he was. He. They just said
 
 [01:17:50] Art Bell:  
-No. Well, maybe they had him go see a a doctor who said that he was in some way disturbed, and he got a discharge other than that through a court martial. You follow me.
+No. Well, maybe they had him go see a doctor who said that he was in some way disturbed, and he got a discharge other than that through a court martial. You follow me.
 
 [01:18:00] Caller 16:  
 Okay. One other thing. Who
@@ -1264,7 +1264,7 @@ Okay, well, I'm glad you've got us.
 Thank you very much.
 
 [01:44:53] Art Bell:  
-Thank you. Hi, Art, from the night shift at Rohm and Haas Texas, Inc., a chemical plant in Houston, Texas. We listen every night on 740 KTRH. Your nightly discussion and topics set the tone for our nightly discussion as we pass the time here at work. Well, I wonder what they're talking about this morning. Love Dreamland, he says. Don't forget, we've got a a former astronaut coming on this weekend. Even though he did not fly, he was due to go on the Mars mission, man Mars mission that we now only dream about. He would have been in. Those of you that saw Apollo 13 know, and he would have heard a lot of astronaut talk. You can be sure, this coming Sunday on Dreamland, we will ask him about it. You can be sure. West of the Rockies, you're on the air. Hi.
+Thank you. Hi, Art, from the night shift at Rohm and Haas Texas, Inc., a chemical plant in Houston, Texas. We listen every night on 740 KTRH. Your nightly discussion and topics set the tone for our nightly discussion as we pass the time here at work. Well, I wonder what they're talking about this morning. Love Dreamland, he says. Don't forget, we've got a former astronaut coming on this weekend. Even though he did not fly, he was due to go on the Mars mission, man Mars mission that we now only dream about. He would have been in. Those of you that saw Apollo 13 know, and he would have heard a lot of astronaut talk. You can be sure, this coming Sunday on Dreamland, we will ask him about it. You can be sure. West of the Rockies, you're on the air. Hi.
 
 [01:45:55] Caller 24 (Doctor Democrat):  
 Doctor Democrat.
@@ -1379,7 +1379,7 @@ Let me
 Tell you something. And what what day of the month do you get your check from the White House?
 
 [01:47:58] Caller 24 (Doctor Democrat):  
-Well, that's a secret because I don't pay any taxes. I have a feeling. What I want to say is, Clinton has already won the priority on on the budget. He has won priority spending. The priorities on tax cuts. He's already won that. There's no question about it.
+Well, that's a secret because I don't pay any taxes. I have a feeling. What I want to say is, Clinton has already won the priority on the budget. He has won priority spending. The priorities on tax cuts. He's already won that. There's no question about it.
 
 [01:48:18] Art Bell:  
 Well, he didn't win anything yet. He vetoed something, Doc. The final shape of things to come, whether or not there's going to be a seven-year budget, that's all to be bargained.
@@ -1780,7 +1780,7 @@ Yeah. Wow. You know, I sent you a fax what about a week ago, but just before the
 Yes, you did.
 
 [02:08:12] Stan Deyo:  
-Since that time, about 40% of them have converted to action. like Gordon Michael, I I try to say to folks, look, if you're in one of the areas that I say look out, you got about a one in three, one in four, maybe better chance that it will actually hit in the next four days. Be prepared. That's the best I can do. But what I've come across here in the last few days since I made that announcement is some information from a guy. I'll have to fax it to you later about what people should do before an earthquake or volcano occurs in their area, what people should do during one in various buildings or locations that they might be in, and what people should do after the the disaster if they survive it.
+Since that time, about 40% of them have converted to action. like Gordon Michael, I I try to say to folks, look, if you're in one of the areas that I say look out, you got about a one in three, one in four, maybe better chance that it will actually hit in the next four days. Be prepared. That's the best I can do. But what I've come across here in the last few days since I made that announcement is some information from a guy. I'll have to fax it to you later about what people should do before an earthquake or volcano occurs in their area, what people should do during one in various buildings or locations that they might be in, and what people should do after the disaster if they survive it.
 
 [02:08:54] Art Bell:  
 Right.
@@ -1870,13 +1870,13 @@ Well, it's not really volcanic. It's 400 degrees Fahrenheit water that squirts o
 Now,
 
 [02:12:46] Stan Deyo:  
-In the northeastern Pacific Ocean, off the Oregon-Washington coast, there've been reports of up to 1,100 little little vents like this being cataloged since '79. they bring up water from way deep down in the Earth's surface, maybe 15 miles or so down, where the the Moho discontinuity is, and just above that, there's there seems to be a shell of water. The Russians reckon, which has superheated water and and metals dissolved in it, and it gushes up through holes in the bottom of the ocean floor. Now, this wouldn't mean much except that about a week ago, a report came into Nexus Magazine, and we are going to print this story in the next issue. Here in Australia, two years ago, a a competent scientific group discovered what they think is proof that the Earth is contracting rapidly by geological standards.
+In the northeastern Pacific Ocean, off the Oregon-Washington coast, there've been reports of up to 1,100 little little vents like this being cataloged since '79. they bring up water from way deep down in the Earth's surface, maybe 15 miles or so down, where the the Moho discontinuity is, and just above that, there's there seems to be a shell of water. The Russians reckon, which has superheated water and metals dissolved in it, and it gushes up through holes in the bottom of the ocean floor. Now, this wouldn't mean much except that about a week ago, a report came into Nexus Magazine, and we are going to print this story in the next issue. Here in Australia, two years ago, a competent scientific group discovered what they think is proof that the Earth is contracting rapidly by geological standards.
 
 [02:13:43] Art Bell:  
 This
 
 [02:13:44] Stan Deyo:  
-Report was filed with the Prime Minister of this country and with various politicians of this country, and their responses were all recorded. And to a man, they all said, " No, not interested. Don't want to report it. Don't want to back it." Now, two years later, we're seeing evidence of crustal activity that would indicate something like this is in the go. If the Earth is contracting, then possibly these these deep sea vents are becoming more active. And what I'm seeing here is an upwelling of a super vent. I I don't know how to how to tell you except I think that that's a good guess.
+Report was filed with the Prime Minister of this country and with various politicians of this country, and their responses were all recorded. And to a man, they all said, " No, not interested. Don't want to report it. Don't want to back it." Now, two years later, we're seeing evidence of crustal activity that would indicate something like this is in the go. If the Earth is contracting, then possibly these deep sea vents are becoming more active. And what I'm seeing here is an upwelling of a super vent. I I don't know how to how to tell you except I think that that's a good guess.
 
 [02:14:18] Art Bell:  
 Stan, you mentioned the Indian Ocean area. Yep. That would be the next location if I'm following Scallion's predictions accurately. That would be the next location for a likely eight-point quake. You're
@@ -1906,7 +1906,7 @@ Well, on my web page is a good place place to start. I I have the addresses on t
 Okay, there's now there's now a link between my web page, I understand, and yours. Correct.
 
 [02:16:24] Stan Deyo:  
-That's correct. They can go to your web page for people that have appeared on your show who have web pages. Click my name. That takes in my web page, and on my front page, there is a thing that says, well, down about three quarters of the way down, it says " Current Quakes," " Thermal Changes," and " Wave Height Changes." U.S. Naval Center, and you just click on those, and it takes you straight in, and then you have to pull those images down. And if you don't know how to kind of process them, you can write to me on email because my address is on the the page, and I'll tell you how you you do it.
+That's correct. They can go to your web page for people that have appeared on your show who have web pages. Click my name. That takes in my web page, and on my front page, there is a thing that says, well, down about three quarters of the way down, it says " Current Quakes," " Thermal Changes," and " Wave Height Changes." U.S. Naval Center, and you just click on those, and it takes you straight in, and then you have to pull those images down. And if you don't know how to kind of process them, you can write to me on email because my address is on the page, and I'll tell you how you you do it.
 
 [02:16:58] Art Bell:  
 All right, Stan, I gave everybody my web page address. I'll do it again. All
@@ -2032,7 +2032,7 @@ I tell you what, it's true. It's real.
 You feel like some future fossil fuel, Kathy?
 
 [02:20:10] Caller 30 (Kathy):  
-Yeah, I do. You know, ever since then, I slept out in the tent on on the front lawn for well, until I got too cold to sleep out there.
+Yeah, I do. You know, ever since then, I slept out in the tent on the front lawn for well, until I got too cold to sleep out there.
 
 [02:20:19] Art Bell:  
 People who have not been through earthquakes don't understand it. I've been through many, and I understand what you're saying. It is so frightening.
@@ -2113,7 +2113,7 @@ Look, how much money do you put on what the president says? I mean, have you not
 Well, yeah, I take with a with a large grain of salt anything he says.
 
 [02:24:22] Art Bell:  
-Oh man, you ought to take it with a whole salt mine. Thanks very much. Oh come on, I said it the day they announced it. If you believe we're going to be in Bosnia for one year, then I've got a a rice paddy in Vietnam for you. I mean, come on. As it came out of the lips, you knew what it was. So did I. So does everybody. I don't even know why he bothers to say it. We'll be right back.
+Oh man, you ought to take it with a whole salt mine. Thanks very much. Oh come on, I said it the day they announced it. If you believe we're going to be in Bosnia for one year, then I've got a rice paddy in Vietnam for you. I mean, come on. As it came out of the lips, you knew what it was. So did I. So does everybody. I don't even know why he bothers to say it. We'll be right back.
 
 [02:26:06] Art Bell:  
 Morning from the High Desert. Hi, everybody. I am Art Bell. Good to be here. It's the only place to be, I guess, huh? How you doing? You say you're a little concerned, Pookie. Yeah, me too. But life goes on, and you can't put up your hand and stop this kind of stuff if it's going to happen. So, case raw, I guess. West of the Rockies, you're on the air. Hello.
@@ -2215,13 +2215,13 @@ Well, there, calling from San Diego.
 Yes, sir.
 
 [02:30:55] Caller 35:  
-A little while ago, I guess it was a couple hours ago, you were talking about the the new coastline according to Scallion's predictions.
+A little while ago, I guess it was a couple hours ago, you were talking about the new coastline according to Scallion's predictions.
 
 [02:31:03] Art Bell:  
 Well, there he has something called a future map.
 
 [02:31:06] Caller 35:  
-Right, I'm looking at that right now. When he was on, he advertised that, and I went ahead and ordered that. But according to the the first quake, you're you're pretty near the Nevada border, aren't you, with California?
+Right, I'm looking at that right now. When he was on, he advertised that, and I went ahead and ordered that. But according to the first quake, you're you're pretty near the Nevada border, aren't you, with California?
 
 [02:31:20] Art Bell:  
 About 8 miles from the California border.
@@ -2233,13 +2233,13 @@ So you'd be probably two, three hundred miles from the new coastline from the fr
 Well, there would not. It's my understanding there would not be a new new coastline created by the first major quake. The new, the actual geographic changes of that kind would come in the second round.
 
 [02:31:41] Caller 35:  
-Okay. Yeah. Okay. That's right. Then it says the ten to fifteen magnitude that would cause the the new coastline to begin there.
+Okay. Yeah. Okay. That's right. Then it says the ten to fifteen magnitude that would cause the new coastline to begin there.
 
 [02:31:48] Art Bell:  
 That would be in a second great round of quakes.
 
 [02:31:51] Caller 35:  
-Right, and then and then after that they would could go back to Nebraska or something. Yeah. The coastline go back there. Yep. Nothing but mountains in California after that. Then. You know the the islands sticking up out of the. Pretty major stuff.
+Right, and then and then after that they would could go back to Nebraska or something. Yeah. The coastline go back there. Yep. Nothing but mountains in California after that. Then. You know the islands sticking up out of the. Pretty major stuff.
 
 [02:32:07] Art Bell:  
 Pretty major.
@@ -2614,7 +2614,7 @@ I think it's going to last a lot more longer than a year, and I think we're goin
 Well, we should pray that doesn't occur. That's the worst case scenario.
 
 [02:43:37] Caller 41 (Dan):  
-Well, I hope it doesn't. But I hope the people, when election comes, starts listening to all of his excuses as why the the troops aren't coming out of there, and realize that he's just talking out the other side of his face.
+Well, I hope it doesn't. But I hope the people, when election comes, starts listening to all of his excuses as why the troops aren't coming out of there, and realize that he's just talking out the other side of his face.
 
 [02:43:50] Art Bell:  
 I agree with you. Well, I'll tell you, you'll know. You always know when to worry. When you see Peter Arnett in Bosnia, maybe up on one of those platforms, then you got to worry. You watch for Peter Arnett. He's like a harbinger. When you see Peter Arnett, you know action's coming. Wildcard line, you're on the air.

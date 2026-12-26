@@ -252,7 +252,7 @@ You've had problems in the Rhine in Germany, the Dnieper in Ukraine, the Seine i
 
 But if you take a look at this from a spiritual dimension, if you looked at the ten plagues of Egypt, you know, of Moses. It started out, you know, the first plagues that went from gadflies to frogs to locust to blood and blood in the river to hail, and then you know the ninth plague of Moses was three days of darkness over the land of Egypt, and the tenth was even death to Pharaoh's son.
 
-If you're looking at it biblically speaking, we are seeing increasing in intensity and severity of all sorts of geological and atmospheric problems around the world, and you've got to remember the the natural phenomena is subordinate to the spiritual realm, not the other way around, and that these sorts of things are happening right now on a global scale, and this is what we've been able to see over the last several years, and it's increasing every year in intensity. So it you know it doesn't surprise me to hear that at all, that because you know I personally think that these things are going to just you know be much more natural phenomena because these are the signs of our times from a spiritual standpoint.
+If you're looking at it biblically speaking, we are seeing increasing in intensity and severity of all sorts of geological and atmospheric problems around the world, and you've got to remember the natural phenomena is subordinate to the spiritual realm, not the other way around, and that these sorts of things are happening right now on a global scale, and this is what we've been able to see over the last several years, and it's increasing every year in intensity. So it you know it doesn't surprise me to hear that at all, that because you know I personally think that these things are going to just you know be much more natural phenomena because these are the signs of our times from a spiritual standpoint.
 
 [00:26:02] Art Bell:  
 When I talk to lay people who do this sort of prophecy, they will say frequently, for example, in the case of Gordon Michael Scallion: “I see three possible futures. I see one more clearly than the other, and that's the one that most frequently comes true.” That's what he told us, and and yet he will also say it is not something that has to be. It is a future that, given the right sort of behavior and change of behavior, can be changed.
@@ -311,7 +311,7 @@ That basically, the moral state of the world is in the East. It's as bad as in t
 So collectively, we are principally right now a lost world, and that is the reason why some of these things seem to be happening. These are the signs of the times around us.
 
 [00:31:25] Art Bell:  
-And America is the the greater violator because of its affluence, because of its its ability to choose its freedom.
+And America is the greater violator because of its affluence, because of its its ability to choose its freedom.
 
 [00:31:35] Ted Flynn:  
 Well, you know, America and the West. I don't think you could separate a lot of other places. You know, especially Europe, where you have such a high standard of living. But you know, you speak about things of biblical proportions, like you know, this hail. Nations all through history, if you've looked at Toynbee, who have traced the story of civilizations, the historian Arnold Toynbee. As a nation has reached affluence, it has, by and large, lost its sense of divinity and spirituality because, in its own mind, it doesn't think it needs that because it's become independent through its affluence.
@@ -325,7 +325,7 @@ In Rwanda, I turned on the television earlier tonight. They now think as many as
 Just in the last day or two, I think, there wasn't.
 
 [00:32:45] Art Bell:  
-That's that's right, Ted. You pick the day. You pick the day, and it's becoming more violent. It's becoming a more hard, a more difficult to understand. I call it the quickening. Events appear worldwide to be accelerating at a very rapid pace. Ted, accelerating, quickening, if you will, and I take it that's right, right in line with what you see coming.
+That's right, Ted. You pick the day. You pick the day, and it's becoming more violent. It's becoming a more hard, a more difficult to understand. I call it the quickening. Events appear worldwide to be accelerating at a very rapid pace. Ted, accelerating, quickening, if you will, and I take it that's right, right in line with what you see coming.
 
 [00:33:15] Ted Flynn:  
 It's impossible right now for us to process. For instance, we're a generation that has images flash to us: the movies are fast, the action's fast. And it's the MTV generation which is being even duplicated on the network type things of constant action.
@@ -399,7 +399,7 @@ It was my wife's magazine. It's called Signs of the Times, and the thing that st
 The sarin gas attacks. I mean, we could
 
 [00:43:29] Ted Flynn:  
-Go on and on and on and on. This material that these people have been speaking about, which we call the Catholic prophets, and by the way, they're in they're in the major religions. They're they're people who all throughout the world saying much of the same thing. That this material is is tomorrow night's news. It's next month's news. It's next year's news, and it's going to be news in five years, in three, four, five years. We're going to have famine. We're going to have more race wars. We are going to have a crash that is on an an economic crash that is that is going to be huge.
+Go on and on and on and on. This material that these people have been speaking about, which we call the Catholic prophets, and by the way, they're in they're in the major religions. They're people who all throughout the world saying much of the same thing. That this material is is tomorrow night's news. It's next month's news. It's next year's news, and it's going to be news in five years, in three, four, five years. We're going to have famine. We're going to have more race wars. We are going to have a crash that is on an an economic crash that is that is going to be huge.
 
 The entire world is tied into you know each other right now, during the what was it, 1987, October '87, where the traders in New York were watching their screens of what was happening on the Nikkei and Hang Seng, and they were looking at the London Exchange. They were all around the world because our economies are all tied into each other. The major automotive companies.
 
@@ -571,7 +571,7 @@ That answers the question very well, indeed, Ted. Hold on, we're at the bottom o
 Here's Art Bell.
 
 [00:58:23] Art Bell:  
-Now again, here I am, and boy, have I got a mind-curling question for Ted Flynn. So get ready, Ted. I've I've got something for those of you who like something a little different.
+Now again, here I am, and boy, have I got a mind-curling question for Ted Flynn. So get ready, Ted. I've got something for those of you who like something a little different.
 
 All right. Well, here's yet another one, Ted. With what has occurred in Oklahoma City, well, first of all, as you may know, militias have formed up in many states around the country. Gatherings of people who, for whatever reason, are training and preparing and generally fear the government. It's a hot topic on my weekly show, and it now looks as though the government is going to, at one level or another, move against these militias. It is a very dangerous time in America. What do you see coming of this? There are those who suggest it could be the beginning of a social revolution, of some sort, that there could be a lot of bloodshed. How does it figure in, Ted?
 
@@ -616,7 +616,7 @@ And that the the very conservative movement in the in the churches throughout th
 It's true.
 
 [01:02:10] Ted Flynn:  
-All right, and that's how I think it's going to backfire on a lot of conservative groups to where yes you can see persecution coming right now. I think, I think they're, they're going to give this guy- it looks like he's the person responsible- he's probably going to get the death penalty very very quickly.
+All right, and that's how I think it's going to backfire on a lot of conservative groups to where yes you can see persecution coming right now. I think, I think they're going to give this guy- it looks like he's the person responsible- he's probably going to get the death penalty very very quickly.
 
 [01:02:27] Art Bell:  
 All right. On the wild card line you're on the air with Ted Flynn. Good evening. Where are you calling from, please?
@@ -750,7 +750,7 @@ Well, it's on Tuesday night through Saturday morning, from eleven at night to fo
 That's what I like to sleep. Anyway, this is my question because I've been listening in and out as I was cleaning the van and everything. And my question is, what what do we do? What's the good, positive side of all this?
 
 [01:08:06] Ted Flynn:  
-That's that's a good question. I was hoping we'd get to that before we close.
+That's a good question. I was hoping we'd get to that before we close.
 
 [01:08:09] Art Bell:  
 All right, there we are.
@@ -782,7 +782,7 @@ Today, guest mentioned large chunks of ice, actually hail, that fell on China. H
 Ted, are there more and more of these odd little things occurring around the world now?
 
 [01:12:41] Ted Flynn:  
-Yeah, as a matter of fact, the the odd things are going to increase. We're going to see that. You know, you were mentioning earlier a little bit about time and future. The probably the most famous message of all that I was, I actually neglected to mention, was the one that this Father Gobbi had given to the world in September 18th, 1988.
+Yeah, as a matter of fact, the odd things are going to increase. We're going to see that. You know, you were mentioning earlier a little bit about time and future. The probably the most famous message of all that I was, I actually neglected to mention, was the one that this Father Gobbi had given to the world in September 18th, 1988.
 
 [01:13:04] Art Bell:  
 And that was?

@@ -1127,7 +1127,7 @@ And you'd probably end up getting beaten to death.
 Well, I wouldn't care for that.
 
 [01:27:00] Art Bell:  
-All right. Well, you know, in the coming hour, I'm sure we're going to get some calls on this, on the giants, on the subject of the giants, and perhaps also on these these balls of light and energy and whatever in these openings that continually appear.
+All right. Well, you know, in the coming hour, I'm sure we're going to get some calls on this, on the giants, on the subject of the giants, and perhaps also on these balls of light and energy and whatever in these openings that continually appear.
 
 [01:27:19] Brad Steiger:  
 Right.
@@ -1590,7 +1590,7 @@ Yeah, I think so too. I think it. What he did was, I think you know the tripods 
 Yes.
 
 [01:49:13] Caller 5 (John):  
-On top of those tripods, I think he had either a battery or something that he ran wires from that to the tower. He had like a stone tower, the highest point of his his structure.
+On top of those tripods, I think he had either a battery or something that he ran wires from that to the tower. He had like a stone tower, the highest point of his structure.
 
 [01:49:26] Art Bell:  
 All right. Listen, I have your email. I'm looking at your email right now.

@@ -1080,7 +1080,7 @@ A debate.
 Yeah, that's right.
 
 [01:24:47] Caller 15:  
-Ah, you know, I don't know. There's there's so much in America today going on. I just I think we'll survive, as you said. I think the Congress, if we can have a Republican Congress for the next 40 years, and every other year get a Republican in as a president, I think we'll do real well.
+Ah, you know, I don't know. There's so much in America today going on. I just I think we'll survive, as you said. I think the Congress, if we can have a Republican Congress for the next 40 years, and every other year get a Republican in as a president, I think we'll do real well.
 
 [01:25:13] Art Bell:  
 Well, having said all that, if the sun didn't come up tomorrow morning, what would you conclude?
@@ -1566,7 +1566,7 @@ Anyway, so I figured that would be the answer to our problem. We just got to joi
 The Temple O. Smith and Weston.
 
 [01:49:19] Caller 21 (Mary):  
-That's it. That's it. Anyway, that's that's the main thing I wanted to say, and that I sure enjoy your show. I just started driving truck a year ago, and you've been wonderful to keep me company every night while I'm driving.
+That's it. That's it. Anyway, that's the main thing I wanted to say, and that I sure enjoy your show. I just started driving truck a year ago, and you've been wonderful to keep me company every night while I'm driving.
 
 [01:49:30] Art Bell:  
 Yeah, we're good on the highway.
@@ -1670,7 +1670,7 @@ We need that every now and then.
 You got to, you got to keep those crays on top of things.
 
 [01:55:25] Art Bell:  
-That's that's right. All right, thank you.
+That's right. All right, thank you.
 
 [01:55:28] Caller 22:  
 All right, have a good one.
@@ -1688,7 +1688,7 @@ Hi. Hi, Art. Hello. How you doing?
 I'm doing just fine.
 
 [01:56:21] Caller 23:  
-Hey, I was I was thinking that maybe these these frogs are evolving into the chupacabras.
+Hey, I was I was thinking that maybe these frogs are evolving into the chupacabras.
 
 [01:56:28] Art Bell:  
 Well, you know what you say has actually some value. They're not evolving into chupacabras, but if there are deformed frogs, then why should we not believe there are chupas?
@@ -1849,13 +1849,13 @@ Not Dole. I I don't perceive a large difference between Dole and Clinton. Harry 
 Yeah, I agree with you, but but the thing is, with this electoral college, it goes the way the state wants to cast their votes, regardless of what the majority vote is, and not necessarily would if if a state had the majority vote for a certain candidate, that doesn't necessarily mean that he's going to get the the electoral votes.
 
 [02:09:50] Art Bell:  
-Well, it could happen that the electoral college would do something that the popular vote indicated they ought not be doing. But I, it's hardly—I don't think it's ever happened. It's a mathematical possibility, I suppose, or something that could occur. But again, that's not the reason that I'm—I'm having a problem with my vote.
+Well, it could happen that the electoral college would do something that the popular vote indicated they ought not be doing. But I, it's hardly—I don't think it's ever happened. It's a mathematical possibility, I suppose, or something that could occur. But again, that's not the reason that I'm having a problem with my vote.
 
 [02:10:11] Caller 25:  
 Right, I understand that, and I feel the same way you do about that. But I happened to pick that up on CNN the other night, and it kind of concerned me a little bit.
 
 [02:10:20] Art Bell:  
-Well, it's—it's always been discussed. Thank you very much for the call. That the electoral college could do something bizarre, revolutionary, go against the popular vote. No, my problem is a personal one, and like everything else, I air it out here. And this is the first time in my entire adult life that I have just felt unengaged, uninvolved. I knew what was going to happen. From actually beginning way back when the primaries were going on, I I saw what was going to happen. I'm sorry it's come true, but I saw what was going to happen. And as time has gone on, from the time of the the nominations until this moment, I've become more and more discouraged about the way it has gone, and I wish I could tell you I felt differently. I would much rather come on here and be very energized about some political candidate, very engaged, but I am not. So I'm not going to kick a bunch of bull out to you on the air. I'm just—that's not me. I will come on the air and say what I really feel, and if I can't do that, then to hell with it. You know, I'll go do something else. So I will come on the air and say what I really feel, and what I really feel right now is that I'm utterly unengaged with what's going on. It stinks.
+Well, it's always been discussed. Thank you very much for the call. That the electoral college could do something bizarre, revolutionary, go against the popular vote. No, my problem is a personal one, and like everything else, I air it out here. And this is the first time in my entire adult life that I have just felt unengaged, uninvolved. I knew what was going to happen. From actually beginning way back when the primaries were going on, I I saw what was going to happen. I'm sorry it's come true, but I saw what was going to happen. And as time has gone on, from the time of the the nominations until this moment, I've become more and more discouraged about the way it has gone, and I wish I could tell you I felt differently. I would much rather come on here and be very energized about some political candidate, very engaged, but I am not. So I'm not going to kick a bunch of bull out to you on the air. I'm just—that's not me. I will come on the air and say what I really feel, and if I can't do that, then to hell with it. You know, I'll go do something else. So I will come on the air and say what I really feel, and what I really feel right now is that I'm utterly unengaged with what's going on. It stinks.
 
 [02:11:53] Caller 26 (Jay):  
 Art?
@@ -2260,7 +2260,7 @@ Ah, yes, I do, sir.
 That you know that's ridiculous.
 
 [02:29:45] Art Bell:  
-Yes, it is. And as I said, and I'm I'm going to bail out here because of your radio. I don't want to retransmit police calls. But that that's right. It is, of course, ridiculous. And welfare dependent is the correct phrase, and it happens very quickly too. It happens when you give something given freely is very quickly regarded as a right. It's a trap that governments so easily fall into, and ours has fallen into it.
+Yes, it is. And as I said, and I'm going to bail out here because of your radio. I don't want to retransmit police calls. But that that's right. It is, of course, ridiculous. And welfare dependent is the correct phrase, and it happens very quickly too. It happens when you give something given freely is very quickly regarded as a right. It's a trap that governments so easily fall into, and ours has fallen into it.
 
 [02:30:18] Art Bell:  
 West of the Rockies, you're on the air. Hello.

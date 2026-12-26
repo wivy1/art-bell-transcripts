@@ -2867,7 +2867,7 @@ Yeah,
 [02:23:58] Caller 32 (Rob):  
 You got it. You got to give him that.
 
-If I could, I'd I'd like to take a minute and issue kind of you know kind of a stern warning to people that have sons and daughters in the military. What they share with you in confidence needs to stay that way. I can't stress this enough.
+If I could, I'd like to take a minute and issue kind of you know kind of a stern warning to people that have sons and daughters in the military. What they share with you in confidence needs to stay that way. I can't stress this enough.
 
 [02:24:23] Art Bell:  
 Yeah, they used to say, "Loose lips sink ships."
@@ -3213,7 +3213,7 @@ Good morning, Art. Stan out here in San Diego's Hot Talk. KOGO, KOGO.
 KOGO, the mighty. Yes, sir.
 
 [02:38:29] Caller 39 (Stan):  
-The mighty mighty. Yes, Mr. Clinton. I'm afraid that he is going to. He's trying every which way he can to get us into Haiti, into a skirmish in Haiti. He's he's desperately trying. I mean, he's got the black caucus now because he needs their votes certainly, and we know hunger strikes work.
+The mighty mighty. Yes, Mr. Clinton. I'm afraid that he is going to. He's trying every which way he can to get us into Haiti, into a skirmish in Haiti. He's desperately trying. I mean, he's got the black caucus now because he needs their votes certainly, and we know hunger strikes work.
 
 [02:38:50] Art Bell:  
 Well, that's exactly what has shaped our Haitian policy is a hunger strike. And Rangel once again yesterday was out calling for an invasion of Haiti. The vice president, the vice president hinted we may be about to invade, and I am convinced we are.
@@ -3231,7 +3231,7 @@ Well, I'm glad you mentioned that. Certainly, you wouldn't remember, but quite s
 I just think you've got the order wrong.
 
 [02:39:37] Caller 39 (Stan):  
-Back then, I did. Obviously, they did a Quayle job on Gore, you know, and so forth. So, yeah, that's that's amazing. Well,
+Back then, I did. Obviously, they did a Quayle job on Gore, you know, and so forth. So, yeah, that's amazing. Well,
 
 [02:39:46] Art Bell:  
 Even contemplating eight years of Hillary Clinton.

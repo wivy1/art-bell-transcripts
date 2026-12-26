@@ -47,7 +47,7 @@ Well, I am an author and- and a teacher and a lecturer, and I- I've dealt for ma
 And as you introduced me a while ago, I really wasn't interested in talking about the book necessarily, but I do have a book out with Steve Allen called "The Book Your Church Does Not Want You to Read." It's a general anthology on the- on the background of ancient, ancient religions and where a lot of the concepts and ideas have come from.
 
 [00:03:48] Art Bell:  
-Well, we're- we're going to get to the part that the church doesn't want us to know about, I'm sure, and I'm sure that it involves the way we were placed on Earth.
+Well, we're going to get to the part that the church doesn't want us to know about, I'm sure, and I'm sure that it involves the way we were placed on Earth.
 
 [00:03:58] Jordan Maxwell:  
 Well, that obviously has something to do with it.
@@ -217,7 +217,7 @@ And he's, and this owl stands in front of a bonfire, and I see all of these impo
 Obviously, the people who lead this world are very wise because they can, like the owl, can see things in the dark, implying that there is a whole world of knowledge out there that we're not privy to as normal citizens. And I think it's an idea whose time has come to at least make people aware of some of the tricks of the trade of politics.
 
 [00:20:44] Art Bell:  
-Well, what do you think goes on at these meetings? I mean, somehow in my mind's eye, I just picture our vice president and President Clinton dancing around a giant owl, and I'm, I'm trying to figure out what you think goes on at these meetings. I mean, is there some imparting of knowledge or sharing of knowledge, or is it sort of like a ritual? Or what's the-
+Well, what do you think goes on at these meetings? I mean, somehow in my mind's eye, I just picture our vice president and President Clinton dancing around a giant owl, and I'm trying to figure out what you think goes on at these meetings. I mean, is there some imparting of knowledge or sharing of knowledge, or is it sort of like a ritual? Or what's the-
 
 [00:21:07] Jordan Maxwell:  
 I think rituals have a lot to do with it. I think that there are certain spiritual values and knowledge which is held in common by the association, which is acted out in ritual. You know, as I said, the fire beneath the owl. There are obviously overtones. Occult symbols and emblems, which are, which have occult overtones.
@@ -268,9 +268,9 @@ Yes, and that caught my attention because that's a symbol that I have been very 
 But it would make sense. I mean, early man, Jordan, would have - I think - worshipped the sun. Would have looked at the sun as one of the biggest things in his world.
 
 [00:25:12] Jordan Maxwell:  
-Absolutely, and the the sun represented life. It represented warmth and and light on the earth and life, L-I-F-E, life on the earth.
+Absolutely, and the sun represented life. It represented warmth and and light on the earth and life, L-I-F-E, life on the earth.
 
-But it also is a very important symbol in the occult societies of Freemasonry, for instance, the communist symbols that are used during the Communist Party in Soviet Union, the Soviet national coat of arms used the rising sun. The the Nazi symbol of the swastika was the sun in motion. If you go through a a flag book, Flags of the World and heraldry, you will find the sun in its rising is a symbol that is used by almost every culture in the world, and that's why it's a very important symbol. And as you say, it's because the sun was so important to ancient man.
+But it also is a very important symbol in the occult societies of Freemasonry, for instance, the communist symbols that are used during the Communist Party in Soviet Union, the Soviet national coat of arms used the rising sun. The the Nazi symbol of the swastika was the sun in motion. If you go through a flag book, Flags of the World and heraldry, you will find the sun in its rising is a symbol that is used by almost every culture in the world, and that's why it's a very important symbol. And as you say, it's because the sun was so important to ancient man.
 
 But I'm saying that there is another significant connection can be made to that rising sun symbol in that it represents spiritual and intellectual enlightenment, and consequently, it was used as a symbol in the Illuminated Societies, or even the Bavarian Illuminati used the rising sun to symbolize the coming of an age of enlightenment that would be dominated by the different various societies.
 
@@ -331,7 +331,7 @@ Well, I think that they have various motives at different times in history. We k
 However, if you don't pay your income taxes, they will find why they allow murderers back on the streets is because there is a very small percentage of 1% in the population killers.
 
 [00:34:13] Art Bell:  
-Well, as a matter of fact, I think, Jordan, the statistics show that about 7% of the criminals commit some incredible percentage of the the violent crime that goes on. In other words, it's a very small nucleus of very recidivistic criminals.
+Well, as a matter of fact, I think, Jordan, the statistics show that about 7% of the criminals commit some incredible percentage of the violent crime that goes on. In other words, it's a very small nucleus of very recidivistic criminals.
 
 [00:34:29] Jordan Maxwell:  
 Yes, yes, and if you were to take them out of society, and of course the powers that be-we're talking about law enforcement and government-pretty well know with the high technology we have today, they pretty well know who they are, and most usually know where they are. Now, if they wanted to take them out of society and therefore take out this threat of violence and rape
@@ -348,13 +348,13 @@ Consequently, if if the violence continues, if the lawlessness continues, the dr
 Yes, and you think that influence would be the secret societies?
 
 [00:35:57] Jordan Maxwell:  
-Yes, because I know that, for instance, a classic example is that the Mafia itself is a Masonic order. It was founded by Giuseppe Mazzini and Garibaldi of Italy, both high degree Freemasons. And so, so much of the the underworld is a Masonic order. They use Masonic symbolism. It's a fascinating story when you get behind all of these different societies and criminal societies.
+Yes, because I know that, for instance, a classic example is that the Mafia itself is a Masonic order. It was founded by Giuseppe Mazzini and Garibaldi of Italy, both high degree Freemasons. And so, so much of the underworld is a Masonic order. They use Masonic symbolism. It's a fascinating story when you get behind all of these different societies and criminal societies.
 
 [00:36:24] Art Bell:  
 And what about all the good the Masons do?
 
 [00:36:26] Jordan Maxwell:  
-Well, I'm not talking about the the guy that lives next door to you. I'm not talking about the people who live down the street, the-
+Well, I'm not talking about the guy that lives next door to you. I'm not talking about the people who live down the street, the-
 
 [00:36:31] Art Bell:  
 Local lodges.
@@ -556,7 +556,7 @@ How do- how do you view the divine? Is the divine a- an extraterrestrial, Jordan
 [00:50:21] Jordan Maxwell:  
 I believe that the divine- I believe in a- in a- well, I have two concepts that that I'm trying to intermingle in my mind for years. I believe in an overall spiritual force in the universe that, for lack of a better term, we could just call the presence of God. I believe in the presence of a divine force in the universe.
 
-But I'm also very- I'm, I'm, I'm very suspicious that there could be other life forms out there that that are more highly advanced than we and who have come here and intervened in our evolution and and continue to this day to intervene in our lives.
+But I'm also very- I'm, I'm, I'm very suspicious that there could be other life forms out there that that are more highly advanced than we and who have come here and intervened in our evolution and continue to this day to intervene in our lives.
 
 [00:51:00] Art Bell:  
 Is that what you think you saw at Area 51?
@@ -597,7 +597,7 @@ And of course, with the Age of Enlightenment or the Renaissance, there there beg
 Jordan, these secrets that we talk about, that the society shares, or that the rich and powerful share, who knows? Are these documented? Are these secrets somewhere on some holy grail kept from our eyes? And if so, where do you think that somewhere is?
 
 [00:53:39] Jordan Maxwell:  
-Well, I'd be very interested if I have a- before I pass away. I'd like to be able to know what was in the Vatican Library that was taken from the Alexandrian Library and the the ancient texts and all of these ancient things which have been kept from our eyes in the Vatican Library.
+Well, I'd be very interested if I have a- before I pass away. I'd like to be able to know what was in the Vatican Library that was taken from the Alexandrian Library and the ancient texts and all of these ancient things which have been kept from our eyes in the Vatican Library.
 
 I know that the- in the Himalayas mountains there are just an incredible collection of ancient documents, and one never knows where these things are. But I'm sure that there is a whole mystery school still in operation today throughout the world. And-
 
@@ -735,7 +735,7 @@ To clarify them.
 Yeah, that's right.
 
 [01:00:59] Jordan Maxwell:  
-The fact of the matter is that the Catholic Church has been guilty of and is today guilty of intervening into political affairs, be it through- throughout the world. As I said, my mother had an uncle, and I used to sit and listen to him talk about the Vatican, the Jesuital assassinations, how Jesuits were used to assassinate people, how the the assassins in the Middle East provided narcotics and drugs. It is a very well-known story that the Catholic Church has been involved in very powerful syndicates and underworld organizations, and one needs only to see movies like Godfather III, where it even talks about the P2 or Propaganda Due Lodge of Freemasonry operating in the Vatican.
+The fact of the matter is that the Catholic Church has been guilty of and is today guilty of intervening into political affairs, be it through- throughout the world. As I said, my mother had an uncle, and I used to sit and listen to him talk about the Vatican, the Jesuital assassinations, how Jesuits were used to assassinate people, how the assassins in the Middle East provided narcotics and drugs. It is a very well-known story that the Catholic Church has been involved in very powerful syndicates and underworld organizations, and one needs only to see movies like Godfather III, where it even talks about the P2 or Propaganda Due Lodge of Freemasonry operating in the Vatican.
 
 People need to get their heads out of the sand and find out that the Catholic Church is not the holy sanctimonious organization that they think it is. Religion, generally speaking, across the board-I don't care if it's Jewish, if it's Catholic, Protestant, or Islamic, or any other religious organizations-have been involved in political movements. And any time you get, but-
 
@@ -1018,7 +1018,7 @@ Books or whatever?
 I want to also say I'm not attacking any particular organization. I- the whole-
 
 [01:22:49] Art Bell:  
-That, that much does seem clear to me. I've come to the view now that you're you're after all of them.
+That, that much does seem clear to me. I've come to the view now that you're after all of them.
 
 [01:22:55] Jordan Maxwell:  
 I'm after all of them. Yes, it's a special interest. Period. My-
@@ -1036,7 +1036,7 @@ That's 818 area, 769-1071.
 Oh, you'll get some calls.
 
 [01:23:32] Jordan Maxwell:  
-So I wish, I wish- hope so. I have videos. I have videos which I have done presentations, which I have. I have slide presentations documenting everything I've been saying. I have audio tapes and materials. So if you're interested in any of this kind of research, I'll make it all available to you. Give me a, a call or write me at the P.O. Box 7442, Burbank, California, 91510.
+So I wish, I wish- hope so. I have videos. I have videos which I have done presentations, which I have. I have slide presentations documenting everything I've been saying. I have audio tapes and materials. So if you're interested in any of this kind of research, I'll make it all available to you. Give me a call or write me at the P.O. Box 7442, Burbank, California, 91510.
 
 [01:23:58] Art Bell:  
 All right. Very good. Back to the lines. First time caller line. You're on the air with Jordan Maxwell.
@@ -1063,7 +1063,7 @@ Well, surely, even at your level of Masonry, if all of this would be true at the
 Well, that's the thing. There's nothing but the absence of rumor, and you know, all of my experience is nothing but good. Good moral men that are trying to improve themselves and to make a positive influence in the world.
 
 [01:25:15] Jordan Maxwell:  
-Well, my answer to that is that I also have experience in Masonry, though I am not one. But members of my family were. I understand what you're saying. I am not in any way imputing anything bad to Freemasons as people. But I will tell you that there is something to be looked at into the the history of the Scottish and York Rite as it is connected to the Grand Lodge in England. And there's a lot of very important information I have on that. If you'd like to write me, I'll send you all of this material and be happy to send it to you.
+Well, my answer to that is that I also have experience in Masonry, though I am not one. But members of my family were. I understand what you're saying. I am not in any way imputing anything bad to Freemasons as people. But I will tell you that there is something to be looked at into the history of the Scottish and York Rite as it is connected to the Grand Lodge in England. And there's a lot of very important information I have on that. If you'd like to write me, I'll send you all of this material and be happy to send it to you.
 
 [01:25:48] Art Bell:  
 Aha!

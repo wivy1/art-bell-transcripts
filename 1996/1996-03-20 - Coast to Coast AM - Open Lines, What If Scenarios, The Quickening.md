@@ -126,7 +126,7 @@ And tabby.
 I see.
 
 [00:28:19] Caller 2:  
-Yeah, it worked out pretty well. Anyways, you know, a ways back, you had a a story about a certain type of abortion that was somewhat controversial.
+Yeah, it worked out pretty well. Anyways, you know, a ways back, you had a story about a certain type of abortion that was somewhat controversial.
 
 [00:28:29] Art Bell:  
 Yes.
@@ -147,7 +147,7 @@ I wouldn't endeavor to speak for them or even guess what they would say, sir. I 
 Yeah, yeah, I suppose.
 
 [00:28:46] Art Bell:  
-All right, thank you very much for the call. I'll tell you this about my cat. It's pretty strange. This is a true wild cat, folks, and I mean really wild. Let me tell you about Comet. Comet came home from the vet today, all groggy-eyed. Oh, groggy-eyed Comet, And Comet had been sedated after having claw surgery in the front, and he had his male parts modified. So, plus a little bit of a a pretty good cat drug of some kind. So, Comet was drugged to the gills when he came home. We put him in a little bed in our bedroom. I have never seen anything like this in my entire life. When this cat, bearing in mind now that its claws are sore, They have. They do it wonderfully now, though, and they've got a kind of a a glue and dissolving stitches they put on there. So it's really a wonderful way they do it. And of course, the other surgery. So this cat was out of the. You know, just totally out of it, and it woke up. Its eyes opened. I mean, we were sitting in there watching it. Its eyes opened, and I'm telling you, I swear to you, this is the truth. This cat jumped up in the air vertically. We're talking about from dead sleep now. Jumped up in the air vertically five and one half feet. I would not have said that a cat in the peak of its physical condition could ever make a jump like this, but this cat went absolutely vertical, five and one half feet. We measured it, and then he started running around, meow, meow, meow, meow, meow, meow, meow. You know this plaintive type thing, and so I finally got him and I held him, and he put his little head down, trying to hide his eyes. He felt safer with his eyes covered. Still, he was crying. It is the first time, and then he started purring. That's the doggoneest thing I've ever seen. Have you ever? This cat was consecutively. purring and screaming with fright, I've never heard anything like it in my life. Now, to me, that said, the cat welcomes contact. It knew that I meant it no harm, or at least I presume so. That was the purr. It was kind of like, I've lived under houses, I've lived in the wild, I'm scared to death of human beings, but damn, this is kind of nice. And he's hiding now. He's behind our washing machine, and feeling, I suppose, safe. And will come out when he darn well feels like it. So, that is the story to the moment of Comet, but I-it was the most amazing thing I've ever seen. I'm telling you, this cat-the eyes went blink, blink, open, five and one half feet straight up into the air. This is a serious feral cat, and we have got a real job on our hands to tame this one.
+All right, thank you very much for the call. I'll tell you this about my cat. It's pretty strange. This is a true wild cat, folks, and I mean really wild. Let me tell you about Comet. Comet came home from the vet today, all groggy-eyed. Oh, groggy-eyed Comet, And Comet had been sedated after having claw surgery in the front, and he had his male parts modified. So, plus a little bit of a pretty good cat drug of some kind. So, Comet was drugged to the gills when he came home. We put him in a little bed in our bedroom. I have never seen anything like this in my entire life. When this cat, bearing in mind now that its claws are sore, They have. They do it wonderfully now, though, and they've got a kind of a glue and dissolving stitches they put on there. So it's really a wonderful way they do it. And of course, the other surgery. So this cat was out of the. You know, just totally out of it, and it woke up. Its eyes opened. I mean, we were sitting in there watching it. Its eyes opened, and I'm telling you, I swear to you, this is the truth. This cat jumped up in the air vertically. We're talking about from dead sleep now. Jumped up in the air vertically five and one half feet. I would not have said that a cat in the peak of its physical condition could ever make a jump like this, but this cat went absolutely vertical, five and one half feet. We measured it, and then he started running around, meow, meow, meow, meow, meow, meow, meow. You know this plaintive type thing, and so I finally got him and I held him, and he put his little head down, trying to hide his eyes. He felt safer with his eyes covered. Still, he was crying. It is the first time, and then he started purring. That's the doggoneest thing I've ever seen. Have you ever? This cat was consecutively. purring and screaming with fright, I've never heard anything like it in my life. Now, to me, that said, the cat welcomes contact. It knew that I meant it no harm, or at least I presume so. That was the purr. It was kind of like, I've lived under houses, I've lived in the wild, I'm scared to death of human beings, but damn, this is kind of nice. And he's hiding now. He's behind our washing machine, and feeling, I suppose, safe. And will come out when he darn well feels like it. So, that is the story to the moment of Comet, but I-it was the most amazing thing I've ever seen. I'm telling you, this cat-the eyes went blink, blink, open, five and one half feet straight up into the air. This is a serious feral cat, and we have got a real job on our hands to tame this one.
 
 [00:32:36] Art Bell:  
 So we'll see. East of the Rockies, you're on the air. Hi.
@@ -446,7 +446,7 @@ It's Bob in Columbia, South Carolina.
 Hi, Bob.
 
 [00:52:46] Caller 7 (Bob):  
-Yeah, I got a comment and a question for you on the situation up in New Jersey. Been watching the news all day, and they seem to be portraying this unfortunate woman as a hero or something of the sort. And although I have sympathy for, I mean, I don't think she's an admirable figure. She's she's a sheep in a world of wolves. If she had had, she reached for her tape recorder. what if that had been a cocked and locked forty-five automatic instead?
+Yeah, I got a comment and a question for you on the situation up in New Jersey. Been watching the news all day, and they seem to be portraying this unfortunate woman as a hero or something of the sort. And although I have sympathy for, I mean, I don't think she's an admirable figure. She's a sheep in a world of wolves. If she had had, she reached for her tape recorder. what if that had been a cocked and locked forty-five automatic instead?
 
 [00:53:19] Art Bell:  
 Well, then maybe she could have saved her own life.
@@ -599,7 +599,7 @@ I know.
 I've been checking out your the computer pages on you in the computer lab here, and I think it's a really great show, and it's a way to keep ahead of things.
 
 [01:08:32] Art Bell:  
-The the web page is clearly one of the best web pages up on the whole internet.
+The web page is clearly one of the best web pages up on the whole internet.
 
 [01:08:40] Caller 9 (Lauren):  
 Oh yeah, yeah. After traveling around, I just learned how to use it about a month or so back, and it's been different. Yes, I'm not the most technologically advanced person on earth.
@@ -1184,7 +1184,7 @@ All right, thanks.
 That's what you get your job for.
 
 [01:43:48] Art Bell:  
-Thank you, Mister. That's that's a good point. Hired to talk, born to talk. So now I don't think anybody's done those numbers, but now that you've said it, somebody will.
+Thank you, Mister. That's a good point. Hired to talk, born to talk. So now I don't think anybody's done those numbers, but now that you've said it, somebody will.
 
 Dear Art, what if Bill Clinton ever exhales? Al Gore, what if Al Gore ever gets an original thought or even a personality? What if Hillary Clinton ever tells the truth? What if we ever find an honest politician? Wow, that's from Nora down in San Diego. Thanks, Nora.
 
@@ -1544,7 +1544,7 @@ And then then as we go into our subconscious mind, this is on a lot higher level
 Now, there you can't be sure because it may be a lower state, not a higher state.
 
 [02:02:15] Caller 23:  
-Well, it's faster one way or the other because at least in our our frame of time, because they've done studies with dreams where people have had experiences of a large amount of time. All right. Well, I
+Well, it's faster one way or the other because at least in our frame of time, because they've done studies with dreams where people have had experiences of a large amount of time. All right. Well, I
 
 [02:02:27] Art Bell:  
 I've got the idea.
@@ -1691,7 +1691,7 @@ The yellow brick road.
 Well, she'll know. Metaphorically, the yellow brick.
 
 [02:09:47] Caller 25:  
-Okay, she'll she'll know what I'm talking about.
+Okay, she'll know what I'm talking about.
 
 [02:09:49] Art Bell:  
 In other words, it will then lead you into my web page.
@@ -2248,7 +2248,7 @@ Wonderful, great. The Earth will vomit out its inhabitants. Somehow, I'd rather 
 Yeah, Art Bell.
 
 [02:38:30] Art Bell:  
-That's that's true. It's me.
+That's true. It's me.
 
 [02:38:32] Caller 35 (Tim):  
 All right, how you doing today? This is Tim from Des Moines.
@@ -3261,13 +3261,13 @@ The one thing-the yeah, that's right. Well, the one thing, although you'd only b
 You later.
 
 [03:09:30] Art Bell:  
-But you'd want to be there to see the the flaming head of the comet course its way through the atmosphere, searing us all as it. Actually, we'd be dead before it even hit the earth first,
+But you'd want to be there to see the flaming head of the comet course its way through the atmosphere, searing us all as it. Actually, we'd be dead before it even hit the earth first,
 
 [03:09:44] Caller 45 (Sandman):  
 Or shortly thereafter from the tsunamis and everything else that occurred thereafter,
 
 [03:09:49] Art Bell:  
-No, we'd we'd all be seared alive as it burned its way into the atmosphere. Sure, nah, what what do I know? Thank you very much for the call, sir. I was just trying to sound dramatic. I have no idea. The giant comet smashing into the Earth, growing larger by the day as this comet is presently in our skies, bigger, brighter, closer. Eventually, to the point where it became the size of the full moon, then twice the size of the full moon. Then you would see the flaming ion trail, covering a good part of the sky. You'd see the head of the comet with sort of flames sticking out of it, coming at the Earth like a runaway freight train. Sounds like a cheap science fiction novel, huh? First time caller line, you're on the air.
+No, we'd all be seared alive as it burned its way into the atmosphere. Sure, nah, what what do I know? Thank you very much for the call, sir. I was just trying to sound dramatic. I have no idea. The giant comet smashing into the Earth, growing larger by the day as this comet is presently in our skies, bigger, brighter, closer. Eventually, to the point where it became the size of the full moon, then twice the size of the full moon. Then you would see the flaming ion trail, covering a good part of the sky. You'd see the head of the comet with sort of flames sticking out of it, coming at the Earth like a runaway freight train. Sounds like a cheap science fiction novel, huh? First time caller line, you're on the air.
 
 [03:10:40] Caller 46:  
 Hi, I can't believe it. I've been trying to get you forever.

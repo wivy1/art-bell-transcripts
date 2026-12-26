@@ -183,7 +183,7 @@ All right, take care, Linda.
 Take care, Art.
 
 [00:13:57] Art Bell:  
-That's that's Linda Moulton Howe, literally at the airport, and sometimes that's the way things work out. I thought she had perhaps spaced out on the time change that, of course, we all went through the one hour time change.
+That's Linda Moulton Howe, literally at the airport, and sometimes that's the way things work out. I thought she had perhaps spaced out on the time change that, of course, we all went through the one hour time change.
 
 Well, on a summer afternoon in 1964, Budd Hopkins and two others watched a small, round metallic craft maneuver in the sky over Cape Cod. This daylight sighting marked the beginning of his interest in UFO phenomena. But his first nationally known investigation did not take place until 1975. Well, I understand that you need a while to think about an experience. Then a UFO apparently landed less than a mile from Manhattan, was observed from various vantage points by a number of witnesses. Budd Hopkins' carefully researched account of this incident appeared in the Village Voice, Cosmopolitan magazine, and elsewhere, and was covered extensively by television and radio, Budd is an accomplished author, probably the nation's premier UFO investigator. And he has appeared just about on everybody's important television show, and I'm sure that you know him, so he doesn't really need a great introduction beyond all of that. Let's go to Budd Hopkins. Budd, good evening.
 
@@ -291,7 +291,7 @@ Yeah, can't do it.
 Can't do it.
 
 [00:23:20] Budd Hopkins:  
-And that's that's a big problem. That's a battle which we really are losing.
+And that's a big problem. That's a battle which we really are losing.
 
 [00:23:25] Art Bell:  
 How big a person? How big a person are we talking about, Budd?
@@ -429,13 +429,13 @@ Yes.
 [00:37:15] Budd Hopkins:  
 And neither one of those descriptions fits what we're getting. What we're getting is we might call a third world, a third force. They seem to have their own agenda. Their own agenda does not involve any kind of causing of deliberate pain or deliberate hardship or taking over the world or anything of that sort at this point, because they've been here for a long time and I have abduction cases that go back to 1929. They could have done an awful lot of mischief had they wanted to.
 
-In the meantime, and of course, in all of that time, there is absolutely no sign of done anything to help us out either. Nothing stopped, for instance, the Holocaust. Nothing stopped our dropping bombs on Hiroshima. Nothing, nobody stopped the Korean War, the Vietnam War, or the the carnage and the genocide that various factions have practiced since then. Nobody stopped the spread of AIDS, the problems of cancer, the difficulties with our planet, the environment. They seem to be bent on their own purposes, which are not malevolent or benevolent, and that's a very tough one to understand.
+In the meantime, and of course, in all of that time, there is absolutely no sign of done anything to help us out either. Nothing stopped, for instance, the Holocaust. Nothing stopped our dropping bombs on Hiroshima. Nothing, nobody stopped the Korean War, the Vietnam War, or the carnage and the genocide that various factions have practiced since then. Nobody stopped the spread of AIDS, the problems of cancer, the difficulties with our planet, the environment. They seem to be bent on their own purposes, which are not malevolent or benevolent, and that's a very tough one to understand.
 
 [00:38:25] Art Bell:  
 All right. So then, maybe they're closer to actually just monitoring what we're doing.
 
 [00:38:30] Budd Hopkins:  
-Well, they seem to be monitoring it, but they seem to be taking material from us and taking from us with as little disruption as possible. It would seem, as little deliberate disruption. The involuntary disruptions, the side effects of what they're doing, are truly horrendous. I don't think they understand the the terror and the confusion, the self doubt, and the family disorders and dysfunctions and so on that follow in the wake of what they've been doing over these years, but I don't see that those are intended results.
+Well, they seem to be monitoring it, but they seem to be taking material from us and taking from us with as little disruption as possible. It would seem, as little deliberate disruption. The involuntary disruptions, the side effects of what they're doing, are truly horrendous. I don't think they understand the terror and the confusion, the self doubt, and the family disorders and dysfunctions and so on that follow in the wake of what they've been doing over these years, but I don't see that those are intended results.
 
 So they are taking from us our genetic material and our DNA, our particular genetic makeup, because it seems, and this is the the basic theme of my book, Intruders.
 
@@ -800,7 +800,7 @@ Oh, have you heard of the Sumerian story of how humans came to Earth?
 This is you're talking about the ancient astronaut work and this is Sitchin's work and so forth.
 
 [01:04:36] Caller 5:  
-Yes, about the two brothers who came down from a dwarf planet. Their father was the leader, and his his name was phonetically written as a star. One of the brothers had a staff with a med with a snake on it.
+Yes, about the two brothers who came down from a dwarf planet. Their father was the leader, and his name was phonetically written as a star. One of the brothers had a staff with a med with a snake on it.
 
 [01:04:49] Budd Hopkins:  
 Yeah, this answer you you've gotten from Sitchin's books is that right?
@@ -1070,7 +1070,7 @@ Well, Art, let me tell you that when we did the Roper survey, one of the questio
 That is extraordinary.
 
 [01:19:11] Budd Hopkins:  
-So even if you say that's that's four times too many, say, but to cut it down, mistakes or you know people misread things, you're still dealing with a very high percentage.
+So even if you say that's four times too many, say, but to cut it down, mistakes or you know people misread things, you're still dealing with a very high percentage.
 
 And even if it's as we found with the Roper survey, using five basic indicator questions, one of which dealt with the paralysis. Just as both of these people have explained, have described it very eloquently, periods of missing time where they have no idea where they were, how it happened, or why it happened, and so on. With these five questions, we came out with 2% of the American people said yes to four out of five of these questions, which would indicate if they are abductees, and it's certainly likely we're dealing with say perhaps five million Americans who are abduct who have been through this.
 

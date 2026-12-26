@@ -46,7 +46,7 @@ No, he doesn't. And you know what they should really do is have each person, you
 Well, the tip-off, of course, is that it's driven by an agenda. They have decided prior to the program exactly what kind of program they're going to do, and by hook or crook, they're going to make it come out that way. It's
 
 [00:09:26] Raymond E. Fowler:  
-A shame that Budd and John didn't realize that from the outset and try to get something on paper where they would-I don't know what they did-but make sure that what they wanted to say would be on TV. Unfortunately, they'll editorialize it according to their their whim.
+A shame that Budd and John didn't realize that from the outset and try to get something on paper where they would-I don't know what they did-but make sure that what they wanted to say would be on TV. Unfortunately, they'll editorialize it according to their whim.
 
 [00:09:46] Art Bell:  
 Well, that's the problem with television, Ray. Is that you can even take something in context and then bring on somebody else with another piece of tape directly behind that person, showing the first to be seemingly ridiculous.
@@ -151,7 +151,7 @@ And interestingly enough, John Carpenter, who's the head of our abduction resear
 Well, maybe that's bringing Nova kind of business at us now. The fact that so many of you are following trails bravely, I might add, that lead into writing books like this that are risky. Yeah,
 
 [00:27:56] Raymond E. Fowler:  
-Well, just the abduction experience, the physical abduction experience, will probably be the only thing that's really dealt with on the Nova program. They they probably wouldn't even consider dealing with the paraphysical side of UFOs. The American Association for the Advancement of Science at one time allowed parapsychology and as a as a a science, and that only lasted a few years, and they now have dismissed that as a as a science. So Unfortunately, we've been programmed from childhood by conservative, the scientific method, I guess, and religion and philosophy and so forth, as regarding what can and what can't be. And it's just like a transponder on the aircraft. If an airplane doesn't have a transponder, you know the the control tower operators, the radar operators, just don't bother with it. And that's true. And we're we're sort of programmed that way, you know. If someone says they had an out of the body experience to another person, that person will say, well, those things can't happen. And so you have all these people having these experiences, but they keep quiet about it because they aren't supposed to happen.
+Well, just the abduction experience, the physical abduction experience, will probably be the only thing that's really dealt with on the Nova program. They they probably wouldn't even consider dealing with the paraphysical side of UFOs. The American Association for the Advancement of Science at one time allowed parapsychology and as a as a science, and that only lasted a few years, and they now have dismissed that as a as a science. So Unfortunately, we've been programmed from childhood by conservative, the scientific method, I guess, and religion and philosophy and so forth, as regarding what can and what can't be. And it's just like a transponder on the aircraft. If an airplane doesn't have a transponder, you know the control tower operators, the radar operators, just don't bother with it. And that's true. And we're sort of programmed that way, you know. If someone says they had an out of the body experience to another person, that person will say, well, those things can't happen. And so you have all these people having these experiences, but they keep quiet about it because they aren't supposed to happen.
 
 [00:29:11] Art Bell:  
 You describe in your book death, the experience of death as the ultimate abduction. What does that mean? The ultimate. Well, that
@@ -181,7 +181,7 @@ It's getting very very strange this whole thing, and this paraphysical side, the
 Okay, Raymond, where from here? How does this line of investigation now proceed? If anything, it probably gets weirder. What method of continuing investigation do you see occurring?
 
 [00:33:44] Raymond E. Fowler:  
-Well, I'm hoping, I'm hoping that that people within UFO research know me and for some reason have some respect for me. Oh yes. They're going to think, you know, I've gone off the the deep end, or they're going to say, hey, he's right. We should start documenting some of this other stuff and see where it leads us to. And this is science. You have your peers review your work and say, well, let's look at some of these reports and let's not ignore all of this stuff that's coming out and let's see if what he says has any merit to it. What I'm hoping it will be is a catalyst for the nuts and bolts hardware enthusiasts out there to say, "Hey, we're just looking at one part of this. Let's look at the other side too. Otherwise, we aren't looking at the whole phenomenon." It's like the blind men trying to describe an elephant. No one describes the tail. You know what I mean?
+Well, I'm hoping, I'm hoping that that people within UFO research know me and for some reason have some respect for me. Oh yes. They're going to think, you know, I've gone off the deep end, or they're going to say, hey, he's right. We should start documenting some of this other stuff and see where it leads us to. And this is science. You have your peers review your work and say, well, let's look at some of these reports and let's not ignore all of this stuff that's coming out and let's see if what he says has any merit to it. What I'm hoping it will be is a catalyst for the nuts and bolts hardware enthusiasts out there to say, "Hey, we're just looking at one part of this. Let's look at the other side too. Otherwise, we aren't looking at the whole phenomenon." It's like the blind men trying to describe an elephant. No one describes the tail. You know what I mean?
 
 [00:34:42] Art Bell:  
 Yes, of course. Yeah, you're very much out on the edge. On the fringe. Yeah, with the fringe. And as you say, your colleagues are at the moment silent. Do you think they are just absorbing what you have said, or afraid to comment on it? Period.
@@ -217,7 +217,7 @@ I know Raymond Fowler was in Boston. Where are you?
 We're in Virginia right now.
 
 [00:38:07] Art Bell:  
-In Virginia. All right. Well, you certainly are the subject of many, many, many pages and books now by Ray Fowler, and so I guess we would ask you to first describe, as best you can, your own words, the the latter experience, the the big experience that you consciously remember, without the aid of hypnosis.
+In Virginia. All right. Well, you certainly are the subject of many, many, many pages and books now by Ray Fowler, and so I guess we would ask you to first describe, as best you can, your own words, the the latter experience, the big experience that you consciously remember, without the aid of hypnosis.
 
 [00:38:33] Betty Andreasson Luca:  
 Well, the very first conscious memory I had was of the 1967 encounter, and I was at home with my seven children. My mother and father were there with me, and suddenly the lights went out, and there was a reddish orange pulsating light in the backyard. It was coming through the pantry window, and as I said, there was silence, and beings entered my home, and from there we went into the living room, and there was an exchange of books. That was my first conscious recall of a UFO encounter.
@@ -304,7 +304,7 @@ Well, the tall elders are white, have white hair, very pale skin, pale blue eyes
 So, in other words, these are a combination of biological, their beings and machines.
 
 [00:46:04] Betty Andreasson Luca:  
-They're right. They're they're spiritual and physical, and I think that the grays are being used by the elders, perhaps because of the pollution on Earth or the the ultraviolet light. I think that they are using them to do the particular work of watching the Earth and mankind, because they the watchers did say they were caretakers of nature in all natural form.
+They're right. They're spiritual and physical, and I think that the grays are being used by the elders, perhaps because of the pollution on Earth or the ultraviolet light. I think that they are using them to do the particular work of watching the Earth and mankind, because they the watchers did say they were caretakers of nature in all natural form.
 
 [00:46:33] Art Bell:  
 Did you see the Roswell crash film, Betty?
@@ -316,7 +316,7 @@ Yes, I did.
 Did you see any creature that looked like that?
 
 [00:46:42] Betty Andreasson Luca:  
-Well, it was similar, but the the beings that I have been involved with were slightly different. Slightly. They were not as thin and willowy as those. They were more, I say, more like a child, but a robust child.
+Well, it was similar, but the beings that I have been involved with were slightly different. Slightly. They were not as thin and willowy as those. They were more, I say, more like a child, but a robust child.
 
 [00:47:05] Art Bell:  
 In what manner did they communicate to you?
@@ -349,13 +349,13 @@ Mm-hmm. The watchers said that man would become sterile, and with the population
 I know. Yes. There's a New Yorker magazine article, as I told Raymond, suggesting that the sperm count in man is dropping worldwide at a pace that, should it keep up, will go to zero within one generation.
 
 [00:48:06] Betty Andreasson Luca:  
-Mm-hmm. And we see all the problems with the different viruses that is just running rampant, and so forth. So, I mean, there is so much that is involved here. Also, the the chemicals that have been used on our our produce and everything, the ground is saturated by it, and that can be picked up in the DNA of the people from all over the world. It shows that this. What happens is the chemicals break down to estrogen, and it's causing a problem and possibly sterility in in certain people.
+Mm-hmm. And we see all the problems with the different viruses that is just running rampant, and so forth. So, I mean, there is so much that is involved here. Also, the chemicals that have been used on our produce and everything, the ground is saturated by it, and that can be picked up in the DNA of the people from all over the world. It shows that this. What happens is the chemicals break down to estrogen, and it's causing a problem and possibly sterility in in certain people.
 
 [00:48:46] Art Bell:  
 Or perhaps in many people, that then may account for the. I'm always looking at motivation. Everybody tries to figure out what it is they're doing. Perhaps these experiments are designed to simply monitor the degree of deterioration in in us. Could that be?
 
 [00:49:06] Betty Andreasson Luca:  
-Yes, that's quite possible. The the biopsies that are often like scars, often seen on abductees. It may be that they are checking what is going on in our system due to pollution and and nuclear waste being emptied in the water or air.
+Yes, that's quite possible. The biopsies that are often like scars, often seen on abductees. It may be that they are checking what is going on in our system due to pollution and nuclear waste being emptied in the water or air.
 
 [00:49:29] Art Bell:  
 Did you ever during this whole process, doubt your own sanity?
@@ -398,7 +398,7 @@ Oh yes, exactly, exactly. I just thought it was a very strange incident until un
 [00:54:51] Art Bell:  
 All right, Bob and Betty, hold it right there. We'll be back to you both after the break here at the bottom of the hour. Betty Andreasson Luca and her husband Bob back in a moment from the High Desert. You're listening to Dreamland. I'm Art Bell. 
 
-That occurred during my program last week. I've got another one for you now. Not quite as big, but certainly a strange place. A 6.4 earthquake has just occurred in a remote region of the Mid Atlantic Ocean. The quake centered about 500 miles northwest of Ascension Island, along the Mid-Atlantic Ocean Ridge. That's that's absolutely incredible, and it is a place there ought not be an earthquake, but they just had it. And they show it roughly between the the jutting edge of South America and Africa. It is a remarkable place for an earthquake to have occurred. And by the way, the follow-up information on the 8.2 is that there were many people killed, dozens of people were killed, and an island was just about flattened. And the regular media began to finally catch up with that story about a day late and millions of dollars short. 
+That occurred during my program last week. I've got another one for you now. Not quite as big, but certainly a strange place. A 6.4 earthquake has just occurred in a remote region of the Mid Atlantic Ocean. The quake centered about 500 miles northwest of Ascension Island, along the Mid-Atlantic Ocean Ridge. That's absolutely incredible, and it is a place there ought not be an earthquake, but they just had it. And they show it roughly between the jutting edge of South America and Africa. It is a remarkable place for an earthquake to have occurred. And by the way, the follow-up information on the 8.2 is that there were many people killed, dozens of people were killed, and an island was just about flattened. And the regular media began to finally catch up with that story about a day late and millions of dollars short. 
 
 and Bob back in a moment. For the past several months, everybody at oh, by the way, check them out on the internet at `www.dot.maxinet.dot.com` forward slash ufo news. Hope you got that address. They're hard to get. All right, back now to Betty and Bob, Luca, and hi to you both again.
 
@@ -471,7 +471,7 @@ That's right. I think that has been happening by the number of new people that y
 Do people tend to come to you with their stories?
 
 [01:03:16] Betty Andreasson Luca:  
-Yes, they do, because they can't talk to anyone else. And I have thousands of letters. So does Ray Fowler. Have boxes and boxes of letters from people all over the world describing their encounters and experiences which they cannot talk to their their family or their clergy or anyone. They feel as if they'd be ridiculed. And because we have experienced these things, they they have Written to us and told us about them. At least it kept their off their chest. And
+Yes, they do, because they can't talk to anyone else. And I have thousands of letters. So does Ray Fowler. Have boxes and boxes of letters from people all over the world describing their encounters and experiences which they cannot talk to their family or their clergy or anyone. They feel as if they'd be ridiculed. And because we have experienced these things, they they have Written to us and told us about them. At least it kept their off their chest. And
 
 [01:03:48] Bob Luca:  
 Many of these people are highly credible. They can be doctors, psychiatrists, military. I've spoken personally to people from every branch of the military: Air Force, Marines, Army, that have had experiences and so forth. And they can't really put their name to a statement because, for obvious reasons, there goes pension, jail, whatever.
@@ -516,7 +516,7 @@ Most definitely, and I believe that Christ is within every person that is born. 
 What sort of challenge did you go through mentally, Betty, trying to fit all this together-your devout Christianity with this experience that would seem for many to conflict with it?
 
 [01:06:38] Betty Andreasson Luca:  
-I had a very difficult time at first, especially because of family and friends they being Christian also, but it was happening to me. I had to face it, and as I said, it was difficult. And I, of course, went to the Word of God and looked upon Jesus' words that He said, "Greater things shalt thou do than I have done." And it's hard to imagine how we could have greater things happening to us than that. What our Lord has gone through. Also, a lot of the Christians feeling that this phenomena is demonistic. They must realize the opposite side is still there, which is the the angelic host. Sure. And both are at work for their master.
+I had a very difficult time at first, especially because of family and friends they being Christian also, but it was happening to me. I had to face it, and as I said, it was difficult. And I, of course, went to the Word of God and looked upon Jesus' words that He said, "Greater things shalt thou do than I have done." And it's hard to imagine how we could have greater things happening to us than that. What our Lord has gone through. Also, a lot of the Christians feeling that this phenomena is demonistic. They must realize the opposite side is still there, which is the angelic host. Sure. And both are at work for their master.
 
 [01:07:28] Art Bell:  
 Without some trick in direction. Do you have any idea how long it will be before some catastrophic event sort of does a reset, the way you do when you push a reset button on your computer?
@@ -576,7 +576,7 @@ So the little red light's on.
 Mm-hmm.
 
 [01:12:09] Art Bell:  
-Uh-huh. And and Betty, I take it you're you're half full glass on that.
+Uh-huh. And and Betty, I take it you're half full glass on that.
 
 [01:12:14] Betty Andreasson Luca:  
 Well, I I feel that there will be many that will show that love, that will find the truth and the light and and the Lord and and will help so many different people. And in the UFO phenomenon, there are many people that are feeling because the reason for their abduction or encounter is because in the latter days that they will come together and they will be able to help others. I believe also that, like Bob said, the greed is there, and this is why a lot of governments all over the world they're all they're interested in the military power, power, power. It's such a power struggle, and this is half of our problem.
@@ -849,13 +849,13 @@ After this, because this story had so many parts to it, I thought tonight I woul
 Oh boy!
 
 [01:42:08] Linda Moulton Howe:  
-Now the the man who worked with the sheriff's office told me tonight, and this is a part this man who did not know. He said that he took photographs of deer that were found hanging with excisions of the rectum and genitals, and other parts were found hanging on trees in that area back in '77.
+Now the man who worked with the sheriff's office told me tonight, and this is a part this man who did not know. He said that he took photographs of deer that were found hanging with excisions of the rectum and genitals, and other parts were found hanging on trees in that area back in '77.
 
 [01:42:33] Art Bell:  
 Oh brother!
 
 [01:42:34] Linda Moulton Howe:  
-Yeah, are they related to the Bigfoot phenomenon? One of our listeners this year. I have never done this interview yet, and he was an elderly gentleman who sent me a drawing, also from the 70s, and said that he had been out hunting and that he saw a a sort of hairy, big primate-looking creature carrying a deer in its arms and watched it put the deer over a branch on a tree.
+Yeah, are they related to the Bigfoot phenomenon? One of our listeners this year. I have never done this interview yet, and he was an elderly gentleman who sent me a drawing, also from the 70s, and said that he had been out hunting and that he saw a sort of hairy, big primate-looking creature carrying a deer in its arms and watched it put the deer over a branch on a tree.
 
 [01:43:07] Art Bell:  
 Oh my goodness.

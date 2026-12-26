@@ -108,7 +108,7 @@ Right? And it and it was created by God Himself.
 Uh huh.
 
 [00:29:26] Caller 2:  
-And how can a man and a man leave their families, come together, and become one flesh? If you if you attribute your your you know this is the reason why I believe there's so many divorces is because God is not in that marriage. There is something. It's like the mortar between the two bricks. Now, how can that spiritual coming together of a man and a woman that bring their their self to become one flesh. How can that possibly even begin to happen between a man and a man and a woman and a woman? And you know, I have a warning about this. And you mark my word. I feel like you know how much more can in in something like this that God has created that man continuously being evil or governments passing laws to slap you know slap him in the face, the creator of this nation, continuously slapping in the face without some type of judgment happening like another pestilence besides AIDS. You watch it. You mark my word.
+And how can a man and a man leave their families, come together, and become one flesh? If you if you attribute your your you know this is the reason why I believe there's so many divorces is because God is not in that marriage. There is something. It's like the mortar between the two bricks. Now, how can that spiritual coming together of a man and a woman that bring their self to become one flesh. How can that possibly even begin to happen between a man and a man and a woman and a woman? And you know, I have a warning about this. And you mark my word. I feel like you know how much more can in in something like this that God has created that man continuously being evil or governments passing laws to slap you know slap him in the face, the creator of this nation, continuously slapping in the face without some type of judgment happening like another pestilence besides AIDS. You watch it. You mark my word.
 
 [00:30:42] Art Bell:  
 All right. Well, I I believe your word. I believe your word, ma'am. However, I don't think that your argument would hold up in court. They will look at this legally, not morally, not from a religious point of view. I don't think that would be admissible. They will look at this legally, and you suggested it is a bond, a religious bond, and a bond with God. And I would not argue that concept with you. I simply would not know how to argue that concept in court. Sadly, maybe some of you would, and I'm certainly willing to listen, but when you said it is a religious ceremony and a bond with God, you did not answer my question about the civil contract aspect of it. In other words, you can go to any justice of the peace and have a in essence a civil contract. That's what it is. And they're asking why should the state not be forced to provide the civil contract for any two people who want it? And I'm not saying I'm in favor of it. Far from. I am simply asking the legal question that the highest court in Hawaii is asking the state, and I have no idea how they're going to answer it. First time caller line, you're on the air. Hi. Hello there. No, you're not. Wild card line, you're on the air. Good morning.
@@ -581,7 +581,7 @@ I don't think there was the plural
 Okay what I'm trying to state is there has to be more than just us here I mean it's if we use religious I'm not a religious religious fanatic but what if through generations and generations we're being taught wrong and what it is is
 
 [01:05:11] Art Bell:  
-Well it's entirely possible sir I I appreciate your call Look, here's here's the facts on the subject. Previous civilizations. As a Christian myself, evidence of such phenomenon doesn't bother me. In chapter six of Genesis, it tells about the sons of God coming unto the daughters of man, and the product were giants, great men of old, men of great renown. And that was before the time of Noah. In other words, things were here before the written word. I believe that may well be so, and I think there is mounting evidence of previous civilizations. I simply choose to believe, and I do believe, based on talking with many of you, that such knowledge would be disruptive, dangerous to the current paradigm-the religious and scientific paradigm that's here right now-and in other words, I agree with the report that Richard C. Hoagland disagrees with. I agree with the report that says it would just it would cause terrible disruption, and I happen to believe that. 
+Well it's entirely possible sir I I appreciate your call Look, here's the facts on the subject. Previous civilizations. As a Christian myself, evidence of such phenomenon doesn't bother me. In chapter six of Genesis, it tells about the sons of God coming unto the daughters of man, and the product were giants, great men of old, men of great renown. And that was before the time of Noah. In other words, things were here before the written word. I believe that may well be so, and I think there is mounting evidence of previous civilizations. I simply choose to believe, and I do believe, based on talking with many of you, that such knowledge would be disruptive, dangerous to the current paradigm-the religious and scientific paradigm that's here right now-and in other words, I agree with the report that Richard C. Hoagland disagrees with. I agree with the report that says it would just it would cause terrible disruption, and I happen to believe that. 
 
 Then he goes on: gay marriages. As a Christian, I have to leave it to between God and them to say to other Christians, " Get over it. It's going to happen. Nothing you can do about it." In order to live in this country free, we've got to tolerate other beliefs with love, just as I tolerate on July 4th when my church will salute the flag during worship and say the Pledge of Allegiance. I consider it a breach of church and state, and I don't believe in doing that sort of thing, and I don't do it. But I tolerate it and just keep loving. Where were you this weekend in St. Louis? They ran encore broadcasts. I was afraid the mad cat disease got you. Well, it did. And lastly, about Comet's growling, my friend's cat did that to me for a whole month, and I just growled back. Now it loves me. That's Bruce in St. Louis.
 
@@ -1233,7 +1233,7 @@ Sure.
 You know, the winds do things; they help to sow the seeds and all this other stuff.
 
 [01:33:41] Caller 17 (Anson):  
-Okay, I'm, I'm pretty versed in geology.
+Okay, I'm pretty versed in geology.
 
 [01:33:43] Caller 18 (Alice):  
 Okay. So everything kind of evolves around one another, but neither of these things are the same. What do I want to say? The same, like the same sex. Okay, they are. They all have their part in life.
@@ -1687,7 +1687,7 @@ To buy attorneys back there, you got buy attorneys here.
 I
 
 [01:53:36] Caller 20 (Scott):  
-Know. And I'm going back to school to to get a better career in a different field, so I can take better care of the kids. And I didn't know if you've ever dealt in in a situation like this. Most most women that I have met, most women who who call in to somebody like you, who get on the radio or get on the talk shows, their their attitude is, you know, I would love to have an ex-husband that wants to take an interest in the kids. I would I would love to be able to communicate and work things out. This is an individual where it's like this was a grandmaster scheme and a plan to begin with, way up front.
+Know. And I'm going back to school to to get a better career in a different field, so I can take better care of the kids. And I didn't know if you've ever dealt in in a situation like this. Most most women that I have met, most women who who call in to somebody like you, who get on the radio or get on the talk shows, their attitude is, you know, I would love to have an ex-husband that wants to take an interest in the kids. I would I would love to be able to communicate and work things out. This is an individual where it's like this was a grandmaster scheme and a plan to begin with, way up front.
 
 [01:54:16] Art Bell:  
 Well, look, she's probably manifesting her dislike, active dislike, even hatred for you, by punishing you by not allowing you to see the children. So I don't think you're going to get anywhere with her. You're doing the right thing. Get yourself a career going, afford a lawyer, hire one in Ohio, and go after her. That's all you can do.
@@ -2116,7 +2116,7 @@ I think it should benefit society if it's going to be acknowledged by the state.
 Well, I ask again, in what way greater than or different than a heterosexual union benefits society?
 
 [02:11:42] Caller 26 (Tim):  
-That's that's what I want to explain. If it's if it's a man and a woman,
+That's what I want to explain. If it's if it's a man and a woman,
 
 [02:11:45] Art Bell:  
 Yes,
@@ -2376,7 +2376,7 @@ And I find that it was really almost amusing how some of the people use some of 
 Well, I said define marriage, and one guy paused for about five seconds and hung up.
 
 [02:24:49] Caller 29 (Mike):  
-Yeah, I caught that. I caught that. A couple of things, just just a few things, you know. So you know, people don't twist themselves in circles when they say, like, you know, does God acknowledge or does God bless the marriage? Well, God is the giver of life, and and that's pretty universally accepted in all religions.
+Yeah, I caught that. I caught that. A couple of things, just just a few things, you know. So you know, people don't twist themselves in circles when they say, like, you know, does God acknowledge or does God bless the marriage? Well, God is the giver of life, and that's pretty universally accepted in all religions.
 
 [02:25:08] Art Bell:  
 Yes, sir.

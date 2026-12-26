@@ -94,7 +94,7 @@ You don't get a modem. I'm glad you mentioned that. A modem is something that yo
 That's what I've got a 14.4. But you know, you know, Brian, I've got to warn everybody out there. Computers, there's a big program I'm going to talk about later on 48 hours about infectious diseases. Computers are an infectious disease, Brian. I decided that I would get in, and I got a very bottom line beginning type. Right. and now I have experienced computer creep, until the point where now I'm at a 486 DX-33 and all kinds of drives, 512 megabytes of hard drive, and a modem, and all the rest of it, a high speed modem, and it creeped on me, and it seems to do that to you. It's a kind of a sickness, isn't it?
 
 [00:13:07] Brian Hammerstein:  
-Yeah, it certainly is, and I really don't like to think how much I spend on on my computer equipment. Online services are the the same way. I recently discovered a less expensive way to connect to the internet. You can go through the services like America Online and CompuServe and Delphi and so on, but there are things called independent service providers that offer a more economical way to connect to the internet that also can be more fully featured.
+Yeah, it certainly is, and I really don't like to think how much I spend on on my computer equipment. Online services are the same way. I recently discovered a less expensive way to connect to the internet. You can go through the services like America Online and CompuServe and Delphi and so on, but there are things called independent service providers that offer a more economical way to connect to the internet that also can be more fully featured.
 
 [00:13:39] Art Bell:  
 Sort of a generic superhighway.
@@ -148,10 +148,10 @@ Well, ISDN is a 64 kilobit line, which would be about six times faster than the 
 Oh my goodness, that's hard to imagine. Hard to imagine. All right, are you prepared to answer a few questions of people who want to know about computers or want to know about their computer or where they are? Another. Oh, I've got a. I've got a lot of questions. What about this new Pentium chip that promises to be so incredibly fast? What can you tell us about that?
 
 [00:17:07] Brian Hammerstein:  
-Well, the Pentium chip, of course, is very exciting. The the current chips that are out, the the 60 megahertz and the the 66 megahertz are very big consumers of power and emit a great deal of heat. I've stayed away from them personally. I did not buy a Pentium system with those processors. The new Intel Pentiums that are coming out, the 90 megahertz and the 100 megahertz, are a lower power consumption and a lower heat generation. So they will be very very nice chips to have in PCs.
+Well, the Pentium chip, of course, is very exciting. The current chips that are out, the the 60 megahertz and the the 66 megahertz are very big consumers of power and emit a great deal of heat. I've stayed away from them personally. I did not buy a Pentium system with those processors. The new Intel Pentiums that are coming out, the 90 megahertz and the 100 megahertz, are a lower power consumption and a lower heat generation. So they will be very very nice chips to have in PCs.
 
 [00:17:42] Art Bell:  
-I've been hearing about those, and the rumor is that they released the first Pentiums, and they're not releasing the the ones they're just coming up with, or they're holding them back because of some licensing and sales agreement about the first ones. Is there anything to that?
+I've been hearing about those, and the rumor is that they released the first Pentiums, and they're not releasing the ones they're just coming up with, or they're holding them back because of some licensing and sales agreement about the first ones. Is there anything to that?
 
 [00:17:57] Brian Hammerstein:  
 I really don't know. I'm not privy to that that information.
@@ -184,7 +184,7 @@ Well, all right, that's a rather religious issue. I don't know if I want to get 
 That's what we deal here. With we deal with religious issues here.
 
 [00:20:01] Brian Hammerstein:  
-The new version of Windows that's coming out next year is really spectacular. I had a chance to to see some of it while I was still at the company, and I think people will be very pleasantly surprised by the the quality of the product.
+The new version of Windows that's coming out next year is really spectacular. I had a chance to to see some of it while I was still at the company, and I think people will be very pleasantly surprised by the quality of the product.
 
 [00:20:15] Art Bell:  
 Well, I hope it shuts them up, Brian. I hope it shuts them up. It really it drives me nuts. They, you you know they do. They scoff at it as though why? What a wimp to work in Windows. I I really love it. I find it handy, and I think most people getting into computers for the first time would be well advised to work with Windows. Would you agree with that?
@@ -193,7 +193,7 @@ Well, I hope it shuts them up, Brian. I hope it shuts them up. It really it driv
 Well, it is the most popular operating environment, and so many companies and institutions have standardized on it. If you do learn it, then it can be very comfortable for you to go into a company that's already standardized on it.
 
 [00:20:53] Art Bell:  
-That's a careful statement. I've heard one. All right, Brian. We're at the bottom of the hour. I've got one other item I want to ask you about before opening the lines, and that's that's about artificial intelligence and when we might see some real artificial intelligence. Anyway, stay right where you are, Brian. Brian Hammerstein, formerly of Microsoft, and here to talk to us about computers. So if you have a question, if you're interested in this subject, pick up a telephone and join us. I'm Art Bell. The program is called Coast to Coast AM. Computers on your mind. Now's the time.
+That's a careful statement. I've heard one. All right, Brian. We're at the bottom of the hour. I've got one other item I want to ask you about before opening the lines, and that's about artificial intelligence and when we might see some real artificial intelligence. Anyway, stay right where you are, Brian. Brian Hammerstein, formerly of Microsoft, and here to talk to us about computers. So if you have a question, if you're interested in this subject, pick up a telephone and join us. I'm Art Bell. The program is called Coast to Coast AM. Computers on your mind. Now's the time.
 
 [00:21:54] Ross Mitchell:  
 Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Net.
@@ -202,13 +202,13 @@ Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK
 Certainly is good. Good evening. Good morning. Whatever the case may be, I have an expert on computers here, Brian Hammerstein, and I have them here because computers fascinate me, and I have them here because they ought to begin to fascinate you. You ought to begin thinking about getting into computers yourself, since it is the biggest growth industry in the United States, and it is the future. And so, I thought we should expose ourselves to a little information about this. And Brian, what I want to ask you is this: as these processors begin to get blindingly fast, and information is processed faster and faster and faster and faster, is the day going to come, Brian, when some machine is going to, in essence, come alive?
 
 [00:23:11] Brian Hammerstein:  
-Well, that's an interesting question. There's something called the Turing test that computer scientists have been taking in a in a a lighthearted way for some time. The idea is to have someone typing at a computer in response to another person typing at another computer, and at one point substitute the other person for a piece of software so that the person is receiving responses from a piece of software, not from a person.
+Well, that's an interesting question. There's something called the Turing test that computer scientists have been taking in a in a lighthearted way for some time. The idea is to have someone typing at a computer in response to another person typing at another computer, and at one point substitute the other person for a piece of software so that the person is receiving responses from a piece of software, not from a person.
 
 [00:23:47] Art Bell:  
 Yes.
 
 [00:23:47] Brian Hammerstein:  
-And if the person cannot tell that he is not speaking to a person but in fact speaking to a computer, then the the program has passed the Turing test. I think that computers will have the ability to do things that human beings can't. They already do. They can already calculate much more effectively than we can, and sort through information more effectively than we can. Will they be able to duplicate creativity? Will they be able to brainstorm? Will they be able to suggest ideas that human beings do today?
+And if the person cannot tell that he is not speaking to a person but in fact speaking to a computer, then the program has passed the Turing test. I think that computers will have the ability to do things that human beings can't. They already do. They can already calculate much more effectively than we can, and sort through information more effectively than we can. Will they be able to duplicate creativity? Will they be able to brainstorm? Will they be able to suggest ideas that human beings do today?
 
 [00:24:29] Art Bell:  
 Feel feel guilt, happiness, sorrow.
@@ -292,13 +292,13 @@ And local shop or a company, a clone or a brand name, and how fast of a modem, a
 All right, thank you.
 
 [00:26:26] Brian Hammerstein:  
-Those are all great questions. On the first point, I think everything will be obsolete in a few years. So the the best thing to do is is just get a system that's as powerful as you can afford today and enjoy it and enjoy the use that you get out of it, and and not worry that something will come out in six months that's a lot faster because something probably will.
+Those are all great questions. On the first point, I think everything will be obsolete in a few years. So the best thing to do is is just get a system that's as powerful as you can afford today and enjoy it and enjoy the use that you get out of it, and and not worry that something will come out in six months that's a lot faster because something probably will.
 
 [00:26:46] Art Bell:  
 That is depressing, though.
 
 [00:26:48] Brian Hammerstein:  
-Well, it's unavoidable. The the choice would be to not get it at all.
+Well, it's unavoidable. The choice would be to not get it at all.
 
 [00:26:53] Art Bell:  
 That's true.
@@ -367,7 +367,7 @@ No, no, that's a special situation, Art. The commercial services are secure when
 Yes,
 
 [00:33:03] Brian Hammerstein:  
-That is an address that goes out of America Online somewhere else, and in that traveling, that is where the security could be breached by someone who is very skillful in the ins and outs of the the national internet work.
+That is an address that goes out of America Online somewhere else, and in that traveling, that is where the security could be breached by someone who is very skillful in the ins and outs of the national internet work.
 
 [00:33:19] Art Bell:  
 All right, back to the line. First time callers, area 702-727-1222. Two on the toll free line. You're on the air with Brian Hammerstein. Hi.
@@ -442,7 +442,7 @@ All right, my first question would be, what would be the advantages or disadvant
 All right.
 
 [00:36:23] Brian Hammerstein:  
-The the cost differences that I've seen between modems that have fax capability and modems that do not has has been very small, maybe just a few dollars. So the fax capability gives you the ability to send and receive faxes, and the software that that comes with them sometimes is very good. And the new Windows for Workgroups upgrade. for the current version of Windows and the new version of Windows that's coming out has a very nice built-in fax capability, which I use all the time.
+The cost differences that I've seen between modems that have fax capability and modems that do not has has been very small, maybe just a few dollars. So the fax capability gives you the ability to send and receive faxes, and the software that that comes with them sometimes is very good. And the new Windows for Workgroups upgrade. for the current version of Windows and the new version of Windows that's coming out has a very nice built-in fax capability, which I use all the time.
 
 [00:36:51] Caller 5:  
 Okay, and my other question would be, which programming language would you suggest would be best to learn as far as what would be upcoming in the future as far as programming?
@@ -517,7 +517,7 @@ Yes, I think that's just starting up. I think that there is at least one academi
 I I don't know what those are. Sub note. I know what a laptop is, Brian. What's a sub notebook?
 
 [00:39:55] Brian Hammerstein:  
-Well, as as the the portable computers have decreased in size, the manufacturers have had to invent new names to differentiate the new smaller ones from the the previous the older ones. First, we had the luggable. Then we had the laptop. Then we had the notebook, and now we have the sub notebook.
+Well, as as the portable computers have decreased in size, the manufacturers have had to invent new names to differentiate the new smaller ones from the the previous the older ones. First, we had the luggable. Then we had the laptop. Then we had the notebook, and now we have the sub notebook.
 
 [00:40:09] Art Bell:  
 Oh, wow!
@@ -553,7 +553,7 @@ Hi.
 Hello.
 
 [00:40:50] Caller 7:  
-I wanted to talk about an an idea that I've had to use with computers.
+I wanted to talk about an idea that I've had to use with computers.
 
 [00:40:57] Art Bell:  
 All right. Would you turn your radio off?
@@ -743,7 +743,7 @@ Is that right?
 Yeah.
 
 [01:02:13] Caller 9:  
-Yes. My question pertains to the the map that you've been talking about. This district ten district map, the U.S.
+Yes. My question pertains to the map that you've been talking about. This district ten district map, the U.S.
 
 [01:02:24] Art Bell:  
 I have not been talking about that.
@@ -851,7 +851,7 @@ There was. So I happened to be there this time when they said, you know, there's
 On what basis?
 
 [01:06:56] Caller 10:  
-They wouldn't. The judge wouldn't say. We have to go back to the DA. Well, of course, this is telling. And the the lady doesn't even show up in court, and they won't even issue a warrant for her for failure to appear.
+They wouldn't. The judge wouldn't say. We have to go back to the DA. Well, of course, this is telling. And the lady doesn't even show up in court, and they won't even issue a warrant for her for failure to appear.
 
 [01:07:06] Art Bell:  
 Well, that's ridiculous.
@@ -1133,7 +1133,7 @@ Yeah, he's trying to repair his non-existent foreign policy image.
 Well, you know, it's funny. I've got, I took notes throughout the whole thing, and on every issue of world policy, and even when the reporter from Finland stepped up the bat and asked him how he for, you know, what what was his impression of global policy, he brought up Haiti and Bosnia. Yeah. You know, I mean, it was a it was a joke. Everywhere else, everywhere else, in every instance, it was a matter of oh, we need to keep dialogue or enforce. We're going to keep enforcing embargo issues, and it it there was just there was no direction. And and then when Christiane Amanpour was reporting from Sarajevo, and she just flat out told him, you know, it was even in the papers today that he was flip flopping around on his policy. He man, he got he started. He come unglued.
 
 [01:17:00] Caller 13 (Pagan Plinton):  
-He come back at her. Well, excuse me, madam. Thanks to people like you and your reporting, you're you're giving everybody else the impression that we flip flop. But I think you're clearly mistaken.
+He come back at her. Well, excuse me, madam. Thanks to people like you and your reporting, you're giving everybody else the impression that we flip flop. But I think you're clearly mistaken.
 
 [01:17:11] Art Bell:  
 Well, I don't need Christiane Amanpour of CNN to to convince me that he has flip flopped and really has no foreign policy because it is the truth. I don't even think he likes foreign policy, and I'm willing to bet you his advisors had to prod him to do this.
@@ -1256,7 +1256,7 @@ Well, I'm I. I spent a lot of time in Japan in the Orient myself, but many years
 Bowl of soup, a bowl of a cup of wonton soup in the hotel is $21.
 
 [01:22:02] Art Bell:  
-Uh huh. Well, it'll be a while before I get back. Thank you. Thank you very much for the call. Take care. A bowl of soup is $21 in the hotel. $21. Yeah. Won't be vacationing in Tokyo this year. I'd I'd love to go back. I'd love to see it again. But that's ridiculous. On the first-time caller line, you're on the air.
+Uh huh. Well, it'll be a while before I get back. Thank you. Thank you very much for the call. Take care. A bowl of soup is $21 in the hotel. $21. Yeah. Won't be vacationing in Tokyo this year. I'd love to go back. I'd love to see it again. But that's ridiculous. On the first-time caller line, you're on the air.
 
 [01:22:27] Caller 15:  
 Hello.
@@ -1337,7 +1337,7 @@ Yes,
 I'm involved in financial services. He's done. They're not issuing 30-year Treasury bonds right now. They're running all of our debt on short-term paper. Right. Basically, they've taken out a adjustable rate mortgage on our on our national debt, and we're going to see higher interest rates.
 
 [01:24:45] Art Bell:  
-Well, that's that's why every time Greenspan nudges at a notch, the market goes kaboom.
+Well, that's why every time Greenspan nudges at a notch, the market goes kaboom.
 
 [01:24:51] Caller 15:  
 Oh, it's that that's exactly right.
@@ -1346,7 +1346,7 @@ Oh, it's that that's exactly right.
 And the United States is asleep. People are, you know, it's like the seven out of ten people that are concerned about assault weapons when our country financially is in enormous trouble.
 
 [01:25:05] Art Bell:  
-There's no question about it, and the the short term financing tells you how much trouble we're in.
+There's no question about it, and the short term financing tells you how much trouble we're in.
 
 [01:25:12] Caller 15:  
 That's right.
@@ -1766,7 +1766,7 @@ I'm concerned about it too, and I don't have answers for you. Did you see the 48
 No, I didn't.
 
 [01:41:34] Art Bell:  
-Well, it was one of the most frightening programs I've ever seen. All right, listen on the air. As far as Waco is concerned, my feeling about Waco is that there was wrong on both sides. That those people didn't have to die, should not have died, shouldn't have died, not not over the issue of guns that were stored, that were longer or shorter or more powerful or not registered or not taxed or whatever it was. Those people shouldn't have died over that. That's what I think about Waco. Otherwise, a lot of it's up in the air. I don't know what else to tell you. That's that's all I know in my heart. Those people shouldn't have died for that. On the first time caller line, you're on the air.
+Well, it was one of the most frightening programs I've ever seen. All right, listen on the air. As far as Waco is concerned, my feeling about Waco is that there was wrong on both sides. That those people didn't have to die, should not have died, shouldn't have died, not not over the issue of guns that were stored, that were longer or shorter or more powerful or not registered or not taxed or whatever it was. Those people shouldn't have died over that. That's what I think about Waco. Otherwise, a lot of it's up in the air. I don't know what else to tell you. That's all I know in my heart. Those people shouldn't have died for that. On the first time caller line, you're on the air.
 
 [01:42:28] Caller 20 (Jerry):  
 Hi.
@@ -1908,7 +1908,7 @@ Right, but I dare say I could probably take out a deer if my kids were hungry. B
 Oh, oh my!
 
 [01:48:49] Caller 21 (Denise):  
-Well, yeah, and we keep seeing these these darn black helicopters flying over all the time, and it just really makes me think that we should not give up our guns.
+Well, yeah, and we keep seeing these darn black helicopters flying over all the time, and it just really makes me think that we should not give up our guns.
 
 [01:49:01] Art Bell:  
 Yeah, Wichita'd be a great test city for that, wouldn't it?
@@ -2432,7 +2432,7 @@ No, that would be just sheer stupid. The other thing on that poll that you menti
 Oh yes.
 
 [02:09:26] Caller 31 (The Hawk):  
-There's there's two things that I'd like to see on that before I'd believe it. That's the demographics of the poll. In other words, who was actually polled?
+There's two things that I'd like to see on that before I'd believe it. That's the demographics of the poll. In other words, who was actually polled?
 
 [02:09:33] Art Bell:  
 Yeah, they will give you that. You and
@@ -2462,7 +2462,7 @@ Yeah, they do it a lot.
 It is true, so it could be true.
 
 [02:10:07] Caller 31 (The Hawk):  
-Yeah, that's that's the thing that I think is it's like that poll that they did with Clinton's popularity here a few months back, where he was 54 or something. Right. And I would love to see the demographics on that because you know they had to bend off Capitol Hill.
+Yeah, that's the thing that I think is it's like that poll that they did with Clinton's popularity here a few months back, where he was 54 or something. Right. And I would love to see the demographics on that because you know they had to bend off Capitol Hill.
 
 [02:10:22] Art Bell:  
 I agree. All right, sir. I appreciate the call. Thank you. Yeah, the polls. I I don't know what to say about that. The polls. they seem cockeyed, but but there really is a scientific basis to the way they do it. You don't want to believe that, or you want to believe they're cheating, or you want to believe something or another. But I I think that I believe that the poll is roughly accurate. Sorry to say. Sad, isn't it? You imagine that seven out of ten people in this country think there will be a big difference in crime if they ban assault weapons. Let that sink in. On the first time caller line, you're on the air.
@@ -2718,7 +2718,7 @@ You got it. You got it. I mean, that right there just showed that the government
 I don't know. Seven out of ten apparently need more.
 
 [02:21:14] Caller 34 (James):  
-I don't buy that. I don't buy that. No, I tell you what, we're we're very liberal up here in Oregon. You know, there's we got the hippie community around the university. I go to the University of Oregon, but we're also very conservative in most of the rural communities. And most people, even some liberals, say they don't need to take those away. It's just a joke. They're just doing it to try and make themselves look good.
+I don't buy that. I don't buy that. No, I tell you what, we're very liberal up here in Oregon. You know, there's we got the hippie community around the university. I go to the University of Oregon, but we're also very conservative in most of the rural communities. And most people, even some liberals, say they don't need to take those away. It's just a joke. They're just doing it to try and make themselves look good.
 
 [02:21:35] Art Bell:  
 That's exact, and that's all it is.
@@ -2938,13 +2938,13 @@ Oh, okay.
 Even you could bite through it and wouldn't bother you.
 
 [02:31:03] Caller 38 (Paul):  
-Yeah. Well, sooner or later it'll it'll get a hankering for a power line or something, and well,
+Yeah. Well, sooner or later it'll get a hankering for a power line or something, and well,
 
 [02:31:07] Art Bell:  
 One can only hope.
 
 [02:31:09] Caller 38 (Paul):  
-Yeah, hope so. Then send us the pelt or something. Can send it to the the people for the ethical treatment of animals.
+Yeah, hope so. Then send us the pelt or something. Can send it to the people for the ethical treatment of animals.
 
 [02:31:18] Art Bell:  
 Yeah, right.
@@ -3088,7 +3088,7 @@ It is. The whole thing is a fraud. That's what Wayne LaPierre called it yesterda
 And just the way that they have it, and the way that it's worded, I can't help but feel that with the way the situation is with the government and the way that people are starting to wake up, that primarily what they're trying to do is ban militia weapons.
 
 [02:35:45] Art Bell:  
-Well, look, the the real truth here is that these guns are no different than hunting guns that can have big clips in them as well, so there you you can say they're banning militia weapons, but they're not really because they would have to ban many many hundreds of additional guns to do that, because any of these guns would be good militia guns. So what they're doing is just stupid feel good legislation. That's all it is.
+Well, look, the real truth here is that these guns are no different than hunting guns that can have big clips in them as well, so there you you can say they're banning militia weapons, but they're not really because they would have to ban many many hundreds of additional guns to do that, because any of these guns would be good militia guns. So what they're doing is just stupid feel good legislation. That's all it is.
 
 [02:36:17] Caller 40 (Kevin):  
 Yes, I I do understand that. I also understand too that in a portion of I think it's in the crime bill. I may be mistaken. In the last page, there's a paragraph that states that with through the present legislative stuff that they're working on, that they do have the ability to at that point say that they were going to go for, for instance, all the hunting rifles, the rimfire, which would include the twenty two s and so forth. So, I think anybody that's been paying attention to what's actually going on, they can see what's coming down the road, and they they themselves have make it has made it perfectly clear through the handgun with Sarah Brady, her little organization of criminals, that they plan to disarm America to to accomplish their agenda. I mean, that's really what it boils down to.
@@ -3227,7 +3227,7 @@ Well, you can go down the street right now and buy a gun for 50 bucks, and turn 
 Yeah.
 
 [02:42:35] Caller 43:  
-Okay. Well, drugs have a lot to do with this, and they're making it look bad to all the people. Okay. And what they're doing is in the the perfect American's eyes, they're they're making it look real bad, and then the guy that sits home and watches television every night and sees how bad the system really is is is the one who's going to vote against this, and they're they're just that's how they're doing it. I mean,
+Okay. Well, drugs have a lot to do with this, and they're making it look bad to all the people. Okay. And what they're doing is in the perfect American's eyes, they're they're making it look real bad, and then the guy that sits home and watches television every night and sees how bad the system really is is is the one who's going to vote against this, and they're they're just that's how they're doing it. I mean,
 
 [02:43:10] Art Bell:  
 All right, sir, I don't quite read it the same way. Hawaii, Hawaii, beautiful place. I don't read it the same way at all. I I don't see the government as putting the guns out there for the people. As I I was being a little facetious, of course, but if that's what they were doing, then I I really missed the boat because I had to pay good hard-earned money for mine. On the toll-free line, you're on the air.
@@ -3461,7 +3461,7 @@ You're right. There is no logic there. I read an FBI statistic. I believe it was
 That's right.
 
 [02:54:54] Caller 48 (Keith):  
-So you know, even even if it did stop some crime, which it's not going to stop any, you know, the the hypocrisy that they think that someone's going to some criminal is going to stop you, you know, stop committing crime simply because he doesn't have an assault rifle at his disposal, which most crimes aren't committed with in the first place, is ludicrous.
+So you know, even even if it did stop some crime, which it's not going to stop any, you know, the hypocrisy that they think that someone's going to some criminal is going to stop you, you know, stop committing crime simply because he doesn't have an assault rifle at his disposal, which most crimes aren't committed with in the first place, is ludicrous.
 
 [02:55:15] Art Bell:  
 Yep.
@@ -4022,7 +4022,7 @@ No,
 They couldn't. They couldn't afford to do that. There's already a million of them in private hands.
 
 [03:16:56] Caller 56 (Don):  
-Right. But you know, I mean, the next step is they'll they'll be looking for those guns too.
+Right. But you know, I mean, the next step is they'll be looking for those guns too.
 
 [03:17:02] Art Bell:  
 Well, I suppose somewhere down the line. But you see, that's when it starts to get serious. When they say you've got to turn guns in, banning the manufacture and the future sale is rough enough and debatable enough, but if they actually ever come after the guns, then I think you're going to see a far different attitude.
@@ -4112,7 +4112,7 @@ One other thing is we've got to stop calling them assault weapons. They are defe
 Yes.
 
 [03:20:05] Caller 57 (Charles):  
-And another and I would really I would appreciate if you would start saying defensive weapons as opposed to assaultive weapons or assault weapons. The other thing is is that during that debate one of the people talked about the the lethality of the AR-15 round.
+And another and I would really I would appreciate if you would start saying defensive weapons as opposed to assaultive weapons or assault weapons. The other thing is is that during that debate one of the people talked about the lethality of the AR-15 round.
 
 [03:20:19] Art Bell:  
 Yes,

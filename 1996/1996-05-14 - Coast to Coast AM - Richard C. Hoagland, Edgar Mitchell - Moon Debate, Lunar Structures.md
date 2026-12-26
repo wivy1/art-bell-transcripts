@@ -44,7 +44,7 @@ I'd like to know what we're looking for.
 I will make the statement that I saw no unusual artifacts, unnatural artifacts, and so if Richard thinks that there's evidence that they're there, I need to know what he considers that evidence.
 
 [00:01:46] Art Bell:  
-All right, those those photographs are on my worldwide web page, and a lot of people have them, so they can sit out there and look at them as Richard describes what you should be seeing or what he thinks is there. Richard. Okay.
+All right, those photographs are on my worldwide web page, and a lot of people have them, so they can sit out there and look at them as Richard describes what you should be seeing or what he thinks is there. Richard. Okay.
 
 [00:02:03] Richard C. Hoagland:  
 First of all, Ed, it's nice to talk to you.
@@ -83,7 +83,7 @@ Well, we know from our models of the moon before you guys even left that nothing
 Okay, where if it is above the surface, as your proposal,
 
 [00:12:29] Richard C. Hoagland:  
-How? Let me let me add one more thing. It also, in this model, has to be a long distance away from the camera. When you're looking parallel to the horizon, you're basically looking tangent to the moon, straight out. On Earth, we notice from our experience, and most of us, Ed, were not where you were, so we have to look at terrestrial experience. We know that at sunset and sunrise, the sun looks distorted and the moon looks distorted when it rises, because you're looking through a long air path, a lot of air. Roughly, I think about 600 miles is the tangent path before you get out into space where there is no air. That's why moon rises and sunrises are distorted. That's why you have interesting effects at sunrise and sunset that you don't have at high noon. You're looking through a lot of air. Totally agree. On the moon, if we're looking through very, very, very, very, very ancient, deteriorated, battered, and meteor eroded glass, which is the model here. I say domes, people think salad bowls. It's much more ragged and and deteriorated than that. Then the best chance of seeing that kind of structure would be horizontally, where you're looking through a long path length of a lot of stuff accumulating light scattering over many many many miles before the ray gets out into space where there is no stuff.
+How? Let me let me add one more thing. It also, in this model, has to be a long distance away from the camera. When you're looking parallel to the horizon, you're basically looking tangent to the moon, straight out. On Earth, we notice from our experience, and most of us, Ed, were not where you were, so we have to look at terrestrial experience. We know that at sunset and sunrise, the sun looks distorted and the moon looks distorted when it rises, because you're looking through a long air path, a lot of air. Roughly, I think about 600 miles is the tangent path before you get out into space where there is no air. That's why moon rises and sunrises are distorted. That's why you have interesting effects at sunrise and sunset that you don't have at high noon. You're looking through a lot of air. Totally agree. On the moon, if we're looking through very, very, very, very, very ancient, deteriorated, battered, and meteor eroded glass, which is the model here. I say domes, people think salad bowls. It's much more ragged and deteriorated than that. Then the best chance of seeing that kind of structure would be horizontally, where you're looking through a long path length of a lot of stuff accumulating light scattering over many many many miles before the ray gets out into space where there is no stuff.
 
 [00:13:58] Edgar Mitchell:  
 Okay, if you say a long distance away, but be very clear. What do you mean by a long distance? Are you talking in several lunar module radii or several hundreds of meters, of meters are what dimension?
@@ -128,7 +128,7 @@ Bit,
 Right? You will see a series of dark, lighter, and in the model denser slanted structure impacting the horizon to the north of the lamp, coming down at the horizon, and it appears that this slanted buttress-like geometry is indicative of how this stuff reaches the surface. Well, but that is miles away, according to to our numbers and pure text calculations,
 
 [00:16:34] Edgar Mitchell:  
-Shouldn't this be visible in quite a number of these these photographs?
+Shouldn't this be visible in quite a number of these photographs?
 
 [00:16:40] Richard C. Hoagland:  
 Ah, yeah, of course. Depending upon the exposure and
@@ -371,7 +371,7 @@ So any any structure it doesn't have to be consistent with your dome above the s
 Well, no way. It is consistent with the moon. It doesn't have to be explained by it, but it is consistent with it. And the thing that makes the lunar data so anomalous.
 
 [00:45:07] Edgar Mitchell:  
-Wait a minute, wait a minute. You're you're misleading here. Let's keep our data separate. The ringing is consistent with many many other properties of the moon, also, not just a structure above the surface.
+Wait a minute, wait a minute. You're misleading here. Let's keep our data separate. The ringing is consistent with many many other properties of the moon, also, not just a structure above the surface.
 
 [00:45:22] Richard C. Hoagland:  
 Well, it's consistent with proposed models, but the models were created to explain the data. It's like you know, it's like you're explaining. Let's not push our data too far, which is what I accuse you of doing here. On the Earth, when you have seismic impacts, I had lots of discussions with Latham on this. You have a very short time before the Earth crust attenuates the wave and the ringing goes away. The major anomaly on the moon is the moon is struck by some kind of impacting object, meteor, rocket stage, whatever. The lunar module ascent stages were used to probe this. When you when they were deorbited from Houston, you know, as you guys were coming home, and what was instantly apparent is that the moon seismically is radically different than the Earth and rings, regardless of what hits it, for hours and hours and hours.
@@ -509,7 +509,7 @@ Richard,
 You make the case for the phenomena of ESP and telepathy and and a whole series of avant-garde experiences. Richard, most people are unnatural.
 
 [00:55:15] Art Bell:  
-Richard, you're you're headed off into a good direction, but I don't want you to unwind it with a break. We're at a break, so gentlemen, relax, get a cup of coffee, whatever. We'll be right back to you, Richard C. Hoagland, and Doctor Edgar. Mitchell, the Apollo 14 astronaut, are my guests. We'll be back.
+Richard, you're headed off into a good direction, but I don't want you to unwind it with a break. We're at a break, so gentlemen, relax, get a cup of coffee, whatever. We'll be right back to you, Richard C. Hoagland, and Doctor Edgar. Mitchell, the Apollo 14 astronaut, are my guests. We'll be back.
 
 [00:55:43] Art Bell:  
 To our debate. Gentlemen, can either one or both of you explain any way that these structures, as you have described, Richard, could possibly be a natural phenomenon? They would have to be unnatural by definition, wouldn't they?
@@ -563,7 +563,7 @@ All right.
 And what I would like is Ed's commitment on the air tonight to help us. And there's a lot of us out here: geologists, chemists, optical physicists, a wide range of experts, to which his expertise would be invaluable if he would offer to be a kind of a grounding. Sounds ironic for an astronaut to be a grounding for us to bounce ideas and data off as we pursue the search for what it is that's showing up in this wide variety of pictures. I think we have made some significant progress tonight.
 
 [01:02:57] Edgar Mitchell:  
-Well, Richard, I am never loath to investigate anomalous phenomena. Sometimes I don't have enough time to investigate all the ones I want to look at. And if you have indeed really turned up a very strange and bizarre set of events that are not explainable, sure, I'm intrigued. I'm always intrigued by that. What I am turned off by is jumping to conclusion that when there's there's a more obvious way to go.
+Well, Richard, I am never loath to investigate anomalous phenomena. Sometimes I don't have enough time to investigate all the ones I want to look at. And if you have indeed really turned up a very strange and bizarre set of events that are not explainable, sure, I'm intrigued. I'm always intrigued by that. What I am turned off by is jumping to conclusion that when there's a more obvious way to go.
 
 [01:03:29] Art Bell:  
 All right, gentlemen, I want to jump in and ask a question, Richard. In the facts that you sent to me earlier today, you said Dr. Mitchell on his previous appearance emphatically claimed there that he was not precluded by NASA from discussing anything that he either saw or experienced during his Apollo 14 flight, you in fact did say that, Doctor Mitchell, correct?
@@ -683,7 +683,7 @@ Well, it was a good try. Right. The audience is thinking.
 That's what we want, and as long as we're looking at natural phenomena and questioning them, we're on the right track.
 
 [01:15:57] Richard C. Hoagland:  
-All right. Let me stop you there, Ed, because you're you're doing this Descartes thing on me, which I find fascinating. To me, you know, one of the most interesting things of the of the NBC program the other night was when you stood up in front of an audience. I think it was in Cambridge, and you said there's this false dichotomy of the world, natural and unnatural, or or natural and paranormal. You said it's all normal. If it's experience, it's all there, and we got to figure it out. Yep. For you to separate natural and unnatural, that humans human activities, intelligent activities-I should, you know, frame this in a larger sense-that intellectual, intelligent activity in the universe is unnatural. Is I guess what I'm having a slight problem with because if what we're looking
+All right. Let me stop you there, Ed, because you're doing this Descartes thing on me, which I find fascinating. To me, you know, one of the most interesting things of the of the NBC program the other night was when you stood up in front of an audience. I think it was in Cambridge, and you said there's this false dichotomy of the world, natural and unnatural, or or natural and paranormal. You said it's all normal. If it's experience, it's all there, and we got to figure it out. Yep. For you to separate natural and unnatural, that humans human activities, intelligent activities-I should, you know, frame this in a larger sense-that intellectual, intelligent activity in the universe is unnatural. Is I guess what I'm having a slight problem with because if what we're looking
 
 [01:16:42] Edgar Mitchell:  
 At on the moon,
@@ -692,7 +692,7 @@ At on the moon,
 If what we're looking at on the moon is artificial, then to me it's as natural as if we're looking at geophysics. I will agree in some sense. It may be more improbable. It may be more improbable given what we currently think of as what's going on in our own backyard, but it ain't unnatural.
 
 [01:16:59] Edgar Mitchell:  
-No, I agree with that. Okay, we're we're pushing words here, but what I'm talking about is vestiges. If we're implying vestiges of a civilization and intelligent beings constructing something. I think we've got a problem with that.
+No, I agree with that. Okay, we're pushing words here, but what I'm talking about is vestiges. If we're implying vestiges of a civilization and intelligent beings constructing something. I think we've got a problem with that.
 
 [01:17:17] Richard C. Hoagland:  
 Well, no way. Let me. All right, let's pursue that.
@@ -731,7 +731,7 @@ My point
 Is this: you're making.
 
 [01:19:24] Richard C. Hoagland:  
-My point is this: you have come out championing. I mean, you just said it a moment ago that we're we're pushing close to the smoking gun on Roswell, where there isn't one centilla of physical evidence that has survived, and yet on the lunar data where there's all kinds of physical evidence and we can really solve this with a with a relatively short fuse, you're telling me that we don't have enough to even make a plausible case for artificial structures.
+My point is this: you have come out championing. I mean, you just said it a moment ago that we're pushing close to the smoking gun on Roswell, where there isn't one centilla of physical evidence that has survived, and yet on the lunar data where there's all kinds of physical evidence and we can really solve this with a with a relatively short fuse, you're telling me that we don't have enough to even make a plausible case for artificial structures.
 
 [01:19:51] Edgar Mitchell:  
 Oh, I don't. No, I didn't say you don't have enough to make a plausible case. I just don't want to lock us into that is.

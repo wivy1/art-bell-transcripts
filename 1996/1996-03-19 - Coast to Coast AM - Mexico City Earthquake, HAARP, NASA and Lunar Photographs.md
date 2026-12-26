@@ -250,7 +250,7 @@ Well, you're right. At the same time, I believe that there should be something i
 Yeah.
 
 [00:34:15] Caller 5 (Brian):  
-Like if my parents were holding back information that I had, like a deadly cancer, and I didn't know, I'd be kind of upset. And I believe that the the world that we live on is slowly move into the stages where that you know it is cancerous, and if it means getting this knowledge out and letting us speed up our space technology, letting us expand our you know our horizon throughout the galaxy.
+Like if my parents were holding back information that I had, like a deadly cancer, and I didn't know, I'd be kind of upset. And I believe that the world that we live on is slowly move into the stages where that you know it is cancerous, and if it means getting this knowledge out and letting us speed up our space technology, letting us expand our you know our horizon throughout the galaxy.
 
 [00:34:47] Art Bell:  
 Well, let's examine a little bit what it really would mean, sir. If there had been people here many times before, if they had achieved a high technological state and then been wiped out, what would that mean for us? Well, it would mean we probably need to find another place to live. It might mean that any technological civilization has a certain shelf life. Think about that. That things do not simply go on forever. That as a natural progression of technology continues, at some point, whether it's in genetics, or with computers, or with the environment, or whatever it is that a technological society begins doing that it ought not be doing, it ends up getting wiped out almost automatically. That would not be good news for mankind, would it? Or you might conclude that it would give us an opportunity to do some research, find out what wiped the last ones out, and try and avoid the same pitfall. I don't know. It would challenge every paradigm and tenant that we now believe in. Archaeology, our own origins, our religions-it would be pretty heady stuff. All right. Once again, we have got our international line open. Maybe. we just put it in. So if you are outside of the U.S., Canada, or Mexico, call the U.S.A. country code and then call 1-800-893-0903. Let me give that number one more time. International calls dial the U.S.A. country code, then 1-800-893-0903. And we'll see. Maybe we'll get. And then my wildcard lines seem to be down. So they're doing some work on those and doing some other work on the 800 lines, it could turn out to be very interesting morning, to say the least. East of the Rockies, you're on the air. Hi.
@@ -307,7 +307,7 @@ Yeah, I just I just called tonight to say something interesting to you. What I t
 Sure.
 
 [00:38:45] Caller 7 (Linda):  
-I really am hungry for news, and I've been someone who's always watched all the news and CNN and all you know anything I can watch. But the regular news, like on the the broadcast stations on TV, is so bad now. and I can tune you in and find out things that they don't even say. So I have this theory that that everyone, one of the reasons people listen so much and you hear them, you know, on your show so much is that everyone's really hungry for news.
+I really am hungry for news, and I've been someone who's always watched all the news and CNN and all you know anything I can watch. But the regular news, like on the broadcast stations on TV, is so bad now. and I can tune you in and find out things that they don't even say. So I have this theory that that everyone, one of the reasons people listen so much and you hear them, you know, on your show so much is that everyone's really hungry for news.
 
 [00:39:14] Art Bell:  
 Yes.
@@ -412,13 +412,13 @@ Great. I hope. I really hope they carry it. I'm going. I plan on calling tomorro
 Thank you.
 
 [00:45:26] Caller 8 (Tim):  
-I think that you know, if you look at the registered voters, for example, in this country, how many people actually turn out and vote on the major elections? And the concern that the other percentage of the people have, how is this? You know, this statement or the the press conference Thursday, is going to affect again a certain percentage of the people, and the rest of them are just going to blow it off. People today, unless it it involves them in their everyday life, unless it concerns them personally, they really don't care if there's if there's new new buildings on the moon. I just really don't think they care.
+I think that you know, if you look at the registered voters, for example, in this country, how many people actually turn out and vote on the major elections? And the concern that the other percentage of the people have, how is this? You know, this statement or the press conference Thursday, is going to affect again a certain percentage of the people, and the rest of them are just going to blow it off. People today, unless it it involves them in their everyday life, unless it concerns them personally, they really don't care if there's if there's new new buildings on the moon. I just really don't think they care.
 
 [00:46:08] Art Bell:  
 I find that hard to believe.
 
 [00:46:10] Caller 8 (Tim):  
-I I really really I I think I think that's true. I think there's a small percentage, like I said, look at the small percentage that votes in our country. Everybody else, like, puts it off on that that other percentage. If there's buildings on the moon, let other people worry about it. It doesn't concern me, you know, and that's that's really sad. It really is. The discussion group that we had in line while we were waiting to see you. The neat thing about the six or seven people that I gathered with, and I think that's the way it kind of went all the way down through the line.
+I I really really I I think I think that's true. I think there's a small percentage, like I said, look at the small percentage that votes in our country. Everybody else, like, puts it off on that that other percentage. If there's buildings on the moon, let other people worry about it. It doesn't concern me, you know, and that's really sad. It really is. The discussion group that we had in line while we were waiting to see you. The neat thing about the six or seven people that I gathered with, and I think that's the way it kind of went all the way down through the line.
 
 [00:46:47] Art Bell:  
 Yeah, oh sure.
@@ -430,7 +430,7 @@ Was that none of us really all agreed with you on everything, which was kind of 
 Well, if you did, it would be pretty boring.
 
 [00:47:14] Caller 8 (Tim):  
-It really would, and it shows. I think the the overall audience type of feelings they have towards the show that they listen to you not because of your opinion or how that matters to them. They listen to you because of the way you present everything, and the regular guy type of attitude with extraordinary talents and an extraordinary condition, which I think you are being able to speak to so many people in a vast audience night after night. It means a lot. And
+It really would, and it shows. I think the overall audience type of feelings they have towards the show that they listen to you not because of your opinion or how that matters to them. They listen to you because of the way you present everything, and the regular guy type of attitude with extraordinary talents and an extraordinary condition, which I think you are being able to speak to so many people in a vast audience night after night. It means a lot. And
 
 [00:47:52] Art Bell:  
 Well, thank you, and again for the Streisand beautiful picture. I really thank you.
@@ -636,7 +636,7 @@ You know, I started listening to your show around January, and when KFSL and fiv
 Oh, yes.
 
 [00:56:11] Caller 11 (Rich):  
-And I started recording the the interviews ahead with Gordon Michael Scallion, and then in May I made up my mind that I was going to retire from the federal government and get the hell out of Dodge.
+And I started recording the interviews ahead with Gordon Michael Scallion, and then in May I made up my mind that I was going to retire from the federal government and get the hell out of Dodge.
 
 [00:56:23] Art Bell:  
 Really?
@@ -1028,7 +1028,7 @@ Sure, sure.
 I'd sure like to get it.
 
 [01:14:26] Art Bell:  
-All right. Well, it's got a big, a big issue coming up on on HAARP.
+All right. Well, it's got a big, a big issue coming up on HAARP.
 
 [01:14:32] Caller 17 (Tom):  
 Okay. Well, all right. Thank you very much.
@@ -1647,7 +1647,7 @@ Yes, hello, Art. This is Travis and Kendall.
 Yes, sir.
 
 [01:47:40] Caller 28 (Travis):  
-Hey, I was wondering if you could help me out with this. Now, if our reality is not based upon truth, like say the the moon and things like that, what is it based on?
+Hey, I was wondering if you could help me out with this. Now, if our reality is not based upon truth, like say the moon and things like that, what is it based on?
 
 [01:47:53] Art Bell:  
 Well, it might be based on maintaining the present paradigm, the present. understanding and teaching of creation, and it may be protecting people who, in other words, look. If there was another civilization, or even many that have come before, and if those structures on Mars and the Moon came from here, which is entirely possible since there, since we happen to be closest,
@@ -1728,7 +1728,7 @@ Yes.
 I was reading a book that you might want to pick out. It's real interesting. It's called "The Incredible Discovery of Noah's Ark." Have you heard about it?
 
 [01:51:07] Art Bell:  
-Well, I certainly am familiar with the the image of Noah's Ark on up on Ararat, and it is astounding.
+Well, I certainly am familiar with the image of Noah's Ark on up on Ararat, and it is astounding.
 
 [01:51:16] Caller 29 (Jeff):  
 It gives a lot of scientific evidence of a civilization before the actual flood,
@@ -1737,7 +1737,7 @@ It gives a lot of scientific evidence of a civilization before the actual flood,
 Right?
 
 [01:51:23] Caller 29 (Jeff):  
-And about how and it proved the story of the flood by or gave gave evidence about how in over 98% of known civilizations right now that there's some some story of a great flood that wiped out everything, but before that, it's talking about how the entire world, the entire Earth, was completely different. The atmosphere and the environment, and how the the atmosphere had like double or triple oxygen content, and the atmospheric pressure was like two times what it is now, and people were actually able, human beings were actually able to live a thousand years. I mean, there's all kind of scientific evidence showing how they they found some kind of metal like deep down in the earth where this time period could have been.
+And about how and it proved the story of the flood by or gave gave evidence about how in over 98% of known civilizations right now that there's some some story of a great flood that wiped out everything, but before that, it's talking about how the entire world, the entire Earth, was completely different. The atmosphere and the environment, and how the atmosphere had like double or triple oxygen content, and the atmospheric pressure was like two times what it is now, and people were actually able, human beings were actually able to live a thousand years. I mean, there's all kind of scientific evidence showing how they they found some kind of metal like deep down in the earth where this time period could have been.
 
 [01:52:10] Art Bell:  
 Well, you know, that's not necessarily inconsistent with the Bible.
@@ -2171,13 +2171,13 @@ And I can pick up Carl Sagan's second thoughts on it.
 Really?
 
 [02:10:54] Caller 35:  
-So I think I got the the last guy beat, you know, with the antenna story. But anyway.
+So I think I got the last guy beat, you know, with the antenna story. But anyway.
 
 [02:11:00] Art Bell:  
 Well, this this audience appears full of sick humor this morning.
 
 [02:11:04] Caller 35:  
-Oh, isn't it though? But one one quick thing. I called you last Saturday morning with the the question about the Tennessee Waltz.
+Oh, isn't it though? But one one quick thing. I called you last Saturday morning with the question about the Tennessee Waltz.
 
 [02:11:12] Art Bell:  
 I recall.
@@ -2201,7 +2201,7 @@ Maybe you can help me out with this.
 Possibly.
 
 [02:11:19] Caller 35:  
-Okay. Here's here's the scenario. You're walking down the sidewalk, and out of the corner of your eye, on the ground, you see something that looks like money. Right. Okay. You reach down to pick it up. As you pick it up, you realize it's not money. It's just a green piece of paper that somebody threw away. But by the time you realize that, it's a quarter inch off the ground. Okay.
+Okay. Here's the scenario. You're walking down the sidewalk, and out of the corner of your eye, on the ground, you see something that looks like money. Right. Okay. You reach down to pick it up. As you pick it up, you realize it's not money. It's just a green piece of paper that somebody threw away. But by the time you realize that, it's a quarter inch off the ground. Okay.
 
 [02:11:39] Art Bell:  
 Right.
@@ -2320,7 +2320,7 @@ Yes, that's true.
 Right.
 
 [02:15:13] Art Bell:  
-I appreciate your call. Thank you very much. But again, I stand by what I say, and I know the the angle from which Richard C. Hoagland, the scientist, comes. And for Richard, and for those that he speaks with and associates with, they are seekers. They are people not afraid to look past the common belief. And so they naturally think that everybody else is pretty much like them, and they think that society has evolved. Well, it has, and there are a lot of people willing to look beyond now, but they are still the minority, not the majority. And so, if something comes along, I'm telling you right now, there's going to be a lot of very, very, very upset people if we suddenly prove they exist. There's going to be a lot upset people if if they prove that there have been prior civilizations and we are not the first, and probably will not be the last. Then it's going to upset a lot of people, and I believe the increasing evidence is pointing in that direction. So I just I guess I sort of agree with the conclusion reached in that New York Times reported by the New York Times that society would be at peril if this information gets out. I believe it might. That doesn't mean that I personally don't want it to, because I want to know. These are questions we all want answers for. Well, even that isn't true, is it? In other words, those who would freak out don't want to hear that answer. We'll be right back.
+I appreciate your call. Thank you very much. But again, I stand by what I say, and I know the angle from which Richard C. Hoagland, the scientist, comes. And for Richard, and for those that he speaks with and associates with, they are seekers. They are people not afraid to look past the common belief. And so they naturally think that everybody else is pretty much like them, and they think that society has evolved. Well, it has, and there are a lot of people willing to look beyond now, but they are still the minority, not the majority. And so, if something comes along, I'm telling you right now, there's going to be a lot of very, very, very upset people if we suddenly prove they exist. There's going to be a lot upset people if if they prove that there have been prior civilizations and we are not the first, and probably will not be the last. Then it's going to upset a lot of people, and I believe the increasing evidence is pointing in that direction. So I just I guess I sort of agree with the conclusion reached in that New York Times reported by the New York Times that society would be at peril if this information gets out. I believe it might. That doesn't mean that I personally don't want it to, because I want to know. These are questions we all want answers for. Well, even that isn't true, is it? In other words, those who would freak out don't want to hear that answer. We'll be right back.
 
 Bob Crane has done what he always does. Now Bob is going to Taiwan on Saturday. Saturday, going to Taiwan on Saturday, which happens to be election day in Taiwan. Bob always draws cartoons for me, and in this particular cartoon, at the bottom of the page, he's got a palm tree. Obviously, he's in Taiwan, and this looks like Susie, his wife, and she's under an umbrella. And there's a missile flying overhead, and Susie is saying, " Bob, this is what they were talking about on the news." And Bob's little caption says, " Ooh, that was a close one, dear. Oh boy, I think he's out of his mind. He's been working too hard, and it has skewed his good judgment. Nevertheless, since he is going to Taiwan, we will take advantage of that fact, and we will call him. And maybe, like some of the reporters in Iraq, if all hell breaks loose, he can get on the phone and he he can describe the overflying. Remember when the cruise missiles were flying and CNN was on the ground, and you could actually see these cruise missiles flying by? It was incredible, absolutely incredible. And maybe we can get you an audio version of that as Bob huddles in his hotel in Taiwan, west of the Rockies. You're on the air. Hi.
 
@@ -2666,7 +2666,7 @@ And how cool is it?
 Well, it it is visible with the naked eye. It's as described as as a fuzzy patch, but it does seem to have a central, you know, a star like dot to it. You know, the actual core.
 
 [02:37:22] Art Bell:  
-That would be the the comet core.
+That would be the comet core.
 
 [02:37:26] Caller 42:  
 Yes.

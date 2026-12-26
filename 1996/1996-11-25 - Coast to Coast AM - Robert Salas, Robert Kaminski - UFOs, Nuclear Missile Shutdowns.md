@@ -101,7 +101,7 @@ Yeah, it's called the launch control. Well, the launch control center is the cap
 How many people man those things. Two, two officers. That's what we always see in the movies.
 
 [00:04:35] Robert Salas:  
-Right, right. That's that's what it was then, and that's in the Minuteman system. The other weapon systems that we had, the Atlas, the I guess the Atlas. I'm not sure what the other ones were, but they may have had more than two. But we we only had two down there.
+Right, right. That's what it was then, and that's in the Minuteman system. The other weapon systems that we had, the Atlas, the I guess the Atlas. I'm not sure what the other ones were, but they may have had more than two. But we we only had two down there.
 
 [00:04:56] Art Bell:  
 All right. Is it the old picture? Is it like in the movies, Robert, where you wear a gun, the other guy wears a gun, you've got to put in keys simultaneously and turn them? I mean, is the movie depiction of the way it is roughly correct?
@@ -356,7 +356,7 @@ Well, well, we didn't really panic. We we went ahead and followed our procedures
 Wait a minute. This was at another launch site?
 
 [00:19:30] Robert Salas:  
-Well, I'll get to that, but this was within our our own launch complex. Like I said, we we dispatched a a team, a security team, to go out to the sites. And while one of them was out there, and we got a report back from them that they had observed a a UFO over one of our launch facilities. Now, again, soon after our our missiles shut down, we we received a call from another launch facility, launch control facility, and this was Echo Flight. I was in, believe it was November flight.
+Well, I'll get to that, but this was within our own launch complex. Like I said, we we dispatched a a team, a security team, to go out to the sites. And while one of them was out there, and we got a report back from them that they had observed a a UFO over one of our launch facilities. Now, again, soon after our our missiles shut down, we we received a call from another launch facility, launch control facility, and this was Echo Flight. I was in, believe it was November flight.
 
 The Echo Flight crew called, and or we called them. I I don't remember which, but they told us that the same thing happened at their flight. In other words, except they they did lose all ten of their missiles. Now we've got this confirmed. We've got this in writing from the Air Force. We under Freedom of Information Act request that we processed. We were able to retrieve a what's called a unit history, which outlined the the loss of ten missiles at Echo Flight.
 
@@ -556,7 +556,7 @@ Yeah. This is the just one paragraph, the only paragraph that mentions anything 
 Well, how do you how do you account for that? In other words, people did see them.
 
 [00:33:40] Robert Salas:  
-Absolutely. And so this is just a plain indication that the Air Force was covering this whole thing up, even even in it. And this document was classified, and even in this classified document, they were covering up the fact that many many airmen saw these UFOs, and these UFOs were reported to us officers in the in the capsules, and we reported them to our our commanders, and at no time were were our stories disproven in any way. So, what else can I say?
+Absolutely. And so this is just a plain indication that the Air Force was covering this whole thing up, even even in it. And this document was classified, and even in this classified document, they were covering up the fact that many many airmen saw these UFOs, and these UFOs were reported to us officers in the in the capsules, and we reported them to our commanders, and at no time were were our stories disproven in any way. So, what else can I say?
 
 [00:34:20] Art Bell:  
 Yeah. All right. Another avenue of underlining what you've said here would be to get some of the others to come forward.
@@ -673,7 +673,7 @@ Art, to my knowledge, that happened only once to us. Now it happened other place
 What are the odds of ten missiles? Impossible. Impossible.
 
 [00:41:56] Robert Kaminski:  
-It's absolutely impossible. Even if the power leading to the sites go down. These these sites are so complex in their design and electronics, and they're so duplicated in circuitry and intertied to other sites and other launch control facilities.
+It's absolutely impossible. Even if the power leading to the sites go down. These sites are so complex in their design and electronics, and they're so duplicated in circuitry and intertied to other sites and other launch control facilities.
 
 [00:42:14] Robert Kaminski:  
 It's virtually impossible to shut down ten sites.

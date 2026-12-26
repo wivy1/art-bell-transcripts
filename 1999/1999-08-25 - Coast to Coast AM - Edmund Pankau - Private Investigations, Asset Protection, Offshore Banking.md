@@ -379,7 +379,7 @@ That's
 listen. Do me a favor and talk to your friend, will you?
 
 [00:30:53] Caller 4 (Joe):  
-Yeah, I can. I can find out his his name. I worked with him a long time.
+Yeah, I can. I can find out his name. I worked with him a long time.
 
 [00:30:57] Art Bell:  
 I want that picture.

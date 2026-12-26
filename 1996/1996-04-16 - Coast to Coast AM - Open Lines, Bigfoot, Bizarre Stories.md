@@ -160,7 +160,7 @@ Well, that probably would cancel you from the survey. A good.
 That way, they don't keep calling back.
 
 [00:25:27] Art Bell:  
-Well, that's that's for damn sure. As a matter of fact, I'm sure they take your number and put a little red line through it or something.
+Well, that's for damn sure. As a matter of fact, I'm sure they take your number and put a little red line through it or something.
 
 [00:25:35] Caller 2:  
 Right.
@@ -1119,7 +1119,7 @@ Well, no, that's follows
 Up on it.
 
 [01:14:03] Art Bell:  
-No, that's right. Thank you very much for the call. That's that's exactly right. And I might have done the same thing. And I might have taken the shot too. I I don't know. I'm not a hunter. I guess I wouldn't have because I wouldn't be out there hunting. But I don't know. To me, the story had you know, Lame and me. It had the ring of truth to it. Now, what I would like to hear from is some hunters. I mean, you guys speak the language. Was this guy? Did he seem to be on the level to you? Sure does make me feel in the middle of this. East of the Rockies, you're on the air. Hello.
+No, that's right. Thank you very much for the call. That's exactly right. And I might have done the same thing. And I might have taken the shot too. I I don't know. I'm not a hunter. I guess I wouldn't have because I wouldn't be out there hunting. But I don't know. To me, the story had you know, Lame and me. It had the ring of truth to it. Now, what I would like to hear from is some hunters. I mean, you guys speak the language. Was this guy? Did he seem to be on the level to you? Sure does make me feel in the middle of this. East of the Rockies, you're on the air. Hello.
 
 [01:14:46] Caller 15 (Joe):  
 Hello. Hello.
@@ -1212,7 +1212,7 @@ Have you ever done any hunting?
 No, but I got a friend that does, and I'm gonna tell him about it. I'm gonna tell him about it tomorrow.
 
 [01:16:00] Art Bell:  
-All right. All right. Thank you very much. I'll we'll look forward to that. I want to hear from some hunters. That's that's one of the only ways I can quantify this story. I'm just a layperson in this area, and to me, it sounded legit. But but I'd like to hear from some hunters west of the Rockies. You're on the air. Hello.
+All right. All right. Thank you very much. I'll we'll look forward to that. I want to hear from some hunters. That's one of the only ways I can quantify this story. I'm just a layperson in this area, and to me, it sounded legit. But but I'd like to hear from some hunters west of the Rockies. You're on the air. Hello.
 
 [01:16:29] Caller 16 (Paul):  
 Oh, my name is Paul.
@@ -1702,7 +1702,7 @@ Not necessarily. Now I'm not an expert in how things decompose, but 23 years is 
 Yeah, that's true. Okay, I just would like Bugs to reconsider, and because if they're seven feet tall, it's hard to find a male and a female that's that big. As far as humans go, I think that they could prove that it was a bigfoot, and I'd love to hear the interview. I didn't get to hear the interview, so I'd love to hear you play it.
 
 [01:44:01] Art Bell:  
-Well, I'll think. I'll think about that part of it. Thank you very much. I I really have some thinking I've got to do about that. I mean, I've got a request, sincere request, not to replay it. So maybe I shouldn't. I don't know. I'll I'll think that one over. That that part of it. West of the Rockies. You're on the air. Hello. Hello there.
+Well, I'll think. I'll think about that part of it. Thank you very much. I I really have some thinking I've got to do about that. I mean, I've got a request, sincere request, not to replay it. So maybe I shouldn't. I don't know. I'll think that one over. That that part of it. West of the Rockies. You're on the air. Hello. Hello there.
 
 [01:44:24] Art Bell:  
 I guess we missed him. First time caller line. You're on the air. Hello.
@@ -1777,7 +1777,7 @@ Yeah. In other words, the creature may have reacted in that manner when it was h
 It's possible. It would have jerked back or recoiled. But he said, you know, it literally knocked it back three or four feet.
 
 [01:46:37] Art Bell:  
-Well, to the perceptions of the shooter, I'm I'm sorry. I don't see the difference. In other words, if you shoot and the creature or whatever it is appears to be thrown back or is in fact thrown back, you may be right about the physics of it that it would not, as a result of the actual hit, be thrown back in that way. That it was thrown back or that its reaction was being thrown back to the shooter would seem an effect from his shot, and he would describe it in that manner. I I do believe.
+Well, to the perceptions of the shooter, I'm sorry. I don't see the difference. In other words, if you shoot and the creature or whatever it is appears to be thrown back or is in fact thrown back, you may be right about the physics of it that it would not, as a result of the actual hit, be thrown back in that way. That it was thrown back or that its reaction was being thrown back to the shooter would seem an effect from his shot, and he would describe it in that manner. I I do believe.
 
 [01:47:14] Art Bell:  
 West of the Rockies. Hello. Hello.
@@ -2417,7 +2417,7 @@ Yes, sir.
 I'm not. I'm talking about the Bigfoot thing. I'm not. I don't. I'm not sure whether he's right or, or you know, if the story is legitimate or not. That's not really why I was calling. I was just trying to put in a little bit of my input on. I used to shine a lot, also myself. I don't know if you know what I mean by shining, but using lights at night to hunt animals.
 
 [02:20:29] Art Bell:  
-I know. I mean, people look. We all know that it's done, has been done. People have done it for years. We know it is against the law, and I'm not out to render, you know, some sort of moral judgment on on what he did. I'm not trying to look at the story from that point of view. I mean, that's a certainly a, you know, talk we could have. We could have a discussion about the morality of what he did, but it was a long time ago. It's a done deal. I think now, if we believe the story is true, then we should be looking at trying to get to the graves, trying to get the photographs, trying to find out if it's all real.
+I know. I mean, people look. We all know that it's done, has been done. People have done it for years. We know it is against the law, and I'm not out to render, you know, some sort of moral judgment on what he did. I'm not trying to look at the story from that point of view. I mean, that's a certainly a, you know, talk we could have. We could have a discussion about the morality of what he did, but it was a long time ago. It's a done deal. I think now, if we believe the story is true, then we should be looking at trying to get to the graves, trying to get the photographs, trying to find out if it's all real.
 
 [02:21:11] Caller 37:  
 Yeah, but I don't. I don't know. I don't actually think he'll come out, and it'd be pretty hard for him to come out and actually do something like that. And the reason why I'm saying that is, like, I wouldn't even-I am not even willing to give you my name, my personal over the telephone. I understand. I understand.
@@ -2489,7 +2489,7 @@ I guess like you said on the fax, why would anyone be using a 300 Weatherby to b
 Well, they had a lighter caliber gun as well, didn't
 
 [02:25:38] Caller 38 (Mark):  
-They? Yeah, they did have a 243, and that's that's very much believable.
+They? Yeah, they did have a 243, and that's very much believable.
 
 [02:25:41] Art Bell:  
 So so maybe you know if there was three of them, maybe they had different weapons for different possible applications. I don't know. I'm not a hunter, so I
@@ -2567,7 +2567,7 @@ Ah. Well, I'll tell you what. I used an RCA ribbon mic for many, many years, but
 It also protects you from the mic when the earthquakes swing the microphone too.
 
 [02:30:59] Art Bell:  
-That's that's a fact, natural fact. Yes, yes, it does.
+That's a fact, natural fact. Yes, yes, it does.
 
 [02:31:02] Caller 39:  
 I appreciate your strong but almost silent pro-life stance in the book.
@@ -2777,7 +2777,7 @@ All right, we'll see what we can find out. Thank you. I'll get a report later to
 All right, the last communication from Bugs is as follows: Artie Bullet Green could have been seventy five. I don't remember. I know that I use a Sierra boat tail bullet, whatever that is, I don't know. But he says, "I know I use a Sierra boat tail bullet." I have not shot a weapon since that time. I sold all my rifles, all my pistols. I'll write the entire story in detail to you tomorrow and fax it to you. Then my fax machine is just absolutely burning up with people. It's sort of come down to people arguing with people, callers arguing with callers here, and it's beginning to remind me of the Kennedy assassination discussions that have gone. In other words, we're getting away from the original story that Bugs told, and we're getting into sort of an argument about the the minutia, the detail, and I'm not sure that that is that important as you try to judge the story. Don in Escondido writes out of the Midway reloading catalog, Barnes rifle bullets, 243 caliber, goes to 150 grain, 300 Weatherby magazine, 30 caliber bullet weights up to 250 grain. Also Speer bullets, whatever those are, to 105 grain in 243 caliber, page 36. Sierra bullets go up to 107 grains in 243 caliber, page 37. So, who knows? Aren't the solution to your Bigfoot problem is easy? Bug should return to the burial site and mark it with spray paint. He should then mail you a detailed map so that you can remail it to the Bigfoot organization. This will keep bugs completely anonymous. Nothing would reveal his identity: no name, no mailing point, no nothing but a map. Dave in Independence, Missouri. I suppose that's possible, but the sense, and I'm just going to give you the sense that I get from this man, is that he wants it settled in his life. I guess he doesn't want to, at least ultimately, anonymously talk about this. He wants to get it behind him. At least that's the sense that I have of it. Then this art. Now, see, there's more of it. Listen to this art. The guy on now, referring to a caller he heard, I guess, is full of it. You can buy 125 grain bullets from Sierra. Why meat hunters or varmint hunters would carry a 300 Weatherby, I guess, is in question. But indeed, you could you could get such a gun. I don't know if you're going to be out, honey. I would assume that you'd have a variety of calibers with you. Or this. Good morning, Art. I'm just giving you a sense of some of what's coming in. I couldn't possibly read all of them. I've hunted since I was nine years old. I'm 48 now. I've been around firearms all my life and have hunted many North American big game animals. The phone conversation with Bugs sounds very real. I shoot a Winchester 300 mag, which is very close to the 300 Weatherby mag. Even with a hard impact of a high-velocity, heavy-grain bullet, animals can still run for some distance. The ideal shot most hunters try for is a long shot, if possible, unless the bullet impacts the backbone, which would immobilize the animal immediately. An animal can run a long distance. Usually, after the impact of the first bullet, the animal's adrenaline kicks in, and in the following shots, unless bones are hit, seem to have very little effect. With reference to the caller that stated that the impact of a bullet would not knock the animal back three or four feet, I have a video of 200-pound deer actually being lifted off their feet and knocked back at least three feet. Gentleman may have been a sniper, but apparently he's not shot any live animals? Bug story sounds very credible. He's either done his homework well, or it really happened. Wade in Idaho. Art heard the story about the Bigfoot. Quite impressive. Just a couple of questions. Why did it take him 23 years to come forward with this incredible information? Why didn't they anonymously notify the authorities? Well, first of all, they are not involved in this at that point. At this point, if you listen to his story, the other two are not part of what he has had to say so far, and in fact, he needs to check with them before he goes very much further with this. And as far as why come forward after all these years, well, there's been a lot of that lately, hasn't there? People coming forward after a lot of years, and you always say why, and there's there really is an answer to it. It's the one I gave last hour, and I'll give you again now. As you get older, you begin to review your life. It is a very natural process, and when you're 20 or 30, you don't think so, but I can assure you, as you reach the midway point, you will begin to review what you've done in your life. Things weigh upon you. You're not alone. It will happen to all of us, or nearly all of us. And so I understand it personally. or this finally, and I'll hold it at that. Art the Bigfoot story was told sincerely. Forty-four mag hitting a three hundred and fifty-pound object is like me throwing you a bowling ball. The law of physics says you will be moved backward a few feet. So it just goes on and on. You know we're going to argue over the minutia of this, and I'm not sure that the grain weights and all the rest of it, or how he recalled it, were that important. And he said that, in essence, himself in this last communication, could have been. He said, "This is a guy who, over two decades ago, stopped using guns, sold his guns." You're back on the air again. Thank you for waiting.
 
 [02:48:23] Caller 38 (Mark):  
-Hey, thanks, Art. With regard to the the 44, hey, I believe that, and I really think this guy's story is credible. But you know, the data I have on on a 220 grain, and he says he's the 280 grain bullet with that 300 Weatherby.
+Hey, thanks, Art. With regard to the the 44, hey, I believe that, and I really think this guy's story is credible. But you know, the data I have on a 220 grain, and he says he's the 280 grain bullet with that 300 Weatherby.
 
 [02:48:40] Art Bell:  
 Yeah.
@@ -3412,7 +3412,7 @@ And I was listening to this Bigfoot quandary all night long, and after having li
 well, I offered to do that.
 
 [03:22:22] Caller 54 (Bill):  
-Well, hopefully he'll he'll look at it from that direction, and maybe he can stay anonymous.
+Well, hopefully he'll look at it from that direction, and maybe he can stay anonymous.
 
 [03:22:29] Art Bell:  
 Well, I can give him the information. Yeah, I can certainly give him that number and leave that choice with him. That much I can do, and will do.

@@ -410,7 +410,7 @@ No, but I'm not really sure that who to vote for. I probably vote Libertarian ju
 I wish I had a good argument against that. I mean, Bob Dole is arguably different than Bill Clinton, but in the final, the true, really at the end of the the road, I'm not sure there is a gigantic difference or that there would be. So I have the same feelings, and the American people just sort of seem disenchanted, as if, oh well, what can I do?
 
 [00:39:44] Caller 9 (David):  
-Yeah, you know, and and when Bill Clinton he first took office, he was promising to give us a bunch of jobs, you know, sort of like a a new new deal, rebuilding our infrastructure, and and I never heard anything about that after he got elected, and and there were all kinds of promises made during his campaign, you know, and I was kind of excited about that whole thing, and it just it just fizzled out, you know.
+Yeah, you know, and and when Bill Clinton he first took office, he was promising to give us a bunch of jobs, you know, sort of like a a new new deal, rebuilding our infrastructure, and and I never heard anything about that after he got elected, and there were all kinds of promises made during his campaign, you know, and I was kind of excited about that whole thing, and it just it just fizzled out, you know.
 
 [00:40:07] Art Bell:  
 Right, I know, sir.
@@ -1427,7 +1427,7 @@ Okay. I called the other night, and I want to apologize for not saying who I was
 Well, just give it your best shot, sir. Go ahead and say what you want to say.
 
 [01:48:52] Caller 31 (Loren):  
-Okay, as far as the UFOs and and the Roswell incident and stuff, I've I've watched stuff on the radio or on the on the TV and and I believe that there are UFOs that that have come to visit us and that I don't want them to land.
+Okay, as far as the UFOs and and the Roswell incident and stuff, I've watched stuff on the radio or on the on the TV and and I believe that there are UFOs that that have come to visit us and that I don't want them to land.
 
 [01:49:16] Art Bell:  
 Why Why do you believe that?
@@ -2223,7 +2223,7 @@ No matter what.
 Well, you're right. Well, that's all I had to say. I just wanted to make a comment about that.
 
 [02:28:00] Art Bell:  
-Appreciate your call. Thank you. I've I've learned that over a period of time, and there will be criticism no matter what you do. So you just, you know, you ignore it and plow ahead and do what you do. All right, back to it we go, and to the first-time caller line, you're on the air. Hi.
+Appreciate your call. Thank you. I've learned that over a period of time, and there will be criticism no matter what you do. So you just, you know, you ignore it and plow ahead and do what you do. All right, back to it we go, and to the first-time caller line, you're on the air. Hi.
 
 [02:28:37] Caller 48 (Charlie):  
 Oh, holy! I finally got through.
@@ -2244,7 +2244,7 @@ Well, thank you. How are you doing this morning, Art?
 Fine.
 
 [02:28:47] Caller 48 (Charlie):  
-How's how's Comet, Kitty?
+How's Comet, Kitty?
 
 [02:28:48] Art Bell:  
 Getting better by the day.

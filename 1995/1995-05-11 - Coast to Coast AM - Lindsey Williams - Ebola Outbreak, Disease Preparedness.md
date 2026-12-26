@@ -580,7 +580,7 @@ I mean, I just wonder how they came up with their nine out of ten figure. I mean
 [01:02:44] Art Bell:  
 That's Ross Mitchell, KOH. Thank you, Ross. And this bumper music is called "Africa," and I thought it was perhaps appropriate. We're speaking with Lindsey Williams. The subject, a very difficult one, Ebola, and what is going on there that we're not being told about?
 
-I've got a fistful of faxes here, so let us begin. Lindsey, first of all, it was reported that Kikwit was a town of about 600,000. Jim in Salt Lake City, Utah, says a town of 6 million. Are you sure some reporter got some copy? Didn't get some copy with a misplaced decimal point. Now again, your information is that it's not just Kikwit anymore, so it's not a misplaced decimal at all. It is indeed an enlarged, a zone of protection. I don't know what kind of zone it is. I don't even know what it does. But you're saying that they've, they've made the quarantine area larger?
+I've got a fistful of faxes here, so let us begin. Lindsey, first of all, it was reported that Kikwit was a town of about 600,000. Jim in Salt Lake City, Utah, says a town of 6 million. Are you sure some reporter got some copy? Didn't get some copy with a misplaced decimal point. Now again, your information is that it's not just Kikwit anymore, so it's not a misplaced decimal at all. It is indeed an enlarged, a zone of protection. I don't know what kind of zone it is. I don't even know what it does. But you're saying that they've made the quarantine area larger?
 
 [01:03:47] Lindsey Williams:  
 As of this afternoon, it has gone past the area of Kikwit, and now has been broadened out to an area of 6 million, not 600,000. No, the decimal points are not in the improper place. This happened only as of late this afternoon. It was reported on public television in Minneapolis, Minnesota, at the time that a documentary, which has just been done by the station on Ebola, and they announced that as of this afternoon, it has been broadened out to include an area of 6 million quarantined.
@@ -632,7 +632,7 @@ Right.
 It's a medical nightmare. This is a - this is a Frankenstein of modern-day medicine, and there is nothing can be done about it. There's no way to stop it.
 
 [01:08:41] Art Bell:  
-All right, another fax from Bakersfield. We'll get phones here in a second. "I heard, I heard a report tonight on the Los Angeles News that three Italian nuns have died from Ebola virus. The report said they were in Zaire helping the sick. My question: If it's not airborne, how did they get - would helping the sick be considered intimate contact?" Well, I guess it could be. Could it not? Particularly with the, the bleed-out thing and all the rest of it, Lindsey.
+All right, another fax from Bakersfield. We'll get phones here in a second. "I heard, I heard a report tonight on the Los Angeles News that three Italian nuns have died from Ebola virus. The report said they were in Zaire helping the sick. My question: If it's not airborne, how did they get - would helping the sick be considered intimate contact?" Well, I guess it could be. Could it not? Particularly with the bleed-out thing and all the rest of it, Lindsey.
 
 [01:09:13] Lindsey Williams:  
 Well, we must go back to the proper definition of what airborne means, as the nurse said to me this morning. You cough in your hand. The particles from the cough or the sneeze get on your hand. You touch a doorknob. Now, there's a lot of ways of saying what is airborne and what's not airborne. And then again, I go back to a book that was written a year and a half before there was any reason not to want to tell the truth, and it said very plainly - I'm reading again, right out of The Hot Zone by Richard Preston - is that it is extremely contagious. There is no vaccine, no known cure. It is airborne.
@@ -724,7 +724,7 @@ At least, ought, I might have a better chance.
 [01:19:00] Art Bell:  
 Well, there's absolutely no question about that. On that note, stand by, and we'll be right back to you, Lindsey. And I didn't really mean to say you're a blade of grass. You're a very nice and informative person, and we'll be right back.
 
-Okay, back now to Lindsey Williams. Here's a question for you and your guest. Do either of you think temporary administration of mood-elevating and stimulating drugs would have a positive effect on the immune system? Maybe also in conjunction with antibiotics, could it be a more effective therapy involving these new pernicious virus strains? In other words, elevate the mood, elevate the, the immune system.
+Okay, back now to Lindsey Williams. Here's a question for you and your guest. Do either of you think temporary administration of mood-elevating and stimulating drugs would have a positive effect on the immune system? Maybe also in conjunction with antibiotics, could it be a more effective therapy involving these new pernicious virus strains? In other words, elevate the mood, elevate the immune system.
 
 [01:19:50] Lindsey Williams:  
 Antibiotics have always been known to depress the immune system, along with vaccinations and other foreign substances that have been used by medical science. And this is the reason that modern day medicine and honest doctors have been saying for the past, oh, maybe two or three years, that we are bringing on a medical disaster by what we're doing. So, I personally would highly say go get some good foods and eat them. Definitely don't start with something that's going to depress the immune system.
@@ -810,7 +810,7 @@ Exactly right. Why would they go over there with all of this? Now, I was talking
 Right.
 
 [01:35:59] Lindsey Williams:  
-They- one of their doctors was in contact with a friend of his at the Center for Disease Control in Atlanta, Georgia, this afternoon, and the person there stated that the equipment that they were seeing go out of the Center for Disease Control with the people who are going to Zaire indicated a major, a major disaster. He said they are not taking just ordinary equipment that they would take along for something simple. He said this is major, and he indicated to this individual that he felt that all of the precautions and the the equipment and everything that was going out indicated that many many people more people had died than what had been indicated in the news media.
+They- one of their doctors was in contact with a friend of his at the Center for Disease Control in Atlanta, Georgia, this afternoon, and the person there stated that the equipment that they were seeing go out of the Center for Disease Control with the people who are going to Zaire indicated a major, a major disaster. He said they are not taking just ordinary equipment that they would take along for something simple. He said this is major, and he indicated to this individual that he felt that all of the precautions and the equipment and everything that was going out indicated that many many people more people had died than what had been indicated in the news media.
 
 [01:36:44] Art Bell:  
 Did he give you a number?
@@ -1121,7 +1121,7 @@ Oh, I'm pleased about that myself.
 No, I think it's very evident that foods in their natural state have the answer. Man has taken white sugar and made it something that it never was intended to be in nature. We have put the chemicals on our soils to the point that we have destroyed all the organic matter and most of all food is nothing but pulp. There again, we just go back to what things were and as they are in nature, we'd all be better off and build those immune systems much stronger. But-
 
 [01:57:12] Art Bell:  
-Yeah, okay. So how does somebody in the middle of you know somebody out in the country, fine, they might be able to grow their own stuff and they can breathe fresher air? But what about the poor guy who lives in the middle of L.A.? His air is like smoking a couple and a half pack cigarettes a day. He has concrete all around him, restaurants which serve up processed food, even the good ones. And so what's what's somebody in L.A. going to do? Give him advice, good advice.
+Yeah, okay. So how does somebody in the middle of you know somebody out in the country, fine, they might be able to grow their own stuff and they can breathe fresher air? But what about the poor guy who lives in the middle of L.A.? His air is like smoking a couple and a half pack cigarettes a day. He has concrete all around him, restaurants which serve up processed food, even the good ones. And so what's somebody in L.A. going to do? Give him advice, good advice.
 
 [01:57:43] Lindsey Williams:  
 Well, I personally moved out of the city a long time ago.
@@ -1152,7 +1152,7 @@ It's wonderful for this immune system problem that we may be having now. There a
 Concrete Tea. Right, right, right. Okay, let's hold it there. You don't need to go through the whole list. Thank you. I would like to ask you what you know about antioxidants, Lindsey. They are kind of faddish right now, but you know they seem to work. So, what is this about antioxidants?
 
 [02:00:40] Lindsey Williams:  
-Well, this is what I was referring to a moment ago. I'm so glad to hear you advertising Big Nodginol, a positive must in our modern day world of so much pollution, because we're coming in contact with everything from electrical magnetic pollution to pollution in the air, water, everything imaginable. These these free radicals, and I would highly recommend what our callologist talked about, and what you're advertising on your show tonight is excellent. I wouldn't be without it.
+Well, this is what I was referring to a moment ago. I'm so glad to hear you advertising Big Nodginol, a positive must in our modern day world of so much pollution, because we're coming in contact with everything from electrical magnetic pollution to pollution in the air, water, everything imaginable. These free radicals, and I would highly recommend what our callologist talked about, and what you're advertising on your show tonight is excellent. I wouldn't be without it.
 
 And as far as the, I'm not going to mention a product name, but as far as the the name of the substance that you just mentioned, I started taking something to do away with free radicals just recently myself, and there are some excellent products out there right now, and if we can help to give that body something to to promote its own immune system with, there's some things in vital chemicals right now that are exciting.
 
@@ -1363,7 +1363,7 @@ Now, Ronald Lee Jones, very prestigious individual. He's the professor of the di
 [02:26:32] Art Bell:  
 Lindsey, maybe we should move to this.
 
-Art and guest, in this case, Lindsey. Assuming the worst-case scenario, it's airborne. It goes worldwide. And suppose one had a bolt hole, in other words, a place to hide out. How long would you recommend remaining isolated? Please don't say where I am. I don't need somebody trying to find my hidey hole, Mike, in a city that he won't let me mention. A worthwhile question? Let's just assume worst case, as he asks us to, Lindsey. And it begins to flare up worldwide. People are dropping dead like flies. It's, it's the nightmare here. What would you do?
+Art and guest, in this case, Lindsey. Assuming the worst-case scenario, it's airborne. It goes worldwide. And suppose one had a bolt hole, in other words, a place to hide out. How long would you recommend remaining isolated? Please don't say where I am. I don't need somebody trying to find my hidey hole, Mike, in a city that he won't let me mention. A worthwhile question? Let's just assume worst case, as he asks us to, Lindsey. And it begins to flare up worldwide. People are dropping dead like flies. It's the nightmare here. What would you do?
 
 [02:27:21] Lindsey Williams:  
 Well, I wouldn't do any of those things that the person has just listed. I would start immediately doing everything I can to take all the supplements possible, eat correctly, and build that immune system as fast as I can, and then get out there and help all these other people who need help because they are going to be in a drastic state.
@@ -1375,7 +1375,7 @@ So, in other words -
 You.
 
 [02:27:42] Art Bell:  
-In other words, you'll, you'll either get it or not. And if it's not, then you might as well try and help out as best you can. You're not going to get it anyway.
+In other words, you'll either get it or not. And if it's not, then you might as well try and help out as best you can. You're not going to get it anyway.
 
 [02:27:49] Lindsey Williams:  
 And I'm fully persuaded, from what medical science has said for years, that if that immune system is built strong enough, I will be able to overcome it.

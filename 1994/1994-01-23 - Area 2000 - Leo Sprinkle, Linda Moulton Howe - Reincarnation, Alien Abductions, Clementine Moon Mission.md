@@ -203,7 +203,7 @@ I once more gave the suggestion, go back to the earliest time having to do with 
 Can I ask a couple of questions? When she slipped into that, or the first patient you had, were there any notable changes in their manner of speech, or exactly how did you say to yourself, "Good Lord, we're not in this life, we're in some other life"? What did that for you?
 
 [00:20:44] Leo Sprinkle:  
-Well, yes, it's not only their mannerisms and their bodily behavior, but also their their talk. Not so much different in the sense that it was a theatrical drama, although I thought to myself, maybe they're conning me. Maybe they are an actor or actress. But in the '60s, that just wasn't a likely thing to happen.
+Well, yes, it's not only their mannerisms and their bodily behavior, but also their talk. Not so much different in the sense that it was a theatrical drama, although I thought to myself, maybe they're conning me. Maybe they are an actor or actress. But in the '60s, that just wasn't a likely thing to happen.
 
 And so I found out later, as I read other reports from other psychologists and psychiatrists, that this is what many people had found. That as they gave these kinds of suggestions, that people spontaneously slipped into what they felt was a past life experience.
 
@@ -421,7 +421,7 @@ Uh huh. Well, in general, it's been okay. There have been a few faculty members 
 
 In some ways, it was difficult to publish papers and to get the kind of increase in rank that I sought. But then, of course, that can happen to anybody, regardless of what kind of topics they're dealing with.
 
-But the marvelous thing has been that I've had an opportunity to meet with interesting professional people, and I've met with thousands of marvelous people whose courage and willingness to share information has really made them heroes in my eyes. I've I've received so much information and sharing from many women and many men all over the country, and from foreign countries as well.
+But the marvelous thing has been that I've had an opportunity to meet with interesting professional people, and I've met with thousands of marvelous people whose courage and willingness to share information has really made them heroes in my eyes. I've received so much information and sharing from many women and many men all over the country, and from foreign countries as well.
 
 [00:44:19] Art Bell:  
 Given an opportunity to start all over again, would you pursue the same path?

@@ -67,7 +67,7 @@ Wow.
 Yeah.
 
 [00:09:34] Art Bell:  
-Wow. That's that's an important report. And you know, Linda, the visual spectrum to the human being is not very much different, except in frequency, than the audio spectrum, and you can do that with audio. You can virtually cancel audio.
+Wow. That's an important report. And you know, Linda, the visual spectrum to the human being is not very much different, except in frequency, than the audio spectrum, and you can do that with audio. You can virtually cancel audio.
 
 [00:09:51] Linda Moulton Howe:  
 Well, in fact, one of the footnotes to this, what I consider to be a very important report, too, was my own experience at Kirtland Air Force Base in Albuquerque back in April 1983 when I was talking with Air Force Office of Special Investigations agent Richard C. Doty about extraterrestrial phenomena, and he told me then. Now this is 1983 that the government knew that the non-human intelligences that are interacting with our planet could deflect photons so that light would be deflected away from the human retina, thus making the alien craft invisible when desired, and this raises the interesting question that perhaps the popping in and popping out characteristics of the UFO phenomena so often reported by eyewitnesses relates to a photon deflection technology, and perhaps this woman's report is about CIA technology development that mimics that effect.
@@ -103,7 +103,7 @@ Indeed, thank you, Linda.
 And thank you, Art.
 
 [00:13:44] Art Bell:  
-Take care. And I'm going to repeat her phone number for those listening to WYDE in Birmingham, Alabama, or anybody else who has information on this technology that she just talked about. God, that's fascinating. Modifying the the light and the way it's received in the cones and rods in your eye. Linda's phone number is area code two-
+Take care. And I'm going to repeat her phone number for those listening to WYDE in Birmingham, Alabama, or anybody else who has information on this technology that she just talked about. God, that's fascinating. Modifying the light and the way it's received in the cones and rods in your eye. Linda's phone number is area code two-
 
 old Donahue, Joan Rivers, Regis and Kathie Lee, CNN and CBS News, among others, he's also served as a consultant on the film version of The Search for Grace, which was made into a movie for CBS, starring Lisa Hartman and Ken Wahl, and aired in May of 1994.
 
@@ -161,7 +161,7 @@ Okay.
 [00:19:09] Bruce Goldberg:  
 We were talking a little bit about how you can document some of these things, and again, the nice thing about when you when you work with this, I've been doing this for 20 years now, is that with people who I work with over many years, who I can then follow through on those three patients that were kind enough to go on The Other Side interview two months ago. These people had gone forward in time back in 1989 all the way till about '92 when I worked with some of these people, and this was now anywhere from two to five years after the fact.
 
-The perceptions that they had received and the ideal frequency that we're going to talk about how people can actually control their destiny was actually able to manifest themselves, so they actually documented the progressions. Now, if you can document age progressions, then using simple extrapolation principles you can also then make that a a reasonable theory let's just say or hypothesis as to the future lives coming true too.
+The perceptions that they had received and the ideal frequency that we're going to talk about how people can actually control their destiny was actually able to manifest themselves, so they actually documented the progressions. Now, if you can document age progressions, then using simple extrapolation principles you can also then make that a reasonable theory let's just say or hypothesis as to the future lives coming true too.
 
 [00:20:01] Art Bell:  
 Sure. Makes sense to me.
@@ -187,7 +187,7 @@ Okay.
 Does that make any sense? That kind of coincides.
 
 [00:21:50] Bruce Goldberg:  
-Actually, it does. What he's saying basically is that in my in Past Lives, Future Lives, and also in The Search for Grace in the back, but I give the complete explanation of how the quantum physics, space-time continuum works. What I break it down to very simply are five basic options people have, and the the one that's ideal, if you will, that the one they can choose and be programmed to is going to be the one that's going to be pretty much their framework of their reality. Now, what that means, for example, let's say that Mr. Scallion and others, and let's talk about people like Cayce and Nostradamus and biblical predictions and all the all the the ones that unfortunately show gloom and doom. I'm not saying those aren't going to occur. What I'm saying is that I know I'm not going to be on that frequency, and anybody else who uses very simple techniques of switching tracks can actually be switched away from that track where that negative frequency is a reality to a more positive one.
+Actually, it does. What he's saying basically is that in my in Past Lives, Future Lives, and also in The Search for Grace in the back, but I give the complete explanation of how the quantum physics, space-time continuum works. What I break it down to very simply are five basic options people have, and the the one that's ideal, if you will, that the one they can choose and be programmed to is going to be the one that's going to be pretty much their framework of their reality. Now, what that means, for example, let's say that Mr. Scallion and others, and let's talk about people like Cayce and Nostradamus and biblical predictions and all the all the ones that unfortunately show gloom and doom. I'm not saying those aren't going to occur. What I'm saying is that I know I'm not going to be on that frequency, and anybody else who uses very simple techniques of switching tracks can actually be switched away from that track where that negative frequency is a reality to a more positive one.
 
 Well, you know, a good example of this. The best thing I can relate to is that in 1977, when I developed the field of progression hypnotherapy, I decided to do a little research, an unpublished research experiment. I wanted to take about 500 people into the future, specifically going to the end of the century, because of the various things I've mentioned - the Cayce and the Nostradamus and the Bible and things like that.
 
@@ -269,7 +269,7 @@ What they're doing now is they're using the cancer research because in cancer, y
 
 Now, what's also interesting is this: Carl Simonton, back in the '60s or early '70s, when he developed the visual imagery techniques for fighting cancer by using the you know you imagine the the cancer is a piece of meat and your immune system is a bunch of sharks and things like that. What what he did was he did that on a more of a psychological hypnotic viewpoint because his wife Stephanie was a psychologist.
 
-But at Penn State University, among others, I'm familiar with Penn State because my undergraduate background in biochemistry is that they came up with they found out that when patients were exhibiting hypnotic levels, alpha levels, which also includes meditation, that they would actually increase the the amount of T lymphocytes produced when they would do these these biochemical. They would take certain aspects of the spinal fluid to see what the and brain and brain mind barrier extracts to see what the production of the immune system was, and they found out that in alpha the production of T lymphocytes was always increased. So therefore, that we have scientific and absolute biochemical evidence to show that when people do things like relax levels of alpha, that they actually increase their immune system.
+But at Penn State University, among others, I'm familiar with Penn State because my undergraduate background in biochemistry is that they came up with they found out that when patients were exhibiting hypnotic levels, alpha levels, which also includes meditation, that they would actually increase the amount of T lymphocytes produced when they would do these these biochemical. They would take certain aspects of the spinal fluid to see what the and brain and brain mind barrier extracts to see what the production of the immune system was, and they found out that in alpha the production of T lymphocytes was always increased. So therefore, that we have scientific and absolute biochemical evidence to show that when people do things like relax levels of alpha, that they actually increase their immune system.
 
 In fact, I have a new scientific article coming out later this year, which will be a survey of the medical literature. It's not my research showing how the medical literature shows that there is a an adrenal corticosteroid produced by the adrenal gland called DHEA/S, and what this does, the production of this slows down the aging process. So this article goes to show how, by using alpha levels like meditation, hypnosis, yoga, biofeedback, etc., that you actually will look younger. In fact, patients of mine that I see in my Los Angeles office, when they come in here and they've been practicing yoga, meditation for 20 years, I can tell automatically because they never look their age. And neither do I. I mean, you see pictures of me. I don't look my age either.
 
@@ -415,7 +415,7 @@ Right. What that is is basically it's a conscious remnant of an out-of-body expe
 But wait a minute, you're changing the story on me midway here. You're saying now, first you said all dreams are basically random synapses firing. Now you're saying all dreams are out-of-body experiences.
 
 [00:42:50] Bruce Goldberg:  
-Oh yes, well they both. One is not necessarily a problem with the other. I mean, out-of-body experience it simply means that when you're dreaming, the soul, the subconscious mind, the spirit is leaving the physical body, and when it enters into it, the synapses that you're referring to, the firing of synapses and the hypothalamus and all the the storage of memories, etc., are simply just retrieving what you did when you took your little trip out of the body. I mean, that that's part of the system.
+Oh yes, well they both. One is not necessarily a problem with the other. I mean, out-of-body experience it simply means that when you're dreaming, the soul, the subconscious mind, the spirit is leaving the physical body, and when it enters into it, the synapses that you're referring to, the firing of synapses and the hypothalamus and all the storage of memories, etc., are simply just retrieving what you did when you took your little trip out of the body. I mean, that that's part of the system.
 
 [00:43:15] Art Bell:  
 Wow.
@@ -467,13 +467,13 @@ So valid that not only am I, but my colleagues are, as a forensic consultant, hy
 It's remarkable. One of the things, again, just for a second, I can't resist on the O.J. trial. One of the things you recall with respect to this dream, the introduction of this testimony was made possible because O.J. had said to somebody, “I had a dream of this, and so I think it would affect my lie detector test results.” Would you think that to be a valid comment?
 
 [00:49:36] Bruce Goldberg:  
-Well, actually, I think that first of all, the the dream should never be. If you talk to any attorney, the dream should never be admitted. I mean, this is this is going to be automatically a case for appeal. I-
+Well, actually, I think that first of all, the dream should never be. If you talk to any attorney, the dream should never be admitted. I mean, this is this is going to be automatically a case for appeal. I-
 
 [00:49:45] Art Bell:  
 I agree. Ridiculous. I do agree.
 
 [00:49:47] Bruce Goldberg:  
-Secondly, the the polygraph is not admissible either, so you have two not inadmissible things that should be inadmissible.
+Secondly, the polygraph is not admissible either, so you have two not inadmissible things that should be inadmissible.
 
 [00:49:54] Art Bell:  
 Having said that, though.
@@ -539,7 +539,7 @@ Well, hypnotic hypnotic trance is a daydream.
 It is a daydream.
 
 [00:53:34] Bruce Goldberg:  
-So basically, the only difference is the person doesn't snore usually, and that the fact that they're interspersing the hypnotic level with the conscious mind proper or willpower or beta brainwave level, whereas at night the the nocturnal dream or the what we call the regular dream is going to be interspersed with the theta and delta of the unconscious mind. That's the only difference.
+So basically, the only difference is the person doesn't snore usually, and that the fact that they're interspersing the hypnotic level with the conscious mind proper or willpower or beta brainwave level, whereas at night the nocturnal dream or the what we call the regular dream is going to be interspersed with the theta and delta of the unconscious mind. That's the only difference.
 
 [00:53:54] Art Bell:  
 One last O.J. question, then I'm done. All right. I know you deal with obsessive-compulsive people, right? And my take on the O.J. thing has been that he was obsessive and compulsive about her, and that she may have broken the straw of the camel by a little bit of taunting. I mean, you you taunt an obsessive-compulsive person, and you may well push them over the edge. Right? Is that a reasonable take?
@@ -625,7 +625,7 @@ It was dark out. The sun had been down for a couple of hours, and my girlfriend 
 All right, we're almost out of time.
 
 [00:59:34] Bruce Goldberg:  
-Well, basically, Rod, the the fact that you gave me a history of paranoid schizophrenia is a is a problem in the sense that the actual mechanisms of your brain's functioning with the dream is going to be a little bit distorted than others. 
+Well, basically, Rod, the fact that you gave me a history of paranoid schizophrenia is a is a problem in the sense that the actual mechanisms of your brain's functioning with the dream is going to be a little bit distorted than others. 
 
 However, these dreams mean whatever they mean to you. Remember that these are fragments of thirty to fifty different dreams. It sounds like you're trying to make sense out of it, and what I'm saying is that enjoy the dream, or you'll go on with your life and don't put a lot of faith in it. All it is is just a dream.
 
@@ -633,7 +633,7 @@ However, these dreams mean whatever they mean to you. Remember that these are fr
 Fascinating. But you say paranoia, schizophrenia would modify the way.
 
 [01:00:11] Bruce Goldberg:  
-Yeah, is the the fact that the way he fires his synapses and the way he interprets things and the way he even acts behaviorally will be affected because of the syndrome itself because it is a psychotic behavior. So therefore, what that means is that the mind levels in the dream levels are also going to be off on more, shall we say, exotic levels than people who don't have that particular syndrome.
+Yeah, is the fact that the way he fires his synapses and the way he interprets things and the way he even acts behaviorally will be affected because of the syndrome itself because it is a psychotic behavior. So therefore, what that means is that the mind levels in the dream levels are also going to be off on more, shall we say, exotic levels than people who don't have that particular syndrome.
 
 [01:00:33] Art Bell:  
 Fascinating. West of the Rockies, you're on with Dr. Bruce Goldberg. Hi.
@@ -666,7 +666,7 @@ Okay, I repeat, caller. I don't need to know the content of the dream, but does 
 It repeats itself over and over and over like a memory.
 
 [01:01:39] Bruce Goldberg:  
-Okay. Now this is very important. The repetition of the dream is one of the ways your subconscious mind or your soul, as we call it, is trying to tell you that you haven't dealt with something. That's that's the key here. When you resolve something, for example, you're talking about something that happened in the early part of this life. You mentioned the army. I assume you were in the army.
+Okay. Now this is very important. The repetition of the dream is one of the ways your subconscious mind or your soul, as we call it, is trying to tell you that you haven't dealt with something. That's the key here. When you resolve something, for example, you're talking about something that happened in the early part of this life. You mentioned the army. I assume you were in the army.
 
 [01:01:57] Caller 2 (John):  
 Yes, sir.
@@ -915,10 +915,10 @@ A light people regression is actually a very almost like a sensor type of regres
 All right, what, what - I'm sorry, we're very short on time, about 20 seconds. What are the - who are the light people? What are you talking about?
 
 [01:14:35] Bruce Goldberg:  
-The light people basically are extraterrestrials, if you will, who actually came to the Earth, who actually created the karmic cycle. What they did was they inhabited the physical body of man before there was Homo sapiens, and actually did a lot of nasty things which caused them to be trapped in the physical body, namely their energy, and that's why we have a karmic cycle. Well, that's that's credible. Alpha Centauri, among others is considered to be one of the sources.
+The light people basically are extraterrestrials, if you will, who actually came to the Earth, who actually created the karmic cycle. What they did was they inhabited the physical body of man before there was Homo sapiens, and actually did a lot of nasty things which caused them to be trapped in the physical body, namely their energy, and that's why we have a karmic cycle. Well, that's credible. Alpha Centauri, among others is considered to be one of the sources.
 
 [01:14:58] Art Bell:  
-All right, that's it. We're out of time for this hour. We'll be back with Dr. Bruce Goldberg. Boy, I'm glad I'm I've asked. We'll we'll come back and talk more about the light people in a moment. This is CBC. Five
+All right, that's it. We're out of time for this hour. We'll be back with Dr. Bruce Goldberg. Boy, I'm glad I'm I've asked. We'll come back and talk more about the light people in a moment. This is CBC. Five
 
 [01:15:19] Ross Mitchell (recording):  
 Five 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
@@ -1193,7 +1193,7 @@ Oh sure. Well, you have like you have people like Ray Moody and John Mack, with 
 
 More importantly, what's really important on my level here, I feel, is not just my own credibility and my colleagues, which is which is very high, thank goodness. But more importantly, the scientific backup of what we're dealing with is very important.
 
-In the field of psychotherapy, you know, I was at a psychology meeting, and one of my colleagues was very conventional, very, very conservative, and very anti what I do. He says, you know, he says I don't really like what you're doing. I don't believe it. And I said, well, you know, you’re, you’re entitled to your opinion, but you know, you must understand that out of all the 250 plus divisions of the American Psychological Association, the only division that's backed by a hard science is this field. Quantum physics, as hard as it is for people to understand, is a hard science, and that's what demonstrates the space-time continuum, the parallel universes, and all aspects of going back and forward in time.
+In the field of psychotherapy, you know, I was at a psychology meeting, and one of my colleagues was very conventional, very, very conservative, and very anti what I do. He says, you know, he says I don't really like what you're doing. I don't believe it. And I said, well, you know, you’re entitled to your opinion, but you know, you must understand that out of all the 250 plus divisions of the American Psychological Association, the only division that's backed by a hard science is this field. Quantum physics, as hard as it is for people to understand, is a hard science, and that's what demonstrates the space-time continuum, the parallel universes, and all aspects of going back and forward in time.
 
 [01:37:17] Art Bell:  
 Yes, but doctor, there there was a day not very long ago when somebody like you would have been professionally burned at the stake.

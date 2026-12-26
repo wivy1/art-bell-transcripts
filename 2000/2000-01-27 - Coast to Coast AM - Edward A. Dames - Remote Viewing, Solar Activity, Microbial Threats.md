@@ -98,7 +98,7 @@ Does not care about your life at all. I mean, there are people who could recogni
 Well, that's okay. It's you know, no one, no one's here listening anyway because I'm supposed to be asleep. Oh,
 
 [00:16:32] Art Bell:  
-Amen! When you hear the shouts outside your door and you see the the flickering light of the of the lit torches and you hear the chants, well, you'll know life is nearly over.
+Amen! When you hear the shouts outside your door and you see the flickering light of the of the lit torches and you hear the chants, well, you'll know life is nearly over.
 
 [00:16:46] Caller 1 (Travis):  
 Yeah, just look for some surprises. That's awesome. Take care, Art. I gotta go.
@@ -608,7 +608,7 @@ That's probably me. It's just me. All right. So anyway, bottom line, though, was
 Jesus of Nazareth, as described in popular literature, yes, yes, yes, was a real individual, was crucified by a centurion in a lean-to shack, and
 
 [00:46:50] Art Bell:  
-All right. Here's here's here's the request, and this I would think would really stand out. There are a lot of people who have had NDEs, you know, their their pulse and their brain waves and all that. Everything stops, and they yet somehow come back to life, but usually after a matter of minutes. Nobody that I know of has come back from the dead after three days, in the way you have described remote viewing to me, and the events standing out kind of above the noise level, the bigger events standing out more in time, I would think that the resurrection of Jesus, the reanimation of Christ, a Christ coming back to life, that should be a standout item in the timeline.
+All right. Here's here's here's the request, and this I would think would really stand out. There are a lot of people who have had NDEs, you know, their pulse and their brain waves and all that. Everything stops, and they yet somehow come back to life, but usually after a matter of minutes. Nobody that I know of has come back from the dead after three days, in the way you have described remote viewing to me, and the events standing out kind of above the noise level, the bigger events standing out more in time, I would think that the resurrection of Jesus, the reanimation of Christ, a Christ coming back to life, that should be a standout item in the timeline.
 
 [00:47:42] Edward A. Dames:  
 If it was not, if the event itself was not apocryphal, if it was real, yes, it would be. But as a remote viewer, there might be very little that I could report as an observer about the event because it might be the elements that that initiated it might be beyond our ken. We might not be able to deal with it intellectually, if you know what I mean. Except in very general metaphysical terms. Would would you physical descriptions? Yes.
@@ -644,13 +644,13 @@ One. One assistant. One assistant. Or one lieutenant. Yes.
 I have wondered since you've done that, you have been different. I think that you have been different, and people I talk to that know you think that you have been different. Now, I said, could you have been possessed? And you said, no. You thought not. Could you have been affected, as you really search deeply within yourself, Ed? Do you do you think you came away from that in some manner affected?
 
 [00:51:31] Edward A. Dames:  
-Oh yes, affected. Yes, but knowledge always there's always a a responsibility that knowledge imparts. I think and affected. Oh yes, I was affected. Here is the idea of Satan. We we covered some of the the reasons that I looked at that individual, children killing children. I wanted to look behind the scenes and see if there's something going on, on this planet in terms of a discontinuity,
+Oh yes, affected. Yes, but knowledge always there's always a responsibility that knowledge imparts. I think and affected. Oh yes, I was affected. Here is the idea of Satan. We we covered some of the reasons that I looked at that individual, children killing children. I wanted to look behind the scenes and see if there's something going on, on this planet in terms of a discontinuity,
 
 [00:52:00] Art Bell:  
 Right?
 
 [00:52:01] Edward A. Dames:  
-Something driving from behind the scenes, and and that is why I focused on Satan. And in part it was to kind of pick up the ball that Father Malachi Martin was dropping because he was dying, and and so I looked at Satan. Satan was very arrogant, very beautiful angel, as as reported in the scriptures, and the arrogance really was because Satan felt that there was no God, that it was that it was that he could be a God.
+Something driving from behind the scenes, and that is why I focused on Satan. And in part it was to kind of pick up the ball that Father Malachi Martin was dropping because he was dying, and so I looked at Satan. Satan was very arrogant, very beautiful angel, as as reported in the scriptures, and the arrogance really was because Satan felt that there was no God, that it was that it was that he could be a God.
 
 [00:52:41] Art Bell:  
 But but if what the Bible said though is is accurate, Satan above all should know there's a God because God tossed him out.
@@ -676,7 +676,7 @@ Yeah, I mean, if you think about your own life and what you've gone through sinc
 [00:53:53] Edward A. Dames:  
 Well, I am. I think there was one thing that that did change, and that was if you look around the world, if I look around the world as an individual and see the amount of suffering, I begin to question whether there really is a loving God. I like to look at it as a control system. Whatever that control system is out there, we would generally agree that love is pretty important. Why? Because love gets positive feedback. People who have been deeply connected with the idea of love generally are surrounded by miracles in history. So that's positive feedback. And yet, why is the suffering here? I think it's time to call the Creator to task and say, you know, how can you allow this to happen? Now, the pat answer would be, well, there's a grand plan, and us as as minor players, or who cares about the ideas of people? I mean, you and I would both agree that in the grand scheme of things, we're about as important as a sparrow, and that I what we think and our ideas are about the same importance. And yet, why is this? Why would a loving creator allow this kind of suffering? I think because what we're looking at, and this is what I I derived out of a lot of work.
 
-Last last program we talked about remote viewing, the Ark of the Covenant, and some of what I'm about to say is a result of that work. I think that the the supreme act of love in the distant past was that the Creator gave man the keys to the kingdom. It's like a good analogy would be a father and a son. When a teenage son asks a loving father for the keys to the car, and the father, with a little bit of worry but a lot of love, says, " Okay," crosses the fingers. That kind of faith in the son is what we're talking about here. And yet, if the son were to go out and commit mayhem with the vehicle, then the keys to the kingdom should be taken away. In our case, I think that we have to ask. We have to have the the moral turpitude to turn around back to the Father, to the Creator, and say, " Take the keys back." We have to ask for the keys to be taken back because we've we have created this tremendous amount of suffering. And man, by virtue of having received this tremendous gift, the keys to the kingdom, we need to give the keys back. So what I'm thinking is about intervention by invitation.
+Last last program we talked about remote viewing, the Ark of the Covenant, and some of what I'm about to say is a result of that work. I think that the supreme act of love in the distant past was that the Creator gave man the keys to the kingdom. It's like a good analogy would be a father and a son. When a teenage son asks a loving father for the keys to the car, and the father, with a little bit of worry but a lot of love, says, " Okay," crosses the fingers. That kind of faith in the son is what we're talking about here. And yet, if the son were to go out and commit mayhem with the vehicle, then the keys to the kingdom should be taken away. In our case, I think that we have to ask. We have to have the the moral turpitude to turn around back to the Father, to the Creator, and say, " Take the keys back." We have to ask for the keys to be taken back because we've we have created this tremendous amount of suffering. And man, by virtue of having received this tremendous gift, the keys to the kingdom, we need to give the keys back. So what I'm thinking is about intervention by invitation.
 
 [00:56:43] Art Bell:  
 Yeah, is it? Oh, that's very interesting. That's very interesting. In other words, we need to give back some aspects of freedom. Read free will. Read right.
@@ -705,7 +705,7 @@ Well, for at least two and a half years on on your program, I have been saying, 
 You have said that absolutely right down the line.
 
 [01:01:55] Edward A. Dames:  
-But it would be eclipsed by something else. That the idea of Y2K wasn't there, but looming on the horizon around the time of this milestone that we called Y2K event was something bigger, and it was something happening to the sun, and that something-and and by the way, today and as we speak, almost unprecedented levels of solar wind, and the the interplanetary magnetic field went. The measurements went off the scale today.
+But it would be eclipsed by something else. That the idea of Y2K wasn't there, but looming on the horizon around the time of this milestone that we called Y2K event was something bigger, and it was something happening to the sun, and that something-and and by the way, today and as we speak, almost unprecedented levels of solar wind, and the interplanetary magnetic field went. The measurements went off the scale today.
 
 [01:02:30] Art Bell:  
 Really?
@@ -717,13 +717,13 @@ Yes. Take a look at that when you get a chance.
 I will.
 
 [01:02:35] Edward A. Dames:  
-So there is there is a linkage between the sun, the the sun's behavior, and the weather on Earth that I've talked about before via the Earth's ionosphere being pumped by the sun. That meteorologists have not divined yet. They're not. They they don't realize how strong that linkage is.
+So there is there is a linkage between the sun, the sun's behavior, and the weather on Earth that I've talked about before via the Earth's ionosphere being pumped by the sun. That meteorologists have not divined yet. They're not. They they don't realize how strong that linkage is.
 
 [01:02:58] Art Bell:  
 We just had four C-class flares.
 
 [01:03:01] Edward A. Dames:  
-Well, again, look at the solar one today, and you'll see what I mean. That is almost unprecedented, and more than that, the the magnetic field measurements at as measured by GOES satellites went right off the scale.
+Well, again, look at the solar one today, and you'll see what I mean. That is almost unprecedented, and more than that, the magnetic field measurements at as measured by GOES satellites went right off the scale.
 
 [01:03:16] Art Bell:  
 What's going on?
@@ -743,7 +743,7 @@ That's the kind of intervention that I'm talking about. Why I say intervention? 
 Well, I also recall that when you remote viewed Satan and saw his lieutenant, I asked you, and you said that he seemed to turn and notice you, or take note of you, or be aware of your presence. Yes.
 
 [01:04:53] Edward A. Dames:  
-The the the entity that is connected with Satan when you when you remote view this.
+The entity that is connected with Satan when you when you remote view this.
 
 [01:05:01] Art Bell:  
 Yes.
@@ -788,7 +788,7 @@ Well, yes, and so the better analogy and the one that is more apropos, and indee
 Yes.
 
 [01:08:29] Edward A. Dames:  
-You know, a lot of the good goes out with the bad. There's a there's a lot of let's see, radiation treatments and chemotherapy, that finally end up killing the cancer, but it leaves the the patient pretty battered.
+You know, a lot of the good goes out with the bad. There's a there's a lot of let's see, radiation treatments and chemotherapy, that finally end up killing the cancer, but it leaves the patient pretty battered.
 
 [01:08:44] Art Bell:  
 Yeah.
@@ -830,7 +830,7 @@ And it's almost at the unconscious level. He knows that something is that this i
 Is there? And everybody would ask this: Is there anything that will prevent or, in some way, mitigate what's going to happen? Don't don't don't sugarcoat this.
 
 [01:13:00] Edward A. Dames:  
-I have looked and I have explored this using the best of my skills, and I cannot find anything that will mitigate or ameliorate the the the effects of this two pronged attack. My guess, though, is prayer. That's my only guess. And you know that miracles are an adjunct to prayer. So that would be that's what I'm going to do. I don't know about anybody else.
+I have looked and I have explored this using the best of my skills, and I cannot find anything that will mitigate or ameliorate the effects of this two pronged attack. My guess, though, is prayer. That's my only guess. And you know that miracles are an adjunct to prayer. So that would be that's what I'm going to do. I don't know about anybody else.
 
 [01:13:26] Edward A. Dames:  
 I'm praying my head off. So that that's all I all I know.
@@ -1029,7 +1029,7 @@ No, I'm not going to be doing this with them in the classroom. It will only be s
 Right.
 
 [01:29:52] Edward A. Dames:  
-I'm turning straight. I'm going back into science and technology again, to because that's where technically remote viewing really succeeds. Diagnosing failures, material failures, accidents, elucidating the the causes of diseases. Where, for instance, is the the reservoir of Ebola, the reservoir of chickenpox, other other viruses? We really shine at this, and that's the kind of.
+I'm turning straight. I'm going back into science and technology again, to because that's where technically remote viewing really succeeds. Diagnosing failures, material failures, accidents, elucidating the causes of diseases. Where, for instance, is the reservoir of Ebola, the reservoir of chickenpox, other other viruses? We really shine at this, and that's the kind of.
 
 [01:30:22] Art Bell:  
 All right, then let's look at a couple of technical type things. One, you have explained several times about TWA 800, the EgyptAir 990 crash. On the other hand, is appears to be extremely politically sensitive. I've seen I don't know how many statements now from our people that seem to want to suggest, look, this was a suicide. It was a suicide, and Egypt kind of got all that turned around for a while, and people backtracked a thousand miles an hour. You could you could hear the political gears grinding as the statements came out. And you have described for us what you saw occur on EgyptAir nine ninety.
@@ -1049,7 +1049,7 @@ Was that, and that is what took the aircraft down? Not a missile. Not wind shear
 Very easy. In other words, this is the kind of task that remote viewing, technical remote viewing, shines at.
 
 [01:31:46] Edward A. Dames:  
-Yes, and another one is that I'm working right now. I'm halfway done with it. The the technical lead of NASA's Near Earth Asteroid Rendezvous mission. This is a spacecraft that is supposed to rendezvous next month with the Eros asteroid for the first time. A spacecraft will rendezvous an asteroid.
+Yes, and another one is that I'm working right now. I'm halfway done with it. The technical lead of NASA's Near Earth Asteroid Rendezvous mission. This is a spacecraft that is supposed to rendezvous next month with the Eros asteroid for the first time. A spacecraft will rendezvous an asteroid.
 
 There was a technical problem with this the last time they attempted to maneuver the spacecraft, and and NASA has called PSI TECH to the rescue, and asked.
 
@@ -1097,7 +1097,7 @@ It couldn't find its navigational reference point, this particular star, so it k
 What did they do then?
 
 [01:33:56] Edward A. Dames:  
-Well, they kept on trying. They kept on trying to maneuver the spacecraft and send radio signals to turn it and to rotate it. And finally, it, you know, it. They don't. They did not know why it stopped. They did not know why it started tumbling either. They understood the problem in terms of lateral acceleration and all that, but they didn't understand why it tumbled. So what I did was diagnose that. Now I need to find out where the problem lies. Is it in software in the the spacecraft, or software on the ground, or what? Is it? Human error on the ground,
+Well, they kept on trying. They kept on trying to maneuver the spacecraft and send radio signals to turn it and to rotate it. And finally, it, you know, it. They don't. They did not know why it stopped. They did not know why it started tumbling either. They understood the problem in terms of lateral acceleration and all that, but they didn't understand why it tumbled. So what I did was diagnose that. Now I need to find out where the problem lies. Is it in software in the spacecraft, or software on the ground, or what? Is it? Human error on the ground,
 
 [01:34:31] Art Bell:  
 And you need to do that before they send any more commands.
@@ -1172,7 +1172,7 @@ That it's it's. I don't think it's any accident that the way our libraries are a
 So then, so then, with regard to the source.
 
 [01:36:51] Edward A. Dames:  
-So the state, the the origin of the signal. When you remote view that, it appears to be a long tubular structure. And what I think is either I haven't completed this yet. It is something in orbit around the Earth, and it's either a signal that's being reflected off of an orbiting derelict, or it's one of those NSA spy satellites or something like that.
+So the state, the origin of the signal. When you remote view that, it appears to be a long tubular structure. And what I think is either I haven't completed this yet. It is something in orbit around the Earth, and it's either a signal that's being reflected off of an orbiting derelict, or it's one of those NSA spy satellites or something like that.
 
 [01:37:14] Art Bell:  
 But it's not the Mars probe.
@@ -1240,7 +1240,7 @@ Do you know how you're going to die?
 No, I don't know exactly how I'm going to die. It's there are certain probabilities involved, and it's a fuzzy set. What I did was to walk, figuratively speaking, along a trajectory until my time of death, and look back. I was looking for certain things that I regrets that I may have had about, and that's what I was looking for. That's the reason I did that.
 
 [01:45:24] Art Bell:  
-I was thinking of things more like the the symbol of the mighty Dodge bearing down on you, or something.
+I was thinking of things more like the symbol of the mighty Dodge bearing down on you, or something.
 
 [01:45:28] Edward A. Dames:  
 No, not that. No, no, no.
@@ -1371,7 +1371,7 @@ Well, I'm not saying it would be a non-event. I am definitely
 For humanity. It would be a gigantic event, whether there was a paranormal event connected with it or not, or a spiritual event.
 
 [01:52:41] Edward A. Dames:  
-Well, there could also be the the possibility that the the tablets might not be taken for what they are. That they still have to be analyzed and assessed to be the real thing. So would that happen? And would that be verifiable? Would they be alleged? Would they be adjudged to be veridical or or or not? So that has to has to go through that kind of process too.
+Well, there could also be the possibility that the tablets might not be taken for what they are. That they still have to be analyzed and assessed to be the real thing. So would that happen? And would that be verifiable? Would they be alleged? Would they be adjudged to be veridical or or or not? So that has to has to go through that kind of process too.
 
 [01:53:09] Art Bell:  
 If you did more than put a big red X down and tell the world where it is, and you actually went to that location and found which I might
@@ -1430,7 +1430,7 @@ Preempt means something else.
 Okay, thank you. The other thing is somebody just sent me a chart showing the solar winds for today, and Ed, oh man, it's off the chart. Holy Jehoshuahs, it went right up to the top.
 
 [01:59:31] Edward A. Dames:  
-No, that I think what you're looking at, Art, is the interplanetary magnetic field strength that went through the the top. It went off the. Off the chart here.
+No, that I think what you're looking at, Art, is the interplanetary magnetic field strength that went through the top. It went off the. Off the chart here.
 
 [01:59:42] Edward A. Dames:  
 Yeah, that's what I was pointing out earlier.
@@ -1459,7 +1459,7 @@ Okay, well you can go to my website, folks, and take a look for yourself. It's o
 [02:01:09] Edward A. Dames:  
 Well, unfortunately, I have not been out of the the military and the military intelligence for that many years, and so I have a connection with some of those some atmospheric testing of some types that's classified. So I can't talk about it for that reason.
 
-But I invite any trained remote viewers, and and we've sold thousands and thousands of tapes, and for two years now, there's a lot of people out there who can do this well. To take a look at this, that the origin, actually the the purpose of those chemtrails. Do it the right way, the way you've been taught. Take a photograph of one of the the trails. Don't don't just subject it to a topical search. The chemtrails in general. You need a photograph of one specific pattern, and then look at explore that using technical remote viewing. Look at the purpose. Look at what's there. Those kinds of things. Do it the right way, and you'll have the answer. You have an answer that I.
+But I invite any trained remote viewers, and and we've sold thousands and thousands of tapes, and for two years now, there's a lot of people out there who can do this well. To take a look at this, that the origin, actually the purpose of those chemtrails. Do it the right way, the way you've been taught. Take a photograph of one of the the trails. Don't don't just subject it to a topical search. The chemtrails in general. You need a photograph of one specific pattern, and then look at explore that using technical remote viewing. Look at the purpose. Look at what's there. Those kinds of things. Do it the right way, and you'll have the answer. You have an answer that I.
 
 [02:02:14] Art Bell:  
 Bottom line is you are you're not allowed to talk about this. Simple as that.
@@ -1504,7 +1504,7 @@ That's right. The source.
 Yes, I believe in Brad Steiger's book, "Returning from the Light," which is one of his great many books. He talks about this whole section very simply in showing that Sa Dash Tan is really an ancient Chaldean word that came into the Hebrew language around 800 BC, and it actually means the opposers. And when Christ turned to Peter in the garden and said, "Get thee behind me, Satan," that is really an interpolation. He's really saying, "Get thee behind me," a person who opposes or disagrees with me, that word has been misconstrued into the idea that it means a single deity in the last two to three centuries, when it is it absolutely does not mean that.
 
 [02:04:42] Edward A. Dames:  
-Well, let let me elaborate upon this a little bit in in terms of information science, and and let's use contemporary examples. And the internet, you can you you can develop a pointer that points to another internet site. Well, this is a good analogy for what happens in language, in in terms of how the collective unconscious references data. If a pointer can be directed from a term, right or wrong, Satan, to a to this entity, a pointer can be developed that goes to this new pattern of information, and and that that is more recent than the these older ideas. The language evolves, and so does the pointers. The pointers switch around and start looking in other directions. If I were to remote, here's a good example. The in basic remote viewing training, the the city of Athens, we would always get for a city a right angled ideogram in stage one. Stage one is where we draw these little ideographic symbols that we decode. They represent a gestalt of information. But for Athens, you do not get the remote viewer. Does not get a right angle curve at first. They get what it what it amounts to a hill, because Athens is still referred to in the collective unconscious, the matrix, as the city on a hill, and that hasn't changed. But this pointer to Satan appears to have changed. If what you're saying is correct,
+Well, let let me elaborate upon this a little bit in in terms of information science, and and let's use contemporary examples. And the internet, you can you you can develop a pointer that points to another internet site. Well, this is a good analogy for what happens in language, in in terms of how the collective unconscious references data. If a pointer can be directed from a term, right or wrong, Satan, to a to this entity, a pointer can be developed that goes to this new pattern of information, and and that that is more recent than the these older ideas. The language evolves, and so does the pointers. The pointers switch around and start looking in other directions. If I were to remote, here's a good example. The in basic remote viewing training, the city of Athens, we would always get for a city a right angled ideogram in stage one. Stage one is where we draw these little ideographic symbols that we decode. They represent a gestalt of information. But for Athens, you do not get the remote viewer. Does not get a right angle curve at first. They get what it what it amounts to a hill, because Athens is still referred to in the collective unconscious, the matrix, as the city on a hill, and that hasn't changed. But this pointer to Satan appears to have changed. If what you're saying is correct,
 
 [02:06:22] Caller 7 (Gordon):  
 I have done a number of years in research into this, and I'll let you gentlemen go. One last thing I wanted to also say, Major Dames, was remember that angels are they have blossomed into this idea of these angelic beings, but angels stems from the Greek angelos, which simply means celestial messenger.
@@ -1549,7 +1549,7 @@ I've got a little cold. I'm sorry.
 Yeah, that's better.
 
 [02:08:06] Caller 8 (Lee):  
-Hi, Major Dames. Yeah, I guess a couple questions. One is, you mentioned something just before the New Year's about coming across. I don't know if you can talk about this yet or not. But they, you know, of course, they found the the guy who was carrying some bomb equipment over from Canada over to, I guess, it was Port Orchard and or Port Angeles, right around there. And you mentioned that there was something that was going to happen, but I don't know if anything really did yet or not.
+Hi, Major Dames. Yeah, I guess a couple questions. One is, you mentioned something just before the New Year's about coming across. I don't know if you can talk about this yet or not. But they, you know, of course, they found the guy who was carrying some bomb equipment over from Canada over to, I guess, it was Port Orchard and or Port Angeles, right around there. And you mentioned that there was something that was going to happen, but I don't know if anything really did yet or not.
 
 [02:08:33] Edward A. Dames:  
 There was a target area that terrorists were targeting. In fact, I sent I sent something to Art Bell, and I don't want you to talk about this, please. But there was a target area, a focus, a focus for a terrorist operation, and that is what I talked about, and it was it was to come down in the month of December.
@@ -1717,7 +1717,7 @@ Of course, they were remote viewing. You the students are not given the target; 
 You typically get?
 
 [02:24:01] Edward A. Dames:  
-It you get this, you know the the the sign of infinity.
+It you get this, you know the sign of infinity.
 
 [02:24:05] Art Bell:  
 Yes,

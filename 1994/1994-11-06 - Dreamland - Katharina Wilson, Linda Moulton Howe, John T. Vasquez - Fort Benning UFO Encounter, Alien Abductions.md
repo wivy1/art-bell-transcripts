@@ -226,7 +226,7 @@ Okay.
 That's your radio station in Portland, KEX. Katharina, I like to be able to allow my guests to unfold their story, their own way. So, how in the world did all this begin for you? I mean, there you were leading a normal life.
 
 [00:22:02] Katharina Wilson:  
-Well, we, we think I was living a normal life. Actually, I had quite a bit of memory since the time I was six years old, and I managed to kind of put things on the back shelf as they would occur. At first, when I was six, I used to think, well, these unusual things that were being done to me had to be happening because God was making them happen. You know, as a six-year-old, that's, that's pretty much where I put it.
+Well, we, we think I was living a normal life. Actually, I had quite a bit of memory since the time I was six years old, and I managed to kind of put things on the back shelf as they would occur. At first, when I was six, I used to think, well, these unusual things that were being done to me had to be happening because God was making them happen. You know, as a six-year-old, that's pretty much where I put it.
 
 [00:22:30] Art Bell:  
 Were you a religious youngster?
@@ -391,7 +391,7 @@ So I thought, well, gee, that's strange. And perhaps from her response, I spent-
 Have you ever asked your mom why she reacted that way?
 
 [00:35:45] Katharina Wilson:  
-Well, not about that particular scar. She is- she's kind of a a new recruit, so to speak.
+Well, not about that particular scar. She is- she's kind of a new recruit, so to speak.
 
 [00:35:56] Art Bell:  
 I see.
@@ -409,7 +409,7 @@ All of them, all the ones that I I talk about and write about.
 Yes.
 
 [00:36:25] Katharina Wilson:  
-Are vivid. They are. When I- when I talk about an abduction experience in my book, it is as real as my waking reality. My memories of the the experiences I chose to write about and that I put in writing are are real. If I have a vague memory, it was not- if, if, you know, my vague memories and vague dreams were not published in the book. I have a lot of that, but what I wanted was the ones I was absolutely certain about.
+Are vivid. They are. When I- when I talk about an abduction experience in my book, it is as real as my waking reality. My memories of the experiences I chose to write about and that I put in writing are are real. If I have a vague memory, it was not- if, if, you know, my vague memories and vague dreams were not published in the book. I have a lot of that, but what I wanted was the ones I was absolutely certain about.
 
 [00:36:58] Art Bell:  
 All right. All right. Well, then give me some of those that are very specific. Because what you described when you got your scoop mark, for example, where were you? Were you taken to a craft? What kind of a craft were you in? Who was this doctor? Was he- you said vaguely or fairly humanoid. Or-
@@ -440,7 +440,7 @@ Right.
 You know, I said, "Well, hospitals are always losing people's babies." Where, where did I get that idea? You know.
 
 [00:40:05] Katharina Wilson:  
-And so I went to another room and there was a a woman, a human woman, lying in a bed. And there was another glass box, you know, 2 to 3 feet square. And she had a child in in her box, and and I picked him up. He had blonde, white hair, and I picked him up and he opened his eyes and they were gold, golden eyes.
+And so I went to another room and there was a woman, a human woman, lying in a bed. And there was another glass box, you know, 2 to 3 feet square. And she had a child in in her box, and and I picked him up. He had blonde, white hair, and I picked him up and he opened his eyes and they were gold, golden eyes.
 
 [00:40:26] Art Bell:  
 Wow.
@@ -480,7 +480,7 @@ But besides the genetic factor, I think that, or maybe because of the genetic fa
 Do you detect their motives to be a good motives? In other words, are they well intentioned toward us? Do you think, or is it something we should be frightened of?
 
 [00:44:16] Katharina Wilson:  
-Well, I- goodness, even, even if their intentions are not positive, I don't think we need to be frightened of them. I think being afraid is only going to hinder our ability to understand what they're doing. So, regardless of whether they're they're here for good or bad, the first step is not to fear them. And you know, you're not going to be able to figure out what's going on and understand your experiences if you're consumed with fear. So, I just want to kind of put that out there.
+Well, I- goodness, even, even if their intentions are not positive, I don't think we need to be frightened of them. I think being afraid is only going to hinder our ability to understand what they're doing. So, regardless of whether they're here for good or bad, the first step is not to fear them. And you know, you're not going to be able to figure out what's going on and understand your experiences if you're consumed with fear. So, I just want to kind of put that out there.
 
 I have seen them do some good things. I've seen them do bad things. There are times I feel like I'm just an experimental animal to them. There are other times that I feel that they love me and they care tremendously for me, like we would care for our own children.
 
@@ -582,7 +582,7 @@ Sure.
 [00:53:31] Katharina Wilson:  
 And so I have several different types of hybrids, and I think that we may be hearing more about first, second, third-generation hybrid beings in the future from other researchers.
 
-I'm, I'm pretty much sure that I'm seeing hybrids with very human characteristics and, you know, to more alien characteristics, and I'm, mmm, speculating that maybe we're having a first, second, third-generation hybrids here that they are becoming more and more like us, maybe, or you know, perhaps so much like us that we can't really distinguish them from- one, you know, from them- from us.
+I'm pretty much sure that I'm seeing hybrids with very human characteristics and, you know, to more alien characteristics, and I'm, mmm, speculating that maybe we're having a first, second, third-generation hybrids here that they are becoming more and more like us, maybe, or you know, perhaps so much like us that we can't really distinguish them from- one, you know, from them- from us.
 
 [00:54:09] Art Bell:  
 Do you think they- do you think they're down here walking about?
@@ -603,7 +603,7 @@ Katharina, don't take offense at this. I'm going to just ask you a straight-out 
 [00:56:10] Katharina Wilson:  
 Right. Well, what I had to do was played by the same rules that everybody else has to play by, and that was that because of my migraine headaches, partially, and because of my abduction experiences, I've had a brain CAT scan, a CAT scan of my sinus area.
 
-I've had a complete psychological evaluation with a psychologist that did not believe in UFOs and a psychologist that did believe in the, you know, possibility of the, you know - well, I guess Dan Overlade believed that the phenomenon was real, so we'll say he believed in it, and then the the other doctor did not believe.
+I've had a complete psychological evaluation with a psychologist that did not believe in UFOs and a psychologist that did believe in the, you know, possibility of the, you know - well, I guess Dan Overlade believed that the phenomenon was real, so we'll say he believed in it, and then the other doctor did not believe.
 
 [00:56:52] Art Bell:  
 Yeah, and for the sake of the discussion, his conclusions are perhaps more interesting. The one who did not believe.
@@ -651,7 +651,7 @@ So far, though, so good. No, no abnormalities.
 [00:59:52] Katharina Wilson:  
 No, and I'm the kind of person that I want to know the truth. I don't care what it is. You know, I don't care if the truth, one day, 20 years down the road, we find out that this was all chemically induced by the brain, and you had the scars because of stigmata. You know, I mean, I want the truth.
 
-And right now, I believe that the alien beings are real, and they are interacting with us. But I, you know, have to remain open to the possibility that 20 years down the road, we may know so much more about medicine that that this is a chemical imbalance, and our thoughts are creating the scars. I mean, I don't know. I don't know, but I have to remain open, at least partially open, to that because for me not to, for me to just close my mind off to any other explanation, and and not to listen to anything else or anyone else's opinion would be just like the what Stan Friedman likes to term the noisy negativists. You know, they've already made up their mind. Don't show me the data. That's right. So I, you know, it would it wouldn't be fair for me to say anything else. I mean, to believe anything else.
+And right now, I believe that the alien beings are real, and they are interacting with us. But I, you know, have to remain open to the possibility that 20 years down the road, we may know so much more about medicine that that this is a chemical imbalance, and our thoughts are creating the scars. I mean, I don't know. I don't know, but I have to remain open, at least partially open, to that because for me not to, for me to just close my mind off to any other explanation, and not to listen to anything else or anyone else's opinion would be just like the what Stan Friedman likes to term the noisy negativists. You know, they've already made up their mind. Don't show me the data. That's right. So I, you know, it would it wouldn't be fair for me to say anything else. I mean, to believe anything else.
 
 But but right now, where I am now in my life and what I know and what I've learned from my experiences, I believe that they're real physical experiences.
 
@@ -659,13 +659,13 @@ But but right now, where I am now in my life and what I know and what I've learn
 How is your husband handling all of this?
 
 [01:01:13] Katharina Wilson:  
-Well, he's a wonderful person, and I don't know. I feel very lucky. He's he's had his own experiences. He doesn't care to pursue an in-depth investigation about his own involvement. He does have his memories and deals with them in his own way.
+Well, he's a wonderful person, and I don't know. I feel very lucky. He's had his own experiences. He doesn't care to pursue an in-depth investigation about his own involvement. He does have his memories and deals with them in his own way.
 
 [01:01:35] Art Bell:  
 I've had a lot of people like you tell people when I ask, you know, for other people that have been abducted, I ask, should these people investigate what they think is an abduction in their own life or multiple abductions? And a lot of people like yourself have said, no, unless it's bothering you to the degree it's disrupting your life, don't don't do it.
 
 [01:01:59] Katharina Wilson:  
-Right. I agree with that. It's the old saying: if it's not broken, don't fix it. If you're not having problems and you don't have memories, and then they're not, you know, if your missing time isn't bothering you, then congratulations. I'm really happy for you, and get on with your life and live it to the fullest. You know, that's that's how I feel.
+Right. I agree with that. It's the old saying: if it's not broken, don't fix it. If you're not having problems and you don't have memories, and then they're not, you know, if your missing time isn't bothering you, then congratulations. I'm really happy for you, and get on with your life and live it to the fullest. You know, that's how I feel.
 
 [01:02:22] Art Bell:  
 All right, missing time. That's another good topic, and we'll jump on that in just a moment, and begin to open the telephone lines. Katharina, hold on just a moment. My guest is Katharina Wilson, and she has been abducted many times. If you have questions for her or about abduction or one of your own experiences, we're going to open up the lines in just a moment. Stay right where you are. This is Dreamland.
@@ -863,7 +863,7 @@ Well, I'm sure there are some people, Katharina, who listen to this and think, "
 [01:12:56] Katharina Wilson:  
 Well, I would say that we are all unique. You don't have to have this in your life to be special. I don't think I'm special at all. You know, I'm simply a normal person who happens to be involved. You know, or they happen to be involved with me. But I I don't. You know, I I would feel a little sad for somebody that would want that would really want this in their life.
 
-It is a wondrous story, you know. But when you look at the whole picture, it's mind-boggling, you know. It's the biggest story that you know the the biggest event that that humankind has ever had to look at.
+It is a wondrous story, you know. But when you look at the whole picture, it's mind-boggling, you know. It's the biggest story that you know the biggest event that that humankind has ever had to look at.
 
 [01:13:40] Art Bell:  
 But you're you're not thoroughly convinced, are you, that it's real, or are you? I don't -
@@ -936,7 +936,7 @@ That kind of walks us into the second question about your apparent lack of horro
 Well, my rule is it's okay to laugh at myself, laugh with myself. I never laugh at other abductees. I don't do that. So I have to be able to laugh at myself because it is very difficult. It is very painful sometimes. Not physical, just, you know, physically.
 
 [01:17:56] Art Bell:  
-So then, is is this okay? So is this a a protective reaction on your part, Katharina?
+So then, is is this okay? So is this a protective reaction on your part, Katharina?
 
 [01:18:02] Katharina Wilson:  
 Well, I'm, I just, I try, I try to stay balanced and focused. And yes, it is very hard. And yes, I have my bad days. I get down about this. You know, when I think about what they're doing, what they're creating, I think about the little- the babies. It hurts. It's painful. I don't like it.
@@ -1249,7 +1249,7 @@ And a follow-up question: What does she think about what the government knows ab
 All right, thank you. What about that?
 
 [01:36:13] Katharina Wilson:  
-Well, that's that's an interesting question. If you want to talk about being horrified about being abducted by somebody, let's let's say how how would we all feel if we were abducted by our government, or you know, our members of the military?
+Well, that's an interesting question. If you want to talk about being horrified about being abducted by somebody, let's let's say how how would we all feel if we were abducted by our government, or you know, our members of the military?
 
 So this is a subject that yes, Karla Turner has written about, and Leah Haley has written about, and I have written about. We have all seen military government people in our experiences, in our abduction experiences.
 
@@ -1347,7 +1347,7 @@ Humans, yeah,
 Yeah. Boy, the only other comment I'd like you to to touch on is you keep using what, quote, humans do, is- as if it was a justification. Well, we do experiments on animals. Well, we do this. Well, we do genetic, as if that were an excuse, as if that made it right. If it's abhorrent for humans to do it, why isn't it abhorrent for aliens to do it? And I'll get off the air and listen to your answer. Thank you very much.
 
 [01:41:17] Katharina Wilson:  
-Yeah. Well, I don't think it's good for aliens to experiment on people. You know, I'm not saying because humans experiment on others that it's okay for aliens to experiment on us. I'm just saying that if you were visiting a planet and studying the the beings or people on that planet, you're going to look at their behavior towards the other species on their planet. And all I'm saying when I bring that up is, as far as the alien to human, human to other species, is that I'm just glad that I'm not being treated as badly as I could be treated.
+Yeah. Well, I don't think it's good for aliens to experiment on people. You know, I'm not saying because humans experiment on others that it's okay for aliens to experiment on us. I'm just saying that if you were visiting a planet and studying the beings or people on that planet, you're going to look at their behavior towards the other species on their planet. And all I'm saying when I bring that up is, as far as the alien to human, human to other species, is that I'm just glad that I'm not being treated as badly as I could be treated.
 
 [01:42:00] Art Bell:  
 Well,
@@ -1385,7 +1385,7 @@ Okay, back now to Katharina Wilson, and Katharina, I've got another fax here for
 Well, that's a lot of questions. Was the child a hybrid? Do you think without a soul?
 
 [01:45:02] Katharina Wilson:  
-No, I- My personal opinion about life is that if there's a life, there's a soul. Now, to me, the the gray was alive. Gray, you know, was a life force. The the little child was alive. He had a life force. It was almost like a sharing or a like the gray was contributing his life force, and there were- it made the blonde, the little kid, the blonde-haired boy more than what he was before. Like he had more energy. He was a he was more of a whatever you know a person if you want to say
+No, I- My personal opinion about life is that if there's a life, there's a soul. Now, to me, the gray was alive. Gray, you know, was a life force. The little child was alive. He had a life force. It was almost like a sharing or a like the gray was contributing his life force, and there were- it made the blonde, the little kid, the blonde-haired boy more than what he was before. Like he had more energy. He was a he was more of a whatever you know a person if you want to say
 
 [01:45:43] Art Bell:  
 Yes.
@@ -1409,7 +1409,7 @@ I, with my experiences, most of it is most of this genetic manipulation. The pre
 Yes.
 
 [01:46:36] Katharina Wilson:  
-Now, that happens hours after the sperm and egg meet, and this is not something. I mean, we can do this. We can watch this. I mean, if you've watched the Learning Channel, you've seen this under a micro- a microscope. But you know, we can't determine that somebody's pregnant that early on. I mean, we you know our our tests just don't show that. But they are able. They can tell when it's in the spindle phase. So, I mention this in the book. I think that they're they can artificially inseminate and remove before a woman will even know she's pregnant.
+Now, that happens hours after the sperm and egg meet, and this is not something. I mean, we can do this. We can watch this. I mean, if you've watched the Learning Channel, you've seen this under a micro- a microscope. But you know, we can't determine that somebody's pregnant that early on. I mean, we you know our tests just don't show that. But they are able. They can tell when it's in the spindle phase. So, I mention this in the book. I think that they're they can artificially inseminate and remove before a woman will even know she's pregnant.
 
 [01:47:08] Art Bell:  
 From Santa Barbara, why would a person not want to remember that they were a member of an alien race?
@@ -1511,7 +1511,7 @@ I think that the most most important term, the most important phrase that you yo
 
 I believe that there is a possibility that some of the human beings interpreted an alien as an angel. I also think that there's a good chance that angels are angels, and so yes, I think maybe, you know, some of the interpretations in the Bible of angels might have been an extraterrestrial being.
 
-Some of the extraterrestrial beings we're hearing about, you know, light beings, white robes, they're floating, they're surrounded by white light, they come and they speak about God and the and the God force and wonderful positive messages. Who's to say that's not an angel? You know, and we're calling them extraterrestrials. So I don't know. I'm, you know, I'm not a a scholar of the Bible. So I think that there is, you know, human interpretation.
+Some of the extraterrestrial beings we're hearing about, you know, light beings, white robes, they're floating, they're surrounded by white light, they come and they speak about God and the and the God force and wonderful positive messages. Who's to say that's not an angel? You know, and we're calling them extraterrestrials. So I don't know. I'm, you know, I'm not a scholar of the Bible. So I think that there is, you know, human interpretation.
 
 [01:53:36] Art Bell:  
 All right, on the toll-free line, you're on the air with Katharina Wilson. Hi.

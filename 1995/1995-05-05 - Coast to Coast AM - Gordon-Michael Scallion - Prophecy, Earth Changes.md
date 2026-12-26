@@ -124,7 +124,7 @@ And so he put me- kept me in an end of a ward I think which was like an intensiv
 Well, you you know, in a way, you did have stress, or maybe you didn't regard it as stress, but you were giving a very, very important presentation. That is stress.
 
 [00:09:28] Gordon-Michael Scallion:  
-Well, he was. I'm sure I was. I was stressful when I first came in. When I first met him, a half hour later, an hour later, I was less stressful, and I think I was at this point probably a lot of fear and and really feeling spirit, and I can remember the thoughts were that this must be some kind. It's either a stroke that I'm having of some type, or if if it's not that, it's somehow I've I've just gone over the edge. You know, I must have been pressing something. I mean, I can remember the the laundry list of things that went through my mind at the time.
+Well, he was. I'm sure I was. I was stressful when I first came in. When I first met him, a half hour later, an hour later, I was less stressful, and I think I was at this point probably a lot of fear and and really feeling spirit, and I can remember the thoughts were that this must be some kind. It's either a stroke that I'm having of some type, or if if it's not that, it's somehow I've just gone over the edge. You know, I must have been pressing something. I mean, I can remember the the laundry list of things that went through my mind at the time.
 
 [00:10:06] Art Bell:  
 Well, I would think if you couldn't speak, you know, if no sounds would come out, the last thing you would suspect would be mental, because it would seem absolutely physical, whether or not it was mental. It would certainly seem physical. So, you know, they did the test. They didn't find anything. I guess then what? They slammed you in the hospital for observation.
@@ -449,7 +449,7 @@ All right, we've got to hold it there. We'll be right back. Gordon-Michael Scall
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:40:39] Art Bell:  
-It is. My guest is Gordon-Michael Scallion. He is to me the most credible person doing the kinds of things that he does. And by the way, his his hit record, his accuracy record, I think backs up that contention. We're still in the middle of finding out how he does what he does, and we'll do a bit more of that.
+It is. My guest is Gordon-Michael Scallion. He is to me the most credible person doing the kinds of things that he does. And by the way, his hit record, his accuracy record, I think backs up that contention. We're still in the middle of finding out how he does what he does, and we'll do a bit more of that.
 
 But then we are going to get into a predictive portion of the show, and when that occurs, I would like to. And I am right now going to warn you as strongly as I can. You're hearing prophecy. Some of it is, to many people, going to be very frightening. To children, it would be frightening. Please get children away from the radio. Those of you who are frightened by this kind of thing are enjoined to tune out now. And we'll get back to Gordon-Michael Scallion in a moment.
 
@@ -525,7 +525,7 @@ The the second vision would be have would have colors, but it would be somewhat 
 Wow, that's fascinating.
 
 [00:47:07] Gordon-Michael Scallion:  
-And and so I've learned that that what these are are the probable realities, and that's that's when I learned early that when I was seeing things for people in the healing modality, at about a third of the cases, either I felt that either I was totally off base, I was wrong, I misread it, I didn't understand the vision because nothing had changed.
+And and so I've learned that that what these are are the probable realities, and that's when I learned early that when I was seeing things for people in the healing modality, at about a third of the cases, either I felt that either I was totally off base, I was wrong, I misread it, I didn't understand the vision because nothing had changed.
 
 But I have since realized is that there's this thing called free will, and that we can always be told things that we should do, but how many of us really do all the things we should do, right? And and these visions were showing me was these are the possible outcomes. And-
 
@@ -541,7 +541,7 @@ Yes.
 [00:48:28] Gordon-Michael Scallion:  
 And if I saw that person six months later, the amazing thing to me was that the the whatever I whatever discussion we had six months before would would be instant recall, and I would look at the screens again.
 
-And and many times the screens would change. In other words, the the screen that was the most probable one, which indicated that somebody was going to, you know, be disabled, all of a sudden changed, and that one became a gray screen, and then their their vitality was healthy. So I I watched the screens change, and so that told me that that there's no such thing as that everything is going to happen. That there is there is always that possibility of free will that that we can change our destiny, change our path if we choose.
+And and many times the screens would change. In other words, the the screen that was the most probable one, which indicated that somebody was going to, you know, be disabled, all of a sudden changed, and that one became a gray screen, and then their vitality was healthy. So I I watched the screens change, and so that told me that that there's no such thing as that everything is going to happen. That there is there is always that possibility of free will that that we can change our destiny, change our path if we choose.
 
 [00:49:13] Art Bell:  
 Well, just as a matter of curiosity, at what percentage of the time would you say that what you consider to be the most probable reality, based on what you were seeing, changed to something else? I mean, was it more often than not, or-
@@ -666,7 +666,7 @@ A few days ago, Gordon, in China, there was an ABC Associated Press report that 
 And now I got a fax two minutes ago that says killer hail. Yikes! ABC News at the top of the hour reported a killer storm in northern Texas. Listen to this: hail smashed windshields and crashed through roofs as people fled in panic for shelter. Two people are dead, many injured, and great property damage. That's from John in Corvallis, Oregon, and so I can't hold this question off. What the hell's going on, Gordon?
 
 [01:00:54] Gordon-Michael Scallion:  
-Yeah, this is this is saddening because it it the China and the Texas events. We immediately we have a hotline where people can call and get daily information and weekly information, and we reported those things. And it's part of a long-range forecast. The cause of the of this change is the greatest trouble that we're going to experience in the next five years is going to be weather-related problems. When the major superquakes occur, that'll that'll take hold. But those are like one event that happens,
+Yeah, this is this is saddening because it it the China and the Texas events. We immediately we have a hotline where people can call and get daily information and weekly information, and we reported those things. And it's part of a long-range forecast. The cause of the of this change is the greatest trouble that we're going to experience in the next five years is going to be weather-related problems. When the major superquakes occur, that'll take hold. But those are like one event that happens,
 
 [01:01:31] Art Bell:  
 Right?
@@ -760,7 +760,7 @@ And that we ought to spend a second with that. It's true. You sent me a story, a
 [01:10:30] Gordon-Michael Scallion:  
 Yeah, it's a rarity because the conventional methodology for geology to forecast quakes is is it's not that's not their forte. Their forte is to study it, to understand it, and to give very wide berth. You know, twenty, thirty years, something may happen because we tend to think of things over over a long time period.
 
-But there are there are some geologists who are concerned now by the patterns because we're seeing they're seeing their data indicating that something is happening, and and more recently, geologist Charles Sammis is the one who is forecasting that a quake in the magnitude of 6, 6.5 would occur in central California, and it's interesting that his his window, based on his data, corresponds to the windows of my earthquake scenario. And that was between February and I believe it was July ninth, is when he he forecasted this quake would occur.
+But there are there are some geologists who are concerned now by the patterns because we're seeing they're seeing their data indicating that something is happening, and and more recently, geologist Charles Sammis is the one who is forecasting that a quake in the magnitude of 6, 6.5 would occur in central California, and it's interesting that his window, based on his data, corresponds to the windows of my earthquake scenario. And that was between February and I believe it was July ninth, is when he he forecasted this quake would occur.
 
 [01:11:29] Art Bell:  
 Again, and that's
@@ -885,7 +885,7 @@ One of the visions I had showed, and it was a nighttime scene where I saw cars t
 Do you do you see numbers of dead? Do you know numbers of dead? Do you know what kind of human price is going to be paid if if and when this occurs?
 
 [01:25:06] Gordon-Michael Scallion:  
-I do not know specific numbers, and and I think that there's there's so many variables. The only thing that keeps me going, doing what I'm doing, was that when I when I when I produced this map in '82 and it was rejected by by friends and peers and others, and then I reemerged it in '91 again because the visions were just so clear, and I knew initially that it would be it would be a hard thing to present that that myself and my family would go through a lot of of negativity as a result of it.
+I do not know specific numbers, and and I think that there's so many variables. The only thing that keeps me going, doing what I'm doing, was that when I when I when I produced this map in '82 and it was rejected by by friends and peers and others, and then I reemerged it in '91 again because the visions were just so clear, and I knew initially that it would be it would be a hard thing to present that that myself and my family would go through a lot of of negativity as a result of it.
 
 But I felt that here was a snapshot of at least what one person's visions were, and whether it was entirely accurate or not, I don't think it was as important. That even if a part of it was accurate, even if one, 1% of it was accurate, it could be valid and it could act as an early warning sign. And so I felt that that from that that point of view, it would be a valuable thing to to create this this Future Map of the United States, and and to that end, I'm beginning to see those kind of things happening. I'm seeing I'm seeing more people who are willing to look at it and say, "Well, I could see this. This might possibly be."
 
@@ -905,7 +905,7 @@ Now, I think we have to rethink. We have to start thinking in terms of earthquak
 There are- Okay, let me stop you there, Gordon, because whenever you say that, there are always people who say that is impossible. The top of the scale is supposed to be what, ten?
 
 [01:27:42] Gordon-Michael Scallion:  
-Well, there, there is no, there is no, no top of the scale. For the long- for the longest time we've, we've had different scales. We've had the Richter scale and currently we're using the magnitude scale. There's various scales in Japan, for example. There are seven quakes there. Is is their most destructive, which was Kobe, you know, which which and that was it. That that as far as quakes go was not a huge release quake. It wasn't, you know, it wasn't what we would call an eight or a nine or greater.
+Well, there, there is no, there is no, no top of the scale. For the long- for the longest time we've had different scales. We've had the Richter scale and currently we're using the magnitude scale. There's various scales in Japan, for example. There are seven quakes there. Is is their most destructive, which was Kobe, you know, which which and that was it. That that as far as quakes go was not a huge release quake. It wasn't, you know, it wasn't what we would call an eight or a nine or greater.
 
 [01:28:12] Art Bell:  
 Not what you're saying is going to happen.
@@ -951,7 +951,7 @@ Then by '98 to 2001, it happens again for the third time, and this time you'd ha
 So literally, about the western third, or not quite, but near third, breaks off.
 
 [01:31:42] Gordon-Michael Scallion:  
-In three stages, as as I have been shown in these visions, yeah. And and this whole process completes itself by the year, no later than the year 2001. So we're we're talking about a six-year time period.
+In three stages, as as I have been shown in these visions, yeah. And and this whole process completes itself by the year, no later than the year 2001. So we're talking about a six-year time period.
 
 [01:31:57] Art Bell:  
 Not much time. Well, there would be millions and millions and millions of people dead.
@@ -995,7 +995,7 @@ Yeah. And I think it's because at at the at the superconscious level, everything
 All right. Let me stop everything for a moment. You have got various materials. You have your Earth Changes map. I know that is available. And what else do you have that people can get, and how do they get it?
 
 [01:34:51] Gordon-Michael Scallion:  
-Okay. Probably the most. There's there's two things that I think are that are important to have. One is a the Future Map of the United States is is a large wall map. It's in full color and and it shows and it gives the warning signs for these changes to happen. So the map has not changed appreciably for several years.
+Okay. Probably the most. There's two things that I think are that are important to have. One is a the Future Map of the United States is is a large wall map. It's in full color and and it shows and it gives the warning signs for these changes to happen. So the map has not changed appreciably for several years.
 
 [01:35:13] Art Bell:  
 So so it's so it's even better than just a map. In other words, it is a map, but then within that map, it will show you what to look for before that change occurs.
@@ -1009,7 +1009,7 @@ And the other item is to keep people informed is our is our newsletter. It's a m
 Right.
 
 [01:36:06] Gordon-Michael Scallion:  
-Right. So it gets there. We try to get it to people so they get it anywhere in the United States around the first two days of the month. It updates the predictions, and it also covers other visions I've seen in other areas. That's a that's a valuable tool, and and that's $36 for the year. And those things can be you can get those things through our our toll-free number. We have a we have operators that are that with Service Bureau are 24 hours they're they're on duty right now, and that number is 1-800-628-7493.
+Right. So it gets there. We try to get it to people so they get it anywhere in the United States around the first two days of the month. It updates the predictions, and it also covers other visions I've seen in other areas. That's a that's a valuable tool, and and that's $36 for the year. And those things can be you can get those things through our our toll-free number. We have a we have operators that are that with Service Bureau are 24 hours they're on duty right now, and that number is 1-800-628-7493.
 
 [01:36:43] Art Bell:  
 7493\. In other words, you've got a staff on right now.
@@ -1044,7 +1044,7 @@ Well, we'll be- well, we'll be a much smaller country.
 Yeah.
 
 [01:39:31] Art Bell:  
-So that's that's really fascinating. So you can see that future America. How far how far ahead, Gordon, do you think that you have seen in any vision?
+So that's really fascinating. So you can see that future America. How far how far ahead, Gordon, do you think that you have seen in any vision?
 
 [01:39:43] Gordon-Michael Scallion:  
 I've seen it about 1,800 years out, and then it and then at that time it stopped. I don't see anything further. The Earth is still here, but
@@ -1082,7 +1082,7 @@ That area, that general area, has been active. Of course, it's, you know, the Ph
 But we're in a cycle.
 
 [01:42:44] Gordon-Michael Scallion:  
-But we are definitely in a cycle. It's clearly in a cycle. So I am- I, I would say that if it completes its pattern, then within weeks we're gonna we're gonna see something that's gonna probably be in the six range at least in in the West Coast. It could be larger. So I think we're we're in the window window for that, and it's like a window within a window.
+But we are definitely in a cycle. It's clearly in a cycle. So I am- I, I would say that if it completes its pattern, then within weeks we're gonna we're gonna see something that's gonna probably be in the six range at least in in the West Coast. It could be larger. So I think we're in the window window for that, and it's like a window within a window.
 
 [01:43:08] Art Bell:  
 Now, Gordon, I I want to do something that I didn't do last time, even though because of the obvious massive changes coming that you've seen to the West Coast. Let's talk a little bit about the Central and East Coast, and then for ever- for whatever you do, don't let me forget to ask about Alaska and Hawaii. But right now, Central and East, what's going happen when all of this change occurs on the West Coast, and then people begin fleeing, the survivors anyway? Then what?
@@ -1163,13 +1163,13 @@ About 50% of of Michigan actually becomes two islands. Upper Michigan and Lower 
 
 The southeastern portion of Texas, Houston, is becomes a seaport, and it pushes it all the way back into some 50, 75 miles from San Antonio. So I give you an example down. So even even the southern portion, southeastern portion of Texas becomes.
 
-And then as we look around in the Gulf of Mexico, what we find is that that portions of Florida, it could be as much as 50% of Florida. That's fairly easy see because Florida is a very flat region, but about 50% of that becomes underwater. Piece of the south, the eastern portion of South Carolina, everything pretty much maybe 20, 50 miles from Columbia, South Carolina, so the coast gets pushed in, and so we begin to lose part of the East Coast. But the relatively small parts, you know, they're they're less than 50 miles of the East Coast. Unfortunately, in our society today, in the world, most of our population is on the coast.
+And then as we look around in the Gulf of Mexico, what we find is that that portions of Florida, it could be as much as 50% of Florida. That's fairly easy see because Florida is a very flat region, but about 50% of that becomes underwater. Piece of the south, the eastern portion of South Carolina, everything pretty much maybe 20, 50 miles from Columbia, South Carolina, so the coast gets pushed in, and so we begin to lose part of the East Coast. But the relatively small parts, you know, they're less than 50 miles of the East Coast. Unfortunately, in our society today, in the world, most of our population is on the coast.
 
 [01:50:54] Art Bell:  
 That's right.
 
 [01:50:56] Gordon-Michael Scallion:  
-So herein is where is where we have massive movements of people. A lot of these changes are going to give advance warnings because we're going to watch these things unfold. One of the things about our our technological marvels today is it's like your show tonight is is being broadcast through satellite. It's traveling around the world, and and people instantly are in communication. Fax machines tell us what's going on. Video cameras show us what's going on. We watched Kobe. We watched Oklahoma. We all participate in that in some emotional and spiritual ways. And these things, I think, are going to actually aid us in many ways.
+So herein is where is where we have massive movements of people. A lot of these changes are going to give advance warnings because we're going to watch these things unfold. One of the things about our technological marvels today is it's like your show tonight is is being broadcast through satellite. It's traveling around the world, and and people instantly are in communication. Fax machines tell us what's going on. Video cameras show us what's going on. We watched Kobe. We watched Oklahoma. We all participate in that in some emotional and spiritual ways. And these things, I think, are going to actually aid us in many ways.
 
 And so the variable that I see is even though these landmasses are occurring, they're still. I think it's still out for judgment how we play it out, and and a lot of people may very well be saved because of our technology today, and because more and more people are beginning to listen within. You know, I I tell people don't listen to what I say, watch and and track what I say, and then if if it makes some sense to you and it can and it can help you, then then it's a valuable thing. If not, then just put it away for another day.
 
@@ -1229,7 +1229,7 @@ So if you were to- you were to look at what you see for the future of this count
 [01:56:30] Gordon-Michael Scallion:  
 Well, I'm there. I could live anywhere in the world, and I've chosen this area. The reason, and there's many, there's many areas in my Future Map of the United States. If you look at the contours, and I suggest that people take about a 50- to 100-mile radius inside of that of the lines that I put, what the new coastline is, like and find places in there.
 
-The southeast portion of the United States is excellent, some of the best portions of Ohio, West Virginia, Virginia, North Carolina, and South Carolina, mostly, again away from the coastline, those are those are good areas. Good portions. So that's that's a dynamic area. Portions of Pennsylvania are dynamic areas. Nebraska and and Kansas are going to be very significant, as as will Iowa. You can almost- New Mexico itself is is an area that is probably going to expand, and and in many ways, it's going to become the new entertainment capital very soon. In fact, Hollywood will move there. And
+The southeast portion of the United States is excellent, some of the best portions of Ohio, West Virginia, Virginia, North Carolina, and South Carolina, mostly, again away from the coastline, those are those are good areas. Good portions. So that's a dynamic area. Portions of Pennsylvania are dynamic areas. Nebraska and and Kansas are going to be very significant, as as will Iowa. You can almost- New Mexico itself is is an area that is probably going to expand, and and in many ways, it's going to become the new entertainment capital very soon. In fact, Hollywood will move there. And
 
 [01:57:37] Art Bell:  
 Gordon, you can almost close your eyes, and as you picture the fracture you talk about in the big one in the center of the United States, you can easily see why what you're saying would occur to the coasts would occur. I can picture that in my mind. Gordon, stay right where you are. Gordon-Michael Scallion is my guest. It's a rough message. If you want more, there'll be more in a moment.
@@ -1243,9 +1243,9 @@ When your call is answered, please turn your radio down. Each caller will be all
 All right, back down to Gordon-Michael Scallion. Gordon, this news is beginning to freak me out a little. This is a building story down in Texas. Softball-sized hail is gigantic hail. It's not as big as the 33-pound stuff in China, but there's beginning to be too much of this, and it does appear to be the beginning of something new.
 
 [02:00:19] Gordon-Michael Scallion:  
-Yeah, it's the pattern. You know, we've we've seen it begin with the floods, you know, the Mississippi floods. We've watched the the hurricanes. This year is going to be devastating with hurricanes and tornadoes, just devastating. And and Texas is getting hit very hard, and has been this year, and and yet more is to come. At least with wind.
+Yeah, it's the pattern. You know, we've seen it begin with the floods, you know, the Mississippi floods. We've watched the the hurricanes. This year is going to be devastating with hurricanes and tornadoes, just devastating. And and Texas is getting hit very hard, and has been this year, and and yet more is to come. At least with wind.
 
-It is another indication. It's another part of that prophecy that that so many futurists out there have been stating for years that that when weather pattern changes become erratic and dynamic, that would indicate that we're into the final you know the final days when greater changes will will follow with the earth upheaval, and so you know we've we've entered that stage and we can just you know we will learn to expect that this will be happening on an ongoing basis.
+It is another indication. It's another part of that prophecy that that so many futurists out there have been stating for years that that when weather pattern changes become erratic and dynamic, that would indicate that we're into the final you know the final days when greater changes will will follow with the earth upheaval, and so you know we've entered that stage and we can just you know we will learn to expect that this will be happening on an ongoing basis.
 
 [02:01:17] Art Bell:  
 All right, Gordon. I want to start answering some telephone calls. As you know, they've all been full for hours. Let's try it. East of the Rockies. You're on the air with Gordon-Michael Scallion. Hi.
@@ -1290,7 +1290,7 @@ And I have his Future Map of the United States, and it doesn't show anything aro
 Well, now there's a very good question. You've given us a map of our country, Gordon. What about the world?
 
 [02:03:25] Gordon-Michael Scallion:  
-Yeah, that's that's probably the one of the top three questions that's asked to me. What I have been doing is producing tapes on each continent as I as I get enough information. I'm assuming that because I live in the United States and and in traveling here that that I get the deepest clarity. I have- I wait until I see a vision occur so many times that I that I'm sure that it's a stable vision. I'm very cautious before I release any information. And in many places in the world, I have not seen that kind of specific vision.
+Yeah, that's probably the one of the top three questions that's asked to me. What I have been doing is producing tapes on each continent as I as I get enough information. I'm assuming that because I live in the United States and and in traveling here that that I get the deepest clarity. I have- I wait until I see a vision occur so many times that I that I'm sure that it's a stable vision. I'm very cautious before I release any information. And in many places in the world, I have not seen that kind of specific vision.
 
 I have, I have done audio tapes on on the world. They're available. And to do the do the map, the first map took took so many years. And I find that my schedule is such now that I'm working 18 hours a day, seven days a week. It's hard to put that together. I have no plans at this stage to do it. My first emphasis right now is to focus on on what I can do for this country, and I'm trusting that other futurists and other countries will will be somehow guided to to do what they have to do.
 
@@ -1324,7 +1324,7 @@ Yes. I was wondering. I've read the the account that George Washington had his v
 Interesting question.
 
 [02:06:16] Gordon-Michael Scallion:  
-I've I've seen extensive visions on on the United States, as I said earlier, on the the geopolitical structure, and and I have I've never seen a vision- most of the the chaos and and the disruption that I have seen comes from within our country, and not from without our country.
+I've seen extensive visions on on the United States, as I said earlier, on the the geopolitical structure, and and I have I've never seen a vision- most of the the chaos and and the disruption that I have seen comes from within our country, and not from without our country.
 
 The rest of the world is going to have problems much more severe than we are, even though the changes I'm speaking of is obviously unbelievable and and dramatic, cataclysmic. The rest of the world actually has a much harder time. So they're going to be dealing with their own their own the war that that I believe has begun in in Europe, which will then spread to the Middle East and throughout Africa. So I don't see that. I have never seen a vision where there were foreign troops in here, but I do see crisis in our own country and divisions in our country. I do see that.
 
@@ -1397,7 +1397,7 @@ And the next thing I knew was that I was inside the vision. I no longer was watc
 Part of it.
 
 [02:11:15] Gordon-Michael Scallion:  
-Physically there, and I could hear the people, and I could hear the the chanting that was going on. I could see these these prehistoric birds that were flying in the air.
+Physically there, and I could hear the people, and I could hear the the chanting that was going on. I could see these prehistoric birds that were flying in the air.
 
 [02:11:23] Art Bell:  
 Wow!
@@ -1492,7 +1492,7 @@ Right. I mean, who? I wouldn't have believed 10 years ago that you know you're b
 It would it would have to. One other question. We now have AIDS. We have other things that are attacking us. We have Ebola Zaire, and Ebola, several other varieties, things that are attacking human beings, diseases, the flesh eaters, the rest of it, that are occurring now on a scale that rivals the increase in activity in every other area we've talked about. What's going on with disease?
 
 [02:21:16] Gordon-Michael Scallion:  
-Our whole system is breaking down. Our immune systems are breaking down. Many of the diseases that we have now are what I call diseases of consciousness. We're finding that we have so altered our our food source, and that's that's one of the major things. When I look at the vibrational colors from foods, I can clearly see the difference between you know an organically grown tomato, for example, and one off of the shelf. You know, that was flown in.
+Our whole system is breaking down. Our immune systems are breaking down. Many of the diseases that we have now are what I call diseases of consciousness. We're finding that we have so altered our food source, and that's one of the major things. When I look at the vibrational colors from foods, I can clearly see the difference between you know an organically grown tomato, for example, and one off of the shelf. You know, that was flown in.
 
 [02:21:50] Art Bell:  
 Yes.
@@ -1596,7 +1596,7 @@ What we're seeing is that there are many people who who are now receiving inform
 And
 
 [02:29:55] Gordon-Michael Scallion:  
-There's correlations. I've I've had people send me. I currently have about ten different maps from ten different people who don't know each other, and I didn't know these people. But they're from around the world - Russia, New Zealand - and they've sent me copies of their work. And unbeknownst to to me or each other, there's there's similarities. And what what we see is that the cookie cutter is very similar. If we look at is it a cookie cutter, we're we're seeing similar events. We may vary where we see the exact lines go. And what I what I see is that it's the it's the pattern that we're all seeing. We're all we're all kind of talking from the same script now.
+There's correlations. I've had people send me. I currently have about ten different maps from ten different people who don't know each other, and I didn't know these people. But they're from around the world - Russia, New Zealand - and they've sent me copies of their work. And unbeknownst to to me or each other, there's similarities. And what what we see is that the cookie cutter is very similar. If we look at is it a cookie cutter, we're seeing similar events. We may vary where we see the exact lines go. And what I what I see is that it's the it's the pattern that we're all seeing. We're all we're all kind of talking from the same script now.
 
 [02:30:35] Art Bell:  
 We really are. It's true. Yeah,

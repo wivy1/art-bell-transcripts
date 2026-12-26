@@ -2088,7 +2088,7 @@ Grab the you know grab something handy nearby and.
 Well, I guess the answer is when people are prepared to give their life to accomplish their goal. It's in terrorism. It's very difficult, if not impossible, to stop them.
 
 [02:50:07] Caller 36 (Dave):  
-That's true, and I think that that maybe the Israelis are going to have to be consulted, and we'll have to adopt their procedures and possibly have armed, you know, air marshals on board. I'm surprised there weren't air marshals on, on that flight, on any of those flights.
+That's true, and I think that that maybe the Israelis are going to have to be consulted, and we'll have to adopt their procedures and possibly have armed, you know, air marshals on board. I'm surprised there weren't air marshals on that flight, on any of those flights.
 
 [02:50:23] Art Bell:  
 It's a very good point. I wonder now. I have no idea, but I know that during the years of many hijackings, there were air marshals on board, almost every major flight.

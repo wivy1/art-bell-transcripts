@@ -305,7 +305,7 @@ Well, I guess that's where I differ a little bit. I feel that freedom of religio
 Okay, but the point I was making is, for example, at Christmas, when there is some sort of display on city grounds, they usually order it removed because it is on public property. Isn't that true? Isn't that how they go after it usually?
 
 [00:25:41] Frances Emma Barwood:  
-That's true. And and yet with this, they felt that this was perfectly justified. I felt it was an embarrassment to the city.
+That's true. And yet with this, they felt that this was perfectly justified. I felt it was an embarrassment to the city.
 
 [00:25:50] Art Bell:  
 Sure.
@@ -557,7 +557,7 @@ There you are. So it was seen in that general area, wasn't it? In other words, i
 Right?
 
 [00:45:04] Art Bell:  
-So we're not talking about some little trivial incident here, which surprises me with regard to their their attitude. Now, I've got to ask you this, Frances. Do you think that they know more than they're telling? In other words, that the Air Force came to perhaps the mayor or somebody at that level and said, "Look, it's something we were doing. We can't talk about it. We don't want publicity about it," which might account for for the Arizona Republic's halting reporting, delayed reporting. I don't know. I'm just you know stabbing in the dark here. It's such a large incident over such a big city that the response is a little puzzling.
+So we're not talking about some little trivial incident here, which surprises me with regard to their attitude. Now, I've got to ask you this, Frances. Do you think that they know more than they're telling? In other words, that the Air Force came to perhaps the mayor or somebody at that level and said, "Look, it's something we were doing. We can't talk about it. We don't want publicity about it," which might account for for the Arizona Republic's halting reporting, delayed reporting. I don't know. I'm just you know stabbing in the dark here. It's such a large incident over such a big city that the response is a little puzzling.
 
 [00:45:49] Frances Emma Barwood:  
 Well, yeah, and I think you know people's imaginations go wild when you don't tell them anything.
@@ -2863,7 +2863,7 @@ Yes. Well, this little kitten I haven't seen it yet, but it's a gray tiger, and 
 Well, that's wonderful.
 
 [02:55:30] Caller 27 (Maria):  
-But anyway, oh, his his name is Ezekiel.
+But anyway, oh, his name is Ezekiel.
 
 [02:55:34] Art Bell:  
 Well, J.C. put a pellet through him without thinking about it.
@@ -3231,7 +3231,7 @@ And I thought, are they?
 I don't believe it. Well,
 
 [03:14:55] Caller 31:  
-I was really surprised, and and that's the first thing I wanted to tell you.
+I was really surprised, and that's the first thing I wanted to tell you.
 
 [03:14:59] Art Bell:  
 Well, it was a hoot.

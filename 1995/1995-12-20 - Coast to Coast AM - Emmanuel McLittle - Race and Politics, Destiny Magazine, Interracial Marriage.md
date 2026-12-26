@@ -42,7 +42,7 @@ Very large family, twelve, fourteen brothers and sisters.
 Oh my! A
 
 [00:05:58] Emmanuel McLittle:  
-Confusion. typical problems between black male and black female. In terms of my mother and father, my mother was dominant in our household. My father was less dominant and almost like one of the older brothers, in a sense. And and I'm being just descriptive because later on, I will be equally as descriptive in in terms of talking about some of the dynamics that exist in black homes today, and the connection and links between that kind of environment and what we see as a continuing lagging with blacks being on the bottom rung of the ladder.
+Confusion. typical problems between black male and black female. In terms of my mother and father, my mother was dominant in our household. My father was less dominant and almost like one of the older brothers, in a sense. And I'm being just descriptive because later on, I will be equally as descriptive in in terms of talking about some of the dynamics that exist in black homes today, and the connection and links between that kind of environment and what we see as a continuing lagging with blacks being on the bottom rung of the ladder.
 
 [00:06:49] Art Bell:  
 14 children, Emanuel.
@@ -120,7 +120,7 @@ Yes.
 So, what would you say to them? There, many of them traveling down a very different road than for some surprising reason you traveled. What happened to you? What can they take from what you did?
 
 [00:11:59] Emmanuel McLittle:  
-Well, I want to mention that I talk to them by way of a sixty-page glossy magazine every other month. But the the route that I took was one that I believe is offered to all of them. And and when I say them, I mean there are brothers and sisters sitting in Detroit that I haven't seen or spoken to in 20 years. And this distance that exists between them and I is the result of my having moved in an entirely different and foreign direction as they.
+Well, I want to mention that I talk to them by way of a sixty-page glossy magazine every other month. But the route that I took was one that I believe is offered to all of them. And and when I say them, I mean there are brothers and sisters sitting in Detroit that I haven't seen or spoken to in 20 years. And this distance that exists between them and I is the result of my having moved in an entirely different and foreign direction as they.
 
 And it began with reading and finding out that I wasn't so stupid and throwing off this sense of inferiority that comes with anger, hostility that young men develop. And when I sat in a classroom with rather well-to-do white students at Mercy College, and I made the first discovery that I was not stupid, that I had some kind of understanding about life and other things that some of these students did not, and that I needed to do nothing but get the mechanics, the reading, the study habits, the discipline to make it through the course material, to carry a decent-sized load. And that happened to me in the very, very first year.
 
@@ -167,7 +167,7 @@ Yes, they are.
 Why?
 
 [00:19:14] Emmanuel McLittle:  
-I think they're getting worse because we we worked too hard to heal the wound, and the the effort that we took to heal the wound actually tore it open again. And there is a a little bit of a little concept that says that there is a point in which one individual or a group of people, a race of people, has to overlook those injuries and harms that took place to them collectively at some time in the past. And for blacks, that did not happen. There is a sense in America that blacks have to get back, that we have to have some kind of reparations, that we have to be arrogant and angry and hostile towards the descendants of white people who mistreated us. And so, instead of taking the route that says, in reality, that there is history in the human race where everybody has been somebody else's slave, and that at some point the getting back has to stop, and there has to be a leveling out of those feelings that demand revenge. You see, and so now we are in a place and a political position where we can demand reparations. We can demand a right to to be racist ourselves. We can demand that you accept our harshness and our anger and our hostility, and and in that state of mind.
+I think they're getting worse because we we worked too hard to heal the wound, and the effort that we took to heal the wound actually tore it open again. And there is a little bit of a little concept that says that there is a point in which one individual or a group of people, a race of people, has to overlook those injuries and harms that took place to them collectively at some time in the past. And for blacks, that did not happen. There is a sense in America that blacks have to get back, that we have to have some kind of reparations, that we have to be arrogant and angry and hostile towards the descendants of white people who mistreated us. And so, instead of taking the route that says, in reality, that there is history in the human race where everybody has been somebody else's slave, and that at some point the getting back has to stop, and there has to be a leveling out of those feelings that demand revenge. You see, and so now we are in a place and a political position where we can demand reparations. We can demand a right to to be racist ourselves. We can demand that you accept our harshness and our anger and our hostility, and and in that state of mind.
 
 [00:20:59] Art Bell:  
 All right, this
@@ -569,7 +569,7 @@ Okay? But but I hear me what I'm saying, okay? America, in its attempt with man 
 Yes.
 
 [00:58:26] Caller 1:  
-So they have taught us well on how to take on these biases and understand. Understand me well. I don't subscribe to any tenets of racism. I know Muslim men and women, black, white, Somalian, Korean, who are Muslim and they live in harmony. They raise their children in harmony simply because they follow a specific type of belief system. Now, this is what divides mankind. Their beliefs. So you still, even though you're educated and well educated, have you? You still subscribe to this belief system that America teaches all of us, which is a secularism or this understanding. And and you look at the life choices that you made. I've heard this program. You took a program off a television as a youngster, and it inspired you to sort of run away from your environment. When I understand it, no matter where you live, it doesn't matter where you are. It's how you live. How you live.
+So they have taught us well on how to take on these biases and understand. Understand me well. I don't subscribe to any tenets of racism. I know Muslim men and women, black, white, Somalian, Korean, who are Muslim and they live in harmony. They raise their children in harmony simply because they follow a specific type of belief system. Now, this is what divides mankind. Their beliefs. So you still, even though you're educated and well educated, have you? You still subscribe to this belief system that America teaches all of us, which is a secularism or this understanding. And you look at the life choices that you made. I've heard this program. You took a program off a television as a youngster, and it inspired you to sort of run away from your environment. When I understand it, no matter where you live, it doesn't matter where you are. It's how you live. How you live.
 
 [00:59:23] Emmanuel McLittle:  
 My mother always taught me that to disagree with you. I believe that human beings are quite unlike animals. Oh yes. A notion that we have been spiritual as well as physical.
@@ -733,7 +733,7 @@ Self-destructed.
 Yes, and you know, had you any idea that that you were going to somehow break out of the mold or get away from Detroit in a way which which allowed yourself to be free thinking? You know, it it was almost impossible to do it there. So I can understand where you come from by going to Oregon. You know.
 
 [01:12:37] Emmanuel McLittle:  
-Well, I didn't come to Oregon right away. I have gradually moved, and I I wasn't leaving blacks. I was leaving pathology that I observed from my front porch. The crime, the hell, the the stealing, the the kinds of things that no individual, regardless of color, wants to live around. And let me tell you, one of the most threatening things, it seems to me, one of the most threatening things, especially to white liberals, is a black who's free thinking.
+Well, I didn't come to Oregon right away. I have gradually moved, and I I wasn't leaving blacks. I was leaving pathology that I observed from my front porch. The crime, the hell, the stealing, the kinds of things that no individual, regardless of color, wants to live around. And let me tell you, one of the most threatening things, it seems to me, one of the most threatening things, especially to white liberals, is a black who's free thinking.
 
 [01:13:15] Caller 2:  
 That's right.
@@ -1273,7 +1273,7 @@ Mm-hmm.
 Yes. Well, I do agree with that. I do agree with that. I the the sidetracked areas that we've been into occur in in his views regarding interracial marriage and and that sort of thing. So I'm not sure if that's a sidetrack. I
 
 [01:39:25] Caller 5:  
-Have a I have a divergent view from yours, Emanuel. I think that black, particularly black males, have a a benefit. Rodney King notwithstanding, when it comes to women, particularly black women, black women are a universe of diversity, ranging from ebony, beautiful, black women to women who look like Marilyn Monroe, who are black. Were you aware of that, Art?
+Have a I have a divergent view from yours, Emanuel. I think that black, particularly black males, have a benefit. Rodney King notwithstanding, when it comes to women, particularly black women, black women are a universe of diversity, ranging from ebony, beautiful, black women to women who look like Marilyn Monroe, who are black. Were you aware of that, Art?
 
 [01:39:59] Art Bell:  
 Oh yes.
@@ -1849,7 +1849,7 @@ How do I explain intelligent black people who came from the ghetto?
 I think I think there I think there are just as many intelligent black people born in the ghetto as there are white people born to rich families. Unfortunately, you have so many factors around you when you are in the ghetto, such as drugs, such as gangs. It's very difficult for an average person to break out of that.
 
 [02:18:36] Emmanuel McLittle:  
-Let me inform you something. But blacks by the millions are learning something that liberals haven't caught on that we're learning yet, and we're changing our minds quietly all over this country, and we see you, my friend, for what you are. And no, I'm not taking this personally. I'm talking about liberalism. I'm not talking about an individual. But you are being seen, and you're so blind that you don't know that the blacks and the Crips and the gangsters, the the blacks that are in jail, we have 30 years of watching you manipulate us. We see you clearly.
+Let me inform you something. But blacks by the millions are learning something that liberals haven't caught on that we're learning yet, and we're changing our minds quietly all over this country, and we see you, my friend, for what you are. And no, I'm not taking this personally. I'm talking about liberalism. I'm not talking about an individual. But you are being seen, and you're so blind that you don't know that the blacks and the Crips and the gangsters, the blacks that are in jail, we have 30 years of watching you manipulate us. We see you clearly.
 
 [02:19:12] Caller 12 (Charlie):  
 No, I think I think unfortunately, whether you're talking about extremism from white from a white extremist like Tom Metzger or an extremist like yourself, I don't think that you can speak for the majority of black people.
@@ -2205,7 +2205,7 @@ I really thank you for that.
 Thank you.
 
 [02:35:49] Caller 17 (Ed):  
-I think there's a way to look at the conflict and understanding. I think Emanuel is speaking in terms of concepts or a more right brain approach, and you're you're speaking in specifics or a left brain approach.
+I think there's a way to look at the conflict and understanding. I think Emanuel is speaking in terms of concepts or a more right brain approach, and you're speaking in specifics or a left brain approach.
 
 [02:36:02] Art Bell:  
 Well,
@@ -2229,7 +2229,7 @@ Well, that's really refreshing. You know, you listen to all the talk shows, you 
 Yeah.
 
 [02:38:01] Caller 17 (Ed):  
-If you don't feel like the relationship is working, then ditch them, and you and that seems to be the attitude, you know. And you know, I've been married for 29 years. My wife's got a lot of money, and now she's decided to get a divorce, and I talk to psychologists, whoever I can talk to, and they all just say, "Well, you know, if she wants the divorce, there's nothing you can do about it." You know, it's like, and it it it really I understand the reason for the court systems and whatever from the no-fault divorce, but you talk about the, you know, the basics of the family, the the ability to, you know, greet those issues and to learn who you are, and I think that you know even more than any racial kinds of difficulties, I think the no-fault divorce has really really hurt that that problem. I call it no blame or irresponsible divorce is is the way I call it because you don't even get a chance to say you know what's going on.
+If you don't feel like the relationship is working, then ditch them, and you and that seems to be the attitude, you know. And you know, I've been married for 29 years. My wife's got a lot of money, and now she's decided to get a divorce, and I talk to psychologists, whoever I can talk to, and they all just say, "Well, you know, if she wants the divorce, there's nothing you can do about it." You know, it's like, and it it it really I understand the reason for the court systems and whatever from the no-fault divorce, but you talk about the, you know, the basics of the family, the ability to, you know, greet those issues and to learn who you are, and I think that you know even more than any racial kinds of difficulties, I think the no-fault divorce has really really hurt that that problem. I call it no blame or irresponsible divorce is is the way I call it because you don't even get a chance to say you know what's going on.
 
 [02:38:54] Emmanuel McLittle:  
 Do what you can to be patient with your wife and park your car outside our new house and and if you love her, make sure that if she separates from you, she doesn't do it with a firm knowledge that you loved in a way that she cannot duplicate. She won't die a happy death, my friend. I'm not saying to wish that on her, but don't yourself give up on it. Something may have happened to her. We're not inside each other's minds. We can't make judgments about. You can't even make a judgment about your wife. I don't know your particular situation, but follow her to work, get on the freeway, and get behind her. Twenty nine years. Don't let it go so easy. Make your wife know that there's a love, deep love for her in your own self.
@@ -2277,7 +2277,7 @@ I wish they'd do the same for their hearts. I don't see a nation full of men. I 
 Emanuel, I hope you can reach your people because I can't.
 
 [02:41:48] Art Bell:  
-All right. Thank you very much, ma'am, for the call. Emanuel, one great argument going on in this country right now about social services involves exactly how we get people off welfare, and everybody wants to change welfare, hates it the way it is, understands the damage, the profound damage it is doing. But we're we're a nation now, particularly in the black community, but whites too, filled with single family households, mom, two or three or fourteen kids, whatever.
+All right. Thank you very much, ma'am, for the call. Emanuel, one great argument going on in this country right now about social services involves exactly how we get people off welfare, and everybody wants to change welfare, hates it the way it is, understands the damage, the profound damage it is doing. But we're a nation now, particularly in the black community, but whites too, filled with single family households, mom, two or three or fourteen kids, whatever.
 
 [02:42:23] Emmanuel McLittle:  
 Yes.
@@ -2292,7 +2292,7 @@ Yes.
 So we're having a great fight about how we achieve this. How do we do that?
 
 [02:42:46] Emmanuel McLittle:  
-Well, it would be nice if the if the mentality that split our families and destroyed that structure of our society would admit it and and show us all the connection between strong families and an eventual policy that would allow you to take people off welfare within 18 months. But absent any acknowledgement that something went wrong and ripped our families apart, and now having created these dependent people who could never, like a pet animal, never go out and feed for themselves, something is gone. I have a problem, a little problem, and I'm in a dichotomy about it. Because if I held a pen, I'd sign the legislation tomorrow that in two years there is no more welfare. And yet, I know and have come in contact and sat in a closed room with people who never function again in life.
+Well, it would be nice if the if the mentality that split our families and destroyed that structure of our society would admit it and show us all the connection between strong families and an eventual policy that would allow you to take people off welfare within 18 months. But absent any acknowledgement that something went wrong and ripped our families apart, and now having created these dependent people who could never, like a pet animal, never go out and feed for themselves, something is gone. I have a problem, a little problem, and I'm in a dichotomy about it. Because if I held a pen, I'd sign the legislation tomorrow that in two years there is no more welfare. And yet, I know and have come in contact and sat in a closed room with people who never function again in life.
 
 [02:43:52] Art Bell:  
 Correct. So, is it a generational change, not a two-year change?
@@ -2325,7 +2325,7 @@ Okay. From Seattle.
 All right.
 
 [02:44:59] Caller 19 (Roxanne):  
-I listened to you during the Million Man March, and you were very fair. And I also disagree with Charlie about the the funds. All the funds in Seattle are given to the black schools first. The pools get built there first, and then the whites get them last. But I have a question, Emanuel.
+I listened to you during the Million Man March, and you were very fair. And I also disagree with Charlie about the funds. All the funds in Seattle are given to the black schools first. The pools get built there first, and then the whites get them last. But I have a question, Emanuel.
 
 [02:45:19] Emmanuel McLittle:  
 Yes.
@@ -2511,7 +2511,7 @@ Let let let him finish.
 I'm interpreting this as you coming from a spiritual and a more deep inner self. You need to to involve yourself in in self-reflection. There's several levels that you seem to be talking on, and one is self-reflection and doing things on your own and and taking on responsibility for your place in the world. And it seems that every everyone needs to understand that we we are all connected in some way in in life. And
 
 [02:53:03] Emmanuel McLittle:  
-One of the biggies, one of the biggies, sir, pardon me. One of the biggies is facing the the pain.
+One of the biggies, one of the biggies, sir, pardon me. One of the biggies is facing the pain.
 
 [02:53:10] Caller 22:  
 Yes, absolutely.

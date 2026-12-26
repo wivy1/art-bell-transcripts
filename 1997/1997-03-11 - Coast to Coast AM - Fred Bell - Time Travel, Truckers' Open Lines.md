@@ -666,7 +666,7 @@ You know, after those experiences, you know, first of all, during this time, we 
 I remember
 
 [00:37:52] Fred Bell:  
-This was during that time. Those those three months of solid rain was when we were doing all this, and I remember when we stopped doing it, I was very disoriented. I mean, it was it was very disorienting for me. My intuition seemed to work backwards, and I could drive down the hill knowing that I got to make a left hand turn to go to the grocery store, and I would turn right every time and get about a block and realize what done, so it it really caused me to space out and behave in a strange way for a while.
+This was during that time. Those three months of solid rain was when we were doing all this, and I remember when we stopped doing it, I was very disoriented. I mean, it was it was very disorienting for me. My intuition seemed to work backwards, and I could drive down the hill knowing that I got to make a left hand turn to go to the grocery store, and I would turn right every time and get about a block and realize what done, so it it really caused me to space out and behave in a strange way for a while.
 
 [00:38:20] Art Bell:  
 Well, now as you know, in the Philadelphia experiment,
@@ -753,7 +753,7 @@ Exactly.
 All right. Exactly. That makes sense.
 
 [00:45:01] Fred Bell:  
-Yeah, that's what they did, and and this was the beginning of our stealth technology. And they weren't really trying to make anything invisible physically; they just wanted to go away on the radar.
+Yeah, that's what they did, and this was the beginning of our stealth technology. And they weren't really trying to make anything invisible physically; they just wanted to go away on the radar.
 
 [00:45:12] Art Bell:  
 Right. I understand. Yes.
@@ -801,7 +801,7 @@ Right.
 Do you know about that?
 
 [00:46:30] Fred Bell:  
-No, because I I worked on at the University of Michigan afterward, where we began to explore the coils. We forget the ship. Where we were at was forget the ship. Let's start putting these coils. And so we had a in there in the Randolph Laboratory, which is an underground lab that I worked in. We had a synchrotron, a betatron, and a cyclotron, three big atom smashing toys. So what we did is we hooked up their their power supply outputs, which would be Bev output, billion electron volt output, and we took these billions of volts of elect output and we hooked it into what are called General Electric pyrrol capacitors. So we had huge amounts of current available with very very high voltages. I mean you should have seen the arrangement we had literally capacitors going down hallways, all hooked in parallel and series, huge, you know, three big atomic smashers disengaged because all we wanted was their power supplies. Looked at these things.
+No, because I I worked on at the University of Michigan afterward, where we began to explore the coils. We forget the ship. Where we were at was forget the ship. Let's start putting these coils. And so we had a in there in the Randolph Laboratory, which is an underground lab that I worked in. We had a synchrotron, a betatron, and a cyclotron, three big atom smashing toys. So what we did is we hooked up their power supply outputs, which would be Bev output, billion electron volt output, and we took these billions of volts of elect output and we hooked it into what are called General Electric pyrrol capacitors. So we had huge amounts of current available with very very high voltages. I mean you should have seen the arrangement we had literally capacitors going down hallways, all hooked in parallel and series, huge, you know, three big atomic smashers disengaged because all we wanted was their power supplies. Looked at these things.
 
 [00:47:27] Art Bell:  
 When was this?
@@ -879,7 +879,7 @@ Yeah, I was overexposed to radiation several times, and I had I had the proper g
 What did you do for NASA?
 
 [00:51:33] Fred Bell:  
-I was a spacecraft. The final job that I had was spacecraft checkout engineer, meaning that just before we when we finished the building the ship over here at you know this was the different stages of the rocket at Seal Beach, California. We had to check. We had to run a complete series of dynamic checks on to make sure it was going to lift off and go to the moon. My job was to make sure everything worked, and then we shipped it down to Huntsville, or we shipped it down to, you know, we'd call it Cape Carnival in those days, but Cape Canaveral, and launch the damn thing. Now, in that job, I didn't think I was very surprised when the first one took off. I mean, the things I'd see go on at NASA was so ridiculous. You know, I always called NASA a giant WPA project because we already had. Reason I call it that is because by this time I was already working with propulsion technologies that were far better than rockets, which I currently am working with today, and and some other friends of mine around the country are very very into some of this stuff, and so I got into all all of that during NASA time, and it was really interesting.
+I was a spacecraft. The final job that I had was spacecraft checkout engineer, meaning that just before we when we finished the building the ship over here at you know this was the different stages of the rocket at Seal Beach, California. We had to check. We had to run a complete series of dynamic checks on to make sure it was going to lift off and go to the moon. My job was to make sure everything worked, and then we shipped it down to Huntsville, or we shipped it down to, you know, we'd call it Cape Carnival in those days, but Cape Canaveral, and launch the damn thing. Now, in that job, I didn't think I was very surprised when the first one took off. I mean, the things I'd see go on at NASA was so ridiculous. You know, I always called NASA a giant WPA project because we already had. Reason I call it that is because by this time I was already working with propulsion technologies that were far better than rockets, which I currently am working with today, and some other friends of mine around the country are very very into some of this stuff, and so I got into all all of that during NASA time, and it was really interesting.
 
 [00:52:37] Art Bell:  
 What are you trying to do now? I mean, what is your current?
@@ -903,7 +903,7 @@ You can create that into DNA. You know, if that's negative sound techniques, we 
 That's otherwise called mind control.
 
 [00:53:57] Fred Bell:  
-Right. It's more than mind. It's control of everything, and and you can do that through music. We do a positive aspect of that and create healing powers out of it. You know, also we are into a black box technology now, which once again the music. You know, we we started developing sounds from recordings of extraterrestrial Pleiadian ships, where we got sound impressions. We took them and spectrum analyzers broke down the sound frequencies, and came up with different timber characters. And timbers are you know how if you play a piano and then you play a violin, they're both the middle note C, but they both sound different. That's a timber characteristic. And if you look at the sitar, which is an Indian instrument, it's a consciousness-raising instrument.
+Right. It's more than mind. It's control of everything, and you can do that through music. We do a positive aspect of that and create healing powers out of it. You know, also we are into a black box technology now, which once again the music. You know, we we started developing sounds from recordings of extraterrestrial Pleiadian ships, where we got sound impressions. We took them and spectrum analyzers broke down the sound frequencies, and came up with different timber characters. And timbers are you know how if you play a piano and then you play a violin, they're both the middle note C, but they both sound different. That's a timber characteristic. And if you look at the sitar, which is an Indian instrument, it's a consciousness-raising instrument.
 
 [00:54:40] Art Bell:  
 Right.
@@ -1266,7 +1266,7 @@ Yeah.
 Yes. Yes.
 
 [01:13:57] Fred Bell:  
-Yeah, and we called him Zami, and he, you know, we we suspect that they found the Egyptians found some Atlantean artifacts and have changed them with Egyptian artifacts because if Atlantean artifacts are found in Egyptian pyramids, that means that Egypt's are just a bunch of baby. The Egyptians are babysitters for a previous civilization that takes away their their heritage. So there's some real powerful political games going on, covering up what the world's going to find out very soon, anyway.
+Yeah, and we called him Zami, and he, you know, we we suspect that they found the Egyptians found some Atlantean artifacts and have changed them with Egyptian artifacts because if Atlantean artifacts are found in Egyptian pyramids, that means that Egypt's are just a bunch of baby. The Egyptians are babysitters for a previous civilization that takes away their heritage. So there's some real powerful political games going on, covering up what the world's going to find out very soon, anyway.
 
 [01:14:26] Art Bell:  
 All right, east of the Rockies, you're on the air with Doctor Bell. Good morning.
@@ -1284,7 +1284,7 @@ Hi, this is Gary. I'm calling from Muskegon, Michigan.
 Yes, sir.
 
 [01:14:33] Caller 5 (Gary):  
-I had always kind of understood too that that consciousness is created by the mass of humanity, in effect, and going to remote viewing. What, in the doctor's opinion, are remote viewers actually seeing when they do their their craft?
+I had always kind of understood too that that consciousness is created by the mass of humanity, in effect, and going to remote viewing. What, in the doctor's opinion, are remote viewers actually seeing when they do their craft?
 
 [01:14:57] Art Bell:  
 All right, or or how are they seeing it? Might be a better way to put it. Well,
@@ -3499,7 +3499,7 @@ Tried to get through earlier. Just, just wanted to say that I break the stereoty
 No.
 
 [02:53:08] Caller 44:  
-I don't listen to the Truckers Network. I hate rock and roll music, and I hate country music even worse than that. So I break the stereotypical mold. I probably also break the stereotypical mold of people who listen to you. I probably believe about 10% of what most of your the people you have on your programs say, but I do listen. I do enjoy listening to your program. It kind of, you know, forearms me and kind of keeps me aware of what's going on out there. But just wanted to call and and let you know that.
+I don't listen to the Truckers Network. I hate rock and roll music, and I hate country music even worse than that. So I break the stereotypical mold. I probably also break the stereotypical mold of people who listen to you. I probably believe about 10% of what most of your the people you have on your programs say, but I do listen. I do enjoy listening to your program. It kind of, you know, forearms me and kind of keeps me aware of what's going on out there. But just wanted to call and let you know that.
 
 [02:53:36] Art Bell:  
 Well, thank you. I'm not sure there is a stereotypical trucker anymore. Times are a changin'.

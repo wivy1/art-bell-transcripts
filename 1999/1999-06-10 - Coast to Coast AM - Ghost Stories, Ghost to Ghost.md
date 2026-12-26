@@ -286,7 +286,7 @@ He went into the woods, and as the story went, in the way my grandfather told it
 Sure.
 
 [00:22:46] Caller 1:  
-The wife. ended up secluding herself in her house with her children, locked in her bedroom, swearing that her her family was possessed, haunted by an evil. She put drew crucifixes on the walls. She did all sorts of kind of she kind of just went out of her head.
+The wife. ended up secluding herself in her house with her children, locked in her bedroom, swearing that her family was possessed, haunted by an evil. She put drew crucifixes on the walls. She did all sorts of kind of she kind of just went out of her head.
 
 [00:23:13] Art Bell:  
 I hear you.

@@ -3841,7 +3841,7 @@ Okay. Those weight tossing gyros.
 Yes. Oh yes.
 
 [03:02:47] Caller 35 (T):  
-Yeah. These these things, all they do is they shoot weight up about 40 cycles per second.
+Yeah. These things, all they do is they shoot weight up about 40 cycles per second.
 
 [03:02:53] Art Bell:  
 40, huh?

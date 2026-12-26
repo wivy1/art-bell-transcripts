@@ -1501,7 +1501,7 @@ Ah, I wouldn't have the slightest idea.
 I wouldn't want to have a slightest idea, but that kind of story makes me nervous.
 
 [03:02:09] Art Bell:  
-Boy, this-you know-I'm on on this website, and it is just full of contrails, contrail evidence all over the nation. Holy moly! And I guess it has-I'm looking here carefully. Pictures. Let's see. It says, and this just in: Again, for those of you who are keeping track or score of the contrail sprayings, here's an update. Today, March 11th, the skies over West Asheville were once again completely full of contrails. there were far too many for me to count, but I had fun photographing them from all angles. I must say that today there was a kind of artistic flair in the way they were being sprayed. The photos of today's spraying are going to be great. I can just feel it. Great. All right, Wildcard Line, you're on the air with William Thomas. Hello.
+Boy, this-you know-I'm on this website, and it is just full of contrails, contrail evidence all over the nation. Holy moly! And I guess it has-I'm looking here carefully. Pictures. Let's see. It says, and this just in: Again, for those of you who are keeping track or score of the contrail sprayings, here's an update. Today, March 11th, the skies over West Asheville were once again completely full of contrails. there were far too many for me to count, but I had fun photographing them from all angles. I must say that today there was a kind of artistic flair in the way they were being sprayed. The photos of today's spraying are going to be great. I can just feel it. Great. All right, Wildcard Line, you're on the air with William Thomas. Hello.
 
 [03:03:08] Caller 8 (Dan):  
 Yeah. Hello, Art. This is Dan in Virginia.

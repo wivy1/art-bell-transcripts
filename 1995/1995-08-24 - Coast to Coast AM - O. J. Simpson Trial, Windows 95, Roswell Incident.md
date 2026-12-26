@@ -91,7 +91,7 @@ Yeah, no, and I really mean that for the moment. China is going to make minced m
 You think we should be more open and in the same way that China is open?
 
 [00:28:16] Art Bell:  
-No, no. I think that we should act in a protectionist way, and here's here's where my position delineates from Pat's. I want us to act in a protectionist way in order to force markets open, their markets, Japan has been screwing with us for years, and I thought the president was going to get tough and really do something about it, and he wimped out.
+No, no. I think that we should act in a protectionist way, and here's where my position delineates from Pat's. I want us to act in a protectionist way in order to force markets open, their markets, Japan has been screwing with us for years, and I thought the president was going to get tough and really do something about it, and he wimped out.
 
 [00:28:42] Caller 1 (Tony):  
 Right.
@@ -106,7 +106,7 @@ True.
 I would I would slam on big time tariffs until they took theirs down, and I would really mean it. However, when they took theirs down, I would take ours down. I am an advocate of free open trade, but fair.
 
 [00:29:08] Caller 1 (Tony):  
-Well, fair enough. I just think you know maybe we ought to give him a chance. Maybe we ought to look at his his ideas a little bit more closely.
+Well, fair enough. I just think you know maybe we ought to give him a chance. Maybe we ought to look at his ideas a little bit more closely.
 
 [00:29:18] Art Bell:  
 Well, the country is going to do that, and maybe he will modify some of them to some degree. He's what came out third in Iowa, I believe.
@@ -141,7 +141,7 @@ I I don't buy the idea that giving China commerce will somehow raise the standar
 It's true.
 
 [00:32:42] Caller 2 (Mike):  
-If a situation like that happened in Europe, there would have been a war over it a long time ago already. And I think, due to the fact that they are geographically as isolated as they are over there, they can pretty much do whatever they want to their immediate neighbors and to their, you know, their indigenous population, and and the rest of the world will never be able to do anything about it. I mean, that's what China has depended upon for centuries already-is the relative isolation in that corner of Asia.
+If a situation like that happened in Europe, there would have been a war over it a long time ago already. And I think, due to the fact that they are geographically as isolated as they are over there, they can pretty much do whatever they want to their immediate neighbors and to their, you know, their indigenous population, and the rest of the world will never be able to do anything about it. I mean, that's what China has depended upon for centuries already-is the relative isolation in that corner of Asia.
 
 [00:33:12] Art Bell:  
 All right. Well, that is one compelling argument. The other compelling argument is, if you have been to China or seen China, as I have, you will know what a formidable force it is going to be. And with as many people as they have in China right now, counted in the in billions, not the millions, can you? Can we? Can the world afford to ignore China? And if we do, do we do it at our own peril? And I oscillate between these positions.
@@ -415,7 +415,7 @@ Well, see, women though, you see, men don't understand. The majority of men don'
 Look. Maybe she does a wonderful job. You know, and I'm not saying that she does not. I'm referring now to this little operator. She's probably even a model. I doubt she's. Maybe she is a real operator. I don't know. So who cares? But I mean, what's the matter with just saying she's cute?
 
 [01:02:53] Caller 7 (Crystal):  
-Because it judges the woman on her looks. And men, you know, do you want to be judged on your performance? That's that's the thing.
+Because it judges the woman on her looks. And men, you know, do you want to be judged on your performance? That's the thing.
 
 [01:03:02] Art Bell:  
 Well, that's well. Then then do what I do. Go on radio, not television. All right, listen.
@@ -468,7 +468,7 @@ You know, here is the fax that I would have read. Actually, it's pretty good fax
 [01:06:56] Art Bell:  
 That's what I do with them. I don't rise to that bait anymore. So those of you who want me to read a fax on the air, don't write down in the end. You won't dare read this on the air because you're right. I won't. Has nothing to do with a dare. It has to do with no longer rising to the bait. Art, good taste. You, me, and a friend were discussing how much we would switch. How we would switch to MCI in a heartbeat. That's it. MCI. That's got the girl. If they just had her call us personally. Smiles. Shidoshia from Omaha, Nebraska.
 
-And Art Bell, I agree that no one in the Republican Party has caught fire. Consider that such is the case with most of talk radio being conservative, with day-to-day bashing of Clinton. Yeah, I know. Yet at this time, he is enjoying very strong popularity. Does this mean that talk radio has no influence, or does it mean the voters are more liberal than conservative? I don't believe Clinton can beat the polls in '96. As a matter of fact, by '96, I believe the Republicans will be voted out of office in great numbers. I do believe the Christian Right will have moved into a third party. Perhaps it will be United We Stand. I agree with you on China. They will walk through Japan and have a great impact on the Western world by the year 2000. From Ramon, it is true. They will. Nothing is going to stop it. The world might be able to slow it down a little bit by not dealing with China, but in the end, China is going to do what China is going to do. And you know, if you doubt that, go take a visit, go take a look, and it'll it'll it'll be a revelation for you. Believe me.
+And Art Bell, I agree that no one in the Republican Party has caught fire. Consider that such is the case with most of talk radio being conservative, with day-to-day bashing of Clinton. Yeah, I know. Yet at this time, he is enjoying very strong popularity. Does this mean that talk radio has no influence, or does it mean the voters are more liberal than conservative? I don't believe Clinton can beat the polls in '96. As a matter of fact, by '96, I believe the Republicans will be voted out of office in great numbers. I do believe the Christian Right will have moved into a third party. Perhaps it will be United We Stand. I agree with you on China. They will walk through Japan and have a great impact on the Western world by the year 2000. From Ramon, it is true. They will. Nothing is going to stop it. The world might be able to slow it down a little bit by not dealing with China, but in the end, China is going to do what China is going to do. And you know, if you doubt that, go take a visit, go take a look, and it'll be a revelation for you. Believe me.
 
 Dear Art, with the revelation of the Fuhrman tapes, the Simpson trial will fail. In the district attorney's attempt at conviction, it's an all too obvious conclusion. After the people, taxpayers of L.A. and former detective Fuhrman are done enriching the wallets of Mr. Cochran, Bailey, and of course Mr. Simpson. What happened in the civil lawsuit of Rodney King versus the City of Los Angeles will be seen to be a nuisance suit. By the way, the cost will be the potential lost income of Mr. Simpson's commercial value for the rest of his natural life. You know that could be true. Everybody talks about the potential civil liabilities on all sides of this, but have they thought about a real acquittal? And then Mr. Simpson's civil position-in other words, he could go after the city, couldn't he? I would suppose, if it is a complete acquittal. Dooberry, Dooberry, huh? In Texas, dear Art, I'm up and running. It was relatively easy as compared to the beta version, meaning Windows ninety-five. A little tip before you install: is take out all of your TSR programs from memory, change your swaps settings to temporary. They already are. You shouldn't have any problem with installation after that. Glad to hear about Dreamland coming to WOAI Land on Sundays, and indeed it is. This Art, I think from Houston, Texas, checking through the N A R T S H directory. I found no listing for you under talk broadcasters or CBC under syndicators. Have you and CBC been approached for membership? No, you know, you see, it's an interesting thing that we have done with this program, and we are going to continue to do it this way. A lot of the talk show hosts out there go running from convention to convention. They're at every NAB convention. They go shooting off to appear before C-SPAN. They join all these various organizations. I am not a joiner, so we don't do that. We just keep trucking and doing what we're doing, and it's working just fine. Thank you very much. So we're not joiners, and that's name of that too.
 
@@ -794,7 +794,7 @@ And you are aware that in the year 1000, in Europe, Europe went crazy anticipati
 No.
 
 [01:23:18] Caller 10 (Elizabeth):  
-Europe went crazy in the year 1000. You know that's why I wanted people to know that this is the first year of the third millennium. But one thing about Michael Gordon Michael Scallion, and this is a revelation that I'd like to share. Yes. This is very dangerous stuff. These you know millennial, millenistic, apocalyptic, Armageddon kind of scenarios are very dangerous in a quantum universe. If this were a Newtonian, deterministic universe where events were fairly fixed, it would be harmless. But we live in a quantum universe where the future is recreated at the at the microscopic at the micro level at every instant, and these these messianic scenarios are very dangerous.
+Europe went crazy in the year 1000. You know that's why I wanted people to know that this is the first year of the third millennium. But one thing about Michael Gordon Michael Scallion, and this is a revelation that I'd like to share. Yes. This is very dangerous stuff. These you know millennial, millenistic, apocalyptic, Armageddon kind of scenarios are very dangerous in a quantum universe. If this were a Newtonian, deterministic universe where events were fairly fixed, it would be harmless. But we live in a quantum universe where the future is recreated at the at the microscopic at the micro level at every instant, and these messianic scenarios are very dangerous.
 
 [01:24:01] Art Bell:  
 Nevertheless, and I don't necessarily disagree with you regarding the danger. I think he's right.
@@ -995,7 +995,7 @@ Yeah. Hey, you know, we're coming up, you know, on the age of Aquarius, and
 I thought that was some time ago. Dawning of the age of Aquarius, remember that?
 
 [01:31:46] Caller 13 (Jerry):  
-Well, actually, it's coming up. Okay, that's that's supposedly what we're in Pisces right now, and we're moving into the Aquarius. This is the dawning of the. You know, you know, I'm sorry, I'm a little nervous. you know, you know, with Watergate, Watergate, and Whitewater,
+Well, actually, it's coming up. Okay, that's supposedly what we're in Pisces right now, and we're moving into the Aquarius. This is the dawning of the. You know, you know, I'm sorry, I'm a little nervous. you know, you know, with Watergate, Watergate, and Whitewater,
 
 [01:32:16] Art Bell:  
 Whitewater,
@@ -1073,7 +1073,7 @@ Okay. And also, that lady that you were talking to about how cute the little gir
 On. On the MCI commercial.
 
 [01:33:34] Caller 14:  
-Yeah, I think she needs to lighten up a little bit. She's so serious about her job, and and I don't see anything wrong with saying those little girls are cute at all. And I know back when I was young.
+Yeah, I think she needs to lighten up a little bit. She's so serious about her job, and I don't see anything wrong with saying those little girls are cute at all. And I know back when I was young.
 
 [01:33:47] Art Bell:  
 Well, I know Crystal will hate it, but my comment was not with regard to her job performance.
@@ -1213,7 +1213,7 @@ I got a book title for you.
 Call toll free 1-800-618-8255.
 
 [01:40:25] Art Bell:  
-Or no, no, no, no, no, no. No book titles. No book titles. I think I've decided on the book title, and it was given to me by a caller. Not quite. There was more to it than that, but look, this is an autobiography, right? That I'm writing. I should tell you, I'm about done. The book, in all likelihood, will be out in late October or early November. It is going to be a blockbuster. I think you're going to, you know, everybody says that hyping books, right? But it will be, and. What should a book title do? For, in my estimation, it should be short and sweet. It should say what it is, and give the give the the person who will glance at it quickly an idea of what it's about. So, I like The Art of Talk myself, and I keep getting suggestions. And you're welcome to send them by fax or any other way. I'd rather not have them on the air because it'll turn into something that I can't control. But the one I like is The Art of Talk. You know, it's short, it's simple, it's descriptive, and I have yet to run into anything that I like better. That doesn't mean that's what it's going to be. That simply means that. simply means that it's going to probably be that, unless I run into something a lot better. It's hard to think of. You write the whole book and then you're still stuck trying to think of the title. Weird, huh? Hey,
+Or no, no, no, no, no, no. No book titles. No book titles. I think I've decided on the book title, and it was given to me by a caller. Not quite. There was more to it than that, but look, this is an autobiography, right? That I'm writing. I should tell you, I'm about done. The book, in all likelihood, will be out in late October or early November. It is going to be a blockbuster. I think you're going to, you know, everybody says that hyping books, right? But it will be, and. What should a book title do? For, in my estimation, it should be short and sweet. It should say what it is, and give the give the person who will glance at it quickly an idea of what it's about. So, I like The Art of Talk myself, and I keep getting suggestions. And you're welcome to send them by fax or any other way. I'd rather not have them on the air because it'll turn into something that I can't control. But the one I like is The Art of Talk. You know, it's short, it's simple, it's descriptive, and I have yet to run into anything that I like better. That doesn't mean that's what it's going to be. That simply means that. simply means that it's going to probably be that, unless I run into something a lot better. It's hard to think of. You write the whole book and then you're still stuck trying to think of the title. Weird, huh? Hey,
 
 [01:42:44] Art Bell:  
 Wildcard line, you're on the air.
@@ -1225,7 +1225,7 @@ Hello.
 Ah, Charlie.
 
 [01:42:49] Caller 17 (Charlie):  
-Hello. you know, I've been listening to some of these right wingers calling in, talking about how disappointed they are with the with the Republicans who are lined up against Clinton. And let me say something. It's not it's not the Republicans who are lined up against Clinton. I think what it is is that it's the Republican theme. As long as the Republicans have the same old stuck in the mud old lines, it's not going to matter who they run. They're they're still going to lose. And I don't think. I mean, these guys these guys who are running. You've got Lamar Alexander. You got Gramm. They're all conservatives. There none of them are Kennedys. But who the hell is?
+Hello. you know, I've been listening to some of these right wingers calling in, talking about how disappointed they are with the with the Republicans who are lined up against Clinton. And let me say something. It's not it's not the Republicans who are lined up against Clinton. I think what it is is that it's the Republican theme. As long as the Republicans have the same old stuck in the mud old lines, it's not going to matter who they run. They're still going to lose. And I don't think. I mean, these guys these guys who are running. You've got Lamar Alexander. You got Gramm. They're all conservatives. There none of them are Kennedys. But who the hell is?
 
 [01:43:30] Art Bell:  
 At least they. Why is there? Look, at least they've got ideas. The Republican Party is the party of ideas, sir. That's what got it got them elected November eighth.
@@ -1501,7 +1501,7 @@ I said, in other words, you fight cute with cute.
 Yes, absolutely.
 
 [01:56:02] Art Bell:  
-I've got you, partner. All right, thanks. That's the view from Missouri. She is. She just the the girl in the. I don't even know why I'm spending so much time on this, but she has such a wholesome, cute. She has such a wholesome, almost hard to really put into words. Almost too cute. I'm sure AT&T thinks that too cute. I bet it really boils their blood. I mean, her little smile at the end is so perfect. It's not too much of a smile. It's not too little of a smile. It's just a sort of a we gotcha smile. I wonder again. I wonder how many takes it took. West of the Rockies, you're on the air. Hello. Now
+I've got you, partner. All right, thanks. That's the view from Missouri. She is. She just the girl in the. I don't even know why I'm spending so much time on this, but she has such a wholesome, cute. She has such a wholesome, almost hard to really put into words. Almost too cute. I'm sure AT&T thinks that too cute. I bet it really boils their blood. I mean, her little smile at the end is so perfect. It's not too much of a smile. It's not too little of a smile. It's just a sort of a we gotcha smile. I wonder again. I wonder how many takes it took. West of the Rockies, you're on the air. Hello. Now
 
 [01:56:50] Caller 21:  
 This is KOGO, Escondido, California.
@@ -1558,7 +1558,7 @@ I'm glad it's not closer to Jupiter. You know, Jupiter could give it a nudge.
 And well, it's got gravitational influences too, and and who knows whether they've calculated them all? I mean, how many times have you ever heard scientists say one day one thing and the next day, well, late studies And recent observations now show us that the following is true.
 
 [01:58:39] Caller 21:  
-Well, you know those comets are very bad too, because when they give off, when they outgas, that that acts like a a small thruster, and it can kick it one way or another, up or down, left or right.
+Well, you know those comets are very bad too, because when they give off, when they outgas, that that acts like a small thruster, and it can kick it one way or another, up or down, left or right.
 
 [01:58:50] Art Bell:  
 Now you're going to scare people.
@@ -1852,13 +1852,13 @@ So. Yeah.
 See. Yeah. There you are.
 
 [02:09:19] Art Bell:  
-You got it. I'm getting so good at conspiracies and and theories about things that I can just I can pop them out one after another.
+You got it. I'm getting so good at conspiracies and theories about things that I can just I can pop them out one after another.
 
 [02:09:27] Caller 25:  
 I like the thing about the octopus and the water and everything.
 
 [02:09:33] Art Bell:  
-That all just tied right together. You see, it's first time I've heard of the octopus government, but but I like it because you know it's kind of got image. I mean, you could almost see you could see a podium where the the great seal of the octopus would be.
+That all just tied right together. You see, it's first time I've heard of the octopus government, but but I like it because you know it's kind of got image. I mean, you could almost see you could see a podium where the great seal of the octopus would be.
 
 [02:09:46] Caller 25:  
 Yeah, it would be great a great symbol, you know. And and I love the Watergate and all that. Just all just fit perfectly.
@@ -2152,7 +2152,7 @@ Sometimes actually, I hear that on you. I don't hear it on a lot of other people
 I get it on on the satellite seven hundred that I got from the C. Crane Company as well.
 
 [02:25:06] Art Bell:  
-Well, that's because it's probably there. What What radio station are you listening to? KX KEX KEX KEX in Portland. Yes. Well, there's you know there's a natural sort of ringing in phone connections generally, but and I do hear a little bit on you right now, kind of a a very hard to describe sort of after is that what you're hearing?
+Well, that's because it's probably there. What What radio station are you listening to? KX KEX KEX KEX in Portland. Yes. Well, there's you know there's a natural sort of ringing in phone connections generally, but and I do hear a little bit on you right now, kind of a very hard to describe sort of after is that what you're hearing?
 
 [02:25:37] Caller 30 (Jim):  
 That's what I'm hearing, but when I'm not using the phone but just listening to the radio, I get it when someone is calling you, and every word that they modulate, you know, has that after ring to it.
@@ -2194,7 +2194,7 @@ Not me.
 Not you?
 
 [02:26:48] Art Bell:  
-No. I think you're you're making an awfully gigantic leap there, based on the performance of mankind, or your disappointment at the deity and not stopping what's going on, and you're disregarding the concept of free will. So I don't think God is dead, no. No, you know, and then besides, an atheist wouldn't say God is dead. An atheist would say there never was one.
+No. I think you're making an awfully gigantic leap there, based on the performance of mankind, or your disappointment at the deity and not stopping what's going on, and you're disregarding the concept of free will. So I don't think God is dead, no. No, you know, and then besides, an atheist wouldn't say God is dead. An atheist would say there never was one.
 
 [02:27:18] Caller 31 (Saren):  
 Well, it's meant somewhat poetically, not to be taken literally. Nothing in the realm of religion can be taken literatum.

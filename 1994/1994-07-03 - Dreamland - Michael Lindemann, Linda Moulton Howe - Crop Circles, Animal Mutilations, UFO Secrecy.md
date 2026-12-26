@@ -10,7 +10,7 @@ Welcome to Dreamland, a program dedicated to an examination of areas in the huma
 [00:00:23] Art Bell:  
 It certainly is. Hi, everybody. It's Sunday evening, means another Dreamland. This will be a good one. My guest is Michael Paul Lindemann, head of the 2020 Group, who looks to the future based on present trends. In other words, based on what's happening right now, what's going to happen then? And he'll be along in short order.
 
-First, I'd like to welcome a brand new affiliate to the program. That would be 3WI. What a great set of call letters, 3WI, in Brainerd, Minnesota. That's, that's wonderful. That's actually WWWI, and they call it 3WI, and I think that's great. Brainerd, Minnesota, welcome to the program. You'll get the idea of what it's all about as we proceed. There is live listener participation, so stand by and in due course we'll have the telephone lines open.
+First, I'd like to welcome a brand new affiliate to the program. That would be 3WI. What a great set of call letters, 3WI, in Brainerd, Minnesota. That's wonderful. That's actually WWWI, and they call it 3WI, and I think that's great. Brainerd, Minnesota, welcome to the program. You'll get the idea of what it's all about as we proceed. There is live listener participation, so stand by and in due course we'll have the telephone lines open.
 
 A regular feature of this program is a gal named Linda Moulton Howe, who, you may recall, last week had a death in the family, passing of her father, and was not with us last week, is back this week in Philadelphia, and so without hesitation, let us go to Linda Moulton Howe in Philadelphia and find out how she is. Linda, good evening.
 
@@ -218,7 +218,7 @@ I had spent the previous entire decade of the 1980s primarily concerned with arm
 
 I think it can safely be said that during the period following World War II, right on up to the end of the '80s, the arms race, the so-called Cold War, was the single strongest influence upon social policy all over the world. The prospect we might go to nuclear war, all the ways of preventing that, all the ways of regulating that, all the ways of negotiating it for better or worse, and all of the technology and industry that went into that, that was the largest single thing in our, in, in the whole social policy area.
 
-Now, of course, that has changed dramatically, and I was asking, what's next? But at the same time, I was saying, why do we continue to build extremely arcane new weapon systems? And so I put that, you know, question out to a bunch of people, and I said, okay, if there isn't, if the Soviet Union is no longer the big enemy... In fact, at that time, the Soviet Union was fast becoming a non-entity. If there is no other entity of that magnitude, which could threaten us, who then would be the, the rationale, the target, as it were, for all these new weapons?
+Now, of course, that has changed dramatically, and I was asking, what's next? But at the same time, I was saying, why do we continue to build extremely arcane new weapon systems? And so I put that, you know, question out to a bunch of people, and I said, okay, if there isn't, if the Soviet Union is no longer the big enemy... In fact, at that time, the Soviet Union was fast becoming a non-entity. If there is no other entity of that magnitude, which could threaten us, who then would be the rationale, the target, as it were, for all these new weapons?
 
 [00:18:54] Art Bell:  
 Well, Michael, it's an awfully good question, particularly in view of the fact that if you look at our current defense budget, while there are cuts, there's still a lot of money going into weapons development. And who, who are we fighting potentially?
@@ -285,7 +285,7 @@ Now, just as a, as a point of reference, we might note that in last week's New Y
 Yes.
 
 [00:27:39] Michael Lindemann:  
-And where the, the writer, almost tongue-in-cheek, pointed out that although we've got loads of photos of the place and everyone and his brother knows it's up there, the military still will tell you flat out it doesn't exist. It isn't there. And this is, I think, something we have to understand: that these people lie for a living, and to them it isn't lies. It's policy. So we have to understand that whenever we're talking about this subject, we're dealing with an area where deception is the rule of thumb.
+And where the writer, almost tongue-in-cheek, pointed out that although we've got loads of photos of the place and everyone and his brother knows it's up there, the military still will tell you flat out it doesn't exist. It isn't there. And this is, I think, something we have to understand: that these people lie for a living, and to them it isn't lies. It's policy. So we have to understand that whenever we're talking about this subject, we're dealing with an area where deception is the rule of thumb.
 
 [00:28:07] Art Bell:  
 Is- Michael, is a lie told in the cause of national defense a lie or just national defense?
@@ -431,11 +431,11 @@ Bottom line, what does it mean? The Sphinx can't be 5,000 or 4,000 years old lik
 [00:44:15] Art Bell:  
 It is, Michael. Hold on just one moment, my guest, Michael Lindemann.
 
-The C. Crane Company sells the DL telephone. What is, what is the DL telephone? Why should you want it? Oh, these are easy answers. The DL telephone, in turn, in the area of, what is it? It's a digital telephone. That means that it breaks your caller's voice down and your voice down into true individual digital yeses and noes. Confusing? It reassembles them on the other end. So, what does that mean? Well, here's, here's what it means. Here's how it works.
+The C. Crane Company sells the DL telephone. What is, what is the DL telephone? Why should you want it? Oh, these are easy answers. The DL telephone, in turn, in the area of, what is it? It's a digital telephone. That means that it breaks your caller's voice down and your voice down into true individual digital yeses and noes. Confusing? It reassembles them on the other end. So, what does that mean? Well, here's what it means. Here's how it works.
 
 It is as good as a plug-into-the-wall telephone. It's a portable telephone. Operates on 900 megahertz, up above the cellular area. It, it is so clear that you will not be able to detect any difference between it and a telephone you plug into the wall. No difference in terms of either the caller's voice or yours going back. Can you imagine that? Can you believe it? Believe it. It's true. I have a couple of them, as a matter of fact. I love this telephone.
 
-What else does it do? It gives you complete privacy because it is digital. Nobody can monitor it on a scanner. Nobody. Matter of fact, it doesn't even have the Clipper chip in it yet. It's, it's complete privacy.
+What else does it do? It gives you complete privacy because it is digital. Nobody can monitor it on a scanner. Nobody. Matter of fact, it doesn't even have the Clipper chip in it yet. It's complete privacy.
 
 Three. My telephone will go three quarters of a mile. I can go to neighbors' homes and all the rest of it. I've got good geography here for that, I'll grant you. And if you have a lot of buildings, it may lessen somewhat. But almost everybody I've talked to gets between - gets right on up to a half mile or better. Imagine that. So you can take it to neighbors' homes, that sort of thing.
 
@@ -570,19 +570,19 @@ And Paula, what's her name? Who -
 Paula Jones.
 
 [01:00:17] Michael Lindemann:  
-Paula Jones. Yeah. I mean, you know, really important issues that are clearly of world-shaking magnitude. These things are going to dissuade the, the president, I think, from having the political guts to do anything of the kind we're talking about. But that doesn't make it impossible. And I think there are other ways to go about it.
+Paula Jones. Yeah. I mean, you know, really important issues that are clearly of world-shaking magnitude. These things are going to dissuade the president, I think, from having the political guts to do anything of the kind we're talking about. But that doesn't make it impossible. And I think there are other ways to go about it.
 
 [01:00:33] Art Bell:  
 Well, I don't know, Michael. On the other hand, I can imagine he would look at it this way. Fed up with Whitewater and Paula Jones, an announcement about aliens would tend to sort of make everything else pale into insignificance.
 
 [01:00:44] Michael Lindemann:  
-You may be right. That's an interesting strategy. Now, here's, here's something happening. Last time I was on your show, I made mention of the fact that there's this thing called the Roswell Declaration.
+You may be right. That's an interesting strategy. Now, here's something happening. Last time I was on your show, I made mention of the fact that there's this thing called the Roswell Declaration.
 
 [01:00:57] Art Bell:  
 Yes.
 
 [01:00:57] Michael Lindemann:  
-And since you've got a bunch of new affiliates now, I want to say it again because the, the deal is still the way it was. And by the way, the last time I was on your show, Art, I got two hundred responses in the mail, and that, I think, is a tribute to you and your show. I mean, it was, it was absolutely fantastic.
+And since you've got a bunch of new affiliates now, I want to say it again because the deal is still the way it was. And by the way, the last time I was on your show, Art, I got two hundred responses in the mail, and that, I think, is a tribute to you and your show. I mean, it was, it was absolutely fantastic.
 
 But here's the thing. There is a - there's a piece of paper called the Roswell Declaration. It is now being widely circulated around the country and in Europe, and we have just learned, I'm happy to say, that it will soon appear as a full-page spread in Omni magazine, which, of course, will present it to millions of people.
 
@@ -590,7 +590,7 @@ But here's the thing. There is a - there's a piece of paper called the Roswell D
 What is it?
 
 [01:01:34] Michael Lindemann:  
-The Roswell Declaration is basically a, a plea to the Clinton administration to release information about some of the great classic UFO cases, principally Roswell, but also some of the other cases, to declassify certain information that is - that would be in the, in the public interest to come clean on this information and let people know what really happened.
+The Roswell Declaration is basically a plea to the Clinton administration to release information about some of the great classic UFO cases, principally Roswell, but also some of the other cases, to declassify certain information that is - that would be in the, in the public interest to come clean on this information and let people know what really happened.
 
 [01:01:59] Art Bell:  
 How do people get a copy of it?
@@ -764,7 +764,7 @@ Yes, sir.
 [01:10:44] Caller 2 (Bill):  
 Mr. Lindemann, I have a question for you. Could you briefly tell me what is, since you know so much about weapons, what is this red mercury?
 
-And also, would either one of you be interested in receiving photos from the newspapers, not only the Oregonian, but there's several community newspapers of Forest Grove in of the of the the field, the circles.
+And also, would either one of you be interested in receiving photos from the newspapers, not only the Oregonian, but there's several community newspapers of Forest Grove in of the of the field, the circles.
 
 [01:11:08] Michael Lindemann:  
 Oh, yes, absolutely. I would very much - I would like to receive anything you've got on the crop circle activity up there. I would be very grateful. Did you get my, my -
@@ -863,7 +863,7 @@ North Korea is one of the final bastions of old-line communism. As such, they ar
 But I think that's where the threat of the weapons comes from: is that these states need them to buttress their own legitimacy with their own people. And in that respect, no, the crisis is not over because Korea, North Korea, is on the verge of a social catastrophe.
 
 [01:18:39] Art Bell:  
-Right. In other words, are they actually giving up the idea of nuclear weapons, ready to negotiate them away? Or are they just stalling for time while the the fuel rods they have cool? They cannot yet extract plutonium from plutonium from them. And surely the one thing they needed was time. Is that what Jimmy Carter and this administration have now given them? Time?
+Right. In other words, are they actually giving up the idea of nuclear weapons, ready to negotiate them away? Or are they just stalling for time while the fuel rods they have cool? They cannot yet extract plutonium from plutonium from them. And surely the one thing they needed was time. Is that what Jimmy Carter and this administration have now given them? Time?
 
 [01:19:02] Michael Lindemann:  
 Not necessarily. They may have given them time, yes, but but what is more important? What what North Korea needs more than time is legitimacy. North Korea needs to feel that it is not the odd man out in a world ringed by enemies.
@@ -978,7 +978,7 @@ That's very exciting.
 [01:24:34] Michael Lindemann:  
 Yeah, and what what it says is that we first of all we really don't understand the evolutionary curve that led to our species. It would appear, for example, that Homo sapiens came on the scene rather suddenly, earlier than we thought, and without what we normally would call enough time to get to our very advanced, say, if you want to call us advanced, but we're certainly advanced over Homo erectus. The question is, how did that jump occur?
 
-Now, there are people who say it occurred not as a natural consequence of evolution here on this planet, but as a as a a process that was pushed by the intrusion of alien geneticists, if you will, genetic science from off-world.
+Now, there are people who say it occurred not as a natural consequence of evolution here on this planet, but as a as a process that was pushed by the intrusion of alien geneticists, if you will, genetic science from off-world.
 
 Now, that again, I come back to this concept. We're talking now. We're way out on the lunatic fringe of UFO research. I admit that. I think that we have very little evidence in support of this, but at the same time, we have huge conundrums that have no easy answer. Is it possible that Homo sapiens is at least in part the product of genetic engineering? And the answer there is well, doggone it, just maybe the answer is yes, and we have to take that seriously. Now, for example, we go back to the Sumerians, as I talked earlier.
 
@@ -1165,7 +1165,7 @@ Good evening, Art. John from Richland.
 Richland, Washington. Yes, John.
 
 [01:40:10] Caller 8 (John):  
-The, the fax on red mercury. I just sent you that.
+The fax on red mercury. I just sent you that.
 
 [01:40:13] Art Bell:  
 Oh, great! Thank you.
@@ -1298,7 +1298,7 @@ Send a self-addressed stamped envelope, and that's all you need to do, ma'am.
 Okay. Then the second thing I needed to tell is there was a woman from - I've had a long time trying to get through to you. There's a woman from Portland that saw some circles in the land. And I don't know if I can get her phone number or if I can just report that on the phone here.
 
 [01:46:12] Michael Lindemann:  
-Well, do you mean the, the crop circles that have been reported in the Portland area over the last couple of weeks? The recent reports?
+Well, do you mean the crop circles that have been reported in the Portland area over the last couple of weeks? The recent reports?
 
 [01:46:17] Caller 10:  
 Yeah, because in Wisconsin, back in, I think it was about '89 or 1990, they were having a lot of crop circles in their land too, and they sounded dignified, like this former caller that just called and thought it was a bunch of crap that there were UFOs. It was a small town and a lot of dignified folks, and they, they saw these vessels and they saw circles in their croplands.
@@ -1349,7 +1349,7 @@ Well, I, I confess I'm not familiar with the Pennsylvania sightings, but I am ve
 There is, there are a few cases, and Linda Moulton Howe is someone who's brought some of these cases forward, where there have been sightings of a seemingly Bigfoot-type character in association, even with the cattle mutilation phenomenon. So there may be a link. I can't prove it, but I think so.
 
 [01:49:11] Caller 11 (Mike):  
-Okay. Are you familiar with the, the work of Dr. Grover Krantz?
+Okay. Are you familiar with the work of Dr. Grover Krantz?
 
 [01:49:15] Michael Lindemann:  
 Can't say I am.
@@ -1373,7 +1373,7 @@ Well -
 I mean, that's a rhetorical question. The question is not - well, they know it's there, but now the question is, what is it?
 
 [01:49:47] Caller 11 (Mike):  
-Yeah. The, the biggest piece of evidence is the dermal ridges.
+Yeah. The biggest piece of evidence is the dermal ridges.
 
 [01:49:51] Michael Lindemann:  
 Right.
@@ -1400,7 +1400,7 @@ All right. Well, since we've asked about that, how about Loch Ness?
 Oh, sure. And after that, let's bring in - let's bring in -
 
 [01:50:23] Art Bell:  
-Well, I mean, there has been serious scientific inquiry in Loch Ness, and they've, they've had readings.
+Well, I mean, there has been serious scientific inquiry in Loch Ness, and they've had readings.
 
 [01:50:29] Michael Lindemann:  
 I don't want to make light of Loch Ness. I personally would be thrilled to bits if the Loch Ness monster exists, and there's a darn good chance it does. Not only there, but in Lake Champlain and in - and the Ogopogo and in some lake up in, I don't know, British Columbia or wherever it is.
@@ -1529,7 +1529,7 @@ Where he states that the ancient Sumerian tablets, of which they've found, found
 [01:59:24] Michael Lindemann:  
 Well, first of all, you're asking me: can I read Sumerian and can I interpret the huge amount of Sumerian information in the manner of Mr. Sitchin? The fact is, I cannot, and very few people on earth can.
 
-So the fact is that very few people actually challenge Mr. Sitchin on the level of his scholarship. They certainly challenge his conclusions because they're, they're, they're outrageous. We can say that without any, you know, without any quibble. But the fact is that Mr. Sitchin is among a handful of people qualified to interpret this material, and I find his interpretation most fascinating. But I really can't comment on it more than that.
+So the fact is that very few people actually challenge Mr. Sitchin on the level of his scholarship. They certainly challenge his conclusions because they're outrageous. We can say that without any, you know, without any quibble. But the fact is that Mr. Sitchin is among a handful of people qualified to interpret this material, and I find his interpretation most fascinating. But I really can't comment on it more than that.
 
 [02:00:02] Art Bell:  
 All right. On the toll-free line, you're on the air with Michael Lindemann. Good evening. Where are you calling from?
@@ -1578,9 +1578,9 @@ Oh, Raleigh, North Carolina, listening on WCRY, Fuquay-Varina.
 Very good.
 
 [02:01:53] Caller 16:  
-I have a question for your guest. This harks back to a comment that someone else had made earlier in the show regarding the, the differences of opinion, let's say, in - among the UFO research community. Recently, I read Jacques Vallée's book "Revelations," in which he - there's virtually no one in the ufology research area that doesn't come away with a bloody nose. Everyone from John Lear to Bill Cooper to Major Keyhoe, everybody else.
+I have a question for your guest. This harks back to a comment that someone else had made earlier in the show regarding the differences of opinion, let's say, in - among the UFO research community. Recently, I read Jacques Vallée's book "Revelations," in which he - there's virtually no one in the ufology research area that doesn't come away with a bloody nose. Everyone from John Lear to Bill Cooper to Major Keyhoe, everybody else.
 
-Vallée is considered the preeminent ufologist in the world today, and yet, reading his book Revelations, you come away - his basic thesis is that much of the ballyhoo about UFOs and abductions and so forth is part true. There's something on - going on out there, but much of it is generated by the military intelligence complex, and they've so well infiltrated and co-opted the, the research efforts that it's hard to tell anymore who's telling the truth, what's manufactured.
+Vallée is considered the preeminent ufologist in the world today, and yet, reading his book Revelations, you come away - his basic thesis is that much of the ballyhoo about UFOs and abductions and so forth is part true. There's something on - going on out there, but much of it is generated by the military intelligence complex, and they've so well infiltrated and co-opted the research efforts that it's hard to tell anymore who's telling the truth, what's manufactured.
 
 [02:03:13] Art Bell:  
 That's true.
@@ -1721,7 +1721,7 @@ That's good. Let me just comment real quickly that, that part of the overall str
 
 At that time, all of the declarations that have been received are going to be compiled, and they will be divided out according to congressional districts. So that copies of the, of, of, of the declaration will be sent. The number that were sent from any district will be sent to that district representative, and the entire thing will also be sent to key members of the administration, including the president and the vice president.
 
-So you're - in effect, caller, you're, you're, you're doing something that's a little redundant, but I think it should be done. I think your representatives should know, and I, I applaud your effort.
+So you're - in effect, caller, you're doing something that's a little redundant, but I think it should be done. I think your representatives should know, and I, I applaud your effort.
 
 [02:11:01] Art Bell:  
 All right, good. On the toll-free line, you're on the air with Michael Lindemann. Good evening.

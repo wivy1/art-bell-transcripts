@@ -567,7 +567,7 @@ We have ferrous material and non-ferrous material. It pulls the materials, wheth
 Right.
 
 [00:58:18] David Pares:  
-And plus, we're over a hundred and forty centimeters away from the target, and you know, and it's yes, it's in a Faraday cage and all this type of stuff because you know we're still analyzing everything and all that and we want to protect ourselves of course but it's moving these these objects and this all occurred at less than a hundred watts and so we have built new linear's that allow us to bring the wattage up to right now we have capability of up to two thousand watts and before the end of this month maybe the first week of October we're going to go to four thousand watts
+And plus, we're over a hundred and forty centimeters away from the target, and you know, and it's yes, it's in a Faraday cage and all this type of stuff because you know we're still analyzing everything and all that and we want to protect ourselves of course but it's moving these objects and this all occurred at less than a hundred watts and so we have built new linear's that allow us to bring the wattage up to right now we have capability of up to two thousand watts and before the end of this month maybe the first week of October we're going to go to four thousand watts
 
 [00:58:59] Art Bell:  
 Is there as you go up in wattage is there a linear
@@ -1083,7 +1083,7 @@ Midnight in the desert doesn't screen calls. We trust you, but remember the NSA.
 Professor David Pares is my guest. He's developing a warp drive, or maybe we should say he has developed a warp drive, and he's trying to get a working model that would demonstrate beyond any anybody's reasonable question that he has done exactly what he says he can do or has done. In other words, get to the next level, and the next level is that level where people are going to go, "My God," and it's also the level where they're going to begin to knock on his door. And I'm sure, well, I'm sure you have anticipated. If it hasn't happened already, at that point it will happen. And then how will you deal with the the DARPs and the NASAs, or are have you already had a call?
 
 [01:57:51] David Pares:  
-Well, I've not had calls from them. I have had calls from other people through the backwaters, I guess, and and I've just turned them down. And you know, at this point, I can't take direction from somebody else to take a project over. I'm not done with this, and I won't be done with it. And the anticipation of when this thing is totally completed and we demonstrate beyond any shadow of a doubt what we've done at that juncture, we would look at licensing agreements, I guess.
+Well, I've not had calls from them. I have had calls from other people through the backwaters, I guess, and I've just turned them down. And you know, at this point, I can't take direction from somebody else to take a project over. I'm not done with this, and I won't be done with it. And the anticipation of when this thing is totally completed and we demonstrate beyond any shadow of a doubt what we've done at that juncture, we would look at licensing agreements, I guess.
 
 [01:58:29] Art Bell:  
 Yeah, I mean that moment is coming.

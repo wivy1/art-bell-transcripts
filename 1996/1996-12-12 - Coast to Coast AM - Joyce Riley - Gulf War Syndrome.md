@@ -1751,7 +1751,7 @@ Because remember those scuds that were fired
 At Israel. Yeah, but she said there was one scud, to the best of her knowledge, I believe, that contained some chemical weapons and no biologicals. That's what Joyce Riley said.
 
 [02:45:47] Caller 31:  
-And if you remember, the United States did its damnedest to keep Israel from retaliating. That's right. And possibly retaliating with its nukes. That's that's right.
+And if you remember, the United States did its damnedest to keep Israel from retaliating. That's right. And possibly retaliating with its nukes. That's right.
 
 [02:45:57] Art Bell:  
 That's right. And so maybe we were just following our own policy, and even though chemicals and biologicals were used. We didn't make it public, so we wouldn't have to retaliate, as we were trying to prevent the Israelis from doing.
@@ -2315,7 +2315,7 @@ Yeah, he does.
 A real downtown American. Yeah, I feel the same way. And I think if he had known, this is just me, and maybe it's naive old me again. But if he had known that they were using biologicals or chemicals against us, I think he wouldn't have hesitated to use a nuke against them in two flat seconds. That's what I think. And I think if he had noted that, and talked to the politicians, and they had refused, he'd have told them to shove it, and he'd have walked out. That's the kind of guy that I thought that Schwarzkopf was. And I and I'm frankly I still I still have to think it.
 
 [03:14:19] Caller 41 (Vicki):  
-Yeah, I hope you're right. There's a lot of brainwashing that goes on in the military, and you know, he could have feared for his himself. He could have feared, you know, had a lot of fears that overrode his his honesty and integrity. But because I've seen that happen, I was in the military for nine years, and and people can be have a lot of integrity, but when they're given orders and they're told this is what you will do, and you know, they begin the fears kind of take over, and also you know, the Pentagon telling telling them in the theater of operations that they didn't shouldn't trust their equipment for
+Yeah, I hope you're right. There's a lot of brainwashing that goes on in the military, and you know, he could have feared for his himself. He could have feared, you know, had a lot of fears that overrode his honesty and integrity. But because I've seen that happen, I was in the military for nine years, and and people can be have a lot of integrity, but when they're given orders and they're told this is what you will do, and you know, they begin the fears kind of take over, and also you know, the Pentagon telling telling them in the theater of operations that they didn't shouldn't trust their equipment for
 
 [03:15:00] Art Bell:  
 yeah
@@ -2342,7 +2342,7 @@ Oh, hi, Art. It's Josie from Richmond, and I can't hear you at all anymore on th
 I don't know. How do you do that? I mean, isn't there this little Constitution thing that is supposed to get in the way of that sort of thing? Well,
 
 [03:19:35] Caller 42 (Josie):  
-I think maybe that might be something worth investigating as to whether this is a bona fide statute that is something that gives somebody a go ahead to be able to do this sort of a thing. Well, it's it's very mind boggling.
+I think maybe that might be something worth investigating as to whether this is a bona fide statute that is something that gives somebody a go ahead to be able to do this sort of a thing. Well, it's very mind boggling.
 
 [03:19:49] Art Bell:  
 Yeah, it's fifty USC S fifteen twenty.
@@ -2399,7 +2399,7 @@ Yeah.
 And then you think, gee, you know, I had a plenty of opportunities to leave the country a few years back.
 
 [03:21:52] Art Bell:  
-Well, look. Bad as it is, the truth of the matter is, examine a few other countries. Examine some of the national policies of Mexico. That'll that'll turn your hair gray.
+Well, look. Bad as it is, the truth of the matter is, examine a few other countries. Examine some of the national policies of Mexico. That'll turn your hair gray.
 
 [03:22:04] Caller 44 (Mike):  
 I still think this is the best country. I just it's just.
@@ -2462,7 +2462,7 @@ Yeah, absolutely. This is John in Sherman Oaks, California, 790 AM.
 Yes, sir.
 
 [03:23:14] Caller 46 (John):  
-Question for you. Thank you very much about putting that thing on your website. I downloaded it. It's it's absolutely incredible. My question is, you had a gentleman on your show the other night who was talking about the photon belt happening this weekend. It's Friday the thirteenth, by the way.
+Question for you. Thank you very much about putting that thing on your website. I downloaded it. It's absolutely incredible. My question is, you had a gentleman on your show the other night who was talking about the photon belt happening this weekend. It's Friday the thirteenth, by the way.
 
 [03:23:29] Art Bell:  
 Yeah, figures, huh?
@@ -2585,7 +2585,7 @@ Ah, which is what?
 Well, what it what it is is you get a severe, ah, chest cold that goes on and on and on. I mean, like several weeks. It never becomes nasal. It's not a cold.
 
 [03:29:12] Art Bell:  
-Well, that is odd. That's that's more like an infection.
+Well, that is odd. That's more like an infection.
 
 [03:29:15] Caller 49:  
 Well, and it's not even an infection because a couple of people that I know had it.

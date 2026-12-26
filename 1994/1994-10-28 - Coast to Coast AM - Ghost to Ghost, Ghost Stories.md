@@ -986,7 +986,7 @@ All right, sir, I, I thank you.
 
 And again, it's the sense or the feeling, and another story with regard to a dog. Isn't that interesting? Animals do seem to feel things that, or, or, or feel them earlier than we do, or are more aware of them. And it has to do with the fact that they are closer to nature than are we, even though they may live in homes with us. They don't partake of the 20th century the way we do, and all the noise and the inherent interruption that we have, and so they they are faster to sense a presence. There are some people though that are rather sensitive to this sort of thing, and they feel it early and quickly, as an animal would. But for most of us, an animal is a pretty good monitor.
 
-Haven't you ever felt something that your dog first felt? It'll it'll get up and start to bark, or your cat will totally freak out, or whatever animal you have around, and then you'll feel it. Something's close. Something's near. There's a presence. Maybe nothing more than that. They feel it first, usually.
+Haven't you ever felt something that your dog first felt? It'll get up and start to bark, or your cat will totally freak out, or whatever animal you have around, and then you'll feel it. Something's close. Something's near. There's a presence. Maybe nothing more than that. They feel it first, usually.
 
 On the toll-free line, you're on the air. Good morning.
 
@@ -1436,7 +1436,7 @@ Really?
 Yeah, my aunt never came back.
 
 [01:33:11] Art Bell:  
-I wouldn't either. That's- that's frightening stuff, and it goes on to this day?
+I wouldn't either. That's frightening stuff, and it goes on to this day?
 
 [01:33:18] Caller 20 (Henry):  
 Oh, yes.

@@ -161,7 +161,7 @@ Well, depends upon defensible from whom. It's a nice location. It's beautiful, a
 All right. I mentioned Louis Farrakhan. I've seen him in some good interviews, in which he has suggested that, in fact, in America, the blacks, the whites, should physically, actually, go their separate ways. In his case, he would like-he has suggested some strip of appropriate land to where America's blacks might go.
 
 [00:21:10] William Pierce:  
-Yes, you know it's-it's a coincidence that you mention him because in prior to the 60 Minutes interview, I asked a friend in New York to send me a video of any Wallace interview so that I could familiarize myself with his style. And my friend sent me a video of an interview that Wallace had done a couple of months earlier with Louis Farrakhan. And so I viewed that interview the day before my own interview with Wallace.
+Yes, you know it's a coincidence that you mention him because in prior to the 60 Minutes interview, I asked a friend in New York to send me a video of any Wallace interview so that I could familiarize myself with his style. And my friend sent me a video of an interview that Wallace had done a couple of months earlier with Louis Farrakhan. And so I viewed that interview the day before my own interview with Wallace.
 
 [00:21:43] Art Bell:  
 Yes,

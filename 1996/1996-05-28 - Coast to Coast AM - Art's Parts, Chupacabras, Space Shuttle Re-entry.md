@@ -367,7 +367,7 @@ Right.
 And he had a comment that was quite interesting. They asked him about the immigration problem, and he said that his idea is to build a fence.
 
 [00:37:53] Art Bell:  
-Yes. Yes. Well, he's he's had that idea. Thank you for a long time. As a matter of fact, what is interesting about Mr. Buchanan is a little fracas that went on up in Washington. They apparently sent the Buchanan campaign a note that said, " If you're going to speak up here, you are going to have to wholeheartedly, without reservation, endorse Bob Dole. Well, for Pat, Pat Buchanan answered basically by saying " nuts," like the old general. No, we're not going to do that. I mean, come on, the convention is still months away, and we're not going to do that. Matter of fact, we're not even going to come up to Washington, so they're not going to. Now, Mr. Dole's prospects for election are dependent, of course, on many, many things. One of them is going to be the right wing of the Republican Party very solidly behind Mr. Buchanan. If he gets really angry, and he's kind of angry now, he would take those voters from Bob Dole. Bob Dole can't afford to have those voters taken from him, so his chances go from about two or three in ten ( Whitewater aside) to about zero, in my estimation. So, there's going to have to be a healing in the Republican Party, or there is going to be a sweep, and it's not going to have the name Dole at the end of it. East of the Rockies, you're on the air. Hi.
+Yes. Yes. Well, he's had that idea. Thank you for a long time. As a matter of fact, what is interesting about Mr. Buchanan is a little fracas that went on up in Washington. They apparently sent the Buchanan campaign a note that said, " If you're going to speak up here, you are going to have to wholeheartedly, without reservation, endorse Bob Dole. Well, for Pat, Pat Buchanan answered basically by saying " nuts," like the old general. No, we're not going to do that. I mean, come on, the convention is still months away, and we're not going to do that. Matter of fact, we're not even going to come up to Washington, so they're not going to. Now, Mr. Dole's prospects for election are dependent, of course, on many, many things. One of them is going to be the right wing of the Republican Party very solidly behind Mr. Buchanan. If he gets really angry, and he's kind of angry now, he would take those voters from Bob Dole. Bob Dole can't afford to have those voters taken from him, so his chances go from about two or three in ten ( Whitewater aside) to about zero, in my estimation. So, there's going to have to be a healing in the Republican Party, or there is going to be a sweep, and it's not going to have the name Dole at the end of it. East of the Rockies, you're on the air. Hi.
 
 [00:39:29] Caller 6:  
 Good morning. I wanted to ask you, whatever happened to that story about the man that killed the two Bigfoots?
@@ -729,7 +729,7 @@ All right. Well, where are you, by the way?
 I'm in Nashville.
 
 [00:54:02] Art Bell:  
-Nashville. All right. What happened with the parts? Well, they are being tested. I got these these parts claiming to be from the crash at Roswell. Freaked me out. Sent them off for testing to a large university. They came back. They did spectography, electronic scanning, microscope, all that kind of thing, and they came back nine nine nine nine aluminum. very unusual solid aluminum. Now that was on the outside. They have yet to test the inside. They're doing that. They did cut one open. did a destructive test to it. The odd thing is to come back, eleven hundred aluminum or nine nine nine nine, whatever you want to call it. They should have weighed a specific amount. I think it was ninety seven milligrams, something like that, ninety six, ninety seven, and they came back weighing exactly a hundred and sixty milligrams. So that can't be. Something is askew, and we are going to get the rest of the story this next week on Dreamland. They're going to do more testing. I now have more parts. You'll see the new letter that I got. These purportedly from the outside of the ship. It is scorched. It's many layered, forty or fifty layers in a quarter inch, of separate metal, kind of sandwiched together. It's really odd, really, really odd. So that's where things stand at the moment. West of the Rockies, you're on the air.
+Nashville. All right. What happened with the parts? Well, they are being tested. I got these parts claiming to be from the crash at Roswell. Freaked me out. Sent them off for testing to a large university. They came back. They did spectography, electronic scanning, microscope, all that kind of thing, and they came back nine nine nine nine aluminum. very unusual solid aluminum. Now that was on the outside. They have yet to test the inside. They're doing that. They did cut one open. did a destructive test to it. The odd thing is to come back, eleven hundred aluminum or nine nine nine nine, whatever you want to call it. They should have weighed a specific amount. I think it was ninety seven milligrams, something like that, ninety six, ninety seven, and they came back weighing exactly a hundred and sixty milligrams. So that can't be. Something is askew, and we are going to get the rest of the story this next week on Dreamland. They're going to do more testing. I now have more parts. You'll see the new letter that I got. These purportedly from the outside of the ship. It is scorched. It's many layered, forty or fifty layers in a quarter inch, of separate metal, kind of sandwiched together. It's really odd, really, really odd. So that's where things stand at the moment. West of the Rockies, you're on the air.
 
 [00:55:51] Caller 13 (Travis):  
 Hey, Art, how you doing? This is Travis from Pullman.
@@ -798,7 +798,7 @@ I'm calling to comment about the Israeli elections. I happen to be a Palestinian
 What do you think the Israelis are going to do?
 
 [00:57:11] Caller 14:  
-Well, I think the Israelis have started a line of policy 3 years ago that will basically ensure their own security and and try to keep the Palestinians as depressed as possible. That's my personal opinion. I mean, if you look at the peace process right now and at what's going on, the central areas basically-excuse me-I'm a little nervous about being on the air. The central areas are-they have no control over their external policy. The Israeli army is just around the corner. What is so strange is that the media tries to portray the Israeli withdrawal or so-called withdrawal as a withdrawal. Actually, it's a redeployment, and it's written as such. And so, I don't really think that if Peres or Netanyahu is elected, I don't think it'll make a lot of difference.
+Well, I think the Israelis have started a line of policy 3 years ago that will basically ensure their own security and try to keep the Palestinians as depressed as possible. That's my personal opinion. I mean, if you look at the peace process right now and at what's going on, the central areas basically-excuse me-I'm a little nervous about being on the air. The central areas are-they have no control over their external policy. The Israeli army is just around the corner. What is so strange is that the media tries to portray the Israeli withdrawal or so-called withdrawal as a withdrawal. Actually, it's a redeployment, and it's written as such. And so, I don't really think that if Peres or Netanyahu is elected, I don't think it'll make a lot of difference.
 
 [00:58:03] Art Bell:  
 No,
@@ -2214,7 +2214,7 @@ Hey, Art. Listen, I'm fed up with politics too. I am I am totally disgusted with
 I know.
 
 [02:00:13] Caller 36 (Art):  
-We have we have totally annihilated our our own beliefs and our values and and the way that we we should be coming off on the American public. What what happened to values? What happened to American ethics? You know, we should be supporting ourselves. We should be behind each other. We should be behind American. dignity.
+We have we have totally annihilated our own beliefs and our values and and the way that we we should be coming off on the American public. What what happened to values? What happened to American ethics? You know, we should be supporting ourselves. We should be behind each other. We should be behind American. dignity.
 
 [02:00:48] Art Bell:  
 All right, where are you calling from, sir?
@@ -2307,7 +2307,7 @@ Promoting somebody else's program.
 Well, you said you were the only national weekly radio talk show devoted to the subject of UFOs. This is another one.
 
 [02:03:55] Art Bell:  
-No, I didn't. There's, there's a Laura Lee up in Seattle. She's on every week talking about this kind of material. There are several others. I never claimed to be the only one. We are simply the biggest one by a long shot.
+No, I didn't. There's a Laura Lee up in Seattle. She's on every week talking about this kind of material. There are several others. I never claimed to be the only one. We are simply the biggest one by a long shot.
 
 [02:04:11] Caller 37 (Sheldon):  
 Well, I misinterpreted you. I'm sorry.
@@ -2511,7 +2511,7 @@ Oh, they-they all were like they all voted for him to get him out because everyt
 I know I've heard the same thing.
 
 [02:13:48] Caller 40 (Tim):  
-You'd think Louisiana politics were are corrupt, but Arkansas has been the silent runner. They kind of, you know, taken our our lead, and not saying that all Arkansas politics are corrupt, but they sure have been. I'd say a lot of shady dealings and and blatant shady dealings in in the state that a lot of my friends have pointed out to me and just said, well, you know, everybody knows, but you know.
+You'd think Louisiana politics were are corrupt, but Arkansas has been the silent runner. They kind of, you know, taken our lead, and not saying that all Arkansas politics are corrupt, but they sure have been. I'd say a lot of shady dealings and and blatant shady dealings in in the state that a lot of my friends have pointed out to me and just said, well, you know, everybody knows, but you know.
 
 [02:14:23] Art Bell:  
 So would you say that Arkansas is the most corrupt state political structure?
@@ -2877,7 +2877,7 @@ Okay, Art. This, what you said a while ago about you couldn't hold political off
 No, I said I don't want to.
 
 [02:29:08] Caller 45 (Ken):  
-Well, let me bring up a point here. Most people won't won't know. Our government, when it was set up by our forefathers, was not intended to be run by politicians. These people that were to run our government were supposed to leave their their profession. They they were coopers, blacksmiths, gunsmiths, shop owners, what have you. They left their profession for two to four years, whichever office they were going to hold. And while they were gone, their son, who was their apprentice or the young man they made their apprentice, they ran the business. These men did not worry about this business while they were gone. They worried about running the country. Okay, so there you had doctors And very, probably, very few attorneys.
+Well, let me bring up a point here. Most people won't won't know. Our government, when it was set up by our forefathers, was not intended to be run by politicians. These people that were to run our government were supposed to leave their profession. They they were coopers, blacksmiths, gunsmiths, shop owners, what have you. They left their profession for two to four years, whichever office they were going to hold. And while they were gone, their son, who was their apprentice or the young man they made their apprentice, they ran the business. These men did not worry about this business while they were gone. They worried about running the country. Okay, so there you had doctors And very, probably, very few attorneys.
 
 [02:30:03] Art Bell:  
 I think I've got the idea.
@@ -3405,7 +3405,7 @@ Do they have wings, or I couldn't tell? I could see the hands sticking out, but 
 They're supposed to have wings. The people that have eyewitness reports have talked about wings.
 
 [02:55:06] Caller 52 (Al):  
-Well, that's that's something amazing. We've been closing our windows around here lately after we heard that it was in Oregon.
+Well, that's something amazing. We've been closing our windows around here lately after we heard that it was in Oregon.
 
 [02:55:12] Art Bell:  
 Really?
@@ -3569,7 +3569,7 @@ Anyways, I wanted to talk a little bit today too about the the ruling in Arkansa
 With or without the baby.
 
 [03:01:37] Caller 55 (Johnny):  
-With or without the baby, right? And I don't think that's-that's a big deal down there in in Washington to them, anyways. Right now, I mean, that's the last on my-that would be the last of my worries about a little baby if I was running for the presidency, is trying to get me reelected. Anyways, I did want to tell you though that I was going to be going down to Mexico and I want to talk to some of my relatives out there. And well,
+With or without the baby, right? And I don't think that's a big deal down there in in Washington to them, anyways. Right now, I mean, that's the last on my-that would be the last of my worries about a little baby if I was running for the presidency, is trying to get me reelected. Anyways, I did want to tell you though that I was going to be going down to Mexico and I want to talk to some of my relatives out there. And well,
 
 [03:02:01] Art Bell:  
 Call us back after you get back.
@@ -3799,7 +3799,7 @@ Is he?
 He needs that black vote. New Orleans is about 65% black now.
 
 [03:12:54] Art Bell:  
-Do you think they would? Well, that's that's a little much for even me to imagine they would do that for the vote.
+Do you think they would? Well, that's a little much for even me to imagine they would do that for the vote.
 
 [03:13:01] Caller 59:  
 I don't put anything past him.
@@ -3906,7 +3906,7 @@ Do you think this in any way coincides with what a lot of Christians have though
 It could be that. It could be that. But I, you know, as an article of faith, I don't necessarily believe that. It it could be that could be what it's leading to. I I don't know.
 
 [03:16:44] Caller 61 (Kevin):  
-But I'd ask you in in closing, what do you think that that you know? I'm I'm 32 years old, and you're a lot older than I. What do you think has led us to where we are now? And if so, if is there anything we can do to change it, or are we somehow destined somehow to be participants in this one way or the other?
+But I'd ask you in in closing, what do you think that that you know? I'm 32 years old, and you're a lot older than I. What do you think has led us to where we are now? And if so, if is there anything we can do to change it, or are we somehow destined somehow to be participants in this one way or the other?
 
 [03:17:06] Art Bell:  
 It's a really good question. Thank you very much. I think that we are destined to be participants in it, to experience it. And I think that we have passed the point of no return. I don't mean to sound negative, but I think that it's past the point of no return. I think what is coming is going to occur. I'm not a prophet. I don't know what it's going to be. I don't know what form it's going to take. I just believe that it is going to occur. On my shuttle line, you're on the air. Hello.

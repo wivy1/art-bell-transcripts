@@ -31,7 +31,7 @@ Yes,
 And based upon the history of the federal government and the way they've handled things in the last year or two, I think as a good gesture towards the average citizen, and as a good faith gesture, I think would be smart on that part politically, and I think it would really show, you know, the citizens of this country where the federal government's coming from.
 
 [00:21:47] Art Bell:  
-All right. Well, let me tell you what bothers me about it. I'm not totally against it necessarily, but if you go back to the Unabomber, who demanded that his works be published lest he kill again, or the freemen who are demanding that the State Department rule on points of law, or they're going to shoot it out with the feds, it worries me a little bit, and and I think it should you too, that people with guns and people who are willing to kill will, in a sense, get what they want. I'm not sure that's a precedent we want to establish.
+All right. Well, let me tell you what bothers me about it. I'm not totally against it necessarily, but if you go back to the Unabomber, who demanded that his works be published lest he kill again, or the freemen who are demanding that the State Department rule on points of law, or they're going to shoot it out with the feds, it worries me a little bit, and I think it should you too, that people with guns and people who are willing to kill will, in a sense, get what they want. I'm not sure that's a precedent we want to establish.
 
 [00:22:27] Caller 1 (Harold):  
 Well, I think.
@@ -85,7 +85,7 @@ And they cannot serve them because if they try, they'll be shot.
 Right.
 
 [00:24:10] Art Bell:  
-Then I'm not sure that these these men have a right to demand anything of the Justice Department prior to their giving up peacefully and facing a jury of their peers. I so you know, look, what I'm saying is I'm not certain that it shouldn't be done. Maybe it should. Maybe it should. I'm willing to debate that with you. I'm just saying that acceding to demands is inevitably going to lead to more more demands by other groups, who will see clearly that either killing, as in the case of the Unabomber, or the implied threat of it, unless your demands are met, works. And if it works, then a lot of people are going to begin to do it. In fact, it may well be that they are going by the response to the Unabomber's demands to be published, which he was, which arguably then led to his capture. So I don't know. I don't know what's right, what's wrong here. You tell me. West of the Rockies, you're on the air. Hi.
+Then I'm not sure that these men have a right to demand anything of the Justice Department prior to their giving up peacefully and facing a jury of their peers. I so you know, look, what I'm saying is I'm not certain that it shouldn't be done. Maybe it should. Maybe it should. I'm willing to debate that with you. I'm just saying that acceding to demands is inevitably going to lead to more more demands by other groups, who will see clearly that either killing, as in the case of the Unabomber, or the implied threat of it, unless your demands are met, works. And if it works, then a lot of people are going to begin to do it. In fact, it may well be that they are going by the response to the Unabomber's demands to be published, which he was, which arguably then led to his capture. So I don't know. I don't know what's right, what's wrong here. You tell me. West of the Rockies, you're on the air. Hi.
 
 [00:25:30] Caller 2 (Andy):  
 Good evening, Art.
@@ -526,7 +526,7 @@ Oh, really? I missed him. Anyways, one other thing I wanted to talk to you about
 Yes.
 
 [00:53:07] Caller 11 (Johnny):  
-And I agree with some of the callers that called in last night, and I believe that it's time that the FBI or the tobacco, firearms, whoever. I believe it's time we take some kind of action against those those people now. We're this is I don't know how many the what is it the 57th day or something like that, if not longer that you know they haven't accomplished a thing. We're wasting a lot of money on it, and I don't know what we should do about it, but I think we should do something about it.
+And I agree with some of the callers that called in last night, and I believe that it's time that the FBI or the tobacco, firearms, whoever. I believe it's time we take some kind of action against those people now. We're this is I don't know how many the what is it the 57th day or something like that, if not longer that you know they haven't accomplished a thing. We're wasting a lot of money on it, and I don't know what we should do about it, but I think we should do something about it.
 
 [00:53:40] Art Bell:  
 Well, they're trying everything. I mean, Bob Greitz has been there. Senator Duke from Colorado is there now, trying to act as middle person. They've gone absolutely nowhere. I got a message here saying they want the Justice Department, you know, to rule on their law treatise point by point. And if the Justice Department will only do that, they say they'll come out. Huh? Do you think that is something that should be done, or should they get? Well,
@@ -880,7 +880,7 @@ And just don't give them don't give them no quarter because they've given them e
 So you two think they should just move in?
 
 [01:11:24] Caller 15 (Walter):  
-That's it. I don't think you know these points of order or whatever they have. They can bring it out in court. Everybody's, you know, they can have their their time on the witness stand, just like anybody else who's accused of a crime.
+That's it. I don't think you know these points of order or whatever they have. They can bring it out in court. Everybody's, you know, they can have their time on the witness stand, just like anybody else who's accused of a crime.
 
 [01:11:38] Art Bell:  
 That's it. All right. Thank you. And if it was you, if it was me. we would be hauled off, and you know it. And the only reason they're not being hauled hauled off right now is because they have lots of guns, and they are threatening to use them. Not be taken alive, right? No, sir. Not going to submit to your corrupt judicial system. Will not be taken alive. That is more or less what they're saying, right? And I just don't think it's proper that we cave to those demands any more than the police or marshals would cave to such demands that I would make on a personal basis. That's the thread of my thinking on this. West of the Rockies, you're on the air. Hello.
@@ -2339,7 +2339,7 @@ Okay, I'm just giving this man this gentleman time enough to express his viewpoi
 All right.
 
 [02:46:30] Caller 40 (Matt):  
-Okay. Now then, first of all, you say that these people aren't going to get their their fair due process. They're not going to get their day in court.
+Okay. Now then, first of all, you say that these people aren't going to get their fair due process. They're not going to get their day in court.
 
 [02:46:42] Caller 39 (Kevin):  
 That's correct.
@@ -2408,7 +2408,7 @@ No, they are not going to come out and go through these kangaroo courts. We alre
 If they wanted to leave... If they wanted to leave, all they would have to do is walk out the front door.
 
 [02:49:40] Caller 39 (Kevin):  
-And be thrown right into our our crazy upside down system with no due process. Believe me, there's nothing that these guys are more expert at than denying people their due process through rules of procedure. The fact is that the other guy I talked about in Arizona, they used the rules of procedure to directly assault his what he felt was his due process, which was his constitutionally secured rights and the intention of the framers who secured those rights.
+And be thrown right into our crazy upside down system with no due process. Believe me, there's nothing that these guys are more expert at than denying people their due process through rules of procedure. The fact is that the other guy I talked about in Arizona, they used the rules of procedure to directly assault his what he felt was his due process, which was his constitutionally secured rights and the intention of the framers who secured those rights.
 
 [02:50:09] Caller 40 (Matt):  
 Well,
@@ -2456,7 +2456,7 @@ Okay. Well, if they wrote those hot checks, the people they wrote them to take t
 [02:56:53] Art Bell:  
 All right, sir. But the thing is, they're not. Thanks for the call. You're hard to understand. It's not just hot checks. It is alleged as well that they threatened the lives of local officials. That they gave put bounties out on local officials. I mean, there are some fairly serious charges involved here, so it's got to be worked out, and I think it's got to be worked out within the same system of law that the rest of us would face. Now the argument is, and I heard that man arguing that they will not be allowed to address these issues. Well, they'll be allowed to address the issues that bear on what they're charged with. Either, you know, the liberals are so fond of saying it, and I don't necessarily disagree with it. The law is a law is a law is a law, right?
 
-If you are charged with violating a law that the rest of us all must live with, we can't go around threatening the lives of people. It's not legal. Then you're going to go on trial for that. It's just that simple, and we're all subject to the same things. If I don't pay my mortgage, they take my house. If you don't pay your mortgage, they take your house. And if you barricade yourself inside that house with a shotgun and threaten to blow anybody away who would come your way—a marshal, whatever—then you're, you're in very serious violation of the law.
+If you are charged with violating a law that the rest of us all must live with, we can't go around threatening the lives of people. It's not legal. Then you're going to go on trial for that. It's just that simple, and we're all subject to the same things. If I don't pay my mortgage, they take my house. If you don't pay your mortgage, they take your house. And if you barricade yourself inside that house with a shotgun and threaten to blow anybody away who would come your way—a marshal, whatever—then you're in very serious violation of the law.
 
 At least that is clear to me.
 
@@ -2605,13 +2605,13 @@ I don't know how in the world I'd get that, but it's a it's a pretty interesting
 It is indeed.
 
 [03:09:20] Caller 44 (Joe):  
-And I wanted to say one other thing. I was listening to to Charlie tonight, and on the one hand, I was gratified by some of the things he said because it kind of brought back the old Charlie. He's he's been way too nice the last few times I've heard him, and I thought something really bad might be wrong with him.
+And I wanted to say one other thing. I was listening to to Charlie tonight, and on the one hand, I was gratified by some of the things he said because it kind of brought back the old Charlie. He's been way too nice the last few times I've heard him, and I thought something really bad might be wrong with him.
 
 [03:09:39] Art Bell:  
 Really?
 
 [03:09:40] Caller 44 (Joe):  
-But he sort of sounded like his old self again tonight, and it and it seems fitting to me that he would admire someone like William Tecumseh Sherman, who, being a Texan, is not dear to my heart, and and I think that really he's he's vilified much as Charlie is by people on in both the north and the south, and he's he is given to fits of uncontrollable anger, or at least he was.
+But he sort of sounded like his old self again tonight, and it and it seems fitting to me that he would admire someone like William Tecumseh Sherman, who, being a Texan, is not dear to my heart, and I think that really he's he's vilified much as Charlie is by people on in both the north and the south, and he's he is given to fits of uncontrollable anger, or at least he was.
 
 [03:10:05] Art Bell:  
 So you you like Charlie better when he's his cantankerous, ridiculous self, eh?

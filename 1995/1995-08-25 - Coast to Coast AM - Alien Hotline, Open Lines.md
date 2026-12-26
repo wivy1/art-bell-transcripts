@@ -567,7 +567,7 @@ It was exciting.
 It was a national goal. We had something to work for. What do we have these days? You know what the biggest goal for most people these days is?
 
 [00:39:02] Caller 7 (Tim):  
-It's the the new coin, the new dollar coin. That's our national-
+It's the new coin, the new dollar coin. That's our national-
 
 [00:39:07] Art Bell:  
 Now the biggest the biggest goal for most people is making it to Friday. Thank you. You know, getting through the week. In other words, the high point of their life is getting to the point where they don't have to go to work for a couple days. Getting to Friday, and individually and as a nation, we lack goals, and that's one of the things that's wrong.
@@ -816,7 +816,7 @@ I need to do a reality check. Okay,
 Me too.
 
 [00:51:19] Caller 10 (Tanya):  
-I'm having a problem. Life is so good. I love life. I'm, I'm two years younger than you. I it scares me how much I agree with the things you say.
+I'm having a problem. Life is so good. I love life. I'm two years younger than you. I it scares me how much I agree with the things you say.
 
 [00:51:31] Art Bell:  
 But scares me too.
@@ -852,7 +852,7 @@ Well, maybe it means you can. I mean, if it's a midlife crisis, couldn't be a mi
 No, I don't want to live that old.
 
 [00:52:37] Art Bell:  
-All right, thanks for the call. I've wondered about that sometimes myself. How long would a person want to live? If you could, I think the answer is: if you could be in good health, and if you could be as you are, and I would pick now. I like my age. I like how old I am right now. I don't know about the rest of you, but I'm not. Even though I passed fifty, which was kind of a jolt, that's all over, and I'm, I'm very pleased with the age that I am. And if I could freeze it right now, might be okay. But otherwise, if you if you could say live to be two hundred, but you continued to deteriorate, that would not be a good situation at all. Not at all.
+All right, thanks for the call. I've wondered about that sometimes myself. How long would a person want to live? If you could, I think the answer is: if you could be in good health, and if you could be as you are, and I would pick now. I like my age. I like how old I am right now. I don't know about the rest of you, but I'm not. Even though I passed fifty, which was kind of a jolt, that's all over, and I'm very pleased with the age that I am. And if I could freeze it right now, might be okay. But otherwise, if you if you could say live to be two hundred, but you continued to deteriorate, that would not be a good situation at all. Not at all.
 
 Well, I'll try again. On my alien line, you're on the air.
 
@@ -899,7 +899,7 @@ Well, it is.
 Well, okay, then why are you here?
 
 [00:54:05] Caller 11:  
-I'm here to collect a, a, a chemical deep below the Earth's surface.
+I'm here to collect a chemical deep below the Earth's surface.
 
 [00:54:12] Art Bell:  
 Really?
@@ -1171,7 +1171,7 @@ I'm, I'm an alien. I drive a truck.
 Well, it's an honorable profession.
 
 [01:02:08] Caller 15:  
-I'm an, an alien truck driver.
+I'm an alien truck driver.
 
 [01:02:11] Art Bell:  
 Where are you from?
@@ -1195,7 +1195,7 @@ Yeah, I'd just like to know his thoughts on Roswell. Roswell. And if those alien
 That's a good question. The, the Roswell crash.
 
 [01:02:47] Caller 15:  
-Well, we're, we're aware of it. We're aware there's been quite a few crashes. That's one of the only ones that mankind know about.
+Well, we're aware of it. We're aware there's been quite a few crashes. That's one of the only ones that mankind know about.
 
 [01:02:56] Art Bell:  
 So you're affirming for us that this Roswell thing is real,
@@ -1683,7 +1683,7 @@ Nah. Setup. I hear a setup coming.
 Yeah. By the way, how are they doing?
 
 [01:25:23] Art Bell:  
-Actually, better. Right. My big 16-pounder will now allow my little tiny girl to come up and lick him, and he puts up with it. So there's a change underway now. I still dare not go near my big cat because he's very, very, very angry at me, and so you know I'm, I'm going to let nature take its course here. And eventually, I predict the day will come when they will be inseparable. That, that day, though, may be ways off.
+Actually, better. Right. My big 16-pounder will now allow my little tiny girl to come up and lick him, and he puts up with it. So there's a change underway now. I still dare not go near my big cat because he's very, very, very angry at me, and so you know I'm going to let nature take its course here. And eventually, I predict the day will come when they will be inseparable. That, that day, though, may be ways off.
 
 [01:25:56] Caller 21 (Bob):  
 Can I ask, or can I give you fair warning?
@@ -1936,7 +1936,7 @@ I mean, I would be-
 Either one of them.
 
 [01:32:30] Caller 23 (Susan):  
-That would be a fuzzy mission because I mean, you think about the, the stories with that and, and the powers, you know, be that would be very, very unnerving to be on that, that expedition.
+That would be a fuzzy mission because I mean, you think about the stories with that and, and the powers, you know, be that would be very, very unnerving to be on that, that expedition.
 
 [01:32:41] Art Bell:  
 Indeed, it would. Would you open? Would you, you know, if they let you? They said, "All right, there it is. It's the Ark of the Covenant. You can open it. Go ahead."
@@ -1954,7 +1954,7 @@ Ah.
 With very careful consideration, especially when you know what's inside.
 
 [01:33:03] Art Bell:  
-Yeah, I'm not so sure I would. Yeah. All right, thank you very much for the call. Now, digging for the ark itself on Ararat, if they're going to do that, and actually, what do I mean? If they are doing that now, if they uncover the, the ark, Noah's Ark, it is going to change so much. I mean, you know, all the doubters and all the people, and I'm one of them, would be forced to take a very serious scientific look at the validation of what's in the Bible, huh? The great flood and Noah and all the rest of it, and I mean, the satellite photographs of what's on Ararat right now are damn convincing. And so, what if it really is the Ark? Boy, it's going to be very thought-provoking indeed. Probably cause a war.
+Yeah, I'm not so sure I would. Yeah. All right, thank you very much for the call. Now, digging for the ark itself on Ararat, if they're going to do that, and actually, what do I mean? If they are doing that now, if they uncover the ark, Noah's Ark, it is going to change so much. I mean, you know, all the doubters and all the people, and I'm one of them, would be forced to take a very serious scientific look at the validation of what's in the Bible, huh? The great flood and Noah and all the rest of it, and I mean, the satellite photographs of what's on Ararat right now are damn convincing. And so, what if it really is the Ark? Boy, it's going to be very thought-provoking indeed. Probably cause a war.
 
 And now venturing forth to the alien line once again, you're on the air. Hello? Are you an alien? Well, you're speaking a language that we are unable to hear, so we're going to have to move on. Wild card line, you're on the air. Would have been. Wild card line two, you're on the air.
 
@@ -2001,7 +2001,7 @@ And he said that, you know, it had like some blue-gray streaks, and it really li
 The only thing I don't know is, might have hit, might have crashed. How do they know it didn't land?
 
 [01:35:24] Caller 24 (Kim):  
-Well, there was a, a trailer fire, I believe, in Canada. I heard about, and they, you know, some people questioned whether or not that might have been something from the meteorite, you know, particles of it that might have hit that trailer that caused the fire.
+Well, there was a trailer fire, I believe, in Canada. I heard about, and they, you know, some people questioned whether or not that might have been something from the meteorite, you know, particles of it that might have hit that trailer that caused the fire.
 
 [01:35:38] Art Bell:  
 Well, I think they did, didn't they, say that it was a meteorite.
@@ -2198,7 +2198,7 @@ You know.
 It was just real funny, and then I saw another one. Well,
 
 [01:40:56] Art Bell:  
-Yeah, but see, rocks or even pebble-sized things coming into the atmosphere, depending on their chemical composition, will burn green or pink or red or whatever, depending on the chemicals. So, on the, the other hand, if they go up, that's bad. If they make turns, that's bad. If they land, that's worse.
+Yeah, but see, rocks or even pebble-sized things coming into the atmosphere, depending on their chemical composition, will burn green or pink or red or whatever, depending on the chemicals. So, on the other hand, if they go up, that's bad. If they make turns, that's bad. If they land, that's worse.
 
 [01:41:19] Caller 25 (Kim):  
 Yeah. Well, I've seen one go. I mean, I've just never seen one go, you know, from north to south before. I've seen them, you know, go up over across like diagonally, but never horizontally. And that's one of them that I had seen.
@@ -2274,7 +2274,7 @@ No, that's what the problem is. It's not abnormal. It's part of human nature to 
 Yes, I think so, Charlie. I actually agree with that. But, but on the other hand, I, I understand. What about that part of the brain that deals with justice? Huh?
 
 [01:43:19] Caller 26 (Charlie Liberal):  
-Yeah, but see, that's where we confuse things. Justice and revenge are two separate things. And you want to know something? The strange thing is that you'll see people who get horrible things done to them. You know, their family, somebody kills their family, or rapes their kid, or something like that. And they actually get so engulfed in it that they become victims in a way themselves. I'm certainly not saying that you shouldn't feel hatred for someone who does something horrible to you, but I think it can reach such a point that, that you become a victim. That it's almost like it becomes a, a poison. Once, once it becomes a poison, it doesn't. It not only attacks the person that you're going after, but all it starts eating at you too. And I think that's what the problem is with a lot of people. And certainly, if it can happen to an individual, it can happen to a society. And I think that's what we need to try to avoid.
+Yeah, but see, that's where we confuse things. Justice and revenge are two separate things. And you want to know something? The strange thing is that you'll see people who get horrible things done to them. You know, their family, somebody kills their family, or rapes their kid, or something like that. And they actually get so engulfed in it that they become victims in a way themselves. I'm certainly not saying that you shouldn't feel hatred for someone who does something horrible to you, but I think it can reach such a point that, that you become a victim. That it's almost like it becomes a poison. Once, once it becomes a poison, it doesn't. It not only attacks the person that you're going after, but all it starts eating at you too. And I think that's what the problem is with a lot of people. And certainly, if it can happen to an individual, it can happen to a society. And I think that's what we need to try to avoid.
 
 As far as this guy, you had an alien call in a few minutes ago. Actually, this is why I think there, there might be a lot of civilizations out there who actually are searching for, searching for other places to live. Because the thing about it, every, every solar system eventually will become too dangerous to live in. The star will start expanding. The thing about it is that those solar systems are very old. A medium sized star is generally about 10 billion years old,
 
@@ -2309,7 +2309,7 @@ They are because they make sense.
 Yeah, and some of these people call in say, "You know what? I, I hate Bill Clinton. I hate, I hate all these liberals out here." I really think they're missing the point. Liberals, liberals balance conservatives. There's a lot of positive things about conservative thought, and basically the difference between you and me. And
 
 [01:46:37] Art Bell:  
-Again, you're right in the same sense that the the devil balances the positive God for us.
+Again, you're right in the same sense that the devil balances the positive God for us.
 
 [01:46:43] Caller 26 (Charlie Liberal):  
 Well, liberalism, conservatism isn't evil, and liberalism isn't evil. It's just, you have a different political philosophy as far as what government should be doing. I think government should be proactive. You think government should kind of stay back a little bit.
@@ -2452,7 +2452,7 @@ Well, actually, I'm not quite sure the thickness of the Earth, but somebody sugg
 Well, yes, I can hear you. I'm at a truck stop.
 
 [01:49:39] Art Bell:  
-I see. Somebody suggested that instead of drilling 3,000 miles, you just take your spaceship to the other side of the, the world and drill in about 25 or 30 miles. That's
+I see. Somebody suggested that instead of drilling 3,000 miles, you just take your spaceship to the other side of the world and drill in about 25 or 30 miles. That's
 
 [01:49:47] Caller 27:  
 What we were talking about. He's actually with me tonight.
@@ -2749,7 +2749,7 @@ I would say I'm kind of a reformed liberal because I've come to the realization 
 Well, I think that you know the old expression about absolute power corrupting absolutely, and it can corrupt on both, both sides. But the liberals, in the practice or the preaching of their ideas, such as they are, are or tend to be more fascist and vocal and with higher decibel levels. So I think they, they, they move toward fascist tactics in argument, very much more quickly than do conservatives.
 
 [02:00:17] Caller 30 (Tom):  
-Yeah, the, the thing that turned me off the most was the, the political correctness thought police type of stuff.
+Yeah, the thing that turned me off the most was the political correctness thought police type of stuff.
 
 [02:00:24] Art Bell:  
 Yeah,
@@ -2787,7 +2787,7 @@ Hi there, Art. How you doing?
 Okay, sir.
 
 [02:03:04] Caller 31:  
-At ten o'clock news, Channel Five. They showed an investigation about the, the meteor hitting the trailer in Ontario, Canada.
+At ten o'clock news, Channel Five. They showed an investigation about the meteor hitting the trailer in Ontario, Canada.
 
 [02:03:18] Art Bell:  
 Yes, sir.
@@ -3089,7 +3089,7 @@ Yeah. Well, see, we broke them up. It's our fault.
 Yeah. Well. Anyway, they used to make us- they'll make them like they used to.
 
 [02:16:37] Art Bell:  
-Anyway, what's, what's on your mind?
+Anyway, what's on your mind?
 
 [02:16:39] Caller 35:  
 Well, I tell you, all right. The other night when I got it through, I got so mixed up when you picked it up that I forgot what I was going to say. But I remember tonight. Chuck Harder the other night discussed Windows 95, and he doesn't want it on his computer either because apparently he's afraid the bugs will ruin his memory in, in his- So he doesn't have it either. He's using, he's using Windows 3.1.
@@ -3219,7 +3219,7 @@ Used to be a little bit. How should I put it?
 I don't know.
 
 [02:23:48] Caller 37:  
-A little bit more open about things, and you've, you've changed.
+A little bit more open about things, and you've changed.
 
 [02:23:53] Art Bell:  
 You mean I don't embrace conspiracies the way I used to? Is that what you mean?
@@ -3303,7 +3303,7 @@ The light itself was like a blue-white light, like a flash cube going off. But e
 Wow!
 
 [02:29:10] Caller 38 (Ron):  
-And the, the tail and the meteor itself, to, to me, where I was viewing it from, it was purely- you could see a red fireball. I didn't see any green or blue to it at all.
+And the tail and the meteor itself, to, to me, where I was viewing it from, it was purely- you could see a red fireball. I didn't see any green or blue to it at all.
 
 [02:29:29] Art Bell:  
 I wonder how much- how, what size object it, it takes to produce something that spectacular.
@@ -3896,7 +3896,7 @@ As a what? I missed it.
 A conga line of storms.
 
 [02:59:11] Art Bell:  
-Okay. Yeah. Well, it's not very amusing, and, and, you know, they've, they've had about 15 inches of rain from just this tropical storm, and they're lined up like a freight train headed toward Florida. It's, it's awful.
+Okay. Yeah. Well, it's not very amusing, and, and, you know, they've had about 15 inches of rain from just this tropical storm, and they're lined up like a freight train headed toward Florida. It's awful.
 
 [02:59:27] Caller 48 (Tim):  
 There's another good one too, though, like a freight train headed for
@@ -3966,7 +3966,7 @@ Don, calling from Peoria.
 Yes, sir.
 
 [03:02:16] Caller 49 (Don):  
-Art, you, you feel like this, this autopsy viewing could be the, the element we need to blow the lid off this thing? I mean, can we, can we raise public awareness to a point where people start to ask the right questions?
+Art, you, you feel like this, this autopsy viewing could be the element we need to blow the lid off this thing? I mean, can we, can we raise public awareness to a point where people start to ask the right questions?
 
 [03:02:28] Art Bell:  
 It is going to raise public awareness, absolutely. I don't know how it's going to be received. I'm really curious.

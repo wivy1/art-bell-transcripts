@@ -212,7 +212,7 @@ Hi there, Art. It's Vince in Chicago.
 Vince in Chicago with what must be a demon dialer. You sure managed to get on, Vince?
 
 [00:28:32] Caller 3 (Vince):  
-Oh yeah, me and Fritz in Phoenix. We know our our way around.
+Oh yeah, me and Fritz in Phoenix. We know our way around.
 
 [00:28:35] Art Bell:  
 You have the secrets. Yes. What's what's on your mind?

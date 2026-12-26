@@ -500,7 +500,7 @@ Well, you know, often the genius is perceived as crazy. Our ideas are perceived 
 No, that's true. And I guess that would be the hope of every master that he could teach so successfully to have somebody surpass him. Of course.
 
 [00:42:18] Aaron C. Donahue:  
-Yes, and I've long surpassed them, and and I don't care about the acknowledgement. Just he has to step aside, and yet let the young lion take over.
+Yes, and I've long surpassed them, and I don't care about the acknowledgement. Just he has to step aside, and yet let the young lion take over.
 
 [00:42:27] Art Bell:  
 All right. To be clear, Lucifer then is the one who genetically manipulated whatever came before modern man, and we have Lucifer then to thank for who we are today.
@@ -701,7 +701,7 @@ Yes, that is correct, absolutely correct, and there's a historic there's a recor
 Impressive. Yeah. All right. All right. All right. Look, I am really, really interested in time travel. I've always been very interested in time travel. You're claiming what about a time machine? Are you claiming that you have somehow deciphered the plans for a machine, or what?
 
 [00:59:05] Aaron C. Donahue:  
-Absolutely. Now there are two. Remember, Nikola Tesla spoke about. So it's been rumored. Now I have a document that was supposed to be written by Tesla. Paid a lot of money for this. I haven't have verified if it's actually his his work. As soon as I do, then I can confirm this 100. But I'm 99 on this. Tesla often thought about somehow angels or something like that giving him this information, and he had the base knowledge. He had the lexicon. He could go ahead as an engineer and create this stuff. But the stuff that he was given was almost preterhuman intelligence. It was something that was beyond something he could even imagine. So this is something that you might say has happened to me. My experience as a result of years and years of remote viewing and now using PAN and being intensely interested in time travel myself and alien. I'm interested in those UFOs in the sky, and I have seen them all my life. I know they're real, and I can prove to anyone who's with me that they are real because there are certain vibrations in our rituals that we use to to bring these craft in view. That's why this is just the beginning of the revelation, Art. We're going to be releasing information about this, and this is how contact happens. You have to do the work to make contact happen. We know the rituals. These rituals are being explored right now. If the right vibrational energy, the right state of mind, they can hear from the other dimension and they respond and they appear. Contact is the second level to this, and we're heading into the Fatima side of this or contact. When my when I viewed Fatima, I found the secret of contact, and the fact that that's not the Pope being shot there-that's the genetic key that makes contact happen. There's an assassination attempt on that person who tries to bring contact into fruition.
+Absolutely. Now there are two. Remember, Nikola Tesla spoke about. So it's been rumored. Now I have a document that was supposed to be written by Tesla. Paid a lot of money for this. I haven't have verified if it's actually his work. As soon as I do, then I can confirm this 100. But I'm 99 on this. Tesla often thought about somehow angels or something like that giving him this information, and he had the base knowledge. He had the lexicon. He could go ahead as an engineer and create this stuff. But the stuff that he was given was almost preterhuman intelligence. It was something that was beyond something he could even imagine. So this is something that you might say has happened to me. My experience as a result of years and years of remote viewing and now using PAN and being intensely interested in time travel myself and alien. I'm interested in those UFOs in the sky, and I have seen them all my life. I know they're real, and I can prove to anyone who's with me that they are real because there are certain vibrations in our rituals that we use to to bring these craft in view. That's why this is just the beginning of the revelation, Art. We're going to be releasing information about this, and this is how contact happens. You have to do the work to make contact happen. We know the rituals. These rituals are being explored right now. If the right vibrational energy, the right state of mind, they can hear from the other dimension and they respond and they appear. Contact is the second level to this, and we're heading into the Fatima side of this or contact. When my when I viewed Fatima, I found the secret of contact, and the fact that that's not the Pope being shot there-that's the genetic key that makes contact happen. There's an assassination attempt on that person who tries to bring contact into fruition.
 
 [01:01:05] Art Bell:  
 I would imagine that, yes.
@@ -827,7 +827,7 @@ This is very important. This this leads up to the third secret of Fatima. If I j
 Well, they may already be thinking that anyway, so don't worry.
 
 [01:05:40] Aaron C. Donahue:  
-I agree. These these little aspects are very very important because they're all clues.
+I agree. These little aspects are very very important because they're all clues.
 
 [01:05:44] Art Bell:  
 All right.
@@ -1397,7 +1397,7 @@ The highest probability will be the attack on an American oil or gas, liquefied 
 Well, actually, I saw a story about that on CNN earlier. That that is exactly what they're beginning to think about. That they will not attack us so much with bombs, though that's what you're talking about. But they'll come after our economy-
 
 [01:48:08] Aaron C. Donahue:  
-That's their number one target. And the reason why they did not hit us last year was because the terrorists felt that Katrina and these these horrible hurricanes
+That's their number one target. And the reason why they did not hit us last year was because the terrorists felt that Katrina and these horrible hurricanes
 
 [01:48:17] Art Bell:  
 Was enough.
@@ -1541,7 +1541,7 @@ About Ed Dames and the whole possibility of being able to remote view. And as ti
 You bet. My sister Jennifer Sharp is actually teaching online, and if you if you go through my website, you'll see where you can sign up to learn lessons. And we give you the base program, remote viewing. There's no one in the world who knows more about remote viewing than my sister. She's a certified remote viewing instructor. She too was trained for by Ed Dames and myself, and she knows PAN.
 
 [01:57:23] Caller 10 (Fargo):  
-Because I clicked on it and and there was no links to signing up.
+Because I clicked on it and there was no links to signing up.
 
 [01:57:28] Aaron C. Donahue:  
 Oh, the only thing was I'm sorry, it's the show. There's so many people. Okay, we have a separate computer that deals with that. I'm guessing that we have a rush of people signing in. If you email me give me your name right now. This your first name? That's fine. Okay. Watch, I'll get tens of people doing the same thing. I'll know who you are as a psychic. Email me, please. Okay. You go to my website and find that email address, and I will make sure that you have a place because I have a really good feeling about you. I really, you can do PAN. I think you have an ability, and you have a spiritual calling. You know, you can feed your family with this.
@@ -1931,7 +1931,7 @@ All right. My question is this: You know, the the Bible thumpers rant and rave a
 All right.
 
 [02:17:23] Aaron C. Donahue:  
-Very afraid. This has been a problem that has been encroaching on us. These these spiritual parasites have been attacking us, literally, psychologically, and physically, for over 3,000 years. And in other words, they know that image of the mother with that child is repulsive to them. We are a threat to the angelic realms. realms-they are supposed to be serving us. We do not serve the angel. We need to stop feeding the angel by loving it. If we stop loving the angel, start loving each other instead. The angel will die. That's the key to killing angels. Stop loving your angel. Love not thy angel. Love thyself in order to best love others.
+Very afraid. This has been a problem that has been encroaching on us. These spiritual parasites have been attacking us, literally, psychologically, and physically, for over 3,000 years. And in other words, they know that image of the mother with that child is repulsive to them. We are a threat to the angelic realms. realms-they are supposed to be serving us. We do not serve the angel. We need to stop feeding the angel by loving it. If we stop loving the angel, start loving each other instead. The angel will die. That's the key to killing angels. Stop loving your angel. Love not thy angel. Love thyself in order to best love others.
 
 [02:18:02] Art Bell:  
 Aaron, I once had a Satanist on the program that I'll never forget. A young lady. I don't know if you ever heard a replay of this, or you heard the original program, or maybe never heard it all at all. But she was a Satanist, and she said that she was working as hard as she could to see to it that her young child would join her in hell.
@@ -2195,7 +2195,7 @@ Excuse me.
 I could go on for another ten hours.
 
 [02:30:07] Art Bell:  
-Well, it sounds like you could, and and I'm sure we'll give you another opportunity to come back and do some more. Bless you. I appreciate it, and have a good night.
+Well, it sounds like you could, and I'm sure we'll give you another opportunity to come back and do some more. Bless you. I appreciate it, and have a good night.
 
 [02:30:15] Aaron C. Donahue:  
 You too. Good night.

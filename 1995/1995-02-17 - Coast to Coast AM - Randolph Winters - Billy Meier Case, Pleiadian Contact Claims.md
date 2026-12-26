@@ -108,7 +108,7 @@ It absolutely is. Good morning, everybody. A hard turn out of the news and curre
 
 Imagine a remote area of Switzerland. A farmer is contacted by extraterrestrials from a cluster of stars called the Pleiades. Their mission is to raise the consciousness of the people of Earth through the understanding of our role in creation. Now, Randolph Winters, my guest, went to Switzerland - a story we're about to tell - and spent time with Billy Meier. So far, we've heard the story of his childhood, the first contact, the manner in which the alleged ships traverse all of this space through dimensional portals, I guess you would say, or dimensional travel. Really, travel through time as well. We've heard about the childhood of Billy Meier, and then amazingly, and the thing that I think makes this story worth hearing, all the photographs that Billy Meier took, many, many photographs, as many as 1,200 photographs, clear, good images of flying saucers. There are new photographs. I have some of them here. This morning, in a moment, the story continues. Who is in California near Yorba Linda, I guess? And we will continue now with the story. And some are going to consider it far-fetched, and it certainly sounds that way until you begin to put your hands on and see the photographs taken by Billy Meier. Now back to Randolph Winters.
 
-Randolph, I guess at this point in the story we've we've gone through his childhood. He's in his mid 30s now. He's taking photographs like crazy and having a lot of interaction with these aliens. What I want to do now is, I guess, find out how in the world you managed to get in on all this, how you managed to make contact with Billy Meier. How did you do that?
+Randolph, I guess at this point in the story we've gone through his childhood. He's in his mid 30s now. He's taking photographs like crazy and having a lot of interaction with these aliens. What I want to do now is, I guess, find out how in the world you managed to get in on all this, how you managed to make contact with Billy Meier. How did you do that?
 
 [00:09:24] Randolph Winters:  
 Well, actually, I came. I started seeing the photos myself about 1979 when they found their way to America. Billy first published his photos in newspapers and magazines around Europe. He lives in Switzerland, so they started appearing in periodicals around there, and people, scientists, UFO investigators in the European area started, you know, looking into the case. People by the thousands around Europe were flocking to his home, and we knew nothing about it here in America.
@@ -153,7 +153,7 @@ So we have a man in Switzerland who, for a 3-year period, takes hundreds and hun
 Okay, so you began seeing these photographs yourself. Right, they've made it here to the states.
 
 [00:13:09] Randolph Winters:  
-They do, and I'm, I'm very curious. I'm, you know, it be- kind of becomes, it preoccupies me, actually. At the time I was a businessman and owned a series of retail stores.
+They do, and I'm very curious. I'm, you know, it be- kind of becomes, it preoccupies me, actually. At the time I was a businessman and owned a series of retail stores.
 
 [00:13:19] Art Bell:  
 Ah, that was my next question. In other words, you were not a ufologist.
@@ -447,7 +447,7 @@ I think- well, we might get an answer in that they said they thought it would be
 How disappointing!
 
 [00:38:04] Randolph Winters:  
-It is for us right now, but then on on another hand, that's pretty quick, really. We're accelerating tremendously fast right now. You know, look where we've come in a hundred years, and we're right on the verge now of joining up with the family of man throughout the universe and finding our place and things. So, you know, for the next hundred years here on Earth are going to be tremendous. You know, the history books that report this time period are going to look back a hundred years and we won't believe what life will be like on this planet. You know, down the road just a hundred years.
+It is for us right now, but then on another hand, that's pretty quick, really. We're accelerating tremendously fast right now. You know, look where we've come in a hundred years, and we're right on the verge now of joining up with the family of man throughout the universe and finding our place and things. So, you know, for the next hundred years here on Earth are going to be tremendous. You know, the history books that report this time period are going to look back a hundred years and we won't believe what life will be like on this planet. You know, down the road just a hundred years.
 
 [00:38:34] Art Bell:  
 Okay, Randolph. What about the crop circles, the UFO sightings, the abduction cases, all of modern current ufology? What is it that we are experiencing? Is it something or is it nothing?
@@ -486,7 +486,7 @@ That's right. And this is a- well, by scale, and it- you know, it's a little tou
 Yeah.
 
 [00:42:02] Art Bell:  
-And it's quite clearly a flying saucer, as we think of them. I would say almost with serrated edges. That's, that's hard to describe, and a significant dome. And it's quite clear. Now, I'd like to put you on the spot and ask you if you would allow us to publish these photographs in a newsletter.
+And it's quite clearly a flying saucer, as we think of them. I would say almost with serrated edges. That's hard to describe, and a significant dome. And it's quite clear. Now, I'd like to put you on the spot and ask you if you would allow us to publish these photographs in a newsletter.
 
 [00:42:25] Randolph Winters:  
 You're certainly welcome to. As a matter of fact, because of our last show, I've had so many people ask me about the photos, and I'm just starting to get them together. We're putting them on tape to make a new videotape, and I've had quite a few people call me the last few days, and so I, I decided I, I made prints of quite a few of them. I've got about ten different ones laying here on the table of the new photos.
@@ -609,7 +609,7 @@ Yeah, he says there's a two-year time period that in approximately two years tha
 Oh my!
 
 [00:54:45] Randolph Winters:  
-Yeah, he says there will be no more Florida in about two years. The, the whole southern part of it's going to go underwater, and the, the wave of water will be so big and so fast that it'll sweep inland and rush all the way up through the eastern boundary coast of the United States and pretty much run the coastline.
+Yeah, he says there will be no more Florida in about two years. The whole southern part of it's going to go underwater, and the wave of water will be so big and so fast that it'll sweep inland and rush all the way up through the eastern boundary coast of the United States and pretty much run the coastline.
 
 [00:55:02] Art Bell:  
 Talk about a rogue wave!
@@ -1136,7 +1136,7 @@ You do?
 Yeah, I do.
 
 [01:32:23] Randolph Winters:  
-They were given to me about, a, ten years ago, at a, a quiet, conversational lunch with a CIA agent, and a.
+They were given to me about, a, ten years ago, at a quiet, conversational lunch with a CIA agent, and a.
 
 [01:32:32] Art Bell:  
 A quiet conversational lunch with a CIA agent. Right.
@@ -1196,7 +1196,7 @@ Uh, after my sighting - a lot of other people in my little community of Pahrump 
 Zecharia Sitchin talks about, um, another planet that is part of our solar system. Only it's on an elliptical path.
 
 [01:36:34] Caller 11:  
-The name of the planet is Marduk. And they are the Nordics. That's, that's how I am kind of piecing it together. Uhm, their, the planet comes in and near the planet Earth every 3600 years, and it's due back about the year 2011 to 2013.
+The name of the planet is Marduk. And they are the Nordics. That's how I am kind of piecing it together. Uhm, their, the planet comes in and near the planet Earth every 3600 years, and it's due back about the year 2011 to 2013.
 
 [01:36:53] Randolph Winters:  
 Hum Hum. That's interesting. That might be the folks I'm goin' to be waiting at Tiwanaku for.
@@ -1292,7 +1292,7 @@ Wow!
 Oh wow, that's neat.
 
 [01:40:54] Randolph Winters:  
-I asked for a copy of that, and he says, no. He has about a dozen photos of ones that he says he doesn't had permission yet to make copies of. They were just made for his own benefit, and, uh, he's, he's nervous about letting them out - before he asks them.
+I asked for a copy of that, and he says, no. He has about a dozen photos of ones that he says he doesn't had permission yet to make copies of. They were just made for his own benefit, and, uh, he's nervous about letting them out - before he asks them.
 
 [01:41:15] Art Bell:  
 Well. Never displease the Pleiadians.

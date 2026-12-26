@@ -173,7 +173,7 @@ Well, let's see some aspects in the sense that the reason for rejection, say, of
 When we begin to to tamper in this way, dangers are there, and are there potential dangers, or can it all be easily controlled within a lab, or could something untoward occur as you begin to modify the genetic structure of an animal to be more compatible with a human being?
 
 [00:30:21] Kevin FitzGerald:  
-Well, it certainly it isn't easy. That's for sure. If it was easy, I think that we'd have that already. That particular technology, something untoward happening. What usually, I would guess, for me at least, I would think it's untoward happening. Is of course this is difficult research, and so there are a lot of failures and misdirections that are taken in this sort of thing. Now, the question that we have to ask ourselves is: Is this something that we would even do to animals? You know, this kind of research and and the possibility of having something go wrong in the sense that that it doesn't work out perfectly for the animal. Maybe there's a immune response within the animal. Maybe the animal gets some kind of immune disease, like an arthritis, or even worse from an experiment gone awry. Is that worth doing that in the animals in order to provide human beings with the kind of medical technology to fight the diseases that we want to fight.
+Well, it certainly it isn't easy. That's for sure. If it was easy, I think that we'd have that already. That particular technology, something untoward happening. What usually, I would guess, for me at least, I would think it's untoward happening. Is of course this is difficult research, and so there are a lot of failures and misdirections that are taken in this sort of thing. Now, the question that we have to ask ourselves is: Is this something that we would even do to animals? You know, this kind of research and the possibility of having something go wrong in the sense that that it doesn't work out perfectly for the animal. Maybe there's a immune response within the animal. Maybe the animal gets some kind of immune disease, like an arthritis, or even worse from an experiment gone awry. Is that worth doing that in the animals in order to provide human beings with the kind of medical technology to fight the diseases that we want to fight.
 
 [00:31:32] Art Bell:  
 Well, to imagine that something like that might occur, and then imagine that there might be some sort of a jump, some some unexpected jump from animals to humans, perhaps after a transplant, something you would find out later. I know it sounds like a horror story, but it seems to me as though it might be possible and unanticipated results.
@@ -391,7 +391,7 @@ Yeah. All right, You're right. We have a responsibility as Christians to use thi
 [00:58:29] Kevin FitzGerald:  
 Right.
 
-I mean, of course, we've all heard those those sort of scenarios, you know, in the futuristic literature and whatnot. The difficulty with that is a difficulty that even cloning animals is going to bring to the fore, and that is when you clone any individual, as I've mentioned, what you're getting is sort of a delayed identical twin. Well, whatever susceptibilities that particular animal or or person would have to disease or a particular susceptibility to weakness within an environmental situation or whatever, you are going to multiply that. So if you went and tried to clone an entire army, what you would get actually an army, or people who may you may look at and say, " Gosh, look at they're all you know the same super build and everything like that." But they all have the same weaknesses genetically. They'll all have the same weaknesses. So of course, if I, if you're coming up against me, and I'm on the other side, and I'm saying I'm sending against you a my army, which has got just the whole mishmash of everybody from my population in it, I'm going to target the weaknesses in yours, which is going to
+I mean, of course, we've all heard those sort of scenarios, you know, in the futuristic literature and whatnot. The difficulty with that is a difficulty that even cloning animals is going to bring to the fore, and that is when you clone any individual, as I've mentioned, what you're getting is sort of a delayed identical twin. Well, whatever susceptibilities that particular animal or or person would have to disease or a particular susceptibility to weakness within an environmental situation or whatever, you are going to multiply that. So if you went and tried to clone an entire army, what you would get actually an army, or people who may you may look at and say, " Gosh, look at they're all you know the same super build and everything like that." But they all have the same weaknesses genetically. They'll all have the same weaknesses. So of course, if I, if you're coming up against me, and I'm on the other side, and I'm saying I'm sending against you a my army, which has got just the whole mishmash of everybody from my population in it, I'm going to target the weaknesses in yours, which is going to
 
 [00:59:48] Art Bell:  
 Be common.
@@ -537,7 +537,7 @@ Wow! Wow! Wow!
 That's something.
 
 [01:14:10] Art Bell:  
-That's a hard question to answer. I guess you'll get your answer, and and we would both appreciate it if you'd let us know what it is.
+That's a hard question to answer. I guess you'll get your answer, and we would both appreciate it if you'd let us know what it is.
 
 [01:14:16] Caller 1:  
 I'd be happy to do that.
@@ -552,7 +552,7 @@ The second part of my question is for the doctor. I want to call him father. Tha
 I get both. Okay.
 
 [01:14:31] Caller 1:  
-Well, father, I was wondering what, how you felt about this science, given an afterlife and an eternal soul. Is it really worth the risk of affecting people's lives and their their health insurance, their employment, to prolong life for the short term? When you look at it from an eternal aspect.
+Well, father, I was wondering what, how you felt about this science, given an afterlife and an eternal soul. Is it really worth the risk of affecting people's lives and their health insurance, their employment, to prolong life for the short term? When you look at it from an eternal aspect.
 
 [01:15:02] Art Bell:  
 Well, that is a good question.
@@ -735,7 +735,7 @@ Right. And under that rubric, you know, right, much has been done in the past, w
 Or even more horrifically, when Hazel O'Leary, the Energy Secretary, has to come forward to admit that we fed plutonium to children and pregnant women-that sort of thing. To imagine we did that then, and to project forward to what might be going on in government labs now-that's why I asked you your statement as a generalization in the private sector. Could you, if you project that into what might be going on within government now, are you comfortable?
 
 [01:36:11] Kevin FitzGerald:  
-Well, at present, I would say I'm more comfortable because the reason given in the past for doing some of these these kind of crazy things was, again, like you said, national security. We had a huge threat. We had this enemy, and because we had to prepare ourselves for this onslaught, we thought we could use that as an excuse to do things that that normally we wouldn't do. At present, I don't believe that this country has that same sense of impending doom from some external, you know, force like the Soviet Union or something like that, and and even in those cases though, it does. It always worries me, and I think it should worry most of us that anybody would use a reason like that as an excuse to do something that we wouldn't agree to. We wouldn't say that this is an ethical thing. So in the sense of what price freedom? I mean, if you're giving up your freedom for quote unquote freedom, you've already lost the battle.
+Well, at present, I would say I'm more comfortable because the reason given in the past for doing some of these kind of crazy things was, again, like you said, national security. We had a huge threat. We had this enemy, and because we had to prepare ourselves for this onslaught, we thought we could use that as an excuse to do things that that normally we wouldn't do. At present, I don't believe that this country has that same sense of impending doom from some external, you know, force like the Soviet Union or something like that, and and even in those cases though, it does. It always worries me, and I think it should worry most of us that anybody would use a reason like that as an excuse to do something that we wouldn't agree to. We wouldn't say that this is an ethical thing. So in the sense of what price freedom? I mean, if you're giving up your freedom for quote unquote freedom, you've already lost the battle.
 
 [01:37:17] Art Bell:  
 You bet.
@@ -1203,7 +1203,7 @@ Yes.
 But it's, you know, when you think about it, it's kind of interesting because right now we have a doctor in Houston, Texas, named Dr. Burzynski, who the FDA is trying to put in jail. Who is has cured some patients of.
 
 [02:33:49] Art Bell:  
-I'm very, very aware of his case, and he's been asking to come on the program. And so there's a good chance that next week I will contact him and and get him on. I'm very aware of his case. I know the court case is coming down toward the end now, and it does seem like an interesting interview. And I know they're coming after him, and he's probably a pretty good test case because the man, as far as I know, with all these thousands of patients that he has treated, has never had one bitch, one complaint from anybody, and allegedly has had a great deal of success. And the FDA is going after him like a freight train. So
+I'm very, very aware of his case, and he's been asking to come on the program. And so there's a good chance that next week I will contact him and get him on. I'm very aware of his case. I know the court case is coming down toward the end now, and it does seem like an interesting interview. And I know they're coming after him, and he's probably a pretty good test case because the man, as far as I know, with all these thousands of patients that he has treated, has never had one bitch, one complaint from anybody, and allegedly has had a great deal of success. And the FDA is going after him like a freight train. So
 
 [02:34:34] Caller 11:  
 Yeah, you kind of have to ask yourself why.
@@ -1257,7 +1257,7 @@ Right. Right. All right. I'll Is it worth seeing?
 I would see it.
 
 [02:35:56] Art Bell:  
-All right, all right, done deal. I will see it, and and you look for the good doctor on the show next week. I think. So many important people to interview in so little time. Ah, yeah, the interview we just did was a very rare one with Doctor FitzGerald. Rarely will you ever find an academic with the kind of background this man brought to us-that of a serious genetic scientist, a Jesuit priest, and a bioethicist. Somebody who must constantly be running into himself. It was a fascinating interview. And again, if you would like a and that's one I really would archive. First time caller line, you're on the air.
+All right, all right, done deal. I will see it, and you look for the good doctor on the show next week. I think. So many important people to interview in so little time. Ah, yeah, the interview we just did was a very rare one with Doctor FitzGerald. Rarely will you ever find an academic with the kind of background this man brought to us-that of a serious genetic scientist, a Jesuit priest, and a bioethicist. Somebody who must constantly be running into himself. It was a fascinating interview. And again, if you would like a and that's one I really would archive. First time caller line, you're on the air.
 
 [02:36:43] Caller 12:  
 Hi. Hi, Art.

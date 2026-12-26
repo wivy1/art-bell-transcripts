@@ -2435,7 +2435,7 @@ No. I would be pretty cool though if it did. But I got to tell you a quick funny
 Yes,
 
 [02:18:38] Caller 28:  
-and we're coming down the highway, and they can see these these orange balls of light in the sky. So we stop, we look. It's over the lake, so we go down to the lake, and we're sitting there looking. We're amazed, you know, high-fiving, screaming, and yelling, going woohoo, you know, trying to call them over and everything.
+and we're coming down the highway, and they can see these orange balls of light in the sky. So we stop, we look. It's over the lake, so we go down to the lake, and we're sitting there looking. We're amazed, you know, high-fiving, screaming, and yelling, going woohoo, you know, trying to call them over and everything.
 
 [02:18:57] Art Bell:  
 Really,

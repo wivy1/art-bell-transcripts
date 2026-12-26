@@ -515,7 +515,7 @@ Yeah, so that makes it even worse. Yeah.
 Well, you're communicating, but we have not made an advance here. Is what I want to say.
 
 [00:38:05] Caller 3:  
-No. Well, I was wanting to tell that guy that called about the ghost. just think. you're never alone. Even when you think the the time you think you're most alone, you never will be.
+No. Well, I was wanting to tell that guy that called about the ghost. just think. you're never alone. Even when you think the time you think you're most alone, you never will be.
 
 [00:38:22] Art Bell:  
 Well, then you. What do you think that it would do him no good whatsoever to to get out of there?
@@ -688,7 +688,7 @@ Yeah, not very large at all.
 That's like not being there at all.
 
 [00:53:02] Albert Taylor:  
-Now think about this. Now with that small of a signature, and then you use electronic warfare; you pretty much can't tell what's going on. That's why these stealth fighters were able to go into Iraq and target their their targets, destroy them, and and leave before the Iraqis even had a chance to fire at them.
+Now think about this. Now with that small of a signature, and then you use electronic warfare; you pretty much can't tell what's going on. That's why these stealth fighters were able to go into Iraq and target their targets, destroy them, and and leave before the Iraqis even had a chance to fire at them.
 
 [00:53:22] Art Bell:  
 Sure.
@@ -1399,7 +1399,7 @@ Thousands of Ginsu knives. Who knows?
 Right.
 
 [01:26:13] Art Bell:  
-Right. Anyway, if if we had the the technology that you're talking about, then why would we be testing this? Wouldn't this be sort of just like a cover thing for what the real capabilities are?
+Right. Anyway, if if we had the technology that you're talking about, then why would we be testing this? Wouldn't this be sort of just like a cover thing for what the real capabilities are?
 
 [01:26:28] Albert Taylor:  
 Well, what's interesting about SDI is multi-layered. So you don't just have one type of vehicle, one type of thing to knock out a target. You have even like third, fourth, you know, phase vehicles that can actually still do the same job. So we have kinetic kill. We have the particle. We have this part of the kinetic kill would be this this coil-like thing, which is really fascinating. It's this thing that when it gets close to the missile, it it expands to this giant spherical coil, maybe about I don't know, 20 feet in diameter, and it just slices through whatever it's heading toward.
@@ -1504,7 +1504,7 @@ And I was waiting for the mail to come. Standing out there, the mailman came, an
 Oh my God! Well, that's hell, all right.
 
 [01:33:36] Albert Taylor:  
-That was the beginning, and it got worse. And the the ride got steeper and faster from there, Art.
+That was the beginning, and it got worse. And the ride got steeper and faster from there, Art.
 
 [01:33:44] Art Bell:  
 So you've got a great hit book, and notice that you're not going to get your money.
@@ -1767,13 +1767,13 @@ Studies. Yes.
 A lot of people, eight million people in the United States have had near death experiences. Out of that percentage, a small, very, very small, maybe even 1% or less, actually have negative experiences. I mean, maybe, maybe. Let's just say 5%.
 
 [01:50:53] Art Bell:  
-The the most famous, the most interesting that I've ever interviewed was Sarah, who had one hellish experience. It was about a two-hour interview,
+The most famous, the most interesting that I've ever interviewed was Sarah, who had one hellish experience. It was about a two-hour interview,
 
 [01:51:02] Albert Taylor:  
 Right?
 
 [01:51:03] Art Bell:  
-And we're there. There are few. And by the way, we're going to replay that interview this coming Saturday, I think. And it was so utterly, absolutely convincing. Her story, I must tell you, Albert, sounds sounded as good as any story you've ever told about all the the good experiences you've had. I mean, she was every bit as sincere.
+And we're there. There are few. And by the way, we're going to replay that interview this coming Saturday, I think. And it was so utterly, absolutely convincing. Her story, I must tell you, Albert, sounds sounded as good as any story you've ever told about all the good experiences you've had. I mean, she was every bit as sincere.
 
 [01:51:24] Albert Taylor:  
 Oh yeah, no, I I don't doubt that, you know. And that's the thing. See, this is what fascinating about when you leave the physical body, either temporarily or as the result of trauma, like in a near-death experience.
@@ -2046,7 +2046,7 @@ Yeah, like Robert Monroe talked about in his book, where people were obsessed wi
 I just I have this feeling that we're fooling with words. I mean, a very low or even ultra low vibrational level. Well, what do we think is going on at this extremely low vibrational level?
 
 [02:12:22] Albert Taylor:  
-Well, let's say it's like that's where the kindergartners are. That's where the the repeaters or the young souls reside until they realize what Earth life is really for and that Earth life is really a school and Earth life is here to help the individual to evolve and become self-aware. And when you you get closer to that kind of thing, like waking up spiritually, then it definitely dictates your behavior, and you can increase your vibrational rate at higher to higher levels, even beyond the astral plane. So that's kind of what we're talking about. That we're not talking about some place for eternal damnation. That's and and another thing is is you know through these experiences, I truly believe in reincarnation for a lot of reasons, and it's very difficult to believe in reincarnation and hell at the same time.
+Well, let's say it's like that's where the kindergartners are. That's where the repeaters or the young souls reside until they realize what Earth life is really for and that Earth life is really a school and Earth life is here to help the individual to evolve and become self-aware. And when you you get closer to that kind of thing, like waking up spiritually, then it definitely dictates your behavior, and you can increase your vibrational rate at higher to higher levels, even beyond the astral plane. So that's kind of what we're talking about. That we're not talking about some place for eternal damnation. That's and and another thing is is you know through these experiences, I truly believe in reincarnation for a lot of reasons, and it's very difficult to believe in reincarnation and hell at the same time.
 
 [02:13:16] Art Bell:  
 So there would be no such thing then as an eternal low vibration location?
@@ -2085,7 +2085,7 @@ So what do you what do you end up telling somebody like that before they go get 
 Alright, the question that I did.
 
 [02:14:46] Art Bell:  
-Do you tell them that they're going to a a life review? Do you tell them they're going to a vibrational state that may be lower and that that they can, you know.
+Do you tell them that they're going to a life review? Do you tell them they're going to a vibrational state that may be lower and that that they can, you know.
 
 [02:14:56] Albert Taylor:  
 Well, one of the things I don't tell them unless they start asking me questions because I really don't want to preach or even give the anybody the impression that I do try to preach my beliefs at all. Generally, I can tell you this: the questions that I get from these people on death row are questions that we should ask each each and every one of us should ask, independent of a crime or something.
@@ -2295,7 +2295,7 @@ That's true, and you know, Art. The thing about it, and I really like to add thi
 I recommend. How you get it's up to you. I know. I know you sincerely are. I know you are, and I know this is real. I just, I just have those nagging concerns. Leaving your body is such a serious thing to do.
 
 [02:31:12] Albert Taylor:  
-Well, caution is. Is I think that's something that is a smart and to be skeptical even is something that I did. So I wouldn't imagine anyone should just dive wholeheartedly into this because there are some people who would steer you wrong. There were some people who would take your money and promising to teach you how to do it. So there's a lot of things that you should exercise caution and and learn as much as you can about it. And then as you explore it, it's kind of like riding a bicycle. You become comfortable, then you can take off the training wheel.
+Well, caution is. Is I think that's something that is a smart and to be skeptical even is something that I did. So I wouldn't imagine anyone should just dive wholeheartedly into this because there are some people who would steer you wrong. There were some people who would take your money and promising to teach you how to do it. So there's a lot of things that you should exercise caution and learn as much as you can about it. And then as you explore it, it's kind of like riding a bicycle. You become comfortable, then you can take off the training wheel.
 
 [02:31:45] Art Bell:  
 Yeah. Now I understand all that, and your book does explain how to do it, and it beats reinventing the wheel. So how much is your book, Soul Traveler?
@@ -2358,7 +2358,7 @@ Well, you're doing better than I am.
 Well, 100%. I answer everyone individually because no one else can really, I don't give it to another person to do the job because no one else can really understand and share the information that these people are really asking.
 
 [02:33:49] Art Bell:  
-That's my same problem with email. It's just that I have been forced into this horrendous corner, and I want everybody to know that, by the way, where I get like 1,200 maybe a day, 1,300. That's maybe on an average day, and and there's no way I would need two other lifetimes.
+That's my same problem with email. It's just that I have been forced into this horrendous corner, and I want everybody to know that, by the way, where I get like 1,200 maybe a day, 1,300. That's maybe on an average day, and there's no way I would need two other lifetimes.
 
 [02:34:09] Albert Taylor:  
 Right.
@@ -2541,7 +2541,7 @@ These are just words, not somebody who has been on Earth previously, right?
 Right. Correct.
 
 [02:41:08] Art Bell:  
-So like a a used soul dealer.
+So like a used soul dealer.
 
 [02:41:11] Caller 8:  
 Yeah. This person had died a Taylor. Person had died a rather unfortunate death, and I have been very unhappy about her death for a long time. And I all of a sudden feel a lot better now.
@@ -2824,7 +2824,7 @@ And we've done shows since you've had that experience.
 That's right.
 
 [03:02:14] Albert Taylor:  
-And I think that one experience you had was enough to cause the effect that it needed to, and that was that you have pretty much become a a vehicle to provide information to people regarding this subject, and you also have supported it by saying, you know what, I didn't believe it, but it happened to me. So whatever it was supposed to do, it did.
+And I think that one experience you had was enough to cause the effect that it needed to, and that was that you have pretty much become a vehicle to provide information to people regarding this subject, and you also have supported it by saying, you know what, I didn't believe it, but it happened to me. So whatever it was supposed to do, it did.
 
 [03:02:36] Art Bell:  
 Well, maybe you're right. West of the Rockies, you're on the air with Dr. Albert Taylor. Hello.
@@ -2980,7 +2980,7 @@ So, so the fruits of your labor, I think. Look at that, and that to me says ever
 All right. Wildcard line, you're on the air with Dr. Albert Taylor.
 
 [03:08:16] Caller 15:  
-Hello, Albert. I have to agree with the last caller, and and I would take issue of your hospice activities and guiding people at the moment of death. Well, I'll tell you this: I have had the same experiences that that Art has had. I don't where I have had the paralysis, the buzz saw things every single time since I was born in 1958. I'm 41 and a half years old, and every single time that that has happened to me, and you have seen beings and I have, and the ones that I see are dressed in black robes, and I just have this funny feeling, just like Art does, that it's not quite a friendly place to go to. There are, as Father Malachi Martin says, there is a median world between this and the other side. I don't know where you're traveling, but have you ever seen these these beings?
+Hello, Albert. I have to agree with the last caller, and and I would take issue of your hospice activities and guiding people at the moment of death. Well, I'll tell you this: I have had the same experiences that that Art has had. I don't where I have had the paralysis, the buzz saw things every single time since I was born in 1958. I'm 41 and a half years old, and every single time that that has happened to me, and you have seen beings and I have, and the ones that I see are dressed in black robes, and I just have this funny feeling, just like Art does, that it's not quite a friendly place to go to. There are, as Father Malachi Martin says, there is a median world between this and the other side. I don't know where you're traveling, but have you ever seen these beings?
 
 [03:09:12] Albert Taylor:  
 I've been in my book.
@@ -3172,7 +3172,7 @@ Albert, I have had two partial out-of-body experiences. First time was during th
 Right,
 
 [03:21:46] Caller 17 (Leonard):  
-And but it was a stressful time because of the Cuban Missile Crisis. Okay, the second time was 1979. I had had a a knee operation. By by this time, I've read a lot of books on out of body experiences. Laveine, Maldoon, the whole no everyone, and I was recuperating at home, and my mother was nursing me back to health from the operation. And again, I had another partial out of body experience, and I felt like I was being smothered, and I yelled. My mother came into the room. Said, "What's wrong?" I said, "I just messed up a good possible out of body experience." Right,
+And but it was a stressful time because of the Cuban Missile Crisis. Okay, the second time was 1979. I had had a knee operation. By by this time, I've read a lot of books on out of body experiences. Laveine, Maldoon, the whole no everyone, and I was recuperating at home, and my mother was nursing me back to health from the operation. And again, I had another partial out of body experience, and I felt like I was being smothered, and I yelled. My mother came into the room. Said, "What's wrong?" I said, "I just messed up a good possible out of body experience." Right,
 
 [03:22:25] Albert Taylor:  
 Right.
@@ -3262,7 +3262,7 @@ Is your feelings, and this is what I found out: the way I feel doesn't necessari
 Well, that's all. I felt wonderful. The movement was great. It was coming back, and I was afraid when I got back.
 
 [03:25:43] Albert Taylor:  
-And the the fear may have come from a lot of the unknown because you weren't afraid because something happened. Maybe you were afraid because of you didn't. You didn't know what was going to happen.
+And the fear may have come from a lot of the unknown because you weren't afraid because something happened. Maybe you were afraid because of you didn't. You didn't know what was going to happen.
 
 [03:25:52] Caller 18:  
 I was afraid because something didn't. There was no light. There was nobody there.
@@ -3283,7 +3283,7 @@ Well, it take. I can only say after a while, and and I've taught taught this to 
 Because you know you hear all these people and everything's so positive and wonderful, and I'm sitting here going, "Oh yeah."
 
 [03:27:09] Albert Taylor:  
-Right, right. Well, like I said, and if something negative happened to you, then I would tend to think that maybe there was an an entity that you had an encounter with that didn't have designs in your own best interest, but because you felt that way, one of the things I found out about feelings is that when you're in that state, you are open up to positive and negative feelings, and they're going to be more intense than you've ever felt in your life. So if you feel love, it's going to be the most intense love you've ever felt. But if you feel fear, it's going to be the most intense fear you've ever felt, more than you feel in the physical body.
+Right, right. Well, like I said, and if something negative happened to you, then I would tend to think that maybe there was an entity that you had an encounter with that didn't have designs in your own best interest, but because you felt that way, one of the things I found out about feelings is that when you're in that state, you are open up to positive and negative feelings, and they're going to be more intense than you've ever felt in your life. So if you feel love, it's going to be the most intense love you've ever felt. But if you feel fear, it's going to be the most intense fear you've ever felt, more than you feel in the physical body.
 
 [03:27:45] Art Bell:  
 In the meantime, order your astral flashlight now.

@@ -1126,7 +1126,7 @@ Well, I sure hope you do go. Say about three weeks ago, I wrote to Professor Sta
 Yes.
 
 [01:20:59] Caller 18 (Steve):  
-On. Yes. And I got a letter from him today, and among some of the things that he said was that he would like to get a hold of you know Mr. Levison to send him some things on Mars. And I faxed you a copy of his his request to me tonight.
+On. Yes. And I got a letter from him today, and among some of the things that he said was that he would like to get a hold of you know Mr. Levison to send him some things on Mars. And I faxed you a copy of his request to me tonight.
 
 [01:21:18] Art Bell:  
 All right.
@@ -1270,7 +1270,7 @@ Well, in the future, talk about ruin. How about the soul catcher implant?
 Well, that's a big one. That's a little far off in the future.
 
 [01:35:47] Art Bell:  
-Well, it is, but not that far. 2025, they say it'll be all set to go, and you could literally archive your entire life. That's that's an incredible thing, and then download that life to somebody else.
+Well, it is, but not that far. 2025, they say it'll be all set to go, and you could literally archive your entire life. That's an incredible thing, and then download that life to somebody else.
 
 [01:36:02] Caller 20:  
 That that goes along with a movie I seen not too long ago. Oh, I forget the name of it, but it's very similar to that type of experiences.
@@ -1624,7 +1624,7 @@ Suppose I wanted to rent a house that would be equivalent to a house that that I
 Okay, housing for a house. I'm not really sure. For an apartment, it's about the same. Actually, the about like $500 or $600 a month for a pretty decent place. For a family who wanted to live in a house, I would say you're going to have to spend at least maybe twelve or fifteen hundred a month, which isn't that bad.
 
 [01:51:31] Art Bell:  
-No, that's that's actually fairly comparable, isn't it?
+No, that's actually fairly comparable, isn't it?
 
 [01:51:34] Caller 25:  
 Yeah, rent I found is pretty comparable, but food and just daily necessities like gasoline and you know whatever you might need usually is quite a bit more expensive.
@@ -2046,7 +2046,7 @@ Well, I doubt that you're going to get Congress. I let me tell you what I think 
 Well, you know, I'd like to see him with a Congress that at least agrees with his ideas. The thing about President Clinton is, I think he's taken both the best of the ideals of the Republican Party and the best, most pragmatic ideas of the Democratic Party. He has, and he's synthesized them into a, you know, into a new type of pragmatic politics that I think is helpful to the people. And and if if you look at a lot of those positions, you'll see that they don't appeal to the old style liberals. They're not satisfied with it, and and the extreme right conservatives aren't. I think he's he's
 
 [02:15:30] Art Bell:  
-Heading. No, you're absolutely correct. That's exactly what he's done. You call it pragmatic. I I might come up with a different word, but it is that. And he has stolen ideas, the best of all the ideas, and you know, really, in a lot of ways, That's okay. I mean, that's that's what a politician does. And
+Heading. No, you're absolutely correct. That's exactly what he's done. You call it pragmatic. I I might come up with a different word, but it is that. And he has stolen ideas, the best of all the ideas, and you know, really, in a lot of ways, That's okay. I mean, that's what a politician does. And
 
 [02:15:48] Caller 32 (Edward):  
 I think he's very good on the on the crime issue by adding, putting, bringing down to the federal level the three strikes and you get twenty five years to life in prison at the federal level. And other other Republicans have talked about it, but President Clinton got that through at the federal level. And he's also, I like his ban on the nineteen different types of automatic assault weapons.
@@ -2673,7 +2673,7 @@ Of fact, I've somewhere here. I should. I haven't played my Bigfoot yell in a lo
 No.
 
 [02:35:20] Art Bell:  
-No. All right. Stand by. Here it comes. Now we'll see. I've got two of them. I don't know which one this is. Here we go. This is it. That's one. Now that is not. This is not the one. That's that's a secondary Bigfoot yell, and I don't discount that one at all. But the first Bigfoot yell that I've got is said by researchers, and I've had them on and interviewed them. This first Bigfoot yell is said to be the real thing. It was captured by some gentlemen in the woods, some hunters, and recorded by them. And it is said by researchers to be the real thing. Here it is. Now listen, this is supposedly a Bigfoot. Check this sound out. How'd you like to meet something like that out in the woods? Remember that, sir.
+No. All right. Stand by. Here it comes. Now we'll see. I've got two of them. I don't know which one this is. Here we go. This is it. That's one. Now that is not. This is not the one. That's a secondary Bigfoot yell, and I don't discount that one at all. But the first Bigfoot yell that I've got is said by researchers, and I've had them on and interviewed them. This first Bigfoot yell is said to be the real thing. It was captured by some gentlemen in the woods, some hunters, and recorded by them. And it is said by researchers to be the real thing. Here it is. Now listen, this is supposedly a Bigfoot. Check this sound out. How'd you like to meet something like that out in the woods? Remember that, sir.
 
 [02:36:32] Caller 38 (Rusty):  
 Well, if that don't get you out of the woods in a hurry.
@@ -2988,7 +2988,7 @@ They they went to the meeting, but I I didn't hear whether or not it actually to
 The meeting took place, I'm certain of that, but I don't know what the results of that meeting were. And with any luck, tonight I may know.
 
 [02:43:21] Caller 43 (Ed):  
-Well, that's what we're going to wait for, and and I'm going to look forward to getting Dreamland because I was hoping to get that finally started.
+Well, that's what we're going to wait for, and I'm going to look forward to getting Dreamland because I was hoping to get that finally started.
 
 [02:43:30] Art Bell:  
 Well, the news came from KABC yesterday.
@@ -3072,7 +3072,7 @@ But at that experience, I was floating around, and and I it's all thought respon
 Well, that's why we held open the area, the line for your area.
 
 [02:45:57] Caller 44 (Joe):  
-And it ended by me thinking of my body, and I ended up going back, and and I was in bed again. And well, I just want to say that I'm excited about the things, and I hope we find stuff. But I think we're ready for it. We're going to find out there's there's more to our history than we know.
+And it ended by me thinking of my body, and I ended up going back, and I was in bed again. And well, I just want to say that I'm excited about the things, and I hope we find stuff. But I think we're ready for it. We're going to find out there's more to our history than we know.
 
 [02:46:15] Art Bell:  
 I hope we're ready for it, my friend. Thank you.

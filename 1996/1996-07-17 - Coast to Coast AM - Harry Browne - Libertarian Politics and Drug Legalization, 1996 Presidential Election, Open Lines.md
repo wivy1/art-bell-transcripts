@@ -163,7 +163,7 @@ Well, the first thing we need to do is to get the federal government out of ever
 It is true. We have assets, no question about it, that exceed, I believe, our liabilities. Certainly, that's one bright spot.
 
 [00:35:58] Harry Browne:  
-And if it turns out that they don't, then the sooner we know that, the better. The sooner we realize that the federal government is technically bankrupt and fiscally insolvent, then the then the better it is because the sooner we know that, the sooner we can do whatever it is that's necessary to make that whole. But if we put it off, it just gets worse because every year the politicians promise more things for the future and mortgages more to the future and and set up more liabilities that we're going to have to pay for while they retire and live off of their pensions.
+And if it turns out that they don't, then the sooner we know that, the better. The sooner we realize that the federal government is technically bankrupt and fiscally insolvent, then the then the better it is because the sooner we know that, the sooner we can do whatever it is that's necessary to make that whole. But if we put it off, it just gets worse because every year the politicians promise more things for the future and mortgages more to the future and set up more liabilities that we're going to have to pay for while they retire and live off of their pensions.
 
 [00:36:30] Art Bell:  
 National parks, BLM land, gone,
@@ -463,7 +463,7 @@ Think that batters dancing in the street?
 Nah, that's right. That it would eventually though straighten itself out.
 
 [01:23:29] Harry Browne:  
-No, I don't really think there would be. For one thing, let's just walk through this. I'm running for president. You know what I stand for. Somehow, against all the odds, I get elected in November, and immediately the press says, "Well, he's going to change his stand now, now that he has to face reality and actually do something about government." But I don't. By January, people begin to realize that I'm serious. They begin to realize it because of the proposals I make to Congress, and and so on. But it's going to take several months to get those through Congress. But during that time, it becomes apparent that one way or another, this is going to happen. That Congress is eventually going to cave in. That Congress is going to have to do something to accommodate these demands because this is why I was elected. So along the way, what's happening, of course, is that American companies realize what's coming ahead and they want to get ahead of their competitors. So they immediately start trying to expand their their workforce to accommodate this, and they start recruiting people who may be on welfare now, may be working for the government now. In other words, the expectation of what's going to happen in the future will bring it into them, and the orderliness that would take place after this period of anarchy, as you say, will actually be brought into the present. This is the way things always work in the economy. The the price of an investment today does not reflect the value of that investment today. It reflects the anticipated value of that investment in the future, and that's the way business works. So you would have an automatic transition period, except it would be the marketplace that would be providing the transition, and not the politicians.
+No, I don't really think there would be. For one thing, let's just walk through this. I'm running for president. You know what I stand for. Somehow, against all the odds, I get elected in November, and immediately the press says, "Well, he's going to change his stand now, now that he has to face reality and actually do something about government." But I don't. By January, people begin to realize that I'm serious. They begin to realize it because of the proposals I make to Congress, and and so on. But it's going to take several months to get those through Congress. But during that time, it becomes apparent that one way or another, this is going to happen. That Congress is eventually going to cave in. That Congress is going to have to do something to accommodate these demands because this is why I was elected. So along the way, what's happening, of course, is that American companies realize what's coming ahead and they want to get ahead of their competitors. So they immediately start trying to expand their workforce to accommodate this, and they start recruiting people who may be on welfare now, may be working for the government now. In other words, the expectation of what's going to happen in the future will bring it into them, and the orderliness that would take place after this period of anarchy, as you say, will actually be brought into the present. This is the way things always work in the economy. The the price of an investment today does not reflect the value of that investment today. It reflects the anticipated value of that investment in the future, and that's the way business works. So you would have an automatic transition period, except it would be the marketplace that would be providing the transition, and not the politicians.
 
 [01:25:02] Art Bell:  
 Harry, one of the reasons you right now are being heard on about 278 radio stations nationwide and heard very clearly, and your message is getting out, and it's wonderful. If we didn't have the Federal Communications Commission, it may well be that Harry Browne wouldn't be heard, Art Bell wouldn't be heard, and a lot of other people wouldn't, because there would be anarchy on the broadcast bands, AM and FM, and so forth. What do you say?
@@ -757,7 +757,7 @@ Then. There may be a small attempt at one by Pat Buchanan or somebody else, but 
 Well, in that case, I'm glad I'm going on vacation.
 
 [01:47:18] Harry Browne:  
-Incidentally, in case I don't get a chance before the program is over, I do hope you have a good time in Europe. And I, I know you're a little anxious about the flight, but I hope you can relax and and enjoy your vacation. You certainly earned it.
+Incidentally, in case I don't get a chance before the program is over, I do hope you have a good time in Europe. And I, I know you're a little anxious about the flight, but I hope you can relax and enjoy your vacation. You certainly earned it.
 
 [01:47:31] Art Bell:  
 Oh well, thank you. That's very kind of you. Yes, I'm looking forward to it. All right, let's see if we've got time for one more before the bottom of the hour here. Wildcard line, you're on the air with Harry Browne. Hi.
@@ -1003,7 +1003,7 @@ I don't know. Next question.
 Good answer. That's really the same answer I give. All right, next question is a hard one, and it is this: In Hawaii, there is a big sovereignty issue going on right now. The Hawaiians want sovereignty. In Texas, there is a group drawing up papers to secede from the union. Texas has a strange little clause in their constitution that would seem to possibly allow for such a thing. Years and years and years and years, Alaska has been circulating petitions for secession. I lived up there, so I know. And what would President Harry Browne do if states wanted out?
 
 [02:17:59] Harry Browne:  
-Well, I believe states should have the right to secede because that's one way of keeping the federal government in line. States aren't going to secede as long as they get more from the union than they lose. But when they can't secede, then of course the federal government has no reason to respect the the roles of the states and and the decentralized idea that the founding fathers had in mind when they created this union.
+Well, I believe states should have the right to secede because that's one way of keeping the federal government in line. States aren't going to secede as long as they get more from the union than they lose. But when they can't secede, then of course the federal government has no reason to respect the the roles of the states and the decentralized idea that the founding fathers had in mind when they created this union.
 
 [02:18:25] Art Bell:  
 Well, that's big issue in California. I mean, the illegals come across the border. L.A. County Hospital has births that are about 65%, I believe, illegal aliens, and that costs a lot of money. Costs California a lot of money. So much that Prop 187 came. It was going to the courts. I suppose. What would your answer to that be? You would have open borders. California would be complaining bitterly. We can't carry this load, they would say.
@@ -1156,7 +1156,7 @@ All right, good enough. Let me see. Let me read this to you and see how you resp
 I'm not sure what he means by moderates. I guess what he means is people who are devoted to winning elections and implementing the libertarian philosophy politically. I think that there has been a little bit of a struggle within the party. On one side are people who believe that if we ever won an election, it must be that we must have sold out our principles. But I don't believe that. I think that the only conflict occurs between principle and politics when you do not understand how to sell your principles in a politically persuasive way. And I think that the party is attracting more and more people who are able to do that, and that's part of the reason the party is in such a good position this year. And I do agree with the writer of the email message that the party will be much stronger as a result of this. We have a thousand candidates running across the country for federal, state, and local offices this year. We have candidates running in a majority of congressional districts in every U.S. senatorial race and many, many state and local races. So we will be a presence on the scene. And whether or not I get elected, there are going to be a lot of libertarians elected to office around the country this year, and I hope that one thing that will help that will be a strong national campaign. And I hope that if you want to help on on that score, give us a call at one eight hundred two seven two seventeen seventy six.
 
 [02:38:31] Art Bell:  
-All right, here's here's a question for you, kind of like yours, only turned around a little bit, Harry. It's from me. Harry, is there any principle that you would sell out to become president?
+All right, here's a question for you, kind of like yours, only turned around a little bit, Harry. It's from me. Harry, is there any principle that you would sell out to become president?
 
 [02:38:42] Harry Browne:  
 No, because once you sell it out, then you have lost the very thing that you're trying to do. I'm 63 years old. I have no interest in becoming a professional candidate or a professional politician. I want to serve one term in Washington, clean up the stables, get this thing turned around, and I want to go home and spend the rest of my years in peace and freedom. I don't have that many years left-twenty, thirty years, maybe forty-if we get rid of the FDA. But the fact is that I I if I were to do something in order to get elected, then what would I have accomplished? Then I would have lost the very thing that I was setting out to do in the first place. I really do not relish the idea of spending four years in Washington coping with Congress, but it is something that I'm willing to do because I can't see anybody else doing it.
@@ -1284,13 +1284,13 @@ What
 I mean.
 
 [02:46:51] Harry Browne:  
-Right, I agree with you 100%. It the resources will always be limited, and to have police officers chasing people in alleged crimes when there is nobody actually making a complaint makes no sense whatsoever. The definition of a victimless crime is a crime in which no one complains to the police about it. Obviously, if somebody steals something from your house, you complain to the police. But if your neighbor is smoking pot, you don't complain to the police unless you're just a snoop. But the the pot smoker doesn't have anybody complaining because he's not victimizing anybody. He may be hurting himself, and and that's a debatable question. But the point is that he is not hurting anybody else in the process. And to have the police chasing those kinds of crimes means you're taking resources away from chasing the thugs who are terrorizing society. What do you think of Doctor
+Right, I agree with you 100%. It the resources will always be limited, and to have police officers chasing people in alleged crimes when there is nobody actually making a complaint makes no sense whatsoever. The definition of a victimless crime is a crime in which no one complains to the police about it. Obviously, if somebody steals something from your house, you complain to the police. But if your neighbor is smoking pot, you don't complain to the police unless you're just a snoop. But the the pot smoker doesn't have anybody complaining because he's not victimizing anybody. He may be hurting himself, and that's a debatable question. But the point is that he is not hurting anybody else in the process. And to have the police chasing those kinds of crimes means you're taking resources away from chasing the thugs who are terrorizing society. What do you think of Doctor
 
 [02:47:42] Art Bell:  
 Kavorky?
 
 [02:47:44] Harry Browne:  
-I think people ought to have the right to decide when they want to take their own lives, and if they're incapable of doing that and in great pain, and somebody offers to help them, then then so be it. Obviously, there is a danger that a doctor might go over the line, but there's a danger that a doctor might perform a slip shot operation on you and and kill you in the process. That's a that's a danger that will exist under any circumstances.
+I think people ought to have the right to decide when they want to take their own lives, and if they're incapable of doing that and in great pain, and somebody offers to help them, then then so be it. Obviously, there is a danger that a doctor might go over the line, but there's a danger that a doctor might perform a slip shot operation on you and kill you in the process. That's a that's a danger that will exist under any circumstances.
 
 [02:48:13] Art Bell:  
 I agree. I do agree. I really do. And I'm probably more of a libertarian, Harry, than I am a Republican. But I'm a well, you
@@ -1365,7 +1365,7 @@ Then why should we double the stupidity by not letting Japanese cars in here whe
 Because we'll end up with a gigantic trade deficit.
 
 [02:51:45] Harry Browne:  
-No, a trade deficit cannot exist exist in reality. It cannot exist in isolation. I should have said, a trade deficit is also always offset by a capital surplus. And what happens is the Japanese earn these dollars and then they turn around and invest them in the United States, which creates jobs in the United States. And if you raise tariffs, what happens is you you wind up with the same trade deficit, except that you have higher tariffs and and nothing has been accomplished. Actually,
+No, a trade deficit cannot exist exist in reality. It cannot exist in isolation. I should have said, a trade deficit is also always offset by a capital surplus. And what happens is the Japanese earn these dollars and then they turn around and invest them in the United States, which creates jobs in the United States. And if you raise tariffs, what happens is you you wind up with the same trade deficit, except that you have higher tariffs and nothing has been accomplished. Actually,
 
 [02:52:14] Art Bell:  
 That is true, Harry, because they came and bought a lot of real estate and buildings in New York, and they took a bath. We got a lot.
@@ -1419,7 +1419,7 @@ I believe that we shouldn't have any businesses at all. We should atomize, atomi
 Well,
 
 [02:53:22] Harry Browne:  
-Well that's that's interesting. I think I think I'd like to leave that because it's so far from the realm of possibility right now that we have more immediate concerns that affect us in this election, and one of them is of course getting the government out of our incomes, and that is the primary plank in my campaign platform, which is to repeal the income tax and replace it with nothing, so that everything you make is yours to spend, to save, to give away as you see fit. And I remember what it was I wanted to say to the caller a couple of minutes ago when he said that he didn't agree with me completely on the drug issue. I want always that you keep this in perspective. We're bound to disagree on some things we've covered such a gamut of things here this morning.
+Well that's interesting. I think I think I'd like to leave that because it's so far from the realm of possibility right now that we have more immediate concerns that affect us in this election, and one of them is of course getting the government out of our incomes, and that is the primary plank in my campaign platform, which is to repeal the income tax and replace it with nothing, so that everything you make is yours to spend, to save, to give away as you see fit. And I remember what it was I wanted to say to the caller a couple of minutes ago when he said that he didn't agree with me completely on the drug issue. I want always that you keep this in perspective. We're bound to disagree on some things we've covered such a gamut of things here this morning.
 
 [02:54:06] Art Bell:  
 Yes.
@@ -1488,7 +1488,7 @@ Can we talk about Harry Browne?
 Yes, we can talk about anything you want.
 
 [03:06:20] Caller 18:  
-The I've been a libertarian since college, 1957, and but I have the trouble as I get older. I'm 60 years old now. I'm having trouble with the naivete about it. In other words, is that is that we're talking about corporate America, which I love dearly, but we could do better. And the point is, though, is that the people that run corporate America are not steeped in objectivism and libertarianism, and so consequently, if they were allowed to do whatever they wanted to do, it wouldn't work. And I mean, it's it's too idealistic. We're too naive.
+The I've been a libertarian since college, 1957, and but I have the trouble as I get older. I'm 60 years old now. I'm having trouble with the naivete about it. In other words, is that is that we're talking about corporate America, which I love dearly, but we could do better. And the point is, though, is that the people that run corporate America are not steeped in objectivism and libertarianism, and so consequently, if they were allowed to do whatever they wanted to do, it wouldn't work. And I mean, it's too idealistic. We're too naive.
 
 [03:06:59] Art Bell:  
 I actually I actually disagree with that, and I think Harry's answer to the man who challenged him, as you appear to be now, was was was faultless. I really do agree with that. I'm in favor of setting the private sector loose. I don't think corporations would suddenly reduce the masses to slave labor.
@@ -1671,7 +1671,7 @@ Sure.
 First of all, I felt that that your guest, Mr. Harry Browne, although he is a distinguished candidate, and I and I probably would vote for him over Mr. Perot, whoever's going to lead the Reform Party, because I'm not going to waste any more of my young votes on the Republicans or Democrats anymore. But he did. I felt mock your audience intelligence. You asked him about if he were elected president, he would release files if there are some. That's what he said about well, you oppose whatever.
 
 [03:18:27] Art Bell:  
-Yeah, but that's that's a fair comment. I mean, he's not there yet. He doesn't know. And frankly, I'm not even convinced presidents know generally.
+Yeah, but that's a fair comment. I mean, he's not there yet. He doesn't know. And frankly, I'm not even convinced presidents know generally.
 
 [03:18:34] Caller 20:  
 Well, I'm not. I'm not either. But I mean, I am convinced as a as a regular Joe that there are many files and and you know, Project Blue Book. That was a public affair, and that's a file. That's a big file, you know. And I felt that he was mocking our intelligence. And another beef I have with you is that you said that 65 of you know almost seven out of every ten children born in L.A. County are the L.A. County Hospital. Oh, that’s one specific hospital?
@@ -1929,7 +1929,7 @@ Well, it seems to me that you need some kind of control to keep free enterprise 
 Right. He would he would remove it seems to me all barriers and regulation in law that limit or retaliate for bad behavior on other nations' part parts. And I think that libertarians are wonderful people, but they're a little naive.
 
 [03:30:35] Caller 25 (Tim):  
-Well, I really, I really liked his honesty and his his straightforward answers to your questions, and he didn't tap dance around any of it.
+Well, I really, I really liked his honesty and his straightforward answers to your questions, and he didn't tap dance around any of it.
 
 [03:30:45] Art Bell:  
 You're damn right. He was a pleasure to talk to, and it's a great romance to sit and listen to that because I think within most of us, in our hearts and our minds, agree.

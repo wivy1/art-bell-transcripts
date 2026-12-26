@@ -288,7 +288,7 @@ The course recorder showed the ship dead on in the center of the shipping channe
 Good Lord. Well, again, there had to have been, as there is with every maritime disaster, there had to have been an investigation.
 
 [00:16:33] Bill Miller:  
-They exonerated the pilot of the ship. They said he acted with due care under the circumstances, so he was exonerated. An interesting sidebar on on that shipping disaster story is the ghost of the Greyhound bus. A Greyhound bus went over that bridge that morning.
+They exonerated the pilot of the ship. They said he acted with due care under the circumstances, so he was exonerated. An interesting sidebar on that shipping disaster story is the ghost of the Greyhound bus. A Greyhound bus went over that bridge that morning.
 
 [00:16:51] Art Bell:  
 Yeah, yes,
@@ -360,7 +360,7 @@ Let me tell you real quick about the ghost of the romantic trout fisherman. This
 Yes.
 
 [00:26:29] Bill Miller:  
-And and women report going out to the park and they're out there fishing, and they report seeing a very handsome man in his late 30s or early 40s, and he's wading along the flats, casting his his lure out, trout fishing. And and he gets closer to them, and he's kind of smiling at them and kind of flirting and winking, but he doesn't speak. And and when they when he seems to get closer, you know, they kind of move down the shore, trying to get a little closer, hoping maybe he'll speak to them and they can get something going. And as they get closer, he disappears, and and the women have have gone to the bait shop and and talked about this and mentioned it to the bait shop clerk, and the bait shop clerk says, "Oh, you saw Dalton, the ghost of the romantic trout fisherman, and he's only seen by women,
+And and women report going out to the park and they're out there fishing, and they report seeing a very handsome man in his late 30s or early 40s, and he's wading along the flats, casting his lure out, trout fishing. And and he gets closer to them, and he's kind of smiling at them and kind of flirting and winking, but he doesn't speak. And and when they when he seems to get closer, you know, they kind of move down the shore, trying to get a little closer, hoping maybe he'll speak to them and they can get something going. And as they get closer, he disappears, and and the women have have gone to the bait shop and and talked about this and mentioned it to the bait shop clerk, and the bait shop clerk says, "Oh, you saw Dalton, the ghost of the romantic trout fisherman, and he's only seen by women,
 
 [00:27:16] Art Bell:  
 Only by women." All right, we did a show once, an entire program, on spontaneous human combustion. Right, it is a very strange topic, Captain. As a matter of fact, I've got some photographs of one doctor, for example, who burned up. They're very gory up on my website, and all that you you see is this spot. He was in the bathroom, doing his thing at the moment that he burned, and all that's left is his leg, and the charred remains of a very incredibly intense fire that occurred locally. Didn't even set the house on fire. Charred it. In fact, burned right through the floor, but didn't set any of the rest of the house on fire. But burned him up completely, with the exception of one leg. Pretty horrible, but it's a real photograph. And I understand there was a combustion incident in the Tampa Triangle, wasn't there?
@@ -536,7 +536,7 @@ Just top of the line. They're great. They're great units. Real quick, real quick
 Yes.
 
 [00:40:27] Bill Miller:  
-Well, her spirit came back. Her her son, who was the doctor, reported that family members would encounter her her ghost in their home, and and they smelled the distinctive odor of her odor of her perfume, and it was particularly found powerful in in the guest room, which was entirely furnished with her furniture from her her home in Pennsylvania. The researcher dog, Riggs, refused to enter the guest room where the mother's furniture was kept. Doctor Reeser said that after they sold the furniture, the spirit left with the furniture, and he said it wasn't the house that was haunted; it was Mother Reeser's furniture. Maybe she just loved it too much. Doctor Reeser said, and that's from a medical doctor who has encountered his mother's ghost. That was kind of fun.
+Well, her spirit came back. Her son, who was the doctor, reported that family members would encounter her her ghost in their home, and and they smelled the distinctive odor of her odor of her perfume, and it was particularly found powerful in in the guest room, which was entirely furnished with her furniture from her home in Pennsylvania. The researcher dog, Riggs, refused to enter the guest room where the mother's furniture was kept. Doctor Reeser said that after they sold the furniture, the spirit left with the furniture, and he said it wasn't the house that was haunted; it was Mother Reeser's furniture. Maybe she just loved it too much. Doctor Reeser said, and that's from a medical doctor who has encountered his mother's ghost. That was kind of fun.
 
 [00:41:20] Art Bell:  
 Yeah, you know, how do you take all this in? I mean, how do you absorb it? When I absorb it, it puts me in a very strange state, as I think I've already described to you, because I'm so concerned about what might come after. How do you assimilate all this information? I mean, you hear about all these things, you write about all these things. What does it do to you?
@@ -554,7 +554,7 @@ Yes, that's right. In fact, there's been several sightings of the chupacabra in 
 It wouldn't surprise me. I don't know. Are you able to document? What are you able to document in terms of not just sightings, but attacks on animals or even humans? Has there been any of that?
 
 [00:43:10] Bill Miller:  
-Well, there's been some livestock mutilations right down where our our buddy Bob, the captain, the boat captain lives, Bob Bonell, in Ruskin, and Ruskin's a farming community. One of the one of the things that I heard is that they think that perhaps it may have come up on the ships which come up from the Caribbean may have gotten you know. There's been many sightings in Miami, which is a heavy shipping port, and Tampa, of course, has some shipping coming in from the Caribbean also.
+Well, there's been some livestock mutilations right down where our buddy Bob, the captain, the boat captain lives, Bob Bonell, in Ruskin, and Ruskin's a farming community. One of the one of the things that I heard is that they think that perhaps it may have come up on the ships which come up from the Caribbean may have gotten you know. There's been many sightings in Miami, which is a heavy shipping port, and Tampa, of course, has some shipping coming in from the Caribbean also.
 
 [00:43:39] Art Bell:  
 There was a car. Now I'm sure you probably saw the story, and it was either near Fort Lauderdale, I believe Fort Lauderdale, somewhere between there and Miami, and a car was attacked.
@@ -724,7 +724,7 @@ Standard operating procedure. He goes into the engine room, and he sees these bo
 Oh,
 
 [00:51:55] Bill Miller:  
-So they were tanned. So then he moved forward into the next compartment and finally into the control room. And yes, you're right; those those remains were just skeletonized. But he said it was a very eerie thing. Anyway, he went on to search through the submarine, and there wasn't really anything worth taking or having.
+So they were tanned. So then he moved forward into the next compartment and finally into the control room. And yes, you're right; those remains were just skeletonized. But he said it was a very eerie thing. Anyway, he went on to search through the submarine, and there wasn't really anything worth taking or having.
 
 [00:52:13] Art Bell:  
 Yeah, I'd have been out of there when I saw the tanned sailors, submariners. Creepy, creepy stuff.
@@ -1043,7 +1043,7 @@ Okay. I'm calling from L.A.
 Much better.
 
 [01:08:54] Caller 8:  
-About 10 or 15 minutes ago, someone called in about these these five or six saboteurs that landed.
+About 10 or 15 minutes ago, someone called in about these five or six saboteurs that landed.
 
 [01:09:01] Art Bell:  
 Yes.

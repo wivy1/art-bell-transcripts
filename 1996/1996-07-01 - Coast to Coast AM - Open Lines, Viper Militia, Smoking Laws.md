@@ -59,7 +59,7 @@ Well, I agree. But it's a known fact even today that the registered Democrats ou
 And
 
 [00:27:06] Caller 1 (Ron):  
-I think my own personal opinion: I think the the political parties have worn out their their effectiveness in this country. I think it's kind of it's so much us against them mentality of war.
+I think my own personal opinion: I think the the political parties have worn out their effectiveness in this country. I think it's kind of it's so much us against them mentality of war.
 
 [00:27:19] Art Bell:  
 I do not disagree with you.
@@ -334,7 +334,7 @@ Yes,
 Those good feelings will evaporate very fast, and the American people will then start to blame their leader for it. And it doesn't matter who they are, whether they're Republicans or Democrats. They're giving themselves a free lunch, I think, in ignoring the kind of integrity misadventures of Mr. and Mrs. Clinton.
 
 [00:41:01] Art Bell:  
-All right, thank you. I - look, at one level, it doesn't matter. In other words, he's correct. As long as things are going well, money's in the pocket, people have jobs, the market is booming, things are going well. People just aren't going to pay attention. That's another factor and another reason this may not be resonating with the American people. But frankly, it's more than that. I mean, look at Nixon. Things were winding down. The war was ending, and and things basically were on their way back to normal. And yet, Watergate did resonate, didn't it? Hard. Well, that hasn't happened with Filegate, not yet. Anyway, and the reason is because the American people have had their heads pounded into the sidewalk. Yes, by some in talk radio, by the press, by the people who just plain don't like Bill Clinton, and there have been so many times that the conservatives, in my opinion, have basically cried wolf, that the American people are just sort of yawning and not paying attention right now. And maybe I'm wrong about that, but I don't think so. I don't think so. So, in a kind of a strange way, the continuing pounding from the right on Clinton is now-it's gone so far that it's actually helping Clinton. That's what I believe. At any rate, we're going to break here at the top of the hour, and you think that over, and you you try and figure out for yourself whether that is right or wrong. And I would like to hear from you.
+All right, thank you. I - look, at one level, it doesn't matter. In other words, he's correct. As long as things are going well, money's in the pocket, people have jobs, the market is booming, things are going well. People just aren't going to pay attention. That's another factor and another reason this may not be resonating with the American people. But frankly, it's more than that. I mean, look at Nixon. Things were winding down. The war was ending, and things basically were on their way back to normal. And yet, Watergate did resonate, didn't it? Hard. Well, that hasn't happened with Filegate, not yet. Anyway, and the reason is because the American people have had their heads pounded into the sidewalk. Yes, by some in talk radio, by the press, by the people who just plain don't like Bill Clinton, and there have been so many times that the conservatives, in my opinion, have basically cried wolf, that the American people are just sort of yawning and not paying attention right now. And maybe I'm wrong about that, but I don't think so. I don't think so. So, in a kind of a strange way, the continuing pounding from the right on Clinton is now-it's gone so far that it's actually helping Clinton. That's what I believe. At any rate, we're going to break here at the top of the hour, and you think that over, and you you try and figure out for yourself whether that is right or wrong. And I would like to hear from you.
 
 [00:43:41] Art Bell:  
 Good morning, everybody, and welcome again to WELI in New Haven, Connecticut. 960 on the dial, 5,000 nondirectional big ones. I suspect they cover a lot of that that country. And also KGFW AM in Kearney, Nebraska, 1340 on the dial. Good to have you with us.
@@ -617,7 +617,7 @@ Yes,
 I'm a disabled Vietnam vet, was injured in the line of duty in Nam, and you know I agree with exactly what you're saying. I think these folks kind of remind me of terrorists, and I'm not going to march to the drum of Big Brother, but I'm not going to march to the drum of some you know overzealous radical extremist either.
 
 [00:56:44] Art Bell:  
-Yeah, I mean, here's here's the tire to the road. If it came down to it right now, and people started across the country blowing up federal buildings and all that sort of thing, and I had to choose sides right now, I'll tell you frankly and absolutely, I would be on the government side.
+Yeah, I mean, here's the tire to the road. If it came down to it right now, and people started across the country blowing up federal buildings and all that sort of thing, and I had to choose sides right now, I'll tell you frankly and absolutely, I would be on the government side.
 
 [00:57:03] Caller 10 (Steve):  
 I guarantee you, I am armed, and I would be right there at your shoulder, my friend, and not because I'm not a patriot. I believe I'm a patriot just as I believe you're a patriot. That's right. And Art, one other thing I'd like to ask your opinion on, and maybe give a brief comment in regard to this Filegate situation.
@@ -650,7 +650,7 @@ Yeah,
 You
 
 [00:59:34] Art Bell:  
-Know what's that? If you, if, if. So that's that's my take on it. I've been trying to figure it out for about a week now, and we'll roll over all this again probably in the next hour. In the meantime, love to have your thinking on it.
+Know what's that? If you, if, if. So that's my take on it. I've been trying to figure it out for about a week now, and we'll roll over all this again probably in the next hour. In the meantime, love to have your thinking on it.
 
 [01:00:15] Art Bell:  
 East of the Rockies, you're on the air. Hello,
@@ -807,7 +807,7 @@ Yes, they do. And and then when when it when they are called on it, as the autho
 Yeah, they have an absolute rare gift for putting the worst face on everything.
 
 [01:08:32] Art Bell:  
-They truly do. They truly do, my friend. Thank you. And so, in a weird kind of way, it has gone so far that it now has helped them. It's kind of like what we were talking. I think I brought it up on Dreamland last night. The Kennedy assassination. I have long said nobody is ever going to know the real story behind the Kennedy assassination. Are they? If somebody were to have the absolute unmitigated God-given truth about the Kennedy assassination-they'd go in front of a podium, call a bunch of reporters, and say, "Here it is-the latest and the real thing on the Kennedy assassination." Well, people would take it in, talk about it a little while, and pile it on top of the gigantic pile of theories about conspiracies regarding the Kennedy assassination. So it's-it's so convoluted by now, we would not know the truth if it bit us in the butt. A wild card line. You're on the air. Hi.
+They truly do. They truly do, my friend. Thank you. And so, in a weird kind of way, it has gone so far that it now has helped them. It's kind of like what we were talking. I think I brought it up on Dreamland last night. The Kennedy assassination. I have long said nobody is ever going to know the real story behind the Kennedy assassination. Are they? If somebody were to have the absolute unmitigated God-given truth about the Kennedy assassination-they'd go in front of a podium, call a bunch of reporters, and say, "Here it is-the latest and the real thing on the Kennedy assassination." Well, people would take it in, talk about it a little while, and pile it on top of the gigantic pile of theories about conspiracies regarding the Kennedy assassination. So it's so convoluted by now, we would not know the truth if it bit us in the butt. A wild card line. You're on the air. Hi.
 
 [01:09:32] Caller 14 (Chris):  
 Oh, hi. I just felt I had to respond to what everyone will probably be seeing by now, and possibly in the future, is very poor image for the militia, and I'm not a militia member. Of course, we we know the some of us know the law means includes certain age brackets in Title Ten of the U.S. Code. But the reason I'm calling is because the media has participated in the attempted vilification of the two Georgia militia members and making.
@@ -908,7 +908,7 @@ Oh yes.
 And you you asked about people that had experiences with the see a story about seeing you know I guess their children before they were born or something.
 
 [01:14:58] Art Bell:  
-That's that's right. Yes.
+That's right. Yes.
 
 [01:14:59] Caller 15 (Lily):  
 There's a great story. I don't know if you read science fiction. There's a lady called Tanith Lee.
@@ -1089,7 +1089,7 @@ But the safety thing that everybody's looking at, having gone to a Saudi school 
 Yeah, and we're doing that now.
 
 [01:20:13] Caller 17:  
-They think that's correct. And my mother and father work in Saudi Arabia, and they've been there for 25 years. My mom drives on the compound. That's it. Where the Saudi women started seeing American women driving was during Desert Storm. Pardon me, Desert Storm. We we have integrated several societies, tried to go into their societies and make them what we are. It's not going to work with the Saudis. And the sooner that our government figures out that you know human rights mean different things if you're from different cultures, and whether what we believe is correct or not, we're not going to change their their concept of things. That's how I feel about the Saudi thing. But
+They think that's correct. And my mother and father work in Saudi Arabia, and they've been there for 25 years. My mom drives on the compound. That's it. Where the Saudi women started seeing American women driving was during Desert Storm. Pardon me, Desert Storm. We we have integrated several societies, tried to go into their societies and make them what we are. It's not going to work with the Saudis. And the sooner that our government figures out that you know human rights mean different things if you're from different cultures, and whether what we believe is correct or not, we're not going to change their concept of things. That's how I feel about the Saudi thing. But
 
 [01:20:59] Art Bell:  
 Well, all right, but we have a national security interest in seeing to it that the oil that people like you go help them pump out of their ground continues to get to us. So we're our presence is going to be continually required in that area of the world.
@@ -1618,7 +1618,7 @@ Well, it doesn't make sense to me that any self-righteous militia or one who cho
 Well, they call themselves a militia.
 
 [01:53:20] Caller 26 (Vince):  
-Well, that's that's fine, and you've got the Hamas who can call themselves a militia too. But we all have a different perspective on that from the outside.
+Well, that's fine, and you've got the Hamas who can call themselves a militia too. But we all have a different perspective on that from the outside.
 
 [01:53:28] Art Bell:  
 You think Phoenix is fairly shocked?
@@ -1692,7 +1692,7 @@ That's what I've heard. Yes.
 Yep. That's crazy.
 
 [01:56:56] Art Bell:  
-So is a lot of what's going on in our our world right now. Frogs are disappearing. A lot of the weather patterns are certainly changing. There's a lot going on.
+So is a lot of what's going on in our world right now. Frogs are disappearing. A lot of the weather patterns are certainly changing. There's a lot going on.
 
 [01:57:05] Caller 27:  
 Yeah. Ah, well, just wanted to see if you had anything else to say about it. Ah.
@@ -2312,7 +2312,7 @@ July. In other words, as of yesterday,
 Correct.
 
 [02:20:17] Art Bell:  
-Oh man! All right, I appreciate the call. That's that's one. You've got to be kidding! How can they do that? How can they do that? On the sidewalk?
+Oh man! All right, I appreciate the call. That's one. You've got to be kidding! How can they do that? How can they do that? On the sidewalk?
 
 Well, let's let's. Hello there. Are you in Mesa?
 
@@ -2550,7 +2550,7 @@ I know, but you know, that-that's what he accused.
 He accused it, but the budget never went through. So how could the kids be starving?
 
 [02:25:51] Art Bell:  
-Well, they're-they're-they're theoretically starving.
+Well, they're theoretically starving.
 
 [02:25:54] Caller 44:  
 No, but he was blaming it on Newt Gingrich.
@@ -2878,7 +2878,7 @@ It was a little scratched up. None of the buttons were broken, and it works fine
 And you-you dropped it doing 60 miles an hour?
 
 [02:37:49] Caller 49 (Brad):  
-Yeah, down the highway on my motorcycle. I went back to find it on the side of the road, all scratched up, and it's-it's working beautiful.
+Yeah, down the highway on my motorcycle. I went back to find it on the side of the road, all scratched up, and it's working beautiful.
 
 [02:37:56] Art Bell:  
 Pretty cool.

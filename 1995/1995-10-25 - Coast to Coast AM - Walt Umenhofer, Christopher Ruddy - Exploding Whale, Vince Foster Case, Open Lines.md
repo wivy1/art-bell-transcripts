@@ -98,7 +98,7 @@ Yeah, it was pretty bad. And somebody the night before had taken a chainsaw and 
 Oh no, kidding!
 
 [00:11:51] Walt Umenhofer:  
-Yeah, somebody had ripped off the the whole jaw.
+Yeah, somebody had ripped off the whole jaw.
 
 [00:11:54] Art Bell:  
 So it was a mutilated twenty-ton whale.
@@ -269,7 +269,7 @@ The guys.
 The guys with the dynamite. They start chewing it. They start chewing it over, trying to figure out how to get rid of this whale. And I just really would like to know how they came to the decision to blow it up.
 
 [00:19:07] Walt Umenhofer:  
-God, I don't have any idea how they came to that decision. But the tape that the San Francisco News Channel did, they interviewed quite a few people on on the tape, and and they said the written report that this fellow wrote that everything went according to plan.
+God, I don't have any idea how they came to that decision. But the tape that the San Francisco News Channel did, they interviewed quite a few people on the tape, and and they said the written report that this fellow wrote that everything went according to plan.
 
 [00:19:27] Art Bell:  
 Huh?
@@ -398,7 +398,7 @@ Okay. Well, you're on the air with Walt.
 Okay, I was enjoying the whale story with Art Bell.
 
 [00:31:45] Art Bell:  
-Well, that's that's who you got. We're on the air now. You're on the air with Walt.
+Well, that's who you got. We're on the air now. You're on the air with Walt.
 
 [00:31:48] Caller 1 (Ron):  
 Okay.
@@ -925,7 +925,7 @@ So then, from a clear handwriting expertise point of view, which is a good scien
 Well, it is a forgery, and the other thing is what they were able to show in large blow-ups was that certain letters, like when you write a letter, let's say the letter B, you might only write that letter lowercase b with one stroke. You start at the top, you go down to the bottom, you round it out, and then the last stroke is going over to the next letter, the end of the stroke. But a forger will not do it that way. He'll write the line down. He'll stop the stroke. He might take the bow of the letter B and start from the top and bring it around. And you can see this in a large blow-up, and that's what they were able to show that the letter B, for example, was done in three-stroke structures, strokes, unlike Foster, who had a very continuous, easy style of writing, which you see. And we had a dozen documents that we compared to from three different sources. So it's very, very clear that we that that that it isn't a match.
 
 [00:57:28] Art Bell:  
-You know, this is starting to get very dangerous for some people, Chris. At this point, like you, like me, like anybody who's got anything to do with saying what we're saying right now, but this has got to lead. It's got to lead to the next step. And so you're asking a couple of things, aren't you? You want, based on this report, you want more coverage. You want what would? Where do we go from here? If you were in charge of the investigation, if you were the the person pursuing this story right now, other than as a journalist, you know, in official charge, and you realize you had a forgery on your hands, where do you go?
+You know, this is starting to get very dangerous for some people, Chris. At this point, like you, like me, like anybody who's got anything to do with saying what we're saying right now, but this has got to lead. It's got to lead to the next step. And so you're asking a couple of things, aren't you? You want, based on this report, you want more coverage. You want what would? Where do we go from here? If you were in charge of the investigation, if you were the person pursuing this story right now, other than as a journalist, you know, in official charge, and you realize you had a forgery on your hands, where do you go?
 
 [00:58:20] Christopher Ruddy:  
 Well, if I was Ken Starr,
@@ -1126,7 +1126,7 @@ Well, the problem here is that no matter, you know, Ambrose Evans-Pritchard is t
 All right, look, Chris, you're pushing this one to the edge, and you're beginning to now tamper. You know, in other words, if the worst case scenario is true, which seems now more likely than ever to me based on the forgery thing, then you're tampering with forces that have already gone an awful long way here and have an awful lot at stake. And even though you're a big-time reporter, I'm not convinced that you're safe.
 
 [01:21:55] Christopher Ruddy:  
-Well, you know, there's there's risks involved in anything you do. I've taken those risks, and will continue to take those risks because this is a very important story. And you know, the chips will have to fall where they may. If they fall on me, that I'll just take that. Take that when it comes. You know. I
+Well, you know, there's risks involved in anything you do. I've taken those risks, and will continue to take those risks because this is a very important story. And you know, the chips will have to fall where they may. If they fall on me, that I'll just take that. Take that when it comes. You know. I
 
 [01:22:14] Art Bell:  
 Take it you've given some amount of thought to this, though. I mean, well, look.
@@ -1150,7 +1150,7 @@ I took a pay cut to continue doing this story. So what do you say? I mean, how d
 Well, if we look at it from the other direction, the implication is, and I'm not making the charge, but the implication is that the administration has control of very large segments of the media. And I'm not making that charge, but you you could almost begin to believe that could be so because of the Associated Press underreporting, because of 60 Minutes going after you as they did, and because the news now is so shocking that it just it has to be out there. And well, I think it's not. So so what does that say? I mean, if you look at what it says, it says a large portion of the media is in bed with the government.
 
 [01:24:46] Christopher Ruddy:  
-Well, or the key media. I don't know if everyone, but the key media, the the leaders. 60 Minutes is the lead program. You know, Don Hewitt has gone on the record. He's the producer of 60 Minutes, saying that he helped get Clinton elected after the Gennifer Flowers thing. That he edited that tape in such a way that he remained recast Bill Clinton as the candidate. You know, ABC News has a very close association with this administration. A former Clinton campaign advisor was the head of the news for a while, Rick Kaplan. You know, so you see these these connections. The Clintons are not good at governing, but they're very good at dealing with the media, handling the media.
+Well, or the key media. I don't know if everyone, but the key media, the leaders. 60 Minutes is the lead program. You know, Don Hewitt has gone on the record. He's the producer of 60 Minutes, saying that he helped get Clinton elected after the Gennifer Flowers thing. That he edited that tape in such a way that he remained recast Bill Clinton as the candidate. You know, ABC News has a very close association with this administration. A former Clinton campaign advisor was the head of the news for a while, Rick Kaplan. You know, so you see these connections. The Clintons are not good at governing, but they're very good at dealing with the media, handling the media.
 
 [01:25:34] Art Bell:  
 Spinning,
@@ -1204,7 +1204,7 @@ Yes, sir. KSFO, KSRO, and boy, a whole bunch of others out here. You know, this 
 Yeah,
 
 [01:40:41] Caller 12 (Rittmeister Gerhard):  
-I think we would need something larger than a mouse, like maybe a nice big fat rat or a possum, perhaps. But now there's there's little Betsy crawling on my back here. You hear little meow? Every time I get on the phone, this cat really wants to get close with me for some reason.
+I think we would need something larger than a mouse, like maybe a nice big fat rat or a possum, perhaps. But now there's little Betsy crawling on my back here. You hear little meow? Every time I get on the phone, this cat really wants to get close with me for some reason.
 
 [01:41:01] Art Bell:  
 You know why? Don't you?
@@ -1315,7 +1315,7 @@ I have on occasion.
 Yeah, I've heard you.
 
 [01:46:05] Art Bell:  
-But damn it! Look look here. We're talking about something more serious, and and I'd be doing the same thing if this was George Bush or even Ronald Reagan. I don't I don't give a damn who's in office. This is past politics. We're talking about crime.
+But damn it! Look look here. We're talking about something more serious, and I'd be doing the same thing if this was George Bush or even Ronald Reagan. I don't I don't give a damn who's in office. This is past politics. We're talking about crime.
 
 [01:46:22] Caller 13 (Jeff):  
 Yeah, this is way this is worse politics than I think we've ever had in this country. And if it really if he they prove him really to be involved in Vince Foster's death. It will really be a black eye to the to the trust we have in that office. It will really.
@@ -1377,7 +1377,7 @@ Art. Good morning.
 Good morning.
 
 [01:52:05] Caller 14:  
-You know, it's interesting the way the press is covering this thing with the Vince Foster deal. When when I was in the service during the the breaking of the Watergate story, I was overseas in Germany, and I was reading European newspapers to get more information.
+You know, it's interesting the way the press is covering this thing with the Vince Foster deal. When when I was in the service during the breaking of the Watergate story, I was overseas in Germany, and I was reading European newspapers to get more information.
 
 [01:52:25] Art Bell:  
 Sure.
@@ -1545,7 +1545,7 @@ It seems to me, and you know, you mentioned Watergate as the beginning of the gr
 Mm-hmm.
 
 [02:03:17] Caller 16 (Diane):  
-And it was a young man who had flown down to L.A. to picket the the new movie Powder that was put out by Disney Studios.
+And it was a young man who had flown down to L.A. to picket the new movie Powder that was put out by Disney Studios.
 
 [02:03:26] Art Bell:  
 Yes. Huh.
@@ -1730,7 +1730,7 @@ You’re not aware of how much of a science handwriting analysis is.
 But also Vince Foster, who killed him? Clinton killed him. Harvey Oswald shot him, I suppose.
 
 [02:17:50] Art Bell:  
-Look, wouldn't you say? Obviously, you know, you're you're reacting the way very much the way Charlie did, right? Wouldn't you say this is evidence that is so strong that it demands that the the press, the media, and investigative agencies pursue it. You you really would tell me it doesn't demand that? Well, I
+Look, wouldn't you say? Obviously, you know, you're reacting the way very much the way Charlie did, right? Wouldn't you say this is evidence that is so strong that it demands that the press, the media, and investigative agencies pursue it. You you really would tell me it doesn't demand that? Well, I
 
 [02:18:16] Caller 19:  
 Mean it should be on the news. I agree with you on that. But I mean you know that all these cover-ups and things. I mean with UFOs and things too. I mean why would the government want to hide UFOs from us if they found a flying saucer? Why not tell us? I mean your show is based on conspiracy all the time. I mean you know it makes me nervous.
@@ -2186,7 +2186,7 @@ Yeah, yeah, but I I know. But then he's got a military background. So you could 
 Was a unilateral disarm the United States while we were while we were again grinding up the Iraqis. All right.
 
 [02:51:23] Art Bell:  
-All right, sir. Thank you. Look, you can argue it either way. You can argue somebody's educational background gave them a liberal bias, or I could argue that his military background would give him a very conservative bias. I don't think we know enough yet. We don't know enough yet. That's that's the bottom line. There's going to be lots of testing time and lots of listening time ahead. Now, who do we know a lot about? We know a lot about Bill Clinton, and we know a lot about Bob Dole. And I don't like the choice. Sorry, I don't like the choice. Now, I'm not saying I'm embracing Colin Powell because how can I? I don't know enough yet. I just know I don't like the choice. And you look at the polls, you look at all the rest of it. It's going to be Dole, and it's going to be Clinton. Sorry, I don't like the choice. If there's another one, I'm going to investigate it. I may not like that one either, but I'm going to investigate it. You betcha. Wildcard line, you're on the air.
+All right, sir. Thank you. Look, you can argue it either way. You can argue somebody's educational background gave them a liberal bias, or I could argue that his military background would give him a very conservative bias. I don't think we know enough yet. We don't know enough yet. That's the bottom line. There's going to be lots of testing time and lots of listening time ahead. Now, who do we know a lot about? We know a lot about Bill Clinton, and we know a lot about Bob Dole. And I don't like the choice. Sorry, I don't like the choice. Now, I'm not saying I'm embracing Colin Powell because how can I? I don't know enough yet. I just know I don't like the choice. And you look at the polls, you look at all the rest of it. It's going to be Dole, and it's going to be Clinton. Sorry, I don't like the choice. If there's another one, I'm going to investigate it. I may not like that one either, but I'm going to investigate it. You betcha. Wildcard line, you're on the air.
 
 [02:52:27] Caller 26 (Mike):  
 Yeah, how's it going, Art?
@@ -2213,7 +2213,7 @@ Can you explain myself? The what people are seeing so far in these earth changes
 Nature's power, and maybe nature's power and God's power are one.
 
 [02:53:01] Caller 26 (Mike):  
-Yes, they are. But in order to have a new world out there, not the world order, but a new world that's going to be free with have peace and without war, these earth changes must take place. The transition is occurring, but also a cleansing of the earth, and now be the the evil forces once again. They're going to have to learn their lesson. So, as a as God's agent as I am, I'm telling the chosen people that are out there.
+Yes, they are. But in order to have a new world out there, not the world order, but a new world that's going to be free with have peace and without war, these earth changes must take place. The transition is occurring, but also a cleansing of the earth, and now be the evil forces once again. They're going to have to learn their lesson. So, as a as God's agent as I am, I'm telling the chosen people that are out there.
 
 [02:53:26] Art Bell:  
 All right. Well, listen. Excuse me, God's agent. The show is over, so you get to say good night, America. That's it.

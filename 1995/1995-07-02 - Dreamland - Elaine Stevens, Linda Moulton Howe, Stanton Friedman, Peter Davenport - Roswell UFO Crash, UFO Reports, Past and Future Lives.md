@@ -163,7 +163,7 @@ It certainly is. Now, back to the director of the National UFO Reporting Center 
 There's been a lot of discussion in the local press about a bulge that appears to be growing on, I think it's on the northwest side of Mount Rainier, but we're out of my field. I don't know a thing about volcanoes. I don't know a thing about earthquakes.
 
 [00:21:53] Art Bell:  
-All right, well, that's, that's close enough. We've got a small amount of time, so if you would, the story about the police-I heard that before, and it's fascinating. Tell it.
+All right, well, that's close enough. We've got a small amount of time, so if you would, the story about the police-I heard that before, and it's fascinating. Tell it.
 
 [00:22:02] Peter Davenport:  
 It is fascinating. [unclear: It will spindlingly report.] Thirteen nights ago, we got a report from a young gentleman in southwest Iowa. He recounted to me about a five-hour period on the preceding night when he and another gentleman were pursuing some strange ships, strange lights in the sky in southwestern Iowa. Well, it was only one report, so you mentally put a double asterisk by it and hope that somebody else calls to confirm it. Well, my wishes were fulfilled. 
@@ -323,7 +323,7 @@ Oh yes, I love them.
 Do you? Is that a different or greater level or deeper level of hypnosis than the kind of concentration exercise we just talked about?
 
 [00:32:53] Elaine Stevens:  
-Well, what it is, a stage hypnotist is really a very skilled hypnotist, and what they do is they can, they'll, they'll ask for volunteers. Have you ever been to a show and seen a stage hypnotist?
+Well, what it is, a stage hypnotist is really a very skilled hypnotist, and what they do is they can, they'll ask for volunteers. Have you ever been to a show and seen a stage hypnotist?
 
 [00:33:06] Art Bell:  
 I have, yes.
@@ -359,7 +359,7 @@ Fascinating. All right, hold tight just a moment. We'll be right back to you. A 
 North American Trading has done a very wise thing. You see, not very long ago, we interviewed Steve Jurich, who's an investment analyst with North American Trading of Scottsdale, Arizona. We talked about every aspect of the economy. We talked about inflation, the possibility of recession, the possibility of devaluation. It happened in Mexico, as you know. The peso has been devalued by about half. Could it happen here? A lot of very informed people, including Steve Jurich, think certainly it is possible. We talked about just about every aspect of the economy one could ever hope to hear about. The interview lasted oh, forty, forty-five minutes, and North American Trading's done, as I said, a very wise thing. They've copied this interview with our permission, and they're making copies available to you free of charge. All you've got to do is pick up the telephone and call them and ask. So do it. Call North American Trading and ask for the Art Bell interview with Steve Jurich. The number to call is 1-800-877-9799. That's 1-800-877-9799. Now be sure and ask for the tape on currency devaluation. 1-800-877-9799. 
 
 [00:38:45] Art Bell:  
-Back now to Elaine. I can't remember the name of the the movie Elaine, but there have been a lot of movies about a mind control making people do things they don't want to do. Now you said somebody doesn't want to be hypnotized or they're uncomfortable. They just open their eyes.
+Back now to Elaine. I can't remember the name of the movie Elaine, but there have been a lot of movies about a mind control making people do things they don't want to do. Now you said somebody doesn't want to be hypnotized or they're uncomfortable. They just open their eyes.
 
 [00:39:03] Art Bell:  
 But could a skilled hypnotherapist convince somebody? For example, I'm going to give you an example.
@@ -616,7 +616,7 @@ Mm
 What happens to you?
 
 [00:52:57] Elaine Stevens:  
-The the first thing that happens is that people float out of their body. They generally are floating near the ceiling of the room. They look down at their body.
+The first thing that happens is that people float out of their body. They generally are floating near the ceiling of the room. They look down at their body.
 
 My first question is, how do you feel now? Peaceful. It's okay. Yeah. So it's it it doesn't and and I just aren't I going to be surprised when I die if in fact that's not what happened?
 
@@ -669,7 +669,7 @@ Ooh.
 [00:54:39] Art Bell:  
 About 40 minutes.
 
-Now the reason they did that is once they drained the blood from her body, there was no more blood pressure. Hence, the the aneurysm collapsed, and they were then able to excise it and sew her up. And but the interesting part, Elaine, is that for 40 minutes she was flat line. They warmed up her blood and they put it back in her body. And as they did, with no additional revival techniques, you know, paddles or any of that.
+Now the reason they did that is once they drained the blood from her body, there was no more blood pressure. Hence, the aneurysm collapsed, and they were then able to excise it and sew her up. And but the interesting part, Elaine, is that for 40 minutes she was flat line. They warmed up her blood and they put it back in her body. And as they did, with no additional revival techniques, you know, paddles or any of that.
 
 [00:55:17] Elaine Stevens:  
 Right.
@@ -780,7 +780,7 @@ Yes.
 And that something special and shiny and bright, something we do well, an ability to communicate or be loving in the world, those abilities have been honed and learned through many lives.
 
 [01:01:30] Art Bell:  
-But Elaine, that's more like a genetic memory than it is a consciousness. On that note, we've got a break here at the bottom of the hour, and we will come back to that point because I think it's a pretty important one. If you're concerned about a continuation of consciousness, at least I guess that's a bit better than the the switch in the off position. We'll be right back.
+But Elaine, that's more like a genetic memory than it is a consciousness. On that note, we've got a break here at the bottom of the hour, and we will come back to that point because I think it's a pretty important one. If you're concerned about a continuation of consciousness, at least I guess that's a bit better than the switch in the off position. We'll be right back.
 
 [01:02:15] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
@@ -887,7 +887,7 @@ They have before them very often a control. You know how we have computers now t
 Yes.
 
 [01:08:07] Elaine Stevens:  
-But people seem to have these incredible control systems in front of them that operate a screen screen, and they can access knowledge or information. They can make changes to their environment. There's a tremendous capability there at seemingly at the the fingertips of the individual.
+But people seem to have these incredible control systems in front of them that operate a screen screen, and they can access knowledge or information. They can make changes to their environment. There's a tremendous capability there at seemingly at the fingertips of the individual.
 
 [01:08:32] Art Bell:  
 So, in other words, you're talking to people that are saying they are in control of their own environment, and they have machines to do that. Interesting. Hold on, Elaine. Very, very interesting, and a bit of a different a possible future, at least in the year 2300. What a fascinating course. We'll be right back.
@@ -1002,7 +1002,7 @@ So,
 But I have never been able to allow or encourage someone to levitate, and that would really be fun.
 
 [01:13:15] Art Bell:  
-Ah, it sure would, caller. Thank you. That was a very, very good question, and and I've got one to follow it up, Elaine. Before the top of the hour here, the ability to levitate, psychic abilities to - you know, this business about remote viewing and all the rest of it. These, these kinds of powers, do you believe, Elaine, that these powers are latent in us, and in fact are becoming less with modern industrialized society, or that these powers are developing now as we continue by our standards a very slow process of evolution? 
+Ah, it sure would, caller. Thank you. That was a very, very good question, and I've got one to follow it up, Elaine. Before the top of the hour here, the ability to levitate, psychic abilities to - you know, this business about remote viewing and all the rest of it. These, these kinds of powers, do you believe, Elaine, that these powers are latent in us, and in fact are becoming less with modern industrialized society, or that these powers are developing now as we continue by our standards a very slow process of evolution? 
 
 In other words, in other words, are they coming or going?
 
@@ -1010,7 +1010,7 @@ In other words, in other words, are they coming or going?
 Oh, I think they're coming. We live in a very technologically oriented world, and we have removed ourselves from that aspect of our being. And with awareness and consciousness, we can remember. That's another gift of remembering a past life, is you can remember skills and abilities. Yeah,
 
 [01:14:20] Art Bell:  
-But why? It seems to me we're we're masking them. You mentioned your computer.
+But why? It seems to me we're masking them. You mentioned your computer.
 
 [01:14:24] Elaine Stevens:  
 Oh, we do.
@@ -1510,7 +1510,7 @@ I used to be married.
 Used to be married.
 
 [01:40:50] Caller 6:  
-All right. All right. One other thing you were talking about in reference to the light. There's, there's two very good books and one man who you would be, be great to have a guest on, which is Carlos Castaneda, which talk he talked exactly about what you're talking about.
+All right. All right. One other thing you were talking about in reference to the light. There's two very good books and one man who you would be, be great to have a guest on, which is Carlos Castaneda, which talk he talked exactly about what you're talking about.
 
 [01:41:04] Art Bell:  
 Yeah, oh yes, I've I've read him, of course.
@@ -1765,7 +1765,7 @@ What about if you? Yeah.
 Kill you
 
 [01:55:58] Art Bell:  
-What if Elaine took me back to that moment when I crashed in my hang glider, which is how I did it, and the the big arm came down about 2 inches above my, my elbow and broke my arm, but good. Compound fracture.
+What if Elaine took me back to that moment when I crashed in my hang glider, which is how I did it, and the big arm came down about 2 inches above my, my elbow and broke my arm, but good. Compound fracture.
 
 [01:56:12] Elaine Stevens:  
 Oh!

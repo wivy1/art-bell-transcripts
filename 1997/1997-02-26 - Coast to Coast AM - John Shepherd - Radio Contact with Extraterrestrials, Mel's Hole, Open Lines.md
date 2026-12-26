@@ -1394,7 +1394,7 @@ Sure.
 And in the years that I've worked there, I noticed that out of all the people that worked there, because the generator operators would just sit in the room for 14 hours at a time every day, that I'd say three out of the four got had cancer and had to leave their job.
 
 [01:59:29] Art Bell:  
-Well, I hate to say it, but there have been studies as well about ham radio operators having a higher incidence of a cancer, being in close proximity to electromagnetic fields of large size, and so there's a lot of ongoing research about all of this, and and I can't tell you that I have the answers. I just know that there are people who are suspicious.
+Well, I hate to say it, but there have been studies as well about ham radio operators having a higher incidence of a cancer, being in close proximity to electromagnetic fields of large size, and so there's a lot of ongoing research about all of this, and I can't tell you that I have the answers. I just know that there are people who are suspicious.
 
 [01:59:57] Caller 13 (Greg):  
 Yes. Great show, by the way.

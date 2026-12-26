@@ -3977,7 +3977,7 @@ No, just in Wellington, which is like the capital down there.
 Wellington,
 
 [03:16:07] Caller 38:  
-and it was it was a glow that they it was just like a glow seen up in the sky, and it got reported and everybody everybody saw a lot of people saw it, but when the the the experts came in, they said that it was most probably a meteorite, but people said that it looked like an inverted triangle.
+and it was it was a glow that they it was just like a glow seen up in the sky, and it got reported and everybody everybody saw a lot of people saw it, but when the experts came in, they said that it was most probably a meteorite, but people said that it looked like an inverted triangle.
 
 [03:16:25] Art Bell:  
 Oh please, yeah, you know we've got you've got a glow in the sky. They say it looks like a triangle. Now, does any of that sound like a meteorite? We've all seen meteorite meteorites fall, and they don't sit there and glow and look like triangles.

@@ -1669,7 +1669,7 @@ Congratulations today. You're right. Just a fellow broadcaster in LA, wishing yo
 Well, thank you so much.
 
 [02:51:54] Caller 4:  
-And congratulations to Ramona on her ribbons for her her vegetables.
+And congratulations to Ramona on her ribbons for her vegetables.
 
 [02:51:57] Art Bell:  
 Oh yeah, she really did rock them in this year.
@@ -1878,7 +1878,7 @@ Well, we had this woman to dinner, whose housemate claimed to be in contact with
 Did you laugh or listen?
 
 [03:06:10] Caller 8:  
-Well, I listened with a grain of salt. I found it all very entertaining. I know I knew no one in the town, and I had nothing better to do, so I ended up spending New Year's Eve at this woman's house, who was a witch. I mean, or supposedly she was a sorceress, and had all sorts of icons from all over the country, and she'd been every religion in her mid seventies, and I think she was basically just kind of lonely. But it was a great New Year's Eve, and I spent a lot of time talking to her housemate, who then told me that I was something called Star Seed, and that I had something called a Tritrium time capsule that would become active, and I'd start getting information downloaded. Then the next day, on New Year's Day, he took me way out into the desert, unsolicited. He was like, you know, if you want to see where the Pleiadians are, I'll show you. Yeah. And he took me way out into the desert, past Boynton Canyon, right. And said that they have underground bases there, yeah. And showed me these odd hieroglyphics and petroglyphs and all these rock paintings of. I must admit, I was intrigued because it did look like UFO shapes and and weird sort of alien shaped like creatures on on the side of the wall. Maybe we
+Well, I listened with a grain of salt. I found it all very entertaining. I know I knew no one in the town, and I had nothing better to do, so I ended up spending New Year's Eve at this woman's house, who was a witch. I mean, or supposedly she was a sorceress, and had all sorts of icons from all over the country, and she'd been every religion in her mid seventies, and I think she was basically just kind of lonely. But it was a great New Year's Eve, and I spent a lot of time talking to her housemate, who then told me that I was something called Star Seed, and that I had something called a Tritrium time capsule that would become active, and I'd start getting information downloaded. Then the next day, on New Year's Day, he took me way out into the desert, unsolicited. He was like, you know, if you want to see where the Pleiadians are, I'll show you. Yeah. And he took me way out into the desert, past Boynton Canyon, right. And said that they have underground bases there, yeah. And showed me these odd hieroglyphics and petroglyphs and all these rock paintings of. I must admit, I was intrigued because it did look like UFO shapes and and weird sort of alien shaped like creatures on the side of the wall. Maybe we
 
 [03:07:15] Art Bell:  
 have the same petroglyphs here in the desert.

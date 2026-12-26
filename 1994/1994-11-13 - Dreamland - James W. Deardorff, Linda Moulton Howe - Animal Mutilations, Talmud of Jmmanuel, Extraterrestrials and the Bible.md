@@ -227,7 +227,7 @@ How did you, Jim? How did you come upon this document? How did you get it?
 Well, it's part of the Meier case literature documents. He has all these contact notes. He has some channelings too that were given to him, and this document, like it says, like you mentioned, he discovered in 1963 with the help of a priest in Jerusalem who befriended him, whom he befriended.
 
 [00:22:29] Art Bell:  
-No, maybe maybe we better give a little bit of background on the Meyer case. Can you give the the audience, not all of them certainly, are familiar with the Billy Meier case, an outline of how Billy Meier got all of this or what happened to Billy Meier?
+No, maybe maybe we better give a little bit of background on the Meyer case. Can you give the audience, not all of them certainly, are familiar with the Billy Meier case, an outline of how Billy Meier got all of this or what happened to Billy Meier?
 
 [00:22:43] James W. Deardorff:  
 Yeah, he's a contactee way back from the age of five, which takes him back into the early '40s. And his contactors first told him, or eventually told him, they were from the Pleiades. And one of his contactors, a woman named Asket, took him all around the Middle East and encouraged him to partake and study all the various religions right at their roots as best he could. And it was in 1963 when he was doing that in Middle East, that he came across this document that's buried in this cave near Jerusalem.
@@ -592,7 +592,7 @@ Well, I hope this program has helped you in that regard.
 Yes. Although I wish we could get a station closer to Corvallis, Oregon.
 
 [00:46:08] Art Bell:  
-Jim, are you convinced? You, you are pretty well convinced that this document is accurate. I'm, I'm wondering how this has affected, if it has affected, your personal faith, whatever it was.
+Jim, are you convinced? You, you are pretty well convinced that this document is accurate. I'm wondering how this has affected, if it has affected, your personal faith, whatever it was.
 
 [00:46:24] James W. Deardorff:  
 Well, maybe this would be the appropriate part to try to set forth an example of why I think this isn't anything that could be a hoax by looking at a particular verse and comparing it with the Gospel of Matthew.
@@ -800,7 +800,7 @@ Oh, after conception.
 Yes.
 
 [01:01:18] Art Bell:  
-All right. Or as the the baby is actually born into the world. Of course, it is a very important question, Jim, because of the modern controversy with regard to abortion.
+All right. Or as the baby is actually born into the world. Of course, it is a very important question, Jim, because of the modern controversy with regard to abortion.
 
 [01:01:29] James W. Deardorff:  
 That's right.
@@ -1334,10 +1334,10 @@ Good evening, sir.
 Good evening.
 
 [01:34:56] Caller 13:  
-You mentioned that you have translated some of the Book of Matthew, but not all. My specific question is on Matthew 13 and some of the parables of Jesus Christ, specifically Matthew 13:37, where the parable of the good seed and the son of man is explained in private to the disciples, and in the Talmud of Jmmanuel, that parable is in there-the sowing of the seed, that the various seed lands in the hard rocks, or finally in the good soil-but the explanation for it is not there in the Talmud of Jmmanuel, as I recall, and certainly nothing about well, evildoers being tossed into the furnace of fire and stuff. Well, the field there is there is two, and then the the field being the world and the good seed, and then those are the children of the kingdom, and then the tares are the children of the wicked one, and the enemy that sowed them is the devil.
+You mentioned that you have translated some of the Book of Matthew, but not all. My specific question is on Matthew 13 and some of the parables of Jesus Christ, specifically Matthew 13:37, where the parable of the good seed and the son of man is explained in private to the disciples, and in the Talmud of Jmmanuel, that parable is in there-the sowing of the seed, that the various seed lands in the hard rocks, or finally in the good soil-but the explanation for it is not there in the Talmud of Jmmanuel, as I recall, and certainly nothing about well, evildoers being tossed into the furnace of fire and stuff. Well, the field there is there is two, and then the field being the world and the good seed, and then those are the children of the kingdom, and then the tares are the children of the wicked one, and the enemy that sowed them is the devil.
 
 [01:36:01] James W. Deardorff:  
-Yeah, the concept of the devil doesn't appear in the Talmud of Jmmanuel. That is very much the writer of the Gospel of Matthew's idea. It appears sprinkled all over the gospel. But that same parable is in the Talmud of Jmmanuel to indicate that those who are far enough along to be able to accept the teaching would be able to accept it, and for them the the beneficial aspects would be as if things are multiplied in many fold.
+Yeah, the concept of the devil doesn't appear in the Talmud of Jmmanuel. That is very much the writer of the Gospel of Matthew's idea. It appears sprinkled all over the gospel. But that same parable is in the Talmud of Jmmanuel to indicate that those who are far enough along to be able to accept the teaching would be able to accept it, and for them the beneficial aspects would be as if things are multiplied in many fold.
 
 [01:36:33] Art Bell:  
 The word Talmud. What does that translate mean?
@@ -1559,7 +1559,7 @@ Raped by a Roman guard. Well, that certainly does not- is not in line with what 
 That's correct.
 
 [01:52:39] Caller 20:  
-But that's one of the stories that I've I've heard of. That's gone around. Right. And let's say, I'm not trying to be an unfriendly caller or nothing. But I was wondering, do you have a speech impediment, or, I mean, as far as like a lot of times when you're saying, it seems like maybe what you're saying may not be true because you start to like stutter or hesitate, and you know.
+But that's one of the stories that I've heard of. That's gone around. Right. And let's say, I'm not trying to be an unfriendly caller or nothing. But I was wondering, do you have a speech impediment, or, I mean, as far as like a lot of times when you're saying, it seems like maybe what you're saying may not be true because you start to like stutter or hesitate, and you know.
 
 [01:53:00] James W. Deardorff:  
 I'm not all that good a speaker. That's why I concentrate on writing a few books or two. It's easier for me to try to put across ideas that way.
@@ -1660,7 +1660,7 @@ Well, all right, we're into too much of a serious question there. What differenc
 There is a lot of difference. I was looking at this.
 
 [01:58:39] Art Bell:  
-Okay, we're we're way out of time, so I'm afraid I'm afraid we'll just have to it'll have to suffice by saying just say
+Okay, we're way out of time, so I'm afraid I'm afraid we'll just have to it'll have to suffice by saying just say
 
 [01:58:46] James W. Deardorff:  
 There's a parallel to it, and then the Talmud of Jmmanuel is a prayer to one Spirit.
@@ -1672,7 +1672,7 @@ All right, Professor, we're out of time. I want to thank you for being on the pr
 Okay, thanks a lot, Art.
 
 [01:59:03] Art Bell:  
-Professor, thank you. And with regard to the the person who asked about his speech patterns, I think that's more of a revelation about the ignorance of the caller. Thank you all, and we'll be back next Sunday with another Dreamland. Thank you all, and from the high desert, good night.
+Professor, thank you. And with regard to the person who asked about his speech patterns, I think that's more of a revelation about the ignorance of the caller. Thank you all, and we'll be back next Sunday with another Dreamland. Thank you all, and from the high desert, good night.
 
 [01:59:30] Art Bell (recording):  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for Dreamland.

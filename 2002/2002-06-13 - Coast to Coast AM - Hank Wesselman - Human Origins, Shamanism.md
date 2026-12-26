@@ -693,7 +693,7 @@ Really. Well, this I actually explained to him the fine points of potassium-argo
 Right.
 
 [00:45:53] Hank Wesselman:  
-And when these these volcanic ashes are projected out of a volcano, they contain a radioactive isotope of potassium called potassium forty, which decays at a predictable rate.
+And when these volcanic ashes are projected out of a volcano, they contain a radioactive isotope of potassium called potassium forty, which decays at a predictable rate.
 
 [00:46:03] Art Bell:  
 Rate
@@ -942,7 +942,7 @@ Which still exhibits those primitive characteristics of apeness,
 Right,
 
 [00:57:07] Hank Wesselman:  
-While showing those those physical features that reveal that it's moving towards something which is human-like, and that seems to be what we've found.
+While showing those physical features that reveal that it's moving towards something which is human-like, and that seems to be what we've found.
 
 [00:57:16] Art Bell:  
 How many? Well, how many years do you think?
@@ -1098,7 +1098,7 @@ So we were simply peeled Africans. That's what they called us, the peeled people
 I can see how they would form that view.
 
 [01:08:57] Hank Wesselman:  
-Yeah. Well, I would have these these market women who would be laughing, and they would drag this absolutely terrified child up to us, and they would have told this child that we were spirits, and these children would be looking at me with their eyes, you know, about six feet around, and there'd be this absolutely just paroxysms of fear, and this woman laughing would sort of thrust this child into my arms, and this child would practically go rigid, just rigid.
+Yeah. Well, I would have these market women who would be laughing, and they would drag this absolutely terrified child up to us, and they would have told this child that we were spirits, and these children would be looking at me with their eyes, you know, about six feet around, and there'd be this absolutely just paroxysms of fear, and this woman laughing would sort of thrust this child into my arms, and this child would practically go rigid, just rigid.
 
 [01:09:22] Art Bell:  
 Oh, nice mom!
@@ -1223,7 +1223,7 @@ And that we came as seeds of light, seeds of light as individuals, but we were a
 Seeds of light
 
 [01:16:17] Hank Wesselman:  
-And our life path. It's a very interesting myth, and they believe that these seeds of light came to this star, and specifically to this water planet, and that we descended and took up residence in primitive life forms, in which we then evolved and changed through time to become who and what we are today. The Polynesians also believe that these guardians from other star systems, some of them embodied as well, so that they would be here when we were ready to learn the meaning of our our fate and our existence and our destiny.
+And our life path. It's a very interesting myth, and they believe that these seeds of light came to this star, and specifically to this water planet, and that we descended and took up residence in primitive life forms, in which we then evolved and changed through time to become who and what we are today. The Polynesians also believe that these guardians from other star systems, some of them embodied as well, so that they would be here when we were ready to learn the meaning of our fate and our existence and our destiny.
 
 [01:16:54] Art Bell:  
 Can you personally rule that out as one possibility?
@@ -1792,7 +1792,7 @@ Well, it's another way of asking. Do you think we will make an evolutionary leap
 The smithereens scenario is definitely on the horizon, and it's getting a lot closer. And I think a lot of people are freaked out about it. I certainly am.
 
 [01:55:05] Art Bell:  
-You know, right? Exactly. When somebody comes to kill you, when the barbarians are at the gate and they have no desire but to, you know, to kill as many of you as as possible, then you really have very little choice. And and the more likely response, despite the hope that there would be many who would rise and have this epiphany that we're talking about, that I do believe in, it looks to me like the barbarians are here too soon.
+You know, right? Exactly. When somebody comes to kill you, when the barbarians are at the gate and they have no desire but to, you know, to kill as many of you as as possible, then you really have very little choice. And the more likely response, despite the hope that there would be many who would rise and have this epiphany that we're talking about, that I do believe in, it looks to me like the barbarians are here too soon.
 
 [01:55:34] Hank Wesselman:  
 Yeah,
@@ -1819,7 +1819,7 @@ You know, they may emerge as rich as old Rockefeller, only to find themselves em
 Yeah,
 
 [01:56:24] Hank Wesselman:  
-Those those people who play the fame game with the goal of becoming celebrities realize sooner or later that their fame is an illusion, a shadow.
+Those people who play the fame game with the goal of becoming celebrities realize sooner or later that their fame is an illusion, a shadow.
 
 [01:56:31] Art Bell:  
 Well, they actually realize more. They realize even more than that. They're idiots because it's not that much fun.

@@ -2158,7 +2158,7 @@ Okay,
 Yeah,
 
 [02:14:48] Caller 1:  
-Because I was thinking, in your defense, I mean, a lot of the stuff that Nikola Tesla did, and and he's you know basically responsible for all of our lighting and electrical current to our homes and whatnot today. He was he was working on on a lot of the same types of items that you're working on.
+Because I was thinking, in your defense, I mean, a lot of the stuff that Nikola Tesla did, and and he's you know basically responsible for all of our lighting and electrical current to our homes and whatnot today. He was he was working on a lot of the same types of items that you're working on.
 
 [02:15:07] Art Bell:  
 He was ridiculed the same way too,

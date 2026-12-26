@@ -306,7 +306,7 @@ But gee whiz, David, out here it's second nature. I'm in rural Nevada, rural, an
 Right.
 
 [00:25:49] Art Bell:  
-And so that's that's the way they feel out here. And I'll tell you what, let's take some calls, David, and kind of intersperse some calls in here. So lots of lines ringing. Let's try one here on the wild card line. You're on the air with David Aikman. Good evening.
+And so that's the way they feel out here. And I'll tell you what, let's take some calls, David, and kind of intersperse some calls in here. So lots of lines ringing. Let's try one here on the wild card line. You're on the air with David Aikman. Good evening.
 
 [00:26:03] Caller 1:  
 Good evening, Art. Standing out here in San Diego, in KOGO Country.

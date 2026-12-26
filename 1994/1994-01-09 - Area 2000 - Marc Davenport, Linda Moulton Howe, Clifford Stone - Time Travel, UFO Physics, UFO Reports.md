@@ -259,7 +259,7 @@ All right. All right, take care. Thank you.
 Yeah. Bye bye.
 
 [00:22:55] Art Bell:  
-All right, that's that's Linda Moulton Howe, and consistently fascinating reports. And now Marc Davenport. He is a lifelong student of UFO phenomena, has researched UFOs and abductions intensively for 20 years. He studied chemical engineering at the University of Missouri at Rolla, worked as a manufacturing engineer for a number of years before becoming a full-time freelance writer in 1985.
+All right, that's Linda Moulton Howe, and consistently fascinating reports. And now Marc Davenport. He is a lifelong student of UFO phenomena, has researched UFOs and abductions intensively for 20 years. He studied chemical engineering at the University of Missouri at Rolla, worked as a manufacturing engineer for a number of years before becoming a full-time freelance writer in 1985.
 
 He is the author of several books, including *Visitors from Time* (which we will discuss extensively this morning): *The Secret of the UFOs*, which is the first in-depth analysis of evidence that UFOs warp space-time. His articles have appeared in several popular magazines, including Analog Science Fiction, Science Fact, UFO Universe, and UFO Magazine. He lectures on and debates the subject of UFOs and abductions, edits works by other ufologists, and has appeared on numerous radio and television programs. Editor and co-founder.
 
@@ -523,7 +523,7 @@ Looks like a spring.
 Sure.
 
 [00:48:50] Marc Davenport:  
-Think of it as as looking like that and behaving like that, so that it's in looping rings all the time, and there are different dimensions, and each is each one is a different slinky, and they're kind of lined up together there, and it there are places where they overlap, and you can go to those places and go to into a different time, and you can travel backwards and forwards at different rates, different curvatures, and so forth, and then come back to your own dimension, and so that you're you're able to effectively travel, as I said, to fold spacetime around you and then return to it at other coordinates.
+Think of it as as looking like that and behaving like that, so that it's in looping rings all the time, and there are different dimensions, and each is each one is a different slinky, and they're kind of lined up together there, and it there are places where they overlap, and you can go to those places and go to into a different time, and you can travel backwards and forwards at different rates, different curvatures, and so forth, and then come back to your own dimension, and so that you're able to effectively travel, as I said, to fold spacetime around you and then return to it at other coordinates.
 
 [00:49:31] Art Bell:  
 All right. You mentioned the fact there was research in this area going on. Do you know if anybody has actually had any sort of mentionable success at all? Even private words given to you, that you could share with us.
@@ -861,13 +861,13 @@ Wow, that's an awfully good idea. A lot of people are doing abduction research n
 [01:21:39] Marc Davenport:  
 I think so, absolutely, because it kind of it reminds me of our SETI program, the search for extraterrestrial intelligence, where we were spending millions of dollars to look clear out to the edge of the universe in hopes of finding signs of intelligent life by decoding radio signals. Meanwhile, UFOs are landing by the hundreds of thousands in people's backyards, and I think we were kind of looking in the wrong place there.
 
-And I think maybe we're doing that when we when we take soil samples and things like that. Now I do this. I'm not trying to run it run this down, but I do think that maybe we're we're concentrating too much on the effects of these things rather than the cause. And I do think that it's extremely important that we study the abductions and what's going on.
+And I think maybe we're doing that when we when we take soil samples and things like that. Now I do this. I'm not trying to run it run this down, but I do think that maybe we're concentrating too much on the effects of these things rather than the cause. And I do think that it's extremely important that we study the abductions and what's going on.
 
 And I also, I'll go a little bit further and say I think it's very important that we listen to what these people are being told by these visitors.
 
 Now, we back in the '50s, you'll remember there were the contactees like George Adamski and Howard Menger and the rest of them, and they said that they were taken aboard these craft and shown lots of things and told that we need to love each other and we need to stop with the nuclear business and that we need to not pollute our planet. That these utopian ideas, and of course they were laughed at by most of the population and everybody thought they were nuts. And now we're finding out that we're in a situation here where we're-if we keep up the way we've been going for the last few decades, if we keep it up much longer, we're not going to be able to survive on this planet. And so maybe what these people were being told, maybe they weren't nuts. Maybe they were contacted, and maybe they were being told these things legitimately.
 
-Because now, since we didn't listen to contactees, that was about the time back in the '60s when the abduction started in full force. And now we're finding, you know, I've-I've asked all the abductees that I've asked, which is the last oh thirty or so that I've talked to. I've asked them three questions. Do you consider yourself an environmentalist? In other words, are you concerned about what we're doing to our planet? Do you consider yourself a human rights advocate? Does it bother you that what we're doing to minorities and so forth? Do you consider yourself an anti-nuclear advocate? And without exception, every single one of them has said yes immediately to all three of those questions.
+Because now, since we didn't listen to contactees, that was about the time back in the '60s when the abduction started in full force. And now we're finding, you know, I've asked all the abductees that I've asked, which is the last oh thirty or so that I've talked to. I've asked them three questions. Do you consider yourself an environmentalist? In other words, are you concerned about what we're doing to our planet? Do you consider yourself a human rights advocate? Does it bother you that what we're doing to minorities and so forth? Do you consider yourself an anti-nuclear advocate? And without exception, every single one of them has said yes immediately to all three of those questions.
 
 [01:24:24] Art Bell:  
 Recent converts, Marc, or had always been that way?
@@ -875,7 +875,7 @@ Recent converts, Marc, or had always been that way?
 [01:24:28] Marc Davenport:  
 Well, it could be that the that the that they're selected because of their ideas, or it could be that their ideas are a result of programming.
 
-You know, David Jacobs talks about the anatomy of an abduction scenario where people are taken aboard and they're subjected to examinations. And one of the things that's done is there's the staring procedure where the so-called alien gets two inches away from their face and stares deeply into their eyes. And while this is going on, a lot of them report that they feel like information is being sort of sucked out of their brain and other information is being put in there, injected into their their brains.
+You know, David Jacobs talks about the anatomy of an abduction scenario where people are taken aboard and they're subjected to examinations. And one of the things that's done is there's the staring procedure where the so-called alien gets two inches away from their face and stares deeply into their eyes. And while this is going on, a lot of them report that they feel like information is being sort of sucked out of their brain and other information is being put in there, injected into their brains.
 
 And consequently, after after the abduction is over, a lot of these people are changed. They're changed spiritual. They become more spiritual. They appear to begin to have some sorts of psychic powers and so forth. And you know more ESP and things like that, and also, it appears that they're actually changing the way our attitudes about each other and about our planet.
 
@@ -935,7 +935,7 @@ Turned slowly on several different axes, as if it could rotate in any direction,
 That's the way I described it as floating, not flying. Floating. Now it did no unusual movements, and it just-I watched it. Oh, I don't know, for a good three or four minutes, just float right across the valley.
 
 [01:30:54] Marc Davenport:  
-Now that's that's been seen in that area by many many people. As far as why it's shaped like that, I have no idea, really. And I don't, of course, I don't know who built it. You know, there's a lot of government stuff in that area.
+Now that's been seen in that area by many many people. As far as why it's shaped like that, I have no idea, really. And I don't, of course, I don't know who built it. You know, there's a lot of government stuff in that area.
 
 [01:31:09] Art Bell:  
 Oh yes,
@@ -1053,7 +1053,7 @@ I've heard all sorts of dates since the 60s. I've been hearing dates when they'r
 
 For one thing, most of these dates come; they're channeled information, and usually all this information is subject to the interpretation of the channel, so that the information is not coming. For instance, it's not coming to us in English. It's coming in thoughts, and we have to interpret whatever it is that we're receiving. And even assuming that the information is correct, the interpretation may be wrong.
 
-And of course, we also know that these these people aboard these craft are notorious for lying to us about lots of things, including times, dates. You know, a lot of people have sold everything they had and gone up and sat on top of a mountain at a certain date and a certain time, waiting for the saucers to come pick them up. And they were still sitting there the next morning, wondering what the heck am I going to do now?
+And of course, we also know that these people aboard these craft are notorious for lying to us about lots of things, including times, dates. You know, a lot of people have sold everything they had and gone up and sat on top of a mountain at a certain date and a certain time, waiting for the saucers to come pick them up. And they were still sitting there the next morning, wondering what the heck am I going to do now?
 
 [01:39:43] Art Bell:  
 Pretty cruel joke.

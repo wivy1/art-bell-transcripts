@@ -467,7 +467,7 @@ How you doing, George?
 I'm doing okay, thanks.
 
 [00:45:59] Caller 13 (Jack):  
-Good. It appears to me that what happened in New York this morning is possible. This plane had been hijacked on on its way down the runway.
+Good. It appears to me that what happened in New York this morning is possible. This plane had been hijacked on its way down the runway.
 
 [00:46:10] George Noory:  
 Why do you say that?
@@ -785,7 +785,7 @@ They're the rage. Now, fuel cells are nice because when you use a fuel cell in t
 And there's not even a water pollution coming out of it. All there is helium.
 
 [01:21:22] George Noory:  
-Well, let me ask you something on on a set of scales. How would you categorize, in terms of as part of evolution, the use of fossil fuels? Would you say it's archaic? Would you say it's okay? You'd say that's archaic.
+Well, let me ask you something on a set of scales. How would you categorize, in terms of as part of evolution, the use of fossil fuels? Would you say it's archaic? Would you say it's okay? You'd say that's archaic.
 
 [01:21:36] Eugene Mallove:  
 It's completely archaic.
@@ -1253,7 +1253,7 @@ Right.
 It was a it was a just a it was a black and white movie about a scientist who invented a little pill that he dropped into water and turned it into fuel, and it ended where the guy disappeared and nobody ever found out what happened.
 
 [02:18:02] Eugene Mallove:  
-I don't know what movie that was. There was a movie from England called The Man in the White Suit, and I don't. It had something to do with an amazing material that was invented. I'm getting a little confused myself on on old movies. I'm not really a devotee of those, but I'm sure there have been movies that have hinted at free energy in the past.
+I don't know what movie that was. There was a movie from England called The Man in the White Suit, and I don't. It had something to do with an amazing material that was invented. I'm getting a little confused myself on old movies. I'm not really a devotee of those, but I'm sure there have been movies that have hinted at free energy in the past.
 
 [02:18:27] George Noory:  
 Let's go to the wild card caller, Mount Rainier, Washington. Walter, you're on Coast to Coast AM with Dr. Eugene Mallove. Hi, Walter.

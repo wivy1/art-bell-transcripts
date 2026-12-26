@@ -34,7 +34,7 @@ Especially early in the morning.
 Oh yes, sir. Listen, I want to start taking calls in just a second here. That's exactly what we're going to do. Attention, audience. But first, this may seem silly, and we've had a lot of fun with it, but there's a little possibility. You know, I've had these people calling my show and sending me faxes, Ken, who claims to be immortal. Yeah, immortal. in our human future, or presently, is there even a remote possibility, Ken, of in essence immortality? Could, in other words, there seem to be exceptions to almost everything. There are even prostitutes in Africa that don't get AIDS. Yeah. So, could there be an exception?
 
 [00:02:55] Ken Goddard:  
-Well, there seems to be triggering mechanisms, genetics, that that essentially affect the aging process, that stop our our cells from repairing.
+Well, there seems to be triggering mechanisms, genetics, that that essentially affect the aging process, that stop our cells from repairing.
 
 [00:03:06] Art Bell:  
 Exactly.
@@ -130,10 +130,10 @@ They're welcome to donate to that entity. All right, I'll tell you what. I won't
 Yep.
 
 [00:08:20] Art Bell:  
-All right, and so that's that's a good thing to be donating to. And if you want to give out an address, go ahead. Well,
+All right, and so that's a good thing to be donating to. And if you want to give out an address, go ahead. Well,
 
 [00:08:25] Ken Goddard:  
-I I don't have it here at the Fish Wildlife Foundation, Washington D.C. That would get there, but I'll I'll mail you an address once I get back to work.
+I I don't have it here at the Fish Wildlife Foundation, Washington D.C. That would get there, but I'll mail you an address once I get back to work.
 
 [00:08:34] Art Bell:  
 All right. The Fish Wildlife Foundation. All right, good enough. Let's take a few calls. Out east of the Rockies we go. You're on the air with Ken. Hi.
@@ -307,7 +307,7 @@ I'm calling from Murfreesboro, Tennessee.
 Yes, sir.
 
 [00:14:30] Caller 5:  
-Okay, Mister Goddard. Yes. Okay, I was listening to your show and and your discussion on DNA and genetic research. huh. Okay, how far along down the road do you see my one of my instructors at the university was talking about designer babies?
+Okay, Mister Goddard. Yes. Okay, I was listening to your show and your discussion on DNA and genetic research. huh. Okay, how far along down the road do you see my one of my instructors at the university was talking about designer babies?
 
 [00:14:45] Ken Goddard:  
 Oh, sure.
@@ -914,7 +914,7 @@ Yeah, well, I'll tell you what. You know, if this comes about, I'll go on your s
 Us both out.
 
 [00:42:46] Ken Goddard:  
-Yeah, it's yeah. I understand the conspiracy thing. I do understand the impact that an alien culture could have on ours. And you're you're talking kind of the same kind of situation that we are with the viruses and disease vectors.
+Yeah, it's yeah. I understand the conspiracy thing. I do understand the impact that an alien culture could have on ours. And you're talking kind of the same kind of situation that we are with the viruses and disease vectors.
 
 [00:43:04] Art Bell:  
 Yes, indeed.
@@ -971,7 +971,7 @@ Yeah, yeah. And the guy that that died from it, his name was Vic Rail. He's a fa
 There's no question about it. But if it can make it to 50 miles, then I speculated a mosquito can get on an airplane and make it here. Now, if all the rabbits here in the U.S. were to die, somebody might say, "Who cares?" Well, it
 
 [00:46:07] Caller 10 (Mark):  
-Sounds like there may be a 1, 3, 5% of the population that can develop an immunity. Also, I haven't heard that part yet. Yeah, well, I I don't know, but there were people up there, and and the the health authorities and everything in Queensland, I know for sure because it was a big news item for several weeks. really did some heavy duty stuff. They were going around in biological suits and all kinds of stuff, trying to figure out exactly what that was and how come it did jump species from the first infected mass of horses into the human trainers that died from it. Absolutely, that's scary. Yeah, it is scary.
+Sounds like there may be a 1, 3, 5% of the population that can develop an immunity. Also, I haven't heard that part yet. Yeah, well, I I don't know, but there were people up there, and and the health authorities and everything in Queensland, I know for sure because it was a big news item for several weeks. really did some heavy duty stuff. They were going around in biological suits and all kinds of stuff, trying to figure out exactly what that was and how come it did jump species from the first infected mass of horses into the human trainers that died from it. Absolutely, that's scary. Yeah, it is scary.
 
 [00:46:52] Art Bell:  
 All right, thank you very much for the call. It is, it is, it is frightening, and it's like Mother Nature is bad enough by herself. What I'm worried about is these guys working in these labs. Not like you, Ken.
@@ -1076,13 +1076,13 @@ Ken Goddard is the director of the Fish and National Fish and Wildlife Forensics
 Okay. The conservation of genetic information. The first strategy,
 
 [01:02:58] Caller 12 (Pete):  
-The plant emulates plants with agriculture. The second one is where we come from. We emulate our ancestors by migratory exploitation of patches of an environment, coming back around next season to re-exploit them since they've recovered. You have the American Indian and the buffalo, the wolf pack, and the reindeer herd, things like that. Okay. The third and most important strategy, I suppose, is that of making a sealed-off ecology, kind of like the biosphere, that's that's highly controlled as opposed to the chaotic greater ecology from which it arose, and that is the strategy of social insects, of the beehive, the termite mound, the ant nest, and it requires a ruthless central control, so ruthless that only one set of genes can be permitted to be on into the future, and every component part of that system must have its will bent to that one purpose by chemical means, by fair or foul. And when we emulate that strategy, we call it city building. We call it civilization.
+The plant emulates plants with agriculture. The second one is where we come from. We emulate our ancestors by migratory exploitation of patches of an environment, coming back around next season to re-exploit them since they've recovered. You have the American Indian and the buffalo, the wolf pack, and the reindeer herd, things like that. Okay. The third and most important strategy, I suppose, is that of making a sealed-off ecology, kind of like the biosphere, that's highly controlled as opposed to the chaotic greater ecology from which it arose, and that is the strategy of social insects, of the beehive, the termite mound, the ant nest, and it requires a ruthless central control, so ruthless that only one set of genes can be permitted to be on into the future, and every component part of that system must have its will bent to that one purpose by chemical means, by fair or foul. And when we emulate that strategy, we call it city building. We call it civilization.
 
 [01:04:05] Art Bell:  
 Yeah, that's right.
 
 [01:04:06] Caller 12 (Pete):  
-Now listen, there's there's a lot of evil that is created, a lot of suffering. Let's say, and it's no surprise that we have to do it because it's the one strategy that can get us what we and every other creature on this planet need, and that is quickly technology to get genetic information off this crusty blue teardrop, before some cosmic slushball or one of a million other things annihilates all of us.
+Now listen, there's a lot of evil that is created, a lot of suffering. Let's say, and it's no surprise that we have to do it because it's the one strategy that can get us what we and every other creature on this planet need, and that is quickly technology to get genetic information off this crusty blue teardrop, before some cosmic slushball or one of a million other things annihilates all of us.
 
 [01:04:36] Art Bell:  
 All right. Well, do you agree with that, or Ken? Or do you think that?
@@ -1112,7 +1112,7 @@ Sure.
 But I mean that would that would certainly do the trick, and it wouldn't take very long.
 
 [01:05:35] Ken Goddard:  
-Well, I mean the the theory is that we've got built-in mechanisms to control population, the mother nature variation, some of which are diseased, maybe the system internal ones.
+Well, I mean the theory is that we've got built-in mechanisms to control population, the mother nature variation, some of which are diseased, maybe the system internal ones.
 
 [01:05:48] Art Bell:  
 Maybe the ultraviolet.
@@ -1166,7 +1166,7 @@ Just
 Fine in your opinion?
 
 [01:08:09] Ken Goddard:  
-The owl isn't the issue. The the issue is the nature of the habitat. The owl is simply an indicator species. That's the crucial issue. That the the sense of the the forest habitat habitat decline is really the crucial problem.
+The owl isn't the issue. The issue is the nature of the habitat. The owl is simply an indicator species. That's the crucial issue. That the sense of the forest habitat habitat decline is really the crucial problem.
 
 [01:08:27] Art Bell:  
 So in other words, they use the owl to protect the habitat.
@@ -1190,7 +1190,7 @@ Yeah. So
 Your answer is sort of yes. Yeah,
 
 [01:08:37] Ken Goddard:  
-Yeah, and you're right. It's a sort of answer. Whether the owl itself is crucial, whether a hybrid, you know, barred owl, spotted owl is really a better owl to have out there. You know, that's that's more of a philosophical biology splitter-joiner question. But I don't think there's any question at all that we're causing damage to our habitat, and that's something we have to worry about as humans, because that's our fishbowl. That's where we live.
+Yeah, and you're right. It's a sort of answer. Whether the owl itself is crucial, whether a hybrid, you know, barred owl, spotted owl is really a better owl to have out there. You know, that's more of a philosophical biology splitter-joiner question. But I don't think there's any question at all that we're causing damage to our habitat, and that's something we have to worry about as humans, because that's our fishbowl. That's where we live.
 
 [01:09:05] Art Bell:  
 Right. First time caller line, you're on the air with Ken Goddard.
@@ -1244,7 +1244,7 @@ Oh, this is Matt from Eugene, Oregon. All right. Oh, okay. Okay, Ken. How much t
 Oh, okay. The we have 220 special agents out there throughout the United States. I would guess between duck, duck, waterfowl hunting and deer, that's probably two thirds to three quarters of the work. Not counting the state fishing game people, we support all those folks.
 
 [01:11:09] Art Bell:  
-All right, that's that's a big percentage. East of the Rockies, you're on the air with Ken Goddard. Where are you, please?
+All right, that's a big percentage. East of the Rockies, you're on the air with Ken Goddard. Where are you, please?
 
 [01:11:16] Caller 15:  
 I'm in Minnesota. All right. I was wondering if Mr. Goddard could tell me anything about whirling disease, and also with the fish, with the yeah, with the trout, and also what are the chances of it making it over here to Minnesota? I can't hang out too long. I got to go, so I'll just all right.
@@ -1253,7 +1253,7 @@ I'm in Minnesota. All right. I was wondering if Mr. Goddard could tell me anythi
 Listen on the radio, thanks.
 
 [01:11:34] Ken Goddard:  
-Yeah, I'm not a fisheries biologist. I don't know the the nature of the the vector involved. Whirling? I'm not want to answer that. Madison Health Lab would be one.
+Yeah, I'm not a fisheries biologist. I don't know the nature of the vector involved. Whirling? I'm not want to answer that. Madison Health Lab would be one.
 
 [01:11:46] Art Bell:  
 Do you know what it is? I've never even heard of whirling disease. It's
@@ -1373,7 +1373,7 @@ It sounds like a you know that it's a it's something that could happen. Now, wha
 How many viruses do we know about? Ken in history that have, in essence, burned themselves out. Ebola, for example, burns quickly and then burns out as long as it's not a densely populated area. I was wondering, did did they ever find the sources? Not to my knowledge.
 
 [01:16:53] Ken Goddard:  
-Yeah. You know, whether it burned out or went to a a stable state in a host, waiting for another better host.
+Yeah. You know, whether it burned out or went to a stable state in a host, waiting for another better host.
 
 [01:17:01] Art Bell:  
 It's like it's always sitting there waiting, isn't it?
@@ -1402,7 +1402,7 @@ Although keep in mind, we seem to be getting the we keep getting the new variati
 Uh huh. I mean, I flew. Everybody flies every day. We get plane after plane from Hong Kong and Tokyo and Bangkok and far eastern points, and so sure.
 
 [01:18:26] Ken Goddard:  
-Huh. Yeah, we we know that they're they're finding new ones in Asia, new swine flu variants, if you will, and those are ones they're trying to to make what inoculations against. I see. So it's certainly something to keep us alert. Sounds like it's going to
+Huh. Yeah, we we know that they're finding new ones in Asia, new swine flu variants, if you will, and those are ones they're trying to to make what inoculations against. I see. So it's certainly something to keep us alert. Sounds like it's going to
 
 [01:18:44] Art Bell:  
 One of those unending things. Yeah, it does. What factors would be at work, for example, in China? Is it hygiene? Is it the number of people? China, of course, is peopled. My understanding is a close interaction
@@ -1420,7 +1420,7 @@ Well, it was sort of a strange deal. I was sent there to help evaluate whether C
 I too was in China last year. Went up into Communist China, and the density of the population there-sure, unbelievable. Yeah, unbelievable. And if something were to ever become loose there, that certainly could be generated there. It could certainly move very quickly through an awful lot of people in that country. Absolutely.
 
 [01:20:02] Ken Goddard:  
-And I mean, you-you as you indicated, you have Hong Kong, Singapore, major airline contact points. We just-you know-as people, we move about. It's-it's hard to contain something that would be contagious, you know, like a like a flu virus. I don't know how you do it. You see the face masks in Asia a lot. You know, that's certainly a reasonable attempt. We don't do that much here.
+And I mean, you-you as you indicated, you have Hong Kong, Singapore, major airline contact points. We just-you know-as people, we move about. It's hard to contain something that would be contagious, you know, like a like a flu virus. I don't know how you do it. You see the face masks in Asia a lot. You know, that's certainly a reasonable attempt. We don't do that much here.
 
 [01:20:29] Art Bell:  
 You're doggone right, and I'll tell you a story in a moment. East of the Rockies, you're on the air with Ken Goddard. Where are you calling from, please?

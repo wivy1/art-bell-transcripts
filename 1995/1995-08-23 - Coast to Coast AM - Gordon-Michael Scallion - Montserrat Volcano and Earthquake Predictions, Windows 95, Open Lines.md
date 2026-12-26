@@ -24,7 +24,7 @@ More trial news: the Menendez brothers go back on trial soon. Jury selection has
 Kind of an interesting piece from Unsolved Mysteries last night. I think it was a repeat, but it was really interesting, and it is kind of a religious. I get. I think it's a religious topic. I'm not sure. It has to do with spontaneous remission. Now, a lot of people out there would say, " Well, of course there's spontaneous remission. I mean, occasionally things cure themselves up in your body." However, they documented with evidence, mammogram evidence, that a woman who went in like on a Friday and had a mammogram, there was clear, undisputable evidence of lumps, you know, of cancerous, possibly cancerous lumps. So she was due to go get another mammogram and possibly a mastectomy or whatever other treatment was due. And she went home and prayed, prayed, and she said that there was an answer, a soft, gentle voice that answered her, told her it would be okay. She went back to the doctor's office Monday morning. They did another mammogram, and there was not even a hint of a lump. Nothing, gone. And Unsolved Mysteries then referred to a double-blind. You know, when you're trying to prove something, you do something called a double-blind study, and you've got two groups that you're looking at. And they documented that the people. I know this may sound wild to some of you, and not be a surprise to others, but people who were who had very serious, life-threatening illnesses in Group One prayed and had people pray for them. In the other group, there were no prayers, and I forget the numbers, but it was very, very significant. The power of prayer is what I'm asking you about. Now, you know me, Mister. I've got to be shown or have it proven to me. And while I thought all of this was very interesting, and these are just examples, I wonder in my own mind whether the power of prayer is answered from an external source, God, our Maker, whoever, or whether the power of prayer is strongly felt within the person doing the praying, so strongly felt that they manage to actually, with the power of their own mind, and I and look, I you've got to understand, I do not rule out this possibility, with the power of their own mind, cure themselves. Therein lies an interesting discussion, I suppose, and I'm not sure what the answer is, but I do believe the story, and I just gave you a couple. They are legion. People claiming the power of prayer cures them, and certainly lumps shown in a. Then they showed them on TV, in a mammogram, gone Friday, gone Monday. That's just not a normal slow, but sure remission. That's kind of off into the category of magic, miracle. You know, you use the word you want to use, but it certainly is something that is occurring beyond our understanding, wouldn't you say? All right, we're going to break here at the bottom of the hour. Strap in. I have no idea what's coming next. I only know that it's on the way. We'll be right back.
 
 [00:22:46] Art Bell:  
-Hi, everybody. Well, I've changed my mind. That's my prerogative. I'm going to do the U.S. Virgin Island thing at the top of the hour. That is the top of this coming hour, and tell you what we'll do. If it turns out this volcano is erupting or predicted to be about erupting, and I have now two separate sources saying it is so, I may play replay the Gordon Michael Scallion most recent interview that lasts about 20 minutes that I had with him that I think you will find absolutely startling, and it concerns a recent group of earthquakes and the people in LA have never heard this, many of them, and so now that I've thought about it, I think that what I will do is going into the news at the top of the hour, try to get a call from the U.S. Virgin Islands, and we will do that coming out of the top of the hour, and then play that interview perhaps in its entirety. There's been just too much going on that has been confirmatory with regard to the the predictions made by Mr. Scallion. a fax just came in. Art, please don't perpetuate the celebrity favoritism fallacy concerning organ transplants. No matter where one is on the list, if the organ type match does not fit, that one has got to wait. No matter how much money or notoriety the recipient has. Well, that's from David in South Carolina. David, I wasn't doing that. As a matter of fact, if you were listening, David, what I said was, with the news of these, now obviously when they're celebrities, they're news. So with the news of the organ transplants, and in both cases cirrhosis involved, meaning a lot of drinking, admitted by both people in these cases. My question was, why is it not being treated legislatively? The liquor industry, as the tobacco industry is being treated. Now that was my angle. Wildcard line, you're on the air. Good morning.
+Hi, everybody. Well, I've changed my mind. That's my prerogative. I'm going to do the U.S. Virgin Island thing at the top of the hour. That is the top of this coming hour, and tell you what we'll do. If it turns out this volcano is erupting or predicted to be about erupting, and I have now two separate sources saying it is so, I may play replay the Gordon Michael Scallion most recent interview that lasts about 20 minutes that I had with him that I think you will find absolutely startling, and it concerns a recent group of earthquakes and the people in LA have never heard this, many of them, and so now that I've thought about it, I think that what I will do is going into the news at the top of the hour, try to get a call from the U.S. Virgin Islands, and we will do that coming out of the top of the hour, and then play that interview perhaps in its entirety. There's been just too much going on that has been confirmatory with regard to the predictions made by Mr. Scallion. a fax just came in. Art, please don't perpetuate the celebrity favoritism fallacy concerning organ transplants. No matter where one is on the list, if the organ type match does not fit, that one has got to wait. No matter how much money or notoriety the recipient has. Well, that's from David in South Carolina. David, I wasn't doing that. As a matter of fact, if you were listening, David, what I said was, with the news of these, now obviously when they're celebrities, they're news. So with the news of the organ transplants, and in both cases cirrhosis involved, meaning a lot of drinking, admitted by both people in these cases. My question was, why is it not being treated legislatively? The liquor industry, as the tobacco industry is being treated. Now that was my angle. Wildcard line, you're on the air. Good morning.
 
 [00:25:05] Caller 1 (Owen):  
 Oh boy, that was quick.
@@ -96,7 +96,7 @@ Yes, this is not hard stuff so far, sir.
 Okay. Now, what happens when we have significant evidence towards both if we find the ark? I don't know. Are we going to teach both, or we're going to have to figure out which one's which and which one we should teach in our schools? Because.
 
 [00:27:27] Art Bell:  
-Well, I would say, if the ark is found up on Ararat and it's really what we think it is, and the scientists say there's about hundred thousand one that it is not some sort of freak of nature, then, yeah, I would say there's going to be a big argument, a very large argument indeed, about what to teach in schools. I that was a good call, sir. I appreciate your having made it. Sure, yes. I mean, if the, the ark, come on now, if the ark is found, it's going to change a lot of things for a lot of people. Let's face it. A lot of people are going to do it. Well, it's probably going to send the Bible right up to the top of the bestseller list. I would say very quickly, wouldn't you? It is one of the more difficult to believe parts of the Bible for a lot of people. You know that the world flooded and Noah had them come on the ship two by two and all the rest of it. But my God, what if it's true? What if it's true?
+Well, I would say, if the ark is found up on Ararat and it's really what we think it is, and the scientists say there's about hundred thousand one that it is not some sort of freak of nature, then, yeah, I would say there's going to be a big argument, a very large argument indeed, about what to teach in schools. I that was a good call, sir. I appreciate your having made it. Sure, yes. I mean, if the ark, come on now, if the ark is found, it's going to change a lot of things for a lot of people. Let's face it. A lot of people are going to do it. Well, it's probably going to send the Bible right up to the top of the bestseller list. I would say very quickly, wouldn't you? It is one of the more difficult to believe parts of the Bible for a lot of people. You know that the world flooded and Noah had them come on the ship two by two and all the rest of it. But my God, what if it's true? What if it's true?
 
 Wildcard line, line, you're on the air. Good morning.
 
@@ -434,7 +434,7 @@ Here again, I am. Good. Good morning, everybody. We've got a late report from sc
 An addendum. What's going on near Martinique? Something, some sort of volcanic activity?
 
 [01:04:03] Gordon-Michael Scallion (recording):  
-Yes, I wanted everybody to know that. Perhaps the greatest seer of all times, and our times, modern times, was Edgar Cayce, and one of his predictions was that he talked about the Pelée, which is a volcano that is not active, but had been at the turn of the century, on the island of Martinique, and he said the watch for that becoming active. I've had visions that talked about Vesuvius, Etna, and a series of islands around Martinique, all being connected underneath the ground with lava vents. In other words, the lava flows and the tunnels connect these things together. And my visions have said that if if any of these become active in the circle, that we have to watch out. And that indeed, if we get two of them active, two different points, such as Etna and Pelée, or Vesuvius and Pelée, or Vesuvius and Etna, that it was a prelude to massive earth changes that would occur. And we have just been notified. We've been watching it carefully, but the islands, the island north and south of Martinique, and they're they're very small islands. Both these islands on either side have volcanically come to bear. In other words, the volcanoes that were dormant no longer are dormant. They're they're both active, which would indicate to me that the whole structure, the magma structure under these islands, is all active, and that Pelée needs to be watched very very carefully. My visions have indicated that when Pelée or or Vesuvius, either one, becomes active, then then literally within days we start to see major earth movements. Now so far we have no activity on Vesuvius and we have nothing on Pelée, but the islands north and south of them are active, extremely so, and and we've also having all kinds of other phenomena in the world that's going on now.
+Yes, I wanted everybody to know that. Perhaps the greatest seer of all times, and our times, modern times, was Edgar Cayce, and one of his predictions was that he talked about the Pelée, which is a volcano that is not active, but had been at the turn of the century, on the island of Martinique, and he said the watch for that becoming active. I've had visions that talked about Vesuvius, Etna, and a series of islands around Martinique, all being connected underneath the ground with lava vents. In other words, the lava flows and the tunnels connect these things together. And my visions have said that if if any of these become active in the circle, that we have to watch out. And that indeed, if we get two of them active, two different points, such as Etna and Pelée, or Vesuvius and Pelée, or Vesuvius and Etna, that it was a prelude to massive earth changes that would occur. And we have just been notified. We've been watching it carefully, but the islands, the island north and south of Martinique, and they're very small islands. Both these islands on either side have volcanically come to bear. In other words, the volcanoes that were dormant no longer are dormant. They're both active, which would indicate to me that the whole structure, the magma structure under these islands, is all active, and that Pelée needs to be watched very very carefully. My visions have indicated that when Pelée or or Vesuvius, either one, becomes active, then then literally within days we start to see major earth movements. Now so far we have no activity on Vesuvius and we have nothing on Pelée, but the islands north and south of them are active, extremely so, and and we've also having all kinds of other phenomena in the world that's going on now.
 
 85% of Alaska is literally melting, and we have we have temperatures in the Pacific that have just risen so high. And they don't know why my long running scenario has been that that would happen, and it's due to undersea volcanism. So what we're seeing now is is in key points of the world is there's great magma movement forcing itself to the surface, and that that in turn will will trigger and release quakes.
 
@@ -578,7 +578,7 @@ Not not anything in specific, but whenever somebody tries to call and call you o
 I appreciate the criticism, but I would imagine that you should be able to come up with at least one example.
 
 [01:14:06] Caller 10:  
-A couple of minutes ago, a guy called and said something about the the liver thing. And granted, you went back to the point what you were actually stating. But
+A couple of minutes ago, a guy called and said something about the liver thing. And granted, you went back to the point what you were actually stating. But
 
 [01:14:16] Art Bell:  
 I sir, but sir, I was not wrong. My presentation of that had absolutely nothing to do with the celebrity aspect of it. It had to do with as I thought I stated correctly the first time and then restated again, simply whether alcohol should be treated as tobacco is treated legislatively. That's all I said.
@@ -695,7 +695,7 @@ I'm calling from Denver, Colorado, via KFAB, Omaha.
 Omaha, yes, sir.
 
 [01:19:15] Caller 13:  
-First of all, in my high school studies, we had basic biology, geology, and in geology. And if a person would have a basic knowledge of how formations are formed, different cataclysmic fissures underneath the the ground, they would come up with the conclusion that the Earth is indeed going through a climactic and traumatic period right now.
+First of all, in my high school studies, we had basic biology, geology, and in geology. And if a person would have a basic knowledge of how formations are formed, different cataclysmic fissures underneath the ground, they would come up with the conclusion that the Earth is indeed going through a climactic and traumatic period right now.
 
 [01:19:46] Art Bell:  
 I believe it is.
@@ -987,7 +987,7 @@ No, I remember. Well, it's really interesting because I'm a liberal black guy. I
 Oh, okay. Let me tell you. Let me tell you. I am pursuing that with all vigor. I spoke with Minister Keith X. Day before yesterday. Mm-hmm. I faxed them all the information, and he promises me he will try and pursue an interview with me for with Louis Farrakhan in in the very near future, so it is in the works. I did my part. It's up to them now.
 
 [01:44:08] Caller 18:  
-And I just wanted to clarify something. A while back you had a show. It was about it was about the the race issue in the United States.
+And I just wanted to clarify something. A while back you had a show. It was about it was about the race issue in the United States.
 
 [01:44:16] Art Bell:  
 Yes, I recall.
@@ -1011,7 +1011,7 @@ I'll say it right now because Louis Farrakhan represents a conservative black vi
 Well, I think you're I think you're you may be half right. Now I'm willing to suspend my opinion until I interview him. In other words, you're certainly right about his preaching blacks taking responsibility for themselves. You're right about that, but I'm not sure you're right that he doesn't blame whites. He's done some pretty big blaming of whites,
 
 [01:45:32] Caller 18:  
-But just but just to end up a black conservative that's that's conservative like you and conservative like you know the conservative wing of whatever the Republican Party is is just a puppet that's that's because my brother's conservative and he's black. It's just a puppet that's serving the that's serving the existing power structure, I guess, for his but isn't going to get anything out of it himself or or for his people. And so and so to me, there's no there's a there's an old joke about when the house catches on fire, all the field slaves are out in the in the field going really really slow, and then the the the house Negro, which I will use the N word, the house.
+But just but just to end up a black conservative that's conservative like you and conservative like you know the conservative wing of whatever the Republican Party is is just a puppet that's because my brother's conservative and he's black. It's just a puppet that's serving the that's serving the existing power structure, I guess, for his but isn't going to get anything out of it himself or or for his people. And so and so to me, there's no there's a there's an old joke about when the house catches on fire, all the field slaves are out in the in the field going really really slow, and then the house Negro, which I will use the N word, the house.
 
 [01:46:14] Art Bell:  
 All right, look, we look, sir. Hold it. We're out of time. at the bottom of the hour. I want you to hold on. Okay. All right, stay where you are. We'll come back to you after the break. We have a couple of questions.
@@ -1142,7 +1142,7 @@ I was listening to one of your callers the other night, who follows the archaeol
 Yes.
 
 [01:59:38] Caller 21 (Elizabeth):  
-And he was talking about the fact that they used resonating or sonar devices to locate walls, two walls in which the the wood of the ark would be encased.
+And he was talking about the fact that they used resonating or sonar devices to locate walls, two walls in which the wood of the ark would be encased.
 
 [01:59:49] Caller 21 (Elizabeth):  
 And that reminded me of the Chaldean account of the flood and the fact that the Chaldean ark and the Chaldean C H A L D E A N were contemporaries or cousins of the Babylonians, and their ark actually had was encased with two layers, one on the inside and one on the outside of asphalt, which the ancients knew about, and it would be like a tarry petroleum mixture with some sort of gravel or stone mixed in with it. So this really does not just the size of the Chaldean Ark, which was 600 cubits, and that's much more in keeping with these aerial, these satellite photographs of the site.
@@ -1178,7 +1178,7 @@ Just a guess.
 Right. What you need to know, if you're writing this down, you need to know the Roman census year. You need to know what the date was on the stelae or the marker that commemorated Herod the Great's death. You need to know the date of John the Baptist's execution, and you need to know what year Pontius Pilate was fired by the Romans. And you also need to calculate the missing year in the Christian calendar. Are you aware that there's a missing year in the Christian calendar?
 
 [02:02:00] Art Bell:  
-I've heard that, and I'm familiar with the the general line that you're following, and that's how I came up with the six-year guess. I really was not a guess. I am familiar. Thank you very much for the call. And of course, if she is correct. Well.
+I've heard that, and I'm familiar with the general line that you're following, and that's how I came up with the six-year guess. I really was not a guess. I am familiar. Thank you very much for the call. And of course, if she is correct. Well.
 
 Back to the O.J. trial for a second. Listen to this, kind of an interesting fax from Charlotte. "I observed an odd incident, which I don't know if anybody else noticed. When Dr. Lee was talking about and showing a close-up picture of the key found at Bundy, Denise Brown suddenly leaned forward with a look of surprise and recognition on her face. Supposedly, this key was from Ron Goldman's keyring, but could it be possible she recognized the key as belonging to someone she knows who was not O.J. or Ron Goldman? It was a very short instance, but it's puzzled me all day because she did not seem really upset, just surprised to see that particular key at the Bundy scene with blood on it. Then she leaned back in her seat and just looked politely interested in the rest of the proceedings. Incidentally, the talking heads were saying how boring and incomprehensible they found Dr. Lee's testimony. I was fascinated with with his seminar on blood splatters, and his evidentiary opinions." I was too, and I thought he was in fact a very good teacher, and that was very important testimony. Very important. East of the Rockies, you're on the air.
 
@@ -1458,7 +1458,7 @@ Well, the polls now are on my side.
 Oh yeah.
 
 [02:18:34] Art Bell:  
-And the the campaign that he he did last also is on my side. Oh, by the way, you know, I heard the other day. I said, and everybody said, it looked like George Bush almost was uninterested in the campaign. Was not doing well. Seemed to not have his act together. There was a report that George Bush was having heart trouble during the campaign.
+And the campaign that he he did last also is on my side. Oh, by the way, you know, I heard the other day. I said, and everybody said, it looked like George Bush almost was uninterested in the campaign. Was not doing well. Seemed to not have his act together. There was a report that George Bush was having heart trouble during the campaign.
 
 [02:19:00] Caller 27:  
 Yeah.
@@ -1845,7 +1845,7 @@ Well, he mentioned. He mentioned. Excuse me. He he mentioned the adjacency to to
 Well, I'll do a little more checking on it. Pull out my localized maps and see what I can find out.
 
 [02:35:19] Art Bell:  
-All right. Thank you. And in addition, and I don't have it now in front of me. There is volcanic activity, Dogonit. Yeah, Montserrat. Montserrat. I don't need to find it. That's that's what it was. Montserrat has, according to USGS and a lot of the others, an 80% chance of erupting shortly, and they are presently evacuating. West of the Rockies, you're on the air.
+All right. Thank you. And in addition, and I don't have it now in front of me. There is volcanic activity, Dogonit. Yeah, Montserrat. Montserrat. I don't need to find it. That's what it was. Montserrat has, according to USGS and a lot of the others, an 80% chance of erupting shortly, and they are presently evacuating. West of the Rockies, you're on the air.
 
 [02:35:52] Caller 31:  
 Good morning, Art. I'm calling from Kansas City, Missouri.
@@ -1926,7 +1926,7 @@ Well, it's a big system hog, memory-wise. I'm running thirty-two megs of memory.
 Oh, you are.
 
 [02:40:16] Caller 33 (Glenn):  
-And it's it's still a little bit slower than Windows, and I have a Pentium 100 here, and it does run a little bit slower than Windows 3.1.
+And it's still a little bit slower than Windows, and I have a Pentium 100 here, and it does run a little bit slower than Windows 3.1.
 
 [02:40:24] Art Bell:  
 Well, yeah, but I-that's not my major question about it.
@@ -2165,7 +2165,7 @@ All right. Well, that's very encouraging. Very encouraging.
 It really is for me too.
 
 [02:48:08] Art Bell:  
-All right, my friend. Thank you. There, there he is. Oh, now see, that's good to hear. I admit it. I'm, I'm afraid of it. Intrigued by, drawn to, magnetically drawn to, wanting to grab. I've got it on a CD, you know, and I grab that CD and I put it in my hand and I look at it and I even, as I said, I put it in my CD drive and closed the door and started the process and then chickened out and stopped it. I don't know what I'm worried about. I've got tape backup, you know, but it's just that. On my Windows 95 line, you're on the air. Hello.
+All right, my friend. Thank you. There, there he is. Oh, now see, that's good to hear. I admit it. I'm afraid of it. Intrigued by, drawn to, magnetically drawn to, wanting to grab. I've got it on a CD, you know, and I grab that CD and I put it in my hand and I look at it and I even, as I said, I put it in my CD drive and closed the door and started the process and then chickened out and stopped it. I don't know what I'm worried about. I've got tape backup, you know, but it's just that. On my Windows 95 line, you're on the air. Hello.
 
 [02:48:54] Caller 36 (Clinton):  
 Hello, Art. This is Clinton,
@@ -2381,7 +2381,7 @@ I know I have been.
 I'm going to put this thing in there, man. I'm doing fine under DOS.
 
 [02:57:00] Art Bell:  
-Well, I know. I know. I've I've heard though, and this is the truth that I think it's the truth that bulletin board operators are going to love it more than almost anybody else because of the true multitasking, a real advantage in bulletin board operation. So
+Well, I know. I know. I've heard though, and this is the truth that I think it's the truth that bulletin board operators are going to love it more than almost anybody else because of the true multitasking, a real advantage in bulletin board operation. So
 
 [02:57:19] Caller 40:  
 That's curious because I read a lot of quick mail and stuff like that. That, that's offline mail, for people to understand what that is. But anyhow, there's a lot of articles in there of problems after problems after problems with Windows 95 that I've... And I've read nothing but problems for, you know, like system operators and stuff.
@@ -2477,7 +2477,7 @@ Yeah, I I know I know, but I want to and I don't want to. It's that's why I have
 Yes, sir. Oh, I
 
 [03:03:09] Art Bell:  
-See. That's that's right. Thank you. That's right. I just broke my own rule. Supposed to be people only put Windows 95 in. Only if you ran out at midnight and got it, and you've loaded it in, and you're reacting now on my Windows 95 line, you're on the air.
+See. That's right. Thank you. That's right. I just broke my own rule. Supposed to be people only put Windows 95 in. Only if you ran out at midnight and got it, and you've loaded it in, and you're reacting now on my Windows 95 line, you're on the air.
 
 [03:03:26] Caller 42 (Dave):  
 Thank you. I own a. I'm in Honolulu.

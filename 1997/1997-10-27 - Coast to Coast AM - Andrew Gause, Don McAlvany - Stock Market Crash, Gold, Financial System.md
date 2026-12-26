@@ -1589,7 +1589,7 @@ And that's part of the whole new world order set up where and we're supposed to 
 That's really a good point.
 
 [03:15:30] Don McAlvany:  
-I'm not saying that they will do that because their tendency, their their knee-jerk tendency, is to throw money at it, manipulate it, hold it up, et cetera, et cetera. And yes, even the big guys would get hurt by this.
+I'm not saying that they will do that because their tendency, their knee-jerk tendency, is to throw money at it, manipulate it, hold it up, et cetera, et cetera. And yes, even the big guys would get hurt by this.
 
 [03:15:41] Art Bell:  
 Well, they'll probably do both.

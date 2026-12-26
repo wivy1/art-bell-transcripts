@@ -640,7 +640,7 @@ It is justified. But the point is is that the original intent of our Founding Fa
 Yes,
 
 [00:55:25] Roger Tolces:  
-They're getting more into this administrative kind of thing where they don't require a judicial order, and of course they moved into this roving wiretaps, which means that they don't need to generate an order for every phone being listened to. They, if they want to listen to Art Bell, they sign this blanket roving tap, and no matter what Art Bell goes on, be it a cell phone, be it on, on the internet, or be it on any other mode of communication, that they can move instantly from one to the next.
+They're getting more into this administrative kind of thing where they don't require a judicial order, and of course they moved into this roving wiretaps, which means that they don't need to generate an order for every phone being listened to. They, if they want to listen to Art Bell, they sign this blanket roving tap, and no matter what Art Bell goes on, be it a cell phone, be it on the internet, or be it on any other mode of communication, that they can move instantly from one to the next.
 
 [00:55:51] Art Bell:  
 While I abhor the erosion of the Fourth Amendment, believe me, as much as anybody else, let me put it to you. Yes, that on the one side, but on the other side, we have people entering our country, taking airliners and smashing them into the biggest buildings in New York, destroying the Pentagon, virtually at war with us, wanting to kill us. So we do have that over here on the one hand, and we have the Fourth Amendment over on in this other hand, and we're kind of weighing them back and forth. And I don't know without these powers, how do they go after these people who want to kill us?

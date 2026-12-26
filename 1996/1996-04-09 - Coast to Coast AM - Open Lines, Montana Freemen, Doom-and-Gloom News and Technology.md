@@ -597,7 +597,7 @@ You know, you may be right because they-they certainly didn't have any. Well, an
 What do you think? I-I thought I was asking a rather good question. If women are not even allowed to testify for men, and there was a woman who could give witness to the fact that a freeman did not commit murder, do you think he would have a courtroom conversion and allow her testimony, or maintain until the end that her equipment wasn't right?
 
 [00:50:50] Caller 9:  
-Well, I-I think these guys are just sleazeballs, so they'll-they'll have the conversion.
+Well, I-I think these guys are just sleazeballs, so they'll have the conversion.
 
 [00:50:54] Art Bell:  
 All right, sir. Thank you very much for the call. We'll be right A wild card line. You're on the air. Hello.
@@ -2152,7 +2152,7 @@ Okay. There was a rabbi, a professor on there, and he he made he made a he made 
 Yes.
 
 [02:14:47] Caller 36:  
-He said his his point was that people don't people in the Western culture are you know they they gross out on stuff like that, but that we don't think the same way about you know us slaughtering cows and pigs and stuff like that.
+He said his point was that people don't people in the Western culture are you know they they gross out on stuff like that, but that we don't think the same way about you know us slaughtering cows and pigs and stuff like that.
 
 [02:15:06] Art Bell:  
 All right, but look, here's the difference, folks. Even though I abhor the idea of eating dogs and cats because I we in the West have them as pets, even though we don't like the idea that people are eating these animals that we regard as pets, they're not torturing them. And the discussion we're having is with regard to torture, torture, and that would apply to a cow. I wouldn't torture a cow. I wouldn't condone the torture of a cow. Why would you want to torture a cow, even if you're going to use it for food? You kill it in the most humane way possible, and I would regard the torture of a cow the same way I would regard the torture of a cat. I wouldn't regard it well at all, and the person who would do it I think would be in a moral mortal danger. Their soul would be in danger, for I feel it is a sin. Doesn't matter what kind of animal it is or person. You don't torture a life when you torture life. You show a reckless disregard for it, and I doubt that our Maker is going to be real happy about that. So as you ascend, if you do, you know try quoting the passages that you think support the torture of animals, and I doubt you're going to get very far. Level one, maybe. Wildcard line, you're on the air. Hello.
@@ -2188,7 +2188,7 @@ As it is for lions to chase down impalas on the savanna. We can't help it. It's 
 Right.
 
 [02:17:41] Caller 37:  
-It's. I mean, we're the toolmakers. That's that's what we do. That's how we have survived.
+It's. I mean, we're the toolmakers. That's what we do. That's how we have survived.
 
 [02:17:48] Art Bell:  
 Yes, but it may be getting a bit ahead of us.
@@ -2329,7 +2329,7 @@ Okinawa
 Habu, yeah, yeah, that's right. And I didn't even like those.
 
 [02:22:30] Caller 39 (Jim):  
-I just anytime you pit an ass like you know this thing going on with Marty Stouffer right now about the the staged animal shows, but anyway, it's a sad thing. If you go to the Miami International Airport right now, you'll find jackrabbits living in that airport, and they are there because they got loose from a crate and they were brought there to train greyhounds with.
+I just anytime you pit an ass like you know this thing going on with Marty Stouffer right now about the staged animal shows, but anyway, it's a sad thing. If you go to the Miami International Airport right now, you'll find jackrabbits living in that airport, and they are there because they got loose from a crate and they were brought there to train greyhounds with.
 
 [02:22:56] Art Bell:  
 Right, right. I just I couldn't be a part of any of it really. Right, but I guess I'm just soft.
@@ -2515,7 +2515,7 @@ Oh, it's kind of hard to follow up a couple of calls ago.
 Yeah, that was someone.
 
 [02:31:24] Caller 42:  
-It was. It was horrible. He's a. He's a perfect example of the, of the, the people who want to censor everything that want to take people like you off the air.
+It was. It was horrible. He's a. He's a perfect example of the, of the people who want to censor everything that want to take people like you off the air.
 
 [02:31:37] Art Bell:  
 Well, look, I don't mind.

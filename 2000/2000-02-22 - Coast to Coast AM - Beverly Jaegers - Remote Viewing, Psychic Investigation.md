@@ -730,7 +730,7 @@ Got you. All right, Beverly, hold on. We're at the top of the hour. So in other 
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:37:55] Art Bell:  
-Well, good morning. Beverly Jaegers is here, and she is the real McCoy. A sensitive, a psychic. She didn't like that word. I don't know. We'll talk a little bit about that, the words, and the the whole image thing. She works with police departments pro, pro bono, that means for free, and has for years. She's made people rich with her ability. She's solved crimes with her ability. She's predicted shuttle disasters with her ability, and that's what we're talking about this morning: her ability. Nothing different than you could could do. You could do it if you wanted to, and I'm sure she'll touch on that. All right, here we are again. Once again, the ageless Beverly Jaegers. All right. Listen, let's talk a little bit about emotions. In other words, you say close to the, like the police, there is the very best chance they will solve a crime in the first I don't know thirty six hours. After that, the trail starts getting cold, and you say it's roughly the same for you.
+Well, good morning. Beverly Jaegers is here, and she is the real McCoy. A sensitive, a psychic. She didn't like that word. I don't know. We'll talk a little bit about that, the words, and the whole image thing. She works with police departments pro, pro bono, that means for free, and has for years. She's made people rich with her ability. She's solved crimes with her ability. She's predicted shuttle disasters with her ability, and that's what we're talking about this morning: her ability. Nothing different than you could could do. You could do it if you wanted to, and I'm sure she'll touch on that. All right, here we are again. Once again, the ageless Beverly Jaegers. All right. Listen, let's talk a little bit about emotions. In other words, you say close to the, like the police, there is the very best chance they will solve a crime in the first I don't know thirty six hours. After that, the trail starts getting cold, and you say it's roughly the same for you.
 
 [00:39:14] Beverly Jaegers:  
 Yes.
@@ -775,7 +775,7 @@ Yeah,
 They are, and we do a lot of profiling, and sometimes the women in the squad are maybe better at that than the men are. The women are more likely to say this guy likes cats, and the men are more likely to say he drives a broken down red four by four.
 
 [00:41:09] Art Bell:  
-So the difference between the the sexes extends itself even to what you're likely to read, which means that you're reading from your, to some degree, from your own perspective. Something I thought that everybody tried to eliminate in doing this kind of sensitive receiving.
+So the difference between the sexes extends itself even to what you're likely to read, which means that you're reading from your, to some degree, from your own perspective. Something I thought that everybody tried to eliminate in doing this kind of sensitive receiving.
 
 [00:41:29] Beverly Jaegers:  
 It's just a natural thing that occurs. Men have more facility with the fact, just the fact, man. Where if we're doing a profile, that tapping might be and has been important. And I seem to be flat down in the middle because I can go either way with that. It depends on the job and the jobs that we're asked to do are frequently ones that require more of the hard stuff than what kind of person or whether he likes cats, and as I say, it has been important, and it is important. But the majority of the squad are male, and that's because of the kind of work we get has to do.
@@ -949,7 +949,7 @@ Absolutely. He just could describe the bag and where it was, and when they conve
 And what, in fact, was it?
 
 [00:53:43] Beverly Jaegers:  
-It was a dummy. It was a piece of pipe in a a satchel.
+It was a dummy. It was a piece of pipe in a satchel.
 
 [00:53:47] Art Bell:  
 You know, that's the that's the story I read. All right, that you're absolutely right. I wondered about that at the time.
@@ -1015,7 +1015,7 @@ All right, I've got a whole bunch of questions I want to ask you about.
 Sure.
 
 [00:59:09] Art Bell:  
-Ah, since, since, with the ability, the abilities that every human has, if they nurture them and learn, you can look in through time. Then, the obvious question is whether you can use this ability to prevent something that would occur, that would be negative. Or are we all sort of marionettes dancing to somebody's string, and what's going to happen is going to happen? In other words, let's see how to put this. If you, well, you saw the the shuttle disaster. Apply that to something else. If you if you saw somebody you knew getting into a horrible automobile accident, Could you intervene and stop that? In other words, is time and the events in in time are is it all malleable? Is it all changeable?
+Ah, since, since, with the ability, the abilities that every human has, if they nurture them and learn, you can look in through time. Then, the obvious question is whether you can use this ability to prevent something that would occur, that would be negative. Or are we all sort of marionettes dancing to somebody's string, and what's going to happen is going to happen? In other words, let's see how to put this. If you, well, you saw the shuttle disaster. Apply that to something else. If you if you saw somebody you knew getting into a horrible automobile accident, Could you intervene and stop that? In other words, is time and the events in in time are is it all malleable? Is it all changeable?
 
 [01:00:12] Beverly Jaegers:  
 We are creatures of total free will. Ask Fred Cole, the NASA engineer who tried to get the O-ring fixed before that happened. No, I I believe that many times we're given a warning so that we can do something about it. There are certain things we can't do anything about.
@@ -1561,7 +1561,7 @@ You said that, yes.
 Yeah, that's true. If you have a good general education, it's certainly going to be useful. You don't have to be a geographer or a nuclear scientist, but it could be that what we're doing might come into an area like that. One of our newer members, police officer, bomb and arson specialist. Well, this is a skill we didn't have in the squad. You see, he knows if we smell a certain smell, he would be able to tell us what that is. It's an accelerant of some kind.
 
 [01:29:30] Art Bell:  
-Boy, I wonder if that's the kind of skill that a a bomb expert would want to have. You know, I can only relate to the movies. You know, where finally they're down to cutting the red wire or the blue wire.
+Boy, I wonder if that's the kind of skill that a bomb expert would want to have. You know, I can only relate to the movies. You know, where finally they're down to cutting the red wire or the blue wire.
 
 [01:29:43] Beverly Jaegers:  
 Yeah.
@@ -2427,7 +2427,7 @@ Yeah, that's an interesting question. It seems like I had her scheduled or talke
 Oh, she talks. She her books talk about just about every subject that you love.
 
 [02:11:10] Art Bell:  
-All right. Well, if she's out there, she'll contact me, and and I'd be glad to proceed. That's what I would say. It seemed
+All right. Well, if she's out there, she'll contact me, and I'd be glad to proceed. That's what I would say. It seemed
 
 [02:11:17] Art Bell:  
 To me like I talked to her once. I, I can't recall. It may have been a scheduling problem or some reason why we couldn't get her on, or she couldn't come on. I can't remember. First time caller line, you're on the air. Hi. Hello. Hello. Turn your radio off, please.
@@ -2640,7 +2640,7 @@ I see.
 I didn't know the rest of his background was so interesting.
 
 [02:21:18] Caller 15 (Mike):  
-The the fact that that well, I'm kind of a kind of a tropical nut, and would love to spend some time in those little latitudes close to the equator. And he's been all around the world, and some of his music is is totally inspirational and just wonderful to listen to. And I just wanted to call.
+The fact that that well, I'm kind of a kind of a tropical nut, and would love to spend some time in those little latitudes close to the equator. And he's been all around the world, and some of his music is is totally inspirational and just wonderful to listen to. And I just wanted to call.
 
 [02:21:39] Art Bell:  
 Oh, I agree with that,

@@ -5,7 +5,7 @@
 **Topics:** Ham Radio and Cold Fusion, AIDS, Open Lines  
 
 [00:00:24] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening or good morning across all these many time zones. From the exotic Tahitian Hawaiian Islands in the west, east all the way across this great land to the Caribbean and the U.S. Virgin Islands, south into South America, north to the bowl, and worldwide on the internet. This is Coast to Coast AM. Good morning, everybody. I'm Art Bell. His Majesty, the Greenness Wayne Wayne Green, 73 Magazine, going to be here this morning, and he'll be up shortly. I have a few really cool announcements. And by the way, go get your cat. If you've got a cat, if you're a cat lover as I am, go get your cat. I've got something here. I tested it on my cats earlier, and I'm telling you right now, this one's going to get them. I've got a noise here, designed to drive any cat out of its mind, totally, utterly. I mean, if you think that the Bigfoot scream drove your cat out of its mind, wait till you hear what I've got. What this does to cats is incredible. So get your cat. Anyway, I would like to welcome KVOK in Kodiak, Alaska. Good to have you along, KVOK, along for most all of the program and Dreamland on Sunday as well. Good to have you folks. Now, let me see. We here we go again. The fact says Art. Here we go again. Under a full moon, we are going to hold another Art Bell chat fest on AOL tonight in ParaScope's Grassy Knoll chat room. As a matter of fact, there were so many people there that beginning Monday they're going to clone. It's a good word, huh? They're going to clone a second chat room, and I'll probably pop in there shortly. So if you would like to get together with a lot of other people that talk about this program and all the weird things we do upon it, just log on AOL. Go to ParaScope. Keyword ParaScope. P-A-R-A-S-C-O-P-E. ParaScope. When you get there, you're going to want to go to the Grassy Knoll chat room. Can you believe that? The Grassy Knoll. That's the name of the chat room there. Anyway, I'll probably be logging into that a little bit later. Now, the surveys are beginning to come in, as was evidenced by the survey sent me the other night from Wichita, where we had taken such a gigantic jump. Nashville, where we've taken a gigantic jump, just got word of that earlier. WWTN in Nashville just took a McGungus jump in Nashville. But I'd like to give you the results of some surveys. We just reached out and got some surveys, and thought you'd want to know. Guess what, folks? Number one at WHAM in Rochester, New York, a big number one. In Seattle, Washington, KOMO, a solid number one. So solid it increased 120% over the last survey, which was also number one. Number one in Portland, Oregon, KEX, absolutely astounding numbers in Portland. Number one in Detroit, Michigan, WJR, way out front, number one. These all apply now to my time slots only. I can't know what the stations are doing in the rest of the dayparts. These numbers, by the way, are for adults, 18 plus. And here comes the big one, folks. Number one in Los Angeles, California, KABC, and not by just a little bit either. For the first time, oh, how many radio stations are in LA? I could count them. It looks like 40 or 50, a lot. And it looks like it took two survey periods. But as many of you know, KFI has been number one for as many years as a person can almost remember. And as of this survey period, we displaced them in this timeslot, and we are a very strong number one in Los Angeles, California. So, needless to say, I'm going to break open a bottle of champagne or something this weekend, and have a sort of a celebration. It's a kind of a nice affirmation, and I want to thank all of you in those markets and so many more that we haven't even measured or had surveys for yet, but in these major markets, hop, skipping across the country. To be number one in Rochester, Detroit, Los Angeles. Well, it's better than a sharp stick in the eye. So I want to thank everybody out there, behalf of the network, all the people who make this program possible. You know the usual tribe, the very far-sighted people at my network who do crazy things for me, like get international toll-free lines, that kind of thing. So thank you. Number one everywhere, cool. I got a piece of email today that I want to share with you. My name is Culican, I think that's correct, in Sonora, Mexico. Art yesterday I read about the chupacabras in a local newspaper. It may be that they've got a lot of information about the chupacabras now. In our state, is it Sinaloa, S-I-N-A-L-O-A, Sinaloa? There have been four incidents now. There were forty goats killed with no blood at all. And then in Sonora, there were another thirty goats killed. One day ago, there were other goats killed. And in, let's see, in in Sonora state, two girls or a girl complained that she was attacked by the chupacabra. Also said she's seen them. The actual theory is that the chupacabras may be a giant bat that originally came from South America, but it's on the move. So there you've got a message from Mexico, folks, on what's going on down there. That's pretty weird, I must say, pretty weird. All right, coming up in just a moment. It's Wayne Green from 73 Magazine, and we will have fun. Oh, there is, there is just one little thing here ahead of the commercial break. I I want to try this out on your cat now. Hopefully, you've got your cat not in a precipitous location, as in on your lap. If your cat is on your lap, take it off before I do this. I warn you, this noise is absolutely going to drive your cat nuts. So turn your volume up a little bit and stand back and watch the fun. Turn your volume up now. Here we go. A simple little sound, you might say, but I guarantee any cat, and we'll try it perhaps again in a moment. Any cat in earshot of that sound is going to go absolutely berserk. One more time for my feline friends out there. This this sound is absolutely guaranteed, ladies and gentlemen, to drive any cat crazy. I know what I'm talking about. It. I tried it on my cats, and they're still going nuts over it. Here it is. That I believe to be the sound of a of a cat having its tail stepped on. Doesn't it sound about that way to you? You can almost picture the the tail being. Anyway, I guarantee that to drive him nuts. All right, now we're going all the way back east. I almost forget where he is. New Hampshire, maybe New Hampshire. Is it New Hampshire, Wayne?
+From the high desert and the great American Southwest, I bid you all good evening or good morning across all these many time zones. From the exotic Tahitian Hawaiian Islands in the west, east all the way across this great land to the Caribbean and the U.S. Virgin Islands, south into South America, north to the bowl, and worldwide on the internet. This is Coast to Coast AM. Good morning, everybody. I'm Art Bell. His Majesty, the Greenness Wayne Wayne Green, 73 Magazine, going to be here this morning, and he'll be up shortly. I have a few really cool announcements. And by the way, go get your cat. If you've got a cat, if you're a cat lover as I am, go get your cat. I've got something here. I tested it on my cats earlier, and I'm telling you right now, this one's going to get them. I've got a noise here, designed to drive any cat out of its mind, totally, utterly. I mean, if you think that the Bigfoot scream drove your cat out of its mind, wait till you hear what I've got. What this does to cats is incredible. So get your cat. Anyway, I would like to welcome KVOK in Kodiak, Alaska. Good to have you along, KVOK, along for most all of the program and Dreamland on Sunday as well. Good to have you folks. Now, let me see. We here we go again. The fact says Art. Here we go again. Under a full moon, we are going to hold another Art Bell chat fest on AOL tonight in ParaScope's Grassy Knoll chat room. As a matter of fact, there were so many people there that beginning Monday they're going to clone. It's a good word, huh? They're going to clone a second chat room, and I'll probably pop in there shortly. So if you would like to get together with a lot of other people that talk about this program and all the weird things we do upon it, just log on AOL. Go to ParaScope. Keyword ParaScope. P-A-R-A-S-C-O-P-E. ParaScope. When you get there, you're going to want to go to the Grassy Knoll chat room. Can you believe that? The Grassy Knoll. That's the name of the chat room there. Anyway, I'll probably be logging into that a little bit later. Now, the surveys are beginning to come in, as was evidenced by the survey sent me the other night from Wichita, where we had taken such a gigantic jump. Nashville, where we've taken a gigantic jump, just got word of that earlier. WWTN in Nashville just took a McGungus jump in Nashville. But I'd like to give you the results of some surveys. We just reached out and got some surveys, and thought you'd want to know. Guess what, folks? Number one at WHAM in Rochester, New York, a big number one. In Seattle, Washington, KOMO, a solid number one. So solid it increased 120% over the last survey, which was also number one. Number one in Portland, Oregon, KEX, absolutely astounding numbers in Portland. Number one in Detroit, Michigan, WJR, way out front, number one. These all apply now to my time slots only. I can't know what the stations are doing in the rest of the dayparts. These numbers, by the way, are for adults, 18 plus. And here comes the big one, folks. Number one in Los Angeles, California, KABC, and not by just a little bit either. For the first time, oh, how many radio stations are in LA? I could count them. It looks like 40 or 50, a lot. And it looks like it took two survey periods. But as many of you know, KFI has been number one for as many years as a person can almost remember. And as of this survey period, we displaced them in this timeslot, and we are a very strong number one in Los Angeles, California. So, needless to say, I'm going to break open a bottle of champagne or something this weekend, and have a sort of a celebration. It's a kind of a nice affirmation, and I want to thank all of you in those markets and so many more that we haven't even measured or had surveys for yet, but in these major markets, hop, skipping across the country. To be number one in Rochester, Detroit, Los Angeles. Well, it's better than a sharp stick in the eye. So I want to thank everybody out there, behalf of the network, all the people who make this program possible. You know the usual tribe, the very far-sighted people at my network who do crazy things for me, like get international toll-free lines, that kind of thing. So thank you. Number one everywhere, cool. I got a piece of email today that I want to share with you. My name is Culican, I think that's correct, in Sonora, Mexico. Art yesterday I read about the chupacabras in a local newspaper. It may be that they've got a lot of information about the chupacabras now. In our state, is it Sinaloa, S-I-N-A-L-O-A, Sinaloa? There have been four incidents now. There were forty goats killed with no blood at all. And then in Sonora, there were another thirty goats killed. One day ago, there were other goats killed. And in, let's see, in in Sonora state, two girls or a girl complained that she was attacked by the chupacabra. Also said she's seen them. The actual theory is that the chupacabras may be a giant bat that originally came from South America, but it's on the move. So there you've got a message from Mexico, folks, on what's going on down there. That's pretty weird, I must say, pretty weird. All right, coming up in just a moment. It's Wayne Green from 73 Magazine, and we will have fun. Oh, there is, there is just one little thing here ahead of the commercial break. I I want to try this out on your cat now. Hopefully, you've got your cat not in a precipitous location, as in on your lap. If your cat is on your lap, take it off before I do this. I warn you, this noise is absolutely going to drive your cat nuts. So turn your volume up a little bit and stand back and watch the fun. Turn your volume up now. Here we go. A simple little sound, you might say, but I guarantee any cat, and we'll try it perhaps again in a moment. Any cat in earshot of that sound is going to go absolutely berserk. One more time for my feline friends out there. This this sound is absolutely guaranteed, ladies and gentlemen, to drive any cat crazy. I know what I'm talking about. It. I tried it on my cats, and they're still going nuts over it. Here it is. That I believe to be the sound of a of a cat having its tail stepped on. Doesn't it sound about that way to you? You can almost picture the tail being. Anyway, I guarantee that to drive him nuts. All right, now we're going all the way back east. I almost forget where he is. New Hampshire, maybe New Hampshire. Is it New Hampshire, Wayne?
 
 [00:09:09] Wayne Green:  
 I am. Yeah, that's right, New Hampshire.
@@ -320,7 +320,7 @@ Well, I'm. I have a pretty good relationship. I know the people down there quite
 Yeah, I wouldn't hold your breath.
 
 [00:31:45] Wayne Green:  
-Because I'm, I'm a competitor, and they are primarily a business organization. And so every advertisement that I get for 73 Magazine, they view as a loss to them.
+Because I'm a competitor, and they are primarily a business organization. And so every advertisement that I get for 73 Magazine, they view as a loss to them.
 
 [00:31:57] Art Bell:  
 Well, I'm sure it is. So that that's right. You're a direct business competitor.
@@ -332,13 +332,13 @@ Right.
 No question about it. How is 73 going? Is it going well?
 
 [00:32:05] Wayne Green:  
-We're doing quite well. We've got about a hundred thousand readers, and we're we're moving along. I haven't made any major efforts to build a circulation or build advertising, but because I've been mostly interested in doing other things like this cold fusion project and so forth.
+We're doing quite well. We've got about a hundred thousand readers, and we're moving along. I haven't made any major efforts to build a circulation or build advertising, but because I've been mostly interested in doing other things like this cold fusion project and so forth.
 
 [00:32:24] Art Bell:  
 All right. Well, we're about to talk about that. But what is 73 doing these days? In other words, it's gone through various metamorphoses of computers and, as you pointed out, repeaters. And so today, what is your magazine concentrating on?
 
 [00:32:42] Wayne Green:  
-Well, we're we're trying. I'm still trying, as I did back when I started the magazine in 1960. The idea was to encourage amateurs to build things themselves, and so we're still having as many articles as I can get on how to build small projects and have a lot of fun, and how to build kits and so forth.
+Well, we're trying. I'm still trying, as I did back when I started the magazine in 1960. The idea was to encourage amateurs to build things themselves, and so we're still having as many articles as I can get on how to build small projects and have a lot of fun, and how to build kits and so forth.
 
 [00:33:06] Art Bell:  
 So people can still do that. I thought that day was almost over. I mean, you open up modern equipment and look at it these days, and number one, you need a magnifying glass to see the parts.
@@ -464,13 +464,13 @@ Yes, I'm editor, publisher, janitor.
 And janitor, yeah. All right, cold fusion. We were about to take off on that, and I really want to know, and a lot of the audience wants to know because, gee, Wayne, gas prices are hitting new highs. If we ever needed energy, we need it now. Does cold fusion really work?
 
 [00:42:38] Wayne Green:  
-Yes, it sure does. As a matter of fact, I believe within a year you're going to see the first cold fusion-powered products on the market, and I think they're going to have a small unit which will act as a heater for buildings. I got a call recently from one of the readers of my Cold Fusion magazine, saying that he had tested out the the idea on his kitchen table.
+Yes, it sure does. As a matter of fact, I believe within a year you're going to see the first cold fusion-powered products on the market, and I think they're going to have a small unit which will act as a heater for buildings. I got a call recently from one of the readers of my Cold Fusion magazine, saying that he had tested out the idea on his kitchen table.
 
 [00:43:04] Art Bell:  
 How does that work? how How might we duplicate that experiment?
 
 [00:43:08] Wayne Green:  
-Well, you can do it with a couple of nickels in a a sodium mixture, and put a little voltage on it, and you'll find that after a while, it begins to generate a lot more heat than you can account for. And you know, you can put a thermometer in there.
+Well, you can do it with a couple of nickels in a sodium mixture, and put a little voltage on it, and you'll find that after a while, it begins to generate a lot more heat than you can account for. And you know, you can put a thermometer in there.
 
 [00:43:27] Art Bell:  
 Well, let's let's get down to specifics. You said a couple of nickels, so you would obviously attach one wire to each nickel,
@@ -512,7 +512,7 @@ Mm-hmm.
 And what period of time is required before you begin to observe the heat?
 
 [00:43:56] Wayne Green:  
-Well, it takes a couple of days, and then you'll notice that the the liquid begins to really heat up, and far beyond the amount of energy that you're putting into it. Now, it's had a lot of resistance because the oil companies, the coal companies, the gas companies, and the electric companies in their distribution system are in a panic over this because here is a a source of energy that costs about one tenth that of any of the fossil fuels and has no bad side effects. It doesn't. It doesn't create any any of the bad things that we get from nuclear energy and so forth.
+Well, it takes a couple of days, and then you'll notice that the liquid begins to really heat up, and far beyond the amount of energy that you're putting into it. Now, it's had a lot of resistance because the oil companies, the coal companies, the gas companies, and the electric companies in their distribution system are in a panic over this because here is a source of energy that costs about one tenth that of any of the fossil fuels and has no bad side effects. It doesn't. It doesn't create any any of the bad things that we get from nuclear energy and so forth.
 
 [00:44:49] Art Bell:  
 How do we measure, Wayne, the fact that we are getting a fusion reaction, or we're getting more energy out than we're putting in? How do we make that determination?
@@ -854,7 +854,7 @@ Ah, yes. Yes, it would be. No, the
 Steam boiler. If you don't take the steam out.
 
 [00:55:24] Art Bell:  
-I've I've done what I should not do many times, Wayne. And I have charged batteries that say do not charge.
+I've done what I should not do many times, Wayne. And I have charged batteries that say do not charge.
 
 [00:55:30] Wayne Green:  
 Oh
@@ -905,7 +905,7 @@ Well, try to get them interested. Good luck.
 What has happened to us as a nation?
 
 [00:57:39] Wayne Green:  
-Well, our our car companies have never been ahead. Just remember that took the Japanese to force our car companies to make small cars.
+Well, our car companies have never been ahead. Just remember that took the Japanese to force our car companies to make small cars.
 
 [00:57:50] Art Bell:  
 I know, I remember, and it looks like small cars are going to be back in vogue if these gas prices keep up. It also looks like whoever would come out with something like you're saying Toyota may is going to own the market.
@@ -1013,10 +1013,10 @@ Well, we've always had a lot of other attractions, and if you promote something,
 All right, let's move on a little bit. Last time you were on, you talked to us about I don't know if it's a cure for AIDS. I guess you have to be careful what you say here. But it it well, it
 
 [01:05:52] Wayne Green:  
-Certainly reported as that, and was reported as that by the Albert Einstein College of Medicine, who discovered this process and the the first publications of this went into that. They now have a patent on it, and 14 other hospitals have patents on it. But it's still being kept under wraps. It has not been in any of the medical journals, so the doctors know nothing about it.
+Certainly reported as that, and was reported as that by the Albert Einstein College of Medicine, who discovered this process and the first publications of this went into that. They now have a patent on it, and 14 other hospitals have patents on it. But it's still being kept under wraps. It has not been in any of the medical journals, so the doctors know nothing about it.
 
 [01:06:18] Art Bell:  
-All right, let's review what we're talking about. AIDS is a virus. Well, maybe. Well, maybe. Yeah, maybe. Right. All right. So I do think they've isolated it, and they found they say it's a virus. As far as I know, we have never cured a virus. And when people get AIDS, their T cell count begins to drop. The traditional reaction is to give them AZT. As a a matter of fact, there's even been talk in Congress of mandating AZT for a mother who would be pregnant who tests positive.
+All right, let's review what we're talking about. AIDS is a virus. Well, maybe. Well, maybe. Yeah, maybe. Right. All right. So I do think they've isolated it, and they found they say it's a virus. As far as I know, we have never cured a virus. And when people get AIDS, their T cell count begins to drop. The traditional reaction is to give them AZT. As a matter of fact, there's even been talk in Congress of mandating AZT for a mother who would be pregnant who tests positive.
 
 [01:06:54] Wayne Green:  
 Well, thank you, welcome. That's the company that markets AZT. One of the books you need to read-that's on my list of books-you're crazy if you don't read-is called "Dirty Medicine," and a lot of that is the history of the Welcome Company and their promotion of AZT, which has never shown any sign of helping people with AIDS.
@@ -1127,7 +1127,7 @@ No, I'm not selling them. No.
 And you're all
 
 [01:16:47] Wayne Green:  
-I am is a a reporter.
+I am is a reporter.
 
 [01:16:50] Art Bell:  
 And so you're just you've got the materials. You provide schematics, that kind of thing, free of charge, I guess.
@@ -1169,7 +1169,7 @@ Right.
 What do we know about that?
 
 [01:18:40] Wayne Green:  
-Well, we know that that was what was used to cure an awful lot of illnesses up until the antibiotics came along, and then all of a sudden they just dropped it for the new the new fad, and it seems to have an awful lot of value. There's a book out on on colloids, on the silver colloids that people should be looking at, and that'll be on my list of books. But one of the things that the commercial version of the Bob Beck device, and there's an outfit out in Colorado that is supplying these.
+Well, we know that that was what was used to cure an awful lot of illnesses up until the antibiotics came along, and then all of a sudden they just dropped it for the new the new fad, and it seems to have an awful lot of value. There's a book out on colloids, on the silver colloids that people should be looking at, and that'll be on my list of books. But one of the things that the commercial version of the Bob Beck device, and there's an outfit out in Colorado that is supplying these.
 
 [01:19:16] Art Bell:  
 Oh, really?
@@ -1208,7 +1208,7 @@ This is amazing. You want to
 Learn more about? I'll be writing more about that as I as I report on these things.
 
 [01:20:26] Art Bell:  
-What kind of reaction you get to this kind of thing? Both the the cold fusion and this. Do you make people angry with this stuff, Wayne?
+What kind of reaction you get to this kind of thing? Both the cold fusion and this. Do you make people angry with this stuff, Wayne?
 
 [01:20:35] Wayne Green:  
 Not really, because see, I've been writing my editorials in Seventy Three Magazine for 36 years now, and the readers of the magazine know that I haven't been wrong yet. So when I come along with something new, I don't meet anywhere near the amount of resistance that I used to.
@@ -1325,7 +1325,7 @@ And then when he got through, they tested what was in the ashes that were left o
 And
 
 [01:28:25] Wayne Green:  
-Nothing that they put in to start with had a a a weight of over twenty, you know, an atomic weight of over twenty.
+Nothing that they put in to start with had a weight of over twenty, you know, an atomic weight of over twenty.
 
 [01:28:35] Art Bell:  
 Right.
@@ -1481,7 +1481,7 @@ You leave a depression, but you don't leave footprints.
 Not a and these
 
 [01:32:53] Wayne Green:  
-Pictures show clear footprints. Now they showed pictures of the limb when it landed. They were using the retro rockets, and yet when you look at the pictures, there's no hole under them. There's there's dirt and and so forth all under them, showing that there's never been any disturbance, any rockets.
+Pictures show clear footprints. Now they showed pictures of the limb when it landed. They were using the retro rockets, and yet when you look at the pictures, there's no hole under them. There's dirt and and so forth all under them, showing that there's never been any disturbance, any rockets.
 
 [01:33:14] Art Bell:  
 There's
@@ -1493,7 +1493,7 @@ A photograph showing Armstrong and Aldrin saluting the flag.
 Yes.
 
 [01:33:25] Wayne Green:  
-And according to the information with the picture, it was taken the day after they arrived, and or you know so many hours after they arrived. Well, if you calculate where the sun should have been at that time, it should have been at about 12.2 degrees above the horizon. If you measure the shadow for Aldrin, you find that the sun at that time had to be twenty six point twenty six point four degrees above the horizon. If you measure the the shadow for Armstrong, the sun had to be at thirty six point nine degrees above the horizon, and the two shadows cross. Why isn't that weird?
+And according to the information with the picture, it was taken the day after they arrived, and or you know so many hours after they arrived. Well, if you calculate where the sun should have been at that time, it should have been at about 12.2 degrees above the horizon. If you measure the shadow for Aldrin, you find that the sun at that time had to be twenty six point twenty six point four degrees above the horizon. If you measure the shadow for Armstrong, the sun had to be at thirty six point nine degrees above the horizon, and the two shadows cross. Why isn't that weird?
 
 [01:34:06] Art Bell:  
 Yes.
@@ -1709,7 +1709,7 @@ Well, the government is pretty good at keeping secrets. At times, I know that I'
 Wasn't there a news item? They believed they had found her remains or remains of the airplane on a South Pacific island.
 
 [01:40:02] Wayne Green:  
-There's been a number of those. They they went there in one island and looked for it and found a shoe that they thought might have been hers. But there's a book out just 30 years ago by Fred Goerner that told the the real story, the honest story of what happened to her and what it was all about. And that this it was called a search for Amelia Earhart. It's available in paperback and hardback. I've got both copies here.
+There's been a number of those. They they went there in one island and looked for it and found a shoe that they thought might have been hers. But there's a book out just 30 years ago by Fred Goerner that told the real story, the honest story of what happened to her and what it was all about. And that this it was called a search for Amelia Earhart. It's available in paperback and hardback. I've got both copies here.
 
 [01:40:29] Art Bell:  
 Well, I'll buy it. What happened to her?
@@ -1835,7 +1835,7 @@ Well, it has the same, you know, you don't have to.
 I know there, we can put things together to do that.
 
 [01:46:53] Caller 2:  
-Yes, I mean, the the bag of cement, you can, like, put your fingerprint in it, and there's no moisture in there.
+Yes, I mean, the bag of cement, you can, like, put your fingerprint in it, and there's no moisture in there.
 
 [01:46:58] Wayne Green:  
 Oh, yes, there is.
@@ -1922,7 +1922,7 @@ Okay.
 All right. All right. All right. Thank you very much, sir. And take care. No, those are good points. If it's round, it's going to fill in, and there certainly is no humidity. There's no atmosphere, and there are wildly varying temperatures.
 
 [01:48:42] Wayne Green:  
-Well, no, there's one temperature. There's the the sun when it's out.
+Well, no, there's one temperature. There's the sun when it's out.
 
 [01:48:47] Art Bell:  
 That's right. It's
@@ -1934,7 +1934,7 @@ Very hot.
 Yes.
 
 [01:48:49] Wayne Green:  
-Our our people have only been there during sunlight. They have not been there at night. So it's very hot there, and those suits are cannot possibly hold a cooling system that would take care of the amount of heat that there is there.
+Our people have only been there during sunlight. They have not been there at night. So it's very hot there, and those suits are cannot possibly hold a cooling system that would take care of the amount of heat that there is there.
 
 [01:49:05] Art Bell:  
 All right. First time caller line. You're on the air with Wayne Green. Hi.
@@ -2150,7 +2150,7 @@ Right.
 How then do you account for the increased skin cancer?
 
 [01:53:53] Wayne Green:  
-Well, I think we're having increased reports of it. I'm not sure that the the amount of skin cancer is actually increasing.
+Well, I think we're having increased reports of it. I'm not sure that the amount of skin cancer is actually increasing.
 
 [01:54:02] Art Bell:  
 There was also a report that men, cancer for men since World War II, all cancers have increased non-smoking related Wayne by 300% since World War II.
@@ -2246,7 +2246,7 @@ Jones at BYU? Yes, I have. And do you know the theory? And he has
 Been debunked very thoroughly in my magazine.
 
 [01:57:18] Caller 9:  
-Well, I don't think so because his his theory is that.
+Well, I don't think so because his theory is that.
 
 [01:57:23] Wayne Green:  
 Well, all of the other physicists think though
@@ -2624,7 +2624,7 @@ And you'll send me one.
 Well, if you send me a couple dollars, I'll send you an overview on cold fusion, bringing you up to date on where the state of the art is, and that'll tell you how to subscribe, which isn't cheap.
 
 [02:12:34] Caller 10:  
-That'll be great. I'll do that. All right. And I got one more question, sir. Sure. If I made that AIDS and the the virus killer. Right. you talked about patents. Is that legal to make it, and just as long as I didn't sell it?
+That'll be great. I'll do that. All right. And I got one more question, sir. Sure. If I made that AIDS and the virus killer. Right. you talked about patents. Is that legal to make it, and just as long as I didn't sell it?
 
 [02:12:49] Wayne Green:  
 Oh yes, the patents that have been granted on that are by the hospitals for taking the blood out of the body and passing it through an electric current. There are no patents on the device for doing it in the body, in vivo, as they call it.
@@ -2861,7 +2861,7 @@ All right, I answer everything. All right, we'll go ahead and launch a question.
 Well, I'm gonna, I'm gonna send off for his things and everything. I've got his address, but I just wanted to tell you that this is just the greatest program you've ever had. I'm just laughing. I love it.
 
 [02:18:34] Art Bell:  
-All right. Well, I'm, I'm glad you're enjoying high entertainment at very least, Wayne. All right, time for one more at the bottom of the hour here. You're on the air with Wayne Green on the first-time caller line. Where are you, please?
+All right. Well, I'm glad you're enjoying high entertainment at very least, Wayne. All right, time for one more at the bottom of the hour here. You're on the air with Wayne Green on the first-time caller line. Where are you, please?
 
 [02:18:47] Caller 14:  
 I'm in Salt Lake City.
@@ -2941,7 +2941,7 @@ Yes, but I've got a guest.
 [02:22:24] Caller 15:  
 No. Oh, never mind the guest.
 
-Oh, I'm. I'm sorry. What I had a. I had the answer for you, Art, for that question on on the moon or why it leaves prints. Hello. Hello. Oh, the reason being is that all of the moon material is paramagnetic. If you recall.
+Oh, I'm. I'm sorry. What I had a. I had the answer for you, Art, for that question on the moon or why it leaves prints. Hello. Hello. Oh, the reason being is that all of the moon material is paramagnetic. If you recall.
 
 [02:22:49] Art Bell:  
 I don't.
@@ -3319,7 +3319,7 @@ Is that it?
 My question for you, Mister Green, is about the moon thing and everything. I mean, you you explain a little bit here and there, but basically, you keep coming back to, "Well, why don't you read the book?" Right. I'm sorry, sir. I'm listening to a radio, and I I drive a truck for a living. I okay. You know, I would like to hear more about things. I would just like to hear you explain more because I think you're a very intelligent person. But I would, I I too am inquisitive, but I don't seem to be hearing much from you other than read the book. All right.
 
 [02:35:01] Wayne Green:  
-Okay. Well, yes, because that that would be the topic for a couple of hours. There's the matter of the sun's heat. Cold does not radiate. You know how a thermos bottle works. and therefore we have this sun's heat because they're there on the moon only in the daytime, and you have to have an enormous cooling system to keep them from boiling. Number two, the solar flares and the solar wind, which cause our aurora, we're protected by the Van Allen belt. As soon as you get out of there, you have a thousand to a million times more radiation than the body can stand, and it takes an estimated six feet of lead to protect you from that. And they didn't have that on any of our trips out there. There's no, let's see now. There's no mention whatever at any time of these astronauts seeing the stars, and yet that's the one thing that's going to really jump out at you once you're outside there. Then there's a matter of the spacesuit pressure. It takes at least five or six pounds per square inch to keep the body from falling apart. And yet, if you have five or six pounds per square inch over our atmospheric pressure, you have something like a a football which doesn't bend. And those suits should look like Michelin men. Then you have the matter of navigation, where they were able to pinpoint navigate over an enormous distance with almost no corrections, which is almost impossible. Then you have the 1967, when this whole thing first got going, and we had 11 astronauts die under strange circumstances, all in one year. Some of them reputed to be causing trouble and maybe blowing the whistle on this. So the book goes through all of these things in great detail.
+Okay. Well, yes, because that that would be the topic for a couple of hours. There's the matter of the sun's heat. Cold does not radiate. You know how a thermos bottle works. and therefore we have this sun's heat because they're there on the moon only in the daytime, and you have to have an enormous cooling system to keep them from boiling. Number two, the solar flares and the solar wind, which cause our aurora, we're protected by the Van Allen belt. As soon as you get out of there, you have a thousand to a million times more radiation than the body can stand, and it takes an estimated six feet of lead to protect you from that. And they didn't have that on any of our trips out there. There's no, let's see now. There's no mention whatever at any time of these astronauts seeing the stars, and yet that's the one thing that's going to really jump out at you once you're outside there. Then there's a matter of the spacesuit pressure. It takes at least five or six pounds per square inch to keep the body from falling apart. And yet, if you have five or six pounds per square inch over our atmospheric pressure, you have something like a football which doesn't bend. And those suits should look like Michelin men. Then you have the matter of navigation, where they were able to pinpoint navigate over an enormous distance with almost no corrections, which is almost impossible. Then you have the 1967, when this whole thing first got going, and we had 11 astronauts die under strange circumstances, all in one year. Some of them reputed to be causing trouble and maybe blowing the whistle on this. So the book goes through all of these things in great detail.
 
 [02:37:06] Art Bell:  
 All right, good Wayne. I'm glad you got to get to that. East of the Rockies, you're on the air with Wayne Green. Hi.
@@ -3979,7 +3979,7 @@ United
 States satellite
 
 [03:04:27] Art Bell:  
-Broadcast. Well, we're we're working on that right now. Funny. You are. sure.
+Broadcast. Well, we're working on that right now. Funny. You are. sure.
 
 [03:04:30] Caller 33 (Mike):  
 Okay, is there any channel? You have any idea where where you'll be?
@@ -4198,7 +4198,7 @@ Oh yes, I mean some of them were very devilish.
 And then it talks in Revelations about the devil being thrown back down to earth. So in other words, like I'm saying, very possible that in other words, the Antichrist is not going to be a man. It's going to be the devil himself.
 
 [03:16:32] Art Bell:  
-All right, sir. I appreciate that word of warning. Thank you. Well, that's that's comforting to me, since you know, there are those who call me the Antichrist. Me, the Antichrist. Not east of the Rockies, you're on the air. No, west of the Rockies, you're on the air. Good morning.
+All right, sir. I appreciate that word of warning. Thank you. Well, that's comforting to me, since you know, there are those who call me the Antichrist. Me, the Antichrist. Not east of the Rockies, you're on the air. No, west of the Rockies, you're on the air. Good morning.
 
 [03:16:53] Caller 38:  
 Yes, Art. Love your program.

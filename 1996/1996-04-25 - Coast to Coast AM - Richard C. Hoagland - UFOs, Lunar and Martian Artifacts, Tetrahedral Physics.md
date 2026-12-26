@@ -266,7 +266,7 @@ Would strike the surface and then explode.
 Yeah, or if something came in at something of an angle, you could get something that would be sort of a smooshed out area, as opposed to a perfect hole, which would mean a direct impact, right?
 
 [00:29:58] Richard C. Hoagland:  
-Actually, the experiments experiments that NASA conducted years ago at Ames and at Johnson indicate that most impacts, even at shallow angles, will create a circular hole. It's because the velocities are so high. We're not talking about bullets into you know furniture or or concrete. We're talking about objects that are moving at miles per second. If something is moving at miles per second, when it strikes a solid object, the the impact is faster than the speed of sound in the object. Therefore, the dynamics of the resulting conversion of kinetic energy into potential or potential energy into into a thermal energy is very very very high. It creates a round explosion crater. It's like a bomb goes off, even at a very shallow angle. What we're seeing in these approach shots, and we will put them up on the web so people can see them, we are seeing the lunar module Antares landing in what, if I showed this to an anthropologist or an archaeologist, would look like an aerial photograph taken in the Middle East of some of the Sumerian or Babylonian or Assyrian tells and berms and and ancient cities drifted over by desert sand.
+Actually, the experiments experiments that NASA conducted years ago at Ames and at Johnson indicate that most impacts, even at shallow angles, will create a circular hole. It's because the velocities are so high. We're not talking about bullets into you know furniture or or concrete. We're talking about objects that are moving at miles per second. If something is moving at miles per second, when it strikes a solid object, the impact is faster than the speed of sound in the object. Therefore, the dynamics of the resulting conversion of kinetic energy into potential or potential energy into into a thermal energy is very very very high. It creates a round explosion crater. It's like a bomb goes off, even at a very shallow angle. What we're seeing in these approach shots, and we will put them up on the web so people can see them, we are seeing the lunar module Antares landing in what, if I showed this to an anthropologist or an archaeologist, would look like an aerial photograph taken in the Middle East of some of the Sumerian or Babylonian or Assyrian tells and berms and and ancient cities drifted over by desert sand.
 
 [00:31:16] Art Bell:  
 All right, let me tell you what a lot of people say, Richard, because this is important. They look at your photographs and or NASA's photographs, enhanced by you, and they say, " But look, this is all pixel stuff. We're down so far into the pixel range and magnified so much that you could-it's almost like a giant space Rorschach test-and you could see anything in this.”
@@ -284,7 +284,7 @@ Because the size of the pixels is far below the size of the structures. I mean, 
 No, well, it's up for explanation though, because a lot of people are frankly not used to looking at this. They don't know what they're seeing. Without explanation to them, it's what they come up with.
 
 [00:32:06] Richard C. Hoagland:  
-Now that's a different a different tale because you're right. A lot of people don't know what they're seeing. The reason a lot of people don't know what they're seeing is because a lot of people don't know what they're seeing about everything. We have bequeathed our birthright, our our destiny, to experts in most areas of human activities. We do not make our own decisions. We wait for someone to tell us what reality is. One of the interesting process problems of this investigation has been we're laying information out before people who do not have even a modicum of expertise to know how to look at pictures and make decisions. They have to go through a learning experience.
+Now that's a different a different tale because you're right. A lot of people don't know what they're seeing. The reason a lot of people don't know what they're seeing is because a lot of people don't know what they're seeing about everything. We have bequeathed our birthright, our destiny, to experts in most areas of human activities. We do not make our own decisions. We wait for someone to tell us what reality is. One of the interesting process problems of this investigation has been we're laying information out before people who do not have even a modicum of expertise to know how to look at pictures and make decisions. They have to go through a learning experience.
 
 And what I've seen, which is on the beneficial side, is a lot of people because they care, they want to know the answer. They're doing their homework to learn what pixels are, to learn what gamma curves are, to learn what contrast enhancements are what high pass filters are. You know the reason that we we have the gallery opening here in New York and the photographs are still up is that I wanted to show to photographers, professional photographers. Remember our conversation tonight about how half of New York is made up of photographers.
 
@@ -546,7 +546,7 @@ Right.
 You can't get a grasp of it from that.
 
 [00:49:49] Art Bell:  
-Well, okay. That's that's the reason I brought you on because I get a lot of people who send me email and they go up there and they look at those photographs and they say pixels, fuzzy, can't tell, don't know. I take it that you came away from the in person presentation with a different view.
+Well, okay. That's the reason I brought you on because I get a lot of people who send me email and they go up there and they look at those photographs and they say pixels, fuzzy, can't tell, don't know. I take it that you came away from the in person presentation with a different view.
 
 [00:50:06] Caller 1:  
 Completely, completely different.
@@ -576,7 +576,7 @@ Keith Rowland and Myron McCloud.
 That's right.
 
 [00:52:00] Richard C. Hoagland:  
-Who have have done yeoman service in accommodating our our guest privileges on your web page? Did such a sterling job in organizing material, you know, long distance and through extreme, you know, short short time frames.
+Who have have done yeoman service in accommodating our guest privileges on your web page? Did such a sterling job in organizing material, you know, long distance and through extreme, you know, short short time frames.
 
 [00:52:16] Art Bell:  
 Yes, Keith is good at that.
@@ -986,7 +986,7 @@ It was magic. Magic is any, as Arthur C. Clarke says, “Any sufficiently advanc
 Mm-hmm.
 
 [01:12:30] Richard C. Hoagland:  
-To which the Hoagland corollary would be any sufficiently advanced science. All right. Because science is scientia, knowing. All right. Science is merely knowing. It's organized knowledge, organized knowing. Technology is the the engineering that comes from that organized knowing, where you put it together as a gadget and then you sell it to somebody to do something useful. So, hyperdimensional physics is to current physics the way current physics is to our physics of 200 years ago. It is a physics that mathematically can describe now certain visible characteristics of the world of the universe in ways that that reach out to causes that are not immediately apparent in three dimensions, like invisible radiation, ultraviolet or infrared.
+To which the Hoagland corollary would be any sufficiently advanced science. All right. Because science is scientia, knowing. All right. Science is merely knowing. It's organized knowledge, organized knowing. Technology is the engineering that comes from that organized knowing, where you put it together as a gadget and then you sell it to somebody to do something useful. So, hyperdimensional physics is to current physics the way current physics is to our physics of 200 years ago. It is a physics that mathematically can describe now certain visible characteristics of the world of the universe in ways that that reach out to causes that are not immediately apparent in three dimensions, like invisible radiation, ultraviolet or infrared.
 
 [01:13:24] Art Bell:  
 All right, stop there.
@@ -1103,7 +1103,7 @@ Looked awfully similar in terms of the actual hardware produced to this tethered
 Right.
 
 [01:20:10] Richard C. Hoagland:  
-In other words, just schematically, what Tesla was working on you know since sixty, seventy, eighty years ago, and what NASA put up in orbit, you know, a few weeks ago, looked eerily similar. The difference, of course, was scale, because they were in space. NASA could produce a Tesla system that was thirteen miles long. The one at Colorado Springs was only a few hundred feet high. The the tower that he tried to produce over here on Long Island was, you know, going to be a couple of hundred feet high, but located on Earth at exactly the same latitude as the major pyramid of the Cydonia complex on Mars, forty point eight six eight degrees north latitude. So you begin to begin to perceive that there were people, giants in physics and engineering, in the last century and earlier in the century, that had either figured things out, had put the pieces together, had decoded ancient documents from a long time ago, and tried to bequeath us this extraordinary, stunning advance in unified field theory and hyperdimensional physics in the way the universe works. And something happened when Tesla died. The story is told that the FBI moved in before the body was even cold, and literally confiscated all his papers. Why? What could they possibly have thought was in those documents that would have affected national security in 1942? I think that's when he died in 42. forty-two.
+In other words, just schematically, what Tesla was working on you know since sixty, seventy, eighty years ago, and what NASA put up in orbit, you know, a few weeks ago, looked eerily similar. The difference, of course, was scale, because they were in space. NASA could produce a Tesla system that was thirteen miles long. The one at Colorado Springs was only a few hundred feet high. The tower that he tried to produce over here on Long Island was, you know, going to be a couple of hundred feet high, but located on Earth at exactly the same latitude as the major pyramid of the Cydonia complex on Mars, forty point eight six eight degrees north latitude. So you begin to begin to perceive that there were people, giants in physics and engineering, in the last century and earlier in the century, that had either figured things out, had put the pieces together, had decoded ancient documents from a long time ago, and tried to bequeath us this extraordinary, stunning advance in unified field theory and hyperdimensional physics in the way the universe works. And something happened when Tesla died. The story is told that the FBI moved in before the body was even cold, and literally confiscated all his papers. Why? What could they possibly have thought was in those documents that would have affected national security in 1942? I think that's when he died in 42. forty-two.
 
 [01:21:45] Art Bell:  
 Of course, maybe they didn't know,
@@ -1302,7 +1302,7 @@ Well, I could drag the phone over to the speaker.
 Could you really?
 
 [01:30:59] Richard C. Hoagland:  
-Well, actually, there's there's people. We were in a townhouse, and I'd have to turn it up so you could.
+Well, actually, there's people. We were in a townhouse, and I'd have to turn it up so you could.
 
 [01:31:03] Art Bell:  
 Oh, I see.
@@ -1364,7 +1364,7 @@ What bothers me that there apparently has been a decision made, and designated y
 That's right.
 
 [01:32:47] Richard C. Hoagland:  
-And at some point in the next few weeks or months or year, maybe I would give this maybe a year at the rate of this trend curve. The the officialdom is basically going to say, okay, boys and girls, we're not alone, and they are here, and that's the problem you got to face. And we're not going through any safe decompression window of playing around with ruins and ancient structures. We're going directly, you know, for going for two hundred dollars, and we're being led there by a diverse group of people. People like Sagan, who now say, "Well, maybe I'm not right here," or Mitchell, who is, you know, founded Noetics and has been a kind of a out there astronaut anyway. People like Cooper, who was always a rebel, who's been saying these things at the UN and behind the scenes for years, but has never gone public with what apparently he's going on UPN and is going to talk about, you know, next week.
+And at some point in the next few weeks or months or year, maybe I would give this maybe a year at the rate of this trend curve. The officialdom is basically going to say, okay, boys and girls, we're not alone, and they are here, and that's the problem you got to face. And we're not going through any safe decompression window of playing around with ruins and ancient structures. We're going directly, you know, for going for two hundred dollars, and we're being led there by a diverse group of people. People like Sagan, who now say, "Well, maybe I'm not right here," or Mitchell, who is, you know, founded Noetics and has been a kind of a out there astronaut anyway. People like Cooper, who was always a rebel, who's been saying these things at the UN and behind the scenes for years, but has never gone public with what apparently he's going on UPN and is going to talk about, you know, next week.
 
 [01:33:43] Art Bell:  
 Yes,
@@ -1382,7 +1382,7 @@ Well, the difference between you getting samples and us looking at pictures is t
 I know, but the sum, the sum and total, though the sum and total of your information or mine or however it generates, is to promote the acceleration of this curve.
 
 [01:34:46] Richard C. Hoagland:  
-Well, not true, not true, because we're on two different paths. I am firmly convinced that the the worst thing on earth or offers would be if the government were to come out tomorrow and admit that there are aliens running around in our neighborhood. And the reason is not because I'm afraid of aliens. You know, I don't really have much you know for or again aliens. All right, never met an alien yet. My problem is distraction. The human race is so easily distracted. I hold up for Exhibit A the O.J. Simpson trial. Can you imagine how people like the the mongoose mesmerized by the dancing weaving cobra? How people will be mesmerized and distracted to the nth degree by even the plausibility of real bona fide aliens running around in spaceships?
+Well, not true, not true, because we're on two different paths. I am firmly convinced that the worst thing on earth or offers would be if the government were to come out tomorrow and admit that there are aliens running around in our neighborhood. And the reason is not because I'm afraid of aliens. You know, I don't really have much you know for or again aliens. All right, never met an alien yet. My problem is distraction. The human race is so easily distracted. I hold up for Exhibit A the O.J. Simpson trial. Can you imagine how people like the mongoose mesmerized by the dancing weaving cobra? How people will be mesmerized and distracted to the nth degree by even the plausibility of real bona fide aliens running around in spaceships?
 
 [01:35:38] Art Bell:  
 Sure.
@@ -1475,7 +1475,7 @@ Not at all. He approached it very calmly, very scientifically, very very nonchal
 And it stopped Michael Jackson fairly cold, I guess.
 
 [01:40:40] Caller 3 (Aaron):  
-Yeah, the thing is though that earlier what you stated about the about the other, I didn't catch that I guess because when I was listening on, apparently I guess they brought another guest right away. I don't know that's that's a question mark. I'm going to call for KABC and get the transcripts on that. I want to find out for sure. I'm not doubting you, Mr. Hoagland. More than likely he did say that. I find him missed it. I do recall something, but again I kind of had woken up in a quick hurry, and I said, "Well, all this, you know, trust him and push my trusty speed dial number."
+Yeah, the thing is though that earlier what you stated about the about the other, I didn't catch that I guess because when I was listening on, apparently I guess they brought another guest right away. I don't know that's a question mark. I'm going to call for KABC and get the transcripts on that. I want to find out for sure. I'm not doubting you, Mr. Hoagland. More than likely he did say that. I find him missed it. I do recall something, but again I kind of had woken up in a quick hurry, and I said, "Well, all this, you know, trust him and push my trusty speed dial number."
 
 [01:41:10] Art Bell:  
 All right. Well, we're glad you got through, and we're glad you got to ask the question, and I wanted to give you credit for it, since you had faxed me. So, thank you, Aaron, and stay on the alert down there. Stay awake.
@@ -1544,7 +1544,7 @@ Yeah. Beyond that, what's the most interesting mystery of that whole real life s
 The amazement of how they made it back at all.
 
 [01:45:05] Richard C. Hoagland:  
-Well, not quite, but that's that's up there, all right. What was the one theme that was recurrent through the film, really underscored that to this day has never been satisfactorily explained?
+Well, not quite, but that's up there, all right. What was the one theme that was recurrent through the film, really underscored that to this day has never been satisfactorily explained?
 
 [01:45:17] Art Bell:  
 I'm not going to be good on this one, Watke.
@@ -1666,7 +1666,7 @@ Or should average? Yes.
 Well, it has to.
 
 [01:49:33] Art Bell:  
-Assuming the the venting were occurring, which I would think it would have to if it were even still occurring at an even rate. Yeah.
+Assuming the venting were occurring, which I would think it would have to if it were even still occurring at an even rate. Yeah.
 
 [01:49:39] Richard C. Hoagland:  
 Well, even if it's as the whole thing is, we're talking about days, and and even after they corrected it close to the Earth, they found it was still shallowing. Well, here is the quintessence of the predictive model of hyperdimensional physics, because what no one has ever thought about, because they had no reason to think about this until they go back and look at Maxwell 100 years ago, or look at De Palma, the experiments I talked about at the UN,
@@ -2085,7 +2085,7 @@ Yes, this is Janet from Portland, Oregon.
 Hi, Janet.
 
 [02:16:25] Caller 4 (Janet):  
-And because it's my first time calling, I'm a little nervous, but am just very grateful, Mr. Bell, that you've taken my call, and I am just ever so pleased to hear Mr. Hoagland speaking tonight. I am-I'm so nervous. I want-I what I'd like to say is that I feel that it a person like Mr. Hoagland and yourself, who is very brave and courageous, to keep going forward in searching for the truth of what is of life outside of our our world here. And because I had experiences of when we had three thousand acre ranch was the first experience with UFO and then and altered my life so much in raising my children. I learned to be fearful and sort of and always hide in the closet, not speak of the things that happened and so on. So my question to Mr. Hoagland is: after listening to this very interesting program, where he speaks about that he feels that things are coming more and more, where we're going to have more revolution, revelation of of the of the facts and the truth about other other life outside of what we know here.
+And because it's my first time calling, I'm a little nervous, but am just very grateful, Mr. Bell, that you've taken my call, and I am just ever so pleased to hear Mr. Hoagland speaking tonight. I am-I'm so nervous. I want-I what I'd like to say is that I feel that it a person like Mr. Hoagland and yourself, who is very brave and courageous, to keep going forward in searching for the truth of what is of life outside of our world here. And because I had experiences of when we had three thousand acre ranch was the first experience with UFO and then and altered my life so much in raising my children. I learned to be fearful and sort of and always hide in the closet, not speak of the things that happened and so on. So my question to Mr. Hoagland is: after listening to this very interesting program, where he speaks about that he feels that things are coming more and more, where we're going to have more revolution, revelation of of the of the facts and the truth about other other life outside of what we know here.
 
 [02:17:55] Art Bell:  
 Yes.
@@ -2170,7 +2170,7 @@ All right, sir. I appreciate the call. There is another kind of tyranny, though,
 Art, it's even more basic. When Ben Franklin was asked by that nameless woman after the Continental Congress, you know, in Philadelphia, what kind of a government we had, and he said to her, " Madam, a republic." If we can. He also then added, " If you can keep it,
 
 [02:26:14] Richard C. Hoagland:  
-The keep it part is you got to do your homework. You can't turn this over to experts. And what we've done is turned over our our lives, our reality, to a bunch of experts. What I'm trying to do in this in this investigation, with the help of some very dear friends and colleagues, and more growing every day, and now democratized through this marvelous new tool called the internet, where we launch the enterprise mission this evening to boldly go where someone has gone before. We are trying to democratize a process. It's not so much that we have wisdom, sir. It's that we have a process for ultimately, if we you know live long enough, acquiring a modicum of wisdom. Everybody can do this. This is not, pardon the pun, rocket science. All you got to do is go back to basics and start asking questions of how does the world really work, and don't listen to Ted Koppel, a lot, some, but not a lot.
+The keep it part is you got to do your homework. You can't turn this over to experts. And what we've done is turned over our lives, our reality, to a bunch of experts. What I'm trying to do in this in this investigation, with the help of some very dear friends and colleagues, and more growing every day, and now democratized through this marvelous new tool called the internet, where we launch the enterprise mission this evening to boldly go where someone has gone before. We are trying to democratize a process. It's not so much that we have wisdom, sir. It's that we have a process for ultimately, if we you know live long enough, acquiring a modicum of wisdom. Everybody can do this. This is not, pardon the pun, rocket science. All you got to do is go back to basics and start asking questions of how does the world really work, and don't listen to Ted Koppel, a lot, some, but not a lot.
 
 [02:27:13] Art Bell:  
 As a reference, at least, West of the Rockies, you're on the air with Richard C. Hoagland in New York. Hello. Hello. Where are you?
@@ -2421,7 +2421,7 @@ And the Sprint commercials are known basically for you can hear a pin drop.
 Yes.
 
 [02:38:26] Richard C. Hoagland:  
-The reason you can hear a pin drop is because we have developed the technology of ultra clear and pure optical fibers that allow us, with very few relays, to send laser pulse signals carrying digital telephone voice, you know, data and other information from coast to coast with very few repeaters. The the transparency of these optical fibers can only be appreciated if you look at the photographs we now are looking at, taken of the moon, because the glass structures we're looking at, remember the Memphis guy who was so impressed with the Earth rising.
+The reason you can hear a pin drop is because we have developed the technology of ultra clear and pure optical fibers that allow us, with very few relays, to send laser pulse signals carrying digital telephone voice, you know, data and other information from coast to coast with very few repeaters. The transparency of these optical fibers can only be appreciated if you look at the photographs we now are looking at, taken of the moon, because the glass structures we're looking at, remember the Memphis guy who was so impressed with the Earth rising.
 
 [02:39:05] Art Bell:  
 I do indeed.
@@ -2897,7 +2897,7 @@ They're looking at what is called differential ejection. All right, think of the
 Makes sense.
 
 [02:59:41] Richard C. Hoagland:  
-The idea is that what happens is that this nudges in a cyclic way orbits of the little bitty stuff at the expense of very little motion of the big stuff because the little guys will move quicker than the big guys because of inertia. So you then wind up with orbits that cross the orbits of the big guys at some point, or other guys, and because of gravitational deflection, some of these pieces are ejected from the solar system. Others wind up smashing into planets, and so what initially starts out kind of circular winds up very elliptical. So some of this stuff is ejected into very long orbits that then comes back in after several million years, and that's what we see as first time, first long period comets. That's the standard primordial model. What Tom says is that you had solar system formation, you had planet formation, and then you have some mysterious force that tends to blow planets up, which is unsettling to an awful lot of people. Think about it. We live on one, and that the pieces then come back in these long elliptical orbits, and it's the pieces of blown-up planets from past eras that we're seeing as asteroids and comets. If there there are clear observational predictions you can make that should allow you to distinguish, to differentiate between these two radically different ideas. And in terms of keeping score, so far Tom's side is ahead, except the the game is is rigged. The the other guys have they control the journals, they control the airwaves, they control the media, they control the conferences, and so Tom and his people are way outnumbered, and it ain't fair. But that's science the way it's practiced in the latter part of the 20th century.
+The idea is that what happens is that this nudges in a cyclic way orbits of the little bitty stuff at the expense of very little motion of the big stuff because the little guys will move quicker than the big guys because of inertia. So you then wind up with orbits that cross the orbits of the big guys at some point, or other guys, and because of gravitational deflection, some of these pieces are ejected from the solar system. Others wind up smashing into planets, and so what initially starts out kind of circular winds up very elliptical. So some of this stuff is ejected into very long orbits that then comes back in after several million years, and that's what we see as first time, first long period comets. That's the standard primordial model. What Tom says is that you had solar system formation, you had planet formation, and then you have some mysterious force that tends to blow planets up, which is unsettling to an awful lot of people. Think about it. We live on one, and that the pieces then come back in these long elliptical orbits, and it's the pieces of blown-up planets from past eras that we're seeing as asteroids and comets. If there there are clear observational predictions you can make that should allow you to distinguish, to differentiate between these two radically different ideas. And in terms of keeping score, so far Tom's side is ahead, except the game is is rigged. The other guys have they control the journals, they control the airwaves, they control the media, they control the conferences, and so Tom and his people are way outnumbered, and it ain't fair. But that's science the way it's practiced in the latter part of the 20th century.
 
 [03:01:25] Art Bell:  
 All right, caller, that's going to have to do it. That's your quota plus a little west of the Rockies, you're on the air with Richard C. Hoagland. Good morning.
@@ -3065,7 +3065,7 @@ Yep, and if you look at the Zond 3 photo, you'll see that you're seeing a three-
 Sure. Okay, and you know, lastly, is the Phobos moon of Mars in a solid orbit.
 
 [03:07:30] Art Bell:  
-Oh, that's that's a good question. There was a strange prediction made by Gordon Michael Scallion regarding Phobos recently.
+Oh, that's a good question. There was a strange prediction made by Gordon Michael Scallion regarding Phobos recently.
 
 [03:07:37] Richard C. Hoagland:  
 Oh, really?

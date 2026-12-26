@@ -1298,7 +1298,7 @@ Oh, exactly. And that operation is scheduled for September.
 Well, see, you can close the deal with something of this magnitude. You know what I mean by close the deal?
 
 [01:36:53] Edward A. Dames:  
-Yes, I do. But it isn't just. This is not just the solution to a mystery. For instance, like like finding Amelia Earhart's remains or her aircraft, that that brings closure to something. This changes the pages of history, because it proves that the French beat Lindbergh by 12 days, and that and even though they would not have been eligible for the Orteig Prize, they really did accomplish a transatlantic mission, and we also recover by recovering the aircraft. We may be lucky enough, depending on the location and and degree of degradation, the remains of the crew as well, and return them to the French. So it's a big thing for us. It's our flagship project, and it's a whole lot more fun than finding dead kids.
+Yes, I do. But it isn't just. This is not just the solution to a mystery. For instance, like like finding Amelia Earhart's remains or her aircraft, that that brings closure to something. This changes the pages of history, because it proves that the French beat Lindbergh by 12 days, and that and even though they would not have been eligible for the Orteig Prize, they really did accomplish a transatlantic mission, and we also recover by recovering the aircraft. We may be lucky enough, depending on the location and degree of degradation, the remains of the crew as well, and return them to the French. So it's a big thing for us. It's our flagship project, and it's a whole lot more fun than finding dead kids.
 
 [01:37:35] Art Bell:  
 Yeah, I suppose so. I certainly hope that you nail one of these soon, Ed. You really need it.
@@ -1961,7 +1961,7 @@ So, okay, east of the Rockies. Good morning. You're on the air with Major Ed Dam
 Okay. Hi, Art. Good morning, Art. Good morning, Major Dames. Morning. This is Michelle in Chicago, and I had a quick question, actually, too, if I could. But the question I was really wondering about is during, or maybe before, after the kill shot event, are there going to be like you know people describe sacred cities forming or people coming together during?
 
 [02:08:56] Edward A. Dames:  
-No, no. That's going after a series of these these kill shots, these solar flares, there's going to be a Mad Max scenario first for quite a while.
+No, no. That's going after a series of these kill shots, these solar flares, there's going to be a Mad Max scenario first for quite a while.
 
 [02:09:09] Art Bell:  
 All right.

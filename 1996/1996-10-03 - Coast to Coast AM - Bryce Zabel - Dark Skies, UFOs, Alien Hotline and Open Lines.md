@@ -275,7 +275,7 @@ Even if I was a big baseball fan, I'd have to change now. I guess.
 Well, I'm going to tell you what to hope for. I too am not a big baseball fan, though I'm on many stations that, for example, ABC in Los Angeles carry the Dodgers, so they probably don't want to hear this. But, but you know, it preempts me from time to time, and frankly, I'm hoping the Umps go out on strike and stay out, ending the season forever. Anyway, so you'll be back in two weeks. I don't suppose you want to tell us anything about what is coming.
 
 [00:27:51] Bryce Zabel:  
-Oh, I'd love to tell you about all kinds of things that are coming. I, a long time ago, had this conversation with Brent when we were talking about, you know, if we in success would would our our timeline end up posted on the internet, and and would we have to be very careful about, you know, whether our scripts would be posted and things like that. And we decided there were only two tactics you could take. You could either try to keep a lid on something which maybe you could never keep a lid on, or you could be a little more open about it and let the people who don't want to know some of the things that are coming tune out. So we've taken the attitude that unlike some shows and movies that number their scripts and try to keep them from getting out because I guess they're paranoid. We have enough paranoia in our show that we don't need to have it in our in our lives as well. All right, so I'll be happy to talk about anything that's coming up.
+Oh, I'd love to tell you about all kinds of things that are coming. I, a long time ago, had this conversation with Brent when we were talking about, you know, if we in success would would our timeline end up posted on the internet, and and would we have to be very careful about, you know, whether our scripts would be posted and things like that. And we decided there were only two tactics you could take. You could either try to keep a lid on something which maybe you could never keep a lid on, or you could be a little more open about it and let the people who don't want to know some of the things that are coming tune out. So we've taken the attitude that unlike some shows and movies that number their scripts and try to keep them from getting out because I guess they're paranoid. We have enough paranoia in our show that we don't need to have it in our in our lives as well. All right, so I'll be happy to talk about anything that's coming up.
 
 [00:28:48] Art Bell:  
 All right, we did get a fax from the guy who sent this. Said it was a joke. Ha ha ha, not funny. So not funny.
@@ -284,7 +284,7 @@ All right, we did get a fax from the guy who sent this. Said it was a joke. Ha h
 Yeah, no, that's right. Not in the middle of all this, but indeed. But you know
 
 [00:28:58] Bryce Zabel:  
-What he's done though is he's he's actually provided a real world lesson in in just what we're up against here that I'm sure you face every day of your life, which is how do you separate the wheat from the chaff here? That's right. How do you decide who's leveling with you and how do you decide who's scamming you? Because the scams are better than ever, and there's a lot of information out there that people can read up on and then regurgitate in their own scam. And so I find it a very confusing field. I'm not telling anybody anything new by saying that, but I find it a very confusing field to really get your arms around the truth.
+What he's done though is he's actually provided a real world lesson in in just what we're up against here that I'm sure you face every day of your life, which is how do you separate the wheat from the chaff here? That's right. How do you decide who's leveling with you and how do you decide who's scamming you? Because the scams are better than ever, and there's a lot of information out there that people can read up on and then regurgitate in their own scam. And so I find it a very confusing field. I'm not telling anybody anything new by saying that, but I find it a very confusing field to really get your arms around the truth.
 
 [00:29:33] Art Bell:  
 Well, as you know better than anybody, we live in a digital world, and photographs, even video, can be tampered with just exquisitely.
@@ -410,7 +410,7 @@ Oh, the. I'm sorry. On the Roswell situation, what we tried to do, just for thos
 That's right.
 
 [00:36:36] Bryce Zabel:  
-That they came and presented us with what amounted to a surrender ultimatum, and that we shot at them and and took a chunk out of it, and and that's why it dropped into the New Mexico desert. So your question is, was do I have any basis to to allege that Harry Truman was at Roswell?
+That they came and presented us with what amounted to a surrender ultimatum, and that we shot at them and and took a chunk out of it, and that's why it dropped into the New Mexico desert. So your question is, was do I have any basis to to allege that Harry Truman was at Roswell?
 
 [00:36:54] Art Bell:  
 That's right.
@@ -752,7 +752,7 @@ Thank you very much.
 And second of all, I like the JFK movie feel, the the faction type of feel that the show has. And third of all, try not to get out of the '60s too fast. I enjoy the '60s area, and also when you get into the '70s, I hope you can work in the UFO influence on disco music.
 
 [00:56:48] Bryce Zabel:  
-You know, you are not the first person, my friend, to bring up the disco connection. So we could hardly miss that out. Well, you know, you're right about the '60s. We are not going. We're moving on a collision course with New Year's Eve, 1999, for what will amount to, let's see, if this is we're coming up on New Year's of ninety six. So, and three years from now, we'll be arriving there. So that's that's our time frame. We plan to spend this season in sixty four, sixty five, and potentially getting into sixty six, and then next season we we plan to do basically the late sixties through the end of Watergate.
+You know, you are not the first person, my friend, to bring up the disco connection. So we could hardly miss that out. Well, you know, you're right about the '60s. We are not going. We're moving on a collision course with New Year's Eve, 1999, for what will amount to, let's see, if this is we're coming up on New Year's of ninety six. So, and three years from now, we'll be arriving there. So that's our time frame. We plan to spend this season in sixty four, sixty five, and potentially getting into sixty six, and then next season we we plan to do basically the late sixties through the end of Watergate.
 
 [00:57:29] Caller 5 (Tim):  
 Terrific. Well, and I know unfortunately ratings has a great deal to do with the success. So I hope that everyone that's listening who hasn't tuned in will take advantage and watch the show, and if they like it, make some kind of public comment about it, so the thing stays on the air.
@@ -905,13 +905,13 @@ I guess we just hadn't gotten around to it. I don't claim to have invented Super
 Bryce, with your experience in network television, how many shows are proposed to the major networks versus how many eventually get on the air?
 
 [01:07:14] Bryce Zabel:  
-It's a it's a shocking amount that they develop every every year. First of all, you know there's there's 10,000 members of the Writers Guild for just for an example, and and a lot of them are TV writers and trying to pitch shows to the network. the network, you know, hears thousands of pitches. There's no single network, but all the networks hear thousands of pitches out of which they may decide to, you know, develop scripts for several hundred. Out of which they may, you know, well, they actually they might develop more scripts than that. But I mean, it's a winnowing process, and it's one hoop after another. And to actually get a show on the air is very very difficult. And and so you know, when once you you get one on, you want to do everything you can to keep it on. That's for sure.
+It's a it's a shocking amount that they develop every every year. First of all, you know there's 10,000 members of the Writers Guild for just for an example, and and a lot of them are TV writers and trying to pitch shows to the network. the network, you know, hears thousands of pitches. There's no single network, but all the networks hear thousands of pitches out of which they may decide to, you know, develop scripts for several hundred. Out of which they may, you know, well, they actually they might develop more scripts than that. But I mean, it's a winnowing process, and it's one hoop after another. And to actually get a show on the air is very very difficult. And and so you know, when once you you get one on, you want to do everything you can to keep it on. That's for sure.
 
 [01:08:01] Art Bell:  
 See, that's good. You just stopped a bunch of 18-year-olds from packing from your earlier statement.
 
 [01:08:06] Bryce Zabel:  
-Well, first of all, you know, you sort of have to get in the club to be one of the people that they want to sort of trust, you know, writing a pilot for a TV series because it's a very it's a it requires a whole list of skills that are are learned skills about what it takes to meet these these crushing deadlines and to keep the thing on and the networks are investing so and sort of the studios investing so much money in in television especially our television can we can't afford to take too many chances.
+Well, first of all, you know, you sort of have to get in the club to be one of the people that they want to sort of trust, you know, writing a pilot for a TV series because it's a very it's a it requires a whole list of skills that are are learned skills about what it takes to meet these crushing deadlines and to keep the thing on and the networks are investing so and sort of the studios investing so much money in in television especially our television can we can't afford to take too many chances.
 
 [01:08:35] Art Bell:  
 Yeah, can we ask about that?
@@ -935,7 +935,7 @@ Sure,
 Does your budget go up?
 
 [01:09:20] Bryce Zabel:  
-Hopefully, a little bit. Right now, we're having trouble meeting our exact budget, and we're going out a little high. And and let's face it, success is the best thing that that you can have going. I've talked to some people who are on successful shows, and and basically they'll tell you off the record. Well, basically, there is no budget. We we write the script, and and they go try to shoot it, and that is clearly not what's happening with us right now. We have a healthy budget for a one-hour drama, but we are hardly unlimited. And and you know, once you get on the air, people are. I mean, we have an accountant who's literally got an office in our building, and his job is to worry to worry about things.
+Hopefully, a little bit. Right now, we're having trouble meeting our exact budget, and we're going out a little high. And and let's face it, success is the best thing that that you can have going. I've talked to some people who are on successful shows, and basically they'll tell you off the record. Well, basically, there is no budget. We we write the script, and and they go try to shoot it, and that is clearly not what's happening with us right now. We have a healthy budget for a one-hour drama, but we are hardly unlimited. And and you know, once you get on the air, people are. I mean, we have an accountant who's literally got an office in our building, and his job is to worry to worry about things.
 
 [01:10:02] Art Bell:  
 Hey, listen. You mentioned you worked on the Superman thing. Sure. Any reaction to the recent news that Superman is marrying Lois Lane? Is that a mistake?
@@ -1100,7 +1100,7 @@ It's so tempting I can't stay away from it. We will be doing, in fact, we have t
 I knew it. I suppose you guys are having fits at the two week hiatus after just two episodes. How unfair, huh?
 
 [01:17:01] Bryce Zabel:  
-Well, it's nuts, and but on the other hand, I don't necessarily blame NBC because they they wanted to put us on the air and get their their new Saturday night lineup launched, so they did the right thing there, and and it's I guess it's not their fault that they have to go up against baseball, and I, you know, I guess to their credit, they're not sacrificing us against. Well, I mean, they've got baseball; they have to put it on. So, I think that the one thing that I can say is I don't think NBC will be holding us responsible for having great numbers when we return, and maybe we'll surprise everybody.
+Well, it's nuts, and but on the other hand, I don't necessarily blame NBC because they they wanted to put us on the air and get their new Saturday night lineup launched, so they did the right thing there, and and it's I guess it's not their fault that they have to go up against baseball, and I, you know, I guess to their credit, they're not sacrificing us against. Well, I mean, they've got baseball; they have to put it on. So, I think that the one thing that I can say is I don't think NBC will be holding us responsible for having great numbers when we return, and maybe we'll surprise everybody.
 
 [01:17:34] Art Bell:  
 Maybe you will indeed. A lot of people be waiting. West of the Rockies, you're on the air with Bryce Zabel. Hi.
@@ -1190,7 +1190,7 @@ Well, I'll tell you one thing. I'm enjoying is I'm loving how this the word gang
 Oh, I'm sure you do. I'm telling you, it was a it was it was one of the you've almost got to turn away from the TV screen moments.
 
 [01:24:43] Bryce Zabel:  
-You know, we were all wondering, and I'm still wondering, because they haven't tested this thing to death yet. Although I'm sure they will. You always sort of start a TV series and say, well, what do I think the audience wants? What can I give them that'll that'll be fun and make this a worthwhile, you know, experience to watch? And the the whole ganglion thing may or may not be. I mean, I know I've already, you know, on the internet seen that some people are appalled by it and some people love it. That's right. I guess that's where we are.
+You know, we were all wondering, and I'm still wondering, because they haven't tested this thing to death yet. Although I'm sure they will. You always sort of start a TV series and say, well, what do I think the audience wants? What can I give them that'll be fun and make this a worthwhile, you know, experience to watch? And the the whole ganglion thing may or may not be. I mean, I know I've already, you know, on the internet seen that some people are appalled by it and some people love it. That's right. I guess that's where we are.
 
 [01:25:16] Art Bell:  
 No, that's exactly right. Some people are appalled by it, and it was slightly appalling in one way. In a very
@@ -1286,7 +1286,7 @@ Even do the Nazi question.
 Oh yeah! Listen, you know, there actually, referring to what the caller said, there was a lot of strange stories that have come out of the the Third Reich era about UFOs and all kinds of strange things.
 
 [01:28:48] Bryce Zabel:  
-You bet. In fact, I'll tell you that as we were shooting the pilot film, NBC gave us an order for six backup scripts, and so one of the backup scripts that we wrote was an episode called "Hostile Convergence" about the Socorro, New Mexico landing of 1964, where a police officer named Lonnie Zamora had actually seen something land, and our our explanation for what landed in Socorro, New Mexico, was a Nazi saucer in that script, and interestingly enough, of all the crazy, odd, bizarre ideas that I have floated and hope to float in the future past studio and network executives, this was the one where they said, "Well, nobody could ever believe that. How could you say that? That's just too outrageous." And so, there will be no Nazi saucers on Dark Skies.
+You bet. In fact, I'll tell you that as we were shooting the pilot film, NBC gave us an order for six backup scripts, and so one of the backup scripts that we wrote was an episode called "Hostile Convergence" about the Socorro, New Mexico landing of 1964, where a police officer named Lonnie Zamora had actually seen something land, and our explanation for what landed in Socorro, New Mexico, was a Nazi saucer in that script, and interestingly enough, of all the crazy, odd, bizarre ideas that I have floated and hope to float in the future past studio and network executives, this was the one where they said, "Well, nobody could ever believe that. How could you say that? That's just too outrageous." And so, there will be no Nazi saucers on Dark Skies.
 
 [01:29:41] Art Bell:  
 I see. How many are in the can, Bryce?
@@ -2594,7 +2594,7 @@ Yeah. At least from what I've been reading.
 Well, maybe they were smarter than we give them credit for. Maybe they knew that you know, by the if you're Mayan, you you're going to get caught in a lie unless you know how to talk in both directions.
 
 [02:27:23] Caller 28:  
-Well, there's there's a lot of evidence that states that the Mayans may, in fact,
+Well, there's a lot of evidence that states that the Mayans may, in fact,
 
 [02:27:28] Art Bell:  
 Maybe that's where the old expression " both sides of your mouth" maybe that's where it comes from. That could
@@ -3539,7 +3539,7 @@ Yes. And there was a guy out there many years ago. I remember seeing it when I w
 Oh, the Integratron is still there. Yes. Uh huh.
 
 [03:00:41] Caller 46 (Art):  
-Yeah. Yeah. Well, that's that's Giant Rock.
+Yeah. Yeah. Well, that's Giant Rock.
 
 [03:00:44] Art Bell:  
 Oh, I see.
@@ -3551,7 +3551,7 @@ Yeah, and but anyway, like I say, I just I hadn't heard anything about Giant Roc
 Well, if you had said Integratron, Integratron, I would have known what you were talking
 
 [03:01:02] Caller 46 (Art):  
-About. Oh, okay, okay, yeah, I think it's Giant Rock. I'm not even sure if it's listed as a community, you know. But we used I used to go out there running around on motorcycles quite a bit and looked the area over and stuff. But anyway, that's that's all I wanted to say.
+About. Oh, okay, okay, yeah, I think it's Giant Rock. I'm not even sure if it's listed as a community, you know. But we used I used to go out there running around on motorcycles quite a bit and looked the area over and stuff. But anyway, that's all I wanted to say.
 
 [03:01:21] Art Bell:  
 All right, take care of there in your big truck in Texas. On my alien line, you're on the air.

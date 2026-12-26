@@ -1735,7 +1735,7 @@ You know, that's a good question. I don't know.
 Then, what's the how? What does he con? How does he contribute to your show?
 
 [01:22:18] Art Bell:  
-Oh, that's an entirely different question. He talks about the Face on Mars. He talks about artifacts on the moon. He has theories regarding the relationship between Mars and Cydonia and the city of Phoenix. And he talks of many, many things. And he's deep in research on something right now. Naturally, it is for the moment a secret. But I thought you were asking, what does he do? Otherwise, I think that may be his his only endeavor. I'm not sure. Wildcard line, you're on the air. Hello.
+Oh, that's an entirely different question. He talks about the Face on Mars. He talks about artifacts on the moon. He has theories regarding the relationship between Mars and Cydonia and the city of Phoenix. And he talks of many, many things. And he's deep in research on something right now. Naturally, it is for the moment a secret. But I thought you were asking, what does he do? Otherwise, I think that may be his only endeavor. I'm not sure. Wildcard line, you're on the air. Hello.
 
 [01:23:02] Caller 22:  
 Oh hi, Art.

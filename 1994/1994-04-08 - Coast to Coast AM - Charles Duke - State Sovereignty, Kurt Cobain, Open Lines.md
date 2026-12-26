@@ -267,7 +267,7 @@ Well, I couldn't answer that question. That's a new one on me. So when he said t
 I imagine he said Jesus and ducked.
 
 [00:31:54] Caller 3 (Leonard):  
-Well, I don't know what happened to cigarettes, but he said his his cigarette habit disappeared. He never was bothered with it again.
+Well, I don't know what happened to cigarettes, but he said his cigarette habit disappeared. He never was bothered with it again.
 
 [00:32:01] Art Bell:  
 Well, that that's a wonderful story, Leonard. I imagine the preacher probably had to go away and cure his black and blue marks. All right, Leonard, thank you.
@@ -295,7 +295,7 @@ I've been listening to your show for about three months now. When I found it, an
 Well, that's kind of you. Thank you.
 
 [00:32:58] Caller 4:  
-And I would like to tell you, I've I've been what they call mostly a life waste. I haven't been too interested in the things that our country had went into about three or four years ago, about the end of Reagan's term. I started paying attention to politics and stuff like that.
+And I would like to tell you, I've been what they call mostly a life waste. I haven't been too interested in the things that our country had went into about three or four years ago, about the end of Reagan's term. I started paying attention to politics and stuff like that.
 
 [00:33:15] Art Bell:  
 What did it for you?
@@ -448,7 +448,7 @@ Chuck, I'm calling from Collinsville, Illinois.
 Hi, Chuck.
 
 [00:40:16] Caller 6 (Chuck):  
-Over KSD. What I wanted to kind of bring up was the the idea the the nation's always done this here is pass the buck. You've seen it in school busing for integration, for the health plan that's going on now, instead of taking and correcting the system as it gets foul and punishing like in discrimination cases, punishing the school district that's doing the discriminating, well then they they just crack everybody and it comes out all messed up. And that's the same thing with this health care. I think the health plans that insurance companies provide, some of them are extortion plans, and they ought to be amended, forced to follow some sort of a general guideline, and then the prices at some you know.
+Over KSD. What I wanted to kind of bring up was the idea the nation's always done this here is pass the buck. You've seen it in school busing for integration, for the health plan that's going on now, instead of taking and correcting the system as it gets foul and punishing like in discrimination cases, punishing the school district that's doing the discriminating, well then they they just crack everybody and it comes out all messed up. And that's the same thing with this health care. I think the health plans that insurance companies provide, some of them are extortion plans, and they ought to be amended, forced to follow some sort of a general guideline, and then the prices at some you know.
 
 [00:41:11] Art Bell:  
 Well, you're kind of wait a minute. You're kind of speaking generalities, and I'm not quite certain what you mean. You say their plans are extortion plans. What do you mean by that?
@@ -526,7 +526,7 @@ Well, I believe it would. What this resolution is designed to do is to restore, 
 What about what about federal lands? Would there be any effect there? I know that here in Nevada, which is where I am, a great deal of our state, most of our state, is owned by the federal government. What about Colorado? And would your measure touch on any of that?
 
 [00:50:40] Charles Duke:  
-Well, we have a similar situation to Nevada, although I don't think it's quite as pronounced as Nevada. We have a number of wilderness areas, as you know, and they the the feds want to meddle in. They're they're trying to establish something at this point known as federal water rights, I would think we need to fight that tooth and nail. There is no such thing as federal water rights, just as there's no such thing as federal money. And so, you know, I'm trying to find a way.
+Well, we have a similar situation to Nevada, although I don't think it's quite as pronounced as Nevada. We have a number of wilderness areas, as you know, and they the the feds want to meddle in. They're trying to establish something at this point known as federal water rights, I would think we need to fight that tooth and nail. There is no such thing as federal water rights, just as there's no such thing as federal money. And so, you know, I'm trying to find a way.
 
 All over the West, counties are reclaiming. In fact, in your own Nevada, you're you're well aware, I'm sure, of
 
@@ -756,7 +756,7 @@ A couple questions, though, and this is a fear that, and I've been doing some re
 Right.
 
 [01:12:35] Caller 7:  
-And any any small group that doesn't like or can't get legislation passed will go to the courts. Your state just passed the the referendum on the no special rights for gays, and was knocked down as I understand it. Our state
+And any any small group that doesn't like or can't get legislation passed will go to the courts. Your state just passed the referendum on the no special rights for gays, and was knocked down as I understand it. Our state
 
 [01:12:50] Charles Duke:  
 Well, not by the U.S. Supreme Court yet.
@@ -771,7 +771,7 @@ No, you're not rambling at all. In fact, you bring up a very legitimate point. I
 Yes.
 
 [01:13:22] Charles Duke:  
-And you know, you this is a game of high stakes. I don't want to minimize that at all. It's very high stakes. what I would propose is that the the power of the courts is also defined by the Constitution, and you may simply ignore their rulings. I know that comes as it sort of rocks the mind a little bit that you really don't have to listen to them, but you can let them sit there and rant and rave and you know stamp their feet and hold their breath until they turn red in the face, and you know it really doesn't matter. You're a sovereign state; you don't have to listen to the feds. Do that, my opinion,
+And you know, you this is a game of high stakes. I don't want to minimize that at all. It's very high stakes. what I would propose is that the power of the courts is also defined by the Constitution, and you may simply ignore their rulings. I know that comes as it sort of rocks the mind a little bit that you really don't have to listen to them, but you can let them sit there and rant and rave and you know stamp their feet and hold their breath until they turn red in the face, and you know it really doesn't matter. You're a sovereign state; you don't have to listen to the feds. Do that, my opinion,
 
 [01:14:08] Caller 7:  
 And and I I hope you're right, but I'm old enough to remember the the Little Rock, Arkansas, as a matter of fact, and the schoolhouse door, now the motives were were in my mind very evil and unfortunately really tarnished states' rights and the image of states' rights. But for
@@ -780,7 +780,7 @@ And and I I hope you're right, but I'm old enough to remember the the Little Roc
 Sure,
 
 [01:14:24] Caller 7:  
-Eisenhower federalized the National Guard and the the party was over.
+Eisenhower federalized the National Guard and the party was over.
 
 [01:14:28] Art Bell:  
 All right, caller, thank you. He does really raise a good point. The U.S. Supreme Court has acted in a number of ways for the good of the of of the federation in the past that otherwise would seem unconstitutional, particularly with respect to the military and some other areas. And what makes you think they won't in this case?
@@ -806,7 +806,7 @@ I can tell you, you're you're talking about your phone. What you hear every nigh
 Would you say these are dangerous times in America?
 
 [01:17:00] Charles Duke:  
-I think they are very dangerous times, and they're tenuous times. They're they're times to move cautiously, and they're times to move with purpose, and they're times to move with vision. And I think there you must have determination, and you must have faith. And the one thing that I have faith in is not only the Lord, of course, but the Constitution of the United States is is still, as far as I'm concerned, sacred. Every legislator in this nation, state or federal, swears an oath to uphold that Constitution before God.
+I think they are very dangerous times, and they're tenuous times. They're times to move cautiously, and they're times to move with purpose, and they're times to move with vision. And I think there you must have determination, and you must have faith. And the one thing that I have faith in is not only the Lord, of course, but the Constitution of the United States is is still, as far as I'm concerned, sacred. Every legislator in this nation, state or federal, swears an oath to uphold that Constitution before God.
 
 [01:17:37] Art Bell:  
 Of course, representative in most civil wars, both sides always claim to be upholding the Constitution or fighting for the sovereignty of the Constitution, whatever it happens to be. They always claim that, don't they?
@@ -869,7 +869,7 @@ Well, gee, maybe she'll stop and address the group.
 Well, yeah, it's going to be real interesting because she's going to be on video. But anyway, I'm just wondering. You know, my biggest fear is also the Supreme Court. You know, these people have no absolutely zero respect for the Constitution, and their whole deal, their whole deal is power. And I'm just scared that they're going to, you know. But I again, I don't. I think the American public is going to back you up 100%. At least this is one man that is.
 
 [01:20:06] Charles Duke:  
-Well, the one thing that I would offer for you as a glimmer of hope is, in the case of New York, they did reaffirm the Tenth Amendment. I don't think that the Supreme Court may be a lot of things, but they are not stupid. They must know that the American people are ready to overthrow this government. Just some little spark, some little trigger, and they're gone. And and if they don't help us to hold this country together, then it's not going to hold together. And I don't think they're stupid enough. They're surely not so stupid. They don't realize that. And and I think they will help us. I think they will reaffirm the Tenth Amendment based on New York.
+Well, the one thing that I would offer for you as a glimmer of hope is, in the case of New York, they did reaffirm the Tenth Amendment. I don't think that the Supreme Court may be a lot of things, but they are not stupid. They must know that the American people are ready to overthrow this government. Just some little spark, some little trigger, and they're gone. And and if they don't help us to hold this country together, then it's not going to hold together. And I don't think they're stupid enough. They're surely not so stupid. They don't realize that. And I think they will help us. I think they will reaffirm the Tenth Amendment based on New York.
 
 [01:20:49] Caller 8:  
 I hope you're right, but I I think you're over giving a lot of credit to some people. I don't think have as much intelligence as you do. But anyway, thanks for letting me talk.
@@ -1036,7 +1036,7 @@ All right. All right. Please, please listen to me here.
 Yes, there is. As a matter of fact, there's there's a what I would recommend is that you talk to from that committee. You can get a copy of the resolution that Art just gave, and I would suggest that you talk to some legislators in your local community, preferably your own. But it could be any anyone. There, in most legislatures, there's only six or eight people that really have the chutzpah, if you will, to put something like this forward.
 
 [01:25:49] Art Bell:  
-But that's all it takes. Revolutions are accomplished with a very small percentage of the the people.
+But that's all it takes. Revolutions are accomplished with a very small percentage of the people.
 
 [01:25:55] Charles Duke:  
 That's right.
@@ -1104,7 +1104,7 @@ Okay. The what this basically does is it puts your state in a position to claim 
 So that decision under this proposal, that decision would be made in Sacramento. You still may not like the decision that they came they come up with, but those people are much closer to you and much more within your span of control and much more responsive to you, I would expect, than your than your Washington compatriots.
 
 [01:31:01] Art Bell:  
-All right. Suppose they were to make a a decision in Sacramento with regard to illegal aliens and cut off an awful lot of assistance, particularly, for example, in the area of education. Wouldn't it follow then that the government would immediately threaten to cut off federal education funds?
+All right. Suppose they were to make a decision in Sacramento with regard to illegal aliens and cut off an awful lot of assistance, particularly, for example, in the area of education. Wouldn't it follow then that the government would immediately threaten to cut off federal education funds?
 
 [01:31:17] Charles Duke:  
 Well, my guess is if you were to take a very close look at it, you will not find that much federal money coming down in the way of education. Most education is local taxes local to the state?
@@ -1137,7 +1137,7 @@ I think we owe Representative Duke and his state a great deal of gratitude. It's
 Well, we sort of have a track record. We have to uphold now.
 
 [01:32:33] Caller 13 (Jeff):  
-Well, I'm impressed, and I'll I'll do what I can to support the state if any if any backlash hits the state. But my question is, how long is this going to take before your state gets to where that the the gauntlet is thrown? I mean, now it's sort of thrown, but when does it become legal in your state?
+Well, I'm impressed, and I'll do what I can to support the state if any if any backlash hits the state. But my question is, how long is this going to take before your state gets to where that the gauntlet is thrown? I mean, now it's sort of thrown, but when does it become legal in your state?
 
 [01:32:52] Art Bell:  
 Good question.
@@ -1189,10 +1189,10 @@ And you just have to have the the will and the determination to claim it for you
 All right, back to the telephones, and on our wild card line, you're on the air with Representative Duke in Colorado. Good morning. Hello there. Going once, going twice, gone. On our toll-free line, you're on the air with Representative Duke. Hello.
 
 [01:37:37] Caller 14:  
-God bless and keep you both, gentlemen. Thank you. From the People's Republic of Washington, you have our profound gratitude for bringing us this glad tidings. Thank you very much. I do have a question for you, Representative Duke. Sure. unless I misunderstood something, this would also mean that the individual states would have the right to abrogate the the federal Indian reservations within the the borders of the states.
+God bless and keep you both, gentlemen. Thank you. From the People's Republic of Washington, you have our profound gratitude for bringing us this glad tidings. Thank you very much. I do have a question for you, Representative Duke. Sure. unless I misunderstood something, this would also mean that the individual states would have the right to abrogate the the federal Indian reservations within the borders of the states.
 
 [01:38:08] Charles Duke:  
-Well, you know, I haven't really treated. I would not necessarily want to venture a guess there as to what might happen with the Indian nations. That's a a special problem all all its own. I've never been happy with the fact that the Indians are not full citizens like the rest of us, and that they have reservations and and they're exempt from a lot of other laws. And to me, if we really want to be the melting pot, let's get rid of all that nonsense and grant them every other privilege that every other American citizen has, and get rid of the reservations and and go on about our business. So I really would prefer, before answering that explicitly, I'd prefer to hear from some of the legal scholars that might want to tell me what might happen there. Okay, I'm sure that most legislates. We have a lot of Indian reservations here in Colorado.
+Well, you know, I haven't really treated. I would not necessarily want to venture a guess there as to what might happen with the Indian nations. That's a a special problem all all its own. I've never been happy with the fact that the Indians are not full citizens like the rest of us, and that they have reservations and they're exempt from a lot of other laws. And to me, if we really want to be the melting pot, let's get rid of all that nonsense and grant them every other privilege that every other American citizen has, and get rid of the reservations and go on about our business. So I really would prefer, before answering that explicitly, I'd prefer to hear from some of the legal scholars that might want to tell me what might happen there. Okay, I'm sure that most legislates. We have a lot of Indian reservations here in Colorado.
 
 [01:39:02] Caller 14:  
 Oh, I know you do. I and and I don't mean to cast aspersions on the on the Indian reservations or the people on them. Right. These are different. A number of the of the Indian tribes are trying to establish Vegas-style casino gambling as a as a revenue source, and they're asserting their right to do so under their sovereignty. Right. Yes. They that they are not subject to the laws of the states within which their reservations lie.
@@ -1201,13 +1201,13 @@ Oh, I know you do. I and and I don't mean to cast aspersions on the on the India
 That's a very good point, caller. And so then, in effect, representative, they're doing in a way what you're also trying to do. But in answering his question, you suggested that they would be better integrated into the larger society, and the reservations would disappear.
 
 [01:39:49] Charles Duke:  
-Well, I sure think so, but that's my own personal view. I don't know that others would agree with me. It might be interesting to to hear how your listeners feel about that. But right now, the Indians are completely exempt from any regulation by the state. Once a state adopts gambling, then the Indian reservations may put in gambling to any extent they choose. So we have limited stakes gambling here in Colorado, $5 limit, that kind of thing. But the Indians are not restricted in that regard. Further, they don't have to pay any of the normal taxes that that we would place on gambling, they're exempt from those taxes, and so they they come back and it and it has a downside in that they place demands on the infrastructure from highways and and sewer systems and that sort of thing that the activity creates, and they want state taxpayers to pick up the charges for those, but they're not willing to come back and and pay any of this. And the other part of it is, in many cases, I know in some cases here in Colorado, these are not Indians running these gambling casinos. They have contracted that out.
+Well, I sure think so, but that's my own personal view. I don't know that others would agree with me. It might be interesting to to hear how your listeners feel about that. But right now, the Indians are completely exempt from any regulation by the state. Once a state adopts gambling, then the Indian reservations may put in gambling to any extent they choose. So we have limited stakes gambling here in Colorado, $5 limit, that kind of thing. But the Indians are not restricted in that regard. Further, they don't have to pay any of the normal taxes that that we would place on gambling, they're exempt from those taxes, and so they they come back and it and it has a downside in that they place demands on the infrastructure from highways and and sewer systems and that sort of thing that the activity creates, and they want state taxpayers to pick up the charges for those, but they're not willing to come back and pay any of this. And the other part of it is, in many cases, I know in some cases here in Colorado, these are not Indians running these gambling casinos. They have contracted that out.
 
 [01:41:04] Art Bell:  
 That's true.
 
 [01:41:05] Charles Duke:  
-To those gambling operators from other states, and so you know it really isn't the Indians running it for themselves. It is a business opportunity, and and I think we would probably want to look at that at some point. But
+To those gambling operators from other states, and so you know it really isn't the Indians running it for themselves. It is a business opportunity, and I think we would probably want to look at that at some point. But
 
 [01:41:23] Art Bell:  
 All right, another subject, and that is federal gun control. As you know, there's been a whole lot of it lately, and I wonder, I wonder how you think Colorado would would treat some of those new federal laws, the Brady law, and more, under your resolution.
@@ -1408,13 +1408,13 @@ Yes, sir.
 And I was just thinking here that this gentleman might be getting in kind of an unpopular situation. Might not be bad to have a hole card. I was thinking if he had a grand jury sitting in the wings, ready to be convened and look under Bill Clinton and his buddies for sedition and treason based on contributing money to the United Nations and the World Bank, then they might be able to have a little better leverage.
 
 [01:53:56] Charles Duke:  
-Well, you know, I think the mind really boggles if you think about, if we could get a number of other states to go with us, then the the various planning that could be done among the states to say now what we are we have reestablished who's in charge here. Let's see now how to remedy many of the concerns that are bothering Americans today. And I think you could see just progress back towards what made this country great in leaps and bounds if we could get other states to adopt it.
+Well, you know, I think the mind really boggles if you think about, if we could get a number of other states to go with us, then the various planning that could be done among the states to say now what we are we have reestablished who's in charge here. Let's see now how to remedy many of the concerns that are bothering Americans today. And I think you could see just progress back towards what made this country great in leaps and bounds if we could get other states to adopt it.
 
 [01:54:35] Art Bell:  
 What would you say did make this country great, Representative?
 
 [01:54:38] Charles Duke:  
-Oh gosh, no doubt about it. It was the the ability to make your own decisions. the ability to suffer the consequences of those decisions, and that second part we have gotten away from.
+Oh gosh, no doubt about it. It was the ability to make your own decisions. the ability to suffer the consequences of those decisions, and that second part we have gotten away from.
 
 [01:54:53] Art Bell:  
 I'm not sure who said it, but somebody great said, "Our most profound right is the right to be left alone."
@@ -1460,7 +1460,7 @@ Not over my house. You know, we have a place here in Colorado called Idaho Sprin
 Wait a minute. Now you are making some news. I've heard only rumors of these concentration camps. What exactly do you know?
 
 [01:57:47] Charles Duke:  
-Only the the material that you get on the Patriot Network and what you hear from talk radio, and they're just saying that you you the there is a holding camp up in the mountains that is accessible only by air, in which to keep dissidents. And you know, no one has yet spotted it. No one has any pictures. At best, it's only a rumor right now. But you know, it concerns me. There's enough smoke that there has to be some fire in there somewhere.
+Only the material that you get on the Patriot Network and what you hear from talk radio, and they're just saying that you you the there is a holding camp up in the mountains that is accessible only by air, in which to keep dissidents. And you know, no one has yet spotted it. No one has any pictures. At best, it's only a rumor right now. But you know, it concerns me. There's enough smoke that there has to be some fire in there somewhere.
 
 [01:58:20] Art Bell:  
 That's the way I'm beginning to feel about it. And of course, if there is something like that, it seems to me you're a prime candidate to be one of the first occupants.
@@ -1637,7 +1637,7 @@ The United States Code that was not enacted in such way, which includes such thi
 [02:07:10] Charles Duke:  
 Well, you're certainly right. That is sort of a halfway point. I had in mind that the states would assume total sovereignty over all other powers, and essentially laws that are outside the span of their authority are, for all intents and purposes, invalid.
 
-All over the West, the counties are reclaiming federal land for their own, for example, and so many of those decisions affecting lands are considered moot today because the the federal government is always just a custodian anyway.
+All over the West, the counties are reclaiming federal land for their own, for example, and so many of those decisions affecting lands are considered moot today because the federal government is always just a custodian anyway.
 
 [02:07:46] Art Bell:  
 All right, Representative, we're utterly out of time. I've got to go. But it has been a pleasure. I've learned a lot. I'm sure everybody out there has learned a lot. You're going to get a lot of mail, and what I would like to do is re-interview you, perhaps after it gets through the Senate and we begin to get a reaction to it. Would you be willing to go for that?
@@ -1718,7 +1718,7 @@ Is too much.
 Too much.
 
 [02:13:02] Art Bell:  
-Yeah, that's that's the only thing I can conclude. All right, thank you very much for the call. I still don't understand what grunge is. It's a way of life, Art. It's beyond words. Somebody your age can't understand it. Probably true. God, I feel old. I don't understand what grunge is. I didn't understand who he was, and I barely had ever heard of the group. But now we hear he is dead by his own hand. I'm sorry about that, but it does provoke a lot of questions about success. Everybody thinks they want to be rich. Everybody thinks they want money and fame, and yet those who get it seem to leave us so early, so many times by their own hand. On the wild card line, you're on the air. Hello.
+Yeah, that's the only thing I can conclude. All right, thank you very much for the call. I still don't understand what grunge is. It's a way of life, Art. It's beyond words. Somebody your age can't understand it. Probably true. God, I feel old. I don't understand what grunge is. I didn't understand who he was, and I barely had ever heard of the group. But now we hear he is dead by his own hand. I'm sorry about that, but it does provoke a lot of questions about success. Everybody thinks they want to be rich. Everybody thinks they want money and fame, and yet those who get it seem to leave us so early, so many times by their own hand. On the wild card line, you're on the air. Hello.
 
 [02:13:41] Caller 24:  
 Good morning, Art.
@@ -2076,7 +2076,7 @@ In fact, I've just gotten the latest astronomy magazine on on what's going to ha
 Right.
 
 [02:26:48] Caller 29:  
-But they said that that's very slight. Now, that's that's just theory too, because they said that.
+But they said that that's very slight. Now, that's just theory too, because they said that.
 
 [02:26:55] Caller 29:  
 In fact, I've read quite a bit on that for probably about the last couple of years, they've been discussing that. They said that Jupiter. It almost seems like Jupiter was going to be a sun, but it just wasn't big enough.
@@ -2137,7 +2137,7 @@ I can tell you, the one I have is an eight-inch Celestron, and that one there co
 Well, all right. Listen, I heartily appreciate all the information. I'm sure everybody does, and I'm looking forward to the event. They say it will hit the three mile pieces will hit with the equivalent force of a quarter million hydrogen bombs each. That's a big bang.
 
 [02:31:44] Caller 29:  
-It's an it's going to be an extremely incredible sight. Now, here's like I said, what I'm going to be looking at more than anything is the the moons around Jupiter because they said that there's a very good possibility that as the impacts take place, the moons will lighten up. There should be quite a bit of extra light on the moons. Now, there's four of them that are observable quite easily, and that's what people should be looking for.
+It's an it's going to be an extremely incredible sight. Now, here's like I said, what I'm going to be looking at more than anything is the moons around Jupiter because they said that there's a very good possibility that as the impacts take place, the moons will lighten up. There should be quite a bit of extra light on the moons. Now, there's four of them that are observable quite easily, and that's what people should be looking for.
 
 [02:32:10] Art Bell:  
 All right, good enough.
@@ -2181,7 +2181,7 @@ And that's only true in so far as it's a subculture gathered around music, whose
 All right. Is there a philosophy of the culture?
 
 [02:33:17] Caller 30 (Henry):  
-Yeah, and that's that's the philosophy is sort of elucidated through understanding the themes that are discussed in the music. Whereas the hippies were about peace, love, happiness, everyone being one.
+Yeah, and that's the philosophy is sort of elucidated through understanding the themes that are discussed in the music. Whereas the hippies were about peace, love, happiness, everyone being one.
 
 [02:33:28] Art Bell:  
 Yes.
@@ -2383,7 +2383,7 @@ It it's like like everybody thinks that the word dope was, you know, brought on 
 Sure.
 
 [02:40:29] Caller 32 (Tom):  
-Anyway, but the the primary reason I called about Jupiter.
+Anyway, but the primary reason I called about Jupiter.
 
 [02:40:35] Art Bell:  
 Yeah. Oh, yes.
@@ -2431,7 +2431,7 @@ Oh, is this Art?
 Yes, it is.
 
 [02:41:53] Caller 33:  
-I just wanted to comment on the the singer that killed himself.
+I just wanted to comment on the singer that killed himself.
 
 [02:42:02] Art Bell:  
 Yes.
@@ -2550,7 +2550,7 @@ Well, then I guess I guess then we all hang separately. I don't know,
 Mr. Bell, it's my pleasure.
 
 [02:49:31] Art Bell:  
-Ah, it's good speaking with you, sir. Thank you. I don't know how it would affect health care. It would depend on the the attitude, I suppose, in Colorado about about health care. In other words, they will consider each individual mandate or initiative from the federal government separately.
+Ah, it's good speaking with you, sir. Thank you. I don't know how it would affect health care. It would depend on the attitude, I suppose, in Colorado about about health care. In other words, they will consider each individual mandate or initiative from the federal government separately.
 
 On our first time caller line, you're on the air. Good morning.
 
@@ -2633,7 +2633,7 @@ Good morning, Art. I wanted to ask you if you'd heard about the latest. Well, I 
 No, I've not heard of it. What is it?
 
 [02:52:30] Caller 37:  
-It's where they're taking a laser beam and a microchip, and they're they're inserting it in the earlobe of customers, if that's what you want to call them. And what they're doing is they're you well, they only gave three logos: Pepsi Cola, Apple Computer, and IBM. And you, this laser and chip is put into your earlobe with the logo. When you go to a various store for a purchase, you get 10% off the off the retail price if you have this logo.
+It's where they're taking a laser beam and a microchip, and they're inserting it in the earlobe of customers, if that's what you want to call them. And what they're doing is they're you well, they only gave three logos: Pepsi Cola, Apple Computer, and IBM. And you, this laser and chip is put into your earlobe with the logo. When you go to a various store for a purchase, you get 10% off the off the retail price if you have this logo.
 
 Now, my question is, well, first of all, that's kind of scary to me, but I don't understand why they have to put a computer chip in there. They could just put a tattoo on there. I guess it's the scanning device that they're going to use on your earlobe.
 
@@ -2644,7 +2644,7 @@ Now they put they put a chip in your earlobe, and if you've got the chip in your
 Yes.
 
 [02:53:23] Art Bell:  
-That's that's dumb.
+That's dumb.
 
 [02:53:25] Caller 37:  
 It's the way it looks. As they put it in a logo, you know, like the Apple, on the Apple computer business.
@@ -2747,7 +2747,7 @@ Yep.
 And it might give them a little opportunity to you know slow down, maybe find some discipline, maybe find some motive and reason to stay out of jail.
 
 [02:56:42] Art Bell:  
-Maybe it would work, and and you would support that right here in good old America.
+Maybe it would work, and you would support that right here in good old America.
 
 [02:56:46] Caller 39:  
 Right now.
@@ -2832,7 +2832,7 @@ In regard to this man that took the shotgun and blew himself away, well, there's
 Well, maybe it's not too horrible a way to go. It's a horrible thing to do. I imagine it's very quick. It's horrible for those who have to walk in on it, but it's very quick. The question is, why would somebody that young with that much want to go?
 
 [03:00:28] Caller 42:  
-Yeah, it's really a pity that the the family really have to suffer.
+Yeah, it's really a pity that the family really have to suffer.
 
 [03:00:34] Art Bell:  
 I mean, it's almost like a disease, rock staritis. Yeah. They get famous. They get money. They get they get crazy.
@@ -3124,15 +3124,15 @@ About you know salmon. I'm an avid steelhead salmon fisherman, and around my nei
 Yeah, that's what I'm hearing.
 
 [03:12:51] Caller 47 (Texas Bob):  
-Well, now these last two years, we got a lot of rain. Now I live about 20 miles from the bay. As they've continued to fill up the bay, the bay keeps receding towards the the north from me. We've been finding salmon in a stream probably two, three blocks from my house, and and they keep working their way further upstream. So I'm sorry for the Northwest having their problems, but we're getting better down here.
+Well, now these last two years, we got a lot of rain. Now I live about 20 miles from the bay. As they've continued to fill up the bay, the bay keeps receding towards the north from me. We've been finding salmon in a stream probably two, three blocks from my house, and and they keep working their way further upstream. So I'm sorry for the Northwest having their problems, but we're getting better down here.
 
 You know, I want to thank you on behalf of musicians all over the world for spending some time, enough time anyway, to to give Darin Isaacs a break that most musicians who are trying to earn their livings look for and look for, and most in most cases never find. And you've done a wonderful thing for him.
 
 [03:13:36] Art Bell:  
-Well, I hope so. His his product is wonderful. He is a particular genius, and I think he's headed for Carnegie Hall. So I'm just trying to help out.
+Well, I hope so. His product is wonderful. He is a particular genius, and I think he's headed for Carnegie Hall. So I'm just trying to help out.
 
 [03:13:46] Caller 47 (Texas Bob):  
-Yeah. Well, he's he's been seen around, and you know, and and a lot of people have passed on him, who now will not because he's beginning to produce some money, which brings us to Kurt Cobain. You know, his problem is no different than every other musician who, in within a period of time, usually probably less than six or eight months, goes from making no money or owing a lot of money to making millions and millions and millions of dollars. He made $20 million last year personally himself.
+Yeah. Well, he's been seen around, and you know, and and a lot of people have passed on him, who now will not because he's beginning to produce some money, which brings us to Kurt Cobain. You know, his problem is no different than every other musician who, in within a period of time, usually probably less than six or eight months, goes from making no money or owing a lot of money to making millions and millions and millions of dollars. He made $20 million last year personally himself.
 
 [03:14:17] Art Bell:  
 Wow!

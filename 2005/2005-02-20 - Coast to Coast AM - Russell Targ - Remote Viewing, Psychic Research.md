@@ -178,7 +178,7 @@ Yeah, and to me, it's like they could just as easily say we were created six min
 Well, without being too flippant, sir, it's about as likely six minutes ago as 6,000. I, you know, I mean clearly, clearly, the science is irrefutable. I mean, we do know how long, you know, we've been here, and it's way, way, way longer than 6,000 years.
 
 [00:31:31] Caller 3 (Mike):  
-Or how about on, on the critics of your movie? You could have said, "Well, Charlton Heston got the Jews to Israel in just a few hours."
+Or how about on the critics of your movie? You could have said, "Well, Charlton Heston got the Jews to Israel in just a few hours."
 
 [00:31:40] Art Bell:  
 All right, thanks. Oh no, well, international line, you're on the air. Good morning.

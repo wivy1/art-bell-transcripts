@@ -7,7 +7,7 @@
 [00:00:00] Art Bell:  
 From the high desert and the great American Southwest, I bid you all good evening and good morning across these many time zones. From the Hawaiian Islands and Tahiti to the East Coast and beyond, south into Mexico, north well into Canada, and then on up to Alaska. This is Coast to Coast AM. I'm Art Bell. It is a Friday night, Saturday morning, and we are for a while going to have a guest, and I think you're going to find this fascinating. You've seen it on 60 Minutes, 48 Hours. You've heard about it from the CDC if you listen, and this morning you're going to hear about it here.
 
-It is this weird, a trend in America, in the world now, toward new diseases. You've heard about strep A and the the headlines about that, the bugs that ate my face or whatever it is, AIDS, and a recent curious announcement by the CDC that there are going to be, they are afraid, lots of new diseases all of a sudden, and they attribute- they attributed that announcement to the overuse or prescribing of antibiotics, that sort of thing.
+It is this weird, a trend in America, in the world now, toward new diseases. You've heard about strep A and the headlines about that, the bugs that ate my face or whatever it is, AIDS, and a recent curious announcement by the CDC that there are going to be, they are afraid, lots of new diseases all of a sudden, and they attribute- they attributed that announcement to the overuse or prescribing of antibiotics, that sort of thing.
 
 At any rate, this morning we've got somebody who knows about that sort of thing. His name is Lindsey Williams. He is author of a book called You Can Live, and it is about these new diseases. He has a bachelor's degree. He's not a physician. He speaks to medical groups around the country. So let's see if we can find out more about Lindsey Williams. He comes to us, I think, from somewhere in Arizona. Hello, Lindsey. Let's try putting you on hold and bring you over here. How about now, Lindsey? Are you there?
 
@@ -31,7 +31,7 @@ Well, she'll never forget. Doctor Ernesto Contreras said to me one day in a beau
 So I finally said, with the listening ears that I have because of five different books, I must tell the American people what I've found out. So I wrote a book on alternative health care, where to go for help, and then just recently produced a very extensive documentary on deadly new diseases.
 
 [00:03:49] Art Bell:  
-I hear a lot of people talk about all kinds of different cures that they claim. Lindsey, ozone, I think is one good example of that. There are clinics down in Mexico treating people with ozone, that sort of thing. 60 Minutes recently did an exposé on it. I'm sure you got to see it. I hope you got to see it. Or it may have been 20/20. I can't recall. And they they found that the the cure rate actually was no better. So there's a lot of misinformation in this alternative medicine area. I guess there's some fact and there's some truth, and there are alternative ways of curing yourself. But how in the world do you separate the truth from the fraud?
+I hear a lot of people talk about all kinds of different cures that they claim. Lindsey, ozone, I think is one good example of that. There are clinics down in Mexico treating people with ozone, that sort of thing. 60 Minutes recently did an exposé on it. I'm sure you got to see it. I hope you got to see it. Or it may have been 20/20. I can't recall. And they they found that the cure rate actually was no better. So there's a lot of misinformation in this alternative medicine area. I guess there's some fact and there's some truth, and there are alternative ways of curing yourself. But how in the world do you separate the truth from the fraud?
 
 [00:04:34] Lindsey Williams:  
 Well, in my case, it was just a matter of investigation. I would go to the hospitals. I would talk with the doctors. I would interview their patients. I would look over their case histories. But there's one thing for sure: as Newsweek magazine said it on March the 28th, 1994, it says, "The End of Antibiotics." Science thought it had vanquished infectious diseases, but now the drugs- the bugs are fighting back.
@@ -520,7 +520,7 @@ All right. Well, so far I have struck out with finding out whether you've seen v
 We're striking out again. I guess I read too many periodicals and don't watch TV enough.
 
 [00:48:35] Art Bell:  
-All right. It was a story about a doctor in the rainforest doing a bunch of research. It was kind of- guess a leftist political point of view, you know, with the people coming with the the stuff to knock down and burn the rainforest, and he had just discovered a cure for cancer, Lindsey, in the rainforest, and of course they came up at the last moment and plowed down his cure, never to be seen again, or he went back to research it, but it was lost, is the point. How serious is the destruction of the rainforest with regard to new disease and cures that might be there?
+All right. It was a story about a doctor in the rainforest doing a bunch of research. It was kind of- guess a leftist political point of view, you know, with the people coming with the stuff to knock down and burn the rainforest, and he had just discovered a cure for cancer, Lindsey, in the rainforest, and of course they came up at the last moment and plowed down his cure, never to be seen again, or he went back to research it, but it was lost, is the point. How serious is the destruction of the rainforest with regard to new disease and cures that might be there?
 
 [00:49:14] Lindsey Williams:  
 Oh, very serious, because many of the substances that we use in modern-day medicine even come from the rainforest. I think I saw, I believe I did see that program, and they said something about 40%, if I remember correctly. And don't quote me on this because I'm speaking without having the periodical in front of me. But something like 40% of the substances used, even in modern-day medicine, come from the results of leaves, bark, trees,
@@ -1012,7 +1012,7 @@ Reno.
 Okay.
 
 [01:32:55] Caller 7:  
-And agree with 95% of all the conversations going on here except for the fact that I feel Mr. Williams is, I think he's he's raking up a lot of fear and a lot of scaremongering in people.
+And agree with 95% of all the conversations going on here except for the fact that I feel Mr. Williams is, I think he's raking up a lot of fear and a lot of scaremongering in people.
 
 [01:33:12] Art Bell:  
 In- well, give us a specific where you feel there's been scaremongering.
@@ -1089,7 +1089,7 @@ So, well, I don't want to name, but I mean, how did you finally find somebody?
 I did my research and read some books, and I finally found somebody by contacting the Huggins Institute in Colorado Springs, and they have a list of dentists that do not put mercury fillings in people's mouths.
 
 [01:36:16] Art Bell:  
-All right, and you sought to have these removed because you thought they were the the causative agent of your allergies.
+All right, and you sought to have these removed because you thought they were the causative agent of your allergies.
 
 [01:36:21] Caller 8 (Ron):  
 Well, not necessarily that they were the cause of my allergies, but also had suffered from depression for a lot of years, and so I felt it was worth the try, and it was worth spending the money.
@@ -1110,7 +1110,7 @@ Well, I think we each individual is their own best doctor by knowing yourself an
 Right. That's that's okay, sir. That's a fair question, Lindsey. The question goes to you, though.
 
 [01:37:02] Lindsey Williams:  
-Because a dentist who knows the issues, many of whom have written books on this subject, know the chemical makeup of the body and how that mercury is affecting it, even into the brain. And when you read after some of these doctors, they say it positively is not a psychological thing at all. It is for real a a a chemical process that takes place in the body that is affecting them to cause that.
+Because a dentist who knows the issues, many of whom have written books on this subject, know the chemical makeup of the body and how that mercury is affecting it, even into the brain. And when you read after some of these doctors, they say it positively is not a psychological thing at all. It is for real a chemical process that takes place in the body that is affecting them to cause that.
 
 [01:37:27] Art Bell:  
 All right, good enough. On the wild line. You're on the air with Lindsey Williams. Hello.
@@ -1269,7 +1269,7 @@ And you're giving permission for it to be copied here and now.
 Oh, please do! In fact, I'm asking you to copy it. One person, it was quite interesting. It was in Seattle the other day when I was there. She said, "I've copied your tape three hundred times and sent it all across America." I said, "Thank you so very much for helping me get the truth out every way you can."
 
 [01:47:21] Art Bell:  
-All right, that's that's pretty impressive. How much is the videotape?
+All right, that's pretty impressive. How much is the videotape?
 
 [01:47:26] Lindsey Williams:  
 The videotape is $25.
@@ -1444,7 +1444,7 @@ That is a new form of TB?
 It. They said no, and probably not, but it was pretty scary. It was inner city on the East Coast.
 
 [01:58:41] Art Bell:  
-Well, I don't see how it could not be the new form if it was that contagious. That's, that's airborne contagion, right?
+Well, I don't see how it could not be the new form if it was that contagious. That's airborne contagion, right?
 
 [01:58:48] Caller 15 (Doc Conservative):  
 Well, they denied it, but you know, if it wasn't full-blown, you know, it looked like it wasn't. But I've seen some pretty scary stuff, and the guy who was pooing what you're seeing, he just doesn't know what's coming.
@@ -1528,7 +1528,7 @@ Well, the problem is I haven't heard true specifics from your guest.
 Okay, then demand one now.
 
 [02:01:39] Caller 16 (Craig):  
-Well, what I like to hear is a, a true observation from maybe Stephen Hawking, my true Buddha, my God, my - the person I look up to.
+Well, what I like to hear is a true observation from maybe Stephen Hawking, my true Buddha, my God, my - the person I look up to.
 
 [02:01:53] Art Bell:  
 Well, then why the hell don't you call Stephen Hawking?
@@ -1543,7 +1543,7 @@ Well, you're not saying anything at all of value. I'm going to keep waiting. I k
 Well, okay. I hear someone calling in from - sending a fax in from Portland. They - what they do is make a reference to the swine flu, which is a reference to the CIA putting a carcinogen in the pigs, so that -
 
 [02:02:22] Art Bell:  
-Goodbye. Lindsey, that wasn't worth dealing with any further. If you had legitimate criticism, you know we're, we're here to take that, and I allow it because this is an open forum. But that was just so much absolute baloney. I have nowhere. I, I have no idea where the guy was going.
+Goodbye. Lindsey, that wasn't worth dealing with any further. If you had legitimate criticism, you know we're here to take that, and I allow it because this is an open forum. But that was just so much absolute baloney. I have nowhere. I, I have no idea where the guy was going.
 
 [02:02:38] Lindsey Williams:  
 Now, may I give one?

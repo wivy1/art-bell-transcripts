@@ -511,7 +511,7 @@ Sure. As a matter of fact, if if you like the video footage that we took the day
 Right.
 
 [00:27:27] Paul:  
-What we'd like to do is retake those those video shots, and I could even even send a video because really the the piece itself, the the thing that's unusual about it is that each of the sides does show different different.
+What we'd like to do is retake those video shots, and I could even even send a video because really the the piece itself, the the thing that's unusual about it is that each of the sides does show different different.
 
 [00:27:41] Art Bell:  
 Oh no, I'm with you all the way. You don't happen to have a digital camera of any kind? Do you?

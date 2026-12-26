@@ -11,7 +11,7 @@ From the High Desert and the Great American Southwest, I bid you all good evenin
 Yes, Mr. Bell, and I want to thank you for having me on your coast to coast show. I'm real proud to be here with you tonight.
 
 [00:05:29] Art Bell:  
-Oh well, we're we're happy to have you.
+Oh well, we're happy to have you.
 
 [00:05:31] David Kagan:  
 Great.
@@ -62,7 +62,7 @@ With a satellite having a solar cell array of that size, we're talking about fiv
 A lot more than I thought they could.
 
 [00:07:13] David Kagan:  
-Boy, I'll say it is. I'll say it is. But the this is what we're talking about now is the the electrical output is directly proportional to the size of the solar cell array. So we'll have something like five thousand megawatts. That's going to be the output For this satellite that is under development now,
+Boy, I'll say it is. I'll say it is. But the this is what we're talking about now is the electrical output is directly proportional to the size of the solar cell array. So we'll have something like five thousand megawatts. That's going to be the output For this satellite that is under development now,
 
 [00:07:33] Art Bell:  
 That's just incredible. Would this be a geostationary satellite?
@@ -77,7 +77,7 @@ We're making use of several right now. Several.
 Okay, you well understand, and for your listeners, I'll just elaborate a little bit more. Is that as you have mentioned over the air, the satellite in geosynchronous orbit will be exposed to basically perpetual sunlight on a twenty-four hour basis.
 
 [00:08:05] Art Bell:  
-And by the way, we ought to start by adding that another great science fiction writer, Arthur C. Clarke, prophesized the the existence of what is now known as the Clarke Belt, which is a certain distance from Earth, and when you get out at a certain distance, the satellite with respect to Earth is traveling at exactly the same relative speed, so it stays over one spot on Earth.
+And by the way, we ought to start by adding that another great science fiction writer, Arthur C. Clarke, prophesized the existence of what is now known as the Clarke Belt, which is a certain distance from Earth, and when you get out at a certain distance, the satellite with respect to Earth is traveling at exactly the same relative speed, so it stays over one spot on Earth.
 
 [00:08:32] David Kagan:  
 Yes, it's in a fixed orbit, and yes, and in that orbit, it's exposed to perpetual sunlight, which means.
@@ -104,7 +104,7 @@ Yes, yes, it's exactly the way it is.
 Okay.
 
 [00:09:24] David Kagan:  
-And we'll add incidentally at this time that the solar power satellite, once it is deployed in orbit, will also have to be maintained within its own box, with the the thrusters being fired from time to time, all under computer control, to keep it in a fixed orbit on a 24 hour basis, 365 days a year, and up there, the solar cells will be converting this sunlight, which is falling constantly on the gigantic array, directly into DC electricity. Now, these are conventional solar cells that we're talking about that the Energy Department, NASA, and the Defense Department will be installing on the solar cell array for the solar power satellite. The reason the is because they've been tested for many years. They're silicon cells. They're cheap, efficient, reliable, and they will be converting sunlight up there directly to direct current electricity. Now, here's where it gets very interesting. The DC current will then be funneled into the satellite's microwave transmitter. Now, this is a structure that will be approximately the area of a football field, and inside it will be approximately one hundred and fifty-seven thousand klystron tubes. Yes, that's right, klystrons-the same type of tubes that are used in conventional radar-and they will be converting directly this DC electricity into microwave energy.
+And we'll add incidentally at this time that the solar power satellite, once it is deployed in orbit, will also have to be maintained within its own box, with the thrusters being fired from time to time, all under computer control, to keep it in a fixed orbit on a 24 hour basis, 365 days a year, and up there, the solar cells will be converting this sunlight, which is falling constantly on the gigantic array, directly into DC electricity. Now, these are conventional solar cells that we're talking about that the Energy Department, NASA, and the Defense Department will be installing on the solar cell array for the solar power satellite. The reason the is because they've been tested for many years. They're silicon cells. They're cheap, efficient, reliable, and they will be converting sunlight up there directly to direct current electricity. Now, here's where it gets very interesting. The DC current will then be funneled into the satellite's microwave transmitter. Now, this is a structure that will be approximately the area of a football field, and inside it will be approximately one hundred and fifty-seven thousand klystron tubes. Yes, that's right, klystrons-the same type of tubes that are used in conventional radar-and they will be converting directly this DC electricity into microwave energy.
 
 [00:11:05] Art Bell:  
 May I ask a question at this point?
@@ -113,7 +113,7 @@ May I ask a question at this point?
 Sure.
 
 [00:11:08] Art Bell:  
-How much of a loss is there in that process when you convert DC electricity gathered by the sun into microwave energy. How much of a a loss is there?
+How much of a loss is there in that process when you convert DC electricity gathered by the sun into microwave energy. How much of a loss is there?
 
 [00:11:23] David Kagan:  
 Unfortunately, with the silicon cells that they are will be making use of, they're talking about a 53.7% inefficiency rate. So that will be lost. However, because of the immense size of the array, the output of the satellite will still be tremendous.
@@ -134,7 +134,7 @@ Exactly. Exactly. Only in this case, it'll be like a billion times more intense.
 Uh huh. A billion times.
 
 [00:12:07] David Kagan:  
-Yes, sir. Up in space, it will be well over a billion times more intense than the the interior of a microwave oven set on high.
+Yes, sir. Up in space, it will be well over a billion times more intense than the interior of a microwave oven set on high.
 
 [00:12:14] Art Bell:  
 Mm hmm. So the idea then is to beam that electricity, in a microwave form or a beam.
@@ -146,7 +146,7 @@ Yes.
 Down to Earth and receive it.
 
 [00:12:26] David Kagan:  
-Exactly. The microwave transmission beam from the satellite will be directed at what's called a rectenna, and that's just a a short term for receiving antenna.
+Exactly. The microwave transmission beam from the satellite will be directed at what's called a rectenna, and that's just a short term for receiving antenna.
 
 [00:12:38] Art Bell:  
 Mm hmm.
@@ -176,7 +176,7 @@ Yes.
 That is one whale of a microwave beam.
 
 [00:13:42] David Kagan:  
-Yes. You you better believe it. Now, just very very briefly, I will explain intensities here. The solar power satellite will generate a microwave beam at a power level of about 60 kilowatts per square meter. Now that's at an altitude of about 30,000 to 40,000 feet. We're talking about 60 kilowatts per square meter. Now, is it any wonder that according to the Environmental Protection Agency, according to one of their studies that they ran on this project on the impact, the the terrestrial impact of the microwave beam of this intensity, they did state quite flatly. I have the document right before me at this instant that an aircraft passing through the beam at a height of thirty to forty thousand foot altitude,
+Yes. You you better believe it. Now, just very very briefly, I will explain intensities here. The solar power satellite will generate a microwave beam at a power level of about 60 kilowatts per square meter. Now that's at an altitude of about 30,000 to 40,000 feet. We're talking about 60 kilowatts per square meter. Now, is it any wonder that according to the Environmental Protection Agency, according to one of their studies that they ran on this project on the impact, the terrestrial impact of the microwave beam of this intensity, they did state quite flatly. I have the document right before me at this instant that an aircraft passing through the beam at a height of thirty to forty thousand foot altitude,
 
 [00:14:39] Art Bell:  
 Right,
@@ -230,7 +230,7 @@ That's correct.
 What effect will it have on the ionosphere, on the various levels of atmosphere, the weather? Lots of questions.
 
 [00:16:54] David Kagan:  
-We will go into this. I'll take it one point at a time. I'm very very glad you asked this question. The we will take it at one layer of the atmosphere at a time. Let's start with the ionosphere way up there. We're talking about the the ionosphere extends as you know to well with over 10,000 miles above the Earth.
+We will go into this. I'll take it one point at a time. I'm very very glad you asked this question. The we will take it at one layer of the atmosphere at a time. Let's start with the ionosphere way up there. We're talking about the ionosphere extends as you know to well with over 10,000 miles above the Earth.
 
 [00:17:14] Art Bell:  
 This is how radio stations bounce their signals at night. Yes. We bounce it off the ionosphere and back down to Earth, and that's how you can hear long distances at night.
@@ -275,7 +275,7 @@ I would say so. Listen, David, we're at a break point. I've already heard enough
 Hey there. Try and imagine the output available from five nuclear power generating plants coming from space, a satellite to Earth on a beam of microwave Science fiction in the book Sunstroke. Science fact, yep, in the planning stages now. We'll talk to David Kagan more about it in a moment. Fascinating. Back now to David Kagan. Hi, David.
 
 [00:21:23] David Kagan:  
-Yes, Mr. Barrow. Okay, so yes, we're we're talking about heating up the ionosphere, and what will happen specifically? This is a little on technical side, but it's right up your alley here. Is that the these microwave heating effects of the ionosphere will result in losses, fading, and cancellation of all telecommunications electromagnetic signals.
+Yes, Mr. Barrow. Okay, so yes, we're talking about heating up the ionosphere, and what will happen specifically? This is a little on technical side, but it's right up your alley here. Is that the these microwave heating effects of the ionosphere will result in losses, fading, and cancellation of all telecommunications electromagnetic signals.
 
 [00:21:51] Art Bell:  
 You mean like ham radio operators and broadcasters, and how dare they do this?
@@ -299,7 +299,7 @@ All right. So, what's going to happen is that there will be a modification of cl
 Exactly.
 
 [00:23:19] David Kagan:  
-It means that our weather systems, which, as you know, they're formed in the troposphere as well as in the oceans above the the oceans, the the water vapor there creates a lot of our weather. But our weather ends up in the troposphere. That's where our clouds form. That rain down on us. That's where the winds form. The jet streams within the troposphere.
+It means that our weather systems, which, as you know, they're formed in the troposphere as well as in the oceans above the oceans, the water vapor there creates a lot of our weather. But our weather ends up in the troposphere. That's where our clouds form. That rain down on us. That's where the winds form. The jet streams within the troposphere.
 
 [00:23:43] Art Bell:  
 Oh yes.
@@ -347,13 +347,13 @@ I would say, Mr. Bell, there's a strong possibility this is the case in Alaska. 
 They
 
 [00:25:47] David Kagan:  
-Made use of that optical, the the instrument itself, to broadcast a high frequency, high intensity radio beam to the ionosphere to heat it. In a the first the first of a series of tests by the government to determine the aspects the impact of a solar power satellite microwave beam on the ionosphere. Now, the Arecibo test was run at one one hundred the power of the most minimal setting power level of the solar power satellite. However, it did impact the ionosphere to such an extent where, yes, the it did interfere with localized telecommunications broadcasts. Now, with Doctor Baggett just talking about with the the HAARP project,
+Made use of that optical, the instrument itself, to broadcast a high frequency, high intensity radio beam to the ionosphere to heat it. In a the first the first of a series of tests by the government to determine the aspects the impact of a solar power satellite microwave beam on the ionosphere. Now, the Arecibo test was run at one one hundred the power of the most minimal setting power level of the solar power satellite. However, it did impact the ionosphere to such an extent where, yes, the it did interfere with localized telecommunications broadcasts. Now, with Doctor Baggett just talking about with the the HAARP project,
 
 [00:26:40] Art Bell:  
 Yes,
 
 [00:26:40] David Kagan:  
-It is very similar to what was done in 1983 at Arecibo, Puerto Rico, and only I understand because of the the lapse of years that the radio frequency technology has increased. It has been developed to a greater degree than it was in 83 with the the radio telescope there, and they may be achieving far higher power levels than they did at Aerocene. But if that's the case, then I would say for sure it sounds like it is a in conjunction with tests for the solar power satellite project.
+It is very similar to what was done in 1983 at Arecibo, Puerto Rico, and only I understand because of the lapse of years that the radio frequency technology has increased. It has been developed to a greater degree than it was in 83 with the the radio telescope there, and they may be achieving far higher power levels than they did at Aerocene. But if that's the case, then I would say for sure it sounds like it is a in conjunction with tests for the solar power satellite project.
 
 [00:27:13] Art Bell:  
 Okay, David. Last night, I don't know if you got a chance to listen late in the show. We began early talking about the man at San Francisco General whose immune system
@@ -431,7 +431,7 @@ Well, the Energy Department claims that the solar power satellite has an inheren
 Of course,
 
 [00:32:59] David Kagan:  
-You read the book by Eugene Burdick, and you'll understand why I shudder whenever I hear the term " fail safe." It usually means just the opposite. But very briefly, let's look at the satellite's fail safe system. I'll I'll be a little technical. Just hope your listeners can bear with me.
+You read the book by Eugene Burdick, and you'll understand why I shudder whenever I hear the term " fail safe." It usually means just the opposite. But very briefly, let's look at the satellite's fail safe system. I'll be a little technical. Just hope your listeners can bear with me.
 
 [00:33:18] Art Bell:  
 Right.
@@ -476,10 +476,10 @@ Yes, it is something. And despite the fact that Doug and Dave admitted having a 
 Yes,
 
 [00:36:28] Art Bell:  
-They're occurring all over the the world. And the analysis done on the wheat in these crop circles shows that there is a molecular change that can only be duplicated in the laboratory by microwaving, you can actually take wheat, break it off, microwave it, put it in microwave oven, cook it, and you get similar molecular changes as what they find in these crop circles. Now, now that that leads to an obvious question about somebody with some sort of satellite up there.
+They're occurring all over the world. And the analysis done on the wheat in these crop circles shows that there is a molecular change that can only be duplicated in the laboratory by microwaving, you can actually take wheat, break it off, microwave it, put it in microwave oven, cook it, and you get similar molecular changes as what they find in these crop circles. Now, now that that leads to an obvious question about somebody with some sort of satellite up there.
 
 [00:37:07] David Kagan:  
-Yes, I am so glad you brought this subject up, Mr. Bell. The, if you remember, of course, Sunstroke, the the novel, the first chapter begins with a crop field that is devastated by the microwave beam. And yes, I I do firmly believe that tests of a solar power satellite concept that have been going on these last few years by the United States, by Japan, by Russia, and by France in space orbital tests may very well be responsible for these crop circles, since they have these crop circles have mysteriously appeared and are in in great profusion just during this this last decade,
+Yes, I am so glad you brought this subject up, Mr. Bell. The, if you remember, of course, Sunstroke, the novel, the first chapter begins with a crop field that is devastated by the microwave beam. And yes, I I do firmly believe that tests of a solar power satellite concept that have been going on these last few years by the United States, by Japan, by Russia, and by France in space orbital tests may very well be responsible for these crop circles, since they have these crop circles have mysteriously appeared and are in in great profusion just during this this last decade,
 
 [00:37:50] Art Bell:  
 Without ever anybody being caught out there making them. And and besides, a board and a chain do not create the molecular changes that microwave do. So
@@ -503,13 +503,13 @@ Yes, a limited space-to-ground test was conducted in April 1993, January 1994, a
 Shitting.
 
 [00:39:22] David Kagan:  
-This has been going on, and the, as I say, the the satellite, the the small test satellite codenamed Spartan, and the the current plans that are going now on the drawing drawing boards at the Defense Department call for the construction of a large solar power satellite, which will be built alongside the new space station, which is about to get underway, this is how it will be done. The space station will be built in orbit on time. It will be ready and online in the year 2002. It will be done. At that time, components for a large solar power satellite will be hoisted into low orbit, constructed by astronauts, and lofted into a higher orbit for some very serious space-to-Earth tests. Now, by a large satellite, what I mean, 10 megawatts of microwave energy will be produced by the satellite, which is enough to power about 10,000 homes on Earth. This is the the power outage that they're talking about, and that as I did mention, tests of this system, various pieces, various portions, have been going on for 11 years. For instance, the April ninety three test, the of the Spartan, it involved not only the Spartan satellite, which generated the microwave beam in space, but it involved a thirty centimeter diameter target satellite, which was attached to the Spartan by a tether. Now, this target satellite was acted as a rectenna in space, and it did supply a certain amount of electricity directly to the station.
+This has been going on, and the, as I say, the satellite, the small test satellite codenamed Spartan, and the current plans that are going now on the drawing drawing boards at the Defense Department call for the construction of a large solar power satellite, which will be built alongside the new space station, which is about to get underway, this is how it will be done. The space station will be built in orbit on time. It will be ready and online in the year 2002. It will be done. At that time, components for a large solar power satellite will be hoisted into low orbit, constructed by astronauts, and lofted into a higher orbit for some very serious space-to-Earth tests. Now, by a large satellite, what I mean, 10 megawatts of microwave energy will be produced by the satellite, which is enough to power about 10,000 homes on Earth. This is the power outage that they're talking about, and that as I did mention, tests of this system, various pieces, various portions, have been going on for 11 years. For instance, the April ninety three test, the of the Spartan, it involved not only the Spartan satellite, which generated the microwave beam in space, but it involved a thirty centimeter diameter target satellite, which was attached to the Spartan by a tether. Now, this target satellite was acted as a rectenna in space, and it did supply a certain amount of electricity directly to the station.
 
 [00:41:11] Art Bell:  
 Well, I did hear something, David. We're at the top of the hour. We've got a right. Hold, hold on, just a moment. We'll be right back to you. Author of Sunstroke, my guest is David Kagan. Is it science fiction or is it real?
 
 [00:42:41] Art Bell:  
-My guest is David Kagan, author of Sunstroke. What is Sunstroke? It's a novel, science fiction. I'm sorry to say, based on science reality, the proposed alternative energy idea prepared by NASA and the Department of Energy, one they are planning apparently to deploy, this giant collector of energy in space that would be miles in size, collect energy directly from the sun 24 hours a day, converting it to microwave energy and beaming it back to Earth. Now, sounds like a good idea. The output of five nuclear generators. Till you begin to pick it, pick it apart a little bit, and of course NASA and everybody's saying nothing can go wrong. Nothing can go wrong. David Kagan has been in the aerospace industry now for years and years. We'll get to his qualifications again next hour, but he's well qualified to be speaking on the subject he's speaking to us about. And we're we're touching on HAARP. We're touching on a lot. Art, what happens to an airplane that goes off course and flies into this beam? Of course, we covered that in the last hour. Instant incineration. And what about birds? Also, if the direction of the beam is accidentally shifted to Pahrump, Nevada. You won't need to worry about amplitude modulation reception. This is not funny, Art. And then Art sent me a second fax and said, "Hey, you stole my questions." Well, Art, I just now got your fax. It's not here; it's in the other room. So I did not steal your questions, Art. They are the obvious. The one you do add, though, is about birds. And while you might restrict airspace certainly for airplanes to ensure passengers are not cooked like a TV dinner flying through this proposed beam, what about birds, David? Wouldn't they sort of sort of get fried?
+My guest is David Kagan, author of Sunstroke. What is Sunstroke? It's a novel, science fiction. I'm sorry to say, based on science reality, the proposed alternative energy idea prepared by NASA and the Department of Energy, one they are planning apparently to deploy, this giant collector of energy in space that would be miles in size, collect energy directly from the sun 24 hours a day, converting it to microwave energy and beaming it back to Earth. Now, sounds like a good idea. The output of five nuclear generators. Till you begin to pick it, pick it apart a little bit, and of course NASA and everybody's saying nothing can go wrong. Nothing can go wrong. David Kagan has been in the aerospace industry now for years and years. We'll get to his qualifications again next hour, but he's well qualified to be speaking on the subject he's speaking to us about. And we're touching on HAARP. We're touching on a lot. Art, what happens to an airplane that goes off course and flies into this beam? Of course, we covered that in the last hour. Instant incineration. And what about birds? Also, if the direction of the beam is accidentally shifted to Pahrump, Nevada. You won't need to worry about amplitude modulation reception. This is not funny, Art. And then Art sent me a second fax and said, "Hey, you stole my questions." Well, Art, I just now got your fax. It's not here; it's in the other room. So I did not steal your questions, Art. They are the obvious. The one you do add, though, is about birds. And while you might restrict airspace certainly for airplanes to ensure passengers are not cooked like a TV dinner flying through this proposed beam, what about birds, David? Wouldn't they sort of sort of get fried?
 
 [00:44:55] David Kagan:  
 Yes, Mr. Bell. Unfortunately, very unfortunately, I might add, we can probably expect to be losing many dozens of species of different birds that are inadvertently caught in the microwave beam from space. This is most unfortunate. It will occur. It did happen in the Sunstroke novel. Seagulls got caught.
@@ -569,7 +569,7 @@ And I can recall being about at the 130-foot level of a tower once, strapped in 
 Boy, oh boy!
 
 [00:48:20] Art Bell:  
-And I looked down, and I was standing right in, or actually the lower part of my body was right in front of a a microwave dish. And so obviously I had begun to cook.
+And I looked down, and I was standing right in, or actually the lower part of my body was right in front of a microwave dish. And so obviously I had begun to cook.
 
 [00:48:35] David Kagan:  
 Yes, unfortunately, Mr. Bell, that that was the state of affairs.
@@ -581,7 +581,7 @@ Yeah, and so that's the same process that would occur, except this would be comi
 Yes.
 
 [00:48:44] Art Bell:  
-In far greater amounts, and you say the first thing you would feel is a a clicking in your head.
+In far greater amounts, and you say the first thing you would feel is a clicking in your head.
 
 [00:48:50] David Kagan:  
 You would be hearing this strange clicking. It would increase in intensity to become a rapid beating in your head, leading to what basically, according to these findings. Now, I certainly hope human test subjects were not used. However, the clicking would lead to an intense pounding in the head, which would be something like an intense sinus headache or a migraine, and then you would. This would lead to eye cataracts almost instantaneously. You would be blinded by these microwaves flooding from space, and then there you would experience extremely quickly a rapid heating of the vital organs of your body, the heart.
@@ -614,7 +614,7 @@ Right, but that's just one aspect of the solar power satellite as a.
 Would it would it cook buildings?
 
 [00:50:52] David Kagan:  
-Well, no, sir. The the solar power satellite as a weapon would be far more effective than the so so-called neutron bomb, which is the cleanest of all the bombs, and it was touted as you know a terrific, efficient atomic bomb because it did not destroy buildings; it killed people. However, it rendered the buildings uninhabitable for decades because of the radiation levels involved.
+Well, no, sir. The solar power satellite as a weapon would be far more effective than the so so-called neutron bomb, which is the cleanest of all the bombs, and it was touted as you know a terrific, efficient atomic bomb because it did not destroy buildings; it killed people. However, it rendered the buildings uninhabitable for decades because of the radiation levels involved.
 
 [00:51:21] Art Bell:  
 So this wouldn't do that. This would cook all biological matter, and anything with moisture in it would cook right out. But
@@ -635,7 +635,7 @@ Apparently, they tried to stop you from publishing. A Dr. Peter Glaser, is it?
 Yes. The
 
 [00:52:08] Art Bell:  
-Man who developed the the satellite project.
+Man who developed the satellite project.
 
 [00:52:11] David Kagan:  
 Exactly.
@@ -890,7 +890,7 @@ Yes,
 Certainly, of course.
 
 [01:12:04] David Kagan:  
-Right. The the astronomers in Sonstburg got all upset about the the this incident specular sunlight reflection. Now, do you remember, circa 1959 to 1961, the echo balloons that were inflated in space?
+Right. The astronomers in Sonstburg got all upset about the the this incident specular sunlight reflection. Now, do you remember, circa 1959 to 1961, the echo balloons that were inflated in space?
 
 [01:12:21] Art Bell:  
 I do.
@@ -968,7 +968,7 @@ Yes, and produce far more heat.
 But what what blows me away, David, is that we are proceeding with these projects, whether it's this or whether it's somebody's immune system, and we do it without asking. I mean, the people don't debate these things; they just, you know, on high decide to do them.
 
 [01:17:09] David Kagan:  
-That's that's exactly the the state of affairs. It's unfortunate, as we said earlier, but what are we going to do about it, and as I did mention, the best thing is for us to arm ourselves with information, with raw data on these projects. Find out what they are, what's going on at this time with these state-of-the-art and cutting-edge projects that are sometimes beyond our capability to control. In in these projects, in these biological experiments, in the HAARP project, in the solar power satellite project, they are basically beyond our control at this time. They are going on regardless of whether we want them or not. Our only recourse is during elections, you know, put it to to our elected representatives if they don't play ball with us, if they don't want to tell us about it, well, then out they go. That's that's what we're basically limited to.
+That's that's exactly the state of affairs. It's unfortunate, as we said earlier, but what are we going to do about it, and as I did mention, the best thing is for us to arm ourselves with information, with raw data on these projects. Find out what they are, what's going on at this time with these state-of-the-art and cutting-edge projects that are sometimes beyond our capability to control. In in these projects, in these biological experiments, in the HAARP project, in the solar power satellite project, they are basically beyond our control at this time. They are going on regardless of whether we want them or not. Our only recourse is during elections, you know, put it to to our elected representatives if they don't play ball with us, if they don't want to tell us about it, well, then out they go. That's what we're basically limited to.
 
 [01:18:11] Art Bell:  
 All right, let's talk for a second about your second book, your next book, actually, Doom Watch. It's called, right?
@@ -1151,7 +1151,7 @@ To a certain extent, in regards to the second question, the higher the antenna, 
 Right.
 
 [01:34:33] David Kagan:  
-That, in order, that depends. However, the efficiency. Let's talk about that. That is totally dependent on the rectenna, the receiving antenna, being located as close to the ground as possible to counteract any of the the inefficient of feedback and loss of current that would occur should the rectenna be higher above the ground.
+That, in order, that depends. However, the efficiency. Let's talk about that. That is totally dependent on the rectenna, the receiving antenna, being located as close to the ground as possible to counteract any of the inefficient of feedback and loss of current that would occur should the rectenna be higher above the ground.
 
 [01:34:58] Art Bell:  
 Oh, I see.
@@ -1316,7 +1316,7 @@ I'm in Socorro, New Mexico.
 Socorro. Oh, the famous alternate crash site.
 
 [01:47:03] Caller 4:  
-Yes. Well, that's that's right. However, that's not why I'm calling.
+Yes. Well, that's right. However, that's not why I'm calling.
 
 [01:47:07] Art Bell:  
 That's that's quite all
@@ -1328,7 +1328,7 @@ Right. I'll say that for another night. I I stayed up to call because I was invo
 Oh,
 
 [01:47:18] Caller 4:  
-I work here at the radio observatory, and in the early 1980s, the project was given to us for us to determine what effect it might have on radio astronomy. And we had several of our staff scientists work on it, and we just came up with a bunch of bag of worms. And I was wasn't involved in the scientific end as much as I was preparing the report. But one of the biggest concerns that they came up with is that occasionally these satellites, of course, will fall in the Earth's shadow, and when they are reilluminated by the sun, these crystrons, of course, will will heat back up, and the frequency stability will be terrible. So they'll be sweeping this energy over the entire spectrum, as well as the pointing will just randomly be searching around until the until the search or the the the pilot frequency comes back up. So in a sense, the the fiction that Mr. Kagan is writing about is actually reality of these things were ever employed, because every time they they cool down and then warm up as they go in and out of the Earth's shadow,
+I work here at the radio observatory, and in the early 1980s, the project was given to us for us to determine what effect it might have on radio astronomy. And we had several of our staff scientists work on it, and we just came up with a bunch of bag of worms. And I was wasn't involved in the scientific end as much as I was preparing the report. But one of the biggest concerns that they came up with is that occasionally these satellites, of course, will fall in the Earth's shadow, and when they are reilluminated by the sun, these crystrons, of course, will will heat back up, and the frequency stability will be terrible. So they'll be sweeping this energy over the entire spectrum, as well as the pointing will just randomly be searching around until the until the search or the pilot frequency comes back up. So in a sense, the fiction that Mr. Kagan is writing about is actually reality of these things were ever employed, because every time they they cool down and then warm up as they go in and out of the Earth's shadow,
 
 [01:48:32] Art Bell:  
 Right?
@@ -1388,7 +1388,7 @@ Well, unfortunately, there's too much that's been documented on chlorofluorocarb
 Caller, I I do think he's correct about that. I believe they've done the measurements many times over now. So, I too have always been in some doubt about CFCs and destruction of the ozone and all the rest of it. But it's pretty well documented.
 
 [01:51:57] David Kagan:  
-Yes, that is the the course of affairs. It there's too much. There's too much written on the subject. There's been too many studies. There's been too many hundreds of billions of dollars spent on studies by numerous governments across the country to dispute it at this time.
+Yes, that is the course of affairs. It there's too much. There's too much written on the subject. There's been too many studies. There's been too many hundreds of billions of dollars spent on studies by numerous governments across the country to dispute it at this time.
 
 [01:52:11] Art Bell:  
 All right. Well, let's so let's leave that one alone. We'll have to agree to disagree. Your next question is.
@@ -1466,7 +1466,7 @@ As far as I know, it caused a great damping of the signals, loss of signal.
 Damping, yeah.
 
 [01:55:48] David Kagan:  
-Yes, and the the signals were lost. They were unintelligible. It was basically they were hashed up.
+Yes, and the signals were lost. They were unintelligible. It was basically they were hashed up.
 
 [01:55:56] Art Bell:  
 Was it a process process of absorption?
@@ -1484,7 +1484,7 @@ Time, big time scattering of radio waves.
 I do not object to scientific progress, whether it's baboon white cells in a human, or it's satellites bringing power down from the sun. I mean, I'm a progressive person. I even love everything connected about this kind of thing, but I just have this nagging, horrible feeling that they are totally oblivious to the fact that we all live on this planet, and one of these things, if not thought out, could cook our butts.
 
 [01:56:36] David Kagan:  
-That's right. That's that's the problem that we're talking about.
+That's right. That's the problem that we're talking about.
 
 [01:56:39] Art Bell:  
 Exactly. All right. Let's go back to the phones. West of the Rockies. You're on the air with David Kagan.
@@ -1805,7 +1805,7 @@ If you're running a gigawatt system,
 Uh-huh.
 
 [02:21:16] Caller 10:  
-Or anything that comes closer, you're you're running many many times the radiation rate that the sun produces.
+Or anything that comes closer, you're running many many times the radiation rate that the sun produces.
 
 [02:21:23] Art Bell:  
 Indeed.
@@ -1835,7 +1835,7 @@ A lot of updrafting.
 Be a great place for hanggliders to play.
 
 [02:21:44] Caller 10:  
-Well, in fact, birds use the cumulus clouds to determine where they're going to do their their soaring and what have you.
+Well, in fact, birds use the cumulus clouds to determine where they're going to do their soaring and what have you.
 
 [02:21:51] Art Bell:  
 Okay, so your point is.
@@ -1880,7 +1880,7 @@ Yeah. And that was his main concern.
 Oh, mind you, after I heard it, and I would just like to be asked about this sort of thing, and I have a feeling that between last night's program and this morning's program, David Kagan, that they are doing all kinds of things in the medical and scientific community that are beginning to border on earth-changing or mankind-changing, slate-wiping kind of events or possibilities, without asking us whether or not we think it's a good idea.
 
 [02:27:28] Caller 11 (Dave):  
-Tonight was another good example of that. yeah. But you know, for six months we debated this. Once a month we have what we call a medical ethics and the nursing school, the the school of medicine. Everyone's available to come and ask questions. We have guest speaker, and we debated this for six months. The FDA approved this six months ago.
+Tonight was another good example of that. yeah. But you know, for six months we debated this. Once a month we have what we call a medical ethics and the nursing school, the school of medicine. Everyone's available to come and ask questions. We have guest speaker, and we debated this for six months. The FDA approved this six months ago.
 
 [02:27:51] Art Bell:  
 Huh.
@@ -1901,7 +1901,7 @@ Apparently, the answer was no.
 Yeah, because there was a lot of money involved.
 
 [02:28:17] Art Bell:  
-Uh huh. All right, sir. I've got to run. Thank you very much. But you see, you you say that was a moral debate, huh? Well, you say that it was settled by the money argument. The moral debate was settled by the the money argument. Should we inform the public of what we're about to do here, or the dangers of what we're about to do here? There's an awful lot going on they're not telling us about. I don't like it. Cold war is over, sort of, and we should try and figure out a way to get more honesty, more openness from government. particularly when something is not absolutely locked up into national security. All right, medical experiments, the AIDS virus, and I'm all for fighting it. It's a horrible disease. Or energy to replace the forms of energy we have now, which we've got to work on. All of these things, I am not against them. I simply want to be informed about them. Is that a reasonable position to take? I'm not against them necessarily. I simply want to understand them and have a chance to consider it and talk with all of you about it and have it laid out, and so that we understand, I mean, look, all of life is a risk. There are risks involved in many bold ventures, but we're not collectively that dumb. And I think we can know. Sounds like a plea, doesn't it? East of the Rockies, you're on the air. Hello.
+Uh huh. All right, sir. I've got to run. Thank you very much. But you see, you you say that was a moral debate, huh? Well, you say that it was settled by the money argument. The moral debate was settled by the money argument. Should we inform the public of what we're about to do here, or the dangers of what we're about to do here? There's an awful lot going on they're not telling us about. I don't like it. Cold war is over, sort of, and we should try and figure out a way to get more honesty, more openness from government. particularly when something is not absolutely locked up into national security. All right, medical experiments, the AIDS virus, and I'm all for fighting it. It's a horrible disease. Or energy to replace the forms of energy we have now, which we've got to work on. All of these things, I am not against them. I simply want to be informed about them. Is that a reasonable position to take? I'm not against them necessarily. I simply want to understand them and have a chance to consider it and talk with all of you about it and have it laid out, and so that we understand, I mean, look, all of life is a risk. There are risks involved in many bold ventures, but we're not collectively that dumb. And I think we can know. Sounds like a plea, doesn't it? East of the Rockies, you're on the air. Hello.
 
 [02:30:06] Caller 12:  
 Good morning, Art.
@@ -2075,7 +2075,7 @@ Noodles.
 Yeah, but that that's my point. Wouldn't you? Wouldn't you think if you were?
 
 [02:34:05] Art Bell:  
-I don't know, sir. Look, we're we're possibly dealing with a manufactured biological entity, or an alien, or something that is supposedly from someplace else. So, you know, if let's say that the alien autopsy, and I've seen it, had they'd opened it up, and there had been lungs and kidneys and livers, and then what would people said? They just said, "Oh come on, it's human. Can't you see the organs?"
+I don't know, sir. Look, we're possibly dealing with a manufactured biological entity, or an alien, or something that is supposedly from someplace else. So, you know, if let's say that the alien autopsy, and I've seen it, had they'd opened it up, and there had been lungs and kidneys and livers, and then what would people said? They just said, "Oh come on, it's human. Can't you see the organs?"
 
 [02:34:39] Caller 13 (Tom):  
 Yeah, but I was. Yeah. I mean, I didn't see it because I was more of a critic of it. Because
@@ -2087,7 +2087,7 @@ Well, how can you be a good critic of it without seeing it?
 I guess you can't. But
 
 [02:34:51] Art Bell:  
-Oh, that's that's an irretrievably good point. Take a look at it. Borrow it from a friend. Watch it, and then call back. Sorry for the soup analogy. I could not resist. Wildcard line, you're on the air.
+Oh, that's an irretrievably good point. Take a look at it. Borrow it from a friend. Watch it, and then call back. Sorry for the soup analogy. I could not resist. Wildcard line, you're on the air.
 
 [02:35:07] Caller 14:  
 Yes, I have a request of all of the folks out there that consider themselves conservatives would like a good opportunity to vote for a conservative for president next November, but are not registered in the Republican Party. Please register Republican. You can go back to whatever you're doing after the primaries in your state, but please vote for a conservative in the primaries so we can get something besides a Bob Dole running against something like a Bill Clinton, and we at least give us a choice next November. But now's the time to act.
@@ -2105,7 +2105,7 @@ Let me tell you. Oh, look. Let me tell you the way it's going.
 Oh, you're crazy!
 
 [02:35:55] Art Bell:  
-Well, look. I'll give you the truth, whether you want it or not. Look at Iowa or New Hampshire, which is where the formation of our our nominee is going to come. Originally, Bob Dole was in some trouble. Even in Iowa, he has pulled his machine together. He has solidified at 40%. Buchanan's fallen way down into single digits. I would say that Mr. Graham's numbers have been cut about in half. Ditto what's going on in New Hampshire? Buchanan might be a little better, but not much better. I'm telling you, the nominee is going to be dull, and Clinton is going to beat him. How's that for depression?
+Well, look. I'll give you the truth, whether you want it or not. Look at Iowa or New Hampshire, which is where the formation of our nominee is going to come. Originally, Bob Dole was in some trouble. Even in Iowa, he has pulled his machine together. He has solidified at 40%. Buchanan's fallen way down into single digits. I would say that Mr. Graham's numbers have been cut about in half. Ditto what's going on in New Hampshire? Buchanan might be a little better, but not much better. I'm telling you, the nominee is going to be dull, and Clinton is going to beat him. How's that for depression?
 
 [02:36:44] Caller 14:  
 Well, I really, really hope and pray that you are wrong. We've got a conservative jihad going here, and I don't want to see a kneecap smashed.
@@ -2201,7 +2201,7 @@ No. I said that President Clinton is going to get in again.
 Yeah. If it was possible, if people could get behind Buchanan, he needs money. I sent him. I sent him my 25 bucks. Not a hell of a lot, but only a social security. You know, I'm a senior, and if we can get behind Buchanan, he would really make it. If the people could get behind him and send him a couple of bucks.
 
 [02:40:55] Art Bell:  
-Well, look, that would be true of anybody if the people would get behind him, but they're not doing that. And the truth of the matter is, Mr. Dole has consolidated Iowa and New Hampshire, and has really got the Big Mo, what they call the Big Mo. And Mr. Buchanan has dropped into the single-digit area. Mr. Gramm has also cut his his support in half, and it's going to be Dole.
+Well, look, that would be true of anybody if the people would get behind him, but they're not doing that. And the truth of the matter is, Mr. Dole has consolidated Iowa and New Hampshire, and has really got the Big Mo, what they call the Big Mo. And Mr. Buchanan has dropped into the single-digit area. Mr. Gramm has also cut his support in half, and it's going to be Dole.
 
 [02:41:25] Caller 16:  
 But Buchanan's the only guy that could save America. The only one. He wants to. He wants to cut off, close the border. He wants to stop NAFTA. He wants to get the troops out of the Bosnia and all this, all this kind of stuff. He's the only one that would help America. Do we think?
@@ -2294,7 +2294,7 @@ Well, I could have been there if she'd been there. I guarantee you, I'd have fou
 Say again.
 
 [02:47:13] Art Bell:  
-You're not allowed to give your last name on the air, sir. That's that's a one rule we have. So let's begin again. Your name is Russell.
+You're not allowed to give your last name on the air, sir. That's a one rule we have. So let's begin again. Your name is Russell.
 
 [02:47:20] Caller 18 (Russell):  
 My name is Russell.
@@ -2576,7 +2576,7 @@ Yeah, see, and it might not even be worth going on.
 Well, we-I guess women would imagine, you know, manage to carry on, you know, until a time.
 
 [02:56:56] Art Bell:  
-Maybe, maybe you are right, and that's that's that's even sadder than the whole natural selection argument.
+Maybe, maybe you are right, and that's even sadder than the whole natural selection argument.
 
 [02:57:02] Caller 19 (Sue):  
 Until a time when it was safe for men to come back on earth.
@@ -2684,7 +2684,7 @@ Spanish Fork.
 Spanish Fork, Utah.
 
 [03:02:24] Caller 22 (Tamara):  
-Yeah, it's it's about a half hour from Salt Lake.
+Yeah, it's about a half hour from Salt Lake.
 
 [03:02:27] Art Bell:  
 Okay.
@@ -3183,7 +3183,7 @@ Not ev- not every day, okay?
 Okay, well, just every night.
 
 [03:17:37] Caller 26 (Mike):  
-But I'm, I'm just saying, you know, I've never accidentally peed on the toilet seat and you know gone whoops the next morning when I woke up and realized what happened. I've never ever forgotten to put the toilet seat up. You know, I just don't understand how they can do that.
+But I'm just saying, you know, I've never accidentally peed on the toilet seat and you know gone whoops the next morning when I woke up and realized what happened. I've never ever forgotten to put the toilet seat up. You know, I just don't understand how they can do that.
 
 [03:17:53] Art Bell:  
 I I have never fallen in. I I would say that never. And and I guess it can be done if you stagger in totally asleep. I can imagine it could occur.

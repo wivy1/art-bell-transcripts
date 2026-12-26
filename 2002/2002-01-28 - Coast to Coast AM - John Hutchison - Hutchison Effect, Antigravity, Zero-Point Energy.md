@@ -367,7 +367,7 @@ Yeah,
 And and and say what? I mean, surely they're scientific minds.
 
 [00:18:45] John Hutchison:  
-They just go wild. They want to get funding to put this into a more controlled laboratory situation. There's reports written about it, and like people from Donald Douglas or from Boeing or from other national laboratories, they want to see it go. But I guess perhaps the the effects are so dramatic, so astounding in some ways that a lot of the funding, of course, would be turned down.
+They just go wild. They want to get funding to put this into a more controlled laboratory situation. There's reports written about it, and like people from Donald Douglas or from Boeing or from other national laboratories, they want to see it go. But I guess perhaps the effects are so dramatic, so astounding in some ways that a lot of the funding, of course, would be turned down.
 
 [00:19:11] Art Bell:  
 It says metal samples turn transparent. You mean like steel? What kind of metal?
@@ -2140,7 +2140,7 @@ Okay,
 They would operate all equipment on the outside. I would had proper grounding and shielding. You need that here where you get too many X-rays and other odd types of things that would happen.
 
 [01:46:08] Caller 11:  
-Okay, so it's safe to assume that a human form anywhere even you know near the the equipment would would suffer probably irreparable damage. Correct.
+Okay, so it's safe to assume that a human form anywhere even you know near the equipment would would suffer probably irreparable damage. Correct.
 
 [01:46:21] John Hutchison:  
 I would probably think yes. Yeah, because everybody was cautious and would you know would seal the area off, and if it was media, they would be cautious. And if it was control experiments, they're cautious. And

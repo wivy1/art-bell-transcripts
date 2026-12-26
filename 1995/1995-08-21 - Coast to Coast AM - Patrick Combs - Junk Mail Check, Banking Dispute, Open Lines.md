@@ -167,7 +167,7 @@ Yes.
 I mean, forget for. I mean, what happened to the teller who deposited this check? I'll tell you. I put my own valid checks in for deposit, but forgot to sign them, and they catch it every time. And wouldn't you think you'd look hard if you're a teller? I mean, how many how many days does a teller see a $95,000 check in an ATM period?
 
 [00:38:31] Caller 4 (John):  
-I would imagine not too often. Yeah. The other thing is, they also said that the law is on his side because the bank waited too long; they didn't catch the the mistake in time.
+I would imagine not too often. Yeah. The other thing is, they also said that the law is on his side because the bank waited too long; they didn't catch the mistake in time.
 
 [00:38:44] Art Bell:  
 Well, I can't stand it. Let me tell you a little secret. We just got a call from Patrick Combs, and we're going to bring him on the air here at the top of the hour. Okay. How's that? That's great. We'll find out exactly what the deal is with Patrick, I thought it was a cool story, absolutely an excellent story, and I'm not really sure about the legal ramifications of all of this. You know, it seems like it might be his money in a way, and it seems, but it really, of course, is not his money. But but then again, I bet there's going to be a lot of people that are going to run out here and duplicate this now and try and duplicate it. On the West of the Rockies line, you're on the air.
@@ -218,7 +218,7 @@ Do you watch soaps?
 No, I don't watch daytime soaps because I said they're not reality. But now with the OJ case, I guess they're not any more outlandish than that.
 
 [00:40:46] Art Bell:  
-I mean, I don't know whether that's about a slam on the soaps or OJ Simpson. I I disagree with you anyway. OJ Simpson is much better than the soaps. When the OJ Simpson trial concludes, and I no longer have it to look forward to, I wonder how life can even continue. Of course it will, but for me, because I'm off on those hours, it is at times very exciting. How many of you have noticed, as I said last week, it is far more interesting when when they don't have a witness on the stand. Now that may change, OJ, you know, his witness. But right now, watching the the attorneys go at each other and Judge Ito trying to control it all is downright entertaining. Wildcard line, you're on the air. Hello.
+I mean, I don't know whether that's about a slam on the soaps or OJ Simpson. I I disagree with you anyway. OJ Simpson is much better than the soaps. When the OJ Simpson trial concludes, and I no longer have it to look forward to, I wonder how life can even continue. Of course it will, but for me, because I'm off on those hours, it is at times very exciting. How many of you have noticed, as I said last week, it is far more interesting when when they don't have a witness on the stand. Now that may change, OJ, you know, his witness. But right now, watching the attorneys go at each other and Judge Ito trying to control it all is downright entertaining. Wildcard line, you're on the air. Hello.
 
 [00:41:39] Caller 6 (Jim):  
 Hey, Art. It's Jim calling from Houston.
@@ -263,7 +263,7 @@ Yeah. I kind of felt that because I know in the past when you talked about it wi
 I do. You're absolutely correct. But the question was, do I believe in it? Kind of like an article of faith. And the answer is no, I don't. Yeah. No more than I do a lot of structured religions or a lot of other things in life. Thank you. I'm going to have to run. Look, I might as well be from Missouri like some of you out there. I've got to be able to put my hand on it and touch it, and then I believe it. Otherwise I have doubts. We'll be right back.
 
 [00:44:36] Art Bell:  
-I'm Art Bell. This is live overnight talk radio, and as so many times is the case, because we are live, we can deal with things as they come along. This is a most amazing story. Junk mail. NBC covered this story last night. Junk mail. Everybody gets it. As a matter of fact, sometimes you get these these letters with a sort of a little clear window in them, and you can see what looks like a check, and you think, oh great, some kind of refund or I've won or something or another. Anyway, a check with your name on it. Usually, though, when you look a little closer, you notice says non negotiable, very small lettering usually non negotiable. But it says it could be yours if only you fill this out, you're the lucky winner, whatever you know how it goes. Patrick Combs of San Francisco apparently thought what the hell, so he took this check. Now this is the way NBC covered it: to put the check in the bank in his account without signing it.
+I'm Art Bell. This is live overnight talk radio, and as so many times is the case, because we are live, we can deal with things as they come along. This is a most amazing story. Junk mail. NBC covered this story last night. Junk mail. Everybody gets it. As a matter of fact, sometimes you get these letters with a sort of a little clear window in them, and you can see what looks like a check, and you think, oh great, some kind of refund or I've won or something or another. Anyway, a check with your name on it. Usually, though, when you look a little closer, you notice says non negotiable, very small lettering usually non negotiable. But it says it could be yours if only you fill this out, you're the lucky winner, whatever you know how it goes. Patrick Combs of San Francisco apparently thought what the hell, so he took this check. Now this is the way NBC covered it: to put the check in the bank in his account without signing it.
 
 Didn't sign it. Now it's very important, I think. went to a First Interstate ATM. There, my I like First Interstate. Have always been good to me, and I use their ATM here in town. That is our bank, in fact. Well, guess what? First Interstate took the check, $95,093.35, and put it in Patrick's account. Now Patrick said it was like putting Monopoly money in the bank. He thought it'd be funny. I guess he called them though after he figured out the money was in his account and insisted that it be removed. I think. Anyway, they left it in the account. They insisted it was his. It was good. Finally, in frustration, He withdrew the money out, took the money out of the account, and got a cashier's check for $95,000, and put it in a safe deposit box. I wonder if it was at the same bank. Well, we're about to find out.
 
@@ -498,7 +498,7 @@ Okay.
 Yeah.
 
 [00:55:43] Patrick Combs:  
-Then on on May the twenty-second, it turned on May the twenty-second, the check got rejected by the third bank to handle it, which was the Fed, the Federal Reserve Bank in Ohio. The Federal Reserve Bank stopped that check one day after I put it in and said, "This is not for real."
+Then on May the twenty-second, it turned on May the twenty-second, the check got rejected by the third bank to handle it, which was the Fed, the Federal Reserve Bank in Ohio. The Federal Reserve Bank stopped that check one day after I put it in and said, "This is not for real."
 
 [00:56:03] Art Bell:  
 At least somebody's doing their work.
@@ -648,7 +648,7 @@ Well, okay. So there's a couple of attitudes you could take here. One is, you kn
 No, I didn't.
 
 [01:02:41] Art Bell:  
-Oh, well. See, NBC then misled us a little bit because they sort of tried to indicate that you went back to the bank after you saw the the money in your account, trying to get their attention, trying to tell them, look, it's not real. That that was not true.
+Oh, well. See, NBC then misled us a little bit because they sort of tried to indicate that you went back to the bank after you saw the money in your account, trying to get their attention, trying to tell them, look, it's not real. That that was not true.
 
 [01:02:55] Patrick Combs:  
 No, that would be misleading. Yeah, that was misleading.
@@ -744,7 +744,7 @@ Let me let me tell you this. I worry that a teller will lose their job over this
 Sure. All right. Mike in Portland says the fraud occurred when he punched the numbers into the machine with his card and pin number, and then manually entered the check amount into the machine. How do you respond to that?
 
 [01:10:43] Patrick Combs:  
-Mike is wrong because fraud is based on on intention. If I can punch numbers into a bank, let's say if I Mike, if I walk up to my ATM machine and I literally have a monopoly $500 bill and I punch five hundred into it, and then I slide that orange dollar bill into the ATM, I'm not attempting fraud because because the opposing party would have an enormously difficult time convincing a judge that I was-I actually thought that I could get. I was actually trying to get the bank to give me money.
+Mike is wrong because fraud is based on intention. If I can punch numbers into a bank, let's say if I Mike, if I walk up to my ATM machine and I literally have a monopoly $500 bill and I punch five hundred into it, and then I slide that orange dollar bill into the ATM, I'm not attempting fraud because because the opposing party would have an enormously difficult time convincing a judge that I was-I actually thought that I could get. I was actually trying to get the bank to give me money.
 
 [01:11:20] Art Bell:  
 They would have a better case, wouldn't they? Had you signed the back of the check, then it would show more intent.
@@ -1141,7 +1141,7 @@ A lot of new stations joining at this hour, so a brief recap. We all get junk ma
 
 And so what he did is he took the check without signing it, and put it in a deposit envelope, put it into the ATM, entered the amount, walked away. Few days later, lo and behold, it showed up in his account. The money was there. Anyway, finally, after enough time passed, he drew the money out of the account, wisely or not, and got a cashier's check for the $95,000 in change, and put it into a safety deposit box. Same first Interstate Bank. You know how they work. The bank keeps a key, and you've got a key, right? Well, after that, the bank all of a sudden went, "Oops, what have we done?" Actually, it took, as I understand it, the Federal Reserve Bank to determine that this was not a proper check, and the bank came back to him.
 
-Now NBC said, "What does he want?" Patrick says he just wants lunch with a bank VP, and that would do it. He'd give the money back. But see, we've got Patrick on the telephone right now. We found him in Kansas City. He's he's exiled in Kansas City, and so we're talking to him about whether he ought to give the money back or what he. And actually, he makes a case. The money is his, and if you would again, legally, in other words, the money is yours. If not morally, Patrick, legally, in in the best legalese you can muster, give us the best case once again for the new audience that this money legally may be yours.
+Now NBC said, "What does he want?" Patrick says he just wants lunch with a bank VP, and that would do it. He'd give the money back. But see, we've got Patrick on the telephone right now. We found him in Kansas City. He's exiled in Kansas City, and so we're talking to him about whether he ought to give the money back or what he. And actually, he makes a case. The money is his, and if you would again, legally, in other words, the money is yours. If not morally, Patrick, legally, in in the best legalese you can muster, give us the best case once again for the new audience that this money legally may be yours.
 
 [01:30:56] Patrick Combs:  
 In short, I've got it three different ways. Number one, non-negot the words non-negotiable don't mean anything on a check. Number two, if a bank does not tell you that the check was dishonored within 24 hours after they found out it was bad, then the money legally becomes yours.
@@ -1339,7 +1339,7 @@ I do 40 speaking engagements a year around the country. I'm self-employed. My fi
 I've done a few dumb things in my life as well. I'm sympathetic at that level, and I suppose that his accusation about you're going through a period of rationalization is probably to some degree accurate. I mean, it's a process of thinking about it as all this has gone on, and it's not as though the bank has contributed to it by being Mr. Nice Guy, or has in fact contributed to a change in attitude. So, so you know, on the other hand, I do feel sorry for that poor bank teller who may not have a job.
 
 [01:40:58] Patrick Combs:  
-Well, you know, and that did come up earlier. I went into the bank on on Saturday, yeah, on Saturday, and on Saturday, I spoke with three of the tellers there, and the teller that I'd actually spoken with before, and their no tellers have been fired. And she smiled and gave me a big handshake and said, "So you're the guy that did that?" She goes, "No, no, don't worry about it. None of us are getting in trouble, and none of us will get in trouble."
+Well, you know, and that did come up earlier. I went into the bank on Saturday, yeah, on Saturday, and on Saturday, I spoke with three of the tellers there, and the teller that I'd actually spoken with before, and their no tellers have been fired. And she smiled and gave me a big handshake and said, "So you're the guy that did that?" She goes, "No, no, don't worry about it. None of us are getting in trouble, and none of us will get in trouble."
 
 [01:41:27] Art Bell:  
 All right, Patrick. We'll try and get to the bottom line when we get back in just a moment.
@@ -1363,7 +1363,7 @@ All right. Is it reasonable that he would ask of the bank all? You know, all he 
 It doesn't matter what he's asked, Art.
 
 [01:44:53] Art Bell:  
-Well, but wait, he asked for a letter. That seems reasonable. And he asked to get his his account restored.
+Well, but wait, he asked for a letter. That seems reasonable. And he asked to get his account restored.
 
 [01:45:00] Caller 12 (Greg):  
 I understand, but the reasonability of it is not the issue. The issue is who really legally-I'm, you know, what I'm saying-morally.
@@ -1595,7 +1595,7 @@ Yeah, that's what I think.
 All right. Do you do you think there's any of that in there, Patrick?
 
 [01:56:30] Patrick Combs:  
-I have no idea. No, I think that the I appreciate his his response because to me it feels like support, and I can see that maybe some people would really like ninety-five thousand. I mean, I I would like ninety-five thousand. Well,
+I have no idea. No, I think that the I appreciate his response because to me it feels like support, and I can see that maybe some people would really like ninety-five thousand. I mean, I I would like ninety-five thousand. Well,
 
 [01:56:44] Caller 15:  
 Sure.
@@ -1682,7 +1682,7 @@ I guess the key is whether it's on a banana peel. I've heard them written on ban
 Right. Yeah. Yeah. The caller. Everyone has just missed the point entirely, especially that the caller is about you know calling you immoral and all that kind of stuff, and I'm just that's ridiculous. You know, you have done nothing wrong.
 
 [02:01:13] Patrick Combs:  
-I appreciate it. The you know the the labels of immoral don't bother me because the one thing that I've done throughout this whole thing is say I have got to retain my integrity through doing this, and you know if I know I've retained my integrity, it may not match other people's integrity.
+I appreciate it. The you know the labels of immoral don't bother me because the one thing that I've done throughout this whole thing is say I have got to retain my integrity through doing this, and you know if I know I've retained my integrity, it may not match other people's integrity.
 
 [02:01:33] Art Bell:  
 All right, west of the Rockies, you're on the air with Patrick Combs. Hi.
@@ -1700,7 +1700,7 @@ Yeah, I just wanted to say I applaud him for what he did. I think that if they w
 Well, he doesn't agree with you exactly, right?
 
 [02:01:58] Patrick Combs:  
-No, no, not exactly. Because you know, this isn't about their stupidity. It's actually, you know, I, I feel like, yeah, it's not about their stupidity. I think that they have a problem in their system, and I bet that many banks do. I think that many banks are processing more checks than they have the capability to process. I think that banks also probably are not educating their tellers the way tellers need to be educated. I bet the tellers do not know that non-negotiable doesn't mean anything on a check. So, no, I feel for the banks in the system and the number of the checks they're processing, and maybe computers have something to do with this too. But I don't feel for the bank about the the way an individual treated me.
+No, no, not exactly. Because you know, this isn't about their stupidity. It's actually, you know, I, I feel like, yeah, it's not about their stupidity. I think that they have a problem in their system, and I bet that many banks do. I think that many banks are processing more checks than they have the capability to process. I think that banks also probably are not educating their tellers the way tellers need to be educated. I bet the tellers do not know that non-negotiable doesn't mean anything on a check. So, no, I feel for the banks in the system and the number of the checks they're processing, and maybe computers have something to do with this too. But I don't feel for the bank about the way an individual treated me.
 
 [02:02:42] Art Bell:  
 Do you think a teller actually processed this, or do you think it may have been processed by machine?
@@ -2414,7 +2414,7 @@ So
 This is basically poetic justice for the little old lady in South Carolina that I read about a few years back that misunderstood the check and thought she already had won and went charged up on her credit card.
 
 [02:38:10] Art Bell:  
-Oh no! Now see, I hadn't heard that one. Oh God, that's awful. You mean somebody got one of those? Oh, that's terrible. Little old lady in South Carolina thought she had actually won the money when she saw the check. Went out, ran her credit cards. Oh, that's very sad. Some of the checks do look very, very real. And what really, I guess, annoys me more than anything else is they put them in the kind of envelope where you can just see a part of the check, you know, like a one and a whole bunch of zeros after it and your name. So there is a kind of a poetic justice to it. And frankly, a couple of people hit Patrick pretty hard on the the moral angle. But the truth of the matter is, if you listen to him, he does want to give the money. He's trying to give the money back. He would like to give the money back, and his demands, if you want to call them that, are not that outrageous. Or maybe from your point of view they are. But I mean, the guy's got a life. He's got to continue to have a bank account, and I don't know. I'm sure we'll get more reaction east of the Rockies. You're on the air.
+Oh no! Now see, I hadn't heard that one. Oh God, that's awful. You mean somebody got one of those? Oh, that's terrible. Little old lady in South Carolina thought she had actually won the money when she saw the check. Went out, ran her credit cards. Oh, that's very sad. Some of the checks do look very, very real. And what really, I guess, annoys me more than anything else is they put them in the kind of envelope where you can just see a part of the check, you know, like a one and a whole bunch of zeros after it and your name. So there is a kind of a poetic justice to it. And frankly, a couple of people hit Patrick pretty hard on the moral angle. But the truth of the matter is, if you listen to him, he does want to give the money. He's trying to give the money back. He would like to give the money back, and his demands, if you want to call them that, are not that outrageous. Or maybe from your point of view they are. But I mean, the guy's got a life. He's got to continue to have a bank account, and I don't know. I'm sure we'll get more reaction east of the Rockies. You're on the air.
 
 [02:39:27] Caller 27:  
 Hello.
@@ -2534,7 +2534,7 @@ It is it is poetic justice, eh?
 Yeah, it is. I you know I don't think he's going to keep the money by the way he talked and.
 
 [02:42:44] Art Bell:  
-I've really, I, I, in a way, I agree with you. I mean, that's that's awful. If you if you have all the records to prove your case, then somebody, some human being at the bank, should be willing to sit down with you and go through it, just as a as as service to a customer.
+I've really, I, I, in a way, I agree with you. I mean, that's awful. If you if you have all the records to prove your case, then somebody, some human being at the bank, should be willing to sit down with you and go through it, just as a as as service to a customer.
 
 [02:43:01] Caller 28 (Marian):  
 Right, and especially what I really appreciated. I mean, I you know, $200 to them is not that big of a deal. But to me, it was a whole week's wages. You know, and and...
@@ -2690,7 +2690,7 @@ Well, you know what? Legally, he suggested in the end they may be. In other word
 Right?
 
 [02:50:34] Art Bell:  
-Then it may be that the bank, if they can't get it from Patrick, is going to have to take legal steps to try and get the the issuer to pay it. Look, I'm no attorney. I have no idea, but there is that possibility. And if that should be the case, I would imagine a lot of people are going through their trash right now, real quick. And I I worry that there's going to be a lot of checks and a lot of ATM machines, and a lot of tellers are going to. There's going to be a red alert going out to every teller in the U.S. later today. Look out, here it comes.
+Then it may be that the bank, if they can't get it from Patrick, is going to have to take legal steps to try and get the issuer to pay it. Look, I'm no attorney. I have no idea, but there is that possibility. And if that should be the case, I would imagine a lot of people are going through their trash right now, real quick. And I I worry that there's going to be a lot of checks and a lot of ATM machines, and a lot of tellers are going to. There's going to be a red alert going out to every teller in the U.S. later today. Look out, here it comes.
 
 [02:51:12] Caller 31:  
 But you know, as you stated, Art, and I think many of us out here, I hate that kind of junk mail, and there are people such as this little lady that we heard about, North Carolina, this elderly lady, that are fooled by this, that are taken in by it, and maybe this is what it will take to stop that nonsense. So maybe a lot of good will come out of what Patrick did, and I for one think he took the right approach. I like his attitude. He's not trying to cheat them.

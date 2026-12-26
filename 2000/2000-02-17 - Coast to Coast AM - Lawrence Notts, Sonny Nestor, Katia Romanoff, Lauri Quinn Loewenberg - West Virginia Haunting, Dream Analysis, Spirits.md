@@ -488,7 +488,7 @@ Well, it didn't get to her for a while. When it did, she was out of here the nex
 See, that'd be me too, Lawrence. I mean, I'm sure you're a great child and your mother loves you, but when my bed went into the air, I'd be out the door.
 
 [00:24:14] Lawrence Notts:  
-This thing had the the capabilities of inflicting pain on you, like feel like a charley horse in your leg.
+This thing had the capabilities of inflicting pain on you, like feel like a charley horse in your leg.
 
 [00:24:22] Art Bell:  
 Yes.
@@ -512,7 +512,7 @@ Yeah, it messed with her.
 This this gal was living with in the house with you as your
 
 [00:25:24] Lawrence Notts:  
-House. She was she was living here beside me, and and she was over here a lot of the time, but that thing messed with her. She moved out.
+House. She was she was living here beside me, and she was over here a lot of the time, but that thing messed with her. She moved out.
 
 [00:25:35] Art Bell:  
 What did she say to you? I mean, with her, was it the same thing? I mean, was it rocking her bed? What?
@@ -668,7 +668,7 @@ Yeah.
 I was about to ask Lawrence when the dog chased the entity. Did the entity run from it or move from it?
 
 [00:34:13] Lawrence Notts:  
-The the first ones there did, but there was something came in once there. I call it. Buddy, last I call it the boss bugger, And it came into the room, and the dog was on the bed a barking, cause the dog could hear him, and the dog was growling, ripping up and down through the hallway, snapping, grabbing his teeth at him. And but anyway, this one night there was something with a lot of power came there because I had the ceiling fan on, and the dog was laying on the foot of the bed with me, and and I heard something in the hallway cracking and beating around, and the dog raised up, started to barking.
+The first ones there did, but there was something came in once there. I call it. Buddy, last I call it the boss bugger, And it came into the room, and the dog was on the bed a barking, cause the dog could hear him, and the dog was growling, ripping up and down through the hallway, snapping, grabbing his teeth at him. And but anyway, this one night there was something with a lot of power came there because I had the ceiling fan on, and the dog was laying on the foot of the bed with me, and I heard something in the hallway cracking and beating around, and the dog raised up, started to barking.
 
 [00:34:56] Art Bell:  
 Yeah.
@@ -680,7 +680,7 @@ Then the air just died in there. I had the ceiling fan on, and I looked at the d
 So in other words, this dog was obviously barking because that's what dogs do when they open their mouth, but there was no sound coming out.
 
 [00:35:19] Lawrence Notts:  
-Right, you couldn't hear no sound, and that really creeped me up. I grabbed my spotlight and kept it going. Arms got tired, and I kept switching arms till I finally left. But but before it left, the dog, I coax the the dog backed up towards me, towards my head, and I finally coaxed him into going after it and threw him over that way and told him to get it. And that thing grabbed the dog and threw it down the hallway.
+Right, you couldn't hear no sound, and that really creeped me up. I grabbed my spotlight and kept it going. Arms got tired, and I kept switching arms till I finally left. But but before it left, the dog, I coax the dog backed up towards me, towards my head, and I finally coaxed him into going after it and threw him over that way and told him to get it. And that thing grabbed the dog and threw it down the hallway.
 
 [00:35:47] Art Bell:  
 Threw the dog down the hallway.
@@ -704,7 +704,7 @@ I'm very doubtful.
 So you think it just might have been coincidence?
 
 [00:36:15] Lawrence Notts:  
-Yeah, I think that was coincidence. Their their main their main gig is to distress you till you can't sleep. During the day they don't mess with you, and and whenever you try to lay down and get some rest of the night, that's that's when they start to.
+Yeah, I think that was coincidence. Their their main their main gig is to distress you till you can't sleep. During the day they don't mess with you, and whenever you try to lay down and get some rest of the night, that's that's when they start to.
 
 [00:36:33] Art Bell:  
 Yeah, what they're doing
@@ -755,7 +755,7 @@ All right then. We're going to delay our coming up guests, and we'll keep Lawren
 Good morning, everybody. We're in the middle of a ghost story, a real one. My guest is Lawrence Notts. He's in West Virginia. He's disabled. He built the house that he lives in. He recently, well, I guess actually three years ago now, allowed a timber company to come in and cut the timber on his land, land he owns, but land which was Native American land apparently at one time. And immediately following that, he began to get haunted. And when I say haunted, I mean what he's had to say has been incredible. He would lay his arm off the bed, and something unseen would grab it like a another arm or hand grabbing you, grab hold of him. He tried it again; it happened again. There's quite. I just can't encapsulate the entire thing, but it happened to his mother. She took off. It happened to his fiance. she took off. I had Sonny Nestor in West Virginia, who's a friend of Lawrence's, on the air last hour, and he verified what Lawrence is telling me. Lawrence has had his eyes gouged, like people sticking pins in your eyes. He's had his bed rise up off the floor. He's got videotapes of all of this. So, why is Lawrence there? Well, Lawrence built his house. It's his house. He's not going to leave. He had an exorcism performed. One spirit left the home, but two came back. Light seems to affect them. He's rigged up strobe lights. He's got flashlights. He had his mother using flashlights and his fiance, and finally they they, excuse the expression, gave up the ghost and left. So. We'll go back to Lawrence in West Virginia in a moment.
 
 [00:44:11] Art Bell:  
-This these now entities, two of them, are able to be tracked in two ways. Lawrence has had a a compass, and as these entities move about the room, the compass follows them. His dog, until the dog was killed, would chase these entities. The compass would follow them around the room, and the compass would just move around. His hair would stand up, moving in the direction of the entities. It's just an an an amazing story. This man is living with all of this right now. Lawrence, are you there?
+This these now entities, two of them, are able to be tracked in two ways. Lawrence has had a compass, and as these entities move about the room, the compass follows them. His dog, until the dog was killed, would chase these entities. The compass would follow them around the room, and the compass would just move around. His hair would stand up, moving in the direction of the entities. It's just an amazing story. This man is living with all of this right now. Lawrence, are you there?
 
 [00:44:47] Lawrence Notts:  
 Yeah.
@@ -941,7 +941,7 @@ What my house plot's on, about eight acres, but I own about seventy-five up on m
 And that's where the graveyard is, and that's where the timber was cut, right?
 
 [00:51:12] Lawrence Notts:  
-Yeah, I'm pretty sure that they had something to do with it, and and I was out there deer hunting, and something felt like something slapped me. I didn't see nothing there.
+Yeah, I'm pretty sure that they had something to do with it, and I was out there deer hunting, and something felt like something slapped me. I didn't see nothing there.
 
 [00:51:26] Art Bell:  
 Slapped you?
@@ -1028,7 +1028,7 @@ Scared ten years off your life.
 Because it is a frightening experience.
 
 [00:53:59] Art Bell:  
-Even though you know this is your house that you built it, I understand that. But at the time your mom leaves, at the time your fiance leaves, by then your life's kind of falling apart around you over this thing. And and it must take an awful lot of will or stubbornness, I don't know which you are, willful or stubborn or both, to stay there. And I don't know what you're trying to do now. Make peace with it, fight it out, what?
+Even though you know this is your house that you built it, I understand that. But at the time your mom leaves, at the time your fiance leaves, by then your life's kind of falling apart around you over this thing. And it must take an awful lot of will or stubbornness, I don't know which you are, willful or stubborn or both, to stay there. And I don't know what you're trying to do now. Make peace with it, fight it out, what?
 
 [00:54:30] Lawrence Notts:  
 Basically, I'm trying to outlast it. I'm in hopes it'll get tired and go away. I've been hoping that for quite a while, but but I found something recently, in all honesty, that that has helped me survive with it.
@@ -1157,7 +1157,7 @@ Right, I heard that.
 But it's a lot worse than that, apparently, because it's burial ground, and he said kids dug up Native American bodies. So, oh man, how do you get out of this one?
 
 [01:06:24] Katia Romanoff:  
-Yeah, his my advice to him, and I get this from my my half brother was listening to the program with me. He's got Native American blood in him. He said he needs to get a shaman, a Native American medicine man, to make peace with these entities, to offer a bridge. The the the red man doesn't trust the white man, for obvious reasons, and a shaman could provide a bridge. He's he's trying to deal with it in the only frame he has, which is Christianity, and that's a very valid frame of reference. But it's not enough. He needs to to deal with them on their own terms and make peace.
+Yeah, his my advice to him, and I get this from my my half brother was listening to the program with me. He's got Native American blood in him. He said he needs to get a shaman, a Native American medicine man, to make peace with these entities, to offer a bridge. The red man doesn't trust the white man, for obvious reasons, and a shaman could provide a bridge. He's he's trying to deal with it in the only frame he has, which is Christianity, and that's a very valid frame of reference. But it's not enough. He needs to to deal with them on their own terms and make peace.
 
 [01:07:07] Art Bell:  
 When something as serious as grave robbing occurs,
@@ -1193,7 +1193,7 @@ Yes.
 He would say they're demons. Now, what do you really think they are? Demons? Actually, the spirits of the the Native Americans that were buried there. No. What is what is what is this man encountering?
 
 [01:08:52] Katia Romanoff:  
-Native Americans who have passed on have been disturbed and have unfinished business, and so they have not been stirred up into the ether, the gene pool mixed in and reborn. They are still a cluster of their original life form, their thoughts, their their whole spirit. That almost as though we're still living in the flesh, but it isn't. It's not a demon. Demons and angels are terms that we assign through the centuries as we grapple with these unseen entities, these clusters of living people that are still left behind, even though they die. They have unfinished business.
+Native Americans who have passed on have been disturbed and have unfinished business, and so they have not been stirred up into the ether, the gene pool mixed in and reborn. They are still a cluster of their original life form, their thoughts, their whole spirit. That almost as though we're still living in the flesh, but it isn't. It's not a demon. Demons and angels are terms that we assign through the centuries as we grapple with these unseen entities, these clusters of living people that are still left behind, even though they die. They have unfinished business.
 
 [01:09:36] Art Bell:  
 All right. So they're not going to fade away. All right. This man said, compasses would follow them around the room. The dog would chase them, the room would get cold. These things would lift his bed off the off the floor, bouncing it back and forth, grab him, gouge his eyes.
@@ -1328,7 +1328,7 @@ Right?
 Are these really spirits that are physically dead but fully conscious? I mean, to be slapping and gouging eyes and doing things so specific, raising beds, all the things we see in the movies, throwing stuff around the room, furniture moving. There was a lot you didn't hear. All of that kind of stuff. Does that mean this is really that being, but from the other side, fully conscious as we understand it?
 
 [01:17:07] Katia Romanoff:  
-Well, consciousness. Oh, what a realm that is. We have our unconscious, our subconscious. Consciousness is something that we center around our our minds, our brains, and our skulls. So these are entities with no brain, but yet they are a form of consciousness that existed at one time.
+Well, consciousness. Oh, what a realm that is. We have our unconscious, our subconscious. Consciousness is something that we center around our minds, our brains, and our skulls. So these are entities with no brain, but yet they are a form of consciousness that existed at one time.
 
 [01:17:26] Art Bell:  
 Okay, but he was asking this entity questions, and it was answering by slapping him.
@@ -1805,7 +1805,7 @@ Yeah.
 So it wasn't. I wouldn't call it a nightmare at all.
 
 [01:51:01] Katia Romanoff:  
-I wouldn't even call it a dream. It's almost as though they were experiences. You were using your subconscious to tap into someone else's experiences. It didn't seem like a dream or a nightmare. It's a whole other realm in dream science. It's paranormal dreaming. It's beyond the the psychoanalytical view of dreams.
+I wouldn't even call it a dream. It's almost as though they were experiences. You were using your subconscious to tap into someone else's experiences. It didn't seem like a dream or a nightmare. It's a whole other realm in dream science. It's paranormal dreaming. It's beyond the psychoanalytical view of dreams.
 
 [01:51:23] Art Bell:  
 Well, I'll say this to you. You know, I've been doing the show now in this mode. You know, talking about this kind of thing for a lot of years, and in the latter years of doing it, I have really begun to experience personally a lot of paranormal things. You put in the paranormal basket.
@@ -1871,7 +1871,7 @@ Skeletal skeletal muscles.
 Your skeletal muscles are paralyzed when you go into REM sleep. Otherwise, you would get up and act it out.
 
 [01:54:38] Katia Romanoff:  
-Right. So we go into the the brain is bathed in certain chemicals that keep you frozen during dream state.
+Right. So we go into the brain is bathed in certain chemicals that keep you frozen during dream state.
 
 [01:54:46] Art Bell:  
 Oh, is that so? Is that so?
@@ -1949,7 +1949,7 @@ It needs to. That's what recharges your batteries, and I don't mean your physica
 Yes.
 
 [01:57:59] Katia Romanoff:  
-Usually those are just as we're emerging. The the sleep state that's most akin to meditative states. you know the gurus of India, though they meditate and they have visions. Well, they've measured their brainwaves
+Usually those are just as we're emerging. The sleep state that's most akin to meditative states. you know the gurus of India, though they meditate and they have visions. Well, they've measured their brainwaves
 
 [01:58:19] Art Bell:  
 Yes.
@@ -2990,7 +2990,7 @@ Well, no, I'm not sure.
 Your astral body, that is.
 
 [03:09:02] Caller 9 (Wolfe):  
-Yeah, but I'm up over the truck, eh? Well, okay. So I, I look down and there's the mist and there's the you know the lines on the road and everything. Okay. That's when I kind of freaked out a little bit, eh? So I go at the back of the in the bed of the truck again, eh? okay, so I get a little more nerve up, and I try it again. I get up, floating again. I go past the the lights. I just figure, well, I'll just follow the road, eh? So I take basically a mental note of all the traffic that I see as long as I'm going along the way. Way off in the distance, I see these transport, or it turns out to be a transport. These lights turn out to be a transport track, and then a motorcycle, and then this, and then that, and you know, taking mental note of the traffic,
+Yeah, but I'm up over the truck, eh? Well, okay. So I, I look down and there's the mist and there's the you know the lines on the road and everything. Okay. That's when I kind of freaked out a little bit, eh? So I go at the back of the in the bed of the truck again, eh? okay, so I get a little more nerve up, and I try it again. I get up, floating again. I go past the lights. I just figure, well, I'll just follow the road, eh? So I take basically a mental note of all the traffic that I see as long as I'm going along the way. Way off in the distance, I see these transport, or it turns out to be a transport. These lights turn out to be a transport track, and then a motorcycle, and then this, and then that, and you know, taking mental note of the traffic,
 
 [03:09:48] Art Bell:  
 Right?

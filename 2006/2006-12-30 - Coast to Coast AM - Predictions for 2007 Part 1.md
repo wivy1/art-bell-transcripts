@@ -1367,7 +1367,7 @@ Yeah. Total economic collapse and money being worth nothing. Our money being wor
 They don't have baked potatoes in the
 
 [01:50:07] Caller 32 (Rosemary):  
-Oh no, you've Got to go to Wendy's. They make great baked potatoes, and and also you can barbecue them. They're awesome barbecued in tin
+Oh no, you've Got to go to Wendy's. They make great baked potatoes, and also you can barbecue them. They're awesome barbecued in tin
 
 [01:50:15] Caller 32 (Rosemary):  
 She will flip out. And you know what? Part of that is hormonal because she's craving complex carbohydrates. Your body craves the right things. And I thought, so I'm sitting here not only praying for Airyn and giving you this dire, horrible thing, but I thought, I love her. I love her. I can see this little Eskimo running around in a Gore-Tex coat.

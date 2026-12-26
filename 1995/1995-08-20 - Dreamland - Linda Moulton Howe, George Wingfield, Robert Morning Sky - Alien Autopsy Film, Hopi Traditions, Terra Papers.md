@@ -84,7 +84,7 @@ Okay. May I ask George a couple of questions, Linda?
 Okay.
 
 [00:06:35] Art Bell:  
-George, the apparatus that you were describing, the control board, was this sort of a, a piece of wreckage, or were you looking at a larger part of a craft? I don't quite understand.
+George, the apparatus that you were describing, the control board, was this sort of a piece of wreckage, or were you looking at a larger part of a craft? I don't quite understand.
 
 [00:06:48] George Wingfield:  
 It was a piece of wreckage. It was. It appeared to be broken off, and it was part of some console, maybe something of this kind.
@@ -131,13 +131,13 @@ Now this is very similar to the Barney Barnett story, which appears in Stanton F
 
 He says strange beings, obviously from another world, large head, dark eyes, no hair, six digits. This I'm quoting him now. This was made all the worse for the screams of the freaks. That's what he called them. They were lying by the vehicle. What in God's name they were, no one could tell. But one thing was for sure, they were circus freaks, creatures with no business here. That's his expression. Each had hold of a box which they kept hold of with both arms close to their chests, and just lay there crying, holding these boxes.
 
-This is a very shocking account, and it's a brutal account. And I think we have to really think ourselves back to the forties, where we just come through a world war. This was the era of Auschwitz, the era of Hiroshima, and behaviour towards things which are not apparently human was not exactly very sympathetic. He says the medical team was reluctant at first to go near the, the freaks, because of the freaks. But if some were injured, they had no choice. He says, once my tent had been set up, I started filming first the vehicle, then the debris. At about six a.m., it was deemed safe to move in. These creatures, according to his account, had been left lying there for goodness knows how long. I mean, it might have taken them anything up to twenty-four hours to get down from Washington. This makes it very hard to believe this story.
+This is a very shocking account, and it's a brutal account. And I think we have to really think ourselves back to the forties, where we just come through a world war. This was the era of Auschwitz, the era of Hiroshima, and behaviour towards things which are not apparently human was not exactly very sympathetic. He says the medical team was reluctant at first to go near the freaks, because of the freaks. But if some were injured, they had no choice. He says, once my tent had been set up, I started filming first the vehicle, then the debris. At about six a.m., it was deemed safe to move in. These creatures, according to his account, had been left lying there for goodness knows how long. I mean, it might have taken them anything up to twenty-four hours to get down from Washington. This makes it very hard to believe this story.
 
 I mean, when I first read this, I thought this account is totally incredible. I cannot believe what this man is saying. But anyway, read it through. I think the brutality is something which is totally possible in the circumstances. At about six a.m., it was deemed safe to move in. Again, the freaks were still crying, and when approached, they screamed even louder. They were protective of their boxes, but we managed to get one loose with a firm strike at the head of a freak with a rifle butt.
 
 These poor creatures. If we believe this account, these poor creatures have travelled halfway across the galaxy, and they met with this total lack of hospitality and nothing short of utter brutality. I think that in this account it appears that two of them were actually killed by the military. The three freaks were dragged away and tied up with a rope and tape. Obviously, two of them died during this recovery operation. One of them, apparently, one of them was dead already from the crash, according to the account. And one of them lived on because a third autopsy was done.
 
-Two autopsies were done in a military hospital in Fort Worth or Dallas in July. The first three days of July of 1947, and a further autopsy was done in May 1949, which seems to indicate that at least one of these creatures lived on for nearly 2 years, he says. The the craft and the debris were eventually put onto a flatbed truck and moved, moved away and taken to Wright-Patterson or Wright Field, as it was then known.
+Two autopsies were done in a military hospital in Fort Worth or Dallas in July. The first three days of July of 1947, and a further autopsy was done in May 1949, which seems to indicate that at least one of these creatures lived on for nearly 2 years, he says. The craft and the debris were eventually put onto a flatbed truck and moved, moved away and taken to Wright-Patterson or Wright Field, as it was then known.
 
 [00:16:00] Art Bell:  
 All right, listen. I want to.
@@ -168,7 +168,7 @@ And before you do, George, I just want to make clear to our Dreamland listeners,
 And it's also important now to note that the cameraman himself is placing the location of the crash retrieval that he was involved in filming parts and the autopsies near Socorro and not the Brazel Ranch in near Roswell, which raises the possibility that we're dealing with two different crashes or more and different bodies. And George, I'd like you to address that confusion as well.
 
 [00:20:36] George Wingfield:  
-Well, this is very confusing. But the, the crash the cameraman refers to occurred on June the 1st, 1947, and we believe that whatever crash the Brazel Ranch crashed a bit later than that, possibly mid June, possibly even July the third, which has come to be about the July the second or third, the established date in the literature. But these could have been two entirely separate incidents. That I simply don't know.
+Well, this is very confusing. But the crash the cameraman refers to occurred on June the 1st, 1947, and we believe that whatever crash the Brazel Ranch crashed a bit later than that, possibly mid June, possibly even July the third, which has come to be about the July the second or third, the established date in the literature. But these could have been two entirely separate incidents. That I simply don't know.
 
 [00:21:00] Art Bell:  
 All right, I have one more question. Then we've got to get out of here. It is the following: You have seen the film. The American public has not yet seen the film when it is broadcast in America. And Linda, maybe you'll be qualified to speak on this, or both of you. How is it going to, in your opinion, affect the American public?
@@ -238,7 +238,7 @@ I understand you're also a Native American dancer. Is that correct?
 That's my profession. Yes, I'm actually called a powwow bum. I attend quite a few powwows, but I am a professional dancer. That's correct.
 
 [00:24:53] Art Bell:  
-Before we move on, I take it you are or have become familiar with the the autopsies that we just talked about.
+Before we move on, I take it you are or have become familiar with the autopsies that we just talked about.
 
 [00:25:03] Robert Morning Sky:  
 Actually, yes, and I am absolutely fascinated because if you'll allow me a moment to describe where I have just returned from, which I think may surprise you and some of your listeners.
@@ -257,13 +257,13 @@ Most of my information has come, believe it or not, from a gentleman named Colin
 
 I'm going to go out on a limb here, and I'm going to suggest that in fact the glyphs that excuse me the crop circles that have appeared in the last few years, at least those that I'm familiar with, that these crop circles are intended not so much to define or specifically spell out either a word or a mathematical formula. Though certainly, I'm convinced that, that the mathematics is there. But I believe that virtually everyone who looks at a photograph has some sort of an inner feeling that they recognize it. That there is something there, and I believe I'm going to suggest that these crop circles are intended to evoke ancient memories. I believe that we are being sent signals designed to try to wake us up to our distant past.
 
-Certainly, some of the the crop circles appear to be coming from Mother Earth herself, and I'm not going to say that this is a written language she's trying to express. These are outbursts of internal energy, essentially trying to warn we inhabitants that she's in pain, that she's having some difficulty. But by and large, the the very elaborate designs I have seen, I really do believe, are intended to evoke memories, to make us remember, or at least try to get us to remember that which we have forgotten.
+Certainly, some of the the crop circles appear to be coming from Mother Earth herself, and I'm not going to say that this is a written language she's trying to express. These are outbursts of internal energy, essentially trying to warn we inhabitants that she's in pain, that she's having some difficulty. But by and large, the very elaborate designs I have seen, I really do believe, are intended to evoke memories, to make us remember, or at least try to get us to remember that which we have forgotten.
 
 [00:30:25] Art Bell:  
 There have been sightings of UFOs or unidentified objects above or near the formation of crop circles, and what you seem to be suggesting is that it's not an external source like that, but the Earth itself.
 
 [00:30:42] Robert Morning Sky:  
-Well, actually, they're, they're both actually. I some of the simpler ones, the round ones, the the simpler shapes, do come from Mother Earth. However, the more complex ones are being, I believe, manipulated and created by... I'm not sure I want to go out and say discs, but from a slightly further distance, and I believe that these are beings who were in contact with us thousands and thousands of years ago, and are now trying to reawaken us to what what is going on, and hopefully ancient memories.
+Well, actually, they're both actually. I some of the simpler ones, the round ones, the simpler shapes, do come from Mother Earth. However, the more complex ones are being, I believe, manipulated and created by... I'm not sure I want to go out and say discs, but from a slightly further distance, and I believe that these are beings who were in contact with us thousands and thousands of years ago, and are now trying to reawaken us to what what is going on, and hopefully ancient memories.
 
 As a matter of fact, I would suggest that, for example, the face on Mars and some of the monuments on the moon, which I don't know if they've been discovered or not. I'm going to suggest they too are intended much like the monolith in the movie 2001 to cause us to recall. I would say across the board that a lot of the phenomena that occurs now is basically a wake-up call. Do you remember?
 
@@ -351,7 +351,7 @@ Yes, Robert. I live in a place called Pahrump, Nevada. A lot of Americans laugh 
 [00:45:50] Robert Morning Sky:  
 Oh, absolutely! I mean, again, there is an arrogance to say that there is no life here because I don't recognize it yet. Particularly in the Southwest and in the desert areas, Native Americans for generations and generations have been able to live off of what is considered to be incredibly arid and dry and lifeless land. There is life there. There is water there. There is food there. There is as as wonderful in existence as there might be in lake lands, mountain lands, or some you know some other region that someone might think there is life.
 
-Oh no, the desert. The desert is a phenomenal place. Of course, I have a prejudice, and it sounds like perhaps you might too. Realize the phenomena, the fascination of what goes on in the desert. I mean, if you can stand in a desert or walk through it, and you do not sense Mother Earth and the the essences that are around you, I would suggest that it's a rather unconscious existence.
+Oh no, the desert. The desert is a phenomenal place. Of course, I have a prejudice, and it sounds like perhaps you might too. Realize the phenomena, the fascination of what goes on in the desert. I mean, if you can stand in a desert or walk through it, and you do not sense Mother Earth and the essences that are around you, I would suggest that it's a rather unconscious existence.
 
 [00:46:55] Art Bell:  
 Indeed. All right. Stay right there. We'll be right back to you. My guest is Robert Morning Sky, a Native American of the Hopi Nation, and there's so much more to ask about. Coming next, what I call the quickening.
@@ -392,13 +392,13 @@ The... it doesn't matter. The contention was, the fact was, that as you crossed 
 [00:55:35] Robert Morning Sky:  
 Oh, absolutely. We, we're in the final descent stage, and we need to decide where we're going to to land this. Using the analogy of an airplane, we have to decide where we're going to land this boy, if we're going to land at all. So I think the the point of no return that analogy absolutely is is correct.
 
-We, we must, as a group, and I'm not preaching one world order, but or suggesting, but I do believe that as individuals together have to make a decision if we're going to allow this this madness that we are responsible for to continue, or for the sake of our our children and our grandchildren, make some changes for their sake.
+We, we must, as a group, and I'm not preaching one world order, but or suggesting, but I do believe that as individuals together have to make a decision if we're going to allow this this madness that we are responsible for to continue, or for the sake of our children and our grandchildren, make some changes for their sake.
 
 [00:56:21] Art Bell:  
 In modern America, Robert, there does appear to be a great deal of madness. I just dealt with the story toward the end of last week about a father who glued his five-year-old daughter's eyes shut with superglue. This is madness.
 
 [00:56:39] Robert Morning Sky:  
-I marvel here. I mean, I had not heard that story, and I think you're, you're being very generous and very kind when you say madness. I cannot imagine a human being doing that.
+I marvel here. I mean, I had not heard that story, and I think you're being very generous and very kind when you say madness. I cannot imagine a human being doing that.
 
 [00:56:55] Art Bell:  
 Nor can I. Madness, kindness. You're right. All right, stay right there. My guest is Robert Morning Sky, a Native American of the Hopi Nation. And when we come back, something I know you're going to want to hear. We're going to be talking about the newly discovered Hale-Bopp comet and the Blue Star Kachina. Somehow they just may go together. So if you've been waiting for that, a big question and I'm sure a big answer coming up next on Dreamland. To order a copy of this program, and I bet you want one, call 1-800-917-4278. This is CBC.
@@ -439,7 +439,7 @@ That I'm even going to suggest that there is geologic evidence that we are right
 From Scott in Tempe, Arizona, I'm going to try to get the telephones here in a second. Question for Mister Morning Star: I have seen a video of the existence of the white buffalo. What significance does the Hopi tribe attribute to the emergence of the white buffalo?
 
 [01:09:19] Robert Morning Sky:  
-It's interesting because, in generally, in Native America, but especially with the Hopi, the buffalo represents truth and the the spirit of different creatures of different essences. They all tend to have color. For example, the spirit of an owl might be brown or gray. The spirit of a coyote again might be gray. The buffalo, when generally depicted, he is in earth tones, which is a dark brown, light brown. The color white essentially says this is the purest buffalo. This is the pure essence, and the birth of a white buffalo is a strong signal that pure truth has been born.
+It's interesting because, in generally, in Native America, but especially with the Hopi, the buffalo represents truth and the spirit of different creatures of different essences. They all tend to have color. For example, the spirit of an owl might be brown or gray. The spirit of a coyote again might be gray. The buffalo, when generally depicted, he is in earth tones, which is a dark brown, light brown. The color white essentially says this is the purest buffalo. This is the pure essence, and the birth of a white buffalo is a strong signal that pure truth has been born.
 
 But of greater significance, as I understand this from my information, is that this is a female. And in the Hopi world, we are a matriarchy, and in fact, the creator of Earth, in our ways, says that that the creator was a female. So to have those combinations, a female, pure white, or essentially white, and a buffalo, is one of the strongest signs that the truth is coming, and the truth comes with the end of the cycle. Everything will be unveiled to us: what we have missed, what we have ignored, or, in fact, what we have been in tune with. And we then again progress into the next cycle. So it's an incredibly powerful symbol, incredible, incredibly powerful birth.
 
@@ -499,7 +499,7 @@ It's a good question. Certainly, we deal with it in the modern age. Is there any
 [01:14:10] Robert Morning Sky:  
 Yes. As a matter of fact, I will be in in the Seattle and Yelm area in in a couple of weeks. I would look forward to maybe elaborating more there. But there are legends about lizard people who have been taking the women and children of the southwestern tribes. Sometimes they're referred to as ant people.
 
-Now the lizard people, to give you a brief description, is they are are very spindly. They're very frail. Their hands look like little lizard hands, and they are best recognized for the large black eyes and the grayness of their skin. They are responsible for abducting the women and children on the reservation. I'm sure that the the listener on your program knows where we are headed with this. This is a hundreds of years old story of abductions.
+Now the lizard people, to give you a brief description, is they are are very spindly. They're very frail. Their hands look like little lizard hands, and they are best recognized for the large black eyes and the grayness of their skin. They are responsible for abducting the women and children on the reservation. I'm sure that the listener on your program knows where we are headed with this. This is a hundreds of years old story of abductions.
 
 I know an elder woman who lives off the reservation here on the in Arizona. Who, if you were to go to her today and ask her, you know, are there lizard people and and do they take your children and take the women of the tribe? And she would say yes, they do. And and she said, well, but if if you don't feed them, they will go away. And we, as human beings, feed them through fear and guilt and frustration and not having confidence in self. When we do not have a strong spirit, we are vulnerable to the abduction of the lizard people. And I'm going to strongly suggest that the lizard people equate with those beings that are called the Greys in contemporary UFO research.
 
@@ -521,7 +521,7 @@ Ah, St. Louis, Missouri.
 Yes, sir.
 
 [01:16:14] Caller 3:  
-Yeah, I want to concur with Robert in terms of the Earth being alive, and it is said, is talked about in Christianity and Taoism. And if you're aware of Don Juan, he talks about exactly the, the same thing, and the main thing they concur on is that man gets his feet connected on the ground and is able to pull up energy through the ground, and consequently this leads, as they say, from the mother to the father. And if you read, if you've ever heard of Edmond Bordeaux Szekely, he interpreted a number of Essene gospels, and the main thing the Christ talked about is through the mother you reach the father, and he go up and tell people to grab a tree, and consequently energy would be coming up through the body.
+Yeah, I want to concur with Robert in terms of the Earth being alive, and it is said, is talked about in Christianity and Taoism. And if you're aware of Don Juan, he talks about exactly the same thing, and the main thing they concur on is that man gets his feet connected on the ground and is able to pull up energy through the ground, and consequently this leads, as they say, from the mother to the father. And if you read, if you've ever heard of Edmond Bordeaux Szekely, he interpreted a number of Essene gospels, and the main thing the Christ talked about is through the mother you reach the father, and he go up and tell people to grab a tree, and consequently energy would be coming up through the body.
 
 In Taoism, it goes into very great detail as to how to get your feet on the ground to get connected to the earth, and in Carlos Castaneda talking about Don Juan, he said that the earth getting connected to it soothed his whole being and taught him freedom, and and when you talk about the earthly mother being the mother of the universe, that's not true. If you look at Taoism, they say it's Yin and Yang. Even in, in all religions, to talk about God as the unspeakable, the energy that comes forth from that is if you look at Indian religion, it's Siva and Shakti, and it's an interplay between male and female or just opposites that create creation. That is not the creator itself. That comes from the creator, and you can look at it whether it's Hinduism or Vedanta or Christianity. That's all true, and you might believe me if you just look at these things, if you talk about appreciation of the Mother Earth, it's a matter in terms of all these religions. I give you the names of the books and wherever you want to.
 
@@ -618,7 +618,7 @@ Oh, it's accurate.
 Well, it's not accurate because he's not been peddling his book. I'm going to make him peddle it here in a little while. So, as a matter of fact, while we're on the subject, we'll get to that. But would you like to respond one more time to Steve? If I if I were to respond to Steve, I would say it sounds to me like he is searching, like he is hurting, and I think that I share your view, Robert, and it's something that you feel at a very deep level, or you don't, I guess.
 
 [01:27:41] Robert Morning Sky:  
-I want to thank Steve for you know, presenting his his thoughts and and his perceptions, and and his reality, I will simply allow his statements to stand on their own, and what I have said to stand on its own.
+I want to thank Steve for you know, presenting his thoughts and and his perceptions, and and his reality, I will simply allow his statements to stand on their own, and what I have said to stand on its own.
 
 I again do not believe that I will ever be able to show Steve what I would consider to be a truth, and I recognize that, I understand that, I choose not to participate in in either a name calling or a put down of philosophies. I'm a storyteller. I am simply presenting a story. If he chooses to reject it, then that's quite all right. I'm not going to try and persuade him. If others can look around them and see what I see, that's quite all right too.
 
@@ -774,7 +774,7 @@ Yes, you were speaking earlier about your step-grandfather, I believe, that had 
 Yeah, the rest of the story. Good good question.
 
 [01:36:52] Robert Morning Sky:  
-Thank you. Yes, I mean the the purpose of my spending this this year in going to the public and telling the story is that I think it's the timing is crucial. It is part of the the ending of the cycle. The the relationship was rather odd in that the star being in communicating, and it's a long story and how it occurred, but in communicating with my grandfather and the other five, essentially began to describe what I would call the warrior discipline, disciplines, the warrior ways of beings in the stars, and what my grandfather and his friends discovered was that many of the Native American warrior ways, for example, the use of a vision quest, the use of something as simple as a feather, some of the techniques that were used in war were in fact born in the stars. And for my grandfather and the others, this was confirmation that all of the the ancient legends that we were born in the stars and that our ways came down to us from the stars, was confirmation to them.
+Thank you. Yes, I mean the purpose of my spending this this year in going to the public and telling the story is that I think it's the timing is crucial. It is part of the ending of the cycle. The relationship was rather odd in that the star being in communicating, and it's a long story and how it occurred, but in communicating with my grandfather and the other five, essentially began to describe what I would call the warrior discipline, disciplines, the warrior ways of beings in the stars, and what my grandfather and his friends discovered was that many of the Native American warrior ways, for example, the use of a vision quest, the use of something as simple as a feather, some of the techniques that were used in war were in fact born in the stars. And for my grandfather and the others, this was confirmation that all of the ancient legends that we were born in the stars and that our ways came down to us from the stars, was confirmation to them.
 
 Now, if you then turn around and look at this being who my grandfather and the others in in called the star elder out of respect for his wisdom, and certainly that he came from the stars, the Star Elder, the being, found himself in a primitive society. He found himself in a savage world. Now, if you were to land in the center of the deepest, darkest jungle, and suddenly these primitives walk up to you and using stones they begin to play this little game called Nintendo, certainly you're going to be astonished that where did you get this and how did you know? So there was surprise on both ends because a star being sees primitives practicing star ways, and primitives see a star being confirming that their ways, in fact, are born in the stars.
 
@@ -782,7 +782,7 @@ Now, if you then turn around and look at this being who my grandfather and the o
 All right. Well, we don't have a lot of time. So what became of the creature?
 
 [01:39:01] Robert Morning Sky:  
-The the star elder remained for a short period of time. He returned. I will say that he has returned at least twice since 1947. There is an ongoing relationship with a handful of Native Americans. And again, not wanting to to get into depth, but he is alive. He is well, and continues to to make contact when necessary because of the situation that occurs here on planet Earth and the ending of the cycle.
+The star elder remained for a short period of time. He returned. I will say that he has returned at least twice since 1947. There is an ongoing relationship with a handful of Native Americans. And again, not wanting to to get into depth, but he is alive. He is well, and continues to to make contact when necessary because of the situation that occurs here on planet Earth and the ending of the cycle.
 
 [01:39:34] Art Bell:  
 The ending of the cycle. You know, I wish I didn't believe that. Somehow, I worry about the ending of the cycle. Robert, you seem to be prepared for it, rejoicing in it, and I wish I could adopt that same attitude. And maybe I need to study more.
@@ -811,7 +811,7 @@ Professor Robbins's technique would raise the level of these proteins in arthrit
 Mike and Diane were living the American dream, enjoying family life until unexpectedly Diane died. Since she had paid Social Security, her children now get monthly benefits. While nothing can replace their mother, Social Security can help replace her income. To find out more about how Social Security is helping three million kids pursue their dreams, call 1-800-772-1213. Ask for the booklet Basic Facts about Social Security for the times that count. Count on Social Security.
 
 [01:53:09] Robert Morning Sky:  
-Because in fact, the madness that you mentioned earlier will come to an end. But I also have to say that my heart it hurts, it pains to think that there will be those because they refuse to look around them, they cover their eyes with blinders, are not going to be able to see what is going on. And I can only suggest that the the comet, the eclipse, and and what is going to occur between now and its appearance, I would suggest that we just let it speak for itself. And and if it if it doesn't seem to speak with a thunder, I would be surprised.
+Because in fact, the madness that you mentioned earlier will come to an end. But I also have to say that my heart it hurts, it pains to think that there will be those because they refuse to look around them, they cover their eyes with blinders, are not going to be able to see what is going on. And I can only suggest that the comet, the eclipse, and and what is going to occur between now and its appearance, I would suggest that we just let it speak for itself. And and if it if it doesn't seem to speak with a thunder, I would be surprised.
 
 [01:53:48] Art Bell:  
 Here's one other fact seems relevant. Art, would you please ask your guest if he is aware of Terence McKenna's Time Wave? is a map of time derived from the Chinese I Ching or Book of Changes, and claims the end of time to be December 21st, 2012. From Pam and Jeff in Eugene, Oregon.
@@ -850,7 +850,7 @@ All right.
 Ah, I'd like to ask your guest if he made the comment that the creator of the universe is female because of the white buffalo that was born and it's born female, correct?
 
 [01:54:51] Robert Morning Sky:  
-Ah, no, not exactly. What I what I said was that in the Hopi way, the creator of Earth and man is a female. In fact, the creator of the the universe is Taiowa. It has several different names, but is in fact a male essence. And so, just the slight distinguishing of what I said earlier.
+Ah, no, not exactly. What I what I said was that in the Hopi way, the creator of Earth and man is a female. In fact, the creator of the universe is Taiowa. It has several different names, but is in fact a male essence. And so, just the slight distinguishing of what I said earlier.
 
 [01:55:14] Art Bell:  
 Does that help you, caller?
@@ -955,7 +955,7 @@ The simplest explanation of Hopi transmigration, that the changing of planes of 
 It has to do with what we can do to prepare. For example, I wonder whether all the Hopi will be gathering at the Third Mesa, and where are all of us lousy white folks supposed to go?
 
 [01:59:26] Robert Morning Sky:  
-Oh, no, no. I would never use the terminology, terminology “lousy white folk.” But you know, curiously, there is a story that in this end cycle that there will be a messenger who returns from the heavens. He is known as Bahana, and in fact is known as the White Brother. Some literally interpret this as a a white-skinned brother. But again, in referring back to the white buffalo, I would say that this is the pure essence of a brother, and can only speak for myself and say this is the the presence of a star being, I'm not sure I can attribute this to the star elder that my grandfather is familiar with, but certainly it could be the precursor to the visit of another star being. I would only suggest that in order to expand one's awareness, one has to toss away the blinders.
+Oh, no, no. I would never use the terminology, terminology “lousy white folk.” But you know, curiously, there is a story that in this end cycle that there will be a messenger who returns from the heavens. He is known as Bahana, and in fact is known as the White Brother. Some literally interpret this as a white-skinned brother. But again, in referring back to the white buffalo, I would say that this is the pure essence of a brother, and can only speak for myself and say this is the the presence of a star being, I'm not sure I can attribute this to the star elder that my grandfather is familiar with, but certainly it could be the precursor to the visit of another star being. I would only suggest that in order to expand one's awareness, one has to toss away the blinders.
 
 If I can take a moment and and hopefully in this analogy explain it better, if you see a bear, you may ask one individual, " What do you see?" And this individual will say that this is a giant, a gentle, compassionate beast of nature. And if you were to ask another being, another person, they would say, " Well, this is a nasty, rotten, evil carnivore." Now, the question that I would suggest is, which is the truth, capital T-H-E? Is it the gentle beast? Is it the carnivore? I can only and very briefly suggest one individual's truth is that it is a gentle beast of nature. The other individual's truth is that it is a carnivore. What I am going to suggest is the truth is the bear, which has no… It does not care what others choose to label it or see it as. It simply is.
 

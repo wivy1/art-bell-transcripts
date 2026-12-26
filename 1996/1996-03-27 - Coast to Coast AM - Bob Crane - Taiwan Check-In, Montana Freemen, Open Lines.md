@@ -666,7 +666,7 @@ I would like to invite him to move to China because if he don't want to play by 
 Well, I can imagine that the people in this area, from what I've heard, and I'm trying to be objective about this, but from what I've heard, it's almost been like a sort of a reign of terror going on in this area.
 
 [01:02:12] Caller 4 (Barb):  
-And I haven't been you know around the Jordan area much at all, but that's what it sounds like, and and it may not be a compound that these guys have going, but it you know looks can be deceiving. They could have a complete arsenal.
+And I haven't been you know around the Jordan area much at all, but that's what it sounds like, and it may not be a compound that these guys have going, but it you know looks can be deceiving. They could have a complete arsenal.
 
 [01:02:27] Art Bell:  
 Well, every report I've heard, Barb, says they're very well armed, armed to the teeth, that kind of thing, and I would believe it.
@@ -2582,7 +2582,7 @@ Well, wrong.
 They can see it any way they want. It's not everything that happens to you in life. If you drive around without a driver's license or drive around with your own homemade license plates, it is not the tyrannical government that that is going to pull you over and give you a ticket and send you to court. That's not tyrannical.
 
 [02:55:32] Caller 25:  
-Aren't these things are springing up all over? I was driving down the road just today. I was out working, and I pull up into a driveway, and what do I see on this on these people's gates? But a sign that says to IRS agents, to federal government agents, to the local police, no trespassing unless invited. We will shoot to kill. And this is a printed out sign. And this isn't just one that I saw. This is this is on a few on a few different houses. These these signs weren't there a few months ago, and now they're all of a sudden popping up. And I'm not saying it's right, and I'm not saying these people are right. I think they're screwed up too. But what's happening is that.
+Aren't these things are springing up all over? I was driving down the road just today. I was out working, and I pull up into a driveway, and what do I see on this on these people's gates? But a sign that says to IRS agents, to federal government agents, to the local police, no trespassing unless invited. We will shoot to kill. And this is a printed out sign. And this isn't just one that I saw. This is this is on a few on a few different houses. These signs weren't there a few months ago, and now they're all of a sudden popping up. And I'm not saying it's right, and I'm not saying these people are right. I think they're screwed up too. But what's happening is that.
 
 [02:56:08] Art Bell:  
 No, I think obviously you don't think they're screwed up. You, you, you came on here making the whole argument about the oppressive government, and all the rest of this kind of baloney. You sound just like him to me.
@@ -2621,7 +2621,7 @@ you know,
 the FBI is really not getting involved And until they were called in, and you know they should just surrender, just give up.
 
 [02:58:06] Art Bell:  
-All right, sir. Thank you. Well, they're not going to do that. And you're you're right about one thing: the local people beg them to come in, beg them to come in. When you begin to have lawlessness, to the degree that it's been demonstrated, that went on in this little area of Montana, where you're issuing warrants, you're going to try a public official for treason. You know, Charlie was absolutely right about it this time. Issue $1 million rewards, which you can't pay anyway unless you wrote a $1 million bad check against a $1 million lien of judgment that you yourself created against the U.S. government, or some what a bunch of baloney. West of the Rockies, you're on the air. Hello.
+All right, sir. Thank you. Well, they're not going to do that. And you're right about one thing: the local people beg them to come in, beg them to come in. When you begin to have lawlessness, to the degree that it's been demonstrated, that went on in this little area of Montana, where you're issuing warrants, you're going to try a public official for treason. You know, Charlie was absolutely right about it this time. Issue $1 million rewards, which you can't pay anyway unless you wrote a $1 million bad check against a $1 million lien of judgment that you yourself created against the U.S. government, or some what a bunch of baloney. West of the Rockies, you're on the air. Hello.
 
 [02:58:57] Caller 27:  
 How you doing?
@@ -2750,7 +2750,7 @@ Okay, and if you see something sticking above, granted, it'd be hard to imagine 
 Look, sir, I'm not an expert on these photographs. What I'm saying is, if you look at the floor, no, no, Now you pause for a moment. I'm not an expert on these. Richard Hoagland is, and I have him on frequently. And the next time I have him on, you can call up and say, " Are you kidding? How do you come by what you're telling me?" And he will give you the measurements and tell you what objects were used to reference and how he came to the conclusions about the size of the objects. He did. I can't do that.
 
 [03:02:10] Caller 27:  
-I guess the only thing, yeah, is that if you if you blow up an image, my background's in digital imagery as well, and if you blow up an image and your pixels become distorted, uh-huh, or if you blow it up such that you know you're you're enhancing a digital image basically when you put it in a computer, and the pixels become larger and larger until that you know you can no longer tell what the image actually is.
+I guess the only thing, yeah, is that if you if you blow up an image, my background's in digital imagery as well, and if you blow up an image and your pixels become distorted, uh-huh, or if you blow it up such that you know you're enhancing a digital image basically when you put it in a computer, and the pixels become larger and larger until that you know you can no longer tell what the image actually is.
 
 [03:02:39] Art Bell:  
 Oh, I agree with you.
@@ -2945,7 +2945,7 @@ Okay hey you know on this Freeman thing and I think it shows a lot of and let me
 Who's wait a minute now? We've got guys here issuing warrants and rewards for publicly elected officials to be captured so they can be tried out at somebody's farm, and that's following somebody into a political or philosophical Armageddon. Where are you coming from?
 
 [03:16:21] Caller 32:  
-Well, where I'm coming from is is that I see this as as a couple of the other callers have have noted that I see this as a trend towards frustration in our in our government. I mean you know our our politicians represent about a personality type that represents maybe 10% of our population.
+Well, where I'm coming from is is that I see this as as a couple of the other callers have have noted that I see this as a trend towards frustration in our in our government. I mean you know our politicians represent about a personality type that represents maybe 10% of our population.
 
 [03:16:41] Art Bell:  
 What exactly—
@@ -2990,13 +2990,13 @@ Are they now
 to the same information that we all are?
 
 [03:18:01] Art Bell:  
-I think you're you're subject to a misinformation that somebody has been feeding you like Wheaties in the morning. West of the Rockies, you're on the air.
+I think you're subject to a misinformation that somebody has been feeding you like Wheaties in the morning. West of the Rockies, you're on the air.
 
 [03:18:09] Caller 33:  
 Ah, yes. I'm back to Robert Holgrim, or whatever his name is.
 
 [03:18:14] Art Bell:  
-No, no. If you don't know his name, then we have nothing to talk about. It's, it's Richard Hoagland.
+No, no. If you don't know his name, then we have nothing to talk about. It's Richard Hoagland.
 
 [03:18:21] Caller 33:  
 Richard Hoagland. Okay.

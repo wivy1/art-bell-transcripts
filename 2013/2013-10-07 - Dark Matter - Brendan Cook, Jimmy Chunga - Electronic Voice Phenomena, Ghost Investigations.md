@@ -3022,7 +3022,7 @@ Hello, Art.
 Yes.
 
 [03:25:13] Caller 14:  
-Yeah, I got to start by saying I'm highly skeptical of ghosts and everything. But with that said, my fiance moved into my house here four months ago. My mother died last year. Now she says that. Well, she was sitting on the computer one day and something blew in her face, and and that's happened on two occasions. But she come home from work one day and heard yelling inside the house, and as soon as she walked in, it stopped. But other times, she says she's actually talked to ghosts.
+Yeah, I got to start by saying I'm highly skeptical of ghosts and everything. But with that said, my fiance moved into my house here four months ago. My mother died last year. Now she says that. Well, she was sitting on the computer one day and something blew in her face, and that's happened on two occasions. But she come home from work one day and heard yelling inside the house, and as soon as she walked in, it stopped. But other times, she says she's actually talked to ghosts.
 
 [03:25:54] Art Bell:  
 So for I love it when somebody calls up and says I'm highly skeptical of anything, any kind of ghost stuff, and then tells us a ghost story.

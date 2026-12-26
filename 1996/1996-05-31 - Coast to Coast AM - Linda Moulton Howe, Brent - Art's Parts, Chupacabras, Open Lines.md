@@ -1519,7 +1519,7 @@ In in very different ways by different groups. Religious, cut up. Religious. Oh 
 Okay.
 
 [02:20:09] Art Bell:  
-That's that's a clear answer, and it's clearly true. And if you've listened to this program over any period of time, you you know it's true.
+That's a clear answer, and it's clearly true. And if you've listened to this program over any period of time, you you know it's true.
 
 [02:20:16] Caller 21:  
 No, I'm a new listener, Mr. Bell. I've just been tuning in for the past whole about two three days.

@@ -6,7 +6,7 @@
 [00:00:19] Art Bell:  
 From the High Desert in the Great American Southwest. I bid you all good evening and morning, as the case may be in all these many time zones now, actually worldwide, and I'll talk a little more about that tonight. Welcome. Good to have you. Coast to Coast AM is a show, but the coverage now is sort of worldwide. It's actually amazing what's happened to this program, but commercially from the Hawaiian Islands, the Tahitian Islands, all the way across this great land to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide via the internet. This is Coast to Coast AM. Gosh, it's good to be here, everybody.
 
-I want to get this out right away. I learned last night that real audio was down for a while on the internet, or if not most of the program. So there you are. Our international line works. Ta-da! AT&T has done it, folks, and we learned that throughout the evening, last evening, and we got it checked out from all kinds of locations around the world, and we'll we'll give it out now, along with the other numbers we have. We're now prepared to take free international calls. I say again, free international calls. We have right here, right here in front of my finger, the first truly toll-free international line in the world. And AT&T did that for us, and I want to thank AT&T. Man, they have worked their butts off, and they actually did it. They didn't even know if they could do it. It was a challenge, and they took it up. So we have an international toll-free line. It will not cost you any money from anywhere in the world, and the way you call it. Now listen very, very carefully. It may vary a little country to country. In some countries, you're going to have to get the operator, like Hong Kong. But in many countries, all you've got to do is call up your operator and get the AT&T USA direct access number. Get it and dial it, and then dial 800-893-0903. It is going to take us a while, obviously, to develop this and for the word to get out. The new international line is now up on the web page as well. But let me say it one more time. If you want to call internationally from wherever you are in the world, you just toll free at that. Just an amazing thing, and I again, boy, thank you, AT&T, for all your work. Dial and all the nasty things I said about AT&T. Dial your AT&T USA direct access number, and then our 800-893-0903 number. That's 800-893-0903 internationally. When we begin taking calls now.
+I want to get this out right away. I learned last night that real audio was down for a while on the internet, or if not most of the program. So there you are. Our international line works. Ta-da! AT&T has done it, folks, and we learned that throughout the evening, last evening, and we got it checked out from all kinds of locations around the world, and we'll give it out now, along with the other numbers we have. We're now prepared to take free international calls. I say again, free international calls. We have right here, right here in front of my finger, the first truly toll-free international line in the world. And AT&T did that for us, and I want to thank AT&T. Man, they have worked their butts off, and they actually did it. They didn't even know if they could do it. It was a challenge, and they took it up. So we have an international toll-free line. It will not cost you any money from anywhere in the world, and the way you call it. Now listen very, very carefully. It may vary a little country to country. In some countries, you're going to have to get the operator, like Hong Kong. But in many countries, all you've got to do is call up your operator and get the AT&T USA direct access number. Get it and dial it, and then dial 800-893-0903. It is going to take us a while, obviously, to develop this and for the word to get out. The new international line is now up on the web page as well. But let me say it one more time. If you want to call internationally from wherever you are in the world, you just toll free at that. Just an amazing thing, and I again, boy, thank you, AT&T, for all your work. Dial and all the nasty things I said about AT&T. Dial your AT&T USA direct access number, and then our 800-893-0903 number. That's 800-893-0903 internationally. When we begin taking calls now.
 
 The videotaped police beating of two suspected illegal immigrants has sparked outrage in Southern California's Mexican American community. Trouble. It's also drawn condemnation from Mexico and concern from the White House. A statement from about everybody involved: Governor Wilson, who said it seems excessive force was used. Two sheriff's deputies were captured on videotape beating the suspects, and they've been now suspended. It occurred in Riverside County, south of L.A., and I began to see this story breaking last night, but intentionally did not comment on it because it was simply too early. We didn't have enough details. We still don't have a lot, but we have a lot more. It was, of course, a high-speed chase on a California freeway. It was the police chasing a pickup truck, an open pickup truck, loaded with what seemed to be illegal aliens at speeds varying from 80 to 100 miles an hour. It went on for an hour and a half. Then the truck stopped. The immigrants scattered. A man and woman who were in the truck were beaten with nightsticks. The man receiving multiple bruises, possibly a fractured elbow. The woman dragged from the truck by her hair and then beaten and beaten pretty hard with nightsticks. All of this was caught from above, of course, in the tradition of Rodney King, by television television cameras and replayed just like Rodney King was all day long, ad nauseam. I've seen that beating. I'm going to guess, fifteen times. Fifteen times. It's being investigated by the FBI and two sheriff's departments. The Riverside County Sheriff's Office is admitting they're embarrassed. They've put both deputies on paid leave pending an investigation of the whole thing and charges. In Washington, the Justice Department immediately moved, ordered the FBI in. All the illegal aliens who you saw scatter in the video are now in custody. They may be material witnesses. Everybody with the Rodney King mess on the mind moved quickly to prevent possible civil rights violations, and of course to prevent angry community response. Nobody wants that.
 
@@ -378,7 +378,7 @@ What do you mean by proud white men?
 They were exactly what I said: proud white men.
 
 [00:39:08] Art Bell:  
-What? Yeah, what? That's that's all the key. What does that mean? And what's the organization you belong to?
+What? Yeah, what? That's all the key. What does that mean? And what's the organization you belong to?
 
 [00:39:13] Caller 5 (Jeff):  
 It's a the National Socialist organization.
@@ -492,7 +492,7 @@ Of course.
 And these are people that have really helped me to change my life to think in a more positive way, and I just thought it'd be good to hear.
 
 [00:42:02] Art Bell:  
-You're right; it would make a a good show, and I'd love to have him on. So, I that that'd be one interview that I would absolutely love to do. Sure. Listen, I've got to run. We're at the top of the hour in news time and all that stuff. Good to talk to you. I'm glad you called.
+You're right; it would make a good show, and I'd love to have him on. So, I that that'd be one interview that I would absolutely love to do. Sure. Listen, I've got to run. We're at the top of the hour in news time and all that stuff. Good to talk to you. I'm glad you called.
 
 [00:42:16] Caller 6 (TJ):  
 Thank you.
@@ -537,7 +537,7 @@ People tell me all the time, Leonard, but the only vision that they'll be will c
 Well, that's right. But don't you want to make the decision on the truth?
 
 [00:47:56] Art Bell:  
-I want to make the decision on my own, Leonard. Thank you. And there we go again with another equal opportunity cutoff. I don't want to be preached to. These are personal issues, and of course Leonard speaks of religion that I'm working on myself. And we're here to do a talk show, not have a preaching session. If you want to do that, do it on Sunday in church. You know, I'll I'll work it out myself, Leonard. No kidding. Wildcard line, you're on the air.
+I want to make the decision on my own, Leonard. Thank you. And there we go again with another equal opportunity cutoff. I don't want to be preached to. These are personal issues, and of course Leonard speaks of religion that I'm working on myself. And we're here to do a talk show, not have a preaching session. If you want to do that, do it on Sunday in church. You know, I'll work it out myself, Leonard. No kidding. Wildcard line, you're on the air.
 
 [00:48:26] Caller 8 (Robert):  
 Hey, hi, Art.
@@ -936,7 +936,7 @@ None. We're not talking about a comatose patient. We're not talking about a vege
 What was wrong? What was wrong with him?
 
 [01:05:41] Caller 12 (Virginia):  
-Well, he had abused alcohol and drugs, and was he had just ruined his his body. His heart was in bad trouble. His kidneys were in bad trouble, and he accumulated a lot of fluid in his body, and which essentially suffocated and drowned him. And he needed help very frequently from respiratory therapy to survive.
+Well, he had abused alcohol and drugs, and was he had just ruined his body. His heart was in bad trouble. His kidneys were in bad trouble, and he accumulated a lot of fluid in his body, and which essentially suffocated and drowned him. And he needed help very frequently from respiratory therapy to survive.
 
 [01:06:07] Art Bell:  
 I've got you. And they made a decision not to intervene.
@@ -1072,7 +1072,7 @@ Have you ever been in that area?
 That's one area I have actually never been in.
 
 [01:12:34] Caller 14:  
-I'll tell you, it's a beautiful, beautiful area. I've been all around the United States. I haven't been to Hawaii, and I keep coming back. It's, it's gorgeous.
+I'll tell you, it's a beautiful, beautiful area. I've been all around the United States. I haven't been to Hawaii, and I keep coming back. It's gorgeous.
 
 [01:12:41] Art Bell:  
 Still kind of cold up there now, isn't it?
@@ -1379,7 +1379,7 @@ I I wouldn't argue with you, and if they had your phone number, you'd be sorry.
 That's exactly right. But I don't have a label for my religion. It's just fine.
 
 [01:35:59] Art Bell:  
-That's that's fine.
+That's fine.
 
 [01:36:00] Caller 18:  
 But on the euthanasia thing-
@@ -1436,7 +1436,7 @@ Yeah, yeah. She's a very articulate person. Hey, and
 There was-it was very interesting. There was more reaction to that on both sides, and of course, I get a lot of follow up after any guest on Dreamland or even here, but on Dreamland, it's very intense. And I noticed that it was broken in half. The reaction: half the people like you absolutely loved her, and the other half thought she was a total fruitcake. Well,
 
 [01:38:46] Caller 19:  
-Well, that's-well, yeah, well, that's, that's one part of me. I thought she was very articulate, articulate, and very interesting. The only thing I wanted to mention: there's, there's just some things to her beliefs and what she was saying, they just kind of really shocked me and
+Well, that's-well, yeah, well, that's one part of me. I thought she was very articulate, articulate, and very interesting. The only thing I wanted to mention: there's just some things to her beliefs and what she was saying, they just kind of really shocked me and
 
 [01:39:05] Art Bell:  
 Shocked me too,
@@ -1794,7 +1794,7 @@ There are family members who that Jack Kevorkian helped murder. That are very up
 And I don't see the family members of any person whom Jack Kevorkian has assisted being a part of any prosecution or witness against him. They've all been witnesses in his behalf.
 
 [02:03:07] Caller 22 (Dave):  
-That hasn't been the case, and in some of the latest cases, that the family members were upset that they went ahead and he assisted in death of their their family member. And this is not going to be able to continue in our country with people at free will setting up execution chambers to execute people. And some of the people that that he assisted weren't even close to death, and that he assisted in their death. And that's not right. Murder is murder. And if he's doing those kind of things, he's supposed to be a doctor. But doctors take an oath, in case you don't know it, to help to save and preserve life. He's doing totally the opposite. He's like Doctor Jekyll and Hyde, he's two different people in one. From what he represents himself to be, and doctors are never supposed to take life. They're supposed to assist in preserving and saving life, and you know that as well as I do.
+That hasn't been the case, and in some of the latest cases, that the family members were upset that they went ahead and he assisted in death of their family member. And this is not going to be able to continue in our country with people at free will setting up execution chambers to execute people. And some of the people that that he assisted weren't even close to death, and that he assisted in their death. And that's not right. Murder is murder. And if he's doing those kind of things, he's supposed to be a doctor. But doctors take an oath, in case you don't know it, to help to save and preserve life. He's doing totally the opposite. He's like Doctor Jekyll and Hyde, he's two different people in one. From what he represents himself to be, and doctors are never supposed to take life. They're supposed to assist in preserving and saving life, and you know that as well as I do.
 
 [02:03:57] Caller 23 (John):  
 No, I do. I don't know that as well as you do.
@@ -1960,7 +1960,7 @@ Oh no.
 Oh yes. Oh yes. No, we are. We are. No, sir. We are a representative democracy, that is, a republic. Hello.
 
 [02:14:09] Caller 24:  
-Well, yeah, that's that's foolishness.
+Well, yeah, that's foolishness.
 
 [02:14:14] Art Bell:  
 It is.
@@ -2087,7 +2087,7 @@ Yeah, that's right.
 You know, and this seems to be all too common that people seem to be thoroughly tied up in their their not necessarily religious convictions, but-
 
 [02:20:22] Art Bell:  
-Almost, almost, it's almost a religion, and they've they've attached the name patriot to it. Now, if the name patriot was not attached to it, what would you otherwise call it? Simple lawlessness. That's that's what. Just simple lawlessness.
+Almost, almost, it's almost a religion, and they've attached the name patriot to it. Now, if the name patriot was not attached to it, what would you otherwise call it? Simple lawlessness. That's that's what. Just simple lawlessness.
 
 [02:20:40] Caller 25 (Andy):  
 Yeah.
@@ -2096,7 +2096,7 @@ Yeah.
 But if you attach the name patriot, then it becomes almost a religious experience for a lot of people.
 
 [02:20:49] Caller 25 (Andy):  
-Yeah, I think you're you're in a tough situation there because you know now that you've expanded your calling base to an international basis.
+Yeah, I think you're in a tough situation there because you know now that you've expanded your calling base to an international basis.
 
 [02:20:56] Art Bell:  
 Yes.
@@ -2149,7 +2149,7 @@ Exactly.
 And that you cheat other individual people out of things doesn't matter because they just don't understand the Constitution.
 
 [02:27:24] Caller 26:  
-Well, they lost sight of the collectivity of our our society and our melting pot culture and how we have to look at everything instead of just from one perspective, instead from every other perspective. So if you're going to be defining patriot, you can't be a lone patriot. You have to be patriots together and have suffered together under direct tyranny. Also, I would like to say I've been listening to you for two years, and in that time, I agree with you most all the time on most of your subjects. And even lately, I've noticed a little bit more of a. I want to say I'm a lot like you in this way a little bit more stern approach lately. And as far as dealing with callers and that gentleman that called earlier that you thankfully shredded, you know he. I can see his point, except that you do give everyone a fair shot. You're just more stern than I've heard in the past two years, well…
+Well, they lost sight of the collectivity of our society and our melting pot culture and how we have to look at everything instead of just from one perspective, instead from every other perspective. So if you're going to be defining patriot, you can't be a lone patriot. You have to be patriots together and have suffered together under direct tyranny. Also, I would like to say I've been listening to you for two years, and in that time, I agree with you most all the time on most of your subjects. And even lately, I've noticed a little bit more of a. I want to say I'm a lot like you in this way a little bit more stern approach lately. And as far as dealing with callers and that gentleman that called earlier that you thankfully shredded, you know he. I can see his point, except that you do give everyone a fair shot. You're just more stern than I've heard in the past two years, well…
 
 [02:28:21] Art Bell:  
 These—these are very important issues, and I don't, you know, I take it in the side all the time, and I don't mind somebody calling up and say, "Why do you cut this person off or cut that person off?" That's fine. In the end, I end up cutting everybody off.
@@ -2440,7 +2440,7 @@ Let me repeat that. It's called "The Godless Constitution."
 I heard that.
 
 [02:42:19] Caller 29 (Elizabeth):  
-Right. It's it's about the really intense struggles that went on in the representative houses of the of the provisional states just before the constitutional convention between the religionists and the people with cooler heads who realized that if we had a theocratic government in America, this country would suffer the same fate that Europe did. It was ravaged for centuries by, you know, wars between Christians. In fact, it was a huge death toll. I counted it up one time: millions and millions of people. The white race, speaking of skinheads, was nearly wiped out by Christianity. It was huge.
+Right. It's about the really intense struggles that went on in the representative houses of the of the provisional states just before the constitutional convention between the religionists and the people with cooler heads who realized that if we had a theocratic government in America, this country would suffer the same fate that Europe did. It was ravaged for centuries by, you know, wars between Christians. In fact, it was a huge death toll. I counted it up one time: millions and millions of people. The white race, speaking of skinheads, was nearly wiped out by Christianity. It was huge.
 
 [02:42:58] Art Bell:  
 Well, I can almost see that kind of battle arising once again. I can almost feel it. Can't you?
@@ -2479,7 +2479,7 @@ Gordon-Michael Scallion and Richard Hoagland. We’re getting them mixed up here
 Sorry about that. Just wanted to say you're right on. I think with Montana, the Freeman. I agree with you 100 on that.
 
 [02:46:51] Art Bell:  
-Well, it's not a great stretch. No, no. Nor very hard to be right about that. It's it's easy to look at, and you know I've been listening to these supposed free people supporters, Freemen supporters, and the minute they run out of personal attacks to make, they run out of things to say.
+Well, it's not a great stretch. No, no. Nor very hard to be right about that. It's easy to look at, and you know I've been listening to these supposed free people supporters, Freemen supporters, and the minute they run out of personal attacks to make, they run out of things to say.
 
 [02:47:11] Caller 30 (Tony):  
 Well, I found that myself. I was on the internet tonight and talking to some people on the chat line, and
@@ -2828,7 +2828,7 @@ Well, it's a good attempt. I know that some people want to stay ignorant. I know
 It is, however, revealing. And if they stay on the line long enough to reveal what they're really all about, then you know, Dan, I don't have to do anything. I just have to draw them out, and what they're about is obvious to even a casual observer.
 
 [03:08:01] Caller 36 (Dan):  
-Yeah, yeah, and the same with these, you know, people who go off the deep end with the with the religious stuff. It's really anyway. You're you're doing good, and I and I hope you don't lose your hard edge. I think you're hard but fair, and there's nothing wrong with that. And did you did you know that the Roswell Daily Record ran a couple stories on that metal sample?
+Yeah, yeah, and the same with these, you know, people who go off the deep end with the with the religious stuff. It's really anyway. You're doing good, and I and I hope you don't lose your hard edge. I think you're hard but fair, and there's nothing wrong with that. And did you did you know that the Roswell Daily Record ran a couple stories on that metal sample?
 
 [03:08:26] Art Bell:  
 I have both.
@@ -2979,7 +2979,7 @@ Right.
 So that is initially what happened here, and
 
 [03:13:23] Art Bell:  
-There is, Diane, a syndrome that occurs in a high-speed chase, particularly one as violent and dangerous as the one- this one, and that is that is like it's almost like shooting at a cop. I mean, they in effect were risking those lives, and there were there was a million terrible things that happened, and a million reasons for the cops to be highly ticked off at the the driver and the other person in that vehicle. There there were lots of good reasons, but not in the end, I am good enough to justify a beating when you had submission otherwise.
+There is, Diane, a syndrome that occurs in a high-speed chase, particularly one as violent and dangerous as the one- this one, and that is that is like it's almost like shooting at a cop. I mean, they in effect were risking those lives, and there were there was a million terrible things that happened, and a million reasons for the cops to be highly ticked off at the driver and the other person in that vehicle. There there were lots of good reasons, but not in the end, I am good enough to justify a beating when you had submission otherwise.
 
 [03:14:02] Caller 38 (Diane):  
 Another thing is the woman that was in the truck. They think now was involved with the smuggling.
@@ -3041,7 +3041,7 @@ And as frequently as possible, barefoot and pregnant. Right.
 That's right. And we should all own slaves too, like the founding fathers did.
 
 [03:17:22] Art Bell:  
-I think that I think that you're you're consistent, Steve.
+I think that I think that you're consistent, Steve.
 
 [03:17:26] Caller 39 (Steve):  
 That's right. And and I'd like to put a bid on the guy who believes that technology is the work of the devil.
@@ -3077,7 +3077,7 @@ Oh, one of the best calls of the night, Steve.
 Okay.
 
 [03:18:18] Art Bell:  
-Thank you. If God had wanted us to do all that, he'd- he'd have given us a string attached to our ears with a cup. That's right. East of the Rockies, you're on the air. Hello.
+Thank you. If God had wanted us to do all that, he'd have given us a string attached to our ears with a cup. That's right. East of the Rockies, you're on the air. Hello.
 
 [03:18:32] Caller 40:  
 Hi, Art.

@@ -1102,7 +1102,7 @@ I see. Well, that's good to know.
 So that's all I can say right now.
 
 [01:33:33] Caller 16:  
-Yes, I enjoy your show immensely, and you know, it seems like you're the only person doing your kind of work on the radio. And you know, it's-it's a wonderfully unique and and an exciting operation.
+Yes, I enjoy your show immensely, and you know, it seems like you're the only person doing your kind of work on the radio. And you know, it's a wonderfully unique and and an exciting operation.
 
 [01:33:47] Art Bell:  
 It is different, and I appreciate
@@ -1192,7 +1192,7 @@ Christian people did a survey. Well, they're wrong. Well, the doctor D J's garba
 But I mean, garbage. The practice. I mean, look at it. The help. Look, if they would have brought the health issue up,
 
 [01:38:33] Art Bell:  
-Look, argue, argue your religious argument if you want. That that one at least holds some water, but this survey doesn't. That's that's trash. I don't know where you get anything like that. 80% of the people who are homosexual come back to be heterosexual. Boloney. That's just not true. You know, we're going to discuss this, and let us discuss it honestly. You know, and I don't know where people get those kinds of figures, but that's in in fact, pressed to cite even individual examples of gays that have come back to become heterosexual, it is very very difficult. And I've heard all kinds of discussions about this. There are claims that somebody found God and turned their sexuality around, and I you know I've heard those claims made. But to try to announce here on the air that 80% of homosexuals come back to heterosexuality is just plain grossly wrong, incorrect, a disservice to the entire argument. Anyway, let's break here. We'll be right back.
+Look, argue, argue your religious argument if you want. That that one at least holds some water, but this survey doesn't. That's trash. I don't know where you get anything like that. 80% of the people who are homosexual come back to be heterosexual. Boloney. That's just not true. You know, we're going to discuss this, and let us discuss it honestly. You know, and I don't know where people get those kinds of figures, but that's in in fact, pressed to cite even individual examples of gays that have come back to become heterosexual, it is very very difficult. And I've heard all kinds of discussions about this. There are claims that somebody found God and turned their sexuality around, and I you know I've heard those claims made. But to try to announce here on the air that 80% of homosexuals come back to heterosexuality is just plain grossly wrong, incorrect, a disservice to the entire argument. Anyway, let's break here. We'll be right back.
 
 [01:39:45] Art Bell:  
 Don't touch that dial.
@@ -1267,7 +1267,7 @@ But what about individual rights?
 Right.
 
 [01:49:45] Caller 19 (Cheryl):  
-Marriage is the very basis of the society. I mean, faith that's that's the foundation. Is the is the family structure? I mean, we're right. Marriage is critical to what the society defines itself as.
+Marriage is the very basis of the society. I mean, faith that's the foundation. Is the is the family structure? I mean, we're right. Marriage is critical to what the society defines itself as.
 
 [01:49:56] Caller 18 (Max):  
 But what about? And I'll just say, my speaking as a gay person, my individual rights to also experience a loving quote unquote marriage with someone of my same sex and experience and experience the benefits of that, such as like if if my partner is in the hospital, and you know, and and I want access to him, and then they're going to tell me no. Only his, you know, his married. And if the government defines marriage as a man and a woman, then only his wife and family are going to be allowed, and so I'm not going to be allowed access to that person who I could have loved and cared for for many years, but just because it doesn't fit into what you say or what society says is marriage, and what has the right to be called marriage, then I'm losing that benefit of a relationship and of Experiencing the same things that that you experience,
@@ -1300,7 +1300,7 @@ I appreciate that.
 Yeah. That I really do, but I still believe that we still have a right to define what marriage is, because like the other, a caller back had mentioned. What about you know we we had a similar type thing when years ago, when the Mormons said, "This is how we define marriage. We want this to be accepted." The society said no, and it seems bizarre. Oh well, yeah, you know, extra wives, extra husbands-that's accepted in other places. The individual society still has a right to define some things that say what that society is.
 
 [01:54:27] Caller 18 (Max):  
-But I think as as long as you know, and and surely you know, it's hard to guarantee that there's not going to be any adverse effects of you know, including homosexuals and and giving warrant to their marriages. can't guarantee there's not going to be any adverse effects from that, but you know, as as much as I can see, I can see that you know, including you know, saying that okay, a man and a man you know can get married, or or a woman and a woman can get married. You know, I mean, how is that going to demean? You know, I mean, where where with the Mormons, it's a question of you know, there there there's there's inbreeding and there's you know, and that totally falls out. You know, just and from a health standpoint, well, you know, where where this you know is just is two people committing, and that's what it is. It's two people, whether it's a man and a man, or a woman and a woman, or a man and a woman. It's two people committing to each other, you know, saying that they wanted they want to experience life as as one, and contribute to each other's lives and to society together as a couple, as you know, a family. You know,
+But I think as as long as you know, and and surely you know, it's hard to guarantee that there's not going to be any adverse effects of you know, including homosexuals and giving warrant to their marriages. can't guarantee there's not going to be any adverse effects from that, but you know, as as much as I can see, I can see that you know, including you know, saying that okay, a man and a man you know can get married, or or a woman and a woman can get married. You know, I mean, how is that going to demean? You know, I mean, where where with the Mormons, it's a question of you know, there there there's there's inbreeding and there's you know, and that totally falls out. You know, just and from a health standpoint, well, you know, where where this you know is just is two people committing, and that's what it is. It's two people, whether it's a man and a man, or a woman and a woman, or a man and a woman. It's two people committing to each other, you know, saying that they wanted they want to experience life as as one, and contribute to each other's lives and to society together as a couple, as you know, a family. You know,
 
 [01:55:51] Caller 19 (Cheryl):  
 Well, and this is where the personal opinion and the whereas, like, all evening arts had a problem with his conviction because he feels like it's not really grounded in things. I have my reasons for my convictions, which I can share. You might not accept my reasons, right? But that doesn't make it any less real. I mean, I thought this out.
@@ -1441,7 +1441,7 @@ You're evading the question.
 Oh, what's that? Oh, what they would say? I,
 
 [02:10:43] Art Bell:  
-You know, we're talking about the religious view versus perhaps the the legal view. Legally, abortion is perfectly all right in America, and as the facts are here said, conservative and liberal courts have both alike ruled that it shall remain legal. And if a woman has a right to choose whether or not to kill a fetus, why shouldn't she be able to choose her her partner in marriage?
+You know, we're talking about the religious view versus perhaps the the legal view. Legally, abortion is perfectly all right in America, and as the facts are here said, conservative and liberal courts have both alike ruled that it shall remain legal. And if a woman has a right to choose whether or not to kill a fetus, why shouldn't she be able to choose her partner in marriage?
 
 [02:11:09] Caller 20 (Joseph):  
 Well, oh, partner in marriage. Well, it just goes back to nature. You have to look at nature, and you know animals don't really kill their offspring.
@@ -1813,7 +1813,7 @@ Thank you.
 Good
 
 [02:28:48] Art Bell:  
-Night. Good night. I will go to work on it mentally, as best I can, without walking in those shoes. That's that's all I can say. It is something that has to be thought about. Unless you just want to be reactive to it, and I don't want to do that. I mean, you can just be reactive, and you can say, "Bible says no." Period. I can't dismiss the arguments that easily. I understand that those of great faith can. Yet another failing, of mine, no doubt. West of the Rockies, you're on the air. Good morning.
+Night. Good night. I will go to work on it mentally, as best I can, without walking in those shoes. That's all I can say. It is something that has to be thought about. Unless you just want to be reactive to it, and I don't want to do that. I mean, you can just be reactive, and you can say, "Bible says no." Period. I can't dismiss the arguments that easily. I understand that those of great faith can. Yet another failing, of mine, no doubt. West of the Rockies, you're on the air. Good morning.
 
 [02:29:34] Caller 26:  
 Good morning, Art.
@@ -1891,7 +1891,7 @@ Well, all right. See, you're arguing back individual circumstance to me that is 
 But over while I'm saying overall, we have a great country. I think gay in general should stop complaining about the little stuff and be thankful for what they have. And when the time comes, when we're ready, and that time will be when a gay couple decides to get married, and everybody in the family and everybody on both sides of their family is accepting of accepting of it. All their friends are accepting of it. That's a long way off.
 
 [02:33:44] Art Bell:  
-All sir. Thank you. Again, you're wrong. It will come when society recognizes, or, or probably, more accurately, when the courts get to deal with this. When the U.S. Supreme Court gets it, it's going to be in the same position as the Hawaiian Supreme Court. Period. I see no way around it. They're going to look at this constitutionally, and they're not going to find any reason to prohibit it, and they're going to strike the law down. I'll bet you. I'll bet you. If you were a Supreme Court justice, and a case came in front of you involving gay marriage, and you were required to sit there and adjudicate constitutionally on the question, not with your own personal prejudice, not with your religious view, but constitutionally-that's what the court has to do. You tell me what you'd-you'd be forced to do. You tell me.
+All sir. Thank you. Again, you're wrong. It will come when society recognizes, or, or probably, more accurately, when the courts get to deal with this. When the U.S. Supreme Court gets it, it's going to be in the same position as the Hawaiian Supreme Court. Period. I see no way around it. They're going to look at this constitutionally, and they're not going to find any reason to prohibit it, and they're going to strike the law down. I'll bet you. I'll bet you. If you were a Supreme Court justice, and a case came in front of you involving gay marriage, and you were required to sit there and adjudicate constitutionally on the question, not with your own personal prejudice, not with your religious view, but constitutionally-that's what the court has to do. You tell me what you'd be forced to do. You tell me.
 
 [02:34:47] Caller 27:  
 Well, I'll tell you, I'd rule against it in a second, 'cause I don't believe in it.
@@ -2443,7 +2443,7 @@ How?
 Straight marriage is strictly functional, and when you define homosexuality, you have to take in
 
 [03:06:50] Art Bell:  
-Not not always. I mean, straight marriage many times, sir, is utterly dysfunctional. I'm sorry, your argument doesn't work. You're wishing and hoping, but you're not on any kind of solid constitutional ground at all. You're trying to come here and tell me that the Supreme Court is going to adjudicate something in in a way they never have before, or or are not within the Constitution chartered to do. They look at laws and determine their their constitutional viability. Period. That's what they do. Sometimes to the great displeasure of the majority of the American people, and I could give you many examples: flag burning and many other things that a lot of Americans find utterly distasteful. West of the Rockies, you're on the air. Hello.
+Not not always. I mean, straight marriage many times, sir, is utterly dysfunctional. I'm sorry, your argument doesn't work. You're wishing and hoping, but you're not on any kind of solid constitutional ground at all. You're trying to come here and tell me that the Supreme Court is going to adjudicate something in in a way they never have before, or or are not within the Constitution chartered to do. They look at laws and determine their constitutional viability. Period. That's what they do. Sometimes to the great displeasure of the majority of the American people, and I could give you many examples: flag burning and many other things that a lot of Americans find utterly distasteful. West of the Rockies, you're on the air. Hello.
 
 [03:07:45] Caller 36:  
 Yeah. Most homosexuals, they they claim that they were born gay, right?

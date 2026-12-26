@@ -2494,7 +2494,7 @@ If you do that, though, make sure you always use a brand new tape. Never reuse t
 Okay, and I agree with the last. I was going to ask another question about the suicide. Now, like when people do commit suicide, can they get? Can I get in touch with them or, like, you know, do they say anything? I mean, I was just wondering.
 
 [02:15:37] Barbara McBeath:  
-Well, it's going to really depend on that spirit. We have had the occasion to record what we believe was a it was a close friend of my husband's and mine who committed suicide and and we went to their house the house where he committed suicide his wife and family were having haunting problems after that and we believe we recorded our friend.
+Well, it's going to really depend on that spirit. We have had the occasion to record what we believe was a it was a close friend of my husband's and mine who committed suicide and we went to their house the house where he committed suicide his wife and family were having haunting problems after that and we believe we recorded our friend.
 
 [02:16:05] Art Bell:  
 Do you recall what he said?

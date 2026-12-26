@@ -369,7 +369,7 @@ She's I told her that she's looking at funding and financing from a civilian per
 Well sure but money but I guess what I'm saying is that I don't see how Jade Helm could be connected to this, because it seems to me like if this is as big as everyone's saying, you know, you can kiss your butt goodbye. Who cares? There's no need for Jade Helm if if this is what you're if what you're saying is going to happen.
 
 [00:23:19] Caller 5 (Ronald):  
-Well, let's say Jade Helm is supposed to end on September 15th, and President. And by the way, the Pope is coming to the United States to meet with the United Nations on on the 23rd of September. But let's just say the government does tell us, hey, we've spotted an incoming body that's an extinction level event type of an asteroid, and all hell breaks loose. Now they have to, and a lot of people know that there are these deep underground military bunkers and safe places to go underground.
+Well, let's say Jade Helm is supposed to end on September 15th, and President. And by the way, the Pope is coming to the United States to meet with the United Nations on the 23rd of September. But let's just say the government does tell us, hey, we've spotted an incoming body that's an extinction level event type of an asteroid, and all hell breaks loose. Now they have to, and a lot of people know that there are these deep underground military bunkers and safe places to go underground.
 
 [00:23:48] Caller 7 (Michelle):  
 Do you, but do you really think they would tell us if they knew it was going to happen? If they knew it was going to hit, and it was game over, and there was nothing they could do about it, do you really think they would even bother telling us?

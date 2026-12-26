@@ -186,7 +186,7 @@ All right. Well, so then, well, how did all this begin with Tesla? I mean, what 
 [00:22:08] J.W. McGinnis:  
 Well, he had a very auspicious childhood. He had a childhood in which he learned how to invent. He learned how to envision, and he got a lot of his creativity from his mother, who was an inventor herself.
 
-And back in that day of the early and mid-1800s, women had a very severe time. Their tasks were very hard, and so forth. And Tesla's mother was a person who was very clever that found neat ways in which women could deal with some of the heavier loads of the time, like filling all the the kerosene lamps and the stoves and so forth.
+And back in that day of the early and mid-1800s, women had a very severe time. Their tasks were very hard, and so forth. And Tesla's mother was a person who was very clever that found neat ways in which women could deal with some of the heavier loads of the time, like filling all the kerosene lamps and the stoves and so forth.
 
 [00:22:45] Art Bell:  
 The old expression, "Necessity being the mother of invention," I think, right?
@@ -276,7 +276,7 @@ Well, here we have all of this earth crust, and we have everything static, and t
 What did?
 
 [00:27:56] J.W. McGinnis:  
-Okay. Well, what Tesla did devise was an apparatus, and Art, this is amongst many other things that I'll be talking about as we go along. But this was an apparatus that Tesla had devised, which had the ability to attract the positive ions out of what used to be referred to as the electrosphere. We call it the ionosphere now. But he took these these positive ions, attracts them down in a pencil sequence beam, a very narrow beam, down to a charged ground plane. So once we have these positive ions coming down, then, in combination with the pressurized field-
+Okay. Well, what Tesla did devise was an apparatus, and Art, this is amongst many other things that I'll be talking about as we go along. But this was an apparatus that Tesla had devised, which had the ability to attract the positive ions out of what used to be referred to as the electrosphere. We call it the ionosphere now. But he took these positive ions, attracts them down in a pencil sequence beam, a very narrow beam, down to a charged ground plane. So once we have these positive ions coming down, then, in combination with the pressurized field-
 
 [00:28:34] Art Bell:  
 Wait a minute, you're going too fast for me. He brought positive, positively charged ions down.
@@ -354,7 +354,7 @@ The Earth is acting as a capacitor. The Earth is charged now. It has all of this
 Sure. In 1943, by what regulation or law did the FBI seize all of this stuff?
 
 [00:32:19] J.W. McGinnis:  
-Well, this is what is strange about it, Art. I've been working on a book, and I probably won't be finished on it for a couple of years yet. But I've I've pretty well read everything that everybody has had to say about them, and for the most part, all of the literature seems to be pretty good. But I do think there's some areas where there is some weakness, and I hope to fill them up.
+Well, this is what is strange about it, Art. I've been working on a book, and I probably won't be finished on it for a couple of years yet. But I've pretty well read everything that everybody has had to say about them, and for the most part, all of the literature seems to be pretty good. But I do think there's some areas where there is some weakness, and I hope to fill them up.
 
 [00:32:41] Art Bell:  
 Back to Mr. J.W. McGinnis, president of the International Tesla Society. So, Mr. McGinnis, let me ask you. You've studied this more thoroughly than any of us have. Do you do you believe that he did this?
@@ -384,7 +384,7 @@ I thought it was 250 50-watt bulbs.
 Okay,
 
 [00:33:43] J.W. McGinnis:  
-Multiply that, and what do we have? We have, you know, that's that's quite a bit of wattage to be producing.
+Multiply that, and what do we have? We have, you know, that's quite a bit of wattage to be producing.
 
 [00:33:49] Art Bell:  
 Yes, it is. Yes, it is. Was it produced efficiently, Mr. McGinnis? In other words,
@@ -398,7 +398,7 @@ Capacitor.
 [00:34:14] J.W. McGinnis:  
 The Earth is just swimming in energy, and Tesla found a way that unlocked those keys where we could get this energy available to us. And he did it in a lot of different ways. That was the wireless transmission, you know, through the Earth. But he also dealt in radiant energy. When we're talking about radiant energy, Art, we're talking about air that is in the aether. You know, you take a cubic yard of air in front of you. Einstein has said it, and Tesla has said it, as well as dozens of others. There's enough energy in that cubic to split this planet in half. So when we find people that say, "Well, gee whiz, you're getting power out of the air. You know, you're going to run out of it very fast." You're not. I mean, we are just, you know, in an ocean of this energy. It's everywhere and it's strong.
 
-And, Art, right now, one of the things that we do on an annual basis is we have a science conference, and this year we have our Extraordinary Science Conference. Basically, what we do is I travel around the country. I'm looking for talents that are out there that are, you know, putting their their money where their mouth is. There's so many of these people that are ripoffs. They make these claims, and then when somebody stands on their doorstep with a meter, you know, suddenly there's a big gulf, and they don't want to go through with the test. But separating them from others, there is a lot of talents out there. What we try to do is to give them that platform, so the public can be aware of them, and so that it can accelerate the transformation of that product into reality.
+And, Art, right now, one of the things that we do on an annual basis is we have a science conference, and this year we have our Extraordinary Science Conference. Basically, what we do is I travel around the country. I'm looking for talents that are out there that are, you know, putting their money where their mouth is. There's so many of these people that are ripoffs. They make these claims, and then when somebody stands on their doorstep with a meter, you know, suddenly there's a big gulf, and they don't want to go through with the test. But separating them from others, there is a lot of talents out there. What we try to do is to give them that platform, so the public can be aware of them, and so that it can accelerate the transformation of that product into reality.
 
 [00:35:42] Art Bell:  
 Mr. McGinnis, there is nothing the world needs more than energy. We expend a great deal of money, and sometimes go to war as we may soon have to over oil, which is energy. If we had this technology, why in the hell would we keep it secret?
@@ -559,7 +559,7 @@ All right. Well, it would make some sense to me that if electrical fields can ca
 He developed resonant frequencies, and what what we find is that we can take a variety of different cancers, and they do have a resonant frequency. And how you deal with them is you deal with them with a more telec frequency, you put it the same frequency, you elevate it, you overpower it, and what happens is the cell itself is destroyed, leaving intact the subdermous tissue that connects with it.
 
 [00:49:00] Art Bell:  
-So you're suggesting you can find the frequency, for example, of a a tumor cellular material, and radiate that frequency and destroy the tumor while not destroying adjacent healthy tissue.
+So you're suggesting you can find the frequency, for example, of a tumor cellular material, and radiate that frequency and destroy the tumor while not destroying adjacent healthy tissue.
 
 [00:49:14] J.W. McGinnis:  
 That's exactly what I'm saying. There's an outfit in Florida that's working on it right now. They're called Geraldo International, and I believe they're on the stock market.
@@ -604,12 +604,12 @@ It knocks out the immune system.
 That's right. So anything that would focus specifically on a particular cellular material would be incredibly helpful.
 
 [00:51:35] J.W. McGinnis:  
-Well, I agree with you there, and I feel that they continually repeat a failure. They continue to go along with this chemotherapy, and then they're using these high doses of radiation that are going to leave the prospective patient worse than they were when they went in. I would just as soon die a pleasant death. You know, I'll I'll just take my time and see how long I last.
+Well, I agree with you there, and I feel that they continually repeat a failure. They continue to go along with this chemotherapy, and then they're using these high doses of radiation that are going to leave the prospective patient worse than they were when they went in. I would just as soon die a pleasant death. You know, I'll just take my time and see how long I last.
 
 [00:51:58] Art Bell:  
 Well, I don't know. Given given a choice of that technology or nothing at all, I might opt for that technology.
 
-All right, please. Here's here's yet another one. Please ask your guest. Okay. If Tesla dealt with what today is being called subtle energy, that is energies that exist within space and time, but not limited by space and time? Now I'm not sure I know what that means.
+All right, please. Here's yet another one. Please ask your guest. Okay. If Tesla dealt with what today is being called subtle energy, that is energies that exist within space and time, but not limited by space and time? Now I'm not sure I know what that means.
 
 [00:52:20] J.W. McGinnis:  
 Well, Art, you're talking about somebody that when they're talking about subtle, they're almost talking what we would call spiritual, the ability to inflict your will at great great distances with no power at all, just your wish to have something done, and it's done. This is something that is innate in human beings, all human beings, and it's the very wise human being that finally learns how to capture this ability and to use it profitably or positively.
@@ -651,7 +651,7 @@ Hold it. This is a good hook. We're going to hold you right there. We're at the 
 From the Kingdom of Nye, this is Dreamland with Art Bell on the CBC Radio Network.
 
 [00:56:04] Art Bell:  
-Yes, it is. Good morning, everybody. My guest is J.W. McGinnis. He is president of the International Tesla Society. Follows the work of Nikola Tesla, and beyond, I might add. We'll learn more about that. The the story of what's in the box, though, is coming up in just a moment, as well as much more. And we will begin taking calls. So when the- I want to give out the numbers here in a moment.
+Yes, it is. Good morning, everybody. My guest is J.W. McGinnis. He is president of the International Tesla Society. Follows the work of Nikola Tesla, and beyond, I might add. We'll learn more about that. The story of what's in the box, though, is coming up in just a moment, as well as much more. And we will begin taking calls. So when the- I want to give out the numbers here in a moment.
 
 Sit up and pay attention before they string me up, Mr. McGinnis. What was in that box?
 
@@ -697,7 +697,7 @@ I'm sure.
 And then these sensations, they declined very slowly, but, you know, after about 15 minutes, my lips were still numb. They were still.
 
 [00:58:22] Art Bell:  
-Oh, that's, that's weird. I'm sure you had a few choice words for this.
+Oh, that's weird. I'm sure you had a few choice words for this.
 
 [00:58:26] J.W. McGinnis:  
 Well, what I did next is, you know, because I was curious, I said, "Well, how far can this operate from?" And he says, "Well, once it's attenuated to your circuit, there really isn't any distance." So I'm, I'm at this auditorium, and it must be a whole block way down at the end of this hallway is a big ice machine, a Pepsi machine, and a Coca-Cola machine.
@@ -833,7 +833,7 @@ Now, how could they? Now, how could they except Mars?
 Well, I don't know how they did it, but they did it. And in reading some of the old literature that I have had here, that was one of the things that struck me as kind of well. Here's an organization that, for one reason or another, doesn't want to give Tesla one chance in heck to collect on the $100,000.
 
 [01:07:15] Art Bell:  
-Interesting. Richard Hoagland has done a lot of research with regard to the the monuments of Mars.
+Interesting. Richard Hoagland has done a lot of research with regard to the monuments of Mars.
 
 [01:07:23] J.W. McGinnis:  
 Well, the monuments on Mars, the face on Mars.
@@ -850,7 +850,7 @@ But do you have any information as well on the moon? There's really something in
 For a decade, we've been more or less disinterested in the moon, and now all of a sudden, we're sending probes to the moon. There's just a new moon probe announced. We're sending up space shuttles that are focusing telescopes on the moon. What the hell's going on on the moon?
 
 [01:08:30] J.W. McGinnis:  
-Well, there's there's quite a few things that are going on there, Art, but from several different angles. First off, some of the early photography that was released from the different vehicles that circumvented or went around the moon and so forth.
+Well, there's quite a few things that are going on there, Art, but from several different angles. First off, some of the early photography that was released from the different vehicles that circumvented or went around the moon and so forth.
 
 [01:08:43] Art Bell:  
 Yes.
@@ -880,7 +880,7 @@ People had had somehow found a way to get into the soil and had constructed some
 Oh, no, you're right. Richard Hoagland has had much, much the very same thing to say that a number of the photographs that were available now are not available.
 
 [01:10:08] J.W. McGinnis:  
-Let me- Well, that's only that's only one side of the coin. But the other side of the coin deals with energy. You see, the, the moon itself is actually, you know, if we were going to have free energy tomorrow, we could have it easy enough. We've been to the moon before. We can return there again. The job isn't that big. But what we need to do is to harvest this helium-3 that is constantly being embedded into the soil of the planet.
+Let me- Well, that's only that's only one side of the coin. But the other side of the coin deals with energy. You see, the moon itself is actually, you know, if we were going to have free energy tomorrow, we could have it easy enough. We've been to the moon before. We can return there again. The job isn't that big. But what we need to do is to harvest this helium-3 that is constantly being embedded into the soil of the planet.
 
 What we need to do is to first of all situate a couple of ovens there that can cook out that helium-3. Once it's cooked out and in a gaseous form, if it's put onto a vehicle, just a vehicle the size of the space shuttle, as an example, if we just brought that back, that cargo bay full of helium-3, this would give us all we would need for safe fusionable energy for one year for this whole country. Because using this helium-3 is a big sidestep that we don't have to take if we have to rely on the technology that we have here, earthbound.
 
@@ -938,7 +938,7 @@ Well, exactly. What happens is, is there's a number of transmitters there. I don
 [01:14:33] Art Bell:  
 All right. I'm sorry, but we're at the top of the hour. We're going to come back and jump right into this. Believe me, Project HAARP, and we're going to ask about that. Anybody fooling with our ionosphere and our ability to communicate? We need to talk about that a little bit. We'll be right back. This is CBC.
 
-J.W. McGinnis, Mr. McGinnis, tell us more about what you know about HAARP. It's in Alaska, and they've got some large transmitters, and they're trying to see if they can stop communications on many frequencies and and let those who they wish to communicate. Is that correct?
+J.W. McGinnis, Mr. McGinnis, tell us more about what you know about HAARP. It's in Alaska, and they've got some large transmitters, and they're trying to see if they can stop communications on many frequencies and let those who they wish to communicate. Is that correct?
 
 [01:15:15] J.W. McGinnis:  
 Well, it's not quite that way.
@@ -983,7 +983,7 @@ We're okay now.
 Yes, sir.
 
 [01:15:36] J.W. McGinnis:  
-Okay. Well, actually, if we're we're talking about it, it isn't that they can filter out so much, as to this going to destroy all communication, but then they will use a spread-spectrum type of communication to replace it. All of this information I'm giving you is I'm not the expert on it, Art.
+Okay. Well, actually, if we're talking about it, it isn't that they can filter out so much, as to this going to destroy all communication, but then they will use a spread-spectrum type of communication to replace it. All of this information I'm giving you is I'm not the expert on it, Art.
 
 However, we at the society, through our magazine Extraordinary Science, are publishing a very lengthy article about it in this next issue of Extraordinary Science, which we will be publishing later this month. It should be out first part of April.
 
@@ -1041,7 +1041,7 @@ Well, it is, except they've never found the meteor. They've never found the crat
 True.
 
 [01:18:35] J.W. McGinnis:  
-They don't know what has caused it all, but the thinking is right now that it may have been Tesla and the work that he was doing on his magnifying transmitter, that was causing the problem, but it did give the, the, the, the basis for what the government is now trying to do. Tesla had stepped away from it. But before this HAARP project came up, we had Project Argus and Project Starfish, and they preceded this whole thing. In 1959, the Navy exploded three atomic bombs. They're the one-kiloton fission type.
+They don't know what has caused it all, but the thinking is right now that it may have been Tesla and the work that he was doing on his magnifying transmitter, that was causing the problem, but it did give the basis for what the government is now trying to do. Tesla had stepped away from it. But before this HAARP project came up, we had Project Argus and Project Starfish, and they preceded this whole thing. In 1959, the Navy exploded three atomic bombs. They're the one-kiloton fission type.
 
 [01:19:12] Art Bell:  
 Mm-hmm.
@@ -1099,7 +1099,7 @@ Well, it wasn't Long Island; it was Manhattan Island.
 Manhattan Island.
 
 [01:22:39] J.W. McGinnis:  
-Yes, and this was Nikola Tesla, and this was Tesla's oscillator. Art, this was a device that was about the size of a pack of cigarettes, and with it, the, the internal power sources, we're unaware of what they are, because this too was a device that was seized by our FBI when Tesla died in January of 1943.
+Yes, and this was Nikola Tesla, and this was Tesla's oscillator. Art, this was a device that was about the size of a pack of cigarettes, and with it, the internal power sources, we're unaware of what they are, because this too was a device that was seized by our FBI when Tesla died in January of 1943.
 
 But originally speaking, Tesla was going through Manhattan and had run across a group that was tearing down some buildings, and he said, "You know, you guys are working too hard. What you really ought to do is have a device like this," and he took this thing that was the size of a cigarette box and applied it to a building, and immediately the whole island started to shake. I mean, it was shaking and quaking all over the place, and then Tesla removed it from the, from the building.
 
@@ -1115,7 +1115,7 @@ It almost does, except the articles don't lie. And, oh-
 Well, says who? I, I, look, I've dealt with reporters, Mr. McGinnis, for a long time, and I suspect in your position you have too. And I've done lots of interviews that later lied.
 
 [01:24:08] J.W. McGinnis:  
-Well, yeah, that's, that's true. But the way the story was done and the witnesses and so forth that were carried out in the story didn't seem like any flimflam, and I don't think most people that get an opportunity to read that would arrive at that conclusion.
+Well, yeah, that's true. But the way the story was done and the witnesses and so forth that were carried out in the story didn't seem like any flimflam, and I don't think most people that get an opportunity to read that would arrive at that conclusion.
 
 But again, Art, it's a piece of technology that we the people should enjoy. It's a piece of the technology that Tesla never really put to paper where somebody could discover how he was doing it. But at the given rate of these oscillations in this package, it was supposed to exceed the speed of light, and in that case, now we're talking of something that is oscillating somewhere in the area of a trillion cycles per second.
 
@@ -1165,7 +1165,7 @@ Well,
 Okay. That sounds, that sounds about right, though, doesn't it?
 
 [01:26:39] J.W. McGinnis:  
-Well, it does sound about right. I don't exactly agree that Mars was the easiest one to contact. My goodness, at that particular time, the planet that people were really focused on was Venus, which was the, the morning and evening star, and still is at certain times of the year. But Venus was getting far more attention than what Mars was at the given time.
+Well, it does sound about right. I don't exactly agree that Mars was the easiest one to contact. My goodness, at that particular time, the planet that people were really focused on was Venus, which was the morning and evening star, and still is at certain times of the year. But Venus was getting far more attention than what Mars was at the given time.
 
 [01:27:01] Art Bell:  
 Venus is easy. I got a guy down the street here says he's from Venus. East of the Rockies, you're on the air with J.W. McGinnis. Hello.
@@ -1272,7 +1272,7 @@ I'm only going to give this one time, so you better listen very carefully to get
 All right, now back to Mr. J.W. McGinnis. Mr. McGinnis, everybody bitches about the weather, and so far that we know of, with the exception of dropping- what is it?- iodized pellets or something, that nobody's been able to do anything about the weather. Did Nikola Tesla have something going?
 
 [01:33:18] J.W. McGinnis:  
-The, the answer to the question is you can control weather, Art, and you can do it with these huge magnetic fields. I mean, everything on this globe, every grain of sand, everything is magnetic. Everything is going to conscribe to the laws of magnetism, laws which are still being discovered today.
+The answer to the question is you can control weather, Art, and you can do it with these huge magnetic fields. I mean, everything on this globe, every grain of sand, everything is magnetic. Everything is going to conscribe to the laws of magnetism, laws which are still being discovered today.
 
 [01:33:40] Art Bell:  
 It's true.
@@ -1320,7 +1320,7 @@ All right, we're going to have to do another show and get into this. Sounds like
 About a week after this, several of our neighbors said they received visits from men in dark blue cars, asking about the property that this station is located on, things like who has access to the area, and who the other people in the area are. It was weird, and I've never thought about it till now. Thanks." And he's a ham radio operator, as am I in Billings, Montana. What do you think they found?
 
 [01:37:49] J.W. McGinnis:  
-Well, I'll tell you, they could have easily have found some sort of transmitting device that may have been working. The, the idea that intrigues me is that it, it did have a probe on it, did have some directional quality to it, and then when they say they have intercepted that, that, that wave, they're experiencing what I've experienced. Exactly. Could be some early work in that field, Art.
+Well, I'll tell you, they could have easily have found some sort of transmitting device that may have been working. The idea that intrigues me is that it, it did have a probe on it, did have some directional quality to it, and then when they say they have intercepted that, that, that wave, they're experiencing what I've experienced. Exactly. Could be some early work in that field, Art.
 
 [01:38:17] Art Bell:  
 And then, and then, you know, very interesting. You got guys in blue suits. They don't move for small reasons, you know.
@@ -1422,7 +1422,7 @@ But even on the exterior of this planet, you know, one of the things that we, we
 Makes sense.
 
 [01:43:01] J.W. McGinnis:  
-But to give you the, the immensity of this lightning, at one inch of spark at sea level is equivalent to about 12,500 volts. Now, in excess of 100,000 feet, it's a humongous amount of power to get spark one inch. But our space shuttle observed a- Thank you.
+But to give you the immensity of this lightning, at one inch of spark at sea level is equivalent to about 12,500 volts. Now, in excess of 100,000 feet, it's a humongous amount of power to get spark one inch. But our space shuttle observed a- Thank you.
 
 [01:43:24] Art Bell:  
 I was just about, I was just about to ask you about this. Now, this was energy, was it not, that was actually shooting into space?
@@ -1494,7 +1494,7 @@ I'm very suspicious of paranoid schizophrenias. I've had a feeling for a long ti
 Yes, all right. Well, that's- in other words, people who are diagnosed as paranoid schizophrenic. Is it possible, Mr. McGinnis, that some of them are simply being affected by some of what we've been talking about this morning?
 
 [01:46:12] J.W. McGinnis:  
-They could very well be a victim of somebody who, you know, through some benign reason would do that. But also, they could be affected by the, the electrical fields that they're living in on a day-to-day basis could be exacerbating a poor situation. You know, we are electric from stem to toe, and you know we are going to respond to these electrical and magnetic charges.
+They could very well be a victim of somebody who, you know, through some benign reason would do that. But also, they could be affected by the electrical fields that they're living in on a day-to-day basis could be exacerbating a poor situation. You know, we are electric from stem to toe, and you know we are going to respond to these electrical and magnetic charges.
 
 And I think the first place that ought to be examined is first of all the environment. Are they living in an area where there is an unusual amount of electrical activity? Because that could be affecting them as well as themselves.
 
@@ -1547,7 +1547,7 @@ My question was, did Tesla do experiments on mind reading, detecting another per
 Uh-huh. Instead of affecting them, Mr. McGinnis? Well,
 
 [01:49:21] J.W. McGinnis:  
-He, he did feel that we were all connected one way or another mentally worldwide. All species are connected, and if I don't feel good, you don't feel good. Or if you, you know, compose enough negative activities, it's going to have an effect on everybody. So it wasn't really mind reading as much as coupling, getting on to a, a level where everybody is striving to make life more tolerable for everybody else.
+He, he did feel that we were all connected one way or another mentally worldwide. All species are connected, and if I don't feel good, you don't feel good. Or if you, you know, compose enough negative activities, it's going to have an effect on everybody. So it wasn't really mind reading as much as coupling, getting on to a level where everybody is striving to make life more tolerable for everybody else.
 
 [01:49:48] Art Bell:  
 All right, we're way out of time here. Let me give you an opportunity once more to give out your telephone number and address and what you've got there. Okay. So go ahead.

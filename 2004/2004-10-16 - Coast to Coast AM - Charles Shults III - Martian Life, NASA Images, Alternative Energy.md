@@ -1876,7 +1876,7 @@ I have read a few things and I've heard a few things. I couldn't really say to a
 Let me rephrase it then. With what you know about the stated goals of HARP, do you think that perhaps there's more to HARP than we've been told?
 
 [02:46:08] Charles Shults III:  
-Well, there easily could be. I can imagine a lot of things you could do with equipment of that sort. And and I know a lot of people have felt that it was being used to modify the upper atmosphere or to influence radio communications or change the climate or create auroras. I suppose all those things are possible with that sort of equipment.
+Well, there easily could be. I can imagine a lot of things you could do with equipment of that sort. And I know a lot of people have felt that it was being used to modify the upper atmosphere or to influence radio communications or change the climate or create auroras. I suppose all those things are possible with that sort of equipment.
 
 [02:46:30] Art Bell:  
 Yes, well, with what's going on in the world right now, it would be almost hard to imagine that we're not trying to learn how to affect some of these things before they affect us in some final sad way.

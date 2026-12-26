@@ -362,7 +362,7 @@ People would rather hear what's going to go right. And I'll tell you, it's easie
 If you don't say what's going to happen, what's going to go wrong, then you don't give people enough reason to think about why they should begin to modify.
 
 [00:37:42] Lori Toye:  
-That's right. That's right. And people, people, you know, they they have to have the opportunity to make an intelligent decision, and and they're not going to be able to make that decision until they have all the information. But I think it's as obvious, you know, to me as it is to you that you know all the prophets are coming forward right now with their message.
+That's right. That's right. And people, people, you know, they they have to have the opportunity to make an intelligent decision, and they're not going to be able to make that decision until they have all the information. But I think it's as obvious, you know, to me as it is to you that you know all the prophets are coming forward right now with their message.
 
 [00:38:01] Art Bell:  
 I know. And I mean, and when you look at it, it's sort of undeniable. There is an undeniable truth. Everyone knows the undeniable truth of this time.
@@ -527,7 +527,7 @@ I really was. I really was.
 How quickly with Hale-Bopp there now, the Blue Kachina, how quickly do you feel that the next event might follow?
 
 [00:50:21] Lori Toye:  
-I don't know, but my sense on it, I, I, I'm looking, I'm, I'm still looking for the explosion of Mount Rainier. That is the other thing that I think is very key for us to look for. There, there is the old Indian prophecy that when, when little sister speaks, grandfather will answer. Yep. Little sister, Mount St. Helens. I'm looking for Mount Rainier. I think if we see that, as soon as we see that, then we need to seriously look at these prophecies, and and start taking measures. And I I mean, we need to start preparing not only spiritually, but we need to to start then with some sort of physical preparation.
+I don't know, but my sense on it, I, I, I'm looking, I'm, I'm still looking for the explosion of Mount Rainier. That is the other thing that I think is very key for us to look for. There, there is the old Indian prophecy that when, when little sister speaks, grandfather will answer. Yep. Little sister, Mount St. Helens. I'm looking for Mount Rainier. I think if we see that, as soon as we see that, then we need to seriously look at these prophecies, and start taking measures. And I I mean, we need to start preparing not only spiritually, but we need to to start then with some sort of physical preparation.
 
 [00:51:04] Art Bell:  
 Lori, where will be will there be a safe place?
@@ -1130,7 +1130,7 @@ Important. Yes, it's important. People need to know. The time is now. We're in t
 Will Ketchikan be there?
 
 [01:29:25] Lori Toye:  
-I don't remember if it is or not. You know that is a coastal city, and and I would not right now say that things are going to be good in coastal cities. I mean, you've got earthquake activity, and you are going to have tidal waves.
+I don't remember if it is or not. You know that is a coastal city, and I would not right now say that things are going to be good in coastal cities. I mean, you've got earthquake activity, and you are going to have tidal waves.
 
 [01:29:42] Art Bell:  
 All right, ma'am.

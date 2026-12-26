@@ -178,7 +178,7 @@ Exactly. But here's what they did, which also makes no sense unless there was a 
 Well, it is where you go off. But go ahead.
 
 [00:14:53] Richard C. Hoagland:  
-They claimed NASA claimed in the last 48 hours that they had carefully given the maps and the the data and the content of the science paper, which is published tomorrow, to key reporters, embargoing it. That means they're not supposed to publish until today's press conference. All right.
+They claimed NASA claimed in the last 48 hours that they had carefully given the maps and the data and the content of the science paper, which is published tomorrow, to key reporters, embargoing it. That means they're not supposed to publish until today's press conference. All right.
 
 [00:15:15] Art Bell:  
 Well, so.
@@ -319,7 +319,7 @@ I
 Understand. Hold on. I know. I know who it is and who they are. And isn't that next two or three years? The Russians the Mars. Really, I'm Art Bell, and of course, in the nighttime, this is Coast to Coast AM.
 
 [00:21:03] Art Bell:  
-Well, you've got to admit this is an incredible situation. However, you look at it, with the canceling of this news conference, it is pretty incredible when you consider some of the the implications. Maybe we can drive that home in a second. Stay right there. Let's try something very quickly, Richard. I'll help you make your point here. You be a NASA guy for just a second, Richard.
+Well, you've got to admit this is an incredible situation. However, you look at it, with the canceling of this news conference, it is pretty incredible when you consider some of the implications. Maybe we can drive that home in a second. Stay right there. Let's try something very quickly, Richard. I'll help you make your point here. You be a NASA guy for just a second, Richard.
 
 [00:21:46] Richard C. Hoagland:  
 Okay,
@@ -547,7 +547,7 @@ That's where that number comes from. Now what the Russians are telling us betwee
 Yeah, they don't have the money.
 
 [00:29:23] Richard C. Hoagland:  
-But if they had the money, so is this going to be a George Vladimir joint effort with everybody else kind of joining in? Is this why the space station will suddenly have a reason to exist? I mean, the the the the magnitude of this discovery-a planet awash in more water per unit mass than Earth.
+But if they had the money, so is this going to be a George Vladimir joint effort with everybody else kind of joining in? Is this why the space station will suddenly have a reason to exist? I mean, the magnitude of this discovery-a planet awash in more water per unit mass than Earth.
 
 [00:29:45] Art Bell:  
 Yeah, it changes everything. I know.
@@ -840,7 +840,7 @@ Yeah. Okay. All right. Good. We've got an awful lot to talk about, Harvey. But b
 So I I wondered if you had any comments. They're saying let's see, twelve between nine and twelve million people would die, another two to seven million would be injured, and and then we would have to go in the U.S. We would have to go in and clean up the nuclear mess after after they were done.
 
 [00:45:34] Harvey Wasserman:  
-Yeah, well, you know that we is a little suggestive. I mean, the tragedy is that you know Americans can be evacuated from the the that area, but we can't evacuate Americans from America. I mean, the the radiation from Chernobyl, which was of one nuclear plant operated only four years, didn't have that much radiation in it. Really, got to the west coast of California in 10 days, and was tracked all the way across the United States. And there are those who believe that we had serious casualties.
+Yeah, well, you know that we is a little suggestive. I mean, the tragedy is that you know Americans can be evacuated from the the that area, but we can't evacuate Americans from America. I mean, the radiation from Chernobyl, which was of one nuclear plant operated only four years, didn't have that much radiation in it. Really, got to the west coast of California in 10 days, and was tracked all the way across the United States. And there are those who believe that we had serious casualties.
 
 [00:46:04] Art Bell:  
 All right, then let me ask you some hard questions. I'm getting a lot of different responses. I asked a number of people how many weapons they have, and I get I'm getting everything from 75 to 150 nuclear weapons. Of let's see, CNN reported according to Mark from Toronto, 125 to 150 nuclear warheads in Pakistan, 25 to 50 nuclear warheads. They would probably be ground bursts. bursts-they'd probably be dirty bombs.
@@ -867,7 +867,7 @@ Is there any way? Is there any way you can tell us what that might mean for Amer
 Do you? All of the above. All of the above. I mean, if these if these bombs hit the ground and dirt and other and structure are turned into vaporized radioactive material that becomes particulate emissions. The entire planet will be not necessarily carpeted, but there will be a tremendous amount of radiation that we will ingest, and cancer rates will go up. Infant death rates will be the first thing you'll see. You'll see a very an immediate jump in mortality among newborns. You'll see smaller birth weights. You'll see premature births, spontaneous abortions, which are not generally recorded, but nonetheless will occur. Mutations, stillbirths-I mean, all the bad stuff that we saw after Hiroshima and Nagasaki will be worldwide. You got to remember the bombs that destroyed Hiroshima and Nagasaki are tiny. Even the even the bombs that India and Pakistan would have, which we would consider primitive compared to the U.S. and USSR arsenals, are still going to be much more, much larger than the ones that destroyed Hiroshima and Nagasaki. Those were 22 kilotons and less. That's you know that's a thimble compared to what is readily available to even countries like India and Pakistan now. And if those bombs hit the ground, you know, dirty bomb, clean bomb doesn't matter. Those particles will go everywhere. They will come here, and people will suffer. That's why Chernobyl was so devastating because it was it vaporized so much hard material into particulate emissions that went all over the planet. I mean, there are those who believe that there were substantial casualties in the United States from Chernobyl. Now it's a matter of debate, but there will not be a matter of debate if India and Pakistan have nuclear weapons that touch the ground and that stuff goes into the jet stream. I mean, forget it; it will go everywhere. There's nowhere to hide. I hate to be such a doomsayer, Art, but
 
 [00:49:41] Art Bell:  
-And how about the how about the immediate areas, the areas of warfare? For how long would I mean the millions we know we've got the the death count here if it happens millions and millions and millions? But but what about the region itself? The region certainly is going to be more heavily affected than we are by what the jet stream carries. So,
+And how about the how about the immediate areas, the areas of warfare? For how long would I mean the millions we know we've got the death count here if it happens millions and millions and millions? But but what about the region itself? The region certainly is going to be more heavily affected than we are by what the jet stream carries. So,
 
 [00:50:07] Harvey Wasserman:  
 Well,
@@ -942,7 +942,7 @@ Oh, it's many orders of magnitude worse. A couple of orders. I mean, you know, i
 Well, I was in. I was talking to Richard C. Hoagland privately before the last hour's program started, and he said maybe Rumsfeld's going over there to tell him, "Don't do it, or we'll blow you both up." I mean, you don't. If I
 
 [00:53:30] Harvey Wasserman:  
-Was Rumsfeld, I would I would threaten these leaders with individual assassination. I mean, you know, the the height of irresponsibility would be.
+Was Rumsfeld, I would I would threaten these leaders with individual assassination. I mean, you know, the height of irresponsibility would be.
 
 [00:53:38] Art Bell:  
 You would threaten them with individual
@@ -1185,7 +1185,7 @@ We crushed the entire nation of Afghanistan, and you know, would nuclear weapons
 And these these Al Qaeda are now probably in, of all places, Kashmir for the most part. Right in Kashmir, the very place that's about to be fought over.
 
 [01:09:37] Harvey Wasserman:  
-Right, but using our nuclear weapons have no place on this planet. They don't do us any good. They were they're a creature, a dinosaur from the era when the Soviet Union and the United States were involved in mutually assured destruction, and unfortunately, between nuclear power plants and nuclear weaponry, the the materials for using these or for building these weapons has dispersed to countries like India and Pakistan and possibly even the terrorist groups. But for us to use our nuclear weapons, it makes it's not a question of our manhood or our willingness to retaliate. It's a question of what good do they do, and they don't do any good at all. There is no, they they only kill innocent people and including our own. And you know, I wrote a book. I co-authored a book called "Killing Our Own," came out in 1982, and and it talked about basically the death problem that nuclear weapons ultimately have more unintended victims than actual enemy, and and they just they're just not useful. They're of no use, and and that's why the use of weapons, nuclear weapons by India and or Pakistan, is so perverse. Oh,
+Right, but using our nuclear weapons have no place on this planet. They don't do us any good. They were they're a creature, a dinosaur from the era when the Soviet Union and the United States were involved in mutually assured destruction, and unfortunately, between nuclear power plants and nuclear weaponry, the materials for using these or for building these weapons has dispersed to countries like India and Pakistan and possibly even the terrorist groups. But for us to use our nuclear weapons, it makes it's not a question of our manhood or our willingness to retaliate. It's a question of what good do they do, and they don't do any good at all. There is no, they they only kill innocent people and including our own. And you know, I wrote a book. I co-authored a book called "Killing Our Own," came out in 1982, and and it talked about basically the death problem that nuclear weapons ultimately have more unintended victims than actual enemy, and and they just they're just not useful. They're of no use, and and that's why the use of weapons, nuclear weapons by India and or Pakistan, is so perverse. Oh,
 
 [01:10:44] Art Bell:  
 It is perverse. I mean, what would happen? And I understand what would happen in in an exchange of the kind that we're fearful of right now. I understand what would happen now. How awful it would be, but I just don't think it's the same thing as the United States having to respond if it's massively attacked. If there's another Pearl Harbor and it's biological and millions of Americans fall or cities fall, I guarantee you, Harvey, this president will have no choice. And there are already signs the administration is moving its nuclear policy to allow for such a response. Are you aware of that?
@@ -1257,7 +1257,7 @@ Absolutely. If not by the by the crash itself, then certainly by the follow up f
 Okay, so the inevitable result of that would be China Syndrome meltdown.
 
 [01:14:56] Harvey Wasserman:  
-More than one. For example, had the jet that hit the Trade Center dive down one minute earlier and hit Indian Point on the Hudson River, 40 miles north, two reactors there would have melted. Three spent fuel pools would might well have melted. The Hudson River would be a permanent dead zone. You'd have thousands of square miles of radioactive real estate. We would talk be talking now about hundreds of thousands of Americans dead already, millions more suffering from cancers and other fallout-related diseases. It would have been the worst thing that ever happened, and it would have been definitely comparable to an attack by a nuclear weapon. You wouldn't have had the explosion, but you would have had more fallout because the amount of burden of radioactivity inside the Indian Point reactors and most reactors in the United States, which have operated now for 20 to 30 years, many of them, is incalculable. Many times more radiation in the in the two in the important reactors and the three spent fuel pools there than was released at Hiroshima and Nagasaki. By far more than Chernobyl, more than Three Mile Island, and the the radioactive fallout would have been. You can't you can't say Holocaust. It's an apocalypse. All of New York City now would be a radioactive wasteland. The World Trade Centers would be every bit as unusable, have the jet hit Indian Point, as they are today. You know, being gone, having been hit directly by the jet. I mean, it's you can't begin to comprehend the death and destruction. And well, they were trying to
+More than one. For example, had the jet that hit the Trade Center dive down one minute earlier and hit Indian Point on the Hudson River, 40 miles north, two reactors there would have melted. Three spent fuel pools would might well have melted. The Hudson River would be a permanent dead zone. You'd have thousands of square miles of radioactive real estate. We would talk be talking now about hundreds of thousands of Americans dead already, millions more suffering from cancers and other fallout-related diseases. It would have been the worst thing that ever happened, and it would have been definitely comparable to an attack by a nuclear weapon. You wouldn't have had the explosion, but you would have had more fallout because the amount of burden of radioactivity inside the Indian Point reactors and most reactors in the United States, which have operated now for 20 to 30 years, many of them, is incalculable. Many times more radiation in the in the two in the important reactors and the three spent fuel pools there than was released at Hiroshima and Nagasaki. By far more than Chernobyl, more than Three Mile Island, and the radioactive fallout would have been. You can't you can't say Holocaust. It's an apocalypse. All of New York City now would be a radioactive wasteland. The World Trade Centers would be every bit as unusable, have the jet hit Indian Point, as they are today. You know, being gone, having been hit directly by the jet. I mean, it's you can't begin to comprehend the death and destruction. And well, they were trying to
 
 [01:16:27] Art Bell:  
 Cause as much death and destruction as they could, as you just pointed out, they flew right over it. So wise as they were said to be in this sneaked attack, why didn't they do that instead of what they did?
@@ -1275,7 +1275,7 @@ It might, but what it could also do, unfortunately, is hit the control room or t
 How much power? If we were to shut down all of the nuclear power plants operating within the within U.S. borders tomorrow, how much? What percentage of our power nationwide would suddenly not be there?
 
 [01:18:21] Harvey Wasserman:  
-We lose about 18% of our electricity. 18%. About 8% of our energy. Wow. In other words, electricity is not all our our energy, but we have a cushion. There are only three areas of the country that will be potentially seriously impacted.
+We lose about 18% of our electricity. 18%. About 8% of our energy. Wow. In other words, electricity is not all our energy, but we have a cushion. There are only three areas of the country that will be potentially seriously impacted.
 
 [01:18:36] Art Bell:  
 And those would be
@@ -1614,7 +1614,7 @@ I didn't see it, but I know what you're talking about. These wind machines are j
 Well, what do you think is the key that will force this? I mean, right now the nuclear plants are cranking away and getting close to disaster several times, as you pointed out, and none of this is changing. And England, yes, they're moving, and other countries are are moving, but we're really, as a matter of fact, you know, Harvey, a lot of the smaller windmill companies, wind companies that produce smaller turbines. They're going broke.
 
 [01:43:31] Harvey Wasserman:  
-Yeah, well, it's you know it's corporate. Actually, the big conflict inside the wind industry now is how corporate it's going. I mean, you've got four big producers in Denmark making wind machines. You've got two big utilities in the United States that are pushing them very hard: American Electric Power, based in Columbus, Ohio, where I live, and Florida Power and Light, of all people, from the south. But the the industry is really becoming a very large player, and you will see in the next few years that it's actually going to start lobbying. You are going to see wind wind money buying Congress people, just like like the oil industry has done. And it is a well, right now there are nine ten thousand people working in the wind industry in Denmark alone, and it's a ten billion dollar year industry in the United States.
+Yeah, well, it's you know it's corporate. Actually, the big conflict inside the wind industry now is how corporate it's going. I mean, you've got four big producers in Denmark making wind machines. You've got two big utilities in the United States that are pushing them very hard: American Electric Power, based in Columbus, Ohio, where I live, and Florida Power and Light, of all people, from the south. But the industry is really becoming a very large player, and you will see in the next few years that it's actually going to start lobbying. You are going to see wind wind money buying Congress people, just like like the oil industry has done. And it is a well, right now there are nine ten thousand people working in the wind industry in Denmark alone, and it's a ten billion dollar year industry in the United States.
 
 [01:44:16] Art Bell:  
 Yeah, but if you here here in this country, if you're talking about buying congressmen or senators, wind is nowhere close to being able to come up with the kind of money that oil can. I mean, I just you know, I mean that is the reality. I mean, you're
@@ -1710,7 +1710,7 @@ Absolutely correct. I mean, and you know, you didn't have to be a crystal ball g
 I got I got a recent statement from my broker, and I didn't even know I had Enron stock. I lost thousands of dollars in Enron. I'd like to strangle somebody.
 
 [01:51:15] Harvey Wasserman:  
-Yeah, I'll go. Be my guest. You know, but the the reality is that there was never an energy crisis in California that was real. But the the the good news is that in the wake of the disaster, the economic disaster that occurred in California, they are actually using 15%, one five percent less electricity than they did a couple years ago because they did go to conservation and efficiency, and they're doing great.
+Yeah, I'll go. Be my guest. You know, but the reality is that there was never an energy crisis in California that was real. But the good news is that in the wake of the disaster, the economic disaster that occurred in California, they are actually using 15%, one five percent less electricity than they did a couple years ago because they did go to conservation and efficiency, and they're doing great.
 
 [01:51:42] Art Bell:  
 A lot of times, though, Harvey, conservation seems to have the opposite effect. In other words, you would think the law of supply and demand would say that if you conserve, then prices are going to go down. But actually, so many times the exact opposite has happened, and people conserve and the price goes up.
@@ -1806,7 +1806,7 @@ It's fueling power plants, you know, factories.
 But that means they have a lot more congressmen and senators than you do.
 
 [01:58:05] Harvey Wasserman:  
-Well, yes and no, because the economics now are working in our favor. You know, the breakthroughs in wind power, the the photovoltaic cells, which convert electricity from directly from sunlight, the fuel cells. This stuff has hit the mainstream media now. These these are no longer tree hugger issues here.
+Well, yes and no, because the economics now are working in our favor. You know, the breakthroughs in wind power, the photovoltaic cells, which convert electricity from directly from sunlight, the fuel cells. This stuff has hit the mainstream media now. These these are no longer tree hugger issues here.
 
 [01:58:22] Art Bell:  
 I know, but as I said earlier, I know the Bush administration is embracing the fuel cell concept, but I think they're figuring they're going to be filled up using fossil fuels, not wind power.
@@ -2512,7 +2512,7 @@ Yeah, we did, and you know I, I was actually arrested near Avila Beach because t
 You were arrested there for doing what, Harvey?
 
 [02:40:20] Harvey Wasserman:  
-One of my four. Well, for sitting in the in the, the driveway of the nuclear plant. They didn't quite appreciate that, and I spent three lovely evenings in the in the San Luis Obispo County Jail.
+One of my four. Well, for sitting in the in the driveway of the nuclear plant. They didn't quite appreciate that, and I spent three lovely evenings in the in the San Luis Obispo County Jail.
 
 [02:40:31] Art Bell:  
 Really?
@@ -2530,7 +2530,7 @@ It was fun. So we had a great group of people, and I was lucky enough. They held
 In other words, there were so many of you. That's right. Got how how many were arrested with
 
 [02:40:56] Harvey Wasserman:  
-You? A couple hundred, I think, and that was at the kind of the end. You know, there were over 3,000 people arrested at the Diablo Canyon, which, by the way, is only two and a half miles from a major earthquake fault. We may not need terrorists to cause a disaster, though. But at any rate, Art, you know, as we say, you will soon be having advertisements for the the booming solar power industry. It's a trillion dollar industry. I
+You? A couple hundred, I think, and that was at the kind of the end. You know, there were over 3,000 people arrested at the Diablo Canyon, which, by the way, is only two and a half miles from a major earthquake fault. We may not need terrorists to cause a disaster, though. But at any rate, Art, you know, as we say, you will soon be having advertisements for the booming solar power industry. It's a trillion dollar industry. I
 
 [02:41:19] Art Bell:  
 Would really, I would really like that, Harvey.

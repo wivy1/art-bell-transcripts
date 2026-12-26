@@ -11,7 +11,7 @@ Anyway, last night I want to bring this up first. I mentioned, as a lot of media
 
 All right. Well, I've got a lot of things to mention, but I've got one thing to mention first. It's kind of a personal joy, and I haven't been able to say anything about it until now. And uniquely now, I can. In my time zone, it remains a very interesting day for my business. Today, November 2nd, marks the 75th anniversary of commercial broadcasting in the United States. Station KDKA in Pittsburgh is credited with the first broadcast on 2 November 1920, with a broadcast of the Harding-Cox election returns, asking the audience if they heard the newscast. Then they should be respond by writing to the station, and that was sent to me by my board op Rick Jacobs down at KTUC in Tucson. And I ached last night to be able to tell you what I'm now going to tell you, not that it will be meaningful to most of you, but it will give you some idea of how I feel about radio.  
 
-As many of you know, my wife is also an ex-broadcaster. I say ex only in the sense that she's not presently on. We've toyed with her doing a show and so forth. But on the 75th anniversary of commercial broadcasting, I went out. We went out, got some attorneys and broadcast engineers, very competent people, and my little town of Pahrump, not technically a town, I guess, we're sort of a an area of assembly. We have not incorporated as of yet, though there's a big fight going on about that. We we filed with the Federal Communications Commission. My wife filed in her name for a radio station license to broadcast here in the little town of Pahrump. And the filing date is now closed, and one has to keep one's mouth shut until the day it closes. So I thought it was kind of unique that my wife filed her application on the 75th anniversary of the initiation of all commercial broadcasting in this country. It won't be a big one, six-thousand-watt FM radio station here, and there's not a whole lot of FM here to be honest with you. In fact, there is really only one station licensed to the area that serves sort of this area and Las Vegas. And there was a time when you could not walk into any establishment in this town, in this little town, without hearing that station playing in the background, and they played oldies but goodies. It is one of my favorite formats. I love oldies, old oldies rock and roll. And at some point, you know, you've got to bear in mind I'm in a very rural, little farming community type area here in the high desert, and that just went over very well. They loved it, and then the station, of course, inevitably a year or two ago, underwent changes, and the the dawn of Howard Stern. Well, Howard Stern didn't go over real well here in Pahrump, Nevada, as you might imagine. So Pahrump was left without a station.  
+As many of you know, my wife is also an ex-broadcaster. I say ex only in the sense that she's not presently on. We've toyed with her doing a show and so forth. But on the 75th anniversary of commercial broadcasting, I went out. We went out, got some attorneys and broadcast engineers, very competent people, and my little town of Pahrump, not technically a town, I guess, we're sort of a an area of assembly. We have not incorporated as of yet, though there's a big fight going on about that. We we filed with the Federal Communications Commission. My wife filed in her name for a radio station license to broadcast here in the little town of Pahrump. And the filing date is now closed, and one has to keep one's mouth shut until the day it closes. So I thought it was kind of unique that my wife filed her application on the 75th anniversary of the initiation of all commercial broadcasting in this country. It won't be a big one, six-thousand-watt FM radio station here, and there's not a whole lot of FM here to be honest with you. In fact, there is really only one station licensed to the area that serves sort of this area and Las Vegas. And there was a time when you could not walk into any establishment in this town, in this little town, without hearing that station playing in the background, and they played oldies but goodies. It is one of my favorite formats. I love oldies, old oldies rock and roll. And at some point, you know, you've got to bear in mind I'm in a very rural, little farming community type area here in the high desert, and that just went over very well. They loved it, and then the station, of course, inevitably a year or two ago, underwent changes, and the dawn of Howard Stern. Well, Howard Stern didn't go over real well here in Pahrump, Nevada, as you might imagine. So Pahrump was left without a station.  
 
 So we have rough plans to do the following. Now it's a long process. Everything with the government and the Federal Communications Commission goes very slowly. But if granted the license, we will we'll go back to the oldies that Pahrump loved, and then perhaps at eleven o'clock at night, through say four o'clock or six o'clock in the morning, we will naturally throw a switch and broadcast this program to the residents of Pahrump, and they can listen to their hometown boy. So there it is. And if any of you have any comments on broadcasting in general, as you know, I'm a total radio freak. I love radio of every kind: short wave, medium wave, long wave. I've been in radio since I was old enough to begin taking apart my mama's toaster. And that's you know I kind of I started building little things in cardboard boxes. I started building electronics in cardboard boxes when I was very young. So there you are, and I think it was auspicious that this filing took place on this particular very historic date.  
 
@@ -22,7 +22,7 @@ Now on to the news of the day. In Miami, I'm sure you've heard another school bu
 
 And NBC ran a pretty interesting piece from some fellow who said what we really need, and he pointed to the O.J. chase and all the other chases that have occurred-the low-speed and high-speed chases-that when carried live by, for example, any large market station, particularly in L.A., they have more chases than anybody else, and it's a big ratings grabber. And so the television stations send up helicopters, and we all get to see the car chase-a bird's-eye view-and it gets incredible ratings. And so this guy was on NBC saying what we need is a car chase channel, a channel devoted to nothing else but car chases, taking feeds from all over the country, wherever the current chase might be going on, and then later at night or in you know you got to cover 24 hours. I mean a car chase channel has to be a 24 hour channel, so that in slack times they could replay great chases or the greatest chases or the earlier in the day chases or whatever. You know, it would be. I'll bet it would be an instant hit.  
 
-Many years ago, before the genesis of the idea appeared anywhere else, I suggested on the air in Las Vegas, to the 13 Western states, that somebody could make $1 million if only they would start something called the Science Fiction Channel. And I said, I just gave somebody a million dollar idea. It was about three years later. Lo and behold, along comes the Science Fiction Channel. I'm still cringing about that one. But you know, you just spill your guts here on the air, so I thought it'd be a cool idea. All the best science fiction. Now we've got it. So anyway, this one went national. I didn't do it. The Car Chase Channel. What do you folks say? Thumbs up or thumbs down? Now, before you say thumbs down, what a terrible thing to have on television. Answer truthfully. Would you watch? That's the only question that really counts. Would you watch? Because if you would watch, well, people would sponsor. I wonder what kind of sponsors you see. What would you get for a car chase channel? Tire companies, maybe. Armor-plated, bullet-resistant tires, bulletproof glass. Oh, there, that's a good one. Bulletproof glass for the rear window. I don't know. The car chase channel. I suppose the the makers of that. What do you call that thing? Put on the steering wheel so that you can't steal it. They'd probably sponsor it. Car alarm systems? They'd go for it. Cars generally involved in a chase really want to get away. You need some horsepower. You know that kind of thing. I don't know.  
+Many years ago, before the genesis of the idea appeared anywhere else, I suggested on the air in Las Vegas, to the 13 Western states, that somebody could make $1 million if only they would start something called the Science Fiction Channel. And I said, I just gave somebody a million dollar idea. It was about three years later. Lo and behold, along comes the Science Fiction Channel. I'm still cringing about that one. But you know, you just spill your guts here on the air, so I thought it'd be a cool idea. All the best science fiction. Now we've got it. So anyway, this one went national. I didn't do it. The Car Chase Channel. What do you folks say? Thumbs up or thumbs down? Now, before you say thumbs down, what a terrible thing to have on television. Answer truthfully. Would you watch? That's the only question that really counts. Would you watch? Because if you would watch, well, people would sponsor. I wonder what kind of sponsors you see. What would you get for a car chase channel? Tire companies, maybe. Armor-plated, bullet-resistant tires, bulletproof glass. Oh, there, that's a good one. Bulletproof glass for the rear window. I don't know. The car chase channel. I suppose the makers of that. What do you call that thing? Put on the steering wheel so that you can't steal it. They'd probably sponsor it. Car alarm systems? They'd go for it. Cars generally involved in a chase really want to get away. You need some horsepower. You know that kind of thing. I don't know.  
 
 Anyway, very serious quickening news. The Philippines. Here's one to scare you. Typhoon Angela has had wind gusts to 230 miles per hour. You see, in the Pacific, these storms have a lot more ocean to go across, and so they build bigger, and it is looking as though the eye is going to pass right across the Philippines. Early Thursday, Angela was centered about 270 miles east of Manila, moving west at 12 miles an hour. And so I'm sure that it has already done it. 15,000 houses so far destroyed or damaged, and about 135,000 people were evacuated. So, can you imagine wind gusts of 230 miles an hour? Sustained winds at 180 miles an hour. That's absolutely incredible! Incredible.  
 
@@ -33,7 +33,7 @@ As a matter of fact, there is a new report out on drugs, and we might talk a lit
 [00:21:03] Art Bell:  
 How you doing, everybody?
 
-I'm Art Bell. There was earlier today the most incredible, absolutely incredible Hubble shot. It paid for Hubble. As far as I'm concerned, I've never seen anything like it, and I'm, I'm down on my hands and knees begging one of you who has a good quality photograph of this new Hubble shot to send it to me in GIF form. Email it to me. I really, really, really want a good quality copy of this photograph. What am I talking about? I bet a lot of you saw it. It was on all of the networks. But Hubble managed to get this amazing picture of something occurring 7,000 light-years from here. And we have always wondered how stars are formed. How does a sun get to be a sun? Where does it come from? Where does the, the energy to create this incredible continuing a reactive mass? Where does it come from? Well, they got a picture of it happening. The picture shows, for those of you that have not been lucky enough to see it yet, these gigantic towers of gas and dust and debris and energy. These incredible towers, six trillion miles long. Now, the numbers begin to faze you a little bit. Six trillion miles long, and then out at the end or tips of these giant towers, you were actually able to see the birth of stars. It's... it almost... it looked like a tree trunk, a gigantic tree trunk, with things budding at the end of it. And the things bud. This is my description. The things budding at the edge of the branches are stars. It is a photograph, in my opinion, of the process of creation. And so, if any of you have a good quality shot, if it's out on the internet or somewhere, grab it, please, and send it to me in GIF form. We'll get it up on the bulletin board as well. It is just absolutely... it was awesome. I wonder what the rest of you thought.  
+I'm Art Bell. There was earlier today the most incredible, absolutely incredible Hubble shot. It paid for Hubble. As far as I'm concerned, I've never seen anything like it, and I'm down on my hands and knees begging one of you who has a good quality photograph of this new Hubble shot to send it to me in GIF form. Email it to me. I really, really, really want a good quality copy of this photograph. What am I talking about? I bet a lot of you saw it. It was on all of the networks. But Hubble managed to get this amazing picture of something occurring 7,000 light-years from here. And we have always wondered how stars are formed. How does a sun get to be a sun? Where does it come from? Where does the, the energy to create this incredible continuing a reactive mass? Where does it come from? Well, they got a picture of it happening. The picture shows, for those of you that have not been lucky enough to see it yet, these gigantic towers of gas and dust and debris and energy. These incredible towers, six trillion miles long. Now, the numbers begin to faze you a little bit. Six trillion miles long, and then out at the end or tips of these giant towers, you were actually able to see the birth of stars. It's... it almost... it looked like a tree trunk, a gigantic tree trunk, with things budding at the end of it. And the things bud. This is my description. The things budding at the edge of the branches are stars. It is a photograph, in my opinion, of the process of creation. And so, if any of you have a good quality shot, if it's out on the internet or somewhere, grab it, please, and send it to me in GIF form. We'll get it up on the bulletin board as well. It is just absolutely... it was awesome. I wonder what the rest of you thought.  
 
 I just got this fax. Dear Art. I know you've been watching CBS lately. No, you know why I watch CBS? Because of stupid baseball. NBC was running baseball and preempting the news and it was really ticking me off, so I had to watch CBS. I'm going back to NBC as my prime source. Anyway, Steve goes on. This is a Steve. You have to bear that in mind. "I was wondering if you saw the piece NBC did about the recent Hubble photos of what can best be described as a massive dust cloud. The object over 7,000 light years away has a large abstract form. From it, tiny droplets, roughly the same size as our solar system, would form and drift out into free space. In so many words, scientists equate this to the hatching of stars. The cloud itself was an amazing image. I personally don't believe in God, but this entity had a certain godlike feel to it." I don't know what to say, Steve. I, you're a Steve too, and I have to agree with you. It was just absolutely nothing short of awesome, and I really, really, really want a copy of it. So hopefully somebody will fire me one.  
 
@@ -58,7 +58,7 @@ All right.
 Let me, let me, before I blow any secrets here, let me ask you what, what word you got and how you got it.
 
 [00:27:50] Caller 1 (George):  
-Well, it was just I'm, I'm at work this evening and we tune in Roger Fredinburg at midnight and you at one o'clock right our time and they just said that the request was made by your company that they no longer broadcast the programs.
+Well, it was just I'm at work this evening and we tune in Roger Fredinburg at midnight and you at one o'clock right our time and they just said that the request was made by your company that they no longer broadcast the programs.
 
 [00:28:12] Art Bell:  
 That is correct.
@@ -130,7 +130,7 @@ Yeah, because before in KSD they cut you off at, I think, five or five thirty in
 Well, that may be. I mean, all stations eventually go to a morning show. So,
 
 [00:29:32] Caller 1 (George):  
-Right. But we're, we're, we're glad to hear that because we do miss you.
+Right. But we're glad to hear that because we do miss you.
 
 [00:29:37] Art Bell:  
 Well, I'm glad to be able to give you that news. Okay. Not altogether. I should... I'm not altogether certain I should have. But since you brought it up,
@@ -298,7 +298,7 @@ Baton Rouge. All right.
 Yes. I just discovered you a couple of nights ago, actually, and this is the most truly eclectic talk show that I've ever heard.
 
 [00:34:47] Art Bell:  
-Thank you. Eclectic. It is true. I am... I... That's what this is. It's, it's utterly different, and I never know where it's going to go, and that's all the fun of it.
+Thank you. Eclectic. It is true. I am... I... That's what this is. It's utterly different, and I never know where it's going to go, and that's all the fun of it.
 
 [00:34:57] Caller 3:  
 Well, I know it's like sort of it's a and conscious conscious dream of consciousness. If If I can coin a term, but I too have a radio background, not on the air per se, but I've worked in radio in various capacities, and I wanted to say that I would I was aware of the 75th anniversary thing, and you obviously have such a great love of the medium. This is why you're so effective in it. So you said it may not be consequential to many listeners, but I do share the joy that you and your wife have in starting that new venture at such a historic time. And also, while I'm
@@ -349,7 +349,7 @@ Well, well, well.
 I'm always asking you people what you think about something.
 
 [00:37:36] Caller 4:  
-I know it was very, a very interesting one. Now, as far as the, the creation situation.
+I know it was very, a very interesting one. Now, as far as the creation situation.
 
 [00:37:43] Art Bell:  
 Yes.
@@ -358,7 +358,7 @@ Yes.
 You know, you've often asked that, and I think the fellow that answered that to take our free will of choice would be the actually the only way that everyone could know that that was a supreme being. And he said he'd never do that. But my husband says there's only one new thing on this earth, and that's a baby, because it's a fresh from and a fresh over.
 
 [00:38:04] Art Bell:  
-Yeah, I know. Well, I thought some evidence of creation might have been the, the birth of stars. You're talking about babies. The photograph yesterday, ma'am, was absolutely...
+Yeah, I know. Well, I thought some evidence of creation might have been the birth of stars. You're talking about babies. The photograph yesterday, ma'am, was absolutely...
 
 [00:38:14] Caller 4:  
 It's great.
@@ -680,7 +680,7 @@ You're kidding.
 Would I kid you?
 
 [00:55:07] Caller 8:  
-No, no, you wouldn't. No, no. Actually, you're, you're one of the few talk show hosts that really comes out with the truth.
+No, no, you wouldn't. No, no. Actually, you're one of the few talk show hosts that really comes out with the truth.
 
 [00:55:14] Art Bell:  
 Well, no, no. I come out with opinions. You know, if you agree with me, then you're probably sitting there saying, "God, that guy's really telling the truth." Otherwise, what a nerd.
@@ -776,7 +776,7 @@ Alan, Alan Keyes is a wonderful candidate, but he will not win. Pat Buchanan is 
 Right.
 
 [00:58:27] Art Bell:  
-The race is going to be Bill Clinton, Bob Dole, and probably Colin Powell as an independent, or it's going to be Powell Clinton. That's what's really going to happen. So we can talk about these other candidates, but I'm, I'm very pragmatic, and I know there's a core of really strong, strong support for people like Buchanan and Keyes, but it's very small, sir. And so I'm, I'm sorry. I, I believe that what I just said to you is accurate. It's going to be Dole. It's going to be obviously the president and maybe Colin Powell.
+The race is going to be Bill Clinton, Bob Dole, and probably Colin Powell as an independent, or it's going to be Powell Clinton. That's what's really going to happen. So we can talk about these other candidates, but I'm very pragmatic, and I know there's a core of really strong, strong support for people like Buchanan and Keyes, but it's very small, sir. And so I'm sorry. I, I believe that what I just said to you is accurate. It's going to be Dole. It's going to be obviously the president and maybe Colin Powell.
 
 [00:59:12] Caller 9:  
 Well, you're probably, you're probably right. I know. I just think that the issues that they, that they talk about and that he's bringing forward are not overlookable if we're going to try and solve some of the problems.
@@ -851,7 +851,7 @@ I think so. Yeah.
 Ah, do I put something special on there for special subscribers?
 
 [01:01:26] Art Bell:  
-Well, it's a definite possibility. Oh yeah, look, we're, we're going to do the whole thing. I'm really looking forward to it. I'm very excited about it. And you've got to admit, it's a pretty cool day. You know, the filing date closed, so I can talk about it now. The filing date closure was November second, the seventy-fifth anniversary of broadcasting. Pretty neat, huh?
+Well, it's a definite possibility. Oh yeah, look, we're going to do the whole thing. I'm really looking forward to it. I'm very excited about it. And you've got to admit, it's a pretty cool day. You know, the filing date closed, so I can talk about it now. The filing date closure was November second, the seventy-fifth anniversary of broadcasting. Pretty neat, huh?
 
 [01:01:47] Caller 10:  
 Well, that'll work. One other thing, your friend Charles, your acquaintance Charles.
@@ -901,7 +901,7 @@ I'm surprised. First time I tried to call and got in there.
 Well, that's why we have this first time caller line, so that people trying to get through can get through.
 
 [01:08:07] Caller 11 (Ron):  
-Right on. I just wanted to leave you a message that I also sent you the, the picture of the I call it the pre-birth of the star through AOL.
+Right on. I just wanted to leave you a message that I also sent you the picture of the I call it the pre-birth of the star through AOL.
 
 [01:08:16] Art Bell:  
 Now, will it come in in some sort of hex form?
@@ -1144,7 +1144,7 @@ There you go.
 And following through on with what was happening in Dayton, Ohio, at Wright-Patt, you know, and I kept kind of like thinking, well, you know, you're right. Nobody's said anything on the news. They're being real secretive about the gentleman and coming, as you had mentioned, that they might go down for that long elevator ride to to see what is actually going on.
 
 [01:17:28] Art Bell:  
-By the way, there was not one word of news on NBC anyway last night about the talks at Wright-Patt. The, the curtain of silence and secrecy has now descended. You know, we got to see him shaking hands grudgingly, and I think that's the last thing we're going to see.
+By the way, there was not one word of news on NBC anyway last night about the talks at Wright-Patt. The curtain of silence and secrecy has now descended. You know, we got to see him shaking hands grudgingly, and I think that's the last thing we're going to see.
 
 [01:17:48] Caller 14 (Jeff):  
 Well, you know, and I agree with you 100%. And I guess I have to agree with you on a lot of things that you were discussing. In particular, the veil of secrecy that our government is not informing us, or that they don't want us to know what's going on. And then, in particular, with what Stan Deyo had said regarding the, I may have gotten this just a little bit off, but he was talking about the anti-grav, or that was the thing that that technology was there. Yes,
@@ -1341,7 +1341,7 @@ I suppose you wear gloves.
 Now, I would like to ask you this,
 
 [01:33:34] Reginald E. Alton:  
-Which is odd - an odd thing for Foster to do if he tore up this manuscript before it suddenly appeared a week late. I believe a, I believe a briefcase was searched after three days, which alone is a bit late to search something after a, a violent death, a suicide, an alleged suicide. Then it was searched again about several days later. Then all of a sudden, these little bits were found.
+Which is odd - an odd thing for Foster to do if he tore up this manuscript before it suddenly appeared a week late. I believe a, I believe a briefcase was searched after three days, which alone is a bit late to search something after a violent death, a suicide, an alleged suicide. Then it was searched again about several days later. Then all of a sudden, these little bits were found.
 
 [01:34:02] Art Bell:  
 Now there you are. Was it possible, or is it possible for you as a handwriting expert to determine whether this was done slowly and deliberately, or whether it was a rather fast attempt at a forgery? Is, is it possible?
@@ -1440,7 +1440,7 @@ Ah, okay. You were talking earlier about this FBI tapping phones. I didn't catch
 Okay, well it's simple. They, they are seeking permission, congressionally, to be able to tap in, in major cities across the nation about 1% of the phone lines, or about one in one hundred phone conversations.
 
 [01:42:05] Caller 16 (Mark):  
-Are you sure this isn't the KGB? We're, we're moving so close to such a socialist society. It's pathetic.
+Are you sure this isn't the KGB? We're moving so close to such a socialist society. It's pathetic.
 
 [01:42:14] Unknown Speaker 2:  
 Huh.
@@ -1671,7 +1671,7 @@ That's true.
 I'm very glad and I'm very grateful to KVEG not only for that but for getting our entire program on, you know,
 
 [01:52:59] Caller 18:  
-Me too, and I'll, I'll be sure to let them know About Hubble. You know, if they can pick up things from seven thousand light years away, yes, I wonder what they can pick up in our solar system that they're not telling us about.
+Me too, and I'll be sure to let them know About Hubble. You know, if they can pick up things from seven thousand light years away, yes, I wonder what they can pick up in our solar system that they're not telling us about.
 
 [01:53:12] Art Bell:  
 Well, those are the pictures they don't release. I mean, you, you would think you're. I mean, you're really right about that. They might pick up little guys walking around on the surface of Mars. You know, popping out of the red stuff every now and then, crawling around for a while, diving back in. I, I got to run. Thanks for the call. Okay, bye bye. Take care. KVEG. Las Vegas.
@@ -1743,7 +1743,7 @@ Well, it's great being there.
 I figured I'd give you a radio check, long distance DX talk.
 
 [01:54:35] Art Bell:  
-That really is long distance. That's, that's so totally cool. Eleven eighty. Well, that's a clear channel frequency, truly clear and they radiate equally in all directions.
+That really is long distance. That's so totally cool. Eleven eighty. Well, that's a clear channel frequency, truly clear and they radiate equally in all directions.
 
 [01:54:47] Caller 19:  
 Wow!
@@ -1779,7 +1779,7 @@ Thanks for the call.
 Thank you.
 
 [01:55:06] Art Bell:  
-Take care. Ah, Fort Myers, Florida. Wow. Thanks for the call. That's some DXing. Some night we'll, we'll see how far we really get. You know, we'll just... What I really wish I had is an international line. That'd be fun, huh? We're also on satellite, by the way, for those of you that are not aware. If you've got a home dish system, we are on F one, transponder number five, six point eight wideband audio, and they carry the entire program, and Dreamland, and a lot of other network products. So, so there you are. That's where we're located. East of the Rockies, you're on the air. Good morning.
+Take care. Ah, Fort Myers, Florida. Wow. Thanks for the call. That's some DXing. Some night we'll see how far we really get. You know, we'll just... What I really wish I had is an international line. That'd be fun, huh? We're also on satellite, by the way, for those of you that are not aware. If you've got a home dish system, we are on F one, transponder number five, six point eight wideband audio, and they carry the entire program, and Dreamland, and a lot of other network products. So, so there you are. That's where we're located. East of the Rockies, you're on the air. Good morning.
 
 [01:55:53] Caller 20:  
 Good morning, Art.
@@ -1797,7 +1797,7 @@ Yes, hi. You have hum on your line.
 I I can't understand you, Art.
 
 [01:56:02] Art Bell:  
-Well, that's, that's cool because I can't understand you either. Well, I can. I mean, but you have hum on your line.
+Well, that's cool because I can't understand you either. Well, I can. I mean, but you have hum on your line.
 
 [01:56:09] Caller 20:  
 I'm calling from Excelsior Springs, Missouri. I'm listening to 810.
@@ -2205,7 +2205,7 @@ I see.
 Your memory is selective, sir.
 
 [02:30:48] Caller 25 (Don):  
-Well, it's, it's selective. It's, it's downright poor sometimes.
+Well, it's selective. It's downright poor sometimes.
 
 [02:30:52] Art Bell:  
 Well, I mean, look - you heard the handwriting expert. I presume you did, didn't you?
@@ -2265,10 +2265,10 @@ Uh huh. Do you remember White... Do you remember the Watergate hearings?
 Yeah, I'm not that old, but I faintly remember.
 
 [02:34:02] Art Bell:  
-That's too bad. That's too bad because there was a lot of noise. You know, a big investigation and a lot of noise, and we have more evidence right now that should scream for an investigation than they had when Watergate began, by far. And there is a deafening silence - a better silence than I can get out my front door. So, I don't know what to say to you. It's not Art Bell. It's, it's the guy in Oxford.
+That's too bad. That's too bad because there was a lot of noise. You know, a big investigation and a lot of noise, and we have more evidence right now that should scream for an investigation than they had when Watergate began, by far. And there is a deafening silence - a better silence than I can get out my front door. So, I don't know what to say to you. It's not Art Bell. It's the guy in Oxford.
 
 [02:34:33] Caller 25 (Don):  
-Okay, well, just that I can remember when you had the, the man from Oklahoma City on.
+Okay, well, just that I can remember when you had the man from Oklahoma City on.
 
 [02:34:37] Art Bell:  
 The man from Oklahoma City was a very reputable man.
@@ -2373,7 +2373,7 @@ I can get five or six stations. I get as far as Spokane, sometimes Salt Lake, so
 All depends on the atmosphere.
 
 [02:37:01] Caller 26:  
-Yeah, we're, we're right on the ocean here.
+Yeah, we're right on the ocean here.
 
 [02:37:04] Art Bell:  
 Well, then, then I think that does enhance skip a little bit.
@@ -2394,7 +2394,7 @@ No, I do. I do, and I balance myself in a lot of different ways, ma'am. And I do
 Well, I'm worried about the tsunami that we're going to get here in Oregon.
 
 [02:37:51] Art Bell:  
-Well, all right. I've been prepared. Tsunami? That's, that's another good thing. If a hundred-foot wave is going to come washing over your head,
+Well, all right. I've been prepared. Tsunami? That's another good thing. If a hundred-foot wave is going to come washing over your head,
 
 [02:37:58] Caller 26:  
 You don't have a chance anyway.
@@ -2513,7 +2513,7 @@ Now, what does this profile tell you about what's going on here, about the accur
 [02:42:41] Art Bell:  
 Well, we already know there is an international group that's going to look into the FBI's crime lab because of exactly those kinds of problems. So, what does it tell you? I'm not concerned about the FBI, sir. They'll be looked into. I am well aware that they only looked at one example of handwriting to come to the conclusion they did. I'm saying that I just presented stronger evidence than theirs that it is a forgery. Now either something happens as a result of that or not. Either that is a, an absolute reason to force an investigation that, that will either confirm or deny what was just heard on my program a couple hours ago. You know, or it's not. And if it's not, then that means there are basic things that have changed about America since even the days of Watergate. You see, I lived through those days. I remember. So I guess I'm a little philosophical about the whole thing. I probably ought to be angry and jumping up and down. I just laid it out, and either somebody's going to pick it up and say, "Look, this demands, this is evidence that demands an investigation, or not." Simple as that. You tell me, and your answer says a lot about what kind of America we live in right now. And I'll repeat for effect: it's not an agenda.  
 
-All right, I'm not a Clinton basher. I don't like President Clinton. I'll, I'll be flat out honest with you. Some guy called early in the show this morning said he's a communist. I said, no, he's not. No, he's not. He's not a communist. He's you know communists. They, they have, they have principles, albeit ones we don't agree with. They have principles, things they believe in. To me, our president is without any basic grounding, with the exception of the desire to be reelected and be in office. So I really don't. I don't. I can't say that I hate him because I don't. I don't hate President Clinton. He's been kind of a mediocre president. He's done, done a lot of things I certainly disagree with. But if you think that I put on this expert in handwriting, the world's a foremost expert at Oxford, to go after Clinton for political reasons, you're all wet. Absolutely, flat out, all wet. I did it just in case anybody out there cares to pursue the truth. If it's important anymore in this country, with regard to Ruby Ridge and Waco, God knows we've got just the ending of another Waco hearing. Ruby Ridge, we know a lot about that, don't we? We know what they did wrong there, don't we? There's been testimony. There's been people copping the fifth. It's not over. There may be people indicted. So we know a lot about Ruby Ridge. We know a lot about Waco, but what do we know about the supposed suicide of Vince Foster? You tell me. What do we know? Well, we now know that the suicide note, according to an expert, is in all likelihood a forgery. In fact, he was quite plain about it. Now, what does that mean? If the note was forged, I don't want to. I don't want to lay it out for you. You lay it out for me. What does it mean if that note is a forgery? What does it mean? Wildcard line, you're on the air. Hi.
+All right, I'm not a Clinton basher. I don't like President Clinton. I'll be flat out honest with you. Some guy called early in the show this morning said he's a communist. I said, no, he's not. No, he's not. He's not a communist. He's you know communists. They, they have, they have principles, albeit ones we don't agree with. They have principles, things they believe in. To me, our president is without any basic grounding, with the exception of the desire to be reelected and be in office. So I really don't. I don't. I can't say that I hate him because I don't. I don't hate President Clinton. He's been kind of a mediocre president. He's done, done a lot of things I certainly disagree with. But if you think that I put on this expert in handwriting, the world's a foremost expert at Oxford, to go after Clinton for political reasons, you're all wet. Absolutely, flat out, all wet. I did it just in case anybody out there cares to pursue the truth. If it's important anymore in this country, with regard to Ruby Ridge and Waco, God knows we've got just the ending of another Waco hearing. Ruby Ridge, we know a lot about that, don't we? We know what they did wrong there, don't we? There's been testimony. There's been people copping the fifth. It's not over. There may be people indicted. So we know a lot about Ruby Ridge. We know a lot about Waco, but what do we know about the supposed suicide of Vince Foster? You tell me. What do we know? Well, we now know that the suicide note, according to an expert, is in all likelihood a forgery. In fact, he was quite plain about it. Now, what does that mean? If the note was forged, I don't want to. I don't want to lay it out for you. You lay it out for me. What does it mean if that note is a forgery? What does it mean? Wildcard line, you're on the air. Hi.
 
 [02:48:07] Caller 28 (Nick):  
 Hi, Art. This is Nick over in Seattle.
@@ -2549,7 +2549,7 @@ Wow.
 I have the web address to NASA, and if you want that, I can give that to you over the air.
 
 [02:48:34] Art Bell:  
-Well, you're, you're welcome. Is it a long address?
+Well, you're welcome. Is it a long address?
 
 [02:48:39] Caller 28 (Nick):  
 Yes and no. It's a NASA, basically. Yeah. So you go to NASA, their the main office on the web, their public address office. Right. They have all the public affairs office. They have all the images you ever want.
@@ -2563,7 +2563,7 @@ Exactly.
 That's how I did it.
 
 [02:48:56] Art Bell:  
-All right. There you go. These long. These. I'm telling you, I let people give out web addresses, and it's, it's just almost impossible. I mean, it goes on and on and on and on. They've got to figure out an easier way to get addresses on the web.
+All right. There you go. These long. These. I'm telling you, I let people give out web addresses, and it's just almost impossible. I mean, it goes on and on and on and on. They've got to figure out an easier way to get addresses on the web.
 
 [02:49:14] Caller 28 (Nick):  
 Oh yeah, definitely. They, they're just getting too long now. They got I mean almost thirty characters at least now. I know. And then they get longer and longer as you get files and stuff like that. I know. Don't shorten up eventually. Hey, what about that picture, though?
@@ -2581,7 +2581,7 @@ When you, yeah, when you looked at it, and when you sit there and look at it, wh
 A sheer awesome and power. That's the best way to describe it. And to be honest, I'm not a real religious person, but when I did see that, it did kind of like it looks like almost the hand of God or something like that. That's what I thought. I saw the three fingers, almost like the hand of God, you know, encompassing a star or something. It is a pretty amazing sight. And I can't even believe how big this is. I mean, they, they said on the news that this thing-the Earth is one little dot on this page.
 
 [02:50:15] Art Bell:  
-Sir, it seems illogical to me that there, that there is not a, a higher force behind it.
+Sir, it seems illogical to me that there, that there is not a higher force behind it.
 
 [02:50:22] Caller 28 (Nick):  
 Yeah, it's incredible. It's just amazing. This actual seven thousand years ago. You know, where are we, where are we 7,000 years from now? So
@@ -2722,7 +2722,7 @@ And one other thing, I'm a... well, I'm still in the reserves, but you know that
 Well, there's Charlie, and then there's Doc Democrat, and then there's a bunch of others.
 
 [02:57:12] Caller 29 (Terry):  
-It's the Charles guy. Yeah. The other evening, right before the radio went on a blink again, when you were talking to somebody that's having that dispute or whatever conversation, I'm inclined to go along with what he said and what you said as well. That if, if asked, would he go to Bob? Yeah. Well, he, he answered the question right there. He sure did. He said no, and that's, that's a perfectly good reason why he likes President Clinton, having been in Vietnam myself for 18 months and two other wars. He I think he fits right up there with Willie.
+It's the Charles guy. Yeah. The other evening, right before the radio went on a blink again, when you were talking to somebody that's having that dispute or whatever conversation, I'm inclined to go along with what he said and what you said as well. That if, if asked, would he go to Bob? Yeah. Well, he, he answered the question right there. He sure did. He said no, and that's a perfectly good reason why he likes President Clinton, having been in Vietnam myself for 18 months and two other wars. He I think he fits right up there with Willie.
 
 [02:57:47] Art Bell:  
 Appreciate your, your call, sir. Thank you. It would take an unusual person, which President Clinton is, to be able to order 20, 25,000 Americans to go stand in Bosnia in the middle of the landmines and all the danger, when he was not himself willing to fight in a war which, though very controversial, arguably had more national security reasons to be fought than what we're going to have to do in Bosnia. It would truly take a person with malleable principles. How's that, malleable principles, to be able to give such an order west of the Rockies, you're on the air. Hello.
@@ -2923,7 +2923,7 @@ They refuse to show the evidence. He says there's considerable, considerable evi
 Well, if the evidence was so strong, then why didn't the rest of the grand jury walk out?
 
 [03:08:33] Caller 32:  
-Well, I'm, I'm sure that they're considering that. I certainly would. I have, I have more evidence than the government cares to talk about. I, I'm one of those people that have nothing better to do with my life than to, than to dig around and sneak around and try to figure things out. You know, the
+Well, I'm sure that they're considering that. I certainly would. I have, I have more evidence than the government cares to talk about. I, I'm one of those people that have nothing better to do with my life than to, than to dig around and sneak around and try to figure things out. You know, the
 
 [03:08:49] Art Bell:  
 Trouble the trouble the trouble with that is, you listen on the air. The trouble with that is, and I think that's what happened to Linda. The trouble with that is, you can become involved in this so-called, I'll put it in quotes, patriot movement, and there is so much disinformation, misinformation, downright paranoia-that if you've got, as you just said, too much time on your hands, you can begin to get to be affected by it. And I'm telling you, because I receive daily doses of it by fax, to the degree that I had to threaten to sue some people to stop them from sending me faxes, and I would have too. I was all prepared. I don't want to see that tripe. There are proper venues for investigation, and a lot of what's going on out there-and again, this so-called " quote" patriot community is downright dangerous paranoia, and it's going to lead to more anti-government bombings. It's going to lead to eventually, unchecked, a clash between the militias and the government, and maybe more. It's dangerous. We still have a system that allows proper investigation of apparent wrongdoing or alleged wrongdoing, and we better stay within those guidelines. And when we leave them, we do so at the peril of all we have built. Wildcard line, you're on the air.
@@ -2968,7 +2968,7 @@ Well, I know, but
 If I, if I put out a book like that, I'd be real proud of it. I'd be
 
 [03:11:44] Art Bell:  
-I am proud of it, sir. I'm, I'm so proud of it that I burst. But
+I am proud of it, sir. I'm so proud of it that I burst. But
 
 [03:11:48] Caller 33 (Dan):  
 Yeah,

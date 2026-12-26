@@ -88,7 +88,7 @@ No, I'm absolutely sure that Russia won't never go back to these old good days. 
 Yes,
 
 [00:16:09] Luba Brezhneva:  
-And Zyuganov is still plays the role of the faithful son of his mother. That's all. But all of them, it seems to me that especially Gorbachev and Yeltsin, both of them are just opportunists because you see, there's Yelts Gorbachev took advantage of this idea of perestroika. It was just idea because it was the right way. Like he thought, it's right way to save the socialism and save the position of the nomenklatura. That's all. And they took advantage of this idea, and he made a you know a generally known image and and a big fortune because right now he's a very rich person. So how Yeltsin is opportunist too because he, in order to get rid of Gorbachev, he broke up, he ruined a big, powerful country. Just it was a kind of satisfaction of this ambition. He didn't think about the democracy or about future of people. it just was. It was just one way to get the power. That's all. Zyuganov. It seems to me Zyuganov. That it's a kind of adventurer because I'm absolutely sure that he won't be able to pull the country from this abyss.
+And Zyuganov is still plays the role of the faithful son of his mother. That's all. But all of them, it seems to me that especially Gorbachev and Yeltsin, both of them are just opportunists because you see, there's Yelts Gorbachev took advantage of this idea of perestroika. It was just idea because it was the right way. Like he thought, it's right way to save the socialism and save the position of the nomenklatura. That's all. And they took advantage of this idea, and he made a you know a generally known image and a big fortune because right now he's a very rich person. So how Yeltsin is opportunist too because he, in order to get rid of Gorbachev, he broke up, he ruined a big, powerful country. Just it was a kind of satisfaction of this ambition. He didn't think about the democracy or about future of people. it just was. It was just one way to get the power. That's all. Zyuganov. It seems to me Zyuganov. That it's a kind of adventurer because I'm absolutely sure that he won't be able to pull the country from this abyss.
 
 [00:17:31] Art Bell:  
 Well, he says he wants some open markets, but also wants many aspects of socialism. If he were to be elected, that that is what I'm getting, and I don't know how much socialism.
@@ -910,7 +910,7 @@ Ural.
 Ural. Yes, it's in Magnitogorsk, Chelyabinsk. Okay,
 
 [01:17:01] Caller 11 (Strangelove):  
-Well, Chelyabinsk is sort of like Los Alamos here, and there's there's only about 120 metric tons of plutonium that is weapons grade in this former Soviet Union, and can burn it in their BN-600 reactor, the fast reactor up in Beloyarsk, and they have plans to build more fast reactors. And in our country, the Clinton administration decided to cancel the integral fast reactor, which would have burned all the weapons plutonium in our country. I was wondering if if Yeltsin could have had the the plant up and running last year, but the Duma was pressured by environmental groups and Greenpeace and all these other left wing organizations. Do you have any thoughts on that?
+Well, Chelyabinsk is sort of like Los Alamos here, and there's only about 120 metric tons of plutonium that is weapons grade in this former Soviet Union, and can burn it in their BN-600 reactor, the fast reactor up in Beloyarsk, and they have plans to build more fast reactors. And in our country, the Clinton administration decided to cancel the integral fast reactor, which would have burned all the weapons plutonium in our country. I was wondering if if Yeltsin could have had the the plant up and running last year, but the Duma was pressured by environmental groups and Greenpeace and all these other left wing organizations. Do you have any thoughts on that?
 
 [01:17:57] Luba Brezhneva:  
 Yeah, I'm not sure that Yeltsin really is able to solve this problem. First of all, in Russia we have a lot of material, nuclear materials, and it seems to me that we have only one way to create an international bulk of plutonium, as at least as a temporary solution of the task of elimination of all plutonium in the world. But I don't believe that Yeltsin really even tried to solve this problem because, first, it's cost very expensive. It's cost enormously expensive, and Russia doesn't have this money. Or even if they have this money, this money are in on the foreign accounts of the the corrupt people.
@@ -1261,7 +1261,7 @@ Okay, well, I'll grant you that.
 And I'm not saying, look, I'm not saying that it may not change. I'm just saying that with the revelations over the last oh I don't know two or three weeks there was a dip in the president's popularity and it popped right back again.
 
 [02:00:53] Caller 19 (JD):  
-Right. Well, I agree. That's that's kind of disturbing. And anytime you have a poll that shows a, you know, 60% or 70% or whatever it is doesn't don't trust him, you know, and but 50 something percent will still vote for him. That is very disturbing. And I think, but I do think I'll stand by. I think that that the polls are flawed at this point. And I think maybe as we get a little closer, maybe more people will be inclined to participate. But I think at this point, I think you have so many people, and I think they're basically conservatives that are just not wanting to to opt into the into the poll.
+Right. Well, I agree. That's kind of disturbing. And anytime you have a poll that shows a, you know, 60% or 70% or whatever it is doesn't don't trust him, you know, and but 50 something percent will still vote for him. That is very disturbing. And I think, but I do think I'll stand by. I think that that the polls are flawed at this point. And I think maybe as we get a little closer, maybe more people will be inclined to participate. But I think at this point, I think you have so many people, and I think they're basically conservatives that are just not wanting to to opt into the into the poll.
 
 [02:01:29] Art Bell:  
 Well, sir, I would say to you, if it feels better for you to believe that, I'm happy for you, and have a good night.
@@ -1478,7 +1478,7 @@ There are.
 I know. It was the weirdest thing I ever heard. I mean, it was really this dirge music. It was so depressing, and this thing was running in the background. This whole conversation, you know, just
 
 [02:15:20] Art Bell:  
-Yeah, that's that's typical of what they do. A lot of pirate stations pick me up and run some of the stuff I do. So you know.
+Yeah, that's typical of what they do. A lot of pirate stations pick me up and run some of the stuff I do. So you know.
 
 [02:15:30] Caller 23:  
 But this was a recording where they put this in the music. I know. That was real strange.

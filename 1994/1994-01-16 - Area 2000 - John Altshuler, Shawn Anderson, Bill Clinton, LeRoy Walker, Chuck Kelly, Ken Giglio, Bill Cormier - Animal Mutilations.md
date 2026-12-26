@@ -206,7 +206,7 @@ Well, you know, there may be a number of cases, but what I'm really trying to co
 Yes. I take it then, in the last few years, you are frequently called when one of these comes up. You mentioned going once to Oklahoma. Do you generally get there far after the fact, too much after the fact, to come to good conclusions? Or
 
 [00:24:59] John Altshuler:  
-Well, sometimes it's very difficult. I can tell you there are a number of major problems involved with this entire investigational effort. The first one is that the ranchers and the farmers are reticent at best to tell anyone about it. It is an economic loss for these people, and you have to recognize that that is true, and that's a major factor for them. They're they're losing substantial amount of investment when they
+Well, sometimes it's very difficult. I can tell you there are a number of major problems involved with this entire investigational effort. The first one is that the ranchers and the farmers are reticent at best to tell anyone about it. It is an economic loss for these people, and you have to recognize that that is true, and that's a major factor for them. They're losing substantial amount of investment when they
 
 [00:25:31] Art Bell:  
 And I'm sure they have no interest in publicity over the matter at all.
@@ -508,7 +508,7 @@ They're not multi fractured. Their carcasses with bones broken from head to toe.
 And in one case that I know during therapy, the witness actually saw killing and torturing of the animal and described it with some emotion in terms of torturing of the animal. And you know, I don't know whether to believe that or not. I see the tape. You know, it's possible. I'm not denying that it could well be true, but I'm not saying that I know for sure it is.
 
 [00:55:25] Art Bell:  
-All right. You mentioned black helicopters, and we have a lot of them here in Nevada. Many black unmarked helicopters that zip about, and I see many of them in the little valley where I live, which is close to the test site, not or rather what's what's called Area 51. And I'm curious. This moves into the who's doing it category, and the one aspect we did not cover that you offered up was the possibility that our own government, for some unknown reason, is doing all of this. Have you seen any any evidence that would lead you to that conclusion?
+All right. You mentioned black helicopters, and we have a lot of them here in Nevada. Many black unmarked helicopters that zip about, and I see many of them in the little valley where I live, which is close to the test site, not or rather what's called Area 51. And I'm curious. This moves into the who's doing it category, and the one aspect we did not cover that you offered up was the possibility that our own government, for some unknown reason, is doing all of this. Have you seen any any evidence that would lead you to that conclusion?
 
 [00:56:10] John Altshuler:  
 Well, I have to behave as a creature of logic. I think you would be the one that really should be interviewed by me regarding unmarked helicopters. You seem to know a lot more about it than I do.

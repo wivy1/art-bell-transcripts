@@ -801,7 +801,7 @@ None of the above.
 Said the Art Bell party. Art Bell party. None of the above.
 
 [00:38:34] Art Bell:  
-Yep. Well, you got a movement. That's that's what I'm doing. You're revolutionary. Well, yeah, but see, not every state has that option. Here in Nevada, we have that option.
+Yep. Well, you got a movement. That's what I'm doing. You're revolutionary. Well, yeah, but see, not every state has that option. Here in Nevada, we have that option.
 
 [00:38:42] Caller 11 (John):  
 Yeah.
@@ -909,7 +909,7 @@ In Washington State, a year or two ago, I I heard on the news where they had bui
 Not good.
 
 [00:43:29] Caller 12:  
-I don't know if that's true or not, but that's what I heard. Another thing, right here in Portland, somebody has come up with the idea because of the drugs and the young folks, they ought to drug test the young folks when they go in for a driver's license, and that's okay. That's that's fine. But why not test everybody if they're going to test just the young folks?
+I don't know if that's true or not, but that's what I heard. Another thing, right here in Portland, somebody has come up with the idea because of the drugs and the young folks, they ought to drug test the young folks when they go in for a driver's license, and that's okay. That's fine. But why not test everybody if they're going to test just the young folks?
 
 [00:43:56] Art Bell:  
 Well, I'll tell you why. I I think why. It's probably because of the Fourth Amendment. In other words, they probably figure constitutionally they can get away with it when it's a minor, but constitutionally they probably cannot get away with it when it's a somebody who's you know become twenty-one age of consent.
@@ -1014,7 +1014,7 @@ Well, look, they're fighting for their lives. Cornered, that's what they do. You
 Thanks very much.
 
 [00:48:04] Art Bell:  
-All right, thank you, sir, for the call. And with respect to the the cranky caller a little while ago, it's all right. Don't don't let it bother you all. It does not bother me. I'm used to it over the last 13 years now of doing this program. I've had lots of them, and I include them in. As far as I'm concerned, talk radio should be free, open, unlimited, and those who want to come along and take a shot at me are perfectly welcome to do it. I don't mind a bit. That's that's part of what open lines is all about, and if it's not, then it's not open lines, and I happen to believe in it. West of the Rockies, you're on the air. Hello.
+All right, thank you, sir, for the call. And with respect to the the cranky caller a little while ago, it's all right. Don't don't let it bother you all. It does not bother me. I'm used to it over the last 13 years now of doing this program. I've had lots of them, and I include them in. As far as I'm concerned, talk radio should be free, open, unlimited, and those who want to come along and take a shot at me are perfectly welcome to do it. I don't mind a bit. That's part of what open lines is all about, and if it's not, then it's not open lines, and I happen to believe in it. West of the Rockies, you're on the air. Hello.
 
 [00:48:45] Caller 14 (Dorothy):  
 Well, hello, Art. This is your old friend Dorothy. Hi, Dorothy. Formerly from the land of Oz, now from the land of make believe.
@@ -1434,7 +1434,7 @@ Why do I think?
 Yes, sir.
 
 [01:04:24] Caller 20 (Ed):  
-I think too many people don't really rely on their instincts and don't look enough into a candidate to really figure out who the man is, and they rely on TV. and network TV, as far as ABC, CBS, and and NBC, I think they have a very big bias. And I know there's there's all kinds of newspapers and there's all all kinds of different media and all that, but most people, I mean, there's all kinds of polls that also say that most people do get their news from TV and they believe what they see on TV.
+I think too many people don't really rely on their instincts and don't look enough into a candidate to really figure out who the man is, and they rely on TV. and network TV, as far as ABC, CBS, and and NBC, I think they have a very big bias. And I know there's all kinds of newspapers and there's all all kinds of different media and all that, but most people, I mean, there's all kinds of polls that also say that most people do get their news from TV and they believe what they see on TV.
 
 [01:05:04] Art Bell:  
 That is true,
@@ -1476,7 +1476,7 @@ Anyway, I just thought I'd mention since people are in a in an election coming u
 And so you blame yourself then. That's right. Well, I guess under those circumstances, there would be nobody else you could blame.
 
 [01:06:55] Caller 21 (Al):  
-That's right. Another comment I'd like to make: I, I just might be crazy enough to, to reserve myself the penthouse suite on on your up and coming trip, Art.
+That's right. Another comment I'd like to make: I, I just might be crazy enough to, to reserve myself the penthouse suite on your up and coming trip, Art.
 
 [01:07:08] Art Bell:  
 Oh, you would be crazy. I would love to be in that penthouse. Have you seen pictures of the penthouse on that ship?
@@ -2304,7 +2304,7 @@ Well, they could be there for many reasons, but I don't think the military pay s
 Yes.
 
 [01:44:00] Art Bell:  
-It's it's getting to the point where with allegations like that and drug dealing and murder, I mean, they talk about the circle of death around the president. What they're really talking about is murder. They're trying to allege the president has had all these people murdered.
+It's getting to the point where with allegations like that and drug dealing and murder, I mean, they talk about the circle of death around the president. What they're really talking about is murder. They're trying to allege the president has had all these people murdered.
 
 [01:44:15] Caller 34:  
 I know… little weasel from Arkansas going around saying he's going to Clinton's going to be out of office in a month or two, and nothing ever happened.
@@ -2577,7 +2577,7 @@ Stand the broadcast and the static crashes, but winter's coming, so it shouldn't
 It certainly is.
 
 [01:55:06] Caller 39 (Nick):  
-Yeah. Also, I enjoy. I've gotten to talk to Ramona a couple times over in the AOL chat rooms. That's that's a lot of fun too.
+Yeah. Also, I enjoy. I've gotten to talk to Ramona a couple times over in the AOL chat rooms. That's a lot of fun too.
 
 [01:55:12] Art Bell:  
 Oh yes.
@@ -2661,7 +2661,7 @@ yes.
 Kind of like the Home Shopping Channel.
 
 [01:56:35] Caller 40 (Jeanette):  
-Ah, better. That's because you're you're the salesman.
+Ah, better. That's because you're the salesman.
 
 [01:56:39] Art Bell:  
 It was a good deal. There's no question about it. They had good deals.
@@ -2874,7 +2874,7 @@ I understand that you've been looking for a witch to interview.
 Oh yes.
 
 [02:08:31] Caller 42 (Kevin):  
-There's a lady that I seen on on the 700 Club about a year ago, and she was she's no longer a witch today, but she was heavily involved in it.
+There's a lady that I seen on the 700 Club about a year ago, and she was she's no longer a witch today, but she was heavily involved in it.
 
 [02:08:42] Art Bell:  
 Yeah, but she probably preaches the exact opposite today, right?
@@ -3258,7 +3258,7 @@ Well, my cat spot kisses me all the time, and you know you tell people about tha
 Well, these are people who don't matter.
 
 [02:20:10] Caller 46 (Roberta):  
-That that's true. A few weeks ago, I sent you a letter about a UFO sighting at our our local high school here. I don't know if you had occasion to to get it yet or not.
+That that's true. A few weeks ago, I sent you a letter about a UFO sighting at our local high school here. I don't know if you had occasion to to get it yet or not.
 
 [02:20:24] Art Bell:  
 I think I do recall it at a local high school. Yes, I do recall it.
@@ -3282,7 +3282,7 @@ Right, and I didn't happen to hear if either one of them mentioned anything abou
 Well, the United Nations was mentioned. I don't think specific treaties.
 
 [02:21:12] Caller 46 (Roberta):  
-Yeah, there's there's two that I don't think most people are very aware of them, mostly because the media doesn't talk about them, and Clinton really doesn't talk about them. But there's there's two treaties in particular: the treaty on the rights of the child, and the other one is on biodiversity.
+Yeah, there's two that I don't think most people are very aware of them, mostly because the media doesn't talk about them, and Clinton really doesn't talk about them. But there's two treaties in particular: the treaty on the rights of the child, and the other one is on biodiversity.
 
 [02:21:31] Art Bell:  
 Yeah, actually, treaties are not something that Clinton or any other president can just enter into.
@@ -3300,7 +3300,7 @@ Exactly. Exactly, and probably the reason they haven't been ratified is because 
 Yes, and if we're smart, we will keep Republicans in there.
 
 [02:21:55] Caller 46 (Roberta):  
-Absolutely. That's that's the thing I'm hoping for. That at least if Clinton is reelected,
+Absolutely. That's the thing I'm hoping for. That at least if Clinton is reelected,
 
 [02:22:01] Art Bell:  
 Realist, and I I do believe he is going to be reelected. I'm not here to be a cheerleader. I'm reading the tea leaves the way I think they're dropping, and so I my feeling now is to concentrate on keeping the checks and the balances in place.
@@ -4119,10 +4119,10 @@ Well, I'm in Northwest Reno. I'm not quite sure where they're located.
 Well, the the easy answer is probably you're not very far from their tower, and you're actually picking up the RF from their tower. Another answer might be that we have infected, as a virus would, the entire telephone system.
 
 [03:01:45] Caller 57 (Scott) (recording):  
-That's that's what I thought the answer would be.
+That's what I thought the answer would be.
 
 [03:01:47] Art Bell (recording):  
-Well, I I doubt that's it. Probably you're close to their tower is the real answer, and if you put a oh a point oh one capacitor across the telephone receiver, or if you know how to open the phone, put it in there, it'll it'll go away. Oh yeah. Well, in that case, enjoy it.
+Well, I I doubt that's it. Probably you're close to their tower is the real answer, and if you put a oh a point oh one capacitor across the telephone receiver, or if you know how to open the phone, put it in there, it'll go away. Oh yeah. Well, in that case, enjoy it.
 
 [03:02:07] Caller 57 (Scott) (recording):  
 Okay.

@@ -910,7 +910,7 @@ There's a whole subset of ufology which we could get into about the flight safet
 I've heard the same stuff, Nick. Out of Mexico, that Mexican authorities have talked about not only near misses, but maybe even one collision with a civilian airliner in Mexico. I mean, just you know, not a fatal collision, but with some damage. And I mean, so this stuff is incredible.
 
 [00:51:30] Nick Pope:  
-Yes, there was a case from 1995. A passenger airliner was coming into Manchester Airport here in England, and a UFO suddenly, effectively, crossed the the front of the aircraft and and the pilot instinctively grabbed for the control stick.
+Yes, there was a case from 1995. A passenger airliner was coming into Manchester Airport here in England, and a UFO suddenly, effectively, crossed the the front of the aircraft and the pilot instinctively grabbed for the control stick.
 
 [00:51:52] Art Bell:  
 Of course.
@@ -1523,7 +1523,7 @@ I would agree with you on that, and it's interesting. Again, talking, looking ba
 Oh, kidding!
 
 [01:33:38] Nick Pope:  
-We had it downloaded onto VHS video cassette, sent to us, and we sat in front of a TV looking at these these little dots fade in and out, but it was, as I say, it was inconclusive. It was nothing like Belgium, where it was solid enough that a fighter controller instantly said, "We've got an uncorrelated target in our airspace. Launch."
+We had it downloaded onto VHS video cassette, sent to us, and we sat in front of a TV looking at these little dots fade in and out, but it was, as I say, it was inconclusive. It was nothing like Belgium, where it was solid enough that a fighter controller instantly said, "We've got an uncorrelated target in our airspace. Launch."
 
 [01:34:01] Art Bell:  
 A launch,
@@ -2122,7 +2122,7 @@ That's - I'm virtually certain that's something that Colin and Colin Andrews has
 Maybe I should ask you: Did your agency, your no named agency, investigate crop circles, mutilations, that kind of thing?
 
 [02:15:31] Nick Pope:  
-We had a watching brief, certainly on crop circles. I think the best way I can answer your question is to say that certainly, in my experience, it was impossible to run a UFO project without finding yourself on the receiving end of any reports that don't really kind of fit the pattern. So crop circles, animal mutilations, ghosts seen on military bases, alien abductions, anything weird and wonderful was reported to me. I had people phone up and ask if they could remote view for their country and become psychic spies. I had people ask me what plans the Ministry of Defence was developing to develop technologies to engage rogue comets or asteroids on collision course with the Earth. So yeah, the UFO project, although its terms of reference didn't cover these things. Inevitably, the reports had to go somewhere, and and they came to us.
+We had a watching brief, certainly on crop circles. I think the best way I can answer your question is to say that certainly, in my experience, it was impossible to run a UFO project without finding yourself on the receiving end of any reports that don't really kind of fit the pattern. So crop circles, animal mutilations, ghosts seen on military bases, alien abductions, anything weird and wonderful was reported to me. I had people phone up and ask if they could remote view for their country and become psychic spies. I had people ask me what plans the Ministry of Defence was developing to develop technologies to engage rogue comets or asteroids on collision course with the Earth. So yeah, the UFO project, although its terms of reference didn't cover these things. Inevitably, the reports had to go somewhere, and they came to us.
 
 [02:16:34] Art Bell:  
 Do you have any comment at all? I mean, since you're a Brit, you know, Britain seems to attract crop circles like iron filings to a magnet. Nick, why is that?

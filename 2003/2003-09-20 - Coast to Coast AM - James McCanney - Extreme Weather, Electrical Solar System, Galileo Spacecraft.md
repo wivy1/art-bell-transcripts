@@ -896,7 +896,7 @@ The weekday and weekend numbers are different, so you might want to make note of
 Well, ultimately, the electrical component of the sun, which is locked into the solar wind that passes by us, is very much accelerated from what it normally would be. We we did not have a solar maximum, so to speak. The solar energy went up at the year 2000, and it never stopped going up. I remember in about March of 2001, NASA scientists said, "Well, whew! We're finally over this. The sun should finally start to quiesce and calm down."
 
 [01:29:10] Art Bell:  
-Well, well, no, wait a minute. It has. So, I mean, the number of sunspots, for example, has definitely declined. However, however, the amount of radiation passing by Earth does not seem to have declined, and in fact, it's been at record levels. As a ham radio operator, I can tell you we have been bombarded lately. I mean, really very serious stuff, and and people have been noticing aurora at very low latitudes. So yes, the number of sunspots is down, but not the amount of energy streaming by at this incredible rate. Right.
+Well, well, no, wait a minute. It has. So, I mean, the number of sunspots, for example, has definitely declined. However, however, the amount of radiation passing by Earth does not seem to have declined, and in fact, it's been at record levels. As a ham radio operator, I can tell you we have been bombarded lately. I mean, really very serious stuff, and people have been noticing aurora at very low latitudes. So yes, the number of sunspots is down, but not the amount of energy streaming by at this incredible rate. Right.
 
 [01:29:48] James McCanney:  
 Right, and our magnetic field protects us from that.
@@ -1706,7 +1706,7 @@ But that's usually for transmitting, right?
 No, they're for transmitting and sending.
 
 [02:27:59] Caller 9 (Jamie):  
-Huh. And if they used a thirty-cycle second Tesla-powered device, they wouldn't have those those heavy batteries to carry around on their on their knapsacks or something.
+Huh. And if they used a thirty-cycle second Tesla-powered device, they wouldn't have those heavy batteries to carry around on their on their knapsacks or something.
 
 [02:28:08] Art Bell:  
 Oh, sure. In other words, is that a reasonable power source for that? Right.

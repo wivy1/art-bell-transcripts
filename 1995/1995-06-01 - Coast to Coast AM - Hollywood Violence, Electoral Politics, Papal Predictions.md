@@ -14,13 +14,13 @@ Now, interestingly, I've seen Natural Born Killers, and I think I said this over
 
 And here from the the governor of California, Governor Wilson, I've got a very unusually I don't usually do sound bites, but as you know, Governor Wilson yesterday ended in California affirmative action, and here's what he said. All I've got to say is, boy, a few more sound bites like that, and I might have to vote for the guy myself. It was it was impressive. I shake up the board ops out there with the stroke of a pen, and with the stroke of the angry white male voter, Pete Wilson, California's governor, outlawed all California state affirmative action programs, actually only affecting at most really a few hundred state jobs. He also endorsed the California Civil Rights Initiative, expected to be on the '96 ballot. Big question is whether this kind of action on the governor's part, we'll get him on the '96 ballot. I think not. I think not. I would not describe Pete Wilson as my guy. He's just-he's got-he's for too many things that I am not for. Gun control is right at the top of the list. He's pro-abortion. He breaks promises. He's just done a lot of things that.
 
-Anyway, on to Bosnia. The situation is worsening. Just one day after our president seemed, underline the word "seemed," to change his mind and prepare the way for U.S. ground troops to enter Bosnia, the Serbs have now responded by promising a bloodbath if U.S. troops show up in any form, and that means even rescue operation. The the leader of the Bosnian Serbs now describes the 370 UN hostages, some chained to targets, as prisoners of war, POWs, and says if we try to rescue them, there's going to be a bloodbath. Now, our military is beginning this weekend live ammunition practice in Germany for exactly the kind of operation the Serbs promise will turn into a bloodbath. Some countries are now trying to free their hostages independently of the UN. In other words, they're bargaining. Probably France. France always does that. They'll even pay to get them out. In fact, 2,000 troops are training for the operation now in Germany. 2,000 troops are offshore. Former Secretary of State James Baker said, "I think that we're just about to embark on a very, very slippery slope without having given sufficient full consideration to the possible consequences." End quote. Boy, do I agree with that. CBS ended up by saying, "Our troops, our troops, if they do go in, will not go in as peacekeepers, but full combat soldiers ready to take on anyone who gets in their way." Now let me read you what Reuters this last hour said. The leader of the Bosnian Serbs has delivered a stern warning to the international community. He says any military effort by the United States or any other world power to free hundreds of UN hostages being held by the Serbs would result in, quote, "slaughter," end quote. The Bosnian Serbs are holding some 370 UN personnel as human shields to ward off further NATO airstrikes. His warnings came as Serb shellfire rocked the eastern Bosnian Muslim enclave of Gorazda. So there you have it. That's where the situation in Bosnia stands this morning. Not in a good place. The president in Montana this last this evening actually seemed to be turning around again and saying, "No, no, no, no, no. We're not going to put U.S. troops on the ground. There'd be a lot of people killed." I'm losing complete track of what this president is saying and what he's doing. And I I think that's because he doesn't have any idea what he's saying and doing from day to day. It changes. So I just I have no idea what this man is about. All I can say is we've got to get him the hell out of the White House in '96, and I wish it could be earlier.
+Anyway, on to Bosnia. The situation is worsening. Just one day after our president seemed, underline the word "seemed," to change his mind and prepare the way for U.S. ground troops to enter Bosnia, the Serbs have now responded by promising a bloodbath if U.S. troops show up in any form, and that means even rescue operation. The leader of the Bosnian Serbs now describes the 370 UN hostages, some chained to targets, as prisoners of war, POWs, and says if we try to rescue them, there's going to be a bloodbath. Now, our military is beginning this weekend live ammunition practice in Germany for exactly the kind of operation the Serbs promise will turn into a bloodbath. Some countries are now trying to free their hostages independently of the UN. In other words, they're bargaining. Probably France. France always does that. They'll even pay to get them out. In fact, 2,000 troops are training for the operation now in Germany. 2,000 troops are offshore. Former Secretary of State James Baker said, "I think that we're just about to embark on a very, very slippery slope without having given sufficient full consideration to the possible consequences." End quote. Boy, do I agree with that. CBS ended up by saying, "Our troops, our troops, if they do go in, will not go in as peacekeepers, but full combat soldiers ready to take on anyone who gets in their way." Now let me read you what Reuters this last hour said. The leader of the Bosnian Serbs has delivered a stern warning to the international community. He says any military effort by the United States or any other world power to free hundreds of UN hostages being held by the Serbs would result in, quote, "slaughter," end quote. The Bosnian Serbs are holding some 370 UN personnel as human shields to ward off further NATO airstrikes. His warnings came as Serb shellfire rocked the eastern Bosnian Muslim enclave of Gorazda. So there you have it. That's where the situation in Bosnia stands this morning. Not in a good place. The president in Montana this last this evening actually seemed to be turning around again and saying, "No, no, no, no, no. We're not going to put U.S. troops on the ground. There'd be a lot of people killed." I'm losing complete track of what this president is saying and what he's doing. And I I think that's because he doesn't have any idea what he's saying and doing from day to day. It changes. So I just I have no idea what this man is about. All I can say is we've got to get him the hell out of the White House in '96, and I wish it could be earlier.
 
-O.J., the O.J. trial- I've not mentioned that a few days, but I mention it now because it's about to get interesting. Now, I've got a late report. Somebody, in fact, said, "Art, KNBC, down in Los Angeles, is reporting tonight that three of the remaining four alternate O.J. jurors are under investigation, may be removed as early as tomorrow. Huh? If this trial ends in a mistrial because the jury pool becomes less than twelve, would the next trial be ruled by the same judge, or would a different judge be appointed?" That's Linda in Metairie, Louisiana. And indeed, we know that at least two, maybe even three jurors, may be soon out, or are at least being investigated. The boring but crucial DNA portion of the trial is now over. The next witness is going to be a really weird character. This Los Angeles County coroner. You may have seen him in the pre-trial hearings. He's he's a weird character. The allegation was that he was so angry after the pre-trial hearings, he went back to the the coroner's office and pulled a gun out, and said something about dispatching some of O.J.'s attorneys or something. That's the allegation. That guy. So he'll be next on the stand, and during his testimony, the jury will no doubt see what the judge called horrible, graphic pictures of the victims at the scene. I have no problem with that, by the way. Seems to me reasonable they see the truth. Now the O.J. trial, they say, is not your average trial. The average murder trial in Los Angeles takes about two weeks. Two weeks. Simpson trial is not normal. It's abnormally. They've spent $3 million thus far, and the worst part of it is, it may all have to happen again. Now, in fact, it's looking more and more that way, as though it's going to be a mistrial. If there is a mistrial, and and O.J. Simpson has to be retried, heaven help us all. Do you think that that Judge Ito should be the judge, or should they seek a new judge? Should he even be retried? Depends, I guess, on on how it comes down.
+O.J., the O.J. trial- I've not mentioned that a few days, but I mention it now because it's about to get interesting. Now, I've got a late report. Somebody, in fact, said, "Art, KNBC, down in Los Angeles, is reporting tonight that three of the remaining four alternate O.J. jurors are under investigation, may be removed as early as tomorrow. Huh? If this trial ends in a mistrial because the jury pool becomes less than twelve, would the next trial be ruled by the same judge, or would a different judge be appointed?" That's Linda in Metairie, Louisiana. And indeed, we know that at least two, maybe even three jurors, may be soon out, or are at least being investigated. The boring but crucial DNA portion of the trial is now over. The next witness is going to be a really weird character. This Los Angeles County coroner. You may have seen him in the pre-trial hearings. He's a weird character. The allegation was that he was so angry after the pre-trial hearings, he went back to the coroner's office and pulled a gun out, and said something about dispatching some of O.J.'s attorneys or something. That's the allegation. That guy. So he'll be next on the stand, and during his testimony, the jury will no doubt see what the judge called horrible, graphic pictures of the victims at the scene. I have no problem with that, by the way. Seems to me reasonable they see the truth. Now the O.J. trial, they say, is not your average trial. The average murder trial in Los Angeles takes about two weeks. Two weeks. Simpson trial is not normal. It's abnormally. They've spent $3 million thus far, and the worst part of it is, it may all have to happen again. Now, in fact, it's looking more and more that way, as though it's going to be a mistrial. If there is a mistrial, and and O.J. Simpson has to be retried, heaven help us all. Do you think that that Judge Ito should be the judge, or should they seek a new judge? Should he even be retried? Depends, I guess, on on how it comes down.
 
 When I was in the Orient, it was in the airport, I believe, at Tokyo. Yes, in Tokyo, I met a lady who had a little bitty baby that, and she was on her way home. She had been in Ho Chi Minh City or Saigon, your preference, for a couple of months, a lot longer than she had anticipated being there. But she had this little baby, this little Vietnamese baby, and she had just adopted it, and she was as proud as could be, and you know, on her way back to the States with us. And I, I didn't say anything, of course, but I thought at the time. Now, why is this woman coming all the way to Ho Chi Minh City to adopt a child when there are so many American children that need adoption? But if you saw 48 Hours, or you saw the CBS report yesterday. Maybe that's the answer. Why? You see, American courts now, for whatever reason, have begun to take children away from parents who have adopted them years after the adoption, because the regular genetic parents have come back and gone to court. And so we hear about Baby Richard and baby so and so and baby so and so, and the stories go on and on, because the courts wrench these children away from the parents that have adopted them and give them back to the natural parents. And so you know what? Now I understand why that lady was sitting in the Tokyo airport with that Vietnamese child. And I think it's wrong. I think once an adoption has taken place, it is an adoption, and once a child is with parents for years, those are the parents. And so I don't blame that lady who was on her way back from Ho Chi Minh City with this child. I thought you might have some comments on that. It all kind of fell into place for me when I saw the reports last night on CBS about the courts coming back and taking these children away. I'll tell you something. I'm the kind of guy to be sitting there with a shotgun, loaded and ready for bear. I mean, you know, you have a child for years, and they come and try to take that child away. You'd best not get in my way. That'd be my attitude, anyway.
 
-T. Rex, Tyrannosaurus rex. Oh no, all of our mental images were wrong. T. Rex, the big meat eater, the guy who stood on two legs, thirty, forty feet into the air, something like that. Wrong. The American Museum of Natural History in New York has, you know, bones there. You know, they've showed for years T. Rex standing up on two legs. Wrong. You know how they figured out that's wrong? Because they've got lots of footsteps from T. Rex, but no tail dragging behind. And see, if T. Rex was up on two feet, then the tail dragged behind, right? Leave, but there are no tail tracks. So they said we've been wrong all these times. So they've redone it, put all the bones back together a different way. Now, T. Rex stands, maybe, maybe seven feet tall. Still a very awesome animal. Still, human beings would be, they said, bite size for T. Rex. But he'd he'd be coming at you at, you know, about the size of a big basketball player or something, about seven feet. I don't know if basketball players get to be seven feet, but something like that, close anyway.
+T. Rex, Tyrannosaurus rex. Oh no, all of our mental images were wrong. T. Rex, the big meat eater, the guy who stood on two legs, thirty, forty feet into the air, something like that. Wrong. The American Museum of Natural History in New York has, you know, bones there. You know, they've showed for years T. Rex standing up on two legs. Wrong. You know how they figured out that's wrong? Because they've got lots of footsteps from T. Rex, but no tail dragging behind. And see, if T. Rex was up on two feet, then the tail dragged behind, right? Leave, but there are no tail tracks. So they said we've been wrong all these times. So they've redone it, put all the bones back together a different way. Now, T. Rex stands, maybe, maybe seven feet tall. Still a very awesome animal. Still, human beings would be, they said, bite size for T. Rex. But he'd be coming at you at, you know, about the size of a big basketball player or something, about seven feet. I don't know if basketball players get to be seven feet, but something like that, close anyway.
 
 Somebody sent me a fax worthy of a question. Equilibrium Analysis, he calls himself in Southern California. All right, the person asking the difficult questions was indeed asking the correct questions. This was a phone call the other day. In answer to the question of, and I'm going to let this one hang in the air, are we players in the quickening, or are we being played? God, that's a good question. I couldn't answer it. The guy called me and I had no answer. But the more I thought about it, the more I thought, what a great question. Are we? In fact, you might put it this way: Are we the architects of the quickening? And I think most of us agree there is a quickening. Are we are the architects, or are we the the players? Is it something that's just occurring by the hand of God or natural course of events, and we're just sort of walking along with it here? Or are we the architects of it? I really, I don't have the answer to that, but some of you might want to try.
 
@@ -38,7 +38,7 @@ Art.
 Well, you are there. Hello there.
 
 [00:24:13] Caller 1:  
-Yes, I'm here. Listen, I'm on. I'm calling you from Alaska, and our our cable is down. We're on the satellite, so there's going to be a little delay between my talking and your talking.
+Yes, I'm here. Listen, I'm on. I'm calling you from Alaska, and our cable is down. We're on the satellite, so there's going to be a little delay between my talking and your talking.
 
 [00:24:22] Art Bell:  
 Well, that's all right. I can bear with it as long as we know there is that delay, then there won't be a problem.
@@ -92,7 +92,7 @@ And I think he did. I think everything the man does is politically inspired.
 Me too.
 
 [00:26:21] Caller 2 (Libertarian Nationalist):  
-And you know, I have immense respect for his service during World War II. But I, you know, this is no longer the same man. I think somebody laid one of those pods from Invasion of the Body Snatchers next to him when he was sleeping one night, and and he was replicated.
+And you know, I have immense respect for his service during World War II. But I, you know, this is no longer the same man. I think somebody laid one of those pods from Invasion of the Body Snatchers next to him when he was sleeping one night, and he was replicated.
 
 [00:26:39] Art Bell:  
 Yeah, I, I really hate to say it, but I think the Republican Party, if it nominates Bob Dole, is making a tragic mistake and a big move toward putting Bill Clinton back in for four more absolutely unbearable years. So
@@ -265,7 +265,7 @@ Well, you call me running
 Dog. Where's Art Bell?
 
 [00:36:14] Art Bell:  
-He's, he's up now in Beijing, being held. And
+He's up now in Beijing, being held. And
 
 [00:36:19] Caller 5 (the Anarchist):  
 Who are you?
@@ -319,7 +319,7 @@ Yeah, that's- well, of course, that's right. Mainly for- well, two things got Ge
 Well, if you don't try, he didn't try. Well, think that I think he figured that it was a lost cause from the beginning because the people that voted in a primary for Pat weren't going to vote for him in the general. Period. They would go. They were going to Perot.
 
 [00:37:57] Art Bell:  
-That's right. I believe that's right. All right, sir. Thank you. Although again, all the surveys show that if you took the Perot vote, such as it was, and split it, it would have about evenly gone to Bush and Clinton. Now that's a fact, and that's a result of a lot of surveys. So, so it may well have been that Clinton would have would have won anyway. I just I'm sorry, but I the more I think about it, the more I think that Bob Dole is not the man to beat Bill Clinton, and if he is the nominee, we're in trouble. We're we're really in trouble. I I maybe in the end I'll I'll change, and I'll you know if it's the only choice I'm sure I'll get behind Bob Dole versus Bill Clinton if those are the only choices. But I won't be a happy camper. East of the Rockies, you are on the air. Good morning. No, you're not. West of the Rockies, you're on the air. Hello.
+That's right. I believe that's right. All right, sir. Thank you. Although again, all the surveys show that if you took the Perot vote, such as it was, and split it, it would have about evenly gone to Bush and Clinton. Now that's a fact, and that's a result of a lot of surveys. So, so it may well have been that Clinton would have would have won anyway. I just I'm sorry, but I the more I think about it, the more I think that Bob Dole is not the man to beat Bill Clinton, and if he is the nominee, we're in trouble. We're really in trouble. I I maybe in the end I'll I'll change, and I'll you know if it's the only choice I'm sure I'll get behind Bob Dole versus Bill Clinton if those are the only choices. But I won't be a happy camper. East of the Rockies, you are on the air. Good morning. No, you're not. West of the Rockies, you're on the air. Hello.
 
 [00:38:58] Caller 7 (Bob):  
 Hi, Art.
@@ -413,7 +413,7 @@ Oh, he is. He's just a classical, classic, tactical politician. I, I don't have 
 [00:46:08] Art Bell:  
 Well, I'll tell you. All right, thank you. I'll tell you what CBS said. They observed this may be difficult for President Clinton because a lot of money and a lot of support, of course, come from Hollywood to the president. And if the right makes Hollywood a big issue, it may be that Mr. Clinton will have to sort of sidle away from his close Hollywood connections. CBS seemed to be nearly bemoaning that that possibility.
 
-Nevertheless, I and I want to be fair. What Bob Dole said has value. The trouble is that I don't think he believes it. I don't think it's a real conviction of his. Doggone it, anyway. I'm sorry that I have to be saying these things about Bob Dole, because actually he's a good man. Bob Dole is a good man. It's just that he's he's as far into the bureaucracy of Washington as MGM is in into that of the movie world, and you know I just don't think he's the man to beat Bill Clinton. So I really hate being negative about Bob Dole, and I hate, but I'm going to say what I think, and I think that what he did was political opportunism, and that's it.
+Nevertheless, I and I want to be fair. What Bob Dole said has value. The trouble is that I don't think he believes it. I don't think it's a real conviction of his. Doggone it, anyway. I'm sorry that I have to be saying these things about Bob Dole, because actually he's a good man. Bob Dole is a good man. It's just that he's as far into the bureaucracy of Washington as MGM is in into that of the movie world, and you know I just don't think he's the man to beat Bill Clinton. So I really hate being negative about Bob Dole, and I hate, but I'm going to say what I think, and I think that what he did was political opportunism, and that's it.
 
 On the wild card line, you're on the air. Hi.
 
@@ -637,7 +637,7 @@ And it was a, an interesting exchange.
 Well, now you see, Pat Buchanan. I would imagine would be able to do a better job on Hollywood than Bob Dole did yesterday. So I bet it was.
 
 [00:53:50] Caller 11 (Bill):  
-Well, he spent most of his time defending Bob Dole. He didn't make any judgments as to whether Dole, you know, believes in his heart of hearts that what he said. He just marvelled at the the depth and breadth of what he laid out, because this is kind of a watershed thing. Because no one's gotten really specific until Dole did what he did.
+Well, he spent most of his time defending Bob Dole. He didn't make any judgments as to whether Dole, you know, believes in his heart of hearts that what he said. He just marvelled at the depth and breadth of what he laid out, because this is kind of a watershed thing. Because no one's gotten really specific until Dole did what he did.
 
 [00:54:18] Art Bell:  
 Well, he did.
@@ -765,10 +765,10 @@ He is
 Absolutely no deny. Love the guy or hate his guts, you've got to admit he's an intellect.
 
 [01:00:47] Caller 13 (Eric):  
-Yeah, he's he's brilliant. And when this thing was over with, I couldn't believe that I wanted to hear more. You know, and he's talking about you know the economy and raising or lowering interest rates for you know houses and whatnot. But he he was able to go on about some of the other political aspects. I aspects. I thought it was quite fascinating, actually.
+Yeah, he's brilliant. And when this thing was over with, I couldn't believe that I wanted to hear more. You know, and he's talking about you know the economy and raising or lowering interest rates for you know houses and whatnot. But he he was able to go on about some of the other political aspects. I aspects. I thought it was quite fascinating, actually.
 
 [01:01:07] Art Bell:  
-Well, I'm sure it was, and he certainly is, sir. And I hope, you know, I've got my fingers crossed. He has said no Shermanesque-like statements, and that always leaves the door open. In the last couple days, he's he's made some statements indicating he might be beginning to think about it again. Well, he should.
+Well, I'm sure it was, and he certainly is, sir. And I hope, you know, I've got my fingers crossed. He has said no Shermanesque-like statements, and that always leaves the door open. In the last couple days, he's made some statements indicating he might be beginning to think about it again. Well, he should.
 
 [01:01:25] Art Bell:  
 Let me see if I can get this now. Dear Art, shame on you for implying all or even most women would react nicely to a fur coat. The man gave me anything with fur on it, I'd feel like retching all night long. Oh no, it's worse. She said, " I, I, it's not retching. I would feel like reacting All night, like Lorena Bobbitt. Oh, that's terrible. Then she says, " Welcome back." Signs that, Liberal Sue in Illinois. P.S. You're right about Bob Dole. Well, just let me remember that, Sue. You know, I I think most women, not, and I I stick with that. Most women, I think, would very much enjoy a fur coat, Sue. But certainly after what you've said, far be it from me to give you anything with even a little hair on it. I mean, I just I'd brush it all off, whatever it is I ever gave you, Sue. That's a liberal name, Sue. I'm waiting for to call in.
@@ -892,7 +892,7 @@ Well, say I didn't know that. I'm sorry. I don't know much about it.
 Well, I mean, well, that's just what I've heard, but I haven't read it myself. But it, you know, as far as morality and all, you won't hear anybody attacking that. I don't think, and it's, you know, very popular.
 
 [01:11:27] Art Bell:  
-Well, I I think the the ones he picked were easy targets. I think that I'm sorry, but I think that it was just a sort of a political thing for Bob Dole to do, and because I think that it makes me less interested in Bob Dole. I mean, there's a lot of really important issues right now that Bob Dole could have used his present forum to pound on. I mean, really important stuff. Bosnia comes to mind. Leadership in a situation like Bosnia comes to mind. There are just all kinds of things: the welfare state, the fact that Clinton really hasn't done anything, health care, all kinds of issues. Bob Dole could have used the forum to pound on, but he took an easy shot and he did it for an apparent. To me, it was very transparent.
+Well, I I think the ones he picked were easy targets. I think that I'm sorry, but I think that it was just a sort of a political thing for Bob Dole to do, and because I think that it makes me less interested in Bob Dole. I mean, there's a lot of really important issues right now that Bob Dole could have used his present forum to pound on. I mean, really important stuff. Bosnia comes to mind. Leadership in a situation like Bosnia comes to mind. There are just all kinds of things: the welfare state, the fact that Clinton really hasn't done anything, health care, all kinds of issues. Bob Dole could have used the forum to pound on, but he took an easy shot and he did it for an apparent. To me, it was very transparent.
 
 [01:12:16] Caller 16 (Craig):  
 There's one other thing I wanted to mention. Back when Perot was running for president, I pretty much liked a lot of what he was saying, and I was glad to hear someone you know first start talking about deficit spending,
@@ -1155,7 +1155,7 @@ Okay. Hey, I guess Clinton's really serious about gearing up for the '96 electio
 He got rid of who?
 
 [01:47:52] Caller 21:  
-The the convertible at the White House. You know the
+The convertible at the White House. You know the
 
 [01:47:55] Art Bell:  
 Convertible.
@@ -1404,13 +1404,13 @@ I, I would. I can't think of anything that would be more fun. Anybody more equip
 Yes, and I think the Republicans-they're very excited. I mean, a lot of Republicans now. I hear them saying that. Well, you know, they're he's doing good as Speaker. He shouldn't leave the speakership. You know, he should stay there. He's doing great.
 
 [01:59:57] Art Bell:  
-Yeah, there is that. But you know, he's he's kind of at a zenith. I mean, a lot of the legislation that he, through his leadership, did get through. That's right. Without argument, is going to get bogged down in the Senate now. Before their sort of disappointment shifted back to him on that, he should grab the moment. The moment is just right, and go and go for it.
+Yeah, there is that. But you know, he's kind of at a zenith. I mean, a lot of the legislation that he, through his leadership, did get through. That's right. Without argument, is going to get bogged down in the Senate now. Before their sort of disappointment shifted back to him on that, he should grab the moment. The moment is just right, and go and go for it.
 
 [02:00:18] Caller 25 (Joe):  
 I think so too, Art.
 
 [02:00:19] Art Bell:  
-I ought to be on his his camp. I could. I think I could advise him. Thanks a million for the call, sir.
+I ought to be on his camp. I could. I think I could advise him. Thanks a million for the call, sir.
 
 I mean, he's just the right person, with the right personality and the right intellect, at the right time, for the right race against the right opponent. Bill Clinton. He it would be it'd be incredible, incredible. Well, dream race. We'll see. Maybe he'll run.
 
@@ -1432,7 +1432,7 @@ Oh, I'd be glad to. I I have them on whenever I I get a good one to have on. Goo
 And I know it's a kind of a general thing, but I don't know why that jumped out at me. So, and also the previous caller said something about a letter from a gentleman in Mat station, Macedonia. What was that? If you could just give me a brief thing.
 
 [02:01:47] Art Bell:  
-Well, that that'd be rough. I'd rather let the man call back and do it himself on on another night. It's one call per night. It was a letter from his son in Macedonia, and I don't want to misquote it, so I'll I'll just leave that one alone for now. I'm sure he'll call back. Wildcard line, you're on the air.
+Well, that that'd be rough. I'd rather let the man call back and do it himself on on another night. It's one call per night. It was a letter from his son in Macedonia, and I don't want to misquote it, so I'll just leave that one alone for now. I'm sure he'll call back. Wildcard line, you're on the air.
 
 [02:02:03] Caller 27 (Jeff):  
 Let me turn off my radio, Art.
@@ -1474,7 +1474,7 @@ Sure.
 So we thought it was some kind of new high-tech bomber or something.
 
 [02:03:13] Art Bell:  
-Well, there, you know, you've got to bear in mind that is possible. I mean, we've we've got things that we're working on that I'm sure we don't know about. That's why they call it Dreamland right next to me over here. We'll be right back.
+Well, there, you know, you've got to bear in mind that is possible. I mean, we've got things that we're working on that I'm sure we don't know about. That's why they call it Dreamland right next to me over here. We'll be right back.
 
 [02:04:22] Art Bell:  
 Here I am. The predictions you read are overwhelming. Hallelujah! My people have predicted the same, and that there will remain a battle between the dark horse and the red horse. Now that the latter part of the diary leaves me with some reservation, specifically regarding the issue of peace, I question the polarity between Arcturus and the Pleiades. I also question that we, the children of this planet, are ready to join other worlds until we learn to live as one world. With the American philosophy of life, as opposed to the Chinese acceptance of the masses and its inherent feudal system, we have yet to find a way toward peaceful coexistence. You are right. It is the quickening. I too feel the watchers and their arrival. Days ahead are going to be interesting. Ramon, Lone Eagle. East of the Rockies, you're on the air. Hi. Hello. Huh?
@@ -1774,7 +1774,7 @@ Okay, and that too evidently is on a period of about twenty-six thousand years o
 Okay.
 
 [02:14:52] Caller 31 (Paul):  
-A third thing that's on the same period is our circuit around the Milky Way. You realize it's it's in constant motion, also.
+A third thing that's on the same period is our circuit around the Milky Way. You realize it's in constant motion, also.
 
 [02:15:04] Art Bell:  
 All right.
@@ -2173,7 +2173,7 @@ Well, come on now, if it was a beauty contest, would I be suggesting Newt Gingri
 No, but he has as many enemies as he has friends, and everybody says Clinton he's such a great speaker and so forth. But by now, I think everybody in the country knows that the man is incapable of telling the truth or sticking to the same line.
 
 [02:28:56] Art Bell:  
-Oh, not that's right. That's right, sir. Thank you. Not even two days in a row. I mean, it's so utterly frustrating. The man one day says one thing, next day says another thing. It drives me absolutely bananas. We've got to get him out of the White House, and that's why this is so important. I honestly don't think Bob Dole can do it. I don't think Bob Dole can beat Bill Clinton. I think Bill Clinton is a good campaigner with a lot of energy. He campaigns like crazy. Does a good job campaigning. I mean, he really is a good campaigner. He does it full time. He's practicing full time. OJT. He's been campaigning since the day he got there, but waitily puts it in high gear. You need somebody. It's like think of think of you know when we do debates here on the air. Think of Bill Clinton as Charlie. Okay, there are a lot of that's good analogy. Think of Bill Clinton as Charlie, and then taking a well-intentioned but very slow speaking a person in a debate with Charlie. That's not really bad analogy. You know, Charlie's got more decibel level. He'll scream and yell. His points will be so loud they will be heard over that of the the slower but well-intentioned person, the Bob Dole, and unfortunately in America, you've got to have a good presentation. You've got to have an energetic, good presentation, and be a good defender of what you believe, or you or you lose, or at least the perception is that you lose. And in American politics, perception they say is everything. And we get Bill Clinton for another four years. You follow me? Was a wild card line. You're on the air.
+Oh, not that's right. That's right, sir. Thank you. Not even two days in a row. I mean, it's so utterly frustrating. The man one day says one thing, next day says another thing. It drives me absolutely bananas. We've got to get him out of the White House, and that's why this is so important. I honestly don't think Bob Dole can do it. I don't think Bob Dole can beat Bill Clinton. I think Bill Clinton is a good campaigner with a lot of energy. He campaigns like crazy. Does a good job campaigning. I mean, he really is a good campaigner. He does it full time. He's practicing full time. OJT. He's been campaigning since the day he got there, but waitily puts it in high gear. You need somebody. It's like think of think of you know when we do debates here on the air. Think of Bill Clinton as Charlie. Okay, there are a lot of that's good analogy. Think of Bill Clinton as Charlie, and then taking a well-intentioned but very slow speaking a person in a debate with Charlie. That's not really bad analogy. You know, Charlie's got more decibel level. He'll scream and yell. His points will be so loud they will be heard over that of the slower but well-intentioned person, the Bob Dole, and unfortunately in America, you've got to have a good presentation. You've got to have an energetic, good presentation, and be a good defender of what you believe, or you or you lose, or at least the perception is that you lose. And in American politics, perception they say is everything. And we get Bill Clinton for another four years. You follow me? Was a wild card line. You're on the air.
 
 [02:30:48] Caller 37 (Robert):  
 Hi, this is Robert.
@@ -2531,7 +2531,7 @@ No doubt about it.
 I mean, that's the kind of election I want to see. I don't want a boring election. A Dole and Clinton? That's going to be boring. I'll bet you.
 
 [02:46:12] Caller 43 (Anthony):  
-Oh yeah, I'm sure it would be. Dole's not really even the man you want to get in the White House. No, I just wanted to say also that I've been listening to your program for a long time, and you really give a a different outlook on things, a better perspective, maybe.
+Oh yeah, I'm sure it would be. Dole's not really even the man you want to get in the White House. No, I just wanted to say also that I've been listening to your program for a long time, and you really give a different outlook on things, a better perspective, maybe.
 
 [02:46:25] Art Bell:  
 Well, maybe different, maybe different. I appreciate your call, sir. Thank you. I'm just whatever I am, and and I try not, I try to not stop and think about that. I also try not to think about all the people that are out there. It really makes me nervous, and people are making me do that all the time. Even at the when we had our meeting in the Far East, they they said that you know don't you get nervous at all the people out there, and I never even think about it until someone mentions it to me, or it starts making me think about the program. You know I don't think that much about it. I just do it, and when I think about it, it gives me the heebie-jeebies. West of the Rockies, you're on the air. Hi.
@@ -2640,7 +2640,7 @@ I've got you. I know, but I, you know, I don't care. At some point, to me, a rea
 Because the court screwed up, I don't think that's right. Well, they should they should get their act together, and then there wouldn't be so much hardship on these kids.
 
 [02:52:42] Art Bell:  
-Well, yeah, but see, that's the whole point: the kids, sir. That you know, if they are really, really, and everybody always says it, oh, the child has got to be the number one consideration. If if that's the only consideration, then what should happen? The welfare of the child is what I'm talking about now. Not not not the the parents that are or want to be the welfare of the child. What's best for that child?
+Well, yeah, but see, that's the whole point: the kids, sir. That you know, if they are really, really, and everybody always says it, oh, the child has got to be the number one consideration. If if that's the only consideration, then what should happen? The welfare of the child is what I'm talking about now. Not not not the parents that are or want to be the welfare of the child. What's best for that child?
 
 [02:53:06] Caller 45 (Archie):  
 Well, what what would have been best was would be for the court to act in a diligent manner when the when the biological parent came forward and said
@@ -2697,7 +2697,7 @@ Oh, that's good.
 I, you know, I say 90%. I think it is way up there. It's more than more than Alaska, even.
 
 [02:55:17] Caller 46 (Rob):  
-Geez, that's that's pretty tough. Have you ever been up here before, Art?
+Geez, that's pretty tough. Have you ever been up here before, Art?
 
 [02:55:21] Art Bell:  
 Ah, well, I lived in Anchorage.
@@ -2778,7 +2778,7 @@ You know me. I can go in any of those directions.
 Okay, let me throw this question at you. I know you're interested in the ideas of time travel. Assuming that in the future, or sometime in the near future or far future, someone does invent a time machine or time machines, wouldn't we be seeing these people pop up at historical events in the present to witness them?
 
 [02:58:26] Art Bell:  
-How do you know they don't? In other words, as they have traveled in time, right? What gives you the the idea they would be necessarily visible in this dimension to us at all?
+How do you know they don't? In other words, as they have traveled in time, right? What gives you the idea they would be necessarily visible in this dimension to us at all?
 
 [02:58:44] Caller 47 (Mark):  
 Yes, I can
@@ -2826,7 +2826,7 @@ Bakersfield. Thank you. That's KNZR. This is CBC.
 Yes, it is. There are a lot of Star Trek fans out there, and this is a good fact. Get ready for this.
 
 [03:00:54] Art Bell:  
-This is my desert music. “Hey, Art. One Star Trek episode theme, which resounds through to this day, is the one in which the Enterprise returns to a planet where a younger Kirk had served and made friends with one of the villagers. On his return, he finds his friend as a chieftain and engaged in struggle with another village whose inhabitants are being supplied superior weapons by other visitors from space. Kirk must decide whether or not to violate the Prime Directive and assist his friend so that his village and people are not wiped out. Doesn't this sound like the situation in Bosnia, Herzegovina? And is this not a prime political message by the writers? Thanks for being on and welcome back. Dave, KKOH, Reno.” Right on, Dave. You're exactly right. It does. It sounds exactly like the situation in Bosnia, and you know I could go back and watch that episode, and I bet the the parallels would be very striking. West of the Rockies, you're on the air. Hi.
+This is my desert music. “Hey, Art. One Star Trek episode theme, which resounds through to this day, is the one in which the Enterprise returns to a planet where a younger Kirk had served and made friends with one of the villagers. On his return, he finds his friend as a chieftain and engaged in struggle with another village whose inhabitants are being supplied superior weapons by other visitors from space. Kirk must decide whether or not to violate the Prime Directive and assist his friend so that his village and people are not wiped out. Doesn't this sound like the situation in Bosnia, Herzegovina? And is this not a prime political message by the writers? Thanks for being on and welcome back. Dave, KKOH, Reno.” Right on, Dave. You're exactly right. It does. It sounds exactly like the situation in Bosnia, and you know I could go back and watch that episode, and I bet the parallels would be very striking. West of the Rockies, you're on the air. Hi.
 
 [03:02:07] Caller 49:  
 Hi, Art.
@@ -2895,7 +2895,7 @@ Cool. You know, but there's some Republican ideas I like. I like the death penal
 You do?
 
 [03:03:25] Caller 49:  
-Yeah, but you know, most that's that's all I can think of. Really, you know, most of most of your ideas, I really hate.
+Yeah, but you know, most that's all I can think of. Really, you know, most of most of your ideas, I really hate.
 
 [03:03:32] Art Bell:  
 Like what?
@@ -3161,7 +3161,7 @@ Thank you.
 Okay.
 
 [03:13:11] Art Bell:  
-Take care. Rush would be good. He'd be a killer. You know, he'd really be-he'd be hard for Clinton to handle. Very hard for Clinton to handle. It would be hard for talk radio to handle. Now that'd be something. Well, I hadn't thought about that. I don't think Rush wants to run though. Does he? Has it? Has it? Have any of the rest of you heard any suggestions? I have in a couple of shows. I'm-I'm trying to recall, and it just won't come to me what it was. Wild card line, you're on the air.
+Take care. Rush would be good. He'd be a killer. You know, he'd really be-he'd be hard for Clinton to handle. Very hard for Clinton to handle. It would be hard for talk radio to handle. Now that'd be something. Well, I hadn't thought about that. I don't think Rush wants to run though. Does he? Has it? Has it? Have any of the rest of you heard any suggestions? I have in a couple of shows. I'm trying to recall, and it just won't come to me what it was. Wild card line, you're on the air.
 
 [03:13:40] Caller 53 (Tommy):  
 Yeah. Hi, Art. Tommy in KOGO country.
@@ -3204,7 +3204,7 @@ Good evening. Good morning, Art. And from Orange, going into the little bit of r
 I've seen it many times.
 
 [03:16:45] Caller 54:  
-Do you know on the back of that seal there's the the pyramid that we normally see on the back of the dollar bill?
+Do you know on the back of that seal there's the pyramid that we normally see on the back of the dollar bill?
 
 [03:16:51] Art Bell:  
 Yes.

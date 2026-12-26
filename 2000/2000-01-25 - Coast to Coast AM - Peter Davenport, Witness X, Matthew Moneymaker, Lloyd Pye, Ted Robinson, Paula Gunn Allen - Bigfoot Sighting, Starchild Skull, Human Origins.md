@@ -332,7 +332,7 @@ Well, I sure wouldn't want to have shot it. The only way I would have done that 
 All right, that makes sense.
 
 [00:18:36] Witness X:  
-And when I when I went back in, I I have a a little handgun, and and I'll tell you, it felt real darn small. I wanted to go get a bigger weapon, but I was afraid to walk past my dining room window.
+And when I when I went back in, I I have a little handgun, and and I'll tell you, it felt real darn small. I wanted to go get a bigger weapon, but I was afraid to walk past my dining room window.
 
 [00:18:55] Art Bell:  
 Yeah, you know, unless you get it just right, small caliber weapons would make something that big angry.
@@ -473,7 +473,7 @@ But the ones who were closer said it looked like a you know would have looked li
 Man's essential.
 
 [00:31:43] Matthew Moneymaker:  
-There's other you know peripheral reasons for that. One being that the lineage of man they they they behaved very consistently. They lived in groups. They were pack hunters. They had fire. This thing, if it operated like any of the known characters in our our lineage,
+There's other you know peripheral reasons for that. One being that the lineage of man they they they behaved very consistently. They lived in groups. They were pack hunters. They had fire. This thing, if it operated like any of the known characters in our lineage,
 
 [00:32:02] Art Bell:  
 Yeah,
@@ -626,7 +626,7 @@ Thank you, Art. Good night.
 Well, there was something out there, that's for sure, folks. But that's it for now. I'm Art Bell, and this is Coast to Coast AM.
 
 [00:45:23] Art Bell:  
-Ah, you can tell I'm still stuck on this song, can't you? I am. Good morning, everybody. I'm Art Bell, and in the last hour, we heard a very straightforward explanation from a fellow who lives up in the the wilds of Eastern Washington, who came within 20 feet direct contact with a Bigfoot, looked him right in the face. This animal, this creature, this whatever was looking right in his window. He went into kind of a state of shock, as you would fully expect he would. We had a report from him, as well as a report from a Bigfoot expert, and of course Peter Davenport here from the UFO Reporting Center in Seattle, Washington, as well. Now, that is going to kind of fit in with what we're about to do. I'm going to have Lloyd Pye on. Lloyd Pye is an author. He's written a book called Everything You Know Is Wrong, which is kind of an interesting book title all by itself. Everything you know is wrong, and I guess we can talk a little bit about that book. We'll have the time, but Lloyd has made a discovery that may relate to what we were just talking about. That is to say, a creature living with us on this Earth that has been here and continues to be here now, but somehow, for the most part, stays out of sight. I don't know. Anyway, it'd be fun to get his reaction to that first hour. So coming up in a moment is Lloyd Pye. I really want to call your attention to something that just blows me away. You remember the power outage we had here, and then there was a Sprint report, an official report filed with the Federal Communications Commission, in which you may recall it referenced the power outage that occurred here in the Pahrump Valley and Area Military Area 51, and it got posted on a government site. I followed it why? Because it was a power outage that affected me here in Pahrump, took out the whole valley, and so we found this government website. Here it is, and it says Area 51 on it. It says Area 51 right there. There were other oddities about the outage. You know, it said that the breaker was turned off, not tripped, but turned off. So I called attention to that because it was on a government site, and now, now Sprint has written a letter to the FCC. Interestingly, asking to have the report taken off the FCC website. It it says, let's see. Further investigation by Sprint Ltd. has determined that the level of service degradation does not meet current reporting requirements, as established in the FCC document 91.273, amendment to Part 63 of the Commission's rules to provide for a notification of common carrier service disruption, based on this determination, Sprint Ltd. requests that the December 22nd, 99 report for Las Vegas, Nevada, be withdrawn. So we've got the Sprint letter up there on the website. So now you can see all of it. This is, you know, it just gets thicker and thicker and thicker. And so now they want to withdraw the whole report. By the way, the Federal Communications Commission has not done that. They've removed some names, I understand, but they haven't withdrawn the report. This is pretty weird stuff. Pretty pretty weird stuff. I live in a pretty weird place. Lloyd Pye's coming on. He too is pretty weird. He'll be here shortly. About
+Ah, you can tell I'm still stuck on this song, can't you? I am. Good morning, everybody. I'm Art Bell, and in the last hour, we heard a very straightforward explanation from a fellow who lives up in the wilds of Eastern Washington, who came within 20 feet direct contact with a Bigfoot, looked him right in the face. This animal, this creature, this whatever was looking right in his window. He went into kind of a state of shock, as you would fully expect he would. We had a report from him, as well as a report from a Bigfoot expert, and of course Peter Davenport here from the UFO Reporting Center in Seattle, Washington, as well. Now, that is going to kind of fit in with what we're about to do. I'm going to have Lloyd Pye on. Lloyd Pye is an author. He's written a book called Everything You Know Is Wrong, which is kind of an interesting book title all by itself. Everything you know is wrong, and I guess we can talk a little bit about that book. We'll have the time, but Lloyd has made a discovery that may relate to what we were just talking about. That is to say, a creature living with us on this Earth that has been here and continues to be here now, but somehow, for the most part, stays out of sight. I don't know. Anyway, it'd be fun to get his reaction to that first hour. So coming up in a moment is Lloyd Pye. I really want to call your attention to something that just blows me away. You remember the power outage we had here, and then there was a Sprint report, an official report filed with the Federal Communications Commission, in which you may recall it referenced the power outage that occurred here in the Pahrump Valley and Area Military Area 51, and it got posted on a government site. I followed it why? Because it was a power outage that affected me here in Pahrump, took out the whole valley, and so we found this government website. Here it is, and it says Area 51 on it. It says Area 51 right there. There were other oddities about the outage. You know, it said that the breaker was turned off, not tripped, but turned off. So I called attention to that because it was on a government site, and now, now Sprint has written a letter to the FCC. Interestingly, asking to have the report taken off the FCC website. It it says, let's see. Further investigation by Sprint Ltd. has determined that the level of service degradation does not meet current reporting requirements, as established in the FCC document 91.273, amendment to Part 63 of the Commission's rules to provide for a notification of common carrier service disruption, based on this determination, Sprint Ltd. requests that the December 22nd, 99 report for Las Vegas, Nevada, be withdrawn. So we've got the Sprint letter up there on the website. So now you can see all of it. This is, you know, it just gets thicker and thicker and thicker. And so now they want to withdraw the whole report. By the way, the Federal Communications Commission has not done that. They've removed some names, I understand, but they haven't withdrawn the report. This is pretty weird stuff. Pretty pretty weird stuff. I live in a pretty weird place. Lloyd Pye's coming on. He too is pretty weird. He'll be here shortly. About
 
 [00:51:28] Art Bell:  
 The others are also here right now. I'm one of them. I'm Art Bell. Hi. And here's Lloyd Pye. And again, Lloyd has written a book called Everything You Know Is Wrong. But that's not what the show is about tonight. Although it's a good book, Lloyd, welcome back.
@@ -644,7 +644,7 @@ Right, I sure did.
 What did you stumble into?
 
 [00:52:07] Lloyd Pye:  
-Well, because of the the book and the attention that it brought, some people who were the owners of a skull, a very special skull, contacted me and asked if they could have a meeting with me. They wanted to show it to me. They were of the opinion that it might be not entirely human, and they wanted some verification from somebody who would know a little bit more about it than they did, because of my book. As as you know, it it deals a lot with both bones and genetics, and so that was the two things that were pretty much required to find out what this skull really was. So they showed it to me, and as soon as I laid eyes on it, I was absolutely enthralled, particularly with the eye sockets, which is what I saw first. My father was an optometrist. I know what eyes are about. I know what eyes are supposed to look like, and I knew that these were absolutely unearthly eyes.
+Well, because of the book and the attention that it brought, some people who were the owners of a skull, a very special skull, contacted me and asked if they could have a meeting with me. They wanted to show it to me. They were of the opinion that it might be not entirely human, and they wanted some verification from somebody who would know a little bit more about it than they did, because of my book. As as you know, it it deals a lot with both bones and genetics, and so that was the two things that were pretty much required to find out what this skull really was. So they showed it to me, and as soon as I laid eyes on it, I was absolutely enthralled, particularly with the eye sockets, which is what I saw first. My father was an optometrist. I know what eyes are about. I know what eyes are supposed to look like, and I knew that these were absolutely unearthly eyes.
 
 [00:53:01] Art Bell:  
 Okay, let me stop you before we even get any further.
@@ -656,7 +656,7 @@ Sure,
 It was a group of people who came to you. Several? How many?
 
 [00:53:08] Lloyd Pye:  
-It was it was a meeting. The the owners and some friends of theirs, and we we had a meeting. Believe it or not, in the lobby of a of a motel that I was staying in on one of my speaking venues.
+It was it was a meeting. The owners and some friends of theirs, and we we had a meeting. Believe it or not, in the lobby of a of a motel that I was staying in on one of my speaking venues.
 
 [00:53:20] Art Bell:  
 Oh, that's fine.
@@ -854,7 +854,7 @@ So we have assumed that it was a child, and so we have we have called it the Sta
 Yeah, but common common almost all the greys are these slotted slitted eyes.
 
 [01:01:10] Lloyd Pye:  
-Right, those are the common features. Exactly. In other words, it's like it's like hominoids. Like in your first hour, you get a wide range of tales about them. Their heights are different, their weights or sizes, but they have these consistently the same characteristics. And that's how it is with greys. Whether it's tall ones, short ones, or whatever, they seem all to have the the very strange eyes the very small lower mouth and jaw area.
+Right, those are the common features. Exactly. In other words, it's like it's like hominoids. Like in your first hour, you get a wide range of tales about them. Their heights are different, their weights or sizes, but they have these consistently the same characteristics. And that's how it is with greys. Whether it's tall ones, short ones, or whatever, they seem all to have the very strange eyes the very small lower mouth and jaw area.
 
 [01:01:39] Art Bell:  
 Ken, you're telling me that this skull has that.
@@ -917,7 +917,7 @@ All right. People can perhaps follow along, and we can get a more direct link
 Up. You see the three skulls. You click to the site, and now you're on the where you'll be able to scroll down through the photographs.
 
 [01:03:56] Art Bell:  
-Yeah, it's now running slow because people have followed along with me, and so now I've screwed myself up. So it'll take me a minute to get there. I can see. I can nevertheless see the skull in front of me right now, and yeah. Okay, let's find out what we think we know about this. Well, I guess the first thing that I would want to ask about is the the apparent age, or what they've been able to do, we'll do that when we get back. Stay right there. I'm Art Bell.
+Yeah, it's now running slow because people have followed along with me, and so now I've screwed myself up. So it'll take me a minute to get there. I can see. I can nevertheless see the skull in front of me right now, and yeah. Okay, let's find out what we think we know about this. Well, I guess the first thing that I would want to ask about is the apparent age, or what they've been able to do, we'll do that when we get back. Stay right there. I'm Art Bell.
 
 [01:07:20] Art Bell:  
 All right, so all those years ago, down in southern Mexico, we've got this teenage girl who goes into a cave and finds a human skeleton with an arm coming up out of the dirt? We saw at the back of the cave, grasping the arm of the human skeleton. The skeleton beneath the dirt is exhumed by this young girl. The remains of it are brought back and put into a basket, all the bones. There's an ensuing flood, rainstorm. All the bones are washed away except for the skulls, the human skull and the alien skull. They make it to this country. Lloyd Pye gets his hands on them not very long ago. We're about to find out more about this skull. Like an idiot, I directed you all to that website to the point where I've killed it. So if everybody would please back away from that website, obviously it can't handle the traffic right now. We'll try and get Keith in, and we'll get copies of the photographs, and we'll post them up on my website during the course of the show, so you can get through. But we've got to be able to get through ourselves to do that. So back off. Let Keith get some photos. We've got more bandwidth. We'll get them up for everybody to see. But right now, I can't move in that site.
@@ -1037,7 +1037,7 @@ I don't know. I don't know what all that is.
 I know it's these are all genetic disorders, and I I wasn't hearing the same thing from anybody, but I was hearing great assurance from everybody that their opinion was correct. And so for the first few weeks until I could get, I was out on a road trip at that time that I got it. So until I got back to New Orleans, I was my my belief that it was unusual had been pretty battered. They were all telling me now there's nothing unusual about this. We see these all the time. Until I went into medical libraries myself and began to look it up for myself, and I found out it wasn't true. They were not telling me the truth. Either they were misleading me, or they were remembering wrong, or or whatever was the case. There was nothing like that in the books that I could find anywhere, having to do with deformity, and there are certain rules of deformity, and this thing broke all the rules. So it didn't strike me anymore that they really knew what they were talking about. That I had something here that was indeed highly unusual and had never been seen before in terms of a standard genetic type of deformity. It really didn't have a name. So that had that there are two kinds of deformities. There's genetic and there's congenital. A congenital deformity is a one-time sperm-egg misconnect. Something goes wrong. Some kind of tragic developmental mistake. And in those cases, they almost never survive when they're extensive. You can you can survive one thing going wrong with your head, possibly two things, three things, you're pretty much out of the money. This thing, all every area of it, all eight major areas, all parts of it, nothing is the same as it would be on a human. So, and yet it lived. It shouldn't have lived. It shouldn't have been kept around in those kinds of societies that long ago when something came out really badly misformed or or misshapen. There was no stigma. If
 
 [01:14:44] Art Bell:  
-You were to relate this thing to human ages, was there a way that the the experts could tell you what the probable age of this? Ah,
+You were to relate this thing to human ages, was there a way that the experts could tell you what the probable age of this? Ah,
 
 [01:14:55] Lloyd Pye:  
 Yes, we we figure
@@ -1052,7 +1052,7 @@ We figured it at about five years old to six years old. Five
 Or
 
 [01:15:01] Lloyd Pye:  
-The teeth, the baby teeth, and because the suturing of the head was very good and very complete, so we know that it was well past the age of three, and it it just had the look of a five-year-old. Although, admittedly, to to those that would look at it, the the area between the left rear parietal and the left rear occipital bone, this is the left side of the rear of the head, it has something called islands in there. These are various little pieces of bone that fill in when an area grows a little too quickly on one side or the other. Yes, and these were fairly extensive. They are very extensive, and so people would look at that and say, this looks like it's been around for a little longer than perhaps five or six years, but the teeth always held everybody's estimate in the five to six year range. So we're still holding with that Starchild.
+The teeth, the baby teeth, and because the suturing of the head was very good and very complete, so we know that it was well past the age of three, and it it just had the look of a five-year-old. Although, admittedly, to to those that would look at it, the area between the left rear parietal and the left rear occipital bone, this is the left side of the rear of the head, it has something called islands in there. These are various little pieces of bone that fill in when an area grows a little too quickly on one side or the other. Yes, and these were fairly extensive. They are very extensive, and so people would look at that and say, this looks like it's been around for a little longer than perhaps five or six years, but the teeth always held everybody's estimate in the five to six year range. So we're still holding with that Starchild.
 
 [01:15:56] Art Bell:  
 Okay. Next thing is you would obviously attempt to do some sort of genetic testing,
@@ -1088,7 +1088,7 @@ We did it. We did the forensic, and it was about seven grand,
 Seven thousand dollars. What does what does forensic testing tell you?
 
 [01:17:28] Lloyd Pye:  
-Well, what forensic testing can tell you is things like male, female, just general terms, nothing in great detail. But we were hoping that the the forensic testing would give us enough of a lead so that we could then make a pitch for the money. As you know, we've got it this far. Go further, take it the rest of the way.
+Well, what forensic testing can tell you is things like male, female, just general terms, nothing in great detail. But we were hoping that the forensic testing would give us enough of a lead so that we could then make a pitch for the money. As you know, we've got it this far. Go further, take it the rest of the way.
 
 [01:17:45] Art Bell:  
 I've got you.
@@ -1097,19 +1097,19 @@ I've got you.
 But what happened was the skull the skull was buried in soil that was very highly acidic, and so it chopped the DNA instead of having nice long strands like the human one had.
 
 [01:17:58] Lloyd Pye:  
-The human was a female. the Starchild turned out to be a male. Now the strands, instead of being long and nice and easy to read, they were chopped as if they had been put in a blender by the acid. Now the the skull itself, the bone is very highly porous. It's very different from human bone. It weighs half of what human bone weighs. Oh, if you you look at it under a microscope, it's put together a little bit differently. So it weighs
+The human was a female. the Starchild turned out to be a male. Now the strands, instead of being long and nice and easy to read, they were chopped as if they had been put in a blender by the acid. Now the skull itself, the bone is very highly porous. It's very different from human bone. It weighs half of what human bone weighs. Oh, if you you look at it under a microscope, it's put together a little bit differently. So it weighs
 
 [01:18:25] Art Bell:  
 Half of what human
 
 [01:18:26] Lloyd Pye:  
-Human that skull weighs half of what the human skull weighs, and they're both approximately the same size. So yes, anyone and there are many I've let I've let literally thousands of people hold the two while I was out on the road talking about it, and and any number of them could call in and tell you that the most startling thing about it is the difference in the weight. It's like holding a gourd. It's amazing how different it is. So anyway, because of that porosity, the acid in the soil was able to leach into the bone at a level that the geneticists had not dealt with. It also let the oils from the hands of the people that had held it, my own included, leach in a lot farther than they were used to. But nonetheless, what they recovered was much more chopped up than than normal by any degree. So all they were able to say is that it was male. The the human specific probe that caught in there was amelogenin, which is one of the most basic ones, only a hundred and something base pairs long. but in saying that it was male, it told the geneticist that you had to have an X chromosome and a Y chromosome to create a male, because a female would have been two Xs. So an X chromosome and a Y chromosome, he has to say, in his view, that it's human, even though he can't see anything about the chromosome. He certainly can't see any of its DNA. But as far as he can see, and as far as his knowledge base allows him to say, it's human. The reality of it is he's unable to see down to the level where if this is a hybrid, you would see some differences, and he acknowledges that. So what we need to do, and what he has said in his official report to me, is get diagnostic testing, and so that's what we're hoping to do, hoping to raise the money to do the diagnostic testing, because this thing has the possibility of being literally the greatest find in human history.
+Human that skull weighs half of what the human skull weighs, and they're both approximately the same size. So yes, anyone and there are many I've let I've let literally thousands of people hold the two while I was out on the road talking about it, and and any number of them could call in and tell you that the most startling thing about it is the difference in the weight. It's like holding a gourd. It's amazing how different it is. So anyway, because of that porosity, the acid in the soil was able to leach into the bone at a level that the geneticists had not dealt with. It also let the oils from the hands of the people that had held it, my own included, leach in a lot farther than they were used to. But nonetheless, what they recovered was much more chopped up than than normal by any degree. So all they were able to say is that it was male. The human specific probe that caught in there was amelogenin, which is one of the most basic ones, only a hundred and something base pairs long. but in saying that it was male, it told the geneticist that you had to have an X chromosome and a Y chromosome to create a male, because a female would have been two Xs. So an X chromosome and a Y chromosome, he has to say, in his view, that it's human, even though he can't see anything about the chromosome. He certainly can't see any of its DNA. But as far as he can see, and as far as his knowledge base allows him to say, it's human. The reality of it is he's unable to see down to the level where if this is a hybrid, you would see some differences, and he acknowledges that. So what we need to do, and what he has said in his official report to me, is get diagnostic testing, and so that's what we're hoping to do, hoping to raise the money to do the diagnostic testing, because this thing has the possibility of being literally the greatest find in human history.
 
 [01:20:28] Art Bell:  
 All right, but question: Is the diagnostic testing going to run into the same problem as the forensic? In other words, not having whole DNA strands to work with, and if so, is that going to affect the outcome?
 
 [01:20:40] Lloyd Pye:  
-Yeah, they will have the same problem. However, they have more sophisticated recovery techniques. That's what diagnostic is. You see, so the the best lab in the world for this is run by a man named Svante Pääbo, and it's in Munich, Germany. Now, Pääbo is the man who recovered the few, the three hundred some odd strands of, excuse me, base pairs of DNA out of the thirty thousand year old Neanderthal. If you remember that from a couple of years ago, he's also the guy that got the DNA out of Ötzi the Iceman that was recovered under the glacier. So this is the lab in the world for doing this kind of thing. And if he could be talked into taking this case and doing it, that would be where you would want to go with it.
+Yeah, they will have the same problem. However, they have more sophisticated recovery techniques. That's what diagnostic is. You see, so the best lab in the world for this is run by a man named Svante Pääbo, and it's in Munich, Germany. Now, Pääbo is the man who recovered the few, the three hundred some odd strands of, excuse me, base pairs of DNA out of the thirty thousand year old Neanderthal. If you remember that from a couple of years ago, he's also the guy that got the DNA out of Ötzi the Iceman that was recovered under the glacier. So this is the lab in the world for doing this kind of thing. And if he could be talked into taking this case and doing it, that would be where you would want to go with it.
 
 [01:21:23] Art Bell:  
 Have you communicated with him yet?
@@ -1145,7 +1145,7 @@ One? One would be on the side of the other, as I understand it. It looks to us v
 A mother taking her deformed child's life and then and then her own, maybe
 
 [01:23:58] Lloyd Pye:  
-Right. Are a mother taking, you know, the the child dying, and for whatever reason she would she would take her own life.
+Right. Are a mother taking, you know, the child dying, and for whatever reason she would she would take her own life.
 
 [01:24:06] Art Bell:  
 Follow with it
@@ -1226,7 +1226,7 @@ Yes.
 Okay. Would there be any measurable difference between a human of 900 years ago and a human of today?
 
 [01:35:11] Ted Robinson:  
-Absolutely none. In fact, for the last 50,000 to 100,000 years, the only two types of so-called humans that have existed have been the Neanderthal and the Homo sapiens, both of which had a similar brain size. Although the the skull of the Neanderthal was much more robust, robust, a very large brows and a very heavy bones compared to ours. But the brain size was the same, and the face was roughly the same. Here we have a skull which is very large in terms of the brain size.
+Absolutely none. In fact, for the last 50,000 to 100,000 years, the only two types of so-called humans that have existed have been the Neanderthal and the Homo sapiens, both of which had a similar brain size. Although the skull of the Neanderthal was much more robust, robust, a very large brows and a very heavy bones compared to ours. But the brain size was the same, and the face was roughly the same. Here we have a skull which is very large in terms of the brain size.
 
 [01:35:54] Art Bell:  
 Yeah, we've got really good good photographs. What you can see of the face is very small.
@@ -1268,7 +1268,7 @@ Not an explanation for the deformity.
 How many points of difference when viewing the skull or the photographs are there, and does it cause you to say this is not or was not a human skull, or do you lean in that direction? How strongly do you feel about?
 
 [01:38:15] Ted Robinson:  
-Well, there are two possibilities here. I I don't want to speculate, although I, you know, off the cuff may have my own ideas. The the orbits, if you can see them on the on the photograph, are very shallow compared to a human. The optic nerve comes through very low, about halfway down the nose, which is very different from human.
+Well, there are two possibilities here. I I don't want to speculate, although I, you know, off the cuff may have my own ideas. The orbits, if you can see them on the on the photograph, are very shallow compared to a human. The optic nerve comes through very low, about halfway down the nose, which is very different from human.
 
 [01:38:45] Art Bell:  
 Boy, it sure is.
@@ -1361,7 +1361,7 @@ Well, that he had he had never seen anything like it either. Same thing. Anyone 
 Is it possible, Doctor? Since you're a plastic surgeon, to from that skull do a reconstruction of what the face would have looked like?
 
 [01:45:28] Ted Robinson:  
-Well, that's an interesting question because the the gentleman who did the DNA for us is someone that I have known for a number of years. He is quite prominent in the world of forensic pathology. When it comes to DNA for forensic purposes, he's asked to go all over the world to look at, you know, murder victims and try and identify who the the criminal was who performed the act. And he's a guy that actually, if you saw the movie Gorky Park,
+Well, that's an interesting question because the gentleman who did the DNA for us is someone that I have known for a number of years. He is quite prominent in the world of forensic pathology. When it comes to DNA for forensic purposes, he's asked to go all over the world to look at, you know, murder victims and try and identify who the the criminal was who performed the act. And he's a guy that actually, if you saw the movie Gorky Park,
 
 [01:46:10] Art Bell:  
 Yep,
@@ -1685,7 +1685,7 @@ Something about those eyes. All right, hold on, doctor. We'll be back to you and
 Good morning, everybody. I'm Art Bell and Lloyd Pye is here. We're talking about something called the Starchild. There's physical evidence, a skull, and right now we've got Dr. Paula Gunn Allen with us, who knows about such things? We'll get right back to it.
 
 [02:14:13] Art Bell:  
-Tomorrow night, in the second hour, we're going to have what we call Disclosure 2000. Is this the year? Question mark. And joining us will be Stephen Bassett, the only UFO lobbyist in Washington D.C. Peter Gersten, the only UFO attorney in the world, probably. Richard C. Hoagland, who you know very well by now, if you're even a casual listener to this program. And presidential candidate Heather Anne Harder, all tomorrow night. The following night, Major Ed Dames is going to be here. Cytex at Dames. And by the way, I need to get a message to Ed Dames. Ed, if you're out there, and I know you are somewhere, somebody will get it to you. Somebody sent me a a fax, which I found poignant and an interesting project for Ed. And I tried to get hold of him earlier and did not. I got caught in his voicemail hell. But the the message simply says, "Please, Art, ask Ed Dames to attempt to remote view the resurrection of Jesus." And I thought that a particularly interesting a project: the resurrection of Jesus. Not If Jesus the man walked the earth because he's done that, I believe, and the answer was clearly yes, that somebody named Jesus did in fact live. But the resurrection would be a very unusual event in the timeline, as Mr. Crichton I'm sure would call it. In the timeline, the resurrection would be a stand up, up out of the noise kind of event, wouldn't it? Because we don't have a lot of people who have died popping back to life. Actually, we don't have any. Not after three days. That's for doggone sure. So, to remote view the resurrection, I think would be a very interesting project, and if anybody can email it or let them know that we're interested in that project, along with everything else, we're going to. And he's got some NASA stuff too. We're going to cover that on Thursday night, Friday morning. Right now, we have Dr. Paula Gunn Allen, and of course Lloyd Pye, and we are discussing what we call what Lloyd calls the Starchild. Welcome back, both of you.
+Tomorrow night, in the second hour, we're going to have what we call Disclosure 2000. Is this the year? Question mark. And joining us will be Stephen Bassett, the only UFO lobbyist in Washington D.C. Peter Gersten, the only UFO attorney in the world, probably. Richard C. Hoagland, who you know very well by now, if you're even a casual listener to this program. And presidential candidate Heather Anne Harder, all tomorrow night. The following night, Major Ed Dames is going to be here. Cytex at Dames. And by the way, I need to get a message to Ed Dames. Ed, if you're out there, and I know you are somewhere, somebody will get it to you. Somebody sent me a fax, which I found poignant and an interesting project for Ed. And I tried to get hold of him earlier and did not. I got caught in his voicemail hell. But the the message simply says, "Please, Art, ask Ed Dames to attempt to remote view the resurrection of Jesus." And I thought that a particularly interesting a project: the resurrection of Jesus. Not If Jesus the man walked the earth because he's done that, I believe, and the answer was clearly yes, that somebody named Jesus did in fact live. But the resurrection would be a very unusual event in the timeline, as Mr. Crichton I'm sure would call it. In the timeline, the resurrection would be a stand up, up out of the noise kind of event, wouldn't it? Because we don't have a lot of people who have died popping back to life. Actually, we don't have any. Not after three days. That's for doggone sure. So, to remote view the resurrection, I think would be a very interesting project, and if anybody can email it or let them know that we're interested in that project, along with everything else, we're going to. And he's got some NASA stuff too. We're going to cover that on Thursday night, Friday morning. Right now, we have Dr. Paula Gunn Allen, and of course Lloyd Pye, and we are discussing what we call what Lloyd calls the Starchild. Welcome back, both of you.
 
 [02:16:55] Lloyd Pye:  
 Thank you,
@@ -1694,7 +1694,7 @@ Thank you,
 Lloyd. You brought Dr. Allen on for an obvious reason this morning, and I don't know that I've gotten to the core of everything that you wanted to get from Dr. Allen. So why don't you ask her whatever you would like?
 
 [02:17:10] Lloyd Pye:  
-Well, the whole point of bringing her on was to show that these stories of aliens coming down to Earth and impregnating human females to produce hybrid offspring is endemic to all cultures in the world and all times that we're aware of, stretching way back into history. And she's a scholar of that body of knowledge who was willing to come forward and and express that to your audience so that they would understand that it's not just me saying that it's a true and well known phenomena. It's just well known within a tight group of scholars. It isn't it isn't common knowledge.
+Well, the whole point of bringing her on was to show that these stories of aliens coming down to Earth and impregnating human females to produce hybrid offspring is endemic to all cultures in the world and all times that we're aware of, stretching way back into history. And she's a scholar of that body of knowledge who was willing to come forward and express that to your audience so that they would understand that it's not just me saying that it's a true and well known phenomena. It's just well known within a tight group of scholars. It isn't it isn't common knowledge.
 
 [02:17:49] Art Bell:  
 It's not acknowledged certainly by the mainstream archaeologists in the world or or those who have any recorded paperwork of any kind. I mean, this is a this is sort of myth, but it's myth that's everywhere, and that's the inexplicable part of it. In other words, how can it be in Egypt, in Asia, in Europe, in Africa, in America? How how can we have the same myth? How could we possibly all have the same myth unless there was something to it?
@@ -1742,7 +1742,7 @@ Exactly. Oh yes, you saw that, did you?
 Oh sure.
 
 [02:20:54] Paula Gunn Allen:  
-That was like seeing. I mean, that was like seeing reality, wasn't it? It could be something like that. The the thing is, we don't have any idea what that much brain power, more than we have, could enable us to do. But physics gives us a pretty good hit, and you have some great people on your show. That if you put together some of what they're saying with this skull and what Lloyd and the surgeon is saying, you begin.
+That was like seeing. I mean, that was like seeing reality, wasn't it? It could be something like that. The thing is, we don't have any idea what that much brain power, more than we have, could enable us to do. But physics gives us a pretty good hit, and you have some great people on your show. That if you put together some of what they're saying with this skull and what Lloyd and the surgeon is saying, you begin.
 
 [02:21:17] Art Bell:  
 Certainly not impossible. Yeah, I I had Michio Kaku, Dr. Kaku, just last week, and he's a big advocate of string theory, and as a matter of fact, co-author of the string theory. And
@@ -1754,7 +1754,7 @@ That's it. You're following me?
 Oh, sure. And of multi-dimensionality.
 
 [02:21:34] Paula Gunn Allen:  
-Yep. And so I think that's what they do. Is they and certainly our our so-called legends. They're not legends. They're our oral tradition. They tell us a lot about this. I've written about it. I've got a couple books that focus on these, on the oddity of the way the world works from a native point of view, because we interface continually with these beings, and that's very hard to convey to modern people, because modern people are raised not to notice that. Although actually, it happens to us all all the time. We just we just don't talk about it to each other.
+Yep. And so I think that's what they do. Is they and certainly our so-called legends. They're not legends. They're our oral tradition. They tell us a lot about this. I've written about it. I've got a couple books that focus on these, on the oddity of the way the world works from a native point of view, because we interface continually with these beings, and that's very hard to convey to modern people, because modern people are raised not to notice that. Although actually, it happens to us all all the time. We just we just don't talk about it to each other.
 
 [02:22:08] Art Bell:  
 Sure, there's a lot of things we don't talk about to each other.
@@ -1969,7 +1969,7 @@ Well, the human skull. Now, whether that's the mother or not, but yeah, we have 
 Have there been any determinations made about that skull? I mean, do we know whether it was male or female?
 
 [02:38:27] Lloyd Pye:  
-Yes, it was female, and it was you know obviously clearly human, and from its features, it looks to have been Amerindian, so you know a native of the Americas. So it's in every way seems to be perfectly normal, except that it's small. It's a small skull as a female of that era would have been, perhaps, and it was cradle boarded in its youth, which is also very common, meaning it was strapped to a board and carried on its mother's back, giving it a very flat rear head. In in not the way that the Star Starchild is flat-a completely different way. When you see the the human skull, you're looking at true cradle boarding. When you look at the Starchild, you're looking at something that is way beyond cradle boarding. It's impossible to have been cradle boarding.
+Yes, it was female, and it was you know obviously clearly human, and from its features, it looks to have been Amerindian, so you know a native of the Americas. So it's in every way seems to be perfectly normal, except that it's small. It's a small skull as a female of that era would have been, perhaps, and it was cradle boarded in its youth, which is also very common, meaning it was strapped to a board and carried on its mother's back, giving it a very flat rear head. In in not the way that the Star Starchild is flat-a completely different way. When you see the human skull, you're looking at true cradle boarding. When you look at the Starchild, you're looking at something that is way beyond cradle boarding. It's impossible to have been cradle boarding.
 
 [02:39:12] Art Bell:  
 Do you know what NIDS is?
@@ -2149,7 +2149,7 @@ Their lives slow down from our perspective? Yes,
 Exactly.
 
 [02:47:50] Art Bell:  
-In in literal time, their their lives do not slow down, but you know they would go out and come back, and they would we would be very old or dead, and they would still appear not to have aged.
+In in literal time, their lives do not slow down, but you know they would go out and come back, and they would we would be very old or dead, and they would still appear not to have aged.
 
 [02:48:01] Caller 3 (Steve):  
 Yes, right.
@@ -2182,7 +2182,7 @@ And his answer, I believe, was practically none.
 That's right.
 
 [02:49:49] Caller 4:  
-And the fact is, 900 years ago, the average height was about five feet tall, as a lot of the the 13th, 14th century armor and clothing would reflect. And so, evolutionary changes can happen very rapidly with regard to changes in diet and environmental changes. I'm not saying this to refute the the possibility that this skull is of some alien origin.
+And the fact is, 900 years ago, the average height was about five feet tall, as a lot of the the 13th, 14th century armor and clothing would reflect. And so, evolutionary changes can happen very rapidly with regard to changes in diet and environmental changes. I'm not saying this to refute the possibility that this skull is of some alien origin.
 
 [02:50:18] Art Bell:  
 No, no, no. I I understand what you're saying, and I I think it is true that as recently as 900 years ago, the average height was less.
@@ -2203,7 +2203,7 @@ Yeah,
 That which is more than a little bit for another species.
 
 [02:51:20] Caller 4:  
-Yeah. Also, a couple callers back, a gentleman asked about the the presence of DNA in this specimen, and how could that possibly exist if it was alien? Right. And my answer to that is simply: What if they are our progenitors? You know, what if we are descended from aliens.
+Yeah. Also, a couple callers back, a gentleman asked about the presence of DNA in this specimen, and how could that possibly exist if it was alien? Right. And my answer to that is simply: What if they are our progenitors? You know, what if we are descended from aliens.
 
 [02:51:45] Art Bell:  
 Sure.
@@ -2212,7 +2212,7 @@ Sure.
 Sure.
 
 [02:51:46] Lloyd Pye:  
-That is exactly what I believe and talk about in my book. So yes, that would have been my answer. And also his his question presupposed that these hybrids are the result of sexual union, and it's I think very unlikely that that's the case. Even though there are many stories of actual sexual intercourse between aliens and human women, I think in producing the offspring.
+That is exactly what I believe and talk about in my book. So yes, that would have been my answer. And also his question presupposed that these hybrids are the result of sexual union, and it's I think very unlikely that that's the case. Even though there are many stories of actual sexual intercourse between aliens and human women, I think in producing the offspring.
 
 [02:52:10] Art Bell:  
 Now that flies in that flies in the face, of course, of what your second guest said, Lloyd.

@@ -212,7 +212,7 @@ I never been there, but I study the language. Wanted to ask you about Bob Lazar.
 Yes.
 
 [00:30:41] Caller 3:  
-And the guy that you had on one night, Area 51, that called in with this, and he was in a a real pathos and emotional.
+And the guy that you had on one night, Area 51, that called in with this, and he was in a real pathos and emotional.
 
 [00:30:49] Art Bell:  
 Oh, you mean the guy who was screaming?
@@ -226,7 +226,7 @@ Power.
 Then our satellite was knocked out. Yes.
 
 [00:30:57] Caller 3:  
-Anyway, that guy, what I believe, he said that he was that that that the the aliens had infiltrated the government, and they were going to do some severe weather damage to us. I mean,
+Anyway, that guy, what I believe, he said that he was that that that the aliens had infiltrated the government, and they were going to do some severe weather damage to us. I mean,
 
 [00:31:09] Art Bell:  
 Yes.
@@ -321,7 +321,7 @@ But when I read that book about that free fall, about that the jet, the seven si
 Yes.
 
 [00:33:09] Caller 4 (Eric):  
-Reading it, it gave me some insight as to how the aircraft functions, and it indicated that without the engines, control of rudder would be next to the the control surfaces would be next to impossible. Well, the
+Reading it, it gave me some insight as to how the aircraft functions, and it indicated that without the engines, control of rudder would be next to the control surfaces would be next to impossible. Well, the
 
 [00:33:22] Art Bell:  
 Seven the seven six seven that actually glided to a landing up there in your country.
@@ -387,7 +387,7 @@ Oh, I remember the day when it happened.
 And then I got a million newspaper stories faxed to me, so I know it's absolutely true.
 
 [00:35:06] Caller 4 (Eric):  
-But they're saying that once they, they without the auxiliary power, there's this ram turbine that you use to to give you at least minimal control of the air surfaces, and if he had turned on the auxiliary power, it would have given control on the flaps. And without it, it probably would have had his his flaps locked upwards.
+But they're saying that once they, they without the auxiliary power, there's this ram turbine that you use to to give you at least minimal control of the air surfaces, and if he had turned on the auxiliary power, it would have given control on the flaps. And without it, it probably would have had his flaps locked upwards.
 
 [00:35:26] Art Bell:  
 I understand. Yeah, I understand. They made a movie, and I really would like to get a copy of that movie.
@@ -773,7 +773,7 @@ And if the movie continued, I would I would project that their kids from before 
 They left that one hanging. That was very interesting, wasn't it?
 
 [01:01:06] Walter Semkiw:  
-Right. But that really is the way it works. And I have multiple family units that I have where the mother and the father look the same, the kids look the same from the last lifetime to this lifetime, and and not just one, but maybe five or six of these family groups. And when you see you know the the interconnections and that the personality traits of all these people are the same. There, many times their vocations are the same.
+Right. But that really is the way it works. And I have multiple family units that I have where the mother and the father look the same, the kids look the same from the last lifetime to this lifetime, and and not just one, but maybe five or six of these family groups. And when you see you know the interconnections and that the personality traits of all these people are the same. There, many times their vocations are the same.
 
 [01:01:33] Art Bell:  
 Yes, but imagine reincarnating with one's screeching hellish ex-wife.
@@ -838,13 +838,13 @@ Hello, and by the way, if I could just mention that the bottom line conclusions 
 Well, then, Doctor, here's what I would ask: Why are the people then of these various religions, which have cross-pollinated in effect religiously, so ardently still bent on killing each other because of the differences?
 
 [01:11:53] Walter Semkiw:  
-Yeah. Well, that's a very good question, and you know, it really goes to the whole issue of spiritual evolution of a person, and and I kind of explained this in the book, which is called Astrology for Regular People. But the way that I see it is, we all come into Earth lives to learn and grow, and essentially to become more powerful. And the the first step is to develop a strong ego. And and when we first come into life, we don't have a strong ego. When we first start our cycles on Earth, we don't have a strong ego. We have to build it. And then after, it's only after we have a really strong ego and sense of identity that we can start questioning who we really are. That's when people in the beginning, when people are building egos, they focus on what makes them unique. They buy expensive cars or whatever, and they think I am this car. You know, what establishes my identity is the things I own.
+Yeah. Well, that's a very good question, and you know, it really goes to the whole issue of spiritual evolution of a person, and and I kind of explained this in the book, which is called Astrology for Regular People. But the way that I see it is, we all come into Earth lives to learn and grow, and essentially to become more powerful. And the first step is to develop a strong ego. And and when we first come into life, we don't have a strong ego. When we first start our cycles on Earth, we don't have a strong ego. We have to build it. And then after, it's only after we have a really strong ego and sense of identity that we can start questioning who we really are. That's when people in the beginning, when people are building egos, they focus on what makes them unique. They buy expensive cars or whatever, and they think I am this car. You know, what establishes my identity is the things I own.
 
 [01:13:07] Art Bell:  
 Well, that's because we all watch television and we see the guy with the cool car gets the cool girl.
 
 [01:13:12] Walter Semkiw:  
-Right, but that's that's what I would say is in the first half of evolution. And in the same way, we identify with our ethnic background or our religious background. We identify with these what makes us separate. And in the book, I use this analogy that you can look at all of life as a big web, and this is actually an old Hindu concept, but Christ also talks about it. And you can think of all of existence as made up of a big web, and all the knots that make up the web or the net are individual people. But each person is interconnected in this web by all the the cords of the web. Well, in the beginning, when we're just trying to form our egos, it's like we're trying to develop a stronger or bigger knot. You know, the the crosslink between the cords, and and thinking about the whole web is too confusing, and that's when people kind of focus on separateness. You know, how am I different and how am I better than other people?
+Right, but that's that's what I would say is in the first half of evolution. And in the same way, we identify with our ethnic background or our religious background. We identify with these what makes us separate. And in the book, I use this analogy that you can look at all of life as a big web, and this is actually an old Hindu concept, but Christ also talks about it. And you can think of all of existence as made up of a big web, and all the knots that make up the web or the net are individual people. But each person is interconnected in this web by all the cords of the web. Well, in the beginning, when we're just trying to form our egos, it's like we're trying to develop a stronger or bigger knot. You know, the crosslink between the cords, and and thinking about the whole web is too confusing, and that's when people kind of focus on separateness. You know, how am I different and how am I better than other people?
 
 [01:14:20] Art Bell:  
 Can I try something out on you?
@@ -874,7 +874,7 @@ And I think basically that's that's the whole process of incarnating into Earth 
 I know, but where is the progression? That's what is missing for me in in the concept of reincarnation. In other words, we still have to begin as babies without an ego, without spirituality specifically, and we progress. We get an ego. We begin to mellow as we age. We become more spiritual until the end, when our ego sort of leaves, and we tend to take earthly possessions and say, "The hell with this! Who needs them?"
 
 [01:16:35] Walter Semkiw:  
-Well, there definitely is a progression, and people. One thing that's also very obvious to me in doing this research, past life research, is people bring in their their level of spiritual progression from before. And the reason that I'm talking you to you today, and the reason that I've done all this research and have pursued it, is because I worked on all this stuff before, and I brought it with me. And I remember in another life.
+Well, there definitely is a progression, and people. One thing that's also very obvious to me in doing this research, past life research, is people bring in their level of spiritual progression from before. And the reason that I'm talking you to you today, and the reason that I've done all this research and have pursued it, is because I worked on all this stuff before, and I brought it with me. And I remember in another life.
 
 [01:17:06] Art Bell:  
 In another life, is that what you mean?
@@ -892,7 +892,7 @@ Well, I think there's several reasons for it. One, I think that and and another 
 Are we like marionettes?
 
 [01:18:28] Walter Semkiw:  
-No, but see the the whole beauty of it is we still have free will, and that's that kind of goes back to what I was saying about the whole point of earth life is it's the proof of the pudding. We have free will to act out, and and by doing so, we really see who we are.
+No, but see the whole beauty of it is we still have free will, and that's that kind of goes back to what I was saying about the whole point of earth life is it's the proof of the pudding. We have free will to act out, and and by doing so, we really see who we are.
 
 It's kind of a simple example. I mean, everybody knows the Ten Commandments, and if everybody followed the Ten Commandments, it would be a pretty nice world. But but many people don't.
 
@@ -909,10 +909,10 @@ Progress or regress.
 Right.
 
 [01:19:51] Art Bell:  
-All right. I've heard a lot of people talk about reincarnation, as you are now speaking of it. But I have never heard anybody put forth the theory or the I'm sure you would say fact that not only do we reincarnate, but we reincarnate physically. In other words, we always imagine a spirit, a spiritual soul that we have that that may reincarnate, but that it might come down in an entirely different body that has no physical likeness whatsoever to the the prior physical body occupied. But you're saying that the proof lies in in the fact that that actually we come back looking much like our prior life.
+All right. I've heard a lot of people talk about reincarnation, as you are now speaking of it. But I have never heard anybody put forth the theory or the I'm sure you would say fact that not only do we reincarnate, but we reincarnate physically. In other words, we always imagine a spirit, a spiritual soul that we have that that may reincarnate, but that it might come down in an entirely different body that has no physical likeness whatsoever to the prior physical body occupied. But you're saying that the proof lies in in the fact that that actually we come back looking much like our prior life.
 
 [01:20:40] Walter Semkiw:  
-Yeah, it seems like there's like a spiritual genetic code, and there's like a imprint or fingerprint that our our spirits kind of have. And then when a spirit puts down another body, it has the same traits, and and actually and personality traits are the same too, you know, and it doesn't mean that you're always going to do the same thing and or do the same work. Though there is a tendency towards that, but the way that you approach things
+Yeah, it seems like there's like a spiritual genetic code, and there's like a imprint or fingerprint that our spirits kind of have. And then when a spirit puts down another body, it has the same traits, and and actually and personality traits are the same too, you know, and it doesn't mean that you're always going to do the same thing and or do the same work. Though there is a tendency towards that, but the way that you approach things
 
 [01:21:14] Art Bell:  
 Yeah, but the physical the physical similarities that have caused you to become a believer beyond any question that to me is amazing. I mean, how did you, other than obviously the research on yourself, you began researching others?
@@ -939,7 +939,7 @@ That she had found. I said, "Please get me a picture of this guy."
 So, in other words, you're really talking about soulmates here.
 
 [01:22:56] Walter Semkiw:  
-Well, it's karmic bonds. You know, we, you know, I don't think you have one single soulmate. People who feel like soulmates are simply people that you have strong karmic ties to that you've had many lifetimes before with. But what I was trying to say is, the the new husband in this lifetime looks just like the first husband in the last lifetime.
+Well, it's karmic bonds. You know, we, you know, I don't think you have one single soulmate. People who feel like soulmates are simply people that you have strong karmic ties to that you've had many lifetimes before with. But what I was trying to say is, the new husband in this lifetime looks just like the first husband in the last lifetime.
 
 [01:23:20] Art Bell:  
 Got you.
@@ -1038,7 +1038,7 @@ If you're Islamic, you'll create an Islamic kind of vision of where you go.
 Okay.
 
 [01:35:01] Walter Semkiw:  
-And then after you get used to where you're at, then then you kind of get have to do some work and and learning. And I think everybody goes through a life review where they see what they did in the past lifetime, but I think what happens, and and part of this is based on reading people like Rudolf Steiner, that we actually have to see what we did to other people from their point of view.
+And then after you get used to where you're at, then then you kind of get have to do some work and and learning. And I think everybody goes through a life review where they see what they did in the past lifetime, but I think what happens, and part of this is based on reading people like Rudolf Steiner, that we actually have to see what we did to other people from their point of view.
 
 [01:35:26] Art Bell:  
 I know a past life researcher, Dr. Goldberg. Are you familiar with that name?
@@ -1205,7 +1205,7 @@ Then he says again, every soul comes into this world strengthened by the victori
 Who actually voted all of this out?
 
 [01:46:04] Walter Semkiw:  
-Okay, well, what happened is, you know, the church became very political. When Constantine made it the official religion of Rome, it was no longer just a religion; it was a religion and a state. You know, the the political power and the the church were kind of intertwined.
+Okay, well, what happened is, you know, the church became very political. When Constantine made it the official religion of Rome, it was no longer just a religion; it was a religion and a state. You know, the political power and the church were kind of intertwined.
 
 [01:46:25] Art Bell:  
 It remains so,
@@ -1259,7 +1259,7 @@ Right, and it even gets worse. It also, in the Catholic Encyclopedia, it states 
 I'm going to tell you why I think that happened, and let's see if you agree with me or not. I think that that was basically stripped from the main body of Christianity because of control. In other words, in other words, if people actually thought they had another shot at things, and that it wasn't lights out or heaven or hell or whatever it is that we suggest in modern Christianity will occur when one passes away, then then how does a church control you without the fear of God? A very frequently used phrase. There is no real control. The only control is if you have fear for what will become of you after your one lifetime?
 
 [01:52:35] Walter Semkiw:  
-Well, I think you get an A for your analysis, and basically the what's even more convincing about that argument is the fact that it's not only been taken out of Christianity, but it's been taken out of other religions too. Reincarnation is in the Quran, and it's also in the historically Jews believed in reincarnation. All the these kind of powerhouse religions took it out for the very reason you're saying power. Yeah, because if if you accept reincarnation and karma, where every person is responsible for their actions, and they have to come back and and live through the karma that they generated.
+Well, I think you get an A for your analysis, and basically the what's even more convincing about that argument is the fact that it's not only been taken out of Christianity, but it's been taken out of other religions too. Reincarnation is in the Quran, and it's also in the historically Jews believed in reincarnation. All the these kind of powerhouse religions took it out for the very reason you're saying power. Yeah, because if if you accept reincarnation and karma, where every person is responsible for their actions, and they have to come back and live through the karma that they generated.
 
 [01:53:27] Art Bell:  
 Right.
@@ -1325,7 +1325,7 @@ Right.
 We would
 
 [01:56:16] Walter Semkiw:  
-We would we would go into our intellects about it and and we wouldn't emotionally experience it.
+We would we would go into our intellects about it and we wouldn't emotionally experience it.
 
 [01:56:23] Walter Semkiw:  
 But the bottom line, it kind of goes back to that idea of there's the Ten Commandments. Everybody knows about it, but how many people break them?
@@ -1420,7 +1420,7 @@ Has to be true yeah
 Yeah so I mean it basically you know I think it's very strong supporting evidence that there's life after death you know so I I think that's I really love his work and I like his books and you know I admire his work
 
 [02:05:34] Art Bell:  
-Well I've seen a lot of research scientists and physicians I might add doctor who say boulderdash all of this NDE stuff boulderdash what happens to your brain when you die is that the the brain starved for oxygen immediately begins dying from the outside in which accounts for the the center of light that you see, and this is all physiological and has nothing to do with spirit or anything else. And I've seen any number of scientists and doctors state exactly that. Well, they're
+Well I've seen a lot of research scientists and physicians I might add doctor who say boulderdash all of this NDE stuff boulderdash what happens to your brain when you die is that the brain starved for oxygen immediately begins dying from the outside in which accounts for the center of light that you see, and this is all physiological and has nothing to do with spirit or anything else. And I've seen any number of scientists and doctors state exactly that. Well, they're
 
 [02:06:14] Walter Semkiw:  
 Wrong. They're
@@ -1468,7 +1468,7 @@ And it's available also through bookstores. Though at this point in time, I don'
 A lot of people that listen to me are very computer oriented, so they're very likely to go either to your website or `amazon.com`, one of the two.
 
 [02:07:56] Walter Semkiw:  
-But what I was going to say with James Van Praagh and another part of the project is the astrology part, and most of astrology that's out there, I don't believe, and I don't believe that the natal horoscope actually determines your personality. But there is a part of astrology that I think is real, and it's called the the. I mean, the the part that I'm thinking of or talking about is the transits, and the transits are the real planets orbiting in space as they make angles to your natal planets. And when these these geometric angles form, things are supposed to happen in your life.
+But what I was going to say with James Van Praagh and another part of the project is the astrology part, and most of astrology that's out there, I don't believe, and I don't believe that the natal horoscope actually determines your personality. But there is a part of astrology that I think is real, and it's called the the. I mean, the part that I'm thinking of or talking about is the transits, and the transits are the real planets orbiting in space as they make angles to your natal planets. And when these geometric angles form, things are supposed to happen in your life.
 
 [02:08:30] Art Bell:  
 In other words, where the specifically where the planets were at the moment of your birth.
@@ -1513,7 +1513,7 @@ It's Astrology for Regular People.
 Astrology for Regular People.
 
 [02:13:46] Walter Semkiw:  
-And the the author is actually under the project name, which is Pluto Project.
+And the author is actually under the project name, which is Pluto Project.
 
 [02:13:52] Art Bell:  
 Okay.
@@ -1525,7 +1525,7 @@ And basically, the book is much more than just a book on astrology.
 Sure.
 
 [02:14:00] Walter Semkiw:  
-It's about understanding people through the planetary archetypes of astrology, and you don't even have to have a natal horoscope to use that. And it talks about the the transits. And I got a boost from James Van Praagh. Actually, I didn't finish that story, but the young man who suicided and was getting a message through to his mother through James Van Praagh said that what she should do is go to an astrologer and see what she's going through astrologically. That she was going through a period of transformation that began with his death. And basically, what I think the spirit was saying is check out your transits, which is what the book is about. And then it does talk about. It gives all the information, the bottom lines on reincarnation and destiny and free will, and goes into the explanation of web consciousness and ego consciousness,
+It's about understanding people through the planetary archetypes of astrology, and you don't even have to have a natal horoscope to use that. And it talks about the transits. And I got a boost from James Van Praagh. Actually, I didn't finish that story, but the young man who suicided and was getting a message through to his mother through James Van Praagh said that what she should do is go to an astrologer and see what she's going through astrologically. That she was going through a period of transformation that began with his death. And basically, what I think the spirit was saying is check out your transits, which is what the book is about. And then it does talk about. It gives all the information, the bottom lines on reincarnation and destiny and free will, and goes into the explanation of web consciousness and ego consciousness,
 
 [02:15:04] Walter Semkiw:  
 And you can get it through our website, which is `www.plutoproject.com`, or our toll-free number, which is 888-22-PLUTO.
@@ -1636,7 +1636,7 @@ Hi. How are you? My name is Robert. I'm an amateur radio operator. I'm not going
 I would have to do that because I would need your address.
 
 [02:20:57] Caller 8 (Robert):  
-Okay, I have a liberal arts degree and a theater degree from a community college, and I'm working on a psychology degree. And I wanted to ask him about the the biological process involved in in in reincarnation. Now I've experienced things where I've actually had a woman come up to me and tell me that she has been searching for me her whole life that I was her. That she came to America just to find me.
+Okay, I have a liberal arts degree and a theater degree from a community college, and I'm working on a psychology degree. And I wanted to ask him about the biological process involved in in in reincarnation. Now I've experienced things where I've actually had a woman come up to me and tell me that she has been searching for me her whole life that I was her. That she came to America just to find me.
 
 [02:21:26] Art Bell:  
 Oh, my.
@@ -1690,7 +1690,7 @@ Well, all this happened after the Bible. None, none of this is part of the Bible
 Okay.
 
 [02:23:38] Walter Semkiw:  
-I mean, what we're dealing with is church doctrine after the New Testament was written. Yes. Yeah. So it's basically, you know, the thing is, the the way that I would think of it is that the church authorities are people just like you and me, you know, and they're like struggling to make sense of it all, and they want to promote, you know, what what was there before.
+I mean, what we're dealing with is church doctrine after the New Testament was written. Yes. Yeah. So it's basically, you know, the thing is, the way that I would think of it is that the church authorities are people just like you and me, you know, and they're like struggling to make sense of it all, and they want to promote, you know, what what was there before.
 
 [02:24:09] Caller 9 (Steve):  
 Okay.
@@ -1702,7 +1702,7 @@ But they're human beings, and they can make mistakes.
 Now, yep. Is there anywhere in the Bible that kind of yep refers to it that they don't touch on or?
 
 [02:24:18] Art Bell:  
-Well, you know what, sir, it's in the Bible if you look for it. Okay. But but what the doctor is talking about is the vote that set the the church on its doctrine course that it remains on today. And and by the way, I understand that the the vote that reincarnation lost by one vote.
+Well, you know what, sir, it's in the Bible if you look for it. Okay. But but what the doctor is talking about is the vote that set the church on its doctrine course that it remains on today. And and by the way, I understand that the vote that reincarnation lost by one vote.
 
 [02:24:37] Caller 9 (Steve):  
 Oh Lord.
@@ -1948,7 +1948,7 @@ The scariest thing. You know what made me think that is that a neighbor that pas
 Recognize your neighbor in that?
 
 [02:39:04] Caller 13 (Robert):  
-It followed me around for months, and and my neighbor used to always talk to me. Won't talk to anybody else but me.
+It followed me around for months, and my neighbor used to always talk to me. Won't talk to anybody else but me.
 
 [02:39:10] Art Bell:  
 Really?
@@ -2107,7 +2107,7 @@ If there's a karmic price to pay.
 Yeah, but I'm always going to try to overcome my enemies. I can't help but just in that nature.
 
 [02:44:13] Art Bell:  
-Well, that's human nature, but still, nevertheless, the the answer to your question is there is a restraint. If you believe in reincarnation and you believe in karmic payback, then you don't do things in the present life as though it doesn't matter because you're coming back. Because when you come back, you're going to come back and you're going to pay the price.
+Well, that's human nature, but still, nevertheless, the answer to your question is there is a restraint. If you believe in reincarnation and you believe in karmic payback, then you don't do things in the present life as though it doesn't matter because you're coming back. Because when you come back, you're going to come back and you're going to pay the price.
 
 [02:44:35] Caller 16:  
 I understand that part, Art. But anyway, if I think I just do it once, then I'm going to try to do it right the first time, and that's sort of human nature too. But on another subject, there's a fellow whose name is David Blaine. Did you have him?
@@ -2224,7 +2224,7 @@ What a pretty good idea!
 Yeah, just wondered that, and I thought maybe you'd ask Ed Dames next time you talk to him.
 
 [02:49:01] Art Bell:  
-I will indeed. Thank you. Oh, what a pretty interesting concept that the the inscriptions that we have found in ancient Egypt, and I might add, by the way, elsewhere, are future visions as opposed to ancient civilizations. One has to imagine the possibility, anyway, right? That they are future visions, essentially remote viewed by somebody in the past, Because remote viewing, or its rough equivalent, if not its modern refinement, have always been with human beings in terms of ability. Do the wild thing at 775-727-1295.
+I will indeed. Thank you. Oh, what a pretty interesting concept that the inscriptions that we have found in ancient Egypt, and I might add, by the way, elsewhere, are future visions as opposed to ancient civilizations. One has to imagine the possibility, anyway, right? That they are future visions, essentially remote viewed by somebody in the past, Because remote viewing, or its rough equivalent, if not its modern refinement, have always been with human beings in terms of ability. Do the wild thing at 775-727-1295.
 
 But David, I can't allow you to put your last name on the air.
 

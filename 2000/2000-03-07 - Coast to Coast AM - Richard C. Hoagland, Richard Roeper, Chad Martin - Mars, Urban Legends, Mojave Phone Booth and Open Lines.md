@@ -473,7 +473,7 @@ And you know we're coming up to the year, and then a different film premiered, c
 Yeah.
 
 [00:28:07] Richard C. Hoagland:  
-So I look. I am praying that Brian De Palma, because of the relationship with Bruce De Palma, may I ask a question? Who was our our colleague?
+So I look. I am praying that Brian De Palma, because of the relationship with Bruce De Palma, may I ask a question? Who was our colleague?
 
 [00:28:14] Art Bell:  
 Yes.
@@ -710,7 +710,7 @@ Oh,
 Sure,
 
 [00:43:27] Richard Roeper:  
-Sure. But this, this, you know, this whole horror story element about the kidney theft. Now, what I love about that story is that this this gal or gals who are out there doing this this harvesting of vital organs that they're nice enough to submerge the guy in a tub of ice and put him near a phone and then give him a a note saying call nine one one. You think if they're going to be as heartless to heartless enough to take the kidney that they'd go ahead and let the guy die? I love that part of the story. I also like the idea that that some woman who's wearing a a short skirt and high heels and picks up a guy in a bar has the skills, the surgical skills to actually remove the organ and take it, and that she has the connections that she knows where to sell it in the black market.
+Sure. But this, this, you know, this whole horror story element about the kidney theft. Now, what I love about that story is that this this gal or gals who are out there doing this this harvesting of vital organs that they're nice enough to submerge the guy in a tub of ice and put him near a phone and then give him a note saying call nine one one. You think if they're going to be as heartless to heartless enough to take the kidney that they'd go ahead and let the guy die? I love that part of the story. I also like the idea that that some woman who's wearing a short skirt and high heels and picks up a guy in a bar has the skills, the surgical skills to actually remove the organ and take it, and that she has the connections that she knows where to sell it in the black market.
 
 [00:44:08] Art Bell:  
 Oh well, now wait a minute. You got to imagine there's a skilled team of you know very dark surgeons waiting that will rush in once the Mickey takes its effect and do their job and take the kidney away in one of those little things with ice in it. In
@@ -764,7 +764,7 @@ It really is, because it used to take you know years for these things to develop
 That's it.
 
 [00:47:34] Richard Roeper:  
-And here's one I get almost every day, and most of the time when I get this one from people, they think it's true and they want me to write the, the expose on this, and it's about the, the supposed study conducted at the University of New Hampshire, on Kentucky Fried Chicken, the chicken itself, in which they determined that it's not made from an actual chicken, but it's made from a synthetic grade of chicken, and that's why Kentucky Fried Chicken has name has changed its name to KFC. I love that one. And so they're calling it KFC now because the truth is it's not really chicken, and government you know regulations prohibit them from calling it something it's not. And please be aware of this. And the poor poor folks at the University of New Hampshire have actually had a you know issued statement saying, guess what? We've never done such a study. Of course, Kentucky Fried Chicken has been reduced to having to tell people,
+And here's one I get almost every day, and most of the time when I get this one from people, they think it's true and they want me to write the expose on this, and it's about the supposed study conducted at the University of New Hampshire, on Kentucky Fried Chicken, the chicken itself, in which they determined that it's not made from an actual chicken, but it's made from a synthetic grade of chicken, and that's why Kentucky Fried Chicken has name has changed its name to KFC. I love that one. And so they're calling it KFC now because the truth is it's not really chicken, and government you know regulations prohibit them from calling it something it's not. And please be aware of this. And the poor poor folks at the University of New Hampshire have actually had a you know issued statement saying, guess what? We've never done such a study. Of course, Kentucky Fried Chicken has been reduced to having to tell people,
 
 [00:48:23] Richard Roeper:  
 Yeah, look, we changed their name nine years ago to KFC because fried just doesn't have a good connotation anymore. We didn't want people saying fried, and also because they offer so many other foods.
@@ -923,7 +923,7 @@ Well, we’re to imagine that maybe the tabloid paid a model a couple hundred do
 It's a fun story. I see. All right. Well, let's see. You've got so many here that I want to know about the bar the prehistoric Barbie doll.
 
 [01:01:04] Richard Roeper:  
-Yeah, that's kind of a fun one. That's the story about the the burnt out hippie who keeps digging up things in his backyard and thinking he's found artifacts from a previous time, and he sends them in to the Smithsonian, and they they finally write him a letter back in very technical terms, explaining to him that what he thinks is this prehistoric fossil is actually a Barbie doll, and they they use all these terms that make it seem like you know they're basically trying to tell him, hey, you know you're nuts and you're wasting our time. And supposed letter from the Smithsonian has been circulating for years because it's like it's supposed to be example of how they're wasting our time with government money and resources by responding to these nutcases. But you call the Smithsonian and they say, look, you know we've never had anybody who's received a Barbie doll, and if we did, we wouldn't waste our time sending him a letter back explaining to him that he sent us a Barbie doll.
+Yeah, that's kind of a fun one. That's the story about the burnt out hippie who keeps digging up things in his backyard and thinking he's found artifacts from a previous time, and he sends them in to the Smithsonian, and they they finally write him a letter back in very technical terms, explaining to him that what he thinks is this prehistoric fossil is actually a Barbie doll, and they they use all these terms that make it seem like you know they're basically trying to tell him, hey, you know you're nuts and you're wasting our time. And supposed letter from the Smithsonian has been circulating for years because it's like it's supposed to be example of how they're wasting our time with government money and resources by responding to these nutcases. But you call the Smithsonian and they say, look, you know we've never had anybody who's received a Barbie doll, and if we did, we wouldn't waste our time sending him a letter back explaining to him that he sent us a Barbie doll.
 
 [01:01:57] Art Bell:  
 All right, this is one that I get. I think I get it every day, actually. And this is kind of adult oriented, but it's the Good Luck Mr. Gorsky story about the first man upon the moon and Neil
@@ -962,7 +962,7 @@ And he said, well, gosh, been so long. I'll finally tell the truth about this st
 He's actually kind of a mysterious fellow, and a lot he really is.
 
 [01:04:53] Richard Roeper:  
-Yeah, he really is. And and the the folks at NASA strongly advised me that I probably wouldn't want to waste my time bothering this guy with the story. And I thought, you know, out of all due respect to the guy, I'm going to let it go because we know it's not true. But I was very tempted to call him up and say, Hey, it's Gorsky calling. Not the present story about me. I
+Yeah, he really is. And and the folks at NASA strongly advised me that I probably wouldn't want to waste my time bothering this guy with the story. And I thought, you know, out of all due respect to the guy, I'm going to let it go because we know it's not true. But I was very tempted to call him up and say, Hey, it's Gorsky calling. Not the present story about me. I
 
 [01:05:14] Art Bell:  
 Just wanted to thank you, Neil. So that one-I mean, I literally get that one every day. That one is really back up and going.
@@ -1196,7 +1196,7 @@ Oh yeah, and of course, going all the way back to the infamous one about good ol
 Wait a minute, you mean he's not?
 
 [01:25:52] Richard Roeper:  
-I don't think so. Although I'd like to believe that you could pay an extra five bucks in Disneyland and maybe see Walt frozen, but he's actually, I believe, buried out in California. But the Disney, the Disney company, has been the subject of so many urban legends and rumors, and and some of them are internet based. For example, you often hear about the Disney company offering free vacations to the first 1,000 people who respond to an email, or $500 vouchers, et cetera, et cetera, and they're usually signed by a supposed Walt Disney Junior, Walt's son. Well, there is no Walt Disney Junior. There's a Roy Disney Junior, but of course he would be Roy's son, not Walt's son, and he was Walt's nephew. Probably more interesting and fascinating, and also more based in truth, are are some of the the urban legends surrounding subliminal images in Disney films.
+I don't think so. Although I'd like to believe that you could pay an extra five bucks in Disneyland and maybe see Walt frozen, but he's actually, I believe, buried out in California. But the Disney, the Disney company, has been the subject of so many urban legends and rumors, and and some of them are internet based. For example, you often hear about the Disney company offering free vacations to the first 1,000 people who respond to an email, or $500 vouchers, et cetera, et cetera, and they're usually signed by a supposed Walt Disney Junior, Walt's son. Well, there is no Walt Disney Junior. There's a Roy Disney Junior, but of course he would be Roy's son, not Walt's son, and he was Walt's nephew. Probably more interesting and fascinating, and also more based in truth, are are some of the urban legends surrounding subliminal images in Disney films.
 
 [01:26:45] Art Bell:  
 Oh yes,
@@ -1208,7 +1208,7 @@ Animated films.
 Yes,
 
 [01:26:48] Richard Roeper:  
-And here's a case where you really have to say they could be true depending on your interpretation, and your listeners will probably recall some of the controversies about various Disney movies in which, if you look really closely, or if you actually, you know, freeze frame the the movie itself, you'll see things. Whether it's a image of the word " sex" in the sky in in some clouds of smoke, or perhaps some naughty parts on Jessica Rabbit in the movie Who Framed Roger Rabbit, and you know, it has been kind of determined over the years that certain Disney animators like to have a little fun and maybe sneak something in there once.
+And here's a case where you really have to say they could be true depending on your interpretation, and your listeners will probably recall some of the controversies about various Disney movies in which, if you look really closely, or if you actually, you know, freeze frame the movie itself, you'll see things. Whether it's a image of the word " sex" in the sky in in some clouds of smoke, or perhaps some naughty parts on Jessica Rabbit in the movie Who Framed Roger Rabbit, and you know, it has been kind of determined over the years that certain Disney animators like to have a little fun and maybe sneak something in there once.
 
 [01:27:29] Art Bell:  
 So, also, in other words, you're saying
@@ -1220,7 +1220,7 @@ Maybe. I'm saying maybe, and it's sort of like the truth is in the eye of the be
 Well, you you looked, right? So, what have you beheld?
 
 [01:27:41] Richard Roeper:  
-I have, all in the name of research. I've spent some time on this. Well, I can give you one case where absolutely there was an image, and that's the movie called The Rescuers, which was released originally in 1977, but was re-released just about one year ago in the in the winter of 1999. And about 38 minutes into the movie, there was a scene where a train is is flying through a town, and in the the window of a particular building, you can see a topless woman, and you have to actually freeze frame the VCR because it was exactly two frames out of 110,000 frames in the movie. But sure enough, there was this topless girl, and Disney had to recall 3.4 million copies of the movie because of some animators' prank, and they actually did release a statement saying, "Yep, it's there, and yep, we're sorry, and yep, we're going to recall the movie because this is supposed to be for kids."
+I have, all in the name of research. I've spent some time on this. Well, I can give you one case where absolutely there was an image, and that's the movie called The Rescuers, which was released originally in 1977, but was re-released just about one year ago in the in the winter of 1999. And about 38 minutes into the movie, there was a scene where a train is is flying through a town, and in the window of a particular building, you can see a topless woman, and you have to actually freeze frame the VCR because it was exactly two frames out of 110,000 frames in the movie. But sure enough, there was this topless girl, and Disney had to recall 3.4 million copies of the movie because of some animators' prank, and they actually did release a statement saying, "Yep, it's there, and yep, we're sorry, and yep, we're going to recall the movie because this is supposed to be for kids."
 
 [01:28:36] Art Bell:  
 And I wonder if the animator is still at Disney.
@@ -1448,7 +1448,7 @@ Yes, sir.
 I've a question for Richard. Has he ever on Three Men and a Baby? Has he ever watched it past where you see the figurine in the window? You know how the movie will pan right, and usually most people stop it, but if you watch it further in slow motion as they come back past the window, the figurine is gone. And if you look in the left-hand corner by the curtain, there is a shotgun sitting stock or stock down with the barrel up in that corner.
 
 [01:40:42] Richard Roeper:  
-I know what you're talking about. It does seem to be a shotgun, and I guess again I think it has something to do with the continuity where something was left there. And it really is when you think about it for a major motion picture, really sloppy filmmaking. Yeah. But I'll tell you what. I'll take a look at it one more time. And there is something, as you mentioned, Art. There's something eerie about that picture, even when you know the the truth. I don't know. It does have a strange look to it.
+I know what you're talking about. It does seem to be a shotgun, and I guess again I think it has something to do with the continuity where something was left there. And it really is when you think about it for a major motion picture, really sloppy filmmaking. Yeah. But I'll tell you what. I'll take a look at it one more time. And there is something, as you mentioned, Art. There's something eerie about that picture, even when you know the truth. I don't know. It does have a strange look to it.
 
 [01:41:04] Art Bell:  
 It's just hard to buy that in the editing process they could get a frame in there like that. It's just it's hard to buy. I mean, I guess anything can happen, so
@@ -1466,7 +1466,7 @@ Hi, Art. Hi, Richard. Hi. Art, this one might be your favorite one.
 Okay.
 
 [01:41:48] Caller 2:  
-With Unsolved Mysteries, the the little children pushing the car over the railroad tracks.
+With Unsolved Mysteries, the little children pushing the car over the railroad tracks.
 
 [01:41:57] Art Bell:  
 I. Oh, this is no urban legend. I Richard.
@@ -1658,7 +1658,7 @@ It does. It does, and it's on Snopes. So that and two like urban legends, and th
 Oh my God!
 
 [01:50:28] Richard Roeper:  
-Yeah, the tainted needles in the payphones is a is a popular new, relatively new urban legend, and that's one of the rare cases where the urban legend has been copied by real life. There were a couple of pranksters in West Virginia last year who did start leaving needles, not tainted with any deadly disease, but they did think it was funny to leave some hypodermic needles in the the slots of some payphones. Oh! In response to the police saying that it was an urban legend in the first place, so now it's true, but it's only true because they heard it as a rumor.
+Yeah, the tainted needles in the payphones is a is a popular new, relatively new urban legend, and that's one of the rare cases where the urban legend has been copied by real life. There were a couple of pranksters in West Virginia last year who did start leaving needles, not tainted with any deadly disease, but they did think it was funny to leave some hypodermic needles in the slots of some payphones. Oh! In response to the police saying that it was an urban legend in the first place, so now it's true, but it's only true because they heard it as a rumor.
 
 [01:50:58] Art Bell:  
 Now there was a movie about urban legends, in which the plot was some character acting out all the urban legends,
@@ -2406,7 +2406,7 @@ Yeah, so I took the phone off the hook, and I get in my van, and I'm just I can'
 Actually, I tell people across this country that where I live, you can look and you can see the Milky Way literally from one horizon all the way to the other horizon.
 
 [02:23:16] Chad Martin:  
-Yes, I know. I've seen it. Right. It's incredible. So I'm enjoying the view, and God, I hope I can describe this right. It's the entrance. I need to get right on this. At the, I see a a pinpoint of light. At the second, at the second I see the pinpoint of light. It burst out to the sides. I would say like a a lighthouse beacon. Yeah. You know the light got wider as it went out.
+Yes, I know. I've seen it. Right. It's incredible. So I'm enjoying the view, and God, I hope I can describe this right. It's the entrance. I need to get right on this. At the, I see a pinpoint of light. At the second, at the second I see the pinpoint of light. It burst out to the sides. I would say like a lighthouse beacon. Yeah. You know the light got wider as it went out.
 
 [02:23:42] Art Bell:  
 Right.
@@ -2454,7 +2454,7 @@ Well, yeah. Here, let me imagine what might be in your mind. I mean, you're 24 m
 Yeah.
 
 [02:25:10] Art Bell:  
-And you're all alone, and it's nighttime, and it's dark, and here comes this thing toward you. I mean, you could imagine being I don't know disemboweled and left in the desert like a a gutted cow.
+And you're all alone, and it's nighttime, and it's dark, and here comes this thing toward you. I mean, you could imagine being I don't know disemboweled and left in the desert like a gutted cow.
 
 [02:25:23] Chad Martin:  
 Well, you know, actually, Art, you know, I'm not worried about that because of past experiences. I I kind of knew what they were there for. I hope I don't sound like a nut, but I kind of knew what was going to happen. I asked for it, and then I decided I changed my mind, and it left me alone. But it's exactly so you you wished it there. Oh, from I've seen it before, and now there
@@ -2598,7 +2598,7 @@ I think what you do is cool. Now, I can have Keith. I'm going to give your websi
 Sure.
 
 [02:31:41] Art Bell:  
-And I and I can have Keith put a a link up to it now. Is the in addition to photographs of the phone booth, the phone number is there also?
+And I and I can have Keith put a link up to it now. Is the in addition to photographs of the phone booth, the phone number is there also?
 
 [02:31:52] Chad Martin:  
 The phone number is on my opening page. Yes.
@@ -2715,11 +2715,11 @@ Right. Well, there it is. Not an urban legend, but really the real thing. Crazy 
 When the wind blows. Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies. 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:36:32] Art Bell:  
-Well, it's all true. Desert Chad's website is linked from our site now, and there are very good photographs of the phone booth out in the middle of nowhere where Chad goes. And I suggest you go take a look. Plus, this is such a catchy tune. You'll find it going through your brain again and again. If you go to the site, the urban legend site that was mentioned, we've got a link up there. You will see the bare-breasted photograph or frame that was referenced in the discussion we had a little while ago. It is one of several, many actually, that are there. But we have the the link to that website as well. So there you are. In a moment, we will we'll begin open lines. Anything you want to talk about? Fair game. I've got just a couple of things, but then we'll move to open lines. Once again, as far as the elections are concerned, I don't care. You know, if it's come down to Bush and Gore, you know what? I just don't care. Right back to where I was. Any little glimmer of hope that there could be some change, Bradley, maybe McCain, gone.
+Well, it's all true. Desert Chad's website is linked from our site now, and there are very good photographs of the phone booth out in the middle of nowhere where Chad goes. And I suggest you go take a look. Plus, this is such a catchy tune. You'll find it going through your brain again and again. If you go to the site, the urban legend site that was mentioned, we've got a link up there. You will see the bare-breasted photograph or frame that was referenced in the discussion we had a little while ago. It is one of several, many actually, that are there. But we have the link to that website as well. So there you are. In a moment, we will we'll begin open lines. Anything you want to talk about? Fair game. I've got just a couple of things, but then we'll move to open lines. Once again, as far as the elections are concerned, I don't care. You know, if it's come down to Bush and Gore, you know what? I just don't care. Right back to where I was. Any little glimmer of hope that there could be some change, Bradley, maybe McCain, gone.
 
 So, it's a nightmare. It's going to be a choice between Bush, who I consider to be personally gives me the creeps. Maybe it's just because he looks so much like his dad. I don't know. And Gore, who will be a continuation, no doubt of. And you know, I already know what the campaign is going to be about. Gore took money at a Buddhist temple. Right, pound that one. Gore is going to probably draw parallels to the last part of the Bush president, and you know the whole thing. 
 
-Oh man, here's something kind of interesting though. This this appeared in the Chicago Sun-Times on February 29th. You can believe it or not, but it's true. The headline of the article, Keith, if you want to find it, go find it. It's called " Science Turns to Indians." Remember, I had a call about this NASA and the Indians. NASA sure is doing a lot of strange stuff lately. In an unusual marriage of interests, the federal government has turned to Indians to combat one of the greatest environmental challenges of the next millennium: climate change. Oh my God! You think about that for a minute. The federal government has turned to the American Native to fight one of the greatest environmental challenges, according to NASA, of the next millennium: climate change. Hello, the convergence is part of a trend initiated and supported by NASA to incorporate the multi-generational perspectives spanning centuries with NASA's scientific data on phenomena such as ozone depletion and rising oceans. NASA scientists, grants, and technologies are also supporting American Indians' assessments of climate impact on their homelands. For example, Cornell University's Akwe:kon Press has published a double issue of its widely circulated journal, Native Americas, with the help of a $61,000 grant from NASA's Earth Sciences Enterprise Division. Despite centuries of skepticism, the intersection of hard scientific investigation and the views of American Indians is clear," said Verna Teller, former Pueblo governor and project director for the Native Peoples Native Homelands Southwest Initiative. Scientists, as she goes on, have always been skeptical, but now we have come full circle. So, there's one that's not an urban legend. If you want to check the, if you want to check the story yourself, you go to the Chicago Sun Times. Pull up the story called " Science Turns to Indians," February 29th of 2000. Read it for yourself. Now, why, I ask myself, would NASA turn to the American Native to find out what's going on with climate change? Well, I had some pretty serious American natives on a couple of years ago. Hopi Indians, Hopi elders, actually, they said the change is not coming, Art. It's here. That's why we're on the air with you. And so now, all of a sudden, in a turnabout, a big turnabout, NASA is listening to American natives. A tale from Nebraska, from a listener of KFAB eleven ninety AM in Nebraska, Omaha, says, " Good morning, Art. Urban legend? Some somebody is working at a gas station, and one of the regular customers came in with an infected black eye. The cashier asked the customer what happened. The customer said that she went to a strip bar with some friends. They sat near the stage, and she felt something moist hit her face. She wrote it off as sweat from the dancer. When she woke up the next day, her eye was infected. She went to the doctor and found out that a crab had laid eggs in her eye. A crab had laid eggs in her eye. Oh my God, that's that's nearly as bad as the Star Trek. Remember the the worm in the ear? The crab laying eggs. Oh, can you imagine that? The little guys are getting up and walking. You can feel them even with your lids closed, tromping across your eyeball. East of the Rockies, you're on the air. Good morning.
+Oh man, here's something kind of interesting though. This this appeared in the Chicago Sun-Times on February 29th. You can believe it or not, but it's true. The headline of the article, Keith, if you want to find it, go find it. It's called " Science Turns to Indians." Remember, I had a call about this NASA and the Indians. NASA sure is doing a lot of strange stuff lately. In an unusual marriage of interests, the federal government has turned to Indians to combat one of the greatest environmental challenges of the next millennium: climate change. Oh my God! You think about that for a minute. The federal government has turned to the American Native to fight one of the greatest environmental challenges, according to NASA, of the next millennium: climate change. Hello, the convergence is part of a trend initiated and supported by NASA to incorporate the multi-generational perspectives spanning centuries with NASA's scientific data on phenomena such as ozone depletion and rising oceans. NASA scientists, grants, and technologies are also supporting American Indians' assessments of climate impact on their homelands. For example, Cornell University's Akwe:kon Press has published a double issue of its widely circulated journal, Native Americas, with the help of a $61,000 grant from NASA's Earth Sciences Enterprise Division. Despite centuries of skepticism, the intersection of hard scientific investigation and the views of American Indians is clear," said Verna Teller, former Pueblo governor and project director for the Native Peoples Native Homelands Southwest Initiative. Scientists, as she goes on, have always been skeptical, but now we have come full circle. So, there's one that's not an urban legend. If you want to check the, if you want to check the story yourself, you go to the Chicago Sun Times. Pull up the story called " Science Turns to Indians," February 29th of 2000. Read it for yourself. Now, why, I ask myself, would NASA turn to the American Native to find out what's going on with climate change? Well, I had some pretty serious American natives on a couple of years ago. Hopi Indians, Hopi elders, actually, they said the change is not coming, Art. It's here. That's why we're on the air with you. And so now, all of a sudden, in a turnabout, a big turnabout, NASA is listening to American natives. A tale from Nebraska, from a listener of KFAB eleven ninety AM in Nebraska, Omaha, says, " Good morning, Art. Urban legend? Some somebody is working at a gas station, and one of the regular customers came in with an infected black eye. The cashier asked the customer what happened. The customer said that she went to a strip bar with some friends. They sat near the stage, and she felt something moist hit her face. She wrote it off as sweat from the dancer. When she woke up the next day, her eye was infected. She went to the doctor and found out that a crab had laid eggs in her eye. A crab had laid eggs in her eye. Oh my God, that's that's nearly as bad as the Star Trek. Remember the worm in the ear? The crab laying eggs. Oh, can you imagine that? The little guys are getting up and walking. You can feel them even with your lids closed, tromping across your eyeball. East of the Rockies, you're on the air. Good morning.
 
 [02:43:40] Caller 10:  
 How you doing, Ernie?
@@ -2852,7 +2852,7 @@ Well, both of them are kind of crazy.
 Oh yeah.
 
 [02:49:13] Art Bell:  
-And so they're fun to have on the air. I mean, they're just you know they there's some about country people. You know, they they lead the the hard life.
+And so they're fun to have on the air. I mean, they're just you know they there's some about country people. You know, they they lead the hard life.
 
 [02:49:20] Caller 12 (Ray):  
 Huh. Oh, and one more thing here. Can you give me that web page for Desert Chad?
@@ -2991,7 +2991,7 @@ Yeah.
 C k o n. Right. Press link of the American Indian Program website.
 
 [02:52:08] Caller 14 (Dave):  
-And there's a and there's the the website addresses follow. Did did that come through on the, on the fax?
+And there's a and there's the website addresses follow. Did did that come through on the, on the fax?
 
 [02:52:13] Art Bell:  
 It's hard to read.
@@ -3041,7 +3041,7 @@ Because there is no way they would go to the. I mean, publicly,
 I agree.
 
 [02:53:28] Caller 14 (Dave):  
-They would never. That's the the worst PR move you you know you could ever make.
+They would never. That's the worst PR move you you know you could ever make.
 
 [02:53:32] Art Bell:  
 Oh, I couldn't agree more with you, and and it's saying something about NASA's going through some kind of change.

@@ -233,7 +233,7 @@ Yeah.
 I interviewed Dr. Deutsberg.
 
 [00:20:06] Leonard G. Horowitz:  
-Yeah. Well, see, Dr. Deutsberg, I can tell you some fascinating things about Dr. Deutsberg's early research, because he developed numerous AIDS-like viruses with Dr. Robert Gallo and and under NCI contract. In fact, Dr. Duesberg was, and I show you his contract in Emerging Viruses, AIDS, and Ebola. I show you his specific contract. He was taking type C animal cancer viruses and and doing the same types of studies with these viruses that Dr. Gallo was working with monkeys with written biodynamics researchers. Duesberg was doing it in chickens, and even at one point, you know, Duesberg is claiming to this day he's the doctor for most of your listeners who may not know Duesberg. He's the doctor that's been claiming that HIV does not cause AIDS. Do
+Yeah. Well, see, Dr. Deutsberg, I can tell you some fascinating things about Dr. Deutsberg's early research, because he developed numerous AIDS-like viruses with Dr. Robert Gallo and and under NCI contract. In fact, Dr. Duesberg was, and I show you his contract in Emerging Viruses, AIDS, and Ebola. I show you his specific contract. He was taking type C animal cancer viruses and doing the same types of studies with these viruses that Dr. Gallo was working with monkeys with written biodynamics researchers. Duesberg was doing it in chickens, and even at one point, you know, Duesberg is claiming to this day he's the doctor for most of your listeners who may not know Duesberg. He's the doctor that's been claiming that HIV does not cause AIDS. Do
 
 [00:20:51] Art Bell:  
 You agree with him?
@@ -545,7 +545,7 @@ That's correct. It mutates about 5%, a little bit more than 5%, when it jumps fr
 Every time it jumps.
 
 [00:39:32] Leonard G. Horowitz:  
-That's correct. Now that's that's interesting. See, because most people don't know that that alone is an indication that this is a new virus, because older viruses they stabilize, they don't mutate so rapidly.
+That's correct. Now that's interesting. See, because most people don't know that that alone is an indication that this is a new virus, because older viruses they stabilize, they don't mutate so rapidly.
 
 [00:39:46] Art Bell:  
 I've got you. If AIDS ever became airborne, what would the result be?
@@ -664,7 +664,7 @@ I recall that. Yes.
 Now I found that extremely horrifying, based on the mass amount of evidence. I mean, we haven't even gotten into the social political background yet, and I talk about this. I mean, we haven't even launched into the most horrifying aspects of my book, Emerging Viruses: AIDS and Ebola. We haven't even talked yet about the fact that today's vaccines that we're giving our children by law, we're required to give our children, are littered with monkey virus contaminants as as well as other animal viruses. We haven't even begun to talk about the population control agenda. We haven't begun to talk about the fact that the same people who have been promoting population control are the same people who have been behind the development of AIDS-like and Ebola-like viruses, as well as the contaminated blood, as well as the contaminated vaccines.
 
 [00:48:34] Art Bell:  
-All right. Well, let's talk a little bit about the vaccines. That's that's horrible. You're saying that our children's vaccines are contaminated With monkey viruses?
+All right. Well, let's talk a little bit about the vaccines. That's horrible. You're saying that our children's vaccines are contaminated With monkey viruses?
 
 [00:48:43] Leonard G. Horowitz:  
 Yes, and you know, praise the Lord. This past week, if your listeners simply go out, they don't believe me. That's fine. Just go out to your newsstand right now and get Money Magazine, December '96 issue, if they're not already sold out. Because that has the first good article exposing the scam. To this very day, the FDA has to turn a blind eye to as many as 100 simian monkey viruses per dose of the oral polio vaccine that we are by law by required to give our children.
@@ -960,7 +960,7 @@ And then also for your for your folks on the web, they'll get a 20% discount if 
 Right, good. That's `www.artbell.com`. Let me read you a fax from a former research immunologist. It says, " Doctor, the main reason I left laboratory and clinical research is the possibility of contracting a disease, not just AIDS or hepatitis, but an odd autoimmune disease." After 15 years in the lab, it was alarming how many of my associates were contracting autoimmune diseases, diseases that attack their nerves or the lining of their blood vessels, etc. Many researchers contracted, I believe, it's mycoplasmic diseases from cell culture. These diseases were being routinely explained as genetically linked, but it is quite clear to me that they are an occupational hazard. Too many viruses, viral kinds, microplastic infections floating around in the air and environment in a laboratory and in the clinical setting. I walked away and became a medical writer. I don't believe these diseases are genetically linked at all, but rather manufactured. And by the way, I agree. Don't get a flu shot. They're processed too quickly with too many risk factors. Signed, Denise.
 
 [01:17:40] Leonard G. Horowitz:  
-Well, you just heard it from an expert, and that's exactly what we said. You know, that's exactly what I said. I know. You know, you heard. I mean, I can't tell you the number of researchers that I find that have left labs like Denise. They are appalled. I had another one in my seminar last night, a brilliant doctor who said she just got fed up. She was working under Fort Detrick biological weapons programs. Garth Nicolson had worked at Fort Detrick also. I mean, these these people are not fools.
+Well, you just heard it from an expert, and that's exactly what we said. You know, that's exactly what I said. I know. You know, you heard. I mean, I can't tell you the number of researchers that I find that have left labs like Denise. They are appalled. I had another one in my seminar last night, a brilliant doctor who said she just got fed up. She was working under Fort Detrick biological weapons programs. Garth Nicolson had worked at Fort Detrick also. I mean, these people are not fools.
 
 [01:18:12] Art Bell:  
 All right, Doctor, we've got a lot of people who want to speak with you, so let's try and take a few calls. Wildcard line, you're on the air with Doctor Leonard Horowitz. Hello.
@@ -1092,7 +1092,7 @@ Yeah, well, a blood sample. This is why many of the military personnel are very 
 You want blood? Well, I had heard that hair roots are a rich reservoir of DNA.
 
 [01:26:41] Leonard G. Horowitz:  
-Yeah, that's that's very plausible, and I don't doubt that what you are saying could be very, very possible.
+Yeah, that's very plausible, and I don't doubt that what you are saying could be very, very possible.
 
 [01:26:47] Art Bell:  
 All right, wildcard line. You are on the air with Doctor Leonard Horowitz. Welcome. Oh,
@@ -1239,7 +1239,7 @@ Right. Yeah.
 Because I was about six months, you know, six to nine months after I had the shot that I come down with it.
 
 [01:35:27] Leonard G. Horowitz:  
-Yeah, and my sister-in-law's case, I think the the liability exposure period ended in three years. I think you have to have to file suit within three years, but that's that's part of their game. I mean, it's just a horrifying reality. Now, now, get this. This is worse. Let me tell you. Let me. All
+Yeah, and my sister-in-law's case, I think the the liability exposure period ended in three years. I think you have to have to file suit within three years, but that's part of their game. I mean, it's just a horrifying reality. Now, now, get this. This is worse. Let me tell you. Let me. All
 
 [01:35:47] Art Bell:  
 Right. Let me interrupt you before we leave this because it relates, Doctor. This is by fax. Please ask the doctor about the big push to have all emergency care providers inoculated for hepatitis B beginning about four years ago. I was one who fell for it. Ask his if he's ever heard of unspecific symptoms like muscle aches, degeneration, and so forth.
@@ -1322,7 +1322,7 @@ Sounds like a part of a chronic fatigue picture, which is associated with Epstei
 Right. I know I did some research on that as far as that goes. Do they have any information on whether Epstein Barr virus is present, the actual virus present before someone is diagnosed with the lymphoma?
 
 [01:42:27] Leonard G. Horowitz:  
-Yes, that is. That's what their theory was as early as the late 50s already, and I think that that has been the association that's that's written up in all all the medical textbooks.
+Yes, that is. That's what their theory was as early as the late 50s already, and I think that that has been the association that's written up in all all the medical textbooks.
 
 [01:42:40] Caller 7:  
 Okay.
@@ -1433,7 +1433,7 @@ Good morning, Doctor Horowitz.
 Good morning.
 
 [01:47:04] Caller 9:  
-I started to say I've enjoyed this show, but that's that's kind of the wrong phrase. Yeah, the wrong phrase. I mean, it's been very enlightening, but some of the most horrifying, I guess, news that I've heard as long as I can remember. I was diagnosed in 1986 with Epstein-Barr virus. I suffered for probably about 6 years with so many kinds of symptoms. I mean, it is too long to go into. I was retested in 1994. Still showed symptoms of chronic mononucleosis, Epstein-Barr, and back in 86 when I was first diagnosed. I guess they didn't really know as much as they do now. It was back before it was called chronic fatigue. To my knowledge, I mean, I you know when I asked the doctor how I contracted this, he was like, "You know, well, this germ is, or this virus is present in water. It's everywhere. You know, your immune system must have just been at a low, and and it hit you." Yeah, it's
+I started to say I've enjoyed this show, but that's kind of the wrong phrase. Yeah, the wrong phrase. I mean, it's been very enlightening, but some of the most horrifying, I guess, news that I've heard as long as I can remember. I was diagnosed in 1986 with Epstein-Barr virus. I suffered for probably about 6 years with so many kinds of symptoms. I mean, it is too long to go into. I was retested in 1994. Still showed symptoms of chronic mononucleosis, Epstein-Barr, and back in 86 when I was first diagnosed. I guess they didn't really know as much as they do now. It was back before it was called chronic fatigue. To my knowledge, I mean, I you know when I asked the doctor how I contracted this, he was like, "You know, well, this germ is, or this virus is present in water. It's everywhere. You know, your immune system must have just been at a low, and and it hit you." Yeah, it's
 
 [01:48:11] Leonard G. Horowitz:  
 Garbage.
@@ -2262,7 +2262,7 @@ If you were trapped, go ahead, turn it off. I'll stay. If he if you if he's trap
 Right.
 
 [02:18:44] Caller 12 (Dan):  
-And there's there's what you might call cosmic laws that spirits can't be accountable to.
+And there's what you might call cosmic laws that spirits can't be accountable to.
 
 [02:18:47] Rodney:  
 Yeah, I've thought of that, and I wouldn't want that to happen to me. I mean, in a future life, and I've thought seriously about turning it off, but surely not before the show here.
@@ -2496,7 +2496,7 @@ Even
 A good person would do that. Trapped.
 
 [02:26:46] Art Bell:  
-That's true. it is kind of a spiritual equivalent to kidnapping. Right. However, I think you're safe as far as any law would go. Certainly, you you really couldn't be convicted of doing something for which there is no there is no law. I mean, there's there's a law covering kidnapping people, but not spirits.
+That's true. it is kind of a spiritual equivalent to kidnapping. Right. However, I think you're safe as far as any law would go. Certainly, you you really couldn't be convicted of doing something for which there is no there is no law. I mean, there's a law covering kidnapping people, but not spirits.
 
 [02:27:08] Art Bell:  
 Huh. Uh huh. So I think you're safe, except perhaps cosmically. East of the Rockies, you're on the air with Rodney. Hello.
@@ -2832,7 +2832,7 @@ Right? especially with children. It may burn the house. And the other thing, get
 Them, and have her exorcised too, huh?
 
 [02:35:15] Caller 18 (Randy):  
-Right. Anyway, that's that's as best advice I can do. But I have actually seen petite women talking men's voices in some of these Pentecostal churches.
+Right. Anyway, that's as best advice I can do. But I have actually seen petite women talking men's voices in some of these Pentecostal churches.
 
 [02:35:26] Art Bell:  
 No, no offense, but living right there in Fort Smith, with all you've told me about the hanging judge and all the rest of it, you believe Rodney?
@@ -3686,7 +3686,7 @@ How you doing, Art? Calling from the other side of the Spring Mountains.
 All right.
 
 [03:03:12] Caller 30:  
-On a V-tac. I just want to let this Rodney know that you know this doesn't happen to everybody, and he really should hold on to it and and speak to a professional or bring a professional on in there because you know you just don't let this thing go. I know eventually during his lifetime or during the next couple of weeks, if he wants to make himself feel a little better, he should let it let it go on his own, you know, because it's going to go sometime. Don't you agree? It will escape eventually.
+On a V-tac. I just want to let this Rodney know that you know this doesn't happen to everybody, and he really should hold on to it and speak to a professional or bring a professional on in there because you know you just don't let this thing go. I know eventually during his lifetime or during the next couple of weeks, if he wants to make himself feel a little better, he should let it let it go on his own, you know, because it's going to go sometime. Don't you agree? It will escape eventually.
 
 [03:03:41] Art Bell:  
 I don't know why. Why get? It depends on whether it's telling the truth about being there voluntarily, which I don't think it is. I think it's lying its little spirit butt off.

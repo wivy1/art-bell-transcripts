@@ -536,7 +536,7 @@ Yes, I actually have a website I made recently, a couple days ago. I actually ha
 Crater.
 
 [01:01:20] Jeremy Meador:  
-Yeah, it's like it's a crater. It's weird. If you look on on MapQuest, you could actually see it from the sky.
+Yeah, it's like it's a crater. It's weird. If you look on MapQuest, you could actually see it from the sky.
 
 [01:01:27] Art Bell:  
 A crater. Okay. Now you're talking these photographs that you took. Do you have them?

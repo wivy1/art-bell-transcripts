@@ -88,7 +88,7 @@ Yeah.
 But you were going to do it with- well, actually, how were you going to do it? So you told me something about winding your own transformer.
 
 [00:06:32] Michael Marcum:  
-Yeah, that's, that's what I originally did, and it's like, it's, I, like, used a- it was, like, real touchy, and what I did was I used a, use the, use a laser, modified CD laser for it.
+Yeah, that's what I originally did, and it's like, it's, I, like, used a- it was, like, real touchy, and what I did was I used a, use the, use a laser, modified CD laser for it.
 
 [00:06:49] Art Bell:  
 Well, let's stay with the transformer for a moment. How did you wind this transformer? How did you do that?
@@ -136,7 +136,7 @@ Yeah.
 Right. Okay. So you- is that about what you did? Four hundred and four thousand.
 
 [00:07:57] Michael Marcum:  
-Well, the, the, the small transformer had changed a hundred. I don't know how many turns. I lost count. I never bothered to count the second. About four hundred fifty turns in the primary.
+Well, the small transformer had changed a hundred. I don't know how many turns. I lost count. I never bothered to count the second. About four hundred fifty turns in the primary.
 
 [00:08:06] Art Bell:  
 So you just kept winding.
@@ -253,7 +253,7 @@ That's right.
 You know, it's, like, real faint. But now I was expecting- I knew that it was gonna be, like, probably an extra like, like a bigger heat signature from the laser, but this one was, like, strange, like almost the- right above it. It was like the regular heat signature, but it was like a- kind of like, it was, like, almost kind of, like, circular-shaped in the center.
 
 [00:11:31] Art Bell:  
-Sort of like a, a glow.
+Sort of like a glow.
 
 [00:11:35] Michael Marcum:  
 Not really a glow. It's like, if, if you don't really look at it, you can't see it. It's like, it's like normal. No.
@@ -567,7 +567,7 @@ Yeah.
 Roughly four feet.
 
 [00:24:40] Art Bell:  
-Oh, that would have made a big spark. Yep. Big spark. And so you had the, the rods, and you needed the transformers desperately.
+Oh, that would have made a big spark. Yep. Big spark. And so you had the rods, and you needed the transformers desperately.
 
 [00:24:49] Michael Marcum:  
 Yeah.
@@ -714,7 +714,7 @@ Yeah, basically I hooked it backwards.
 Yeah, that's right, backwards. So the primary was hooked to the poles. The secondary you hooked up to the power coming into your home. Yeah. What happened when you did that, by the way?
 
 [00:27:21] Michael Marcum:  
-Well, it's - I didn't get to the, the big version of it. I didn't get the laser part yet. I was going to order that from New Jersey.
+Well, it's - I didn't get to the big version of it. I didn't get the laser part yet. I was going to order that from New Jersey.
 
 [00:27:28] Art Bell:  
 Had you, see, had you, had you produced a large spark with it?
@@ -1084,7 +1084,7 @@ But you might try to bring one back.
 Yeah.
 
 [00:39:43] Art Bell:  
-That's, that's a good answer.
+That's a good answer.
 
 [00:39:44] Michael Marcum:  
 Yeah.
@@ -1122,7 +1122,7 @@ What do you think about that, Michael? How do you feel about that? Would you bui
 Ah, build an atomic bomb? No, I don't.
 
 [00:40:55] Art Bell:  
-See, he wouldn't go for an atomic bomb, ma'am. He's, he's talking about time travel now. What's so bad about that?
+See, he wouldn't go for an atomic bomb, ma'am. He's talking about time travel now. What's so bad about that?
 
 [00:41:02] Caller 1 (Maureen):  
 Well-
@@ -1281,7 +1281,7 @@ Well, I'll be darned.
 Wow.
 
 [00:49:41] Art Bell:  
-It's, it's great to meet you. I don't know if it's great for Michael. Are you guys friends?
+It's great to meet you. I don't know if it's great for Michael. Are you guys friends?
 
 [00:49:46] Caller 2 (Tom Hampton):  
 Well, are we friends, Mike? Yeah, yeah, sorta.
@@ -1421,13 +1421,13 @@ You like transformers, don't you, Michael?
 Ah, yeah, it's kind of like- I guess you'd call it a hobby. That's like I've always been interested in. That's like I've always been interested. Heck, I've been interested in those things since I was, like, 12 or 13. So-
 
 [00:55:03] Art Bell:  
-You know, there were physicists in this article who commented that you were actually more or less on the right track. I mean, they, they sort of- even though they didn't think you should be doing it, they more or less endorsed the, the direction you were going in with regard to time travel.
+You know, there were physicists in this article who commented that you were actually more or less on the right track. I mean, they, they sort of- even though they didn't think you should be doing it, they more or less endorsed the direction you were going in with regard to time travel.
 
 [00:55:21] Michael Marcum:  
 Yeah.
 
 [00:55:21] Art Bell:  
-And so I'm, I'm kind of with you. I mean, I know the young lady and the officer are saying, "Don't do it! Don't do it! Don't do it!"
+And so I'm kind of with you. I mean, I know the young lady and the officer are saying, "Don't do it! Don't do it! Don't do it!"
 
 [00:55:27] Michael Marcum:  
 Yeah.
@@ -1606,7 +1606,7 @@ I'm calling from Leavenworth, Kansas.
 Leavenworth. All right.
 
 [00:59:53] Caller 4:  
-Yes, sir. I would like to say that your guest, I think, is just a little bit nuts. He's probably as nutty as I am. I would like to make a comment. As far as what he's doing, I think he's, he's on the right track. But you being a ham radio operator, that's what I am. You have to understand that you also have to have a transmitter and a receiver. You kind of get what I'm getting at now.
+Yes, sir. I would like to say that your guest, I think, is just a little bit nuts. He's probably as nutty as I am. I would like to make a comment. As far as what he's doing, I think he's on the right track. But you being a ham radio operator, that's what I am. You have to understand that you also have to have a transmitter and a receiver. You kind of get what I'm getting at now.
 
 [01:00:22] Art Bell:  
 Well, I guess the Jacob's ladder may have been a crude transmitter and receiver in a sense. Well, in other words, wait a minute, sir. He was propagating this voltage across those two rods, and it may have been a kind of a blunderbuss way of going about it. But I can understand that he might achieve the effect he thinks he did.
@@ -1728,7 +1728,7 @@ I'll say this much, Michael. All kidding aside, you know, I think that if I had 
 Yeah.
 
 [01:10:05] Art Bell:  
-And I'm a big experimenter, so if I'd noticed an effect like that, I'd be on it too, like glue, and I'd, I'd, I'd keep going. I mean, who cares what people say, right?
+And I'm a big experimenter, so if I'd noticed an effect like that, I'd be on it too, like glue, and I'd keep going. I mean, who cares what people say, right?
 
 [01:10:15] Michael Marcum:  
 Yeah.
@@ -1859,7 +1859,7 @@ So he'd like to hear that.
 And well, all right, rephrase the question then for us.
 
 [01:14:11] Caller 9 (Ray):  
-Well, he, he - I'm not sure exactly what he asked. He just said that he asked the question about the high voltage. Something about where did he get the information for that? And I think that you know, I've been listening, and it's amazing about the, the way that works, you know. And I'd like to hear the answer. And if you would give me a few seconds to go and shut my radio off.
+Well, he, he - I'm not sure exactly what he asked. He just said that he asked the question about the high voltage. Something about where did he get the information for that? And I think that you know, I've been listening, and it's amazing about the way that works, you know. And I'd like to hear the answer. And if you would give me a few seconds to go and shut my radio off.
 
 [01:14:30] Art Bell:  
 All right. Well, I'm not exactly sure how to respond to it. Do you remember the original question, Michael? Something about the high voltage. Yeah. I'm, I'm not sure. We went through it, and Michael explained how he built the first transformer.
@@ -2183,7 +2183,7 @@ It's Michael.
 Michael, rather, Michael. Yeah. When you approach the day when you build the quote-unquote “arc of triumph”, give me a call because I want to make sure I plug in my surge suppressor first. Okay. Love you guys.
 
 [01:24:04] Art Bell:  
-All right, thank you. So he's- he's worried about the appliances there in Kansas City. Is there a way you can somehow protect the local area of the power grid that next time you do this, Michael?
+All right, thank you. So he's worried about the appliances there in Kansas City. Is there a way you can somehow protect the local area of the power grid that next time you do this, Michael?
 
 [01:24:18] Michael Marcum:  
 Well, I can, like, have the power company, like, put a bigger transformer on the pole. That way, it won't overload it.
@@ -2252,7 +2252,7 @@ Exactly.
 Yeah.
 
 [01:26:01] Caller 16:  
-And what he likes to talk about, and this is also very fascinating, it's also has to do with time travel. Now, when you step in one end of the the wormhole, and it has to do with the speed of light and the space-time continuum.
+And what he likes to talk about, and this is also very fascinating, it's also has to do with time travel. Now, when you step in one end of the wormhole, and it has to do with the speed of light and the space-time continuum.
 
 [01:26:14] Art Bell:  
 All right, we're about out of time here.
@@ -2355,7 +2355,7 @@ So it was fun. I really liked that. So now I can visualize what you're doing.
 It's really nice that they would welcome you that way.
 
 [01:44:50] Caller 17 (Jacqueline):  
-Well, they like to question us too. They do this every once in a while, and their their listeners, you know, that listen all the time, they like to question them as to what's wrong with the programs and what have you. And of course, the four of us that went, besides talking about the programs we like, we talked about you too, and how they've messed up Dreamland, but they promised us they would fix it.
+Well, they like to question us too. They do this every once in a while, and their listeners, you know, that listen all the time, they like to question them as to what's wrong with the programs and what have you. And of course, the four of us that went, besides talking about the programs we like, we talked about you too, and how they've messed up Dreamland, but they promised us they would fix it.
 
 [01:45:11] Art Bell:  
 They did?
@@ -2523,7 +2523,7 @@ No, they haven't. I think it's a lot of the problems in the post office are rela
 Ah.
 
 [01:50:56] Caller 18:  
-From what I understand, you know, the, the employees felt they were being harassed, being watched too closely. Also, one time in the Postal Service, they had one supervisor for every two employees. Now, that started to reverse the trend on Al Gore's reduction in government, the elimination of 252,000 jobs and the supervisor-to-employee ratio of 15 to 1.
+From what I understand, you know, the employees felt they were being harassed, being watched too closely. Also, one time in the Postal Service, they had one supervisor for every two employees. Now, that started to reverse the trend on Al Gore's reduction in government, the elimination of 252,000 jobs and the supervisor-to-employee ratio of 15 to 1.
 
 [01:51:15] Art Bell:  
 Well, that's a good answer. All right, one more question. Then I'm going to go.
@@ -2548,7 +2548,7 @@ Well, there's a lot of times out there. On the radar, we now, we have what they 
 Well, I have, I think that these radar glitches may be something else out there. I don't know. I, we have too many of them to account for.
 
 [01:52:10] Art Bell:  
-Well, I'm, I'm sure, and I guess you can be fooled. But you, over the years, you kind of learn to, you know, recognize a real return, don't you?
+Well, I'm sure, and I guess you can be fooled. But you, over the years, you kind of learn to, you know, recognize a real return, don't you?
 
 [01:52:21] Caller 18:  
 Yeah, but just by their track and their movement. I've seen some suspicious things. In fact, we have a UFO hotline number up, up that we do call, but most controllers do not do that because then we may be, if we report that, we may be subject to some government testing.
@@ -2937,7 +2937,7 @@ Every now and then. Hey, I want to say something to Mr. Marcum if he's still lis
 Isn't that - isn't that the truth?
 
 [02:02:23] Caller 23:  
-That is the truth. So he needs to keep it up and just be careful. And the, the young man really does have a brilliant mind, even though he may be on the edge of being a little too smart for his own good, let's say.
+That is the truth. So he needs to keep it up and just be careful. And the young man really does have a brilliant mind, even though he may be on the edge of being a little too smart for his own good, let's say.
 
 [02:02:38] Art Bell:  
 Well, that's better than madness.
@@ -3238,7 +3238,7 @@ Right. And we're also kind of reminding you about the Montauk Project.
 Oh, indeed, Michael talked about that project, and I've had people on the air about that project. And look, I don't rule out what happened to Michael. You know his story. I don't rule it out at all. It may have exactly happened as he said.
 
 [02:21:45] Caller 27 (Clayton):  
-Well, interesting enough about it is the, the aspect of having to use a psychic in order to actually kind of make things work. You know, using kind of like what they call amorphous resonance.
+Well, interesting enough about it is the aspect of having to use a psychic in order to actually kind of make things work. You know, using kind of like what they call amorphous resonance.
 
 [02:21:55] Art Bell:  
 Yeah.
@@ -3279,7 +3279,7 @@ Kodiak, Alaska. I was going to say, I'll bet you it's Kodiak because we get this
 Oh, that's weird. I haven't called in about a year and a half, so I don't know.
 
 [02:23:00] Art Bell:  
-Well, that's, that's an even bigger delay. What, what's on your mind?
+Well, that's an even bigger delay. What, what's on your mind?
 
 [02:23:05] Caller 28:  
 I was wondering about that time travel thing. I read an article in Discovery a while back. It talked about the concept of different universes where when you travel in time, you don't actually travel in time. We just travel to a different universe. And every universe is just a different setup of each other. And how, how just each concept.
@@ -3350,7 +3350,7 @@ You think God would say that?
 [02:26:25] Caller 29:  
 Ah, some people would say, well, but God gave us the knowledge to do these things.
 
-But it seems to me like it's, it's one place where the budget should be cut. I don't think they need to spend that much money on NASA when they could take that same money and use it for research that- NASA, yes, they have come up with a lot of good things, but they should take that money and work on the good things that they've come up with, and maybe use their knowledge to help people down here, not up there.
+But it seems to me like it's one place where the budget should be cut. I don't think they need to spend that much money on NASA when they could take that same money and use it for research that- NASA, yes, they have come up with a lot of good things, but they should take that money and work on the good things that they've come up with, and maybe use their knowledge to help people down here, not up there.
 
 [02:26:59] Art Bell:  
 Well, I know, but you've got Teflon pans.
@@ -3371,7 +3371,7 @@ Of course, depending on how you feel about my program, maybe, maybe you could sa
 No, I enjoy your program when I'm up.
 
 [02:27:40] Art Bell:  
-Well, I'm, I'm glad that you're up, and I'm glad that you called, and I really have to go because I've got a newscast coming.
+Well, I'm glad that you're up, and I'm glad that you called, and I really have to go because I've got a newscast coming.
 
 [02:27:45] Caller 29:  
 Okay.
@@ -3560,7 +3560,7 @@ New Orleans. New Orleans.
 Right.
 
 [02:39:43] Art Bell:  
-New Orleans. And you're, you're downplaying the crime thing?
+New Orleans. And you're downplaying the crime thing?
 
 [02:39:46] Caller 31 (Brian):  
 Well, crime's obviously horrible right now, but violent crime on a whole has not gone up in the last ten years. Look at the statistic chart, Art.
@@ -3748,7 +3748,7 @@ He he did. He used a laser souped up from a CD player
 To trigger the Jacob's ladder?
 
 [02:47:02] Art Bell:  
-That's that's correct.
+That's correct.
 
 [02:47:03] Caller 33 (Todd):  
 Okay. About McNamara, it sounds like- I hate to sound conspiratorial- but it sounds like he's trying to give Bill Clinton a means to vindicate himself.
@@ -3960,7 +3960,7 @@ So filing a Freedom of Information Act, even if you knew you were going after, w
 No, they have- they have filed, apparently, Freedom of Information Act with this agency asking for those reports. However, they've gotten back negative statements. "They're not available. They're no longer available. They never were available. You don't have the right file number, the right case number, the right sequence number." And, of course, that's just a way of-
 
 [02:57:59] Art Bell:  
-All right, let me try one more question. It's irresistible. You are familiar with the, the nomenclature.
+All right, let me try one more question. It's irresistible. You are familiar with the nomenclature.
 
 [02:58:07] Caller 35:  
 Yes, and I reported that to that gentleman in Florida. I'm trying to think of his name, but I think he's-
@@ -4152,7 +4152,7 @@ I felt really bad. Like I wish there was something that I could do, but obviousl
 Well, hopefully she'll contact me.
 
 [03:03:23] Caller 37:  
-Yeah, that would be nice. Well, listen, I just wanted to call and see how you liked the, the file and if you got any enjoyment out of it.
+Yeah, that would be nice. Well, listen, I just wanted to call and see how you liked the file and if you got any enjoyment out of it.
 
 [03:03:30] Art Bell:  
 Great enjoyment, and I surely appreciate it. Thank you, my friend.
@@ -4302,7 +4302,7 @@ No, well, I mean, they had Bureau, BATF is what they were.
 They were BATF?
 
 [03:08:44] Caller 39 (Nan):  
-Yeah, and I try to you know try to report it to them. I mean report to the the local police officers and stuff, and and they had no record of any ATF activity in the city.
+Yeah, and I try to you know try to report it to them. I mean report to the local police officers and stuff, and and they had no record of any ATF activity in the city.
 
 [03:08:55] Art Bell:  
 Of course not.
@@ -4314,7 +4314,7 @@ I'm calling from New Orleans, as a matter of fact.
 Oh, I see.
 
 [03:08:58] Caller 39 (Nan):  
-But my theory on the black helicopters is is that they they help out the the local police.
+But my theory on the black helicopters is is that they they help out the local police.
 
 [03:09:07] Art Bell:  
 Well, I mean, you know, traditionally, local police and wousy federal agencies like BATF don't get along real well.

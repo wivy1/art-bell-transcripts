@@ -187,7 +187,7 @@ There wasn't there wasn't a riot then.
 Oh well, what? But but what does this have to do with St. Petersburg? I mean, there
 
 [00:24:52] Caller 3:  
-There have been people killed all over the place. White man, and that's that's the case to have a riot. Okay.
+There have been people killed all over the place. White man, and that's the case to have a riot. Okay.
 
 [00:24:58] Art Bell:  
 No, you look until we know the details. We're just spouting off at the mouth here. We don't know.
@@ -727,7 +727,7 @@ A lot of what Ed Dames says is scary, Steve.
 Yeah, it is. Now, I'm not going to venture a guess about what my favorite guest will talk about tomorrow night. Whatever he talks about seems to relate so well to science. So I'm just going to tell you that I can hardly wait.
 
 [00:42:48] Art Bell:  
-He's he's on to something big, Steve. That's all I can tell you, and and he won't tell me what it is. So
+He's on to something big, Steve. That's all I can tell you, and he won't tell me what it is. So
 
 [00:42:53] Caller 10 (Steve):  
 I'll sure be listening.
@@ -853,7 +853,7 @@ Okay, sure enough. I was just wondering if you had ever read the book, the the M
 Oh, I certainly have.
 
 [00:51:59] Caller 13 (Tom):  
-Well, in in the book, it states that the there's going to be a according to the the writer, a shift in the the magnetic poles of the sun, and in the process, the radiation that comes through changes our our ionosphere, and more radiation comes through, thus affecting fertility, causing mutations, and that's one of the reasons that one of the one of the reasons that the fellow said, the other said that maybe that's what happened to the Maya. That the fertility went down.
+Well, in in the book, it states that the there's going to be a according to the the writer, a shift in the the magnetic poles of the sun, and in the process, the radiation that comes through changes our ionosphere, and more radiation comes through, thus affecting fertility, causing mutations, and that's one of the reasons that one of the one of the reasons that the fellow said, the other said that maybe that's what happened to the Maya. That the fertility went down.
 
 [00:52:31] Art Bell:  
 Do you know that there was a story about six months ago, sir, that fertility rates worldwide have fallen by half? Now, then there was another story that said, "Well, no, now they haven't." So I'm not sure what the story is, but there was that story about six months ago. We talked about it here.
@@ -1225,7 +1225,7 @@ And they have not come out with their conclusions yet, but they're coming closer
 I understand.
 
 [01:11:35] Caller 19:  
-So if he talks about science, you don't have to pay much attention to it. But if he is specifically saying that, you know, in terms of Christian doctrine, that it doesn't contradict it, that's that's the part to look at. They've said that before.
+So if he talks about science, you don't have to pay much attention to it. But if he is specifically saying that, you know, in terms of Christian doctrine, that it doesn't contradict it, that's the part to look at. They've said that before.
 
 [01:11:51] Art Bell:  
 Okay, I guess you need to call up Reuters and let them know because they think this is new.
@@ -1291,7 +1291,7 @@ You bet.
 Okay, Art.
 
 [01:17:00] Art Bell:  
-The only way to go. Thank you very much. It's going to be a close call in the House. I predict President Clinton an easy reelection. The Republicans retain control by the skin of their teeth of the House, they retain control of the Senate, and then in the year that follows, President Clinton is going to be in a great deal of trouble. These these scandals are going to begin to have some traction in the next year. Unfortunately for Bob Dole, they did not get traction soon enough. The big news, of course, Bob Dole sent his campaign manager down, see Ross Perot, and Ross Perot basically said nuts, and the whole thing has backfired on Bob Dole at a bad time. Things have not gone well for Bob Dole. This is one of the poorest campaigns in memory, rivaling and possibly even surpassing these the George Bush campaign for re-election, which I thought was really lame. East of the Rockies, you're on the air. Hello.
+The only way to go. Thank you very much. It's going to be a close call in the House. I predict President Clinton an easy reelection. The Republicans retain control by the skin of their teeth of the House, they retain control of the Senate, and then in the year that follows, President Clinton is going to be in a great deal of trouble. These scandals are going to begin to have some traction in the next year. Unfortunately for Bob Dole, they did not get traction soon enough. The big news, of course, Bob Dole sent his campaign manager down, see Ross Perot, and Ross Perot basically said nuts, and the whole thing has backfired on Bob Dole at a bad time. Things have not gone well for Bob Dole. This is one of the poorest campaigns in memory, rivaling and possibly even surpassing these the George Bush campaign for re-election, which I thought was really lame. East of the Rockies, you're on the air. Hello.
 
 [01:18:05] Caller 21:  
 Oh, hi, Art.
@@ -1794,7 +1794,7 @@ S A F.
 Yeah. Well, this was in war. They were having war. They were practicing war. There were tanks on a frozen lake, and they were practicing war. There was no sound from them. They could move in any direction because of the shape of them. There was no sound whatsoever.
 
 [01:37:47] Art Bell:  
-Well, that's that's very interesting. And
+Well, that's very interesting. And
 
 [01:37:49] Caller 27 (Jennifer):  
 Winter time.
@@ -2043,7 +2043,7 @@ No, they're not because unfortunately we still live in a racist society. And eit
 Well, that might be debatable. I don't look at Saint Petersburg this morning.
 
 [01:52:13] Caller 31 (Charlie Liberal):  
-But certain certainly, and there's there's a black lady out with a book where she could, and she owned a one of those office supply companies, and she had to actually get a white guy to go around to different companies to to get her to get to get them to loan her money. It goes to show you that that element is still there.
+But certain certainly, and there's a black lady out with a book where she could, and she owned a one of those office supply companies, and she had to actually get a white guy to go around to different companies to to get her to get to get them to loan her money. It goes to show you that that element is still there.
 
 [01:52:33] Art Bell:  
 Yeah, there is still racism. All right, thank you, Charlie. There is still racism. There is absolutely no question about it. But there are people on both sides of the political spectrum using that that horrible, mutilated, mutated human condition for their own political purposes, both from the right and from the left. Charlie, first time caller line, you're on the air. Hello. Going once, going twice, gone. Wild card line, you're on the air. Hi.
@@ -2549,7 +2549,7 @@ Well, good thinking. That's good critical linear thinking, and I appreciate it.
 Thank you. I just wanted to let you know I enjoy your show, and I've been trying forever to get through to you, and I'm glad I finally did.
 
 [02:07:59] Art Bell:  
-I'm glad you did too. Thank you. That's that's good thinking. It's not out of line. It is as good as anybody's theory. If what Joyce Riley said last night is accurate, then there is every reason to believe that it could be the causative agent. With regard to the frog mutations, it certainly could be. West of the Rockies, you're on the air. Hi.
+I'm glad you did too. Thank you. That's good thinking. It's not out of line. It is as good as anybody's theory. If what Joyce Riley said last night is accurate, then there is every reason to believe that it could be the causative agent. With regard to the frog mutations, it certainly could be. West of the Rockies, you're on the air. Hi.
 
 [02:08:26] Caller 38:  
 Hi, Art Bell.
@@ -2708,7 +2708,7 @@ Taxpayer. If Dole gets in, we'll have to work harder.
 Well, all right.
 
 [02:17:35] Caller 39 (Phil):  
-I hope your wife is doing well. I'm asthmatic myself. I've lived with it all my life, but she'll she'll make it.
+I hope your wife is doing well. I'm asthmatic myself. I've lived with it all my life, but she'll make it.
 
 [02:17:41] Art Bell:  
 Ah, she'll make it, sir. Thank you. She's going through real hell right now. And it it it's kind of it kind of comes and goes. It it's really bad for a while, and then we think it's getting better, and then the attack comes back, and it's just horrible, horrible. East of the Rockies, you're on the air, hi. Hello there.
@@ -3477,7 +3477,7 @@ Oh, that would be the ultimate good idea. Yes. But I I would
 Caution everybody to what do you think this green meteor has
 
 [02:46:32] Caller 49:  
-Anything to do with the frogs losing legs? I hear some of these these callers, and
+Anything to do with the frogs losing legs? I hear some of these callers, and
 
 [02:46:39] Art Bell:  
 Well, see, that's the difference on my program as opposed to yours. I don't know when you're on the air.

@@ -366,7 +366,7 @@ Okay.
 Is it two o'clock Eastern time now? I don't know if you're on.
 
 [00:39:28] Art Bell:  
-Well, no, it's coming up on midnight, the actual beginning of Halloween where I am. So I'm on Pacific time, and I believe in Detroit, even though it doesn't seem like you guys ought to be. You're, you're on Eastern time, right?
+Well, no, it's coming up on midnight, the actual beginning of Halloween where I am. So I'm on Pacific time, and I believe in Detroit, even though it doesn't seem like you guys ought to be. You're on Eastern time, right?
 
 [00:39:42] Caller 4 (Casey):  
 Oh, you got it.
@@ -1515,7 +1515,7 @@ The servant said that well, he would order them to take the corpse out every day
 Yeah,
 
 [01:49:48] Caller 16:  
-Ouija board. The servant said he would talk to the corpse every night and have conversations. And apparently, this was a jealous ghost. And the servants were horrified. They would not clean this room. They said that candles wouldn't light when they went up there. There was cold air. The, the, the candles would blow out. They could hear low level whispers, and they said objects would fall from the room, and at night they would. After a while, after a certain point, they would hear conversations between my uncle and some other voice.
+Ouija board. The servant said he would talk to the corpse every night and have conversations. And apparently, this was a jealous ghost. And the servants were horrified. They would not clean this room. They said that candles wouldn't light when they went up there. There was cold air. The candles would blow out. They could hear low level whispers, and they said objects would fall from the room, and at night they would. After a while, after a certain point, they would hear conversations between my uncle and some other voice.
 
 [01:50:28] Art Bell:  
 Some other voice. The corpse, I presume. Oh, my God.
@@ -2096,7 +2096,7 @@ Okay, we're almost out of time. So quickly, what happened?
 Well, bottom line, there's a lot more. The line with them is that, is... I don't know where to go from this. The... when they finally got them, it took like three hours to get everybody out of the elevator, and my two friends were both in shock and were sedated and their parents picked them up that day and took them home, and I didn't see them again. But there was a guy that disappeared that night also that we found out later it took a few days and the guy that I've been talking to in the student center told me that he was going to turn up soon. And about three weeks later, we heard that his body had been found in the college lake. His neck, his throat had been cut, and it looked like his body had been drained of blood.
 
 [02:17:07] Art Bell:  
-Oh my God. All right, well, look, we're going to have to leave it there because we're, we're out of time. But that was pretty gory. A lot of bad stories seem to involve elevators, don't they?
+Oh my God. All right, well, look, we're going to have to leave it there because we're out of time. But that was pretty gory. A lot of bad stories seem to involve elevators, don't they?
 
 [02:18:13] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255 east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
@@ -2548,7 +2548,7 @@ Well, with good reason.
 Yes, because I knew. But now you know, so.
 
 [02:34:54] Art Bell:  
-You're you're correct. Now I know. Thank you.
+You're correct. Now I know. Thank you.
 
 [02:34:57] Caller 25:  
 Okay, Art.
@@ -2953,7 +2953,7 @@ Okay, real quick.
 I guess about six months ago, my little brother came over to my house, and he was telling me that a friend of his, she was a young lady, newlywed, had two really really young children, had just found out she had cancer, and she was going to be passing away soon. The doctor didn't give her more than about two weeks.
 
 [02:52:25] Art Bell:  
-All right, I'll tell you what. That's a good cliffhanger. We're not going to be able to finish, so I'm going to put you on hold, and let you hold. You won't hear anything. Don't let it worry you. And we'll we'll get back to you after the break. All right?
+All right, I'll tell you what. That's a good cliffhanger. We're not going to be able to finish, so I'm going to put you on hold, and let you hold. You won't hear anything. Don't let it worry you. And we'll get back to you after the break. All right?
 
 [02:52:36] Caller 30 (Angela):  
 Okay.
@@ -3119,7 +3119,7 @@ I'm. Is is that tell everybody? I've really not been soliciting comment yet, but
 Oh, yes, sir, it is. It's much better than I thought it would be.
 
 [03:04:09] Art Bell:  
-Well, there you are. I'm glad to hear it. We'll we'll do a day later this week and solicit comment. Anyway, it is Ghost to Ghost night.
+Well, there you are. I'm glad to hear it. We'll do a day later this week and solicit comment. Anyway, it is Ghost to Ghost night.
 
 [03:04:17] Caller 34 (Robert):  
 Okay, Art. In New Orleans, I guess you know we bury people above ground here.

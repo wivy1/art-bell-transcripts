@@ -122,7 +122,7 @@ Well, great question. Lots of places to get involved. I'll tell you what. Let me
 Oh my.
 
 [00:12:33] Bryce Zabel:  
-And it's chasing around the world right now. And and I have a feeling that there are a lot of network executives that are getting a lot of letters. And what we've been urging people to do is to send snail mail opposed to email, because you can always delete email, but when and you can't dump it on somebody's desk.
+And it's chasing around the world right now. And I have a feeling that there are a lot of network executives that are getting a lot of letters. And what we've been urging people to do is to send snail mail opposed to email, because you can always delete email, but when and you can't dump it on somebody's desk.
 
 [00:12:52] Art Bell:  
 That's right.
@@ -185,7 +185,7 @@ Sunday is the highest viewing night because people are getting ready for the wee
 Sure,
 
 [00:16:03] Bryce Zabel:  
-Anything but sit home and watch your TV or at least watch regular television programming. So it's just it's really climbing a hill to try to succeed on on Saturday night. And I and to be honest with you, I feel pretty good about our numbers considering the inappropriateness of the time slot for our show and the night that it was on. On our worst nights, we had eight million people watching us, and that's a lot of people.
+Anything but sit home and watch your TV or at least watch regular television programming. So it's just it's really climbing a hill to try to succeed on Saturday night. And I and to be honest with you, I feel pretty good about our numbers considering the inappropriateness of the time slot for our show and the night that it was on. On our worst nights, we had eight million people watching us, and that's a lot of people.
 
 [00:16:30] Art Bell:  
 Well, let me tell you, Bryce.

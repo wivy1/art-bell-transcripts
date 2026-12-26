@@ -499,7 +499,7 @@ I think no. I think that back in the sixties and seventies, we actually were bri
 Well, yeah. As compared to today, it was together then, even with all the protest. It was together. There were causes worth fighting for. Today, we seem. aimlessly lost, without major goals, except to get Friday and have a good weekend. And I don't know. Maybe it's my age showing.
 
 [00:36:56] Caller 7 (Tim):  
-And exactly, mine too. The the evening that I received my After Dark this month's issue, I was turning to it and and tuning you in about the time the airplane had been shot down or bombed or whatever.
+And exactly, mine too. The the evening that I received my After Dark this month's issue, I was turning to it and tuning you in about the time the airplane had been shot down or bombed or whatever.
 
 [00:37:13] Art Bell:  
 Yeah. Whatever. Yeah.
@@ -2024,7 +2024,7 @@ Yes.
 And I thought that was just an incredible show. I just had this what if, what if the pyramid? Well, he kind of hinted on it a little bit. Was like a a giant puzzle that is slowly setting itself into place, and as it sets itself into place, it releases some sort of wisdom as it does naturally.
 
 [01:49:38] Art Bell:  
-Well, I think that's that's exactly what Graham was suggesting, in his own way, that it is doing that. That that we are close to the time when we are supposed to acquire that knowledge. I'm not sure we're ready for it right now, but on the other hand, maybe we we need it to continue to survive.
+Well, I think that's exactly what Graham was suggesting, in his own way, that it is doing that. That that we are close to the time when we are supposed to acquire that knowledge. I'm not sure we're ready for it right now, but on the other hand, maybe we we need it to continue to survive.
 
 [01:49:58] Caller 27 (Dylan):  
 Mm-hmm. It just seems to me, also at the time, there's a large, like, conscious awakening taking place too.
@@ -3459,7 +3459,7 @@ They had a cabin fire.
 TWA lost an engine going into St. Louis yesterday too.
 
 [02:47:05] Caller 47 (Betty):  
-Yes, they did. And United also had to back up and and make an emergency landing in Kansas City last week. So Kansas City has been very important this week.
+Yes, they did. And United also had to back up and make an emergency landing in Kansas City last week. So Kansas City has been very important this week.
 
 [02:47:13] Art Bell:  
 Well, all of these things are happening now, and I'm flying 10 days from now.
@@ -3635,7 +3635,7 @@ There you go.
 [02:52:39] Art Bell:  
 Thank you for the call, sir. God bless America.
 
-Take care, indeed. For we need help from above at the moment, don't we? Imagine terrorism, just for the sake of it, not with any motive in mind, not trying to affect a nation's policy. Perverted as those ideas are with respect to the killing of innocent people, not even for that, just to terrorize people. I'll tell you something: they're a bunch of miserable, cowardly bastards, and they're not going to stop me from flying. and if they blow me up, it shouldn't stop you from flying. So that's just the way it is. It's a it's a an ill of the modern world, and and we shouldn't let them win. And the only way they do win is if people become afraid, because that apparently is their goal. Well, I'm not going to be part of it. You're listening to the CBC Radio Network. We'll be right back.
+Take care, indeed. For we need help from above at the moment, don't we? Imagine terrorism, just for the sake of it, not with any motive in mind, not trying to affect a nation's policy. Perverted as those ideas are with respect to the killing of innocent people, not even for that, just to terrorize people. I'll tell you something: they're a bunch of miserable, cowardly bastards, and they're not going to stop me from flying. and if they blow me up, it shouldn't stop you from flying. So that's just the way it is. It's a it's a an ill of the modern world, and we shouldn't let them win. And the only way they do win is if people become afraid, because that apparently is their goal. Well, I'm not going to be part of it. You're listening to the CBC Radio Network. We'll be right back.
 
 [02:54:40] Ross Mitchell:  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network. It is.

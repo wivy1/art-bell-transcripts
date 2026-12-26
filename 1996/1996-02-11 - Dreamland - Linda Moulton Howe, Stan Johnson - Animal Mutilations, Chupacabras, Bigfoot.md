@@ -494,7 +494,7 @@ You taken them to them? But I can't take them in.
 You can't take them in. Why not?
 
 [00:26:17] Stan Johnson:  
-I haven't got that much authority, not much power to do it. Because if I do that, and I would, I lose all the all that I've learned and I've got. I'm afraid I'd lose the power that I've got to travel. I can teleport, or I can astral. I've been traveling out of my body for years. But so that's the reason I've been asked why I didn't turn them in. Trick one up and turn them in for the the money that's offered us. That's a good question. Yeah,
+I haven't got that much authority, not much power to do it. Because if I do that, and I would, I lose all the all that I've learned and I've got. I'm afraid I'd lose the power that I've got to travel. I can teleport, or I can astral. I've been traveling out of my body for years. But so that's the reason I've been asked why I didn't turn them in. Trick one up and turn them in for the money that's offered us. That's a good question. Yeah,
 
 [00:26:46] Art Bell:  
 That's a good question. If you could
@@ -1202,7 +1202,7 @@ All right. Thanks for the call.
 Thanks, sir.
 
 [00:53:56] Art Bell:  
-You know, Stan. I've got to kind of agree with him in a way. I'm a little concerned about the the way you're presenting this. You know, tying it up with aliens that are protecting us in the fifth dimension, and it all seems awfully wild to me.
+You know, Stan. I've got to kind of agree with him in a way. I'm a little concerned about the way you're presenting this. You know, tying it up with aliens that are protecting us in the fifth dimension, and it all seems awfully wild to me.
 
 [00:54:20] Stan Johnson:  
 Well, the how is that so many people have seen spaceships and seen stuff like that? Are they all liars too? No, and people have been say they're being abducted. Are they liars?
@@ -1406,7 +1406,7 @@ Well, yes, people are afraid, perhaps, of the unknown, but we deal with that on 
 What I was trying to say is, why are these people going to pay my plane ticket and hotel room and everything to get me back there, and they know me. Jerry McLean knows me, and all of them people knows me. Why are they going to do that if they don't believe that that I am telling the truth?
 
 [01:06:12] Art Bell:  
-Well, do you show people the records of the the tests you've taken?
+Well, do you show people the records of the tests you've taken?
 
 [01:06:19] Stan Johnson:  
 No, I've never showed anybody the records of them. Well, just a few people right here in Oregon where I live, my group that I'm with.
@@ -1607,7 +1607,7 @@ Uh huh. Yes, I I believe that. And I believe it's a legitimate field of inquiry.
 Yeah, it should have been more focused on the Bigfoot thing instead of him going off on all these other tangents.
 
 [01:17:18] Art Bell:  
-Yeah, that's that's my feeling too. I appreciate your call, sir.
+Yeah, that's my feeling too. I appreciate your call, sir.
 
 [01:17:21] Caller 14:  
 Thanks.
@@ -1747,7 +1747,7 @@ That's what I did. Because in the second look, there was two of them, and they w
 See, that's why I'm persisting in this because too many people have seen what appears to be a creature that is not human and not animal, but sort of in between.
 
 [01:24:09] Caller 17:  
-Right. Their their necks they're kind of short they're shorter necks real short necks and something he didn't mention their arms are longer like almost down to the knees and very big on top.
+Right. Their necks they're kind of short they're shorter necks real short necks and something he didn't mention their arms are longer like almost down to the knees and very big on top.
 
 [01:24:20] Art Bell:  
 No, it's true. I listen. I have for what it's worth, I have a photograph of exactly what you just talked about.
@@ -2017,7 +2017,7 @@ You know, it sounds that way. Yes.
 And wouldn't it sort of fit in with Hopi prophecy?
 
 [01:35:09] Art Bell:  
-And when this was first seen, sir, it was of a tenth magnitude. That's that's very bright,
+And when this was first seen, sir, it was of a tenth magnitude. That's very bright,
 
 [01:35:15] Caller 21 (Mark):  
 And you're familiar with Hopi prophecy.

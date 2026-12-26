@@ -89,7 +89,7 @@ Would you see any federal money go back to the states for the purpose of welfare
 No. See, the difference between the Republicans and Democrats is the Democrats want the present system with some improvements. The Republicans want to take the money from the people in the states and then dole it back to the states as though they were children on an allowance. What I want to do is to get the federal government out of it completely, so that the money doesn't even go to Washington in the first place. Then let each state decide what it wants to do about it. And I would bet if you did that, you would find that most states would get out of the welfare business entirely, and we would be back to where we were in the 1950s when the word welfare wasn't even used. You're 12 years younger than I am, so you may not remember that before the 1960s we didn't even use the word welfare. We talked about charity occasionally, and there were service clubs and churches that took care of indigent people. But the idea of a permanent welfare class didn't exist, and so we never even discussed welfare. It was when the federal government moved in in the 1960s that welfare became a national scandal. So the first step is to get the federal government completely out of it.
 
 [00:12:54] Art Bell:  
-All right. Well, let me be a teary-eyed liberal and come at you with their normal attack, and that is, but Harry, what about the children? There will be photographs and pictures on the nightly news of children starving, emaciated, flies buzzing around their their little heads, that sort of thing, and all of that will be on your head because you abolished welfare.
+All right. Well, let me be a teary-eyed liberal and come at you with their normal attack, and that is, but Harry, what about the children? There will be photographs and pictures on the nightly news of children starving, emaciated, flies buzzing around their little heads, that sort of thing, and all of that will be on your head because you abolished welfare.
 
 [00:13:16] Harry Browne:  
 I accept the responsibility. First of all, I want to put the money back in the hands of the American people so that they can be generous as they want to be. And those people who are concerned about the welfare mothers and concerned about people who continue to have children can take care of them because they'll have the money. They they will no longer be bled from them by the federal government. But secondly, even if it were true that there would be welfare mothers who would never be taken care of by anybody and children who might go hungry, we can no longer allow those people to hold the rest of the country hostage. That's what has happened. This fear of somebody going hungry has caused thousands and even millions of people to go hungry because they are not able to keep the money that they earn. It's being taken from them by Washington, and as a matter of fact, the tax load today is 47 percent. That is, federal, state, and local taxes of one kind or another are taking 47 percent of the national income. So we are being held hostage. Half of everything we earn is going to one government or another because of this fear that if we don't let the government take care of all these things, somebody someplace is going to starve.
@@ -149,7 +149,7 @@ Yes, I think in the first place that the drug war is our domestic Vietnam. It's 
 All right, as you mentioned, though Harry, one day, one day in this country, you you could you could go into a drugstore and buy heroin or cocaine, and people did. And it is my understanding of history that people began to more and more, and there began a big addiction problem. Hence, the laws that came to be against drugs. well,
 
 [00:24:46] Harry Browne:  
-There's a lot of literature on that subject, and I don't pretend to be an authority, but a lot of literature on what it was that prompted these laws. Some people say, for instance, that the laws against opium were passed as an anti-Chinese thing, and that the the laws against heroin were passed as an anti-black thing, and so forth. And I don't know whether that's true, but I don't think that it is necessarily true that the laws were passed simply because more and more people were becoming addicted.
+There's a lot of literature on that subject, and I don't pretend to be an authority, but a lot of literature on what it was that prompted these laws. Some people say, for instance, that the laws against opium were passed as an anti-Chinese thing, and that the laws against heroin were passed as an anti-black thing, and so forth. And I don't know whether that's true, but I don't think that it is necessarily true that the laws were passed simply because more and more people were becoming addicted.
 
 [00:25:14] Art Bell:  
 So then, in Harry Browne's world, a 14-year-old should be able to go into a drugstore and buy heroin.
@@ -161,7 +161,7 @@ Yes, which does not mean that he will will do so, or that your children will. An
 It's true, and I find it a profound, very profound argument, Harry. But I hear stories. I'm going to be very frank with you. From women who shoot cocaine, they describe that experience as a greater experience than that of sexual orgasm. That's a pretty strong thing. Now,
 
 [00:27:14] Harry Browne:  
-I would never have said that strong, but I once got quite a thrill out of smoking. But I quit one day, and and it didn't ruin my life. Well,
+I would never have said that strong, but I once got quite a thrill out of smoking. But I quit one day, and it didn't ruin my life. Well,
 
 [00:27:22] Art Bell:  
 But my question was going to culminate in this: if drugs were readily and readily available, and certainly a lot cheaper than they are now in the black market, what would you expect in this wide open, wild west, get drugs right here atmosphere? How many more addicts would we have?
@@ -182,7 +182,7 @@ When you said crime control, you meant with respect to drugs.
 Oh, I mean with respect to everything. Oh, all crime is local. Every crime takes place in the jurisdiction of a police department or a sheriff's department. Having the federal government involved in crime busting is the worst possible thing that could happen, and the founding fathers knew that, and they were absolutely adamant against the idea of a federal police force.
 
 [00:30:31] Art Bell:  
-And this would even apply to crimes, for example, the the building blown up or that was attempted to be blown up in New York City, where foreigners are involved.
+And this would even apply to crimes, for example, the building blown up or that was attempted to be blown up in New York City, where foreigners are involved.
 
 [00:30:44] Harry Browne:  
 It took place in New York City, and if if the New York City police needed help, they could get it from any police department in the country, and they would undoubtedly be agencies that would be developed not by the federal government, but by the states themselves or by private enterprises to assist in things that cross state lines and tracking down fugitives. We have that today. The only difference is that when private companies track down fugitives, they can't abuse anybody's rights the way the federal government can. But having the federal government involved with such things as the BATF and and the DEA and the FBI and all of these things is just asking for trouble. It's asking for things like Waco and Ruby Ridge and places like that.
@@ -191,7 +191,7 @@ It took place in New York City, and if if the New York City police needed help, 
 Yeah, actually, I agree with a lot of that. let me take a jump though. If you don't want the FBI, what about the CIA? That's a question that comes closer to the military in a lot of ways. Would would you maintain a CIA?
 
 [00:31:41] Harry Browne:  
-Well, I think that we have to take a step back and look at the whole question of national defense. The problem is that so much of national defense is based on how do we retaliate against some country that attacks us. We have to have long range bombers that can bomb Moscow. We need to have intelligence to know what countries in Europe, governments in Europe, are doing, or Africa, or Asia, or the Middle East, or whatever it is. And all of this is based on the idea that we're going to fight wars overseas. What we need is a military that will defend this country. And the one thing that we need for defense then is the one thing that our government has strenuously avoided, and that is a missile defense. So that any two-bit dictator in North Korea or Iran or Iraq or any place else who wanted to lob a missile in this country, either by design or by accident, that that could be fended off. And then the only other thing we need is something to defend the border against those rampaging Canadians who are going to come running across the country here to try to take us over. But we don't need to be able to retaliate in all of these places of the world if we are able to protect our own borders. But because our country, our government, not our country, our government has gone looking for trouble all over the world, messing in all kinds of places. We have built resentments. We have people who want to attack us, and because we have no defense, then we have to say that the only reason you shouldn't attack us is because we're going to retaliate and bomb your cities. You bomb some of our innocent civilians; we'll bomb your innocent civilians. And this is not the purpose of a government. The the only purpose the government should have is to keep us out of war, to protect our borders, to protect us from being attacked, not to show that we can attack anybody in the world and that we can bomb anybody into oblivion.
+Well, I think that we have to take a step back and look at the whole question of national defense. The problem is that so much of national defense is based on how do we retaliate against some country that attacks us. We have to have long range bombers that can bomb Moscow. We need to have intelligence to know what countries in Europe, governments in Europe, are doing, or Africa, or Asia, or the Middle East, or whatever it is. And all of this is based on the idea that we're going to fight wars overseas. What we need is a military that will defend this country. And the one thing that we need for defense then is the one thing that our government has strenuously avoided, and that is a missile defense. So that any two-bit dictator in North Korea or Iran or Iraq or any place else who wanted to lob a missile in this country, either by design or by accident, that that could be fended off. And then the only other thing we need is something to defend the border against those rampaging Canadians who are going to come running across the country here to try to take us over. But we don't need to be able to retaliate in all of these places of the world if we are able to protect our own borders. But because our country, our government, not our country, our government has gone looking for trouble all over the world, messing in all kinds of places. We have built resentments. We have people who want to attack us, and because we have no defense, then we have to say that the only reason you shouldn't attack us is because we're going to retaliate and bomb your cities. You bomb some of our innocent civilians; we'll bomb your innocent civilians. And this is not the purpose of a government. The only purpose the government should have is to keep us out of war, to protect our borders, to protect us from being attacked, not to show that we can attack anybody in the world and that we can bomb anybody into oblivion.
 
 [00:33:24] Art Bell:  
 So Harry Browne would eliminate the CIA too.
@@ -269,7 +269,7 @@ I think that all of us feel that we want some protection. The question is, shoul
 Well, it's certainly true, Harry. I've traveled the world, and in almost every country I've been in, you can walk into a pharmacy, and you can buy, as you pointed out, just about any kind of drug you want, just for the asking. It's all there, right on the shelf. It is absolutely amazing, and sure enough, they don't seem to have a lot of people hooked on this or that. So, I find your arguments fairly profound, but we're going to have to pause here at the top of the hour. So, you've got about seven minutes. Sit back, relax, and we'll come back and go to the phones. Great. All right, Harry Browne would be Libertarian Party candidate. He's all yours.
 
 [00:42:23] Art Bell:  
-Good morning, everybody. My guest is Harry Browne. He is one of a total four contending for the Libertarian top of the top of the Libertarian ticket, and we are interviewing him about where he stands on various issues. Fascinating, and we're going to get the telephone lines open in just a very few moments, so stay right where you are. If you've wondered what a libertarian is all about, and many have, you hear a lot of talk. This morning is your opportunity to hear the real thing. Stay right there. Back now to Harry Browne, and in a moment your calls. Harry, welcome back. I do want to ask you. You wrote a very interesting book about the coming devaluation, and I looking at today's stock market, for example, which is up through the five thousand roof and still going strong. Did drop about thirty some odd points today, but basically the trend is up. Looking at the debt, looking at the Clinton claims of cutting the the additional yearly debt in half or deficit that adds to the debt. Where are we? What do you think is going to happen?
+Good morning, everybody. My guest is Harry Browne. He is one of a total four contending for the Libertarian top of the top of the Libertarian ticket, and we are interviewing him about where he stands on various issues. Fascinating, and we're going to get the telephone lines open in just a very few moments, so stay right where you are. If you've wondered what a libertarian is all about, and many have, you hear a lot of talk. This morning is your opportunity to hear the real thing. Stay right there. Back now to Harry Browne, and in a moment your calls. Harry, welcome back. I do want to ask you. You wrote a very interesting book about the coming devaluation, and I looking at today's stock market, for example, which is up through the five thousand roof and still going strong. Did drop about thirty some odd points today, but basically the trend is up. Looking at the debt, looking at the Clinton claims of cutting the additional yearly debt in half or deficit that adds to the debt. Where are we? What do you think is going to happen?
 
 [00:43:47] Harry Browne:  
 Happen to happen to the stock market?
@@ -287,7 +287,7 @@ A devaluation is a actual devaluation in our currency a likely event.
 No, at the in 1970 we were on an alleged gold standard at the time with a fixed price, and that's the only time you can actually have a devaluation. Now gold is floating freely, so what happens is the currency depreciates, but an outright official devaluation does not take place.
 
 [00:45:30] Art Bell:  
-So it's like the the slow lobster boil.
+So it's like the slow lobster boil.
 
 [00:45:33] Harry Browne:  
 Yes. Well,
@@ -314,13 +314,13 @@ You spoke earlier about how we saved the Kuwaitis in the Middle East earlier, bu
 Well, you said yourself, Ronald Reagan aspired to reduce the size of government, and I think he tried. A lot of things got in the way. If Harry Browne became president, how could Harry do what Ronald couldn't?
 
 [00:47:23] Harry Browne:  
-Well, I have the will and determination which no politician apparently has. I am not aware of any politician that I would trust to stand fast and do the job. In fact, the reason I ran for president after thinking about it for two years was because that I could not imagine any other person going in there and actually standing fast and saying this is what we're going to do, and nothing can dissuade me from it. No compromise can take me from the course that has to be followed here. We have to do this, and we have to do it pretty soon. The federal government is running up liabilities that there are not going to be the assets to pay for, and what's going to happen is if we don't turn this thing around in the next few years, then a tremendous number of promises are going to be broken, and all this weeping and wailing and gnashing of teeth about slowing the rate of Medicare will be nothing compared to what happens when the rug is pulled out from all kinds of people who have had promises made to them that will not be kept, because the only way to keep those promises will be to jack up the tax rates to sixty, seventy, eighty percent, which would of course not even produce the revenue that would they'd be designed to produce, and what we are going to have are massive defaults of all different kinds on promises made by the government unless we get the government out of all of these areas and do it right now, and I don't know anybody else that's that's going to do it, so that's why I decided to run for president.
+Well, I have the will and determination which no politician apparently has. I am not aware of any politician that I would trust to stand fast and do the job. In fact, the reason I ran for president after thinking about it for two years was because that I could not imagine any other person going in there and actually standing fast and saying this is what we're going to do, and nothing can dissuade me from it. No compromise can take me from the course that has to be followed here. We have to do this, and we have to do it pretty soon. The federal government is running up liabilities that there are not going to be the assets to pay for, and what's going to happen is if we don't turn this thing around in the next few years, then a tremendous number of promises are going to be broken, and all this weeping and wailing and gnashing of teeth about slowing the rate of Medicare will be nothing compared to what happens when the rug is pulled out from all kinds of people who have had promises made to them that will not be kept, because the only way to keep those promises will be to jack up the tax rates to sixty, seventy, eighty percent, which would of course not even produce the revenue that would they'd be designed to produce, and what we are going to have are massive defaults of all different kinds on promises made by the government unless we get the government out of all of these areas and do it right now, and I don't know anybody else that's going to do it, so that's why I decided to run for president.
 
 [00:48:43] Art Bell:  
 All right. Earlier you said you mentioned Waco, Ruby Ridge when we were talking about the ATF. Indeed, Waco, Ruby Ridge, the bombing in Oklahoma, militias are forming around the country. There's a supreme commander, somebody or another, Compton, I think, who wants to take 250,000 people down to the Mexican border and stand there and somehow with the weapons, I guess, and prevent Mexicans from coming into the country. There is, Miss Browne, a collision coming, and I have likened it to the militias and the anti-government folks and the government and all the alphabet agencies. It's like two trains coming at each other on the same track, doing about 70 miles an hour, and there's going to be a collision,
 
 [00:49:35] Harry Browne:  
-Unless unless we can head it off, not by outlawing the militias, which would be stupid, not by giving into the government, not by doing anything except simply getting the government out of all these areas where it doesn't belong, and that would diffuse this entire issue. These people are scared. They are scared of what's happening. They see that their their families are going to pot because they have to work, have to have two earners in every family in order one of them to support the government, the other to support the family, and they can't raise their children the way they would like to if we would repeal the income tax so that if parents want to, one of the parents could stay at home and raise the children in their values, so that parents could put their children in a private school of their own choice, where they will get the kind of values they want, and they will no longer feel vulnerable to all of the alien theories that are being taught in government schools, and all of the alien theories that are making their ways around. And and if we could diffuse all the arguments between groups, arguments that are created by the federal government by bestowing benefits on one group at the expense of another group, which is the surefire way to have groups at each other's throats. All of the animosity that exists in this country is caused by forcing people to to give up money or rights or something else to other groups, and so the groups are clawing at each other, each one trying to get supremacy. We have to put a stop to this, and that's the only way we're going to stop that train wreck from happening that you're talking about.
+Unless unless we can head it off, not by outlawing the militias, which would be stupid, not by giving into the government, not by doing anything except simply getting the government out of all these areas where it doesn't belong, and that would diffuse this entire issue. These people are scared. They are scared of what's happening. They see that their families are going to pot because they have to work, have to have two earners in every family in order one of them to support the government, the other to support the family, and they can't raise their children the way they would like to if we would repeal the income tax so that if parents want to, one of the parents could stay at home and raise the children in their values, so that parents could put their children in a private school of their own choice, where they will get the kind of values they want, and they will no longer feel vulnerable to all of the alien theories that are being taught in government schools, and all of the alien theories that are making their ways around. And and if we could diffuse all the arguments between groups, arguments that are created by the federal government by bestowing benefits on one group at the expense of another group, which is the surefire way to have groups at each other's throats. All of the animosity that exists in this country is caused by forcing people to to give up money or rights or something else to other groups, and so the groups are clawing at each other, each one trying to get supremacy. We have to put a stop to this, and that's the only way we're going to stop that train wreck from happening that you're talking about.
 
 [00:51:06] Art Bell:  
 Do you see it going in the right or wrong direction presently? Obviously, I guess you would say the wrong direction. That's why you're running.
@@ -338,7 +338,7 @@ But we are losing the battle politically.
 You're absolutely right, but nine out of ten incumbents are returned time and time again.
 
 [00:51:51] Harry Browne:  
-Yes, of course, because everything is to their advantage. They they have free franking privileges. They send out re-election literature disguised as monthly reports for their constituents. They have all the largesse of the federal government to bestow upon their number one donors in in their districts and so forth. Everything is in their favor, which is one reason you need term limits. But the the point is that the American people recognize that government doesn't work and they are ready to cut it. But politically, we are continuing to lose because the two parties in Washington are still arguing not about how much government should be cut, but at what rate government should continue to grow?
+Yes, of course, because everything is to their advantage. They they have free franking privileges. They send out re-election literature disguised as monthly reports for their constituents. They have all the largesse of the federal government to bestow upon their number one donors in in their districts and so forth. Everything is in their favor, which is one reason you need term limits. But the point is that the American people recognize that government doesn't work and they are ready to cut it. But politically, we are continuing to lose because the two parties in Washington are still arguing not about how much government should be cut, but at what rate government should continue to grow?
 
 [00:52:30] Art Bell:  
 I take it you are a strict constitutionalist.
@@ -530,7 +530,7 @@ Point.
 Let's go back to the core of his question. He says, if you eliminate government, then in essence, it would be replaced by a very dictatorial business world, and that could that happen?
 
 [01:11:45] Harry Browne:  
-Well, I think the the only way that we can look at it is to take the most unregulated area of the economy today, and that's the computer industry, and what we have there is giant, cutthroat competition of all kinds of companies making computers, all kinds of companies making software, vying for your attention. People think Microsoft runs the computer business, but they really have only a fraction of the the software industry. They are in fear of Lotus. They're in fear of Novell, of WordPerfect, of all these other companies. And any time you find yourself in a position where you don't like what you're getting, this is an incentive to somebody else to to make a profit by taking this fear away from you, by satisfying whatever it is that you're not getting, by removing the fear. But what he said before was that 99% of the domestic policy is controlled by big business,
+Well, I think the only way that we can look at it is to take the most unregulated area of the economy today, and that's the computer industry, and what we have there is giant, cutthroat competition of all kinds of companies making computers, all kinds of companies making software, vying for your attention. People think Microsoft runs the computer business, but they really have only a fraction of the software industry. They are in fear of Lotus. They're in fear of Novell, of WordPerfect, of all these other companies. And any time you find yourself in a position where you don't like what you're getting, this is an incentive to somebody else to to make a profit by taking this fear away from you, by satisfying whatever it is that you're not getting, by removing the fear. But what he said before was that 99% of the domestic policy is controlled by big business,
 
 [01:12:35] Art Bell:  
 Mm-hmm.
@@ -542,25 +542,25 @@ And I appreciate that fear. What we have to do is to take the power out of Washi
 I take it you would eliminate all antitrust legislation.
 
 [01:13:11] Harry Browne:  
-Oh yes, the antitrust laws were were created in the first place by large companies who were afraid of losing their markets to smaller companies. The antitrust laws do more to keep young upstart companies out of big industries that exist and protect the the positions of the large companies that are there already. Government doesn't work, and whatever it is we think that it's going to do for us, we find that that all it does is make it worse. And in in my book, government doesn't work. The first half of it explains why it is that all of these programs that we keep thinking, oh, if only they would do this, it will take care of us. Why they all turn to ashes eventually?
+Oh yes, the antitrust laws were were created in the first place by large companies who were afraid of losing their markets to smaller companies. The antitrust laws do more to keep young upstart companies out of big industries that exist and protect the positions of the large companies that are there already. Government doesn't work, and whatever it is we think that it's going to do for us, we find that that all it does is make it worse. And in in my book, government doesn't work. The first half of it explains why it is that all of these programs that we keep thinking, oh, if only they would do this, it will take care of us. Why they all turn to ashes eventually?
 
 [01:13:52] Art Bell:  
 Are you Harry? Are you? I think that information ultimately is going to be the big power in this country. Now, are you satisfied there will be sufficient diversity that somebody, Mr. Gates or whoever else, wouldn't get enough control of the flow of information to literally, without a government that you would eliminate, be the kingmaker.
 
 [01:14:17] Harry Browne:  
-Well, you know it's funny. Everybody was afraid that Microsoft was going to control the the access to networks because they added the, the one feature to Windows 95.
+Well, you know it's funny. Everybody was afraid that Microsoft was going to control the access to networks because they added the, the one feature to Windows 95.
 
 [01:14:27] Art Bell:  
 That's right. Microsoft Network. Yep.
 
 [01:14:29] Harry Browne:  
-And and at the very time that everybody's writing these articles about this, everybody at the same time is getting flooded with all these discs from America Online. You get them in magazines, you get them unsolicited in the mail, and all of these opportunities to to sign on through a competitor to Microsoft. We have never had a situation in this country where one company has tied everything up and and been able to control the market, and yet we hear about it over and over and over again. Gee, if it weren't for the government, we'd have this terrible situation. Standard Oil was lowering the price of oil day by day by day at the turn of the century until the Federal Trade Commission moved in and and stopped Standard Oil from lowering their prices and broke up Standard Oil. And then the oil prices stabilized instead of continuing to go down. Everything that government does turns out to be the opposite of what well-intentioned people want.
+And and at the very time that everybody's writing these articles about this, everybody at the same time is getting flooded with all these discs from America Online. You get them in magazines, you get them unsolicited in the mail, and all of these opportunities to to sign on through a competitor to Microsoft. We have never had a situation in this country where one company has tied everything up and been able to control the market, and yet we hear about it over and over and over again. Gee, if it weren't for the government, we'd have this terrible situation. Standard Oil was lowering the price of oil day by day by day at the turn of the century until the Federal Trade Commission moved in and and stopped Standard Oil from lowering their prices and broke up Standard Oil. And then the oil prices stabilized instead of continuing to go down. Everything that government does turns out to be the opposite of what well-intentioned people want.
 
 [01:15:23] Art Bell:  
 Milk, milk, sugar. There's plenty of other examples. Oh my
 
 [01:15:27] Harry Browne:  
-Gosh, sugar! The price of sugar is way higher today than it should be because the the federal government is keeping foreign sugar out of the market.
+Gosh, sugar! The price of sugar is way higher today than it should be because the federal government is keeping foreign sugar out of the market.
 
 [01:15:34] Art Bell:  
 All right, west of the Rockies, you're on the air with Harry Browne. Hi.
@@ -623,10 +623,10 @@ All right, Harry. Here's something to run into. You say you would sell off a lot
 Majority
 
 [01:19:25] Art Bell:  
-Possessed by the U.S. government. If you were, I'm not a tree hugger, but if you were to take all this land away and sell it off, maybe pay off our debt, do whatever you're going to do with it. Arguably, the the miners would begin their strip mining. The people would take down the old growth, all of it stripped away. What about environmental concerns? Do you have any?
+Possessed by the U.S. government. If you were, I'm not a tree hugger, but if you were to take all this land away and sell it off, maybe pay off our debt, do whatever you're going to do with it. Arguably, the miners would begin their strip mining. The people would take down the old growth, all of it stripped away. What about environmental concerns? Do you have any?
 
 [01:19:51] Harry Browne:  
-Yes, of course. The the problem with the environment is that so much of the degradation is taking place on government land. The timber rights, the problems exist when you lease out timberland that is owned by the government. Then the people who are cutting the land, cutting the the trees down, have no interest in the future of that land because they don't own it. The strip mining almost always takes place on government property that's being leased to the miners because the miners have no interest in the future of that land. If it were privately owned, then they would care not only about what they get out of it this year, but what the land is going to be worth next year and five years from now and ten years from now. Well,
+Yes, of course. The problem with the environment is that so much of the degradation is taking place on government land. The timber rights, the problems exist when you lease out timberland that is owned by the government. Then the people who are cutting the land, cutting the trees down, have no interest in the future of that land because they don't own it. The strip mining almost always takes place on government property that's being leased to the miners because the miners have no interest in the future of that land. If it were privately owned, then they would care not only about what they get out of it this year, but what the land is going to be worth next year and five years from now and ten years from now. Well,
 
 [01:20:29] Art Bell:  
 I wish I believed that were true, but if you're a miner in an individual situation, you're going to strip and run, and you're going to run to the next area. Now you're saying suddenly the human being is going to form some great a greater consciousness, and they're going to say, "Well, I can't do this. I'll ruin the land, and I won't be able to come back here and and cut down trees later."
@@ -683,7 +683,7 @@ And something like that, I can't really say. I wouldn't know. All I can tell you
 Here is kind of an interesting fax from Bill in Seattle. "Perhaps as your guest waxes so eloquently on the virtues of private enterprise, you could ask him for me how much rein he thinks industry should have. Many of the regs over business were brought about because of horrible working conditions. Does your guest favor bringing back the days of 2¢ an hour wages and fifteen-hour days for twelve-year-olds in sweatshops?"
 
 [01:26:03] Harry Browne:  
-We all need regulation in some form or another. The question is, should the government do it and force it upon us and tell us that this is going to be your regulator, whether you like it or not, or should we each be able to choose whom we want to regulate us and to decide which products are safe, which are safe enough for us to use, and which we should stay away from? And I favor the latter route because any time you force everybody to abide by one particular way, then this becomes a political football. And then Jesse Helms and Teddy Kennedy and Robert Dole and Robert Byrd and all of these other wise people in Washington sit down and they figure out what's good for you, and that just doesn't work. It hasn't worked. It never worked. It never will work. But in the areas where we make choices for ourselves, we rely on magazines, we rely on books, we we rely on advisors that we hire, we rely on our insurance companies to tell us which cars are safer than others by the the prices that they charge us for the insurance on the different types of cars and so on, we we have a multitude of choices available to us. Now, are we going to throw that away and have the government force one choice on us? Most of the regulations did not come about in the first place because of terrible conditions, as much as they did because the people who were already in business saw those regulations as an opportunity to keep upstarts out of their business. That's the way the railroad regulation started, which was the first regulation that we had in this country in the late 19th century, and it went from there to the oil industry and the other big industries where the some companies wanted to keep new companies out of the markets, and it's always been thus. That's why we have licensing laws and other things.
+We all need regulation in some form or another. The question is, should the government do it and force it upon us and tell us that this is going to be your regulator, whether you like it or not, or should we each be able to choose whom we want to regulate us and to decide which products are safe, which are safe enough for us to use, and which we should stay away from? And I favor the latter route because any time you force everybody to abide by one particular way, then this becomes a political football. And then Jesse Helms and Teddy Kennedy and Robert Dole and Robert Byrd and all of these other wise people in Washington sit down and they figure out what's good for you, and that just doesn't work. It hasn't worked. It never worked. It never will work. But in the areas where we make choices for ourselves, we rely on magazines, we rely on books, we we rely on advisors that we hire, we rely on our insurance companies to tell us which cars are safer than others by the prices that they charge us for the insurance on the different types of cars and so on, we we have a multitude of choices available to us. Now, are we going to throw that away and have the government force one choice on us? Most of the regulations did not come about in the first place because of terrible conditions, as much as they did because the people who were already in business saw those regulations as an opportunity to keep upstarts out of their business. That's the way the railroad regulation started, which was the first regulation that we had in this country in the late 19th century, and it went from there to the oil industry and the other big industries where the some companies wanted to keep new companies out of the markets, and it's always been thus. That's why we have licensing laws and other things.
 
 [01:27:42] Art Bell:  
 Harry, suppose I'm making widgets and I've got a widget factory, and I decide that I'm going to hire a bunch of 12 and 15 year olds, and I'm going to pay them 75¢ an hour to make my widgets. In Harry Browne's world, I could do that, couldn't I?
@@ -728,7 +728,7 @@ Yeah, it's vintage Ross Perot.
 So these poor people who have been following him around are really getting tossed back and forth. He is going to have a difficult time qualifying to be on the ballot in all fifty states. I have no doubt that the Libertarian Party will be on the ballot in all fifty states, as we were in nineteen ninety-two. We are running a first-class campaign.
 
 [01:32:39] Art Bell:  
-Okay, wouldn't wouldn't it be a natural appeal for you, Harry, to appeal to the the disaffected who have seen Ross come and go and come and go and come and go?
+Okay, wouldn't wouldn't it be a natural appeal for you, Harry, to appeal to the disaffected who have seen Ross come and go and come and go and come and go?
 
 [01:32:48] Harry Browne:  
 Oh, definitely. And a lot of those people are more libertarian than they are reformist.
@@ -878,7 +878,7 @@ Yes.
 You remember that moment when they took the the Network guy into the big the big room with the oak table, and down at the other end there was some all powerful guru who kind of instructed him and said, "Look, brother, or son, you're tampering with the basic forces of nature here." And you'll recall the ending to that movie. Somebody has sent me a fax saying you'd last about two or three months, and your bullet-riddled body would be lying in a pool of blood somewhere.
 
 [01:45:53] Harry Browne:  
-Well, I appreciate the the faxer's concern for my health and my welfare, and believe me, I do not have a death wish. I will take care of myself. And
+Well, I appreciate the faxer's concern for my health and my welfare, and believe me, I do not have a death wish. I will take care of myself. And
 
 [01:46:05] Art Bell:  
 But you are tampering with the basic forces of nature here.
@@ -959,7 +959,7 @@ Well, maybe you don't know my answer. I think until science can prove otherwise,
 Harry, I asked you a little while ago where there was a delta between you and the general platform. This has got to be one of those areas.
 
 [01:50:03] Harry Browne:  
-Well, there are a lot of libertarians in the party who are pro-life, and a lot of them who are pro-choice. I don't like those terms very well. The fact is that government doesn't work, and if I want to get rid of abortion, then there are a lot of things that can be done that have nothing to do with government. One of them would be to get rid of the restrictive laws that prevent people from making adoptions easily, and have made it them so difficult that abortion becomes too strong of a choice for many, many young women. I applaud all the efforts that are going on by people who are trying to fund advertising to to celebrate those people who were not aborted, the children who were not aborted, all the other private efforts that are taking place. But I do not want the government trying to solve social problems, and the things that I want in this world, the last place I will turn to get those solutions are to the government because the the government is the kiss of death to whatever it is you want.
+Well, there are a lot of libertarians in the party who are pro-life, and a lot of them who are pro-choice. I don't like those terms very well. The fact is that government doesn't work, and if I want to get rid of abortion, then there are a lot of things that can be done that have nothing to do with government. One of them would be to get rid of the restrictive laws that prevent people from making adoptions easily, and have made it them so difficult that abortion becomes too strong of a choice for many, many young women. I applaud all the efforts that are going on by people who are trying to fund advertising to to celebrate those people who were not aborted, the children who were not aborted, all the other private efforts that are taking place. But I do not want the government trying to solve social problems, and the things that I want in this world, the last place I will turn to get those solutions are to the government because the government is the kiss of death to whatever it is you want.
 
 [01:50:59] Art Bell:  
 Well, then, would you turn the government toward preventing abortion?
@@ -1055,7 +1055,7 @@ But when they get in, they govern like Democrats, and we have to, at some point,
 Well, when you sink into the soft the soft seats on air on the newly refurbished Air Force One, and yeah, and as you begin to enjoy the trappings of power and all that comes with it, which is many times more than just money, how Harry Browne doesn't turn into what everybody else, Mr. Smith, and everybody else probably eventually turns into politician?
 
 [02:01:10] Harry Browne:  
-Well, one small answer, and it's not the the whole answer by any means, is that people like Robert Dole and Phil Graham and Lamar Alexander have lived off the government dole all of their lives. All they know are the perks of government. I have lived in the in the private sector. I am a a best-selling author. I've made a great deal of money in my life. I have enjoyed life. I have flown on the Concorde four or five times. I don't think Air Force One is going to be any more exciting than that. I don't think that there is anything that the government has to offer that would compare with being at home here in Nashville with my wife, listening to a Puccini opera on the stereo. Certainly not listening to "Hail to the Chief."
+Well, one small answer, and it's not the whole answer by any means, is that people like Robert Dole and Phil Graham and Lamar Alexander have lived off the government dole all of their lives. All they know are the perks of government. I have lived in the in the private sector. I am a best-selling author. I've made a great deal of money in my life. I have enjoyed life. I have flown on the Concorde four or five times. I don't think Air Force One is going to be any more exciting than that. I don't think that there is anything that the government has to offer that would compare with being at home here in Nashville with my wife, listening to a Puccini opera on the stereo. Certainly not listening to "Hail to the Chief."
 
 [02:01:51] Art Bell:  
 Yeah, the Concorde was fun. The only complaint I had was the heat. You get going Mach two, and boy, it starts warming up in there.
@@ -1085,7 +1085,7 @@ Oh, this guy is all wet. Everything he says, you know, he says he isn't a politi
 No, I didn't promise you no taxes. Let's, let's at least get the record straight.
 
 [02:02:39] Caller 10 (Socialist):  
-He's had too much time on his hands. He's he's got his podium set up, and this lame talk on each of these subjects-anti-government.
+He's had too much time on his hands. He's got his podium set up, and this lame talk on each of these subjects-anti-government.
 
 [02:02:51] Art Bell:  
 It would end everything as you know it, wouldn't it?
@@ -1193,7 +1193,7 @@ Hi, George. You finally answer the phone before it ran out of time. Let me get t
 Turned off. Yes, get that turned
 
 [02:14:49] Caller 12:  
-Off. Oh man, long time. I've I've tried the first time caller line one night and I don't know what happened, but it's been at least a year I've been trying to get you, and now I finally did.
+Off. Oh man, long time. I've tried the first time caller line one night and I don't know what happened, but it's been at least a year I've been trying to get you, and now I finally did.
 
 [02:14:59] Art Bell:  
 You did. Where are you?
@@ -1253,7 +1253,7 @@ Oh, I don't know what you mean by that. He certainly doesn't want to.
 Well, that that means, sir. What that means is that you agree with him.
 
 [02:16:45] Caller 12:  
-No, no, no. I've I've lived long enough to know what an isolationist means. They they called us an isolationist, and Roosevelt got us involved in World War II. I served my time in that conflict, and I ended up in Nagasaki at the end of the war.
+No, no, no. I've lived long enough to know what an isolationist means. They they called us an isolationist, and Roosevelt got us involved in World War II. I served my time in that conflict, and I ended up in Nagasaki at the end of the war.
 
 [02:16:59] Art Bell:  
 All right, sir. Well, I have no problem with the fact that you agree with Pat Buchanan. Well,
@@ -1367,7 +1367,7 @@ Well, I'm talking about just generally in the Balkan region. He has Albanian int
 Yes.
 
 [02:22:05] Caller 13:  
-In 1987, New York reporter Mark Lopušina reported in Interview magazine, page 47, that in an Albanian society, the Gërvalla Institute sponsored a, a banquet for Dole and DioGuardi. He was running for a re-election to Congress at the time, and Dole says in his speech, “I thank the audience for being here and for contributing $1.2 million to my campaign and $50,000 to DioGuardi.”
+In 1987, New York reporter Mark Lopušina reported in Interview magazine, page 47, that in an Albanian society, the Gërvalla Institute sponsored a banquet for Dole and DioGuardi. He was running for a re-election to Congress at the time, and Dole says in his speech, “I thank the audience for being here and for contributing $1.2 million to my campaign and $50,000 to DioGuardi.”
 
 [02:22:38] Art Bell:  
 Well, that certainly wouldn't have any effect.
@@ -1663,7 +1663,7 @@ Yeah, I agree with you too. We do need things like the FDA, the FDC. I do believ
 But I wanted the audience to get a good, fair rendition of what it is Mr. Browne has to say. He is arguably one of the better spokesmen for libertarianism, and he delivered the real thing. So the audience got the real thing. Now, if I'd have sat here as a lot of talk show hosts do, and just beating the guy to death over each issue, the audience in the end would not have heard a good rendition of that philosophy, that ideology, and that's why I don't do that.
 
 [02:45:01] Caller 18 (Steve):  
-I know, and I'm really glad about that too. That's that's real good. And anyways, I really appreciate you taking my call. And on that evolution thing, I would really like to send you a book titled by a doctor of biology who used to teach evolution and then changed to creation. And and.
+I know, and I'm really glad about that too. That's real good. And anyways, I really appreciate you taking my call. And on that evolution thing, I would really like to send you a book titled by a doctor of biology who used to teach evolution and then changed to creation. And and.
 
 [02:45:25] Art Bell:  
 You mean he got religion?
@@ -1723,7 +1723,7 @@ Yeah, I kind of wondered why it came on the news. I'm 52, so I would have been t
 Well,
 
 [02:47:47] Caller 19:  
-I'm, I'm a young kid. Yeah.
+I'm a young kid. Yeah.
 
 [02:47:49] Art Bell:  
 So what, what does that mean?
@@ -1921,7 +1921,7 @@ Broadcasting to you, 900 megahertz strong from Seattle here. This is Howard.
 Hello, Howard. Well, you're a good advertisement. You sound great.
 
 [02:55:38] Caller 22 (Howard):  
-Good. Last time I started talking to you about sports teams, and as you know, the Mariners out here, they're they're going to get a stadium, even though the voters out here declined to vote them the tax money, and the the government the government out here has decided to give them a stadium.
+Good. Last time I started talking to you about sports teams, and as you know, the Mariners out here, they're going to get a stadium, even though the voters out here declined to vote them the tax money, and the the government the government out here has decided to give them a stadium.
 
 [02:55:57] Art Bell:  
 How do? How can they do that?
@@ -1939,7 +1939,7 @@ Taxpayer money, yeah.
 Against a taxpayer vote.
 
 [02:56:09] Caller 22 (Howard):  
-Against the the vote in the in the in the last primary here.
+Against the vote in the in the in the last primary here.
 
 [02:56:14] Art Bell:  
 Well, if it was football, I could understand it, but it's not, right?
@@ -1957,7 +1957,7 @@ Well, it's getting crazy out here, Art, as it is.
 I know the whole sports thing is getting crazy.
 
 [02:56:41] Caller 22 (Howard):  
-Well, I think we need to start directing our our money towards achievements. Start directing money towards people who are making strides in say medicine or or back into the space program, where which created a lot of technologies such as what I'm speaking on now.
+Well, I think we need to start directing our money towards achievements. Start directing money towards people who are making strides in say medicine or or back into the space program, where which created a lot of technologies such as what I'm speaking on now.
 
 [02:57:02] Art Bell:  
 Well, I just watched Apollo 13, but I'm a big backer of the space program anyway, so I do agree. I appreciate your call, sir.
@@ -2239,7 +2239,7 @@ Who Dat. I understand they had trouble with the show last night, and I take it t
 Oh yeah.
 
 [03:08:21] Art Bell:  
-Good. Perfect. Yeah, good. Yeah, it is a good book. It really is. I'm, I'm, I'm very proud of it. I guess you know the way somebody would be of a child, and it was, it was like birthing a child. It is as close as a man will ever come to birthing a child.
+Good. Perfect. Yeah, good. Yeah, it is a good book. It really is. I'm very proud of it. I guess you know the way somebody would be of a child, and it was, it was like birthing a child. It is as close as a man will ever come to birthing a child.
 
 [03:08:40] Caller 26 (Robert):  
 I believe it must be because you put a lot of things in there I didn't think you would exactly write about.
@@ -2296,7 +2296,7 @@ Right per month. I make $604 a month, so I'm not entitled to medical coupons. I 
 Boy.
 
 [03:12:11] Caller 27 (Christie):  
-So what I'm saying here is, is I got into a big dispute with the welfare department because they were telling me that basically, you know, that the people that are on welfare get medical coupons, need it more than I do because I make more money. But in in fact, I pay rent, whereas the people on welfare get housing, right? Right. Okay, so they get their their housing paid for. They get their electricity paid for. They get hundreds of dollars of food stamps a month. I pay that out of my pocket. Well, they're telling me that I have a spend down program, which basically every three months I have to pay a deductible of $350.
+So what I'm saying here is, is I got into a big dispute with the welfare department because they were telling me that basically, you know, that the people that are on welfare get medical coupons, need it more than I do because I make more money. But in in fact, I pay rent, whereas the people on welfare get housing, right? Right. Okay, so they get their housing paid for. They get their electricity paid for. They get hundreds of dollars of food stamps a month. I pay that out of my pocket. Well, they're telling me that I have a spend down program, which basically every three months I have to pay a deductible of $350.
 
 [03:12:52] Art Bell:  
 All right, listen, dear. I'm we're gonna have to end it. I'm sorry. The clock is the clock.

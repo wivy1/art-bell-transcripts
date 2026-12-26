@@ -2366,7 +2366,7 @@ It might have been I used it a lot for promoting the book Hey Idiot and my book 
 You know that that's so stupid. I mean, I've got to stop here for a second. It's so bad, Leland, that you would think the man in question apparently he has no rights at all to that video. In other words, that that video is community property in essence. Is that that what it boils down to? I mean-
 
 [01:39:23] Leland Gregory:  
-Well, on on videos like that, what happens is they get obtained by an archive company like in England or Canada, and then you have to buy the licensing's right to rebroadcast.
+Well, on videos like that, what happens is they get obtained by an archive company like in England or Canada, and then you have to buy the licensing's right to rebroadcast.
 
 [01:39:36] Art Bell:  
 I got that, but what I guess I'm asking the guy himself has absolutely no recourse to stop himself from looking like a complete idiot.

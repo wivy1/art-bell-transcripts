@@ -263,7 +263,7 @@ Well, I think those the ghosts that you're talking about that are trapped here, 
 Poltergeists.
 
 [00:22:28] Dave Oester:  
-Poltergeists. The, the footsteps in the hallways, the cupboards that open and closes, the dishes that move around. You put your keys down, they're gone. You know, the old pranks that you would expect of a poltergeist.
+Poltergeists. The footsteps in the hallways, the cupboards that open and closes, the dishes that move around. You put your keys down, they're gone. You know, the old pranks that you would expect of a poltergeist.
 
 [00:22:40] Art Bell:  
 Spirits with too much time on their hands.
@@ -329,7 +329,7 @@ I would really like a copy. Are you members of AOL?
 No, but we can, we can send to your.
 
 [00:25:28] Art Bell:  
-The, the problem with sending, I think, through the Internet is it ends up in some sort of weird binary format.
+The problem with sending, I think, through the Internet is it ends up in some sort of weird binary format.
 
 [00:25:33] Dave Oester:  
 Ah, so
@@ -456,7 +456,7 @@ That's correct.
 At that same point, are you measuring the temperature? And if so, how many degrees in differential have you noted?
 
 [00:32:50] Dave Oester:  
-That I haven't done. We're so busy tracking the, the entity, so Sherry can start taking pictures because whenever we get a high reading, then she starts snapping frames, and I guess it gets so exciting at that point that we just - we don't get everything down at one time.
+That I haven't done. We're so busy tracking the entity, so Sherry can start taking pictures because whenever we get a high reading, then she starts snapping frames, and I guess it gets so exciting at that point that we just - we don't get everything down at one time.
 
 [00:33:08] Art Bell:  
 Of those people that will call you up and say, “Look, something's going on in my home, or we think there is a haunting,” and you go and investigate, how many times do you find something versus you know it being a bust?
@@ -563,7 +563,7 @@ And while he was away on business in February of this year. They - it was freezi
 Sure.
 
 [00:43:37] Dave Oester:  
-And the, the little girl just vanished. Oh. And she, this woman who, who contacted us, said that she you know thought maybe she was losing a little bit, or maybe just having a hard day.
+And the little girl just vanished. Oh. And she, this woman who, who contacted us, said that she you know thought maybe she was losing a little bit, or maybe just having a hard day.
 
 And then a little while later, she was in the bedroom doing some work, and she heard this little girl crying again. So she ran back out to the banister, the stairs, and looked down, and there was a little girl. This time, she walked down the stairs, walked up to the girl, and she put her hands out to give her a hug. But she was crying, and her hands went right to her, and she vanished instantly.
 
@@ -571,7 +571,7 @@ And then a little while later, she was in the bedroom doing some work, and she h
 Oh.
 
 [00:44:14] Dave Oester:  
-And this continued for a while. She thought she was - she was going crazy. Added to this, the next time the apparition came, there was an old man dressed in kind of like the the attire of The Grapes of Wrath, with a hammer slung to his side, an old hat he had in his hand. It looked like a farm laborer of that of a Depression era. And they just kind of stood looking at her, and she'd have these visions of them. I call them visions because only she could see them. Once when she was going to a Christmas party, they were in the back seat, and her husband couldn't see them. Just her. He started going undergoing psychiatric treatment because she thinking maybe something was she really was losing it.
+And this continued for a while. She thought she was - she was going crazy. Added to this, the next time the apparition came, there was an old man dressed in kind of like the attire of The Grapes of Wrath, with a hammer slung to his side, an old hat he had in his hand. It looked like a farm laborer of that of a Depression era. And they just kind of stood looking at her, and she'd have these visions of them. I call them visions because only she could see them. Once when she was going to a Christmas party, they were in the back seat, and her husband couldn't see them. Just her. He started going undergoing psychiatric treatment because she thinking maybe something was she really was losing it.
 
 [00:44:57] Art Bell:  
 Well, sure.
@@ -589,7 +589,7 @@ That's correct.
 In your description of ghosts in the first place, you describe them as confused, misdirected, or on a mission, but not necessarily pleased about being earthbound and not having gone on to the light or whatever comes next. Mm-hmm. Would not an exorcism be a compassionate thing to do? In other words, when you exorcise a ghost, don't you send it off on the right path?
 
 [00:45:49] Dave Oester:  
-Not if it doesn't want to go. You know, the, the belief systems of ghosts and the belief systems of we humans are can be quite a bit different. You know, if someone lived, let's say they were a Chinese and they practiced the, the Buddhist or the Hindu belief system, and they died, practicing some type of a Christian exorcism isn't going to make any difference to them because they don't accept that. Huh? You know, they leave when they want to leave. It's been our experience that a lot of times these that when they're ready to go, they're ready to go, and just by talking to them, they'll leave.
+Not if it doesn't want to go. You know, the belief systems of ghosts and the belief systems of we humans are can be quite a bit different. You know, if someone lived, let's say they were a Chinese and they practiced the, the Buddhist or the Hindu belief system, and they died, practicing some type of a Christian exorcism isn't going to make any difference to them because they don't accept that. Huh? You know, they leave when they want to leave. It's been our experience that a lot of times these that when they're ready to go, they're ready to go, and just by talking to them, they'll leave.
 
 [00:46:30] Art Bell:  
 Well, what about the famous old movie, The Exorcist? Based, by the way, I understand on a true story from St. Louis, or the St. Louis area, and there, of course, it became possession. Have you ever seen an entity move into, or have, have you investigated a case of possession?
@@ -631,7 +631,7 @@ At Liberty Theatre in Astoria.
 Okay.
 
 [00:48:05] Sharon Gill:  
-If you go in and talk about Paul, which the manager really doesn't like to do because she knows that something will happen if you talk about Paul. ABC News Nightline was in the theater with us. We did the filming for the show before we left the theater. The lady said, “I know something’s going to happen. I just don’t know what.” And sure enough, the next morning they went in and the butter container had exploded to a point where it, the top had flown off, which they never found, but it hit the, the chrome around the edge of the counter and bent it halfway up.
+If you go in and talk about Paul, which the manager really doesn't like to do because she knows that something will happen if you talk about Paul. ABC News Nightline was in the theater with us. We did the filming for the show before we left the theater. The lady said, “I know something’s going to happen. I just don’t know what.” And sure enough, the next morning they went in and the butter container had exploded to a point where it, the top had flown off, which they never found, but it hit the chrome around the edge of the counter and bent it halfway up.
 
 [00:48:46] Art Bell:  
 Oh, brother!
@@ -733,9 +733,9 @@ As you go further under the under the stage, there are tunnels that run like a m
 Okay, Dave.
 
 [00:59:18] Dave Oester:  
-Mine also occurred in the same building. We - I had to take the camera down into the what they call the, the ice room where they keep the ice machine, and that is the domain that Paul hangs out in. And one of their previous employees had had blocked open the door with a five-gallon paint can, a bucket in actuality, and while she was getting the ice, Paul moved that five-gallon bucket and slammed the door shut on her and locked her in. There's no lights in that room; it's pitch black.
+Mine also occurred in the same building. We - I had to take the camera down into the what they call the ice room where they keep the ice machine, and that is the domain that Paul hangs out in. And one of their previous employees had had blocked open the door with a five-gallon paint can, a bucket in actuality, and while she was getting the ice, Paul moved that five-gallon bucket and slammed the door shut on her and locked her in. There's no lights in that room; it's pitch black.
 
-And so that's the room I chose to go into because I had to change the infrared, which as you know, has to be done in total blackness. And so I'd walked in, probably about 15 feet to a table, and then I had the door closed and walked to the table and I unloaded the infrared that was in there and loaded some more. And as I turned to leave, I literally felt a cold air, a breath of cold air, on the back of my neck. My hair on the back of my neck literally stood up, just like you know I'd see in the movies or something. And I was thinking, “My gosh, this can’t be happening.” And I, it was everything I could do to keep from turning around because I did not want to know what was behind me. I couldn't see it, but I didn't want to. I just didn't want to know. I walked as fast as I could to the door because it just really it chilled me to the bones, and I've, I've been to Vietnam. I've been - I've been around. That's the first time that I was literally frightened so deeply of something that I couldn't see.
+And so that's the room I chose to go into because I had to change the infrared, which as you know, has to be done in total blackness. And so I'd walked in, probably about 15 feet to a table, and then I had the door closed and walked to the table and I unloaded the infrared that was in there and loaded some more. And as I turned to leave, I literally felt a cold air, a breath of cold air, on the back of my neck. My hair on the back of my neck literally stood up, just like you know I'd see in the movies or something. And I was thinking, “My gosh, this can’t be happening.” And I, it was everything I could do to keep from turning around because I did not want to know what was behind me. I couldn't see it, but I didn't want to. I just didn't want to know. I walked as fast as I could to the door because it just really it chilled me to the bones, and I've been to Vietnam. I've been - I've been around. That's the first time that I was literally frightened so deeply of something that I couldn't see.
 
 [01:01:01] Sharon Gill:  
 We had a when ABC was out, or we had a cinematographer with us who was a correspondent during the Vietnam War. And this man did not want to be left alone in any part of the theater, and they walked bravely in. But when we were ready to leave, they were firm believers that something was going on in that building.
@@ -980,7 +980,7 @@ That would be very confusing.
 I'm sure because no, if you watch and read a lot, a lot of stories have been documented where someone has died and has communicated with someone, or there's been a multi-car accident, and one has come back, and the other ones have not. And they, they all say the same thing. They don't. They didn't realize they were dead. They couldn't believe it. Couldn't accept it.
 
 [01:15:15] Art Bell:  
-Maybe because of the, the instant nature of it.
+Maybe because of the instant nature of it.
 
 [01:15:19] Dave Oester:  
 I'm sure. You know, as far as passing through the house, you know, if there are electromagnetic energy fields, why not? There's so much we do not understand about energy. You know, pure energy. That there's no way that we can get a handle on so much of this.
@@ -995,7 +995,7 @@ Terrible idea.
 I think you could probably expect about the worst. I know that out here in Oregon, a lot of places are built on Indian burial ground, sacred ground, and we don't know exactly where these places were. But the people whose homes are on this hallowed ground do experience some very strange phenomena.
 
 [01:16:13] Dave Oester:  
-Well, even worse than that, Noah, we had a, a, a nuclear plant built up here along the Columbia River.
+Well, even worse than that, Noah, we had a nuclear plant built up here along the Columbia River.
 
 [01:16:19] Art Bell:  
 Oh no!
@@ -1113,13 +1113,13 @@ But a spin - a swirling funnel shape. Now in the Liberty Theater, we captured on
 When you have a photographic expert look at these, what do they say?
 
 [01:22:52] Dave Oester:  
-Well, the, the first when they look at it, the the first reaction is that it's a a chemical problem or a developing problem.
+Well, the, the first when they look at it, the first reaction is that it's a a chemical problem or a developing problem.
 
 [01:23:00] Art Bell:  
 Yes.
 
 [01:23:01] Dave Oester:  
-Well, then we show them the negatives, and you don't have - it's not characteristic of a chemical stain. Okay, it's right in the, the, the film itself, and you can see both the, the vortex. You can see the shadow We're on a normal chemical stain from developing. It's quite apparent if you look at it.
+Well, then we show them the negatives, and you don't have - it's not characteristic of a chemical stain. Okay, it's right in the film itself, and you can see both the vortex. You can see the shadow We're on a normal chemical stain from developing. It's quite apparent if you look at it.
 
 [01:23:20] Art Bell:  
 All right, you two. Hold on just a moment. We will be right back to you. Dave Oester, Sharon Gill are my guests. They have written Twilight Visitors, a compilation of 70 true ghost stories. We'll be right back.
@@ -1149,7 +1149,7 @@ You know, no energy can be destroyed. Well, only transformed. And so, and you kn
 Wow!
 
 [01:25:21] Dave Oester:  
-But they're, they're more in-depth stories. There, we're getting a lot of people contributing stories to us off the internet, you know, sending the stories to the email.
+But they're more in-depth stories. There, we're getting a lot of people contributing stories to us off the internet, you know, sending the stories to the email.
 
 [01:25:30] Art Bell:  
 Right, well, we'll get your email address on the air. We're at the half hour mark. This is Dreamland.
@@ -1208,7 +1208,7 @@ Well, there's one area and one of the towns that is located next to a funeral ho
 Right.
 
 [01:28:07] Dave Oester:  
-And just above a funeral home, and we often wonder whether or not the, the entities and, and apparitions that come to those people have come from the funeral home or just that's a coincidence.
+And just above a funeral home, and we often wonder whether or not the entities and, and apparitions that come to those people have come from the funeral home or just that's a coincidence.
 
 [01:28:20] Art Bell:  
 Interesting. Is there any difference? This is kind of a wild question, but I'm going to ask it anyway. In the, in the hauntings that occur in cases where bodies are buried somewhere versus cremation,

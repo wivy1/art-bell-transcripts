@@ -184,7 +184,7 @@ It'd be a real mess,
 Right?
 
 [00:35:52] Caller 3 (Pete):  
-Oh, we got a multi-million-dollar skiing and resort industry up there, and and it's downhill to Portland from there, you know.
+Oh, we got a multi-million-dollar skiing and resort industry up there, and it's downhill to Portland from there, you know.
 
 [00:35:59] Art Bell:  
 Well, it's rather obvious to me that magma be flowing.
@@ -356,7 +356,7 @@ All right. I have a story that might shock you because I know it shocked me when
 All right.
 
 [00:52:27] Caller 7:  
-I've never heard of it before. In the eighties, my husband, ah, suffered a, a massive heart attack.
+I've never heard of it before. In the eighties, my husband, ah, suffered a massive heart attack.
 
 [00:52:38] Art Bell:  
 I'm sorry.
@@ -638,7 +638,7 @@ I'm in Belize on Caye Caulker.
 Ah, in Belize. Yes, sir. Well, that's absolutely excellent. This is our second call. Are you the man who called from Belize before?
 
 [01:08:08] Caller 10 (Bob):  
-Yes, yes. I, I, I have went down the bank. I thought I'd put a little, thought in your mind on the new beginning? Yes, sure. Or, or, or not? Maybe not the the new beginning, but the monies, the new money coming out.
+Yes, yes. I, I, I have went down the bank. I thought I'd put a little, thought in your mind on the new beginning? Yes, sure. Or, or, or not? Maybe not the new beginning, but the monies, the new money coming out.
 
 [01:08:29] Art Bell:  
 Yes.
@@ -1447,7 +1447,7 @@ Oh, I imagine such a thing.
 Is it for sale anywhere, or do I have to? If you know what radio pays, you know I have no credit cards, and as a lowly producer, we, I, I would have to pay cash somehow, somewhere.
 
 [01:41:36] Art Bell:  
-Well, of course you can do that. I could see what I could do for you with my publisher. That's that's all I could suggest.
+Well, of course you can do that. I could see what I could do for you with my publisher. That's all I could suggest.
 
 [01:41:46] Caller 17 (Chet):  
 There, there is a coterie of us at the station who are spreading the word, the Art Bell word, spreading the gospel to all our daytime hosts, saying, " Listen to this guy.
@@ -2110,7 +2110,7 @@ I was gonna. I was gonna just guess the next call was gonna come from Kingdom Ci
 Really?
 
 [02:10:42] Art Bell:  
-No, I'm kidding. Welcome to the show. What's what's up?
+No, I'm kidding. Welcome to the show. What's up?
 
 [02:10:46] Caller 28:  
 Are we live?
@@ -2391,19 +2391,19 @@ Yes,
 I see.
 
 [02:21:17] Caller 31:  
-And his his law partner was murdered in South Africa on the same day. Another very underreported thing.
+And his law partner was murdered in South Africa on the same day. Another very underreported thing.
 
 [02:21:25] Art Bell:  
 Mm-hmm.
 
 [02:21:26] Caller 31:  
-And and now this this guy who was the the first story was that he was the air traffic controller, and the second story was that he was in charge of the maintenance of the radio navigation equipment. He has committed suicide. And at first we heard that there were black box found, and then we found out no, there was no black box found.
+And and now this this guy who was the first story was that he was the air traffic controller, and the second story was that he was in charge of the maintenance of the radio navigation equipment. He has committed suicide. And at first we heard that there were black box found, and then we found out no, there was no black box found.
 
 [02:21:47] Art Bell:  
 I never heard that there was any black box found. From the very get go, they said this version of the 737 does a military version does not carry a black box.
 
 [02:21:58] Caller 31:  
-Well, see, that's that's nonsense because every 737 that leaves the Boeing factory, no matter where it's destined for, military, civil, whatever, has black boxes put in it before it goes out the door. Maybe
+Well, see, that's nonsense because every 737 that leaves the Boeing factory, no matter where it's destined for, military, civil, whatever, has black boxes put in it before it goes out the door. Maybe
 
 [02:22:10] Art Bell:  
 In some military models they took it out.

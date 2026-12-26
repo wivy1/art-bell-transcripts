@@ -26,7 +26,7 @@ Well, Art, remember that I'm a professor at Emory University, and I don't mind g
 That's correct.
 
 [00:12:52] Courtney Brown:  
-That's that's just my normal way of doing things. Remote viewing is a mental procedure, and it enables a person to extract accurate and descriptive information from distant locations. Now, remote viewing also works across time, in the sense that a remote viewer can extract information from the past, present, or the future. Now, scientific remote viewing, SRV, scientific remote viewing, refers to a set of procedures, protocols, that are a modernized, a highly modernized version of the original techniques that were developed and used by the U.S. military in the 1980s and 90s for espionage purposes, the protocols basically allow any normal, well-balanced individual to remote view with tremendous precision. Accuracy rates are typically above 85, and scientific studies using scientific studies using multiple remote viewers employing these protocols, where together with the analysis, typically can reach accuracy rates that are that are near complete.
+That's just my normal way of doing things. Remote viewing is a mental procedure, and it enables a person to extract accurate and descriptive information from distant locations. Now, remote viewing also works across time, in the sense that a remote viewer can extract information from the past, present, or the future. Now, scientific remote viewing, SRV, scientific remote viewing, refers to a set of procedures, protocols, that are a modernized, a highly modernized version of the original techniques that were developed and used by the U.S. military in the 1980s and 90s for espionage purposes, the protocols basically allow any normal, well-balanced individual to remote view with tremendous precision. Accuracy rates are typically above 85, and scientific studies using scientific studies using multiple remote viewers employing these protocols, where together with the analysis, typically can reach accuracy rates that are that are near complete.
 
 [00:14:00] Art Bell:  
 100,
@@ -89,7 +89,7 @@ Art,
 Yes, sir. All right. You know,
 
 [00:21:49] Courtney Brown:  
-I might mention for those viewers, for those listeners who are new, for the new affiliates, that the remote viewing process was originally developed for espionage purposes. But we here at the Farsight Institute do not use it for that any longer. We use it for exploration. We use it for learning more about medical procedures, diagnostic procedures, looking into the cosmos. We use our our own modernized version of that. I'm an academic, and and all academics improve and and change things. My graduate students, if they're any good, and if I'm if I'm any good as a teacher, they will always improve what I do and the next generation of thought. Thought always improves and goes on. That doesn't mean anything was wrong with the original military versions at all, but it means that everything changes and modernizes and we when we teach this modern form of remote viewing, we're teaching something that is derived from the military. Four of us in our group were originally trained by different people in the military that started this institute, but none of us were in the military and none of us took place took part in that original project. And for people who want to know about that original project, it's best to talk directly to various other people, not just one but many people who were involved.
+I might mention for those viewers, for those listeners who are new, for the new affiliates, that the remote viewing process was originally developed for espionage purposes. But we here at the Farsight Institute do not use it for that any longer. We use it for exploration. We use it for learning more about medical procedures, diagnostic procedures, looking into the cosmos. We use our own modernized version of that. I'm an academic, and and all academics improve and and change things. My graduate students, if they're any good, and if I'm if I'm any good as a teacher, they will always improve what I do and the next generation of thought. Thought always improves and goes on. That doesn't mean anything was wrong with the original military versions at all, but it means that everything changes and modernizes and we when we teach this modern form of remote viewing, we're teaching something that is derived from the military. Four of us in our group were originally trained by different people in the military that started this institute, but none of us were in the military and none of us took place took part in that original project. And for people who want to know about that original project, it's best to talk directly to various other people, not just one but many people who were involved.
 
 [00:23:13] Art Bell:  
 How how far how far, Professor, have you modified the protocols from the original military protocols?
@@ -245,7 +245,7 @@ Yes.
 And then you go home and you talk to your spouse, who's been fighting traffic jams and picking the kids up from the daycare. How do you coordinate the two? It's too much of a disjuncture. There have been reports of family stress because things just weren't normal.
 
 [00:39:46] Art Bell:  
-I can imagine that. I can imagine that. Plus, in the military, check me if I'm wrong here. They encountered these great spiritual things that the military, of course, wanted nothing to do with because they felt that it was diverting from. You know, the military is very focused. For them, there is a specific mission: find the canisters, do whatever. Well, no, that's that's the way they are, and so they disregarded these, didn't they? They they tried to get not
+I can imagine that. I can imagine that. Plus, in the military, check me if I'm wrong here. They encountered these great spiritual things that the military, of course, wanted nothing to do with because they felt that it was diverting from. You know, the military is very focused. For them, there is a specific mission: find the canisters, do whatever. Well, no, that's the way they are, and so they disregarded these, didn't they? They they tried to get not
 
 [00:40:15] Courtney Brown:  
 Necessarily. All right, I have to say that you can hear that from some people, but other people, other people in the military have told me that they have had tremendously profound experiences. Well,
@@ -491,7 +491,7 @@ Well, they're coming. They're more accurate as they're coming. All right. I'm on
 All right.
 
 [00:54:59] Courtney Brown:  
-Okay, and I won't omit anything that's that's really important. he immediately he protect he perceived immediately that there was a vortex, something spinning, and then he perceived that there were people on the ground here that were looking up, and there was some structure, and the idea of astronomers and others looking up into the sky, looking at some structure up there, and there was also something going on in subspace. There was an attempt to communicate. This is fundamental. There is a message being sent to someone who is listening but not hearing, it is essential that that this person or persons wake up and listen now. Help will be there when he does.
+Okay, and I won't omit anything that's really important. he immediately he protect he perceived immediately that there was a vortex, something spinning, and then he perceived that there were people on the ground here that were looking up, and there was some structure, and the idea of astronomers and others looking up into the sky, looking at some structure up there, and there was also something going on in subspace. There was an attempt to communicate. This is fundamental. There is a message being sent to someone who is listening but not hearing, it is essential that that this person or persons wake up and listen now. Help will be there when he does.
 
 [00:55:43] Art Bell:  
 So somebody here is being sent a message.
@@ -584,7 +584,7 @@ Well, actually, Art, what I want to say is that I am sharing our data. This is t
 And I appreciate that, and I know the audience does. And the photograph is also very, very new. So we're dealing with just you know a breaking story here, and I want to be careful because this is almost War of the Worlds kind of information. Not that anybody out there in New Jersey is being gobbled up right now, but there are some who will react to it that way, Doctor.
 
 [01:01:29] Courtney Brown:  
-And I must add that that is a consequence of the ignorance that has literally, literally been caused by the secrecy and the silence that our governments have had for decades on this phenomenon. And the antidote for this type of problem is is absolutely not continuation of the secrecy. It is education. Knowledge is the antidote for fear. We know now we are not being invaded. I have discussed this extensively in Cosmic Voyage, my book. We have all the new announcements that we've had up on our website. But the point is that people will react in a horrific way. I know that is inaccurate, but nonetheless, that's that's a consequence of the way we've been immaturely dealing with this subject matter for decades.
+And I must add that that is a consequence of the ignorance that has literally, literally been caused by the secrecy and the silence that our governments have had for decades on this phenomenon. And the antidote for this type of problem is is absolutely not continuation of the secrecy. It is education. Knowledge is the antidote for fear. We know now we are not being invaded. I have discussed this extensively in Cosmic Voyage, my book. We have all the new announcements that we've had up on our website. But the point is that people will react in a horrific way. I know that is inaccurate, but nonetheless, that's a consequence of the way we've been immaturely dealing with this subject matter for decades.
 
 [01:02:13] Art Bell:  
 How long do you think that our government has known that there is more to Hale-Bopp than meets the eye, or where the eye meets the telescope?
@@ -1196,7 +1196,7 @@ Well, you know, they can try to do all sorts of things, but it should be obvious
 That's what a faxer said. Exactly right.
 
 [02:11:07] Courtney Brown:  
-Of course, they're not invading or in any sense. They're trying to wake us up, and they've been doing it very gently. Now, look, if you are even wondering about their their intent, just think about it like this. They were even polite enough to wait until after, immediately after, but after the political process of the American presidential election was completed, the most, the largest democracy and most important democracy government on the planet Earth at this time, they waited until after we resolved our own internal stuff before they did this thing. I mean, they're bending over backwards to try to be nice.
+Of course, they're not invading or in any sense. They're trying to wake us up, and they've been doing it very gently. Now, look, if you are even wondering about their intent, just think about it like this. They were even polite enough to wait until after, immediately after, but after the political process of the American presidential election was completed, the most, the largest democracy and most important democracy government on the planet Earth at this time, they waited until after we resolved our own internal stuff before they did this thing. I mean, they're bending over backwards to try to be nice.
 
 [02:11:43] Art Bell:  
 It's a point. It's a point. It's a point. They did wait. It's right after the election.
@@ -1469,7 +1469,7 @@ Most importantly, more than anything else, is to understand the good news that's
 No, but it seems to say very much like what you're saying without the detail.
 
 [02:40:16] Courtney Brown:  
-Well, that's that's the whole point. There has to be data that you have to see. We put up everything on our website. People can draw their own conclusions about all of this stuff. I admit we've got backlogs-about 6 feet tall, a stack of paper of backlogs-is trying to get up. But the point is, everything as fast as we can, we put it up, and so if other people have things that they're doing, it's best that they speak for themselves. I understand.
+Well, that's the whole point. There has to be data that you have to see. We put up everything on our website. People can draw their own conclusions about all of this stuff. I admit we've got backlogs-about 6 feet tall, a stack of paper of backlogs-is trying to get up. But the point is, everything as fast as we can, we put it up, and so if other people have things that they're doing, it's best that they speak for themselves. I understand.
 
 [02:40:40] Art Bell:  
 No,
@@ -1765,7 +1765,7 @@ Yes, Dr. Brown. Very wonderful program. I'm completely overwhelmed by such wonde
 Yes,
 
 [03:01:35] Caller 3:  
-And I had pretty much deciphered their their meaning.
+And I had pretty much deciphered their meaning.
 
 [03:01:41] Courtney Brown:  
 Yes,

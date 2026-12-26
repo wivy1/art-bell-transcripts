@@ -533,7 +533,7 @@ That's my opinion.
 Based on?
 
 [00:41:37] Frank E. Stranges:  
-If I. If I were the government or any branch of government who retained the services of an expert cameraman to focus in and take a, a filmed record of an autopsy of a person from another planet, I would not allow that cameraman to be photographing peoples shoulders and backs and the back of their heads and their legs and their feet, whatever, who are supposedly performing this autopsy. For me, I believe something should have been set up that would leave no question whatever. No question whatever as to it's authenticity.
+If I. If I were the government or any branch of government who retained the services of an expert cameraman to focus in and take a filmed record of an autopsy of a person from another planet, I would not allow that cameraman to be photographing peoples shoulders and backs and the back of their heads and their legs and their feet, whatever, who are supposedly performing this autopsy. For me, I believe something should have been set up that would leave no question whatever. No question whatever as to it's authenticity.
 
 [00:42:41] Art Bell:  
 OK. Well there are certain things that we do know. Uh, we know the film was from stock of one of three 20 year segments, one of which is '47.
@@ -1742,7 +1742,7 @@ Yes.
 Well, in, in your travels, in your information sharing, has there been anything that could give us some guidance in terms of looking after our health as humans?
 
 [01:51:26] Frank E. Stranges:  
-Yes. People by and large in the, let me use this term very, very carefully, in the section of organized religion, have looked to the ministry, have looked to the clergy persons for everything. And, uh, instead of training their children up in the way they should go, they're depending on the church and the school and the police department to bring up their kids and to discipline their kids. Uh, what I see is that there's a trend that people are looking within themselves for the first time, perhaps, and they're not liking what they're, they're seeing. And they're reaching out to try ways and means to gather information and to put that information to work, to implement that information so that they can help themselves, their families and their neighbors.
+Yes. People by and large in the, let me use this term very, very carefully, in the section of organized religion, have looked to the ministry, have looked to the clergy persons for everything. And, uh, instead of training their children up in the way they should go, they're depending on the church and the school and the police department to bring up their kids and to discipline their kids. Uh, what I see is that there's a trend that people are looking within themselves for the first time, perhaps, and they're not liking what they're seeing. And they're reaching out to try ways and means to gather information and to put that information to work, to implement that information so that they can help themselves, their families and their neighbors.
 
 [01:52:45] Art Bell:  
 Alright. Dr., I'm going to ask you to hold it there for just one moment. We're gonna take care of a little bit of business which we must do and supports all of this. And we'll be back in a moment.
@@ -2498,7 +2498,7 @@ Great.
 And, uh, I hope you get a chance to listen to that. We are out of time, uh, Dr. So, final word time. Do you have a final word or anything that you would like to tell everybody?
 
 [02:28:55] Frank E. Stranges:  
-Yes. I would like to tell everybody to have faith in God. That's, that's a must. But have faith in yourself. Have confidence in yourself. Treat your neighbor like you would want to be treated and look for the better things of life and expect great and wonderful things to happen because the doomsday sayers are wrong.
+Yes. I would like to tell everybody to have faith in God. That's a must. But have faith in yourself. Have confidence in yourself. Treat your neighbor like you would want to be treated and look for the better things of life and expect great and wonderful things to happen because the doomsday sayers are wrong.
 
 [02:29:27] Art Bell:  
 Well, we do live in amazing times, don't we?

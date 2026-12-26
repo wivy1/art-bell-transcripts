@@ -1948,7 +1948,7 @@ And
 I put in my views and their views differ in many respects. They have asked me on occasion to write several articles on certain things, and I thought about it, and I wrote a few things, but I didn't write anything that was very detrimental to American society. If you know what I mean.
 
 [01:31:51] Art Bell:  
-All right. Look, here's here's a friend of yours, Captain. It says, "God bless you, man. You have my hero, Ma Bell's Antichrist." I'm just 23 years old, but I am a student of hacker and computer history, and they still sell the whistle. Read the magazine, 2600. You find a lot of interesting stuff. And by the way, he says, "Art, you're in the latest Wired magazine." I am in Wired, and They they they want to ask you the following or give you credit for the following and see if you want to take credit for it. Had Captain Crunch not done what he did, it would not have led to Steve Jobs, and we would not have the Mac computer. And as a dedicated Mac user, I'd like to say thanks to Crunch, Bill in Portland. Would Would you take credit for that?
+All right. Look, here's a friend of yours, Captain. It says, "God bless you, man. You have my hero, Ma Bell's Antichrist." I'm just 23 years old, but I am a student of hacker and computer history, and they still sell the whistle. Read the magazine, 2600. You find a lot of interesting stuff. And by the way, he says, "Art, you're in the latest Wired magazine." I am in Wired, and They they they want to ask you the following or give you credit for the following and see if you want to take credit for it. Had Captain Crunch not done what he did, it would not have led to Steve Jobs, and we would not have the Mac computer. And as a dedicated Mac user, I'd like to say thanks to Crunch, Bill in Portland. Would Would you take credit for that?
 
 [01:32:38] John Draper:  
 I don't know that I could really take credit for that because I I admit I've known Steve Jobs and Wozniak long before they started Apple Computer. Jobs was really not into the blue box as much as Woz was.
@@ -2608,7 +2608,7 @@ And if somebody were to like pick up an extension phone.
 Yeah.
 
 [01:56:45] John Draper:  
-The voltage changes and these these gizmos detect it.
+The voltage changes and these gizmos detect it.
 
 [01:56:49] Art Bell:  
 But a really good tap.
@@ -3664,7 +3664,7 @@ No, I'm not kidding. He he has this giant diesel generator now, and I think Madm
 Well, I do, but you know he's not going to get in trouble, is he?
 
 [02:31:13] Art Bell:  
-No, because he's got now this giant generator. So he says I'm disconnected from the power company, and what I do is up to me. And he's he's right, but I'm sure he's going to he's going to step through it. Escape,
+No, because he's got now this giant generator. So he says I'm disconnected from the power company, and what I do is up to me. And he's right, but I'm sure he's going to he's going to step through it. Escape,
 
 [02:31:24] Caller 24:  
 Huh?
@@ -3958,7 +3958,7 @@ If you say any more, it'll constitute an advertisement.
 Okay. Well, we need to start `artbell.com`.
 
 [02:38:39] Art Bell:  
-Yeah, that's that's fair.
+Yeah, that's fair.
 
 [02:38:40] Caller 28 (Commander Keyboard):  
 So anyway, I accessed your page art from my other server. It works just fine.

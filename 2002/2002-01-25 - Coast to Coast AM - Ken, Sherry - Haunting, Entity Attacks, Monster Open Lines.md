@@ -7,7 +7,7 @@
 [00:00:31] Art Bell:  
 From the High Desert and the Great American Southwest. I bid you all good evening, good morning, good afternoon, whatever the case may be, wherever you are in all 24 time zones covered by this radio program, Coast to Coast AM. I'm Art Bell. Oh, we have so much to do tonight. It's going to be open lines all the way tonight. Anything, anything at all you want to talk about is fair game. However, because of the final call I had last night, it really spooked me, and I asked the gentleman to contact me, and he did. And I've got Ken on the line, and he'll be with us here in a bit. It was the last story told last night, and I want to hear the whole story, and actually from the beginning, because I understand a lot of you would have missed some of it, and we can of course get it now in more detail. So, what he was describing may not turn out to be, but it sounded to me like, and in fact, what we discussed last night with Mothman and all the rest of it, Mothman really is a monster, isn't he? Mothman is a monster, and so I thought I have never opened a monster line. Therefore, I would ask any of you who have encountered what you would consider to be a monster-that's a broad category. Monster is a big category. If you have ever actually and truly encountered what you would call a monster, then I would like to hear from you tonight as the program progresses.
 
-Now the news. Now it's all Enron. Oh man, is it Enron? Boy, I hit that one on the head. So did somebody who predicted at the beginning of the year. First time I saw an Enron story, I said, " Oh man, here it comes." Clifford Baxter, 43, a former Enron Corporation executive who reportedly complained about the company's questionable accounting practices and resigned last May, was found shot to death in a car today. An apparent, underline apparent suicide. Now the House Energy Commerce Committee had asked to visit with Mr. Baxter, and know, obviously, there's going to be speculation that Mr. Baxter didn't want to visit with them much, and so he put a gun to his head. Must be some story here, huh? The White House today ordered a review of 70 million dollars worth of federal contracts with Enron and the Arthur Andersen accounting firm to determine whether the embattled companies are worthy of government business. Also today, the U.S. Comptroller General set new limits on the consulting work that accounting firms can do for any federal agency they audit or for firms receiving federal money. Meanwhile, two lawmakers urged the chief of Congress' investigative arm to take the Bush administration to court for refusing to reveal its contacts with the energy industry. This one seems like it's gigantic, and it seems like it's going all the way to the top, and it seems like it's doing that very, very quickly. So, a gentleman in Bigfork, Montana. I mean, everybody out there is struggling to try and grasp and understand the magnitude of what's happened with Enron here. God, what's happened? Well, we don't obviously have those answers yet, but Buck in Bigfork, Montana, tries to help you out here as he writes: Understanding Enron's problem. In case you were wondering how Enron came to be in so much trouble, here's a brief explanation reputedly given by an Aggie professor to explain the whole thing in terms his students could understand. Capitalism. Simple. You have two cows. You sell one and buy a bull. Your herd multiplies. The economy grows. You sell them and retire on the income. extremely simplified, right? And that doesn't explain Enron. Now, does this explain Enron? This is Enron venture capitalism, according to Buck. You have two cows. You sell three of them to your publicly listed company using letters of credit opened by your brother-in-law at the bank. Then execute a debt-equity swap with an Associated General offer, so you get all four cows back with a tax exemption for five. The milk rights of these six cows are transferred via an intermediary to a Cayman Island company secretly owned by the majority stockholder, who sells the rights to all seven cows back to your listed company. The annual report says the company owns eight cows with an option to buy one more. Now, do you see why a company with $62 billion in assets is declaring bankruptcy? No, I don't. But it was a hell of a story. Let's see what else is going on. The Middle East continues to implode. It looks like President Bush is considering whether he would like to sever ties with Mr. Arafat, there's a big bunch of trouble possibly brewing over there, and the Palestinian Authority is saying that breaking ties with Arafat would be sort of like just setting the whole thing off. You know, using words kind of like that. Meanwhile, the Israeli government sent warplanes to attack Palestinian security installations in the West Bank and Gaza. After a Palestinian suicide bomber wounded 24 in a crowded Tel Aviv pedestrian mall, nothing, nothing ever changes there. But you know, if they exorcise Mr. Arafat from, well, of course the the entire peace joke anyway, peace right over there prospects are going to disappear. I maintain they never really appeared in the first place. There was never peace there, and there may never be peace there. A stem cell has been found, folks, in adults that can turn into every single tissue in the body. This is an amazing discovery.
+Now the news. Now it's all Enron. Oh man, is it Enron? Boy, I hit that one on the head. So did somebody who predicted at the beginning of the year. First time I saw an Enron story, I said, " Oh man, here it comes." Clifford Baxter, 43, a former Enron Corporation executive who reportedly complained about the company's questionable accounting practices and resigned last May, was found shot to death in a car today. An apparent, underline apparent suicide. Now the House Energy Commerce Committee had asked to visit with Mr. Baxter, and know, obviously, there's going to be speculation that Mr. Baxter didn't want to visit with them much, and so he put a gun to his head. Must be some story here, huh? The White House today ordered a review of 70 million dollars worth of federal contracts with Enron and the Arthur Andersen accounting firm to determine whether the embattled companies are worthy of government business. Also today, the U.S. Comptroller General set new limits on the consulting work that accounting firms can do for any federal agency they audit or for firms receiving federal money. Meanwhile, two lawmakers urged the chief of Congress' investigative arm to take the Bush administration to court for refusing to reveal its contacts with the energy industry. This one seems like it's gigantic, and it seems like it's going all the way to the top, and it seems like it's doing that very, very quickly. So, a gentleman in Bigfork, Montana. I mean, everybody out there is struggling to try and grasp and understand the magnitude of what's happened with Enron here. God, what's happened? Well, we don't obviously have those answers yet, but Buck in Bigfork, Montana, tries to help you out here as he writes: Understanding Enron's problem. In case you were wondering how Enron came to be in so much trouble, here's a brief explanation reputedly given by an Aggie professor to explain the whole thing in terms his students could understand. Capitalism. Simple. You have two cows. You sell one and buy a bull. Your herd multiplies. The economy grows. You sell them and retire on the income. extremely simplified, right? And that doesn't explain Enron. Now, does this explain Enron? This is Enron venture capitalism, according to Buck. You have two cows. You sell three of them to your publicly listed company using letters of credit opened by your brother-in-law at the bank. Then execute a debt-equity swap with an Associated General offer, so you get all four cows back with a tax exemption for five. The milk rights of these six cows are transferred via an intermediary to a Cayman Island company secretly owned by the majority stockholder, who sells the rights to all seven cows back to your listed company. The annual report says the company owns eight cows with an option to buy one more. Now, do you see why a company with $62 billion in assets is declaring bankruptcy? No, I don't. But it was a hell of a story. Let's see what else is going on. The Middle East continues to implode. It looks like President Bush is considering whether he would like to sever ties with Mr. Arafat, there's a big bunch of trouble possibly brewing over there, and the Palestinian Authority is saying that breaking ties with Arafat would be sort of like just setting the whole thing off. You know, using words kind of like that. Meanwhile, the Israeli government sent warplanes to attack Palestinian security installations in the West Bank and Gaza. After a Palestinian suicide bomber wounded 24 in a crowded Tel Aviv pedestrian mall, nothing, nothing ever changes there. But you know, if they exorcise Mr. Arafat from, well, of course the entire peace joke anyway, peace right over there prospects are going to disappear. I maintain they never really appeared in the first place. There was never peace there, and there may never be peace there. A stem cell has been found, folks, in adults that can turn into every single tissue in the body. This is an amazing discovery.
 
 Until now, only stem cells from early embryos were thought to have such properties. Should the finding be confirmed, it's going to mean cells from your own body could one day be turned into all sorts of perfectly matched replacement tissues and even organs. other words, they've found a stem cell they believe in Adults, adults that will multiply given the right encouragement. Whatever you do to them, into all kinds of replacement stuff for you, cloning would become unnecessary. We wouldn't need to clone if this is true. Princeton University says this work is very exciting. They can apparently differentiate into pretty much everything that an embryonic stem cell can differentiate into. The cells were found in the bone marrow of adults. by a University of Minnesota researcher, and now of course everybody is saying quickly that extraordinary claims require extraordinary proof. And New Scientist is reporting on this, but you know nobody knows for sure whether it's the real deal. You know we can certainly hope that it is the real deal. Way right now they're thinking they really have done it. Can now let's think about that. So any little scraping of you, any scraping of your skin, or perhaps a pulling, a plucking one of your hairs out, would give the scientists all they need to grow you anything you want. Need a liver? Hey, one liver on the way. Need a replacement heart? One that's really you on the way. Of course, you can imagine price tag for this is going to be heavy duty. Need another right leg? Let's brew one up from your own cells, from your own DNA instructions. One little tiny stem cell can do all of this is what they're saying. Absolutely amazing! An amazing, amazing discovery if true. So on this one, everybody, it would change everything, so you should hold your breath and hope that it is true. And then maybe we're not going to be going down the cloning road we thought we were. Oh, these discoveries-they come very quickly, very quickly, don't they?
 
@@ -905,7 +905,7 @@ Yeah.
 God, Ken. So then what?
 
 [00:50:12] Ken:  
-So then what? Well, we go upstairs and we're talking, and it's like you know I'm trying to get a level head view of this thing you know and it's like oh my God you know I mean we there's you know we got to do something about this you know and she says we have to do something because somebody is going to get seriously injured or killed is what she says you know and it's like okay so we go to bed that night now the next morning is when this happens well actually right after that is when I got upset after we had this talk and I go that's it I go all right you whatever you are show yourself I'm tired of this we're going at it you know and I really got upset and I was walking through the house ranting raving that I wanted to see whatever it is show yourself now nothing you know so we go to bed, get up in the morning, take shower, go back into the the bedroom. There, I got the stereo in the room's playing. Throw my sweats on and my slippers and t-shirt. You know, we're going to go downstairs and and we hear this. You know, as I said last night, this thump, thump. I mean, heavy. I can go up and down the foot or the stairs. I weigh 180 pounds, and I don't even come close to making the sound that this thing was making. And I look at her, and it's like who who's in the house? And so I turn and I look out the window because I can. Our driveway comes up and wraps around, and there's no cars there or nothing. And the dog's laying by the end of the bed on the floor, and I look at the dog, and the dog's head is just starting to turn sideways as it's looking through the doorway, you know, at what's coming up, and she barks at everything.
+So then what? Well, we go upstairs and we're talking, and it's like you know I'm trying to get a level head view of this thing you know and it's like oh my God you know I mean we there's you know we got to do something about this you know and she says we have to do something because somebody is going to get seriously injured or killed is what she says you know and it's like okay so we go to bed that night now the next morning is when this happens well actually right after that is when I got upset after we had this talk and I go that's it I go all right you whatever you are show yourself I'm tired of this we're going at it you know and I really got upset and I was walking through the house ranting raving that I wanted to see whatever it is show yourself now nothing you know so we go to bed, get up in the morning, take shower, go back into the bedroom. There, I got the stereo in the room's playing. Throw my sweats on and my slippers and t-shirt. You know, we're going to go downstairs and we hear this. You know, as I said last night, this thump, thump. I mean, heavy. I can go up and down the foot or the stairs. I weigh 180 pounds, and I don't even come close to making the sound that this thing was making. And I look at her, and it's like who who's in the house? And so I turn and I look out the window because I can. Our driveway comes up and wraps around, and there's no cars there or nothing. And the dog's laying by the end of the bed on the floor, and I look at the dog, and the dog's head is just starting to turn sideways as it's looking through the doorway, you know, at what's coming up, and she barks at everything.
 
 [00:51:50] Art Bell:  
 And there's something big coming
@@ -1397,13 +1397,13 @@ Yeah, they're meatballs. These are chunks of walrus meat, and it's wrapped up in
 How are you able to tell the age? How do you determine?
 
 [01:18:08] Caller 2 (Chuck):  
-Well, the the way we can tell, and I got a video of all this. You know, I I took a video camera and I videoed the guy pulling this out of the hole. We went the village, like I say, is two thousand years old, and we went to the oldest. This came out of one of the oldest sites of the village where these people hadn't lived or anybody had anything to do with it for you know like 500 years. And the ground is, as you know, up here is permanently frozen.
+Well, the way we can tell, and I got a video of all this. You know, I I took a video camera and I videoed the guy pulling this out of the hole. We went the village, like I say, is two thousand years old, and we went to the oldest. This came out of one of the oldest sites of the village where these people hadn't lived or anybody had anything to do with it for you know like 500 years. And the ground is, as you know, up here is permanently frozen.
 
 [01:18:32] Art Bell:  
 Yes.
 
 [01:18:33] Caller 2 (Chuck):  
-And it they just work all summer, like chipping concrete, to get these these artifacts out. I mean, some of the most incredible, incredible artifacts. Some of them are worth tens of thousands of dollars. This this ancient civilization was one of the most sophisticated in North America.
+And it they just work all summer, like chipping concrete, to get these artifacts out. I mean, some of the most incredible, incredible artifacts. Some of them are worth tens of thousands of dollars. This this ancient civilization was one of the most sophisticated in North America.
 
 [01:18:48] Art Bell:  
 So you think you dug up this ancient meat to be reproduced?
@@ -1511,7 +1511,7 @@ But the they have found evidence in Russia, like on Wrangel Island, three thousa
 I know, but I know, but Christ was, you know, just right two 2002. Right, so you're talking about 20,000 years, and it was still maybe a blink in cosmic time. But I'm telling you, 20,000 years evolutionary, and in terms of the world's history as we know it, say since Christ, gosh, folks, that's a pretty ancient animal and a pretty modern world. And why do I always think something like this is going to go
 
 [01:23:39] Caller 2 (Chuck):  
-Wrong? Well, it could. It very well could. And you know, I believe that the reason that these animals aren't here anymore is because of man. And I, I, you know, I, I look at it from a Christian perspective that the man that Earth was designed and and very and it was so much more complex and beautiful. And because of what man has done to it by not taking care of the environment and not following the the rule book, things have gotten the way they are, and we're continuing to lose species, and you know we're really really messing things up.
+Wrong? Well, it could. It very well could. And you know, I believe that the reason that these animals aren't here anymore is because of man. And I, I, you know, I, I look at it from a Christian perspective that the man that Earth was designed and and very and it was so much more complex and beautiful. And because of what man has done to it by not taking care of the environment and not following the rule book, things have gotten the way they are, and we're continuing to lose species, and you know we're really really messing things up.
 
 [01:24:10] Art Bell:  
 Still, doesn't it slightly give you the heebie-jeebies?
@@ -1690,7 +1690,7 @@ Yes.
 Oh great. How do you know about this monster comet?
 
 [01:33:14] Caller 4 (Dan):  
-Well, I discovered it more than three years ago, and I gave the the course.
+Well, I discovered it more than three years ago, and I gave the course.
 
 [01:33:21] Art Bell:  
 Well, if it's as close as you say it is, shouldn't the major astronomical observatories around the world be seeing it like crazy right now?
@@ -1849,7 +1849,7 @@ The only thing that was different.
 Okay.
 
 [01:39:27] Caller 6 (Cat):  
-And I watched her, and one day towards break time, she was kind of wandering around through the work area as if. Well, you've seen a a dog cutting a sheep or cattle out of a herd.
+And I watched her, and one day towards break time, she was kind of wandering around through the work area as if. Well, you've seen a dog cutting a sheep or cattle out of a herd.
 
 [01:39:41] Art Bell:  
 Oh, sure.
@@ -1981,7 +1981,7 @@ Yeah, I have a. It's kind of crazy calling in, actually, just because I never-I 
 Sure.
 
 [01:44:29] Caller 7 (Doug):  
-I'm knocking at the the rear glass door, and I'm actually a police officer, so.
+I'm knocking at the rear glass door, and I'm actually a police officer, so.
 
 [01:44:36] Art Bell:  
 Oh, you are.
@@ -1993,7 +1993,7 @@ I am. I am. So, little it worried me a little bit, of course. And I'd come home 
 Your gun, sure, of course.
 
 [01:44:51] Caller 7 (Doug):  
-Well, yeah, and it was and it was near the the sliding glass door, and so I I quickly got up, rounded the corner, and grabbed that. you know, because we also bring our own police vehicles home.
+Well, yeah, and it was and it was near the sliding glass door, and so I I quickly got up, rounded the corner, and grabbed that. you know, because we also bring our own police vehicles home.
 
 [01:45:03] Art Bell:  
 How long have you been a police officer?
@@ -2134,7 +2134,7 @@ Yeah, I was in my car. I drive a Nissan.
 All right.
 
 [01:52:09] Caller 8 (Jay):  
-And I had just come around the corner, and there was a a rig off to the side of the road. You know, when I drove by him, and he was just sitting there. And when I drove by him, he blew his truck horn. It, you know, which I thought was kind of strange. So I looked back, and I just saw him, like, you know, just brr, and he made the sound. And I looked around, and I'm like, " Oh, this is weird. I don't know what he's doing, you know. And I had I looked ahead, and all of a sudden, in the middle of the road was a. I just saw the black outline of it, and it looked just like the thing that I forget his name. That guy had found a UFO when I think it was Washington, and the alien attacked him.
+And I had just come around the corner, and there was a rig off to the side of the road. You know, when I drove by him, and he was just sitting there. And when I drove by him, he blew his truck horn. It, you know, which I thought was kind of strange. So I looked back, and I just saw him, like, you know, just brr, and he made the sound. And I looked around, and I'm like, " Oh, this is weird. I don't know what he's doing, you know. And I had I looked ahead, and all of a sudden, in the middle of the road was a. I just saw the black outline of it, and it looked just like the thing that I forget his name. That guy had found a UFO when I think it was Washington, and the alien attacked him.
 
 [01:52:45] Art Bell:  
 Ah, Doctor Reed.
@@ -2268,7 +2268,7 @@ And since I have, I had set up a lot of antennas on top of the roof for differen
 I hear you. It's like, oh my God, my antennas.
 
 [01:57:13] Caller 9 (Albert):  
-Exactly. Either my antennas or somebody was out there to do something to him. You know. So immediately I opened up. I had a Maglite. You know, one of these big flashlights, and I walked outside the back side of the the garage and shot and shined the light up on top of the roof.
+Exactly. Either my antennas or somebody was out there to do something to him. You know. So immediately I opened up. I had a Maglite. You know, one of these big flashlights, and I walked outside the back side of the garage and shot and shined the light up on top of the roof.
 
 [01:57:33] Art Bell:  
 Right.
@@ -2358,13 +2358,13 @@ And and I, it was again. Now I was thinking, so I just stopped and I looked, and
 Oh.
 
 [02:02:42] Caller 10 (David):  
-And I I art I was so flipped I could not reach out and touch that doorknob and shut the door. I went downstairs. I said to Allie, my brother, I said Allie, there is a bat up in Mama's old bedroom. He goes, what? I said, there's a bat up there. And I told him I wasn't going to go up there, so he got on. My brother loves animals; he's not afraid of them. He got these pair of leather gloves on, and got a a sack.
+And I I art I was so flipped I could not reach out and touch that doorknob and shut the door. I went downstairs. I said to Allie, my brother, I said Allie, there is a bat up in Mama's old bedroom. He goes, what? I said, there's a bat up there. And I told him I wasn't going to go up there, so he got on. My brother loves animals; he's not afraid of them. He got these pair of leather gloves on, and got a sack.
 
 [02:03:08] Art Bell:  
 And he's going to go catch the bat.
 
 [02:03:10] Caller 10 (David):  
-Yes, he did. He brought it downstairs about five ten minutes later. I was sitting at the kitchen table, ramrod upright. I mean, I wasn't moving. He said, "I'm going to release it out in the backyard." My brother loves animals. He said, "Come on along." I said, "There's no way." And he said, "Well, it's more afraid of you are than a bit. It's an old wives' tale about them landing in your hair, which I knew." I went out there, tipped the he tipped the bag over. I was standing back about 15 feet. Well, first it was upright; the bat wouldn't leave. Then he tipped the bag over in the grass, and the bat. I guess it's got little claws on its wings or something. He was telling me you have to be really careful of them because their their bones are so fragile; you'll break them.
+Yes, he did. He brought it downstairs about five ten minutes later. I was sitting at the kitchen table, ramrod upright. I mean, I wasn't moving. He said, "I'm going to release it out in the backyard." My brother loves animals. He said, "Come on along." I said, "There's no way." And he said, "Well, it's more afraid of you are than a bit. It's an old wives' tale about them landing in your hair, which I knew." I went out there, tipped the he tipped the bag over. I was standing back about 15 feet. Well, first it was upright; the bat wouldn't leave. Then he tipped the bag over in the grass, and the bat. I guess it's got little claws on its wings or something. He was telling me you have to be really careful of them because their bones are so fragile; you'll break them.
 
 [02:03:46] Art Bell:  
 Right.
@@ -2570,7 +2570,7 @@ I look to the right, but this time I had crossed the track, and I'm headed in th
 Oh my God, coming the other way!
 
 [02:18:47] Caller 12 (Dave):  
-Just coming the other way. And I must have missed that thing by inches. I mean, I had spray mist everything all over my face. I my bike. I fell down. I cracked a couple of eggs. I mean, it was it was horrendous. The train and I'm sitting there shaking, shaking. This train passes. It must have taken forever to pass. It passes. The caboose leaves. I'm still on the ground on my knees. I get back shaking on my bike. I I I don't even. I'm walking the bike over the next the the the rail, and I'm coming down. And I get on the bike. I still I don't remember this guy, and I start going down the the hill. And I wait, wait, wait. What happened? And I look back, and this guy was non-existent. Nowhere, it was rice paddies all around. This black figure.
+Just coming the other way. And I must have missed that thing by inches. I mean, I had spray mist everything all over my face. I my bike. I fell down. I cracked a couple of eggs. I mean, it was it was horrendous. The train and I'm sitting there shaking, shaking. This train passes. It must have taken forever to pass. It passes. The caboose leaves. I'm still on the ground on my knees. I get back shaking on my bike. I I I don't even. I'm walking the bike over the next the the the rail, and I'm coming down. And I get on the bike. I still I don't remember this guy, and I start going down the hill. And I wait, wait, wait. What happened? And I look back, and this guy was non-existent. Nowhere, it was rice paddies all around. This black figure.
 
 [02:19:38] Art Bell:  
 Yeah, I've been, I've been in the, I've gone right through that countryside actually.
@@ -2585,7 +2585,7 @@ Yeah, as you as you move out of Tokyo by train, you you do that. You pass right 
 Yes, yes, and and nobody walks the train tracks because those were those. So so this guy, I've never seen him since. But this guy was a ghost. This guy was a ghost, and he saved my life. To this day, I'm 50 years old. I look back and I think about that experience all the time.
 
 [02:20:11] Art Bell:  
-I appreciate the the call, sir. Thank you. Thank you, sir. That ghost saved his life. Maybe, maybe, you know, we we assign certain motivations to paranormal things that happen, and that might not have been the case. Maybe it did save his life, and maybe it was there to warn him, and maybe it was there to observe what was about to happen, and maybe a lot of things. But you know, we attach. I guess after periods of time, we assume we start to make assumptions about what its motivation was. It may have been there for the instant of death. It may have been there to collect you. It may have been there to warn you. I don't know. East of the Rockies, You are on the air. Hello.
+I appreciate the call, sir. Thank you. Thank you, sir. That ghost saved his life. Maybe, maybe, you know, we we assign certain motivations to paranormal things that happen, and that might not have been the case. Maybe it did save his life, and maybe it was there to warn him, and maybe it was there to observe what was about to happen, and maybe a lot of things. But you know, we attach. I guess after periods of time, we assume we start to make assumptions about what its motivation was. It may have been there for the instant of death. It may have been there to collect you. It may have been there to warn you. I don't know. East of the Rockies, You are on the air. Hello.
 
 [02:21:00] Caller 13 (Shane):  
 Hi, Art. How you doing?
@@ -2606,13 +2606,13 @@ I've talked to you a couple of times before. My name's Shane. I'm from Tulsa.
 Yes, sir.
 
 [02:21:16] Caller 13 (Shane):  
-When I was growing up, my best friend was a girl named Janet, and I don't know, we were probably seven or eight years old, and she had a like a little sleepover party with a a bunch of the girls that were her age that were her friends.
+When I was growing up, my best friend was a girl named Janet, and I don't know, we were probably seven or eight years old, and she had a like a little sleepover party with a bunch of the girls that were her age that were her friends.
 
 [02:21:30] Art Bell:  
 Right.
 
 [02:21:30] Caller 13 (Shane):  
-And they played with Ouija board for several hours. Okay. This was a long time before the whole thing with Ouija boards come out. I had never even heard of a Ouija board back then. You know, we were just a bunch of kids, and she found it in her mom's closet and was playing with it. For the next probably, I'd say close to ten years after that, there we had all kinds of problems. Every time that she would get a boyfriend, it got really bad when she started dating. Things would happen. She would wake up in the middle of the night. She would see like a a dark figure at the the foot of her bed. She turned the light on. It would be gone. She would start to leave her room, and the door would slam her face.
+And they played with Ouija board for several hours. Okay. This was a long time before the whole thing with Ouija boards come out. I had never even heard of a Ouija board back then. You know, we were just a bunch of kids, and she found it in her mom's closet and was playing with it. For the next probably, I'd say close to ten years after that, there we had all kinds of problems. Every time that she would get a boyfriend, it got really bad when she started dating. Things would happen. She would wake up in the middle of the night. She would see like a dark figure at the foot of her bed. She turned the light on. It would be gone. She would start to leave her room, and the door would slam her face.
 
 [02:22:12] Art Bell:  
 Oh,
@@ -2636,7 +2636,7 @@ But she she didn't really handle it well. She freaked all the time. The area tha
 Sure
 
 [02:22:42] Caller 13 (Shane):  
-Kind of place. And the more agitated you would get, the the more prolific this thing would get with her. And it got worse and worse and worse. I don't know how many boyfriends she lost because of it. The only time that it didn't seem to have to bother her, or at least as bother as much, was when I was around. And it got to the point where there were times that I would spend weeks at her house because of you know the fact that that was the only way that she got any rest, as if I was in the room with her, sitting in the chair beside her bed. And this went on for years, on and off. I mean, we it would get really bad, and and then it would slack off, and then it would get bad again.
+Kind of place. And the more agitated you would get, the more prolific this thing would get with her. And it got worse and worse and worse. I don't know how many boyfriends she lost because of it. The only time that it didn't seem to have to bother her, or at least as bother as much, was when I was around. And it got to the point where there were times that I would spend weeks at her house because of you know the fact that that was the only way that she got any rest, as if I was in the room with her, sitting in the chair beside her bed. And this went on for years, on and off. I mean, we it would get really bad, and and then it would slack off, and then it would get bad again.
 
 [02:23:21] Art Bell:  
 But knives actually through the air
@@ -2734,13 +2734,13 @@ They looked for it for two and a half hours. Couldn't find it.
 You talk to Janet for me, okay?
 
 [02:26:42] Caller 13 (Shane):  
-Now, anyway, the the other thing I was wanting to say is I've got a theory about this. And. And I I honestly I honestly think that this is is fairly valid, given the circumstances of what I've seen. I don't think that everything that that people see as you know poltergeists, ghosts, that kind of thing, are actually dead people. I don't think that they're maybe. I'm not saying that they're not, but I don't think necessarily that they started off. They're either people or they started off as people or whatever.
+Now, anyway, the other thing I was wanting to say is I've got a theory about this. And. And I I honestly I honestly think that this is is fairly valid, given the circumstances of what I've seen. I don't think that everything that that people see as you know poltergeists, ghosts, that kind of thing, are actually dead people. I don't think that they're maybe. I'm not saying that they're not, but I don't think necessarily that they started off. They're either people or they started off as people or whatever.
 
 [02:27:10] Art Bell:  
 The truth is, we don't know what these things are, sir.
 
 [02:27:12] Caller 13 (Shane):  
-Exactly, but the the thing of it is, is I think that they feed on things. I think that when a person is when it's, I mean, it's like a stray dog. If you if you feed it, it comes back.
+Exactly, but the thing of it is, is I think that they feed on things. I think that when a person is when it's, I mean, it's like a stray dog. If you if you feed it, it comes back.
 
 [02:27:25] Art Bell:  
 That's an interesting analogy.

@@ -976,7 +976,7 @@ So I know what it is. All right.
 We'll do all right.
 
 [01:12:32] Art Bell:  
-Thank you, and take care. Oh, isn't that ever interesting? He's so right about that, and and I'm and I'm so right about the the other aspect of it that's so interesting is to move out from the center, either up, down, left, or right, or actually at any angle from center. You begin to bend the infinite images, the infinite, the whole thing. The whole it's like a giant tunnel of images, and it bends, doesn't it? Fascinating. Wildcard line, you're on the air.
+Thank you, and take care. Oh, isn't that ever interesting? He's so right about that, and and I'm and I'm so right about the other aspect of it that's so interesting is to move out from the center, either up, down, left, or right, or actually at any angle from center. You begin to bend the infinite images, the infinite, the whole thing. The whole it's like a giant tunnel of images, and it bends, doesn't it? Fascinating. Wildcard line, you're on the air.
 
 [01:13:13] Caller 10:  
 Hello. Art, you know, people should be aware that playing around with mirrors might be in the same category as playing around with a Ouija board.
@@ -1201,7 +1201,7 @@ Thank you very much.
 Thanks, sir.
 
 [01:22:28] Art Bell:  
-Great show. Take care. Maybe the other side is infinite, and perhaps the pathway to infinity is at least partially achieved with a mirror, and perhaps, as he pointed out, with ever higher definition, the the pathway, the tunnel, if you want to call it a tunnel, to infinity, is longer and ever so much more clear. Any way you look at it, it's absolutely fascinating topic, isn't it? Anybody else on this? Good morning. I'm Art Bell.
+Great show. Take care. Maybe the other side is infinite, and perhaps the pathway to infinity is at least partially achieved with a mirror, and perhaps, as he pointed out, with ever higher definition, the pathway, the tunnel, if you want to call it a tunnel, to infinity, is longer and ever so much more clear. Any way you look at it, it's absolutely fascinating topic, isn't it? Anybody else on this? Good morning. I'm Art Bell.
 
 [01:23:58] Art Bell (recording):  
 You are on the air on the international line, where are you calling from, please?
@@ -1458,7 +1458,7 @@ And she had slipped back into time, and she didn't know how to get out of that t
 So I suppose somebody of that level a medicine man probably has a lot of disdain for people who toy around with this kind of thing
 
 [01:42:00] Caller 20 (Lisa):  
-It makes a lot of extra work, and I've helped him on a few things where people have done that. But in this one particular time, I didn't see the creatures that he was dealing with. But he threw them against by the song and the chant that he was doing, and the drumming that someone else was doing. Yeah. He threw them against the clay bank, and we all of us saw the imprint of the the extra dimensional creature. Okay. And you know, and then he smoothed the clay over and trapped them again and shut the door. You can't really see these doors, but you can. You know how heat looks on a road where it kind of like shimmers up.
+It makes a lot of extra work, and I've helped him on a few things where people have done that. But in this one particular time, I didn't see the creatures that he was dealing with. But he threw them against by the song and the chant that he was doing, and the drumming that someone else was doing. Yeah. He threw them against the clay bank, and we all of us saw the imprint of the extra dimensional creature. Okay. And you know, and then he smoothed the clay over and trapped them again and shut the door. You can't really see these doors, but you can. You know how heat looks on a road where it kind of like shimmers up.
 
 [01:42:37] Caller 20 (Lisa):  
 Yeah, that's kind of like what it looks like when you see one of these things. You can even walk by it, you
@@ -1530,7 +1530,7 @@ Yeah, things things just all of a sudden stop, and I get
 A head rush. Yeah.
 
 [01:44:42] Caller 21:  
-And while things are stopped, I've developed kind of a a habit of fooling around while things are stopped. But I don't know how long it's going to be stopped.
+And while things are stopped, I've developed kind of a habit of fooling around while things are stopped. But I don't know how long it's going to be stopped.
 
 [01:44:55] Art Bell:  
 Fooling around. Fooling around. How?
@@ -1925,7 +1925,7 @@ I'm in South Carolina.
 Okay, South Carolina. Welcome to the program.
 
 [02:11:03] Caller 24 (Laura):  
-Thank you. I just started recently listening to you. My husband got me listening to you. I back when I was eighteen. I'm twenty-four now. I was watching my aunt's child, and it was it was dark. It was late at night. We were upstairs, and she's got a a window at the bottom of stairs, and it's high up. It's higher than the trees, you know. At night, when the window makes like a mirror effect.
+Thank you. I just started recently listening to you. My husband got me listening to you. I back when I was eighteen. I'm twenty-four now. I was watching my aunt's child, and it was it was dark. It was late at night. We were upstairs, and she's got a window at the bottom of stairs, and it's high up. It's higher than the trees, you know. At night, when the window makes like a mirror effect.
 
 [02:11:37] Art Bell:  
 Oh, of course, yes.
@@ -2569,7 +2569,7 @@ So then you could really go frame by frame.
 Exactly.
 
 [02:40:08] Art Bell:  
-You could look for this guy to appear, and how could he get past the you know the the guards and the secret service and all the rest of it? The secret service was really embarrassed about that.
+You could look for this guy to appear, and how could he get past the you know the guards and the secret service and all the rest of it? The secret service was really embarrassed about that.
 
 [02:40:18] Caller 29 (Jenny):  
 Oh, I bet. That's a pretty big flaw there.
@@ -2955,7 +2955,7 @@ Just under a mile and a half, right?
 A mile and a half down, and you you located this craft, which was a triangular in shape, and you were seeing the back portion of it.
 
 [03:01:50] Caller 31 (Mark):  
-Right at this at this point, we we'd come over almost what you I would best describe as broadside to to the the craft. The nose, what I would determine is the nose end was submerged in mud.
+Right at this at this point, we we'd come over almost what you I would best describe as broadside to to the craft. The nose, what I would determine is the nose end was submerged in mud.
 
 [03:02:07] Art Bell:  
 And what were you? What was your ship? What were you in?
@@ -2985,7 +2985,7 @@ If it was something we were going to rig to recover, or you know, we'd have to g
 Yes.
 
 [03:02:59] Caller 31 (Mark):  
-And what we we came upon the site, and as I said, it was a triangular shape. But the best description I can give of the the back end was more of an ellipse around, and it had a round corner where it attached to the straight, which would be the side, or or would appear to be the side. And there were markings on the side of it, which were in the in the skin itself.
+And what we we came upon the site, and as I said, it was a triangular shape. But the best description I can give of the back end was more of an ellipse around, and it had a round corner where it attached to the straight, which would be the side, or or would appear to be the side. And there were markings on the side of it, which were in the in the skin itself.
 
 [03:03:24] Art Bell:  
 And and how would you describe those markings?
@@ -3003,7 +3003,7 @@ I'll say hieroglyphic-like, but more geometric patterns. There weren't large wal
 At some point in in this much observation, at some point here, somebody must have begun to think not of this earth.
 
 [03:04:31] Caller 31 (Mark):  
-Well, not not thinking out loud. You know, our our training is such that we're going to go through the entire process, and we've got a computer that carries every schematic of everybody's aircraft, everybody's waterborne vessel on the on the planet. Essentially, we can we can put the shapes in. We can match it. We didn't get a match. To put it as simple as I can, there wasn't a match for the the marking or the pattern or the shape. So at this point, we contacted the surface vehicle. We were ordered to return to the surface with the existing still photography and video we had, several million candlepowers of light. You understand the darkness at this depth. We returned to the surface, and essentially they they download, choose the video. They went through the process, and we were held up for an additional 12 hours about a marine archaeologist. And we took the marine archaeologist down on the on the second dive, and again a lot of drawings made. He was making some sketches. Had some information within his own computer.
+Well, not not thinking out loud. You know, our training is such that we're going to go through the entire process, and we've got a computer that carries every schematic of everybody's aircraft, everybody's waterborne vessel on the on the planet. Essentially, we can we can put the shapes in. We can match it. We didn't get a match. To put it as simple as I can, there wasn't a match for the marking or the pattern or the shape. So at this point, we contacted the surface vehicle. We were ordered to return to the surface with the existing still photography and video we had, several million candlepowers of light. You understand the darkness at this depth. We returned to the surface, and essentially they they download, choose the video. They went through the process, and we were held up for an additional 12 hours about a marine archaeologist. And we took the marine archaeologist down on the on the second dive, and again a lot of drawings made. He was making some sketches. Had some information within his own computer.
 
 [03:05:47] Art Bell:  
 If
@@ -3033,7 +3033,7 @@ Yes, I was. I was in the.
 You were in. You were actually in the DSRV.
 
 [03:06:40] Caller 31 (Mark):  
-Yes, and in the the normal function or my role on that crew is to operate the. There's some mechanical arms that we will operate for rigging.
+Yes, and in the normal function or my role on that crew is to operate the. There's some mechanical arms that we will operate for rigging.
 
 [03:06:50] Art Bell:  
 Right.
@@ -3117,13 +3117,13 @@ There was a recovery made, not an attempt made. There was a recovery made of the
 What do you know about
 
 [03:13:11] Caller 31 (Mark):  
-That? Well, I I know firsthand of that because what we were instructed to do again, this is about the fourth time down. We're in the third day, and we were using thrusters to remove some of the silt mud from the mid sections where we could attach equipment we had or get equipment attach to try to lift this. And the problem again is we have all types of procedures. We know if it's a particular meg model, what the weight of that vehicle is going to be. If it's under seawater, if it's full of seawater, we estimate the the lift we're going to need to get that vessel moving.
+That? Well, I I know firsthand of that because what we were instructed to do again, this is about the fourth time down. We're in the third day, and we were using thrusters to remove some of the silt mud from the mid sections where we could attach equipment we had or get equipment attach to try to lift this. And the problem again is we have all types of procedures. We know if it's a particular meg model, what the weight of that vehicle is going to be. If it's under seawater, if it's full of seawater, we estimate the lift we're going to need to get that vessel moving.
 
 [03:13:49] Art Bell:  
 Right.
 
 [03:13:50] Caller 31 (Mark):  
-And the best we could do was go on size and approximate it to to the closest known aircraft, which which basically this thing was close to our own F-14. If you want to get a physical dimension of what this thing size wise. So what we rigged it for was enough lift to get that weight. We had thrusted away a lot of the silt mud from the from the vehicle still had a section, probably about eight foot, that was trapped or under a depth. It was more of an angle to it. So when we rigged it to bring it up rear first, use the best language I can. We were going to try to lift the the rear end up and bring this thing up on an angle and and try to keep everything intact and go.
+And the best we could do was go on size and approximate it to to the closest known aircraft, which which basically this thing was close to our own F-14. If you want to get a physical dimension of what this thing size wise. So what we rigged it for was enough lift to get that weight. We had thrusted away a lot of the silt mud from the from the vehicle still had a section, probably about eight foot, that was trapped or under a depth. It was more of an angle to it. So when we rigged it to bring it up rear first, use the best language I can. We were going to try to lift the rear end up and bring this thing up on an angle and and try to keep everything intact and go.
 
 [03:14:38] Art Bell:  
 Yes, sir.
@@ -3132,7 +3132,7 @@ Yes, sir.
 We're rigging it the with our calculation for the rigging the weights, brought it up and it went probably about two and a half to three times the ascent as what we anticipated, which immediately gave us a feel that we're dealing with something extremely light. That
 
 [03:14:59] Art Bell:  
-You had miscalculated the the probable weight.
+You had miscalculated the probable weight.
 
 [03:15:04] Caller 31 (Mark):  
 I'd say we we didn't miscalculate. We calculated it based on on known aluminum's magnesium.

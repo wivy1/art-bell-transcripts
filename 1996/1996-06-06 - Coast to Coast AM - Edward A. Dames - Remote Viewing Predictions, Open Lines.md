@@ -1637,7 +1637,7 @@ You-that was so fast, it spooked me.
 Well, we don't-we don't have call screeners. You see, we just put you on the air. Poof.
 
 [01:43:11] Caller 21 (Igor):  
-That's-that's for sure. Well, this is Igor from Eagle Rock. How are you, Art?
+That's for sure. Well, this is Igor from Eagle Rock. How are you, Art?
 
 [01:43:14] Art Bell:  
 Igor, Eagle Rock, Alaska.

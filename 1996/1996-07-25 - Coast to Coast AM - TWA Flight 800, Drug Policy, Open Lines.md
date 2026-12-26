@@ -332,7 +332,7 @@ I had the same sort of reaction, sir? I was very disturbed by that.
 Just wanted to get another plug in.
 
 [00:33:51] Art Bell:  
-But I'll tell. I see. All right, thank you. Look, I'll tell you, seven is not for everybody. I really mean that. Seven, the movie, is not for everybody. It is disturbing. It is shocking. It is dramatic. It's well done. There should have been an award for it. There wasn't, and I think that it probably had to do with the truly disturbing nature of the of what it was, and and the graphic way in which they dealt with it. But it was a brilliantly, brilliantly done motion picture. It was not given the credit that it deserved, and I'm convinced. Not that I'm a professional movie critic, but I'm convinced the reason it didn't get the credit it deserved was because of the kind of material that it dealt with. That's that's just me.
+But I'll tell. I see. All right, thank you. Look, I'll tell you, seven is not for everybody. I really mean that. Seven, the movie, is not for everybody. It is disturbing. It is shocking. It is dramatic. It's well done. There should have been an award for it. There wasn't, and I think that it probably had to do with the truly disturbing nature of the of what it was, and and the graphic way in which they dealt with it. But it was a brilliantly, brilliantly done motion picture. It was not given the credit that it deserved, and I'm convinced. Not that I'm a professional movie critic, but I'm convinced the reason it didn't get the credit it deserved was because of the kind of material that it dealt with. That's just me.
 
 All right, let's see. It seems like we've got a thing or two that I've got to get done here. What is it? Why am I? Why am I not? All right, let's do this. One, two, three, and we'll be right back.
 
@@ -535,7 +535,7 @@ Quoted by ABC, who said that it was a missile. They didn't say flare. They said 
 And I'm sure they've seen quite a few of those because they were both fighter pilots, as I understand.
 
 [00:44:52] Art Bell:  
-That's that's correct. Yeah.
+That's correct. Yeah.
 
 [00:44:53] Caller 7 (Kansas Corn Conservative):  
 Okay. Anyhow, I talked to my cousin. He's an airline captain.
@@ -571,7 +571,7 @@ Yeah.
 Wind their behind right now.
 
 [00:46:30] Art Bell:  
-I hear you. Look, sir, I appreciate your call. Thank you, but I'm not even at this point. I'm not willing to consider it because the military would be well aware they had shot that plane down. I do not believe our military would cover that up. Oh, how naive you are, Art! Right? Everybody's going to say how naive you are. I don't believe that. I don't believe our military would cover it up. Honestly, folks, I don't. If that adds up to me being naive, fine. I think two things. I think it is either domestic or foreign terrorism. One of the two was either a bomb or a missile, but not one of ours. We'd have owned up by now. Actually, rather quickly. So that's that's my take. I'm sorry if that makes me a naive person. Fine, but I'm still going to believe our government is that honest. So there you are. And I'm going to catch it over that. I know. West of the Rockies, you're on the air. Hello.
+I hear you. Look, sir, I appreciate your call. Thank you, but I'm not even at this point. I'm not willing to consider it because the military would be well aware they had shot that plane down. I do not believe our military would cover that up. Oh, how naive you are, Art! Right? Everybody's going to say how naive you are. I don't believe that. I don't believe our military would cover it up. Honestly, folks, I don't. If that adds up to me being naive, fine. I think two things. I think it is either domestic or foreign terrorism. One of the two was either a bomb or a missile, but not one of ours. We'd have owned up by now. Actually, rather quickly. So that's my take. I'm sorry if that makes me a naive person. Fine, but I'm still going to believe our government is that honest. So there you are. And I'm going to catch it over that. I know. West of the Rockies, you're on the air. Hello.
 
 [00:47:47] Caller 8 (Marty):  
 Hi, Art. My name is Marty, Burlington, Washington.
@@ -850,7 +850,7 @@ Un momento, please. The buzz people are smoking pot. All right, I don't want to 
 The buzz.
 
 [00:59:26] Art Bell:  
-Now, now, let me finish. Let me finish. All right, and agreed, agreed, agreed, agreed. Wine, whatever. Buzz people; those are buzz people. But I'm talking about heroin addicts, cocaine addicts, people who require increasing dosages to to be satisfied with the high they achieve, right? Those those people are a separate category, and those drugs, brother, are a separate category. And if you don't think cheap, easy drugs in that class would turn a nation into a nation of two or three times the number of addicts we have now, then you're just not thinking straight. Well,
+Now, now, let me finish. Let me finish. All right, and agreed, agreed, agreed, agreed. Wine, whatever. Buzz people; those are buzz people. But I'm talking about heroin addicts, cocaine addicts, people who require increasing dosages to to be satisfied with the high they achieve, right? Those people are a separate category, and those drugs, brother, are a separate category. And if you don't think cheap, easy drugs in that class would turn a nation into a nation of two or three times the number of addicts we have now, then you're just not thinking straight. Well,
 
 [01:00:02] Caller 12:  
 How about this? We tax it, and we take the money from that taxation. We put it into treatment. We put it into education, rather than taking that money and put it in into a dealer's pocket.
@@ -916,7 +916,7 @@ Yeah.
 But I don't want all drugs right available for cheap price. We're crazy if we do that.
 
 [01:05:01] Caller 13 (Ron):  
-Well, you know what, Art? I feel that they should legalize marijuana, and and and stiffen the penalty on on crack cocaine. That's exactly the way I see it. And other stuff. Now make it art to where if you get caught with a dime rock, you're going to do five years.
+Well, you know what, Art? I feel that they should legalize marijuana, and and and stiffen the penalty on crack cocaine. That's exactly the way I see it. And other stuff. Now make it art to where if you get caught with a dime rock, you're going to do five years.
 
 [01:05:16] Art Bell:  
 Well, the the problem with that, of course, is thank you for the call. But the problem with that is that our jails are so completely full of drug offenders that the people who are committing violent crimes are frequently getting out. I mean, we we had mandatory minimums for drugs, and the only thing that did is stock our jails full of druggies and frequently kick out violent offenders early. So that didn't work. I you know I think it's time to rethink how to approach this, but it's not time to run up the white flag. I I hope most of you or some of you at least consider this to be an intelligent approach. I appreciate Harry Browne's point of view, but don't agree with him. I simply don't agree with him, and it's a it's always been a catch point for me with regard to libertarianism. I I have a lot of libertarian in me, but that's not one of the bones. So we need to rethink the whole drug thing. We need to be honest about it. We need to tell the truth to our children so they don't begin climbing the ladder. And I think that marijuana and classing it with the other drugs frequently actually helps them go up the ladder because they try pot and they say, Ooh, wow, my brain didn't completely fry. still seemed to be okay. It wasn't bad. It was a buzz. It's like alcohol in a way, maybe not as dangerous in a lot of ways. And so, then it's easy for them to conclude. Well, then if they lied about that, let me try this, and then they try something that really gets them hooked, and then we've got a higher percentage of hardcore drug users on our hands. So number one is tell the truth. Number two, don't run up the white flag. Number three, reformulate the drug war and attack it in some different way. And what that way is, I'm not. I I don't know yet. I'm thinking the whole thing over, and maybe you have a an idea. First time caller line, you're on the air. Hi.
@@ -934,7 +934,7 @@ Baton Rouge, Louisiana.
 Okay, Baton Rouge. Yes, sir.
 
 [01:07:31] Caller 14:  
-Listen, I was listening to what I think was a rebroadcast from some guy from Bemidji, Minnesota, talking about the space aliens, and his his weirdo quotient went from two to ten all of a sudden. And he's talked about the chupacabra. What are the chupacabra?
+Listen, I was listening to what I think was a rebroadcast from some guy from Bemidji, Minnesota, talking about the space aliens, and his weirdo quotient went from two to ten all of a sudden. And he's talked about the chupacabra. What are the chupacabra?
 
 [01:07:52] Art Bell:  
 Oh, I have to explain the chupacabra again. The chupac the chupacabra is either a mythical or real creature that was first noted in a Puerto Rico, then South America, Central, and then in America, that sucks the blood from the animals that it kills.
@@ -1011,7 +1011,7 @@ Yeah.
 And you can go and get the files you like. You can drag them over to the desktop and drag them into the folder. And you can open the file and you have everything right there.
 
 [01:09:27] Art Bell:  
-Oh, it's quite a drag. All right, sir. I I appreciate your call. Yeah, look, I know. I just haven't paid in. You know, I haven't spent enough time with 95 yet. So it is more my problem than that of Windows 95. But like the guy says in the funny thing I play occasionally about Windows 95, why did they have to make it so complicated? I mean, it is-it really is for me complicated. 311 was so simple, and that just may be because I was very familiar with 311. But I still, at this very moment, say I like it better. And I really don't want to get into a big argument about Windows 95 and 311. I just don't want to do it. I have not yet crossed the threshold of even liking not Windows 95, much less loving it. Yes, it's possible to love computer programs. It's not like man, woman kind of love, but it's-it's a love. And and and and I I don't even like it yet. East of the Rockies, you're on the air. Hello.
+Oh, it's quite a drag. All right, sir. I I appreciate your call. Yeah, look, I know. I just haven't paid in. You know, I haven't spent enough time with 95 yet. So it is more my problem than that of Windows 95. But like the guy says in the funny thing I play occasionally about Windows 95, why did they have to make it so complicated? I mean, it is-it really is for me complicated. 311 was so simple, and that just may be because I was very familiar with 311. But I still, at this very moment, say I like it better. And I really don't want to get into a big argument about Windows 95 and 311. I just don't want to do it. I have not yet crossed the threshold of even liking not Windows 95, much less loving it. Yes, it's possible to love computer programs. It's not like man, woman kind of love, but it's a love. And and and and I I don't even like it yet. East of the Rockies, you're on the air. Hello.
 
 [01:10:27] Caller 15 (Doug):  
 Hi, this is Doug in Jackson, Tennessee.
@@ -1032,7 +1032,7 @@ I'm just calling about Harry Browne and his position on legalizing drugs.
 Yes, sir. You
 
 [01:10:37] Caller 15 (Doug):  
-Know, I really believe his his position is just to turn the power over to the states, and each individual state should be able to decide for themselves whether they want the drugs legalized or not. And of course, this would create a lot of examples around the country, and we could look to all the individual states and their positions and see which ones work and which ones don't.
+Know, I really believe his position is just to turn the power over to the states, and each individual state should be able to decide for themselves whether they want the drugs legalized or not. And of course, this would create a lot of examples around the country, and we could look to all the individual states and their positions and see which ones work and which ones don't.
 
 [01:10:55] Art Bell:  
 All right. What would you want done in Tennessee?
@@ -1077,10 +1077,10 @@ Let me let me suggest something. All right, I thought of this before, and I'm wi
 Okay.
 
 [01:12:11] Art Bell:  
-In order that we might find out if this could work, I would say take one place. Don't make a nationwide change. Take one place, either a portion of a state or an entire state, and legalize it there, and let it be the grand experiment that will end all arguments about legalization of drugs. And it would be my bet, and I'd be willing to put money down that it would be an abysmal, horrible failure, but that's that's my bet. Now, would you be satisfied with that?
+In order that we might find out if this could work, I would say take one place. Don't make a nationwide change. Take one place, either a portion of a state or an entire state, and legalize it there, and let it be the grand experiment that will end all arguments about legalization of drugs. And it would be my bet, and I'd be willing to put money down that it would be an abysmal, horrible failure, but that's my bet. Now, would you be satisfied with that?
 
 [01:12:47] Caller 15 (Doug):  
-Well, I'd be satisfied with it, but I do prefer, you know, that we look to the Constitution. I think our founding fathers were very, very intelligent in giving the people the option to leave states whether where they find that their their beliefs are not. Are well, they have the option to leave their state and go to a different state that that more follows their values, and consequently, I think that's one reason why the founding fathers put didn't allow limit or. Excuse me, I'm a little nervous, but they didn't allow for states to put limitations on the ability to move from one state to another.
+Well, I'd be satisfied with it, but I do prefer, you know, that we look to the Constitution. I think our founding fathers were very, very intelligent in giving the people the option to leave states whether where they find that their beliefs are not. Are well, they have the option to leave their state and go to a different state that that more follows their values, and consequently, I think that's one reason why the founding fathers put didn't allow limit or. Excuse me, I'm a little nervous, but they didn't allow for states to put limitations on the ability to move from one state to another.
 
 [01:13:28] Art Bell:  
 Well, I'd be willing to bet you that if you were to put it to a democratic vote in any one of the states in this whole union, you couldn't get one state to even come close-and I mean even close-to voting in the legalization of all drugs. Well,
@@ -1178,7 +1178,7 @@ But
 In the airline industry, it ought to be zero tolerance. Look, look, wait a minute. Okay. If if if I'm next week, I'm flying in a 747, right? Right. Let's say that one of my engines goes out, and let's say that we're going to make a crash landing somewhere, or we're going to go down in the sea. I'd just soon not have you drunk on your butt. I'd rather have you trying to help me get into the life raft and that sort of thing.
 
 [01:17:23] Caller 16:  
-It's true, but it's not really a problem. And and they've taken the chance of the the whole policing of ourselves out of the, you know, our hands.
+It's true, but it's not really a problem. And they've taken the chance of the the whole policing of ourselves out of the, you know, our hands.
 
 [01:17:33] Art Bell:  
 Well, maybe because they found that wasn't working.
@@ -1387,7 +1387,7 @@ Yes, sir.
 It seems to me that what a lot of people are missing is the fact that there'd be a higher amount of murders. I mean, as a society as we are now, I mean, things are crazy as it is. Could you imagine if this was legal? I mean, come on, they'd be people being murdered, robbery would be up. Basically, we're at a state now where things are bad as it is.
 
 [01:29:25] Art Bell:  
-That's that's my view. I think the people who are selling drugs would not suddenly turn legal. I think they'd keep using them. I think that because of additional addiction, there would be less productivity, more crimes in other categories. Yeah, sure, there'd be fewer people arrested for being on drugs or using drugs or possessing or selling drugs because there'd be no laws. But there'd be people committing drugs who are hired in committing crimes who are hired in a kite.
+That's my view. I think the people who are selling drugs would not suddenly turn legal. I think they'd keep using them. I think that because of additional addiction, there would be less productivity, more crimes in other categories. Yeah, sure, there'd be fewer people arrested for being on drugs or using drugs or possessing or selling drugs because there'd be no laws. But there'd be people committing drugs who are hired in committing crimes who are hired in a kite.
 
 [01:29:56] Caller 19 (Tom):  
 Yeah, it's true. I mean, the simple fact of matter is that people who are, you know, that drink, how many car accidents or, or whatever happens, especially these people who are saying, that they're for legalizing it. I mean, if their families were killed by someone who was, you know, psyched up on drugs or whatever, I mean, they would change their minds. And I think it's a much bigger issue than just, you know, saying, okay, let's legalize it. Let's just give up, you know, on something and just do the easy way out. Sure.
@@ -1432,13 +1432,13 @@ I want to make a comment about the guy from the left coast. You know that guy wh
 Oh yeah,
 
 [01:32:26] Caller 20:  
-Yeah, yeah. You know he's he's everything.
+Yeah, yeah. You know he's everything.
 
 [01:32:28] Art Bell:  
 That's Charlie.
 
 [01:32:29] Caller 20:  
-Yeah, Charlie. Well, Clinton is a liar. Okay, that's that's just a bottom line. He's a liar. I mean, you might not want to say, but I'll say.
+Yeah, Charlie. Well, Clinton is a liar. Okay, that's just a bottom line. He's a liar. I mean, you might not want to say, but I'll say.
 
 [01:32:40] Art Bell:  
 Oh, I have no problem with that. He is a politician. He is the quintessential politician.
@@ -1962,7 +1962,7 @@ Say, I'm really looking forward to your show tomorrow night.
 Oh, so am I.
 
 [01:53:32] Caller 28 (Steve):  
-He's he's my you know favorite guest. Oh. Say, I received a video in the mail that I I have had on order for some time. It's on the science of Nikola Tesla.
+He's my you know favorite guest. Oh. Say, I received a video in the mail that I I have had on order for some time. It's on the science of Nikola Tesla.
 
 [01:53:46] Art Bell:  
 Oh, yes.
@@ -1971,7 +1971,7 @@ Oh, yes.
 And it's being hosted and you know narrated by Stan Deyo, and I just wanted to know if that was the same same Stan as you had on last night. His last name spelled D E Y O.
 
 [01:53:59] Art Bell:  
-That's that's the way Stan spells it. Well, what is the name of the video?
+That's the way Stan spells it. Well, what is the name of the video?
 
 [01:54:01] Caller 28 (Steve):  
 It's called the Eye of the Storm.
@@ -1998,7 +1998,7 @@ And anti gravity and Tesla Free Energy.
 Yes. Well, that sounds exactly like the kind of thing that's right down Stan's alley.
 
 [01:54:38] Caller 28 (Steve):  
-Well, that's that's really amazing. And you know, lastly here, not to make light of this terrorist you know profile that that you were talking about you know a little bit earlier.
+Well, that's really amazing. And you know, lastly here, not to make light of this terrorist you know profile that that you were talking about you know a little bit earlier.
 
 [01:54:49] Art Bell:  
 Yeah, but I'm I was really serious about it. They're going to start stopping more people with a quote terrorist profile end quote. What does that mean? What?
@@ -2238,7 +2238,7 @@ Exactly. Oh, you have you have a lot of people on condemned—in the condemned u
 Yeah.
 
 [02:06:32] Caller 30 (Chris):  
-And that's, that's one of the problems with the overcrowding just around the United States in general.
+And that's one of the problems with the overcrowding just around the United States in general.
 
 [02:06:36] Art Bell:  
 No, there's no doubt about it. So I, I agree with the basic premise, but I still I still would kind of like to work around the Constitution, Bill of Rights, that sort of thing.
@@ -2530,7 +2530,7 @@ Ah.
 Okay, and then you would build a quarry. I mean, not, not the— You would build canals, transport the blocks between the dam and the pyramid site. There would be the quarry. Some of these canals, I believe, may still exist. I have studied some about Egypt, and I know that they do have some very old canals there, but I don't know for sure, you know, when they were built. Anyway, you would put a lock on the canal below the quarry. That way, you could cut the blocks and lower them into the lock, which then you could drain the water and tie your ropes or fasten it around.
 
 [02:18:36] Art Bell:  
-So, in other words, you're, you're saying you would use a lock system to, to raise them?
+So, in other words, you're saying you would use a lock system to, to raise them?
 
 [02:18:41] Caller 34 (Phil):  
 All the way to the top, all, all the way, including the capstone. The the pyramid itself would actually end up being a lock or a series of locks, bringing the stones up.
@@ -2730,7 +2730,7 @@ Liberator. Not not a B-52. I as I said at the time, I didn't think it could poss
 [02:24:03] Caller 36 (Bob):  
 And it wasn't.
 
-Right. I was listening, and I never heard if anybody called in and and explained it or not.
+Right. I was listening, and I never heard if anybody called in and explained it or not.
 
 [02:24:09] Art Bell:  
 Actually, it was a horrible nightmare because she called in right at the end of the show. Nobody had time to call in and and and correct what she said.
@@ -2988,7 +2988,7 @@ Oh, so there were definitely two types.
 Yeah, you would have to hear the interview, and at some point, we will no doubt replay that latest one.
 
 [02:29:39] Caller 38 (Morty):  
-Right, because that's basically what I was wondering: whether or not these aliens they're they're actually in spacesuits, or and if people who have had other experiences with them have not been able to distinguish between their actual physical flesh and the—
+Right, because that's basically what I was wondering: whether or not these aliens they're actually in spacesuits, or and if people who have had other experiences with them have not been able to distinguish between their actual physical flesh and the—
 
 [02:29:53] Art Bell:  
 He said they were thin and willowy and not strong, and he was able to push one, which he did. I, you know, it'd be hard to go back through the whole interview, but—
@@ -3042,7 +3042,7 @@ Your secret message. So I was going to plead for you to have Keith put it up on 
 Ah, maybe I'll do that. Here it is for everybody. Have you got your tape recorders ready? The secret message, not to be revealed until the first hour of the Richard Hoagland Show tomorrow night, is— Okay. Okay. Did you get it that time?
 
 [02:31:16] Caller 39 (John):  
-I'm, I'm still at work. I'll have to get it some other side. I'll have to get—hopefully Keith gets it up on the web page...
+I'm still at work. I'll have to get it some other side. I'll have to get—hopefully Keith gets it up on the web page...
 
 [02:31:21] Art Bell:  
 I'll tell you what. I'll. I'll tell you what I'll do. Keith sits up and listens to the program. So if Keith is up when the program ends at 4 o'clock in the morning, I will send that to him, and he'll put it up there. Are you listening, Keith? If Keith, on the other hand, has gone to bed, then it will not be up until past midday in the day. So there you go.
@@ -3383,7 +3383,7 @@ Well, I've never, I've been in a lot of surplus stores, sir, and I've never seen
 Sale. No, they will not be active when you buy them, but you can make them to be active.
 
 [02:43:43] Art Bell:  
-Well, I mean, there's a lot of things that you can virtually manufacture, and that's that's almost what you're doing.
+Well, I mean, there's a lot of things that you can virtually manufacture, and that's almost what you're doing.
 
 [02:43:55] Caller 42 (Brent):  
 You know, it's one of these things. I don't believe that it has to be exterior terrorism, but that it could be.
@@ -3437,7 +3437,7 @@ Well, pretty much what I think is true. I've said before is that no good deed go
 You're right,
 
 [02:46:18] Art Bell:  
-Erden. Well, no, you didn't quite catch it. When the U.S. does something good in a foreign country, like when we go, for example, marching into Bosnia and we try to hold these people apart from killing each other and committing genocide, you bet. We're ostensibly doing a good thing, but there is a possibility that one side or the other just took down one of our airliners because we're there. And when we leave, there is every probability that war will resume, and that's that's what I mean by no good deed goes unpunished. We do good things around the world, and we're hated for it.
+Erden. Well, no, you didn't quite catch it. When the U.S. does something good in a foreign country, like when we go, for example, marching into Bosnia and we try to hold these people apart from killing each other and committing genocide, you bet. We're ostensibly doing a good thing, but there is a possibility that one side or the other just took down one of our airliners because we're there. And when we leave, there is every probability that war will resume, and that's what I mean by no good deed goes unpunished. We do good things around the world, and we're hated for it.
 
 [02:46:57] Caller 44 (James):  
 Yeah, well, we live close to the U.S. border here. We have no problems. You know, like the people. I don't know. I don't know where it where it comes from, but there's a lot of hatred there. And like I say, we're grateful to be your neighbors. Put it that way. So,
@@ -3818,7 +3818,7 @@ You know what? I don't know. I I would certainly believe that would be the case.
 I guess my second question would be: Do all offer a t-shirt, an Art Bell t-shirt, Dreamland t-shirt?
 
 [03:02:03] Art Bell:  
-You know, we we really haven't gone into that yet. We're going to do that one of these days, but our our network is grown to the the network itself is like up around 400 stations, and you have no idea how much of a management effort that requires," says he, who doesn't really do any of it. In other words, they're really, really, really busy people up there, and we will get around to that.
+You know, we we really haven't gone into that yet. We're going to do that one of these days, but our network is grown to the the network itself is like up around 400 stations, and you have no idea how much of a management effort that requires," says he, who doesn't really do any of it. In other words, they're really, really, really busy people up there, and we will get around to that.
 
 [03:02:36] Caller 49 (Sean):  
 Okay, well, hey, I enjoy your show, and thank you for being on for me. You've caused me severe insomnia by now, but

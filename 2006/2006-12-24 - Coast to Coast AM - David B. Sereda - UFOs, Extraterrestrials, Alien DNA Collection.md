@@ -302,7 +302,7 @@ Well, Merry Christmas, everybody, and Art Bell all the way over there in the Phi
 I have, haven't I, David? Is there any doubt in your mind whatsoever that whether or not we are being visited by extraterrestrials?
 
 [00:42:16] David B. Sereda:  
-There's no doubt in my mind. I think the challenge is to convince other people how much we can benefit from this contact that we're having, some on a very intrusive level and some on a very subtle, nonintrusive level. And when I say nonintrusive, I mean like you know through the experience of contact, the effect of transference of knowledge into the subconscious mind, and and maybe even extraterrestrials are affecting our scientists and our next generation of children to the point that we may have a massive quantum leap in technology that may propel us out of this disaster, this imminent disaster that that faces us.
+There's no doubt in my mind. I think the challenge is to convince other people how much we can benefit from this contact that we're having, some on a very intrusive level and some on a very subtle, nonintrusive level. And when I say nonintrusive, I mean like you know through the experience of contact, the effect of transference of knowledge into the subconscious mind, and maybe even extraterrestrials are affecting our scientists and our next generation of children to the point that we may have a massive quantum leap in technology that may propel us out of this disaster, this imminent disaster that that faces us.
 
 [00:42:56] Art Bell:  
 Well, clearly something is going on. I did a what I consider to be an incredibly important program yesterday on autism. I don't know if you caught any of it.
@@ -372,7 +372,7 @@ Yeah, absolutely. I mean that that is when, you know, you also get into this the
 Well, maybe they're not trying to save us, David. Maybe they're trying to save themselves.
 
 [00:52:07] David B. Sereda:  
-Well, that's my that was what our debate was about. We had this huge debate in the room with eight of the top ufologists in the room, and and it was about that. It was about you know they're not coming down here and saying here's zero point energy, here's the answer to nonpolluting technology. They're not coming down and saying, well, here's anti gravity.
+Well, that's my that was what our debate was about. We had this huge debate in the room with eight of the top ufologists in the room, and it was about that. It was about you know they're not coming down here and saying here's zero point energy, here's the answer to nonpolluting technology. They're not coming down and saying, well, here's anti gravity.
 
 [00:52:24] Art Bell:  
 That's right.
@@ -485,7 +485,7 @@ But right underneath, right underneath where the UFO stopped in Phoenix, guess w
 Yes, I talked to many witnesses who said exactly that.
 
 [01:12:11] David B. Sereda:  
-So that would mean there are giant triangles over, you know, and these triangles, of course, are appearing all over the world, and and so you know that's to me curious. I can't say I you know that proves that there is a connection to Pythagoras and all the way back to you know trigonometry and ancient mathematics.
+So that would mean there are giant triangles over, you know, and these triangles, of course, are appearing all over the world, and so you know that's to me curious. I can't say I you know that proves that there is a connection to Pythagoras and all the way back to you know trigonometry and ancient mathematics.
 
 [01:12:29] Art Bell:  
 No, that might be a little bit of a reach.
@@ -503,7 +503,7 @@ You know,
 Try this one. Certainly, these sightings are a matter of record. They're a matter of eyewitness testimony. They're a matter of record on radar and all the rest of it. So, the big question is, why hover in our skies sometimes very obviously? Why observe? Why not contact? Why not make the message clear? Why why this standoffish observational mode that they're in?
 
 [01:13:05] David B. Sereda:  
-Well, there has been progress. If you think about the Phoenix Lights case, how close a mothership literally is appearing. I mean, I mean, a mile wide craft to us would be a mothership, but maybe not their largest motherships. That is that is slow. They're slowly getting closer. I mean, the UFO I saw in Berkeley in '68 was so close. I mean, if I had that the camera that I have today, a high definition, you know, Canon H1, and I zoomed in on it. Would be the best footage in the world. I mean, but now that we have nuclear weapons, we have Stinger missiles. We have, you know, our nuclear missiles can travel 18,000 miles an hour. I mean, these are fast missiles. If a mothership was hovering close in broad daylight, you know, who knows? They may be actually afraid that you know we would fire upon them, and and cause you know great devastation.
+Well, there has been progress. If you think about the Phoenix Lights case, how close a mothership literally is appearing. I mean, I mean, a mile wide craft to us would be a mothership, but maybe not their largest motherships. That is that is slow. They're slowly getting closer. I mean, the UFO I saw in Berkeley in '68 was so close. I mean, if I had that the camera that I have today, a high definition, you know, Canon H1, and I zoomed in on it. Would be the best footage in the world. I mean, but now that we have nuclear weapons, we have Stinger missiles. We have, you know, our nuclear missiles can travel 18,000 miles an hour. I mean, these are fast missiles. If a mothership was hovering close in broad daylight, you know, who knows? They may be actually afraid that you know we would fire upon them, and cause you know great devastation.
 
 [01:13:55] Art Bell:  
 There may be some evidence. We've already done that, David. There's footage from some of our very own space vehicles, space station.
@@ -748,7 +748,7 @@ Well, he's talking about you and Al Gore.
 Well, you know, there's there's people out there who who don't believe that any of this is happening. You know, they just want to. And you know, when you see now, look, James Woolsey. This is what I would say to him. Why would James Woolsey, the you know former head of the CIA, be so concerned about global warming that he would speak at an alternative energy vehicle conference in Santa Monica? Why would Terry Tamminen, the former head of the EPA, resign under Governor Schwarzenegger so he can tell the truth about you know the state of the world? I think the fact that Woolsey is coming forward to say this, I think, I mean, if you if you don't believe him, if you don't believe the former head of the CIA that we're at a critical juncture, then you know you have your head in the sand.
 
 [01:42:49] Art Bell:  
-Yeah, I've got this feeling that when when people have on rubber boots that are up to their their hips and the water has reached up to their knees and they're wading around, there'll still be people out there saying this is a bunch of meanwhile, you know.
+Yeah, I've got this feeling that when when people have on rubber boots that are up to their hips and the water has reached up to their knees and they're wading around, there'll still be people out there saying this is a bunch of meanwhile, you know.
 
 [01:43:05] David B. Sereda:  
 Well, because they don't want to face it. I mean, we had Proposition eighty seven in California, the most progressive state in you know sustainable technologies. It failed, and why? Because the oil companies spent a fortune one hundred fifty million dollars in commercials to fight it. And you know, if you gave me one hundred fifty million dollars to invest in helium three fusion, you know, breakthroughs in solar panels and these sort of things, I mean, we could progress so rapidly.

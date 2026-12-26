@@ -10,7 +10,7 @@ I've had an awful lot of politics. I don't know about you. Maybe enough, but of 
 
 Ah, here's a nice fax. "Art, thanks for the entertainment during the night. First night you were on in Minneapolis, I called KSTP and said you've got to keep this new show. I had never heard of you before that night." And then he, oh, I don't need to read that. Self-serving. He says primary several months ago, I faxed you and encouraged you to keep an eye on Forbes. If we can catch the media's attention and his message gets out, he'll go all the way to the White House. Several years ago, Bennett, Kemp, and Vin Weber formed an organization to promote conservative politics. Though it looks like Forbes is an independent tycoon, I think what happened was that Bennett, Kemp, Weber, and Forbes and others went into the war room, said, "Okay, guys, which one of us is going to run?" They came up with Forbes. Kemp will not jump in the ring with Forbes because they are teammates. I could see Kemp perhaps as his vice president. 
 
-The Cuba story continues to be interesting. There are now more sanctions that we're going to pile on to Cuba and squeeze their economy a little harder and see if a bearded person pops out. Bring back teenage memories, does it? Now, get this: the pilot who defected to Cuba just before the shootdown, the FBI had to come out today and admit that that pilot had been on their payroll. The FBI payroll had received $6,000, as a matter of fact. This guy is apparently a Cuban agent, right? Who, let me get this straight, belonged to the Brothers to the Rescue, reported to Fidel, and somehow got on our FBI payroll to the tune of $6,000. What's wrong with this picture? I swear it's tragic, but it is it's almost funny. Anyway, Brothers to the Rescue, as you know, is headed back this Saturday, and I think the the president's going to have to put some airplanes in the area in the air. It is it's a pretty strange deal, frankly. 
+The Cuba story continues to be interesting. There are now more sanctions that we're going to pile on to Cuba and squeeze their economy a little harder and see if a bearded person pops out. Bring back teenage memories, does it? Now, get this: the pilot who defected to Cuba just before the shootdown, the FBI had to come out today and admit that that pilot had been on their payroll. The FBI payroll had received $6,000, as a matter of fact. This guy is apparently a Cuban agent, right? Who, let me get this straight, belonged to the Brothers to the Rescue, reported to Fidel, and somehow got on our FBI payroll to the tune of $6,000. What's wrong with this picture? I swear it's tragic, but it is it's almost funny. Anyway, Brothers to the Rescue, as you know, is headed back this Saturday, and I think the president's going to have to put some airplanes in the area in the air. It is it's a pretty strange deal, frankly. 
 
 Mr. Bell, with regard to the Cuban situation, first of all, I would like to know where this incident actually took place. Both parties are telling different stories. It couldn't be that our government is lying to us, could it? Of the courses of action suggested on last night's program, it is my opinion that a, ignoring the situation is probably the worst thing that could be done. B, sending in F-16 or 15 aircraft is dangerous and/or unwarranted. C, sending a military task force to conduct quote exercises end quote in the area may also be unnecessarily provoking a showdown. There's only one way to handle it. If I were the president, here's what I'd do: one, suggest to the brothers that it would be in their best interest to refrain from filing false flight plans and flying over Cuban sovereign territory, and that if they choose to fly into the unfriendly skies, they ought to be ready to suffer the consequences, no matter how extreme. they might be by our standards. By executive order, I would have one plane launched into the area of question-an AWACS. Their prime directive would be to monitor the activities on both sides of Cuba's 12-mile limit. If a confrontation were to happen, we would exactly know where it took place. That's reasonable. Three. I would then place a person-to-person, maybe collect call, to that bearded, cigar-smoking dictator, and advise him that if any of his fighter jocks so much as muss the hair on any of the heads of a pilot in a U.S. aircraft in international airspace, it would be obliged to reduce Havana to the Caribbean's largest parking lot. Well, sir, you were doing okay until you hit the last number three there. I'm not sure the shooting down. Much as I think there ought to be a response, I'm not sure the shooting down of one or even two unarmed Cessnas would necessarily justify reducing Havana to a, as you put it, parking lot. I don't know about that. 
 
@@ -124,7 +124,7 @@ Well, well, I have a hope. I have a hope for the future, and it kind of goes wit
 All of a sudden I'm tired. Tired. Yeah, I'm tired of it.
 
 [00:26:20] Caller 2:  
-Well, you know, I have I want to cast a positive reinforcement for Steve Forbes. He's you know he started off low and now he's big. But I've always been a follower of Forbes, and I'm 25. And I mean, what he's what he's wanting to do with Social Security and what he's wanting to do with I mean, he's he's an outsider, and he makes me excited. I'm scared of Buchanan. I don't want.
+Well, you know, I have I want to cast a positive reinforcement for Steve Forbes. He's you know he started off low and now he's big. But I've always been a follower of Forbes, and I'm 25. And I mean, what he's what he's wanting to do with Social Security and what he's wanting to do with I mean, he's an outsider, and he makes me excited. I'm scared of Buchanan. I don't want.
 
 [00:26:45] Art Bell:  
 You know, the only thing. Let me. You're right. I mean, Forbes does talk about Social Security, changing the system, all the rest of it. But I feel when I listen to Mr. Forbes that I'm listening to such a packaged presentation. Do you know what? I beg your pardon.
@@ -540,7 +540,7 @@ No, no, no, don't give it.
 Oh.
 
 [00:50:42] Art Bell:  
-That'll that'll give people your address.
+That'll give people your address.
 
 [00:50:44] Caller 9:  
 Oh yeah.
@@ -549,7 +549,7 @@ Oh yeah.
 But you're a VE7, yeah, I'm sure you are.
 
 [00:50:48] Caller 9:  
-Right. Right on. now about, oh boy, oh boy, I'm just suddenly on the air here. I've been dialing for so long, and I just can't remember what I wanted to say. except oh, have you got a date or something on on maybe one you might be on the air up here in Vancouver or what?
+Right. Right on. now about, oh boy, oh boy, I'm just suddenly on the air here. I've been dialing for so long, and I just can't remember what I wanted to say. except oh, have you got a date or something on maybe one you might be on the air up here in Vancouver or what?
 
 [00:51:03] Art Bell:  
 No, I have no such date. I know the talks are underway, so
@@ -991,7 +991,7 @@ Something's rotten in outer space, sir.
 Yeah.
 
 [01:12:30] Art Bell:  
-I appreciate your call. Thank you. Now there may be something obvious that I'm missing here, but I don't get any of it. I mean, I get that they could string a satellite out on a very long tether, and they would almost, in order to bring it taut, seems to me they'd almost have to move away from it, or set the satellite when they released it in a slightly lower orbit, so that eventually there would be tension. There would be a delta, a difference between the two orbits, and that would, on naturally, taken out. So what? What in the world? And and then too, if it was strong enough that it would actually snap that tether, and I saw it was a pretty thick tether. Wouldn't that have jerked the the shuttle, a capsule, literally out of orbit, or sent it tumbling? Wouldn't that kind of force have affected them in some a very major way. It is quite a mystery, actually. West of the Rockies, you're on the air. Hello.
+I appreciate your call. Thank you. Now there may be something obvious that I'm missing here, but I don't get any of it. I mean, I get that they could string a satellite out on a very long tether, and they would almost, in order to bring it taut, seems to me they'd almost have to move away from it, or set the satellite when they released it in a slightly lower orbit, so that eventually there would be tension. There would be a delta, a difference between the two orbits, and that would, on naturally, taken out. So what? What in the world? And and then too, if it was strong enough that it would actually snap that tether, and I saw it was a pretty thick tether. Wouldn't that have jerked the shuttle, a capsule, literally out of orbit, or sent it tumbling? Wouldn't that kind of force have affected them in some a very major way. It is quite a mystery, actually. West of the Rockies, you're on the air. Hello.
 
 [01:13:48] Caller 15:  
 Hello, Art. I'm calling from Washington State. Yes. And you know, lots of us don't even have Touch-Tone phones, but much less those computers, so that we can see you and your cats. And I wondered if you'd tell me what you look like.
@@ -1159,7 +1159,7 @@ And
 Therefore yes, but it's very minute. Even in relatively low orbit, you've got to actually use a fuel to get back down to re-enter to go back down to where you will re-enter. I mean, it's a very minute influence,
 
 [01:25:59] Caller 17 (Dennis):  
-Right? It just it just seems to me that there would be, you know, a satellite's pretty big thing, and there would be some sort of momentum there that they would have to, you know, the shuttle's moving, the the satellite's not. Even if there is no friction, you've got to it's got to have some sort of a pull to get it to the point where
+Right? It just it just seems to me that there would be, you know, a satellite's pretty big thing, and there would be some sort of momentum there that they would have to, you know, the shuttle's moving, the satellite's not. Even if there is no friction, you've got to it's got to have some sort of a pull to get it to the point where
 
 [01:26:17] Art Bell:  
 All right, well, I yeah, the two faxes just explained that very well. The part that the part is that is not explained is why there was not more of a reaction on the shuttle. On the
@@ -1404,7 +1404,7 @@ I was listening. I understand.
 Nutrini commercial there, and all of a sudden, hey, I'm on the air.
 
 [01:35:58] Art Bell:  
-That's that's how it works.
+That's how it works.
 
 [01:35:59] Caller 20:  
 Oh, great. Super. Hey. All right. You know, I was giving you a call here the other night. Some people were calling and talking about immortals. I didn't know you guys actually talked about this on the show.
@@ -1479,7 +1479,7 @@ Well, it would take quite a while before we believed that they were actually imm
 I know, but if if you did a convincing job on proving you were immortal, then that would be your fate. You just know it would be. The scientists would have you in a little room. Best case, worst case, you'd be grind ground up into little petri dish size.
 
 [01:38:26] Caller 20:  
-Oh, I don't think so. I don't think that you got enough press that that based on on our system of government. Oh man,
+Oh, I don't think so. I don't think that you got enough press that that based on our system of government. Oh man,
 
 [01:38:35] Art Bell:  
 You
@@ -1736,7 +1736,7 @@ Well, maybe somebody didn't like the experiment. And
 Same way to say something.
 
 [01:53:45] Caller 24:  
-And there is a a thing out here a civilization called Mu.
+And there is a thing out here a civilization called Mu.
 
 [01:53:50] Art Bell:  
 Mu? Oh yes.
@@ -1763,7 +1763,7 @@ Well, all right, sir. There are things all over the world that should not be. I 
 Wildcard line, you're on the air. Hello, Charlie.
 
 [01:56:31] Caller 25 (Charlie):  
-Hey. Part of the so-called crisis, I think Bill Clinton is going to do the right thing. Personally, I think he'll he'll go along his same lines and not take your advice, which he hasn't since he's been in office. Actually,
+Hey. Part of the so-called crisis, I think Bill Clinton is going to do the right thing. Personally, I think he'll go along his same lines and not take your advice, which he hasn't since he's been in office. Actually,
 
 [01:56:43] Art Bell:  
 It's held him in good stead so far, Charlie.
@@ -2452,7 +2452,7 @@ Because this is very interesting. There's some evidence that Christians in the f
 Must have been a hell of a disappointment.
 
 [02:25:38] Caller 34 (Elizabeth):  
-It was. In fact, the oldest book, except for Revelations, which was written about 200 BC, the oldest book in the New Testament is Thessalonians and the church in Thessaloniki wrote to Paul a very angry letter, which said, "You know, we've done everything you told us to do, but some of our relatives are dying," and they were very upset. And in fact, it's possible that Christian theology is based on Paul's very defensive, very convoluted response to that particular angry letter, where he kind of rewrites Christian doctrine. This is the case. And there's another interesting thing that makes me very suspicious about first century Christians, which is that the the church in Asia Minor, you know, there were so many Christos around that particular part of the country. It may the Christ in St. Paul may not may not even be the the Messiah of the Palestinian Hellenistic Jews. It could be very. It could be a completely different Christos. In fact, Paul did not like Yahweh. We know that from reading his letters. He rejected Yahweh. He called him the demiurge, just as the just as the Gnostic Christians did. So anyway, I just I thought I'd throw that out. When I call next time, I'd like to talk about cattle mutilations. And
+It was. In fact, the oldest book, except for Revelations, which was written about 200 BC, the oldest book in the New Testament is Thessalonians and the church in Thessaloniki wrote to Paul a very angry letter, which said, "You know, we've done everything you told us to do, but some of our relatives are dying," and they were very upset. And in fact, it's possible that Christian theology is based on Paul's very defensive, very convoluted response to that particular angry letter, where he kind of rewrites Christian doctrine. This is the case. And there's another interesting thing that makes me very suspicious about first century Christians, which is that the church in Asia Minor, you know, there were so many Christos around that particular part of the country. It may the Christ in St. Paul may not may not even be the the Messiah of the Palestinian Hellenistic Jews. It could be very. It could be a completely different Christos. In fact, Paul did not like Yahweh. We know that from reading his letters. He rejected Yahweh. He called him the demiurge, just as the just as the Gnostic Christians did. So anyway, I just I thought I'd throw that out. When I call next time, I'd like to talk about cattle mutilations. And
 
 [02:26:54] Art Bell:  
 that's quite a segue.
@@ -3038,7 +3038,7 @@ Looks like a pretty ordinary man to me. What do I know?
 Well, I think the outside is not what counts for a prophet. It seems so.
 
 [02:53:26] Caller 43 (Ann):  
-It's what what's inside. There was a, excuse me. There was a a mammoth found years back. I remember, and it had still had flowers in its mouth.
+It's what what's inside. There was a, excuse me. There was a mammoth found years back. I remember, and it had still had flowers in its mouth.
 
 [02:53:41] Art Bell:  
 That's right.
@@ -3267,7 +3267,7 @@ And just kind of do them at random.
 Well, actually, what we try to do is answer the one that has been ringing the longest.
 
 [03:04:12] Caller 47 (Michael):  
-Oh, okay. That's that's interesting.
+Oh, okay. That's interesting.
 
 [03:04:14] Art Bell:  
 I tried to figure out the fair way to do it, and they cycle, you know, and after you've been ringing for a while, as you well know, you get cut off.
@@ -3303,7 +3303,7 @@ Yeah, and well, the first time it was it was after four, and you wrote you had t
 Yeah, my cat's right on my shoulder. It's pretty weird.
 
 [03:05:28] Caller 48 (Central Scrutinizer):  
-Yeah, it's pretty neat. But you know, I wanted to talk about you know this race thing. I'm I'm 26 years old, and I'm watching this presidential thing myself because I'm looking at the president that's going to lead us into the year 2000.
+Yeah, it's pretty neat. But you know, I wanted to talk about you know this race thing. I'm 26 years old, and I'm watching this presidential thing myself because I'm looking at the president that's going to lead us into the year 2000.
 
 [03:05:41] Art Bell:  
 And

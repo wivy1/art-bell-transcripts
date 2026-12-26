@@ -377,7 +377,7 @@ Yes, indeed. All right. Thank you very much for the call. And again, because thi
 One of, as you say, from bulk to get something smaller and functional, a machine. Nanotechnology starts at the bottom at the molecular level and builds up and builds up. Kind of like as it's sort of like nature.
 
 [00:27:40] Elton Elliott:  
-Exactly. Exactly. Nanotechnology may not be. We may not do it exactly the way that nature does it. But we know that molecular technology, which is really what this is, another term for it, molecular nanotechnology. We know that it works because nature already does it. That's that's a key factor, and that's one of the things that a lot of people miss when they when they first hear about this technology. So therefore, once you get accustomed to the notion of of shall we say operating from a program, for instance, you can for instance you could take and let's let's talk about let's talk about a house. All right. Our houses today are are remarkably inefficient. I mean, they're nice caves. They protect us from the elements, but at tremendous cost. How about the notion of smart bricks? Okay, the notion of bricks pre-programmed, for instance, to in the summertime in the coolness of the evening to let the cool air in to open their pores, in the middle of the day when it's hot to close their pores. Wow. Period.
+Exactly. Exactly. Nanotechnology may not be. We may not do it exactly the way that nature does it. But we know that molecular technology, which is really what this is, another term for it, molecular nanotechnology. We know that it works because nature already does it. That's a key factor, and that's one of the things that a lot of people miss when they when they first hear about this technology. So therefore, once you get accustomed to the notion of of shall we say operating from a program, for instance, you can for instance you could take and let's let's talk about let's talk about a house. All right. Our houses today are are remarkably inefficient. I mean, they're nice caves. They protect us from the elements, but at tremendous cost. How about the notion of smart bricks? Okay, the notion of bricks pre-programmed, for instance, to in the summertime in the coolness of the evening to let the cool air in to open their pores, in the middle of the day when it's hot to close their pores. Wow. Period.
 
 [00:28:49] Art Bell:  
 Wow, that's incredible. In other words, well, all right. Let me try to understand.
@@ -413,7 +413,7 @@ Okay.
 And it's a question for you: Will nanotechnology be able to constantly repair our bodies? If so, how soon can I expect to have the body of a 20-year-old again? Oh no! Wait, there's more. Overpopulation and space travel are my concerns. If this technology can indefinitely extend human life, we'll have to get off the rock, this rock, or stop having children till we can extend life. That would change everything. I just hope I live to see it. If I do, we might run into each other a thousand years from now on some other planet and talk about old times. That's from Gary in Kodiak.
 
 [00:31:49] Elton Elliott:  
-Well, Gary, you might very well be correct. We might indeed do that a thousand years from now. It would be certainly a fond wish of mine. The way that, and you're you're also correct that that when you have longevity, you also you also change from a culture, and this is this is crucial. You change from a culture of death, which is what our culture is today. All all, I mean, the pension funds, insurance companies-they're all based on death.
+Well, Gary, you might very well be correct. We might indeed do that a thousand years from now. It would be certainly a fond wish of mine. The way that, and you're also correct that that when you have longevity, you also you also change from a culture, and this is this is crucial. You change from a culture of death, which is what our culture is today. All all, I mean, the pension funds, insurance companies-they're all based on death.
 
 [00:32:19] Art Bell:  
 True.
@@ -877,7 +877,7 @@ Well, I'll tell you something. The the the the original mission of Sandia, of co
 Yes.
 
 [01:06:15] Elton Elliott:  
-Now the the question is that may be one of the things they're going to do with it. They may also do other things with it.
+Now the question is that may be one of the things they're going to do with it. They may also do other things with it.
 
 [01:06:20] Art Bell:  
 Well, that'd be nice, but it worries me that that was their first choice. Was their justification?
@@ -898,7 +898,7 @@ Yes, Jim.
 I'd like to say this, man, is that nanotechnology is a much ado about nothing.
 
 [01:06:43] Art Bell:  
-Well, I guess that's just a a little nano humor, right? You know,
+Well, I guess that's just a little nano humor, right? You know,
 
 [01:06:46] Caller 9 (Jim):  
 For instance, well, for instance, in the biotechnology field, before that, nanotechnology could do anything. They have to figure out how the cell works in the first place, and they're no closer to doing that now than they were 10 years ago.
@@ -913,7 +913,7 @@ Well, once again, I once again, I think that I think that in terms of how in ter
 I agree. Oh yeah. And I utterly, utterly disagree with the last caller. He's wrong. I think he's wishing and hoping. He's not looking at reality. I
 
 [01:07:39] Elton Elliott:  
-I think that's absolutely the case. That that's why those of us who that have watched this field and we've seen everything that's that's leading toward this. And one of the things we're talking about is taking a scanning tunneling microscope, which is what IBM used to spell out atomically their name in that experiment they did a couple years ago. And they spelled it out with 35 individual xenon atoms. And they use a scanning tunneling microscope. Well, since they've, I mean, there's there's talk about putting, you know, about essentially miniaturizing STMs, putting a whole bunch of them on a.
+I think that's absolutely the case. That that's why those of us who that have watched this field and we've seen everything that's leading toward this. And one of the things we're talking about is taking a scanning tunneling microscope, which is what IBM used to spell out atomically their name in that experiment they did a couple years ago. And they spelled it out with 35 individual xenon atoms. And they use a scanning tunneling microscope. Well, since they've, I mean, there's talk about putting, you know, about essentially miniaturizing STMs, putting a whole bunch of them on a.
 
 [01:08:09] Art Bell:  
 What are STMs?
@@ -1057,7 +1057,7 @@ I mean, I mean, you could do it with oxygen. You could do it with hydrogen, or w
 All right. Somebody sent a fax here. It says, please comment on this. Reference 1986, a book apparently called Engines of Creation.
 
 [01:15:31] Elton Elliott:  
-Yes, that's that's Eric Drexler's book. That's the book that I got the definition of nanotechnology.
+Yes, that's Eric Drexler's book. That's the book that I got the definition of nanotechnology.
 
 [01:15:36] Art Bell:  
 That it would be possible to, in effect, create nanotechnology machines that would quote lobotomize end quote entire populations.
@@ -1387,7 +1387,7 @@ Sure.
 Elton, here's a fax. Art, I've always wondered how the aliens could make materials that could not be violated by any human means. Now I believe I know how they do it. Nanotechnology. Could we now be seeing the results of the Roswell recovery of alien saucer material? Can't believe that we have happened upon this technology without some outside help.
 
 [01:39:06] Elton Elliott:  
-Okay, I can. I I really think this is. I really think this is one that I can that I can answer authoritatively. Most of the people that that came up with the original notions of nanotechnology, most of it came from the. I mean, codifying all of these various notions came from the brain of one person, Eric Drexler. Okay, and and Eric Drexler, although I never met him in high school, he and I went to the same went went to went to high school near each other in the mid Willamette Valley in Oregon. I mean, I know Eric Drexler. I've sat down. I've eaten with him. He's he's human. Okay, I mean, the people that came up with this. No, this is this is is not this is not something that that is reverse engineered alien technology or anything like that. No, this is this is human.
+Okay, I can. I I really think this is. I really think this is one that I can that I can answer authoritatively. Most of the people that that came up with the original notions of nanotechnology, most of it came from the. I mean, codifying all of these various notions came from the brain of one person, Eric Drexler. Okay, and and Eric Drexler, although I never met him in high school, he and I went to the same went went to went to high school near each other in the mid Willamette Valley in Oregon. I mean, I know Eric Drexler. I've sat down. I've eaten with him. He's human. Okay, I mean, the people that came up with this. No, this is this is is not this is not something that that is reverse engineered alien technology or anything like that. No, this is this is human.
 
 [01:39:55] Art Bell:  
 How can you know that?
@@ -1405,7 +1405,7 @@ I would presume.
 Let me even try this, Elton. How can you account for the rapidly increasing technological revolution, the pace of it? How can you account for that when all of previous human history plotted? We have taken. There was intervention.
 
 [01:40:19] Elton Elliott:  
-It might be reasonable to speculate that there's there's intervention. As a matter of fact, what was it? Daniel says, "Knowledge shall be increased; men shall run to and fro." I think that's biblical. So that notion has been around for a long time, yeah. But as for specific, as for the notion that this specific technology is it, I mean, I've I've the first major conference that was held on the West Coast, Nanocon one, which is which was February of 1989. I was present with a whole bunch of other people. This is about within about a year prior to that is when I first became aware of this technology and are the possibilities. And I will tell you it it had an incredible impact on me. That is just absolutely. I knew this was the future. There was an instinctive understanding there. Now, could that sort of instinctive understanding be be implanted somehow, just you know, out there in the in the ether somehow by aliens? Who knows? And who could tell?
+It might be reasonable to speculate that there's intervention. As a matter of fact, what was it? Daniel says, "Knowledge shall be increased; men shall run to and fro." I think that's biblical. So that notion has been around for a long time, yeah. But as for specific, as for the notion that this specific technology is it, I mean, I've I've the first major conference that was held on the West Coast, Nanocon one, which is which was February of 1989. I was present with a whole bunch of other people. This is about within about a year prior to that is when I first became aware of this technology and are the possibilities. And I will tell you it it had an incredible impact on me. That is just absolutely. I knew this was the future. There was an instinctive understanding there. Now, could that sort of instinctive understanding be be implanted somehow, just you know, out there in the in the ether somehow by aliens? Who knows? And who could tell?
 
 [01:41:15] Art Bell:  
 Right. We'll be right back to Elton Elliott. It reminds me. I'm reminded of the obelisk, of the obelisk, and I, I too. There's no way to know. This is utter speculation. Where this technology came from, easily could be the mind of man. It's just that, gee, we sure have done this quickly. And again, I must wonder on the edge of this kind of technology, whether these are the last great days, whether the future is going to be there at all, and it's going to depend on how man handles this technology. And I have this sour feeling we're not quite ready now. UFO News World Report. A little name change from UFO Facts. UFO News World Report searches the world to give you the information you've been looking for. No chaff, fancy ads, waits or any of that. UFO news is just packed with hard data on UFO sightings, encounters, abductions, alleged cover-ups and more, put together in a very concise, professional newsletter by seasoned journalists. UFO news plugs you into the latest and hottest developments in the fascinating subject of UFO research. For just $24.95 a year, you've got monthly access to critical.

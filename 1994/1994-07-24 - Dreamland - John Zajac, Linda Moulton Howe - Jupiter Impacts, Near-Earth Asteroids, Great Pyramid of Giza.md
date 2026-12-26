@@ -48,7 +48,7 @@ Yeah, and in addition to the fact that what has just happened on Jupiter could h
 And among those are: What is all the black stuff at the impact sites? It might be sulfur, but no one knows for certain. How long will these big dark bruises stay on Jupiter's face now? And the answer is maybe months, and that they will be visible for amateur telescope watchers. So anyone listening who still wants to see these dark spots on Jupiter's face, they are visible through amateur telescopes right now.
 
 [00:04:55] Art Bell:  
-Linda, one thing that a lot of people are asking, I'm asking in my own mind with regard to the dark spots. Richard C. Hoagland, incidentally, thinks they're carbon, but whatever they are, Jupiter has a very violent atmosphere, and it's, it's surprising that in effect they have not been quickly erased.
+Linda, one thing that a lot of people are asking, I'm asking in my own mind with regard to the dark spots. Richard C. Hoagland, incidentally, thinks they're carbon, but whatever they are, Jupiter has a very violent atmosphere, and it's surprising that in effect they have not been quickly erased.
 
 [00:05:13] Linda Moulton Howe:  
 Yeah, and everyone is, is tracing that.
@@ -136,7 +136,7 @@ Great. Was that [unclear: Iowa's] or Carol Patterson?
 I'm, I'm sorry. Okay. I wouldn't have gotten the names, but somebody's doing it. All right.
 
 [00:12:10] Linda Moulton Howe:  
-Well, that's, that's good. And so even while our attention has been out in the solar system, much has been happening on our own planet in these strange other mysteries.
+Well, that's good. And so even while our attention has been out in the solar system, much has been happening on our own planet in these strange other mysteries.
 
 [00:12:19] Art Bell:  
 Excellent, Linda. We'll look forward to it next week and your full guest appearance.
@@ -285,7 +285,7 @@ Well, all right.
 It's kind of interesting, but exactly.
 
 [00:24:43] Art Bell:  
-I'm, I'm just curious, John. If you were to do projections,
+I'm just curious, John. If you were to do projections,
 
 [00:24:46] John Zajac:  
 Yeah.
@@ -320,7 +320,7 @@ Well, you know, one blast would be enough to do it, but we might not have the lu
 
 You know, here on planet Earth, it's kind of interesting. People have looked at the farm - at the Farmers' Almanac for years and said, "Gee, isn't it funny? They, they have a whole bunch of things which kind of tend to make sense that come true." And one of them is, is that a severe winter always has an early snowfall. But that's not coincidence. That's absolute fact. And the reason why is, is when the first snow, snow falls, the white area reflects 97% of the sunlight coming in, guaranteeing the temperatures directly after snowfall to be cooler than they would have been if there wasn't the snowfall, causing additional precipitation in the form of snow, causing additional sunlight to be reflected, therefore causing the winter to be more severe.
 
-In fact, scientists have recently put together reasons why we have colder winters, or some - one of the reasons for having some colder winters, and it's got to do with whether or not the first snowfall takes place on the northern or the southern slopes of the Tibetan Mountains. They say, "Now, wait a minute. That's for sure the other side of the globe. What's going on?" Right. Well, what happens is, is that with the first snowfall, just as we've mentioned, additional sunlight's reflected, causing a, a colder region. Hot and cold cause high and low pressure areas, and as the jet stream smacks into the Tibetan Mountains, it needs to make a choice whether to go over the - you know, go up and around the north or down around the south. However, when it moves around the Tibetan Mountains, it sets up a pattern which tends - I use the word "tends" here carefully - which tends to encourage either northern or southern movement of the jet stream around the rest of the hemisphere. Therefore, the first snowfall in Tibet can very much affect what, what we see in terms of our winter, because our weather patterns are very much controlled by the jet stream.
+In fact, scientists have recently put together reasons why we have colder winters, or some - one of the reasons for having some colder winters, and it's got to do with whether or not the first snowfall takes place on the northern or the southern slopes of the Tibetan Mountains. They say, "Now, wait a minute. That's for sure the other side of the globe. What's going on?" Right. Well, what happens is, is that with the first snowfall, just as we've mentioned, additional sunlight's reflected, causing a colder region. Hot and cold cause high and low pressure areas, and as the jet stream smacks into the Tibetan Mountains, it needs to make a choice whether to go over the - you know, go up and around the north or down around the south. However, when it moves around the Tibetan Mountains, it sets up a pattern which tends - I use the word "tends" here carefully - which tends to encourage either northern or southern movement of the jet stream around the rest of the hemisphere. Therefore, the first snowfall in Tibet can very much affect what, what we see in terms of our winter, because our weather patterns are very much controlled by the jet stream.
 
 In fact, when we look at the weather patterns we've had lately with droughts and, and so forth, we see that it's really because the jet streams are not where they - we typically want to, to find them. Our droughts in California have been caused because the jet stream has been about 400 miles too far north. It's been raining buckets up in Washington, Oregon, but California has been having Mexican weather and has been very, very dry, causing a six-year drought and mandatory water rationing, cutback of agriculture and so forth in, in California, the most productive area in the country, by the way, for produce. We produce more - more produce is produced in, in California. And by produce, we're talking about fruits and vegetables, not particularly wheat, than any place else in the country. But many of the orchards have been forced to, to literally have their trees die for lack of water and so forth because of our long drought.
 
@@ -562,7 +562,7 @@ And indeed, Miguel de Nostradamus speaks of - and he's misinterpreted very widel
 
 But that's not true, and it wasn't true for several reasons. He was speaking of an unknown comet because it does things that Halley's never could come close to doing, including drying up the lakes and rivers and so forth. Not to say we don't have drought and famine presently, but not on the scale that Nostradamus was talking about it being severe worldwide. Right. So Miguel de Nostradamus, it was talking about this great comet - when the great comet makes its run - that all of these universal effects of Earth start changing.
 
-John in the Book of Revelation also speaks of a time when a great mountain, flaming mountain, is hurled onto the Earth, and that it destroys a great city. It's called Babylon, but it's, it's, it's a representation of Babylon, a place of sin, if you will, but where a great trade center. For he says that all the merchants at sea will wail and grind their teeth, saying, "But what city could compare to this great city?" Which would cause, by the way, because of its impact, a worldwide earthquake that would leave, quote-unquote, "no island left in the sea, no mountain left in its place."
+John in the Book of Revelation also speaks of a time when a great mountain, flaming mountain, is hurled onto the Earth, and that it destroys a great city. It's called Babylon, but it's a representation of Babylon, a place of sin, if you will, but where a great trade center. For he says that all the merchants at sea will wail and grind their teeth, saying, "But what city could compare to this great city?" Which would cause, by the way, because of its impact, a worldwide earthquake that would leave, quote-unquote, "no island left in the sea, no mountain left in its place."
 
 [00:53:28] Art Bell:  
 How does Nevada and Las Vegas sound to you?
@@ -580,7 +580,7 @@ Well, there are some who would pick that. I personally think that we're going to
 I do believe I detect some New York in your accent.
 
 [00:53:49] John Zajac:  
-Yes, there's, there's, there's some there that's been trying to be, be tucked away for about twenty-something years.
+Yes, there's some there that's been trying to be, be tucked away for about twenty-something years.
 
 [00:53:54] Art Bell:  
 Why did you leave New York, John?
@@ -634,7 +634,7 @@ Well, you would leave it in stone. You wouldn't leave it on tape. You wouldn't l
 No, that makes sense.
 
 [00:57:30] John Zajac:  
-You'd have to leave it in something universal. The only universal language is that of numbers. And so that's, that's the only possible thing it could have been left in. And certainly it had to be left in stone, for that's the only thing that would last the period of time necessary to get the message to whom it was directed.
+You'd have to leave it in something universal. The only universal language is that of numbers. And so that's the only possible thing it could have been left in. And certainly it had to be left in stone, for that's the only thing that would last the period of time necessary to get the message to whom it was directed.
 
 [00:57:45] Art Bell:  
 Who do you think this message came from? I know I'm probing ahead.
@@ -872,7 +872,7 @@ We're going to have to measure those numbers, and there is a small difference fr
 No, I didn't know that.
 
 [01:14:50] John Zajac:  
-Yeah, the U.S. Bureau of Standards will list the British inch as 25.399978 millimeters, and the American inch is equal to 25.400508 inches. I'm sorry, millimeters. It's not a lot, and it's, it's accurate for the first three or four decimal- three or four significant digits. But in fact, only to the third, it changes. It's only accurate till the third. In fact, it's only accurate for the first two digits. The third digit's already off, but it's not off by a lot.
+Yeah, the U.S. Bureau of Standards will list the British inch as 25.399978 millimeters, and the American inch is equal to 25.400508 inches. I'm sorry, millimeters. It's not a lot, and it's accurate for the first three or four decimal- three or four significant digits. But in fact, only to the third, it changes. It's only accurate till the third. In fact, it's only accurate for the first two digits. The third digit's already off, but it's not off by a lot.
 
 The point being is, is that even when you try to copy things precisely, as America did trying to copy the British inch, and we set up a standard for it, the platinum bar held in temperature and humidity and so forth, there are slight errors to it.
 

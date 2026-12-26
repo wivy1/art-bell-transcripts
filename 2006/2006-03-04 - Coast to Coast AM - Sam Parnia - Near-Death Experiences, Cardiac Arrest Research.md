@@ -575,7 +575,7 @@ So that once the electrical activity in the brain ceases, that person is dead.
 That person has started the process. Yes, the process of dying. Although I have to point out that, of course, death itself is a process. It's not a an instant. It is a process that starts at the moment the heart stops and then continues. Now, in the early stages, it's potentially reversible, which is why we try to resuscitate patients. The longer that process goes on, the less likely we are to get somebody back to life. And this is really why we study people at that time. I'm sorry.
 
 [00:47:05] Art Bell:  
-No, that's all right. What I was going to ask is, what is the longest period of time that you're aware of that a person's heart has been restarted, and and they have been brought back to life. What is the longest period?
+No, that's all right. What I was going to ask is, what is the longest period of time that you're aware of that a person's heart has been restarted, and they have been brought back to life. What is the longest period?
 
 [00:47:20] Sam Parnia:  
 I couldn't tell you exactly how long, but I know certainly over an hour.

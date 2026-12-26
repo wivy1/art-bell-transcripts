@@ -376,7 +376,7 @@ That is your...
 That's my that's my that's my first name. Yes.
 
 [00:27:24] Art Bell:  
-Not too many people, and we're really very thankful to the FAA for their their sort of different attitude these days, and people like yourself in reporting these things at all. Things have really changed because there was a day when pilots, you know, for the for their their jobs, really didn't report these things.
+Not too many people, and we're really very thankful to the FAA for their sort of different attitude these days, and people like yourself in reporting these things at all. Things have really changed because there was a day when pilots, you know, for the for their jobs, really didn't report these things.
 
 [00:27:47] Joe:  
 Well,
@@ -1339,7 +1339,7 @@ It was a male that attacked the pilot from behind. Yes, either either a crew mem
 Wow, I don't know what to say to that. That's
 
 [01:44:39] Edward A. Dames:  
-Well, it will come out. I'm pretty sure they've got a lock on the cockpit voice recorders. If they retrieve that, it's going to have to come out. And the reason that it would have to come out is because simply to to better screen crew members in the future for stability, you know, emotional mental stability. I think that even something like that would have to occur. We do that in our our armed forces when in submarine crews, for instance. I know we do. The same criteria should be applied.
+Well, it will come out. I'm pretty sure they've got a lock on the cockpit voice recorders. If they retrieve that, it's going to have to come out. And the reason that it would have to come out is because simply to to better screen crew members in the future for stability, you know, emotional mental stability. I think that even something like that would have to occur. We do that in our armed forces when in submarine crews, for instance. I know we do. The same criteria should be applied.
 
 [01:45:11] Art Bell:  
 You never you never fail to blow me away. Every time you're on this program, I think you're going one place and you go someplace altogether different.
@@ -1640,7 +1640,7 @@ Looking inside at all those shadowy pockets and things like that. Yes. It's a it
 Depending on what you believe, you may do it over again.
 
 [02:11:41] Edward A. Dames:  
-Well, we you know that's problematic, but I'm we're here and now right here where the you know rubber meets the road and and the focus is generally in this narrow bandwidth of time right here in this physical reality that we're in.
+Well, we you know that's problematic, but I'm we're here and now right here where the you know rubber meets the road and the focus is generally in this narrow bandwidth of time right here in this physical reality that we're in.
 
 [02:11:54] Art Bell:  
 Are you willing?
@@ -1776,7 +1776,7 @@ Okay, so you can order that, and it's really well done. I mean, it's a class act
 William Gazecki, an Oscar nominee for best documentary, Waco: The Rules of Engagement. He and directed it. PsiTech produced it.
 
 [02:21:03] Art Bell:  
-It really, really blew me away. So you can get that, and and that's not much money to find out whether you want to do something of this magnitude. And if you do, you can then go on and get the whole set. At any rate, you can order TVR a TRV, TVR, TRV training tapes, and I'm going to give you the number right now.
+It really, really blew me away. So you can get that, and that's not much money to find out whether you want to do something of this magnitude. And if you do, you can then go on and get the whole set. At any rate, you can order TVR a TRV, TVR, TRV training tapes, and I'm going to give you the number right now.
 
 Are they there at this time? Oh night, Ed.
 

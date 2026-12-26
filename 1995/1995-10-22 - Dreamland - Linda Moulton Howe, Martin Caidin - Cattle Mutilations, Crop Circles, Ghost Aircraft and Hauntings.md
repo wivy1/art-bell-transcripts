@@ -325,7 +325,7 @@ Because I knew his father very well, Bill Lear, and and I go way way back when I
 Some of the highlights of your current book, Ghosts of the Air. What what are pilots seeing? What are the majority of the sightings? Are they seeing UFOs? Are they seeing entities, or what do you think they're seeing?
 
 [00:30:47] Martin Caidin:  
-You've just named all of them that are included, plus more. The point to make is that the book is not on UFOs and ghosts. It goes to the air because we now have infrared and other film camera proof of entities that are almost transparent. But the the book is a collection of things that have happened that seem to be impossible. Some involve the airplanes. Some involve people. Some involve people coming out of the mists of time. Some involve World War One fighters, for example, in the Battle of Britain. There was a group of British fighter planes, Spitfires and Hurricanes, diving on a formation of Heinkel 111s during the Battle of Britain. Suddenly, in the midst of the British fighters, a a SE5a and several other biplane fighters of World War One dove through the British British formation, and at well over 350 miles an hour, which should have torn the wings right off those airplanes, which were fabric and wood. And these World War One fighters went right through the British formation, attacked the German bombers below them, broke up their formation because they all scattered, and then the the fighters went on down and pretty well cleaned up that that enemy force. Now, how do we believe that this happened? The there were about fifty British pilots, all officers and sergeants, who all swore and signed swore signed sworn affidavits that this is what they saw, this is what happened. So they didn't care if anybody believed them or not. The best part of this was that on the same day, a force of German fighters were attacking British fighters and coming down from high altitude. And in this case, there were Messerschmitts mainly making the attack. And suddenly, in the midst of the Messerschmitts and outspeeding them, were Fokker fighters, were Albertstads and different German fighters of World War One that did the same thing that the British fighters did. They outsped them, attacked the British formations, broke them up, and the Germans scored heavily against their enemy on this particular day. And when the airplanes all broke up in the battle and separated, all the World War One airplanes were nowhere to be found. But there were several that were shot down by or shooting down some of the World War Two planes. And those pilots remembered they're being attacked, and their airplanes were set on fire, and they bailed out.
+You've just named all of them that are included, plus more. The point to make is that the book is not on UFOs and ghosts. It goes to the air because we now have infrared and other film camera proof of entities that are almost transparent. But the book is a collection of things that have happened that seem to be impossible. Some involve the airplanes. Some involve people. Some involve people coming out of the mists of time. Some involve World War One fighters, for example, in the Battle of Britain. There was a group of British fighter planes, Spitfires and Hurricanes, diving on a formation of Heinkel 111s during the Battle of Britain. Suddenly, in the midst of the British fighters, a a SE5a and several other biplane fighters of World War One dove through the British British formation, and at well over 350 miles an hour, which should have torn the wings right off those airplanes, which were fabric and wood. And these World War One fighters went right through the British formation, attacked the German bombers below them, broke up their formation because they all scattered, and then the fighters went on down and pretty well cleaned up that that enemy force. Now, how do we believe that this happened? The there were about fifty British pilots, all officers and sergeants, who all swore and signed swore signed sworn affidavits that this is what they saw, this is what happened. So they didn't care if anybody believed them or not. The best part of this was that on the same day, a force of German fighters were attacking British fighters and coming down from high altitude. And in this case, there were Messerschmitts mainly making the attack. And suddenly, in the midst of the Messerschmitts and outspeeding them, were Fokker fighters, were Albertstads and different German fighters of World War One that did the same thing that the British fighters did. They outsped them, attacked the British formations, broke them up, and the Germans scored heavily against their enemy on this particular day. And when the airplanes all broke up in the battle and separated, all the World War One airplanes were nowhere to be found. But there were several that were shot down by or shooting down some of the World War Two planes. And those pilots remembered they're being attacked, and their airplanes were set on fire, and they bailed out.
 
 [00:33:23] Art Bell:  
 Well, I don't know what else you'd call that, but ghosts of the air.
@@ -616,7 +616,7 @@ So that's why I tried that. If you want me to come back with you and do a UFO on
 Well, I can imagine why.
 
 [01:05:39] Martin Caidin:  
-Well, we've just touched the the tip of the iceberg, and what is really fascinating in all these different fields. And Art, I'd be glad to come back with you.
+Well, we've just touched the tip of the iceberg, and what is really fascinating in all these different fields. And Art, I'd be glad to come back with you.
 
 [01:05:48] Art Bell:  
 All right. Well, there are a lot of stories. What I do want to do is get the telephone lines open here shortly and allow people to ask questions. You up for that? All right. All right. Good. What I'm going to do then is give out my fax number. Stay put, Martin. Martin Caidin is my guest, and if you have any related questions from a man who has been all his adult life a pilot and relates a lot of stories like this, now is the time. By the way, if you want to fax in a question, our fax number is area code seven zero two seven two seven eight four nine nine seven zero two seven two seven eighty four ninety nine. Martin Caidin. I think he thought the show was over. Wrong. We're only half done. So we'll go back to Martin Caidin in just a moment. Martin Caidin is author of Ghosts of the Air, and we're talking about incidents that have occurred in the air, that, for lack of any better word, really are ghostly. And we'll get back to it in just a moment. I don't know if ghost would be the right word. Perhaps paranormal occurrences in the air. I don't know. What I do know is GMX is not paranormal.
@@ -892,7 +892,7 @@ David Gower, who's now in Saint Louis, I believe, is a very large and very husky
 Now that I understand.
 
 [01:19:32] Martin Caidin:  
-Right. The thing came after him, and he was running for a a powerboat in the river. When the thing took a slash at him, and as he jumped in the boat, the slash ripped the heel off his foot.
+Right. The thing came after him, and he was running for a powerboat in the river. When the thing took a slash at him, and as he jumped in the boat, the slash ripped the heel off his foot.
 
 [01:19:47] Art Bell:  
 My God.
@@ -1006,7 +1006,7 @@ Right, and that's in Ghosts in the Air.
 All right, now he mentioned all of these vertical takeoff and landing vehicles.
 
 [01:36:09] Martin Caidin:  
-These these are basically unmanned aircraft because one, they're a hell of a lot cheaper, and two, that there must be two or three hundred of these these designs, and they're testing them all the time to see what they can do. And since they are so so less expensive, they don't mind if they lose some. In fact, they're designed to go into an area, take photographs, report if they get back or not. Doesn't matter.
+These these are basically unmanned aircraft because one, they're a hell of a lot cheaper, and two, that there must be two or three hundred of these designs, and they're testing them all the time to see what they can do. And since they are so so less expensive, they don't mind if they lose some. In fact, they're designed to go into an area, take photographs, report if they get back or not. Doesn't matter.
 
 [01:36:35] Art Bell:  
 Well, I've seen a lot of information to confirm what you have said. As a matter of fact, it seems like, gosh, I don't know, 20/20, 60 Minutes, one of those shows showed some of the robotic aircraft we're beginning to use.
@@ -1345,7 +1345,7 @@ Well, there never was one.
 Actually, though, Martin, I do have some photographs of these UFOs supposedly in Mexico.
 
 [02:01:07] Martin Caidin:  
-No, I've seen them too, Art. My point was, if the airliner was hit, there has to be a a complete record of the incident that took place.
+No, I've seen them too, Art. My point was, if the airliner was hit, there has to be a complete record of the incident that took place.
 
 [02:01:15] Art Bell:  
 That's true,
@@ -1423,7 +1423,7 @@ Usually, the loss of his job.
 Well, then I would I wouldn't want to be reporting one of those either.
 
 [02:05:45] Martin Caidin:  
-That's why the the only guys that do report them are the ones that do not suffer any consequences for that report.
+That's why the only guys that do report them are the ones that do not suffer any consequences for that report.
 
 [02:05:53] Art Bell:  
 Usually, when they're retired, when it when it doesn't matter anymore, and even then, it's hard to get. I'm sure. East of the Rockies, you're on the air with Martin Caidin.

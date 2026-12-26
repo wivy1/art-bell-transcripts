@@ -16,7 +16,7 @@ Has a deep psychic background, is the author of the Millennium Factor, which not
 Some news on Korea. He's got some knowledge about Korea of all things. So, why don't we find out just who this Sean Morton is? And he's tied up with Vance Davis since they co-authored a book. So, hello, Sean.
 
 [00:05:03] Sean David Morton:  
-Hello, Art. Gosh, what an honor it is to be on your program. I just, I just want to let you know that I've been listening to you for a long time, and you're doing a fabulous job in getting the word out to people. And it's so many people have called me and said, you know, look, you ought to, you ought to call Art. You guys would get along great. And, you know, you probably hear this all the time, but I don't think I can say it enough that you're doing a fabulous job and a real service to everyone that listens to you and and everyone that tunes in your station.
+Hello, Art. Gosh, what an honor it is to be on your program. I just, I just want to let you know that I've been listening to you for a long time, and you're doing a fabulous job in getting the word out to people. And it's so many people have called me and said, you know, look, you ought to, you ought to call Art. You guys would get along great. And, you know, you probably hear this all the time, but I don't think I can say it enough that you're doing a fabulous job and a real service to everyone that listens to you and everyone that tunes in your station.
 
 [00:05:28] Art Bell:  
 Very, very kind of you, Sean. Boy, I tell you, you've got some background, my friend. Really, quite a background.
@@ -86,7 +86,7 @@ Look. Grown up version of ET.
 Yeah, look, you've been intimately involved, I guess, in this case and in some of the other major cases, and you sound like a rational person to me. How convinced are you that this is all the real thing?
 
 [00:11:36] Sean David Morton:  
-I'd say 90% of it. It's actually UFO hoaxes are very rare. I'd say 90% of what's going on. The the real problem is that is that all UFO cases are ultimately like Zen koans. They're ultimately like they ultimately don't make sense.
+I'd say 90% of it. It's actually UFO hoaxes are very rare. I'd say 90% of what's going on. The real problem is that is that all UFO cases are ultimately like Zen koans. They're ultimately like they ultimately don't make sense.
 
 So many people find that when you're in a UFO case, you're investigating something, you eventually come to a wall. You eventually come to a the end of the maze,
 
@@ -314,7 +314,7 @@ Well, no, because I don't like talking negatively about people on you know on th
 All right, I don't remember any claims. I think that I know who you're talking about, and I think I've interviewed this individual a number of times. Yes. And I don't recall any claims, Sean, that he ever saw any alien being at all.
 
 [00:29:53] Sean David Morton:  
-Well, like like I said, it's the original part of the story was that he actually on one occasion had actually seen something, and there were hypnosis transcripts, which I can't get I can't get you far into this because it's not a like I said, it's not you know, it's not really negative. It's just you know, I believe his story. I think he's he's legitimate. I think that he's changed his story slightly from that there was alien technology and that he saw an alien on the base simply because you know he got a lot more famous, and I think he was going for the credibility, and you know he's doing a big movie now, and and it just seemed to me as as if you know maybe that's why the story got altered for some reason. I think that there's alien technology there. I think that some very credible witnesses have actually physically seen alien beings at the facility.
+Well, like like I said, it's the original part of the story was that he actually on one occasion had actually seen something, and there were hypnosis transcripts, which I can't get I can't get you far into this because it's not a like I said, it's not you know, it's not really negative. It's just you know, I believe his story. I think he's legitimate. I think that he's changed his story slightly from that there was alien technology and that he saw an alien on the base simply because you know he got a lot more famous, and I think he was going for the credibility, and you know he's doing a big movie now, and and it just seemed to me as as if you know maybe that's why the story got altered for some reason. I think that there's alien technology there. I think that some very credible witnesses have actually physically seen alien beings at the facility.
 
 [00:30:48] Art Bell:  
 Can you go any farther with it? In other words, what kind of deal have we made with these aliens?
@@ -341,13 +341,13 @@ Supposedly actually took place at Area 51, back in nineteen fifty-five. That tha
 God, what a story! Do you believe all that?
 
 [00:34:27] Sean David Morton:  
-I'm about ninety percent sure that that's that that that's what's going on, and that that's what's happened. That there seems to be some kind of. I mean, I've worked with a lot of abductees, and they're they're picked up. They're not harmed physically. One of the reasons why we have so much hypnotic material coming out, coming out, Budd Hopkins book and John Mack book has not been really because the aliens have been meaning to harm these people. It's because they've actually been they haven't wanted them to remember the experience. So they put up a hypnotic shield, and then it's sort of like my pushing you out of an airplane, and you having the horrified experience of being pushed out of an airplane, and then hypnotizing you as if it never happened. The physical body has a cellular or sense memory of certain completely horrific events, and human beings react in a very funny way, and you know they get bothered by things. They they see certain things. They begin to trigger memories, and they eventually begin to go psychotic because you've got this this horrifically terrifying experience that's now being covered by a hypnotic mask,
+I'm about ninety percent sure that that's that that that's what's going on, and that that's what's happened. That there seems to be some kind of. I mean, I've worked with a lot of abductees, and they're picked up. They're not harmed physically. One of the reasons why we have so much hypnotic material coming out, coming out, Budd Hopkins book and John Mack book has not been really because the aliens have been meaning to harm these people. It's because they've actually been they haven't wanted them to remember the experience. So they put up a hypnotic shield, and then it's sort of like my pushing you out of an airplane, and you having the horrified experience of being pushed out of an airplane, and then hypnotizing you as if it never happened. The physical body has a cellular or sense memory of certain completely horrific events, and human beings react in a very funny way, and you know they get bothered by things. They they see certain things. They begin to trigger memories, and they eventually begin to go psychotic because you've got this this horrifically terrifying experience that's now being covered by a hypnotic mask,
 
 [00:35:31] Art Bell:  
 Trying to fight its way to consciousness,
 
 [00:35:33] Sean David Morton:  
-Trying to fight its way to consciousness, and now you're seeing, you know, in all of the material that's coming out now on abductions. I mean, it's just become a mass phenomena. The the people, I guess, which you can say the scoffers or the non-believers will say, well, this whole abduction phenomenon is just the same. It it's just leprechauns and fairies and goblins and ghouls, and you know, it used to be these things, and now it's just little green men. Well, my attitude is, well, if it used to be these things hundreds of years ago, then and we're simply renaming the phenomenon. Doesn't this show you that the phenomenon has been going on not just for 40 years, but possibly for hundreds of years?
+Trying to fight its way to consciousness, and now you're seeing, you know, in all of the material that's coming out now on abductions. I mean, it's just become a mass phenomena. The people, I guess, which you can say the scoffers or the non-believers will say, well, this whole abduction phenomenon is just the same. It it's just leprechauns and fairies and goblins and ghouls, and you know, it used to be these things, and now it's just little green men. Well, my attitude is, well, if it used to be these things hundreds of years ago, then and we're simply renaming the phenomenon. Doesn't this show you that the phenomenon has been going on not just for 40 years, but possibly for hundreds of years?
 
 [00:36:12] Art Bell:  
 All right. You mentioned a kind of a genetic memory, and I'm beginning to feel that myself, Sean. That there's some sort of collective memory that human beings have. And lately, Sean, we have been getting prediction after prediction after prediction of disaster and trouble on the way. And a lot of people have the quiet sense, and I'm one of them, that something big is coming. Don't know what, just have a feeling that we're on the edge. And do you have that sense?
@@ -435,7 +435,7 @@ Correct. I think a lot of the saucers, or at least the physical stuff, has actua
 You think wherever it is right now, it is going to continue?
 
 [00:43:22] Sean David Morton:  
-Oh yes. Oh yes. Oh yes, and it has because it has a lot to do with. Like I said, we've we've set up an entire moon program. I believe we do have bases that go back and forth to the moon.
+Oh yes. Oh yes. Oh yes, and it has because it has a lot to do with. Like I said, we've set up an entire moon program. I believe we do have bases that go back and forth to the moon.
 
 [00:43:31] Art Bell:  
 All right. On that note, we're going to have to pause for the news at the top of the hour. We'll be back. Okay. Sean Morton, stay right where you are. Everybody else, freeze. Here comes some information, and we'll be right back.
@@ -514,7 +514,7 @@ Okay, well let me tell them. see, my work, and we didn't really talk about this 
 
 I was tuning in using a Tibetan meditation technique to tune into the planet, and I would then get pockets of energy that would then come up from out of the earth.
 
-And at first, before I was writing the newsletter, I would write registered letters to the for most of each police department. They had an earthquake center here in Redondo Beach where I would then report what I was feeling to them, and then things would begin to occur. So I started publishing the newsletter, like specifically because I was having these these visions, and I would begin writing the visions down. And I needed to publish the newsletter to be able to get the visions out there and then date them to give some validity to the things that I'm seeing.
+And at first, before I was writing the newsletter, I would write registered letters to the for most of each police department. They had an earthquake center here in Redondo Beach where I would then report what I was feeling to them, and then things would begin to occur. So I started publishing the newsletter, like specifically because I was having these visions, and I would begin writing the visions down. And I needed to publish the newsletter to be able to get the visions out there and then date them to give some validity to the things that I'm seeing.
 
 [00:52:21] Art Bell:  
 All right, I want to know a little bit about your background. You lived in a Tibetan monastery, and in fact, you lived in the Dalai Lama's compound, that's pretty wild stuff. How in the world did you get from that to where you are today?
@@ -543,7 +543,7 @@ You could actually see if you climb up on one of the mountains, you can you coul
 Now I'm curious, did you did you get the answers that you wanted?
 
 [00:55:13] Sean David Morton:  
-I think, yeah, I did. I there's a whole other story as to how it happened. I got the training that I needed to get the answers that I wanted. I suppose that's that's what I needed to do.
+I think, yeah, I did. I there's a whole other story as to how it happened. I got the training that I needed to get the answers that I wanted. I suppose that's what I needed to do.
 
 [00:55:22] Art Bell:  
 Yeah, that's good. That's good. So so there's your background,
@@ -1155,7 +1155,7 @@ Absolutely.
 Absolutely, huh? And what about the connection to the pyramids? What have you had a look at that?
 
 [01:47:11] Sean David Morton:  
-I've I've seen NASA photographs of the various structures on the Moon. I've seen digging devices on the moon. I've seen clouds of dust being raised on the moon by these X-shaped. They look like worker drones. They go up to the side of a crater and they seem to flail away at the side of a crater and process rock. The moon's very, very interesting. I mean, I could go on about the moon for quite some time.
+I've seen NASA photographs of the various structures on the Moon. I've seen digging devices on the moon. I've seen clouds of dust being raised on the moon by these X-shaped. They look like worker drones. They go up to the side of a crater and they seem to flail away at the side of a crater and process rock. The moon's very, very interesting. I mean, I could go on about the moon for quite some time.
 
 [01:47:44] Sean David Morton:  
 Let you know. In my opinion, and I suggest people grab some books on this. Not only stuff Hoagland's writing, but also " Secrets of Our Spaceship Moon" and " Secrets of Our Starship Moon" by Donald Wilson.
@@ -1194,7 +1194,7 @@ And someone else is on the moon by George Leonard too, and you can see the photo
 Forgive me if I doubt, but I'm going to have to see this to believe it.
 
 [01:50:11] Sean David Morton:  
-I'm I was stunned when I saw a lot of the stuff myself, because so much of what we know about the moon and what's been released just doesn't seem to be what's what's actually going on.
+I'm I was stunned when I saw a lot of the stuff myself, because so much of what we know about the moon and what's been released just doesn't seem to be what's actually going on.
 
 [01:50:22] Art Bell:  
 All right, on the wild card line, you're on the air with Sean Morton. Hello.
@@ -1231,7 +1231,7 @@ Well, I gave I gave a trigger once again, which was the best trigger that I coul
 
 I am surprised that Rainier has not blown already. I know that there have been a lot of steam that's been coming out of Rainier. There've been a number of minor earthquakes, one one and a half to about two and a half, almost as high as threes in the at the foot of Mount Rainier, and the fact that we are looking at more volcanic activity and more earthquake activity in the Klamath Falls area on the border of Oregon and California. I think within the next couple of weeks.
 
-So that's that's your trigger. Instead of giving you a specific date, I will let you know that it that that a blow of Rainier will be preceded by substantial substantial earthquake activity in the area, and I think that that that volcan science is advanced enough that that volcanism is advanced enough in that area that they would be able to give some pretty major warnings to the population if rainier was going to blow.
+So that's your trigger. Instead of giving you a specific date, I will let you know that it that that a blow of Rainier will be preceded by substantial substantial earthquake activity in the area, and I think that that that volcan science is advanced enough that that volcanism is advanced enough in that area that they would be able to give some pretty major warnings to the population if rainier was going to blow.
 
 [01:51:58] Caller 5 (Gary):  
 Okay. One last question. Can you tell anything about people specifically?
@@ -1373,7 +1373,7 @@ Right, the positive thought process thought process where we
 [01:56:15] Sean David Morton:  
 Oh, well, this is, well, let me, let me jump up on my soapbox for a second. You're absolutely one hundred percent right, and I think that that Art is doing probably one of the greatest services of anyone I've ever seen in having information like this placed out.
 
-I really can't get on the establishment media because every time, every time I send my predictions to the newspapers or to the or or to the TV stations, I've, I've been on TV three times on Channel Nine
+I really can't get on the establishment media because every time, every time I send my predictions to the newspapers or to the or or to the TV stations, I've been on TV three times on Channel Nine
 
 [01:56:42] Caller 7 (Bill):  
 Well we're hamstrung in this country by old old fashioned paradigms you realize that
@@ -1397,9 +1397,9 @@ It has to start from the heart and from the soul and from the sword that is abou
 Actually, Sean, there is there are a number of movements already underway to recoup sovereignty for states. Colorado, I believe, Florida, Hawaii, certainly. You mentioned them earlier. You you see kind of a split coming, don't you?
 
 [01:58:47] Sean David Morton:  
-Those those movements will be responsible for the salvation of this country. Those movements are going to be responsible for giving power back to the individual, giving power back to the people involved. And as I said, once the natural catastrophes begin to occur, and everything I'm talking about between now and about 1996 or so is filler for much larger, much more substantial earthquakes to occur, starting up in Seattle, going along the western coast of the United States, Mount Rainier goes, Mount Pelée goes, and Martinique, which is going to cause a lot of ruptures in in Florida and the underbelly of the United States.
+Those movements will be responsible for the salvation of this country. Those movements are going to be responsible for giving power back to the individual, giving power back to the people involved. And as I said, once the natural catastrophes begin to occur, and everything I'm talking about between now and about 1996 or so is filler for much larger, much more substantial earthquakes to occur, starting up in Seattle, going along the western coast of the United States, Mount Rainier goes, Mount Pelée goes, and Martinique, which is going to cause a lot of ruptures in in Florida and the underbelly of the United States.
 
-But specifically because of the natural catastrophes, many of these catastrophes are going to completely derail, in some cases, the plans of I guess what you would call the New World Order. These governments who want things to go exactly the way they're going, because people are enslaved and they don't know it, and and those are the best slaves you can have. People that have no clue that they're that they are in fact enslaved just keep going right along with the program, and life gets more unbearable every day, and every single day more of your freedoms get eaten up more and more gradually.
+But specifically because of the natural catastrophes, many of these catastrophes are going to completely derail, in some cases, the plans of I guess what you would call the New World Order. These governments who want things to go exactly the way they're going, because people are enslaved and they don't know it, and those are the best slaves you can have. People that have no clue that they're that they are in fact enslaved just keep going right along with the program, and life gets more unbearable every day, and every single day more of your freedoms get eaten up more and more gradually.
 
 [01:59:51] Art Bell:  
 But if it happens slowly enough, Sean, like a television slowly going bad, you don't notice it.
@@ -1522,7 +1522,7 @@ I was, I'm telling you, I was having that same dream. I don't know, I don't know
 I don't know,
 
 [02:03:52] Sean David Morton:  
-Did it. I was telling everybody that he was really in danger in Europe. I was surprised. I mean, my prediction is going towards about the end of July or so. But I was surprised something didn't happen to him in Europe, and that's that's why we went to the Secret Service and sent the registered letters and said, you know, we fear for his life. you know, he is the president of the United States. He should be prayed for for guidance and wisdom.
+Did it. I was telling everybody that he was really in danger in Europe. I was surprised. I mean, my prediction is going towards about the end of July or so. But I was surprised something didn't happen to him in Europe, and that's why we went to the Secret Service and sent the registered letters and said, you know, we fear for his life. you know, he is the president of the United States. He should be prayed for for guidance and wisdom.
 
 [02:04:12] Caller 9 (Paul):  
 Oh, for sure, yes.
@@ -1596,7 +1596,7 @@ Was it was it was it Montel? Was it Montel that was going to go storming into Ar
 Well, not storming in. I mean, we were going to take him on top of the hill, maybe, and show him the base. I mean, if he wanted to go up to the gate, you know, I would, you know, I was sure going to let him.
 
 [02:06:12] Art Bell:  
-So you're you're saying he whimped out?
+So you're saying he whimped out?
 
 [02:06:15] Sean David Morton:  
 Yeah, yeah. I don't know why, but he just basically he swore on the show that he'd go to Fifty One, and we had a follow up episode planned where the first part was going to be Area 51, and the second part was going to be about alien abductions and the whole thing. And, poof, they just canceled.
@@ -1607,7 +1607,7 @@ There there you go.
 Excuse as to why though? How?
 
 [02:06:33] Sean David Morton:  
-Well, I can tell you that the Montel Williams show may or may not be on the air next year. Montel has a production company. He's working on a one hour drama series starring himself called The Education of Mister Waters. He really doesn't want to do the talk show thing anymore. He wants to get into acting, and he was supposedly shooting this pilot, or he had some some conflict of interest with our shooting schedule or something. That's that's how it was told to me.
+Well, I can tell you that the Montel Williams show may or may not be on the air next year. Montel has a production company. He's working on a one hour drama series starring himself called The Education of Mister Waters. He really doesn't want to do the talk show thing anymore. He wants to get into acting, and he was supposedly shooting this pilot, or he had some some conflict of interest with our shooting schedule or something. That's how it was told to me.
 
 [02:06:56] Art Bell:  
 All right, well, that's that's not a very good reason not to do what he promised.
@@ -1985,7 +1985,7 @@ There's a one thousand year period before the true millennium. you have you got 
 Galactic Federation.
 
 [02:39:32] Sean David Morton:  
-Well, that's that's what I call it.
+Well, that's what I call it.
 
 [02:39:33] Art Bell:  
 All right, fine. On the wild card line, you're on the air with Sean Morton.
@@ -2088,7 +2088,7 @@ Yes.
 Get the radio turned off here. I was curious, Sean. Since you're in the LA area, have you been a devoted listener of Gene Scott?
 
 [02:44:18] Sean David Morton:  
-I've I've seen him on the TV a couple of times, but I haven't listened to him. I his TV show went off the air a couple of years ago. I've heard him, and I used to listen to him a while back, and then he just got kind of boring. So he you know he just sat there and smoked his cigar for hours on the TV. So.
+I've seen him on the TV a couple of times, but I haven't listened to him. I his TV show went off the air a couple of years ago. I've heard him, and I used to listen to him a while back, and then he just got kind of boring. So he you know he just sat there and smoked his cigar for hours on the TV. So.
 
 [02:44:35] Caller 17 (Carson):  
 Yeah, I know, but I when I used to listen to him in the early '80s myself, and he did a lot of interesting studies about the Great Pyramid and about the Pyramid Inch and the spiritual significance of that.
@@ -2188,7 +2188,7 @@ All right. Here's a fax, Sean. Do you think that the that the interest in the Co
 [02:50:59] Sean David Morton:  
 I'm not really familiar with the Course in Miracles.
 
-What do we need to do? I've been talking about it for most of most of the evening, and and you talk about it on your show all the time.
+What do we need to do? I've been talking about it for most of most of the evening, and you talk about it on your show all the time.
 
 [02:51:11] Art Bell:  
 Sure.
@@ -2266,7 +2266,7 @@ Yes.
 I guess that, and we address that. All right, Sean. There you've got it. There is one. They think that you're being influenced by dark forces, and I would ask you again, how can you be sure you're not?
 
 [02:55:33] Sean David Morton:  
-I have no answer for that other than the fact that I follow spirit every day. I pray, I meditate every day. I've I've always asked the I've always asked the creation for wisdom every single day, and I certainly hope that the things that I'm saying are more of a warning than anything else. I suppose if I knew these things and and simply didn't talk about them and didn't warn people of them and didn't tell them of things going on and didn't warn them that they have to change their life and get back to a simpler path and go back to the true laws of creation and and start studying the first five books of the Old Testament and understanding the that they were set up to successfully set up a society set up a society and love one another. I don't I don't know. It's not my job to change anybody's vision, Art. It's not my job to change anybody's religion or anybody's vision. I think that
+I have no answer for that other than the fact that I follow spirit every day. I pray, I meditate every day. I've I've always asked the I've always asked the creation for wisdom every single day, and I certainly hope that the things that I'm saying are more of a warning than anything else. I suppose if I knew these things and simply didn't talk about them and didn't warn people of them and didn't tell them of things going on and didn't warn them that they have to change their life and get back to a simpler path and go back to the true laws of creation and and start studying the first five books of the Old Testament and understanding the that they were set up to successfully set up a society set up a society and love one another. I don't I don't know. It's not my job to change anybody's vision, Art. It's not my job to change anybody's religion or anybody's vision. I think that
 
 [02:56:28] Art Bell:  
 I understand
@@ -2308,7 +2308,7 @@ Yeah, here's a here's a number for people to call for information or leave a mes
 And he can also get hold of you at that number, right?
 
 [02:57:35] Sean David Morton:  
-Yes, I'm. I'm just hoping that you know I'll just keep trying because it's a voicemail and of course the mailbox gets jammed and you know I've got to clear it every day and so you know there'll there'll be space available as soon as I clear the clear the box, and I'm sure it's already full now.
+Yes, I'm. I'm just hoping that you know I'll just keep trying because it's a voicemail and of course the mailbox gets jammed and you know I've got to clear it every day and so you know there'll be space available as soon as I clear the clear the box, and I'm sure it's already full now.
 
 [02:57:50] Art Bell:  
 All right, caller.
@@ -2411,7 +2411,7 @@ That's right. That's Vance Davis.
 Yeah, I think he wrote a book about his adventures
 
 [03:01:42] Sean David Morton:  
-And and published his his prophecies.
+And and published his prophecies.
 
 [03:01:46] Art Bell:  
 All right, that's a good answer. On the wild card line, you're on the air with Sean Morton.
@@ -2475,7 +2475,7 @@ Yes, Stan.
 Quickly, have a daughter of a friend of mine who spent two years in Tibet, dodging Chinese officials, taking pictures, doing work, and so forth. What is the what do you see as the outcome or the fate of the Dalai Lama and Tibetans? And another thing, if North Korea does send this missile over, that misses Tokyo, you said, will Tokyo strike back? I have a feeling that they have their own nukes already, and if they don't, they can probably do it over their lunch hours.
 
 [03:05:19] Art Bell:  
-Yeah, that's that's a good point. All right. Well,
+Yeah, that's a good point. All right. Well,
 
 [03:05:21] Sean David Morton:  
 According to the Nostradamian prophecy that that we are currently studying right now, there seems to be an attack which misses Tokyo, which destroys a structure that Nostradamus calls the part. Excuse me, the Parthenon, and there is a Parthenon structure at the foot of Mount Fujiyama. I think that if that occurs, I do think the United States will go in, lock, stock, and barrel, and virtually level North Korea. I think we've got we got the guns over there to do it. We got the planes to do it. You know, I think it obviously would be a big mistake on their part.
@@ -2613,7 +2613,7 @@ All right, on the toll free line, with time evaporating, Sean Morton is all your
 Yes, good morning, Sean. I would like to know if you know the Richter number of the Colombian earthquake?
 
 [03:13:34] Sean David Morton:  
-The the Richter scale number was eight point eight point one. Okay. The the surface wave sensor, the SWS, was seven four, and it was four hundred miles beneath the earth crust in Bolivia.
+The the Richter scale number was eight point eight point one. Okay. The surface wave sensor, the SWS, was seven four, and it was four hundred miles beneath the earth crust in Bolivia.
 
 [03:13:48] Caller 27:  
 Yes.
@@ -2625,7 +2625,7 @@ And it shook the Midwest. Well, it was felt as far north as Canada.
 I'm curious, Sean. How many earthquakes are that deep? How rare was that?
 
 [03:13:58] Sean David Morton:  
-They're very rare. They're very rare. That's that's a long way down under under the mantle. And when you have earthquakes, as I said, four hundred miles or so down, it means that a fundamental change is coming in the in the actual mantle of the Earth. They're not. And to give you an example, most of the California fault pins and fault lines probably only go down maybe six miles to ten miles tops. I mean that's a deep deep quake. That's a fundamental shifting in the in the platelets of the earth.
+They're very rare. They're very rare. That's a long way down under under the mantle. And when you have earthquakes, as I said, four hundred miles or so down, it means that a fundamental change is coming in the in the actual mantle of the Earth. They're not. And to give you an example, most of the California fault pins and fault lines probably only go down maybe six miles to ten miles tops. I mean that's a deep deep quake. That's a fundamental shifting in the in the platelets of the earth.
 
 [03:14:27] Art Bell:  
 So something four hundred miles deep is truly fundamental.
@@ -2694,10 +2694,10 @@ Has had some, you know, has has not handed down. There's been some changes in it
 Correct.
 
 [03:16:12] Caller 28 (Ed):  
-Okay, well that's that's the New Testament. Well, how about the Old Testament? Where how do we know what we can decipher between what story, myth, or what's a line of history and fact?
+Okay, well that's the New Testament. Well, how about the Old Testament? Where how do we know what we can decipher between what story, myth, or what's a line of history and fact?
 
 [03:16:22] Sean David Morton:  
-Well, primarily, let me let me put it to this way: the very word religion means to regulate belief. It means to regulate a belief system, and it's much different from what you would call a personal path of spirituality. The the books of the Old Testament. I mean, whether whether you want to believe them or you don't want to believe them, the first five books of the Old Testament, otherwise known as the Mosaic Code, were responsible for setting up probably some of the most powerful and most long-lived and long-lasting civilizations on Earth. And the entire story of the Old Testament is basically Yahweh or Jehovah plants a race of people on this planet, Adam and Eve. They were not created in the first seven days. They were created well after the first part of the creation. They were a specific race of people.
+Well, primarily, let me let me put it to this way: the very word religion means to regulate belief. It means to regulate a belief system, and it's much different from what you would call a personal path of spirituality. The books of the Old Testament. I mean, whether whether you want to believe them or you don't want to believe them, the first five books of the Old Testament, otherwise known as the Mosaic Code, were responsible for setting up probably some of the most powerful and most long-lived and long-lasting civilizations on Earth. And the entire story of the Old Testament is basically Yahweh or Jehovah plants a race of people on this planet, Adam and Eve. They were not created in the first seven days. They were created well after the first part of the creation. They were a specific race of people.
 
 Yahweh comes down and basically says, Look, here's the operating manual for planet Earth. If you obey these laws and these codes and these dictums, you will prosper, possess the gates of your enemies, and be and live a long time. You disobey them, and the Earth itself will strike back at you. You will have fires, floods, famines, wars, all the things that are happening to the United States right now.
 
@@ -2753,7 +2753,7 @@ Well, how can that be? You said he's going to be assassinated by July.
 Well, the war will probably occur between now and then.
 
 [03:19:23] Caller 29 (Doc Demicrap):  
-Oh, so now we're we're getting ready for the victory and then they'll kill him.
+Oh, so now we're getting ready for the victory and then they'll kill him.
 
 [03:19:25] Sean David Morton:  
 Well, we're getting ready to. Well, remember, I what I was saying was that my vision of this had something to do with Bosnia and Serbia, not Korea. Had something to do with Bosnia and Serbia, and had something to do with foreign affairs.
@@ -2823,7 +2823,7 @@ If Gore becomes president of the United States, it is my belief that Jay Rockefe
 Yeah, the timing would be about right.
 
 [03:22:00] Sean David Morton:  
-Would be just about right. And Laurance Rockefeller is very, very interested. That's that's Jay's dad. Laurance Rockefeller is very interested in taking the federal government bankrupt and re-establishing Rockefeller control over the United States and basically destroying the European banking cartels once and for all because the whole ship of state has been cast adrift ever since the death of Baron von Rothschild about four years ago.
+Would be just about right. And Laurance Rockefeller is very, very interested. That's Jay's dad. Laurance Rockefeller is very interested in taking the federal government bankrupt and re-establishing Rockefeller control over the United States and basically destroying the European banking cartels once and for all because the whole ship of state has been cast adrift ever since the death of Baron von Rothschild about four years ago.
 
 [03:22:22] Art Bell:  
 All right, all right. We don't have a lot of time. Trying to get everybody in on the toll free line. You're on the air with Sean Morton. Hello.

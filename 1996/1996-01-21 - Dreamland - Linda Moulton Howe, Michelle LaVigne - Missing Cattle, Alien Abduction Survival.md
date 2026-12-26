@@ -412,7 +412,7 @@ All right, Michelle. Oh.
 They have this wonderful thing they like to do with me. They wake me up in the middle of the middle of the night, and I find out I have my head in a pillowcase.
 
 [00:28:29] Art Bell:  
-All right, Michelle, hold tight. When we come back, I want you to describe the beings themselves. That's that's very valuable, and as as descriptive as you can be about them. We'll be right back. Aren't you?
+All right, Michelle, hold tight. When we come back, I want you to describe the beings themselves. That's very valuable, and as as descriptive as you can be about them. We'll be right back. Aren't you?
 
 [00:28:58] Michelle LaVigne:  
 Well, I would say that the small ones average from probably about the height of a doorknob. That's like 3 feet or so to maybe close, maybe a little bit up to 4 feet or so around there. And the taller ones who are who are noticeably thinner thinner, and I think they're even a little bit longer than the shorter ones. Tend to maybe go from like four, four and a half feet. I've seen them probably up to about 5 feet. I'm five four, so I'm just sort of judging by my own height.
@@ -436,7 +436,7 @@ Well, the way things go these days, they'd probably want to be known as Pleiadia
 Politically correct, are we?
 
 [00:30:50] Art Bell:  
-No. So you know the bottom line is, Michelle, you have been abducted all your life, and and you've written a book which tells people how to survive the experience, and that's really what I want to get to, and I'm sure it's really what you want to get to, because there are a lot of people out there, Michelle. They call me all the time. They claim they're abducted, and a lot of them are absolutely terrified. I take it that you can relieve some of that fear.
+No. So you know the bottom line is, Michelle, you have been abducted all your life, and you've written a book which tells people how to survive the experience, and that's really what I want to get to, and I'm sure it's really what you want to get to, because there are a lot of people out there, Michelle. They call me all the time. They claim they're abducted, and a lot of them are absolutely terrified. I take it that you can relieve some of that fear.
 
 [00:31:19] Michelle LaVigne:  
 I would hope so.
@@ -592,7 +592,7 @@ So in his subconscious reality, maybe humming worked.
 All right. I'm going to ask you now a serious question. I've been joking around a lot, but yeah, for somebody who is being abducted, if it can't be prevented, and it sounds like your answer said there's really no way that you found, then what advice do you give to an abductee? How do they survive the experience?
 
 [00:41:07] Michelle LaVigne:  
-Well, the first thing they have to realize is that they don't have to be a victim. Okay. Many times when you when you find out this is happening to you, especially if you get involved with the media blitz and and a lot of the scary stuff that they put on TV and things, right away you say to myself yourself, oh my God, I'm a victim. I'm you know I'm being used, I'm being abused. How can I stop this? And that's very natural, okay. But the next step of feeling victimized is saying, oh, I can't do anything to stop this, and you start to have a low self-esteem. First thing you have to do is say, I don't have to be a victim anymore. The next thing that you have to do is you have to start taking control of your situation. It is very important, and I know that some people are going to say this sounds silly.
+Well, the first thing they have to realize is that they don't have to be a victim. Okay. Many times when you when you find out this is happening to you, especially if you get involved with the media blitz and a lot of the scary stuff that they put on TV and things, right away you say to myself yourself, oh my God, I'm a victim. I'm you know I'm being used, I'm being abused. How can I stop this? And that's very natural, okay. But the next step of feeling victimized is saying, oh, I can't do anything to stop this, and you start to have a low self-esteem. First thing you have to do is say, I don't have to be a victim anymore. The next thing that you have to do is you have to start taking control of your situation. It is very important, and I know that some people are going to say this sounds silly.
 
 [00:41:49] Art Bell:  
 I know, but I've got to stop you already. I, you know, that sounds so touchy feely to say, I don't have to be a victim. But if you cannot stop the abductions, then you are going to be a continuing victim of abduction.
@@ -634,7 +634,7 @@ Well, actually, it's not common, but it does happen. It that's one of the myths 
 They do.
 
 [00:44:17] Michelle LaVigne:  
-And I'm not sure that all of them know how to talk English. I couldn't tell you that. The ones that I have heard talk English, their their voices seem very nasally, and they sound rather mechanical when they speak. But like they're having a difficult time pronouncing some of the words. But I think the myth that they don't talk with sound at all comes from the fact that they do seem to prefer telepathy. And also, when they do speak verbally, their mouths don't really move. It's almost like a small quiver on on the slit of their mouth. They don't articulate with their lips the way we do.
+And I'm not sure that all of them know how to talk English. I couldn't tell you that. The ones that I have heard talk English, their voices seem very nasally, and they sound rather mechanical when they speak. But like they're having a difficult time pronouncing some of the words. But I think the myth that they don't talk with sound at all comes from the fact that they do seem to prefer telepathy. And also, when they do speak verbally, their mouths don't really move. It's almost like a small quiver on on the slit of their mouth. They don't articulate with their lips the way we do.
 
 [00:44:55] Art Bell:  
 Then I wonder how it really is possible to discern the difference between hearing something in your mind and hearing it with your ear. Yeah,
@@ -997,7 +997,7 @@ Abduction experience. There's his wife obviously must have had an abduction expe
 Right.
 
 [01:07:26] Michelle LaVigne:  
-To find out that they're lactating after an experience. theory is that they could have been carrying a fetus for the ETs, and after the fetus was taken, just like in a normal pregnancy, after the baby is born, or just before the the mother stops lactating to provide sustenance to the baby, it could also be that the hormones after a fetus is delivered are such that the woman stops to lactate for several days after. It it actually happens to many women, and many women are sort of embarrassed to talk about it.
+To find out that they're lactating after an experience. theory is that they could have been carrying a fetus for the ETs, and after the fetus was taken, just like in a normal pregnancy, after the baby is born, or just before the mother stops lactating to provide sustenance to the baby, it could also be that the hormones after a fetus is delivered are such that the woman stops to lactate for several days after. It it actually happens to many women, and many women are sort of embarrassed to talk about it.
 
 [01:08:01] Art Bell:  
 Sure. Well, I can imagine. Sure. East of the Rockies, you're on the air with Michelle LaVigne. Where are you calling from, please? Nashville. Nashville. All right. Good.
@@ -1372,7 +1372,7 @@ To be honest with you, no, I haven't. I suppose maybe I'll ask him this evening.
 Well, I had to ask him. You know, I just really had to ask that question. So I. No, it's a
 
 [01:27:56] Michelle LaVigne:  
-Valid question. You see, the the sex involved with abductions is very real, and it is something that people remember.
+Valid question. You see, the sex involved with abductions is very real, and it is something that people remember.
 
 [01:28:05] Art Bell:  
 Oh,
@@ -1498,7 +1498,7 @@ Oh, that was a great one. Yes, of course I do. In other words, Michelle, are we 
 Well, if you believe what they're telling you, if you believe what they're telling a lot of abductees, then the answer to that would be yes. Basically, the way it was laid out to me is that only things that are eternal are real, and I don't mean just linearly in time eternal, but I mean things that are that are well. Basically, if it has even even linear sense, if it has an ending in any direction, then it has a beginning in that same direction.
 
 [01:32:14] Michelle LaVigne:  
-It isn't real. Meaning our physical lives here on Earth aren't really part of reality, and we're sort of like a a node in in a physical existence that was created to be worked for for reality to work some some sort of problem out, so like a clockwork Earth type of thing. And it gets actually really complicated from there.
+It isn't real. Meaning our physical lives here on Earth aren't really part of reality, and we're sort of like a node in in a physical existence that was created to be worked for for reality to work some some sort of problem out, so like a clockwork Earth type of thing. And it gets actually really complicated from there.
 
 [01:32:41] Art Bell:  
 Gee, that was complicated enough for me. Hold on one second, Michelle. We'll be right back to you. My guest is Michelle LaVigne, and all mannequins should now listen carefully. Betty Andreasson Luca said the alien abduction survival guide may be an aid to help one through the journey and psychological maze created by a UFO experience. I heartily recommend reading this book. That's pretty good, pretty good testimonial, I should say. And it's from Wild Flower Press. And I'm going to let you give the number one more time. What what is the number, Michelle?
@@ -1609,7 +1609,7 @@ And yes, one more. And have you ever sensed any real sensitivity during these al
 Yeah, that's a good one.
 
 [01:36:51] Michelle LaVigne:  
-Yeah, actually, that's one of the that's one of the big myths out there. One of the biggest myths out there that they have absolutely no feelings. That they little robotic little guys that kind of do their own thing and and could give a damn if you live or die. And the the truth is, if you're lying on a table screaming in horror or or they know that if they give you even an inch to move, you're going to scratch their eyes out. They're probably going to ignore you and just go about their duties very robotically and just kind of you know just kind of do their work. But once you open a dialogue with them and once you start interacting with them and talking with them, you find that they do have emotions. They do have feelings. Sometimes they express things differently than we would. Like I mentioned before, they have a sense of humor that that I don't think many of us would find incredibly funny.
+Yeah, actually, that's one of the that's one of the big myths out there. One of the biggest myths out there that they have absolutely no feelings. That they little robotic little guys that kind of do their own thing and could give a damn if you live or die. And the truth is, if you're lying on a table screaming in horror or or they know that if they give you even an inch to move, you're going to scratch their eyes out. They're probably going to ignore you and just go about their duties very robotically and just kind of you know just kind of do their work. But once you open a dialogue with them and once you start interacting with them and talking with them, you find that they do have emotions. They do have feelings. Sometimes they express things differently than we would. Like I mentioned before, they have a sense of humor that that I don't think many of us would find incredibly funny.
 
 [01:37:40] Art Bell:  
 Right.

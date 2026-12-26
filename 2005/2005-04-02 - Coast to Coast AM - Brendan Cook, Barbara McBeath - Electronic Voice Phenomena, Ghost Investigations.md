@@ -80,7 +80,7 @@ There you go.
 Okay. Yes. Well, here's the question: If you could ask the guests coming up, do they plan on going to any historical places, such as maybe Ford's Theatre, or maybe Monticello, or places where former presidents had been, or maybe?
 
 [00:27:35] Art Bell:  
-All right. Well, here's the thing: These two are not moneyed people. They're just representing a very small group of very dedicated people who do this for nothing, for free, they don't write books, they don't solicit donations, they don't do any of that baloney. They just do this. That's another thing that sort of you know sides on on the credibility of what they do. I've looked at this so hard, so I doubt they'll be traveling very much unless you know a pot of gold falls in their lap.
+All right. Well, here's the thing: These two are not moneyed people. They're just representing a very small group of very dedicated people who do this for nothing, for free, they don't write books, they don't solicit donations, they don't do any of that baloney. They just do this. That's another thing that sort of you know sides on the credibility of what they do. I've looked at this so hard, so I doubt they'll be traveling very much unless you know a pot of gold falls in their lap.
 
 [00:28:05] Caller 2 (Greg):  
 Okay.
@@ -2370,7 +2370,7 @@ Thank you.
 I mean, right now, I think they are one of the most downloaded things on our website.
 
 [02:44:29] Art Bell:  
-Well, and for good reason. I mean, for those of you who didn't hear it on on Halloween, I played this Spiricom tape, and it was long, involved. If you didn't know what you were hearing, you'd say, "Oh, gee, isn't that boring?" But if you did, it stood the hair on the back of your neck up. I guarantee. Okay. And so, I'm pleading for people with the technical specs that we had on the web to please follow up. This man's work needs to be continued, ongoing, real-time communication with the dead is possible. He proved it. We need to follow up.
+Well, and for good reason. I mean, for those of you who didn't hear it on Halloween, I played this Spiricom tape, and it was long, involved. If you didn't know what you were hearing, you'd say, "Oh, gee, isn't that boring?" But if you did, it stood the hair on the back of your neck up. I guarantee. Okay. And so, I'm pleading for people with the technical specs that we had on the web to please follow up. This man's work needs to be continued, ongoing, real-time communication with the dead is possible. He proved it. We need to follow up.
 
 [02:45:07] Barbara McBeath:  
 It's not surprising that the ball got dropped.

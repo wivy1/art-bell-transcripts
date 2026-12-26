@@ -383,7 +383,7 @@ And and a few other famous. His most recent one is he was Kathy Willett, the the
 Remember that. Yeah, I remember that.
 
 [00:25:05] James Collier:  
-Right. Okay. So that's Alex. He he was he's a terrific attorney. Anyway, it didn't cost us a nickel. Court appointed him. He saw it all, and he and he talked to the FBI and organized crime bureau, and they all agreed it's a rigged election, and and we had proven how they had done it down to the letter. So he takes it all to the state attorney's office.
+Right. Okay. So that's Alex. He he was he's a terrific attorney. Anyway, it didn't cost us a nickel. Court appointed him. He saw it all, and he and he talked to the FBI and organized crime bureau, and they all agreed it's a rigged election, and we had proven how they had done it down to the letter. So he takes it all to the state attorney's office.
 
 [00:25:26] Art Bell:  
 Right.
@@ -431,7 +431,7 @@ Right, that's happening.
 It's happening.
 
 [00:28:37] James Collier:  
-Yeah, that's that's why it's finally gotten to you because I mean the the book has been out two years.
+Yeah, that's why it's finally gotten to you because I mean the the book has been out two years.
 
 [00:28:43] Art Bell:  
 I know.
@@ -539,7 +539,7 @@ Yes, 98% of incumbents win in America.
 That I know that. That's why I asked. It's generally in behalf then of the incumbents,
 
 [00:35:36] James Collier:  
-Right? Because that's stability. If you see the the corporate America, local, state, and federal is just one big corporation, and and stability is important to the people who run the country because you can't make plans, you can't get the builders and the developers and everybody doing thing if you're going to have a maverick in there who just wants to play hardball. and I don't want to give you a variance. You know, you're building out there into the swamps, and those swamps are for animals and for water, and you want to take it away to build your building to get rich. No, I'm not going to give it to you.
+Right? Because that's stability. If you see the the corporate America, local, state, and federal is just one big corporation, and stability is important to the people who run the country because you can't make plans, you can't get the builders and the developers and everybody doing thing if you're going to have a maverick in there who just wants to play hardball. and I don't want to give you a variance. You know, you're building out there into the swamps, and those swamps are for animals and for water, and you want to take it away to build your building to get rich. No, I'm not going to give it to you.
 
 Well, you don't need that kind of guy in power, or somebody who says I'm going to do an audit and find out how all you crooks ahead of us have been stealing.
 
@@ -892,7 +892,7 @@ When everything is stored in the computer, then there's nothing for you to tangi
 Oh, sure.
 
 [00:59:02] Caller 1 (Tom):  
-And the Sequoia voting machine they're making, it when it was tested in both Pennsylvania and Texas, the the expert who was a Ph.D. who certified it or did the certification test a guy by the name of Dr. Ian Shamos? He states in his his account of the testing, the procedure that he did, and the report on it, he states right in there that you can program these voting machines right from the front panel where you vote. Now he says, now normally that wouldn't be a problem because most people aren't sophisticated enough to know how to reprogram the machine to change the votes around. But that's exactly how the people who set up the voting machines determine it has rows and columns of buttons where the names of the candidates are. That's how they program the machine so that which button stands for which candidate. Well, if you can program the machine from the front panel,
+And the Sequoia voting machine they're making, it when it was tested in both Pennsylvania and Texas, the the expert who was a Ph.D. who certified it or did the certification test a guy by the name of Dr. Ian Shamos? He states in his account of the testing, the procedure that he did, and the report on it, he states right in there that you can program these voting machines right from the front panel where you vote. Now he says, now normally that wouldn't be a problem because most people aren't sophisticated enough to know how to reprogram the machine to change the votes around. But that's exactly how the people who set up the voting machines determine it has rows and columns of buttons where the names of the candidates are. That's how they program the machine so that which button stands for which candidate. Well, if you can program the machine from the front panel,
 
 [00:59:59] Art Bell:  
 I've got you. So I assume you could change
@@ -922,7 +922,7 @@ Yeah, you would think so, wouldn't you?
 I do think so, and how how do you argue otherwise?
 
 [01:02:11] James Collier:  
-I've sat in right in the middle of them and infiltrated the group, and they would sit there and talk about the good old days when they could punch holes in the card. Believe me, believe me. I hate that line. It's most Americans are good Americans. That's that's a romantic feeling. A lot of Americans who have special interest and participate in politics are good Americans. I mean, I would go to war with them and all that, but they'll rig elections on you in a flash.
+I've sat in right in the middle of them and infiltrated the group, and they would sit there and talk about the good old days when they could punch holes in the card. Believe me, believe me. I hate that line. It's most Americans are good Americans. That's a romantic feeling. A lot of Americans who have special interest and participate in politics are good Americans. I mean, I would go to war with them and all that, but they'll rig elections on you in a flash.
 
 [01:02:43] Art Bell:  
 All right.
@@ -1201,7 +1201,7 @@ No. And in Kansas, Dole they didn't have a primary because they took a poll and 
 Yeah. Anyhow, like I said earlier, you talked about what Buchanan would do after Iowa, and then you kind of just glossed over it.
 
 [01:12:27] James Collier:  
-No, I said what he did. I said he went and he won in New Hampshire with the ad that he took out in the paper. It's on his page for people who have the internet, and and then he he went off with his tail between his legs after that. And believe me, people have gone after him for this. And and I put forth a proposition that when they had the meeting down in Dallas with Ross Perot and everybody was there from Pat and Republicans and Democrats that the done deals were done there and Pat was told he wasn't going to win but he could go out and make noise.
+No, I said what he did. I said he went and he won in New Hampshire with the ad that he took out in the paper. It's on his page for people who have the internet, and and then he he went off with his tail between his legs after that. And believe me, people have gone after him for this. And I put forth a proposition that when they had the meeting down in Dallas with Ross Perot and everybody was there from Pat and Republicans and Democrats that the done deals were done there and Pat was told he wasn't going to win but he could go out and make noise.
 
 [01:12:59] Caller 6:  
 Yeah,
@@ -1747,7 +1747,7 @@ Why did you do that?
 Why did I do this? I guess because I thought I could influence the election in a way that I wanted
 
 [01:28:36] Art Bell:  
-To. God, maybe I'm wrong. That's that's horrible. I mean, to hear that from an American makes me sick. Makes me sick.
+To. God, maybe I'm wrong. That's horrible. I mean, to hear that from an American makes me sick. Makes me sick.
 
 [01:28:45] James Collier:  
 I want to tell you, Art, that I sat in the middle of Americans who were laughing at doing it, and I know it makes people sick. They don't like to hear this, like the last guy who called. No, I don't like to hear it. But if they go out and investigate it themselves, and that's what I ask them to do, use a video camera, and you check out how the vote is counted. Find out who the computer programmer is who programs your computer in your area. Check it out, and you won't be as smug as that last guy was.
@@ -1909,7 +1909,7 @@ I want to tell you a story about New Orleans.
 All right.
 
 [01:35:49] James Collier:  
-And on December third, this last primary, the primary is the twenty first, three weeks before the election. Supervisor was found in the alley with a bullet in his head behind a dumpster. A woman named Sue Bernecker was running against the election supervisor's uncle. His name was Nick Giambelluca, seventy years old councilman in in Jefferson Parish. He would fall asleep at council meetings. Sue was real popular. Polls showed she couldn't lose. Forty one years old, and and so on election night she loses, and she goes down after the election, and she videotapes the computers in the warehouse, and she pushes a button, and and it votes for her. She can tell because there's a liquid crystal display about thigh high that no one would ever look at, and she didn't either until she scanned the machine with the camera, and then she pushed it four times. It voted for her. The fifth, sixth, seventh, and eighth, it voted for Nick Giambelluca. His his nephew Anthony Giambelluca was found with a bullet in his head.
+And on December third, this last primary, the primary is the twenty first, three weeks before the election. Supervisor was found in the alley with a bullet in his head behind a dumpster. A woman named Sue Bernecker was running against the election supervisor's uncle. His name was Nick Giambelluca, seventy years old councilman in in Jefferson Parish. He would fall asleep at council meetings. Sue was real popular. Polls showed she couldn't lose. Forty one years old, and and so on election night she loses, and she goes down after the election, and she videotapes the computers in the warehouse, and she pushes a button, and and it votes for her. She can tell because there's a liquid crystal display about thigh high that no one would ever look at, and she didn't either until she scanned the machine with the camera, and then she pushed it four times. It voted for her. The fifth, sixth, seventh, and eighth, it voted for Nick Giambelluca. His nephew Anthony Giambelluca was found with a bullet in his head.
 
 [01:36:52] Art Bell:  
 Well, you know,
@@ -3454,7 +3454,7 @@ So it seems.
 No, it's true.
 
 [02:53:01] Caller 39:  
-Yeah. Well, that's that's the way it is around here. There are virtually no bees. There's fields full of flowers and no bees.
+Yeah. Well, that's the way it is around here. There are virtually no bees. There's fields full of flowers and no bees.
 
 [02:53:08] Art Bell:  
 Right.

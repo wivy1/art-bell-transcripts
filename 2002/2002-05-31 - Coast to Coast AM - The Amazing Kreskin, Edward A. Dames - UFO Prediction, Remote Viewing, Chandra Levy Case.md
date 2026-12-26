@@ -311,10 +311,10 @@ Is or is predestined, and we know it. I don't I don't know which. It could be ei
 Yeah, it's really sad. I mean, we came so far. I mean, look at our technology. I mean, we're doing so well technology. So technology wise, we could we're going to be able to visit you know the Mars pretty soon. I've been reading about NASA and their anti-gravity programs that they're working in.
 
 [00:26:17] Art Bell:  
-The way it's going right now, sir, as I said to Richard last night, we better go to Mars pretty soon because, you know, there there may not be a here. Right. Maybe it's the grand cycle. You see, maybe we originally came from Mars to Earth because Mars got flattened, and and now maybe the cycle continues and we go back to Mars, and you know while they're sitting up there on Mars, they start to see these mushrooms blooming.
+The way it's going right now, sir, as I said to Richard last night, we better go to Mars pretty soon because, you know, there there may not be a here. Right. Maybe it's the grand cycle. You see, maybe we originally came from Mars to Earth because Mars got flattened, and now maybe the cycle continues and we go back to Mars, and you know while they're sitting up there on Mars, they start to see these mushrooms blooming.
 
 [00:26:42] Caller 2:  
-Ping pong, yeah, back and forth. It's really sad. I mean, I like technology how how you know advances and it's a lot of fun for me because I'm in the radio like you and and computers are a blast. Oh yeah. You blow all this up, God, we're going to be back in the dirt again. I mean, who knows how many times this has happened throughout history? You know, we we you know the pyramids were built. We still don't know how they did that, and and they were wiped out somehow. That is just there's no evidence of how they put these things together. We're finding pyramids at the bottom of the ocean, all sorts of artifacts, and we don't know what happened at that point. If it was a natural event that flooded the world and wiped out people, and we start over and over again, but we just have to you know progress forward and and try to be at a point where we could protect ourselves from ourselves, and we're not at that point yet. We can't protect the whole world yet, and it's just it's just ready all to go hell in a handbasket, and there's nothing we could do about it. That's what's so scary about it.
+Ping pong, yeah, back and forth. It's really sad. I mean, I like technology how how you know advances and it's a lot of fun for me because I'm in the radio like you and computers are a blast. Oh yeah. You blow all this up, God, we're going to be back in the dirt again. I mean, who knows how many times this has happened throughout history? You know, we we you know the pyramids were built. We still don't know how they did that, and they were wiped out somehow. That is just there's no evidence of how they put these things together. We're finding pyramids at the bottom of the ocean, all sorts of artifacts, and we don't know what happened at that point. If it was a natural event that flooded the world and wiped out people, and we start over and over again, but we just have to you know progress forward and and try to be at a point where we could protect ourselves from ourselves, and we're not at that point yet. We can't protect the whole world yet, and it's just it's just ready all to go hell in a handbasket, and there's nothing we could do about it. That's what's so scary about it.
 
 [00:27:31] Art Bell:  
 Yeah, we're just observers. Very interesting point, sir. That's all we can be here, I guess, right now, particularly in this situation, is observers. Now, I've asked for, but I don't know that I've received. In fact, last night's guest, Greenpeace guy, right, said that it would be absolutely catastrophic. You know that the amount of radiation that would get into the jet stream and be deposited around the world. I would like some realistic estimates by somebody who really knows. If there were to be a full exchange between India and Pakistan, and assuming they were mostly ground bursts, knowing the rough megatonnage, a scientist could certainly, it seems to me, do some pretty good projections. Not only on how many would die; they've certainly done that in the immediate area, but on what would be lifted into the upper atmosphere, the jet stream, and deposited right on our doorstep. I would think that would be one critical thing we would want to know right now. And I haven't heard anybody yet with a really good estimate of what would happen. Maybe they just don't know. East of the Rockies, you're on the air. Hello. Hello.
@@ -871,7 +871,7 @@ So the scenario I'm suggesting to you would be very secret. We would do it, and 
 You know, I look at the news, and you hear troops are withdrawing. Then you hear another country's troops are advancing, and I don't really trust any of the news I'm getting out of there right now. I don't have a clue, but certainly when they step in and say time for Americans to leave, I know for sure when they step in and say here's aircraft, Americans are ordered to leave, then flag's about to go up.
 
 [01:10:51] Edward A. Dames:  
-There's going to be a conventional war if we if if we strike a deal with India like that. You bet, that's going to be a conventional war because the Pakistanis, if they're getting ready, if they're poised to launch, let's just say, you know, extending our our logic here, our insane logic, if the Pakistanis are indeed going to launch, and we take out, we take the queen off the chessboard, they're still they're going to they'll be they'll be as angry as Pismires. Then, and they're still going to attack.
+There's going to be a conventional war if we if if we strike a deal with India like that. You bet, that's going to be a conventional war because the Pakistanis, if they're getting ready, if they're poised to launch, let's just say, you know, extending our logic here, our insane logic, if the Pakistanis are indeed going to launch, and we take out, we take the queen off the chessboard, they're still they're going to they'll be they'll be as angry as Pismires. Then, and they're still going to attack.
 
 [01:11:21] Art Bell:  
 Do you think
@@ -1045,7 +1045,7 @@ Yeah, yeah, he was, and and but it's kind of sad in a way when you find out, you
 Well, I don't care. I want the answer anyway.
 
 [01:22:42] Edward A. Dames:  
-Okay, I'll give it to you. the guy was an absolute genius. He was ingenious. He built all those those gearboxes and things like that that you're seeing. The what your what the kinds of the pictures that you have.
+Okay, I'll give it to you. the guy was an absolute genius. He was ingenious. He built all those gearboxes and things like that that you're seeing. The what your what the kinds of the pictures that you have.
 
 [01:22:54] Art Bell:  
 Yes.
@@ -1123,7 +1123,7 @@ Know it is wild.
 And and you know it really does seem possible that's way it could have been done. I I never thought about it.
 
 [01:27:44] Edward A. Dames:  
-If you look at those those devices and the the photographs, those are a lot of those are electric pumps and gearboxes, and the guy built them himself. He was a he was a mechanical genius, and and and the method itself was ingenious. And of course, there's no water, so it reminds me of the Sherlock Holmes episode, the icicle murder, where the murder weapon was an icicle.
+If you look at those devices and the the photographs, those are a lot of those are electric pumps and gearboxes, and the guy built them himself. He was a he was a mechanical genius, and and and the method itself was ingenious. And of course, there's no water, so it reminds me of the Sherlock Holmes episode, the icicle murder, where the murder weapon was an icicle.
 
 [01:28:04] Art Bell:  
 Yes,
@@ -1729,7 +1729,7 @@ Yeah, you kind of kind of chase it around, right?
 There must be something though that made you say it could be as early as two thousand three.
 
 [02:05:52] Edward A. Dames:  
-Yes, there is, and it's because there are so many new so many viewers of in the last few months, who are getting nothing in terms of any pathway? Looking at no matter how you constrain the search term, their their unconscious is telling them. Unconscious is our best friend. That part of us is our best friend. It says don't don't get on that airplane or right. It's everybody every all remote viewers are describing themselves underground.
+Yes, there is, and it's because there are so many new so many viewers of in the last few months, who are getting nothing in terms of any pathway? Looking at no matter how you constrain the search term, their unconscious is telling them. Unconscious is our best friend. That part of us is our best friend. It says don't don't get on that airplane or right. It's everybody every all remote viewers are describing themselves underground.
 
 [02:06:21] Caller 9 (Don):  
 Now, Ed, would I be assuming the correct thing if I said the magnitude of it too? Something else that's kind of kind of hard to to come in on the magnitude of the passage.

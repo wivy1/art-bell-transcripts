@@ -104,7 +104,7 @@ All right. Great, Peter. Hey, I was talking to you know Wiseback.
 Yes.
 
 [00:09:12] Caller 3 (Dan):  
-He's he's an associate of yours, right?
+He's an associate of yours, right?
 
 [00:09:14] Art Bell:  
 Yes.

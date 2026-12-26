@@ -978,7 +978,7 @@ And let me say that I had a chance to interview Donna Shirley, who is the Mars p
 Oh yes, yes, yes.
 
 [01:53:11] Michio Kaku:  
-And I asked her about the face on Mars because she's the world leading expert on on Mars.
+And I asked her about the face on Mars because she's the world leading expert on Mars.
 
 [01:53:15] Art Bell:  
 Did she smile or frown?

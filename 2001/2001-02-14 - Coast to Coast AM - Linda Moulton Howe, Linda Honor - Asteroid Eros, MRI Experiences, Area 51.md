@@ -2177,7 +2177,7 @@ So I real carefully so I won't disturb his activity get closer and open the cage
 What?
 
 [03:27:07] Caller 16:  
-Just a little. Well, it's not so little. Maybe the size of a, a, a nice sized lime.
+Just a little. Well, it's not so little. Maybe the size of a nice sized lime.
 
 [03:27:15] Art Bell:  
 Whoa.

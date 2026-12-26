@@ -181,7 +181,7 @@ The extraterrestrial highway.
 Yes, isn't that interesting?
 
 [00:30:12] Art Bell:  
-Oh yes, that's that's right up past me. Thank you, dear. The test site is just across from me in Area 51. Oh yes, all of that's true. Yes, I love artichokes. A lot of people think you can't grow things in the desert. Wrong. We have wonderful water, groundwater for growing. We have wonderful temperatures and a great deal of sun, so that during a large portion of the year you can grow things. And believe me, we are doing that. Oh well, I should say my wife is west of the Rockies. You're on the air. Hi.
+Oh yes, that's right up past me. Thank you, dear. The test site is just across from me in Area 51. Oh yes, all of that's true. Yes, I love artichokes. A lot of people think you can't grow things in the desert. Wrong. We have wonderful water, groundwater for growing. We have wonderful temperatures and a great deal of sun, so that during a large portion of the year you can grow things. And believe me, we are doing that. Oh well, I should say my wife is west of the Rockies. You're on the air. Hi.
 
 [00:30:50] Caller 4 (Dan):  
 Hi. This is Dan from Moses Lake.
@@ -349,7 +349,7 @@ It is well you point that out. Those are good examples.
 Thank you.
 
 [00:38:02] Art Bell:  
-Well, you're welcome. I mean, no, you're absolutely right. Thank you. That's that's a good example. Look, nobody in America is saying that you cannot go off and be by yourself. If you want to be a Randy Weaver, you really still can be. If you want to go off and be a separatist, this is America. You can do that. You'd be surprised what you can say and do in America. As a matter of fact, one of my guests is going to prove it later in the week. Freedom of speech still mainly intact. Most of our freedoms still mainly intact. Well, these kinds of things wouldn't even be going on. That itself is proof of your freedom, relative freedom remaining intact. East of the Rockies, you're on the air.
+Well, you're welcome. I mean, no, you're absolutely right. Thank you. That's a good example. Look, nobody in America is saying that you cannot go off and be by yourself. If you want to be a Randy Weaver, you really still can be. If you want to go off and be a separatist, this is America. You can do that. You'd be surprised what you can say and do in America. As a matter of fact, one of my guests is going to prove it later in the week. Freedom of speech still mainly intact. Most of our freedoms still mainly intact. Well, these kinds of things wouldn't even be going on. That itself is proof of your freedom, relative freedom remaining intact. East of the Rockies, you're on the air.
 
 [00:38:51] Caller 7 (Jeff):  
 Hello, Art. This is Jeff from Houston.
@@ -795,7 +795,7 @@ The Constitution, is going to be irrelevant if you let every group that wants to
 I don't I don't blame you for being scared. Okay, but we need to put the blame where the where the blame goes, and the blame belongs on the officials in our government who violate the Constitution set up by our founders to protect us. That's the reason for that Constitution, and that's why this country is on the brink of a major disaster. Is because they refuse to to honor their oath of office, and whenever they take a public position, they swear to uphold and defend this Constitution.
 
 [01:07:49] Caller 9 (Steve):  
-Well, why don't the three men come out and and vote for constitutional amendments or urge their legislators to reform the laws if they don't like the way the laws are? Then
+Well, why don't the three men come out and vote for constitutional amendments or urge their legislators to reform the laws if they don't like the way the laws are? Then
 
 [01:07:59] Caller 8 (Bob):  
 Can I tell you something, Steve, that you probably don't know?
@@ -828,7 +828,7 @@ It's a seat of government and it's a corporation. And until you understand that,
 Well, will that be the case if you if you lived in Sacramento?
 
 [01:09:04] Caller 8 (Bob):  
-That would be the same too. That's the seat of the state government, and there's there's two governments within every state. There's the corporate government, and then there's the republic, and they're two different entities altogether. One is a business.
+That would be the same too. That's the seat of the state government, and there's two governments within every state. There's the corporate government, and then there's the republic, and they're two different entities altogether. One is a business.
 
 [01:09:18] Caller 9 (Steve):  
 All right. Well, I'm still not comfortable with the idea of the free men just being able to say they want to declare themselves a sovereign nation and just decide that. Well, boy, I don't want to pay my mortgage. I'm not comfortable with that precedent. I don't think every person should just willy-nilly decide that the law is whatever they say the law is.
@@ -909,7 +909,7 @@ All right.
 Okay. And this was a statement: " The poorest man may, in his cottage, bid defiance to all the forces of the crown. It may be frail; its roof may shake, the wind may blow through it, the storm may enter, the rain may enter, but the king of England may not enter. All his forces dare not cross the threshold of the ruined tenement. We have rights. These rights come from God. They aren't granted by the government. As soon as we give the government supreme authority in this country, then they will tell us what rights we have and don't have. But as long as God rules this country, our rights come from God, and the government is subservient to us.
 
 [01:13:03] Caller 9 (Steve):  
-God helps those who help themselves too, and people who help themselves establish a system of rules so that chaos does not abound, and and that our personal safety and our the integrity of this country does not be compromised. The way the three men will surely compromise it if this president holds true and other people follow their their lead backwards into chaos.
+God helps those who help themselves too, and people who help themselves establish a system of rules so that chaos does not abound, and and that our personal safety and our the integrity of this country does not be compromised. The way the three men will surely compromise it if this president holds true and other people follow their lead backwards into chaos.
 
 [01:13:24] Art Bell:  
 All right, gentlemen, that'll have to be the last word. I hope you both thought it was fair. Thank you both. Thank you. All right. Good night. There you had it. I thought that was a pretty good debate, and you may wish to comment on what you drew from it. At this hour, the word is there is a convoy that has reached the Freeman location near Jordan. We don't know what's in it. The Freemans are flying the flag upside down. Indications are something is apparently about to happen. The last word is there are two children. There is a woman inside, if not more. There are 10 people that are unaccounted for in the sense that none of the negotiators have been able to talk with them, leading to speculation they're being held against their will. That's the situation. You heard the debate. I think that guy kind of represented what the freemen are saying, and you may react as you will. West of the Rockies, you're on the air. Hello.
@@ -1074,7 +1074,7 @@ And if they did and came to your house with a legitimate warrant, and you and yo
 They would fill me full of holes.
 
 [01:17:50] Art Bell:  
-That's that's a good guess.
+That's a good guess.
 
 [01:17:52] Caller 12:  
 Now I I think that it's pretty sad that they can be held off, the government can be held off and held hostage just because people have a lot of guns. I don't think that that's just not right to me.
@@ -1191,7 +1191,7 @@ But anyway, it has certainly some violent potential. Anyway, now, okay, I don't 
 Right.
 
 [01:25:19] Caller 13:  
-Now, there was the so-called tariff of abominations. You know, there was these economic struggles going on between wool and and textile and what have you, and the cotton crowd and all this, and slavery also played a role as an issue. Now, this every so often some of these other arrogant, touchy types. And I recall that Jefferson's description of your typical southern aristocrat being very touchy and at the same time kind of lascivious and they're lazy and very concerned for their own rights and disregarding of others sounds very much like some of our self-righteous type criminals in California. But never mind. Anyway, these people, some of them, start talking secession. Now Calhoun couldn't afford this because he had he wanted to protect his his federal level career. And so he cooked up a theory, which though it allowed secession, put it as a later stage of a process that begins with the states have the right to nullify a federal law of any sort by simply ignoring it, and then there's a sequence that everybody's to go through of jeing and hawing, and then they get to secession far enough down the line that he hoped it wouldn't happen, so he wouldn't have to make a choice. So all this was very self-serving on his part. Nonetheless, it was his line of arguments that eventually were used to justify the secessionist movement that did finally get going into the Confederacy. Now, for example, we'll find nowadays people whose origin of this concern is really the segregation issue. They did not want to segregate, so they complain about the Fourteenth Amendment, and they say the Fourteenth Amendment for the first time applied to the states that they had to obey within their borders how they acted.
+Now, there was the so-called tariff of abominations. You know, there was these economic struggles going on between wool and and textile and what have you, and the cotton crowd and all this, and slavery also played a role as an issue. Now, this every so often some of these other arrogant, touchy types. And I recall that Jefferson's description of your typical southern aristocrat being very touchy and at the same time kind of lascivious and they're lazy and very concerned for their own rights and disregarding of others sounds very much like some of our self-righteous type criminals in California. But never mind. Anyway, these people, some of them, start talking secession. Now Calhoun couldn't afford this because he had he wanted to protect his federal level career. And so he cooked up a theory, which though it allowed secession, put it as a later stage of a process that begins with the states have the right to nullify a federal law of any sort by simply ignoring it, and then there's a sequence that everybody's to go through of jeing and hawing, and then they get to secession far enough down the line that he hoped it wouldn't happen, so he wouldn't have to make a choice. So all this was very self-serving on his part. Nonetheless, it was his line of arguments that eventually were used to justify the secessionist movement that did finally get going into the Confederacy. Now, for example, we'll find nowadays people whose origin of this concern is really the segregation issue. They did not want to segregate, so they complain about the Fourteenth Amendment, and they say the Fourteenth Amendment for the first time applied to the states that they had to obey within their borders how they acted.
 
 [01:27:03] Art Bell:  
 All right, listen. We've got a. We're now running short of time. All right,
@@ -1987,7 +1987,7 @@ Mm-hmm.
 And if I want to go with a white guy, I get criticized by the blacks. Yep. blacks. I'm kind of stuck between two worlds.
 
 [02:14:34] Art Bell:  
-I sympathize with you. However, I guess you've got to take the position that you are autonomous, and they can go straight to hell. You know, as far as I'm concerned, that's that's the way I feel about those people. They don't like it. They call me a race traitor. They can go straight to hell. I don't care about them.
+I sympathize with you. However, I guess you've got to take the position that you are autonomous, and they can go straight to hell. You know, as far as I'm concerned, that's the way I feel about those people. They don't like it. They call me a race traitor. They can go straight to hell. I don't care about them.
 
 [02:14:59] Caller 29:  
 Well, maybe we do agree on.
@@ -2005,7 +2005,7 @@ All right.
 Yeah. Okay.
 
 [02:15:05] Art Bell:  
-Thank you, dear. Take care. They're just part of the problem. They're the haters, the people wasting their energy with hate, non-productive, energy-absorbing hate. It's it's becoming almost mania. First time.
+Thank you, dear. Take care. They're just part of the problem. They're the haters, the people wasting their energy with hate, non-productive, energy-absorbing hate. It's becoming almost mania. First time.
 
 [02:15:22] Caller 30 (Roy):  
 Hi, Art. This is Roy from Wisconsin, but I'm in California right now.
@@ -2023,7 +2023,7 @@ Three triple E.
 I think you're just rechecked that it's 3WE. Three, I'm sorry, 3WE. Excellent station. I've listened to them many times.
 
 [02:15:40] Art Bell:  
-Oh yes. Oh, where, where? I'm, I'm, I'm curious. Where do you manage to hear them from where to where?
+Oh yes. Oh, where, where? I'm curious. Where do you manage to hear them from where to where?
 
 [02:15:46] Caller 30 (Roy):  
 Oh, geez, thirty-eight states have all covered that. All over East Coast, Midwest, down into the South, down in Texas. I mean, depends on the weather, but real big area.
@@ -2272,7 +2272,7 @@ Yes.
 And I truly believe that people that come into this world, bi racial or tri racial, are blessed because they're born knowing both sides, and they will never know the prejudice and the hatred that these other people know.
 
 [02:29:31] Art Bell:  
-I thank you for the call. Well, as I said, my attitude about people who spend their time in racial hatreds is my attitude is is apparent. I've I've said it many times. It's a waste of human energy. It's destructive to the country, and for some indecipherable reason, it appears to be on the increase. And these are sick, sad individuals. West of the Rockies, you're on the air.
+I thank you for the call. Well, as I said, my attitude about people who spend their time in racial hatreds is my attitude is is apparent. I've said it many times. It's a waste of human energy. It's destructive to the country, and for some indecipherable reason, it appears to be on the increase. And these are sick, sad individuals. West of the Rockies, you're on the air.
 
 [02:30:05] Caller 35:  
 Yeah, hi. This is Salt Lake.
@@ -2661,7 +2661,7 @@ Yes,
 It seems that the success becomes being punished.
 
 [02:50:06] Art Bell:  
-Yes, that's that's correct.
+Yes, that's correct.
 
 [02:50:07] Caller 40:  
 By higher taxes and such,
