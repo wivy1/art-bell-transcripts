@@ -336,8 +336,8 @@ Well, it's like we're we are a life form. You and I and we're a life form, and w
 [00:46:08] Art Bell:  
 All right. I want my audience to hear something. This is too synchronistic not to do. You heard it months ago. It's my favorite group in all the world, Robert. So rest for a moment. This, ladies and gentlemen, after our discussion, I think you ought to hear. This is Cusco. No, it isn't. That's not Cusco. That isn't what I want. That's a very nice song, but that isn't what I want. This is Cusco, and this is something called Ghost Dance. And I'm going to do something I don't normally do, and I'm going to let it go. Listen very carefully. Michael Holm and Cusco. It's called Ghost Dance.
 
-[00:51:24] Unknown Speaker 1:  
-This is CBC.
+[00:51:23] Art Bell:  
+From the High Desert, this is CBC.
 
 [00:53:48] Heather Fraley:  
 USA Radio Network News. This is Heather Fraley. Since 1993, Israel has handed over much of the Gaza Strip and parts of the West Bank to Yasser Arafat's Palestinian Authority. Now Israel says it will re-enter those areas if necessary to seize terrorists. The crackdown is in response to Wednesday's double suicide bombings that killed 13 innocent people. The death toll was the highest in an attack since Prime Minister Benjamin Netanyahu won election last year. An aide to Netanyahu says the prime minister is hoping to save the peace process by a 180-degree change. The House plans to debate and vote on a tax cutting plan Thursday. They gave the balanced budget deal overwhelming approval on Wednesday. Budget Committee Chairman John Kasich of Ohio proudly called the package a triumph of cooperation.
@@ -348,7 +348,7 @@ The message here today is that people working together with a great goal in mind
 [00:54:45] Heather Fraley:  
 Congress is trying to wrap up work on the plan to balance the budget and cut taxes before they begin a month-long vacation Friday. Evacuations continue through the eastern plains of Colorado Wednesday after storms brought flooding in Sterling. Police Corporal Jim Coody says they're starting to tell people to move to higher ground.
 
-[00:55:01] Unknown Speaker 2:  
+[00:55:01] Jim Coody (recording):  
 We're advising everybody that's in danger to move west. Some people are willing to go. Most are. Some aren't.
 
 [00:55:11] Heather Fraley:  
@@ -366,13 +366,13 @@ Senator Fred Thompson says he won't cooperate with the White House on campaign f
 [00:57:46] Heather Fraley:  
 The threat of a strike by New Jersey state prison guards is over after Governor Christie Whitman agreed to buy them protective vests. The officers had threatened a walkout when one of their colleagues was stabbed to death by a prisoner with a homemade knife. This guard at Northern State Prison in Newark is unhappy that it took a death to get the state to act.
 
-[00:58:04] Unknown Speaker 3:  
+[00:58:04] Unknown Speaker 1 (recording):  
 I was devastated, being the fact that I'm an officer and it's something that could have happened to me. It just came down on me as devastation.
 
 [00:58:13] Heather Fraley:  
 Union officials have been pressing for body armor to be supplied to their members since February. 15 Mexican prison guards needed hospital treatment Wednesday after inmates who cooked their meals spiked the food with drugs in a failed escape plan. None of the inmates at the prison managed to escape. Most of the guards were treated and released, but one remains in the hospital. It's a tradition for inmates to prepare the meals for the guards, but this was the first escape attempt of its kind. Heather Fraley, USA Radio Network.
 
-[00:58:54] Unknown Speaker 4 (recording):  
+[00:58:54] Unknown Speaker 2 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [01:00:07] Ross Mitchell (recording):  
@@ -680,7 +680,7 @@ The militant Muslim Hamas group is claiming responsibility and has given Israel 
 [01:56:16] Heather Fraley:  
 A landslide at a popular Australian ski resort demolished two lodges, but rescue workers are unable to search for survivors because the area is so unstable. Senior Constable John Perry says police and fire rescue squads are standing by to go in as soon as experts figure out how to keep the mountain slide from continuing to slide.
 
-[01:56:35] Unknown Speaker 5:  
+[01:56:35] John Perry (recording):  
 It caused two staff ski lodges, one called Carinya and one called Bimbadeen, ski lodges to collapse on each other, and as a result, there are a number of people trapped. We think about 20 people.
 
 [01:56:49] Heather Fraley:  
@@ -695,7 +695,7 @@ Police raided a five-story, multi-million-dollar mansion in exclusive Bel Air, w
 [01:58:23] Heather Fraley:  
 A new study says women may be able to reduce their risk of breast cancer by adopting a Japanese-style diet rich in fish oils, vegetables, and soy products, researchers say that women were able to change the composition of their breast tissue and plasma after three months on the altered diet. This is Heather Fraley on the USA Network.
 
-[01:58:53] Unknown Speaker 4 (recording):  
+[01:58:53] Unknown Speaker 2 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:00:40] Art Bell:  
@@ -761,7 +761,7 @@ Some of the guests on Coast to Coast AM are so interesting that they have listen
 [02:23:16] Art Bell (recording):  
 Is there such a thing as life beyond this life? That's one of the questions forming the basis of a program called Dreamland. I'm the host, Art Bell.
 
-[02:23:25] Unknown Speaker 6 (recording):  
+[02:23:25] Unknown Speaker 3 (recording):  
 On Dreamland this weekend, Jim and Pat Fregia, authors of Know Your Dreams, Know Yourself. Don't you dare miss it!
 
 [02:23:32] Art Bell (recording):  
@@ -1064,8 +1064,14 @@ Yeah, they're exactly right. The news reports. Stay where you are, Robert. We'll
 [02:53:44] Heather Fraley:  
 USA Radio Network News. This is Heather Fraley. Newark International Airport was closed early Thursday after a Federal Express cargo plane crashed on approach. This worker named Mike describes the location of the crash.
 
-[02:53:59] Unknown Speaker 7:  
-About 200 feet away from Terminal B, Delta Airlines. Okay, thanks. So it's I mean right by the main terminal here.
+[02:54:00] Unknown Speaker 4 (recording):  
+About 200 feet away from Terminal B, Delta Airlines.
+
+[02:54:06] Unknown Speaker 5 (recording):  
+Okay, thanks.
+
+[02:54:07] Unknown Speaker 4 (recording):  
+So it's, I mean, right by the main terminal here.
 
 [02:54:09] Heather Fraley:  
 Authorities say none of the seven people on board was hurt. The airport is remaining closed indefinitely, causing delays around the country. Officials say they're still investigating the cause of the crash. After passing the balanced budget deal in one day, the House plans to debate and vote on a tax-cutting plan Thursday. Representative Mark Neumann of Wisconsin, a leading deficit hawk, celebrated the balanced budget plan.
@@ -1094,13 +1100,13 @@ There's no question that the blocking agent plus the radiation is better than th
 [02:58:18] Heather Fraley:  
 Dr. Lang co-authored an editorial accompanying the study, which appears in the latest edition of the New England Journal of Medicine. A Florida judge ruled Wednesday that tobacco companies cannot use public knowledge of the dangers of smoking as a defense. The decision comes two days before the trial of Florida's billion-dollar Medicaid lawsuit. Lawyers for the tobacco industry are now stripped of their key defense. This is Heather Fraley, USA Network.
 
-[02:58:52] Unknown Speaker 4 (recording):  
+[02:58:52] Unknown Speaker 2 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll-free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [03:00:36] Art Bell:  
 Good morning, everybody. My guest is Native American Robert Ghost Wolf. And I'll tell you what, we'll get back to him and your phone calls in a moment. First of all, though, a couple of quick items. Tomorrow night's program is one you don't want to miss. Believe me, trust me. I cannot disclose right now who it's going to be and what it's going to be about, but I can tell you this: it will be about events that may shape and change the earth. Don't miss it. Friday night, John Oates, David John Oates, and reversals on Colonel Corso and more. That's ahead tonight. Robert Ghost Wolf and one more little item. How about coming to chat for a little while? Since I've got Robert's last cry manuscript as a photograph, I'm otherwise occupying a computer right now, and I'm in the Grassy Knoll. Do you know where that is? It's on America Online. If you'd like to join us for a chat, come on in. Now, how do you get to the Grassy Knoll? It's simple. You log on to America Online and go up there and just punch keyword. And when you get keyword, type in my name, Art Bell, A-R-T-B-E-L-L. When you get there, you'll see a little thing says Grassy Knoll. Click on it. In there, you will find people saying many things about many things. That's the Grassy Knoll chat going on right now. Love to see you in there.
 
-[03:03:17] Unknown Speaker 8 (recording):  
+[03:03:17] Unknown Speaker 6 (recording):  
 What could be more cutting edge than Art's unique guests or his phenomenal website? The answer, you. Now, you, the listener, can help decide the content of the Art Bell After Dark newsletter. Send in your stories, photos, artwork, strange experiences, even news clippings. The best submissions will be published in the After Dark newsletter. You'll continue to get photos from Art's website and Art's articles as well as stories and pictures you send in. You won't want to miss a single issue. To subscribe, call 1-800-917-4278, or send $39.95, foreign a little more, to P.O. Box 3130, Central Point, Oregon 97502. Send your submissions to the same address. Articles must be typed. Do not send originals of photo or art as submissions become property of CBC. Subscribe now. Call 1-800-917-4278. 1-800-917-4278.
 
 [03:04:15] Art Bell:  
@@ -1591,7 +1597,7 @@ It's very handy, very prudent to have a crew member on board who can act as a ba
 [03:58:14] Heather Fraley:  
 NASA says Lawrence will still fly on this U.S. shuttle mission to pick up Michael Foale, but Dr. David Wolf will remain aboard Mir for the extended stay. The Justice Department says three Columbia HCA healthcare executives have been charged with fraud in a federal probe into an alleged billing scam, a federal grand jury in Florida indicted the executives on five counts of alleged conspiracy to submit false cost reports under U.S. healthcare programs, Medicare fraud, and making false statements. Heather Fraley, USA Network.
 
-[03:58:53] Unknown Speaker 4 (recording):  
+[03:58:53] Unknown Speaker 2 (recording):  
 You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [04:00:34] Art Bell:  
