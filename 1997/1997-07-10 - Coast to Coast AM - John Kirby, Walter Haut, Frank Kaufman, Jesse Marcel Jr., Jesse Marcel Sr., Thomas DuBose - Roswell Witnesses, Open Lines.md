@@ -1907,7 +1907,7 @@ And I was born naturally.
 Uh-huh.
 
 [02:25:15] Caller 12 (Sam):  
-Well, the for some reason the people that are genetically perfect took over the government, and see, I was originally in the space academy, and—
+Well, the for some reason the people that are genetically perfect took over the government, and see, I was originally in the space academy, and-
 
 [02:25:30] Art Bell:  
 You were a space cadet.
@@ -2111,7 +2111,7 @@ All right. Well, thank you very much. I appreciate it. I don't think it's just a
 West of the Rockies, you're on the air.
 
 [02:35:25] Caller 15:  
-Oh, uh, yes, I just had to turn my—
+Oh, uh, yes, I just had to turn my-
 
 [02:35:26] Art Bell:  
 You're going to have to speak up, good and loud, and get close to your phone.

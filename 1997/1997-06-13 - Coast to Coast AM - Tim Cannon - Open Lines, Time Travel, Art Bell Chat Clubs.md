@@ -177,7 +177,7 @@ Yes. Yes. Yeah, into the intensive care.
 Yes.
 
 [00:23:41] Caller 2 (Joyce):  
-Okay, my mind is just on my work, so I get off, and I go over and I reach up to press the button, and there's no button. And I turn around and look at the doors. They're not automatic doors. They are wooden, uh—
+Okay, my mind is just on my work, so I get off, and I go over and I reach up to press the button, and there's no button. And I turn around and look at the doors. They're not automatic doors. They are wooden, uh-
 
 [00:23:57] Art Bell:  
 Wow.
@@ -2282,7 +2282,7 @@ East of the Rockies, you're on the air. Hi.
 Hi, Art. How you doing?
 
 [02:17:19] Art Bell:  
-Um, actually—
+Um, actually-
 
 [02:17:20] Caller 26:  
 Pretty overwhelmed.
@@ -2612,7 +2612,7 @@ That's a very macro-minded view of time.
 Thank you.
 
 [02:28:49] Art Bell:  
-Well, you're welcome if you want to take it that way. It's macro-minded. In other words, it's a very and look. There's really nothing wrong with that. If you want to feel that way, that's fine. But I don't think it's a waste of time at all. As a matter of fact, I was—
+Well, you're welcome if you want to take it that way. It's macro-minded. In other words, it's a very and look. There's really nothing wrong with that. If you want to feel that way, that's fine. But I don't think it's a waste of time at all. As a matter of fact, I was-
 
 [02:29:08] Caller 29:  
 Supposed to be a play on words, actually, but I see. I wanted to keep this light, actually. I think I love your show, and, you know, I've been trying to call you for two weeks, and I can't believe I got through.

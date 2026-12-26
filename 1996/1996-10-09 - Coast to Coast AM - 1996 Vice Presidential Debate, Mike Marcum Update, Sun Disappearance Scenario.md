@@ -85,7 +85,7 @@ Yes,
 Did not.
 
 [00:23:23] Art Bell:  
-I thought I made it. I thought I made it abundantly clear that—
+I thought I made it. I thought I made it abundantly clear that-
 
 [00:23:25] Caller 2 (Jake):  
 No, you were disappointed in them, but you never really said.
@@ -635,7 +635,7 @@ No, you don't.
 Yes, I do.
 
 [01:04:52] Caller 10 (Radio Free America):  
-Let me go off, and then you take them for another. Look, you want to—
+Let me go off, and then you take them for another. Look, you want to-
 
 [01:04:56] Art Bell:  
 You want to come after me, brother? Come after me. Don't come on here and give me kissy face when you're on here, and then go on some other talk show on another radio station
@@ -1125,7 +1125,7 @@ Ah, you know, I don't know. There's so much in America today going on. I just I 
 Well, having said all that, if the sun didn't come up tomorrow morning, what would you conclude?
 
 [01:25:19] Caller 15:  
-I would I would think something was drastically wrong. I would think somebody probably put a great big shield up. Somehow they did some mirrors or something and and—
+I would I would think something was drastically wrong. I would think somebody probably put a great big shield up. Somehow they did some mirrors or something and and-
 
 [01:25:32] Art Bell:  
 Cut our sun off.
@@ -1936,7 +1936,7 @@ But what I was thinking of, what if something came out?
 Well, how do we know? How do—how do we know it didn't?
 
 [02:12:20] Caller 26 (Jay):  
-That's what I'm saying. Maybe, you know, something big and nasty came out and—
+That's what I'm saying. Maybe, you know, something big and nasty came out and-
 
 [02:12:25] Art Bell:  
 Ate him?
@@ -2236,7 +2236,7 @@ Yes.
 And I checked with my local library, and you can schedule time, and you can get online for 15 minutes for free.
 
 [02:28:33] Art Bell:  
-That's a fact. That's a fact, and you could make—
+That's a fact. That's a fact, and you could make-
 
 [02:28:35] Caller 31 (Donna):  
 So you might want to pass that along.

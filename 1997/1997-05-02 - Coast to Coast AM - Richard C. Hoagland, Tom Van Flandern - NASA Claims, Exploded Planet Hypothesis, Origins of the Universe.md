@@ -2360,7 +2360,7 @@ True.
 I mean, I could go out. I live in New York City, or right across the river, and it's very bright. You can almost see nothing. I literally could take friends out in the middle of our street, in front of the house, and pass the streetlights, point up, and see Hale-Bopp when it was in the upper skies here in April, without anything. Just just looking at it.
 
 [02:54:37] Art Bell:  
-Try and imagine what it looked like where I am. From—
+Try and imagine what it looked like where I am. From-
 
 [02:54:40] Richard C. Hoagland:  
 Yeah, I've been trying.

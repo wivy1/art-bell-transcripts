@@ -1046,7 +1046,7 @@ That's all right.
 Yeah.
 
 [01:38:54] Malachi Martin:  
-Provided you honor Christ and—
+Provided you honor Christ and-
 
 [01:38:57] Caller 3:  
 Oh yes. It's a strange combination, but as most Wiccans find a place that's comfortable for themselves. I've started a couple of covens, and that was one of the main things that I would present to the people: is for them to find a place for them that was comfortable.

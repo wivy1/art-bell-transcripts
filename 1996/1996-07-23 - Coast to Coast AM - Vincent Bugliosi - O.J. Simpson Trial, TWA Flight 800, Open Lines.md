@@ -2457,7 +2457,7 @@ It doesn't mean that they're Democrat or Republican. It means that we-
 All right. Yeah, but Democrat or Republican—
 
 [02:47:46] Caller 28:  
-Every American—
+Every American-
 
 [02:47:48] Art Bell:  
 Yeah, but Democrat or Republican counts when you're talking about the kind of money and priorities of where that money is going to go. I've got to run, dear. Thank you. Look, the danger is not over. This lady is right. There's a lot of different ways to die, but I wouldn't want to be the guy sitting in front of the Senate committee trying to explain why it is I decided not to build a reasonable shield against a ballistic weapon. After several million people had died, would you?

@@ -2398,7 +2398,7 @@ That's what it's called. I've, I've, I don't know. It's just over the last, I'd 
 Yes, I know.
 
 [02:13:25] Caller 30:  
-You can feel it, it's like—
+You can feel it, it's like-
 
 [02:13:27] Art Bell:  
 It's actually instinctual, and we feel it as animals feel a coming earthquake. We feel what's coming, and so that's all there is to it. It's instinctual. People feel it. I felt it, maybe a little early, and I wrote a book about it, and that's why it's going like it's going because there's a mass instinctual understanding of what's going on.
@@ -2623,7 +2623,7 @@ Yeah, well.
 It's not that, and I want to be clear because people get in my case for this. It's not that I don't think that there can be channeling. It's that I think it's too easy to fake.
 
 [02:21:48] Caller 32:  
-Yeah, I suppose. But why would anyone want to do that? I guess—
+Yeah, I suppose. But why would anyone want to do that? I guess-
 
 [02:21:52] Art Bell:  
 Oh.

@@ -2090,7 +2090,7 @@ Fairly clear, yeah, grainy, but in other words, they were not they were not inte
 Yeah, but it was still pretty good, I thought.
 
 [02:33:16] Art Bell:  
-I thought so too. It—
+I thought so too. It-
 
 [02:33:17] Caller 38 (Ron):  
 A definite long cylinder there with a light at the bottom end of it.

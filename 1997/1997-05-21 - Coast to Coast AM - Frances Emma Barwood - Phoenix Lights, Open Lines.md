@@ -311,7 +311,7 @@ That's true. And yet with this, they felt that this was perfectly justified. I f
 Sure.
 
 [00:25:50] Frances Emma Barwood:  
-Unfortunately, I was the only one on the council that felt that way. And, um, I had—
+Unfortunately, I was the only one on the council that felt that way. And, um, I had-
 
 [00:25:56] Art Bell:  
 I find that incredible.
@@ -2042,7 +2042,7 @@ Forty-one.
 Mm-hmm.
 
 [02:16:54] Art Bell:  
-Um, yeah, but you're old enough that when you were younger, it wasn't cool. I mean, heroin, my God. When I was a child, a little older than you are, when I was a child, heroin, was about the worst thing anybody could imagine. Being a heroin addict—
+Um, yeah, but you're old enough that when you were younger, it wasn't cool. I mean, heroin, my God. When I was a child, a little older than you are, when I was a child, heroin, was about the worst thing anybody could imagine. Being a heroin addict-
 
 [02:17:13] Caller 18:  
 Yeah.
@@ -2192,7 +2192,7 @@ Didn't think so. Well, that's right. I'm getting WebTV thanks to Silver Charm.
 Are you now?
 
 [02:24:00] Caller 21 (Carl):  
-Yes, I—like I said, I picked the—
+Yes, I—like I said, I picked the-
 
 [02:24:01] Art Bell:  
 Let me tell you a little secret. We are soon going to be advertising WebTV.
@@ -3127,7 +3127,7 @@ Holy cow!
 It was hovering over a major U.S. city. Phoenix is a major U.S. city by any measure, and this poor city council lady, all she did was go to the city council and ask that there be some sort of investigation, and you know the usual has happened to her.
 
 [03:09:02] Caller 30 (Morris):  
-Right. Huh. So now, see, that amazes me because if as many people supposedly has seen has seen this, excuse me, and have the proof—
+Right. Huh. So now, see, that amazes me because if as many people supposedly has seen has seen this, excuse me, and have the proof-
 
 [03:09:13] Art Bell:  
 Mm-hmm. Oh yeah, it's been on.

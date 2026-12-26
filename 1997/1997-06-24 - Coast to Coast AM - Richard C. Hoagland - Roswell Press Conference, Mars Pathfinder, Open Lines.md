@@ -2874,7 +2874,7 @@ It wouldn't work because the Earth is moving and the universe is moving. And if 
 Well, yeah, but if you went back in time, you'd go back to a time when the Earth was in a particular place at that time. Think about it.
 
 [02:59:49] Caller 43:  
-Would you? I mean—
+Would you? I mean-
 
 [02:59:50] Art Bell:  
 Yeah. Yeah. In other words, I see what you're saying. In other words, the Earth is constantly moving. So if you went back in time, you'd end up in outer space. No, not really, because you went back in time totally. You'd go back to the time when the Earth was in that particular spot. You see. Ah, by the way, somebody sent me a fax. Where is it? It was the the Eloi and the. Oh, gun it! I lose these faxes. I get them and I lose them. And it was a preacher who sent it to me too. Well, it's a mess in here. You know, by the time this show is down to its last hour, I literally have hundreds and hundreds of faxes in here, and I begin to get them lost, so I'll find that one. West of the Rockies, you're on the air. Hello.
@@ -2946,7 +2946,7 @@ Wow.
 And I am in the top five finalists for something called the Marconi Award.
 
 [03:02:47] Caller 45:  
-Ah, that's a—
+Ah, that's a-
 
 [03:02:48] Art Bell:  
 Um, along—along with Dr. Laura Schlessinger,
@@ -3027,13 +3027,13 @@ But it was kind of blurry and digitized, like most of them. Those videos are. Bu
 Mmm. I saw. This was about three or four weeks ago. Courtney Brown put some big statement up there about how he thought he had found something wrong with his remote viewing protocols, and they were doing a complete review of everything they were doing.
 
 [03:05:44] Caller 46:  
-Mm-hmm. Well, I know you had sort of a falling out with Courtney back in—
+Mm-hmm. Well, I know you had sort of a falling out with Courtney back in-
 
 [03:05:48] Art Bell:  
 Sort—sort of?
 
 [03:05:50] Caller 46:  
-Sort of, about the—
+Sort of, about the-
 
 [03:05:50] Art Bell:  
 Sort of?

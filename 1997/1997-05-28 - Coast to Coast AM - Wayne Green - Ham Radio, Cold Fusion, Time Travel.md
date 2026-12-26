@@ -3074,7 +3074,7 @@ Live free or die. You bet.
 Yeah, uh-huh. Well, then why aren't there people dead all over New Hampshire?
 
 [02:36:44] Wayne Green:  
-Because—
+Because-
 
 [02:36:44] Art Bell:  
 You don't have to answer that.

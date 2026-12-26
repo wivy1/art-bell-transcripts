@@ -2371,10 +2371,10 @@ Just a couple of things. I'd heard a caller last night who had made some comment
 Yes,
 
 [02:52:38] Caller 13 (Tim):  
-I just wanted to clarify part of that. The gentleman who did burn the flag was an American citizen with—
+I just wanted to clarify part of that. The gentleman who did burn the flag was an American citizen with-
 
 [02:52:45] Art Bell:  
-That's what—
+That's what-
 
 [02:52:45] Caller 13 (Tim):  
 holds a dual citizenship.

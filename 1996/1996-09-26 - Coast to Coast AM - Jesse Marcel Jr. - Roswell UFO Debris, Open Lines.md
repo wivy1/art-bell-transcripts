@@ -2035,7 +2035,7 @@ Yes.
 Can you play it back and I'll check and see if it sounds like anything we use?
 
 [01:50:33] Art Bell:  
-I'd have to go hunt up the number again. I did that the other day. You didn't hear it when I—
+I'd have to go hunt up the number again. I did that the other day. You didn't hear it when I-
 
 [01:50:37] Caller 16:  
 I heard it, but I just wanted to see if it sounded anything like ours.

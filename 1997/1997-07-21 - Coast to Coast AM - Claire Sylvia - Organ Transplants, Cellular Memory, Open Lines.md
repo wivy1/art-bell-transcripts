@@ -77,7 +77,7 @@ Everybody, virtually. But here, let me get a breath of fresh air here. Ah, that 
 Yes, and the one I saw, Tony. Don't forget that one. Yeah. Where are we going? There are triangles. Yes.
 
 [00:18:21] Caller 2 (Tony):  
-Yes, and I just thought that was kind of funny, and I brought up on Michael Reagan's show the triangle in Phoenix, and that three and a half months later they talked about it on ABC, NBC, CBS, and you know I couldn't believe it. Michael Reagan, being who he is and an information source, that he had never heard of this UFO sighting, nor—
+Yes, and I just thought that was kind of funny, and I brought up on Michael Reagan's show the triangle in Phoenix, and that three and a half months later they talked about it on ABC, NBC, CBS, and you know I couldn't believe it. Michael Reagan, being who he is and an information source, that he had never heard of this UFO sighting, nor-
 
 [00:18:46] Art Bell:  
 Really?
@@ -880,7 +880,7 @@ Dateline, and he was also familiar with much more resolution than what the show 
 All right.
 
 [00:57:12] Caller 17:  
-Also—
+Also-
 
 [00:57:12] Art Bell:  
 Do you wanna, do you wanna hold on during the break, which we have to go to right now? We have no choice. Yes, this is a very, very interesting story. Six out of ten murderers show this anomaly. Think of the implications. Well, there is a raging argument going on. Here's another fact about these new crop circles: "Art, although it is a truly beautiful crop circle, is not a star of David. It is more of a pentagram of occult lore." And then this: "Art, I don't know what these people are looking at—but the star below is clearly a star of David. Two interlocking triangles. You were right." Well, I don't know. Maybe it depends on which one that you're looking at. I have no idea. All I do know is that these things are so absolutely astounding, that you've got to get up and see them. Even if you've got to borrow a friend's computer, they're brand new ones. You'll see it in the news area, the beginning of the news area on the website, and they are astounding. And I do not believe that any human being could have done them. They are at www.artbell.com. And you are back on the air again. Hello.

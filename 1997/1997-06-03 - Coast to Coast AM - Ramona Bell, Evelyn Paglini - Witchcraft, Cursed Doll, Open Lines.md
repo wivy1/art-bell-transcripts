@@ -914,7 +914,7 @@ I am so glad that you are on this station. I actually heard you on there Friday 
 Well, here's what here's the thing. You see, usually when we get a new affiliate, we try and let them run the program for a day or two to be sure that technically it's working before we announce the fact that they were, they are there.
 
 [01:30:22] Caller 8 (Michelle):  
-It was really strange because I came across it and I was so excited because otherwise I have to the best signal that I can pick up is WBT out of Charlotte, North Carolina, and this is so much better. It's great. And I—
+It was really strange because I came across it and I was so excited because otherwise I have to the best signal that I can pick up is WBT out of Charlotte, North Carolina, and this is so much better. It's great. And I-
 
 [01:30:39] Art Bell:  
 And you're actually in Orlando?
@@ -944,7 +944,7 @@ Yeah.
 Okay, that's cool. Well, then that's a good station to be on. Big one, 50,000 watts.
 
 [01:31:04] Caller 8 (Michelle):  
-Oh yeah, it's great. It's coming in nice and clear, and I'm really happy that you know because I knew that you were saying that you were gonna possibly be on that station, and I was just waiting for that moment because every other channel fades out when you're listening to—
+Oh yeah, it's great. It's coming in nice and clear, and I'm really happy that you know because I knew that you were saying that you were gonna possibly be on that station, and I was just waiting for that moment because every other channel fades out when you're listening to-
 
 [01:31:20] Art Bell:  
 How do you think the people of Orlando will react to this program?
@@ -1403,7 +1403,7 @@ I know, but I well, I hate at the.
 I know you're just.
 
 [01:48:47] Art Bell:  
-You know what I want. You know what—
+You know what I want. You know what-
 
 [01:48:49] Caller 13:  
 I know exactly what you want.
@@ -1607,7 +1607,7 @@ Good. Then I can because one thing I've hated is when you've had some of your gu
 and you missed the last hour. I know, I hear you, but more importantly, it might back up an hour. I'm not saying they're going to do it, but in other words, instead of beginning to carry it at two, which is when we begin it here, they could begin to carry it at one instead. See what I'm saying?
 
 [01:55:14] Caller 15 (Jim):  
-Yeah. Hopefully, we do. Otherwise, I have to start tuning around for DXing on—
+Yeah. Hopefully, we do. Otherwise, I have to start tuning around for DXing on-
 
 [01:55:18] Art Bell:  
 Well, give them a call, and I always say this to people: ask nicely.

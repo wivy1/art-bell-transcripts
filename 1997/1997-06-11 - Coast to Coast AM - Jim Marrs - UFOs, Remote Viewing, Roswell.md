@@ -2331,7 +2331,7 @@ Thank you.
 All right?
 
 [03:20:28] Caller 20 (Kathy):  
-All right, and—
+All right, and-
 
 [03:20:29] Art Bell:  
 Thank you.
@@ -2481,7 +2481,7 @@ I just want to tell you how much I really appreciate your show.
 Thank you.
 
 [03:25:21] Caller 22:  
-Recently, I called another—
+Recently, I called another-
 
 [03:25:23] Art Bell:  
 Oh, would you, uh, is that the radio on there?

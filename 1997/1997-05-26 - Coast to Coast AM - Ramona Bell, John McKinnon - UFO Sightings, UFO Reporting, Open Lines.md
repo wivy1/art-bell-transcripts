@@ -395,7 +395,7 @@ All right. Well, thank you very much. It is without a doubt the second great sig
 Mm-hm.
 
 [00:31:17] Art Bell:  
-Excuse me, of our—
+Excuse me, of our-
 
 [00:31:17] Ramona Bell:  
 Our lives.
@@ -1208,7 +1208,7 @@ That's almost all.
 Yes.
 
 [01:15:46] Caller 14:  
-Okay. See, my assumption is number one the reason that the police chief got involved is could be due to the fact that possibly a show like you were you know having on the radio could cause some type of—
+Okay. See, my assumption is number one the reason that the police chief got involved is could be due to the fact that possibly a show like you were you know having on the radio could cause some type of-
 
 [01:15:59] Art Bell:  
 TV, TV.
@@ -1776,10 +1776,10 @@ Wouldn't they laugh at me if I gave them my handwritten version of this thing? Y
 They probably wouldn't like that. Right. You should be doing it on a word processor.
 
 [01:50:29] Caller 26 (Dave):  
-Which I have no access. I'm just, I, I, not really capable of writing a book myself. I am capable of telling the story, which is pretty outrageous, but at the same time—
+Which I have no access. I'm just, I, I, not really capable of writing a book myself. I am capable of telling the story, which is pretty outrageous, but at the same time-
 
 [01:50:39] Art Bell:  
-Well, I—
+Well, I-
 
 [01:50:39] Caller 26 (Dave):  
 I, I didn't need help.
@@ -2684,7 +2684,7 @@ I think in about another month or so, they're going to begin carrying another ho
 Well, great because I wrote to them like a month or two ago, and I just got a letter back, and it said that the person who's on before you, which is a really aggravating person to me. Their contract's going to be up this October, so I was calling to let all the Dallas, you know, KLIF listeners, call the station and tell them we want Art Bell.
 
 [02:24:52] Art Bell:  
-Well—
+Well-
 
 [02:24:53] Caller 38 (Kate):  
 We want all of it.

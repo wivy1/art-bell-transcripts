@@ -391,7 +391,7 @@ Yeah, I, I, he's just. He's a
 One of a kind, sir.
 
 [00:34:11] Caller 6 (Wes):  
-Certainly, certainly a one of a kind. But I don't know if you've ever read any of his books. I've read several of them, and there's several things that he kind of talks about, and there's a kind of a side to him and what he presents in his material that I've never heard on your show, and I've only heard him, I think, maybe twice. I—
+Certainly, certainly a one of a kind. But I don't know if you've ever read any of his books. I've read several of them, and there's several things that he kind of talks about, and there's a kind of a side to him and what he presents in his material that I've never heard on your show, and I've only heard him, I think, maybe twice. I-
 
 [00:34:28] Art Bell:  
 What aspect of Malachi have you not heard?
@@ -3179,7 +3179,7 @@ Well, I got a couple riddles for you. Was given to me by my father, and they see
 Let me hear it. I generally don't like this whole thing.
 
 [02:51:18] Caller 34 (Joe):  
-Okay, Dad. The first thing Dad told me was, "How can you say you've been there if you've never been there before?" That was one. I think my answer to it was—
+Okay, Dad. The first thing Dad told me was, "How can you say you've been there if you've never been there before?" That was one. I think my answer to it was-
 
 [02:51:30] Art Bell:  
 Let me stop you right there. How can you say you've been there if you've never been there before? Where is the riddle in that? That's just common sense.

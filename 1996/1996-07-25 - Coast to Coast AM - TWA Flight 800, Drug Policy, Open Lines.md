@@ -2317,7 +2317,7 @@ Oh, it's kind of quiet. I want to make a comment about—somebody was talking ea
 Oh yes.
 
 [02:04:07] Caller 30 (Chris):  
-And—
+And-
 
 [02:04:08] Art Bell:  
 Yeah, I said, how many appeals? None.
@@ -2344,7 +2344,7 @@ Well, what has made me a believer in that occurrence is the number of people, as
 Exactly. Exactly.
 
 [02:05:29] Art Bell:  
-So, so we have a process of appeals, frustrating as it is, and maybe, maybe even too lengthy as it is for a reason. We've got that for a reason, and I sure wouldn't want to just cart him straight off to the gallows. I am—
+So, so we have a process of appeals, frustrating as it is, and maybe, maybe even too lengthy as it is for a reason. We've got that for a reason, and I sure wouldn't want to just cart him straight off to the gallows. I am-
 
 [02:05:41] Caller 30 (Chris):  
 Oh no, no, that was. I mean, like I said, I'm all for everybody getting what they deserve, as far— But you'd have to be careful. I mean, that would be a terrible thing to really have happen to somebody if they didn't deserve it.
@@ -2714,7 +2714,7 @@ Okay, I'll go ahead and do that then. And if you like the way these pictures loo
 All right, sir. Well, I'll await what Graham says. Some of the best minds in the world have gone to work on the problem of how the pyramids could have been built. And some of the best scientists with ramps at certain angles and so forth and so on have not figured it out. His idea sounds interesting. I'd like to see it run by somebody like Graham. West of the Rockies, you're on the air. Hi.
 
 [02:20:40] Caller 35 (Jim):  
-Yeah, Art. Glad to finally get—
+Yeah, Art. Glad to finally get-
 
 [02:20:43] Art Bell:  
 Glad, glad to hear you, sir. But I can barely hear you. You're going to have to get into that.
@@ -2911,7 +2911,7 @@ Yeah, I was calling because my husband had an experience where he visioned. Have
 The Borg show.
 
 [02:25:17] Caller 37 (Nikki):  
-Yeah, it's like a ship where all these beings are one, and they—
+Yeah, it's like a ship where all these beings are one, and they-
 
 [02:25:26] Art Bell:  
 Of, of one, of one mind.
@@ -2935,7 +2935,7 @@ Well, my husband had an experience where he felt like he was being summoned to j
 Uh-huh.
 
 [02:25:42] Caller 37 (Nikki):  
-And he turned it down, and it was—
+And he turned it down, and it was-
 
 [02:25:46] Art Bell:  
 Good for him. I'm all for individualism.
@@ -2995,7 +2995,7 @@ Well, because I trust him.
 You'll be Borged.
 
 [02:26:54] Caller 37 (Nikki):  
-And I don't think that that—
+And I don't think that that-
 
 [02:26:56] Art Bell:  
 Yeah, but, but—hey, look, how many horror movies have you ever seen in your life?
@@ -3055,13 +3055,13 @@ This is Morty from Tucson.
 Yes, sir.
 
 [02:27:48] Caller 38 (Morty):  
-Before I ask you my question, I'd like to tell you that I did get it. Your—
+Before I ask you my question, I'd like to tell you that I did get it. Your-
 
 [02:27:53] Art Bell:  
 No, no, no. Don't you give it away until, until the first hour of the Richard Hoagland show. Nobody's allowed to give it away.
 
 [02:28:00] Caller 38 (Morty):  
-Oh, certainly. I understand that, and you also don't want to know how you did it either. But I just want to say that—
+Oh, certainly. I understand that, and you also don't want to know how you did it either. But I just want to say that-
 
 [02:28:06] Art Bell:  
 You got it?
@@ -3115,10 +3115,10 @@ Oh, so there were definitely two types.
 Yeah, you would have to hear the interview, and at some point, we will no doubt replay that latest one.
 
 [02:29:39] Caller 38 (Morty):  
-Right, because that's basically what I was wondering: whether or not these aliens they're actually in spacesuits, or and if people who have had other experiences with them have not been able to distinguish between their actual physical flesh and the—
+Right, because that's basically what I was wondering: whether or not these aliens they're actually in spacesuits, or and if people who have had other experiences with them have not been able to distinguish between their actual physical flesh and the-
 
 [02:29:53] Art Bell:  
-He said they were thin and willowy and not strong, and he was able to push one, which he did. I, you know, it'd be hard to go back through the whole interview, but—
+He said they were thin and willowy and not strong, and he was able to push one, which he did. I, you know, it'd be hard to go back through the whole interview, but-
 
 [02:30:02] Caller 38 (Morty):  
 Was this a filmmaker's interpretation then?

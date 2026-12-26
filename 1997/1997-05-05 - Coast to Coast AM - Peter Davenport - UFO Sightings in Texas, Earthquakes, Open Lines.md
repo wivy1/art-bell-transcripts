@@ -3177,7 +3177,7 @@ This is Tom in East Tennessee.
 East Tennessee. Sounds like you're in a truck.
 
 [02:44:41] Caller 54 (Tom):  
-I'm in a van, but I'm on a—
+I'm in a van, but I'm on a-
 
 [02:44:42] Art Bell:  
 A van. All right.

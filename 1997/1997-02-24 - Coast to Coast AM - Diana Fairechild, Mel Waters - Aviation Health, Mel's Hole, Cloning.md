@@ -3021,7 +3021,7 @@ I sound this way because I have had a terrific bronchial condition for three or 
 Yep.
 
 [02:56:05] Caller 27 (Josie):  
-That's one thing I was wondering. You didn't know that I'm just as concerned now. I also wanted Mel to know that he should contact his congressman so that and a good lawyer to prevent any injunction. By the way, I can't hear you on the air at all. I'm just—
+That's one thing I was wondering. You didn't know that I'm just as concerned now. I also wanted Mel to know that he should contact his congressman so that and a good lawyer to prevent any injunction. By the way, I can't hear you on the air at all. I'm just-
 
 [02:56:19] Art Bell:  
 Ah, calling in the blind, I see.
@@ -3084,7 +3084,7 @@ Well, could be.
 It's real convenient for him to, you know, you give him a question, what about this, what about that? He—and he's got an answer for you. There's no pictures, there's no proof. I think we need some proof.
 
 [02:58:44] Art Bell:  
-Well, suppose a neighbor of Mel's comes on, or two of them, and—
+Well, suppose a neighbor of Mel's comes on, or two of them, and-
 
 [02:58:46] Caller 28:  
 That's a good idea. Some neighbors, some pictures.
@@ -3264,7 +3264,7 @@ Hi, Art, um, calling from Reno.
 Yes, sir.
 
 [03:08:25] Caller 32:  
-I got a little bit of kind of humor for you. Me and a friend of mine, Travis, kind of toss this back and forth every once in a while. It's, uh, we're, uh, me and Travis were walking through a field and we saw something falling out of the sky. Ran over there and it turned out to be a mutilated cattle, and it fell right in the middle of a crop circle. And this Bigfoot come rushing out of the bushes trying to pick up the cattle. And then all of a sudden these chupacabras flew in and started attacking the Bigfoot when a UFO came over and beamed us all up. And I forget—
+I got a little bit of kind of humor for you. Me and a friend of mine, Travis, kind of toss this back and forth every once in a while. It's, uh, we're, uh, me and Travis were walking through a field and we saw something falling out of the sky. Ran over there and it turned out to be a mutilated cattle, and it fell right in the middle of a crop circle. And this Bigfoot come rushing out of the bushes trying to pick up the cattle. And then all of a sudden these chupacabras flew in and started attacking the Bigfoot when a UFO came over and beamed us all up. And I forget-
 
 [03:08:52] Art Bell:  
 It's a chain of things, sir. It's the way it occurs.
@@ -3549,10 +3549,10 @@ Do you have a page number? My mother lives in Washington, and I called her yeste
 All right, sir. I believe it's. I believe, and hold on a second.
 
 [03:19:47] Caller 38:  
-Was it front page, or—
+Was it front page, or-
 
 [03:19:47] Art Bell:  
-I think it's—I, no, I think it's page C05. Let me—
+I think it's—I, no, I think it's page C05. Let me-
 
 [03:19:52] Caller 38:  
 Is that an online—?
@@ -3561,7 +3561,7 @@ Is that an online—?
 Try and confirm that. No, that's page number. Uh, okay.
 
 [03:19:56] Caller 38:  
-Because I know a lot of—
+Because I know a lot of-
 
 [03:19:56] Art Bell:  
 It is. Okay, listen to me. It's it's the Washington Post, Sunday, February 23, page C05.

@@ -1970,7 +1970,7 @@ Yes, Chris.
 Yeah. I just wanted to make a comment, and then I had a couple quick questions. But Brian, wouldn't science progress and focus on life extension for the living as opposed to bringing back the dead? I mean, I can't imagine how bringing back the dead would be beneficial to science or society,
 
 [02:40:50] Art Bell:  
-Well—
+Well-
 
 [02:40:50] Caller 20 (Chris):  
 Because it's more of a personal expectation or desire that these people have to be brought back,

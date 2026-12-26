@@ -1974,7 +1974,7 @@ And you get, if you can imagine, like a child's top.
 Sure.
 
 [03:00:03] Art Bell:  
-Okay. And then it's got little weights on it and little like grommets that hold—
+Okay. And then it's got little weights on it and little like grommets that hold-
 
 [03:00:09] Caller 17 (Bob):  
 Okay.

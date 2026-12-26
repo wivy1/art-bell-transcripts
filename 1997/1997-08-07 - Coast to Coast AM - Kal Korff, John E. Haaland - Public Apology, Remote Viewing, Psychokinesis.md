@@ -185,7 +185,7 @@ I'm the only one here.
 You mean I'm on the radio?
 
 [00:24:46] Art Bell:  
-You better be, or we're on—
+You better be, or we're on-
 
 [00:24:48] Caller 4:  
 Oh my goodness, I can't believe it, Art Bell. I got through.
@@ -1412,7 +1412,7 @@ All right, uh, that, that would… We've got some pretty wideband servers up the
 Yeah, why don't you try it?
 
 [02:06:27] Art Bell:  
-All right, because I'm telling you right now, she's in severe—
+All right, because I'm telling you right now, she's in severe-
 
 [02:06:29] John E. Haaland:  
 We've been trying to download one ourselves here, and we can see it's hanging up.
@@ -1454,7 +1454,7 @@ Keith R at Primenet dot com.
 All right.
 
 [02:07:21] Art Bell:  
-And if you can get it over to him, he'll get it up on our website, and we'll be able to—
+And if you can get it over to him, he'll get it up on our website, and we'll be able to-
 
 [02:07:25] John E. Haaland:  
 We got it. We'll… we'll do it.
