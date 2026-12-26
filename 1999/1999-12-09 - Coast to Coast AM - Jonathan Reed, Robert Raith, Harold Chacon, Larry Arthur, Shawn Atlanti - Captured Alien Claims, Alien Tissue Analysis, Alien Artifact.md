@@ -1084,7 +1084,7 @@ Towards the inside of the yard, there was an access door, and it was a steel doo
 Right.
 
 [01:39:48] Larry Arthur:  
-It had I had a very heavy duty deadbolt on it, and it appeared that that had given them some trouble. Whoever these people were, getting it open.
+It had I had a very heavy-duty deadbolt on it, and it appeared that that had given them some trouble. Whoever these people were, getting it open.
 
 [01:39:59] Art Bell:  
 Yes.

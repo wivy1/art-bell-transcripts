@@ -1561,7 +1561,7 @@ Well, even though she knows what it is and I don't, it was obvious you were upse
 I don't care. I believe in revenge. I know, but I. Do unto me and brother, I'm going to do unto you. You better get out of the way because I'm. I care about. I'm going to come after you, and I'm going to keep coming after you until I get you. That's my attitude. I know it's not Christian. I know this, but I mean,
 
 [01:45:58] Caller 21 (Marianne):  
-I'm caring about you feeling that way. I understand. You've changed and grown so much in the last couple of years. You're real different than you used to be, and it's nice to see that and to experience that on the radio, especially of a male. And you know, there's different conditionings we go through in life. Some are the same. Some are female. Some are male. In my feeling, the male conditioning is just what you're saying. It's a heavy duty male conditioning to get even, and as all I'm saying is, you need to let go of it. If you can find some way within your heart,
+I'm caring about you feeling that way. I understand. You've changed and grown so much in the last couple of years. You're real different than you used to be, and it's nice to see that and to experience that on the radio, especially of a male. And you know, there's different conditionings we go through in life. Some are the same. Some are female. Some are male. In my feeling, the male conditioning is just what you're saying. It's a heavy-duty male conditioning to get even, and as all I'm saying is, you need to let go of it. If you can find some way within your heart,
 
 [01:46:33] Art Bell:  
 Not a chance.

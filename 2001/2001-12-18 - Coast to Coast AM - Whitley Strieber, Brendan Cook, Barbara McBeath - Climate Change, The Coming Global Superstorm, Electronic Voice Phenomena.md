@@ -57,7 +57,7 @@ Oh, I've never imagined that we were. There are cycles and cycles within cycles,
 Right. Well, of course, you know there's a real open question about that because take a company like DuPont, which went on a program of massively reducing its atmospheric emissions just as a company,
 
 [00:08:46] Whitley Strieber:  
-And of course DuPont being a chemical company, it has heavy duty emissions. And what they found was that a program that they had budgeted millions of dollars for became so cost effective so quickly that it's become a profit center because in reducing their emissions they increase their efficiency so much they also reduce their costs.
+And of course DuPont being a chemical company, it has heavy-duty emissions. And what they found was that a program that they had budgeted millions of dollars for became so cost effective so quickly that it's become a profit center because in reducing their emissions they increase their efficiency so much they also reduce their costs.
 
 [00:09:13] Art Bell:  
 Well, emissions as a general rule, Whitley, when you're talking about energy emissions or significant emissions, absolutely equate to efficiency.
@@ -435,7 +435,7 @@ For a while, yeah.
 But there's obviously more to it that we are probably to know sometime in the future. Now, right now, there's more to it, though.
 
 [00:39:54] Whitley Strieber:  
-Well, somebody takes a tremendous interest in our not knowing too much about the past. For example, a good friend of mine found out quite by accident that there is very heavy duty classified information of some kind about the Nazca lines. Now, what possible? Why would something made allegedly made by Indians using kites thousands a thousand years ago be of any? Why would it have to be classified?
+Well, somebody takes a tremendous interest in our not knowing too much about the past. For example, a good friend of mine found out quite by accident that there is very heavy-duty classified information of some kind about the Nazca lines. Now, what possible? Why would something made allegedly made by Indians using kites thousands a thousand years ago be of any? Why would it have to be classified?
 
 [00:40:26] Art Bell:  
 I don't know. To hear more about this and other things, Whitley, we're at the end of the hour. You do Dreamland, which airs Saturday, I think, from 6 to 10 Pacific time, right?

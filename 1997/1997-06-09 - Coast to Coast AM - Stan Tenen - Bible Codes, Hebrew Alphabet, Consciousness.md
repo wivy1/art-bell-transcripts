@@ -1031,7 +1031,7 @@ Uh huh.
 And then there's it's from Torah Soft Company, and he has search 386 professional and Bible search. Yeah, I have the soft one. Okay. Anyway, let's see. There are a couple of other people who've written books on this. One is Grant Jeffrey.
 
 [01:53:45] Stan Tenen:  
-That's mostly based on a misuse of the statistical material. It's not. That's not the same thing as the peer reviewed work.
+That's mostly based on a misuse of the statistical material. It's not. That's not the same thing as the peer-reviewed work.
 
 [01:53:53] Art Bell:  
 All right.

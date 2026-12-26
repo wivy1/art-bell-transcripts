@@ -2370,7 +2370,7 @@ Yeah, if I end up determining that the threat goes beyond my range, I will do th
 I'm telling you, I agree with you certainly in one area, Roger, and that is that it was prophecy. '84 was prophecy. No question about it.
 
 [02:44:56] Roger Tolces:  
-It's a heavy duty book. It was a 1947 book.
+It's a heavy-duty book. It was a 1947 book.
 
 [02:45:00] Art Bell:  
 Yeah, prophecy. First-time caller line. You're on the air with Roger Tolces. Hi.

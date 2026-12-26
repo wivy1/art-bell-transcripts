@@ -134,7 +134,7 @@ Yes, you know that was a kind of a PR ploy that Clinton and Yeltsin had. Clinton
 Oh, I do. I do. I think of it as a problem for our species.
 
 [00:19:03] Steven Starr:  
-Well, the people in charge don't. I think. I think they're so caught up in the moment. You know, the scientists have tried to discuss these studies that that or they're called peer reviewed studies. They're the best studies that can be done in science. They publish them and they're criticized by all their all the best scientists in the world. And if they can't find anything wrong with it, then they go into a journal. And these have been out there for seven or eight years, and they predict that you know even a what you would call a successful first strike, let's say the that the U.S. launched and destroyed every Russian strategic nuclear weapon, every nuclear weapon that could be launched against the United States.
+Well, the people in charge don't. I think. I think they're so caught up in the moment. You know, the scientists have tried to discuss these studies that that or they're called peer-reviewed studies. They're the best studies that can be done in science. They publish them and they're criticized by all their all the best scientists in the world. And if they can't find anything wrong with it, then they go into a journal. And these have been out there for seven or eight years, and they predict that you know even a what you would call a successful first strike, let's say the that the U.S. launched and destroyed every Russian strategic nuclear weapon, every nuclear weapon that could be launched against the United States.
 
 [00:19:40] Art Bell:  
 Right.

@@ -1127,7 +1127,7 @@ And-
 You actually had an NDE?
 
 [00:51:28] Warren Faidley:  
-Actually had that, and I can remember it to this day. And of course at 12 years old, there's not much, but there was a little significant, you know, fast moving little movie that everyone talks about, and to this day I can vividly remember it.
+Actually had that, and I can remember it to this day. And of course at 12 years old, there's not much, but there was a little significant, you know, fast-moving little movie that everyone talks about, and to this day I can vividly remember it.
 
 [00:51:41] Art Bell:  
 I- listen, hold on, we're at the bottom of the hour. This is all about storm chasing. Warren Faidley is my guest. I'm Art Bell.
@@ -1529,7 +1529,7 @@ No, it would have to be something extraordinary, something that had enough posit
 How much does the jet stream have to do with this? Now, I it does seem to follow that where the jet stream curves and twists directly under the jet stream, people seem to have a lot of trouble. Is it the jet stream driving the weather along with it, or how does that work?
 
 [01:18:31] Warren Faidley:  
-Absolutely, the jet stream is one of the most critical elements for the formation of a tornado. You need to have that upper level flow. You need to have veering winds from the surface up through the atmosphere. Very important to get the rotation going in a storm. The jet stream also creates lift in the atmosphere. When you have any body of fast moving currents over an area, you're going to have some upswelling, which will give you some lift. The jet stream also vents storms. Most of us see storms out here in the desert. They go up and they look tremendous, but what happens is they collapse on themselves, all that weight, and they just fall and collapse.
+Absolutely, the jet stream is one of the most critical elements for the formation of a tornado. You need to have that upper level flow. You need to have veering winds from the surface up through the atmosphere. Very important to get the rotation going in a storm. The jet stream also creates lift in the atmosphere. When you have any body of fast-moving currents over an area, you're going to have some upswelling, which will give you some lift. The jet stream also vents storms. Most of us see storms out here in the desert. They go up and they look tremendous, but what happens is they collapse on themselves, all that weight, and they just fall and collapse.
 
 [01:19:09] Art Bell:  
 Yes.

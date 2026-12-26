@@ -2501,7 +2501,7 @@ That was just I've bought three of them and actually bought the solar panels tha
 No kidding! What tell us about them? What do they do? How much?
 
 [02:25:28] Caller 11:  
-The basic units started anywhere from about $80 Canadian to about $200 Canadian, and the solar panels that they sell along that line are about the same. And I actually bought three of the heavy duty units, and I put my entire cabin on this, and it cost me just about $750 for the whole entire thing. Now my cabin hydro bill before that averaged about $600 a year, and since then I've been able to take the entire thing off the grid. This includes fridges, TVs, microwaves-the whole nine yards.
+The basic units started anywhere from about $80 Canadian to about $200 Canadian, and the solar panels that they sell along that line are about the same. And I actually bought three of the heavy-duty units, and I put my entire cabin on this, and it cost me just about $750 for the whole entire thing. Now my cabin hydro bill before that averaged about $600 a year, and since then I've been able to take the entire thing off the grid. This includes fridges, TVs, microwaves-the whole nine yards.
 
 [02:26:04] Art Bell:  
 All right, that's very impressive. And again, for an investment of how much? Totally?

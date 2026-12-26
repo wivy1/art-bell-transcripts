@@ -765,7 +765,7 @@ And then I see her in the front yard, and she's she looks like someone had beate
 Hold it right there. Hold it. That's a great hold it right there.
 
 [00:46:13] Art Bell:  
-Hi, everybody. I'm Art Bell. This is Midnight in the Desert. I am interviewing Deborah Moffitt, and I want to give you a warning that what's coming up is going to be really frightening stuff. If you, well, if you have a weak heart, take care. Perhaps it's not for the kids. So the first part has been sort of, I don't know, light, kind of scary for me in a way, but not the heavy duty stuff that's coming.
+Hi, everybody. I'm Art Bell. This is Midnight in the Desert. I am interviewing Deborah Moffitt, and I want to give you a warning that what's coming up is going to be really frightening stuff. If you, well, if you have a weak heart, take care. Perhaps it's not for the kids. So the first part has been sort of, I don't know, light, kind of scary for me in a way, but not the heavy-duty stuff that's coming.
 
 [00:46:44] Art Bell:  
 Here once again is Deborah Moffitt. Deborah, welcome back. So the neighbor was there, looking as though she'd been pummeled.

@@ -1204,7 +1204,7 @@ Well, one of the things that that over the years, science fiction writers, of wh
 Yes.
 
 [01:28:38] Elton Elliott:  
-This was a consensus future. Well, nanotechnology has essentially and and and stripped that aside and it stripped it aside by in in one way and that is that nanotechnology offers possibilities in terms of altering the human brain capabilities, for instance, of directly putting a very very say something the size of a sugar cube or smaller that would contain, for instance, the entire Library of Congress and putting putting it in our heads, giving us access. I mean, wouldn't you like to be a world class mathematician or a world class scientist or a world class, you know, whatever.
+This was a consensus future. Well, nanotechnology has essentially and and and stripped that aside and it stripped it aside by in in one way and that is that nanotechnology offers possibilities in terms of altering the human brain capabilities, for instance, of directly putting a very very say something the size of a sugar cube or smaller that would contain, for instance, the entire Library of Congress and putting putting it in our heads, giving us access. I mean, wouldn't you like to be a world-class mathematician or a world-class scientist or a world class, you know, whatever.
 
 [01:29:17] Art Bell:  
 In other words, in other words, integrating a nanotechnological computer with a biological unit, i.e., human being.

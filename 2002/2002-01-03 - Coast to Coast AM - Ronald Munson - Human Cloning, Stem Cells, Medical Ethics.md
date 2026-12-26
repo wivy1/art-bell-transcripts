@@ -1175,7 +1175,7 @@ We have powers which can destroy us. There are nuclear powers. There are biologi
 And on that note, hold on for just a sec. Take a good break. We'll be back after the break here at the top of the hour. That's one of the possibilities with cloning, by the way. Imagine her. Fill out a form. Send in a check or a credit card. Four to six weeks delivery.
 
 [01:28:35] Art Bell:  
-Boy, can they belt out a song! Good morning, everybody. Professor Ronald Munson is my guest. Heavy duty credentials. We're talking about cloning and stem cells, stem cell research, and the direction everything is going to go, and what possibilities are. And there are so many questions. I'm going to get to a few more of them in just a moment. Stay right where you are.
+Boy, can they belt out a song! Good morning, everybody. Professor Ronald Munson is my guest. Heavy-duty credentials. We're talking about cloning and stem cells, stem cell research, and the direction everything is going to go, and what possibilities are. And there are so many questions. I'm going to get to a few more of them in just a moment. Stay right where you are.
 
 [01:31:26] Art Bell:  
 Once again, Professor Ronald Munson, and okay, Professor, what about the concept of a better human being? In other words, as we learn more, I guess we've mapped the you know the genome now, and here we are about to or beginning to fiddle with stem cells and all sorts of interesting things that we're doing. A lot of them certainly would lead to the possibility of actually improving the breed.

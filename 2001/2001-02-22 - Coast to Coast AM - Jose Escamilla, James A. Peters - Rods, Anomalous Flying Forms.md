@@ -2180,7 +2180,7 @@ And a rod flying into a, an, what, into the wind? 300-mile-an-hour winds.
 300-mile-an-hour winds, and this is at 3,000 feet above, you know, above the ground. The helicopter pilot saw it. They filmed it. Gary England, who is the meteorologist for the weather station there, Channel Nine News in Oklahoma City, he saw it with a naked eye, and he also saw it on video, and he calls it an unidentified flying thing.
 
 [02:18:53] Art Bell:  
-Well, okay, isn't this then evidence again of a rod being particularly interested in a really fast moving thing, a tornado's going really fast, right? It has some mass because it's picked up dust and whatever God knows what else.
+Well, okay, isn't this then evidence again of a rod being particularly interested in a really fast-moving thing, a tornado's going really fast, right? It has some mass because it's picked up dust and whatever God knows what else.
 
 [02:19:08] Jose Escamilla:  
 Talking energy, vortexes, you know.

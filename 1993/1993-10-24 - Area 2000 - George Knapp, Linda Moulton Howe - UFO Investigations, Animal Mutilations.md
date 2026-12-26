@@ -135,7 +135,7 @@ I, George, I had always thought of you as the heir apparent here in Las Vegas to
 [00:18:35] George Knapp:  
 Well, sure, because my mentor, in essence, was a guy named Ned Day, who, you know, he taught me a lot of what I know and taught me the basics about the ethics of journalism and I learned a lot from him and it was coincidental as that because Ned was not interested in UFOs is why I did get interested in 1980- no, yeah, '87, guy named John Lear came walking into the TV station, and John had been an important source of Ned's on a story about stealth technology Ned- who- Ned broke that story before any other reporter in the country had it and I think John was partially responsible for the information that led to the story.
 
-Well, John came into the station with the MJ-12 documents and a pile of other UFO related material and was trying to sell Ned on getting interested in it. Ned was having no parts of it. I of course was eavesdropping as always and as John was heading out the door Said, "Just one moment."
+Well, John came into the station with the MJ-12 documents and a pile of other UFO-related material and was trying to sell Ned on getting interested in it. Ned was having no parts of it. I of course was eavesdropping as always and as John was heading out the door Said, "Just one moment."
 
 [00:19:28] Art Bell:  
 Yeah. Yeah, I suppose that's how it happened. So you stopped him and said, "Wait a minute, I want to look at that stuff."

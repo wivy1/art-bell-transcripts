@@ -1198,7 +1198,7 @@ I listened to two hours of that.
 I really enjoyed it. You know what she said? She said that this Earth is, in fact, striking back. That's exactly what it's doing right now. And she said something else, Ed, that I want to take up with you. And she said that at some point, she there's something, some wall that she can't see past, Ed, and to her it means it's the end of time.
 
 [01:07:25] Edward A. Dames:  
-That stopped me in my tracks because that's the same thing that I've been telling my. I have a professional team, world class team, remote viewers.
+That stopped me in my tracks because that's the same thing that I've been telling my. I have a professional team, world-class team, remote viewers.
 
 [01:07:32] Art Bell:  
 It's the same thing you've told us.
@@ -1360,7 +1360,7 @@ We both love the area. It's so fascinating.
 Of course.
 
 [01:17:27] Edward A. Dames:  
-And you can imagine that if you have a tool, you have a team of world class remote viewers,
+And you can imagine that if you have a tool, you have a team of world-class remote viewers,
 
 [01:17:35] Art Bell:  
 Yes.

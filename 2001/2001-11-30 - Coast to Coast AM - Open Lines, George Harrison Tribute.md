@@ -556,7 +556,7 @@ Well, my justification isn't for the monsters that could be genetically created 
 Well, they claim only to the multiplication of cell level. They didn't let it go. They stopped it there. They say.
 
 [00:48:08] Caller 11:  
-And that's where they should stop it. And I think that's really the key of this technology. You know, the nature of the way scientific science reports its findings through peer reviewed journals and so forth. I've always been uncomfortable with that because it leaves for the person who really wants to dig the answers on how to do anything that someone has discovered and reported on.
+And that's where they should stop it. And I think that's really the key of this technology. You know, the nature of the way scientific science reports its findings through peer-reviewed journals and so forth. I've always been uncomfortable with that because it leaves for the person who really wants to dig the answers on how to do anything that someone has discovered and reported on.
 
 [00:48:29] Art Bell:  
 Yeah, you don't honestly believe, do you, sir? They're going to stop at that?

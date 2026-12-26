@@ -519,7 +519,7 @@ I certainly am.
 Okay,
 
 [00:46:28] Budd Hopkins:  
-And if I may just make a comment, because we do live in the real world too, with all the rest of this, I'm always, I'm sort of astonished at the heavy duty right-wing bias of the news reports we're getting. It's really on your program. It isn't so much news as a little sermonette about how bad anything liberal is. I'm surprised, but at any rate, I don't want to short circuit what we're talking about. But we do live in the real world, and these other things are important to us too.
+And if I may just make a comment, because we do live in the real world too, with all the rest of this, I'm always, I'm sort of astonished at the heavy-duty right-wing bias of the news reports we're getting. It's really on your program. It isn't so much news as a little sermonette about how bad anything liberal is. I'm surprised, but at any rate, I don't want to short circuit what we're talking about. But we do live in the real world, and these other things are important to us too.
 
 [00:46:56] Art Bell:  
 They really are. And does the twain ever meet, Budd?

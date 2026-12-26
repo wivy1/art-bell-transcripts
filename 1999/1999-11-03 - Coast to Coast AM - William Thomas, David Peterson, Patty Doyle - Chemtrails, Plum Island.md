@@ -618,7 +618,7 @@ And now, Art, they want to officially, as of last September, officially upgrade 
 Perhaps we had cleared something up here.
 
 [01:03:50] William Thomas:  
-The lab is operating actually as a level three facility. That is with negative air pressure and people taking a lot of showers. Level five is because they are located just offshore with some heavy duty pathogens. Level four, level four would give us the space suits and extra containment, but in fact, in fact, it is a level five lab.
+The lab is operating actually as a level three facility. That is with negative air pressure and people taking a lot of showers. Level five is because they are located just offshore with some heavy-duty pathogens. Level four, level four would give us the space suits and extra containment, but in fact, in fact, it is a level five lab.
 
 [01:04:17] Art Bell:  
 All right, hold it right there. We'll be right back. Boy, that's our government. They've blown it sky high, haven't they? I'm Art Bell, and this is Coast to Coast AM. Stay right where you are.

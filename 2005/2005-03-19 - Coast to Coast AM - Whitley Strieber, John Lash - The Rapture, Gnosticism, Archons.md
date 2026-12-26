@@ -496,7 +496,7 @@ Oh, that evidence is in certain texts that I draw upon. There is not, I want to 
 So, if you go all the way to Belgium, I take it you're looking for that hard evidence, right?
 
 [00:50:58] John Lash:  
-I am indeed, and there's a library not far from where I am right now, that is a world class library that has facsimiles of the Dead Sea Scrolls, the Gnostic library, and things of that sort. I do a fair amount of my research over there.
+I am indeed, and there's a library not far from where I am right now, that is a world-class library that has facsimiles of the Dead Sea Scrolls, the Gnostic library, and things of that sort. I do a fair amount of my research over there.
 
 [00:51:13] Art Bell:  
 I would imagine. What have you discovered? I mean, what did they believe and know?

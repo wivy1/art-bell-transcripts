@@ -1460,7 +1460,7 @@ Okay.
 Okay, good. Stay right there. All right. Well, I shouldn't have to say anything. The Russia's top-ranking military defector is my guest, Stanislav Lunev. His book, we'll tell you about his book when we get back.
 
 [02:12:13] Art Bell:  
-Good morning everybody. You're listening to the highest ranking military intelligence defector ever from the Soviet Union, Stanislav Lunev, and he'll be right back. We're going to lay heavily into the phones this hour. If you have a question, I've got a couple of more, and then we're just going to dive directly into the phones. So don't move.
+Good morning everybody. You're listening to the highest-ranking military intelligence defector ever from the Soviet Union, Stanislav Lunev, and he'll be right back. We're going to lay heavily into the phones this hour. If you have a question, I've got a couple of more, and then we're just going to dive directly into the phones. So don't move.
 
 [02:16:05] Art Bell:  
 Stan, welcome back again. Russia has always been, for good reason, I believe, a very paranoid government, very paranoid, and Russia now sees NATO expanding all around them. How do you think they are reacting to this in Moscow?

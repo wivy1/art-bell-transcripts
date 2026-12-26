@@ -458,7 +458,7 @@ By wait, I can easily imagine. I mean, it was that good, and I can tell my audie
 $49.95.
 
 [00:44:17] Art Bell:  
-So for $49.95, people will learn enough to know whether they want to proceed into the really heavy duty stuff that would be the other modules.
+So for $49.95, people will learn enough to know whether they want to proceed into the really heavy-duty stuff that would be the other modules.
 
 [00:44:29] Edward A. Dames:  
 That's correct, and it would take it takes four months to complete all the five tapes to study them and to master them. Then people, as they're doing that, they meet me in an online classroom for those of you who are internet capable, and I bootstrap advanced skills there or help you out with practicums.

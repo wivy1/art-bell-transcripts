@@ -323,7 +323,7 @@ All right. Fine,
 Something all new to me.
 
 [00:24:02] Art Bell:  
-Yeah, I'm going to tell you what I think. Last night I had a very heavy duty physicist on here. She is a qualified believer in the string theory. The string theory basically says that everything is in a vibrational state, and it's very probable that the difference between this dimension and other dimensions are a matter of vibration, a matter of frequency. And it's reasonable to conclude that occasionally, at least it's reasonable for me, not my guest last night, to conclude that occasionally, when a human vibrational state gets to a certain point, you begin to see these things kind of halfway, and I believe these things might be other dimensional. That's my best guess.
+Yeah, I'm going to tell you what I think. Last night I had a very heavy-duty physicist on here. She is a qualified believer in the string theory. The string theory basically says that everything is in a vibrational state, and it's very probable that the difference between this dimension and other dimensions are a matter of vibration, a matter of frequency. And it's reasonable to conclude that occasionally, at least it's reasonable for me, not my guest last night, to conclude that occasionally, when a human vibrational state gets to a certain point, you begin to see these things kind of halfway, and I believe these things might be other dimensional. That's my best guess.
 
 [00:24:54] Caller 4:  
 Well, they've been here since the night of the storm. Before the storm, we had

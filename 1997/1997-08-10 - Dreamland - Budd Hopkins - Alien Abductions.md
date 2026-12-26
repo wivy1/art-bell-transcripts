@@ -398,7 +398,7 @@ And you know what's a funny thing just to pass on. Of course, you know about the
 Oh yes.
 
 [00:48:25] Budd Hopkins:  
-And that was organized essentially by David Pritchard and John Mack. And David Pritchard is a world class physicist, an extremely important person who takes this very seriously. And I once asked him, I said, David, how did you get involved in this very strange subject? And he blushed a little bit. He said, Well, as a matter of fact, one of his students left a copy of Intruders on his desk when he left class, and he picked it up and read it.
+And that was organized essentially by David Pritchard and John Mack. And David Pritchard is a world-class physicist, an extremely important person who takes this very seriously. And I once asked him, I said, David, how did you get involved in this very strange subject? And he blushed a little bit. He said, Well, as a matter of fact, one of his students left a copy of Intruders on his desk when he left class, and he picked it up and read it.
 
 [00:48:53] Art Bell:  
 You know, John. There's another one. They went after John Mack. Oh boy, did they go after John Mack?

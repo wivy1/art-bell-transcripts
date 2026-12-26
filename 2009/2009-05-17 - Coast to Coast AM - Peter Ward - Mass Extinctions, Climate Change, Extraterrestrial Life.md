@@ -221,7 +221,7 @@ Professor Ward, welcome to the program.
 It is great to be back.
 
 [00:43:18] Art Bell:  
-It's great to have you. I want to drag you, Professor, off. I guess what we were going to talk about tonight. We'll get to that. But in view of what you've been studying, I do have a few questions, and you'd be perfect one to answer them, I guess. And that is, when you scientists have looked at the probability now, with all we know, and you know we're knowing more all the time, finding Earth like planets, a lot of water out there, and I see the headlines all the time, this and that. But we're learning more. What is the probability of finding life outside of Earth?
+It's great to have you. I want to drag you, Professor, off. I guess what we were going to talk about tonight. We'll get to that. But in view of what you've been studying, I do have a few questions, and you'd be perfect one to answer them, I guess. And that is, when you scientists have looked at the probability now, with all we know, and you know we're knowing more all the time, finding Earth-like planets, a lot of water out there, and I see the headlines all the time, this and that. But we're learning more. What is the probability of finding life outside of Earth?
 
 [00:43:56] Peter Ward:  
 Well, I think it's good, but the scary thing is, let's say we find life on Mars, which I think we will. Is it Earth life that has gotten there by a meteorite, or are we Mars life that got here by a meteorite? If it's exactly the same as ours, or is it even contamination? And so we're really going to be stuck.

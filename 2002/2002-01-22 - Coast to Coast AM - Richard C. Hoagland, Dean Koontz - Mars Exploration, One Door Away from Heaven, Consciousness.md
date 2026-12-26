@@ -14,7 +14,7 @@ Japan has just announced plans to develop a satellite filled with all kinds of s
 In just a moment, we're going to have big news on Mars. Stay right where you are.
 
 [00:23:25] Art Bell:  
-All right, there's big news on Mars coming right up top of the hour. Dean Koontz, world renowned author, Dean Koontz is going to be here right now. There is big news on Mars, and who else with it but Richard C. Hoagland, one time advisor to Walter C. Cronkite, NASA, Angstrom Science Award winner. Here he is from the mountains of New Mexico. Richard, what's going on?
+All right, there's big news on Mars coming right up top of the hour. Dean Koontz, world-renowned author, Dean Koontz is going to be here right now. There is big news on Mars, and who else with it but Richard C. Hoagland, one time advisor to Walter C. Cronkite, NASA, Angstrom Science Award winner. Here he is from the mountains of New Mexico. Richard, what's going on?
 
 [00:23:49] Richard C. Hoagland:  
 How could you do that to that poor kitty?

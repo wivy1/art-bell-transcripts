@@ -779,7 +779,7 @@ No, no, no, that's absolute garbage.
 Hold on. Hold on. Go ahead, doctor.
 
 [01:54:30] Kevin Trenberth:  
-So what you're citing is some paper that is not published in peer reviewed literature, and what you're citing is simply not correct. I'm sorry. That is absolute nonsense.
+So what you're citing is some paper that is not published in peer-reviewed literature, and what you're citing is simply not correct. I'm sorry. That is absolute nonsense.
 
 [01:54:43] Caller 8 (Scott):  
 Black body radiation is correct, and thermodynamic transfer as A E to the minus K T is correct. A linear average is not correct.

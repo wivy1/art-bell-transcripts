@@ -351,7 +351,7 @@ Well, no, Art. I wish I could. It sounds like our some of our questions are mism
 Stories. All right, well that one's breaking. There's a big one out there beyond the orbit of Jupiter, and it's going to miss us by quite a bit, 1 to 1.5 AU somewhere in there. But it's a big one. I thought I would ask. Let us then go back to what you do talk about. I've got a fax here from Phoenix, Arizona. Please ask Dr. O'Leary what he thinks of Hoagland's Mars mission work, the face on Mars, the monuments of Mars.
 
 [00:34:33] Dr. Brian O'Leary:  
-Okay, that that I can address quite well because that's an area that I've been quite involved, heavily involved in the research. And by the way, I want to let your listeners know that Dick Hoagland is one of several researchers who have looked at this in great detail and have published papers in the peer reviewed literature.
+Okay, that that I can address quite well because that's an area that I've been quite involved, heavily involved in the research. And by the way, I want to let your listeners know that Dick Hoagland is one of several researchers who have looked at this in great detail and have published papers in the peer-reviewed literature.
 
 [00:34:51] Art Bell:  
 Yes.

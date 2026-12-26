@@ -1432,7 +1432,7 @@ That's all. It's just plain sad. I appreciate your call, sir.
 Thank you.
 
 [01:31:33] Art Bell:  
-Thank you. I guess all of you interested had better be aware of tomorrow night on UPN. Oh. They are going to show this Mexican footage. They're claiming all kinds of things. You don't suppose this is some kind of April Fool's thing, do you? On this day, I realize technically it's the second now, but I never really know what to believe or not to believe. But I would say my audience should be aware that UPN at eight and Fox, I guess, at nine or something like that. Check your local listings. Are going to do some heavy duty stuff, and I'll try and get them get it on tape and be prepared to talk with you about it if it happens tomorrow night. East of the Rockies, you're on the air. Hi.
+Thank you. I guess all of you interested had better be aware of tomorrow night on UPN. Oh. They are going to show this Mexican footage. They're claiming all kinds of things. You don't suppose this is some kind of April Fool's thing, do you? On this day, I realize technically it's the second now, but I never really know what to believe or not to believe. But I would say my audience should be aware that UPN at eight and Fox, I guess, at nine or something like that. Check your local listings. Are going to do some heavy-duty stuff, and I'll try and get them get it on tape and be prepared to talk with you about it if it happens tomorrow night. East of the Rockies, you're on the air. Hi.
 
 [01:32:21] Caller 14 (Peter):  
 Yeah.

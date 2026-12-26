@@ -2259,7 +2259,7 @@ Mark. Mark from Van Nuys, and I'm really scared calling in because I just found 
 Well, I understand the trepidation. What let's try this so we're sure. What has led you to believe that she well is one of them?
 
 [01:51:13] Caller 29 (Mark):  
-Well, I've been I would have a lot of dreams, you know, like UFO related dreams and whatnot, but I could never put my finger on it.
+Well, I've been I would have a lot of dreams, you know, like UFO-related dreams and whatnot, but I could never put my finger on it.
 
 [01:51:26] Art Bell:  
 Yeah, but that's you, that's you, not her.

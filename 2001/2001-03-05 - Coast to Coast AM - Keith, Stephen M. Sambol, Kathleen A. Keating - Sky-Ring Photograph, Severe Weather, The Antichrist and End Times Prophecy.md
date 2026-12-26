@@ -3059,7 +3059,7 @@ It will describe exactly what will occur in the final days.
 Right, with very few surprises, it should uncover a lot for people.
 
 [02:46:40] Art Bell:  
-That's pretty heavy duty information, folks. There have been a lot of odd occurrences around this book, unbelievable occurrences around this book. But you can get a copy. Believe us, it's set up now so you can get a copy. The number to call is 1-866-394-2665. Let me give that again because I know a lot of people are going to send me emails. I didn't get the number. I didn't get the number. So write the number down now, please. 866-394-2665. It's called *The Final Warning*, by Kathleen Keating. And you maintain, Kathleen, there are people even at this hour, awake taking orders and calls.
+That's pretty heavy-duty information, folks. There have been a lot of odd occurrences around this book, unbelievable occurrences around this book. But you can get a copy. Believe us, it's set up now so you can get a copy. The number to call is 1-866-394-2665. Let me give that again because I know a lot of people are going to send me emails. I didn't get the number. I didn't get the number. So write the number down now, please. 866-394-2665. It's called *The Final Warning*, by Kathleen Keating. And you maintain, Kathleen, there are people even at this hour, awake taking orders and calls.
 
 [02:47:27] Kathleen A. Keating:  
 Absolutely, and through 9 o'clock tomorrow night, there'll be steady taking phone calls, and it'll be 9 to 9 until the orders stop coming in.

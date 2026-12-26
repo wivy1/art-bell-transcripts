@@ -1234,7 +1234,7 @@ I had skipped across the lake like a rock.
 No, you know, the thing with any drug that's able to sedate you, alcohol or anything, there are some in its initial stages that if it relaxes you, that's one of the keys to having an experience. But in if you add more to it can go lead to the point where it becomes an inhibitor and actually keep you from achieving a conscious level.
 
 [01:58:21] Art Bell:  
-So, Doctor Taylor, I'm I've got to ask you about drugs like DMT, some of these really heavy duty drugs that cause those kinds of experiences. What do you know of anything?
+So, Doctor Taylor, I'm I've got to ask you about drugs like DMT, some of these really heavy-duty drugs that cause those kinds of experiences. What do you know of anything?
 
 [01:58:32] Albert Taylor:  
 Like ayahuasca?

@@ -1415,7 +1415,7 @@ You're going to have computer links to biological sense organs. So medicine is g
 Okay. Yes.
 
 [01:27:32] Bruce Goldberg:  
-And electronic voting and referendums are going to be real big, of course, like the town meetings. Manned mission to Mars before 2025. A moon base, of course, a village, if you will, and not Hillary Clinton's village, but a real village, will be there and we're talking about some pretty nice heavy duty stuff coming up here. That's we'll have special little card devices that will store complete medical and financial records, like a little credit card, so people can instantly, if you hurt, physician can pull this thing up, put you in a computer and find exactly what's going on.
+And electronic voting and referendums are going to be real big, of course, like the town meetings. Manned mission to Mars before 2025. A moon base, of course, a village, if you will, and not Hillary Clinton's village, but a real village, will be there and we're talking about some pretty nice heavy-duty stuff coming up here. That's we'll have special little card devices that will store complete medical and financial records, like a little credit card, so people can instantly, if you hurt, physician can pull this thing up, put you in a computer and find exactly what's going on.
 
 [01:28:01] Art Bell:  
 All right, doctor, listen, take a good, deep-

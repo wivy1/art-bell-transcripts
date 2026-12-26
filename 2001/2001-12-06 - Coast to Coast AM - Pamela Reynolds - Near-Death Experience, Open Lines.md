@@ -2552,7 +2552,7 @@ Mm-hmm. The light was a tiny little pinpoint of light that began to pull me, but
 Really.
 
 [01:56:40] Pamela Reynolds:  
-Yeah, it was motion. There was a lot of motion going on, and I felt as if I was in a very fast moving train. I saw many things, but it was going by so quickly that I could not really slow myself down long enough to define them.
+Yeah, it was motion. There was a lot of motion going on, and I felt as if I was in a very fast-moving train. I saw many things, but it was going by so quickly that I could not really slow myself down long enough to define them.
 
 [01:56:55] Art Bell:  
 And you were racing toward that light.
