@@ -2040,15 +2040,51 @@ I will give you an example.
 Just tell me who was shot at in Montana.
 
 [02:33:45] Caller 18 (Charlie Liberal):  
-What happened? I'm giving you the example of it. It's and it's clear and simple. What happened in 1954 is that these black. We're talking about 1996. No, no, no. We're talking. Let me give you an example. Who have these people shot at? These people. These people have been are clearly they are the ones who are prosecuted. They set up a common law court. Wait a minute. They are the ones. They set up a common law court and they tried officials for violating their constitutional rights. Oh come on. Let's get this straight. We have these guys in Montana have threatened to violently violently attempt to overthrow officials of that who were duly elected.
+What happened? I'm giving you the example of it. It's and it's clear and simple. What happened in 1954 is that these black students-
+
+[02:33:52] Caller 19 (David):  
+We're talking about 1996.
+
+[02:33:54] Caller 18 (Charlie Liberal):  
+No, no, no. We're talking- Let me give you an example.
+
+[02:33:55] Caller 19 (David):  
+Who have these people shot at?
+
+[02:33:57] Caller 18 (Charlie Liberal):  
+These people. These people have been are clearly they are the ones who are talking about-
+
+[02:34:03] Caller 19 (David):  
+They set up a common law court.
+
+[02:34:05] Caller 18 (Charlie Liberal):  
+Wait a minute. They are the ones-
+
+[02:34:07] Caller 19 (David):  
+They set up a common law court and they tried officials for violating their constitutional rights.
+
+[02:34:13] Caller 18 (Charlie Liberal):  
+Oh come on. Let's get this straight. We have these guys in Montana have threatened to violently violently attempt to overthrow officials of that who were duly elected.
 
 [02:34:24] Caller 19 (David):  
 What is the punishment for treason in this country?
 
 [02:34:26] Caller 18 (Charlie Liberal):  
-Who were duly elected? That is a our system is that if you have a duly elected government official, whether it be a state governor or whether it be a senator, is the way you get them out of office? You either impeach them for wrongdoings, or you vote them out. You do not kill them. Who set up that government? Who said the people of the United States of America set up that government? Okay, so the people set up the government that's working for them, right? That's correct.
+Who were duly elected. Who were duly elected. That is a- our system is that if you have a duly elected government official, whether it be a state governor or whether it be a senator, is the way you get them out of office? You either impeach them for wrongdoings, or you vote them out. You do not kill them.
 
-[02:35:00] Caller 19 (David):  
+[02:34:45] Caller 19 (David):  
+Who set up that government?
+
+[02:34:46] Caller 18 (Charlie Liberal):  
+Who set- The people of the United States of America set up that government.
+
+[02:34:49] Caller 19 (David):  
+Okay, so the people set up the government that's working for them, right?
+
+[02:34:53] Caller 18 (Charlie Liberal):  
+That's correct.
+
+[02:34:54] Caller 19 (David):  
 Okay, now the Tenth Amendment says the power is not delegated to the United States by the Constitution, nor prohibited to it to the states, or reserved to states and the people.
 
 [02:35:04] Caller 18 (Charlie Liberal):  
@@ -2058,10 +2094,34 @@ Here's what you can't get through.
 And the people.
 
 [02:35:05] Caller 18 (Charlie Liberal):  
-Hold it. Three levels of authority. Hold it a second. Here's what you can't. Hold it. Here's what you can't get through. Here's what you can't get through. Hold it a second. Here's what you can't get through that thick skull of yours. This we are not talking about the majority of people of the people of Montana. We don't know that. We're not there. We're talking.
+Hold it. Hold it a second.
+
+[02:35:06] Caller 19 (David):  
+That's three levels of authority.
+
+[02:35:08] Caller 18 (Charlie Liberal):  
+Hold it a second. Here's what you can't-
+
+[02:35:09] Caller 19 (David):  
+Now the people, those people in that township in Montana, Justus Township-
+
+[02:35:10] Caller 18 (Charlie Liberal):  
+Here's what you can't get through. Here's what you can't get through. Hold it a second. Here's what you can't get through that thick skull of yours. This we are not talking about the majority of people of the people of Montana.
+
+[02:35:22] Caller 19 (David):  
+We don't know that. We're not there.
+
+[02:35:23] Caller 18 (Charlie Liberal):  
+No, no, no. We're talking- We are talking-
 
 [02:35:25] Caller 19 (David):  
-We don't know that. We're not there. These people on my plate are sitting out there in the middle of nowhere.
+We don't know that. We're not there. These people are on-
+
+[02:35:26] Caller 18 (Charlie Liberal):  
+Oh, come on. Oh, come on, do you honestly believe-
+
+[02:35:28] Caller 19 (David):  
+a bunch of acres sitting out there in the middle of nowhere.
 
 [02:35:30] Caller 18 (Charlie Liberal):  
 You're sitting there telling me that the majority-

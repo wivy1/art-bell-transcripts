@@ -976,7 +976,7 @@ That's right.
 And drug problem, and something like we used to have reserves years ago, but they did away with them because of insurance reasons or something. But I wanted to get your opinion on what- and you might not have an opinion on Waco- if something like that was to happen in your county. Well, what would be-
 
 [00:54:58] Joe Arpaio:  
-Waco? I see.
+Oh, on Waco, I see.
 
 [00:54:59] Art Bell:  
 Yeah, if, if, uh, thank-

@@ -3136,10 +3136,10 @@ You know what? That's right.
 That's right.
 
 [03:03:58] Caller 40 (Alan):  
-Wow. And-
+Wow. Huh.
 
 [03:04:00] Art Bell:  
-There are those out there who will say, "You see, putting on somebody like that, it was the hand of God who slammed you down and made you sick."
+And there are those out there who will say, "You see, putting on somebody like that, it was the hand of God who slammed you down and made you sick."
 
 [03:04:08] Caller 40 (Alan):  
 Well, I guess-

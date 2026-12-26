@@ -2399,13 +2399,25 @@ I began to remember. See, because I started having these experiences when I was 
 Hopefully, not with anything. Well, yeah. I guess I shouldn't say that. I mean, did you have experiences like Pamela's?
 
 [02:18:53] Caller 8 (Mike):  
-Yes. With greys and reptilians. Right, and they also.
+Yes, and-
+
+[02:18:54] Pamela Stonebrooke:  
+With greys or reptilians?
+
+[02:18:56] Caller 8 (Mike):  
+Right, and they also-
 
 [02:18:57] Art Bell:  
-No, no, no, no, not right. With greys or reptilians? Yeah.
+No, no, no, no, not right. With greys or-
+
+[02:18:59] Pamela Stonebrooke:  
+With greys or reptilians?
+
+[02:19:00] Art Bell:  
+Yeah.
 
 [02:19:00] Caller 8 (Mike):  
-Well, with greys and tall beings.
+Well, with greys and tall, tall beings.
 
 [02:19:06] Pamela Stonebrooke:  
 Yeah.

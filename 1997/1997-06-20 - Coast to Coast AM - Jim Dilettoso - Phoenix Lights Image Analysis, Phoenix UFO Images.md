@@ -236,22 +236,34 @@ You stand by that view today.
 I stand by that view because the technology that we used to test the evidence back then, which was the finest available at the time and can still stand in the labs that we went to, and the software that we used is still out of reach of the UFO community.
 
 [00:28:54] Jim Dilettoso:  
-And the software that we use then and even far better software now. I can go back and test the pictures again now and get the same results that this is a large metallic object. And this software, I mean, we use it in special effects. We've designed render farms for major Hollywood motion pictures to do photorealistic rendering. We've worked on flight simulators and image processing to be able to tell whether an object is a quarter, a tennis ball, or the moon. And if it works over in that area, it also works in testing UFO pictures. And the Billy Meier case, for whatever truth there is in it today, back then helped develop. It was a structured controversy. It helped develop critical thinking, so that people were well acquainted with all of the issues, whether they are physical evidence or metaphysical. Components to the story. I think it was a very valuable case and should still be looked at today. Now, will the Phoenix Lights fall prey to the same course of action? I don't think so. The testing that we have done is extremely sophisticated. We have far better equipment. We, for a number of years, 10 years now, we've been designing and building supercomputers and parallel computers. We have very excellent staff, and we've been able to triangulate the various videos that we have in a 3D database and know exactly where these lights were, plus or minus three feet. We know its shape. Now we have witnesses. I've gone out to the area and I've spent dozens of hours now driving around the Estrella Mountains, looking for roadways, evidence of military or other people going in or out of there, residue of flares. There's none. Most importantly, I've talked to the residents of this very rural area in the south part of Phoenix, who looked up in the sky directly above their heads and saw the objects above their heads, not attached to a helicopter and airplane, certainly not attached to the mountain itself, and being lit as flares. And that's part of the most compelling part, is the eyewitnesses who were up close and personal to this incident. Whatever it was, whatever it was.
+And the software that we use then and even far better software now. I can go back and test the pictures again now and get the same results that this is a large metallic object. And this software, I mean, we use it in special effects. We've designed render farms for major Hollywood motion pictures to do photorealistic rendering. We've worked on flight simulators and image processing to be able to tell whether an object is a quarter, a tennis ball, or the moon. And if it works over in that area, it also works in testing UFO pictures. And the Billy Meier case, for whatever truth there is in it today, back then helped develop. It was a structured controversy. It helped develop critical thinking, so that people were well acquainted with all of the issues, whether they are physical evidence or metaphysical. Components to the story. I think it was a very valuable case and should still be looked at today. Now, will the Phoenix Lights fall prey to the same course of action? I don't think so. The testing that we have done is extremely sophisticated. We have far better equipment. We, for a number of years, 10 years now, we've been designing and building supercomputers and parallel computers. We have very excellent staff, and we've been able to triangulate the various videos that we have in a 3D database and know exactly where these lights were, plus or minus three feet. We know its shape. Now we have witnesses. I've gone out to the area and I've spent dozens of hours now driving around the Estrella Mountains, looking for roadways, evidence of military or other people going in or out of there, residue of flares. There's none. Most importantly, I've talked to the residents of this very rural area in the south part of Phoenix, who looked up in the sky directly above their heads and saw the objects above their heads, not attached to a helicopter and airplane, certainly not attached to the mountain itself, and being lit as flares. And that's part of the most compelling part, is the eyewitnesses who were up close and personal to this incident.
+
+[00:31:38] Art Bell:  
+Whatever it was.
+
+[00:31:39] Jim Dilettoso:  
+Whatever it was.
 
 [00:31:40] Art Bell:  
-By the way, if you had to say right now, what do you say? It was.
+By the way, if you had to say right now, what do you say it was?
 
 [00:31:46] Jim Dilettoso:  
-Well. I know that's hard. The temptation is to say that it is a mothership. The temptation is to say that it is unearthly, and you know how much I enjoy talking about the possibility and probability of unearthly visitations. But in this case, we're looking at giant balls of light that are closer to things as described by Jim
+Well.
+
+[00:31:51] Art Bell:  
+I know that's hard, but-
+
+[00:31:52] Jim Dilettoso:  
+The temptation is to say that it is a mothership. The temptation is to say that it is unearthly, and you know how much I enjoy talking about the possibility and probability of unearthly visitations. But in this case, we're looking at giant balls of light that are closer to things as described by Jim Hurtak in the Keys of Enoch,
 
 [00:32:21] Art Bell:  
-Hurtak in the Keys of Enoch,
+Mm-hmm.
 
 [00:32:21] Jim Dilettoso:  
-Closer to things described in the Fatima and Lourdes and
+Closer to things described in the Fatima and Lourdes and Medjugorje incidents.
 
 [00:32:29] Art Bell:  
-Medjugorje incidents. How many witnesses, Jim, call it a solid object or saw a substance to it beyond lights?
+How many witnesses, Jim, call it a solid object or saw a substance to it beyond lights?
 
 [00:32:39] Jim Dilettoso:  
 About one quarter of the two hundred or so reports that we have.

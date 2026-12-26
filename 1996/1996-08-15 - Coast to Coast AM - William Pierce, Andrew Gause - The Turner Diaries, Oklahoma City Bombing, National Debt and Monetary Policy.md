@@ -629,10 +629,10 @@ Well, again, though, I refer to equality with regard to constitutional rights, c
 I think we're going to have different constitutions. People need to have governments and laws and societies, institutions that are reflections of their own nature, and different types of people are going to have different societies, different governments.
 
 [01:10:24] Art Bell:  
-Well, then, this is asking you to speculate, of course, but just out of curiosity, how would you see a separate white nation, or how would you see it delineated from a separate black nation? Yeah.
+Well, then, this is asking you to speculate, of course, but just out of curiosity, how would you see a separate white nation, or how would you see it delineated from a separate black nation?
 
 [01:10:37] William Pierce:  
-Well, you know, you're asking me a question which I can't just answer off the top of my head. If I were in a position to design a new society, I would work on that problem. But it would be something that I would take a long time to work out. I would think about it very carefully. I would seek the advice of a lot of other people. I can't answer that off the top of my head. In general, I try to avoid hypothetical questions in these interviews because I don't like to make snap judgments on anything.
+Yeah. Well, you know, you're asking me a question which I can't just answer off the top of my head. If I were in a position to design a new society, I would work on that problem. But it would be something that I would take a long time to work out. I would think about it very carefully. I would seek the advice of a lot of other people. I can't answer that off the top of my head. In general, I try to avoid hypothetical questions in these interviews because I don't like to make snap judgments on anything.
 
 [01:11:11] Art Bell:  
 Well, it's just something that I imagined you would have thought of since you feel that that is the only possible direction that will or ultimate direction whether we have a race war we don't have a race war that will cure this problem so then you must have occasionally imagined the differences between these governments structures lands peoples.

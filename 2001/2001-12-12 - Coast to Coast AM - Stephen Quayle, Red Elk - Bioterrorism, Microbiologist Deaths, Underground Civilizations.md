@@ -1091,7 +1091,7 @@ I mean, if what you were saying, if everything you're saying was true, they'd ha
 Oh yes.
 
 [01:17:31] Art Bell:  
-What do you mean? Oh yes.
+What do you mean, "Oh yes"?
 
 [01:17:33] Red Elk:  
 Well, my friend, I woke up. I was literally dressed and up at ten minutes of one this morning. I haven't been to sleep since. I've been ordered to tell many many things. And.

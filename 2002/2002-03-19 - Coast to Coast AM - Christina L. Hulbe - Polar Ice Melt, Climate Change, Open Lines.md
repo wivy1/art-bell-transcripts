@@ -222,10 +222,10 @@ Yes. I just wanted to mention about the climate changes and everything. I rememb
 Well, you know where I live, don't you? Right.
 
 [00:34:21] Caller 6 (Damien):  
-Mm-hmm.
+Mm-hmm. Yeah.
 
 [00:34:21] Art Bell:  
-Yeah. I live out in the real desert, not far from Death Valley, 20, 25 miles from Death Valley. All right.
+Okay. I live out in the real desert, not far from Death Valley, 20, 25 miles from Death Valley. All right.
 
 [00:34:28] Caller 6 (Damien):  
 Yeah.
@@ -1564,7 +1564,10 @@ Oh, he's not a doctor. Oh, well, I've been misled. I'm sorry. I was wondering if
 Well, if I knew it, I'd be talking about it now, sir.
 
 [02:30:54] Caller 24 (David):  
-Oh, okay. And my other question is, have you seen the previews for the movie Signs by the guy who directed that? Oh, of course.
+Oh, okay. And my other question is, have you seen the previews for the movie Signs by the guy who directed Sixth Sense?
+
+[02:31:00] Art Bell:  
+Oh, of course.
 
 [02:31:01] Art Bell:  
 Yeah, of course I have. As a matter of fact, tomorrow I'm going to have the executive producer of The Time Machine on. You know that movie they just released.

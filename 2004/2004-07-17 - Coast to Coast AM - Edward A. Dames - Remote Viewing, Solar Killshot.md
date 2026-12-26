@@ -38,7 +38,13 @@ There is a strong magnetic pull in an area about how should I say, 500 miles sou
 Okay. All right. You mean a stronger than normal one? Yes.
 
 [00:19:10] Caller 1 (Michael):  
-Yes, it's been detected by numerous scientific research on you know, like we're developing other magnetic poles areas not known for them anyway.
+Yes, it's been detected by numerous scientific research on you know, like we're developing other magnetic poles
+
+[00:19:18] Art Bell:  
+Yes.
+
+[00:19:18] Caller 1 (Michael):  
+in areas not known for them anyway.
 
 [00:19:20] Art Bell:  
 Yes.

@@ -987,7 +987,13 @@ Matter of factly.
 Yes, I mean it's like okay, I talked to my mom, but she says I talked to my grandma.
 
 [01:05:08] Art Bell:  
-Have you? How do you treat this? I mean, when you know, I mean, how do you respond? Well, are you understanding? Is it like okay, hon? Sure.
+Have you? How do you treat this? I mean, when you know, I mean, how do you respond?
+
+[01:05:15] Caller 7 (Ken):  
+Well-
+
+[01:05:15] Art Bell:  
+Are you condescen- is it like, "Okay, hon. Sure"?
 
 [01:05:19] Caller 7 (Ken):  
 No, I ask her, what what is her grandma saying? I mean, we're real open about it. I mean, I don't try to tell her, well, you're just imagining things or anything like that.

@@ -226,10 +226,16 @@ Gotcha, gotcha.
 I think when he said that was the minute he realized that he was dead. He was also, I think, trying to communicate with people that he knew. He had lived down there for half of his life.
 
 [00:14:53] Art Bell:  
-Did he essentially say goodbye to you? Did you know? Was he aware when you left? Were you aware? Yes.
+Did he essentially say goodbye to you? Did you know? Was he aware of when you left? Were you aware of-
+
+[00:14:58] Caller 1 (Virginia):  
+Yes.
+
+[00:14:59] Art Bell:  
+Yes?
 
 [00:14:59] Caller 1 (Virginia):  
-Yes. Yes.
+Yes.
 
 [00:15:00] Art Bell:  
 And what did he say at the end?

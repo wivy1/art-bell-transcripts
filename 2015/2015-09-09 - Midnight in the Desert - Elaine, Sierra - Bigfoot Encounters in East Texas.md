@@ -1669,17 +1669,38 @@ Some of them do. Yeah, I think some of them migrate and some of them hang out. I
 [02:10:41] Caller 16 (Aaron):  
 Oh yeah.
 
-[02:10:42] Art Bell:  
-Why move if you know if there's food sustenance in the area?
+[02:10:42] Caller 16 (Aaron):  
+Why move if you know if there's-
+
+[02:10:45] Art Bell:  
+Food.
+
+[02:10:46] Caller 16 (Aaron):  
+Sustenance in the area?
 
 [02:10:47] Caller 16 (Aaron):  
-Food, why move? That's right.
+Food, why move?
+
+[02:10:48] Art Bell:  
+That's right.
 
 [02:10:49] Art Bell:  
 All right.
 
 [02:10:50] Caller 16 (Aaron):  
-Why move? Well, one thing I wanted to say before you drop me here, it's nice having you back on the air, Art. I got a chance to talk to you right after I upgraded from a Technician to a General. Oh, you're in. It's nice to have you back on the air and hope to catch you over on eighty or forty meters sometime.
+Why move? Well, one thing I wanted to say before you-
+
+[02:10:52] Art Bell:  
+Sure.
+
+[02:10:52] Caller 16 (Aaron):  
+drop me here, it's nice having you back on the air, Art. I got a chance to talk to you right after I upgraded from a Technician to a General.
+
+[02:11:04] Art Bell:  
+Oh, you're a ham.
+
+[02:11:06] Caller 16 (Aaron):  
+It's nice to have you back on the air and hope to catch you over on eighty or forty meters sometime.
 
 [02:11:10] Art Bell:  
 All right, my friend. Thanks, Aaron.

@@ -1011,10 +1011,16 @@ Bryce, Wichita.
 Wichita. Yes.
 
 [01:09:49] Caller 12 (Bryce):  
-Yeah, the one caller that talked about de-evolution. Yeah.
+Yeah, the one caller that talked about de-evolution, you know?
 
 [01:09:54] Art Bell:  
-I actually, I was the guy I think who brought it up. Are you? Or in other words, are we devolving? Yeah.
+I actually, I was the guy I think who brought it up.
+
+[01:09:57] Caller 12 (Bryce):  
+Oh, you were?
+
+[01:09:57] Art Bell:  
+Or in other words, are we devolving? Yeah.
 
 [01:09:59] Caller 12 (Bryce):  
 Yeah, I think we are. I think all the major religions, if you study religion at all, teach that you know Hinduism talks about the Kali Yuga. We're in the dark age right now. Christianity talks about you know the end end of the world. You know, as far as the

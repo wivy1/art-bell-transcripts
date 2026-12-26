@@ -1250,7 +1250,13 @@ Did you hear that last night?
 Yes. I was. I tried to call last night, and I thought you know that was fascinating. And we sometimes in the psychic community we wonder about whether we're thinking of something that's going to happen, or by thinking it, are we causing it to happen?
 
 [02:29:50] Art Bell:  
-Well, we covered that in the beginning of this interview. Oh, then I. I think the answer is that there is no definitive answer yet to that question. Is that so, Doctor?
+Well, we covered that in the beginning of this interview.
+
+[02:29:54] Caller 2 (Richard):  
+Oh, then I-
+
+[02:29:54] Art Bell:  
+And I think the answer is that there is no definitive answer yet to that question. Is that so, Doctor?
 
 [02:30:00] Douglas G. Richards:  
 Well, there's no definitive answer. If somebody has experiences like that, one that you had with everything kind of collapsing there, one of the things that, of course, is that if it only happens once, you might say, okay, this was probably precognition. If you're someone where, when you're in the room, things generally tend to collapse and computers break and cars won't start, that's become known as a poltergeist. People think of poltergeist as a ghost, but the researchers have found that it's often someone's unconscious psychokinesis ability.

@@ -871,8 +871,11 @@ Yes,
 [01:31:31] Robert Morning Sky:  
 I have been to powwows where there are a thousand dancers on a football field, and that's probably the only time that I could say that there are too many of us, just because I'm selfish enough to want to dance.
 
-[01:31:45] Art Bell:  
-Are there too many of us on planet Earth? Yes.
+[01:31:45] Robert Morning Sky:  
+Are there too many of us on planet Earth?
+
+[01:31:48] Art Bell:  
+Yes.
 
 [01:31:48] Robert Morning Sky:  
 No, no, I don't think that there are too many of us. Whatever numbers are appropriate for the time is what is occurring.

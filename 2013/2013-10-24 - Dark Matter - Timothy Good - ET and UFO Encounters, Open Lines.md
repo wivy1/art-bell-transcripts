@@ -1864,7 +1864,13 @@ I was thinking back to the first show that you did and had Michio Kaku on.
 You mean the first show on Dark Matter? Yes.
 
 [02:39:26] Caller 23 (Guy and Sonia):  
-Right. Right.
+Right.
+
+[02:39:26] Art Bell:  
+Mm-hmm.
+
+[02:39:27] Caller 23 (Guy and Sonia):  
+Right.
 
 [02:39:27] Art Bell:  
 Right.

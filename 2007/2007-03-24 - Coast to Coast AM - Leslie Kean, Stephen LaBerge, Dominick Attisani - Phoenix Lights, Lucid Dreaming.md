@@ -286,7 +286,7 @@ Take a while.
 I found it really intriguing. It's coming out that only rather 25% of the reports the French are disclosing were completely inexplicable. 25%. Now that's a far far higher number, Leslie, than any other government has ever admitted.
 
 [00:27:15] Leslie Kean:  
-That's true. Although, wasn't that comparable to the Project Blue Book? Didn't they have something like 30% or 33%? I thought it was when you actually looked at the data. I think they claimed it was lower, but isn't it when you actually looked at it that it was much higher? I don't.
+That's true. Although, wasn't that comparable to the Project Blue Book? Didn't they have something like 30% or 33%? I thought it was when you actually looked at the data. I think they claimed it was lower, but isn't it when you actually looked at it that it was much higher? I don't exactly remember.
 
 [00:27:31] Art Bell:  
 Well, maybe it's subjective, but the official version was very low, under 10%.

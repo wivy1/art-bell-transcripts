@@ -710,7 +710,13 @@ All right, hold on, right there. Kent Walker is my guest. He's written a book ca
 My guest is Kent Walker, who just wrote a book called Son of a Grifter: The Twisted Tale of Sante and Kenny Kimes, the most notorious con artist in America, a memoir by the other son. The book is just breaking nationally; it's a big one, and I believe there either was or will be a movie as well about this incredible family. So we've got the other son with us here tonight. We'll be right back.
 
 [01:06:03] Art Bell:  
-Once again, here's Kent Walker. Kent, how did you get the last name of Walker? Shouldn't you technically be Kent Kimes? Yes.
+Once again, here's Kent Walker. Kent, how did you get the last name of Walker? Shouldn't you technically be Kent-
+
+[01:06:10] Kent Walker:  
+Kimes?
+
+[01:06:11] Art Bell:  
+Yes.
 
 [01:06:11] Kent Walker:  
 No, I am a product of Sante's, my mother's second marriage. Kenny is my half brother from his millionaire stepfather,

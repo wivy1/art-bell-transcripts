@@ -1988,7 +1988,7 @@ Exactly. And the more you do it, the more you'll. You know, in the beginning, yo
 So you have to be truly open to all of this.
 
 [02:04:26] James Van Praagh:  
-Be open to the possibility. And why not? What do you have to lose? Right.
+Sure. Be open to the possibility. And why not? What do you have to lose? Right?
 
 [02:04:31] Art Bell:  
 Well, right. I guess. And almost everybody who opens to it will experience it. Or is there?
