@@ -160,10 +160,10 @@ Yes, it did. It got me started down this path of exploring and trying in my best
 [00:19:42] Art Bell:  
 All right, hold that thought. We'll be right back to you, and we'll find out what that compulsion led to. And if you want to see what that compulsion led to, then believe me, it's something to see. It's on my website now. If you've got a computer, `www.artbell.com`, go look at the S.T.R.A.T. photographs. If you don't have a computer, it'll be inside an upcoming newsletter. Be right back.
 
-[00:20:15] Ross Mitchell (recording):  
+[00:20:15] Unknown Speaker 1 (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
-[00:20:23] Ross Mitchell (recording):  
+[00:20:52] Ross Mitchell (recording):  
 Call Art Bell toll-free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:21:14] Art Bell:  
@@ -242,13 +242,22 @@ Yeah, 1,000 watts.
 My God, that's a lot of power at that frequency. Now, isn't there some biological danger of that kind of power at that frequency?
 
 [00:30:36] John Shepherd:  
-You know, that's a question I've had asked so many times. That's an interesting question, and I'm fascinated by it.
+You know, that's a question I've had asked so many times. That's an interesting question,
 
-[00:30:42] Unknown Speaker 1:  
-Listen.
+[00:30:41] Art Bell:  
+Well-
+
+[00:30:41] John Shepherd:  
+And I'm fascinated by it.
+
+[00:30:42] Art Bell:  
+Uh-huh.
 
 [00:30:42] John Shepherd:  
 Now, I've watched in the mirror every morning I get up, I check to see if there's a third eye developing in the center of my head or any other strange mutation.
+
+[00:30:51] Art Bell:  
+Mm-hmm.
 
 [00:30:51] John Shepherd:  
 But actually, I haven't had, I don't feel any ill effects yet. I haven't, I've been around this stuff for 20 years or better, you know, around these electromagnetic fields, and especially in the accelerator lab here, where we've got the these two-story-high machines that put out the same unit, the same potential, same antenna, and they're right inside of the room in the house.
@@ -442,10 +451,10 @@ Sure.
 [00:40:26] Art Bell:  
 Everybody, you've got to see this. Trust me when I tell you. Go to my web page and look at what's there. Project S.T.R.A.T. at `www.artbell.com`.
 
-[00:40:38] Ross Mitchell (recording):  
+[00:40:50] Unknown Speaker 1 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[00:41:59] Ross Mitchell (recording):  
+[00:42:06] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:42:30] Art Bell:  
@@ -658,10 +667,10 @@ Right. It is interesting though that I have felt some unusual. In one case, I wi
 [01:01:26] Art Bell:  
 All right, hold the case. We're at the bottom of the hour. We'll come back and discuss that in a moment. One case where something happened. We'll find out.
 
-[01:01:43] Ross Mitchell (recording):  
+[01:01:43] Unknown Speaker 1 (recording):  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
-[01:01:53] Art Bell:  
+[01:01:53] Art Bell (recording):  
 Hi, I'm Art Bell. Survey says people love it, and I think you will too. We don't do your cookie cutter style talk radio. We don't sit here and bash for hours on end. Instead, we explore interesting, intriguing, strange, even bizarre topics. I'll tell you what, it's a lot of fun. It's different, and it's right here in the middle of the night.
 
 [01:02:24] Ross Mitchell (recording):  
@@ -982,7 +991,7 @@ You bet, Art. Thank you.
 [01:24:13] Art Bell:  
 Take care, my friend. That is John Shepherd. And if you want to see Project S.T.R.A.T., which is candy for the eyes, take a look at my website `www.artbell.com`. Coming up, open lines.
 
-[01:24:41] Ross Mitchell (recording):  
+[01:24:41] Unknown Speaker 1 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [01:26:01] Ross Mitchell (recording):  
@@ -1174,7 +1183,7 @@ Not really, no. I don't think so.
 [01:43:39] Art Bell:  
 Okay, I can tell where we're headed. I've got news for you on cloning and a guest coming up Friday night, Saturday morning, coming up right after the break.
 
-[01:43:56] Ross Mitchell (recording):  
+[01:43:56] Unknown Speaker 1 (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:44:29] Ross Mitchell (recording):  
@@ -1405,8 +1414,8 @@ Thank you very much for the call, sir. Listen to this, folks. "Hello, Art. Derek
 [02:04:33] Art Bell:  
 At any rate, this is going to be the Alaska cruise, I guarantee, folks, of a lifetime. If you want to come along, you must act quickly, because it is filling quickly. East of the Rockies, the number is 1-800-633-2732. Call it, you know, about 8 o'clock in the morning or something. That's 1-800-633-2732. West of the Rockies, it's 1-800-848-7120. That's 1-800-848-7120. Get that call made because it's filling quickly. We'll be right back.
 
-[02:05:16] Ross Mitchell (recording):  
-You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+[02:05:30] Unknown Speaker 1 (recording):  
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:06:45] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -1680,7 +1689,7 @@ Yeah. If you could kindly ask the answer, factually answer. Apparently in Austra
 [02:24:00] Art Bell:  
 All right. Well, I would say no. Mel, antennas generally are very efficient when they're operated above water, particularly for reception in lower frequencies like the AM band. And the opposite is true as well, Mel. And that means that if you want to transmit, you will notice that some of the most effective AM transmitters are located near large bodies of water, but they are generally above those large bodies of water, or adjacent to them, to use them as ground reflectors. Putting an antenna underwater would not, it seems to me, be a very efficient way to operate, whether it's in Australia or here. So you've got it close to right, Mel. You want an antenna up above or adjacent to water, and it makes a wonderful reflector. But putting it underwater, not to the best of my knowledge, Mel. I mean Will. This is CBC, and we'll be right back.
 
-[02:25:34] Ross Mitchell (recording):  
+[02:25:34] Unknown Speaker 1 (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [02:25:52] Ross Mitchell (recording):  
@@ -2094,8 +2103,11 @@ Is the Woodpecker effect still going on from that?
 [02:45:38] Art Bell:  
 No, I have... no, no. I have... the Russian Woodpecker was, we believe, an attempt at over-the-horizon radar, the ability to look over the horizon and get a return, as you would in radar normally. And for years and years, the Russians polluted the shortwave frequencies with this thing called the woodpecker, and it was really a pain in the neck for hams because the Russians, of course, did not respect amateur frequencies, and their stupid woodpecker was all over the place. But in recent years, I have not heard it, so I presume. Well, actually, without the money, they probably had to turn the damn thing off. We'll be right back.
 
-[02:46:29] Ross Mitchell (recording):  
-You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network. Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+[02:46:42] Unknown Speaker 1 (recording):  
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+
+[02:47:56] Ross Mitchell (recording):  
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:48:27] Art Bell:  
 Guess what, everybody? It is confirmed. I just spoke to the newsroom at KENS in San Antonio. It's confirmed.
@@ -2544,7 +2556,7 @@ Yeah.
 [03:05:54] Art Bell:  
 All right, I'm going to break here. This man is actually perhaps onto something. I've never heard about this, but it sounds logical. This is CBC.
 
-[03:06:12] Ross Mitchell (recording):  
+[03:06:12] Unknown Speaker 1 (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [03:06:44] Ross Mitchell (recording):  

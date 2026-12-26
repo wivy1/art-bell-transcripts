@@ -646,14 +646,14 @@ Well, as you know, I yes, thank you. I read a fax to that effect, and then you k
 [00:54:03] Claudia Marshall:  
 Claudia Marshall. UN weapons inspectors have reportedly obtained proof that Iraq was prepared to launch a deadly nerve gas attack against allied forces in the Gulf War. That's likely to raise new worries about Baghdad's chemical weapons capabilities. According to the Washington Post, officials have uncovered evidence that Iraq loaded missile warheads with deadly VX gas, a chemical so deadly a few drops can kill in minutes. Six barrels of radioactive material have been discovered in the basement of a house in the Bronx. New York police aren't saying much
 
-[00:54:37] Unknown Speaker 1:  
-At this time. All this is still under investigation. I don't want to speculate on anything at this time.
+[00:54:37] Unknown Speaker 1 (recording):  
+At this time, all this is still under investigation. I don't want to speculate on anything at this time.
 
 [00:54:42] Claudia Marshall:  
-The man who lives there had apparently locked himself out, and somebody called the police when they saw him kicking in the door. Bynette Valentine lives nearby. His
+The man who lives there had apparently locked himself out, and somebody called the police when they saw him kicking in the door. Bynette Valentine lives nearby.
 
-[00:54:50] Bynette Valentine:  
-Father was working at a nuclear plant before he died, and you know he may have stored some things in the basement.
+[00:54:50] Bynette Valentine (recording):  
+His father was working at a nuclear plant before he died, and you know he may have stored some things in the basement.
 
 [00:54:57] Claudia Marshall:  
 Things like krypton, chlorine, radium, carbon, cesium, plus a couple of guns, black powder, and various ammunition. Wildfires in Florida have forced a fresh round of evacuations in Flagler County, and in next door Volusia County, fires may force even more people to flee their homes near Ormond Beach and Port Orange. As Rick Flagg reports, farmers could take the hardest hit.
@@ -4646,7 +4646,19 @@ Call us toll free at 1-800-618-8255.
 Get the money.
 
 [04:36:16] Art Bell:  
-No. Listen. You're making an allegation that. No. No. Well, you may know it to be a fact, but I don't know it to be a fact.
+No. Listen. You're making an allegation that...
+
+[04:36:20] Caller 45:  
+No, no, it's a fact.
+
+[04:36:20] Art Bell:  
+You're going to, you're going... Well...
+
+[04:36:21] Caller 45:  
+...fact.
+
+[04:36:22] Art Bell:  
+You may know it to be a fact, but I don't know it to be a fact.
 
 [04:36:25] Caller 45:  
 Well, I know, I think...

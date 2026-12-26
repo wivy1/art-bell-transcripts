@@ -388,15 +388,19 @@ And of course, they're claiming also Channel Nine also.
 Channel Nine.
 
 [00:36:52] Caller 6 (Randy):  
-Yeah, both of them are. Well, at least they're all getting in on it now.
+Yeah, both of them are.
 
+[00:36:53] Art Bell:  
+Well, at least they're all getting in on it now.
+
+[00:36:55] Caller 6 (Randy):  
 Yeah, and of course, you know, supposedly they've got a time card. He is working, but it's kind of funny that all of a sudden all that information has been spilled over to them.
 
 [00:37:10] Art Bell:  
 Well, what does a time card mean? I mean, don't they have big strict rules and worry a lot about people punching other people's time clocks and that kind of stuff?
 
 [00:37:19] Caller 6 (Randy):  
-Yeah, well, it just may not be the interest of the United States of being a rockin' that's involved in this too. Yeah,
+Yeah, well, it just may not be to the interest of the United States of being a rockin' that's involved in this too. You know.
 
 [00:37:27] Art Bell:  
 I have lost all track of. I really can't say that I believe Channel Four. Can't say that I believe ABC, NBC, CBS, CNN. Any of 'em. I don't even know what to believe anymore. And oh, let me throw in the FBI.

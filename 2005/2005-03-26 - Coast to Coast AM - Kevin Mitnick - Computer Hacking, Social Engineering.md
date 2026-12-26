@@ -884,19 +884,19 @@ It's not going to be worth it, so they just simply accept it, and that's it.
 Huh. So as long as the identity thefts don't become thieves, don't become too greedy, they're going to get away with it.
 
 [01:18:41] Kevin Mitnick:  
-Well, they spread it out over several different victims. It's
+Well, they spread it out over several different victims.
 
 [01:18:44] Art Bell:  
-Not just
+Because -
 
 [01:18:44] Kevin Mitnick:  
-Like they're hitting Mastercard; they're
+It's not just like they're hitting Mastercard;
 
 [01:18:46] Art Bell:  
-Getting,
+Got it.
 
 [01:18:47] Kevin Mitnick:  
-You know,
+They could be hitting - you know,
 
 [01:18:47] Art Bell:  
 Got it. But if it gets too pervasive and equals too expensive, then people will be lined up and shot.

@@ -219,7 +219,13 @@ Yes.
 Ah, Kumi.
 
 [00:32:18] Art Bell:  
-I'm Kumi. Kumi.
+Kumi.
+
+[00:32:18] Caller 2 (Kumi):  
+I'm Kumi.
+
+[00:32:19] Art Bell:  
+Kumi.
 
 [00:32:20] Caller 2 (Kumi):  
 Yeah.
@@ -236,11 +242,14 @@ I said you said hello to him. That's nice.
 [00:32:29] Caller 2 (Kumi):  
 Hello, Jerry.
 
-[00:32:30] Unknown Speaker 1:  
-Can
-
 [00:32:30] Art Bell:  
-I? Kumi. Anything else?
+Ha ha.
+
+[00:32:32] Caller 2 (Kumi):  
+Can I?
+
+[00:32:33] Art Bell:  
+Kumi. Anything else?
 
 [00:32:38] Caller 2 (Kumi):  
 Ah. Yeah, Jerry. Could you call me later?
@@ -309,12 +318,18 @@ Well, you know, I was trying to get through to you last night, and that was one 
 That's psychic. That's psychic.
 
 [00:35:23] Caller 4:  
-In the chest of you know where my clothes are. Yes, sir.
+Quite often, in the chest of, you know, where my clothes are?
 
-[00:35:28] Unknown Speaker 2:  
-Yes.
+[00:35:28] Art Bell:  
+Yes, sir.
 
 [00:35:28] Caller 4:  
+They'd be closed.
+
+[00:35:28] Art Bell:  
+Yes.
+
+[00:35:29] Caller 4:  
 Somehow I get in behind and get in the drawer from behind somehow.
 
 [00:35:32] Art Bell:  
@@ -2020,13 +2035,19 @@ When did they attack the people in Montana?
 Well, I think they're attacking them now.
 
 [02:15:22] Art Bell:  
-They are. I didn't hear the news. I mean,
+They are? I didn't hear the news. You mean -
 
-[02:15:25] Caller 24:  
-Federal prison. That's what you said.
+[02:15:24] Caller 24:  
+I think they have a couple of them in a federal prison. That's what you said.
 
 [02:15:26] Art Bell:  
-Oh, you mean that they've charged them? Well, yeah. If you write bad checks, you can be charged. Yes, absolutely correct. They threatened the lives of public officials. Allegedly, they're charged with that. They're charged with all kinds of things. A conspiracy to kidnap. Don't you think that laws like that should be upheld?
+Oh, you mean that they've charged them? Well, yeah. If you write bad checks,
+
+[02:15:30] Caller 24:  
+Yeah.
+
+[02:15:30] Art Bell:  
+You can be charged. Yes, absolutely correct. They threatened the lives of public officials. Allegedly, they're charged with that. They're charged with all kinds of things. A conspiracy to kidnap. Don't you think that laws like that should be upheld?
 
 [02:15:51] Caller 24:  
 Well, I doubt that any of that's true.
@@ -2439,8 +2460,8 @@ I hope these people will stand. Stand up for the illegal aliens the same way the
 [02:37:27] Art Bell:  
 All right. Having said that, time to go. Time to do the news. You're listening to the American CBC Radio Network.
 
-[02:38:26] Unknown Speaker 3 (recording):  
-Now, here again, Art Bell.
+[02:38:03] Ross Mitchell (recording):  
+Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [02:38:27] Art Bell:  
 Here again I am. This has really been fun this morning. More fun, in fact, than usual. I think I, I kind of like it when people try to get in my face. This has been very enjoyable. Listen, we also, when it works again, have the AT&T USA Direct Access line for overseas calls, and it's kind of in and out here. I don't really have a dial tone presently, but I want you to write this down. If you're in or going to any foreign country, you have access to the program by calling your local AT&T USA Direct Access number for America. Then simply dial 800-893-0903. That's 800-893-0903. Once again, I have put up the full two-way copy of Vidian. Now, what does that mean? Those of you that have already ordered and have the two-way version of Vidian can call me. People with the demo should not call me. So, if you've got the real two-way version of Vidian, call me, and not only will you'll see me, I will see you. That's right, I'll see you too. So, if you've got the full two-way version, give me a call now, and I'll get to see your shiny face.
@@ -2757,10 +2778,19 @@ We don't let these people make that kind of decision. We don't discharge them ou
 Sure.
 
 [03:04:16] Caller 34 (Stephen):  
-I just wanted to call. I can't believe I got through finally. Just been listening to you for about a year, work nights, and your show's pretty good. Thank you.
+I just wanted to call. I can't believe I got through finally.
+
+[03:04:18] Art Bell:  
+Well -
+
+[03:04:18] Caller 34 (Stephen):  
+Just been listening to you for about a year, work nights, and your show's pretty good. Like it a lot.
 
 [03:04:25] Art Bell:  
-Thank you very much. It is whatever it is on any given night. I have one, only one, very strong opinion about talk radio, and that is that it should be whatever it is, whatever it happens to be, and that will vary widely from night to night. This is not a cookie cutter formula talk show, as you may have decided if you've been a longtime listener. It's just- call us toll-free at 1-800-618-8255.
+Thank you. Thank you very much. It is whatever it is on any given night. I have one, only one, very strong opinion about talk radio, and that is that it should be whatever it is, whatever it happens to be, and that will vary widely from night to night. This is not a cookie cutter formula talk show, as you may have decided if you've been a longtime listener. It's just-
+
+[03:04:49] Unknown Speaker 1 (recording):  
+Call us toll-free at 1-800-618-8255.
 
 [03:04:55] Caller 35 (Raphael):  
 I want to make several points.
