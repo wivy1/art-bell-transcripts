@@ -1702,13 +1702,31 @@ Yes. Are you there?
 Yeah. I think I lost you for a minute, and I'm on a -
 
 [01:41:52] Art Bell:  
-All right. Well, we've got you again.
+All right. Well, we've got you again. So, but -
 
 [01:41:54] Gregory Little:  
-So, but yes, I have seen what you're describing. I see it more like a glow within.
+The answer is yes.
+
+[01:41:54] Caller 8 (Pat):  
+Okay, thank you.
+
+[01:41:55] Gregory Little:  
+I have seen what you're describing. I see it more like a glow within.
 
 [01:41:59] Caller 8 (Pat):  
-Right. It's like a glow. I guess I call it a light bulb because it just goes poof poof. But the other interesting thing, remember when Cayce talked about the grooves?
+Right.
+
+[01:41:59] Gregory Little:  
+Yes.
+
+[01:42:00] Caller 8 (Pat):  
+It's like a glow.
+
+[01:42:01] Gregory Little:  
+Right.
+
+[01:42:01] Caller 8 (Pat):  
+I guess I call it a light bulb because it just goes poof poof. But the other interesting thing, remember when Cayce talked about the grooves?
 
 [01:42:09] Art Bell:  
 Yes.

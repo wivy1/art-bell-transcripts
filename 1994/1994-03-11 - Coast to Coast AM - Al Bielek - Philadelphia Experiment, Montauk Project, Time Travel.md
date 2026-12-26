@@ -942,13 +942,19 @@ Electrom-basically electromagnetic manipulations. In terms also of certain mathe
 What they were doing was generating an electric field through means of a radio transmitter, which generates an enormous electric field from an antenna, depending on the power level.
 
 [01:10:07] Art Bell:  
-Well, an RF field. Do you know what? What?
+Well, an RF field. Do you know at what freq-
 
 [01:10:09] Al Bielek:  
 Yes, an RF field, basically.
 
 [01:10:11] Art Bell:  
-Do you know? Do you know? Yeah. Okay, Al. What frequency was this radio? Radio frequency.
+Do you know, do you know at -
+
+[01:10:12] Al Bielek:  
+Electric component.
+
+[01:10:12] Art Bell:  
+Yeah. Okay, Al, at what frequency was this radio, radio frequency?
 
 [01:10:17] Al Bielek:  
 Radio frequency was operating basically at 160 megahertz, but it was modulated. The earliest system developed by Tesla for the first test was what they call an analog system, fully on, but modulated with special frequencies. But it had more than a RF field or electric field component. It also had magnetic fields. We had a rotating magnetic field as well as a rotating electric field.
