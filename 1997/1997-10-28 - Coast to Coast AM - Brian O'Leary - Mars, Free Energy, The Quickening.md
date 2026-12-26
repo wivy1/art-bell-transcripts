@@ -1925,7 +1925,13 @@ I want to know why. I want to know why. I want to know why you call yourself JC.
 What's that?
 
 [02:46:46] Art Bell:  
-Why do you call yourself JC? Call us toll free at 1-800-618-8255. No, you can't do that. You're not allowed to give your last name on the air. You know you're not allowed to give the last name on the air.
+Why do you call yourself JC?
+
+[02:46:48] Unknown Speaker 1 (recording):  
+Call us toll free at 1-800-618-8255.
+
+[02:46:54] Art Bell:  
+No, you can't do that. You're not allowed to give your last name on the air. You know you're not allowed to give the last name on the air.
 
 [02:46:59] Caller 31 (JC):  
 Well, let's

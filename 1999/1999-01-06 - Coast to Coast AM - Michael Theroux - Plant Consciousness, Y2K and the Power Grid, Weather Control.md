@@ -2205,20 +2205,32 @@ Okay.
 [02:54:58] Art Bell:  
 Oh, that's so much better!
 
-[02:55:02] Art Bell (recording):  
+[02:55:02] Unknown Speaker 1 (recording):  
 Call us toll free at 1-800-618-8255.
 
 [02:55:08] Art Bell:  
-No, no. See now, I'm going to have to bleep that out. You made me bleep that out.
+No, no. See now, I'm going to have to
 
-[02:55:10] Caller 14 (Joe):  
-Sorry. Sorry, I'm sorry, Art, uh.
+[02:55:09] Caller 14 (Joe):  
+Sorry.
 
-[02:55:12] Art Bell:  
-All right, we're going to start all over again, uh, your first name is—
+[02:55:09] Art Bell:  
+bleep that out. You made me bleep that out.
+
+[02:55:11] Caller 14 (Joe):  
+Sorry, I'm sorry, Art, uh.
+
+[02:55:13] Art Bell:  
+All right, we're going to start all over again, uh,
 
 [02:55:15] Caller 14 (Joe):  
-Okay. Joe.
+Okay.
+
+[02:55:15] Art Bell:  
+your first name is—
+
+[02:55:16] Caller 14 (Joe):  
+Joe.
 
 [02:55:16] Art Bell:  
 And you are calling from?

@@ -1070,13 +1070,25 @@ I just read that the other day. I think that's a brand new stuff.
 Yeah, this is a new theory, and there seems to be some evidence for it. You can actually measure the size of these bubbles coming out, and some of these bubbles are big enough to swallow up ships.
 
 [01:22:55] Art Bell:  
-Well, in that case, there ought to be a similar area off the Big Island of Hawaii where we've got a new volcano, pretty actively building. Call us toll free at 1-800-618-8255. Jack, we don't allow last names to be used on the end.
+Well, in that case, there ought to be a similar area off the Big Island of Hawaii where we've got a new volcano, pretty actively building.
+
+[01:23:05] Unknown Speaker 1 (recording):  
+Call us toll free at 1-800-618-8255.
+
+[01:23:10] Art Bell:  
+Jack, we don't allow last names to be used on the air.
 
 [01:23:13] Caller 1 (Jack):  
-Oh, sorry.
+Oh, sorry. Okay.
 
-[01:23:13] Art Bell:  
-Okay. So I had to hit the button on you there, Jack. Okay, no problem. Let's try it again from the beginning. You're Jack, and where are you?
+[01:23:14] Art Bell:  
+So I had to hit the button on you there, Jack.
+
+[01:23:16] Caller 1 (Jack):  
+Okay, no problem.
+
+[01:23:17] Art Bell:  
+Let's try it again from the beginning. You're Jack, and where are you?
 
 [01:23:19] Caller 1 (Jack):  
 And in North Myrtle Beach, South Carolina.

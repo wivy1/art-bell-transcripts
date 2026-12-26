@@ -2069,7 +2069,19 @@ My question for the doctor: the alchemist Paracelsus of the Middle Ages describe
 Philosophically, perhaps. The science, I don't think the science does not mesh. Though it's interesting you mentioned the alchemists. The alchemists were really-they were not initially looking. The real gold, the Holy Grail of the alchemists was not to convert lead to gold. It was in fact to achieve immortality through the philosopher's stone.
 
 [03:00:59] Art Bell:  
-First-time caller line, you're on the air with Dr. Ronald Klatz. Hi. Hello. Where are you? Call us toll-free at 1-800-618-8255. I can't let you give your last name on the air.
+First-time caller line, you're on the air with Dr. Ronald Klatz. Hi.
+
+[03:01:03] Caller 7 (Tom):  
+Hello.
+
+[03:01:04] Art Bell:  
+Where are you?
+
+[03:01:05] Unknown Speaker 1 (recording):  
+Call us toll-free at 1-800-618-8255.
+
+[03:01:11] Art Bell:  
+I can't let you give your last name on the air.
 
 [03:01:13] Caller 7 (Tom):  
 Oh, I'm sorry.

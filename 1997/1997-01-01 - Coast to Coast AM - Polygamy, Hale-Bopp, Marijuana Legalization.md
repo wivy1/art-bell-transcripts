@@ -2236,7 +2236,13 @@ So let's see a few of those blue helmets out in the cities.
 Sure. Yeah.
 
 [01:41:40] Art Bell:  
-All right. Sounds like a good mission to me. Thank you. I'll bring it up at the next meeting. Call us toll free at 1-800-618-8255. Robert, you've made the first mistake. You can't use your last name on the air.
+All right. Sounds like a good mission to me. Thank you. I'll bring it up at the next meeting.
+
+[01:41:46] Unknown Speaker 1 (recording):  
+Call us toll free at 1-800-618-8255.
+
+[01:41:52] Art Bell:  
+Robert, you've made the first mistake. You can't use your last name on the air.
 
 [01:41:56] Caller 33 (Robert):  
 That is not my last name. This is just a different name.
@@ -2284,7 +2290,13 @@ Really.
 That way, it's.
 
 [01:42:40] Art Bell:  
-You know, it's like an alien's got to go scuffing across a floor with a rug on it, and then touch something to go further. No, that's primitive, man. Listen, do you want to hold on during the break here?
+You know, it's like an alien's got to go scuffing across a floor with a rug on it, and then touch something to go further?
+
+[01:42:47] Caller 33 (Robert):  
+No.
+
+[01:42:48] Art Bell:  
+That's primitive, man. Listen, do you want to hold on during the break here?
 
 [01:42:51] Caller 33 (Robert):  
 Sure.

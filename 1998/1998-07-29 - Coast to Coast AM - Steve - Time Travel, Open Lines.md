@@ -3127,8 +3127,17 @@ Well, all right. That's it. We will continue to take time calls, time traveler c
 [03:01:22] Caller 31 (Bob):  
 How you doing?
 
-[03:01:23] Art Bell:  
-Call us toll free at 1-800-618-8255. You made me bleep that out, Bob. We don't allow last names on the air.
+[03:01:23] Unknown Speaker 1 (recording):  
+Call us toll free at 1-800-618-8255.
+
+[03:01:29] Art Bell:  
+You made me bleep that out, Bob.
+
+[03:01:31] Caller 31 (Bob):  
+Oh, I-
+
+[03:01:31] Art Bell:  
+We don't allow last names on the air.
 
 [03:01:34] Caller 31 (Bob):  
 Sorry about that.
