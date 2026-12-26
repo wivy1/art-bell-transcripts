@@ -703,7 +703,19 @@ Thank you,
 Appreciate your call, John. I'm going to seek you. I'm going to ask you to comment on kind of a general topic here. One of the good guys you said, the UFO community, and it's pretty large. There are a lot of people who talk and lecture. You're probably one of the most respected, maybe king of the heap. And there is an unbelievable amount of dissension, in among ufologists. Why? What's going on here? Why is there so much dissension? Is it? Not the
 
 [01:10:13] John Lear:  
-other day. They had gone to their first UFO conference and they thought that everybody would be more or less generally aligned. But it's not the case. There is a lot of different views, different axes to grind. You have the Bill Coopers who are really out on the one end, and the Linda Howes who are out on the other end. Exactly. And the rest of us that you know, trying to bring some sensible sense to the thing, and it's just difficult to do. Everybody has a different axe to grind.
+other day. They had gone to their first UFO conference and they thought that everybody would be more or less generally aligned. But it's not the case. There is a lot of different views, different axes to grind. You have the Bill Coopers who are really out on-
+
+[01:10:32] Art Bell:  
+Well-
+
+[01:10:33] John Lear:  
+The one end, and the Linda Howes who are out on the other end.
+
+[01:10:35] Art Bell:  
+Exactly.
+
+[01:10:36] John Lear:  
+And the rest of us that you know, trying to bring some sensible sense to the thing, and it's just difficult to do. Everybody has a different axe to grind.
 
 [01:10:47] Art Bell:  
 I've noticed that every time two people don't agree, the standard thing seems to be to accuse the other guy of being a CIA disinformation operative.
@@ -2503,10 +2515,10 @@ What was the question?
 That somebody has conducted.
 
 [03:26:26] Caller 26:  
-Yeah, on your last program, you indicated that it
+Yeah, on your last program, you indicated that-
 
 [03:26:30] John Lear:  
-may not have been anybody from this earth.
+That it may not have been anybody from this earth.
 
 [03:26:32] Caller 26:  
 Well, no, that's fine. My question though is, are you familiar with the Rainbow Project, the Montauk Project, and the Phoenix Project?

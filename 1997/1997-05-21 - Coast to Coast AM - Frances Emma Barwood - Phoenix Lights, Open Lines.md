@@ -1967,13 +1967,7 @@ Okay, what the deal is with that?
 The heroin chicks.
 
 [02:15:38] Caller 18:  
-Yeah, the heroin
-
-[02:15:39] Art Bell:  
-chicks.
-
-[02:15:40] Caller 18:  
-Well, it's guys too.
+Yeah, the heroin chicks. Well, it's guys too.
 
 [02:15:42] Art Bell:  
 Yeah, I know.
@@ -1997,13 +1991,7 @@ Well, the thing is, young people, I think, are. I know when I was young.
 I find I find that unimaginable. I mean,
 
 [02:16:25] Caller 18:  
-But it's the problem is that's what that's what it is, man. And it led me down a bad road because I thought that kind of stuff was cool, and man, I became an addict because I thought that kind of stuff was cool. And I have dealt with that for years because I thought that kind of thing was
-
-[02:16:48] Art Bell:  
-cool,
-
-[02:16:49] Caller 18:  
-but
+But it's the problem is that's what that's what it is, man. And it led me down a bad road because I thought that kind of stuff was cool, and man, I became an addict because I thought that kind of stuff was cool. And I have dealt with that for years because I thought that kind of thing was cool, but-
 
 [02:16:50] Art Bell:  
 How, how old are you now?

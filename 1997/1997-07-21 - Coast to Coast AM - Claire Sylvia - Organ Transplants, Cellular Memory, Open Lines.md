@@ -874,13 +874,13 @@ Also—
 Do you wanna, do you wanna hold on during the break, which we have to go to right now? We have no choice. Yes, this is a very, very interesting story. Six out of ten murderers show this anomaly. Think of the implications. Well, there is a raging argument going on. Here's another fact about these new crop circles: "Art, although it is a truly beautiful crop circle, is not a star of David. It is more of a pentagram of occult lore." And then this: "Art, I don't know what these people are looking at—but the star below is clearly a star of David. Two interlocking triangles. You were right." Well, I don't know. Maybe it depends on which one that you're looking at. I have no idea. All I do know is that these things are so absolutely astounding, that you've got to get up and see them. Even if you've got to borrow a friend's computer, they're brand new ones. You'll see it in the news area, the beginning of the news area on the website, and they are astounding. And I do not believe that any human being could have done them. They are at www.artbell.com. And you are back on the air again. Hello.
 
 [00:58:25] Caller 17:  
-Ah, hi. It's again me talking about the prisoners. The Justice Department, by the way, Art, has never done research on the brains of prisoners. Have done a hair analysis, blood and urine analysis to find out what is out of kilter, what is out of sync. It's really amazing. Anyhow, according to Red Hodges of the Violence Research Foundation, who, by the way, would be a very interesting subject to interview on this. He's done a really thorough job on it. He said that these young people grow up having had the soy based milk. They then have their apparently their brains are more open at these very early stages. They get this excess manganese in there, and they either go into drugs, they go into violence, all sorts of things. Apparently, the neural receptors are more empty, and the serotonin can't leap over there. Well,
+Ah, hi. It's again me talking about the prisoners. The Justice Department, by the way, Art, has never done research on the brains of prisoners. Have done a hair analysis, blood and urine analysis to find out what is out of kilter, what is out of sync. It's really amazing. Anyhow, according to Red Hodges of the Violence Research Foundation, who, by the way, would be a very interesting subject to interview on this. He's done a really thorough job on it. He said that these young people grow up having had the soy based milk. They then have their apparently their brains are more open at these very early stages. They get this excess manganese in there, and they either go into drugs, they go into violence, all sorts of things. Apparently, the neural receptors are more empty, and the serotonin can't leap over there.
 
 [00:59:16] Art Bell:  
-whatever the case is, would
+Well, whatever the case is-
 
 [00:59:18] Caller 17:  
-help.
+Tryptophan would help.
 
 [00:59:18] Art Bell:  
 Whatever the case is, if we find somebody with definite characteristics that would mean they would be inclined toward violence, specifically murder.
@@ -1402,10 +1402,10 @@ What might happen, indeed. And so I, you know, do you think I should do it?
 I don't know. I kind of debated whether to take part in your mass telepathic sessions.
 
 [01:14:26] Art Bell:  
-Oh,
+Oh, you-
 
 [01:14:26] Caller 23 (Terry):  
-you. I was a little bit. I was excited, but a little bit scared too.
+I was a little bit. I was excited, but a little bit scared too. But I did it.
 
 [01:14:29] Art Bell:  
 Did you? Did you do it?
@@ -1413,14 +1413,20 @@ Did you? Did you do it?
 [01:14:30] Caller 23 (Terry):  
 Yes, I did.
 
+[01:14:31] Art Bell:  
+Uh-huh.
+
+[01:14:32] Caller 23 (Terry):  
+Well-
+
 [01:14:32] Art Bell:  
 Well, you may be responsible for the difficulties of a Phoenix City Council woman, and a big political brouhaha down in Phoenix. Part of that rests on your shoulders. So you see, this is why I'm not exactly sure it would be good to do it again.
 
 [01:14:48] Caller 23 (Terry):  
-Yeah, that's
+Yeah, that's true.
 
 [01:14:49] Art Bell:  
-true. Who knows who we might get in trouble?
+I mean, who knows who we might get in trouble?
 
 [01:14:51] Caller 23 (Terry):  
 Yeah, that is true. Never know.
@@ -1441,16 +1447,22 @@ Your David Oates one, you had on, and he did the reverse speech of Victor.
 Yes.
 
 [01:15:13] Caller 23 (Terry):  
-Can you basically just tell me what the outcome on Victor's reverse speech was?
+Can you basically just tell me what the outcome on Victor's reverse speech was? On the film?
 
 [01:15:16] Art Bell:  
-Yes. The outcome was that basically was congruent. In other words, Victor, David thought, was telling the truth.
+Yes. The outcome was that basically was congruent. In other words, Victor, David thought, was-
+
+[01:15:25] Caller 23 (Terry):  
+Uh-huh.
+
+[01:15:25] Art Bell:  
+Telling the truth.
 
 [01:15:27] Caller 23 (Terry):  
-Ah,
+Ah.
 
 [01:15:28] Art Bell:  
-huh, indeed.
+Uh-huh, indeed.
 
 [01:15:29] Caller 23 (Terry):  
 Okay, that was one I was real interested in hearing about, and I fell asleep right before he had it on.

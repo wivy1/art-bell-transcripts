@@ -3541,10 +3541,10 @@ The devil's playground.
 Of course, we're going to play for a little while first. There's no set date. There's no 2010, 2001, 2030. You want to give me a date? I'll give you a date. 2036 at 6 p.m. Is that what you want to know?
 
 [02:27:55] Art Bell:  
-Is that—is that really it? 2036 at six. God,
+Is that—is that really it? 2036 at six?
 
 [02:28:00] Caller 39:  
-no. Of course it's not. There is no date. There is a time that will come. My father will let me know.
+Oh, God, no. Of course it's not. There is no date. There is a time that will come. My father will let me know.
 
 [02:28:14] Art Bell:  
 Yep. You sound too much like the real thing for me, partner. That guy. That guy really sounded pretty serious, didn't he? Ho ho ho ho. Pretty weird. East of the Rockies, you're on the air. Hi. Going once, going twice, gone. West of the Rockies, you're on the air. Hello. Hello there. Going, going, gone.
@@ -3649,10 +3649,16 @@ Well, that's one of the clues. That's one of that. You bring up a point though.
 I do. I really do.
 
 [02:31:07] Caller 40:  
-If I'm not if I'm the antichrist, I should know
+I thought, if I'm not the- if I'm the antichrist, I should know all these things.
 
 [02:31:09] Art Bell:  
-what your belly button is for. I mean, that's a basic thing.
+What your belly button is for. I mean, that's a-
+
+[02:31:11] Caller 40:  
+Well, exactly.
+
+[02:31:11] Art Bell:  
+Basic thing.
 
 [02:31:12] Caller 40:  
 Yeah, if there's some mystical presence to anything, I thought well, I should know it, and I don't. But no, that's not true. Slowly, but slowly, I'm learning them, and they're being presented to me and taught to me. And a lot of them are frightening, and they're hard to take at first. And I'm really glad that I didn't know them as a child. I couldn't have taken it, and slowly but surely, I'm being shown it, and it's
@@ -3688,16 +3694,22 @@ I mean that that even that requires. I mean, my antichrist line is ringing off t
 It shows there's a lot of people either want to have some fun or they're a lot of kooky people.
 
 [02:32:52] Art Bell:  
-Well, there. At any rate, I mean, there's a certain percentage that obviously have been coos, but there's a bunch of other people.
+Well, there obviously-
+
+[02:32:53] Caller 41:  
+At any rate-
+
+[02:32:53] Art Bell:  
+I mean, there's a certain percentage that obviously have been kooks, but there's a bunch of other people that-
 
 [02:32:58] Caller 41:  
-That first call was believable, but I feel I feel I know who the Antichrist is. But it may be slanderous to say it on the air. But as soon as I say it, you're going to realize that that's probably who it is. And so I don't want to say it for that reason, because I feel like, first of all, I feel like eyes have been on my back the entire time that I'm trying to get through to you, as if this person knows that I'm about to tell
+That first call was believable, but I feel I feel I know who the Antichrist is. But it may be slanderous to say it on the air. But as soon as I say it, you're going to realize that that's probably who it is. And so I don't want to say it for that reason, because I feel like, first of all, I feel like eyes have been on my back the entire time that I'm trying to get through to you, as if this person knows that I'm about to tell-
 
 [02:33:25] Art Bell:  
-who he is.
+Who he is?
 
 [02:33:26] Caller 41:  
-Yes,
+Yes.
 
 [02:33:27] Art Bell:  
 Is it a he or she?
@@ -3706,7 +3718,13 @@ Is it a he or she?
 It's a he.
 
 [02:33:28] Art Bell:  
-It's a he. He lives now.
+It's a he.
+
+[02:33:29] Caller 41:  
+Mm-hmm.
+
+[02:33:30] Art Bell:  
+He lives now.
 
 [02:33:30] Caller 41:  
 His name gives it away.
@@ -3799,13 +3817,13 @@ This is my prediction because he's going to come out and deny it because he's wh
 Well, I mean, you can say you think that.
 
 [02:35:31] Caller 41:  
-I know in my heart of hearts that's how do
+I know in my heart of hearts that's who it is.
 
 [02:35:34] Art Bell:  
-you know
+How do you know that?
 
 [02:35:34] Caller 41:  
-that? Because look, I didn't believe in all this Armageddon crap and Book of Revelation.
+Because look, I didn't believe in all this Armageddon crap and Book of Revelation.
 
 [02:35:39] Art Bell:  
 Yeah, yeah.
@@ -3817,16 +3835,16 @@ I didn't believe it, and I didn't even believe your quickening. I was trying to 
 Yeah.
 
 [02:35:45] Caller 41:  
-But now there's no denying it. Okay, I'm.
+But now there's no denying it. Okay, I'm starting to buy it.
 
 [02:35:47] Art Bell:  
 Well, of course not.
 
 [02:35:48] Caller 41:  
-Right. I'm in Phoenix now, and now we got grasshoppers here. Even
+Right. I'm in Phoenix now, and now we got grasshoppers here even.
 
 [02:35:52] Art Bell:  
-grasshoppers.
+Grasshoppers.
 
 [02:35:53] Caller 41:  
 Grasshoppers hopping around like it was in Vegas, but not as bad. But you know, it's strange enough where I'm getting out of car at McDonald's. I'm like, you know, this is weird. I'm sorry, and you know, on and on with the weather and whatnot. So I'm starting to believe. Well, maybe the Book of Revelations is accurate. You know, and all these astrologists. You know, two thousand thing. Maybe it is true. You know, it doesn't frighten the hell out of me or anything. I mean, if that's the case, I'll have to face the music like everybody else.
@@ -3913,16 +3931,22 @@ His re-election. By then, he had influenced the American people. We had bought t
 So what?
 
 [02:38:41] Caller 41:  
-I think the American people are
+Because I think the American people are right now-
 
 [02:38:43] Art Bell:  
-right. So now you've said it. I mean, you got on the air. You beat all the odds and you got on the air. So what do you think that means?
+So now you've said it. I mean, you got on the air. You beat all the odds and you got on the air. So what do you think that means?
 
 [02:38:50] Caller 41:  
 That means to me, and that's what I was thinking. That either a, you're involved somehow.
 
 [02:38:55] Art Bell:  
-Yeah. Trying to a lot of people think that.
+Yeah.
+
+[02:38:56] Caller 41:  
+You're trying to dispel-
+
+[02:38:56] Art Bell:  
+A lot of people think that.
 
 [02:38:57] Caller 41:  
 You're trying to dispel it because you don't want the your pub the public to believe what I'm saying right now.

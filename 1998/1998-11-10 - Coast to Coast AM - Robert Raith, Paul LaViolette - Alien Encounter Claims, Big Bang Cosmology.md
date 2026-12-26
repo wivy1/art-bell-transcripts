@@ -1284,16 +1284,16 @@ Yes. Are you familiar with the physicist David Bohm?
 Yes.
 
 [02:22:54] Caller 2 (Mike):  
-He he
+He-
 
 [02:22:55] Paul LaViolette:  
-talks about, for example, implicit and explicit order.
+He talks about, for example, implicate and explicate order.
 
 [02:22:57] Caller 2 (Mike):  
-Yes, that's right.
+Yes, that's right. And he said that-
 
 [02:22:58] Paul LaViolette:  
-And I use the terms implicit and explicit order, different from his, because there's some similarities, but there's also great differences between his theories and mine. He's still rooted in the idea of general relativity and special relativity.
+I use the terms implicit and explicit order, different from his, because there's some similarities, but there's also great differences between his theories and mine. He's still rooted in the idea of general relativity and special relativity.
 
 [02:23:15] Caller 2 (Mike):  
 He mentioned that to understand the universe, we should study mysticism. And Stephen Hawking said that David Bohm's idea was a lot of junk. And junk is is my word, not not Stephen Hawking's. But anyway, that that was his opinion on it.
@@ -1332,10 +1332,10 @@ Don't mix this up with the photon belt. That's misinformation that's being put o
 Okay.
 
 [02:26:06] Paul LaViolette:  
-And so this is an ordeal. It is protracted event. It's not something that's over quickly. You read the myths, legends, and you see the suffering that people were going through because it was something people were growing up and dying and never saw the sun as we see it. It was going on for thousands of years, and you know there are ways to, I believe, to prevent this from happening. Some defenses that we could do if
+And so this is an ordeal. It is protracted event. It's not something that's over quickly. You read the myths, legends, and you see the suffering that people were going through because it was something people were growing up and dying and never saw the sun as we see it. It was going on for thousands of years, and you know there are ways to, I believe, to prevent this from happening. Some defenses that we could do if this presented itself.
 
-[02:26:39] Caller 3 (Bob):  
-this presented itself. I had a guest on a while back that was delving into the Book of Revelations, and he mentioned that that he thought we had reached the point where they were opening the sixth seal. Sixth seal is the way they described it, and was looking at the Bible tonight, and it described a black sun. Could something like that happen? Will we have a black sun if say all this dust?
+[02:26:41] Caller 3 (Bob):  
+Art had a guest on a while back that was delving into the Book of Revelations, and he mentioned that that he thought we had reached the point where they were opening the sixth seal. Sixth seal is the way they described it, and was looking at the Bible tonight, and it described a black sun. Could something like that happen? Will we have a black sun if say all this dust?
 
 [02:27:10] Paul LaViolette:  
 That would be due to the incursion of cosmic dust.
@@ -1461,10 +1461,10 @@ This is Rainbow, Susanville, California.
 Yes, sir.
 
 [02:36:11] Caller 5 (Rainbow):  
-I want to congratulate you. Very, very interesting guest here tonight. I'd like to ask the doctor everything. I've pretty much researched on religions and most science has a tendency to be able to speak in terms of eternity, in terms of from now and forever, but they don't seem to address eternity the other way. And I was wondering what your thoughts might be and how you would explain that
+I want to congratulate you. Very, very interesting guest here tonight. I'd like to ask the doctor everything. I've pretty much researched on religions and most science has a tendency to be able to speak in terms of eternity, in terms of from now and forever, but they don't seem to address eternity the other way. And I was wondering what your thoughts might be and how you would explain that concept.
 
 [02:36:42] Art Bell:  
-concept. Eternity the other way. What do you mean?
+Eternity the other way. What do you mean?
 
 [02:36:44] Caller 5 (Rainbow):  
 Well, in terms of everyone's capable of thinking of eternity from a starting point. We were either created, or there was the Big Bang.
@@ -1557,22 +1557,34 @@ which one's right.
 Which is right, you know?
 
 [02:42:24] Caller 7 (Dennis):  
-Yeah. That's that's one
+Yeah. That's that's one thing that-
 
 [02:42:25] Paul LaViolette:  
-thing. You get these paradoxes. Sure.
+You get these paradoxes.
 
-[02:42:28] Caller 7 (Dennis):  
-Yeah.
+[02:42:27] Caller 7 (Dennis):  
+Sure.
 
 [02:42:28] Paul LaViolette:  
-These all go away as soon as you have an absolute reference frame like the ether.
+Yeah. These all go away as soon as you have an absolute reference frame like the ether.
 
 [02:42:32] Caller 7 (Dennis):  
-Right. That that I listened to the last caller or the caller before that, maybe yeah. That made a lot of sense thinking of an ether as being like a fourth dimensional object in waves on a sea, except using the fourth dimension. That really makes a lot of sense to me. Right.
+Right. That that I listened to the last caller or the caller before that, maybe yeah. That made a lot of sense thinking of an ether as being like a fourth dimensional object in waves on a sea, except using the fourth dimension. That really makes a lot of sense to me.
 
 [02:42:46] Paul LaViolette:  
-This process, this flux, would be where our concept of time comes from. Sure. One other thing. Again, just briefly, my 800 number for the books. Yeah. If you're interested to read these things.
+Right. This process, this flux, would be where our concept of time comes from.
+
+[02:42:52] Caller 7 (Dennis):  
+Sure. One other thing-
+
+[02:42:55] Paul LaViolette:  
+Again, just briefly, my 800 number for the books, if you're-
+
+[02:42:58] Caller 7 (Dennis):  
+Yeah.
+
+[02:42:58] Paul LaViolette:  
+Interested to read these things.
 
 [02:43:00] Art Bell:  
 Yeah, absolutely.

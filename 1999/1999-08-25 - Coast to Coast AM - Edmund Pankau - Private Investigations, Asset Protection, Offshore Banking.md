@@ -388,10 +388,10 @@ I want that picture.
 You want the picture?
 
 [00:31:00] Art Bell:  
-I want that. I don't know if
+I want that picture.
 
 [00:31:02] Caller 4 (Joe):  
-he got to keep it.
+I don't know if he got to keep it.
 
 [00:31:03] Art Bell:  
 Well, then I will. Listen, I would accept talking to him on the phone.
@@ -481,16 +481,16 @@ Well, there's actually been a couple of investors who've tried to buy this.
 Yeah, and you know what? They needed millions and hundreds of millions of dollars, and you know how much they came up with—like about $130—to save Mir.
 
 [00:33:27] Caller 5 (Jeff):  
-Well, actually, you know, I've talked to Gene, and he seems to think it may be a pretty good idea because, if nothing else, even if the thing crashes, it's going to crash anyway, and just even an empty husk would be a beachhead. I
+Well, actually, you know, I've talked to Gene, and he seems to think it may be a pretty good idea because, if nothing else, even if the thing crashes, it's going to crash anyway, and just even an empty husk would be a beachhead.
 
 [00:33:39] Art Bell:  
-wouldn't buy.
+I wouldn't buy-
 
 [00:33:39] Caller 5 (Jeff):  
 It would be proof of concept.
 
 [00:33:40] Art Bell:  
-I wouldn't buy Mir. I, I wouldn't do that.
+No, I wouldn't buy Mir. I, I wouldn't do that.
 
 [00:33:43] Caller 5 (Jeff):  
 You know, it's
@@ -505,16 +505,16 @@ Yeah, it would take an intergear because it weighs about 100 tons.
 Yeah,
 
 [00:33:59] Caller 5 (Jeff):  
-You got to remember the thing survived being rammed, and I don't think the ISS could make the same claim. You know
+You got to remember the thing survived being rammed, and I don't think the ISS could make the same claim.
 
 [00:34:05] Art Bell:  
-what I wonder? We said 100 tons, right?
+You know what I wonder? You said 100 tons, right?
 
 [00:34:08] Caller 5 (Jeff):  
-Yeah, it's about 100, 110 tons. So, so when this sucker
+Yeah, it's about 100, 110 tons.
 
 [00:34:10] Art Bell:  
-When this sucker reenters, somebody could get a serious headache, right?
+So, so when this sucker- when this sucker reenters, somebody could get a serious headache, right?
 
 [00:34:15] Caller 5 (Jeff):  
 Yeah. So it'd be better to send it around the moon anyway, just to get it away from here. And it would, to me, it would a lot of people would wake up because, as you know, I think it's the Wall Street Journal did an article on Bob, and they really trashed him real bad. Why?

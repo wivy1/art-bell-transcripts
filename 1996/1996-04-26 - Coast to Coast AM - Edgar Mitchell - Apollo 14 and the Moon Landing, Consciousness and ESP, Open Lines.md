@@ -107,10 +107,16 @@ I listened to you after I get off the night shift. I just wanted to add somethin
 All right.
 
 [00:25:06] Caller 3 (Sarah):  
-Okay. I am no religion, but that's just because my parents can decide. But I do believe in God. And one thing that I just wanted to tell our listeners that all religions have in common is morals, and know the golden rule, you know the basic rule of life. You know,
+Okay. I am no religion, but that's just because my parents couldn't decide. But I do believe in God. And one thing that I just wanted to tell our listeners that all religions have in common is morals, and you know, the golden rule, you know, the basic rule of life. You know, learning from our mistakes.
 
 [00:25:28] Art Bell:  
-don't you, Sarah? Sarah, yes. Don't you think that somebody who would not profess a faith in any specific religion could still generally operate by the golden rule?
+Don't you- Sarah? Sarah?
+
+[00:25:31] Caller 3 (Sarah):  
+Yes.
+
+[00:25:31] Art Bell:  
+Don't you think that somebody who would not profess a faith in any specific religion could still generally operate by the golden rule?
 
 [00:25:38] Caller 3 (Sarah):  
 Well, actually, the reason I don't profess a faith, as you call it, your you know your choice of words, is because I haven't decided. And you know, it wasn't my fault that my parents didn't have me. That they couldn't decide whether they should have me Catholic or Methodist. Well, then I find out. Oh, hey,

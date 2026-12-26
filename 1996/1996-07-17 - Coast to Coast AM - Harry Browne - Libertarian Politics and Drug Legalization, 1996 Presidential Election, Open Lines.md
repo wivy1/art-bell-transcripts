@@ -1638,10 +1638,10 @@ Hey, Art. How you doing?
 Okay.
 
 [03:17:00] Caller 20:  
-I'm glad I got into you. They said about that TWA plane wreck. They had a eyewitness that said it blew up in flames. It kind of goes along what you said about 747s don't just blow up. I don't
+I'm glad I got into you. They said about that TWA plane wreck. They had a eyewitness that said it blew up in flames. It kind of goes along what you said about 747s don't just blow up.
 
 [03:17:13] Art Bell:  
-think so.
+I don't think so.
 
 [03:17:13] Caller 20:  
 It was a 25-year-old plane, you know, and that is true. But I'm you are a libertarian, right? Did I get that right? You said
@@ -1659,10 +1659,10 @@ I'm a registered Republican.
 Oh, I'm sorry, I got that wrong.
 
 [03:17:28] Art Bell:  
-I think but I'll tell you the way it's been going lately with the Republican Party and with Bob Dole, I'm more of a libertarian than I probably am a Republican. Well, I
+I think but I'll tell you the way it's been going lately with the Republican Party and with Bob Dole, I'm more of a libertarian than I probably am a Republican.
 
 [03:17:38] Caller 20:  
-think that I think that most of America is leaning towards that way, leaning away from the established cliques, like the call that we have in Washington now. But I'd like to ask you a couple of questions.
+Well, I think that- I think that most of America is leaning towards that way, leaning away from the established cliques, I like to call them, that we have in Washington now. But I'd like to ask you a couple of questions.
 
 [03:17:49] Art Bell:  
 Sure.
@@ -1704,10 +1704,10 @@ Well, if, if, if that is true—
 Check into it.
 
 [03:19:18] Caller 20:  
-have to look at the fact that the hospital naturally is going to transfer that cost onto us. As far as the hospitals we go to for different care, we go. They
+Then you also have to look at the fact that the hospital naturally is going to transfer that cost onto us. As far as the hospitals we go to for different care, we go-
 
 [03:19:31] Art Bell:  
-are doing that.
+They are doing that.
 
 [03:19:32] Caller 20:  
 Oh, I know that. I mean, that's obvious. But I mean, every person that's looked at a hospital bill has to wonder how come it costs $700 to ride a mile to a hospital and just get an IV. Now, I speak from experience.

@@ -1304,10 +1304,10 @@ But you have seen something similar, if not from the same source, something simi
 That's right. Yes.
 
 [02:17:47] Art Bell:  
-Well, ma'am, I
+Well, ma'am-
 
 [02:17:48] Lyn Buchanan:  
-don't see it as doing much damage to anything. I think it will be a very localized thing. You know what I saw was a very localized thing, and not really a very drastic measure, except that here were terrorists who actually made it onto American soil and actually did some damage.
+I don't see it as doing much damage to anything. I think it will be a very localized thing. You know what I saw was a very localized thing, and not really a very drastic measure, except that here were terrorists who actually made it onto American soil and actually did some damage.
 
 [02:18:12] Art Bell:  
 Come on. All right. Thank you, ma'am, for the question. And Lyn, I've got to ask you about something you just said-an exact quote. You said you tend to see what you want to see.
