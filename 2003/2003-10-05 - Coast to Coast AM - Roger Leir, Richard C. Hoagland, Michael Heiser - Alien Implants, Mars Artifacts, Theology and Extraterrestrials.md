@@ -623,7 +623,7 @@ Showing with light on the eastern side.
 On the eastern side of the face and other structures.
 
 [00:49:30] Art Bell:  
-All right, and so so you might explain to the audience the sun actually on Mars at the moment this is taken really is not over the horizon.
+All right, and so you might explain to the audience the sun actually on Mars at the moment this is taken really is not over the horizon.
 
 [00:49:39] Richard C. Hoagland:  
 That's right. Well, that's if you go and look at the logs that they're required by law to post. If you go to the ASU website, Arizona State University website, which is the university team actually running the camera on the Mars Odyssey spacecraft, they have a website which is linked through Enterprise, and you can go to the actual page in the article that you have cited. We have extensive links to all the official information so that everybody can follow the bouncing ball. There's nothing here, no sleight of hand, no magic, no you know hidden stuff. We're laying out what they have given the American people and the world. So I went to their official website and I'm looking at this picture, first dawn image of Cydonia, and the first thing that rings a bell is when I look at the very bottom of the data block, it says Cydonia face at night.

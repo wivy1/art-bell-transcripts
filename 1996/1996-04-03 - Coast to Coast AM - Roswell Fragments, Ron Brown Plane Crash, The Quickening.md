@@ -726,7 +726,7 @@ Not exactly sure what city. I know that her family speaks Ilkalani. Is that corr
 Ah, ah, you know, ah, when, when, when are you plan to visit again here in the Philippines?
 
 [00:50:31] Art Bell:  
-When, when will I be there again? I can't say for sure. Listen, I must go because we've got news coming up. But thank you very, very much for the call and and have a good morning from America. I think that's right. Ilkalani, is that correct? My wife's always talking to me about that, and I can never remember the name Ilkalani. I think that's right. Where is that Hawaiian? I don't know. East of the Rockies, you're on the air. Hello.
+When, when will I be there again? I can't say for sure. Listen, I must go because we've got news coming up. But thank you very, very much for the call and have a good morning from America. I think that's right. Ilkalani, is that correct? My wife's always talking to me about that, and I can never remember the name Ilkalani. I think that's right. Where is that Hawaiian? I don't know. East of the Rockies, you're on the air. Hello.
 
 [00:50:59] Caller 11 (Jay):  
 Hello, Mr. Bell.

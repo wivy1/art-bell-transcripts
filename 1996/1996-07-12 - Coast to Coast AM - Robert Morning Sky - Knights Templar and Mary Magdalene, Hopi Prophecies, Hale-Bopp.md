@@ -1982,7 +1982,7 @@ Good morning, Robert. Good morning, sir. Ah, what I think is really amazing. I l
 I began to discern the same thing. Graham, of course, more indirectly, but there's certainly a tie, isn't there?
 
 [02:33:33] Caller 38:  
-Yeah, and and Graham seems to be going more towards religion now than what I would expect a scientist to do from the way he was talking and the way he was ending up saying we have to find ourselves and look for a true meaning. And I was raised a Catholic. And from what you are saying, Mister, I'll call him Bob at Moynsborough. Moyns, Moyns. I got it mixed up, but anyway, Mister
+Yeah, and Graham seems to be going more towards religion now than what I would expect a scientist to do from the way he was talking and the way he was ending up saying we have to find ourselves and look for a true meaning. And I was raised a Catholic. And from what you are saying, Mister, I'll call him Bob at Moynsborough. Moyns, Moyns. I got it mixed up, but anyway, Mister
 
 [02:34:03] Art Bell:  
 Morning.

@@ -355,7 +355,7 @@ This is the thing that makes your compass point north. The attraction is north, 
 Well, that's what we don't know, unfortunately. The last time it did this was 750,000 years ago, and it is definitely been confirmed that it is in the process of doing it now. Now, we don't know how fast this takes place. We do. Some scientists feel that the magnetic field will immediately reconstitute itself because the solar wind will cause that to happen. And others feel that it will remain in chaos for quite a period of time if this happens, and there's a solar flare, and a lot of gamma radiation and so forth comes towards Earth. It would be conceivably like an electromagnetic pulse, series of electromagnetic pulse atom bombs going off.
 
 [00:34:48] Art Bell:  
-Everybody, bear in mind the magnetic field protects us from the more dangerous of the sun's eruptive particles. So, so if that were gone or neutralized for a period of time, then shields are down in Star Trek talk.
+Everybody, bear in mind the magnetic field protects us from the more dangerous of the sun's eruptive particles. So if that were gone or neutralized for a period of time, then shields are down in Star Trek talk.
 
 [00:35:03] Whitley Strieber:  
 That is right, shields are down, and we would experience. It would be a mess, actually, and there would be effects. There already are effects like this. For example, satellites in the southern hemisphere were damaged a few weeks ago during a solar flare because they were inside the Earth's magnetic field.

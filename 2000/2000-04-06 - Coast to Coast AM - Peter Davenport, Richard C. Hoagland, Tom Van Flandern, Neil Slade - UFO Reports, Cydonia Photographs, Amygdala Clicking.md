@@ -1510,7 +1510,7 @@ I believe he would recognize people and things. You know, people that he knew, b
 Could he say, "Hi, Art. Man, you were always such a jerk. Have you improved?"
 
 [01:19:35] Neil Slade:  
-Well, memory is stored in a different part of the brain. So, so if one's frontal lobes are severed, it doesn't destroy memories that are stored in further back.
+Well, memory is stored in a different part of the brain. So if one's frontal lobes are severed, it doesn't destroy memories that are stored in further back.
 
 [01:19:45] Art Bell:  
 Okay, then what specifically goes?

@@ -1439,7 +1439,7 @@ Well, to basically look at another set of reasons why this comet was extraordina
 Yes.
 
 [02:09:04] Richard C. Hoagland:  
-About reality. What's at stake is reality. Sure. All right. Then, you know that old saw: "All's fair in love and war." There are casualties in war. If if one side believes it has absolute truth, and it's absolutely the guardian of that truth, and it will do anything because it's heaven sent mandate to keep the truth on track, then what are a few casualties here and there along the way? In other words, we have ample human experience that when the stakes are high enough, casualties are acknowledged as being acceptable and inevitable.
+About reality. What's at stake is reality. Sure. All right. Then, you know that old saw: "All's fair in love and war." There are casualties in war. If one side believes it has absolute truth, and it's absolutely the guardian of that truth, and it will do anything because it's heaven sent mandate to keep the truth on track, then what are a few casualties here and there along the way? In other words, we have ample human experience that when the stakes are high enough, casualties are acknowledged as being acceptable and inevitable.
 
 [02:09:49] Art Bell:  
 So, in other words, you agree it might be some, some, maybe expendable.

@@ -1607,7 +1607,7 @@ All right. Well, that'll do it. Prison colony on the moon part, will break away 
 Hey, Art. How you doing?
 
 [01:29:40] Art Bell:  
-Okay. Where, where are you?
+Okay. Where are you?
 
 [01:29:43] Caller 24 (Keith):  
 This Keith in actually Oklahoma.

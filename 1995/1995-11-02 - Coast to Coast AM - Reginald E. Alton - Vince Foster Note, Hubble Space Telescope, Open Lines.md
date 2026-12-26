@@ -1306,7 +1306,7 @@ Well, first of all, welcome to the program, and
 Hello to you, Mr. Bell.
 
 [01:27:42] Art Bell:  
-Where, where are you, pray tell, in England?
+Where are you, pray tell, in England?
 
 [01:27:45] Reginald E. Alton:  
 I'm sitting in the middle of Oxford.

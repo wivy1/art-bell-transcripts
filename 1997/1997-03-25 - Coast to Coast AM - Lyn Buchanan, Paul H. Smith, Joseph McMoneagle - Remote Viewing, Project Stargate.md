@@ -572,7 +572,7 @@ I like cliffhangers, so we'll come directly back to this. Lyn Buchanan, Joe McMo
 My guests Lyn Buchanan, Joe McMoneagle, and Paul Smith, all back within several hundred miles of Washington D.C. one way or the other, all involved in the military's project Stargate. They'll be right back.
 
 [01:09:28] Art Bell:  
-All right, back now to Lyn Buchanan, Joe McMoneagle, and Paul Smith, gentlemen. We left off at an interesting point. I had asked whether whether anybody had remote viewed Jesus. Was he on this earth? Was he the son of God? What do you know, if anything?
+All right, back now to Lyn Buchanan, Joe McMoneagle, and Paul Smith, gentlemen. We left off at an interesting point. I had asked whether anybody had remote viewed Jesus. Was he on this earth? Was he the son of God? What do you know, if anything?
 
 [01:09:47] Lyn Buchanan:  
 Lyn.

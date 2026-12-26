@@ -1465,7 +1465,7 @@ I'm in Sacramento, California.
 Sacramento. All right.
 
 [01:25:16] Caller 1:  
-Yeah. Why I'm calling is I'm interested in knowing how to do this, and for the reasons that I'm a college student, I'm biochemistry major, and I'm interested in biological functions and and so how do you see that there could be a relationship that would help with my studies? I mean, would it give me, you know, some sort of insight on, you know, where to search, you know, and maybe how how to detect, you know, viruses and diseases and would it be beneficial for me to sort of use it as sort of something in my studies?
+Yeah. Why I'm calling is I'm interested in knowing how to do this, and for the reasons that I'm a college student, I'm biochemistry major, and I'm interested in biological functions and and so how do you see that there could be a relationship that would help with my studies? I mean, would it give me, you know, some sort of insight on, you know, where to search, you know, and maybe how to detect, you know, viruses and diseases and would it be beneficial for me to sort of use it as sort of something in my studies?
 
 [01:25:59] Art Bell:  
 As an adjunct, yes. Yeah,

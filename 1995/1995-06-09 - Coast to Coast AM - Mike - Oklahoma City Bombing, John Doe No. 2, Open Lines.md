@@ -2988,7 +2988,7 @@ So, that's the range. If you'd like to make a comment of your own, that's why we
 Good morning. Oh, I'm so shocked to have gotten through.
 
 [03:13:17] Art Bell:  
-I understand. Where, where are you, pray tell?
+I understand. Where are you, pray tell?
 
 [03:13:20] Caller 38:  
 I'm in Merced, California, KYOS.

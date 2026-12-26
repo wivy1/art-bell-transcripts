@@ -1751,7 +1751,7 @@ We understand an awful lot about it. Yes, we understand that they would begin to
 Would there be would they in essence merge like the perfect black hole storm, or would there be some incalculable release of energy?
 
 [02:48:43] Paul J. Steinhardt:  
-There'd be they'd merge, and there would be a release of energy. So, so the gravitational waves are a form of energy. That would be one of the ways in which they radiate a lot of energy, and in fact, the predominant way.
+There'd be they'd merge, and there would be a release of energy. So the gravitational waves are a form of energy. That would be one of the ways in which they radiate a lot of energy, and in fact, the predominant way.
 
 [02:48:57] Art Bell:  
 Okay, not a lot of time here. First-time caller line, you're on the air with Professor Steinhardt. Hello.

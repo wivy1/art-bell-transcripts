@@ -395,7 +395,7 @@ Yeah, I guess did. I mean, I'm sure you know the bin Laden types of the world ar
 Yeah, but very little is actually fiber optic from point of origin to termination. It carries some of the information, but then inevitably, it goes through part of the internet, or it goes through some other relatively open circuit. How much is really fiber to fiber? Not much.
 
 [00:48:53] David Ruppe:  
-Well, I don't know about that, but there are other ways of transmitting as well. I mean, you can do it through microwaves. So, you know, supposedly the U.S. government would have ways of intercepting microwave transmissions, and you know, there are lots of different ways to do it. So, so it just complicates things for them. I mean, that's the bottom line: is there are lots of ways to communicate, and you know, I mean, you can speak in code. I mean, if you're a terrorist and you don't want NSA to pick up your faxes about blowing something up, you don't put bomb in it. You talk about, you know, the rose, the rose plant.
+Well, I don't know about that, but there are other ways of transmitting as well. I mean, you can do it through microwaves. So, you know, supposedly the U.S. government would have ways of intercepting microwave transmissions, and you know, there are lots of different ways to do it. So it just complicates things for them. I mean, that's the bottom line: is there are lots of ways to communicate, and you know, I mean, you can speak in code. I mean, if you're a terrorist and you don't want NSA to pick up your faxes about blowing something up, you don't put bomb in it. You talk about, you know, the rose, the rose plant.
 
 [00:49:26] Art Bell:  
 Yeah. Yeah. I've got you. All right. Hey, how is it working for `ABC.com`? You like it?

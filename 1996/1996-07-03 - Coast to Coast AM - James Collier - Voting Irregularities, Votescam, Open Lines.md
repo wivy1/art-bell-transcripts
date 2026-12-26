@@ -503,7 +503,7 @@ Right, and then they put these things in metal boxes, the thousand cards, and th
 Right
 
 [00:33:13] James Collier:  
-Now, when they get there, you see on the video the woman, the guy says, "My seal is broken," and because the video is on them, they didn't put a new one on. And you see a guy taking a Burger King bag. He under he walks in with it. We didn't know what it was, and he puts it down. And then later, a whole handful, like twenty, thirty seals, appear on the table. And and so we asked the lady in the video. We said, "Well, if if the seal's broken,
+Now, when they get there, you see on the video the woman, the guy says, "My seal is broken," and because the video is on them, they didn't put a new one on. And you see a guy taking a Burger King bag. He under he walks in with it. We didn't know what it was, and he puts it down. And then later, a whole handful, like twenty, thirty seals, appear on the table. And so we asked the lady in the video. We said, "Well, if if the seal's broken,
 
 [00:33:47] Art Bell:  
 Yes,

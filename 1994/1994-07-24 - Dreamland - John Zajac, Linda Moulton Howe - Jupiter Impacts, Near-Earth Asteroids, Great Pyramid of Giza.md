@@ -610,7 +610,7 @@ And it's very interesting how the message is left. But the message is not left i
 It's true.
 
 [00:56:06] John Zajac:  
-And I have a cousin who, when, when being presented the information, says, "Well, a universal message. I mean, if it was really to be so, so universal, and someone wanted to leave a message, why didn't they just leave it on videotape? Why they have to leave it numerically?"
+And I have a cousin who, when being presented the information, says, "Well, a universal message. I mean, if it was really to be so, so universal, and someone wanted to leave a message, why didn't they just leave it on videotape? Why they have to leave it numerically?"
 
 And I'm just dumbfounded by that because the Great Pyramid is the oldest structure on Earth. It is 4,614 years old. And as I think of this, I ask him, well, you know, I can't understand Shakespeare, and he spoke, quote-unquote, English just 300-plus years ago, and I can't understand that very well.
 

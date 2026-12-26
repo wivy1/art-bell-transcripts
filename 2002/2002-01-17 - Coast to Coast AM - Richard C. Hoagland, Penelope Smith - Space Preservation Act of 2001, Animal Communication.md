@@ -288,7 +288,7 @@ Other than that, let them have at it. As far as I'm concerned,
 But Art, the corollary in representative government, as you know, the United States is supposed to be a representative government, is you're included in the decision making loop. That's why you have, you know, when you have laws or bills put up, you have House and Senate hearings, you have open public debate, you have discussion, you have consensus, and then you're supposed to enact whatever policies you know with people behind you.
 
 [00:21:30] Art Bell:  
-I understand, but the only thing here is that if you were to make public something like this, you're doing this obviously, you know, as a last ditch emergency effort to fix something that's profoundly wrong, and so, so not only do you have to admit the project, but the reason for it. The reason for it would scare the hell out of people.
+I understand, but the only thing here is that if you were to make public something like this, you're doing this obviously, you know, as a last ditch emergency effort to fix something that's profoundly wrong, and so not only do you have to admit the project, but the reason for it. The reason for it would scare the hell out of people.
 
 [00:21:51] Richard C. Hoagland:  
 Yeah, but the problem of doing it the way they're doing is that at the very time when you need, you know, an integrity of government issue to come to the fore, people trusting that their leaders really have their best interest at heart and are doing the best they can.

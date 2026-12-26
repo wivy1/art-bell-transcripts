@@ -236,7 +236,7 @@ He told them they had to do a report as they normally would, and they of course 
 Gee, I wish our own Air Force would adopt that attitude.
 
 [00:28:17] Sue Kovach:  
-Yeah, wouldn't that be nice? To be able to get some real straight story. They did go back to the area because this had taken place in the winter, and a lot of the area they were flying over was wide open field that had a fresh blanket of snow on it. So they got to thinking, well, maybe we can see where those fireballs were coming out. Maybe something is on the ground. Maybe we can get some actual physical evidence of what occurred. But they and several of the ground units could find absolutely nothing, and the snow was undisturbed. So, so in the end, there was nothing but their observing.
+Yeah, wouldn't that be nice? To be able to get some real straight story. They did go back to the area because this had taken place in the winter, and a lot of the area they were flying over was wide open field that had a fresh blanket of snow on it. So they got to thinking, well, maybe we can see where those fireballs were coming out. Maybe something is on the ground. Maybe we can get some actual physical evidence of what occurred. But they and several of the ground units could find absolutely nothing, and the snow was undisturbed. So in the end, there was nothing but their observing.
 
 [00:28:58] Art Bell:  
 Did they have any other confirmation of the object, like radar? Did anybody, did they have radar? Did they, anybody else see it on radar?

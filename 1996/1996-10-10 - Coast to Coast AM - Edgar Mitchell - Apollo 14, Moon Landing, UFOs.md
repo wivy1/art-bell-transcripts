@@ -497,7 +497,7 @@ And I've talked to people like Dannion Brinkley, very, very interesting guy, who
 Yes, I'm aware of it. Go ahead.
 
 [00:40:33] Art Bell:  
-He works in hospices. He talks to people who are dying, and he tells them not to fear it. And so that that's a change, all right. That's a big change, Doctor. We're at the top of the hour, so let's break here and we'll come right back. My guest is Apollo 14 astronaut Doctor Edgar Mitchell, and we will get the lines open. So be patient with us. From the high desert, you're listening to Coast to Coast AM. I'm Art Bell. Tomorrow night, Major Ed Dames.
+He works in hospices. He talks to people who are dying, and he tells them not to fear it. And so that's a change, all right. That's a big change, Doctor. We're at the top of the hour, so let's break here and we'll come right back. My guest is Apollo 14 astronaut Doctor Edgar Mitchell, and we will get the lines open. So be patient with us. From the high desert, you're listening to Coast to Coast AM. I'm Art Bell. Tomorrow night, Major Ed Dames.
 
 [00:41:32] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.

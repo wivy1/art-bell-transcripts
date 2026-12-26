@@ -2665,7 +2665,7 @@ Yes, that's true, and that was in the Montauk project.
 Okay. Could you please speak a little to that, especially as to what, if anything, was found, and also the nature of the crafts that got people to Mars?
 
 [03:04:23] Art Bell:  
-You bet. We'll ask about it, caller. Where where are you from?
+You bet. We'll ask about it, caller. Where are you from?
 
 [03:04:26] Caller 23:  
 Oh, sorry about that. Reno.

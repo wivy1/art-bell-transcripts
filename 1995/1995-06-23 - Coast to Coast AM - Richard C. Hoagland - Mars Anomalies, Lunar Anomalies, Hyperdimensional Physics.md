@@ -358,7 +358,7 @@ On a few of those frames taken on the afternoon of July 25, 1976, over a region 
 A mile long. Do you know how they reacted to it when they first saw it? Do you have any info on that? I mean,
 
 [00:22:24] Richard C. Hoagland:  
-Yeah, I have excellent info. When when some of my early investigators, some scientists from Cal Berkeley up north in California, and a member of President Reagan's Space Committee, who was a colleague of our team at that time, and I made a special visit to the downtown offices of the former Viking mission scientist, Dr. Gerry Soffen. I pointedly asked him, as we were showing him our early data at that point, I said, "Gerry, what did- what did you guys say when you saw this thing?"
+Yeah, I have excellent info. When some of my early investigators, some scientists from Cal Berkeley up north in California, and a member of President Reagan's Space Committee, who was a colleague of our team at that time, and I made a special visit to the downtown offices of the former Viking mission scientist, Dr. Gerry Soffen. I pointedly asked him, as we were showing him our early data at that point, I said, "Gerry, what did- what did you guys say when you saw this thing?"
 
 [00:23:00] Art Bell:  
 Right.

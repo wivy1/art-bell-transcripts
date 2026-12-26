@@ -2641,7 +2641,7 @@ The marching, right? And I brought one platoon after another through their boot 
 My birthplace.
 
 [02:29:48] Jane Bell:  
-Yes, where where Trey was born, and those years were very interesting. I thought very happy years.
+Yes, where Trey was born, and those years were very interesting. I thought very happy years.
 
 [02:29:56] Art Bell:  
 But still, you had to be in basic training. There are certain things that are done that kind of test the person, so you couldn't have been a pure sweetheart.

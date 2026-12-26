@@ -1730,7 +1730,7 @@ The nearly snowless but cold Anchorage.
 Yes, the fourth least snowiest winter we've had on record.
 
 [01:58:55] Art Bell:  
-How how cold is it right now?
+How cold is it right now?
 
 [01:58:59] Caller 29 (Anti-Extremist):  
 Oh, I don't know exactly. Probably about I don't know, probably at least ten below or so. I'm not sure.

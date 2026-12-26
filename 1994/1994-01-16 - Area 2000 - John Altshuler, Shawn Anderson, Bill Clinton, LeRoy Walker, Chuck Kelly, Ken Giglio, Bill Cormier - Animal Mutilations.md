@@ -612,7 +612,7 @@ It is on a Sunday evening. This is Area 2000. You're listening to Dr. Altshuler 
 I think somewhere in the 30 range. I haven't really made a count, but it's somewhere in there, thirty to forty.
 
 [01:05:16] Art Bell:  
-Thirty to forty. The most common aspect of them is the heat or the type of incision or the missing blood, and that that's the most common thread that runs through them.
+Thirty to forty. The most common aspect of them is the heat or the type of incision or the missing blood, and that's the most common thread that runs through them.
 
 [01:05:30] John Altshuler:  
 I would say that is yes. Now, out of all these that have done, not all of them have in fact been unexplained. I mean, a number of them have shown no change whatsoever. So it's not uniformly that they're all typical. You know, a fair number of them are, but they aren't.

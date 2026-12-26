@@ -2251,7 +2251,7 @@ This is Ted in Houston.
 Yes, sir.
 
 [03:10:46] Caller 7 (Ted):  
-I sort of want to echo the last caller and and give a more realistic echo to the facts that you began the last segment with. Two nights ago, I was trying to find sources of renutrient or Fioron on the internet, and apparently they've been put under FDA control and restriction by a new law that just went into effect three days ago, because there is again some possibility for abuse of these medications. But for the most part, for the most people that use them, they're very positive medicines.
+I sort of want to echo the last caller and give a more realistic echo to the facts that you began the last segment with. Two nights ago, I was trying to find sources of renutrient or Fioron on the internet, and apparently they've been put under FDA control and restriction by a new law that just went into effect three days ago, because there is again some possibility for abuse of these medications. But for the most part, for the most people that use them, they're very positive medicines.
 
 [03:11:23] Art Bell:  
 Are

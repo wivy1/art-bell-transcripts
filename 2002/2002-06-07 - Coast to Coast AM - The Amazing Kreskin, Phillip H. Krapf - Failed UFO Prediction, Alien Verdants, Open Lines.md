@@ -1021,7 +1021,7 @@ Well, I appreciate it. Thank you.
 Yeah.
 
 [01:16:43] Art Bell:  
-Take care. They're fine. Our newest cat, Yeti. He's an amazing cat. He his entire life is devoted to play, and he plays hard. I mean, you can get into a pitched battle with Yeti, and and and it makes his day, and he will come for you as hard as you come for him, if not actually harder at times. He is an amazing cat. Now, all of our cats are well. Yet Abby, who very nearly died, Abby had used up one of his cat lives. Is particularly healthy since he had his near-death experience. He actually did stop breathing. It's a whole different story. He's come back. He's trimmed down. His gray hair has gone away. He has shiny black hair. It's absolutely amazing. I mean, it's just amazing. So he is once again among the healthy and wealthy and cat food and cat toys and that sort of thing. West of the Rockies, you are on the air. Good morning.
+Take care. They're fine. Our newest cat, Yeti. He's an amazing cat. He his entire life is devoted to play, and he plays hard. I mean, you can get into a pitched battle with Yeti, and it makes his day, and he will come for you as hard as you come for him, if not actually harder at times. He is an amazing cat. Now, all of our cats are well. Yet Abby, who very nearly died, Abby had used up one of his cat lives. Is particularly healthy since he had his near-death experience. He actually did stop breathing. It's a whole different story. He's come back. He's trimmed down. His gray hair has gone away. He has shiny black hair. It's absolutely amazing. I mean, it's just amazing. So he is once again among the healthy and wealthy and cat food and cat toys and that sort of thing. West of the Rockies, you are on the air. Good morning.
 
 [01:17:56] Caller 3:  
 Good morning. How are you?
@@ -1257,7 +1257,7 @@ Right.
 So what do you say?
 
 [01:27:57] Caller 6:  
-It comes across, and you know whether whether some of the things are true or not. There's a variety. I have a lot to choose from. There's always something I like about it, and I love George Noory too.
+It comes across, and you know whether some of the things are true or not. There's a variety. I have a lot to choose from. There's always something I like about it, and I love George Noory too.
 
 [01:28:09] Art Bell:  
 Good for you.

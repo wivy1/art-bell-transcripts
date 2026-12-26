@@ -851,7 +851,7 @@ No, I do agree. All right, let's- I've got to do this. Let's go to the audience 
 Hi, Art.
 
 [01:03:58] Art Bell:  
-Where, where are you, sir?
+Where are you, sir?
 
 [01:04:00] Caller 1:  
 I am in Seattle.

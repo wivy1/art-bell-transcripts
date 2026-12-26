@@ -1100,7 +1100,7 @@ Oh, they've been around for a while. It's not unusual to have a polymer that can
 Well, under some circumstances, everything will conduct, I suppose, to some small degree. But I take it here that you're talking about a high degree of conduction through plastic, right?
 
 [01:41:45] Douglas Mulhall:  
-Yeah, and and the new development has been this group of plastics called, and they call it organic electronics. And the advantage is just as you said that the ability to conduct current much more efficiently than some of these earlier polymers could. Now, when you take these organic electronics and make them into a liquid that all plastics are before they become hard plastic,
+Yeah, and the new development has been this group of plastics called, and they call it organic electronics. And the advantage is just as you said that the ability to conduct current much more efficiently than some of these earlier polymers could. Now, when you take these organic electronics and make them into a liquid that all plastics are before they become hard plastic,
 
 [01:42:14] Art Bell:  
 Right?
@@ -1727,7 +1727,7 @@ I've got two quick questions. Number one, if they can merge this technology with
 Well, the as I mentioned, once you have super fast computing merged with organic matter such as the human brain, then you obviously have possibilities to merge it with the brains of other species. So you could foreseeably see that you have this upgrade happening with these different species. But I need to emphasize something. We're not talking about now when we're saying that. What we're doing is extrapolating from the development of these various technologies that will allow us to do super computing in a very small space and interface with the human brain. So this is some time off. But what you're saying has merit in that direction.
 
 [02:36:44] Caller 13 (Greg):  
-Wow. The second question is, you know, when when physicists talk about we have, you know, many dimensions beyond just, you know, three or four, they say that there's some kind of like a frequency or something that the matter vibrates on. I was wondering if they're getting down to the area where they could possibly change frequencies where the matter becomes interdimensional.
+Wow. The second question is, you know, when physicists talk about we have, you know, many dimensions beyond just, you know, three or four, they say that there's some kind of like a frequency or something that the matter vibrates on. I was wondering if they're getting down to the area where they could possibly change frequencies where the matter becomes interdimensional.
 
 [02:37:09] Art Bell:  
 Well, there are also people who say that nanotechnology, when combined with computing, would enable us to have something called a quantum computer, which literally could look outside the present reality or the present dimension, if you will, like a gigantic interdimensional Google to glean information from elsewhere virtually. Have you ever heard of that, Douglas?

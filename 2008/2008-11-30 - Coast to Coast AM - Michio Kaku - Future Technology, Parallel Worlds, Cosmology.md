@@ -440,7 +440,7 @@ I can just see it now-a full display showing each and every living step of evolu
 Well, yeah, well with this new breakthrough, you know, analyzing hair DNA rather than bone DNA, as long as you have tissue left over from that period, it's conceivable to resurrect the animal. Again, this is mind-boggling stuff, but maybe Michael Crichton wasn't too far off.
 
 [01:11:41] Art Bell:  
-Maybe he wasn't, and so so they're going to do it. And even some of the milder stuff, I worry about. I mean, I've got a story this morning about rice. Have you seen that?
+Maybe he wasn't, and so they're going to do it. And even some of the milder stuff, I worry about. I mean, I've got a story this morning about rice. Have you seen that?
 
 [01:11:52] Michio Kaku:  
 No, I didn't see that.

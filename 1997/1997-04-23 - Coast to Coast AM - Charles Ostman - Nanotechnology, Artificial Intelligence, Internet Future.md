@@ -110,7 +110,7 @@ You you see it, you hear it, you feel it.
 Right. You sense it, you experience it.
 
 [00:15:07] Art Bell:  
-However, what I sense that you're talking about is a step beyond that. In other words, that that's only delivering in a very indirect way to your senses. What we're talking about, what you seem to be talking about, is something a direct connection to the neural.
+However, what I sense that you're talking about is a step beyond that. In other words, that's only delivering in a very indirect way to your senses. What we're talking about, what you seem to be talking about, is something a direct connection to the neural.
 
 [00:15:25] Charles Ostman:  
 And that's around. It's being done now, but you're stepping ahead. So we're getting. I'm now going to hold you back just a little bit, because you're going in the right direction. I want to I want to see this to the audience and to the general world of listening, in a way that really can. There's a logical event stream that I want to make sure we don't skip a step.

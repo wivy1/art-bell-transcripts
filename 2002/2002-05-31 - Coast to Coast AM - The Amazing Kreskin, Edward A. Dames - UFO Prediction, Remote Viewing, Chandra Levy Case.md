@@ -509,7 +509,7 @@ Oh, okay.
 Want to know whether or not he has anything to say about the discovery of her body and his prediction, which was sort of different.
 
 [00:36:40] Art Bell:  
-Well, when when it was first discovered, I said, Hey, look at this. Major Dames is flat wrong.
+Well, when it was first discovered, I said, Hey, look at this. Major Dames is flat wrong.
 
 [00:36:45] Caller 7:  
 Right.

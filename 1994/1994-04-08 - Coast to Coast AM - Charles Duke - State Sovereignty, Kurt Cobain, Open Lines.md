@@ -319,7 +319,7 @@ I started paying attention about that time, wondering how he was going to deal w
 Yes.
 
 [00:33:33] Caller 4:  
-And that's when I started to follow it. I pretty much agreed with what he was doing at that time. I thought I didn't agree with everything that he'd done, but I was pretty much for a lot of things that he was doing. And then when when Bush was re was elected, I was pretty happy about that. I didn't want Dukakis in, and I was very thoroughly unhappy when President Clinton got into office.
+And that's when I started to follow it. I pretty much agreed with what he was doing at that time. I thought I didn't agree with everything that he'd done, but I was pretty much for a lot of things that he was doing. And then when Bush was re was elected, I was pretty happy about that. I didn't want Dukakis in, and I was very thoroughly unhappy when President Clinton got into office.
 
 [00:33:58] Art Bell:  
 Well, that pretty well matches my. I wasn't very happy with George Bush in the when, would just toward the end of his term, and I feel in a way I may have contributed to the election of Bill Clinton. I don't know, but I just was not happy with George Bush, and I don't retract that now.

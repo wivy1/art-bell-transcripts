@@ -974,7 +974,7 @@ All right. Can I ask you a couple of hard questions?
 Sure.
 
 [01:28:34] Art Bell:  
-All right. Let me read you a fax I got, and I'm not familiar with this, so I'll just read it, and and you can respond if you will. Good evening, Art. Elizabeth Clare Prophet and her church is responsible for the slaughter of nearly two thirds of the Yellowstone National Park bison herd, which were following their normal migration patterns in search of food this winter. There is no quote in quotes love in her heart for God's creatures. She is not being honest when she tells you of her love. Please ask her why she is calling for the slaughter of the Yellowstone bison herd.
+All right. Let me read you a fax I got, and I'm not familiar with this, so I'll just read it, and you can respond if you will. Good evening, Art. Elizabeth Clare Prophet and her church is responsible for the slaughter of nearly two thirds of the Yellowstone National Park bison herd, which were following their normal migration patterns in search of food this winter. There is no quote in quotes love in her heart for God's creatures. She is not being honest when she tells you of her love. Please ask her why she is calling for the slaughter of the Yellowstone bison herd.
 
 [01:29:11] Elizabeth Clare Prophet:  
 I am not calling for the slaughter of the Yellowstone bison bison herd in any way, shape, or form.

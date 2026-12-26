@@ -1789,7 +1789,7 @@ Bitchin'.
 Glad to talk to you.
 
 [02:20:49] Art Bell:  
-Well, glad you're here. Where, where are you calling from?
+Well, glad you're here. Where are you calling from?
 
 [02:20:52] Caller 26:  
 I'm from Medford, Oregon.

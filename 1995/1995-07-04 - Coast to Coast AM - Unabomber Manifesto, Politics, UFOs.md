@@ -793,7 +793,7 @@ And licks it.
 Yep.
 
 [01:18:17] Art Bell:  
-You know, and then makes it run and chases it again and licks it some more. Doesn't want to eat it or kill it. Just licks it and plays with it. And so, so I let him catch the mouse.
+You know, and then makes it run and chases it again and licks it some more. Doesn't want to eat it or kill it. Just licks it and plays with it. And so I let him catch the mouse.
 
 [01:18:27] Caller 11 (Kevin):  
 Yeah.

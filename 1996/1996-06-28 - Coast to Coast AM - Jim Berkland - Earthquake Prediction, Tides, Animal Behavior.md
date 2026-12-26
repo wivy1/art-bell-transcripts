@@ -1092,7 +1092,7 @@ Well, when they say I'm lucky, then I say, well, isn't lucky rather a mystical c
 Mystical indeed. In other words, science is nothing if it is not repeatability, and if you can demonstrate that, then I don't see how they. Well, I guess I do see it.
 
 [01:12:20] Jim Berkland:  
-It's they have a different agenda, and and so often they will say we can't lend any credibility to this work because other people have looked at and they fail to find any correlation between tides and quakes. Well, they are unfamiliar with the 300 articles in the world literature over the last 30 years or so. In fact, two scientists in 1983 in the journal Nature noted that the pattern of larger earthquakes in Southern California seems to be that there would be stronger quakes, six magnitude or better, around the time of the nodal point of the Moon every 19.6 years. Now the nodal point is when it's as high in the sky as it can get, so it's exerting the greatest gravity at this latitude.
+It's they have a different agenda, and so often they will say we can't lend any credibility to this work because other people have looked at and they fail to find any correlation between tides and quakes. Well, they are unfamiliar with the 300 articles in the world literature over the last 30 years or so. In fact, two scientists in 1983 in the journal Nature noted that the pattern of larger earthquakes in Southern California seems to be that there would be stronger quakes, six magnitude or better, around the time of the nodal point of the Moon every 19.6 years. Now the nodal point is when it's as high in the sky as it can get, so it's exerting the greatest gravity at this latitude.
 
 [01:13:03] Art Bell:  
 Yes.

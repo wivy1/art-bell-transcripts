@@ -371,7 +371,7 @@ That's an excellent question. I don't know whether it's uniformly global because
 Right. Right.
 
 [00:46:02] David M. Jacobs:  
-But we do have well the concept of a hotspot really, really isn't a concept. Every person who's from every town in the country has come rushing up to me to tell them that tell me that their town is a hotspot of UFO activity and it's just everywhere. Every town seems to be that that way, at least what people tell me. But what happens sometimes is that this is an intergenerational phenomenon. That is to say, if a person is abducted, the chances are that their mother or their father was an abductee as well, and unfortunately, it happens to the children. And so, so you get families and generations.
+But we do have well the concept of a hotspot really, really isn't a concept. Every person who's from every town in the country has come rushing up to me to tell them that tell me that their town is a hotspot of UFO activity and it's just everywhere. Every town seems to be that that way, at least what people tell me. But what happens sometimes is that this is an intergenerational phenomenon. That is to say, if a person is abducted, the chances are that their mother or their father was an abductee as well, and unfortunately, it happens to the children. And so you get families and generations.
 
 [00:46:43] Art Bell:  
 Why would you imagine that to be true?

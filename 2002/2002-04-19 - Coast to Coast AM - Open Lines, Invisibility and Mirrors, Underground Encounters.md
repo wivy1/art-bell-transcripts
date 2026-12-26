@@ -3485,7 +3485,7 @@ Great! Right next door.
 Yeah.
 
 [03:33:35] Caller 33:  
-And so she ducks behind the pool, and I'm standing up, facing the guy. He's probably, oh, maybe, at that point, maybe 20 feet away. So I walk. I figure, you know, where he sees me, you know. So I walk up within 4 feet of the guy, and and I say hello to him. You know, I'll just say his name is Bob. I said hi, Bob, and he looks right through me, like, and he looks around, and he and he and nothing. He doesn't see me.
+And so she ducks behind the pool, and I'm standing up, facing the guy. He's probably, oh, maybe, at that point, maybe 20 feet away. So I walk. I figure, you know, where he sees me, you know. So I walk up within 4 feet of the guy, and I say hello to him. You know, I'll just say his name is Bob. I said hi, Bob, and he looks right through me, like, and he looks around, and he and he and nothing. He doesn't see me.
 
 [03:34:03] Art Bell:  
 This may have been angelic intervention.

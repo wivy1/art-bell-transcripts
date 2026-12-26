@@ -738,7 +738,7 @@ On the first-time caller line, you're on the air with Kevin Randle. Hello.
 Hello.
 
 [00:58:50] Art Bell:  
-Yes, sir. Hi. Where, where are you, please?
+Yes, sir. Hi. Where are you, please?
 
 [00:58:53] Caller 5:  
 I'm calling from Montreal, Quebec.

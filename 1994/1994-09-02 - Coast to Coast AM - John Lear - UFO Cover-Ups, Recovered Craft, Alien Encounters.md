@@ -1385,7 +1385,7 @@ I see. All right, on my east of the Rockies line, you're on the air with John Le
 Yes.
 
 [01:47:52] Art Bell:  
-Where, where are you, sir?
+Where are you, sir?
 
 [01:47:54] Caller 8:  
 I'm San Antonio, Texas.
@@ -3346,7 +3346,7 @@ No, I don't think so. First of all, I think the cleaning out of the petri dish i
 Pretty soon.
 
 [03:15:26] John Lear:  
-Well, not pretty soon, but whenever it comes, you know, the Star Trek was based on that. Well, I guess I'm right. I was going to say based on that we were first, but that's not not not what it was based on. Gene Roddenberry was supposedly one of three Hollywood producers that was given- excuse me, special information to use in his series. Now, since that, I've read where where he denies that, but who knows?
+Well, not pretty soon, but whenever it comes, you know, the Star Trek was based on that. Well, I guess I'm right. I was going to say based on that we were first, but that's not not not what it was based on. Gene Roddenberry was supposedly one of three Hollywood producers that was given- excuse me, special information to use in his series. Now, since that, I've read where he denies that, but who knows?
 
 [03:15:57] Art Bell:  
 Who knows? All right, but you think on balance we're going to be pretty much earthbound. We're not, and and then there's the petri dish.

@@ -3593,7 +3593,7 @@ Ah, you're correct. And you would have to imagine that they would have dissected
 Right, right, exactly. I have something else too, Art.
 
 [03:17:06] Art Bell:  
-Sure. Where, where are you in Florida, by the way?
+Sure. Where are you in Florida, by the way?
 
 [03:17:09] Caller 30:  
 In Cape Coral.

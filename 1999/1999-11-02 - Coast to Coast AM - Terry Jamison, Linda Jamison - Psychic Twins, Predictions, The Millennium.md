@@ -2301,7 +2301,7 @@ Yeah. Would you be interested in it?
 I would indeed. Yeah.
 
 [02:06:37] Caller 27 (Marty):  
-How how best to get it to you?
+How best to get it to you?
 
 [02:06:40] Art Bell:  
 Well, I give out my address on the air all the time. Do you have it?

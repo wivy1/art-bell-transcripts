@@ -452,7 +452,7 @@ It can be done, Art. It can be done. I am not. Look at the position I'm in. This
 I I don't know. I I don't have that answer. I I I I kind of think you're right. In a way, it's going to eventually put you out of business.
 
 [00:46:43] Ed Dames:  
-It's a world without secrets eventually, and not everyone's going to want to commit to learning. Some people will just want want to take the introductory module and say, "Oh my God, it works," and leave it at that. Others will want to do the full-blown home study course, the four tapes set, and and move on. And others will want to turn this into a vocation, as my employees have.
+It's a world without secrets eventually, and not everyone's going to want to commit to learning. Some people will just want want to take the introductory module and say, "Oh my God, it works," and leave it at that. Others will want to do the full-blown home study course, the four tapes set, and move on. And others will want to turn this into a vocation, as my employees have.
 
 [00:47:04] Art Bell:  
 I'm sure all the other remote viewers out there are going. Oh my God, what's he doing?
