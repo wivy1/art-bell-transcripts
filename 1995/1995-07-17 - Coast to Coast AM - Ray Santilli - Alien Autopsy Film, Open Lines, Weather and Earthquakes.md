@@ -481,13 +481,31 @@ Yeah,
 It's very frightening. You know, it seems like with all of our technology and stuff, and I wondered this during the Haiti thing.
 
 [00:52:14] Art Bell:  
-And let me add, just before you go on, as this is getting ready to manifest whatever it's going to manifest in Bosnia, however we're going to have to do it. Here we've got Boris Yeltsin probably dying. Now, they issued a photograph of Boris Yeltsin, which was obviously NBC proved it a fake, trying to show he was healthy. That almost surely means he's dying. So, with the Bosnian situation deteriorating, and our options getting narrow and very difficult, and Boris Yeltsin possibly dying, and the military taking over in Russia, boy, we've got a lot to think about. That's
+And let me add, just before you go on, as this is getting ready to manifest whatever it's going to manifest in Bosnia, however we're going to have to do it. Here we've got Boris Yeltsin probably dying. Now, they issued a photograph of Boris Yeltsin, which was obviously NBC proved it a fake, trying to show he was healthy. That almost surely means he's dying. So, with the Bosnian situation deteriorating, and our options getting narrow and very difficult, and Boris Yeltsin possibly dying, and the military taking over in Russia, boy, we've got a lot to think about.
 
 [00:52:55] Caller 8 (Bryce):  
-very frightening. Very frightening, and then we got China, possibly wanting to take over the Spratlys, and
+That's very frightening.
+
+[00:52:56] Art Bell:  
+Yeah.
+
+[00:52:56] Caller 8 (Bryce):  
+Very frightening, and then we got China, possibly wanting to take over the Spratlys, and
 
 [00:53:03] Art Bell:  
-matter of fact, Taiwan. I'm hearing rumors-just rumors, mind you-that there are State Department advisories going out, possibly shortly, advising against any American visiting China, communist China. Whoa! They arrested Wu. They're politically the relationship with China is deteriorating quickly, and I'm glad I went when I did because I've got a feeling they're going to close it up.
+Matter of fact,
+
+[00:53:04] Caller 8 (Bryce):  
+Taiwan.
+
+[00:53:05] Art Bell:  
+I'm hearing rumors-just rumors, mind you-that there are State Department advisories going out, possibly shortly, advising against any American visiting China, communist China.
+
+[00:53:18] Caller 8 (Bryce):  
+Whoa!
+
+[00:53:19] Art Bell:  
+They arrested Wu. They're politically the relationship with China is deteriorating quickly, and I'm glad I went when I did because I've got a feeling they're going to close it up.
 
 [00:53:34] Caller 8 (Bryce):  
 Ah, yeah, we shouldn't have the relations we do with them business-wise with their regime? It was expedient back when we're you know we were playing you know the political geopolitical game with Russia and such, but not anymore.
@@ -902,19 +920,37 @@ Yes. Yes.
 But you also talked was talking to someone the other night on the thing how you know they were talking about channelers, and you said your sisters claimed to be a channeler.
 
 [01:08:21] Art Bell:  
-I have two two sisters, sir. Oh,
+I have two two sisters, sir.
 
 [01:08:23] Caller 14 (Randy):  
-two sisters,
+Oh, two sisters, different ones.
 
 [01:08:24] Art Bell:  
-different ones.
+That's right. I have
 
 [01:08:25] Caller 14 (Randy):  
-Oh, I was thinking as a baby
+Oh, I was thinking, I said maybe sleepwalkers
 
 [01:08:26] Art Bell:  
-sleepwalker. One one one of my sisters is two years younger, and the other is four years younger. The one who is four years younger was the sleepwalker. Ah. The one who's two years younger, channels. Ah. Lives in Berkeley.
+One one one
+
+[01:08:27] Caller 14 (Randy):  
+They're not
+
+[01:08:27] Art Bell:  
+One of my sisters is two years younger, and the other is four years younger. The one who is four years younger was the sleepwalker.
+
+[01:08:35] Caller 14 (Randy):  
+Ah.
+
+[01:08:36] Art Bell:  
+The one who's two years younger, channels.
+
+[01:08:39] Caller 14 (Randy):  
+Ah.
+
+[01:08:39] Art Bell:  
+Lives in Berkeley.
 
 [01:08:40] Caller 14 (Randy):  
 Ah, good.
@@ -1118,13 +1154,19 @@ Well, maybe they'll regard us as food. Nah. Yum yum yum. I'm not too worried abo
 I don't think so. I've heard I've heard human flesh tastes sweet to those that have tried it, but yeah. You haven't heard that?
 
 [01:15:33] Art Bell:  
-No. No, I've never I've never heard the word sweet used. Yeah,
+No. No, I've never I've never heard the word sweet used.
 
 [01:15:38] Caller 16 (Kevin):  
-Well,
+Yeah, well,
 
 [01:15:38] Art Bell:  
-and a lot of people I know I could just not imagine that to be true. All right, thank you very much for the call. West of the Rockies, you're on the air. Hi. Hi, this is Clifford. hello, Clifford. Where are you?
+and a lot of people I know I could just not imagine that to be true. All right, thank you very much for the call. West of the Rockies, you're on the air. Hi.
+
+[01:15:47] Caller 17 (Clifford):  
+Hi, Art, this is Clifford.
+
+[01:15:49] Art Bell:  
+Hello, Clifford. Where are you?
 
 [01:15:50] Caller 17 (Clifford):  
 Oh, out near Palm Springs.

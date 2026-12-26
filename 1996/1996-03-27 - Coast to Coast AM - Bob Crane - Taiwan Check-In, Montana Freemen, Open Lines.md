@@ -2540,10 +2540,16 @@ Well, aren't the reason why they're doing this is is obviously some kind of civi
 No, it isn't.
 
 [02:54:34] Caller 25:  
-Well, no, it
+Well,
 
 [02:54:35] Art Bell:  
-isn't. I mean, look into it. They lost their farms in some cases because they were foreclosed because they didn't pay.
+No, it isn't.
+
+[02:54:35] Caller 25:  
+I think
+
+[02:54:36] Art Bell:  
+I mean, look into it. They lost their farms in some cases because they were foreclosed because they didn't pay.
 
 [02:54:42] Caller 25:  
 That's
@@ -2633,10 +2639,10 @@ I'm okay.
 You know, I visited your web page for the first time.
 
 [02:59:01] Art Bell:  
-Oh, isn't it nice? Well, it's
+Oh, isn't it nice?
 
 [02:59:04] Caller 27:  
-interesting.
+Well, it's interesting.
 
 [02:59:05] Art Bell:  
 I'm glad you find it that at least. It's one of the better ones on the web, I think.
@@ -2894,7 +2900,7 @@ And the results in the hand count areas were not marginally different than they 
 Well, I believe
 
 [03:13:38] Art Bell:  
-it wasn't that way at all.
+But it wasn't that way at all.
 
 [03:13:39] Caller 30:  
 They did issue like sixty thousand absentee ballots that weren't supposed to be issued, and up there, and so there's a lot of questions being asked about Arizona in particular.
@@ -3086,16 +3092,16 @@ Uh huh. Well, it's buried somewhere under here. I'll get to it tomorrow night if
 Can you give us the gist of it? I've been sitting up all night waiting
 
 [03:20:24] Art Bell:  
-for that, huh?
+Waiting for that, huh?
 
 [03:20:25] Caller 35:  
-Oh yes, I had to go through Montana to get
+Oh yes, I had to go through Montana to get to this. It hasn't been fun.
 
-[03:20:30] Art Bell:  
-to this. It hasn't been fun. No, well, life is interesting, yes,
+[03:20:33] Art Bell:  
+No, well, life is a rock
 
-[03:20:35] Caller 35:  
-but fun, no.
+[03:20:34] Caller 35:  
+Interesting, yes, but fun, no.
 
 [03:20:36] Art Bell:  
 Well, nobody ever promised us a rose garden.
@@ -3143,16 +3149,16 @@ okay. It has nothing to do with militias.
 Militias are to keep an eye on our constitutional form of government and
 
 [03:23:44] Caller 36:  
-the peace of this country.
+Well, the peace of this country.
 
 [03:23:46] Art Bell:  
-And everybody
+And everybody ought
 
 [03:23:47] Caller 36:  
-doesn't have anything to do with it. Every
+This doesn't have anything to do with it, these guys
 
 [03:23:48] Art Bell:  
-everybody ought to be keeping an eye on what the government does.
+Every, everybody ought to be keeping an eye on what the government does.
 
 [03:23:50] Caller 36:  
 Yes, but you know you're not going to back someone who just number one one premise is that they don't need driver's licenses. You know, as a person as a father, that you wouldn't want your daughter driving around with someone without a driver's license.

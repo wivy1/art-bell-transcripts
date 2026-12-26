@@ -1763,16 +1763,16 @@ And when you have radiational heating, say from the sun.
 Yes.
 
 [02:20:46] Caller 10:  
-You have what's known as
+You have what's known as updrafts.
 
 [02:20:49] Art Bell:  
-updrafts.
+Updrafts.
 
 [02:20:50] Caller 10:  
-Updrafts. Okay. Any any pilot knows this. Cumulus clouds and on the east coast are usually
+Okay. Any any pilot knows this. Cumulus clouds and on the east coast are usually generated on the west coast.
 
 [02:20:56] Art Bell:  
-generated on the west coast. Oh yes. Okay. Yes. Sure. From heating, you would have yes. Of course you.
+Oh yes. Okay. Yes. Sure. From heating, you would have yes. Of course you would.
 
 [02:21:00] Caller 10:  
 That's written as radiational heating.
@@ -2525,7 +2525,19 @@ You don't want a what?
 I don't want to be called a Nazi. I want to be able to start my weekend
 
 [02:55:06] Caller 19 (Sue):  
-this weekend without being called. People is called a Nazi. If you would give your ideas a natural selection, you might. Someone might think you are a Nazi.
+You mean
+
+[02:55:07] Art Bell:  
+this weekend without being called
+
+[02:55:07] Caller 19 (Sue):  
+If you would give your
+
+[02:55:08] Art Bell:  
+People always call me a Nazi.
+
+[02:55:09] Caller 19 (Sue):  
+ideas on natural selection, you might. Someone might think you are a Nazi.
 
 [02:55:12] Art Bell:  
 Absolutely, even you would. You know, you would.
@@ -2735,10 +2747,10 @@ mothers. I was wondering the same thing. Somebody called up and said, " You know
 I don't know. I mean, there has been a time when I've gone in the middle of the night and the lights been off, and the seat's up, and I fall in, but I don't blame it on
 
 [03:04:07] Art Bell:  
-you. you have you have
+You have, you, you have actually
 
 [03:04:07] Caller 22 (Tamara):  
-Husband, I think it’s actually my fault. You know,
+husband, I think it’s actually my fault. You know,
 
 [03:04:09] Art Bell:  
 You have actually fallen in?
@@ -2747,10 +2759,10 @@ You have actually fallen in?
 Yes, I have.
 
 [03:04:12] Art Bell:  
-Without waking your husband up and yelling at
+Without waking your husband up and yelling at him?
 
 [03:04:17] Caller 22 (Tamara):  
-was my fault, not his. I didn't look. But anyway, I also wanted to tell you something kind of funny. I've been listening for two years, like I said, and I don't know. I guess when you hear something, you get it in your head that way.
+Yeah, it was my fault, not his. I didn't look. But anyway, I also wanted to tell you something kind of funny. I've been listening for two years, like I said, and I don't know. I guess when you hear something, you get it in your head that way.
 
 [03:04:30] Art Bell:  
 Yes.

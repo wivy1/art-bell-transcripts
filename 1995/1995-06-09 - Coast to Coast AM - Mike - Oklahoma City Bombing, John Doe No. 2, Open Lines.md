@@ -1968,10 +1968,10 @@ Right.
 The only leg up I've got right now is the three-hour interview I just did, and that's the most information I've had on the subject to date.
 
 [02:21:07] Caller 18 (Kay):  
-Yeah, I understand that, but everything starts somewhere, and there are so many things that we hear that that are unconfirmed. It's
+Yeah, I understand that, but everything starts somewhere, and there are so many things that we hear that that are unconfirmed.
 
 [02:21:16] Art Bell:  
-true.
+It's true.
 
 [02:21:17] Caller 18 (Kay):  
 That are of things of the type of thing that does damage to somebody.
@@ -2133,13 +2133,13 @@ Okay, and as I just tried to tell you, sir, they didn't distinguish it. That tha
 Okay, but it was described. This is a very critical point here. By saying it's a Middle Eastern accent,
 
 [02:30:07] Art Bell:  
-what he
+What he did
 
 [02:30:08] Caller 22 (Gary):  
-did-that's by saying it's a South American accent.
+That's like, that's like saying it's a South American accent.
 
-[02:30:10] Art Bell:  
-Look, look, listen to me, sir. Listen to me for a second. All right.
+[02:30:09] Art Bell:  
+All right, look, look, look, look, listen to me, sir. Listen to me for a second. All right.
 
 [02:30:12] Caller 22 (Gary):  
 Okay. All right.
@@ -2323,10 +2323,10 @@ I've always wondered why would he bomb a building in Oklahoma if he was retaliat
 Well, and you know what I would say, you know, and I'm really out on a speculative edge here, but it may well have something to do with the Branch Davidian business. In other words, that day may have been picked if there was if there was a conspiracy. There it is, the word between the accused McVeigh and this person they seem to have ided as John Doe number two, and even then John, and wait a minute, and even then John Doe number three. Then what one can easily begin to imagine is an American Iraqi connection. I'm saying this; they're not one in which similar goals were pursued, and the date the date may have been the choice of the American side of the alleged conspiracy.
 
 [02:41:54] Caller 26 (Steve):  
-Well, I don't I don't know about that, but if the guy here does does live in Oklahoma, that would at least explain partially why it took place here, which is something that I was wondering. It's
+Well, I don't I don't know about that, but if the guy here does does live in Oklahoma, that would at least explain partially why it took place here, which is something that I was wondering.
 
 [02:42:04] Art Bell:  
-another good point. Yeah,
+It's another good point. Yeah,
 
 [02:42:05] Caller 26 (Steve):  
 from day one, that's that's the my main question is why here of all places. And then the other thing I'd like to say: what would your response be now, presuming, and this is presuming a lot, that this does turn out that he is on the right track, and later on we do find out that there is some kind of international link. What would your response be, or would you respond to Mr. Benson in and the Arizona Republic for his cartoon?
@@ -2506,7 +2506,13 @@ No, not well. See, that's one of the great complaints.
 I thought
 
 [02:48:16] Art Bell:  
-you. You folks in Oklahoma City are privy to a lot more details on the telly than we are. I've not. I don't think it's gone on the television anywhere else yet, ma'am.
+you. You folks in Oklahoma City are privy to a lot more details on the telly
+
+[02:48:21] Caller 29:  
+Okay.
+
+[02:48:22] Art Bell:  
+than we are. I've not. I don't think it's gone on the television anywhere else yet, ma'am.
 
 [02:48:26] Caller 29:  
 Okay, I was under the assumption part of it had.
