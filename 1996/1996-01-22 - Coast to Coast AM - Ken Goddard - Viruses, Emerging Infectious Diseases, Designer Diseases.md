@@ -331,16 +331,40 @@ I'm not sure we want to do that either. Kind of like you go down to a place, dow
 And I think maybe this goes back to Christmas present stuff. My granddaughter, I've got a picture of her. She's an absolutely gorgeous little child, but she and she, but she was a surprise how she turned out. Or you know, and that was wonderful that she was. I don't know. I certainly, if I had a choice, I wouldn't want her to have any diseases. I mean, I'd be what greedy in that sense that I want to protect her from everything.
 
 [00:15:46] Art Bell:  
-Yeah, wouldn't
+Yeah, wouldn't we all? But, but, but-
 
-[00:15:47] Ken Goddard:  
-We all? You bring up-it's a wonderful question. What do we do? You know, do we take advantage of the technology, and what does that do to us as humans?
+[00:15:49] Ken Goddard:  
+You bring up-it's a wonderful question. What do we do? You know, do we take advantage of the technology, and what does that do to us as humans?
 
 [00:15:56] Art Bell:  
-Well, all right. Yesterday, when they announced this new definitive test for breast cancer, they said it raises some horrendous questions about whether people even ought to take the test. We like that we haven't got the cure yet. Well, so there's that. Now, being forewarned is forearmed, I suppose, and you could have breasts and ovaries removed. You have that option. Sure. Or you could just go for a close scrutiny and monitoring, recognizing that just because the gene is there doesn't mean that that's going to trigger anything. But beyond that, if with an 87% lifetime probability, you know this information, if it gets to an insurance company, yes, you are dead meat. That gets back to privacy issues we were
+Well, all right. Yesterday, when they announced this new definitive test for breast cancer, they said it raises some horrendous questions about whether people even ought to take the test. We like that we haven't got the cure yet. Well, so there's that. Now, being forewarned is forearmed, I suppose, and you could have breasts and ovaries removed.
 
-[00:16:47] Ken Goddard:  
-Talking about before. We've got to work these things out at a social level. How do we deal with all this information? And there is going to be a whole lot more available. Scientists are picking us apart.
+[00:16:23] Ken Goddard:  
+Mm-hmm.
+
+[00:16:23] Art Bell:  
+You have that option.
+
+[00:16:24] Ken Goddard:  
+Sure.
+
+[00:16:25] Art Bell:  
+Or you could just go for a close scrutiny and monitoring.
+
+[00:16:30] Ken Goddard:  
+Recognizing that just because the gene is there doesn't mean that that's going to trigger anything.
+
+[00:16:35] Art Bell:  
+But beyond that, if with an 87% lifetime probability, you know this information, if it gets to an insurance company-
+
+[00:16:43] Ken Goddard:  
+Yes.
+
+[00:16:44] Art Bell:  
+You are dead meat.
+
+[00:16:45] Ken Goddard:  
+That gets back to privacy issues we were talking about before. We've got to work these things out at a social level. How do we deal with all this information? And there is going to be a whole lot more available. Scientists are picking us apart.
 
 [00:16:56] Art Bell:  
 Yeah, science is getting ahead of our social and political ability to deal with this stuff. In
@@ -492,19 +516,13 @@ Well, how would you, as a scientist, what would I do? Well, how would you even i
 Except people get on airplanes.
 
 [00:25:09] Art Bell:  
-Well, yeah. We're gonna. We may have a chance to find out about that right now with this rabbit virus in Australia. Do you think it'll be contained to Australia? Is there a reason to think
+Well, yeah. We're gonna. We may have a chance to find out about that right now with this rabbit virus in Australia. Do you think it'll be contained to Australia?
 
 [00:25:18] Ken Goddard:  
-It would? Well,
+Is there a reason to think it would?
 
 [00:25:19] Art Bell:  
-It
-
-[00:25:20] Ken Goddard:  
-Wasn't
-
-[00:25:20] Art Bell:  
-Contained on that little island.
+Well, it wasn't contained on that little island.
 
 [00:25:22] Ken Goddard:  
 That. Well, yeah. If if Ed was right by a few scientists, his understanding was the mosquitoes, and there's a limit to how far a mosquito can go, even airborne. But I don't think the mosquito is going to make it across the Pacific.
@@ -633,19 +651,13 @@ No, let me tell you where I'm leading here. In other words, there are certain th
 Well, I wouldn't allow it.
 
 [00:31:32] Art Bell:  
-First of all, I
+Design-
 
-[00:31:33] Ken Goddard:  
-Don't know there'd be anything
-
-[00:31:34] Art Bell:  
-To
-
-[00:31:34] Ken Goddard:  
-Stop it.
+[00:31:32] Ken Goddard:  
+First of all, I don't know there'd be anything to stop it.
 
 [00:31:34] Art Bell:  
-You can't design a right, but you can't design a by regulation viruses and send them loose. I mean, you're not that level. But what about the private sector, Ken? What regulates that? Who says that some lab in Kansas City somewhere, privately funded, isn't doing something that would just tear the?
+You can't design a- Right, but you can't design a, by regulation, viruses and send them loose. I mean, you're not that level. But what about the private sector, Ken? What regulates that? Who says that some lab in Kansas City somewhere, privately funded, isn't doing something that would just tear the?
 
 [00:31:53] Ken Goddard:  
 Yeah, that's the that's
@@ -1172,25 +1184,13 @@ The owl isn't the issue. The issue is the nature of the habitat. The owl is simp
 So in other words, they use the owl to protect the habitat.
 
 [01:08:30] Ken Goddard:  
-Yeah, the owl's canary in
-
-[01:08:32] Art Bell:  
-The in
-
-[01:08:32] Ken Goddard:  
-The
-
-[01:08:32] Art Bell:  
-Mine,
-
-[01:08:32] Ken Goddard:  
-Yeah. So
+Yeah, the owl's canary in the, in the mine shaft.
 
 [01:08:35] Art Bell:  
-Your answer is sort of yes. Yeah,
+So your answer is sort of yes.
 
 [01:08:37] Ken Goddard:  
-Yeah, and you're right. It's a sort of answer. Whether the owl itself is crucial, whether a hybrid, you know, barred owl, spotted owl is really a better owl to have out there. You know, that's more of a philosophical biology splitter-joiner question. But I don't think there's any question at all that we're causing damage to our habitat, and that's something we have to worry about as humans, because that's our fishbowl. That's where we live.
+Yeah, yeah, and you're right. It's a sort of answer. Whether the owl itself is crucial, whether a hybrid, you know, barred owl, spotted owl is really a better owl to have out there. You know, that's more of a philosophical biology splitter-joiner question. But I don't think there's any question at all that we're causing damage to our habitat, and that's something we have to worry about as humans, because that's our fishbowl. That's where we live.
 
 [01:09:05] Art Bell:  
 Right. First time caller line, you're on the air with Ken Goddard.
@@ -1304,31 +1304,31 @@ You can
 Say they're exempt. The sense I have, and this is strictly my own sense or opinion, is that the complexity is probably beyond us.
 
 [01:13:47] Art Bell:  
-I was going to ask you earlier when you made that same statement. Have we ever? Is it a true statement to say we have never cured the virus? I actually never cured a virus. I don't. I can cure it. Even the even the common cold. Well,
+I was going to ask you earlier when you made that same statement. Have we ever? Is it a true statement to say we have never cured the virus?
+
+[01:13:58] Ken Goddard:  
+Mm. I don't know.
+
+[01:14:01] Art Bell:  
+Actually never cured a virus. I don't know. I- Cured. Even the even the common cold.
 
 [01:14:07] Ken Goddard:  
-Yeah.
-
-[01:14:07] Art Bell:  
-I
-
-[01:14:07] Ken Goddard:  
-Mean, because the virus is is really a pretty simple creature. It's a you know kind of protein sheath with some genetic material in the middle that you know attaches on.
+Well, yeah. I mean, because the virus is is really a pretty simple creature. It's a you know kind of protein sheath with some genetic material in the middle that you know attaches on.
 
 [01:14:16] Art Bell:  
 Can you think of one we've cured?
 
 [01:14:21] Ken Goddard:  
-No,
-
-[01:14:21] Art Bell:  
-I
-
-[01:14:23] Ken Goddard:  
-Don't know how you define the term.
+No. I don't know how you define the term.
 
 [01:14:25] Art Bell:  
-In any mammal. Yeah. So I guess the answer is no. East of the Rockies, you're on the air with Ken Goddard. Hello. Hello. Hello, where are you, sir? Tennessee. Tennessee. Turn your radio off, please. Ken Goddard. Hello. All right. Well, we're going to have to leave the line. We can't survive that way. Wildcard line, you're on the air with Ken Goddard. Hello.
+In any mammal.
+
+[01:14:28] Ken Goddard:  
+Yeah.
+
+[01:14:29] Art Bell:  
+So I guess the answer is no. East of the Rockies, you're on the air with Ken Goddard. Hello. Hello. Hello, where are you, sir? Tennessee. Tennessee. Turn your radio off, please. Ken Goddard. Hello. All right. Well, we're going to have to leave the line. We can't survive that way. Wildcard line, you're on the air with Ken Goddard. Hello.
 
 [01:14:48] Caller 17 (David):  
 Yeah. How you doing, Sports City?
