@@ -1809,16 +1809,22 @@ Right.
 To me, is the most telling that that scenario may not be that far off, given what we know is there. Remember, we've got a 20-year database of knowing there's wonderful, weird, bizarre, intelligently designed stuff sitting on Mars tonight, unequivocally.
 
 [02:43:21] Art Bell:  
-Trouble with this is that the earlier Hoagland model would suggest that we're not going to get this information
+Trouble with this is that the earlier Hoagland model-
+
+[02:43:26] Richard C. Hoagland:  
+Yes.
+
+[02:43:26] Art Bell:  
+Would suggest that we're not going to get this information.
 
 [02:43:30] Richard C. Hoagland:  
-Unless we've had a sea state change, and
+Unless we've had a sea state change. And-
 
 [02:43:33] Art Bell:  
 Right.
 
 [02:43:34] Richard C. Hoagland:  
-With the same way that George is aggressively pursuing now, terrorism anywhere it lives is willing to. I mean, they're now talking about after Afghanistan, who's next?
+With the same way that George is aggressively pursuing now terrorism anywhere it lives, is willing to- I mean, they're now talking about after Afghanistan, who's next?
 
 [02:43:46] Art Bell:  
 Probably Iraq.
@@ -2130,22 +2136,28 @@ Yes.
 We will know within a day or so, and obviously you'll know as soon as I know what happens, the next week we'll come on and we'll lay out the results. We'll probably even have some neat graphs.
 
 [03:05:19] Art Bell:  
-Well, just in case we're not at a hyperdimensionally then what we'll do moment, then we'll do it
+Well, just in case we're not at a hyperdimensionally-
+
+[03:05:24] Richard C. Hoagland:  
+Then what we'll do-
+
+[03:05:25] Art Bell:  
+Moment, then we'll do it.
 
 [03:05:27] Richard C. Hoagland:  
-Reschedule one
+We will reschedule one-
 
 [03:05:28] Art Bell:  
-Exactly.
+Exactly, exactly.
 
 [03:05:28] Richard C. Hoagland:  
-For when we calculate that the force is with us
+For when we calculate that the force is with us.
 
 [03:05:32] Art Bell:  
 Exactly.
 
 [03:05:33] Richard C. Hoagland:  
-And we'll match that
+And we'll match that.
 
 [03:05:34] Art Bell:  
 Exactly.
@@ -2154,7 +2166,7 @@ Exactly.
 This is an ongoing experiment with 20 million of our nearest friends to participate.
 
 [03:05:40] Art Bell:  
-Although I must say, Richard, unless I picked and there were too many experiments I've run previously to imagine that I picked them all at you know just the appropriate time.
+Although I must say, Richard, unless I picked- And there were too many experiments I've run previously to imagine that I picked them all at, you know, just the appropriate time.
 
 [03:05:52] Richard C. Hoagland:  
 Yep.

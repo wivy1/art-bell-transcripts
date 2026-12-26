@@ -1943,19 +1943,19 @@ Well, let me give out our fax number here.
 All right, go ahead.
 
 [01:26:30] Richard C. Hoagland:  
-It is 505
+Which is 505.
 
 [01:26:31] Art Bell:  
-505
+505\.
 
 [01:26:32] Richard C. Hoagland:  
-286
+286\.
 
 [01:26:34] Art Bell:  
-286
+286\.
 
 [01:26:35] Richard C. Hoagland:  
-6130
+6130\.
 
 [01:26:36] Art Bell:  
 6130\.

@@ -1157,31 +1157,25 @@ Well, in fact, I guess that the downside was revealed when the very experiment y
 Right.
 
 [01:25:15] Seth Shostak:  
-And they decided, as sort of a kind of almost a stunt, but in any case, as part of the celebration, they would attach one of the million watt transmitters that they got here.
+And they decided, as sort of a kind of almost a stunt, but in any case, as part of the celebration, they would attach one of the million watt transmitters that they got here-
 
 [01:25:26] Art Bell:  
-Yeah,
+Hmm.
 
 [01:25:27] Seth Shostak:  
-Million watt. And by the way, when you combine that with the gain of this antenna, which we discussed earlier, that means it's equivalent to roughly a ten trillion watt transmitter.
+To the dish. Yeah, million watt. And by the way, when you combine that with the gain of this antenna, which we discussed earlier, that means it's equivalent to roughly a ten trillion watt transmitter.
 
 [01:25:39] Art Bell:  
-Ten trillion watts. Yeah,
+Ten trillion watts.
 
 [01:25:41] Seth Shostak:  
-It's you know it's a lot of power. I hope no birds were flying over the telescope when this thing was on because
+Yeah, it's, you know, it's a lot of power. I hope no birds were flying over the telescope when this thing was on because-
 
 [01:25:48] Art Bell:  
 You'd roast them.
 
 [01:25:49] Seth Shostak:  
-Yeah, you you would you catch them on rye bread and put mustard on
-
-[01:25:53] Art Bell:  
-Them.
-
-[01:25:53] Seth Shostak:  
-Anyhow, this thing was used for three minutes. This transmitter was turned on and a message was beamed to a star cluster. That was in 1974.
+Yeah, you would- you catch them on rye bread and put mustard on them. Anyhow, this thing was used for three minutes. This transmitter was turned on and a message was beamed to a star cluster. That was in 1974.
 
 [01:26:04] Art Bell:  
 Out of curiosity, what was the message?
@@ -1805,22 +1799,22 @@ What happened?
 I got a lot of email.
 
 [02:04:53] Seth Shostak:  
-But I'll be happy to give it out again and see whether it works again. It was
+But I'll be happy to give it out again and see whether it works again. It was-
 
 [02:04:58] Art Bell:  
 Oh, it'll work.
 
 [02:04:59] Seth Shostak:  
-Well, it's Seth S E T H
+Well, it's Seth, S E T H.
 
 [02:05:02] Art Bell:  
-S E T H
+S E T H.
 
 [02:05:03] Seth Shostak:  
-At SETI S E T I
+At SETI, S E T I.
 
 [02:05:05] Art Bell:  
-Yes
+Yes.
 
 [02:05:06] Seth Shostak:  
 Dot org as organization.

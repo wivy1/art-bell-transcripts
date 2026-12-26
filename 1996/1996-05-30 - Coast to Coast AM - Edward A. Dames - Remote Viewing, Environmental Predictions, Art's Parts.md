@@ -47,7 +47,7 @@ I would imagine too. I am too. I know a little bit about chemistry. The other th
 Yes.
 
 [00:15:35] Caller 1 (Jim):  
-That name and the other two pronunciations for it from two different areas from two different basically dialects
+That name and the other two pronunciations for it from two different areas, from two different, basically, dialects-
 
 [00:15:45] Art Bell:  
 Right.
@@ -1290,19 +1290,19 @@ I'm Jerry in Boulder, Colorado.
 Hi, Jerry.
 
 [02:17:13] Caller 17 (Jerry):  
-And first thing I wanted to talk to you a little bit. I got hold of these water filter guys yesterday that you
+And first thing I wanted to talk to you a little bit. I got hold of these water filter guys yesterday that you-
 
 [02:17:23] Art Bell:  
-Oh
+Oh, yes.
 
 [02:17:24] Caller 17 (Jerry):  
-Yes advertising
+Advertising.
 
 [02:17:25] Art Bell:  
-Yes yes
+Yes, yes.
 
 [02:17:25] Caller 17 (Jerry):  
-You know and that thing only filters down to one micron.
+You know, and that thing only filters down to one micron.
 
 [02:17:32] Art Bell:  
 Well, it takes out. I've got the ad here, and I know it's correct. It takes out, if you're concerned, chlorine, chemicals, lead, parasites at 99%. That's non-trivial.
