@@ -1131,7 +1131,13 @@ Is this a recent ghost story?
 It is one that happened in 1995.
 
 [02:05:51] Art Bell:  
-That's pretty recent. All right. Yeah. What's ahead? Go ahead.
+That's pretty recent. All right.
+
+[02:05:52] Caller 6 (Daniel):  
+Yeah.
+
+[02:05:53] Art Bell:  
+What the heck? Go ahead.
 
 [02:05:54] Caller 6 (Daniel):  
 But anyway, it was about two thirty in the morning, and it was in November, and I had just first arrived at the hospital in September, and anyway, I was working on the air conditioning on fourth floor. It's kind of a floor that at that time wasn't used at all, and if you've ever went up to this floor, you'd never really get a good feeling. You can imagine a long hallway, sort of decrepit, the walls not exactly painted well, and of course, I came out of a mechanical room, and I was going to go back down to the third floor, which was third nursing, and tell them that you know I'd asked them if the temperature was right. Well, anyway, I tried to get through these double doors on the opposite side of the hallway, thinking before I go in the elevator or take a stairwell down, I'll you know try to check the opposite mechanical room. Well, I turned the key, and I absolutely could see the lock open. I'm nervous, so just understand. And yet the door wouldn't open. I couldn't pull it or push it. That's kind of strange. So I went in the priest's office, and the priest's office was to my right, and I thought, well, in these old hospitals, they have vault doors and walkways and so forth. Well, I couldn't find it in there. So anyway, I opened the elevator, and I decided to go downstairs. And standing in the far corner of the elevator was a man. It looked like a priest, and he was looking into the steel corner toward the direction I came from, which would have been maybe about 100 feet away.
@@ -1218,10 +1224,10 @@ Oh yeah.
 Yeah, but the second thing is, is last Thursday or Thursday before last, I think right before your back started giving you trouble, You mentioned something about something really big or really huge that you were going to say talk about Monday, but of course he didn't come back. You were gone all last week, and I don't know. You didn't allude to what it was, but I got kind of got the feeling that it was about the city under the sea or something like that over by Cuba.
 
 [02:13:38] Art Bell:  
-Yeah, I'm not prepared yet to release that information. All I can tell you is an impeccable, I repeat, impeccable source has told me that everything we've heard about the city off the coast of Cuba is absolutely true. That and that the story is going to break in the mainstream press, and when it does, it will be one of the biggest. You know, unless the thing in the crop circle there comes down that story would certainly eclipse it,
+Yeah, I'm not prepared yet to release that information. All I can tell you is an impeccable, I repeat, impeccable source has told me that everything we've heard about the city off the coast of Cuba is absolutely true. That and that the story is going to break in the mainstream press, and when it does, it will be one of the biggest. You know, unless the thing in the crop circle there comes down that story would certainly eclipse it.
 
 [02:14:05] Caller 7:  
-right? Right.
+Right, right. Yeah.
 
 [02:14:07] Art Bell:  
 Aside from that, I mean, the discovery of Atlantis, for God's sakes, is going to be a gigantic story, and it's going to be all over the mainstream press. And when it gets there, all I ask is, I'm so sure of this. All I ask is, you remember that you heard it here first.

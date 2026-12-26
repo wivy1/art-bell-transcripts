@@ -1593,16 +1593,22 @@ Well, you. Let me tell you something. You rock, buddy.
 You handled that guest, I think, quite fairly and pretty much, he said a little bit too much. You know.
 
 [01:47:20] Art Bell:  
-Well, I try to be fair, sir, to all my callers, all my guests, and if they have a lot to offer, they're here, kind of like phone callers. And if not, then they're not.
+Well, I try to be fair, sir, to all my callers, all my guests, and if they have a lot to offer, they're here, kind of like phone callers.
+
+[01:47:28] Caller 19:  
+That's right.
+
+[01:47:29] Art Bell:  
+And if not, then they're not.
 
 [01:47:31] Caller 19:  
 That's right. Let me ask you if you've you have any update on what George had brought up a few nights ago about the president and him having some kind of absolute power.
 
 [01:47:47] Art Bell:  
-I don't have any updates on it. There have been a number of things running around the internet on the president, giving himself more power. That's what you're referring to,
+I don't have any updates on it. There have been a number of things running around the internet on the president, giving himself more power. That's what you're referring to?
 
 [01:47:59] Caller 19:  
-Right? Right.
+Right, right.
 
 [01:48:01] Art Bell:  
 No, I can't give you any updates on it. I just I've read the internet stuff. I don't know what's true and what's not.

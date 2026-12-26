@@ -2678,7 +2678,7 @@ Hey, Art. How you doing?
 Okay.
 
 [03:03:21] Caller 4:  
-Can you hear me? Okay.
+Can you hear me okay?
 
 [03:03:22] Art Bell:  
 Yeah, I hear you. Go ahead.

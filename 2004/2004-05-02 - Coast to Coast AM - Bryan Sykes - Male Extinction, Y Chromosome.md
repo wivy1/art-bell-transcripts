@@ -1441,10 +1441,10 @@ Well, so I was wondering if it's still happening, how it happens, if it's quite.
 Okay, all right, professor.
 
 [02:37:46] Bryan Sykes:  
-Can I answer that question? Yes.
+Can I answer that question?
 
-[02:37:48] Art Bell:  
-Yes.
+[02:37:47] Art Bell:  
+Yes. Yes.
 
 [02:37:48] Bryan Sykes:  
 Well, it's certainly true that amongst inmates of prisons that there's a higher proportion of men with two Y chromosomes than among the normal population, but there's plenty of men in the normal population with two Y chromosomes who are not in the least bit criminally inclined, and when those results were first produced, probably 20 years ago now, then clearly the explanation that well they've got double dose of this dangerous chromosome was accepted and it all seemed to fit in very well. What since happened is that there's now that it's probably not as stark as we thought. It's just the fact that they've got three chromosomes when they should have two.

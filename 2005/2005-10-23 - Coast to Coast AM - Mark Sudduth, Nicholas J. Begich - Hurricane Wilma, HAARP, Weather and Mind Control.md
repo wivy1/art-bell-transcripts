@@ -710,7 +710,7 @@ Sure.
 I mean, they couldn't have done a better job.
 
 [01:17:54] Nicholas J. Begich:  
-Right? Exactly.
+Right. Exactly right.
 
 [01:17:55] Art Bell:  
 So, so could this be being used against us? Is there the possibility, for example, that other countries have not been so much adhering to this treaty, and they've plowed ahead and they've caused some of this?

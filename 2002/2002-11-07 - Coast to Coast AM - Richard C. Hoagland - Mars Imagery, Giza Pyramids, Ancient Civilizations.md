@@ -1627,7 +1627,7 @@ Who is the Carl Sagan of Egyptology? Okay.
 Sure.
 
 [01:37:54] Richard C. Hoagland:  
-Who was actually put through school by the Cayce Foundation? Right.
+Who was actually put through school by the Cayce Foundation, right?
 
 [01:37:59] Art Bell:  
 Right.

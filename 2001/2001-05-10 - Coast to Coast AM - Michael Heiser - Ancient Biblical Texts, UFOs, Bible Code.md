@@ -1913,7 +1913,13 @@ Oh, yes, indeed.
 Yeah, they're enjoying your program.
 
 [02:59:38] Art Bell:  
-Ah, did you tell them about it, or did they? Oh, yeah.
+Ah, did you tell them about it, or did they discover it?
+
+[02:59:39] Caller 17 (Kathy):  
+Oh, yeah.
+
+[02:59:40] Art Bell:  
+Oh.
 
 [02:59:40] Caller 17 (Kathy):  
 We've discussed your program for years, and so the night that you announced it, I called him immediately. But he can also get you over the internet too.

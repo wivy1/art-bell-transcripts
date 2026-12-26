@@ -1013,7 +1013,7 @@ The best place to mess up God's plan is to go to church. And so I wouldn't surpr
 East of the Rockies. Good morning. You're on the air with Dr. Hugh Ross and Dr. Fuz Rana.
 
 [01:56:26] Caller 5 (Sherry):  
-Yes. Hello, Art, and thank you, gentlemen, all three of you, for the wonderful program. Can you hear me? Okay.
+Yes. Hello, Art, and thank you, gentlemen, all three of you, for the wonderful program. Can you hear me okay?
 
 [01:56:32] Art Bell:  
 Sure.

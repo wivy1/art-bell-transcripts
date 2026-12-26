@@ -395,10 +395,16 @@ That's like getting popped for an ounce of marijuana and going down to the polic
 Yeah, that's right. Oh, and there are people to do that.
 
 [00:35:52] Art Bell:  
-I know there are. So he's going to sue. He's going to sue to get his portion of the loot from the hoax,
+I know there are. So he's going to sue. He's going to sue to get his portion of the loot-
+
+[00:36:00] Joel Martin:  
+Right.
+
+[00:36:00] Art Bell:  
+From the hoax.
 
 [00:36:02] Joel Martin:  
-Right? That's correct.
+Right. That's correct.
 
 [00:36:05] Art Bell:  
 Okay.
@@ -407,7 +413,13 @@ Okay.
 Because it's not the hoax per se, but the hoax that went into becoming a book and a film, and now he wants to make it possible to do so by putting it on the public records. Somehow he gets in touch with Steve Kaplan. Actually, I think Steve Kaplan called him, and they get together, and Steve and Steve's wife and Bill Weber get together, and they talk, and Steve wants to help. Remember, there are people who said it was true. I'm not. I'm not saying that there aren't people who, to this day, will tell you it all happened. You know, but this is Bill Weber we're talking about. Now we're talking about the attorney for Ronnie DeFeo.
 
 [00:36:42] Art Bell:  
-Yeah, I've got it right. I understand. So you he files a lawsuit. He files a lawsuit. Files a lawsuit. What? And what happens with that?
+Yeah, I've got it right. I understand. So, you know, he files a lawsuit. He files a lawsuit.
+
+[00:36:47] Joel Martin:  
+Files a lawsuit, right.
+
+[00:36:48] Art Bell:  
+And what happens with that?
 
 [00:36:50] Joel Martin:  
 The lawsuit is sitting there, and they're going to go to court. But he wants to put it on the record, and he's allowed to legally do it, notwithstanding whatever chance he takes, because somebody might say, "Listen, you created a hoax, and you're an attorney." I did ask him that, and he said, "No, that wouldn't."
@@ -821,7 +833,7 @@ My God,
 I certainly do, and there's no question that government intelligence agencies will approach people who they think can help them with information of the kind that Malachi Martin would have had access to, just the kind of thing Bill told you about, the kind of scholarly research, the contacts that he would have had in the Vatican, in Rome, in his native Ireland, what he had in the United States. He was a world figure. He wasn't just he wasn't your local. I'm not putting anybody down, but he wasn't, you know, your local parish priest. And if they thought your local parish priest knew anything, frankly, they'd be there too. I mean, they had come to visit us after certain programs. Why wouldn't, if we were local, why wouldn't they do that with somebody like Malachi Martin? Sure.
 
 [01:07:46] Art Bell:  
-Okay, let's go back to the incident, if you want to call it that, in Paris. What do we now know about this device? If anything, where did it end up? Was the knowledge retrieved? What? What was? I mean,
+God. Okay, let's go back to the incident, if you want to call it that, in Paris. What do we now know about this device? If anything, where did it end up? Was the knowledge retrieved? What? What was? I mean,
 
 [01:08:04] William Birnes:  
 All we know is this: that this particular non-official cover officer for the CIA was waiting in a hotel room. This was after this scholar's body, this person's body was removed. Yes, Malachi Martin shows up and basically takes possession. It was like it's not a disc. It was an oddly shaped flat object that could be read by something. So whether we actually had the technology to read it, because he said you couldn't put it in a computer, and this was long, and this was before floppy disk drives were that common.

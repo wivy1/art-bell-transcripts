@@ -1373,10 +1373,10 @@ What does that mean?
 That was our - We were told that. You got me here. If you were to ask me where I was going or what I was doing, I was on a hydrographic mission.
 
 [01:17:34] Art Bell:  
-Okay. Okay,
+Okay.
 
 [01:17:36] Howard Weinstein:  
-We were plotting the ocean floor and doing various types of observations. Do I know this from experience? Yes.
+Okay, we were plotting the ocean floor and doing various types of observations. Do I know this from experience? Yes.
 
 [01:17:48] Art Bell:  
 Is there an area of the Atlantic where there is this very deep trench that you can maneuver through, sort of barely at risk and peril of running into something?

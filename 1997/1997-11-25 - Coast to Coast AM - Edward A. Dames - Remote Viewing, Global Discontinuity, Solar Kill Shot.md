@@ -1394,16 +1394,16 @@ The defrag and reboot, and there'll be a few people left though to start this pr
 All right. Some.
 
 [02:20:09] Edward A. Dames:  
-That geologically.
+Except geologically.
 
 [02:20:10] Art Bell:  
-Sure. Some phone calls. We must first time caller line. You're on Ed Dames.
+Sure. Some phone calls. We must. First time caller line, you're on the air with Major Ed Dames. Hi.
 
 [02:20:15] Caller 9 (Dan):  
-Hi. Hi, Major. Hi, Art. How are you doing? All right.
+Hi, Major, and hi, Art. How are you doing?
 
-[02:20:18] Art Bell:  
-Well, I mean, you're listening. Where are you?
+[02:20:17] Art Bell:  
+All right. Well, I mean, you're listening. Where are you?
 
 [02:20:19] Caller 9 (Dan):  
 I am in Iowa. My name is Dan.
@@ -1739,7 +1739,7 @@ That's right.
 But in caves, everybody knows that caves have a an occurrence of forcing air in and out. Would that be any benefit, an enrichment of oxygen, since it would have that forcing action to it? Okay.
 
 [02:41:54] Edward A. Dames:  
-Yeah. As a yeah, as a spelunker, you should also know that there areas that if you do not have a second hole in the cave, you don't have that chimney effect. So there is no flow of air; it just becomes stagnant and stale. My point is simply that that the air at higher altitudes, a lot of the oxygen will be burned up somehow. I use burned up loosely. All we know is that the caves at the lower levels near sea level, especially for the long term, are where the survivors are. They're not surviving in caves that are higher, and they're not surviving because the oxygen isn't there. And we think that even in the precursor event, there'll be a little bit of for some for reasons we don't understand. Maybe it does. Maybe for physiological other physiological reasons. Might lead to some deaths.
+Yeah. As a yeah, as a spelunker, you should also know that there are areas that if you do not have a second hole in the cave, you don't have that chimney effect. So there is no flow of air; it just becomes stagnant and stale. My point is simply that that the air at higher altitudes, a lot of the oxygen will be burned up somehow. I use burned up loosely. All we know is that the caves at the lower levels near sea level, especially for the long term, are where the survivors are. They're not surviving in caves that are higher, and they're not surviving because the oxygen isn't there. And we think that even in the precursor event, there'll be a little bit of for some for reasons we don't understand. Maybe it does. Maybe for physiological other physiological reasons. Might lead to some deaths.
 
 [02:42:47] Art Bell:  
 Ed, can you comment at all on the quality or apparent quality of life of the survivors?
@@ -2225,10 +2225,16 @@ No. If you're in the fallout area, you would be. You could take a tablespoon of 
 That really, really is a good point, Ed. In fact, now that I recall, back to the days of nuclear war when we thought it was possible-not that it isn't now-there were things that you could take ahead of exposure to radiation that would help a great deal.
 
 [03:19:38] Edward A. Dames:  
-They were all placebos, aren't? Oh yeah.
+They were all placebos, Art.
+
+[03:19:39] Art Bell:  
+Oh yeah?
+
+[03:19:40] Edward A. Dames:  
+Mm-hmm. Yeah.
 
 [03:19:43] Art Bell:  
-Mm-hmm. Yeah. It's baloney, then.
+It's baloney, then.
 
 [03:19:45] Edward A. Dames:  
 Well, the Soviets thought they had something, and it was you know, and DMSO was a part of it. But it, generally speaking, it, I won't say it's baloney, and I won't say it's completely a placebo. There may be some biochemistry behind it that that connects it with protection, but working side by side with the best DOD biochemists in the business, they said no.

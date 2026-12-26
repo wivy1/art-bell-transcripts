@@ -954,13 +954,19 @@ How do you know he didn't? It's as good a theory as any.
 Right. I think he possibly did.
 
 [00:46:29] Art Bell:  
-In the image of right.
+In the image of, right?
 
 [00:46:31] Caller 11 (Doug):  
 Pardon? Right.
 
 [00:46:33] Art Bell:  
-So I have no argument with that. It's you know, it's a good theory.
+So I have no argument with that. It's-
+
+[00:46:34] Caller 11 (Doug):  
+Yeah.
+
+[00:46:35] Art Bell:  
+You know, it's a good theory.
 
 [00:46:36] Caller 11 (Doug):  
 I think you know. I was just thinking of this as possible. Some people don't believe in the virgin birth and whatever, and says it's not possible. This does prove that it could be possible.
@@ -3404,14 +3410,20 @@ Right.
 [02:32:02] Art Bell:  
 Okay.
 
-[02:32:02] Caller 50 (Magic Christian):  
+[02:32:05] Caller 50 (Magic Christian):  
 You got a pencil handy, Art?
 
 [02:32:08] Art Bell:  
 How could I do a show without having a pencil handy? Of course.
 
 [02:32:10] Caller 50 (Magic Christian):  
-Okay, I just wanted to give you a little tidbit for yourself and those listeners that might want to check this. What? A Bible verse, Jeremiah, thirty-two, twenty.
+Okay, I just wanted to give you a little tidbit for yourself and those listeners that might want to check this.
+
+[02:32:15] Art Bell:  
+What?
+
+[02:32:16] Caller 50 (Magic Christian):  
+A Bible verse, Jeremiah, thirty-two, twenty.
 
 [02:32:21] Art Bell:  
 All right, thank you very much, Mike. First time caller line, you're on the air.

@@ -1004,7 +1004,7 @@ As I understand, ghosts they are the soul after a person has passed over. I'm no
 Well, one would presume that nobody really wants to be a ghost. I mean, you know, if you believe in all this, then you want to go to heaven or you want to be reincarnated. You definitely don't want to go down. And so, a ghost is kind of. I just wondered if you, if if witches embrace or witchcraft embraces the possibility of ghostliness, even if only temporarily, can a spirit be trapped?
 
 [01:10:13] Debbie Anderson:  
-Certainly, yes.
+Certainly, yes. At least most of us do.
 
 [01:10:13] Art Bell:  
 So a spirit can be trapped? A spirit can be trapped?
