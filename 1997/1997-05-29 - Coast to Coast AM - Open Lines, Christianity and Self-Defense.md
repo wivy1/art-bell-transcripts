@@ -3343,13 +3343,19 @@ The video I understand is to be released. I think sometime next month or the mon
 Okay, I appreciate it, and I love your show.
 
 [03:06:41] Art Bell:  
-Thank you, my friend.
+Thank you, my friend. Take care.
 
 [03:06:42] Caller 44 (Bill):  
-Take care.
+All right, bye.
 
 [03:06:42] Art Bell:  
-Ah, yes. Oh, first time callers, call area 702-727-1222. Okay, Wildcard Line, you're on the air. Good morning.
+Ah, yes. Oh—
+
+[03:06:44] Unknown Speaker 1 (recording):  
+First-time callers, call area 702-727-1222.
+
+[03:06:50] Art Bell:  
+Okay, Wildcard Line, you're on the air. Good morning.
 
 [03:06:53] Caller 45:  
 Hey, Art.

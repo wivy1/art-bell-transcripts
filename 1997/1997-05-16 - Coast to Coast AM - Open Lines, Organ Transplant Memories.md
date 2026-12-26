@@ -597,13 +597,25 @@ Okay.
 Okay, the question is: Is what source did you get the information regarding the Russian missiles targeting the particular countries or going into combat mode?
 
 [00:52:48] Art Bell:  
-Associated Press. Okay. You can go look it up on the web or whatever. Probably read it in your local newspaper. First time callers, call area 702-727-1222. No, something you can't do, sir.
+Associated Press.
+
+[00:52:50] Caller 8:  
+Okay.
+
+[00:52:51] Art Bell:  
+You can go look it up on the web or whatever. Probably read it in your local newspaper.
+
+[00:52:56] Unknown Speaker 1 (recording):  
+First-time callers, call area 702-727-1222.
+
+[00:53:01] Art Bell:  
+No, something you can't do, sir.
 
 [00:53:03] Caller 8:  
-Oh, I'm sorry.
+Oh, I'm sorry. I'm sorry.
 
 [00:53:04] Art Bell:  
-I'm sorry. Just say you're a ham operator. Don't give your call. And the reason you don't want to do that is because obviously it would identify your location.
+Just say you're a ham operator. Don't give your call. And the reason you don't want to do that is because obviously it would identify your location.
 
 [00:53:13] Caller 8:  
 I'm sorry about that.

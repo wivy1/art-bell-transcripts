@@ -2088,7 +2088,13 @@ I know exactly why. There, it's a subliminal program to get us thinking in that 
 I really do agree, sir. Thank you very much. I really do agree. And again, remember, I am making no claims about signals being heard. However, well, I'll tell you. There have been some very strange signals between about 5 and 8 megahertz. And every time I've broadcast one, it has disappeared like that. Get me those frequencies, and a group of us will investigate them. And at the right time, make them public. But there is something going on. West of the Rockies, you're on the air. Hi. First-time caller line. You're on the air.
 
 [02:23:09] Caller 22 (James):  
-Hello, Art. Hi, James from Anchorage.
+Hello, Art.
+
+[02:23:10] Art Bell:  
+Hi.
+
+[02:23:10] Caller 22 (James):  
+James from Anchorage.
 
 [02:23:12] Art Bell:  
 Yes, sir.
@@ -2097,7 +2103,7 @@ Yes, sir.
 I just wondered would you do the flash
 
 [02:23:15] Art Bell:  
-Don't know. One of these days,
+Oh, I don't know. One of these days.
 
 [02:23:18] Caller 22 (James):  
 I know.
@@ -2365,7 +2371,13 @@ Toll free at 1-800-618-8255. I'd rather not have you name the store.
 Oh, okay.
 
 [02:33:12] Art Bell:  
-Okay, okay, okay. Let's just say you were working.
+Okay?
+
+[02:33:12] Caller 26:  
+Okay, okay.
+
+[02:33:13] Art Bell:  
+Let's just say you were working at—
 
 [02:33:13] Caller 26:  
 I was working in a restaurant that made hamburgers, and you could see all the chefs from the restaurant. And so one of the customers complained because it was a black cook, so they fired him. So the next night we all went down, and there was like this little, well, it's a big fat statue in front of the restaurant, you know, of the guy holding a hamburger. So we painted it dark brown, and we gave him big lips, and the guy got on with his life after that.
@@ -2599,10 +2611,13 @@ First time callers, area 702-727-1222. Okay,
 Please don't hit touch tones.
 
 [02:40:12] Caller 29 (Lance):  
-Sorry. Yeah, I know how that goes already.
+Sorry. Sorry about that. Yeah, I know how that goes in radio.
 
 [02:40:15] Art Bell:  
-Not not good. Yes. Not.
+Not not good. Yes.
+
+[02:40:16] Caller 29 (Lance):  
+No, no.
 
 [02:40:17] Caller 29 (Lance):  
 Another thing about the airplanes. People were saying, "Oh, well, I'm not going to get on the airplane if it was built in '86. That plane's, you know, 10 years old or 15 or 20 years old." Well, I could understand. I wouldn't want to get in a car that- I mean, people, you know, they're concerned with their cars, you know. Well, Ford doesn't build their cars to last 20 years, you know. Boeing builds planes to last, and if it's a decent maintenance plan, they do. I mean, if you fix your car as much as they fix their planes-

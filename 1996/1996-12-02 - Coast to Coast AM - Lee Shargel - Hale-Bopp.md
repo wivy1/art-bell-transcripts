@@ -657,8 +657,8 @@ I guess I can only say to my audience, look, what would you do if you were in my
 [00:35:25] Caller 7 (Will):  
 Hi, I'm calling from Duluth, Minnesota, listening to W.
 
-[00:35:29] Art Bell:  
-First time callers, call area 702-727-1222.
+[00:35:29] Unknown Speaker 1 (recording):  
+First-time callers, call area 702-727-1222.
 
 [00:35:35] Caller 7 (Will):  
 Chumps or chums, we're not sure yet. Ah.

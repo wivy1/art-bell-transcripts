@@ -2377,14 +2377,26 @@ Hello.
 [03:06:52] Art Bell:  
 Where are you?
 
-[03:06:54] Art Bell (recording):  
+[03:06:54] Unknown Speaker 1 (recording):  
 Call toll free 1-800-618-8255.
 
 [03:06:59] Caller 12 (Francis):  
 David mentioned first.
 
 [03:07:02] Art Bell:  
-I'm sorry, Francis. I had to bleep that out because we don't allow last names on the air. So let's just say your name is Francis. Francis. Right.
+I'm sorry, Francis. I had to bleep that out because we don't allow last names on the air. So let's—
+
+[03:07:07] Caller 12 (Francis):  
+Oh, okay.
+
+[03:07:07] Art Bell:  
+Let's just say your name is Francis.
+
+[03:07:09] Caller 12 (Francis):  
+Francis.
+
+[03:07:10] Art Bell:  
+Right.
 
 [03:07:10] Caller 12 (Francis):  
 With an I.
@@ -2420,25 +2432,49 @@ No, they didn't.
 And
 
 [03:08:41] David Adair:  
-What was interesting, though, is that this thing was-it wasn't torn; it was cut out of the craft. Oh. And that was the fittings on the side. So everything
+What was interesting, though, is that this thing was-it wasn't torn; it was cut out of the craft.
+
+[03:08:49] Art Bell:  
+Oh.
+
+[03:08:49] David Adair:  
+And that was the fittings on the side.
 
 [03:08:52] Art Bell:  
-Had been cut.
+So everything had been cut.
 
 [03:08:53] David Adair:  
-Yeah, and it was a-it, you know, what? There were some rips and tears where I guess the initial impact when it went down occurred, but mostly they were clean severes. But I don't know what they cut it with because that you know that's really interesting. They could cut it like that. But the thing of noteworthy that I remembered mostly is the fittings that this thing had. Fittings. The fittings. You know, like we have bee nut fittings and we have quick disconnect couplings. Yes. This thing's fittings. I don't know how to say this on radio, but it gave a whole new definition to male and female fittings. The female fitting looked like.
+Yeah, and it was a-it, you know, what? There were some rips and tears where I guess the initial impact when it went down occurred, but mostly they were clean severes. But I don't know what they cut it with because that you know that's really interesting. They could cut it like that. But the thing of noteworthy that I remembered mostly is the fittings that this thing had.
 
-[03:09:38] Art Bell:  
-First time callers call area 702-727-1222.
+[03:09:19] Art Bell:  
+Fittings.
+
+[03:09:19] David Adair:  
+The fittings. You know, like we have bee nut fittings and we have quick disconnect couplings.
+
+[03:09:25] Art Bell:  
+Yes.
+
+[03:09:26] David Adair:  
+This thing's fittings. I don't know how to say this on radio, but it gave a whole new definition to male and female fittings. The female fitting looked like a—
+
+[03:09:38] Unknown Speaker 1 (recording):  
+First-time callers call area 702-727-1222.
 
 [03:09:44] David Adair:  
-Slid in, and when they did, there was two. Two of the companies were still fastened, and they looked like they were one solid piece, like fused.
+Slid in, and when they did, there was two. Two of the couplings were still fastened, and they looked like they were one solid piece, like fused.
 
 [03:09:53] Art Bell:  
-Let's just shorten that to male and female organs. Okay,
+Let's just shorten that to male and female organs.
 
 [03:09:56] David Adair:  
-I'm sorry. It's the science image. That's right. Maybe didn't get you in trouble, Art.
+Okay, I'm sorry. It's the science in me, but—
+
+[03:09:58] Art Bell:  
+That's right.
+
+[03:10:00] David Adair:  
+Maybe didn't get you in trouble, Art.
 
 [03:10:01] Art Bell:  
 No, no, no, no. Look, that actually makes all the sense in the world because it is, after all, in natural way.

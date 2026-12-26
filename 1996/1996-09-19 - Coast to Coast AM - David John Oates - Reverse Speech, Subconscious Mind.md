@@ -1883,7 +1883,58 @@ Well, you know, that is one conclusion you can come to that there is something t
 Yeah, exactly. And another thing, what is this with the mano like mano technology, technology or whatever it is?
 
 [01:55:20] Art Bell:  
-Those are little tiny, almost cellular size machines that ultimately would be able to be injected into your body, as an example, wild and and go in and fix you, wild. Okay, well, thanks a lot. Right, nanotechnology, fascinating stuff. We did a number of interviews on nanotechnology and what it may eventually do, and it is really, really wild. West of the Rock, first time callers, area 702-727-1222. No, wait, hold it, hold it, hold it, Alan. You just committed a sin. You're not allowed to use your last name on the air. So let's begin again. It's Alan in Honolulu. Right. Turn your radio off, Alan. That's the second deadly sin. Sorry.
+Those are little tiny, almost cellular size machines that
+
+[01:55:27] Caller 4:  
+Uh-huh.
+
+[01:55:27] Art Bell:  
+Ultimately would be able to be injected into your body, as an example—
+
+[01:55:31] Caller 4:  
+Wild.
+
+[01:55:32] Art Bell:  
+And and go in and fix you.
+
+[01:55:36] Caller 4:  
+Wild. Okay, well, thanks a lot.
+
+[01:55:38] Art Bell:  
+Right, nanotechnology, fascinating stuff. We did a number of interviews on nanotechnology and what it may eventually do, and it is really, really wild. West of the Rock—
+
+[01:55:50] Unknown Speaker 8 (recording):  
+First-time callers, area 702-727-1222.
+
+[01:55:56] Art Bell:  
+No, wait, hold it, hold it, hold it, Alan. You just committed a sin.
+
+[01:55:59] Caller 5 (Alan):  
+Uh-oh.
+
+[01:56:00] Art Bell:  
+You're not allowed to use your last name on the air.
+
+[01:56:03] Caller 5 (Alan):  
+Sorry.
+
+[01:56:03] Art Bell:  
+So let's begin again. It's Alan in Honolulu.
+
+[01:56:07] Caller 5 (Alan):  
+Right.
+
+[01:56:07] Art Bell:  
+Turn your radio off, Alan.
+
+[01:56:09] Caller 5 (Alan):  
+Okay.
+
+[01:56:09] Art Bell:  
+That's the second deadly sin.
+
+[01:56:12] Caller 5 (Alan):  
+Sorry.
 
 [01:56:13] Caller 5 (Alan):  
 Great show you've got.
@@ -2879,13 +2930,13 @@ In San Diego.
 Okay.
 
 [02:45:39] Caller 18:  
-First time caller line.
+First-time caller, long, long-time—
 
 [02:45:40] Art Bell:  
-KFMB.
+KFMB. Yes.
 
 [02:45:42] Caller 18:  
-Yes. Yes. About the sleep paralysis.
+Yes. About the sleep paralysis.
 
 [02:45:45] Art Bell:  
 Yes.

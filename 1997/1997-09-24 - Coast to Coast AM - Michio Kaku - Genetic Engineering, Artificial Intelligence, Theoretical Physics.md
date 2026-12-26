@@ -1577,10 +1577,22 @@ Yeah, I thought about that. That's that is possible. A type two civilization use
 Thinking about it as much as we might when we step on an anthill.
 
 [02:27:23] Michio Kaku:  
-That's right. So what happens is, if a civilization has to refuel, and it refuels by sucking off a tremendous amount of energy from our star, and our star blinks out, right? That would not be very good. No. So far, we have not seen anything like that. So far, stars are born, stars die. We haven't seen any stars accelerate their death. However, if you have Dyson spheres, then of course these stars are invisible. They're covered completely, and the civilization simply soaks up all the energy of the star, and we wouldn't even know it. Okay, so far we have not seen that, and hopefully I hope that our sun is not a gas station for some gas guzzler that wants to come by and strip the sun of most of its energy so he can propel himself to the next star system.
+That's right. So what happens is, if a civilization has to refuel, and it refuels by sucking off a tremendous amount of energy from our star, and our star blinks out, right? That would not be very good.
+
+[02:27:36] Art Bell:  
+No.
+
+[02:27:37] Michio Kaku:  
+So far, we have not seen anything like that. So far, stars are born, stars die. We haven't seen any stars accelerate their death. However, if you have Dyson spheres, then of course these stars are invisible. They're covered completely, and the civilization simply soaks up all the energy of the star, and we wouldn't even know it. Okay, so far we have not seen that, and hopefully I hope that our sun is not a gas station for some gas guzzler that wants to come by and strip the sun of most of its energy so he can propel himself to the next star system.
 
 [02:28:11] Art Bell:  
-Exactly. East of the Rock. First time callers call area 702-727-1222. We don't take last names on the air, so we're going to have to begin anew here. Your name is Tony, and where are you calling from?
+Exactly. East of the Rock—
+
+[02:28:13] Unknown Speaker 3 (recording):  
+First-time callers call area 702-727-1222.
+
+[02:28:19] Art Bell:  
+We don't take last names on the air, so we're going to have to begin anew here. Your name is Tony, and where are you calling from?
 
 [02:28:25] Caller 5 (Tony):  
 Morris, Illinois.
