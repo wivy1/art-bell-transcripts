@@ -1307,38 +1307,62 @@ That's right.
 [01:27:34] Ronald Klatz:  
 The George Washington was the largest hemp farmer in the United States until the nineteen. What was it? The 1930s. You could pay your income taxes with hemp.
 
-[01:27:47] Art Bell:  
-There's people out there going.
+[01:27:46] Art Bell:  
+Mm-hmm. There's people out there going-
 
 [01:27:48] Ronald Klatz:  
-Major cash crop of the United States.
+I mean, this was a major cash crop of the United States.
 
 [01:27:50] Art Bell:  
 Are they really saying this? Yes.
 
 [01:27:53] Ronald Klatz:  
-This is all fact. This is all absolute fact. And what happened was there was a conspiracy. You know, I don't. You know, I don't generally believe in conspiracy theories, but there was a conspiracy at the. You know, among industrialists and the government to outlaw marijuana because it got in the way of paper manufacturers and clothing manufacturers and pharmaceuticals and you know a few other companies, and they wanted to get rid of it. And by God, they did, and they outlawed it. And then they compounded that crime by turning it into the biggest boogeyman in the war on drugs,
+This is all fact. This is all absolute fact. And what happened was there was a conspiracy. You know, I don't. You know, I don't generally believe in conspiracy theories, but there was a conspiracy at the. You know, among industrialists and the government-
+
+[01:28:09] Art Bell:  
+Mm-hmm.
+
+[01:28:09] Ronald Klatz:  
+To outlaw marijuana because it got in the way of paper manufacturers and clothing manufacturers and pharmaceuticals and you know a few other companies, and they wanted to get rid of it. And by God, they did, and they outlawed it.
+
+[01:28:24] Art Bell:  
+Mm-hmm.
+
+[01:28:25] Ronald Klatz:  
+And then they compounded that crime by turning it into the biggest boogeyman in-
+
+[01:28:33] Art Bell:  
+Oh, yeah.
+
+[01:28:34] Ronald Klatz:  
+In the war on drugs.
 
 [01:28:35] Art Bell:  
-What did they do? Make it a schedule. In some places, I think it is still a Schedule II drug, isn't it?
+What did they do? Make it a schedule-
+
+[01:28:36] Ronald Klatz:  
+How many people's lives...
+
+[01:28:39] Art Bell:  
+In some places, I think it is still a Schedule II drug, isn't it?
 
 [01:28:43] Ronald Klatz:  
 Yes, it is.
 
 [01:28:45] Art Bell:  
-And what
+And what-
 
 [01:28:45] Ronald Klatz:  
-And
+In some places you can-
 
 [01:28:46] Art Bell:  
-That's right.
+And that's right.
 
 [01:28:46] Ronald Klatz:  
-It's a felony, and you could go to jail for many many.
+It's a felony, and you could go to jail for many, many years.
 
 [01:28:49] Art Bell:  
-Yeah, and that's right in there with like heroin and a crack cocaine.
+Oh, yeah, and that's right in there with like heroin and a crack cocaine.
 
 [01:28:55] Ronald Klatz:  
 Yep.
@@ -1350,22 +1374,28 @@ In fact,
 LSD.
 
 [01:28:58] Art Bell:  
-LSD. There you go. So what a horrible thing we did.
+LSD. There you go.
 
-[01:29:03] Ronald Klatz:  
-By the way, Schedule I.
+[01:28:59] Ronald Klatz:  
+Mm-hmm.
+
+[01:29:00] Art Bell:  
+So what a horrible thing we did.
+
+[01:29:02] Ronald Klatz:  
+Not Schedule II, by the way, Schedule I.
 
 [01:29:05] Art Bell:  
 Schedule I.
 
 [01:29:05] Ronald Klatz:  
-One
+One.
 
 [01:29:06] Art Bell:  
-Even worse.
+Okay.
 
 [01:29:06] Ronald Klatz:  
-Yeah,
+Even worse. Yeah.
 
 [01:29:07] Art Bell:  
 Even worse. Yes, horrible, horrible, horrible. And so, if somebody has cancer right now, and I have some friends that do. They use marijuana and it helps them tremendously with the symptoms they have. Number one, from the you know these body wrecking drugs that people have to take for cancer, these chemicals, it helps them fight the nausea. It helps them feel better, and it's against the law,

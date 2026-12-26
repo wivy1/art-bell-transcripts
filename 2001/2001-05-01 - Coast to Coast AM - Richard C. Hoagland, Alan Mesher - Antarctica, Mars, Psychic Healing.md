@@ -707,13 +707,13 @@ For those of you joining us this hour, thank you very much. It's done. It's all 
 And here is oh no, wait, just one more item before we go to Alan Mesher, and that is for those who joined at this hour. This you don't want to miss before the guys in suits come and make us take it down. I found a pretty neat website thanks to somebody who emailed it to me today. And if you'll go to our website `www.artbell.com`, go to News and Web Links. It's in the Library section, News and Web Links. Go there and just scroll down to the second section. We have a link to a website called How to Build an H Bomb. Now, from what I can see, briefly glancing over this website, there's a lot of humor in here, of course. But I think. Now I'm not sure. Some of you scientists can tell me. Let's see. Step one: getting the ingredients. It seems to me that they actually do more or less a few precautions. They've got a good section here, more or less, describing you how to build your own H bomb. Yeah, step two, assembling the bomb. Now that you've acquired the enriched uranium, all that's left to do is assemble your A bomb. Go find a couple of stainless steel salad bowls. Why they're serious. So you see, they'll probably make us take this down. Stainless steel salad bowls. A word to the wise about wastes. Going first class, it says here. If you're like us, you're feeling the economic pinch, and you're going to want to make your bomb as inexpensively as possible. This thing is all right. And then putting your H bomb together, and part three, what to do with your bomb? Let's see, use your bomb at home. Is it for you? Let's be honest, the H bomb isn't for everyone. Frankly, there are people who just can't handle it. They break out in hives at the very mention of megadeath fallout and/or radiation sickness. The following quiz will help you find out whether you have what it takes for home H bomb ownership. If you answer yes to six or more of these questions, then you're emotionally eligible to join the nuclear club. And on and on. So they'll probably make us take it down. You're going to want to see it before it gets ripped down by the men in black. Here is Alan Mesher. Hi, Alan.
 
 [00:48:43] Alan Mesher:  
-Hi. All right. I'm not going to build an H bomb, but I'm going to buy that light. I live in L.A. You know, I'm going to need a few of those.
+Hi, Art. I'm not going to build an H bomb, but I'm going to buy that light. I live in L.A. You know, I'm going to need a few of those.
 
 [00:48:51] Art Bell:  
 It's going to be a hard summer in California.
 
-[00:48:53] Alan Mesher:  
-It is.
+[00:48:52] Alan Mesher:  
+It is. It is.
 
 [00:48:53] Art Bell:  
 No question about it. You've got a little hum on your phone.

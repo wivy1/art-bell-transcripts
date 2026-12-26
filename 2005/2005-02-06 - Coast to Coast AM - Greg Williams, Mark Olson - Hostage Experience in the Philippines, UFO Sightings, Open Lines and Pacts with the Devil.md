@@ -2582,23 +2582,41 @@ Yeah.
 [02:37:15] Art Bell:  
 And if you got a boyfriend, you would be willing to what? You'd be willing to assign your soul to me later.
 
-[02:37:30] Caller 15:  
-I'm not sure. I have to think.
+[02:37:28] Caller 15:  
+Um... I'm not sure. I have to think about it.
 
 [02:37:31] Art Bell:  
-We'll make this a really good-looking boyfriend. I mean, the dream guy. He's got money too. What do you say? Huh? Huh?
+We'll make this a really good-looking boyfriend. I mean, the dream guy. He's got money too. What do you say?
+
+[02:37:42] Caller 15:  
+Well... Huh?
+
+[02:37:46] Art Bell:  
+Huh?
 
 [02:37:46] Caller 15:  
 Yeah.
 
 [02:37:47] Art Bell:  
-That's a yeah then. That's a yes.
+That's a yeah then.
+
+[02:37:49] Caller 15:  
+Um...
+
+[02:37:50] Art Bell:  
+That's a yes.
 
 [02:37:51] Caller 15:  
 I don't know.
 
 [02:37:52] Art Bell:  
-All right, all you got to do is sign here. Right here.
+All right, all you got to do is sign here.
+
+[02:37:54] Caller 15:  
+Um...
+
+[02:37:55] Art Bell:  
+Right here. Just-
 
 [02:37:56] Caller 15:  
 I'm not sure.

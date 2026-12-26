@@ -191,13 +191,40 @@ Yes.
 And the fabulous guest that you have, I love him every time he's on the show. He gets my wheels spinning. Well, he, I was always wanting to call in and ask him a question, and maybe you could jot this down that possibly the experiment with the containers here on Earth. I've always believed that maybe it's carbon-based forms, life forms that they are experiencing, experimenting with souls being in carbon-based forms. With the experience, experiment that he is discussing, and hopefully next time you have John Lear on, you'll remember to mention that if it's a possibility that we don't know souls of existing in any other form except carbon-based life forms, and maybe that's what the experience is.
 
 [00:28:39] Art Bell:  
-Maybe so, and I would be glad to mention it to him for you. Absolutely happy to do so. East of the Rockies, you're on the air. Good day to you. Hello. Hello. Hello. Shall we do? Hello. Hello. Going once. Come on, you got to talk, or I got to go. Going twice. Don't let this opportunity slip by. Hello. East of the Rockies, call toll free 1-800-825-5033. You gave your last name. You're not supposed to do that.
+Maybe so, and I would be glad to mention it to him for you. Absolutely happy to do so. East of the Rockies, you're on the air. Good day to you. Hello?
+
+[00:28:51] Caller 3 (Art):  
+Hello?
+
+[00:28:51] Art Bell:  
+Hello? Shall we duel? Hello. Hello? Going once. Come on, you got to talk, or I got to go. Going twice. Don't let this opportunity slip by.
+
+[00:29:07] Caller 3 (Art):  
+Hello? Hello?
+
+[00:29:09] Unknown Speaker 1 (recording):  
+East of the Rockies, call toll free 1-800-825-5033.
+
+[00:29:15] Art Bell:  
+You gave your last name. You're not supposed to do that.
 
 [00:29:17] Caller 3 (Art):  
 I'm sorry. That's right.
 
 [00:29:18] Art Bell:  
-Now, now you made me. You made me hit the beeper. Your name is Art. Arts don't do stuff like that. Not supposed to anyway. All right, Art. Where are you?
+Now, now you made me-
+
+[00:29:19] Caller 3 (Art):  
+Not supposed to do that.
+
+[00:29:20] Art Bell:  
+You made me hit the beeper. Your name is Art. Arts don't do stuff like that. Not supposed to anyway.
+
+[00:29:25] Caller 3 (Art):  
+Yeah, you're right.
+
+[00:29:26] Art Bell:  
+All right, Art. Where are you?
 
 [00:29:28] Caller 3 (Art):  
 Sedalia, Missouri.

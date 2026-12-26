@@ -2731,57 +2731,75 @@ You really think all guns? Well, you need to call again. We need to have a talk.
 My cat's breath smells like cat food.
 
 [02:21:32] Art Bell:  
-Mm-hmm. You're on the air. Hello. Hello. Hello. You're on the air. Hello. Hello. Hello. You're on the air.
+Mm-hmm. You're on the air. Hello. Hello?
 
-[02:21:43] Caller 85:  
+[02:21:37] Caller 85:  
+Magazine, just-
+
+[02:21:37] Art Bell:  
+Hello, you're on the air.
+
+[02:21:38] Caller 85:  
+Keep it going.
+
+[02:21:40] Art Bell:  
+Hello?
+
+[02:21:41] Caller 86:  
+Hello?
+
+[02:21:41] Art Bell:  
+Nope. Hello, you're on the air.
+
+[02:21:43] Caller 87:  
 Art.
 
 [02:21:44] Art Bell:  
 Yes.
 
-[02:21:45] Caller 85:  
+[02:21:45] Caller 87:  
 Art. I got a quick understanding that I've been working on for years, but it explains quantum entanglement. Explains the double split experiment.
 
 [02:21:53] Art Bell:  
 Okay, well, there's not enough time for that. Hello, you're on the air.
 
-[02:21:57] Caller 86:  
+[02:21:57] Caller 88:  
 Art, thanks for coming back. This country needed to hear your voice.
 
 [02:22:00] Art Bell:  
 Take care, buddy. You're on the air, and I'm about out of time. Hello.
 
-[02:22:04] Caller 87:  
+[02:22:04] Caller 89:  
 Hey, LMAO. Hey, LMAO.
 
 [02:22:10] Art Bell:  
 Over the limit. You're on the air. Hello.
 
-[02:22:15] Caller 88:  
+[02:22:15] Caller 90:  
 Art, I love you. Roswells to you, baby.
 
 [02:22:19] Art Bell:  
 Thank you.
 
-[02:22:19] Caller 88:  
+[02:22:19] Caller 90:  
 `infowars.com`.
 
 [02:22:22] Art Bell:  
 You're on the air. Hello.
 
-[02:22:24] Caller 89:  
+[02:22:24] Caller 91:  
 I love the show. Thank you.
 
 [02:22:26] Art Bell:  
 Well, thank you, and tell the world good night.
 
-[02:22:30] Caller 89:  
+[02:22:30] Caller 91:  
 Good night.
 
 [02:22:31] Art Bell:  
 Good night, world. Come on.
 
-[02:22:34] Caller 89:  
+[02:22:34] Caller 91:  
 Good night, world.
 
 [02:22:35] Art Bell:  
