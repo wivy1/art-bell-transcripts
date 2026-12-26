@@ -22,10 +22,16 @@ Hi, Floyd. How are you?
 I'm doing great, and we are going to have our first for real meeting. We had kind of a little get together, meet and greet, and shake hands meeting a few days ago at a coffee shop. I had 14 people scheduled to appear at that, and 16 showed up.
 
 [00:02:14] Art Bell:  
-Well, good. Now you get to talk to everybody around San Antonio. So, what do you want to tell them? What's going to happen tomorrow?
+Well, that's always good. Now you get to talk to everybody around San Antonio. So, what do you want to tell them? What's going to happen when?
 
 [00:02:21] Caller 1 (Floyd):  
-I'm saying tomorrow. We're talking about Saturday, May 3rd, right? At twelve noon at the Unlimited Thought Bookstore in San Antonio. The address is 5525 Blanco Road. It's right at the intersection of Blanco and Oblate Street.
+Tomorrow? Well, I'm saying tomorrow. We're talking about Saturday, May 3rd.
+
+[00:02:25] Art Bell:  
+Right.
+
+[00:02:25] Caller 1 (Floyd):  
+At twelve noon at the Unlimited Thought Bookstore in San Antonio. The address is 5525 Blanco Road. It's right at the intersection of Blanco and Oblate Street.
 
 [00:02:37] Art Bell:  
 I like the name, the Unlimited Thought Bookstore.
@@ -58,16 +64,13 @@ Thank you very much.
 Thank you.
 
 [00:03:39] Art Bell:  
-Take care. It's these things are something, aren't they? All right, underway in a moment. Science award winner, advisor at one time to NASA and Walter Cronkite, science advisor to Walter Cronkite, Richard C. Hoagland and Dr. Tom Van Flandern. Dr. Van Flandern is an astronomer. His PhD from Yale in 1969 in celestial mechanics. He deals now in origins of things, things like man, meteors, asteroids, all that is. So let's see if we can bring these two gentlemen on one at a time. Richard, are you there?
+Take care. It's these things are something, aren't they? All right, underway in a moment. Science award winner, advisor at one time to NASA and Walter Cronkite, science advisor to Walter Cronkite, Richard C. Hoagland and Dr. Tom Van Flandern. Dr. Van Flandern is an astronomer. His PhD from Yale in 1969 in celestial mechanics. He deals now in origins of things, things like man, meteors, asteroids, all that is. So let's see if we can bring these two gentlemen on one at a time. Richard, are you there? Yes? Is that a yes?
 
-[00:04:29] Richard C. Hoagland:  
-Yes.
+[00:04:30] Richard C. Hoagland:  
+That's a yes.
 
-[00:04:29] Art Bell:  
-Is that a yes.
-
-[00:04:30] Art Bell:  
-Okay, and Dr. Van Flandern.
+[00:04:31] Art Bell:  
+Okay, and Dr. Van Flandern?
 
 [00:04:35] Tom Van Flandern:  
 Yes, this is Tom.
@@ -191,7 +194,13 @@ And it's been that which has been the showstopper. Well, from our work and the w
 Well that was where I was going. Is a planet blowing up some sort of? Do you imagine it to be a natural process, or do you imagine, Richard, that somebody blew up a planet?
 
 [00:16:35] Richard C. Hoagland:  
-60s, and I'm going to do tonight what I do a lot of times. I will not answer your question directly because I have to give background. Like a lawyer, I have to lay foundation. In the 1960s, the U.S. Timing Service, the Naval Observatory where Tom worked, was looking for a better clock. Right, and they wound up inventing the maser and the laser. All right, and then about what? 10 years later, Tom, we found in interstellar space with radio astronomy that nature had already invented the maser and the laser. Under very unique natural conditions, these incredibly precise mechanisms to generate radio waves and light ordered, all in step, coherent is the term, can be created by nature. 
+60s, and I'm going to do tonight what I do a lot of times. I will not answer your question directly because I have to give background. Like a lawyer, I have to lay foundation. In the 1960s, the U.S. Timing Service, the Naval Observatory where Tom worked, was looking for a better clock.
+
+[00:16:52] Art Bell:  
+Right.
+
+[00:16:52] Richard C. Hoagland:  
+And they wound up inventing the maser and the laser. All right, and then about what? 10 years later, Tom, we found in interstellar space with radio astronomy that nature had already invented the maser and the laser. Under very unique natural conditions, these incredibly precise mechanisms to generate radio waves and light waves, all ordered, all in step, coherent is the term, can be created by nature. 
 
 So whatever humans or intelligence can create in the way of a technology, we usually find that at some point the universe has figured out how to do it first before we thought of it. So if in fact an intelligence and it's almost like an oxymoron to think of intelligence blowing up its own planet, figured out a technology to blow up planets, then the odds are that the universe itself already has figured out how to blow up.
 
@@ -664,7 +673,7 @@ And it's even better because you'll see several objects tooling around in the fr
 And that's impossible.
 
 [01:07:32] Richard C. Hoagland:  
-Of course it is. Now what's even more intriguing, and the chief engineer pointed this out.
+Of course it is. Now what's even more intriguing, and the chief engineer pointed this out to me-
 
 [01:07:38] Art Bell:  
 Wait, wait. Let me stop you there and ask Tom. If we were to see that minus the thruster firing, how would you then explain it?
@@ -1588,7 +1597,13 @@ Sure. Well, okay, then if there is a compelling argument, I know damn well NASA 
 And and and you know, we are now approaching a reason for a good debate between you gentlemen and NASA with regard to Cydonia and with regard to Europa. Richard, you said they start running in the opposite direction. Well, as a average guy out here, I look at it the same way. I'm sorry, I look at it the same way. They're going the exact opposite direction. The minute they discover something really interesting, they want to go somewhere else.
 
 [02:09:57] Richard C. Hoagland:  
-If there's life attached to it, and that's the pattern. And remember, science begins in patterns. It was so interesting to listen to Savage and Villard on your show last night because out of their own mouths, the thinking, the raison d’être for NASA's current decision making was so obvious. And it didn't take me or Tom or anybody else to try to describe what they're doing. What they're doing is right out in the open, and it's the antithesis of what they claim they want to do. NASA goes to the hill, all right, with a variety of different mission options to get money. What's the one common thread that they always somehow wind in to their requests to the American people for money to go and do things? The search for life.
+If there's life attached to it, and that's the pattern. And remember, science begins in patterns. It was so interesting to listen to Savage and Villard on your show last night because out of their own mouths, the thinking, the raison d’être for NASA's current decision making was so obvious. And it didn't take me or Tom or anybody else to try to describe what they're doing. What they're doing is right out in the open, and it's the antithesis of what they claim they want to do.
+
+[02:10:29] Art Bell:  
+Mm-hmm.
+
+[02:10:30] Richard C. Hoagland:  
+Every time NASA goes to the hill, all right, with a variety of different mission options to get money. What's the one common thread that they always somehow wind in to their requests to the American people for money to go and do things? The search for life.
 
 [02:10:46] Art Bell:  
 Sure.

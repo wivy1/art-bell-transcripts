@@ -143,7 +143,13 @@ Yes, I believe that there is something in what man has put in. Possibly, Peter D
 Right.
 
 [00:16:03] Mike Castle:  
-And that particular fuel has a high flash, and it is mil spec. And of course, I am going. I am pursuing to find out what that mil spec says to find out if it has something like ethylene dibromide in. Now, here's the point: ethylene dibromide could, in fact, if it's not, if it's dispersed as exhaust at altitude, that we're talking about 31,000 feet. May still take place with ozone, because that's in the same layer of atmosphere that you would expect ozone to be, or even higher, altitudes.
+And that particular fuel has a high flash, and it is mil spec. And of course, I am going. I am pursuing to find out what that mil spec says to find out if it has something like ethylene dibromide in. Now, here's the point: ethylene dibromide could, in fact, if it's not, if it's dispersed as exhaust at altitude, that we're talking about, 31,000 feet.
+
+[00:16:29] Art Bell:  
+Mm-hmm.
+
+[00:16:31] Mike Castle:  
+If- that reaction process may still take place with ozone, because that's in the same layer of atmosphere that you would expect ozone to be, or even higher, at higher altitudes.
 
 [00:16:42] Art Bell:  
 All right, we've got to take a break here. When we come back, I want to ask you what happens when ethylene dibromide and ozone get together in our skies. Summer in the city. Summer in the city. And the contrails ain't what they used to be. Upper respiratory infections going on. I wonder if that might be a byproduct of whatever they're trying to do up there. We'll be right back.
@@ -167,7 +173,7 @@ Yeah. Yeah. What do you think that might be doing? I mean, there's a lot of jets
 Well, I think what's possible, Art, is that it in fact could be depleting ozone because ethylene dibromide in fact could react with ozone, O3, and in fact deplete the ozone, such as chlorofluorocarbons, which were banned for the same thing.
 
 [00:19:13] Art Bell:  
-Uh-huh. Now do jets when they leave the residue with this in it, what happens to it? Does it fall to ground or does they're at what you said altitude, thirty some odd thousand feet, or does some of it like CFCs layer, and where is the ozone layer anyway?
+Uh-huh. Now do jets when they leave the residue with this in it, what happens to it? Does it fall to ground or does they're at what you said altitude, thirty some odd thousand feet, or does some of it like CFCs rise to the ozone layer, and where is the ozone layer anyway?
 
 [00:19:34] Mike Castle:  
 It's above 31,000 feet.
@@ -257,10 +263,16 @@ It could have been contaminated.
 Yeah.
 
 [00:26:28] Art Bell:  
-Sure. All right. Here's another angle of this that I want to try to understand. We have unbelievable number of reports of people with upper respiratory disease. So many reports, epidemic level than we've ever had before. So could there be a side effect, Mike? In other words, some goes up, but some comes down. Now something is coming down. Some residue or something from this is coming down. Obviously, effect on human beings breathing? You know, on the respiratory systems. Is that a reasonable guess?
+Sure. All right. Here's another angle of this that I want to try to understand. We have unbelievable number of reports of people with upper respiratory disease. So many reports, epidemic level than we've ever had before. So could there be a side effect, Mike? In other words, some goes up, but some comes down. Now something is coming down. Some residue or something from this is coming down, obviously. Would it likely have an effect on human beings breathing? You know, on the respiratory systems. Is that a reasonable guess?
 
 [00:27:08] Mike Castle:  
-Absolutely. Speaking with Don about this very thing, my associate in Sarasota, as Don explained, anytime you ingest bacteria of any sort like that, right, as foreign to the human body or even animals, you'll get sick, and it will create, in some cases, with certain strains of bacteria, flu-like symptoms and lethargy. You ache, respiratory problems. If you recall, people who have went swimming in water at a high level of coliform bacteria, or sewage bacteria, or raw sewage, they get sick just by absorbing it, and they get flu-like symptoms. They ache all over. It's the same type of thing, including fevers. That's just immersion in a bacterial form, and the bacteria will, in fact, find its way through the body, and it will make you sick. Well, I think that in fact, if you dispense something in aerosol form at a high altitude, and it gets back to the ground, and you inhale this, or it's on your skin, or something like that, whatever type of illnesses that critter will create, you're going to get it, and because it's looking for food. I've actually experienced on these bio-cleanups myself, getting in the wrong place at the wrong time, and maybe putting my face down and smelling something, and then getting back the next day, and I've got a red rash all over my face where my glasses were at and around my nose, and I could not get rid of it, even going to a doctor. But it was bacteria that, in fact, was designed or designated to eat a bunch of petroleum compounds. So he's obviously going after oil, and it does make you sick too, just like a virus or something like that. So from personal experience, I can tell you, it will make you sick. But again, it depends on what type of bacteria it is, and there's many many types, as you know, and what they're designed to do in nature.
+Absolutely. Speaking with Don about this very thing, my associate in Sarasota, as Don explained, anytime you ingest bacteria of any sort like that-
+
+[00:27:22] Art Bell:  
+Right.
+
+[00:27:22] Mike Castle:  
+As foreign to the human body or even animals, you'll get sick, and it will create, in some cases, with certain strains of bacteria, flu-like symptoms and lethargy. You ache, respiratory problems. If you recall, people who have went swimming in water at a high level of coliform bacteria, or sewage bacteria, or raw sewage, they get sick just by absorbing it, and they get flu-like symptoms. They ache all over. It's the same type of thing, including fevers. That's just immersion in a bacterial form, and the bacteria will, in fact, find its way through the body, and it will make you sick. Well, I think that in fact, if you dispense something in aerosol form at a high altitude, and it gets back to the ground, and you inhale this, or it's on your skin, or something like that, whatever type of illnesses that critter will create, you're going to get it, and because it's looking for food. I've actually experienced on these bio-cleanups myself, getting in the wrong place at the wrong time, and maybe putting my face down and smelling something, and then getting back the next day, and I've got a red rash all over my face where my glasses were at and around my nose, and I could not get rid of it, even going to a doctor. But it was bacteria that, in fact, was designed or designated to eat a bunch of petroleum compounds. So he's obviously going after oil, and it does make you sick too, just like a virus or something like that. So from personal experience, I can tell you, it will make you sick. But again, it depends on what type of bacteria it is, and there's many many types, as you know, and what they're designed to do in nature.
 
 [00:29:14] Art Bell:  
 Okay, Mike, you as environmentalist, have testified in front of Congress, so you've had some contact with our federal government. Can you imagine a program, a black program, in which they know the ozone is depleting at a horrendous rate, contributing to global warming, causing all this trouble, and they are desperately engaging in this massive program, trying to replenish ozone, and they are considering the health risks to all of us down here on the ground to be acceptable?
@@ -323,10 +335,10 @@ So in other words, then we should be. I mean, I see the jet stream every day dra
 Near the jet stream, in proximity to where you in fact could do the most mopping up of the contaminant that may in fact deplete the ozone layer.
 
 [00:34:35] Art Bell:  
-If you had been on some sort of committee, Mike, within the government, and they had come to you and they had said, "Mike, with your environmental background, we want to present you with this. We think we have a chance to repair the ozone. It is a critical mission for all of Earth. We're going to try this. There may be some health repercussions, you know, for some on Earth, but it's an acceptable risk when we consider the alternative. We want you to be part of the program, and it's something we're going to need to keep secret. What would you have
+If you had been on some sort of committee, Mike, within the government, and they had come to you and they had said, "Mike, with your environmental background, we want to present you with this. We think we have a chance to repair the ozone. It is a critical mission for all of Earth. We're going to try this. There may be some health repercussions, you know, for some on Earth, but it's an acceptable risk when we consider the alternative. We want you to be part of the program, and it's something we're going to need to keep secret." What would you have said?
 
 [00:35:15] Mike Castle:  
-I would probably want to look at what their proposal was going to be and what the entire health risk would be compared to the benefit that they're proclaiming, and probably challenge them quite a bit on the technology that they were going to use.
+Well, I would probably want to look at what their proposal was going to be and what the entire health risk would be compared to the benefit that they're proclaiming, and probably challenge them quite a bit on the technology that they were going to use.
 
 [00:35:31] Art Bell:  
 In other words, whether it would even work.
@@ -452,7 +464,7 @@ Correct.
 All right. So we are really, really, really asking anybody with a Lear jet. We'd even, in fact, we'd even consider a Citation. A Citation, huh? That's true. That would get up to altitude as well, wouldn't it? Mike, do you think that we're doing the right thing? In other words, if this is some kind of government black program to do some serious remediation, should we be uncovering it?
 
 [00:49:26] Mike Castle:  
-I think if there is the downside that we suspect right now with the bacterial being a side effect, if you will, I think that there should be because I believe that there are better ways than in fact going about this, possibly even abating the problem to begin with. Possibly, I mean, we ban chlorofluorocarbons.
+I think if there is the downside that we suspect right now with the- especially the bacterial being a side effect, if you will, I think that there should be because I believe that there are better ways than in fact going about this, possibly even abating the problem to begin with. Possibly, I mean, we ban chlorofluorocarbons.
 
 [00:49:52] Art Bell:  
 Right.
@@ -547,10 +559,10 @@ Is your question?
 Yeah. Is it not one of the major byproducts of any fossil fuel combustion?
 
 [00:56:14] Mike Castle:  
-Yes,
+Yes, it is.
 
 [00:56:15] Caller 1:  
-Just like when you start your car on a cold morning and you get steam out of that of your exhaust pipe, is that is the fossil fuel combustion? Is not also the same steam coming from a jet engine?
+Okay, so just like when you start your car on a cold, cold morning and you get steam out of that of your exhaust pipe, is that is the fossil fuel combustion? Is not also the same steam coming from a jet engine?
 
 [00:56:34] Mike Castle:  
 Not necessarily the steam, as much as it is the water vapor, which eventually does leave the exhaust. And with the B-52 era, they actually injected water into the fuel to get actually more combustion energy from it, more horsepower.
@@ -601,7 +613,7 @@ And thank you for your other side of the story, Mike Castle. Jimmy Pattison was 
 Okay, well, it's a good guess that somebody will volunteer their services with an aircraft that can get to altitude.
 
 [01:00:06] Caller 3:  
-Yeah, well, I just figured he cared a lot. He cares a lot about Vancouver and a lot for our beautiful city up here. And these chemtrails, I'm very concerned about. Now, incidentally, I have a 38-page hard copy from Will Thomas where he has already taken samples from a small airplane, and I want to know how can anyone justify such deadly pathogens that Will Thomas states in this hard copy? I've got it in my hand.
+Yeah, well, I just figured he cared a lot. He cares a lot about Vancouver and he's done a lot for our beautiful city up here. And these chemtrails, I'm very concerned about. Now, incidentally, I have a 38-page hard copy from Will Thomas where he has already taken samples from a small airplane, and I want to know how can anyone justify such deadly pathogens that Will Thomas states in this hard copy? I've got it in my hand.
 
 [01:00:34] Art Bell:  
 Right.
@@ -793,7 +805,7 @@ Yep.
 In 79, he called for the spraying of fine particles into the atmosphere to cool the planet and protect against greenhouse warming. In 1998, this paper was written. I have it here in front of me. It outlines a similar program costing $1 billion a year, a fraction, the paper says, of the 100 billion dollars it would cost to curtail petroleum emissions. One billion dollar a year program to cool the planet by 1%. From my work during the Gulf War in the Gulf, talking to atmospheric scientists in Jordan. In fact, the chief scientific advisor to the King of Jordan, I learned that a 1% drop in temperatures is a major, major contribution to climate change. In this case, perhaps to soften the greenhouse warming. So, I'm prepared to look at either the ozone or the greenhouse warming scenarios in terms of this spraying. Particularly when we look at the U.S. Air Force's own document, owning the weather, and they talk about cloud screens. A question for you, Mike. Bacteria released into the atmosphere around 20,000 feet or so, traveling upwards, I would assume would be destroyed by ultraviolet radiation and the cold temperatures at higher altitudes.
 
 [01:19:34] Mike Castle:  
-Well, yes, that's very plausible that in fact could and possibly does happen. But then again, as long as these, as long as the lipid part of the bacterial form, whatever it may be, is protected. Someone had mentioned some type of oily substance on these materials that could be a hygroscopic material or something like that that would keep these bacterial forms at least alive for the length of time that they're in the air column. Let's put it that way. But the thing that I in fact explained this evening was I think there's two different things going on here. I here, I think the bacteria and the iron are in fact a method of in fact trying to abate some of the problems of things that in fact create ozone depletion, such as the ethylene dibromide scenario. If in fact that forms, if it depletes ozone, reacts with ozone, the chlorinated compounds, the halogenated compounds, then this airborne bioremediation and the use of iron compounds in a different context could be part of the puzzle here. But you're correct, and it's very very cold up there, and if do any work at all, they have to be wet, anyways.
+Well, yes, that's very plausible that in fact could and possibly does happen. But then again, as long as these, as long as the lipid part of the bacterial form, whatever it may be, is protected. Someone had mentioned some type of oily substance on these materials that could be a hygroscopic material or something like that that would keep these bacterial forms at least alive for the length of time that they're in the air column. Let's put it that way. But the thing that I in fact explained this evening was I think there's two different things going on here. I here, I think the bacteria and the iron are in fact a method of in fact trying to abate some of the problems of things that in fact create ozone depletion, such as the ethylene dibromide scenario. If in fact that forms, if it depletes ozone, reacts with ozone, the chlorinated compounds, the halogenated compounds, then this airborne bioremediation and the use of iron compounds in a different context could be part of the puzzle here. But you're correct, and it's very very cold up there, and if they're going to do any work at all, they have to be wet, anyways.
 
 [01:21:05] Art Bell:  
 Well, certainly we have seen plenty of descriptions of oily, kind of an oily substance, haven't we?
@@ -927,7 +939,7 @@ Well, I think the science is in. Normal jet trail, jet trails do definitely incr
 Wait a minute. For the average folks here, stratospheric folding, please.
 
 [01:38:48] William Thomas:  
-Yes, stratospheric stratosphere or upper atmosphere is not in itself a weather causing arena. Our weather is formed in the troposphere, closer to the ground. Winds fold or dip down into the troposphere, weather changes. You can think of it as ocean waves influencing the depth below in ways that change in depth and altitude. And this atmospheric folding is where fronts and other weather events can take place. It's a very active regime where you get a mixing again from the stratosphere folding down into the troposphere. And Art, you'd be interested to note in your book and in weather reports, we're seeing microbursts and mini tornadoes appearing seemingly out of nowhere, flattening trailer parks and towns across the United States. What's happening? It appears that the stratospheric folding is reaching ground level for brief periods. And again, if you want to mess with the weather, and I think it's a really risky thing to do, since the weather is already being messed with by global warming, you would insert your aircraft and your chemicals along lines of atmospheric or stratospheric folding.
+Yes, stratospheric stratosphere or upper atmosphere is not in itself a weather causing arena. Our weather is formed in the troposphere, closer to the ground. When the stratospheric winds fold or dip down into the troposphere, weather changes. You can think of it as ocean waves influencing the depth below in ways that change in depth and altitude. And this atmospheric folding is where fronts and other weather events can take place. It's a very active regime where you get a mixing again from the stratosphere folding down into the troposphere. And Art, you'd be interested to note in your book and in weather reports, we're seeing microbursts and mini tornadoes appearing seemingly out of nowhere, flattening trailer parks and towns across the United States. What's happening? It appears that the stratospheric folding is reaching ground level for brief periods. And again, if you want to mess with the weather, and I think it's a really risky thing to do, since the weather is already being messed with by global warming, you would insert your aircraft and your chemicals along lines of atmospheric or stratospheric folding.
 
 [01:40:20] Mike Castle:  
 Well, Art and William, the thing you Art you had said last night, and you repeated a couple times this evening about the loss of three hundred or three hundred fifty million trees. Matter of fact, last night she said three hundred fifty million because I repeated it to my wife and she said, "How many?" Well, I've got three hundred fifty million trees.
@@ -1068,7 +1080,7 @@ Yeah, and we was we're walking up the freeway. It's probably about three or four
 Yes.
 
 [01:50:11] Caller 6 (R.L.):  
-And like a blue or whitish line middle of it, and it came up and back at the hills, went back, it backed up, went forward, went back again, and just like took off.
+And like a blue or whitish line through the middle of it, and it came up and back at the hills, went back, it backed up, went forward, went back again, and just like took off.
 
 [01:50:26] Art Bell:  
 So what do you think you saw?

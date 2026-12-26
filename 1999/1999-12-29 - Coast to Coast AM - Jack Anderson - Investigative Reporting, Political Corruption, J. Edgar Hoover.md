@@ -60,7 +60,7 @@ And yeah, I know you've got a great heart, but it's it wouldn't work out that wa
 It's a wake-up call. That doesn't mean they're going to land. It's just as simple. It's just spoon feeding again because there'd be people
 
 [00:29:30] Art Bell:  
-Out there, Fritz, shooting they're shooting at them so fast your head would spin. There was a story. Listen, Fritz, I appreciated earlier today about one hunter who killed another while he was trying to kill a deer. That was just a mistake. If aliens landed, first of all, obviously, why land at the White House, right? Imagine if the aliens landed in Baghdad. They'd be taken to Saddam Hussein underground somewhere, and he'd say, "Boy, have I got a deal for you!" Now Fritz has a good heart, but most people would view them as enemies if they landed here for sure. And the lead would fly. I've said it a million times. A little gray or green guy walking down the ramp wouldn't last 10 seconds. He'd weigh more in lead than he did an alien body. Herbs or whatever unit of measurement they have. West of the Rockies, you're on the air. Hi.
+Out there, Fritz, shooting they're shooting at them so fast your head would spin. There was a story. Listen, Fritz, I appreciated earlier today about one hunter who killed another while he was trying to kill a deer. That was just a mistake. If aliens landed, first of all, obviously, why land at the White House, right? Can you imagine if the aliens landed in Baghdad? They'd be taken to Saddam Hussein underground somewhere, and he'd say, "Boy, have I got a deal for you!" Now Fritz has a good heart, but most people would view them as enemies if they landed here for sure. And the lead would fly. I've said it a million times. A little gray or green guy walking down the ramp wouldn't last 10 seconds. He'd weigh more in lead than he did an alien body. Herbs or whatever unit of measurement they have. West of the Rockies, you're on the air. Hi.
 
 [00:30:31] Caller 2 (Mike):  
 Let me extinguish my radio.
@@ -321,10 +321,10 @@ You went through his garbage.
 We went through his garbage. We found in his garbage yard an empty jelly cell carton some menus in his own handwriting that made me sick to my stomach, and so we concluded that he was suffering from gas pains. And we, I did a column saying he was suffering from gas pains. Gods do not have gas pains, and this brought him down. I think better than anything that has ever been written from his deity status.
 
 [00:46:11] Art Bell:  
-Because you said he had gas pains. Yep.
+Because you said he had gas pains?
 
-[00:46:15] Jack Anderson:  
-We concluded that from studying his garbage.
+[00:46:13] Jack Anderson:  
+Yep. We concluded that from studying his garbage.
 
 [00:46:20] Art Bell:  
 Well, that's a pretty tentative first stab. What was the immediate reaction? What did he do?
@@ -336,7 +336,7 @@ He very foolishly responded to it. It was he would have been wiser to keep his m
 What year was that?
 
 [00:47:15] Jack Anderson:  
-I'm bad on years, but this was. I don't remember. It was in. It was near the end of his term. It was the beginning of the end for him because I when I got away with criticizing, with condemning, with denouncing Ted Rober, and I found out a number of other things. Following him around, I discovered that he had, for example, five bulletproof limousines, and that he would, in spite of the fact that he was riding in a bulletproof limousine, he would duck down and prop his hand up at the other end, and I concluded that he was also like the Wizard of Oz.
+Oh, boy, I'm bad on years, but this was. I don't remember. It was in. It was near the end of his term. It was the beginning of the end for him because I when I got away with criticizing, with condemning, with denouncing J. Edgar Hoover, and I found out a number of other things. Following him around, I discovered that he had, for example, five bulletproof limousines, and that he would, in spite of the fact that he was riding in a bulletproof limousine, he would duck down and prop his hand up at the other end, and I concluded that he was also like the Wizard of Oz.
 
 [00:48:04] Art Bell:  
 Oh, maybe he had reason to be doing that. In other words, maybe he knew that he'd be killed given the first real opportunity.
