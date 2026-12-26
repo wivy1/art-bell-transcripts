@@ -998,7 +998,7 @@ I would, and what I would make certain is that 100% of the money for that oil go
 Well, then, are you proposing we invade Saudi Arabia, for example?
 
 [01:39:02] Craig Winn:  
-Well, invade is a very different thing when you're talking about oil facilities versus countries. What we did in Iraq, I believe, was was totally wrong for a hundred important reasons. And occupying a country is a very wrong thing to do. To surround, to take over, and control the most important points of contact in terms of oil production and shipment is an extremely easy thing to do by comparison to trying to occupy a country. So I don't want us to occupy these countries. All I want us to do is to use our forces to surround the largest of the oil distribution facilities, so that we can assure.
+Well, invade is a very different thing when you're talking about oil facilities versus countries. What we did in Iraq, I believe, was totally wrong for a hundred important reasons. And occupying a country is a very wrong thing to do. To surround, to take over, and control the most important points of contact in terms of oil production and shipment is an extremely easy thing to do by comparison to trying to occupy a country. So I don't want us to occupy these countries. All I want us to do is to use our forces to surround the largest of the oil distribution facilities, so that we can assure.
 
 [01:39:47] Art Bell:  
 Well, yeah, but they're going to regard that as an act of war now.

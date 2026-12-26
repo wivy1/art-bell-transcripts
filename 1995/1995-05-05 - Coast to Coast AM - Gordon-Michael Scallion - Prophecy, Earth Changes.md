@@ -1693,7 +1693,7 @@ Yes, I do.
 And for a long time, I refused to discuss it on the air. I talked to USGS since some of those predictions, fortunately, have not occurred. I'm going to tell the audience that whole story in the next hour with the remaining moments we have. Tell people how they get the Earth Changes Report, how they get the map, and any other materials. Give the number out again.
 
 [02:34:23] Gordon-Michael Scallion:  
-There's a 24-hour, seven-day-a-week 800 line. They can call toll-free 1-800-628-7493. The items that I think of of the things that we have, the probably the most most important thing to have is the Future Map of the United States. It's it's $12 plus a postage charge.
+There's a 24-hour, seven-day-a-week 800 line. They can call toll-free 1-800-628-7493. The items that I think of of the things that we have, the probably the most most important thing to have is the Future Map of the United States. It's $12 plus a postage charge.
 
 To keep updated on what we're doing, our forecast, and how you can plug into this new network, this phone network, phone network. By the way, will also give daily earthquake activity in the world and a weekly summary. And so you'll be able to keep informed about what's actually happening. And there's other things that it's going to offer. It's going to offer resources and networking, and all you need is a telephone. You don't need a computer or anything.
 

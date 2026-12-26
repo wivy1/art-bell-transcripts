@@ -322,7 +322,7 @@ So that would have that that would have been earlier cooked stuff for the origin
 [00:23:59] Steven Schiff:  
 It could well have been. This does not mean that the people who wrote those articles so many years ago were lying to their constituency, if you will. It may mean that they were simply repeating what they were told when the Air Force, Army Air Corps - I'll say Air Force, but I mean Army Air Corps then - when the Air Force retracted its original flying disc story and said it was a weather balloon.
 
-In my judgment, the most potentially significant records possible were were not found, and the military can give no explanation as to who destroyed them or under what authority. It's my understanding the records I'm about to talk about were supposed to be permanent records, which mean not destroyed by anyone, and what I'm talking about are the outgoing messages from Roswell Army Air Field. Messages are an internal military communication system, like a telegraph.
+In my judgment, the most potentially significant records possible were not found, and the military can give no explanation as to who destroyed them or under what authority. It's my understanding the records I'm about to talk about were supposed to be permanent records, which mean not destroyed by anyone, and what I'm talking about are the outgoing messages from Roswell Army Air Field. Messages are an internal military communication system, like a telegraph.
 
 And I told the GAO that if we were going to find something, the most likely place to find something was there, because no matter what happened, there was enough national and even international interest in this that the military at Roswell would have been having to explain to all their higher-ups what's going on.
 

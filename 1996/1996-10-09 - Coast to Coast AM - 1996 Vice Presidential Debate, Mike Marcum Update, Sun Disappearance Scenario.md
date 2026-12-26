@@ -1425,7 +1425,7 @@ Oh, I scare my I scare myself sometimes.
 I keep the lights on. I'm afraid to keep my back to the hallway, but I love it.
 
 [01:40:36] Art Bell:  
-Well, you be be sure and let KLIF know you enjoy it.
+Well, you be sure and let KLIF know you enjoy it.
 
 [01:40:39] Caller 20:  
 I will. And one other thing, I haven't heard anyone mention those strange lights in the sky that was shown on CNN today from I think it was Arizona.

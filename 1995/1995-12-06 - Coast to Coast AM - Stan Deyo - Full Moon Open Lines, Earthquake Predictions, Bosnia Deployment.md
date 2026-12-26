@@ -2300,7 +2300,7 @@ A little while ago, I guess it was a couple hours ago, you were talking about th
 Well, there he has something called a future map.
 
 [02:31:06] Caller 35:  
-Right, I'm looking at that right now. When he was on, he advertised that, and I went ahead and ordered that. But according to the first quake, you're you're pretty near the Nevada border, aren't you, with California?
+Right, I'm looking at that right now. When he was on, he advertised that, and I went ahead and ordered that. But according to the first quake, you're pretty near the Nevada border, aren't you, with California?
 
 [02:31:20] Art Bell:  
 About 8 miles from the California border.
