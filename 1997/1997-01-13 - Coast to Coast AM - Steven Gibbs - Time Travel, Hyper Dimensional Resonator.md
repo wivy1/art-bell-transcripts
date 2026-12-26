@@ -291,10 +291,13 @@ It steps it up through the diode circuit, which is built inside of the circuit, 
 [00:16:06] Art Bell:  
 All right, again, I'm going to stop you. I'm going to stop you because I really, really, really want to understand this. We're at the half-hour break. Just relax. When I come back, I'm going to ask you what frequency our souls operate at. You know, Kenneth. Hey, Kenneth, what is the frequency? I think that's the first thing we've got to know. Steven Gibbs is my guest. We're going to talk tonight about a time machine. We'll be right back.
 
-[00:16:35] Ross Mitchell (recording):  
-This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell. Now here again, Art Bell.
+[00:16:35] Unknown Speaker 1 (recording):  
+This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
-[00:16:44] Art Bell:  
+[00:16:44] Ross Mitchell (recording):  
+Now here again, Art Bell.
+
+[00:16:47] Art Bell:  
 Tonight's topic is cool. We're talking with Steven Gibbs, Steve Gibbs, and Steve Gibbs has a time machine, a real time machine, and we're going to slow him down. We're going to find out, if we can, exactly how this thing works.
 
 And by the way, I can see a picture of Steve Gibbs here because if you'll go to my website, `www.artbell.com`, you will see a jump point, and you can go over and take a good look at not only Steve, but or is that the author? I'm not sure. We'll find out. And there's an article here about Steven Gibbs, a man who built a time machine, and it will give you details. I'm getting a lot of faxes already. How do we find out more about this? How do we get one? We'll get to that, I suppose. But they want to know more, so obviously go to my website, jump over, and read the article written about Steve Gibbs in Strange Magazine. It's up there. All right, let me- let's find out here right now. Steve?
@@ -709,7 +712,7 @@ He- yeah, this guy had bought a unit from me back in, I think it was '92 or '93,
 [00:35:23] Art Bell:  
 All right. Well, all right. Look, we will get to that. We're at the top of the hour. Relax. You've got several minutes. Grab a cup of coffee. We'll come back and continue with this time travel. This is a man who manufactures, has built, and now manufactures time machines, real physical time machines. His name is Steven Gibbs. I'm Art Bell, and this is CBC.
 
-[00:35:56] Unknown Speaker 1 (recording):  
+[00:35:56] Unknown Speaker 2 (recording):  
 This is the CBC Radio Network.
 
 [00:35:59] Art Bell:  
@@ -1026,10 +1029,10 @@ Probably not, because I know right there that the guy probably wouldn't get resu
 [00:51:29] Art Bell:  
 All right, hold it right there. We'll be right back to you. Steve Gibbs is my guest. Stay right there.
 
-[00:51:45] Ross Mitchell (recording):  
+[00:51:45] Unknown Speaker 1 (recording):  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
-[00:51:52] Art Bell (recording):  
+[00:51:55] Art Bell (recording):  
 Hi, this is Art Bell. I've got a program called Coast to Coast AM. It's all-night talk radio. It's spontaneous. It's famous, strange. It's got some rough edges to it, but it's what I think real talk radio is all about. It's right here. It's called Coast to Coast AM. Join me here in the middle of the night.
 
 [00:52:15] Art Bell (recording):  
@@ -1439,16 +1442,16 @@ In case I get a lot of orders.
 [01:12:37] Art Bell:  
 Yeah. Oh, I understand. Well, you know, if you've only got three in stock now- all right, all right. Hold on, Steven. Hold on, and just get your address in mind. We'll do that when we come back and take phone calls. This is the American CBC Network.
 
-[01:13:02] Unknown Speaker 2:  
+[01:13:02] Unknown Speaker 3:  
 The senior Democrat on the House Ethics Committee has turned over a tape of a controversial phone call made by House Speaker Newt Gingrich. A Florida couple says they made the tape and passed it on to Representative Jim McDermott. He's declined to comment on the matter, but Republicans aren't being so bashful.
 
 [01:13:19] Bill Paxon (recording):  
 This is a crime. Forty million Americans rely on the cellular phone every day for business or personal affairs. We just can't have citizens or members of our government abusing that process.
 
-[01:13:30] Unknown Speaker 2:  
+[01:13:30] Unknown Speaker 3:  
 That's New York Republican Bill Paxon. Others are calling for McDermott's resignation.
 
-[01:13:33] Unknown Speaker 1 (recording):  
+[01:13:36] Unknown Speaker 2 (recording):  
 This is the CBC Radio Network.
 
 [01:13:39] Art Bell:  
@@ -2283,11 +2286,11 @@ Sure. Sounds great.
 [01:48:38] Art Bell:  
 All right, Steven Gibbs. Thank you, and good night. This is CBC.
 
-[01:48:44] Unknown Speaker 1 (recording):  
-The CBC Radio Network.
+[01:48:44] Unknown Speaker 2 (recording):  
+This is the CBC Radio Network.
 
 [01:48:47] Art Bell:  
-What is? Good morning, everybody. I'm Art Bell. Great to be here. Steven Gibbs was my guest. Now, look, up on the website, you can still go up and read about Steven Gibbs if you want to. Strange Magazine did a story about him, and it's still there to be read. We put a link in, so go to my webpage at `www.artbell.com`. And by the way, The Entity photographs are still there as well. That's `www.artbell.com`. You can read all about it. Somebody from Pacific Palisades, listening to KABC, said, "Hi, Art. Ask Steve, if I buy one of his infernal machines, can I make time payments?" I don't think so. I don't think so. Or this: "How come no one's gone back to, say, 1962 and met the Beatles, then work a deal as a secret partner and supply them with all their songs as required for the particular year as needed? Or did someone do it?" Yeah, that's right. In other words, how do you know they didn't? All right, we'll go to open lines in a moment.
+Oh, it is. Good morning, everybody. I'm Art Bell. Great to be here. Steven Gibbs was my guest. Now, look, up on the website, you can still go up and read about Steven Gibbs if you want to. Strange Magazine did a story about him, and it's still there to be read. We put a link in, so go to my webpage at `www.artbell.com`. And by the way, The Entity photographs are still there as well. That's `www.artbell.com`. You can read all about it. Somebody from Pacific Palisades, listening to KABC, said, "Hi, Art. Ask Steve, if I buy one of his infernal machines, can I make time payments?" I don't think so. I don't think so. Or this: "How come no one's gone back to, say, 1962 and met the Beatles, then work a deal as a secret partner and supply them with all their songs as required for the particular year as needed? Or did someone do it?" Yeah, that's right. In other words, how do you know they didn't? All right, we'll go to open lines in a moment.
 
 The news, such as it is, interesting. Cellular. An unnamed Democrat member of the House took a transcript of an Ely. Well, what happened is somebody intercepted a cellular telephone conversation between Newt Gingrich and the Republican leadership, and they recorded it. Ooh, that's bad. That's bad, bad, bad, and not legal. Then they apparently turned it over to a Democrat member of the House, who then turned it over to a couple of big newspapers. The contents of this, allegedly, were Mr. Gingrich reneging the Democrats' claim on his promise to use or actually not use his power to strike back against the ethics subcommittee. Now, let me tell you, number one, there have been two felonies here, serious ones. Taping a cellular telephone conversation is a felony. Distributing that tape is a felony. I'm not sure about publicizing such a tape, or actually a transcript of the tape. It may be by then it's not a felony. I don't know. But it's a pretty awful thing all the way around, and it is another example of why I'm so ticked off about politics these days. It's partisanship over principle. There is no principle anymore. It's gone. There is no principle anywhere out there anymore. It's gone, folks. That's one of the truth of the quickening of the '90s, the late '90s, I might add. It's over. There, as far as I'm concerned, principle, morality. I don't say they don't exist, but you know, when you look at something like this, baloney, which is, I think, what all the other talk shows are talking about. What's the argument here? It's just plain wrong. It's just plain- It's a criminal act. Period. It's like it's cool, you know, if it's going to get us partisan gain, tape it, transcribe it, give it to major newspapers, New York and Washington, and just do it. I mean, that's the way it is in the '90s. There is no principle. There's just partisanship.
 
@@ -2761,13 +2764,13 @@ Yeah, but I think he's a fascinating guy, and I hope you agree.
 [02:27:42] Art Bell:  
 All right. Well, you know me. I'll- hey, I'll interview anybody who's interested, one way or the other. Anybody. I mean, why limit our universe, huh? It's strange out there, and strange is fun, and that's me. I'm Art Bell, and this is the American CBC Network.
 
-[02:28:05] Unknown Speaker 3:  
+[02:28:05] Unknown Speaker 4:  
 The Food and Drug Administration wants to take the popular allergy medicine Seldane off the market because of its potentially deadly side effects. Seldane can cause problems with liver disease or cause problems with patients taking certain antifungal agents or antibiotics. FDA spokesman Dr. Robert Temple says a new drug called Allegra provides all of the benefits of Seldane but without any of the risk when mixed with other medications.
 
 [02:28:30] Dr. Robert Temple (recording):  
 The question no longer became, should Seldane be available along with Claritin and along with the others? It's, should you continue to market Seldane when you can get 100% of the benefit from taking its active metabolite and reduce the risk to zero?
 
-[02:28:48] Unknown Speaker 1 (recording):  
+[02:28:48] Unknown Speaker 2 (recording):  
 This is the CBC Radio Network.
 
 [02:28:51] Art Bell:  
@@ -3340,12 +3343,12 @@ I'd have to kill you.
 Do you understand what I'm saying, though? That-
 
 [02:46:47] Art Bell:  
-I do, sir, but I think I've proved my point. Well, I'll be right back. This is the American CBC Radio Network. Dave Butts.
+I do, sir, but I think I've proved my point. Well, I'll be right back. This is the American CBC Radio Network. Stay put.
 
-[02:46:58] Ross Mitchell (recording):  
+[02:47:01] Ross Mitchell (recording):  
 Now, here again, Art Bell.
 
-[02:46:59] Art Bell:  
+[02:47:03] Art Bell:  
 I'd like to meet the idiot who invented childproof lighters. You know it?
 
 [02:47:11] Art Bell:  

@@ -2492,7 +2492,13 @@ So, in other words, you're in.
 No, I'm not saying we're in. It just that leaves me perhaps a trail to follow that might lead me in.
 
 [02:39:51] Art Bell:  
-Okay. All right. Interesting. West of the Rockies, you're on the air with a group. Call toll free 1-800-618-8255. But you used your last name on the air, so we'll just use Hank, and you're going to have to speak up real loud because I can barely hear you. Hank, where are you?
+Okay. All right. Interesting. West of the Rockies, you're on the air with a group.
+
+[02:39:56] Unknown Speaker 6 (recording):  
+Call toll free 1-800-618-8255.
+
+[02:40:01] Art Bell:  
+But you used your last name on the air, so we'll just use Hank, and you're going to have to speak up real loud because I can barely hear you. Hank, where are you?
 
 [02:40:07] Caller 11 (Hank):  
 I'm in Denver.
@@ -2510,16 +2516,49 @@ Uh huh.
 And I've been hearing some interesting news items about a person going around as Garph.
 
 [02:40:19] Disorder:  
-Can you speak up, Hank? I can't hear you.
+Can you speak up, Hank?
+
+[02:40:21] Pete Shipley:  
+I can't hear you.
 
 [02:40:22] Art Bell:  
 Yeah. Okay. It's hard for them to hear you, Hank.
 
-[02:40:25] Caller 11 (Hank):  
-Yeah. Or Art, if you could repeat the question. All right. My name's Hank, and I work for a Denver phone company, US West. A Denver phone company, US West, and Denver phone company. And I've been hearing news reports about a person going by the name of Garph. Garph? And I'm just wondering what you guys know about this. Garph?
+[02:40:25] Pete Shipley:  
+Yell!
 
-[02:40:45] Disorder:  
-I never heard of him. Never heard of any Garph. Don't know about you talking. No idea.
+[02:40:26] Disorder:  
+Or Art, if you could repeat the question.
+
+[02:40:28] Caller 11 (Hank):  
+All right. My name's Hank, and I work for a Denver phone company.
+
+[02:40:31] Disorder:  
+US West?
+
+[02:40:33] Caller 11 (Hank):  
+A Denver phone company.
+
+[02:40:34] Disorder:  
+US West?
+
+[02:40:35] Caller 11 (Hank):  
+And Denver phone company. And I've been hearing news reports about a person going by the name of Garph.
+
+[02:40:42] Art Bell:  
+Garph?
+
+[02:40:43] Caller 11 (Hank):  
+And I'm just wondering what you guys know about this.
+
+[02:40:45] Pete Shipley:  
+Garph? I never heard of him.
+
+[02:40:47] Disorder:  
+Never heard of any Garph.
+
+[02:40:48] Pete Shipley:  
+Don't know about you talking. No idea.
 
 [02:40:50] Caller 11 (Hank):  
 Because he's quite he's making the scene. Apparently he's.
@@ -2527,37 +2566,64 @@ Because he's quite he's making the scene. Apparently he's.
 [02:40:54] Art Bell:  
 All right. So he's hacking into the phone company. Is that right?
 
-[02:40:58] Caller 11 (Hank):  
-Garph is not a phone guy. I mean, I'm just hypothetically. What the deal with this guy is?
+[02:40:58] Disorder:  
+Garph is not a phone guy.
+
+[02:41:00] Caller 11 (Hank):  
+I mean, I'm just wondering—
+
+[02:41:00] Disorder:  
+Hypothetically.
+
+[02:41:01] Caller 11 (Hank):  
+What the deal with this guy is.
 
 [02:41:03] Art Bell:  
 All right. He said, "What's the deal with this guy? Do any of you know?"
 
-[02:41:07] Pete Shipley:  
-Yeah. Probably a script kiddie who is craving lots of attention.
+[02:41:07] Disorder:  
+Yeah.
 
-[02:41:13] Art Bell:  
-First time callers call area 702-727-1222. All right. Wait a minute, guys. Hold on. Hold on. Hold on. There are seven words that we can't use on the radio.
+[02:41:08] Garph:  
+Probably a script kiddie who is craving lots of attention.
 
-[02:41:23] Pete Shipley:  
+[02:41:13] Unknown Speaker 6 (recording):  
+First time callers call area 702-727-1222.
+
+[02:41:18] Disorder:  
+But he's...
+
+[02:41:19] Art Bell:  
+All right. Wait a minute, guys. Hold on. Hold on. Hold on. There are seven words that we can't use on the radio.
+
+[02:41:23] Disorder:  
 Sorry, Art.
 
 [02:41:24] Art Bell:  
 Let's say knows his fertilizer.
 
-[02:41:27] Pete Shipley:  
-Okay, he knows his fertilizer. Yeah.
+[02:41:27] Disorder:  
+Okay, he knows his fertilizer.
 
 [02:41:29] Art Bell:  
-Thank you.
+Yeah. Thank you.
 
-[02:41:31] Pete Shipley:  
-He knows his material, but he's long since retired. He knows how to use a sniffer. Yes. Dead subject. Move on. Next.
+[02:41:31] Disorder:  
+He knows his material, but he's long since retired.
+
+[02:41:35] Pete Shipley:  
+He knows how to use a sniffer.
+
+[02:41:36] Disorder:  
+Yes. Dead subject. Move on.
+
+[02:41:39] Pete Shipley:  
+Next.
 
 [02:41:39] Art Bell:  
 Sniffer. Sniffer.
 
-[02:41:41] Disorder:  
+[02:41:41] Pete Shipley:  
 We'll talk about this later.
 
 [02:41:42] Art Bell:  
@@ -2968,19 +3034,19 @@ This fire has been burning since Friday. With the weather remaining hot and dry,
 [02:55:01] Claudia Marshall:  
 There are fresh concerns about Iraq's ability to launch weapons of mass destruction. The Washington Post says the U.S. Army lab has detected a deadly nerve gas on fragments of Iraqi warheads recovered by U.N. weapons inspectors. This type of chemical is so potent, a few drops can kill a man within minutes. Six children in the Atlanta area are in the hospital suffering from E. coli infections. Four are suffering from life-threatening conditions that affect the kidneys. Two in critical condition. No word yet on how they got sick. The BBC interview with former au pair Louise Woodward is drawing fire from the family of the infant she was convicted of killing. Woodward said the child was always toppling over. The prosecutor who won Woodward's conviction finds that fishy.
 
-[02:55:49] Unknown Speaker 6 (recording):  
+[02:55:49] Unknown Speaker 7 (recording):  
 It's a little different, isn't it, from what the defense was at trial? That somehow the baby had an accident, and this just came out of nowhere.
 
 [02:55:56] Claudia Marshall:  
 Woodward maintains her innocence and says her shortened sentence was still too much.
 
-[02:56:02] Louise Woodward:  
+[02:56:02] Louise Woodward (recording):  
 279 days is a long time for an innocent person to serve for something that you didn't even do.
 
 [02:56:07] Claudia Marshall:  
 The infant's uncle says Woodward is a liar. The lawyer who is handling the infant civil suit against Ms. Woodward says she's already told her story and was found guilty beyond a reasonable doubt. He is a superstar, but it was a tribute to Paul McCartney's late wife Linda that the big crowds came for another memorial gathering. This one, in a New York City church.
 
-[02:56:27] Unknown Speaker 7 (recording):  
+[02:56:27] Unknown Speaker 8 (recording):  
 Many friends and family sit up and, you know, told some stories about Linda, and it was great music and it was very touching and a moving experience.
 
 [02:56:39] Claudia Marshall:  
@@ -3314,7 +3380,19 @@ Yes.
 Well, how could it actually be hacking be against the law? Isn't the First Amendment rights on the person's side?
 
 [03:12:51] Art Bell:  
-Well, let's see how they feel about that. Can you repeat the question? Yeah, sure. He said, "How can hacking be against the law? Isn't the First Amendment on your side?" Actually, do the wild thing at 702-727-1295.
+Well, let's see how they feel about that.
+
+[03:12:54] Disorder:  
+Can you repeat the question?
+
+[03:12:55] Art Bell:  
+Yeah, sure. He said, "How can hacking be against the law? Isn't the First Amendment on your side?"
+
+[03:13:00] Pete Shipley:  
+Actually—
+
+[03:13:01] Unknown Speaker 6 (recording):  
+Do the wild thing at 702-727-1295.
 
 [03:13:05] Disorder:  
 Okay. Good example.
@@ -3322,14 +3400,17 @@ Okay. Good example.
 [03:13:07] Art Bell:  
 Okay. What I want to do now.
 
-[03:13:08] Disorder:  
+[03:13:08] Pete Shipley:  
 Stop calling me.
 
 [03:13:09] Art Bell:  
 Yeah, whoever that is, stop it.
 
-[03:13:13] Disorder:  
-It's hard to start sixty nine them when you know. What Pete's talking is Kevin Mitnick, who made a lot of media attention a couple years back. He has been in jail for over three years now without proper legal representation.
+[03:13:13] Pete Shipley:  
+It's hard to star sixty-nine them when, you know...
+
+[03:13:17] Disorder:  
+What Pete's talking is Kevin Mitnick, who made a lot of media attention a couple years back. He has been in jail for over three years now without proper legal representation.
 
 [03:13:30] Art Bell:  
 Did he allegedly do?
@@ -4765,7 +4846,7 @@ Yes.
 [04:36:03] Caller 45:  
 Yeah. I wanted to expose the problem that we're having here in Reno, Nevada, at the district attorney's office.
 
-[04:36:10] Unknown Speaker 8 (recording):  
+[04:36:10] Unknown Speaker 6 (recording):  
 Call us toll free at 1-800-618-8255.
 
 [04:36:16] Caller 45:  

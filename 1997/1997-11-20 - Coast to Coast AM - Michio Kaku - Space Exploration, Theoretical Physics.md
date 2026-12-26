@@ -4,7 +4,7 @@
 **Guest:** Michio Kaku  
 **Topics:** Space Exploration, Theoretical Physics  
 
-[00:00:00] Ross Mitchell (recording):  
+[00:00:00] Unknown Speaker 1 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [00:01:27] Art Bell:  
@@ -332,10 +332,10 @@ Or in, they do the other thing too. They get the vomit comet. You know, this air
 Mm-hmm. That's right, and you're in free fall. Right, and that's how they made the movie Apollo 13. They essentially took an airplane and shot it into the atmosphere and shut off the engines, and it simply fell in free fall. And since Tom Hanks fell at the same rate that the airplane fell, it appeared as if Tom Hanks was weightless. So according to Einstein, the effect of acceleration is indistinguishable from the effect of gravity. That's called the equivalence principle, by the way. And therefore, in outer space, it is possible to get artificial gravity. That's correct.
 
 [00:38:01] Art Bell:  
-All right, hold it right there, and you've got a good long break. Relax, and I'm going to think about that during the break, and I think ask you about it again. I'm getting a lot of emails. If you want to call the number on the Egypt cruise, it Egypt, Alaska, it may be all booked up or maybe not. I'm not sure yet. You can try them. The nationwide number is 1-800-888-5509. Or in California, it's area code 310-568-0138. Going to be some Dr. Zahi Hawass, Dannion Brinkley, Graham Hancock, Robert Bauval, Doctor Ed Krupp, and I'll be Monterey. This is Coast to Coast.
+All right, hold it right there, and you've got a good long break. Relax, and I'm going to think about that during the break, and I think ask you about it again. I'm getting a lot of emails. If you want to call the number on the Egypt cruise, it Egypt, Alaska, it may be all booked up or maybe not. I'm not sure yet. You can try them. The nationwide number is 1-800-888-5509. Or in California, it's area code 310-568-0138. Going to be some Dr. Zahi Hawass, Dannion Brinkley, Graham Hancock, Robert Bauval, Doctor Ed Krupp, and I'll be moderating. This is Coast to Coast AM.
 
-[00:39:03] Ross Mitchell (recording):  
-Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+[00:39:03] Unknown Speaker 1 (recording):  
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [00:40:21] Ross Mitchell (recording):  
 To talk with Art Bell on Coast to Coast AM from outside the U.S., first dial your access numbers to the U.S.A., then dial 1-800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
@@ -760,14 +760,14 @@ That's right. And canaries are very sensitive to methane gas, and they're the fi
 [01:21:18] Art Bell:  
 Doctor, hold tight. We're at the top of the hour. Take a break, and we'll be right back. Michio Kaku is my guest. We'll be right back.
 
-[01:21:36] Ross Mitchell (recording):  
+[01:21:36] Unknown Speaker 1 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[01:22:29] Ross Mitchell (recording):  
-Art Bell is talking to first-time callers at area code 702-727-1222. That's area code 702-727-1222. This is Coast to Coast AM with Art Bell from the Kingdom of Nye. Now again,
+[01:22:55] Ross Mitchell (recording):  
+Art Bell is talking to first-time callers at area code 702-727-1222. That's area code 702-727-1222. This is Coast to Coast AM with Art Bell from the Kingdom of Nye. Now again, here's Art.
 
 [01:23:12] Art Bell:  
-The Kingdom of Nye. That sounds all right. Nye County, Nevada, actually, out here with the lizards and the cactus. My guest is Dr. Michio Kaku, and he is, I think, the successor to Carl Sagan. There's no question about it. He is a professor of theoretical physics at the City of New York University, City University of New York, I guess. And we're into some pretty deep but fun stuff, and we will continue in a moment. Getting to your calls shortly. All right, we have been discussing, of course, the various types of civilizations. We are a type zero. Will we make it to, you know, type one, for example? Well, the odds, according to Professor Kaku, are about one in ten, and that means left alone without some sort of extraterrestrial assistance, about one in ten. And so we are now discussing the problems inherent with getting to Type One, and for those of you who have just joined in Los Angeles, we are currently discussing global warming. Oh my! Everybody on the right automatically says there is no such thing as global warming. It's some perverted plan to cause a one-world government and all the rest. Of course, that's the political rhetoric from the right, and that's a bit of a problem in terms of trying to deal with it now. I've got an AP article in front of me that just cleared the wire, and I mean just. It says natural climate variations started a thaw in the Arctic region long before the industrial age, but man-made greenhouse gases are now behind the polar temperature rise, according to researchers. So, both are right: those who would charge it is a natural process, Doctor, and those who now say yes, natural, but we are adding to it.
+The Kingdom of Nye. That's us all right. Nye County, Nevada, actually, out here with the lizards and the cactus. My guest is Dr. Michio Kaku, and he is, I think, the successor to Carl Sagan. There's no question about it. He is a professor of theoretical physics at the City of New York University, City University of New York, I guess. And we're into some pretty deep but fun stuff, and we will continue in a moment. Getting to your calls shortly. All right, we have been discussing, of course, the various types of civilizations. We are a type zero. Will we make it to, you know, type one, for example? Well, the odds, according to Professor Kaku, are about one in ten, and that means left alone without some sort of extraterrestrial assistance, about one in ten. And so we are now discussing the problems inherent with getting to Type One, and for those of you who have just joined in Los Angeles, we are currently discussing global warming. Oh my! Everybody on the right automatically says there is no such thing as global warming. It's some perverted plan to cause a one-world government and all the rest. Of course, that's the political rhetoric from the right, and that's a bit of a problem in terms of trying to deal with it now. I've got an AP article in front of me that just cleared the wire, and I mean just. It says natural climate variations started a thaw in the Arctic region long before the industrial age, but man-made greenhouse gases are now behind the polar temperature rise, according to researchers. So, both are right: those who would charge it is a natural process, Doctor, and those who now say yes, natural, but we are adding to it.
 
 [01:25:24] Michio Kaku:  
 Right, I would say that we are definitely adding to the global temperatures. About seven years ago, I visited Iceland. The physicists there.
@@ -1081,10 +1081,10 @@ Eventually, I think it will be. It'll have silicon consciousness. It's not going
 [02:02:45] Art Bell:  
 All right. Well, I have after the break here. I have a critical question for you, and I'm sure you can see it coming. And that question involves if we had that computer today or get it 30 years from now, and it looks at us logically, dispassionately, without the emotions. What would it likely decide with regard to our fates? We might contemplate that one. Top of the hour break. I'm Art Bell, and my guest is Professor Michio Kaku. We'll be right back.
 
-[02:03:43] Ross Mitchell (recording):  
+[02:03:43] Unknown Speaker 1 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[02:04:29] Ross Mitchell (recording):  
+[02:05:10] Ross Mitchell (recording):  
 Art Bell is taking your calls in the Kingdom of Nye from east of the Rockies at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222. That's 702-727-1222. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [02:05:40] Art Bell:  
@@ -1250,9 +1250,9 @@ Yeah, but we're getting a very small percentage of return.
 Right from the moon, right. But here again, this is a question that has no simple answer. You would really have to go to a math book.
 
 [02:22:39] Art Bell:  
-All right, all right, doctor, hold on. We will be right back with Professor Michio Kaku, a theoretical physicist. I'm Art Bell. This, of course, is Coast to Coast
+All right, all right, doctor, hold on. We will be right back with Professor Michio Kaku, a theoretical physicist. I'm Art Bell. This, of course, is Coast to Coast AM.
 
-[02:23:59] Ross Mitchell (recording):  
+[02:24:18] Ross Mitchell (recording):  
 You're hearing Coast to Coast AM with Art Bell. International callers may reach Art in the Kingdom of Nye by first dialing their access number to the USA, then 1-800-893-0903, 1-800-893-0903, and you may fax Art by calling area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. Now again, here is Art Bell.
 
 [02:24:52] Art Bell:  
@@ -1450,10 +1450,10 @@ I'm awake.
 [02:42:18] Art Bell:  
 You're awake. All right. We've got another hour to go then. So stand by. Take a break. And we'll be back. And I promise, I promise, I promise, we'll be deeper into the phones in this final hour. In what markets get this final hour? My guest is Professor Michio Kaku, a theoretical physicist. And if this isn't fascinating, then you cannot be fascinated. His book is Visions, and by now you ought to be ready to go tomorrow to a bookstore and demand it be put on the shelf.
 
-[02:42:53] Ross Mitchell (recording):  
+[02:43:10] Unknown Speaker 1 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[02:44:05] Ross Mitchell (recording):  
+[02:44:44] Ross Mitchell (recording):  
 To fax Art Bell in the Kingdom of Nye, dial area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
 [02:45:02] Art Bell:  

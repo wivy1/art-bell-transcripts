@@ -532,13 +532,19 @@ Hi, Ray.
 I just wanted to call and tell you I think your program is one of the greatest. It's a real hoot. It keeps me awake all night long. I'm a security guard.
 
 [01:00:26] Art Bell:  
-Well, if if anything will keep a security guard awake all night long, it'd be something like this. Oh, it's
+Well, if if anything will keep a security guard awake all night long, it'd be something like this.
 
-[01:00:32] Unknown Speaker 1:  
-It's funny.
+[01:00:32] Caller 10 (Ray):  
+Oh, it's, it's funny.
 
 [01:00:33] Caller 10 (Ray):  
-I really enjoy your program. Well, I just want to tell you one thing. Do you advertise that Gold Rose on radio?
+I really enjoy your program.
+
+[01:00:36] Art Bell:  
+Well, look—
+
+[01:00:36] Caller 10 (Ray):  
+I just want to tell you one thing. Do you advertise that Gold Rose on radio?
 
 [01:00:42] Art Bell:  
 Yes, we do. The Gold Rose generally, the Gold Rose Company comes back on holidays like Mother's Day and that sort of thing. So they're not here full time, but they come and go. Oh,
@@ -2103,8 +2109,17 @@ Do you think you'll do it soon?
 [02:08:40] Art Bell:  
 When the spirit, so to speak, moves.
 
-[02:08:43] Unknown Speaker 2:  
-Okay. All right. That's all. Bye. Thank you. Bye.
+[02:08:43] Caller 26 (Jack):  
+Okay.
+
+[02:08:44] Art Bell:  
+All right.
+
+[02:08:44] Caller 26 (Jack):  
+That's all, Art. Bye.
+
+[02:08:45] Art Bell:  
+Thank you. Bye.
 
 [02:08:47] Art Bell:  
 As a matter of fact, I am actually leaving for Europe. By the way, it's toll-free to call from Transylvania. Just get the AT&T USA direct number from Transylvania, And then, or get the AT&T operator and call 800-893-0903 from Transylvania or anywhere else around the world. We really do have a toll free international line. I always forget to mention it. AT&T USA direct operator or access number, and then 800-893-0903. And good morning on my vampire line. You're on the air. Hello. Goodbye. Wildcard line. You're on the air. East of the Rockies. You're on the air.
@@ -2575,13 +2590,31 @@ Are you a vampire?
 I'm every bit of as much of a vampire as a lot of the callers you've had, because I hate to break the bad news, but they're basing. But.
 
 [02:23:42] Art Bell:  
-All right, you're not a vampire. So, I canceled you. That is only a vampire line. People claiming to be vampires. So you want to rain on the vamps’ parade? Do it on a different line. That is the vampire only line, and that is area code 702-727-1222, and you are on the air. Hello. Hello. There you are. Yeah. Yes. Are you there?
+All right, you're not a vampire. So, I canceled you. That is only a vampire line. People claiming to be vampires. So you want to rain on the vamps’ parade? Do it on a different line. That is the vampire only line, and that is area code 702-727-1222, and you are on the air. Hello. Hello.
+
+[02:24:09] Caller 33 (Michael):  
+There you are.
+
+[02:24:10] Art Bell:  
+Yeah. Yes. Are you there?
 
 [02:24:11] Caller 33 (Michael):  
 Yes, I'm here.
 
 [02:24:13] Art Bell:  
-Okay. Turn your turn your down. Yeah. Turn the turn you off. Yeah. Please. Where are you?
+Okay. Turn your, turn your—
+
+[02:24:14] Caller 33 (Michael):  
+Turn you down.
+
+[02:24:15] Art Bell:  
+Yeah. Turn the—
+
+[02:24:16] Caller 33 (Michael):  
+Turn you off.
+
+[02:24:17] Art Bell:  
+Yeah. Please. Where are you?
 
 [02:24:21] Caller 33 (Michael):  
 I'm in Athens, Alabama.
@@ -2595,7 +2628,7 @@ Michael.
 [02:24:25] Art Bell:  
 The Deep South. Are you a vamp?
 
-[02:24:28] Unknown Speaker 3 (recording):  
+[02:24:28] Unknown Speaker 1 (recording):  
 Call the wild card lines, area 702-727-1295.
 
 [02:24:32] Art Bell:  
@@ -3648,21 +3681,40 @@ By the way, that's one. One. One thing you should do is concentrate on the topic
 [03:12:29] Art Bell:  
 I have.
 
-[03:12:29] Unknown Speaker 4:  
-And
-
-[03:12:30] Unknown Speaker 5:  
-And
+[03:12:29] Caller 49:  
+And... and concentrate on—
 
 [03:12:30] Art Bell:  
-Concentrate on. If you're a listener, on the unknown.
+If you're a listener—
 
-[03:12:33] Caller 49:  
-Well, if you're a listener, you know that. Well, no, I'm. I'm. You know, I'm. This is really my second night listening, but I've been familiar with you from certain people. Number one, word of mouth. Okay, number one, this vampire stuff. A lot of this stuff. I'm sure you're a smart enough guy to understand that all of these people are full of crap. I don't understand that at all. Well, okay then. You you must You must be able to understand patterns in people's voice and actions. For instance, look at the you
+[03:12:32] Caller 49:  
+On the unknown.
+
+[03:12:33] Art Bell:  
+Well, if you're a listener, you know that.
+
+[03:12:35] Caller 49:  
+Well, no, I'm. I'm. You know, I'm. This is really my second night listening, but I've been familiar with you from certain people. Number one—
+
+[03:12:43] Art Bell:  
+Word of mouth, huh?
+
+[03:12:44] Caller 49:  
+Okay, number one, this vampire stuff. A lot of this stuff. I'm sure you're a smart enough guy to understand that all of these people are full of crap.
+
+[03:12:54] Art Bell:  
+I don't understand that at all.
+
+[03:12:55] Caller 49:  
+Well, okay then. You you must You must be able to understand patterns in people's voice and actions. For instance, look at the—
 
 [03:13:06] Art Bell:  
-You can understand that. In other words, that's well, it all depends. I mean, you understand that the smarter the person is, the easier it is to recognize pattern.
+No, you, you can understand that. In other words, that's your—
 
+[03:13:08] Caller 49:  
+Well, it all depends. I mean, you understand that the smarter the person is, the easier it is to recognize patterns.
+
+[03:13:12] Art Bell:  
 In other words, that's your opinion, and that's fine. You can have yours. Don't tell me what mine must be.
 
 [03:13:17] Caller 49:  

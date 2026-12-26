@@ -1279,7 +1279,7 @@ Well, it's not the creator. Well, look, we're out of time, Mel. You get the hono
 [00:41:18] Mel Waters:  
 From the hole. It is good night to everyone from coast to coast.
 
-[00:41:22] Unknown Speaker 1:  
+[00:44:20] Unknown Speaker 1:  
 This is the CBC Radio Network.
 
 [00:44:23] Art Bell:  
@@ -2564,7 +2564,7 @@ I've been listening to your show for like about six months, and I think you're a
 Whatever you want, sir.
 
 [01:59:29] Caller 18 (Joe):  
-Oh, okay. Well, I believe that guy compared to another guy that talked about a story about a UFOs.
+Oh, okay. Well, I believe that guy compared to that other guy that talked about that story about UFOs.
 
 [01:59:37] Art Bell:  
 I beg your pardon?
@@ -2572,11 +2572,14 @@ I beg your pardon?
 [01:59:39] Caller 18 (Joe):  
 Yeah, but a couple nights ago, I'm a little bit excited though. This is first.
 
-[01:59:45] Art Bell:  
-Call toll free 1-800-618-8255. No, no, no, no. You're not allowed to use your last name on the air.
+[01:59:45] Unknown Speaker 2:  
+Call toll free 1-800-618-8255.
+
+[01:59:51] Art Bell:  
+No, no, no, no. You're not allowed to use your last name on the air.
 
 [01:59:53] Caller 18 (Joe):  
-Oh, not oh.
+Oh, I'm not? Oh...
 
 [01:59:54] Art Bell:  
 So I just had to take all that out. So let's start again. Your name is Joe?

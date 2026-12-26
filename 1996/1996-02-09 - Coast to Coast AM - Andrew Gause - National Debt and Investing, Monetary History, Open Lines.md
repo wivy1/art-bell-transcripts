@@ -829,7 +829,7 @@ Thank you.
 [00:55:08] Caller 4:  
 I just wanted to tell your guest that I certainly agree with everything you said about you know stockpiling your food and all that stuff. Very important. But as far as investing, do you place any importance, sir, on investing in the book *Miss America* by Howard Stern.
 
-[00:55:26] Art Bell:  
+[00:55:26] Unknown Speaker 1 (recording):  
 First time callers, area 702-727-1222.
 
 [00:55:34] Andrew Gause:  
@@ -2967,16 +2967,22 @@ And I have North American Trading, which is my sponsor and sells gold.
 I know they do.
 
 [02:49:42] Art Bell:  
-A lot of people sell gold. Yeah,
+A lot of people sell gold.
 
 [02:49:44] Caller 34 (Jim):  
-But gold is only suppose. Well, I shouldn't say this. I'm a CPA.
+Yeah, but gold is only suppose— Well, I shouldn't say this. I'm a CPA.
 
 [02:49:49] Unknown Speaker 1 (recording):  
 Call the Wild Card Lines, area 702-727-1295.
 
 [02:49:55] Art Bell:  
-Well, all right now, you know, sir, I've got to ask you something. I don't mind taking a tough call. All right, I don't mind taking a tough call. Thank you. But either A, you are drunk again, or B, you're not aware that you can't use that kind of language on the radio. I don't know which it is. You tell me.
+Well, all right now, you know, sir, I've got to ask you something. I don't mind taking a tough call. All right, I don't mind taking a tough call.
+
+[02:50:03] Caller 34 (Jim):  
+Thank you.
+
+[02:50:03] Art Bell:  
+But either A, you are drunk again, or B, you're not aware that you can't use that kind of language on the radio. I don't know which it is. You tell me.
 
 [02:50:12] Caller 34 (Jim):  
 I be honest with you, I felt that that...
