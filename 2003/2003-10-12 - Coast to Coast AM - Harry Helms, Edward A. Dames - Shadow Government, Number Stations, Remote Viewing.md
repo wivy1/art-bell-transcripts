@@ -816,13 +816,19 @@ And the fact that you did that was documented on Japanese TV.
 TV Asahi Channel 10, about oh 20 million to 40 million viewers.
 
 [00:56:40] Art Bell:  
-Wow. All right. All right. Let's dive into some of the material that you've sent me. I sort of read this as a tease in the first hour, but wow, some of this is pretty heavy stuff. An extraterrestrial. You know what? Before I even just reading that sentence makes me want to ask this question. I mean, here you were in the military, and the military is going be looking for gas canisters, terrorist activity. The CIA is going to want to know about its operatives that might be in danger. Whatever it is, all these different things the military and CIA would want to know. And here you are. You must have had some rough days with the CIA. I mean, going after targets that they wouldn't want a thing in the world to do with, like extraterrestrials or perhaps even their own secret stuff out at Area 51. God knows where you may have roamed with your remote viewers. But you started assigning these fun targets and started to get out of control. I imagine you had some tough moments, didn't you, with your CIA bosses?
+Wow. All right. All right. Let's dive into some of the material that you've sent me. I sort of read this as a tease in the first hour, but wow, some of this is pretty heavy stuff. An extraterrestrial. You know what? Before I even just reading that sentence makes me want to ask this question. I mean, here you were in the military, and the military is going to be looking for gas canisters, terrorist activity. The CIA is going to want to know about its operatives that might be in danger. Whatever it is, all these different things the military and CIA would want to know. And here you are. You must have had some rough days with the CIA. I mean, going after targets that they wouldn't want a thing in the world to do with, like extraterrestrials or perhaps even their own secret stuff out at Area 51. God knows where you may have roamed with your remote viewers. But you started assigning these fun targets and started to get out of control. I imagine you had some tough moments, didn't you, with your CIA bosses?
 
 [00:57:45] Edward A. Dames:  
-Art the not all of those UFO related targets were initiative on my part. Many times, agencies, particularly you know the National Reconnaissance Office, the UFOs are real.
+Art, the- not all of those UFO related targets were initiative on my part. Many times-
+
+[00:57:54] Art Bell:  
+Mm.
+
+[00:57:54] Edward A. Dames:  
+Agencies, particularly, you know, the National Reconnaissance Office, would- The UFOs are real. I mean, you know that.
 
 [00:57:59] Art Bell:  
-You're telling me the NRO assigned you tasks in that area.
+You're telling me the NRO assigned you tasks in that area?
 
 [00:58:04] Edward A. Dames:  
 The way they did it was to hand off enigmatic photographic evidence to scientists. One of them was Dr. Hal Puthoff. I would meet Hal Puthoff off campus,

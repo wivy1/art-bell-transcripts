@@ -2052,7 +2052,7 @@ Real quick!
 [02:06:19] Caller 27:  
 And we're taking off down the street. And I almost hit that woman with the face. And when I got home, we pulled out the note, and it said, "Nice to meet you."
 
-[02:06:25] Art Bell:  
+[02:06:31] Art Bell:  
 The young and the stupid.
 
 [02:07:01] Caller 28:  
