@@ -758,7 +758,7 @@ Sure.
 In a sense, right? So, what about that?
 
 [01:51:26] Neal Adams:  
-Would be true if a planet is spinning, it creates electromagnetic fields within itself, and it will create energy inside the Earth. And it - essentially, what you're saying is that meteorites are assembled from stuff that comes from the sun. Remember, there's, and when I say this again, some people are going to have to look it up. A hundred six hundred million tons of stuff comes from the sun per second. Okay, we'll say on average four hundred million tons of electrons and ions, which are the what make up atoms, which is matter, comes from the sun. You can write that down: four hundred million tons per second. You multiply that back by four point five billion years. That's a number with a lot of zeros at the end of it.
+Would be true if a planet is spinning, it creates electromagnetic fields within itself, and it will create energy inside the Earth. And it - essentially, what you're saying is that meteorites are assembled from stuff that comes from the sun. Remember, there's, and when I say this again, some people are going to have to look it up. A hundred six hundred million tons of stuff comes from the sun per second. Okay, we'll say on average four hundred million tons of electrons and ions, which are the what make up atoms, which is matter, comes from the sun. You can write that down: four hundred million tons per second. You multiply that back by 4.5 billion years. That's a number with a lot of zeros at the end of it.
 
 [01:52:15] Art Bell:  
 You betcha.

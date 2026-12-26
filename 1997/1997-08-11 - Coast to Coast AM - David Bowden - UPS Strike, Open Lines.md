@@ -47,7 +47,7 @@ And when the part-timers work, like I said, they're never guaranteed that they'l
 How do you feel about the president not stepping in on this one?
 
 [00:22:28] Caller 1:  
-Well, basically, he's a Teamsters. He's a labor president, and also too, the Teamsters donated two point four million to the campaign.
+Well, basically, he's a Teamsters. He's a labor president, and also too, the Teamsters donated 2.4 million to the campaign.
 
 [00:22:37] Art Bell:  
 Mm-hmm. I found it rather incredible that the president stepped in and stopped the baseball strike.
@@ -266,7 +266,7 @@ Well, if this goes on a whole lot longer, we all lose.
 Absolutely, oh I hear you. I really feel for the small business owners that are you know stuck between a rock and a hard place. What can they do? It's we're in the same position, you know. I mean, we're just pawns. We are just pawns in the big top. Few players game that the fat cats are controlling this whole thing. I think it's political too, with you know, with Clinton and I don't know. I've heard many rumors about Carey and you know the political contributions, but we're just kept in the dark. And
 
 [00:33:20] Art Bell:  
-Well, at this point, I almost refuse to believe that two point four million or not-that's really not in the larger scheme of things a hell of a lot of money was given to the president from the union's fine. The president's a lame duck. The president doesn't owe anybody anything, and it seems to me this is becoming enough of a national emergency that if this does not trigger Taft-Hartley, I can't imagine what would.
+Well, at this point, I almost refuse to believe that 2.4 million or not-that's really not in the larger scheme of things a hell of a lot of money was given to the president from the union's fine. The president's a lame duck. The president doesn't owe anybody anything, and it seems to me this is becoming enough of a national emergency that if this does not trigger Taft-Hartley, I can't imagine what would.
 
 [00:33:47] Caller 2 (Jeff):  
 You know, it's a very serious situation, and I think that, like I say, just a few people are. It's almost like a personal vendetta. It seems like you know there's personalities involved, and it's a shame that it. Everybody in the whole United States is having to, you know, watch what's going on between a few people, and it's. I guess that's the way it's always been.

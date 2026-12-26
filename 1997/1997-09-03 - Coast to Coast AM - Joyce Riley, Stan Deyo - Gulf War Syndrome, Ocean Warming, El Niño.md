@@ -86,7 +86,7 @@ That's correct. Now that's according to Paul Rodriguez of the Washington Times, 
 That's unbelievable. Seven hundred thousand. That's more troops than we sent to the Gulf War.
 
 [00:11:48] Joyce Riley:  
-Well, we sent approximately that that amount, and over the remaining two years subsequent to that, we sent close to one point one million.
+Well, we sent approximately that that amount, and over the remaining two years subsequent to that, we sent close to 1.1 million.
 
 [00:11:55] Art Bell:  
 Sure.

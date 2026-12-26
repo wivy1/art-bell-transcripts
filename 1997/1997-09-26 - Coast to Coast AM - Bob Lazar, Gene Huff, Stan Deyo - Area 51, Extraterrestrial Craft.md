@@ -2084,10 +2084,10 @@ Well, there was. There's, it's not really a set, as I said, frequency or wavelen
 Yeah, indeed.
 
 [03:36:39] Bob Lazar:  
-There was a an apparent carrier wave, and that was, I believe, of extremely low frequency. Not to say that this is the gravitational wave, but it was in the area of seven point four six or seven point two. Do you remember what the exact number was, Gene?
+There was a an apparent carrier wave, and that was, I believe, of extremely low frequency. Not to say that this is the gravitational wave, but it was in the area of 7.46 or 7.2. Do you remember what the exact number was, Gene?
 
 [03:36:54] Gene Huff:  
-Yeah, seven point four six hertz at a one micron bandwidth or something like that.
+Yeah, 7.46 hertz at a one micron bandwidth or something like that.
 
 [03:36:59] Bob Lazar:  
 All right. At almost 3 o'clock in the morning, my IQ drops about fifty points.

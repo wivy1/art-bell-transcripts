@@ -275,7 +275,7 @@ They are. They really are. There, I've never in my life seen anything like those
 Isn't that something? It's very difficult for me to look at that and think it's just random, absolute chance. But that's a personal point of view. So yes, I do believe that there is some higher form that I understand, and if you wish to call it God, that's fine.
 
 [00:36:34] Art Bell:  
-Okay, I've got a story here that basically says astronomers are now puzzled by the age of stars, and they seem to have found some stars that are one to one point five billion years older, they say, than the universe itself ought to be. And under the model that you have described, that would be impossible.
+Okay, I've got a story here that basically says astronomers are now puzzled by the age of stars, and they seem to have found some stars that are 1 to 1.5 billion years older, they say, than the universe itself ought to be. And under the model that you have described, that would be impossible.
 
 [00:36:56] Richard Berendzen:  
 It sure would, and this is illustrating what, to some non-scientists, appears to be a real problem in astronomy, and there's therefore something wrong. I look at it the other way around. I see it as a real opportunity for astronomy and physics. In fact, I think it's just terribly exciting. Whenever you come to this kind of strange paradox, what it usually suggests in the history of science is that you're on the verge of a major breakthrough. When you find stars that are older than the universe, obviously there's something wrong. Either we don't have the right age for the universe, we don't have the right age for stars, or both.

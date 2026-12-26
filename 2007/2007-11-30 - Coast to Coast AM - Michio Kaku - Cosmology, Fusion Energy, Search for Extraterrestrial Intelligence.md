@@ -896,7 +896,7 @@ Right. So in other words, we're entering the golden age of SETI. Before it was, 
 Well, again, I'm going to come right back to this question: What are the odds of detecting relatively incidental transmissions?
 
 [01:35:11] Michio Kaku:  
-I would give it a few percent. Okay, Given the fact that there are a lot of stars to look for, I would say that for the first time we have a shot now. The probability is no longer point zero zero zero one of finding evidence of intelligent life. I think it's a few percent. That doesn't mean we're going to find it.
+I would give it a few percent. Okay, Given the fact that there are a lot of stars to look for, I would say that for the first time we have a shot now. The probability is no longer 0.0001 of finding evidence of intelligent life. I think it's a few percent. That doesn't mean we're going to find it.
 
 [01:35:32] Art Bell:  
 Right. Even looking at our own incidental transmissions, how far out do you suppose it's realistic to imagine somebody could be receiving signals from Earth?

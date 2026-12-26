@@ -708,13 +708,13 @@ I think that, speaking as a Jew, speaking as behalf of something I've been told 
 Now, naturally, that would be while I may not agree with everything you said there, I certainly think the U.S. would be more appropriately the arm of action in this case. Otherwise, you know, who knows what might happen? We might end up with a whole new Middle East war.
 
 [00:51:39] Howard Bloom:  
-Well, again, if one if there's just one nuclear weapon exploded anywhere in Israel, there goes the entire country, the whole thing. We in America are led to believe that Israel is huge, and many of the people I've talked to in the United States believe that. I've asked people, which are there more of in this world, Muslims or Jews? And people have said to me, "Well, they're about the same, aren't they?" No, there are between one point two billion and one point six billion Muslims, depending on who's counting.
+Well, again, if one if there's just one nuclear weapon exploded anywhere in Israel, there goes the entire country, the whole thing. We in America are led to believe that Israel is huge, and many of the people I've talked to in the United States believe that. I've asked people, which are there more of in this world, Muslims or Jews? And people have said to me, "Well, they're about the same, aren't they?" No, there are between 1.2 billion and 1.6 billion Muslims, depending on who's counting.
 
 [00:52:10] Art Bell:  
 Right.
 
 [00:52:10] Howard Bloom:  
-The one point six figure comes from a speech made by an imam just Friday, and there are fewer Jews in the world again than the population of Cairo, the population of just one Islamic city.
+The 1.6 figure comes from a speech made by an imam just Friday, and there are fewer Jews in the world again than the population of Cairo, the population of just one Islamic city.
 
 [00:52:24] Art Bell:  
 No, I've been to Israel. I have no problem agreeing with you. I mean, one nuclear weapon. One nuclear weapon.
