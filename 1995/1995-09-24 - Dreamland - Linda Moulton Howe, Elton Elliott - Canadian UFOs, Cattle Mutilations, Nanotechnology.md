@@ -1168,7 +1168,7 @@ I mean, it. Any anything that that can that can alter what you look like, how sm
 Color of your eyes,
 
 [01:23:58] Elton Elliott:  
-The color of your eyes. We haven't even talked about about one of the most profound impacts of nanotechnology, and
+The color of your eyes. We haven't even talked about one of the most profound impacts of nanotechnology, and
 
 [01:24:05] Art Bell:  
 That would be

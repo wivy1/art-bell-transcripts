@@ -374,7 +374,7 @@ Well, it's odd. Is is our situation there is is is a little strange? It's a litt
 Mr. Ambassador. Is it worth it really, though, for us to fool with the situation just for President Clinton's presidential ambitions here?
 
 [00:46:09] Andrew Killgore:  
-Huh. Well, mostly people who've mixed around and tried to help, quote unquote, help the Kurds, are playing some sort of a game. Not so much designed to help the Kurds, but to grind their own axes. Has been my my impression. The Kurds have been revolting ever since when they were established, when Iraq was established, at the end of of World War One, when when the Ottoman Empire collapsed,
+Huh. Well, mostly people who've mixed around and tried to help, quote unquote, help the Kurds, are playing some sort of a game. Not so much designed to help the Kurds, but to grind their own axes. Has been my my impression. The Kurds have been revolting ever since when they were established, when Iraq was established, at the end of World War One, when when the Ottoman Empire collapsed,
 
 [00:46:37] Art Bell:  
 I don't think anybody cares about the Kurds. I mean, you pretty well documented where they're located, and a lot of people give lip service to caring about the Kurds. Right. That that that's right. But it seems only in pursuit of other objectives.
@@ -2807,7 +2807,7 @@ Hi, Art. How you doing?
 Okay.
 
 [03:14:39] Caller 36:  
-I'm calling from from Salt Lake, where your Chupacabra affiliate just was. And now,
+I'm calling from Salt Lake, where your Chupacabra affiliate just was. And now,
 
 [03:14:45] Art Bell:  
 Is that a talented group of people up there, or what?

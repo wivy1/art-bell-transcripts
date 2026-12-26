@@ -925,7 +925,7 @@ Well, I would also say in New Orleans, you're on the front lines.
 [01:24:38] Caller 5 (Darlene Miller):  
 Yes, exactly. I called into a talk show about a week ago, and when I mentioned that, a lot of callers behind me called in and were furious. And that's the deception. They have been deceived. And I like when Mr. Brown used that word "deceived" because that is exactly what is going on.
 
-As, as much as I don't want to sound like a preacher or what have you, I think the more you get into the Word of God, the more He reveals to you the spiritual things, those spiritual mysteries that you can begin to see spiritually the things that are happening, the things that are Antichrist.
+As much as I don't want to sound like a preacher or what have you, I think the more you get into the Word of God, the more He reveals to you the spiritual things, those spiritual mysteries that you can begin to see spiritually the things that are happening, the things that are Antichrist.
 
 You mention evil evil demons and devils. Well, there is only one devil, and he has a host of demons that he dispatches to do all of his demonic activities. Also, the angels are there to combat those. That's also a warfare going on as we speak, as we talk. There, there may be angels sitting right by you listening, and just big airway that you have or belt. It's great because he wants his word. God wants his word to get out to as many people as possible.
 
@@ -945,7 +945,7 @@ All right, economically, politically, I would say the new world order is on the 
 [01:28:24] Michael H. Brown:  
 Well, certainly it doesn't have to be. Or will it be? It's very, very dangerous. Art, I got to be honest with you. I'm wary of the, I'm wary a lot of times of the United Nations and what they propagate. Indeed. Because if if you put if you have anything that can control a world from a single source, you have to be wary that that single source is going to end up being evil.
 
-Throughout history, the world has never been united as as one world, and you're right. There are movements in that direction. There are some frightening things that when you look at what's happening in Brussels with unifying Europe, when you look at the trade agreements and so forth.
+Throughout history, the world has never been united as one world, and you're right. There are movements in that direction. There are some frightening things that when you look at what's happening in Brussels with unifying Europe, when you look at the trade agreements and so forth.
 
 I don't want to be paranoid because I think we can you know we can start to be a Chicken Little here sometimes, but on the other hand, look around you. What's going on here with this globalism? And what bothers me is that when you do have globalism, like United Nations religious program, they have a spiritual program that tries to unify religion. They always try to unify it under pagan belief system, and there's a real anti-Christian bent.
 
@@ -1581,7 +1581,7 @@ Yeah, I just want to remind Charlie that Robin Hood stole from corrupt socialist
 It's a good point.
 
 [02:27:00] Caller 15:  
-Also about New Orleans, I hope that people with common sense. If the city can't be straightened out, then people should. I think people would be a lot better if they thought of living out in the country. I think if people are going to start getting in groups and doing more of that, as as the years go by.
+Also about New Orleans, I hope that people with common sense. If the city can't be straightened out, then people should. I think people would be a lot better if they thought of living out in the country. I think if people are going to start getting in groups and doing more of that, as the years go by.
 
 [02:27:21] Art Bell:  
 I again echoing what my guest said. The knocks are coming at the door pretty hard now, and I too think something is in the wind. Something big is going to happen.
