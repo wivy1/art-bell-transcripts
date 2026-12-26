@@ -224,13 +224,37 @@ Well, you know what it reminds me of, sir, is the West Nile virus. The kind of w
 Well, West Nile, you mean? Yes.
 
 [00:30:47] Caller 5 (Dean):  
-Yes, sir. Yeah, of course. One thing I would like to say, and I'll end this conversation by saying that you started off this last half of the first hour with the song Riders on the Storm. Yes, sir. That song actually, ironically, flashed me back to the point where I started actually looking for how you say a moment of clarity. Do you remember? Recall in 1989 when there was a CNN camera crew stuck in a truck being chased by a tornado and they got trapped underneath a bridge?
+Yes, sir.
+
+[00:30:47] Art Bell:  
+Yeah, of course.
+
+[00:30:48] Caller 5 (Dean):  
+And one thing I would like to say, and I'll end this conversation by saying that you started off this last half of the first hour with the song Riders on the Storm.
+
+[00:30:55] Art Bell:  
+Yes, sir.
+
+[00:30:56] Caller 5 (Dean):  
+That song actually, ironically, flashed me back to the point where I started actually looking for how you say a moment of clarity. Do you remember? Recall in 1989 when there was a CNN camera crew stuck in a truck being chased by a tornado and they got trapped underneath a bridge?
 
 [00:31:08] Art Bell:  
 I remember it graphically as I've watched that many times.
 
 [00:31:12] Caller 5 (Dean):  
-Yes, sir. That was what they actually they call that the finger of God. In fact, that was the day in 1989 I started recording live television and CNN, and then the Berlin Wall came down, Russia, the whole Gulf War situation, the election, and in fact I started putting the putting actually say the pieces together. Well, I kind of took a break for a while during the Clinton era, but I came back again and started recording in 1999, and then I went back again. Almost far back was like when William McKinley was standing in front of a crowd in 1896 talking about the gold standard. And if you look at the past, that you actually start putting the pieces together, including the actions after World War One and World War Two, 30 in 1948, you actually see that clarity that you get from now, because that's one thing we don't do anymore, sir. We don't put the pieces together each day. We get a story that replaces yet another story. You've got it. And if you bring up the past, often it's like, well, that's just the past, and it doesn't connect. But it truly does connect, sir, if you put the pieces together.
+Yes, sir. That was what they actually they call that the finger of God. In fact, that was the day in 1989 I started recording live television and CNN, and then the Berlin Wall came down, Russia, the whole Gulf War situation, the election, and in fact I started putting the putting actually say the pieces together. Well, I kind of took a break for a while during the Clinton era, but I came back again and started recording in 1999, and then I went back again. Almost far back was like when William McKinley was standing in front of a crowd in 1896 talking about the gold standard. And if you look at the past, that you actually start putting the pieces together, including the actions after World War One and World War Two, 30 in 1948, you actually see that clarity that you get from now, because that's one thing we don't do anymore, sir. We don't put the pieces together. Each day
+
+[00:31:51] Art Bell:  
+Right.
+
+[00:31:51] Caller 5 (Dean):  
+we get a story that replaces yet another story.
+
+[00:31:54] Art Bell:  
+You've got it.
+
+[00:31:54] Caller 5 (Dean):  
+And if you bring up the past, often it's like, well, that's just the past, and it doesn't connect. But it truly does connect, sir, if you put the pieces together.
 
 [00:32:00] Art Bell:  
 Well, you're sure not suffering for any material now, are you?

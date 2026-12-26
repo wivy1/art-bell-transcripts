@@ -565,13 +565,19 @@ Let him finish and then you make one.
 Sorry.
 
 [01:33:01] Stephen Rorke:  
-I'm sorry. I was just about to, you know, congratulate you on correcting me. I'm not one of these guys who pretends I'm right about everything. I'm a pretty quick study, but there's a lot to know with all this. So, you know, there's every possibility I'm wrong about that.
+I'm sorry. I was just about to, you know, congratulate you on correcting me. I'm not one of these guys who pretends I'm right about everything. I'm a pretty quick study, but there's a lot to know with all this. So, you know, there's every possibility I'm wrong about that. And-
 
 [01:33:14] Caller 3 (Bob):  
 Art, may I make a couple? One more point.
 
 [01:33:16] Stephen Rorke:  
-Oh, okay. I wasn't quite done, but yeah, you go ahead. Why would I want to talk? Go ahead.
+Oh, okay. I wasn't quite done, but yeah, you go ahead.
+
+[01:33:18] Caller 3 (Bob):  
+I'm sorry.
+
+[01:33:18] Stephen Rorke:  
+Why would I want to talk? Go ahead.
 
 [01:33:19] Caller 3 (Bob):  
 No, no. I'm sorry. I'm not used to this. I apologize, doctor. I will stop.
@@ -583,10 +589,10 @@ No, you go right ahead.
 Okay. One thing is, please consider the fact that on the moon, the Earth is blindingly bright as far as an object in the sky, vastly brighter than the moon. Is it possible that Earthshine was responsible for the anomalous brightenings during these photographs?
 
 [01:33:39] Stephen Rorke:  
-Okay. Can I? I'm going to give a complete answer if you're okay with that? Okay.
+Okay. Can I? I'm going to give a complete answer if you're okay with that? Okay?
 
 [01:33:46] Art Bell:  
-Yeah.
+Go ahead. Yeah.
 
 [01:33:46] Stephen Rorke:  
 Okay.

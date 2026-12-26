@@ -1617,7 +1617,7 @@ Right, but you had asked, "Will we get a warning?"
 I did. Well, well. I mean, in sort of a general way, I have. Yeah, sure. If a comet were to hit Earth, would we know about it? Yeah.
 
 [02:06:43] Caller 17:  
-Well, on your program, Ted Flynn was on.
+Well, on April 23rd, on your program, Ted Flynn was on.
 
 [02:06:52] Art Bell:  
 Yes.

@@ -1252,7 +1252,7 @@ Mr. Donaldson, do you want to be subpoenaed?
 Oh, I don't care. You mean by them? Yeah.
 
 [02:28:33] Art Bell:  
-Yeah. Yes.
+Yes.
 
 [02:28:34] William S. Donaldson:  
 Oh, sure. I mean, I'm not sure. I was wondering who you meant was going to subpoena me. But, sure, in fact, I would expect that I would be in a committee hearing.

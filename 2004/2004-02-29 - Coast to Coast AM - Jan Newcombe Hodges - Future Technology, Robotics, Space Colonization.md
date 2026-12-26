@@ -2112,16 +2112,16 @@ Okay.
 You kind of glimpsing into my world a little bit there now, are you? Can see my, my life.
 
 [01:58:07] Art Bell:  
-Yes, I can. Yeah. And I think you probably lead a very interesting life. I would imagine. And you really think that you are in control of this technology? That it's not going? That they are not going to misuse it? In what way can you prevent that? Simply by giving, not giving all of the right details or what? Yes.
+Yes, I can. Yeah. And I think you probably lead a very interesting life. I would imagine. And you really think that you are in control of this technology? That it's not going? That they are not going to misuse it? In what way can you prevent that? Simply by giving, not giving all of the right details or what?
 
 [01:58:35] Jan Newcombe Hodges:  
-Yes.
+Yes. Yes.
 
 [01:58:36] Art Bell:  
-The
+Uh-huh.
 
 [01:58:37] Jan Newcombe Hodges:  
-We mentioned earlier about the length of information that can be transmitted, such as from RFID tags.
+The- We mentioned earlier about the length of information that can be transmitted, such as from RFID tags.
 
 [01:58:45] Art Bell:  
 Yes.

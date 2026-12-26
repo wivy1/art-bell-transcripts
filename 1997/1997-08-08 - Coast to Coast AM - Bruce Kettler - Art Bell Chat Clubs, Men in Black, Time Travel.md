@@ -3230,7 +3230,13 @@ Yeah, I believe I believe it. I believe it. Of course, a lot of things go unrepo
 Exactly. We had a bit of a runabout one summer where we had quite a few people wound up coming through our services, and they had all died the same way, and they all worked around the same ring of people. And after a while, there was only one person left from this company. Now they don't live in this country.
 
 [02:31:36] Art Bell:  
-Can you elaborate a little bit more? Yes.
+Can you
+
+[02:31:39] Caller 22 (Dave):  
+Elaborate a little bit more?
+
+[02:31:40] Art Bell:  
+Yes.
 
 [02:31:41] Caller 22 (Dave):  
 Well, it was just a ring of people who did some contracting for building highways and roads and things.

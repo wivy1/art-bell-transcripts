@@ -1812,7 +1812,7 @@ Okay,
 I told my mother. I said, "You know what?"
 
 [02:28:14] Art Bell:  
-I'm failing to get your point. Evelyn, did you get something out of that? I didn't.
+I'm sorry, I'm failing to get your point. Evelyn, did you get something out of that? I didn't.
 
 [02:28:19] Evelyn Paglini:  
 No, because the first thing I would have asked is, you know, how did he feel when he saw this? Was there anybody that died recently? Could have been a communication of a spirit or a dearly departed, I'm not getting any information.

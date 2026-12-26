@@ -1311,7 +1311,7 @@ What do you need an engraved invitation? Yeah.
 Well,
 
 [02:11:19] Stan Deyo:  
-They say the 11th of October in this Philippines kind thing. He said there's going to be a volcano erupting. He saw a huge earthquake on the 11th of October on the west coast somewhere.
+They say the 11th of October in this Philippines guy thing. He said there's going to be a volcano erupting. He saw a huge earthquake on the 11th of October on the west coast somewhere.
 
 [02:11:29] Art Bell:  
 Well, gee whiz, we've only got three days. Well, all right. Listen, you two. I know that you've got the book out, Holly. The book is not in American bookstores, and so I would like to ask you what people can do to get your book.
@@ -1878,10 +1878,22 @@ Yes, John. Certainly, we've approached it from a scientific view to now then try
 I know John's gone.
 
 [02:40:00] Stan Deyo:  
-Oh, is he gone? All right.
+Oh, is he gone?
 
 [02:40:01] Art Bell:  
-So anyway,
+Yeah.
+
+[02:40:01] Stan Deyo:  
+All right.
+
+[02:40:01] Art Bell:  
+So
+
+[02:40:02] Stan Deyo:  
+Anyway,
+
+[02:40:02] Art Bell:  
+tell him.
 
 [02:40:03] Stan Deyo:  
 Well anyway, you can probably hear. What we're doing is we've been going to a lot of sources trying to figure out and where people say this is the way interpret, that's the way interpret, and we've tried to put those areas on there. And Holly's done a really good job of it to show well, one group says this, one group says that, but either way, here is what signs to look for in the heavens or in the earth, what events, and certainly the sun misbehaving plays a very big part, and so do falling asteroids or meteor in the revelations. So,

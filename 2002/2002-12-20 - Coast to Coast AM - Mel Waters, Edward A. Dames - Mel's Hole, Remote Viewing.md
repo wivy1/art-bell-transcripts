@@ -1384,7 +1384,13 @@ Stopped me too.
 It's allegorically and metaphorically the way I feel.
 
 [01:23:00] Art Bell:  
-And it's totally, I mean, it's totally out of character for Sylvia. I mean, is it? Oh yeah.
+And it's totally, I mean, it's totally out of character for Sylvia. I mean,
+
+[01:23:06] Edward A. Dames:  
+Is it?
+
+[01:23:06] Art Bell:  
+Oh yeah.
 
 [01:23:07] Edward A. Dames:  
 I don't know her that well.
@@ -1393,7 +1399,7 @@ I don't know her that well.
 Totally out of character.
 
 [01:23:09] Edward A. Dames:  
-King show. I know he likes her.
+Larry King show. I know he likes her.
 
 [01:23:11] Art Bell:  
 Well, she's liked by millions. Yeah. You know, for the psychic work she does.

@@ -471,16 +471,19 @@ Hello, Art.
 Good evening, Art.
 
 [00:48:22] Art Bell:  
-Great to have you. You two are up north, some place or another, right?
+Hi. Great to have you. You two are up north, some place or another, right?
 
 [00:48:26] Brendan Cook:  
 Yeah, we're in Utah.
 
 [00:48:27] Art Bell:  
-Utah. That's north from me. Okay. Did you, either one of you, or both of you, happen to hear the show that I did with Pam Reynolds? I didn't.
+Utah. That's north from me. Okay. Did you, either one of you, or both of you, happen to hear the show that I did with Pam Reynolds?
+
+[00:48:36] Brendan Cook:  
+I didn't.
 
 [00:48:37] Barbara McBeath:  
-No.
+No, we-
 
 [00:48:38] Art Bell:  
 Oh, that's too bad.
@@ -489,7 +492,7 @@ Oh, that's too bad.
 And I did want to hear it. And I usually I'm either out on a ghost investigation or sleeping.
 
 [00:48:46] Art Bell:  
-I know you two are very, very busy. I know. Well, it was as I described a little while ago. You know, all the blood gone from the body. Maybe there was one thing that I didn't add: no heartbeat and measured, absolutely not one neuron firing, no neural activity, brain death for an hour, death, brain death, no neural activity.
+I know you two are very, very busy. I know. Well, it was as I described a little while ago. You know, all the blood gone from the body. Maybe there was one thing that I didn't add: no heartbeat and measured, absolutely not one neuron firing, no neural activity, brain death for an hour, death, brain death, no neural activity. And this-
 
 [00:49:10] Barbara McBeath:  
 I have heard about her, and I really would have liked to have heard that show.

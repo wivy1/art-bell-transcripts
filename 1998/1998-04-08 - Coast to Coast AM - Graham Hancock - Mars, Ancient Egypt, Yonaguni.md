@@ -254,13 +254,19 @@ Denver.
 Yes, I'm listening to you on 630 AM here.
 
 [00:44:30] Art Bell:  
-Yes, sir. Okay. How? You have a question for Graham? Go ahead.
+Yes, sir. KHOW. You have a question for Graham? Go ahead.
 
 [00:44:33] Caller 1 (Glen):  
-Yes, I do, Graham. I have two quick questions for you regarding Fingerprints of the Gods. Yeah. The first question is: the Great Pyramid is very interesting in terms of its geometry, which requires very accurate measurements of its dimensions, and yet we know that the facing stones from the Great Pyramid have largely been removed. So I'm curious about how that problem was dealt with by the scientists and others who examined it.
+Yes, I do, Graham. I have two quick questions for you regarding Fingerprints of the Gods.
+
+[00:44:40] Graham Hancock:  
+Yeah.
+
+[00:44:40] Caller 1 (Glen):  
+The first question is: the Great Pyramid is very interesting in terms of its geometry, which requires very accurate measurements of its dimensions, and yet we know that the facing stones from the Great Pyramid have largely been removed. So I'm curious about how that problem was dealt with by the scientists and others who examined it. My other question-
 
 [00:45:04] Art Bell:  
-Hold on, sir. One at a time. Go ahead, Graham.
+Well, hold on, sir. One at a time. Go ahead, Graham.
 
 [00:45:07] Graham Hancock:  
 Okay. Yes. Let me reply to that first. Fortunately, some fragments of the original facing stones of the Great Pyramid at the base have survived, and we have quite a lot of the original cladding of the second pyramid near the summit, which has survived. And from this information, it's been possible to do, I believe, highly accurate projections. These have been done by completely orthodox Egyptologists and scientists, which give us the precise dimensions, exterior dimensions of the Great Pyramid before the cladding fell off. It's a relatively routine mathematical problem, and it's been solved fully to my satisfaction. So I think we can count on the dimensions that have been well worked out since the end of the nineteenth century.

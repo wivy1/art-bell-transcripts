@@ -4557,7 +4557,7 @@ No, I can still hear it. So I'm going to have to leave the line. But I appreciat
 Hello, Art. How are you doing?
 
 [03:01:08] Art Bell:  
-Okay.
+Yes. Okay.
 
 [03:01:09] Caller 71:  
 Good. I'm up here in Davidson, Saskatchewan.
@@ -4566,13 +4566,13 @@ Good. I'm up here in Davidson, Saskatchewan.
 Saskatchewan? Yes, sir.
 
 [03:01:14] Caller 71:  
-Yes, sir. I was thinking you had a lady on a little while back talking about a disease that the army caught while they were in Desert Storm.
+Yes, sir. I was thinking you had a lady on a little while back talking about a disease that the army caught while they were in Iran during Desert Storm.
 
 [03:01:27] Art Bell:  
-Yes. Okay.
+Yes.
 
 [03:01:28] Caller 71:  
-Have they looked into the people that came after, like like the oil riggers? They cleaned all that mess up over there.
+Okay. Have they looked into the people that came after, like like the oil riggers? They cleaned all that mess up over there.
 
 [03:01:37] Art Bell:  
 That's right.

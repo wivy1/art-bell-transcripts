@@ -1961,16 +1961,22 @@ Well, mold should you should be able to test mold. In other words, if you put a 
 It seems the most sinister of everything that would drive somebody out of a house and make them sick on the way out.
 
 [02:17:09] Cleve Backster:  
-Well, listen. Once you get, I'm not sure that that is going to be that spiteful, but I don't know either.
+Well, listen. Once you get, I'm not sure that that the mold is going to be that spiteful, but I don't know either.
 
 [02:17:18] Caller 16 (Larry):  
-The other question was, if you're out there having to cut your hedges and trimming trees and stuff like that, is there an equivalence of saying grace before you have to take an
+The other question was, if you're out there having to cut your hedges and trimming trees and stuff like that, is there an equivalence of saying grace before you have to take an armory
 
 [02:17:30] Art Bell:  
-Armory before you commit virtual genocide? Yes.
+Before you commit virtual genocide?
 
-[02:17:36] Cleve Backster:  
-Yeah. The I'm told by people that have looked into this that as long as you envision that you're doing this for the good of the lawn, the overall good, there's not a problem. In other words, it's understandable. Apparently, that the trimming of the hedge and the lawn, etc., is for the overall good.
+[02:17:33] Cleve Backster:  
+Yes.
+
+[02:17:34] Art Bell:  
+Yeah.
+
+[02:17:34] Cleve Backster:  
+Yes. The- I'm told by people that have looked into this that as long as you envision that you're doing this for the good of the lawn, the overall good, there's not a problem. In other words, it's understandable. Apparently, that the trimming of the hedge and the lawn, etc., is for the overall good.
 
 [02:17:54] Art Bell:  
 Are you sure this isn't? You're not just saying this part of it to make us all feel better about what we'd feel otherwise.

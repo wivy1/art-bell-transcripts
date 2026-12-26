@@ -799,13 +799,25 @@ Yeah. Art, talk about the freemen.
 Yes, sir.
 
 [01:07:26] Caller 14:  
-Okay. Wouldn't it be worth putting this on the air and you know discussing it? Yes.
+Okay. Wouldn't it be worth putting this on the air and you know discussing it? You know,
 
 [01:07:34] Art Bell:  
-Yes. The answer is yes. I'm not
+Yes. Yes. The answer is yes. I'm not sure.
 
 [01:07:36] Caller 14:  
-Sure. Yes. The possibility of a revolution. Yes. And
+Stop a-
+
+[01:07:38] Art Bell:  
+Yes.
+
+[01:07:39] Caller 14:  
+The possibility of a revolution?
+
+[01:07:41] Art Bell:  
+Yes.
+
+[01:07:43] Caller 14:  
+And
 
 [01:07:43] Art Bell:  
 I would love to do it. Now, how to do it is another question.

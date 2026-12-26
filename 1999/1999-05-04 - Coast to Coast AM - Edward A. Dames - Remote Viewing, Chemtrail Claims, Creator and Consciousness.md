@@ -810,7 +810,7 @@ No.
 No? That's right.
 
 [01:16:35] Edward A. Dames:  
-No, it is not. It's a universal mind. In fact, it's a misnomer for me to say that we all have individual minds because that- what we are finding out in my laboratory, that is not true. There is only one mind, and there are a number of individual-
+No, it is not. It's a universal mind. In fact, it's a misnomer, Art, for me to say that we all have individual minds because that- what we are finding out in my laboratory, that is not true. There is only one mind, and there are a number of individual-
 
 [01:16:54] Art Bell:  
 But yeah, that sounds synonymous with what I was just saying: a collective, a togetherness, a one giant consciousness.

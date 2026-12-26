@@ -562,7 +562,7 @@ Thank you very much. That was the whole point. And now, the fact that we are bei
 Yes.
 
 [00:58:47] Charles Ostman:  
-Why? Because we would be danger if we'd be like a toddler with a loaded gun stumbling around in their backyard.
+Why? Because we would be dangerous. We'd be like a toddler with a loaded gun stumbling around in their backyard.
 
 [00:58:52] Art Bell:  
 Into their backyard.

@@ -2473,7 +2473,7 @@ Is there any association with Voodoo?
 No, it doesn't have anything to do. Voodoo is-is Haiti.
 
 [03:42:54] Art Bell:  
-Is Haiti? That's right.
+Is Hai- oh, that's right. It's Haiti, okay.
 
 [03:42:55] Caller 25 (Cynthia):  
 Yeah, but in the Caribbean, it's the same type of culture. Like the people who live near to the forest, they claim they see these little creatures, and the people like artists would draw them with a type of floppy hat over their head. And I have a friend. He's of he's from Brazil. He talks about the same things too. He's an artist, and he draws them the same way like we draw them back home.

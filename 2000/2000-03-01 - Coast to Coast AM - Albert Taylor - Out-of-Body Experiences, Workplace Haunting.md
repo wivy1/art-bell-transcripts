@@ -1653,16 +1653,34 @@ Well, you know that thing that you travel with, your soul.
 Mm-hmm.
 
 [01:41:15] Art Bell:  
-How do you know that in the desperation and the bottom where you say you hit, and obviously you were-I mean, the terrible place you were in-and then you have an encounter with an angelic being, and then things do begin to get better, which they did. They begun-they're getting better, right? Right.
+How do you know that in the desperation and the bottom where you say you hit,
+
+[01:41:23] Albert Taylor:  
+Mm-hmm.
+
+[01:41:23] Art Bell:  
+And obviously you were-I mean, the terrible place you were in-
+
+[01:41:25] Albert Taylor:  
+Mm-hmm.
+
+[01:41:26] Art Bell:  
+And then you have an encounter with an angelic being,
+
+[01:41:29] Albert Taylor:  
+Mm-hmm.
+
+[01:41:30] Art Bell:  
+And then things do begin to get better, which they did. They begun-they're getting better, right?
 
 [01:41:33] Albert Taylor:  
-Yes.
+Right. Yes.
 
 [01:41:35] Art Bell:  
-How how can you be absolutely sure that you have not signed a piece of paper, in essence, saying? The
+How how can you be absolutely sure that you have not signed a piece of paper, in essence, saying-
 
 [01:41:47] Albert Taylor:  
-Deal's above.
+With Beelzebub?
 
 [01:41:49] Art Bell:  
 Well, yeah, I mean, you know that you made a deal. Stay right there. Just sign right here, son. You'll be able to leave anytime you want. It's just that the final trip will be to here.
@@ -2244,10 +2262,10 @@ Hey, Art. It's William from Portland.
 Hello.
 
 [02:23:40] Caller 6 (William):  
-Did that entity have leathery feet as well? Yeah.
+Did that entity have leathery feet as well?
 
-[02:23:46] Art Bell:  
-Yeah, and they were cold too.
+[02:23:44] Art Bell:  
+Yeah. Yeah, and they were cold too.
 
 [02:23:47] Caller 6 (William):  
 Albert, I've enjoyed every one of your visits with Art, and I love to hear you guys go at it.
