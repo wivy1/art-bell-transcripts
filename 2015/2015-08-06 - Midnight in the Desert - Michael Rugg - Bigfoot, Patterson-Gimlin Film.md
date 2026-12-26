@@ -2042,7 +2042,7 @@ No, no, no, Art. No, no. But remember that film was made.
 Yes.
 
 [02:25:46] Caller 18 (Duke):  
-What forty years ago? I'm talking about based on the events that occurred when the Patterson film was made.
+What 40 years ago? I'm talking about based on the events that occurred when the Patterson film was made.
 
 [02:25:52] Art Bell:  
 Okay. All right. So, can the Patterson film be nailed down as absolutely authentic? Is the question because of its age?

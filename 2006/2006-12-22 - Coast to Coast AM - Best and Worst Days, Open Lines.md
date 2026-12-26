@@ -978,7 +978,7 @@ Was that right? Did you have any children?
 No. Did no.
 
 [01:55:54] Caller 20 (Stan):  
-Yeah. Well, my wife and I-I'm sorry to say that we lived together for like maybe fourteen years, and then after ten years, you know, before that, I asked her to marry me. So I had 10 years with a wonderful woman.
+Yeah. Well, my wife and I-I'm sorry to say that we lived together for like maybe 14 years, and then after 10 years, you know, before that, I asked her to marry me. So I had 10 years with a wonderful woman.
 
 [01:56:17] Art Bell:  
 Well, that's about all I guess we can ask. I don't know. The Lord has His own way of doing things, and the fact that Ramona was taken from me, there's just no answer for it, and there are no words of consolation when you lose your mate. Many people will try and provide words of consolation, and the only ones that really have any meaning and are true are number one that the only thing that's going to help is time, and number two, something that I did not pay attention to myself, and I just got lucky. Are don't make any important decisions if you lose somebody that close to you for that many years, don't make any important decisions right away. And number two, the only thing, no words are going to help. Everybody's going to say something, and it's all going to be meaningless, except that time will help, and time will be the only thing that will help. West of the Rockies, in Tucson, Arizona, you're on the air.

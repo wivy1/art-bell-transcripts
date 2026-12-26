@@ -1622,7 +1622,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 It is indeed, Dr. James Hardt is my guest, and I guess I bite. It seems like there's a lot of really good science behind this, so I guess I bite. There really is something to his work, maybe even a big something. It certainly is interesting. The results you've heard are fascinating so far, but still, I still wonder about that CEO. Ladies and gentlemen, all the knowledge of the Krell can be yours. Once again, Dr. James Hardt. All right, let's before we move on, let's stay with our CEO. And I was saying, look, what if his success in business had been based on his ruthlessness, his willingness to destroy others in his path to success? Now, how about that?
 
 [01:29:46] James V. Hardt:  
-Well, you and I both would wish that we could move to a stage one culture, rather faster than the hundred years that we heard as you know what we're looking at. Now, one of the themes is sustainability, and that you could do business as a robber baron, slashing and burning, you know, destroying people and lives as you go.
+Well, you and I both would wish that we could move to a stage one culture, rather faster than the 100 years that we heard as you know what we're looking at. Now, one of the themes is sustainability, and that you could do business as a robber baron, slashing and burning, you know, destroying people and lives as you go.
 
 [01:30:11] Art Bell:  
 Yeah.

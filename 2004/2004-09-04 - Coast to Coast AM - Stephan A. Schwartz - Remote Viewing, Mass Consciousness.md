@@ -1781,7 +1781,7 @@ Yeah,
 I mean, it really comes down to that.
 
 [01:59:31] Stephan A. Schwartz:  
-Oh, absolutely! You go to Glacier National Park; they'll tell you the glaciers are going to be gone in about fifteen years, twenty years.
+Oh, absolutely! You go to Glacier National Park; they'll tell you the glaciers are going to be gone in about 15 years, 20 years.
 
 [01:59:37] Art Bell:  
 Right, I know. The top and bottom of the world are melting. I saw some pictures of the North Pole ten years-you know-and you go, "Oh my God!" Two thirds of it are gone.

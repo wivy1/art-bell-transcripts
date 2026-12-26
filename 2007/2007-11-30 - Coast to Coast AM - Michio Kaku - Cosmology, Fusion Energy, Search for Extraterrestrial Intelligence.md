@@ -482,7 +482,7 @@ Yeah, I don't get it, Professor. I mean, if you go back to the '70s, we had the 
 Right
 
 [00:50:50] Art Bell:  
-At that point, Detroit began to make smaller cars, copying the Japanese. But the moment oil eased, there was nobody looking ahead another ten or twenty years, thirty years. Nobody,
+At that point, Detroit began to make smaller cars, copying the Japanese. But the moment oil eased, there was nobody looking ahead another 10 or 20 years, 30 years. Nobody,
 
 [00:51:03] Michio Kaku:  
 Nobody,

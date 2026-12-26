@@ -1880,7 +1880,7 @@ Yes,
 Had to remark about that. But anyways, I have a quick question for Mister Mitnick about a system I'm currently repairing, working on right now. It's a laptop, and it was injected and with probably a really, really technical source code. And I was wondering your thoughts. You when you try to what do you mean by technical source code?
 
 [02:12:27] Art Bell:  
-Yeah, apparently he's got something wrong. All right, you're going to have to send us twenty nine dollars and ninety five cents, and we're going to fix you right up. And what's the problem actually?
+Yeah, apparently he's got something wrong. All right, you're going to have to send us $29.95, and we're going to fix you right up. And what's the problem actually?
 
 [02:12:36] Caller 7 (Root User):  
 Okay, well, when you put in when you try to put in the super user password, right? Because I have elevated it, right? Because the operating system wasn't a Linux-based operating system at the time. So when you put in the super user password when it's plugged in, it's it just fails and fails. You put it on battery and then it'll go in the first time you put in the password. Could that be a power grid type of attack?
@@ -1895,7 +1895,7 @@ I haven't either.
 Yeah, it sounds like you have a unique issue. And so wait a second, you didn't even identify the operating system that you're running with. Yeah. So I think with this caller, it's like a very weird call.
 
 [02:13:25] Art Bell:  
-Well, and you send those twenty nine dollars and ninety five cents.
+Well, and you send those $29.95.
 
 [02:13:28] Caller 7 (Root User):  
 Yeah. The second question I have.

@@ -1117,7 +1117,7 @@ Exactly. And so we look at what happens to the water table. We look at what happ
 All of this seems very convincing, but if you compile it against earthquakes that have occurred when we don't have full moons or the tides aren't as you've suggested, then what do we come up with?
 
 [01:23:59] Jim Berkland:  
-Well, I've been hitting about 75% now since for thirty years.
+Well, I've been hitting about 75% now since for 30 years.
 
 [01:24:04] Art Bell:  
 75%?
@@ -1429,7 +1429,7 @@ How do you follow up? And you get denials from everywhere. Well, they'll show up
 And they don't.
 
 [01:46:54] Jim Berkland:  
-No. And I found a similar. Now, had I been the county or city geologist for San Francisco, and I hear Mayor Schmitz, Governor Pardee, or Teddy Roosevelt say, "Jim, terrible disaster. Do you think it could happen again in another ten years?" No. Fifty years? Not likely. Hundred years? Maybe. Well, it's a long time away, and we have to look to the present and to the living. We have to rebuild. We have to encourage reinvestment. The leading military, social, economic center of the West Coast. You got 450,000 people lived in San Francisco. Only 250,000 in Los Angeles at the time. So, I would have agreed to a time capsule. You know, in twenty years, thirty years, let the truth come out, so we can prepare for the next one. What's the greater good to keep it quiet for a while, so that we can… Absolutely. The investors back east said no more. They had the big quake in 1892, and 1865, and 1868,
+No. And I found a similar. Now, had I been the county or city geologist for San Francisco, and I hear Mayor Schmitz, Governor Pardee, or Teddy Roosevelt say, "Jim, terrible disaster. Do you think it could happen again in another ten years?" No. Fifty years? Not likely. Hundred years? Maybe. Well, it's a long time away, and we have to look to the present and to the living. We have to rebuild. We have to encourage reinvestment. The leading military, social, economic center of the West Coast. You got 450,000 people lived in San Francisco. Only 250,000 in Los Angeles at the time. So, I would have agreed to a time capsule. You know, in 20 years, 30 years, let the truth come out, so we can prepare for the next one. What's the greater good to keep it quiet for a while, so that we can… Absolutely. The investors back east said no more. They had the big quake in 1892, and 1865, and 1868,
 
 [01:47:54] Art Bell:  
 Right.
@@ -1663,7 +1663,7 @@ Well, they knew that in 1966 it had happened, in 1934 it had happened, in 1922 i
 So this was historical information?
 
 [02:05:37] Jim Berkland:  
-22 years, but they had to ignore the fact that in 1922 to '34 it was only 12 years. But then, from '34 to '66, if you added the 12 years and the in the 30 years, you get 44 divided by two, you get twenty-two years.
+22 years, but they had to ignore the fact that in 1922 to '34 it was only 12 years. But then, from '34 to '66, if you added the 12 years and the in the 30 years, you get 44 divided by two, you get 22 years.
 
 [02:06:02] Art Bell:  
 So you're telling me they made this just on historical information?

@@ -3112,7 +3112,7 @@ Yes. You mentioned how the earth is, how the world is going to end.
 Well, I'm asking that, how you think it will end?
 
 [02:25:32] Caller 42 (Ann):  
-Well, there's also when and why and who and what and where. You know all those questions, and it's the world system that I'm addressing, not the earth. I think the earth is going to be around for at least another thousand years because Scripture says so.
+Well, there's also when and why and who and what and where. You know all those questions, and it's the world system that I'm addressing, not the earth. I think the earth is going to be around for at least another 1,000 years because Scripture says so.
 
 [02:25:47] Art Bell:  
 Oh, okay.

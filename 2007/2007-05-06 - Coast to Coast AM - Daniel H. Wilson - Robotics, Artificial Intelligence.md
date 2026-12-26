@@ -239,7 +239,7 @@ So you get an average of $25 billion.
 Thank you.
 
 [00:27:33] Caller 6:  
-Average that out ten years, $2.5 billion.
+Average that out 10 years, $2.5 billion.
 
 [00:27:36] Art Bell:  
 Oh.

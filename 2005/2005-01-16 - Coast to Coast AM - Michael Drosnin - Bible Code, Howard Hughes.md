@@ -1880,7 +1880,7 @@ What? What? What a horrifying idea this is. You know, you are overestimating the
 Yeah.
 
 [02:39:50] Michael Drosnin:  
-In twenty years, he had one.
+In 20 years, he had one.
 
 [02:39:53] Caller 8 (Richard):  
 Yeah.

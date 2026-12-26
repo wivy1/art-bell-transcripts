@@ -1009,7 +1009,7 @@ Owners of the house which inspired the blockbuster film The Conjuring are report
 Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA. Well, you know. To call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:26:16] Art Bell:  
-Well, all right. I've got two guests, unless you count the recordings, and then that'd be Mr. Foot. I've got Ron Morehead, who is an investigator, forty years, more than forty years now, actually, looking for and recording Bigfoot. Then I've got something very special, Scott Nelson, who for 35 years has been a crypto linguist, and he finds language in what he hears. And if you heard the first recording, which I'm going to find a way to make sure you do before we go tonight, you're going to agree with that. I mean, it's language. I don't think there's any question about it. Gentlemen, welcome back.
+Well, all right. I've got two guests, unless you count the recordings, and then that'd be Mr. Foot. I've got Ron Morehead, who is an investigator, 40 years, more than 40 years now, actually, looking for and recording Bigfoot. Then I've got something very special, Scott Nelson, who for 35 years has been a crypto linguist, and he finds language in what he hears. And if you heard the first recording, which I'm going to find a way to make sure you do before we go tonight, you're going to agree with that. I mean, it's language. I don't think there's any question about it. Gentlemen, welcome back.
 
 [01:27:00] Ron Morehead:  
 Thank you.

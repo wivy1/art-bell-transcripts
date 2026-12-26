@@ -639,7 +639,7 @@ Paradoxically, Art, I think air pressure was lower during the entire Mesozoic th
 Ah.
 
 [01:02:37] Peter Ward:  
-And conversely, when those big bugs were around three hundred billion years ago, it was thicker air.
+And conversely, when those big bugs were around 300 billion years ago, it was thicker air.
 
 [01:02:43] Art Bell:  
 Okay. Now back to the ELE. That was sort of an acronym for ELE or Extinction Level Event in a movie that I enjoyed, and I'm sure you saw ELE, Extinction Level Event. Could the oxygen level precipitously fall, or would it be one of those things that occurs very slowly over many, many, many millennia, generations, or what?

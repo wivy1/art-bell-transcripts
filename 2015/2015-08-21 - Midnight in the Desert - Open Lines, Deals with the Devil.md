@@ -940,7 +940,7 @@ Can you hold on during our break?
 Going back now to our caller. Hello there. You were telling us you had made a deal with the devil, right?
 
 [00:46:35] Caller 12:  
-Yes. Okay. Anyway, 18 years ago, actually, on September 27, it'll be eighteen years. I was in the middle of childbirth, and it looked like neither of us were going to make it. And I'm not a religious person. I just remember as they were, all the medical teams were rallying around and doing everything they could. I just said, anyone, you can have whatever you want. You can have my soul. You can have any part of me. Just save this baby, and right about then, her heartbeat started picking up, and they were able to get to her. And as soon as they were able to get to her, she started crying.
+Yes. Okay. Anyway, 18 years ago, actually, on September 27, it'll be 18 years. I was in the middle of childbirth, and it looked like neither of us were going to make it. And I'm not a religious person. I just remember as they were, all the medical teams were rallying around and doing everything they could. I just said, anyone, you can have whatever you want. You can have my soul. You can have any part of me. Just save this baby, and right about then, her heartbeat started picking up, and they were able to get to her. And as soon as they were able to get to her, she started crying.
 
 [00:47:37] Art Bell:  
 Well,

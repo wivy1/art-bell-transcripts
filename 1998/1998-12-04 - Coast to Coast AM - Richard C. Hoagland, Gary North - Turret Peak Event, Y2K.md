@@ -1817,13 +1817,13 @@ Five years, maybe a decade. The internet will make it easier. It doesn't have to
 Sure.
 
 [02:08:21] Gary North:  
-Of 50 pounds of pinto beans, and 50 pounds of rice. Big investment, Art. Thirty bucks. All right. Why won't the average guy make an investment of thirty bucks? And I think it's a symbol. It's a psychological deterrent that says, what kind of crisis would force me to buy 50 pounds of pinto beans and 50 pounds of rice? And the guy looks at that and he says, I'm not going to think about it. It's not that he can't afford the thirty bucks, and he can't go down to Sam's and buy it.
+Of 50 pounds of pinto beans, and 50 pounds of rice. Big investment, Art. 30 bucks. All right. Why won't the average guy make an investment of 30 bucks? And I think it's a symbol. It's a psychological deterrent that says, what kind of crisis would force me to buy 50 pounds of pinto beans and 50 pounds of rice? And the guy looks at that and he says, I'm not going to think about it. It's not that he can't afford the 30 bucks, and he can't go down to Sam's and buy it.
 
 [02:08:58] Art Bell:  
 You know, it's that when he makes a conscious decision to do that, he's acknowledging what's going to happen.
 
 [02:09:03] Gary North:  
-And then it's more than thirty bucks, and he knows.
+And then it's more than 30 bucks, and he knows.
 
 [02:09:06] Art Bell:  
 Yeah, that's right.

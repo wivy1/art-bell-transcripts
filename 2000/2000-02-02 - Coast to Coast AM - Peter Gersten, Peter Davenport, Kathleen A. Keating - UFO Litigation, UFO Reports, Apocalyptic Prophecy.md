@@ -997,7 +997,7 @@ Yeah.
 All right.
 
 [01:03:09] Kathleen A. Keating:  
-Yeah, we're in Nebraska in ranch country, and this guy is in a three thousand dollar Armani suit, with his hair pulled back and just you know a good looking guy, and at first it was like oh crap there's somebody out there.
+Yeah, we're in Nebraska in ranch country, and this guy is in a $3,000 Armani suit, with his hair pulled back and just you know a good looking guy, and at first it was like oh crap there's somebody out there.
 
 [01:03:23] Art Bell:  
 Wasn't Christopher Walken, was it?

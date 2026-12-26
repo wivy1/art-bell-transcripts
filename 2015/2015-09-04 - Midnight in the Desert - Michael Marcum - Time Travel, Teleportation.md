@@ -2568,7 +2568,7 @@ Oh man, that's such a wonderful broadcast. So thanks for having me on.
 Sure.
 
 [02:47:11] Caller 17:  
-Mike, this is just a phenomenal story. I've been following it for well, eighteen years now, twenty years. However long it's been, I have had a lot of thoughts on ways you can do it. I'm kind of surprised that you've used as many animals as you have. The technology has evolved quite a bit now. If you do build again, and if you were to try to put items through, what about using something like GPRS or some sort of a tracker or beacon and shielding it with like a mylar bag, having it having the mylar bag pop with say like a CO2 canister on a timer, and then you could also try to record like a stop watch or have some other way to really see how much time has passed. On one side of the coin,
+Mike, this is just a phenomenal story. I've been following it for well, 18 years now, 20 years. However long it's been, I have had a lot of thoughts on ways you can do it. I'm kind of surprised that you've used as many animals as you have. The technology has evolved quite a bit now. If you do build again, and if you were to try to put items through, what about using something like GPRS or some sort of a tracker or beacon and shielding it with like a mylar bag, having it having the mylar bag pop with say like a CO2 canister on a timer, and then you could also try to record like a stop watch or have some other way to really see how much time has passed. On one side of the coin,
 
 [02:48:00] Art Bell:  
 You can't take anything metallic through. And and by the way, caller. By the way, real quick. Hold on, caller. Real quick. How many animals would you put through before you personally jump through?

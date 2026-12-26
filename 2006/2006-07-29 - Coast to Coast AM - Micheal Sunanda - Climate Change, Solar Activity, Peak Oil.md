@@ -842,7 +842,7 @@ Well, I yes, but I didn't really get into Coast until Y2K came on, and I was tha
 You okay? Well, you did mention quite a number of guests that we've had on here.
 
 [01:51:32] Micheal Sunanda:  
-Because I like them and I trust them somewhat. But I've been doing that for twenty years, twenty five years before I met Coast to Coast.
+Because I like them and I trust them somewhat. But I've been doing that for 20 years, 25 years before I met Coast to Coast.
 
 [01:51:41] Art Bell:  
 Okay, Wildcard Line, you're on the air with Micheal Sunanda.

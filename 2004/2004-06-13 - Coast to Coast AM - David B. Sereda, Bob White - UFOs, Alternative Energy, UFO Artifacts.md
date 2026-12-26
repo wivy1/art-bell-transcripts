@@ -1961,7 +1961,7 @@ Eminem is going to be the cause of us all.
 Yeah. So, but all this time and all this observation? Question mark. Do you think that's what it is? Observation, David, or
 
 [02:00:43] David B. Sereda:  
-I would like to think that going into the ancient Sumerian stuff and going into the wheels of Ezekiel, that we have a species out there. Yes, there might be some that would like to take over our planet, but I would like to think that there are angels. I mean, this may be a fantasy. It may be. Hopefully, it happens. That will intervene and save us on you know their behalf because they are our ancient creators. I believe that if we created in a lab experiment, say we will get to the point where we can do interstellar travel. If we can attain the speed of light in the next hundred years or two hundred years, we will have the ability to seed life and seed civilizations on other planets.
+I would like to think that going into the ancient Sumerian stuff and going into the wheels of Ezekiel, that we have a species out there. Yes, there might be some that would like to take over our planet, but I would like to think that there are angels. I mean, this may be a fantasy. It may be. Hopefully, it happens. That will intervene and save us on you know their behalf because they are our ancient creators. I believe that if we created in a lab experiment, say we will get to the point where we can do interstellar travel. If we can attain the speed of light in the next 100 years or 200 years, we will have the ability to seed life and seed civilizations on other planets.
 
 [02:01:25] Art Bell:  
 Perhaps so, but you said something that you just ran right over, and you can't just run right over it. You said in a fast sentence. You included they are our creators.

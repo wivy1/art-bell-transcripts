@@ -473,7 +473,7 @@ Thank you very much. That's a that's a that's a great tribute from you.
 Listen, the first book I read was Flight of the Old Dog, and
 
 [00:42:46] Dale Brown:  
-That was twenty. That was 20 years ago. Twenty years, almost to the day.
+That was twenty. That was 20 years ago. 20 years, almost to the day.
 
 [00:42:51] Art Bell:  
 20 years ago, you flew B-52s, right?

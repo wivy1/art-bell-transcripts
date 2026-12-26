@@ -226,7 +226,7 @@ Christopher Reeve was in town locally, appearing at a fundraiser. Believe it or 
 Really?
 
 [00:41:18] Caller 3 (Barry):  
-Really. And I thought that was so funny because you had her, you had Jane Seymour on the show, and he was appearing at a big fundraiser, and I think it was like seventy five dollars for the whatever, and I understood that he didn't take a big cut out of the fundraising money either. That he came in and the money that you paid went to the charity.
+Really. And I thought that was so funny because you had her, you had Jane Seymour on the show, and he was appearing at a big fundraiser, and I think it was like $75 for the whatever, and I understood that he didn't take a big cut out of the fundraising money either. That he came in and the money that you paid went to the charity.
 
 [00:41:41] Art Bell:  
 He's a very special man.

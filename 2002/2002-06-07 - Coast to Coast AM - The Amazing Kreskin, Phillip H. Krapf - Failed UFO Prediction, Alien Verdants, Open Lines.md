@@ -1371,7 +1371,7 @@ Okay, I was just listening to you talking about the White House that didn't get 
 93, yes.
 
 [01:37:31] Caller 8 (Steve):  
-93\. I'm sorry. Well, that twenty dollar bill that shows the twin towers burning when you fold it right.
+93\. I'm sorry. Well, that $20 bill that shows the twin towers burning when you fold it right.
 
 [01:37:37] Art Bell:  
 Yes.

@@ -917,7 +917,7 @@ And his bottom line is that we will have 1,000 parts per million carbon dioxide 
 In 100 years.
 
 [01:03:01] Peter Ward:  
-Hundred years, we're looking at a world warm enough that Washington State has palm trees and crocodiles, and I don't mind palm trees and crocodiles. But here's what I really mind: I don't want malaria, dengue fever, Ebola, and all the other goodies that the tropics have. That's the whirlwind that we reap.
+100 years, we're looking at a world warm enough that Washington State has palm trees and crocodiles, and I don't mind palm trees and crocodiles. But here's what I really mind: I don't want malaria, dengue fever, Ebola, and all the other goodies that the tropics have. That's the whirlwind that we reap.
 
 [01:03:19] Art Bell:  
 Yes, and in 100 years, let's move north a little bit into Canada and the Yukon and Alaska. What's that going to look like in 100 years?

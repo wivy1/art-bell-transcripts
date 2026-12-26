@@ -2096,7 +2096,7 @@ So, I mean, that's where this needs to be taken next.
 Well, I mean, your point about the treaties is very good. If something was either not possible already or about to be possible, you certainly wouldn't go to all the trouble of sitting down and hashing out treaties to prevent it. Now, would you?
 
 [02:23:36] Scott Stevens:  
-And that was what thirty seven years ago, thirty eight years ago.
+And that was what 37 years ago, 38 years ago.
 
 [02:23:40] Art Bell:  
 Point well taken. East of the Rockies, you're on the air with Scott Stevens. Hi.

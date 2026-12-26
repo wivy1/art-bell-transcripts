@@ -68,7 +68,7 @@ Uh huh. Okay. Well, listen. Anyway, the reason I've got you here is because you 
 Yes.
 
 [00:08:22] Art Bell:  
-This ad about asking if you pay nine million dollars for a piece of a UFO drive mechanism. Okay. Where did you get what what you think is maybe a piece of a UFO drive mechanism? That'd be my first question.
+This ad about asking if you pay $9 million for a piece of a UFO drive mechanism. Okay. Where did you get what what you think is maybe a piece of a UFO drive mechanism? That'd be my first question.
 
 [00:08:37] James Hughes:  
 Okay. 44 years ago, a friend of mine was down at a New Jersey dump on his motorcycle, and he saw a cigar-shaped UFO come in and hover over the dump. Then a door opened in the side, and he could hear a banging as if on radiator pipes. Then the.
@@ -310,7 +310,7 @@ That's certainly true. Yes. I mean, if it's anti gravity, I mean, there's no que
 Yeah, sure.
 
 [00:21:42] Art Bell:  
-I'm just curious how you arrived at the figure of nine million dollars.
+I'm just curious how you arrived at the figure of $9 million.
 
 [00:21:47] James Hughes:  
 Oh well, that's funny. People think there's a conspiracy or something, but what actually happened here, you can actually learn what a presumed conspiracy or something, how it happened. The Florida Today, the newspaper, said that they would put they would run your ad forever or until you sold your item, but after two weeks you had to reduce the price by 10%.

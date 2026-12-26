@@ -32,7 +32,7 @@ Oh, thank.
 Oh, you're dating with Monica.
 
 [00:21:14] Art Bell:  
-The five million dollars.
+The $5 million.
 
 [00:21:17] Caller 1 (Barefoot Skinny):  
 What? Oh, I would jump on that in a heartbeat, and you know, if she was any kind of lady at all, any kind, she would give the guy who taught her whatever it was she did a cool mill, easily.
@@ -44,13 +44,13 @@ A commission?
 Wouldn't that be fair?
 
 [00:21:30] Art Bell:  
-Yeah, commission. I guess so. I would take the five million dollars and run. Look, five million dollars, as you ought to know, since you would you what are you doing in Belize? By the way, do you have a million bucks? Are you down there retired, gone fishing?
+Yeah, commission. I guess so. I would take the $5 million and run. Look, $5 million, as you ought to know, since you would you what are you doing in Belize? By the way, do you have a million bucks? Are you down there retired, gone fishing?
 
 [00:21:46] Caller 1 (Barefoot Skinny):  
 Well, you know about these trust things. You can't go too public with them. But no, I'm an entertainer down here on a little island called Ambergris Caye, and a lot of my friends up there in the states know me as Barefoot Skinny, and they are waiting for a CD release and whatnot. But no, I'm just doing my thing down here, man, and I've got a family, and very happy to be living somewhere where there's not all this pollution and all this crime and everything else. It's a really nice life.
 
 [00:22:13] Art Bell:  
-Well, for five million dollars, you may soon have a new neighbor there in Central America.
+Well, for $5 million, you may soon have a new neighbor there in Central America.
 
 [00:22:18] Caller 1 (Barefoot Skinny):  
 I might, and like I said, if she could give a cool mill to the guy who taught her how to do it, I'm not saying it's me. Yeah, right. But you know, I think that would be fair for the guy who taught her how to get all this public attraction. Anyway, also, you found out about these scientists in the states. I don't know if you were caught up on that. BBC World Service tonight had mentioned that two scientists in the United States were testing on an epileptic woman and found the laughter nerve. And I was wondering if Bob Crane could get a hold of that. Maybe he could figure out some kind of device on how to give us all a way to laugh all this madness off.

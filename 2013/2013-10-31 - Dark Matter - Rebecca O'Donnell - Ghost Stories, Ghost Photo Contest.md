@@ -2280,7 +2280,7 @@ Yeah.
 Anyway, your story.
 
 [03:16:31] Caller 34 (Joe):  
-Well, the story is, is that ten years later, almost ten years later, after that, after the death of my father, I come home, and I'm married. I have a you know 1-year-old kid, and then two years after that, I get a divorce. Don't want to get
+Well, the story is, is that 10 years later, almost 10 years later, after that, after the death of my father, I come home, and I'm married. I have a you know 1-year-old kid, and then two years after that, I get a divorce. Don't want to get
 
 [03:16:57] Art Bell:  
 Sorry for all that, sir. But your story,

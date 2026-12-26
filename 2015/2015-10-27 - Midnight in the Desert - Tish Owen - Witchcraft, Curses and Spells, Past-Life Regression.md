@@ -708,7 +708,7 @@ I caused a lot of trouble with that story. I just want you to know that.
 Is that like in the middle of Nashville?
 
 [00:41:55] Tish Owen:  
-Yeah. Well, it's on the outskirts, but yeah. Now this has been probably 10 years ago. I'm going to say it's been ten years ago. Maybe not that long. And so I was, as you can imagine, I was really mad. But you don't tell men with shotguns that you're mad at them.
+Yeah. Well, it's on the outskirts, but yeah. Now this has been probably 10 years ago. I'm going to say it's been 10 years ago. Maybe not that long. And so I was, as you can imagine, I was really mad. But you don't tell men with shotguns that you're mad at them.
 
 [00:42:11] Art Bell:  
 No.

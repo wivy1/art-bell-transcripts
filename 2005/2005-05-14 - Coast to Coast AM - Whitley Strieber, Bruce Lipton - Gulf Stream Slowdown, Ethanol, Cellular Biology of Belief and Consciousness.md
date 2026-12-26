@@ -647,7 +647,7 @@ Oh, I'll tell you. Here's the truth about yourself. I'll tell you what. We could
 Apparently so, which goes back to your "the brain is sort of everywhere" contention, right?
 
 [01:20:43] Bruce Lipton:  
-Every cell has a brain, and that's the important thing. And that in your community of cells, that there's a distribution of the workload. I mean, that's what the nature of a community is to share awareness. That's why the first three billion years of life on this planet, there was 3 billion years of living things. You know what? They were all single cells. They were like yeast and bacteria and amoebas and some paramecia and algae.
+Every cell has a brain, and that's the important thing. And that in your community of cells, that there's a distribution of the workload. I mean, that's what the nature of a community is to share awareness. That's why the first 3 billion years of life on this planet, there was 3 billion years of living things. You know what? They were all single cells. They were like yeast and bacteria and amoebas and some paramecia and algae.
 
 [01:21:06] Art Bell:  
 So then, doctor, in this headless chicken,

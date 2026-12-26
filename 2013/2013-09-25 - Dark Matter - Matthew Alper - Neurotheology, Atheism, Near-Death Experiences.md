@@ -1028,7 +1028,7 @@ Ian, yes.
 Ian. Thank you, Ian.
 
 [01:47:41] Art Bell:  
-Right. Okay. Now let's talk about humans evolving. Let's look another, I don't know, thousand years from now. I would assume we'll take another evolutionary leap of some sort. What do you expect as evolution continues to grind away?
+Right. Okay. Now let's talk about humans evolving. Let's look another, I don't know, 1,000 years from now. I would assume we'll take another evolutionary leap of some sort. What do you expect as evolution continues to grind away?
 
 [01:48:00] Matthew Alper:  
 Okay. Well, again, an opinion that probably isn't all that popular with the folk, but I believe.

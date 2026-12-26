@@ -1535,7 +1535,7 @@ Well, you would want to sound, of course, if possible, like the person whose num
 Exactly. But I mean, now they're actually building in voice changing capability. Now it didn't really sound all that good. I wasn't really paying attention to the call, but I just thought, "Wow, you know, what's the next step from here?"
 
 [01:55:57] Art Bell:  
-Kevin, that's really a sick trend. You know it, really sick. I mean, I can see where all of this is going, and it's not anywhere good. I if somebody likes your like, just like you, looks down the road fifty years, and forget fifty years. If you look down the road 10 years, what do you see the world being like, Kevin?
+Kevin, that's really a sick trend. You know it, really sick. I mean, I can see where all of this is going, and it's not anywhere good. I if somebody likes your like, just like you, looks down the road 50 years, and forget 50 years. If you look down the road 10 years, what do you see the world being like, Kevin?
 
 [01:56:23] Kevin Mitnick:  
 With respect to doing these technological magic tricks,
