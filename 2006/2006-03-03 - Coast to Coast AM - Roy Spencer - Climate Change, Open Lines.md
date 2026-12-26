@@ -1660,22 +1660,61 @@ I just, first of all, I've been listening to you for quite a long time, and real
 Thank you.
 
 [02:03:01] Caller 15 (Tom):  
-But I wanted to say, you know, I was raised a Christian and everything, and I think us as humans are arrogant to believe that we have any effect on this planet whatsoever. I'm sure this planet has turned over and over and over so many times without us even being here. And at the same time, I also say that I believe that we're caretakers of this planet and that we should take care of it. But I don't think that us.
+But I wanted to say, you know, I was raised a Christian and everything, and I think us as humans are arrogant to believe that we have any effect on this planet whatsoever.
+
+[02:03:16] Art Bell:  
+All right.
+
+[02:03:16] Caller 15 (Tom):  
+I'm sure this planet has turned over and over and over so many times without us even being here. And at the same time, I also say that I believe that we're caretakers of this planet and that we should take care of it. But I don't think that us as a human-
 
 [02:03:39] Art Bell:  
-Sir, sir, many many Christians have the view that everything here is for our use, that God put everything here for our use. Don't worry about it. There'll be plenty of oil. Don't worry about it. There'll be plenty of species of this and that, and that all of all of
+Sir, sir, many many Christians have the view that everything here is for our use, that God put everything here for our use. Don't worry about it. There'll be plenty of oil. Don't worry about it. There'll be plenty of species of this and that, and that all of- all of it's been-
 
 [02:03:51] Caller 15 (Tom):  
-It's. I don't believe that. I believe that we need to take care of our resources and stuff like that. But you know, as far as this global warming and stuff, I don't really believe that that it's real.
+I don't, I don't, I don't believe that. I believe that we need to take care of our resources and stuff like that. But you know, as far as this global warming and stuff, I don't really believe that-
+
+[02:04:03] Art Bell:  
+That it's real?
 
 [02:04:05] Caller 15 (Tom):  
-Well, I believe that maybe there's something happening that there's changes and stuff, but I don't believe that we're affecting it. I believe that this is the Earth's natural changes. I mean, look look through.
+Well, I believe that maybe there's something happening that there's changes and stuff, but I don't believe that we're affecting it. I believe that-
+
+[02:04:10] Art Bell:  
+No.
+
+[02:04:11] Caller 15 (Tom):  
+This is the Earth's natural changes. I mean, look look through.
 
 [02:04:16] Art Bell:  
-No, wait a minute. Wait a minute. The Earth does have natural changes, but I mean clearly, if you're to look down on the Earth from space, which they do with satellites, and you see all the lights on at night, you know the Earth is damn well very inhabited. I mean, very inhabited. Yes. And for us not to have an effect seems to me to be impossible.
+No, wait a minute. Wait a minute. The Earth does have natural changes,
+
+[02:04:20] Caller 15 (Tom):  
+Yeah.
+
+[02:04:20] Art Bell:  
+But I mean clearly, if you're to look down on the Earth from space, which they do with satellites, and you see all the lights on at night, you know the Earth is damn well very inhabited. I mean, very inhabited.
+
+[02:04:31] Caller 15 (Tom):  
+Yes.
+
+[02:04:32] Art Bell:  
+And-
+
+[02:04:33] Caller 15 (Tom):  
+But-
+
+[02:04:33] Art Bell:  
+For us not to have an effect seems to me to be impossible.
 
 [02:04:38] Caller 15 (Tom):  
-Well, yeah, maybe a small effect, but I don't think that we're having a big effect like the big global warming thing. I mean, think how long this planet was here before we showed up, and I'm sure there was global warming happening then through natural changes of the Earth. And for us, you know,
+Well, yeah, maybe a small effect, but I don't think that we're having a big effect like the big global warming thing.
+
+[02:04:44] Art Bell:  
+Mm.
+
+[02:04:45] Caller 15 (Tom):  
+I mean, think how long this planet was here before we showed up, and I'm sure there was global warming happening then through natural changes of the Earth. And for us, you know,
 
 [02:04:59] Art Bell:  
 What would it take for you, sir? I mean, if you were to look down and the water was halfway up to your knee, would you say, "Well, gee, maybe I was wrong"? I mean, what would it take?

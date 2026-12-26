@@ -936,7 +936,13 @@ That kind of walks us into the second question about your apparent lack of horro
 Well, my rule is it's okay to laugh at myself, laugh with myself. I never laugh at other abductees. I don't do that. So I have to be able to laugh at myself because it is very difficult. It is very painful sometimes. Not physical, just, you know, physically.
 
 [01:17:56] Art Bell:  
-So then, is is this okay? So is this a protective reaction on your part, Katharina?
+So then, is- is this-
+
+[01:17:57] Katharina Wilson:  
+There is physical pain during abductions, but-
+
+[01:17:58] Art Bell:  
+Okay, so is this a protective reaction on your part, Katharina?
 
 [01:18:02] Katharina Wilson:  
 Well, I'm, I just, I try, I try to stay balanced and focused. And yes, it is very hard. And yes, I have my bad days. I get down about this. You know, when I think about what they're doing, what they're creating, I think about the little- the babies. It hurts. It's painful. I don't like it.

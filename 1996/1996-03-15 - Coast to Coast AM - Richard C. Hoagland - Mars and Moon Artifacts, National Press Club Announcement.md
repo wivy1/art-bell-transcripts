@@ -1155,13 +1155,31 @@ Wow!
 Now the reason that we have this photo is because it was squirreled away 30 years ago by one of the key people who's going to stand up and testify when he was told to destroy this and all the other photographs in his possession.
 
 [01:28:21] Art Bell:  
-He will stand up and say that that he had these photographs.
+He will stand up and say that? That he
+
+[01:28:23] Richard C. Hoagland:  
+Yep.
+
+[01:28:23] Art Bell:  
+Had these photographs?
 
 [01:28:24] Richard C. Hoagland:  
 Absolutely, he took them to a private university because his conscience so pained him that he was given an order by his superiors to destroy what the American taxpayers paid for, so he took them and put them in a private file, and he gave them to this investigation after he saw a presentation in a major city. He works for a major aerospace company, and he saw our Clementine data, and he invited us to his home, and we saw you know what he had been accumulating for 30 years, and that's when he told us, well, in addition to all this, guys, I've got some photographs I gave to my alma mater, and we gave him an airplane ticket to go and get them, and he brought them back, and they turned out to be surface photographs taken of Apollo 14, the Alan Shepard flight, and that of course throws light on what happened to 13, because remember, fourteen was retargeted to go to the same landing site as Apollo thirteen.
 
 [01:29:19] Art Bell:  
-Supposed to go to yes, and by while now you talk about forgetting things. Let's come back for a second to Apollo thirteen. Yep. You said all the evidence is not in, but what is it you think really happened?
+As thirteen was supposed to go to, yes, and by while now you talk about forgetting things.
+
+[01:29:24] Richard C. Hoagland:  
+Hmm.
+
+[01:29:24] Art Bell:  
+Let's come back for a second to Apollo thirteen.
+
+[01:29:27] Richard C. Hoagland:  
+Yep.
+
+[01:29:28] Art Bell:  
+You said all the evidence is not in, but what is it you think really happened?
 
 [01:29:33] Richard C. Hoagland:  
 Okay, let me lay out a thumbnail scenario for what I think has gone down and what this evidence now is is building brick by brick toward.
