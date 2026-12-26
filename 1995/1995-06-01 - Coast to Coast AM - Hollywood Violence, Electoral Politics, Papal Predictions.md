@@ -2495,10 +2495,10 @@ Right.
 And he wrote this article, and there's a lot to this article, and he's in Santa Monica, and I really would love the challenge that you'd have him on the air to talk about this. The man has put his life on a line, believe me. He's 28 years. He's an expert on security and terrorism, the FBI retired FBI agent, and the man has got a lot to say about this situation. I mean, he refers to it as electrohydrodynamic gaseous fuel device, and he says only those persons who need to possess knowledge of research classified to the very highest level of top secret by the U.S. government, in addition to access to a vast array of chemical and electronic components.
 
 [02:44:35] Art Bell:  
-All right. Well, I'll tell you what. Have him contact me, and big pardon.
+All right. Well, I'll tell you what. Have him contact me, and-
 
-[02:44:37] Unknown Speaker 5:  
-I beg
+[02:44:37] Caller 42 (Richard):  
+I beg pardon?
 
 [02:44:38] Art Bell:  
 Have him contact me, and we'll talk about it.
@@ -2521,11 +2521,8 @@ Yeah. Hey, Art. How you doing?
 [02:45:21] Art Bell:  
 I'm pretty well.
 
-[02:45:21] Unknown Speaker 6:  
-Hi.
-
-[02:45:22] Caller 43 (Anthony):  
-This is Anthony from Cottonwood, California.
+[02:45:21] Caller 43 (Anthony):  
+Hi. This is Anthony from Cottonwood, California.
 
 [02:45:24] Art Bell:  
 Hi.

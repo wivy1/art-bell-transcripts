@@ -1741,7 +1741,7 @@ You know what, sir? I've got a I do have a heart, and I'm subject to seeing, kno
 [02:36:42] Caller 23:  
 Absolutely, it's inevitable, Art, and you know not only are we facing that, but I think that you know we've made lifelong enemies out of the Serbs. Now they have very long memories about that sort of thing.
 
-[02:36:55] Unknown Speaker 4:  
+[02:36:55] Art Bell:  
 Yep.
 
 [02:36:56] Caller 23:  

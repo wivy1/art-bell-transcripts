@@ -1367,11 +1367,8 @@ Oh my god!
 [01:45:27] Caller 12 (Gilbert):  
 Yeah, but I never had a bad wreck. You know, that never got hurt, and even raced up until I was thirty three in four wheelers and stuff.
 
-[01:45:33] Unknown Speaker 1:  
-And
-
-[01:45:34] Art Bell:  
-Anyway, okay, so.
+[01:45:33] Art Bell:  
+And- Anyway, okay, so-
 
 [01:45:35] Caller 12 (Gilbert):  
 But anyway, you know, want to prefix it about you know just the born again aspect about my honesty and the belief in honesty, but what would happen, and things would speed up, and that's the best way I can describe it. And I used to, my father used to very early on. He was into weights and measures and time, and he trained me how to be able to count very specifically, seconds to the minute, to where I could do it. I would practice it on a stopwatch or a second hand, and be very accurate to the minute, you know, and to where if I didn't look out when I flipped the watch at 60 seconds, I'd be right at the minute. And things would start speeding up. Now this was I'm forty two now. This was in nineteen sixty seven, sixty eight, sixty nine, seventy, seventy one, seventy two, something like that. About four to five years, and things would speed up. And at first, I thought I tell you, I thought I was losing my mind or something, and I didn't know what was going on.
@@ -1806,7 +1803,7 @@ Oh, jeez.
 [02:06:15] Caller 16 (Debra):  
 They're not coming. You know, and it went on for fifteen, twenty minutes. And we are looking out like over the top of the building, trying to see if they might be drifting down over that way.
 
-[02:06:25] Unknown Speaker 2:  
+[02:06:25] Art Bell:  
 Yeah.
 
 [02:06:26] Caller 16 (Debra):  

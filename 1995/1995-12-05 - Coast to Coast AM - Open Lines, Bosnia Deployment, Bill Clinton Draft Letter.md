@@ -435,8 +435,8 @@ Why?
 [00:40:19] Caller 6 (Jason):  
 Because they felt later on, don't like the military or any government agency or police department would be able to get access to it.
 
-[00:40:27] Unknown Speaker 4:  
-Huh.
+[00:40:27] Art Bell:  
+Uh-huh.
 
 [00:40:28] Caller 6 (Jason):  
 And later on, using that to incriminate them in any way, and as far as them being criminals, or not so far as saying they're criminals, but to commit them to certain.
@@ -1863,10 +1863,7 @@ No.
 Seeing your face play on the big screen?
 
 [01:58:17] Art Bell:  
-No.
-
-[01:58:18] Unknown Speaker 5:  
-No.
+No. No.
 
 [01:58:18] Caller 25 (John):  
 Yeah, it'd be a way for people to get to know you. The book's better though.
@@ -2196,22 +2193,22 @@ I am astounded that you would suggest it.
 Well, years ago, I would have been equally astounded, but due to prevailing circumstances, the decline of the country, our political system, the system of economics, and the technology coming in the next century, which is actually here right now.
 
 [02:13:54] Art Bell:  
-Yeah, but don't you really want to stick around long enough to see how it all comes out?
+Yeah, but don't you really want to stick around long enough to see how it all comes out? I mean-
 
 [02:13:58] Caller 29 (Carl):  
-I mean, well, Art, I won't profess to have seen it all-not by any means-but in 5.2 decades of existence, I dare say I've seen enough.
+Well, Art, I won't profess to have seen it all-not by any means-but in 5.2 decades of existence, I dare say I've seen enough. Well, I-
 
-[02:14:07] Unknown Speaker 6:  
-Well,
+[02:14:07] Art Bell:  
+Well, that's, you know, that's-
 
 [02:14:08] Caller 29 (Carl):  
-That's you know what I've seen and heard and experienced is a great sufficiency.
+What I've- What I've seen and heard and experienced is a great sufficiency.
 
 [02:14:13] Art Bell:  
 Gee, not for me.
 
 [02:14:14] Caller 29 (Carl):  
-I guess it's all in how you view things. But I wanted to put this idea forward to see.
+Hmm. Well, I guess it's all in how you view things. But I wanted to put this idea forward to see.
 
 [02:14:19] Art Bell:  
 Okay, well, you believe me, you'll get a reaction from the audience. Government death clinics. What do you folks think? Good idea, bad idea? Report here. Fill out the form. Put Social Security number. Let's have your fingerprint. Into the chamber, you go. Crushed like a puppy. Yeah, great. Government death chambers. Sure, why not? Not me. I'm going to stick around for. You know, I realize there are a lot of negative things going on, but to me, it is like a great story. I mean, it's better than the O.J. trial. On a daily basis, things like the miracle in Kalamazoo, things like that, on a day-to-day basis. How can you not want to see what's coming next? Besides, think of all the forms you'd have to fill out. East of the Rockies, you're on the air.

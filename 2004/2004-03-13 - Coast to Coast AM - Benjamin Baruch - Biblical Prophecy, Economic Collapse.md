@@ -2182,12 +2182,18 @@ Okay, good enough. Yeah, that's a good answer. Wildcard line, you're on the air 
 Hi, pleasure. I wanted to start off. I watched our favorite movie the other day, Frequency, and it made me think of a quote.
 
 [02:15:06] Art Bell:  
-My favorite movie is Contact. Frequency is down a little bit, but right up there, right up there.
+My favorite movie is Contact. Frequency is down a little bit, but right up there-
 
 [02:15:10] Caller 12:  
+Okay.
+
+[02:15:10] Art Bell:  
+Right up in the top ten.
+
+[02:15:11] Caller 12:  
 Okay, okay.
 
-[02:15:12] Unknown Speaker 3:  
+[02:15:12] Art Bell:  
 Okay.
 
 [02:15:12] Caller 12:  

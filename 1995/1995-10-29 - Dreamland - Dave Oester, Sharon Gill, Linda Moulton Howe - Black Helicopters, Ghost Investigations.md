@@ -1149,7 +1149,13 @@ Well, if there is, there certainly is less doubt. I mean, words are one thing, p
 Ah, we both firmly believe that life goes on. It goes back to the law of physics.
 
 [01:25:06] Dave Oester:  
-You know, no energy can be destroyed. Well, only transformed. And so, and you know, we in the 70 stories we've collected, we're working on our second book, second stories. We've probably got about as many stories right now as we have in the first book.
+You know, no energy can be destroyed.
+
+[01:25:08] Art Bell:  
+Well-
+
+[01:25:09] Dave Oester:  
+Only transformed. And so, and you know, we in the 70 stories we've collected, we're working on our second book, second stories. We've probably got about as many stories right now as we have in the first book.
 
 [01:25:20] Art Bell:  
 Wow!
@@ -1162,7 +1168,7 @@ Right, well, we'll get your email address on the air. We're at the half-hour mar
 
 All right, back now to Dave and Sharon. Are you there?
 
-[01:25:45] Unknown Speaker 4:  
+[01:25:45] Dave Oester:  
 We are.
 
 [01:25:46] Art Bell:  

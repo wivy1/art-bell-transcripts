@@ -1693,7 +1693,7 @@ Hi, Mike.
 [02:09:36] Caller 20 (Mike):  
 I'm a MUFON member up here, and I - we're busily getting out these Roswell declarations, also.
 
-[02:09:44] Unknown Speaker 10:  
+[02:09:44] Michael Lindemann:  
 Great.
 
 [02:09:44] Caller 20 (Mike):  

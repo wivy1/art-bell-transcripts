@@ -881,9 +881,9 @@ It was a terrible deal. And methane has the same characteristics and the same so
 All right, is there so there's some reason to believe this could happen again? And even if it was not ignited by lightning, really truly a worst case scenario, still, a gigantic release worldwide could certainly cause a chemical change in our atmosphere that might not be real good for us.
 
 [01:00:35] Peter Ward:  
-Well, sort of the just even the global warming aspects of it would be so catastrophic, you know. Art, we hang by our fingernails in crop production on this planet. We absolutely depend on every single farm region producing enormous bumper crops every year. That's what keeps us going.
+Well, sort of the just even the global warming aspects of it would be so catastrophic, you know. Art, we hang by our fingernails in crop production on this planet. We absolutely depend on every single farm region producing enormous bumper crops every year. I mean, that's what keeps us going.
 
-[01:00:51] Unknown Speaker 2:  
+[01:00:51] Art Bell:  
 Right.
 
 [01:00:51] Peter Ward:  
@@ -1675,8 +1675,8 @@ Totally. And so the next morning, Tehran's gone, and somebody says, "George, I'm
 [01:59:09] Art Bell:  
 Well, look, if it was Tehran that was vaporized, I absolutely guarantee you that George Bush would be blamed, and it would not matter if it was a rock from space.
 
-[01:59:19] Unknown Speaker 3:  
-Yep,
+[01:59:19] Peter Ward:  
+Yep.
 
 [01:59:20] Art Bell:  
 George Bush would be blamed.
@@ -2470,11 +2470,23 @@ Oh yes, and the reason we're not being hit is because of Jupiter. And one of the
 [02:48:02] Art Bell:  
 People may remember the how many objects hit Jupiter just not very long ago. It was what, 13 or something?
 
-[02:48:12] Unknown Speaker 4:  
-Yeah,
+[02:48:12] Peter Ward:  
+Yeah, it was- It was Shoemaker-
 
 [02:48:12] Art Bell:  
-It was 17, maybe. I forget a whole bunch of them. Shoemaker-Levy. Yeah.
+17, maybe. I forget. A whole bunch of them.
+
+[02:48:15] Peter Ward:  
+Shoemaker-Levy.
+
+[02:48:15] Art Bell:  
+Shoemaker-Levy.
+
+[02:48:16] Peter Ward:  
+Yep.
+
+[02:48:16] Art Bell:  
+Yeah.
 
 [02:48:16] Peter Ward:  
 That was a comet that came in. And just you know, one of the reasons that SETI doesn't like me very much is that when you start looking at the odds for Earth-like life or planets like Earth that have a long stability, you start seeing an awful lot of things about our planet that are pretty special, not unique, just special.

@@ -2242,13 +2242,19 @@ Anyway, my paranormal experience goes back to I think about 1996, and I was havi
 Oh, that's a beautiful place. Yes.
 
 [01:56:45] Caller 21 (Joy):  
-Beautiful venue. It was approaching. It was twilight, but getting darker. And-
+Beautiful venue. It was approaching. It was twilight, but getting darker.
+
+[01:56:50] Art Bell:  
+Mm-hmm.
+
+[01:56:51] Caller 21 (Joy):  
+And I was-
 
 [01:56:51] Unknown Speaker 1:  
 Try it again.
 
 [01:56:53] Caller 21 (Joy):  
-And I was walking. Hello?
+Walking. Hello?
 
 [01:56:55] Art Bell:  
 Somebody said something about trying it again. I have no idea what that was. Anyway, continue.
