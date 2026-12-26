@@ -305,7 +305,13 @@ Yes.
 Would that be a good guess?
 
 [00:36:14] Peter Davenport:  
-That's my assessment too, Art. huh. Again, he was. I won't. I won't emphasize this, but this gentleman sounded flummoxed by this object. He said that the people in their facility had no explanation for it that he was aware of, and they apparently, when he and I talked, had devoted some time and perhaps some hardware to trying to figure out what this thing could be, what kind of anomaly it might be, and they could come up with nothing. He, I believe, he said it was the most unusual thing he's ever seen in his career.
+That's my assessment too, Art.
+
+[00:36:16] Art Bell:  
+Uh-huh.
+
+[00:36:17] Peter Davenport:  
+Again, he was- I won't- I won't emphasize this, but this gentleman sounded flummoxed by this object. He said that the people in their facility had no explanation for it that he was aware of, and they apparently, when he and I talked, had devoted some time and perhaps some hardware to trying to figure out what this thing could be, what kind of anomaly it might be, and they could come up with nothing. He, I believe, he said it was the most unusual thing he's ever seen in his career.
 
 [00:36:49] Art Bell:  
 That he's ever seen.

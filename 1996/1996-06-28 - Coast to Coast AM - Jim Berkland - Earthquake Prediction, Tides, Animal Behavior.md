@@ -485,7 +485,13 @@ Wow!
 Now I've hit the only two Seattle quakes of five magnitude since 1965. The one last January 28th of '95 and May 2nd of '96. And I both of those I predicted on their media just before the actual quakes.
 
 [00:30:03] Art Bell:  
-I've got the Seattle story here. huh. Yeah. How do your contemporaries look at you when you do this sort of thing publicly? Is there a lot of scorn still, or are they beginning to pay you know some homage to you?
+I've got the Seattle story here.
+
+[00:30:05] Jim Berkland:  
+Uh-huh.
+
+[00:30:06] Art Bell:  
+Yeah. How do your contemporaries look at you when you do this sort of thing publicly? Is there a lot of scorn still, or are they beginning to pay you know some homage to you?
 
 [00:30:17] Jim Berkland:  
 It's gone beyond scorn to real resentment and anger in some cases. One of my erstwhile colleagues at the U.S. Geological Survey, I went to a session they had on April 18th that was commemorating the April 18th 1906 big one.

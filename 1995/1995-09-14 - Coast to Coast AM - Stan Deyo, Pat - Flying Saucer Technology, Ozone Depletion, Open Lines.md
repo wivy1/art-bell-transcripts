@@ -598,7 +598,13 @@ Now, one moment. One moment, please, both of you. I don't know what you're both 
 Let Karen.
 
 [01:09:35] Caller 2 (Karen):  
-Well, are we talking about the same thing now, Stan? Above the thirty-third. Third level. yeah.
+Well, are we talking about the same thing now, Stan? Above the thirty-third? Thirty-third level?
+
+[01:09:42] Stan Deyo:  
+In the- Yeah.
+
+[01:09:45] Caller 2 (Karen):  
+Yes?
 
 [01:09:45] Stan Deyo:  
 I think we're discussing it, but go ahead and explain to the audience. Go ahead.
@@ -1604,7 +1610,13 @@ Well, the bottom line is if you raise the I think I think if you raise the globa
 Well, so it's important. In other words, if there is actually a warming going on, it's not it's a non trivial matter, correct?
 
 [02:26:38] Caller 21:  
-The evidence for it isn't there. That's my point. huh. Okay, and I'm thinking I'm thinking this thing has gone the gamut. It's gone from global cooling to global warming, and you know and who's making who's making you know money off the agenda? I was talking with a guy once who's stationed up in in his job was to meter this depletion, you know, for this very thing. I don't know if he worked for the government or if it was a private agency or what.
+The evidence for it isn't there. That's my point.
+
+[02:26:43] Art Bell:  
+Uh-huh.
+
+[02:26:44] Caller 21:  
+Okay, and I'm thinking- I'm thinking this thing has gone the gamut. It's gone from global cooling to global warming, and you know and who's making who's making you know money off the agenda? I was talking with a guy once who's stationed up in in his job was to meter this depletion, you know, for this very thing. I don't know if he worked for the government or if it was a private agency or what.
 
 [02:27:11] Art Bell:  
 Right.

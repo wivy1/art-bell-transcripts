@@ -704,13 +704,55 @@ And that is the essence of channeling. But technical remote viewing is essential
 Yes.
 
 [01:03:05] Edward A. Dames:  
-An officer to a remote location, there were instances where in navigating that middle plateau, where these people were subject to great angst because they ran into other entities, so to speak, on the way. huh. And because and this caused a tremendous amount of grief. We we we actually had two individuals have heart attacks. You and employing these techniques. Not surprising. It's very it was very nonplussing to to.
+An officer to a remote location, there were instances where in navigating that middle plateau,
+
+[01:03:16] Malachi Martin:  
+Mm.
+
+[01:03:16] Edward A. Dames:  
+Where these people were subject to great angst because they ran into other entities, so to speak,
+
+[01:03:23] Malachi Martin:  
+Uh-huh.
+
+[01:03:24] Edward A. Dames:  
+On the way.
+
+[01:03:25] Malachi Martin:  
+Uh-huh.
+
+[01:03:26] Edward A. Dames:  
+And because- and this caused a tremendous amount of grief. We we we actually had two individuals have heart attacks.
+
+[01:03:36] Malachi Martin:  
+Ah, well-
+
+[01:03:37] Edward A. Dames:  
+You- in employing these techniques.
+
+[01:03:37] Malachi Martin:  
+Not surprising.
+
+[01:03:39] Edward A. Dames:  
+And of course-
+
+[01:03:39] Malachi Martin:  
+Not surprising.
+
+[01:03:40] Edward A. Dames:  
+It's very- it was very nonplussing to, to-
 
 [01:03:44] Malachi Martin:  
-I would say
+I would say so.
 
 [01:03:45] Edward A. Dames:  
-So. The others of us in the unit. And so, we settled on to these mind techniques rather than mind-body techniques. They became, indeed, when used correctly, and they became almost a library card to essentially just an endless amount of information. One can do with that information what one chooses to do, act in any way one chooses to do upon the information. But nevertheless, it's there to be downloaded. Sometimes, as in the case of at least one of my former students, and in the case of a another army officer who has recently author of the book. These people started to lean towards association with the very entities that they discovered in the Middle Plateau, and so it became a qu. They began to engage in what one could term a quasi channeling behavior.
+Those of us in the unit. And so, we settled on to these mind techniques rather than mind-body techniques.
+
+[01:03:54] Malachi Martin:  
+Yes.
+
+[01:03:54] Edward A. Dames:  
+And became, indeed, when used correctly, and they became almost a library card to essentially just an endless amount of information. One can do with that information what one chooses to do, act in any way one chooses to do upon the information. But nevertheless, it's there to be downloaded. Sometimes, as in the case of at least one of my former students, and in the case of a another army officer who has recently author of the book. These people started to lean towards association with the very entities that they discovered in the Middle Plateau, and so it became a qu. They began to engage in what one could term a quasi channeling behavior.
 
 [01:04:49] Unknown Speaker 3:  
 Huh.
@@ -2723,40 +2765,82 @@ I'm Joe from Santa Monica.
 Yes, sir.
 
 [02:42:06] Caller 13 (Joe):  
-Okay. Okay. You spoke of Satan and Lucifer on the show last time as two different beings. Yes. Yes. Wondering which one is the devil and what's the difference.
+Okay. Okay. You spoke of Satan and Lucifer on the show last time
+
+[02:42:11] Malachi Martin:  
+Yes.
+
+[02:42:11] Caller 13 (Joe):  
+As being two different beings,
+
+[02:42:13] Malachi Martin:  
+Yes.
+
+[02:42:13] Caller 13 (Joe):  
+And I was wondering which one is the devil and what's the difference?
 
 [02:42:16] Malachi Martin:  
-Actually, the difference is this. By the way, if you're sitting in a room with your family, how many people in your family? Five. Yes, there are five. Okay, there are five people in your family, and if you're all sitting in a room, I say to you, how many people are in this room? You say one, two, three, four, five, six. You count the bodies, isn't that right?
+Actually, the difference is this. By the way, if you're sitting in a room with your family, how many people in your family? Five?
+
+[02:42:25] Caller 13 (Joe):  
+Yes, there are.
+
+[02:42:26] Malachi Martin:  
+Five. Okay, there are five people in your family, and if you're all sitting in a room, I say to you, how many people are in this room? You say one, two, three, four, five, six. You count the bodies, isn't that right?
 
 [02:42:36] Caller 13 (Joe):  
 Right.
 
 [02:42:36] Malachi Martin:  
-Now with angels and spirits, they haven't got a body, so how do you count them? By their being, their function. They do.
+Now with angels and spirits, they haven't got a body, so how do you count them?
+
+[02:42:42] Caller 13 (Joe):  
+By their being?
+
+[02:42:44] Malachi Martin:  
+Their function.
+
+[02:42:45] Caller 13 (Joe):  
+Ah.
+
+[02:42:45] Malachi Martin:  
+They do.
 
 [02:42:46] Caller 13 (Joe):  
 Okay.
 
 [02:42:46] Malachi Martin:  
-Now the angels were created to function in this on this earth for man's benefit. huh. One third of them apparently revolted against that and said, We will not serve, and they were condemned to hell.
+Now the angels were created to function in this on this earth for man's benefit.
+
+[02:42:54] Caller 13 (Joe):  
+Uh-huh.
+
+[02:42:55] Malachi Martin:  
+One third of them apparently revolted against that and said, "We will not serve," and they were condemned to hell.
 
 [02:43:01] Caller 13 (Joe):  
-They
+I-
 
 [02:43:01] Malachi Martin:  
-Became demons. Their leader was a being whose name was always called Lucifer, the Lightbearer,
+They became demons. Their leader was a being whose name was always called Lucifer, the Lightbearer,
 
 [02:43:07] Caller 13 (Joe):  
 Right,
 
 [02:43:08] Malachi Martin:  
-Son of the dawn. His eidolon, his sidekick, was a demon whose name has traditionally been called Satan. And Satan is merely a Hebrew or Semitic term meaning adversary. Satan. Satan is an adversary in modern Hebrew.
+Son of the dawn. His aide-de-camp, his sidekick, was a demon whose name has traditionally been called Satan. And Satan is merely a Hebrew or Semitic term meaning adversary. Satan. Satan is an adversary in modern Hebrew.
 
 [02:43:26] Caller 13 (Joe):  
-Oh, just one thing. Don't cut me off. I have one more thing to say. All right. By the way, keep going. Sorry.
+Oh, just one thing. Don't cut me off. I have one more thing to say, Art, by the way. Keep going. Sorry.
 
 [02:43:31] Malachi Martin:  
-Okay. So, so Lucifer is the chief angel, and his sign is the scorpion.
+Okay. So, so Lucifer is the chief angel,
+
+[02:43:34] Caller 13 (Joe):  
+Okay.
+
+[02:43:34] Malachi Martin:  
+And his sign is the scorpion.
 
 [02:43:35] Caller 13 (Joe):  
 Uh huh.

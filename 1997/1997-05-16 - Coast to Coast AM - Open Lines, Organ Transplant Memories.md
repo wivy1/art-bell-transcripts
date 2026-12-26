@@ -1380,10 +1380,16 @@ You can get us on satellite. Well, you mean C band?
 Yeah, yeah.
 
 [01:27:35] Art Bell:  
-F one, transponder five. huh. 5.8 wideband audio.
+F one, transponder five.
+
+[01:27:39] Caller 18 (Mike):  
+Uh-huh.
+
+[01:27:39] Art Bell:  
+5.8 wideband audio.
 
 [01:27:42] Caller 18 (Mike):  
-5.8.
+5.8?
 
 [01:27:43] Art Bell:  
 Yazzar.
@@ -1935,7 +1941,13 @@ Hi. Cellular memory is what it's called. It's old news.
 I hope you're right because the alternative is really freaky.
 
 [01:58:04] Caller 24 (Robert):  
-Yeah, I heard Doctor Deepak Chopra talking about it on PBS about a year and a half ago. huh. A lady had received a heart from a young man in a motorcycle accident, and afterward, she got cravings for chicken McNuggets and beer. And later, through some quirk, they're not supposed to meet.
+Yeah, I heard Doctor Deepak Chopra talking about it on PBS about a year and a half ago.
+
+[01:58:09] Art Bell:  
+Uh-huh.
+
+[01:58:11] Caller 24 (Robert):  
+A lady had received a heart from a young man in a motorcycle accident, and afterward, she got cravings for chicken McNuggets and beer. And later, through some quirk, they're not supposed to meet.
 
 [01:58:22] Art Bell:  
 Okay, if that's if that's true, then, sir.
@@ -3443,13 +3455,19 @@ What about the reverse speech guy? That way, you know, Victor's telling the trut
 No, because he can't do it instantly. That's got to be a sort of a thing later. It takes time to review and then come back later. But, but I don't. You know, a good question. I wonder if they can do reverse speech with a voice changer.
 
 [03:00:50] Caller 36:  
-That's what I was wondering when he started talking like it. But have you thought about that reverse speech guy doing the interview he had with the man that flew into Area 51?
+That's what I was wondering when he started talking like it. But have you thought about that reverse speech guy doing the interview he had with the man that flew into-
 
 [03:00:59] Art Bell:  
-Yeah. That'd be a that'd be a winner. That'd be a winner. And I'll tell you what. What else? I've had a lot of requests for reverse speech analysis of the NASA guys. oh.
+Area 51?
 
-[03:01:15] Caller 36:  
-First from the Clinton clone to the NASA people telling the truth. I don't know if the world could take it.
+[03:01:00] Caller 36:  
+Yeah.
+
+[03:01:02] Art Bell:  
+That'd be a- that'd be a winner. That'd be a winner. And I'm- I'll tell you what- what else I've had a lot of requests for: reverse speech analysis of the NASA guys.
+
+[03:01:13] Caller 36:  
+Uh-oh. First from the Clinton clone to the NASA people telling the truth. I don't know if the world could take it.
 
 [03:01:20] Art Bell:  
 Well, I've heard a number of reversals on President Clinton, and now that you've brought it up again, I say again, we must have a law. Thank you very much for the call. I mean, it's really too too intense to even contemplate. Even if you like President Clinton, now surely you wouldn't want an indefinite future with Clinton after Clinton after Clinton after Clinton. Hell, I couldn't even take that with George Bush. West of the Rockies? Whoops, no, you're not. East of the Rockies, you're on the air. Good morning.
