@@ -1115,7 +1115,7 @@ Yeah. Well, after you worked with one for 20 years,
 I guess, yeah,
 
 [01:35:19] Michael Lynch:  
-You get to know them pretty well, and you get to know what they can do. And so once you get into what their specialty is, and they can pull information to you through that specialty. So you know, if I hurt my knee, I don't go to a cardiac surgeon. You know, I go to a kinesiology guy who's going to tell me about my knee. So so you work with their ability, whatever that ability may be, to download information that you may be overlooking. There might be a better way. That's the idea of using a proper professional psychic is to save time, save money, and try to lock in on how this is all working out.
+You get to know them pretty well, and you get to know what they can do. And so once you get into what their specialty is, and they can pull information to you through that specialty. So you know, if I hurt my knee, I don't go to a cardiac surgeon. You know, I go to a kinesiology guy who's going to tell me about my knee. So you work with their ability, whatever that ability may be, to download information that you may be overlooking. There might be a better way. That's the idea of using a proper professional psychic is to save time, save money, and try to lock in on how this is all working out.
 
 [01:36:02] Art Bell:  
 And it makes sense to me. I mean, I know there are people who have the ability to either call up or communicate with those on the other side. There are some people who really can do that, and then there's a bunch of fakes. So-

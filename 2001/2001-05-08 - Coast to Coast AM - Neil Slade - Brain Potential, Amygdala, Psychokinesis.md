@@ -758,7 +758,7 @@ And I believe you actually hear the microphone pop. And I edited this tape so yo
 Right.
 
 [01:11:31] Neil Slade:  
-So so that's the basic demonstration, and then they ask him how you know his background, and he explains that he's done it by using the power of his mind brain through the meditation that he can focus it, and that really this is a latent power. He says what he can do is nothing special that everybody can do this if they would only learn to focus their mind. Okay, and he then does the final demonstration, and he takes an ordinary newspaper and holds it up to the camera, tears a big sheet, and then crumples it very, very loosely and sets it down on the ground.
+So that's the basic demonstration, and then they ask him how you know his background, and he explains that he's done it by using the power of his mind brain through the meditation that he can focus it, and that really this is a latent power. He says what he can do is nothing special that everybody can do this if they would only learn to focus their mind. Okay, and he then does the final demonstration, and he takes an ordinary newspaper and holds it up to the camera, tears a big sheet, and then crumples it very, very loosely and sets it down on the ground.
 
 [01:12:15] Art Bell:  
 That's right.

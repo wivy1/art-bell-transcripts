@@ -2456,7 +2456,7 @@ Right. So also getting you know geared up for stuff that you know, and you hear 
 Yes.
 
 [02:16:02] Marilyn Schlitz:  
-You know they die the day they turn in the manuscript. You know, or the correlation of death and fulfillment of a birthday, or how it after those events. So so there's really some amazing ways in which we you know really can cultivate our intention and attention.
+You know they die the day they turn in the manuscript. You know, or the correlation of death and fulfillment of a birthday, or how it after those events. So there's really some amazing ways in which we you know really can cultivate our intention and attention.
 
 [02:16:19] Art Bell:  
 And these statistics, which are fascinating, would really correlate quite directly with your work, wouldn't they?

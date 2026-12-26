@@ -373,7 +373,7 @@ Well, there's almost none, right? If you look at husbands and wives at when they
 Even somebody on the other side of the room. It's incredible. Is just
 
 [00:37:55] John McAfee:  
-Right. It's very strange. So so this needs to change, or we will become so isolated that life will become totally different than you and I know it.
+Right. It's very strange. So this needs to change, or we will become so isolated that life will become totally different than you and I know it.
 
 [00:38:07] Art Bell:  
 Listen, I'm intensely interested in what you are developing to try and thwart those who would look, listen, and otherwise intrude into our lives. How close to being done are you?

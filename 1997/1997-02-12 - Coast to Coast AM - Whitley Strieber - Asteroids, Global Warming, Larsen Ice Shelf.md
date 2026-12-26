@@ -2131,7 +2131,7 @@ Yeah, well, look, to hell with ’em.
 Thank you. Oh, you're so sweet. I tell you, if you weren't there, I think I'd be going down into my grave without ever having felt that I was okay. All of my writing, some of it, none of it really has much gone surface. I've kind of hit it because you see, the more people condemn you, the more down you go and hide within yourself and hide your work. You see, the ridicule is too heavy to take.
 
 [03:02:05] Art Bell:  
-No, well, that's all right. Once you're gone, you'll have the last laugh because you'll be up there looking down while they they say, "My God, what a genius! Why didn't we listen to her when she was alive?"
+No, well, that's all right. Once you're gone, you'll have the last laugh because you'll be up there looking down while they say, "My God, what a genius! Why didn't we listen to her when she was alive?"
 
 [03:02:14] Caller 23 (Virginia):  
 Well, you see, by the time that they listen to you, it'll be disaster, and nobody'll care what anybody wrote.

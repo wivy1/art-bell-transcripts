@@ -985,7 +985,7 @@ Then I found myself making a sign of the cross with my arm. This just big, gigan
 And
 
 [01:10:25] Caller 14:  
-I just thought that whatever it was at that time had left, and then these geese, a quarter of a mile from the house, started squawking their heads off. And I, I thought to myself, well, did they hear Angel barking? Or you know, did they? I just kind of imagined that whatever this was flew over them. But that's the story.
+I just thought that whatever it was at that time had left, and then these geese, a quarter of a mile from the house, started squawking their heads off. And I thought to myself, well, did they hear Angel barking? Or you know, did they? I just kind of imagined that whatever this was flew over them. But that's the story.
 
 [01:10:45] Art Bell:  
 All right, sir, I thank you.

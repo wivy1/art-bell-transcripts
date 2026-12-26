@@ -310,7 +310,7 @@ Okay.
 I just wanted to comment on the EgyptAir disaster. It's quite interesting how the bureaucrats suddenly jumped to the sense of or complained about people who are making comments about you know speculation as to what happened. But
 
 [00:32:27] Art Bell:  
-Well, what happened, sir, is that our State Department all of a sudden said, "Oh my God, relations with the Egyptians are tanking. We can't let this happen. End of speculation. We're not going to talk about the relief pilot anymore. That's just speculation." And that all happened because of severe political pressure from the Egyptian government. And there's a lot of sensitive things going on over there in the Middle East, as you know. And we don't want to antagonize the Egyptians, so so we're soft pedaling everything.
+Well, what happened, sir, is that our State Department all of a sudden said, "Oh my God, relations with the Egyptians are tanking. We can't let this happen. End of speculation. We're not going to talk about the relief pilot anymore. That's just speculation." And that all happened because of severe political pressure from the Egyptian government. And there's a lot of sensitive things going on over there in the Middle East, as you know. And we don't want to antagonize the Egyptians, so we're soft pedaling everything.
 
 [00:33:01] Caller 4 (Eric):  
 But when I read that book about that free fall, about that the jet, the seven six seven that made a landing without any power.

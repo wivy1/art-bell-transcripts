@@ -322,7 +322,7 @@ To me, it does.
 Yeah. Okay, then. Well, I'm a fan, and keep up the good work. I love your metaphysical stuff without it being, you know, real heavy. It's just an adventure, an exploration, and I love it.
 
 [00:36:23] Art Bell:  
-Thank you. Take care. It's when it's there, and I, I say again, I would really love to get some reaction from some of you who saw these towers of whatever they were, the dust, the energy, the particles, the magic, and the literal birth of a star. To me, it looked like a sort of a giant tree with branches, and then at the end of them, these globules being thrown off that are stars. The birth of stars. Amazing stuff to be able to see in our lifetime. Just amazing. West of the Rockies, you're on the air. Hi.
+Thank you. Take care. It's when it's there, and I say again, I would really love to get some reaction from some of you who saw these towers of whatever they were, the dust, the energy, the particles, the magic, and the literal birth of a star. To me, it looked like a sort of a giant tree with branches, and then at the end of them, these globules being thrown off that are stars. The birth of stars. Amazing stuff to be able to see in our lifetime. Just amazing. West of the Rockies, you're on the air. Hi.
 
 [00:37:06] Caller 4:  
 Well, hello there. There is a God.

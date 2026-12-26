@@ -1361,7 +1361,7 @@ I believe it. I believe it. Well, unfortunately, positive things really are not 
 Well, basically nobody wants to read about how somebody had a good day or somebody didn't kill themselves on the way home from work.
 
 [01:44:30] Art Bell:  
-You're right. So so then we crave the negative.
+You're right. So then we crave the negative.
 
 [01:44:33] Bruce Goldberg:  
 Right, but then again, I guess what I'm saying is that we do crave the negative, and that of course represents television ratings and newspaper sales and things like that.

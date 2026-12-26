@@ -1961,7 +1961,7 @@ It is. It's ongoing now, and that will get better very quickly because it's kind
 Is there any contention between the groups?
 
 [02:39:27] Seth Shostak:  
-Not that I've noticed, because I think the groups have tremendous overlap. Those two dozen people are all the same two dozen people, you know, because they they say, "Hey, well, here's another way to do it. Let's try this too." And they happen to have the expertise, so a lot of the same people are involved, and it would be wonderful if you had more people involved. That's, as I say, mostly a question of money.
+Not that I've noticed, because I think the groups have tremendous overlap. Those two dozen people are all the same two dozen people, you know, because they say, "Hey, well, here's another way to do it. Let's try this too." And they happen to have the expertise, so a lot of the same people are involved, and it would be wonderful if you had more people involved. That's, as I say, mostly a question of money.
 
 [02:39:48] Art Bell:  
 All right. West of the Rockies. You're on the air with Dr. Seth Shostak. Hello. No, I'm sorry, I didn't push the button. Now you're on the air. Hello. Hello. Yes, sir.

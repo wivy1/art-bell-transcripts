@@ -710,7 +710,7 @@ But we're still talking about what we call greys.
 Greys, yes.
 
 [01:32:34] Art Bell:  
-So so there were a couple of categories of greys, and the higher ones you're calling the true aliens.
+So there were a couple of categories of greys, and the higher ones you're calling the true aliens.
 
 [01:32:42] Jim Sparks:  
 Yeah, the taller ones are the flesh and blood, so to speak. If it's flesh or if it's blood, like ours, I can't say. But the smaller ones that people talk about, like the ones that are three, three and a half feet tall and so forth-

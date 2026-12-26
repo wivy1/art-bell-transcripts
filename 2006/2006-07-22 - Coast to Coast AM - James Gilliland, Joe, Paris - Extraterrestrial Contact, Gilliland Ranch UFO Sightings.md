@@ -775,7 +775,7 @@ And that they found out later that there were agreements made, and a lot of it w
 Okay, so in other words, you do feel that our government has made a deal with some of these aliens, that that deal allows these aliens to take people. Is that -
 
 [01:40:51] James Gilliland:  
-They did in the past, and that went really bad, and they know it. And actually, we've had all kind of just about every agency here you can imagine checking us out, and basically what they're doing is just making sure we're working with the right ones, and versus you know not connecting with you know these other negative ETs that we had some encounters with in the past. So so it's kind of interesting. I've seen within most of these, you know, alphabet agencies, is a lot of them. There's some wonderful people working within these agencies, and they want the truth to come out. You know, and we've had them here. They said they're done with hiding this. And -
+They did in the past, and that went really bad, and they know it. And actually, we've had all kind of just about every agency here you can imagine checking us out, and basically what they're doing is just making sure we're working with the right ones, and versus you know not connecting with you know these other negative ETs that we had some encounters with in the past. So it's kind of interesting. I've seen within most of these, you know, alphabet agencies, is a lot of them. There's some wonderful people working within these agencies, and they want the truth to come out. You know, and we've had them here. They said they're done with hiding this. And -
 
 [01:41:30] Art Bell:  
 What what alphabet agencies have you had there?

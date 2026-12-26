@@ -3157,7 +3157,7 @@ What's the matter? What's the matter? You know. So she said- Well, evidently she
 Yeah.
 
 [02:13:38] Caller 86 (Gary):  
-And then she got back in the car, and then as soon as she closed the door, she heard a bang. Something hit her in the back of the head, and she blacked out. Next thing she remembered, she woke up, and she felt this oozing in the back of her head. So she covered the back of her head with both hands, and she she was screaming, "I can feel my brains coming out of my head." The cops, you know, went and got her and tried to help her.
+And then she got back in the car, and then as soon as she closed the door, she heard a bang. Something hit her in the back of the head, and she blacked out. Next thing she remembered, she woke up, and she felt this oozing in the back of her head. So she covered the back of her head with both hands, and she was screaming, "I can feel my brains coming out of my head." The cops, you know, went and got her and tried to help her.
 
 [02:14:03] Art Bell:  
 Yeah.

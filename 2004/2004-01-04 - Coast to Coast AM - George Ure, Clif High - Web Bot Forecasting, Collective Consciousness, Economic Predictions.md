@@ -1706,7 +1706,7 @@ You want me to tackle that one, Clif?
 Go right ahead.
 
 [01:45:43] George Ure:  
-Oh, it's real simple. I don't think so. The psychic experience is usually an individual thing, at least when you have one of those things happen to you yourself. So so in terms of individuals and exploring their own consciousness, I don't think computers can replace it. On the other hand, there is this what seems to be a spread spectrum kind of thing, where certain types of knowledge of the future appear to be dispersed broadly across the internet, if you know how to lay seven or eight layers of Prolog against language shift.
+Oh, it's real simple. I don't think so. The psychic experience is usually an individual thing, at least when you have one of those things happen to you yourself. So in terms of individuals and exploring their own consciousness, I don't think computers can replace it. On the other hand, there is this what seems to be a spread spectrum kind of thing, where certain types of knowledge of the future appear to be dispersed broadly across the internet, if you know how to lay seven or eight layers of Prolog against language shift.
 
 [01:46:27] Art Bell:  
 Right.

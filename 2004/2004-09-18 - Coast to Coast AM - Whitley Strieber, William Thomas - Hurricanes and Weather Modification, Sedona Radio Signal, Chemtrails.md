@@ -372,7 +372,7 @@ That's huge on the internet. Huge. Huge. Yeah.
 Huge.
 
 [00:41:56] Art Bell:  
-So so people can tune in to Dreamland. What time?
+So people can tune in to Dreamland. What time?
 
 [00:42:01] Whitley Strieber:  
 It's on. It starts at three o'clock on Friday Pacific on Saturday afternoons, and each show is available for a month.
