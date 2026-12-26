@@ -935,16 +935,22 @@ Take a walk on the wild side of midnight. From the Kingdom of Nye, this is Midni
 It is, and you can get to us on Skype too, here in North America. We're MITD51. That's MITD51 on Skype, and outside of North America, rest of the world. It's MITD55, MITD55. Let it ring till it's answered. You'll know when you hear audio from the show that you're close. So don't hang up. All right, we were discussing, I believe, your wife's anger, sir.
 
 [01:12:17] Caller 12 (Mike):  
-She likes Trump, but my concern about him is, is I know he'll have to work with Congress. Will they work with him? And I imagine internationally he has a. Yeah, well, that's what he's been saying. I just don't know how he's going to do that. He hasn't.
+She likes Trump, but my concern about him is, is I know he'll have to work with Congress. Will they work with him? And I imagine internationally
 
-[01:12:38] Art Bell:  
-He has not ruled out waterboarding.
+[01:12:31] Art Bell:  
+He'll make them.
+
+[01:12:32] Caller 12 (Mike):  
+He has a- yeah, well, that's what he's been saying. I just don't know how he's going to do that.
+
+[01:12:37] Art Bell:  
+He hasn't- he has not ruled out waterboarding.
 
 [01:12:42] Caller 12 (Mike):  
-Yeah,
+Yeah, I, you know-
 
 [01:12:43] Art Bell:  
-I you know I'll tell you, Congressman, they're going to fold just like that. Gurgle, gurgle, and they agree.
+I'll tell you, congressmen, they're going to fold just like that. Gurgle, gurgle, and they agree.
 
 [01:12:50] Caller 12 (Mike):  
 I, you know, I hate to say this, but in war there shouldn't be really any rules.
@@ -959,25 +965,43 @@ There should be win or lose, and we can't afford to lose because they don't play
 No, they don't. Something that Trump has been pointing out, and he's right. They play by no rules whatsoever. Now we have to have some, I guess, rules.
 
 [01:13:15] Caller 12 (Mike):  
-But I had fought in Vietnam, and he said it was nuts. Yeah, because he expected them to line up, and they never did.
+But I had fought in Vietnam, and he said it was nuts.
+
+[01:13:18] Art Bell:  
+Yeah, it was nuts.
+
+[01:13:19] Caller 12 (Mike):  
+Because he expected them to line up, and they never did.
 
 [01:13:22] Art Bell:  
 Mm-hmm.
 
 [01:13:24] Caller 12 (Mike):  
-They came from all sides, everywhere, out of the ground, dropping out of trees. He said it was insane.
+They came from all sides, everywhere, out of the ground, dropping out of trees.
+
+[01:13:28] Art Bell:  
+Yeah.
+
+[01:13:28] Caller 12 (Mike):  
+He said it was insane.
 
 [01:13:29] Art Bell:  
 It was insane.
 
 [01:13:31] Caller 12 (Mike):  
-It was insane.
+And I'm-
 
 [01:13:32] Art Bell:  
-In more ways than one. The whole war was insane.
+More ways than one.
 
-[01:13:34] Caller 12 (Mike):  
-Yes, it's getting worse.
+[01:13:32] Caller 12 (Mike):  
+I can ima-
+
+[01:13:33] Art Bell:  
+The whole war was insane.
+
+[01:13:35] Caller 12 (Mike):  
+Yeah, it's getting worse too.
 
 [01:13:36] Art Bell:  
 And we still haven't learned to stay out of people's civil wars.
@@ -985,11 +1009,11 @@ And we still haven't learned to stay out of people's civil wars.
 [01:13:42] Caller 12 (Mike):  
 Yeah, we're still trying to influence everybody to think the way we do.
 
-[01:13:48] Art Bell:  
-We are,
+[01:13:47] Art Bell:  
+Mm-hmm. We are.
 
 [01:13:48] Caller 12 (Mike):  
-And I'm not so sure we're doing such a great job ourselves.
+And I'm not so sure we're doing such a great job ourselves, you know.
 
 [01:13:53] Art Bell:  
 You know, again, that's something Trump has said. He said, for example, some of the guys that we've knocked down, you know, regime change, you know, it hasn't worked out well. That's an understatement, right? Has not worked out well, and I do agree with that. You know, if you're going to go to war, go to war. I mean, really go to war. And there are not many rules in war. There is the Geneva Convention. He's got to follow the law. He's got to adhere to it, right? Yeah, I. You know, again, I'm going back to the safe haven of mine, and that is that they brought it on themselves. Let's go to Skype and, Crypto Lord, that's your name, is it?

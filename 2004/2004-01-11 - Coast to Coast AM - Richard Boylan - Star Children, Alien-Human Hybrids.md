@@ -1088,19 +1088,19 @@ Doctor, I've seen them myself.
 Yes, you know how it goes.
 
 [01:40:47] Art Bell:  
-I do, and they're real. Do you?
+I do, and they're real. Do you- do you believe them?
 
 [01:40:50] Richard Boylan:  
 Yeah, these are U.S., by the way, and not extraterrestrial craft.
 
 [01:40:55] Art Bell:  
-You believe they're U.S. aircraft test craft?
+You believe they're U.S. aircraft, test craft?
 
 [01:40:59] Richard Boylan:  
-Yes,
+Yes.
 
 [01:40:59] Art Bell:  
-Using our technology, Doctor?
+Using our technology, Doctor? Ours?
 
 [01:41:01] Richard Boylan:  
 Made by Northrop Aerospace.

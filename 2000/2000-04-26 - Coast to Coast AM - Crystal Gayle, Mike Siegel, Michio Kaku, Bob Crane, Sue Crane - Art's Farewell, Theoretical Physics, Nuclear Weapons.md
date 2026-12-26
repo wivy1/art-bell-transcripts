@@ -1716,7 +1716,7 @@ The living envying the dead.
 That's right, and so that's why I believe that we should not allow the bomb to proliferate. You know, and the bomb has now proliferated to Asia, to between you know Pakistan and India, and that's a frightening prospect because between them they probably have on the order of a hundred atomic bombs between them between each other. India with roughly maybe sixty to eighty atomic bombs, and Pakistan with probably about 20 atomic bombs.
 
 [02:52:07] Art Bell:  
-Right,
+Yikes!
 
 [02:52:08] Michio Kaku:  
 And that's a lot of bombs, and that's why I think we really have to force a comprehensive test ban treaty and a nuclear non-proliferation treaty to make sure the bomb doesn't proliferate to other unstable areas of the world.

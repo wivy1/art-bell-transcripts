@@ -362,10 +362,16 @@ Now I ask you: does that? Okay, so they finally came clean, I think, and showed 
 Well, you know, I think it doesn't end the controversy. When I first looked at the image, I said, "Ah, they were right all along." You know, it looks like a pile of rocks, and I still, to some degree, think that. However, I do also see what all the people who are making lots of noise now are saying, and that is, if you cover half the face, and you look at it becomes something else, and then look at the other half, and it becomes something else again. And as you know, Mr. Hoagland has said all along, all these many years, that it would be, hominoid and feline. And sure enough, if you look at it carefully, you can see how people arrive at that conclusion. Now, does that? What does that mean? Does that mean that it really is that? I haven't made up my mind at all.
 
 [00:36:09] Robert Kiviat:  
-And I always find it interesting when they leave out they describe the face on Mars. And they being any debunker, any skeptic, anybody who thinks it couldn't be, and I'm not just saying NASA, anybody. Anybody who doesn't believe it's a face that was created by any unknown some unknown species or some unknown race. Keep in mind that you have a pyramid very nearby. As Richard, I'm sure, has educated your listeners over the years.
+And I always find it interesting when they leave out they describe the face on Mars. And they being any debunker, any skeptic, anybody who thinks it couldn't be, and I'm not just saying NASA, anybody. Anybody who doesn't believe it's a face that was created by any unknown- some unknown species or some unknown race. Keep in mind that you have a pyramid very nearby. As Richard, I'm sure, has educated your listeners
+
+[00:36:32] Art Bell:  
+Oh yes.
+
+[00:36:32] Robert Kiviat:  
+Over the years.
 
 [00:36:33] Art Bell:  
-Yes,
+Yes.
 
 [00:36:33] Robert Kiviat:  
 An amazing array of objects positioned on the surface by Cydonia, which doesn't seem to make sense.

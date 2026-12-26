@@ -1294,16 +1294,16 @@ Oh my God.
 Okay.
 
 [01:12:27] Caller 1 (James Henry):  
-Okay. Look, I'm James Henry here in San Diego. I'm a deacon there in the church in the San Diego House of Prayer, and I'm going to pray that I can make it that long without having a heart attack. All right for you.
+Okay. Look, I'm James Henry here in San Diego. I'm a deacon there in the church in the San Diego House of Prayer, and I'm going to pray that I can make it that long without having a heart attack.
 
-[01:12:41] Art Bell:  
-Thank you for the call, my friend.
+[01:12:40] Art Bell:  
+Yeah. All right for you. Thank you for the call, my friend.
 
 [01:12:43] Caller 1 (James Henry):  
 Okay, Mr. Art Bell.
 
 [01:12:44] Art Bell:  
-And listen, do me a favor, will you, and report back.
+And listen, hey, do me a favor, will you, and report back.
 
 [01:12:47] Caller 1 (James Henry):  
 I sure will.
@@ -1318,7 +1318,7 @@ But I'll let you know what happens. Take care, God bless you.
 Yeah, take care. Oh God.
 
 [01:12:53] Neil Slade:  
-May I add? I want to add one thing.
+Hey, may I add? I want to add one thing.
 
 [01:12:56] Art Bell:  
 Yes.
@@ -2005,7 +2005,7 @@ Oh right,
 Which- you're a dangerous man, Art. You're definitely a paradigm shifter.
 
 [01:45:08] Neil Slade:  
-I met Mantak Chia years ago, and he's a for people who are not familiar, he is a Daoist physician from- now, what country? China, I believe. Is that correct?
+I met Mantak Chia years ago, and he's a- for people who are not familiar, he is a Daoist physician from- now, what country? China, I believe. Is that correct?
 
 [01:45:21] Caller 6 (Robert):  
 The Philippines, he lives. He lives in the Philippines. He went to China to get the material from some monks, Chinese monks.

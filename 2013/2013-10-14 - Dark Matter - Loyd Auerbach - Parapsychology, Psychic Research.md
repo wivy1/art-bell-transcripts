@@ -1534,13 +1534,19 @@ Yes, indeed. All right, so there are filters, there are ways, and of course, whe
 Well, you know that's a really good question, and actually, it relates partly to a number to the mind body connection, which is you know a lot of people in medicine say it doesn't really they don't really think about that that much, and yet they will prescribe a placebo, which effectively is a mind body relation medicine if you want to call it that. We have probably a greater effect on our own bodies than a healer ever could. We are we're good at making our bodies feel bad. You know, psychosomatic illnesses are illnesses caused by stress or by psychology of the person, but they are physiological changes. They're actual physical illnesses.
 
 [02:20:28] Art Bell:  
-Absolutely, I know that.
+Absolutely.
+
+[02:20:29] Loyd Auerbach:  
+So, that-
+
+[02:20:29] Art Bell:  
+I know that.
 
 [02:20:30] Loyd Auerbach:  
-Yeah,
+Yeah.
 
 [02:20:30] Art Bell:  
-Is there? Can you do? This is going to be a crazy question. Can you do preventative healthcare with your mind?
+Is there- can you do- this is going to be a crazy question. Can you do preventative healthcare with your mind?
 
 [02:20:38] Loyd Auerbach:  
 Should be able to. You absolutely should be able to. Yep, people and people claim to be able to do that. People have you know. There's been the research on visualization and cancer that some people are successful at, some people are not.

@@ -2044,13 +2044,13 @@ That's actually his.
 All right. That you know that almost sounds like a Geiger counter, a click, kind of clicking sounds.
 
 [02:41:51] Jonathan Reed:  
-Well, when you listen to it in its entirety, you can actually hear him become more excited at one point and less excited at another. When I hand him a cup of water, he takes it from me and actually throws it at the empty cup at me to test me to watch my reaction. Now, this isn't something that a non-intelligent being would do.
+Well, when you listen to it in its entirety, you can actually hear him become more excited at one point and less excited at another. When I hand him a cup of water, he takes it from me and actually throws it at- the empty cup at me, to test me, to watch my reaction. Now, this isn't something that a non-intelligent being would do.
 
 [02:42:18] Art Bell:  
-Right,
+All right, I-
 
 [02:42:19] Jonathan Reed:  
-Something that an animal would do.
+This isn't something that an animal would do.
 
 [02:42:22] Art Bell:  
 All right, back to the phones. Dark Matter, you're on the air with Dr. Reed. Hello.

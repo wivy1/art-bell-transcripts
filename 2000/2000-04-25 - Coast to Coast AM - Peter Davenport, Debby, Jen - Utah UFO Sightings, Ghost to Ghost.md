@@ -1442,19 +1442,25 @@ And it starts like moving towards us. We run back to the room, you know. And I j
 And are you sure now that this was not your bladder preparing to explode?
 
 [01:22:54] Caller 9 (Everett):  
-It's possible. I don't know. I mean, my sister saw it too, so I don't know.
+It's possible. I don't know.
+
+[01:22:56] Art Bell:  
+I mean-
+
+[01:22:56] Caller 9 (Everett):  
+My sister saw it too, so I don't know.
 
 [01:22:58] Art Bell:  
 Doesn't sound like it. All right, so you ran back to the bedroom.
 
 [01:23:01] Caller 9 (Everett):  
-Yeah,
+Yeah.
 
 [01:23:01] Art Bell:  
-That's what I would have done.
+That's what I would have done. Yes.
 
 [01:23:02] Caller 9 (Everett):  
-Yes, and I pull up after I don't even know how long. I pull the covers up, and I see this thing. And there's no way with the size that it was, it could have passed through the doorway, but it was hovering over us, you know. And then it just seemed to go away, and I must have waited for like two or three hours, and then I was like, I have got to go to the bathroom, you know, and so I got my sister to help me go back, you know, to walk me again, and we got to the bathroom this time.
+And I pull up- after I don't even know how long. I pull the covers up, and I see this thing. And there's no way with the size that it was, it could have passed through the doorway, but it was hovering over us, you know. And then it just seemed to go away, and I must have waited for like two or three hours, and then I was like, I have got to go to the bathroom, you know, and so I got my sister to help me go back, you know, to walk me again, and we got to the bathroom this time.
 
 [01:23:29] Art Bell:  
 Yeah, and I don't mean to laugh. I'm just-

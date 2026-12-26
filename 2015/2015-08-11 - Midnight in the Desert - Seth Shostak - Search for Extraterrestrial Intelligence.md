@@ -586,10 +586,16 @@ Yeah. Well, all of that is an artist's impression.
 Yeah, you got it.
 
 [00:47:13] Seth Shostak:  
-They haven't actually seen this thing. This was found by the Kepler space telescope, which is a NASA telescope up in orbit, and it was launched what four or five years ago. And what it does is it what it did up until you know a part of it broke up until about a year ago. It would just stare at 170,000 stars and just measure the brightness all the time. Every 30 seconds, it would download you know the brightness of each one of those 170,000 stars. And if you know what a particular star had planets going around it and they were oriented the right way, well, that planet would get in front of the star and just reduce the brightness of the star. An Earth-like planet doesn't reduce the brightness very much because it's small compared to the star.
+They haven't actually seen this thing. This was found by the Kepler space telescope, which is a NASA telescope up in orbit, and it was launched what four or five years ago. And what it does is it what it did up until you know a part of it broke up until about a year ago. It would just stare at 170,000 stars and just measure the brightness all the time. Every 30 seconds, it would download you know the brightness of each one of those 170,000 stars. And if you know what a particular star had planets going around it and they were oriented the right way, well, that planet would get in front of the star and just reduce the brightness of the star. An Earth-like planet doesn't reduce the brightness very much because it's small
+
+[00:47:52] Art Bell:  
+Gotcha.
+
+[00:47:52] Seth Shostak:  
+Compared to the star.
 
 [00:47:53] Art Bell:  
-Right,
+Right.
 
 [00:47:54] Seth Shostak:  
 It will reduce it by about one part in 10,000, so 0.01% typically. And this was one that they found in the data that did that, and it was about the same size as the Earth. It was also in the same sort of orbit as the Earth because its year. They know that because of the time between, you know, it dims the star, and then a certain period of time later, it dims it again, then dims it again, and the period of time was 385 days.

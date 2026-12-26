@@ -437,10 +437,22 @@ This is nothing but hyperdimensional physics over and over and over again. So yo
 Okay, you should know Linda Moulton Howe is presently in Great Britain investigating the crop circles, one, and two, preparing to be in the path of totality.
 
 [00:29:00] Richard C. Hoagland:  
-Okay,
+Okay.
 
 [00:29:00] Art Bell:  
-And she'll be reporting to us. So we do have a reporter there.
+And she'll be reporting to us. So
+
+[00:29:02] Richard C. Hoagland:  
+Excellent.
+
+[00:29:02] Art Bell:  
+We do have a
+
+[00:29:03] Richard C. Hoagland:  
+Excellent.
+
+[00:29:03] Art Bell:  
+Reporter there.
 
 [00:29:04] Richard C. Hoagland:  
 Well, we have Enterprise has their own team. You know, we have wonderful volunteers and there are people that went over with cameras and digital cameras and video and all that. So you know, this will be covered if we're right. If we're coming up to a break point, some kind of a dramatic new paradigm. I mean, you may call it, as Bassett does, disclosure. You may call it, you know, the time has come. You can call it anything you want.

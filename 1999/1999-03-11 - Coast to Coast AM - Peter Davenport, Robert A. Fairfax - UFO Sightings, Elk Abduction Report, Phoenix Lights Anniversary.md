@@ -2438,13 +2438,19 @@ Yes, sir. I like just to call and comment on that person that faxed you earlier 
 Yeah, how many souls? He wondered, am I sending to hell?
 
 [02:42:07] Caller 17:  
-I'm telling you, you know, I'm pagan myself. I'm Wiccan, and I believe in a lot of things that the Bible has to say. It's a very good book. It's a great book for reference. They don't believe in one thing. Not judge lest ye be judged. That's the only judge again.
+I'm telling you, you know, I'm pagan myself. I'm Wiccan.
+
+[02:42:11] Art Bell:  
+Oh.
+
+[02:42:11] Caller 17:  
+And I believe in a lot of things that the Bible has to say. It's a very good book. It's a great book for reference. They don't believe in one thing. Not judge lest ye be judged. That's the only judge again.
 
 [02:42:25] Art Bell:  
 Well, there is that, I guess. But you know, they can't help themselves. I mean, people who are evangelistic and really on the edge, you know, just really, really, really on the edge. They can't help themselves.
 
 [02:42:42] Caller 17:  
-All right,
+All right, yeah.
 
 [02:42:43] Art Bell:  
 I understand that.

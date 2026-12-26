@@ -800,13 +800,13 @@ Right, they actually have a Y2K rescue plan. It is a plan, the official plan, an
 No kidding.
 
 [00:45:56] Stuart H. Rodman:  
-Yes, there truly is one.
+Yes, there truly is one, and-
 
 [00:45:58] Art Bell:  
-And now is this something that the power? You said they don't have powers of enforcement,
+Now, is this something that the power- you said they don't have powers of enforcement.
 
 [00:46:02] Stuart H. Rodman:  
-Right?
+Right.
 
 [00:46:04] Art Bell:  
 So they will pass on their recommendation. Recommendations, I suppose, get passed on through the power associations and back and forth to the power companies. How much reliability would you put in the concept that power companies are going to embrace this plan and go to action?

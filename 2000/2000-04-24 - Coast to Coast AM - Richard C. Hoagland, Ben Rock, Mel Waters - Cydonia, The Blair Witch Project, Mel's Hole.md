@@ -8,16 +8,22 @@
 One of the greatest stories ever told was told on this program. How long ago was it, God? You know, I don't even remember now. About a hole in the ground that had no end or no end that anybody could find. It was the damnedest story you ever heard in your whole life. Anybody remember Mel's hole? Well, guess who I've got on the line, I think. Mel. Mel, is it you?
 
 [00:00:40] Mel Waters:  
-It is him.
+It is him. It is I.
 
 [00:00:42] Art Bell:  
-Is it? I can't believe it, Mel.
+Mel, I can't believe it, Mel!
 
 [00:00:44] Mel Waters:  
-Yes,
+Yes, indeed.
 
 [00:00:45] Art Bell:  
-Listen, brother, I just spent an hour red-faced, embarrassed, because I thought the Blair Witch Project was real, and I really thought it was real, Mel. I, you know, I really thought it was real. I mean, I've got, I've still got the hook in my mouth here, and so I guess the first question I ought to ask you is, how long ago, Mel, did we do the shows that we did?
+Listen, brother, I just spent an hour red-faced, embarrassed, because I thought the Blair Witch Project was real, and I really thought it was real, Mel. I-
+
+[00:00:58] Mel Waters:  
+Mm.
+
+[00:00:59] Art Bell:  
+You know, I really thought it was real. I mean, I've got, I've still got the hook in my mouth here, and so I guess the first question I ought to ask you is, how long ago, Mel, did we do the shows that we did?
 
 [00:01:11] Mel Waters:  
 Oh gosh, this must have been about. I'm going to say '97.

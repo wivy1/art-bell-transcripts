@@ -605,13 +605,13 @@ Are there any photographs on your website of this? What we're discussing right n
 There aren't at the moment. I've been waiting to get today's report in because I want to put that on the end of the movie. I'm going to actually put up an animation of that spot over the last month and show people. You can see how it was dancing around, or like the heat was dancing around this cold spot and disappearing into it. So I'll put that up. It'll probably be tomorrow before it goes out because I just got the data today.
 
 [01:03:05] Art Bell:  
-All right,
+All right.
 
 [01:03:05] Stan Deyo:  
 But I will put that up.
 
 [01:03:06] Art Bell:  
-We'll look forward to that. I want to ask both of you a question, which you don't have to answer, and certainly not in any detail. But I have been getting persistent rumors of an event that is going to possibly take place in the month of November. Are you aware of those rumors?
+All right. We'll look forward to that. I want to ask both of you a question, which you don't have to answer, and certainly not in any detail. But I have been getting persistent rumors of an event that is going to possibly take place in the month of November. Are you aware of those rumors?
 
 [01:03:27] Stan Deyo:  
 Yes, I think we've been kind of making a lot of inquiries about those rumors to everyone we know in the astronomical community.
@@ -1178,13 +1178,31 @@ Well, it's yeah, it's a difficult subject.
 If you want to refuse to answer this, you're welcome to. But if you do know, you should tell us.
 
 [01:48:40] Stan Deyo:  
-Well, I'm trying to figure out. Well, first of all, okay. I suppose if the first part was correct, the rest of it may be as well. But understand, Holly and I try to interpret ancient prophecies from a lot of sources, and primarily now the biblical ones because they seem to be fairly, like exactly accurate as far as we can tell.
+Well, I'm trying to figure out. Well, first of all, okay. I suppose if the first part was correct, the rest of it may be as well. But understand, Holly and I try to interpret ancient prophecies from a lot of sources, and primarily now the biblical ones because they seem to be fairly
+
+[01:48:59] Art Bell:  
+Accurate.
+
+[01:48:59] Stan Deyo:  
+Well, in fact, exactly accurate,
+
+[01:49:01] Art Bell:  
+Yes.
+
+[01:49:01] Stan Deyo:  
+As far as we can tell.
 
 [01:49:02] Art Bell:  
-Yes,
+Yes.
 
 [01:49:02] Stan Deyo:  
-But we look at Nostradamus and like what was her name, Mother Shipton in England. It was turned into state for being a witch because she said these things in the Bible. But what I think was in that third secret was about the failure of the church of the Roman Catholic Church and the Protestant children of it. In that they would be overthrown by a new military-political complex that would be global in nature, and it would turn on the church and destroy it. Before that happened, that the last pope, of course, would concede to them in an effort to make peace, and that's kind of why I think he thought it'd be like Antichrist or something, or false prophet or something. And we have been trying to analyze this to see some other way from the Bible, but in the Book of Revelation, we're seeing that is basically what it's saying: that the Catholic, Protestant, the Western, you know, Christian religions have turned or will have turned away from the original teaching so far that they will be treated like a harlot. In the Bible, it says, and will be consumed by a consortium of political powers that will turn on it and destroy it. I think they call it Babylon, and you know, for a long time I've wondered whether America was Babylon, but it couldn't be. It's like the Third Secret was saying. I think it's going to be an apostate religious thing of the over the whole planet.
+But we look at Nostradamus and like what was her name, Mother Shipton in England,
+
+[01:49:10] Art Bell:  
+Yeah.
+
+[01:49:10] Stan Deyo:  
+Who was burned at the stake for being a witch because she said these things from the Bible. But what I think was in that third secret was about the failure of the church of the Roman Catholic Church and the Protestant children of it. In that they would be overthrown by a new military-political complex that would be global in nature, and it would turn on the church and destroy it. Before that happened, that the last pope, of course, would concede to them in an effort to make peace, and that's kind of why I think he thought it'd be like Antichrist or something, or false prophet or something. And we have been trying to analyze this to see some other way from the Bible, but in the Book of Revelation, we're seeing that is basically what it's saying: that the Catholic, Protestant, the Western, you know, Christian religions have turned or will have turned away from the original teaching so far that they will be treated like a harlot. In the Bible, it says, and will be consumed by a consortium of political powers that will turn on it and destroy it. I think they call it Babylon, and you know, for a long time I've wondered whether America was Babylon, but it couldn't be. It's like the Third Secret was saying. I think it's going to be an apostate religious thing of the over the whole planet.
 
 [01:50:36] Art Bell:  
 Well, the one thing that Father Malachi Martin said to me was, Art, if you can imagine and close your eyes and imagine the worst thing possible, it is worse than that, Art. That's what he said.

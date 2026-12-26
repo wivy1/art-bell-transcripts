@@ -8,10 +8,10 @@
 This is Coast to Coast AM from the Kingdom of Nye. If you want to take a ride, hang on, because here comes Ed Dames. Ed Dames was known in the military remote viewing program that our nation sponsored with millions and millions of dollars for 20 years as affectionately as Doctor Doom. Tonight, for at least a brief period, he will take that hat off. However, some of the material that you are going to hear in the hours that are to follow is going to be disturbing. It may disturb you. It certainly would disturb children. Get them out of the room. But there is one thing about Ed, and that is things that he talks about now begin to happen years from now. As in the wild ride we're getting from our sun right now. Oh my! Have you seen the stories? I've got newspaper clippings, headlines. CNN is running stories. All the networks are running stories. And you know they're beginning to say things like, if you were worried about Y2K, you might want to pay attention to what's going on on the sun, because that may make Y2K somewhat academic. Now I know, I know that I've heard that one somewhere before. Ed Dames is coming up with Y2K looming ever near. That's a great commercial. All right, now all the way from the Hawaiian Islands, an undisclosed location, actually in the Hawaiian Islands. Here is PSI TECH's Major Ed Dames. Ed, welcome back.
 
 [00:02:34] Edward A. Dames:  
-How are you, Arthur? It's always good to hear your voice. It really is.
+How are you, Art?
 
-[00:02:39] Art Bell:  
-It's great to hear your voice again, Ed.
+[00:02:35] Art Bell:  
+It's always good to hear your voice. It really is. It's great to hear your voice again, Ed.
 
 [00:02:41] Edward A. Dames:  
 Well, actually, the place I'm in is undisclosed, but I'm near a field site, a field research site. Our offices have now been completely moved from Beverly Hills, California, to the Maui Research and Technology Park on the island.
@@ -116,12 +116,12 @@ Well, only a professional remote viewer can get away with doing that, because pr
 Ah.
 
 [00:11:52] Edward A. Dames:  
-The new trainees, someone who's been doing this less than a year, would have a very difficult time. For instance, what 800 to explode?
+The new trainees, someone who's been doing this less than a year, would have a very difficult time. For instance, what caused Flight TWA 800 to explode?
 
-[00:12:00] Art Bell:  
-Yes,
+[00:12:03] Art Bell:  
+Yes.
 
-[00:12:00] Edward A. Dames:  
+[00:12:04] Edward A. Dames:  
 All the kinds of ideas in the press and the conspiracies and the possibilities would be swimming around the new TRV trainee's head.
 
 [00:12:12] Art Bell:  
@@ -554,22 +554,28 @@ Right.
 And we were never clear about what that precursor was. We just couldn't put it together. It is probably a series of smaller events before this big one. It's just it's too close together and it's too big for us to be able to unravel. But it's I think it's problematic if not moot. It will become moot in '99.
 
 [00:49:22] Art Bell:  
-Are you able to discern the scale of the major event itself? In other words, kind of a negative term in the sense that when you're talking about the planet, it sounds like nothing will be left moving.
+Are you able to discern the scale of the major event itself? In other words, "kill shot" is kind of a negative term in the sense that when you're talking about the planet, it sounds like nothing will be left moving.
 
 [00:49:39] Edward A. Dames:  
-No, this will be a this last event will be this catastrophic event we're calling kill shot.
+No, this will be a- this last event will be this catastrophic event
+
+[00:49:45] Art Bell:  
+Yes.
+
+[00:49:45] Edward A. Dames:  
+We're calling "kill shot."
 
 [00:49:47] Art Bell:  
-Yes,
+Yes.
 
 [00:49:47] Edward A. Dames:  
-Will actually strike land. Will won't just be an atmospheric event. It appears to actually touch the ionized radiation, touch the Earth itself, the Earth's surface itself. And when that happens, you're talking about people and animals and plants being subject to high degrees of radiation, being fried in place. So that's that event will not be earth wide. Well, we're going try to.
+Will actually strike land. Will won't just be an atmospheric event. It appears to actually touch the ionized radiation, touch the Earth itself, the Earth's surface itself. And when that happens, you're talking about people and animals and plants being subject to high degrees of radiation, being fried in place. So that's that event will not be earth wide. Well, we're going to try to-
 
 [00:50:15] Art Bell:  
 It'll be somewhat localized.
 
 [00:50:17] Edward A. Dames:  
-Yes, that's correct.
+Yes, that's correct. And-
 
 [00:50:18] Art Bell:  
 And obviously, on the sun side of the, in other words, as the sun, as the Earth is facing the sun. So if you're on the night side when it hits, you're okay, more or less.

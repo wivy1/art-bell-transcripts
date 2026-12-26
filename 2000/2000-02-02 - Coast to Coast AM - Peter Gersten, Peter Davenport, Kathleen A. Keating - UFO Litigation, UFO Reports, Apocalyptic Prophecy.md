@@ -752,13 +752,13 @@ With an apparent reference to that speed of time.
 Right, and you're seeing also that sometimes your days seem interminably slow. So it's kind of a dichotomy, but things are moving, and there's definitely a hand involved, actually, too. Both, well, one on either side of the line, and we're being pulled and pushed by forces that we can't see.
 
 [00:51:13] Art Bell:  
-You remain a traditional Catholic.
+You remain a traditional Catholic?
 
 [00:51:15] Kathleen A. Keating:  
-I am a Roman Catholic.
+I am a Roman Catholic, yeah.
 
 [00:51:16] Art Bell:  
-Yeah,
+Okay.
 
 [00:51:17] Kathleen A. Keating:  
 I fell away from the church. I think a lot of young people do, and I came back probably stronger than I've ever been. I think cradle Catholics tend to learn by rote and not by feeling. You know, it's what the nuns teach you in school. So I think until faith becomes a personal experience, it takes a while.
