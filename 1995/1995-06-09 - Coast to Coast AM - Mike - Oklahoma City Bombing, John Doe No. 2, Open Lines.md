@@ -58,7 +58,7 @@ Absolutely not, Art. Let me let me let me just clear the air. How it could not b
 Can you tell us what, in essence, was on the tapes? Now, remember, the larger audience in the nation has not seen the KFOR report. So, what do- what did you have that you turned over?
 
 [00:12:18] Mike:  
-Well, let me give you a little bit of history. First of all, once the bombing here, it's our backyard. I live in Oklahoma City, as as do many, many other people. There were people, some credible, some not credible, that were going to various news stations. We were contacted by some witnesses that had been contacted already and questioned by the FBI. Okay. They gave the FBI their information. It went at that.
+Well, let me give you a little bit of history. First of all, once the bombing here, it's our backyard. I live in Oklahoma City, as do many, many other people. There were people, some credible, some not credible, that were going to various news stations. We were contacted by some witnesses that had been contacted already and questioned by the FBI. Okay. They gave the FBI their information. It went at that.
 
 Some of the witnesses we found to be very credible. We investigated. We investigated some that were not credible, but the ones we found credible that we could at least second source everything.
 

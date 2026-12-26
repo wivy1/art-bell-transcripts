@@ -658,7 +658,7 @@ Yes.
 All right. If you make enough money from these tapes to retire and to go to a safe spot, which, by the way, I think is the one you won't name. We'll talk about that here in a bit. That is the unabashed, truthful goal of what you're doing. In other words,
 
 [01:14:53] Edward A. Dames:  
-That's not the goal. Is I can retire now, but we can't really do it responsibly until until we're sure that everything that we know is in the hands of everyone out there, and then we expect them to share results on the internet very quickly. And I think this will spread like wildfire. Even I don't know what the next step in the evolution of this very powerful consciousness tool is, but I think that young people will take this faster and farther than I could even have imagined. What do you have a lot of time?
+That's not the goal. Is I can retire now, but we can't really do it responsibly until we're sure that everything that we know is in the hands of everyone out there, and then we expect them to share results on the internet very quickly. And I think this will spread like wildfire. Even I don't know what the next step in the evolution of this very powerful consciousness tool is, but I think that young people will take this faster and farther than I could even have imagined. What do you have a lot of time?
 
 [01:15:30] Art Bell:  
 Yeah, I understand. What do you anticipate the results will be, or can it not be anticipated? Of so many people suddenly being able to do what you're able to do, is there any consequence to that, Ed?

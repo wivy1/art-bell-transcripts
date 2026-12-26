@@ -1270,7 +1270,7 @@ And
 Not bad in the sense also that it would show you the direction of the magnetic radiation.
 
 [01:30:57] Dave Oester:  
-Yeah, and so you actually can home in, track it down, which the same thing I do with, with magnetic meter. You have to keep moving around to pick up a field and then home in on it. And do the same thing with a compass. And we talked about the type of films you can use to buy, and which some were better than others. And the cameras themselves really doesn't make any difference. We've had the one lady who.
+Yeah, and so you actually can home in, track it down, which the same thing I do with magnetic meter. You have to keep moving around to pick up a field and then home in on it. And do the same thing with a compass. And we talked about the type of films you can use to buy, and which some were better than others. And the cameras themselves really doesn't make any difference. We've had the one lady who.
 
 [01:31:19] Art Bell:  
 Well, let me stop you on that point. Let's say somebody wants to go ghost hunting. Would they be better with higher ASA film, or what seems to work better in catching the image,

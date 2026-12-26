@@ -1014,7 +1014,7 @@ But what I have gathered from my audience, which is an honest audience, more I t
 Well, the people with money, they ain't gonna think about anything else.
 
 [01:22:57] Art Bell:  
-You're really exactly right, and I appreciate your honesty. Maybe it's not right, but it's honest, and we all know that facing the decrepit, deteriorating old age, given the opportunity, of brand-spanking-new bodies, especially knowing what you know now. People are going to take that opportunity, particularly rather than die. They're just going to do it because it's the nature of humanity. So that that it really lays out a lot of very basic important questions about about cloning. But I mean this genie folks is out of the bottle. First time caller line, you're on the air. Good morning.
+You're really exactly right, and I appreciate your honesty. Maybe it's not right, but it's honest, and we all know that facing the decrepit, deteriorating old age, given the opportunity, of brand-spanking-new bodies, especially knowing what you know now. People are going to take that opportunity, particularly rather than die. They're just going to do it because it's the nature of humanity. So that that it really lays out a lot of very basic important questions about cloning. But I mean this genie folks is out of the bottle. First time caller line, you're on the air. Good morning.
 
 [01:23:42] Caller 14 (Craig):  
 Yes, good morning, Art. This is Craig in Old Town, Maine.

@@ -1350,7 +1350,7 @@ It seems as though the powers we have, for example, to- precognition is a good e
 Is this a talent once held, now only occasionally to rise to the surface, or is it a talent we are now developing for the future?
 
 [01:43:49] Michael Cremo:  
-It appears to be, if you look at the broad sweep of human history, even as it's recorded in in our history books, that these powers were apparently much more common in previous ages. And if you look towards the beings that are a little bit higher up in the higher cosmic hierarchy than human beings, they seem to have these powers to a degree that we can only imagine.
+It appears to be, if you look at the broad sweep of human history, even as it's recorded in our history books, that these powers were apparently much more common in previous ages. And if you look towards the beings that are a little bit higher up in the higher cosmic hierarchy than human beings, they seem to have these powers to a degree that we can only imagine.
 
 So it would appear that now we are in a condition where these powers, which are natural on one level, have become weakened, but they could be developed again.
 

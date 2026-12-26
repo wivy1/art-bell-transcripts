@@ -1020,7 +1020,7 @@ All right, look, we look, sir. Hold it. We're out of time. at the bottom of the 
 From the high desert to the nation, here we are again. Hi, everybody. It is a beautiful, warm, star studded night in the desert, absolutely beautiful out here. As a matter of fact, when I get off the air at about four o'clock, it's a good time to go out take a walk. Oh, it is beautiful. West of the Rockies, you're back on the air again, sir. I was curious before you go on, as you described yourself, a black liberal. Why are you a listener to my program? Just curious.
 
 [01:48:10] Caller 18:  
-Okay, I know I want to get back on my subject. The reason why is because I'm really interested in the conservative movement, you know, here because I look at it as as a threat. And then someone someone like you, who's just like Reagan, who's conservative, but then you're nice about it, you know, the same way Reagan was. You're not mean spirited or anything, and your arguments are good and everything, and I like to you know see different views and there's parts of the conservative agenda that make sense.
+Okay, I know I want to get back on my subject. The reason why is because I'm really interested in the conservative movement, you know, here because I look at it as a threat. And then someone someone like you, who's just like Reagan, who's conservative, but then you're nice about it, you know, the same way Reagan was. You're not mean spirited or anything, and your arguments are good and everything, and I like to you know see different views and there's parts of the conservative agenda that make sense.
 
 [01:48:38] Art Bell:  
 That's fair answer. All right, back to what you were saying.

@@ -200,7 +200,7 @@ And that's kind of where I'm at, and that's what gets me in some trouble too.
 Yeah, I understand. So anyway, what day in March was it that all of this began to manifest itself over the Phoenix skies, Arizona? Really?
 
 [00:17:55] Frances Emma Barwood:  
-First of all, let me tell you that I did not see it, and I'm so upset with myself because I was in a meeting, but apparently it was on March 13th. It was a Thursday, and apparently it was somewhere between 8:30 and 9:30. And I saw it when I got home. I I got home about 20 minutes to 10, and at the 10 o'clock news, they had it on all of the news channels with with the videos.
+First of all, let me tell you that I did not see it, and I'm so upset with myself because I was in a meeting, but apparently it was on March 13th. It was a Thursday, and apparently it was somewhere between 8:30 and 9:30. And I saw it when I got home. I I got home about 20 minutes to 10, and at the 10 o'clock news, they had it on all of the news channels with the videos.
 
 [00:18:19] Art Bell:  
 With video, right?

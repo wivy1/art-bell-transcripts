@@ -2154,7 +2154,7 @@ Oh, okay, okay. Yeah, I'm in northern Colorado. One thing I was wondering, you w
 Well, I played the tape. Yes.
 
 [01:55:56] Caller 37:  
-Okay. Yeah. You're talking about about the metal and stuff that you had on there. Do you know where that? I mean, who sent it to you, or did you just get it anonymously?
+Okay. Yeah. You're talking about the metal and stuff that you had on there. Do you know where that? I mean, who sent it to you, or did you just get it anonymously?
 
 [01:56:05] Art Bell:  
 It was anonymously delivered from Charleston, South Carolina.

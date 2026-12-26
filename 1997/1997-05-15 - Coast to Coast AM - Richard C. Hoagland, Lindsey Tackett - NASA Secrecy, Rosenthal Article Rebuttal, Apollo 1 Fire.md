@@ -642,7 +642,7 @@ Yes, sir.
 With our eight experts that we had in addition to myself, and if I am hearing you correctly, is extremely negative impression of me, his name calling, Hoagland's a charlatan, etc., stemmed from his not being able to see the data we laid out in that two hour press conference with our eight other experts. Is that correct?
 
 [01:07:04] Lindsey Tackett:  
-Not even wanting to see it. I mean, the man, you know, maybe you, maybe I'm just, maybe I'm just special or something, or maybe I don't know what it is, but but he was just so down upon upon all of your work and all sorts of things. He doesn't believe that there's anything wrong with NASA. There's no conspiracy. There's no UFOs. There's no this. There's no that. And yet when I was throwing evidence to him, or even-
+Not even wanting to see it. I mean, the man, you know, maybe you, maybe I'm just, maybe I'm just special or something, or maybe I don't know what it is, but but he was just so down upon all of your work and all sorts of things. He doesn't believe that there's anything wrong with NASA. There's no conspiracy. There's no UFOs. There's no this. There's no that. And yet when I was throwing evidence to him, or even-
 
 [01:07:31] Richard C. Hoagland:  
 Why does he have a bee in his bonnet about me personally? This is what I'm very intrigued with because I've never done anything to Harry Rosenthal. In fact, I've never singled out any individual by name in NASA or have I? Have you ever heard me ever mention anyone by name?

@@ -808,7 +808,7 @@ My understanding now is that NASA has apparently dropped the idea of trying to g
 [01:26:14] Art Bell:  
 Well, I'm not a great believer in conspiracies, but it sure does look like NASA doesn't want to go to Mars, and it looks like when they were on their way to Mars, they didn't really want to be, and one can conjecture that they made a choice late not to. And I just something smells fishy with this whole business.
 
-But one has to ask, and I will, Professor, if they were concerned about what was there or public revelation of what was there, then why launch a $1 billion spacecraft that you're going to have to end up turning off or taking away from the public as as they did? In other words, it was bad PR. It was a bad move. And if you didn't want to go to Mars, then why launch?
+But one has to ask, and I will, Professor, if they were concerned about what was there or public revelation of what was there, then why launch a $1 billion spacecraft that you're going to have to end up turning off or taking away from the public as they did? In other words, it was bad PR. It was a bad move. And if you didn't want to go to Mars, then why launch?
 
 [01:27:03] Stanley McDaniel:  
 Yeah, it could be that they really wanted to find out what was there. That they have very deep suspicions themselves, even though they're not letting us know that. And that their purpose in sending it up was just to do what we wanted them to do, namely find out. But they weren't going to let us know. And in fact, that's one of the reasons that one might think the mission is ongoing secretly. Is that now they may be finding out what they needed to know.

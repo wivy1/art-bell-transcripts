@@ -521,7 +521,7 @@ The Nebraska crop circle photograph is now on my web page. You'll find it in the
 Hello, it's Danny from Clackamas, Oregon.
 
 [00:42:51] Art Bell:  
-Yes, and what's on on your mind?
+Yes, and what's on your mind?
 
 [00:42:53] Caller 6 (Danny):  
 When you're on vacation, do you think you ever play the very first broadcast you did?
@@ -2657,7 +2657,7 @@ Ah.
 Okay, and then you would build a quarry. I mean, not, not the— You would build canals, transport the blocks between the dam and the pyramid site. There would be the quarry. Some of these canals, I believe, may still exist. I have studied some about Egypt, and I know that they do have some very old canals there, but I don't know for sure, you know, when they were built. Anyway, you would put a lock on the canal below the quarry. That way, you could cut the blocks and lower them into the lock, which then you could drain the water and tie your ropes or fasten it around.
 
 [02:18:36] Art Bell:  
-So, in other words, you're saying you would use a lock system to, to raise them?
+So, in other words, you're saying you would use a lock system to raise them?
 
 [02:18:41] Caller 34 (Phil):  
 All the way to the top, all, all the way, including the capstone. The pyramid itself would actually end up being a lock or a series of locks, bringing the stones up.

@@ -1165,7 +1165,7 @@ Well, it's nice that you think I'm astute, but long-winded. Okay, fine.
 
 Actually, I think it matters quite a lot because if aliens are not here, then we have what Carl Sagan calls a mass hallucination, which means that humans on a very large scale are imagining something quite coherent and quite distressing that has no external trigger. Now that in itself would prove to be at least a psychological phenomenon of great interest, if not great importance.
 
-However, I do think the evidence is overwhelmingly strong that we have in fact an alien presence here, and quite frankly, the implications of that are very, very important, as as we've been discussing.
+However, I do think the evidence is overwhelmingly strong that we have in fact an alien presence here, and quite frankly, the implications of that are very, very important, as we've been discussing.
 
 If you're not convinced of that, then perhaps we would have to go a few more rounds with you.
 

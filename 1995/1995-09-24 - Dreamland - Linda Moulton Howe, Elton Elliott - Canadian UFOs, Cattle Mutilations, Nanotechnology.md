@@ -338,7 +338,7 @@ Yes, sir. I was wondering when Mr. Shell. You said you're going to get him back 
 Ah, that is correct. Yes.
 
 [00:24:55] Caller 2:  
-Is he going to do a recording of of his interview audio and possibly let you play it back on the air for us, or is he just going to relay the information?
+Is he going to do a recording of his interview audio and possibly let you play it back on the air for us, or is he just going to relay the information?
 
 [00:25:06] Art Bell:  
 Oh no, no, no. We'll have him on as a guest, sir. We will have him on as a guest.
@@ -437,7 +437,7 @@ Absolutely.
 Right. But nanotechnology might put us in a constant, constant state of repair. In other words,
 
 [00:33:21] Elton Elliott:  
-Exactly. This will, this it will put us in a constant state of repair, and this will change us. This is one of the key things about about nanotechnology that a lot of people that a lot of people don't have the guts to talk about, and I'm going to talk about it tonight. All right. That is that nanotechnology will change human beings.
+Exactly. This will, this it will put us in a constant state of repair, and this will change us. This is one of the key things about nanotechnology that a lot of people that a lot of people don't have the guts to talk about, and I'm going to talk about it tonight. All right. That is that nanotechnology will change human beings.
 
 [00:33:41] Art Bell:  
 All right. On that note, hold on. We'll come right back to you if you have not been hooked yet, then you are not hookable and should go away and listen to a music program someplace. Elton T. Elliott, back in a moment.

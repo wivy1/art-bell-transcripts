@@ -1163,7 +1163,7 @@ That's a good question because this is how I kind of have a little chart that I 
 Because I feel I am very close to that point.
 
 [01:43:03] Albert Taylor:  
-Mm-hmm. Now your guides are going to be communicating with you the whole time, even if you're in a very, let's say, unconscious state. And in the unconscious state, them saying to you like, you need to love yourself a little bit more. What you may perceive in the unconscious state is you may get that same message in symbols. But in a fully, fully conscious state, you'll get exactly what they're trying to to convey.
+Mm-hmm. Now your guides are going to be communicating with you the whole time, even if you're in a very, let's say, unconscious state. And in the unconscious state, them saying to you like, you need to love yourself a little bit more. What you may perceive in the unconscious state is you may get that same message in symbols. But in a fully, fully conscious state, you'll get exactly what they're trying to convey.
 
 [01:43:31] Caller 3:  
 Is there any sort of technique that you do to become more aware of that?

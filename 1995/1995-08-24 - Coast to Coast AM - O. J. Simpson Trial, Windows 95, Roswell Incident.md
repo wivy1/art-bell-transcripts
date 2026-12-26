@@ -545,7 +545,7 @@ Pardon?
 Is your inclination to party or pray?
 
 [01:14:36] Caller 8:  
-No, I am. I know this isn't a religious program or anything, but no, I am. I am taking it as as God warning us.
+No, I am. I know this isn't a religious program or anything, but no, I am. I am taking it as God warning us.
 
 [01:14:48] Art Bell:  
 All right. Listen, I really. Where are you, by the way?

@@ -1801,7 +1801,7 @@ You're seeing evolution on a very, yeah, on a very small scale. And you know, fo
 Well, evolution is how we get the new flu strain each year, right?
 
 [02:08:37] Tess Gerritsen:  
-That's right, and that's how we get bacterial resistance to to antibiotics.
+That's right, and that's how we get bacterial resistance to antibiotics.
 
 [02:08:41] Art Bell:  
 But what would have to happen? I mean, between the bird flu and the human, I mean, how does that get mixed up suddenly? Any any guesses?

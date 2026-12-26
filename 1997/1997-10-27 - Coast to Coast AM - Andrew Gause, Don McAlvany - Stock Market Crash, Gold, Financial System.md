@@ -1601,7 +1601,7 @@ I'm not saying that they will do that because their tendency, their knee-jerk te
 Well, they'll probably do both.
 
 [03:15:42] Don McAlvany:  
-They may do both, but if if they can't get control of this, Bill Clinton, unfortunately, probably won't get blamed for it. They'll turn around and blame the Chinese or the Asians or whatever for it. But the scary part is, if this eventuates into a depression, they will grab a tremendous amount of socialist powers and controls over us. So I think the socialism in this country, which your caller thought seemed to think was a good idea, and I think is a bad idea, will get even worse under under that kind of a scenario.
+They may do both, but if if they can't get control of this, Bill Clinton, unfortunately, probably won't get blamed for it. They'll turn around and blame the Chinese or the Asians or whatever for it. But the scary part is, if this eventuates into a depression, they will grab a tremendous amount of socialist powers and controls over us. So I think the socialism in this country, which your caller thought seemed to think was a good idea, and I think is a bad idea, will get even worse under that kind of a scenario.
 
 [03:16:11] Art Bell:  
 It's certainly possible. East of the Rockies, you're on the air with Don McAlvany. Good morning.

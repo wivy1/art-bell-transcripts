@@ -1499,7 +1499,7 @@ No?
 No.
 
 [01:35:36] Art Bell:  
-Well, I don't know. Sometimes I feel that way, Benjamin. If you if if you read the Bible and the way it will all end, it is as though we can do nothing to prevent it. What about on on a personal level? When this is visited on America and the concentration camps are here and the atomic bombs are falling, the hydrogen bombs, excuse me, and death and destruction is wrought. What can a single person do, anything at all?
+Well, I don't know. Sometimes I feel that way, Benjamin. If you if if you read the Bible and the way it will all end, it is as though we can do nothing to prevent it. What about on a personal level? When this is visited on America and the concentration camps are here and the atomic bombs are falling, the hydrogen bombs, excuse me, and death and destruction is wrought. What can a single person do, anything at all?
 
 [01:36:03] Benjamin Baruch:  
 I think each of us has a choice, and God gives us choices throughout our life.

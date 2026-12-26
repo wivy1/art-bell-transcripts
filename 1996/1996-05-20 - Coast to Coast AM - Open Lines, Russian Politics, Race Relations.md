@@ -1230,7 +1230,7 @@ I'm Calling from California.
 And what is it you disagree with?
 
 [01:25:12] Caller 24 (Curtis):  
-I disagree with with the racial aspect of it.
+I disagree with the racial aspect of it.
 
 [01:25:17] Art Bell:  
 You do?

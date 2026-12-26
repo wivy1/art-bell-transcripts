@@ -1333,7 +1333,7 @@ If something is wrong with a crew member, then in this case, I know a little abo
 It was a it was a male.
 
 [01:44:19] Edward A. Dames:  
-It was a male that attacked the pilot from behind. Yes, either either a crew member or or possibly a flight attendant. It was not one of the passengers. The passengers were oblivious to this until until the plane descended.
+It was a male that attacked the pilot from behind. Yes, either either a crew member or or possibly a flight attendant. It was not one of the passengers. The passengers were oblivious to this until the plane descended.
 
 [01:44:35] Art Bell:  
 Wow, I don't know what to say to that. That's

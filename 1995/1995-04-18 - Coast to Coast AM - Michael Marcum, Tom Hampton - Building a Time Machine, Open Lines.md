@@ -2553,7 +2553,7 @@ From what I understand, you know, the employees felt they were being harassed, b
 [01:51:15] Art Bell:  
 Well, that's a good answer. All right, one more question. Then I'm going to go.
 
-I take it, as an air traffic controller, you can read the transponder signals of, of aircraft. It's good, clear way to, to read what's out there.
+I take it, as an air traffic controller, you can read the transponder signals of, of aircraft. It's good, clear way to read what's out there.
 
 [01:51:28] Caller 18:  
 That is correct.

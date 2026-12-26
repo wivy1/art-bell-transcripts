@@ -311,7 +311,7 @@ I mean, it's hard even to keep a spiritual loving focus. You know, when you unde
 I know that people like yourself like to be positive in nearly every aspect of what's going to occur. In other words, it will be in the end a good thing.
 
 [00:30:54] Lori Toye:  
-It is a good thing, and it's a duty, you know, to to state that. To you just can't, you know, tell people doom and gloom and give them no hope. But we also cannot be ostriches with our heads in the sand either, and we have to look at this right up front, right for what it is, and find the truth that it contains. It is a purification in a sense. This is a is a time of purification. It's a it's a time that that will make us better.
+It is a good thing, and it's a duty, you know, to state that. To you just can't, you know, tell people doom and gloom and give them no hope. But we also cannot be ostriches with our heads in the sand either, and we have to look at this right up front, right for what it is, and find the truth that it contains. It is a purification in a sense. This is a is a time of purification. It's a it's a time that that will make us better.
 
 [00:31:24] Art Bell:  
 Purification. Your words seem to echo so closely Hopi prophecy.

@@ -1074,7 +1074,7 @@ So what does it mean if that lady dreamt the name of the donor? A total impossib
 Oh yeah, it's not impossible, but it's too too. Well, what's the right word is for it to be to be coincidence?
 
 [01:13:03] Art Bell:  
-Oh, exactly. Too brought of it, you know, a thing to happen. I don't believe in those kinds of coincidences. Thank you very much. Yes. Oh, exactly. This is such an incredible story, and what it suggests really has got to rock you back for a couple of minutes and make you begin to think about about what might be, as opposed to what we have traditionally believed, right? Wildcard line. No, first-time caller line. You're on the air. Hi.
+Oh, exactly. Too brought of it, you know, a thing to happen. I don't believe in those kinds of coincidences. Thank you very much. Yes. Oh, exactly. This is such an incredible story, and what it suggests really has got to rock you back for a couple of minutes and make you begin to think about what might be, as opposed to what we have traditionally believed, right? Wildcard line. No, first-time caller line. You're on the air. Hi.
 
 [01:13:40] Caller 15:  
 Hi, Art. I'm calling from Las Vegas.

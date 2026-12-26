@@ -1629,7 +1629,7 @@ In order to do what?
 To serve as an example and a model, and a like a focal point or a lens, because you know, as humans, we tend to gravitate towards the things that we can touch and feel. You know what are real.
 
 [01:55:11] Art Bell:  
-We do, and you're starting to lose me a little. You're supposed to build this craft to to demonstrate something.
+We do, and you're starting to lose me a little. You're supposed to build this craft to demonstrate something.
 
 [01:55:19] Robert D. Miles:  
 To demonstrate that people can work together. It's like many people aren't aware that the United Nations was originally supposed to be aboard a ship that would travel the oceans of the world.

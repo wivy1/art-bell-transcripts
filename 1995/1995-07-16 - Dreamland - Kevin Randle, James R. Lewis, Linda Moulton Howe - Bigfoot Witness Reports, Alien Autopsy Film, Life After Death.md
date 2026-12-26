@@ -1006,7 +1006,7 @@ I honestly don't know. The information I looked at, nobody talked about where th
 Really?
 
 [01:13:14] James R. Lewis:  
-Yeah, with with like you know poltergeist type phenomena.
+Yeah, with like you know poltergeist type phenomena.
 
 [01:13:17] Art Bell:  
 No, I'd never heard that.

@@ -1345,7 +1345,7 @@ Yes, sir.
 I have two questions. If the gentleman or the astronomer that has the evidence decides to not come forward, which I won't, I can hardly blame the man. Will we be able to get a hard copy of the picture of the Hale-Bopp, which I've seen on your website, Art, through Art Show, or have somewhere where we can order it?
 
 [01:52:03] Art Bell:  
-Well, I'll be faced with my own decision. Each one of us that now possesses these photographs, I think, is morally bound not to release them until, until either this man decides he is going to come forward or makes a decision that he is not. At the moment he would make a decision that he would not come forward, I would be faced personally with that decision, as would the others in this group.
+Well, I'll be faced with my own decision. Each one of us that now possesses these photographs, I think, is morally bound not to release them until either this man decides he is going to come forward or makes a decision that he is not. At the moment he would make a decision that he would not come forward, I would be faced personally with that decision, as would the others in this group.
 
 Okay, Prudence.
 

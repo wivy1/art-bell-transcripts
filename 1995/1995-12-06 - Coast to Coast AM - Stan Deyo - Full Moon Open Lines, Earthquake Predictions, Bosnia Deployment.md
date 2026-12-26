@@ -1685,7 +1685,7 @@ And-
 Maybe, maybe great minds or stoned minds think think alike.
 
 [01:57:31] Caller 28 (Beastly Bob):  
-Yeah. And I also believe that. I firmly believe that won't be world peace until until marijuana is legalized.
+Yeah. And I also believe that. I firmly believe that won't be world peace until marijuana is legalized.
 
 [01:57:43] Art Bell:  
 You mean to legalize marijuana would bring world peace.

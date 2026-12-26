@@ -856,7 +856,7 @@ Excuse me.
 That might not explain everything, but
 
 [01:33:31] Greg Long:  
-No, no, it would tend to explain some of these that that tend to to hover always over the same location and don't seem to ever be seen anywhere else, and it tends to suggest that there must be something that's repeating over and over again there.
+No, no, it would tend to explain some of these that that tend to hover always over the same location and don't seem to ever be seen anywhere else, and it tends to suggest that there must be something that's repeating over and over again there.
 
 [01:33:44] Art Bell:  
 Question. If you were to compile and look at your database, how what percentage of the reports would you classify as resolvable by natural phenomenon?

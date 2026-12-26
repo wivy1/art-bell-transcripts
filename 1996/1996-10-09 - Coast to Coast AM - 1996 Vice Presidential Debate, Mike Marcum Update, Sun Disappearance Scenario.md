@@ -2917,7 +2917,7 @@ This might be the beginning of his forecast, which, if it, it, and this is not r
 No, prophecy is not the right term.
 
 [02:58:02] Caller 41 (Mike):  
-And and then that just will make when he does reveal after he finishes the project with Project Starman come across with a lot more credence if these things come to to pass.
+And and then that just will make when he does reveal after he finishes the project with Project Starman come across with a lot more credence if these things come to pass.
 
 [02:58:17] Art Bell:  
 Well, I'm also holding on to the very detailed report on Flight 800, But Ed Dames is a sobering character.

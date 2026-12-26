@@ -726,7 +726,7 @@ Right. Thank you.
 All right. Thank you very much for the call. Good morning. Line one, you're on the air in Las Vegas with John Lear. Good morning.
 
 [01:09:03] Caller 4:  
-Yes. Two quick questions. The first being arguments against these visitors would be that we have a press that uncovered Watergate, uncovered a lot of things that were done under under cover. And I'd like to know that, given all the years that this has been going on, why hasn't the press been able to uncover it?
+Yes. Two quick questions. The first being arguments against these visitors would be that we have a press that uncovered Watergate, uncovered a lot of things that were done under cover. And I'd like to know that, given all the years that this has been going on, why hasn't the press been able to uncover it?
 
 That's a and b. How is it possible that given the even if these crafts were able to fly at the speed of light, given the vast amount of space between the stars and the hundreds of years that it would take to get to the planet Earth.
 

@@ -169,7 +169,7 @@ It's Mike Berger from San Diego, the radio station San Diego, calling, returning
 Wow! I got tons of this from my mail, from my mailbox, from my telephone, from the newspaper write-up. So I'm going to show you and prove to you the value of what it means to be a good astrologer, not somebody which is mainly financially oriented, but somebody concerned who wanted to help people save their life with nature's devastating force. God has given me the gift, and I want to prove it to the people who are helping me.
 
 [00:13:17] Art Bell:  
-All right, let me ask you: How did you make the prediction about, about O. J. Simpson?
+All right, let me ask you: How did you make the prediction about O. J. Simpson?
 
 [00:13:21] Louis Turi:  
 O. J. Simpson, I also said. Sudden enough, if this person heard the show, probably call you or call me back. Now -

@@ -1375,7 +1375,7 @@ Doctor Turner, are you familiar with the term Nephilim?
 No. Yes, I am. In the works of Sitchin, and in some references to possible ancient or to ancient documents.
 
 [01:32:43] Caller 11 (Radio Free America):  
-Actually, it only happens- It's only, it's only in the Bible twice, in Genesis and in Numbers, and it refers to a race that was on the earth that before the flood and then after the flood, and a lot of biblical scholars believe that angels at the time before the flood of Noah had had intercourse with with women.
+Actually, it only happens- It's only, it's only in the Bible twice, in Genesis and in Numbers, and it refers to a race that was on the earth that before the flood and then after the flood, and a lot of biblical scholars believe that angels at the time before the flood of Noah had had intercourse with women.
 
 [01:33:15] Karla Turner:  
 I'm familiar with that scenario.

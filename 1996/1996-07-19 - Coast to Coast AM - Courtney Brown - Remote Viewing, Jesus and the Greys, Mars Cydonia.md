@@ -759,7 +759,7 @@ And the government's not happy with that, and the military itself is not not loo
 Then, how come Ingles and all the others, major names, whoever? Why are these guys still walking around? Why aren't they?
 
 [01:39:56] Courtney Brown:  
-Well, to actually clamp down on all of these people, they have their own. They have a few internet outlets. One of them is a almost become what you might consider the former military's homepage. You can get to it by going under Yahoo and looking under under remote viewing. Just search remote viewing under Yahoo on the internet,
+Well, to actually clamp down on all of these people, they have their own. They have a few internet outlets. One of them is a almost become what you might consider the former military's homepage. You can get to it by going under Yahoo and looking under remote viewing. Just search remote viewing under Yahoo on the internet,
 
 [01:40:16] Art Bell:  
 Right?

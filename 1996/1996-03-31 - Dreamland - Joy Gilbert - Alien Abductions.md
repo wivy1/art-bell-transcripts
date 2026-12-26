@@ -245,7 +245,7 @@ So, my experience with them, I mean, gee, my daughter almost died right after sh
 Really?
 
 [00:14:26] Joy Gilbert:  
-Yeah. My body got up, and I went over to her, and I felt her head, and took her temperature. She had a temperature of 107. I called the doctor, took her into the hospital, and within within moments, she was in intensive care, and they were doing what they could to save her life.
+Yeah. My body got up, and I went over to her, and I felt her head, and took her temperature. She had a temperature of 107. I called the doctor, took her into the hospital, and within moments, she was in intensive care, and they were doing what they could to save her life.
 
 [00:14:43] Art Bell:  
 An angelic kick in the butt.

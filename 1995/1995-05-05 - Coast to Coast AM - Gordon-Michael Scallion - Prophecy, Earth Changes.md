@@ -426,7 +426,7 @@ And it also was helping me because what it was saying is that this thing that I 
 Had positive applications. Yeah, and so
 
 [00:37:14] Gordon-Michael Scallion:  
-I immediately changed a lot of my religious thoughts and beliefs about about negativity. Just kind of vanished because we literally saw thousands of people, thousands of them, and perhaps two-thirds of them we were able to help and improve their life, and, and some actually not only prolonged their lives, but probably saved their lives. And about a third were not successful, or for one reason or another. I have some viewpoints on why that that was, but, so anyways, it changed.
+I immediately changed a lot of my religious thoughts and beliefs about negativity. Just kind of vanished because we literally saw thousands of people, thousands of them, and perhaps two-thirds of them we were able to help and improve their life, and, and some actually not only prolonged their lives, but probably saved their lives. And about a third were not successful, or for one reason or another. I have some viewpoints on why that that was, but, so anyways, it changed.
 
 I then started looking at things and saying, "This is not a curse. That this this is this maybe can be a blessing, and and I just need to develop it. I need to learn how to work with it."
 
@@ -594,7 +594,7 @@ Having said that, can you relate those golden aura areas to changes in the map?
 [00:53:24] Gordon-Michael Scallion:  
 They, I believe that that they are. There's a variable in the map of about 50 to 100 miles of where these lines draw, and I never could figure out you know what that variable was.
 
-And I realized more recently that it has to do with with consciousness, how things are happening. There are many people who write me and say that these things aren't going to happen, or we can change all these things. And and I would like to to truly believe that, but I have also learned to be a true futurist that I really need to share what I see and not candy-coat it or modify it in any way, but simply to put it out, what I see and let time and history be a judge of its value.
+And I realized more recently that it has to do with consciousness, how things are happening. There are many people who write me and say that these things aren't going to happen, or we can change all these things. And and I would like to to truly believe that, but I have also learned to be a true futurist that I really need to share what I see and not candy-coat it or modify it in any way, but simply to put it out, what I see and let time and history be a judge of its value.
 
 It's a tough thing to do because my tendency is to want to heal everything and make everything right. Yet, what I am seeing currently is that these changes are set in motion, and that these little auras I see can modify these changes somewhat. And I do believe that we will see modifications of the map. What I would love to see is the whole map be totally modified. It would require such an incredible act now for that to happen. Would love nothing better than to wake up in the morning and see a vision where all of a sudden I see two screens again. Currently, that's not the case. Another-
 
@@ -1032,7 +1032,7 @@ Yes, it's right down here.
 Yeah, the- I do not see civil war based on a revolt or the Constitution. That hasn't been part of my vision. I have, however, seen the United States completely changing its political structure and becoming a series of colonies. This is a real old prophecy of mine, going back to the early '90s. But-
 
 [01:38:43] Art Bell:  
-Would this follow the major Earth changes we've just covered? So, in other words, we would form as as colonies again, literally.
+Would this follow the major Earth changes we've just covered? So, in other words, we would form as colonies again, literally.
 
 [01:38:50] Gordon-Michael Scallion:  
 It would be several states joining together, and it's mostly because of Earth changes and economic collapse, which I believe we're about to begin. I believe both those things are going to occur this year, and and it's going to force states to pull their resources together, and and share fire departments, share police departments, schools, things of this nature and resources, and also I believe we'll go back to a gold standard and a commodities standard as a way of commerce and-
@@ -1612,13 +1612,13 @@ Anybody with a telephone anywhere in the world will be able to call in a predict
 Sure.
 
 [02:31:21] Gordon-Michael Scallion:  
-They're afraid to even admit it to themselves. Yes. They can call this in, and this database is updated on an hourly basis and tabulated. And any time that we get a consensus of something's going to happen, we post it on this network, this phone network as as a early warning system.
+They're afraid to even admit it to themselves. Yes. They can call this in, and this database is updated on an hourly basis and tabulated. And any time that we get a consensus of something's going to happen, we post it on this network, this phone network as a early warning system.
 
 [02:31:38] Art Bell:  
 Oh, that's fascinating.
 
 [02:31:40] Gordon-Michael Scallion:  
-And that will include the people who are well known futurists as well as as novices. Anybody can participate. The more people who participate, the more data that we're going to get.
+And that will include the people who are well known futurists as well as novices. Anybody can participate. The more people who participate, the more data that we're going to get.
 
 [02:31:51] Art Bell:  
 Well, you say we're all in the same playbook now. Obviously, you've already begun this. How do what you get from that when there is a consensus? How does that seem to compare to what you see?

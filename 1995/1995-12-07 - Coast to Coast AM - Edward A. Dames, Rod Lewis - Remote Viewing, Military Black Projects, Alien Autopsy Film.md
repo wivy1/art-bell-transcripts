@@ -564,7 +564,7 @@ It was a mutual agreement.
 Mutual agreement. Where, Major, can this go? In other words, as these abilities continue to develop, where do you think the ceiling might be?
 
 [01:04:33] Edward A. Dames:  
-I don't know, Mr. Bell. I really don't know. would be a world without secrets. What kind of a world that would be? I think it might be a better world, but I can only speculate, as as can you. It's a profound tool.
+I don't know, Mr. Bell. I really don't know. would be a world without secrets. What kind of a world that would be? I think it might be a better world, but I can only speculate, as can you. It's a profound tool.
 
 [01:04:48] Art Bell:  
 I understand why it scares people. I don't want somebody in my mind.

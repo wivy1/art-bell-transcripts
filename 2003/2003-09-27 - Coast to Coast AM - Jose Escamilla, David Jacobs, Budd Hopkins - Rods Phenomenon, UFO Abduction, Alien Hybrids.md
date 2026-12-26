@@ -434,7 +434,7 @@ Well, in one case, for instance, that I go into, we have a man who looks very hu
 Well, I guess I'm asking: Are these hybrids genetic mixtures of aliens and humans? Is that what's been going on?
 
 [00:51:14] Budd Hopkins:  
-And yes, I don't think there's any doubt that that's what that's the way to to define it.
+And yes, I don't think there's any doubt that that's what that's the way to define it.
 
 [00:51:18] Art Bell:  
 Is there any way at all, either one of you, to recognize these hybrids? Are there any differences from the normal human at all that would make you turn around and look again?
@@ -1666,7 +1666,7 @@ And there and there there wasn't a moon out. There was there was no moon and the
 You're the second person to say that. Actually, I've heard it from many of this this bright light that people can't figure out what it is.
 
 [02:42:03] Caller 2 (Mary):  
-Huh. But I'd like to say that the best part of of figuring this all out came from Whitley Strieber when I read the book Communion.
+Huh. But I'd like to say that the best part of figuring this all out came from Whitley Strieber when I read the book Communion.
 
 [02:42:12] Art Bell:  
 Oh yes. That that was in 1987.

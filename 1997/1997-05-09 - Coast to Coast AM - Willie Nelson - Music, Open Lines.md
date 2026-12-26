@@ -1425,7 +1425,7 @@ I honestly don't have any information on where to send songs. I don't have a pub
 Would there be any? I know this is there's no way this is possible, but if I could send you something, a little poem that I write.
 
 [01:14:32] Willie Nelson:  
-Yeah, send it. Send it to to me at Spicewood, Texas.
+Yeah, send it. Send it to me at Spicewood, Texas.
 
 [01:14:39] Art Bell:  
 Spicewood, Texas.

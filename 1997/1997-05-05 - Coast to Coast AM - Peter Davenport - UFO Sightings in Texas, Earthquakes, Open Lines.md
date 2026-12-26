@@ -95,7 +95,7 @@ Okay, sure.
 And did you happen to see the object?
 
 [00:12:40] Caller 1:  
-Well, yes. Actually, I was driving towards Centerville, which is right in between Houston and Dallas, and I think I saw something like this. It was really bright. It was changing kind of it. It was changing colors, and it was about there were about four or five parts to this thing, and it was it was it moved really fast. About after five minutes of the sighting, it moved really fast towards towards Dallas.
+Well, yes. Actually, I was driving towards Centerville, which is right in between Houston and Dallas, and I think I saw something like this. It was really bright. It was changing kind of it. It was changing colors, and it was about there were about four or five parts to this thing, and it was it was it moved really fast. About after five minutes of the sighting, it moved really fast towards Dallas.
 
 [00:13:08] Art Bell:  
 Towards Dallas.

@@ -977,7 +977,7 @@ And the crime of it is that money is the people's money that was loaned by your 
 All right, east of the Rockies, you're on the air with Philip Hoag.
 
 [01:29:13] Caller 3:  
-Hi. Hi. I understand, and this has been scientifically proven in court that some people made machines that make more energy than they use, and such a machine in such a shelter as yours would be great for heating dirty water into steam, which can be turned into into clean water again, etc. Really helpful. So, are you willing to contact any people with such machines so that you and they can combine your skills and form an independent community as a warm-up for when the real emergency comes?
+Hi. Hi. I understand, and this has been scientifically proven in court that some people made machines that make more energy than they use, and such a machine in such a shelter as yours would be great for heating dirty water into steam, which can be turned into clean water again, etc. Really helpful. So, are you willing to contact any people with such machines so that you and they can combine your skills and form an independent community as a warm-up for when the real emergency comes?
 
 [01:29:48] Art Bell:  
 All right, it's a good question, Philip. There are lots of people claiming to have machines that output more than they input. I would take it in in the shelter business. You've looked into that.

@@ -2486,7 +2486,7 @@ No. I had a pirate station going on Amarillo Air Force Base for a year, really, 
 They shut you down pretty hard, huh?
 
 [02:35:42] Art Bell:  
-We had it on the air for a full year, and the funny part of it was that the Air Force personnel had no idea that it was not legal, and so they gave us our own room in a barracks to set up the station and everything, poles to put up antennas. They had no idea what we were doing; that it wasn't legal. They thought it was great until until we showed up on that survey, right?
+We had it on the air for a full year, and the funny part of it was that the Air Force personnel had no idea that it was not legal, and so they gave us our own room in a barracks to set up the station and everything, poles to put up antennas. They had no idea what we were doing; that it wasn't legal. They thought it was great until we showed up on that survey, right?
 
 [02:36:07] Caller 23:  
 Because we were concerned about you know ownership of the airwaves and liberating it for ourselves and all.

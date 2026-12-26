@@ -149,7 +149,7 @@ And we can start with research that goes back to the '60s. There was a gentleman
 Okay, my next question may be one you cannot answer. Are they able? Do you know to direct the? You say over a very broad area. They bounce this wide then narrow beam at the ionosphere off the ionosphere and it comes back to Earth. Are they able to direct where it comes back?
 
 [00:26:31] Nicholas J. Begich:  
-Yes, within within certain perimeters. The way they do that is the ionospheric or the plasma mirror that they create with that blast.
+Yes, within certain perimeters. The way they do that is the ionospheric or the plasma mirror that they create with that blast.
 
 [00:26:41] Art Bell:  
 Yes.

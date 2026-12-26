@@ -1771,7 +1771,7 @@ Who?
 Chuck.
 
 [01:51:09] Glenn Campbell:  
-Well, I, you know, we don't want to talk about individual people. I think. Yeah, I. We don't want to be slinging mud at each other, but obviously in the UFO field, as as in every field, you have a lot of rivalries going on and a lot of bad blood, and this is just the way humans are.
+Well, I, you know, we don't want to talk about individual people. I think. Yeah, I. We don't want to be slinging mud at each other, but obviously in the UFO field, as in every field, you have a lot of rivalries going on and a lot of bad blood, and this is just the way humans are.
 
 [01:51:26] Art Bell:  
 Well, that's a good final question. We're about out of time. I sure would like to see a lot of the UFO community heal, and it sort of rips itself apart bit by bit, doesn't it?

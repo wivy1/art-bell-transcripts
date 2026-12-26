@@ -1347,7 +1347,7 @@ Locate
 It. Locate it. What would you do with that information?
 
 [01:51:19] Edward A. Dames:  
-The same thing I said in the last program. I put as our PSI TECH Millennial Project, actually as my swan song, since I'm leaving PSI TECH. I'm going to put a big red X right on the location of of the ark.
+The same thing I said in the last program. I put as our PSI TECH Millennial Project, actually as my swan song, since I'm leaving PSI TECH. I'm going to put a big red X right on the location of the ark.
 
 [01:51:34] Art Bell:  
 Well, that'll set off a race.

@@ -1911,7 +1911,7 @@ No, he's he's not he's not coming in with it.
 Well, I agree with you there.
 
 [02:14:57] Art Bell:  
-It's as dead as as George Washington.
+It's as dead as George Washington.
 
 [02:15:01] Caller 26 (Richard):  
 Well, that's good. But you know, my suggestion is they tax everybody on everything on a sin tax on cigarettes and property tax. Why don't they put a tax by the people on sports events? Our biggest revenue that we got in the whole United States is sports event. Started out in junior high, tax them one quarter per ticket, okay, and then high school, 50¢ per ticket, college and junior college, 75¢ per ticket.

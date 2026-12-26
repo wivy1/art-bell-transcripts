@@ -349,7 +349,7 @@ Mm-hmm. The watchers said that man would become sterile, and with the population
 I know. Yes. There's a New Yorker magazine article, as I told Raymond, suggesting that the sperm count in man is dropping worldwide at a pace that, should it keep up, will go to zero within one generation.
 
 [00:48:06] Betty Andreasson Luca:  
-Mm-hmm. And we see all the problems with the different viruses that is just running rampant, and so forth. So, I mean, there is so much that is involved here. Also, the chemicals that have been used on our produce and everything, the ground is saturated by it, and that can be picked up in the DNA of the people from all over the world. It shows that this. What happens is the chemicals break down to estrogen, and it's causing a problem and possibly sterility in in certain people.
+Mm-hmm. And we see all the problems with the different viruses that is just running rampant, and so forth. So, I mean, there is so much that is involved here. Also, the chemicals that have been used on our produce and everything, the ground is saturated by it, and that can be picked up in the DNA of the people from all over the world. It shows that this. What happens is the chemicals break down to estrogen, and it's causing a problem and possibly sterility in certain people.
 
 [00:48:46] Art Bell:  
 Or perhaps in many people, that then may account for the. I'm always looking at motivation. Everybody tries to figure out what it is they're doing. Perhaps these experiments are designed to simply monitor the degree of deterioration in us. Could that be?
@@ -393,7 +393,7 @@ Well, it was years later under regressive hypnosis. We thought that was it, and 
 Bob, did you recollect roughly the way she has just explained it?
 
 [00:54:18] Bob Luca:  
-Oh yes, exactly, exactly. I just thought it was a very strange incident until until undergoing regressive hypnosis. But the thing is, this is this was the particular incident that made me open my eyes to the spiritual aspect of the whole phenomenon, because I saw I did see Betty change into where the color just drained out of her and she became what I saw white and another form of a human being, but having no no distinct features, you can see almost through her as the others that were on the other side of the craft with her.
+Oh yes, exactly, exactly. I just thought it was a very strange incident until undergoing regressive hypnosis. But the thing is, this is this was the particular incident that made me open my eyes to the spiritual aspect of the whole phenomenon, because I saw I did see Betty change into where the color just drained out of her and she became what I saw white and another form of a human being, but having no no distinct features, you can see almost through her as the others that were on the other side of the craft with her.
 
 [00:54:51] Art Bell:  
 All right, Bob and Betty, hold it right there. We'll be back to you both after the break here at the bottom of the hour. Betty Andreasson Luca and her husband Bob back in a moment from the High Desert. You're listening to Dreamland. I'm Art Bell. 

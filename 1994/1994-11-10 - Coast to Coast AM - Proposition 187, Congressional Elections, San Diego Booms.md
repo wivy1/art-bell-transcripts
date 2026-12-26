@@ -1072,7 +1072,7 @@ Is this Newt Gingrich?
 No, I'm just another mind-numbed robot. Anyhow, would you agree with the premise that the United States were not 50 originally, but are now 50 separate social laboratories?
 
 [01:14:14] Art Bell:  
-Well, under under Bill Clinton, we were one.
+Well, under Bill Clinton, we were one.
 
 [01:14:17] Caller 17:  
 Well, yeah, that's my problem. Something like a social system, like a government, is a hugely complicated thing, and no human being, no matter how smart he is, can push over that first domino and predict what's going to knock into the next thing, to knock into the next thing, to finally what the outcome is going to be.

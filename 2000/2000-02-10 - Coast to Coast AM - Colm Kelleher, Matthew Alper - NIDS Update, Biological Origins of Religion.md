@@ -1584,7 +1584,7 @@ Time, time, time, time. Okay. Caller, what is it in that book that would stupefy
 Oh, I don't think he would change his mind.
 
 [02:13:34] Art Bell:  
-Well, I know, but you read the book. He didn't. So give us give us a concept from the book that would argue with with Matthew's concept.
+Well, I know, but you read the book. He didn't. So give us give us a concept from the book that would argue with Matthew's concept.
 
 [02:13:43] Matthew Alper:  
 Thank you, Art. You're much more reasonable than I am.

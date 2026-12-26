@@ -2124,7 +2124,7 @@ Only if on the type that what you said that would be converted. Now that's again
 I didn't say anything. I didn't say a word about conversion, sir. I said a semi-automatic.
 
 [02:17:25] Caller 32 (Edward):  
-Well, you know, I'm not going to get down into into each particular gun level.
+Well, you know, I'm not going to get down into each particular gun level.
 
 [02:17:28] Art Bell:  
 Well, that's what we're going to talk about.
