@@ -352,13 +352,13 @@ Well, what kind of goddess are you?
 I'm a fertility goddess.
 
 [00:12:59] Art Bell:  
-I should have figured a fertility goddess. And what does a
+Jesus, I should have figured. A fertility goddess. And what does a-
 
 [00:13:02] Caller 4 (Ten):  
 You're so easy.
 
 [00:13:03] Art Bell:  
-What does a fertility goddess? No, I shouldn't be asking this.
+What does a fertility goddess- No, I shouldn't be asking this, should I?
 
 [00:13:08] Caller 4 (Ten):  
 Go ahead, ask. Ask away.
@@ -370,10 +370,16 @@ Oh, what the hell? What does a fertility goddess do in the normal course of a go
 Day, well,
 
 [00:13:18] Art Bell:  
-And day and night.
+And night.
 
 [00:13:20] Caller 4 (Ten):  
-First, I open my email and answer all my prayers that have been sent to me. Well, then I cause crops to grow.
+First, I open my email and answer all my prayers that have been sent to me.
+
+[00:13:25] Art Bell:  
+Well.
+
+[00:13:26] Caller 4 (Ten):  
+Then I cause crops to grow.
 
 [00:13:29] Art Bell:  
 You cause crops to grow?

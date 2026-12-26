@@ -313,10 +313,10 @@ Ah, it sure does.
 0.99 or something like that. But anyway, we thought that you could learn as much about psychic ability in general and Edgar Cayce in particular as by studying these ones that were wrong. I mean, where did he get his information? My brother.
 
 [00:29:40] Art Bell:  
-And in what manner? Again.
+And in what manner, again?
 
 [00:29:42] Edgar Evans Cayce:  
-In what manner? Yeah, I think there are probably four, at least four sources of psychic information. I think what applied to Edgar Cayce probably applies to any psychic. He was just especially a good one, but one would be unconscious memory. Memory, that is, everything you've ever thought or read or heard-is somewhere in your mind, though you don't maybe remember it consciously all the time. He could tap that source. Another one would be telepathy, that is, the communication of his mind with the mind of another individual, either living or dead.
+In what manner, yeah. I think there are probably four, at least four sources of psychic information. I think what applied to Edgar Cayce probably applies to any psychic. He was just especially a good one, but one would be unconscious memory. Memory, that is, everything you've ever thought or read or heard-is somewhere in your mind, though you don't maybe remember it consciously all the time. He could tap that source. Another one would be telepathy, that is, the communication of his mind with the mind of another individual, either living or dead.
 
 [00:30:18] Art Bell:  
 And either close in close proximity or on the other side of the world.

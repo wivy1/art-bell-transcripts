@@ -116,7 +116,7 @@ Well, I'm a pilot myself, and I know that there are many rules and regulations y
 Had he thought of all this before?
 
 [00:06:22] Mark Barry:  
-Had he? Of course.
+Had he? Of course. In fact-
 
 [00:06:24] Art Bell:  
 In other words, the fact that he was going to be in LAX airspace.

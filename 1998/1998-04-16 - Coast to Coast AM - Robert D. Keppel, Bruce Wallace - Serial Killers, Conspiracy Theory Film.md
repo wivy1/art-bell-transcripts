@@ -23,7 +23,13 @@ I hear your answer. Clear and warm, a nice day for a swim. Are you there?
 Right.
 
 [00:02:33] Art Bell:  
-Okay, something's wrong with your phone, Bruce. Are you on a speaker phone? Okay, is it better? Yeah, you've got to get on a real phone, Bruce.
+Okay, something's wrong with your phone, Bruce. Are you on a speaker phone?
+
+[00:02:36] Bruce Wallace:  
+Okay, is it better?
+
+[00:02:38] Art Bell:  
+Yeah, you've got to get on a real phone, Bruce.
 
 [00:02:40] Bruce Wallace:  
 Well, I, okay, I think this should do it.

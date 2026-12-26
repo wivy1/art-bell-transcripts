@@ -1648,10 +1648,10 @@ Right?
 And the thing is that the process of creation and what is meant by creation needs to be clarified to deal with that. And what creation is, curiously, is represented by what the scientists call black hole theory. But the idea of creation is that it is, and it's actually in the Book of Enoch as well, and also in the Book of the Gospel according to Thomas, which we've now discovered in the mouth of Jesus. And here's what he says, and this really needs some explanation. But here's what he says: "For spirit to become matter is a marvel, but for matter to become spirit again is the marvel of marvels." Now that's what creation is, as I understand it.
 
 [01:43:48] Caller 10:  
-Right, but-
+Right, but you-
 
 [01:43:49] Charles L. Moore:  
-Spirit becomes matter.
+When spirit becomes matter.
 
 [01:43:51] Caller 10:  
 But don't you think it would be easy? Okay, from what I've read, you know, like the infinite Ein Sof contracted.
@@ -1666,10 +1666,10 @@ In order to create the vessels.
 That's right. It is the emergence of the material from the non-material.
 
 [01:44:08] Caller 10:  
-Right.
+Right. And it's so easy to understand.
 
 [01:44:09] Charles L. Moore:  
-And the thing is that emergence is pressed by an osmotic power of the Creator. This is precisely the kind of thinking that we need to do. And this is the - I brought up the word shaman before. This is the ancient religion of the world. We have been shamanic for 3.5 million years. We've only been human in the sense that we are now after the gods' intervention for about 300,000. But still, the shaman is your radical priest. He's the radical, or she, is the radical person who understands from their heart the process of creation.
+And the thing is that that emergence is pressed by an osmotic power of the Creator. This is precisely the kind of thinking that we need to do. And this is the - I brought up the word shaman before. This is the ancient religion of the world. We have been shamanic for 3.5 million years. We've only been human in the sense that we are now after the gods' intervention for about 300,000. But still, the shaman is your radical priest. He's the radical, or she, is the radical person who understands from their heart the process of creation.
 
 [01:44:56] Caller 10:  
 Wouldn't it be great, Art? Don't you think it would be great for the father to have a show or to explain how creation was made? It's so easy to understand.

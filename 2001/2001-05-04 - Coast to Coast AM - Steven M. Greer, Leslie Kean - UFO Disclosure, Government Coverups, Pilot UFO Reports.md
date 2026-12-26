@@ -548,7 +548,13 @@ Right.
 But I have, I will tell you that I am more than 90%, close- closer to 99% certain that all of these witnesses are legitimate, sincere people. Is it possible we've been scammed by one or two? Sure. It's just like in the emergency department. I've had people come in writhing in pain, holding their flank, saying they have a kidney stone. They go into the bathroom, prick their finger, and squeeze blood into their urine sample so that they will get a narcotic injection. Now, I have been tricked as an ER doctor. I'm pretty savvy, but it can happen. And most of the time, we catch these sort of frauds. But it is possible that we can be tricked. Look, you know, there's nothing that's 100%. But I have very high confidence that the vast, vast majority of all these witnesses are the real McCoy, and they come across that way to everyone who has seen their briefing testimony. The people who've been looking at this in sort of focus groups are just very impressed with the sincerity and the genuineness of these people. And I have high confidence in the pool of witnesses that we've identified.
 
 [01:33:51] Art Bell:  
-All right, let us say, be optimistic and say you're really successful. You get front-page news across the country. Congressional hearings are on the way. What would be the consequences socially, do you think, of disclosure? I mean, I'm sure that's something you've considered. Yes, in light of what you're doing.
+All right, let us say, be optimistic and say you're really successful. You get front-page news across the country. Congressional hearings are on the way. What would be the consequences socially, do you think, of disclosure? I mean, I'm sure that's something you've considered-
+
+[01:34:09] Steven M. Greer:  
+Yes.
+
+[01:34:10] Art Bell:  
+In light of what you're doing.
 
 [01:34:11] Steven M. Greer:  
 Well, there is an entire- on the- on our website, the `www.disclosureproject.org` website, there's an entire paper about these implications. But to summarize them, we are really wanting to say, look, we're not doing this to try to say, "Let's get a pound of flesh from people who kept the secret." There have been some good reasons for the secrecy, quite frankly. But it's time to move on. This is 2001, for God's sakes, and the technologies that are involved with these covert classified projects would give us an entirely new, sustainable civilization without energy shortages, without pollution, and within 20 to 40 years, no significant poverty in the world. We're talking a whole new world here, a beautiful world. So, what I would say to people is that the implications in the near term and in the long term are really wonderful if we handle it well. And so that is really up to the public to demand.
