@@ -1375,13 +1375,13 @@ I knew what I was being fired for because one of the big wigs down here didn't l
 Had you explained to him how the accident had occurred?
 
 [01:55:15] Kent:  
-Yes, I did. Yes, I yes I did, and he said it doesn't matter. You should have just put the picture back in there. We don't need. We don't. He said, "No, not him." Now the other bigwig that I heard down there in the cafeteria, we don't need the American public looking at these pictures.
+Yes, I did. Yes, I- yes, I did, and he said, "It doesn't matter. You should have just put the picture back in there." We don't need- We don't- He said - no, not him now, the other bigwig that I heard down there in the cafeteria - "We don't need the American public looking at these pictures."
 
 [01:55:32] Art Bell:  
 Kent, where were these photographs going?
 
 [01:55:38] Kent:  
-A lot of the photographs were being sent to Washington D.C. Some of the cylinders were being sent to the United Nations. There was even one cylinder that I know of for a fact that was because I was the one that
+A lot of the photographs were being sent to Washington D.C. Some of the cylinders were being sent to the United Nations. There was even one cylinder that I know of for a fact that was because I was the one that-
 
 [01:55:53] Art Bell:  
 The CIA.
@@ -1390,7 +1390,13 @@ The CIA.
 Ah, well, yeah, obviously.
 
 [01:55:56] Art Bell:  
-So now you obviously now know exactly and understand the implications of what you're saying.
+So now you obviously now know exactly-
+
+[01:56:02] Kent:  
+Ye-
+
+[01:56:02] Art Bell:  
+And understand the implications of what you're saying?
 
 [01:56:04] Kent:  
 Ah, yes, I do.
@@ -1528,13 +1534,25 @@ Can I tell you something?
 Sure.
 
 [02:03:59] Kent:  
-Here, back in July of last year, there was. I mean, things were really busy around there. I mean, they were right there around 24 hours around the clock. And we were rather, and I had come in and I was on I had got sent out on a courier. And I had come back and I immediately went into the break room, and there was two gentlemen sitting there, and they were looking at a another photograph, just like the ones that I had rolled up, and they were looking at a some kind of a some kind of a halfway structure or something that had crumbled down. And I'm assuming myself personally that that was taken by the Sojourner, and they were plainly looking at something. And I was over there at the coffee machine, and I was just glancing, just a look, and it was a perfectly defined, like a broken down, great big giant brick structure, is what it was. And then they were trying to define it. And he and then when the gentleman says, "Are you going to sit up on this," he says. So you know, I put some of these conversations together, and you just remember certain things that you hear.
+Here, back in July of last year, there was. I mean, things were really busy around there. I mean, they were right there around 24 hours around the clock. And we were rather, and I had come in and I was on I had got sent out on a courier. And I had come back and I immediately went into the break room, and there was two gentlemen sitting there, and they were looking at a another photograph, just like the ones that I had rolled up, and they were looking at a some kind of a some kind of a halfway structure or something that had crumbled down.
+
+[02:04:43] Art Bell:  
+Mm-hmm.
+
+[02:04:44] Kent:  
+And I'm assuming myself personally that that was taken by the Sojourner, and they were plainly looking at something. And I was over there at the coffee machine, and I was just glancing, just a look, and it was a perfectly defined, like a broken down, great big giant brick structure, is what it was. And then they were trying to define it. And then one of the gentlemen says, "Are you going to-" "Heat on this," he says. So you know, I put some of these conversations together, and you just remember certain things that you hear.
 
 [02:05:24] Art Bell:  
 All right. Anything else you can think of?
 
 [02:05:28] Kent:  
-No, but there was a lot of there was a lot of excitement there, preluding to March 31st. And I know this because I had gotten called in to do some special things on Saturday, which doesn't normally happen for me. I'm a Monday through Friday type of guy, and they asked me if I would work on Saturday. I said, sure, no problem. And they were really getting excited about and they were talking about the about a probe up there on you know up there on Mars right now. And one of the things that they were discussing was that any of the high resolution photographs come back I mean and one of the guys was saying he says, "Well, we can milk up the photographs any way we want to." What they said was is milk them up. I don't know what they meant by that. I was assuming, my own personal assumption, that they were that they can mess them up or whatever however they were going to do that, and I was sitting there just wondering why they were going to do something like that you know milk up a photograph or something
+No, but there was a lot of there was a lot of excitement there, preluding to March 31st. And I know this because I had gotten called in to do some special things on Saturday, which doesn't normally happen for me. I'm a Monday through Friday type of guy, and they asked me if I would work on Saturday. I said, sure, no problem. And they were really getting excited about this.
+
+[02:05:59] Art Bell:  
+Mm-hmm.
+
+[02:06:00] Kent:  
+And they were talking about the- about a probe up there on you know up there on Mars right now. And one of the things that they were discussing was that any of the high resolution photographs come back I mean and one of the guys was saying he says, "Well, we can milk up the photographs any way we want to." What they said was is milk them up. I don't know what they meant by that. I was assuming, my own personal assumption, that they were that they can mess them up or whatever however they were going to do that, and I was sitting there just wondering why they were going to do something like that you know milk up a photograph or something
 
 [02:06:38] Art Bell:  
 All right, Kent, do you want to give your last name or hold that out?
@@ -1945,7 +1963,7 @@ I knew what I was being fired for because one of the big wigs down here didn't l
 Had you explained to him how the accident had occurred?
 
 [02:30:31] Kent (recording):  
-Yes, I did. Yes, I yes I did, and he said it doesn't matter. You should have just put the picture back in there. We don't need. We don't. He said, "No, not him." Now the other bigwig that I heard down there in the cafeteria, we don't need the American public looking at these pictures,
+Yes, I did. Yes, I- yes, I did, and he said, "It doesn't matter. You should have just put the picture back in there." We don't need- We don't- He said - no, not him now, the other bigwig that I heard down there in the cafeteria - "We don't need the American public looking at these pictures."
 
 [02:30:48] Art Bell (recording):  
 Kent. Where were these photographs going?
@@ -2107,13 +2125,25 @@ Can I tell you something?
 Sure,
 
 [02:40:28] Kent (recording):  
-Here, back in July of last year, there was I mean things were really busy around there. I mean they were right there around 24 hours around the clock, and we were rather and I had come in and I was on I had got sent out on a courier, and I had come back and I immediately went into the break room, and there was two gentlemen sitting there and they were looking at a another photograph just like the ones that I had rolled up, and they were looking at a some kind of a some kind of a halfway structure or something that had crumbled down, myself personally that that was taken by the Sojourner, and they were plainly looking at something. And I was over there at the coffee machine, and I was just glancing over their shoulder just briefly to look. And it was a perfectly defined, like a broken down, great big giant brick structure, is what it was. And then they were trying to define it. He's and then one of the gentlemen says, "Are you going to release this?" He says, "There ain't no way. I'm releasing this. I'm not taking any heat on this." He says. So you know, I put some of these conversations together, and you just remember certain things that you hear.
+Here, back in July of last year, there was I mean things were really busy around there. I mean they were right there around 24 hours around the clock, and we were rather and I had come in and I was on I had got sent out on a courier, and I had come back and I immediately went into the break room, and there was two gentlemen sitting there and they were looking at a another photograph just like the ones that I had rolled up, and they were looking at a some kind of a some kind of a halfway structure or something that had crumbled down.
+
+[02:41:14] Art Bell (recording):  
+Mm-hmm.
+
+[02:41:15] Kent (recording):  
+And I'm assuming myself personally that that was taken by the Sojourner, and they were plainly looking at something. And I was over there at the coffee machine, and I was just glancing over their shoulder just briefly to look. And it was a perfectly defined, like a broken down, great big giant brick structure, is what it was. And then they were trying to define it. And then one of the gentlemen says, "Are you going to release this?" He says, "There ain't no way I'm releasing this. I'm not taking any heat on this," he says. So you know, I put some of these conversations together, and you just remember certain things that you hear.
 
 [02:42:00] Art Bell (recording):  
 All right. Anything else you can think of that you heard while you were there of that same sort?
 
 [02:42:10] Kent (recording):  
-No, but there was a lot of there was a lot of excitement there, preluding to March 31st. And I know this because I had gotten called in to do some special things on Saturday, which doesn't normally happen for me. I'm a Monday through Friday type of guy, and they asked me if I would work on Saturday. I said sure, no problem. And they were really getting excited about this, and they were talking about the about a probe up there on you know up there on Mars right now, and one of the things that they were discussing was that any of the high resolution photographs come back. I mean, and one of the guys was saying he says, well, we can milk up the photographs any way we want to. What they said was, is milk them up. I don't know what they meant by that. I was assuming my own personal assumption that they were that they can mess them up or whatever, however they were going to do that. And I was sitting there just wondering why they were going to do something like that, you know, milk up a photograph or something.
+No, but there was a lot of there was a lot of excitement there, preluding to March 31st. And I know this because I had gotten called in to do some special things on Saturday, which doesn't normally happen for me. I'm a Monday through Friday type of guy, and they asked me if I would work on Saturday. I said sure, no problem. And they were really getting excited about this.
+
+[02:42:42] Art Bell (recording):  
+Mm-hmm.
+
+[02:42:43] Kent (recording):  
+And they were talking about the- about a probe up there on you know up there on Mars right now, and one of the things that they were discussing was that any of the high resolution photographs come back. I mean, and one of the guys was saying he says, well, we can milk up the photographs any way we want to. What they said was, is milk them up. I don't know what they meant by that. I was assuming my own personal assumption that they were that they can mess them up or whatever, however they were going to do that. And I was sitting there just wondering why they were going to do something like that, you know, milk up a photograph or something.
 
 [02:43:22] Art Bell (recording):  
 All right, Kent, do you want to give your last name or hold that out?
