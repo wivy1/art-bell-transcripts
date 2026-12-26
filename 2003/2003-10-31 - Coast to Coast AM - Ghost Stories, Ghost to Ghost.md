@@ -1816,10 +1816,13 @@ Because I don't know. I listened to the show and kind of like all the ghost talk
 So tell me what happened to you.
 
 [01:49:37] Caller 18 (Brian):  
-All right, the other night, right? I was listening to the show. It was like 4 in the morning. Phone rang. One ring, then I hear a voice out of the.
+All right, the other night, right? I was listening to the show. It was like 4 in the morning. Phone rang. One ring, then I hear a voice out of the-
 
-[01:49:49] Art Bell:  
-First time caller is area code 775-727-1222. All right. Well, he used some language that we cannot use on the air, so that's it for him. I understand that you're involved in the stories that you're telling, but if you use language that's not airable, well, then you won't be on the air. Wildcard line, you're on the air. Hello.
+[01:49:49] Unknown Speaker 1 (recording):  
+First-time callers, area code 775-727-1222.
+
+[01:49:54] Art Bell:  
+All right. Well, he used some language that we cannot use on the air, so that's it for him. I understand that you're involved in the stories that you're telling, but if you use language that's not airable, well, then you won't be on the air. Wildcard line, you're on the air. Hello.
 
 [01:50:11] Caller 19 (Bob):  
 Hello, Art.

@@ -3647,7 +3647,16 @@ Okay.
 In the 1920s, we had an Arctic explorer here. I forgot his name, though. But I don't know if you've ever read Max McCoy's book, Indiana Jones and the Hollow Earth.
 
 [02:21:09] Dallas Thompson:  
-Yes, matter of fact, I have that link on my Hollow Earth website. Yeah. I hope they make a Hollow Earth movie. That'd be awesome.
+Yes, matter of fact, I have that link on my Hollow Earth website.
+
+[02:21:12] Caller 13:  
+Yeah, he wrote about-
+
+[02:21:12] Dallas Thompson:  
+And I hope they make a Hollow Earth movie. That'd be awesome.
+
+[02:21:15] Art Bell:  
+Huh.
 
 [02:21:15] Caller 13:  
 He wrote about Oswego and this Arctic explorer, and that's why I was interested in tonight's program.
@@ -3656,16 +3665,34 @@ He wrote about Oswego and this Arctic explorer, and that's why I was interested 
 Yep, I am very familiar with it.
 
 [02:21:23] Caller 13:  
-And my question was, you write about Nephilim on your website, Giants of the Old, about in the Bible and like Hollow Earth. Right. And well, it says on there how they begat with human women.
+And, uh, my ques- or my question was, you write about Nephilim on your website,
 
-[02:21:40] Art Bell:  
-First time callers, area code 775-727-1222.
+[02:21:29] Dallas Thompson:  
+Nephilim?
+
+[02:21:29] Caller 13:  
+Giants of the Old,
+
+[02:21:31] Dallas Thompson:  
+Mm-hmm.
+
+[02:21:31] Caller 13:  
+About in the Bible and like Hollow Earth.
+
+[02:21:35] Dallas Thompson:  
+Right.
+
+[02:21:35] Caller 13:  
+And well, it says on there how they begat with human women.
+
+[02:21:40] Unknown Speaker 1 (recording):  
+First-time callers, area code 775-727-1222.
 
 [02:21:45] Caller 13:  
 And I was wondering if you believe there are any present day in Hollow Earth, or what the correlation between Hollow Earth and the Nephilim, as they call it.
 
 [02:21:54] Art Bell:  
-I don't know if we need quite that graphic a description.
+I don't know if we need quite that graphic a description, sir.
 
 [02:21:57] Dallas Thompson:  
 Yeah, well, there are giants, and they do live in caverns and caves, and in the hollow geode portion. There, that is a fact. As far as forty foot tall, that's I like I said, I don't claim you know the exact heights, but I would say you know good twelve twenty feet taller, more is a possibility.

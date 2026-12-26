@@ -295,9 +295,6 @@ Okay, thank you, Art.
 [00:42:38] Art Bell:  
 Good night. All right. Well, there you have it. I wonder how many of you are willing to consider the proposition that perhaps these anomalous circles are designed by us. Perhaps the physical ability to manifest them in the fields is a simple tapping or not so simple tapping of zero-point energy, which is going to be our next subject. John Hutchison, a scientist from Canada, and energy from the air. Next.
 
-[00:44:12] Unknown Speaker 1:  
-Anybody got a minute?
-
 [00:44:22] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
@@ -1726,19 +1723,31 @@ Well,
 Random, otherwise unmeasurable things.
 
 [01:53:52] John Hutchison:  
-It made a person a multi-millionaire. So it's stolen one of these things in 1990. He formed an oil company? Use it for detection of oil.
+It made a person a multi-millionaire. So it's stolen one of these things in 1990. He formed an oil company, used it for detection of oil. To a-
 
-[01:54:03] Art Bell:  
-First time callers, area code 775-727-1222.
+[01:54:03] Unknown Speaker 1 (recording):  
+First-time callers, area code 775-727-1222.
 
 [01:54:08] Art Bell:  
-Well, now listen, we want to be careful here. We don't. We don't want to identify.
+Well, now listen, we want to be careful here.
+
+[01:54:10] John Hutchison:  
+Yeah, sorry.
+
+[01:54:10] Art Bell:  
+We don't. We don't want to identify-
 
 [01:54:13] John Hutchison:  
 Yeah, we don't
 
 [01:54:13] Art Bell:  
-Anybody specifically. So I'll delete the reference to that. Sorry about that. But I mean, you've been that close, huh? And you would see somebody like you-they're always John going to suffer at the hands of their own government. They're going to suffer at the hands of industry that doesn't want something out there yet. I mean, somebody like you're nobody in terms of their willingness willingness to step over you and stomp on you like.
+Anybody specifically. So I'll delete the reference to that.
+
+[01:54:17] John Hutchison:  
+Sorry about that.
+
+[01:54:17] Art Bell:  
+But I mean, you've been that close, huh? And you would see somebody like you-they're always John going to suffer at the hands of their own government. They're going to suffer at the hands of industry that doesn't want something out there yet. I mean, somebody like you're nobody in terms of their willingness willingness to step over you and stomp on you like.
 
 [01:54:38] John Hutchison:  
 Oh
@@ -2864,17 +2873,17 @@ Yeah. No doubt about it. West of the Rockies. You're on the air with John Hutchi
 [02:45:13] Caller 9:  
 Hello. United States military is deploying these little microwave trucks. They got a little parabolic mirror thing on the back.
 
-[02:45:21] Art Bell:  
-West of the Rockies. Call toll free 1-800-618-8255.
+[02:45:21] Unknown Speaker 1 (recording):  
+West of the Rockies, call toll free 1-800-618-8255.
 
 [02:45:27] Caller 9:  
 Can you imagine what would happen if they took your technology and put it on there and put it out in combat?
 
 [02:45:32] Art Bell:  
-I am. Well, first of all, I wasn't aware that our border patrol was. Oh yeah.
+I am. Well, first of all, I wasn't aware that our border patrol was-
 
 [02:45:37] Caller 9:  
-I mean, here in Arizona, I'm sorry, I'm in Phoenix, Arizona.
+Oh yeah. I mean, here in Arizona, I'm sorry, I'm in Phoenix, Arizona.
 
 [02:45:40] Art Bell:  
 And so you know that they're using a device to keep people that that that radiates heat. Is that or microwaves, or what?

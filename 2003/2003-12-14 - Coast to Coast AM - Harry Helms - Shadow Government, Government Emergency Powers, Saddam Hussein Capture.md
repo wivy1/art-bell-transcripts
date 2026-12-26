@@ -407,7 +407,7 @@ Even if I had to drag it from you. All right.
 Yeah. I'm kind of nervous.
 
 [00:25:26] Art Bell:  
-I understand. All right. So what's up? What do you think about the capture?
+I understand. All right. So what's up? What do you think about the capture of Saddam?
 
 [00:25:31] Caller 10:  
 Well, more on your topic of the news and how funny it is.
@@ -416,10 +416,10 @@ Well, more on your topic of the news and how funny it is.
 Really?
 
 [00:25:37] Caller 10:  
-Yeah, isn't it a coincidence?
+Yeah, isn't it a coincidence th-
 
-[00:25:39] Art Bell:  
-First time callers, area code 775-727-1222.
+[00:25:39] Unknown Speaker 1 (recording):  
+First-time callers, area code 775-727-1222.
 
 [00:25:44] Caller 10:  
 Fiasco. Saddam is caught, so now all that goes bye bye. People will forget, and then it's just like after the WMD papers, you know, were revealed as a spun fraud. A CIA agent's name is leaked. Is this a coincidence? Are there no coincidences, or is this just a manipulative agenda?
@@ -1745,10 +1745,25 @@ FEMA can declare martial law. If in the case of diseases, you know, like we're h
 Here's a good point. Yes.
 
 [02:02:30] Caller 24 (Carol):  
-And then I'm seeing where the you know HAARP is affecting the behavior from last night's show, and we have a humongous amount of people that are being put in prisons, like our drug companies are just overloading us with depression pills that literally drove my daughter almost to the point of suicide. Those pills. Okay. I get her off of them, and we've got millions of people in prisons, and they're all.
+And then I'm seeing where the you know HAARP is affecting the behavior from last night's show, and we have a humongous amount of people that are being put in prisons, like our drug companies are just overloading us with depression pills that literally drove my daughter almost to the point of suicide, those pills.
 
-[02:03:00] Art Bell:  
-First time callers, area code 775-727-1222. Stop! Stop! Don't be naming people for us. Oh, okay. So the thrust of your question was what?
+[02:02:54] Art Bell:  
+Okay.
+
+[02:02:54] Caller 24 (Carol):  
+I get her off of them, and we've got millions of people in prisons, and they're all-
+
+[02:03:00] Unknown Speaker 1 (recording):  
+First-time callers, area code 775-727-1222.
+
+[02:03:05] Art Bell:  
+Stop! Stop! Don't be naming people for us.
+
+[02:03:07] Caller 24 (Carol):  
+Oh, okay.
+
+[02:03:08] Art Bell:  
+So the thrust of your question was what?
 
 [02:03:10] Caller 24 (Carol):  
 And all right. And what other countries own our prisons?
