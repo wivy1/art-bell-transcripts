@@ -297,19 +297,10 @@ Yes.
 I don't know if you got them or not.
 
 [00:48:58] Art Bell:  
-Well, I'm sure I did.
+Well, I'm sure I did. I mean, if-
 
-[00:48:59] Caller 6 (Denise):  
-I
-
-[00:49:00] Art Bell:  
-Mean,
-
-[00:49:00] Unknown Speaker 1:  
-Well,
-
-[00:49:01] Caller 6 (Denise):  
-Barrel through that mess. You probably didn't see them.
+[00:49:00] Caller 6 (Denise):  
+Well, barrel through that mess. You probably didn't see them.
 
 [00:49:03] Art Bell:  
 Well, I try and go through every fax I get. What was the gist of it?
@@ -499,13 +490,10 @@ No, it wasn't that good. I saw it in the movie theater.
 Okay. I like your show. It's a lot of fun to listen to, and it's kind of funny to hear people talking about all the stuff that's going on with the satellites and stuff who have no clue about it.
 
 [00:55:29] Art Bell:  
-Well, it's different, you know. We try and do a different talk show. There's plenty of talk shows up there. If you wanna go up there and listen to talk shows that do nothing but talk about politics until your ears bleed. Yeah,
-
-[00:55:40] Unknown Speaker 2:  
-Well,
+Well, it's different, you know. We try and do a different talk show. There's plenty of talk shows up there. If you wanna go up there and listen to talk shows that do nothing but talk about politics until your ears bleed.
 
 [00:55:40] Caller 8:  
-I don't even mean that. I mean just people who listen to the news and start talking about things like that, and it's like you just want to step in and tell them everything, but there's so much more to it.
+Yeah, well, I don't even mean that. I mean just people who listen to the news and start talking about things like that, and it's like you just want to step in and tell them everything, but there's so much more to it.
 
 [00:55:48] Art Bell:  
 Well, it seems to me there's more to life than just anyway.
@@ -710,10 +698,10 @@ They were arrested at the post office when they went to pick up some mail.
 Yes, sir.
 
 [01:15:45] Caller 14 (Bud):  
-FBI also said that they are not moving against the Freemen at this time, and they're two ridges away from them, so they're not putting any pressure on these people at this moment. And let's see, what else do they want to
+FBI also said that they are not moving against the Freemen at this time, and they're two ridges away from them, so they're not putting any pressure on these people at this moment. And let's see, what else do they want to tell?
 
 [01:15:59] Art Bell:  
-Tell? Well, I hope we don't end up with another Waco.
+Well, I hope we don't end up with another Waco.
 
 [01:16:02] Caller 14 (Bud):  
 Well, that's what everybody's concerned about. They also said the FBI said that the arraignment is going to be at one o'clock in Billings, and that the news conference is going to come off right after the arraignment.
@@ -832,22 +820,22 @@ Well, as far as I can see, if you're if you're saying that homosexuality is okay
 I profess to be a Christian. I also profess that marriage is not solely a religious ceremony in this country. It is a legal thing, and the fact is that you can get as he said before, you can get married in a courthouse without any legal, without any religious ramifications. You know what I'm saying? I
 
 [01:21:08] Caller 16 (John):  
-Understand that point. I'll go back there because that's your stronger the two. But I'm kind of curious. How do you reconcile the fact of an abomination as far as I'm going back there? How do you, as a
+Understand that point. I'll go back there because that's your stronger the two. But I'm kind of curious. How do you reconcile the fact of an abomination as far as I'm going back there? How do you, as a Christian?
 
 [01:21:19] Caller 15 (Ryan):  
-Christian? I don't. I don't believe that the Bible ever spoke of homosexuality persistently as an abomination.
+I don't. I don't believe that the Bible ever spoke of homosexuality persistently as an abomination.
 
 [01:21:31] Caller 16 (John):  
 You don't see it as being a natural act between two men?
 
 [01:21:34] Caller 15 (Ryan):  
-Oh God! No, you can go back to the Greeks where homosexuality was perfectly. I'm
+Oh God! No, you can go back to the Greeks where homosexuality was perfectly-
 
 [01:21:40] Caller 16 (John):  
-Talking within once again the Judeo type Christian type Judeo
+I'm talking within once again the Judeo type Christian type-
 
 [01:21:44] Caller 15 (Ryan):  
-Christian. I believe in Christ and I believe in the Bible.
+Judeo-Christian. I believe in Christ and I believe in the Bible.
 
 [01:21:49] Art Bell:  
 Call toll free 1-800-618-8255.
@@ -898,19 +886,7 @@ Well, don't tell me what I did, sir. I'm telling you, I've done it for the last 
 And it was very Kraftwerkian.
 
 [01:23:07] Caller 16 (John):  
-Yeah, but I don't
-
-[01:23:08] Caller 15 (Ryan):  
-See
-
-[01:23:08] Caller 16 (John):  
-What that
-
-[01:23:08] Caller 15 (Ryan):  
-Has to
-
-[01:23:08] Caller 16 (John):  
-Do with it.
+Yeah, but I don't see what that has to do with it.
 
 [01:23:09] Art Bell:  
 Either do I. So what? There are a lot of artists that are homosexual. That is not the question. The question is homosexual marriage.
@@ -1190,7 +1166,7 @@ All right.
 [01:32:31] Caller 18 (Alice):  
 But okay, now let's let's look at this planet as a whole, the whole planet itself.
 
-[01:32:37] Unknown Speaker 3:  
+[01:32:37] Caller 17 (Anson):  
 Right.
 
 [01:32:38] Caller 18 (Alice):  
@@ -1341,24 +1317,33 @@ Well, no, no, no. Wait a minute. Anson. Let her answer one of the questions. You
 The only person are the only ones that I see that it might hurt the people themselves involved, and also the and also like you were speaking about raising the family, you know, children and that. I do believe I've heard other people talk on the radio earlier about it, and I do believe that if a child grows up in that type of environment, it will it will change their way of thinking. Now, I heard you also argue back,
 
 [01:40:28] Caller 17 (Anson):  
-But do you think they're going to be gay if they grow up in a gay mind open, and there are a lot of closed-minded people in this world. You're one of them, Alice.
+But do you think they're going to be gay if they grow up in a gay family?
+
+[01:40:29] Caller 18 (Alice):  
+That this makes their mind open, and there are a lot of closed-minded people in this world. I agree with-
+
+[01:40:36] Caller 17 (Anson):  
+You're one of them, Alice.
 
 You are one of the many closed-minded people.
 
 [01:40:38] Caller 18 (Alice):  
-No, I am not.
+No, I am not. Oh, no.
 
 [01:40:41] Caller 17 (Anson):  
 Yes, you are. Yes, you are. But that's okay.
 
 [01:40:43] Caller 18 (Alice):  
-You can't be.
-
-[01:40:44] Unknown Speaker 4:  
-I'm
+Oh, I'm so open-minded, you would not believe it.
 
 [01:40:44] Caller 17 (Anson):  
-Not a believer. You can't. I don't think there's a lot to make us all open-minded.
+You can be. I'm not- I mean, you can be.
+
+[01:40:46] Caller 18 (Alice):  
+I cannot be-
+
+[01:40:46] Caller 17 (Anson):  
+I don't think there should be a law to make us all open-minded either.
 
 [01:40:48] Caller 18 (Alice):  
 I cannot be. I'm open-minded about this, but I cannot say that it's correct or that it's right.
@@ -1420,32 +1405,53 @@ I guess because we're just a small town. Oh, small towns don't have gay people. 
 [01:42:10] Caller 17 (Anson):  
 Right, but you wouldn't want you wouldn't if somebody said, "Okay, we're going to vote to see if it's okay for these people to get married." You'd say, "No, it's against God's law," and I'm going to vote for no.
 
-[01:42:19] Unknown Speaker 5:  
-No,
-
 [01:42:19] Caller 18 (Alice):  
-No, no. Now listen to me, Anson. I didn't call to condemn you. No,
+No, no, no. Now listen to me, Anson. I didn't call to condemn you.
 
 [01:42:24] Caller 17 (Anson):  
-I'm
+No, I'm not gay.
 
-[01:42:24] Caller 18 (Alice):  
-Not gay. I'm not condemning you. God is going to do that, not me. Ordinarily, I do not judge. I am just telling you my belief, and that I read the Bible. I believe what God says. Everything that's in that Bible is going way back to wherever.
+[01:42:25] Caller 18 (Alice):  
+It's not for me to condemn.
+
+[01:42:25] Caller 17 (Anson):  
+You're not condemning me. I'm not gay. I'm-
+
+[01:42:27] Caller 18 (Alice):  
+God's going to do that, not me.
+
+[01:42:29] Caller 17 (Anson):  
+Extraordinarily heterosexual.
+
+[01:42:30] Caller 18 (Alice):  
+I do not judge. I am just telling you my belief, and that I read the Bible. I believe what God says. Everything that's in that Bible is going way back to wherever.
 
 [01:42:43] Caller 17 (Anson):  
-Yeah,
+Yeah, that's your belief.
 
 [01:42:43] Caller 18 (Alice):  
-The Adam and Eve. That's
+To Adam and Eve.
 
 [01:42:44] Caller 17 (Anson):  
-Fine.
+That's fine. That's not what we're here to debate.
 
 [01:42:44] Caller 18 (Alice):  
 Everything in there is an example of life. It happened back then. It's happening now.
 
 [01:42:52] Caller 17 (Anson):  
-For you and for other Christians, but not for everyone. Other people can change that. No, no, they're meant for everybody. Everybody. No, not everybody. It's called freedom. If it was for everybody, Alice, if it was for everybody, it wouldn't be freedom. It would be the way it is. It would be the law, the rule. You couldn't. It would not be freedom.
+For you! For you and for other Christians, but not for everyone. Other people can get examples-
+
+[01:42:55] Caller 18 (Alice):  
+Oh, just Christians?
+
+[01:42:56] Caller 17 (Anson):  
+God will appear to other people in his own way.
+
+[01:42:56] Caller 18 (Alice):  
+No, no, it was meant for everybody. Everybody.
+
+[01:43:00] Caller 17 (Anson):  
+No, not everybody. It's called freedom. If it was for everybody, Alice, if it was for everybody, it wouldn't be freedom. It would be the way it is. It would be the law, the rule. You couldn't. It would not be freedom.
 
 [01:43:14] Caller 18 (Alice):  
 Anson, I'm sorry. It would be control. Up on things, I really am.
@@ -1933,25 +1939,40 @@ You know, in legal debate, they do have grounds to stand on as far as the minori
 But that makes you sound like Mitch, the magical hypocrite.
 
 [02:05:49] Caller 23 (Mitch):  
-No, no, no. It isn't just a religious issue. There are a whole litany of financial ramifications, insurance rates.
+No, no, no. It isn't just a religious issue. There are a whole litany of financial ramifications, insurance rates, you know?
 
 [02:05:58] Art Bell:  
-You know, there absolutely are, and most of those arguments would be on their side.
+There absolutely are, and most of those arguments would be on their side.
 
-[02:06:01] Unknown Speaker 6:  
-Oh
-
-[02:06:02] Caller 23 (Mitch):  
-No,
+[02:06:01] Caller 23 (Mitch):  
+Oh, no, no, no, no, no!
 
 [02:06:02] Art Bell:  
-No, no! Take for example. I disagree. Take for example the guy who called whose mate died. Okay. All right. The legal entanglements for them were horrible. Horrible, and the help that would be given to a normal couple would not come because they are not married. And then if once the partner died, the legal ramifications are horrible.
+Take for example-
+
+[02:06:03] Caller 23 (Mitch):  
+I disagree.
+
+[02:06:04] Art Bell:  
+Take for example the guy who called whose mate died.
+
+[02:06:08] Caller 23 (Mitch):  
+Okay.
+
+[02:06:09] Art Bell:  
+All right. The legal entanglements for them were horrible. Horrible, and the help that would be given to a normal couple would not come because they are not married. And then if once the partner died, the legal ramifications are horrible.
 
 [02:06:29] Caller 23 (Mitch):  
 I understand that.
 
 [02:06:30] Art Bell:  
-You do. Yes. But you don't care.
+You do.
+
+[02:06:31] Caller 23 (Mitch):  
+Yes.
+
+[02:06:31] Art Bell:  
+But you don't care.
 
 [02:06:32] Caller 23 (Mitch):  
 Well, it's not that I don't care. I mean, I am a caring individual. We're as Christians to love all men. Just hate the sin. No, I'm talking about things like you know anal sex for one thing. I'd be willing for there to be laws allowing insurance companies to deny policies to people who have been proven to practice anal sex, whether it be heterosexual or homosexual. But as, of course, as we well know, it's practiced far more frequently in the homosexual community. Yes, but it is a medically
@@ -2246,16 +2267,19 @@ There are arguments I think that favor it, and the only argument that opposes it
 Yeah, that thou shalt not spill thy seed, and et cetera, ad Nauseum.
 
 [02:19:20] Art Bell:  
-Yeah, yeah,
+Yeah, yeah, yeah.
 
 [02:19:22] Caller 27 (Chuck):  
-Yeah, yeah, yeah. But what about them? God creating the earth.
-
-[02:19:25] Unknown Speaker 7:  
-Then
+Yeah, yeah. But what about them- God creating the earth?
 
 [02:19:25] Art Bell:  
-There's one other thing. Whether it's ancient civilizations that challenge the current paradigm,
+Then there's one other thing.
+
+[02:19:27] Caller 27 (Chuck):  
+Yeah.
+
+[02:19:27] Art Bell:  
+Whether it's ancient civilizations that challenge the current paradigm,
 
 [02:19:30] Caller 27 (Chuck):  
 Yes,
