@@ -2245,7 +2245,7 @@ I did have a question for Mr. Strieber, but since he has departed, I will focus 
 Sure.
 
 [03:10:26] Caller 27:  
-I'll preface it by by saying this: Does it not make sense that he was wondering, you know, why if there is a a group of people, quote unquote, that are not of this earth? you know why they haven't popped up and made themselves known, and what their plan is.
+I'll preface it by saying this: Does it not make sense that he was wondering, you know, why, if there is a group of people, quote unquote, that are not of this earth, you know, why they haven't popped up and made themselves known, and what their plan is?
 
 [03:10:52] Art Bell:  
 Mm-hmm.
