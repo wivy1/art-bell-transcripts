@@ -1371,13 +1371,28 @@ Oh, he does. Good.
 Yeah.
 
 [02:28:05] Caller 4 (Quinton):  
-Yes, it's fascinating to me. My comment is that in my view, cosmic rays or cosmic energy is all part of the cosmic consciousness. And from my perspective, seeing a wave like this advance towards us can only mean a change in our consciousness as well as physical. And I don't personally see that as threatening.
+Yes, it's fascinating to me. My comment is that in my view, cosmic rays or cosmic energy is all part of the cosmic consciousness. And from my perspective, seeing a wave like this advance towards us can only mean a change in our consciousness as well-
+
+[02:28:25] Paul LaViolette:  
+Right.
+
+[02:28:25] Caller 4 (Quinton):  
+As physical. And I don't personally see that as threatening.
 
 [02:28:32] Art Bell:  
-Well, that's subjective. Sure.
+Well, that's subjective.
+
+[02:28:34] Caller 4 (Quinton):  
+Sure.
 
 [02:28:35] Paul LaViolette:  
-Yeah. You only, I guess, become worried if you're attached to the physical reality. If you realize it's your true essence, your soul doesn't die. huh. You shouldn't be worried about anything. But we're not necessarily saying that this is going to be as severe as it was in the past. This next event that might be coming up. In fact, there's an indication that something could happen in the next few hundred years.
+Yeah. You only, I guess, become worried if you're attached to the physical reality. If you realize it's your true essence, your soul doesn't die.
+
+[02:28:45] Caller 4 (Quinton):  
+Uh-huh.
+
+[02:28:46] Paul LaViolette:  
+You shouldn't be worried about anything. But we're not necessarily saying that this is going to be as severe as it was in the past. This next event that might be coming up. In fact, there's an indication that something could happen in the next few hundred years.
 
 [02:29:03] Caller 4 (Quinton):  
 I think we're already beginning to feel kind of advance effects of this.

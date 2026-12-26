@@ -2122,10 +2122,16 @@ No, in Nevada, which is the same as California. It's happening. I'm just kidding
 Oh, you panicked me there for a while. I'm scared. There, I thought maybe my clock was in on it too.
 
 [02:04:27] Art Bell:  
-Ah, no, it's still it's actually coming up on 2:16. Okay.
+Ah, no, it's still it's actually coming up on 2:16.
 
 [02:04:33] Caller 27:  
-Okay. A little better.
+Okay.
+
+[02:04:33] Art Bell:  
+Okay.
+
+[02:04:34] Caller 27:  
+That's a little better.
 
 [02:04:36] Art Bell:  
 So you mean the group taking the real thing is beginning to lose time? That's the thing. I want some of those.
@@ -2137,7 +2143,13 @@ I am the group taking the real thing.
 I want some of those pills.
 
 [02:04:49] Caller 27:  
-I am the group taking the real thing. I went in to find out about it. I thought I can use myself as because I have the I can get into the files. I thought I would be able to get into them. huh. Look at the records, and there are no names listed.
+I am the group taking the real thing. I went in to find out about it. I thought I can use myself as because I have the I can get into the files. I thought I would be able to get into them.
+
+[02:05:01] Art Bell:  
+Uh-huh.
+
+[02:05:02] Caller 27:  
+Look at the records, and there are no names listed.
 
 [02:05:07] Art Bell:  
 Wow.

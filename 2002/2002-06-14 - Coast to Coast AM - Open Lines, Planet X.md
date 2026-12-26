@@ -1562,10 +1562,46 @@ Right, they have the information as far as all that is, but when they did admit 
 Yeah.
 
 [01:36:06] Caller 23 (Will):  
-And if you go on the NASA site where they list all the asteroids and stuff like that, they've assigned it a new number. huh. And as far as their, what is it? I bet it's number ten. No, I can't remember. I wrote it down somewhere. I've been researching this for a little while. Yeah. But like my wife and I, you know, we're going to do something. We're going to go and just in case and and find a safe place.
+And if you go on the NASA site where they list all the asteroids and stuff like that, they've assigned it a new number.
+
+[01:36:12] Art Bell:  
+Uh-huh.
+
+[01:36:13] Caller 23 (Will):  
+And as far as their-
+
+[01:36:14] Art Bell:  
+What is it? I bet it's number ten.
+
+[01:36:18] Caller 23 (Will):  
+No.
+
+[01:36:19] Art Bell:  
+No.
+
+[01:36:19] Caller 23 (Will):  
+No, I can't remember. I wrote it down somewhere. I've been researching this for a little while.
+
+[01:36:22] Art Bell:  
+Yeah.
+
+[01:36:23] Caller 23 (Will):  
+But like my wife and I, you know, we're going to do something. We're going to go and just in case and-
+
+[01:36:28] Art Bell:  
+And do what?
+
+[01:36:29] Caller 23 (Will):  
+Find a safe place.
 
 [01:36:30] Art Bell:  
-Well, well, that yeah, but there's the problem when you're talking about you know when worlds collide, right? Which would be the safe place?
+Well, well, that yeah, but there's the problem when you're talking about you know when worlds collide-
+
+[01:36:36] Caller 23 (Will):  
+Right.
+
+[01:36:37] Art Bell:  
+Which would be the safe place?
 
 [01:36:39] Caller 23 (Will):  
 Well, in this scenario, according to what you know the Zetas say and everything else, that it's not actually going to collide, it's going to pass like 5 million miles.

@@ -343,10 +343,34 @@ Huh. Yeah, I want would like to know more the details because this is one of the
 Well, you should never tell us your ideas because that's your control. That's a control, and by control I mean a control in an experiment. It's a way for you to know to test the credibility, the veracity, and the credibility of PSI TECH information. Don't tell us what you know. We'll tell you what we know.
 
 [00:33:25] Kathy Kramer:  
-Exactly, that's what I'm talking about. You know, my ideas and my thoughts, I guess you could say, and and then what what you have and you know how much fits.
+Exactly.
+
+[00:33:25] Edward A. Dames:  
+And then-
+
+[00:33:26] Kathy Kramer:  
+That's-
+
+[00:33:26] Edward A. Dames:  
+Yeah.
+
+[00:33:26] Kathy Kramer:  
+What I'm talking about.
+
+[00:33:27] Edward A. Dames:  
+Yeah.
+
+[00:33:27] Kathy Kramer:  
+You know, my ideas and my thoughts, I guess you could say, and and then what what you have and you know how much fits.
 
 [00:33:39] Art Bell:  
-All right, then let's do this, Kathy. huh. With Ed's permission, tomorrow or so, I will give you a number for Ed.
+All right, then let's do this, Kathy.
+
+[00:33:41] Kathy Kramer:  
+Uh-huh.
+
+[00:33:43] Art Bell:  
+With Ed's permission, tomorrow or so, I will give you a number for Ed.
 
 [00:33:48] Kathy Kramer:  
 Okay.
@@ -361,10 +385,10 @@ Yes, that sounds fine with me.
 Ed?
 
 [00:33:57] Edward A. Dames:  
-Yeah, perfectly logical. All
+That's perfectly logical, Art.
 
 [00:33:59] Art Bell:  
-Right, then, Kathy, I think that as far as you know, the public end of this goes, we've said as much as we should say. Do you agree?
+All right, then, Kathy, I think that as far as you know, the public end of this goes, we've said as much as we should say. Do you agree?
 
 [00:34:11] Kathy Kramer:  
 Yeah.

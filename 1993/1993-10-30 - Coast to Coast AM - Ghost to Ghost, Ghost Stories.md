@@ -236,10 +236,10 @@ Hi, is this art?
 Yes, it is. Welcome to the program. Where are you, please?
 
 [00:33:42] Caller 4:  
-I am in Seattle,
+I am in Seattle.
 
 [00:33:43] Art Bell:  
-Seattle, Washington. right.
+Seattle, Washington. All right.
 
 [00:33:45] Caller 4:  
 The most livable city in the nation, and I don't care what the people in Cincinnati say. Hey, we're talking about spooky, eerie, weird kind of stuff happening.
@@ -1149,12 +1149,36 @@ I'm calling from Lynnwood, Washington.
 All right.
 
 [01:31:41] Caller 20 (Tom):  
-Avi, my name is Tom. I was traveling across Nevada from Idaho down to California, and it was early in the morning, and I was outside of Winnemucca about 5:30 or 6 o'clock, and I was by myself, and I'm out of breath. Okay.
+KVI. My name's Tom.
 
-As I was driving along, it was out in the desert area, and there was absolutely virtually uninhabited, and a car came up behind me with two inhabitants who they started following right on my bumper, and I became concerned because it became apparent that they had they were really interested in getting me stopped, and they would pull up alongside and motion me over and things like that. I was afraid that, you know, I was afraid they were going to
+[01:31:42] Art Bell:  
+Yes.
+
+[01:31:44] Caller 20 (Tom):  
+I was traveling across Nevada from Idaho down to California-
+
+[01:31:50] Art Bell:  
+Mm.
+
+[01:31:50] Caller 20 (Tom):  
+And it was early in the morning, and I was outside of Winnemucca about 5:30 or 6 o'clock, and I was by myself, and I'm out of breath. Okay.
+
+As I was driving along, it was out in the desert area, and there was absolutely virtually uninhabited, and a car came up behind me with two inhabitants who they started following right on my bumper, and I became concerned because it became apparent that they had they were really interested in getting me stopped, and they would pull up alongside and motion me over and things like that.
+
+[01:32:32] Art Bell:  
+Mm.
+
+[01:32:32] Caller 20 (Tom):  
+And I was afraid that, you know, I was afraid they were going to, to-
 
 [01:32:39] Art Bell:  
-To assault you, rob you, whatever. huh. Yeah, sure. That'd be natural.
+Assault you, rob you, whatever.
+
+[01:32:41] Caller 20 (Tom):  
+Uh-huh.
+
+[01:32:42] Art Bell:  
+Yeah, sure. That'd be natural.
 
 [01:32:43] Caller 20 (Tom):  
 So as we went along, this played out for several miles, and they kept motioning for me to pull over, and they come up alongside, and I became quite fearful. Well, the oddest thing happened. I had a flat tire, and I could feel the car start to sway.

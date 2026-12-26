@@ -1684,8 +1684,23 @@ Well, I do have an opinion that it resides within the human being.
 [01:50:28] Caller 15 (Michael):  
 Okay.
 
+[01:50:29] Art Bell:  
+Not just, not just the brain?
+
 [01:50:29] Rama P. Coomaraswamy:  
-Not just not just the brain. Located in the right or left hand or in the brain, I don't think I can do that. huh. But I think in terms of transplanting heads, the real issue is can you hook up the thousands of neurons in the spinal cord? And I'd like to know if any of these monkeys could scratch their backside.
+Whether I can locate it in the right or left hand or in the brain, I don't think I can do that.
+
+[01:50:37] Caller 15 (Michael):  
+Uh-huh.
+
+[01:50:39] Rama P. Coomaraswamy:  
+But I think in terms of transplanting heads, the real issue is can you hook up the thousands of neurons in the spinal cord? And I'd like to know if any of these monkeys-
+
+[01:50:51] Caller 15 (Michael):  
+Uh-huh.
+
+[01:50:52] Rama P. Coomaraswamy:  
+Could scratch their backside.
 
 [01:50:54] Art Bell:  
 No, no. I think the answer to that is no. If I recall correctly, their spinal cords, of course, were not attached. However, the head appeared to be functioning normally. Otherwise, is that correct?

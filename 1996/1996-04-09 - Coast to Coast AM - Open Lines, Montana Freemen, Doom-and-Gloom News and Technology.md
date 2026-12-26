@@ -714,19 +714,37 @@ First of all, I want to thank you. I'm a police officer. I work the vampire shif
 Yeah.
 
 [00:53:25] Caller 11:  
-The only thing keeps me going.
+You're the only thing keeps me going.
 
 [00:53:27] Art Bell:  
-The vampire shift. The vampire shift. It's the look. There is more fun on the third shift, or as you call it, the vampire shift, or the graveyard shift, than any other shift during the day. I was a police dispatcher for Monterey County. huh. 911 system there, and I can tell you, the cops on that shift had more fun. Well. Doing more things that they probably should not have been doing.
+The vampire shift.
+
+[00:53:28] Caller 11:  
+The vampire shift.
+
+[00:53:30] Art Bell:  
+It's the- Look, there is more fun on the third shift, or as you call it, the vampire shift, or the graveyard shift, than any other shift during the day. I was a police dispatcher for Monterey County.
+
+[00:53:45] Caller 11:  
+Uh-huh.
+
+[00:53:46] Art Bell:  
+911 system there, and I can tell you, the cops on that shift had more fun.
+
+[00:53:53] Caller 11:  
+Well-
+
+[00:53:53] Art Bell:  
+Doing more things that they probably should not have been doing.
 
 [00:53:56] Caller 11:  
-Yeah, we do that. We raced to Helena, Arkansas, to see if we can do it before our shift's over.
+Yeah, we do that. We raced to Helena, Arkansas, just to see if we can do it before our shift's over.
 
 [00:54:02] Art Bell:  
-Yeah, you see, that's one of the milder of the things that's done on the third shift. Yeah.
+Yeah, you see, that's one of the milder of the things that's done on the third shift.
 
 [00:54:08] Caller 11:  
-The past couple of nights you've had people talking about technology, and I wanted to throw my two cents in worth.
+Yeah. The past couple of nights you've had people talking about technology, and I wanted to throw my two cents in worth.
 
 [00:54:13] Art Bell:  
 Please do.

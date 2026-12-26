@@ -1762,13 +1762,19 @@ Yes. Hello, Mr. Bell. Very interesting program. Once again, keep up the good wor
 Thank you.
 
 [01:50:54] Caller 21:  
-The dissemination of information that is information valuable, like Einstein talked about, good theories. The Chupacabra that seems maybe a blend of mammal possible and reptilian there. yeah. I saw the installed mysteries there last week. Now I've got a little more background here. Excuse me about these dinosaur photos. I probably don't have a computer system. I'm sort of a quote unquote dinosaur in a way, if you say. But I got a few friends helping me to climb that information ladder there.
+The dissemination of information that is information valuable, like Einstein talked about, good theories. The Chupacabra that seems maybe a blend of mammal possible and reptilian there. Yeah, I saw the Unsolved Mysteries there last week. Now I've got a little more background here. Excuse me about these dinosaur photos. I presently don't have a computer system. I'm sort of a quote unquote dinosaur in a way, if you say. But I got a few friends help me to climb that-
+
+[01:51:24] Art Bell:  
+Me too.
+
+[01:51:25] Caller 21:  
+Information ladder there.
 
 [01:51:25] Art Bell:  
 Okay.
 
 [01:51:26] Caller 21:  
-Is that if you can a little background on that, and that possibly yeah I inquired about that new movie Independence Day, and I'm taping now so I can relay to friends. Oh yeah, by the way, the AT and T people are still playing the games with the counting your rings there.
+Is that if you can a little background on that, and that possibly yeah I inquired about that new movie Independence Day, and I'm taping now so I can relay to friends. Oh yeah, by the way, the AT&T people are still playing the games with the counting your rings there.
 
 [01:51:43] Art Bell:  
 No, they always do.
@@ -1780,7 +1786,7 @@ Yeah.
 They have, uh, ever since I've been on the air, so that's nothing new.
 
 [01:51:46] Caller 21:  
-Oh, I didn't know that. I thought maybe that was some recent, uh-
+That's- Oh, I didn't know that. I thought maybe that was some recent, uh-
 
 [01:51:49] Art Bell:  
 Nah, it's been going on forever.
@@ -2773,10 +2779,22 @@ Well, can you send it off to me?
 Ah, yeah, I can give it a try.
 
 [02:36:41] Art Bell:  
-Ah, all right. Well, I what that's what I need a good clear one by itself. Everything else I've looked at that sounded good, like Gabriel's horn, was encumbered with other background sounds. huh. So
+Ah, all right. Well, I what that's what I need a good clear one by itself. Everything else I've looked at that sounded good, like Gabriel's horn, was encumbered with other background sounds.
+
+[02:36:51] Caller 37:  
+Uh-huh.
+
+[02:36:52] Art Bell:  
+So I-
 
 [02:36:52] Caller 37:  
-there's a couple of points in this where the horns are perfectly clear. Yeah, I'll try to make you a couple of cuts and send it off to you.
+There's a couple of points in this where the horns are perfectly clear.
+
+[02:36:56] Art Bell:  
+Mm-hmm.
+
+[02:36:56] Caller 37:  
+Yeah, I'll try to make you a couple of cuts and send it off to you.
 
 [02:36:58] Art Bell:  
 That'd be wonderful.
