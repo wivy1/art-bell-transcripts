@@ -2164,7 +2164,7 @@ In other words, you're sitting by it.
 Well, down the hall.
 
 [01:57:13] Art Bell:  
-Sort of.
+Sort of. Okay.
 
 [01:57:14] Richard C. Hoagland:  
 I can hear it.
@@ -2591,7 +2591,13 @@ Oh, absolutely.
 Anyway, back to the moon.
 
 [02:19:31] Richard C. Hoagland:  
-So back to the moon. We began looking at the moon simply because the physics said that something remarkable would happen if you took a mass like the moon and added it to the Earth. And since when we went with Apollo to the moon, and the three explanations for the presence of the moon were never satisfactorily resolved, even after the Apollo program, that's where this fourth idea of a massive collision and a bounce back came from. It was like the last desperate theory. Beware, Art, in science, of desperate theories.
+So back to the moon. We began looking at the moon simply because the physics said that something remarkable would happen if you took a mass like the moon and added it to the Earth. And since when we went with Apollo to the moon, and the three explanations for the presence of the moon were never satisfactorily resolved, even after the Apollo program, that's where this fourth idea of a massive collision and a bounce back came from.
+
+[02:19:55] Art Bell:  
+Right.
+
+[02:19:56] Richard C. Hoagland:  
+It was like the last desperate theory. Beware, Art, in science, of desperate theories.
 
 The previous three theories were the moon formed around the Earth as part of the interplanetary nebula from which the Earth formed. All right, the cohabitation theory. The other theory was that the moon formed somewhere else in the solar system and somehow got captured by the Earth at some point.
 

@@ -490,7 +490,7 @@ I know you do. I know you do, and I know you feel violated to be able to release
 Well, I feel very sad because this is not the way I would like things to turn out.
 
 [00:33:00] Art Bell:  
-Well, that invitation's up then, and-
+Okay. Well, that invitation's up then, and-
 
 [00:33:03] Richard C. Hoagland:  
 Let me just switch to something much more fun.
@@ -625,10 +625,10 @@ And there will be no doubt from science itself that we've got vegetation on Mars
 You know, you've got to admit from Arthur's perspective, Christmas 2001 would be-
 
 [00:40:01] Richard C. Hoagland:  
-Wouldn't that be cool? Oh,
+Wouldn't that be cool?
 
 [00:40:02] Art Bell:  
-That'd be just the right time to have that kind of news delivered from his point of view.
+Oh, that'd be just, just the right time to have that kind of news delivered from his point of view.
 
 [00:40:09] Richard C. Hoagland:  
 It's coming, and I'm telling you, this one's going to make it. This mission cannot, will not, must not disappear.
@@ -2102,10 +2102,16 @@ Yeah.
 Okay. The jinn are- there are many classifications of jinn. From what I understand from a friend of mine, that's a practitioner in your people's world in your people's way, they say they have 72 different varieties or variations of the jinn. One of which would be what we're now discussing, which is the shadow beings of the shadow people.
 
 [02:14:30] Caller 7:  
-Oh, I.
+Oh, I see.
 
 [02:14:31] Thunder Strikes:  
 But I wouldn't go out looking for them.
+
+[02:14:32] Caller 7:  
+Yeah, it's in our religion also.
+
+[02:14:34] Thunder Strikes:  
+I wouldn't go out looking for them.
 
 [02:14:35] Art Bell:  
 Your English is absolutely, absolutely impeccable.
@@ -2117,10 +2123,19 @@ Very.
 How did your English get to be so good?
 
 [02:14:43] Caller 7:  
-Thank you. I used to live in the states.
+Thank you. I used to live in the States, so-
 
 [02:14:45] Thunder Strikes:  
-Huh. She speaks better English than I do, Art.
+Uh-huh.
+
+[02:14:46] Art Bell:  
+That'll do it.
+
+[02:14:47] Caller 7:  
+For like ten-
+
+[02:14:47] Thunder Strikes:  
+She speaks better English than I do, Art.
 
 [02:14:48] Caller 7:  
 Thank you.

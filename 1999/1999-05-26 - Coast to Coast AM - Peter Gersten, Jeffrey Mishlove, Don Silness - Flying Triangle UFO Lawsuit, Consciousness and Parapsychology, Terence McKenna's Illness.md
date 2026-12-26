@@ -753,7 +753,7 @@ I understand.
 In other words, that final trial where I can present evidence.
 
 [00:39:55] Art Bell:  
-And they thought Scopes was a big trial.
+Yep. And they thought Scopes was a big trial.
 
 [00:39:59] Peter Gersten:  
 Or O.J., or the impeachment hearing. Could you imagine a trial involving UFOs and our contact with another form of intelligence?

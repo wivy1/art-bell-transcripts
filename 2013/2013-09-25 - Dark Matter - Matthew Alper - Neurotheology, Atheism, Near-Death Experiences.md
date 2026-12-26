@@ -792,13 +792,25 @@ The ethnobotanical is relevant at this point because basically ethnobotany is th
 So, again, basically suggesting that if you can take a substance and it can make you see God, that would suggest that it's the chemistry of that substance that altered the brain in a specific way, not like you had a visitation, like God came from a cloud up in the sky. He saw that you popped the pill or ate or chewed on a plant and decided to come down, whether it be in the form of Zeus or Odin or Allah or the Great Spirit bird, whatever you want to call it, again, this is all I would believe validation that it's coming from the neuromechanics of the brain as opposed to an actual visitation from our spiritual realm.
 
 [01:23:28] Art Bell:  
-All right, but just because you took a shroom and suddenly you feel very religious or you feel very spiritual, that doesn't negate the possibility of there still being a god, and the shroom just - mushroom just caused you to appreciate it more, and it was just an aid to what's already there.
+All right, but just because you took a shroom and suddenly you feel very religious or you feel very spiritual, that doesn't negate the possibility of there still being a god, and the shroom just called- mushroom just caused you to appreciate it more, and it was just an
+
+[01:23:48] Matthew Alper:  
+Well-
+
+[01:23:48] Art Bell:  
+aid to what's already there.
 
 [01:23:51] Matthew Alper:  
 Okay, and again, you know, I'll bring up again the fact that these chemicals have been used to induce religious experience of a variety of religions, so.
 
 [01:24:01] Art Bell:  
-But that might be all right. I just might be an aid, just like smoking a little pot makes music sound better, right?
+But that might be all right. I just might be an aid,
+
+[01:24:04] Matthew Alper:  
+Okay.
+
+[01:24:04] Art Bell:  
+Just like smoking a little pot makes music sound better, right?
 
 [01:24:07] Matthew Alper:  
 Absolutely.
@@ -1283,16 +1295,34 @@ Well, not really, because you can't prove that there's a conscious being that ov
 No, I didn't endeavor to prove that. I simply said you're just stating an opinion. You're not. You're not proving anything. I'm saying that-
 
 [02:12:38] Matthew Alper:  
-Well-
+Well, all I'm saying is-
 
 [02:12:39] Art Bell:  
-In my mind, in and it's my opinion that the Big Bang necessitated a Maker.
+In my mind, in and it's my opinion that
+
+[02:12:42] Matthew Alper:  
+Mm.
+
+[02:12:42] Art Bell:  
+the Big Bang necessitated a Maker.
 
 [02:12:47] Matthew Alper:  
-Again, to say necessitate that becomes more than an opinion; that becomes a belief. It's just my opinion that nature doesn't necessitate a god.
+Okay. Again, to say necessitate that becomes more than an opinion; that becomes a belief. It's just my opinion that
+
+[02:12:52] Art Bell:  
+No, it's my opinion.
+
+[02:12:53] Matthew Alper:  
+nature doesn't necessitate a god.
 
 [02:12:56] Art Bell:  
-All right, we've got to get to these phones. Okay. You're on the air with Matthew Alper. Hello.
+All right, we've got to get to these phones.
+
+[02:12:59] Matthew Alper:  
+Okay.
+
+[02:13:00] Art Bell:  
+You're on the air with Matthew Alper. Hello.
 
 [02:13:03] Caller 2:  
 Roswells, Art.

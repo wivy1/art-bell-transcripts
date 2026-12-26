@@ -215,7 +215,19 @@ Now, so we knew the army knew that even at the end of World War II that the Germ
 Mr. Birnes, was there an operational name for this organization?
 
 [00:45:09] William J. Birnes:  
-Well, originally the organization was the Central Intelligence Group, the CIG, run by Admiral Roscoe Hillenkoetter. Remember his name, because where did Hillenkoetter turn up after the Roswell crash? It was the Central Intelligence Group, which eventually became, eventually, the CIA, which, now, okay, has Philip Corso, was serving his time as a range officer, commanding a missile battalion in White Sands, then going to the sensitive area of Germany, then serving as Inspector General, till the end of the Eisenhower administration. There was a restructuring going. General Trudeau reorganized the entire Army R&D. He left G2, and this began in 1959. Yes, I'm sorry, Linda correctly suggested that G2 is Army Intelligence, and Lieutenant General Trudeau was the commander of Intelligence. He reorganized Army R&D. Remember, he was an engineer, and so he reorganized Army R&D when he took over in 1959. The Colonel, who's a scholar on Army R&D on the history of this, will tell you that originally Army R&D had a minor function under logistics. Even General Twining himself, again a name we remember from the Roswell crash, had suggested that the study of UFOs and this is his words, not mine, the study of flying saucers, the analysis of what it is, be given to foreign technology under R and D. This is what Twining himself said all the way back in late in after 1947 and in the early 50s. But Army R and D, military R and D, wasn't up to snuff. Not until General Trudeau reorganized in 69. He had requested when 59. Colonel Corso, correct me. When the colonel came back to the United States after his tour of duty in Germany, General Schubert requested that in 1961 he report to the Pentagon. This is shortly after the inauguration of John F. Kennedy. He reports to the Pentagon to take over. The situation was, however, that by the time the colonel arrived at the Pentagon, it had become even more urgent. The Army was sitting on material that had been basically housed in the Pentagon. I'm going to stay there for 14 years.
+Well, originally the organization was the Central Intelligence Group, the CIG, run by Admiral Roscoe Hillenkoetter. Remember his name, because where did Hillenkoetter turn up after the Roswell crash? It was the Central Intelligence Group, which eventually became, eventually, the CIA.
+
+[00:45:29] Art Bell:  
+Which-
+
+[00:45:29] William J. Birnes:  
+Now,
+
+[00:45:29] Art Bell:  
+Okay.
+
+[00:45:30] William J. Birnes:  
+as Colonel Corso was serving his time as a range officer, commanding a missile battalion in White Sands, then going to the most sensitive area of Germany, then serving as Inspector General, till the end of the Eisenhower administration. There was a restructuring going. General Trudeau reorganized the entire Army R&D. He left G2, and this began in 1959. Yes, I'm sorry, Linda correctly suggested that G2 is Army Intelligence, and Lieutenant General Trudeau was the commander of Intelligence. He reorganized Army R&D. Remember, he was an engineer, and so he reorganized Army R&D when he took over in 1959. The Colonel, who's a scholar on Army R&D on the history of this, will tell you that originally Army R&D had a minor function under logistics. Even General Twining himself, again a name we remember from the Roswell crash, had suggested that the study of UFOs and this is his words, not mine, the study of flying saucers, the analysis of what it is, be given to foreign technology under R and D. This is what Twining himself said all the way back in late in after 1947 and in the early 50s. But Army R and D, military R and D, wasn't up to snuff. Not until General Trudeau reorganized in 69. He had requested when 59. Colonel Corso, correct me. When the colonel came back to the United States after his tour of duty in Germany, General Trudeau requested that in 1961 he report to the Pentagon. This is shortly after the inauguration of John F. Kennedy. He reports to the Pentagon to take over. The situation was, however, that by the time the colonel arrived at the Pentagon, it had become even more urgent. The Army was sitting on material that had been basically housed in the Pentagon. I'm going to stay there for 14 years.
 
 [00:47:49] Art Bell:  
 Mr. Birnes, there's a couple of things I'm unclear.
@@ -917,19 +929,49 @@ Yes, go ahead.
 After the war, sir, it is my understanding that there was a general division of German scientists between the United States and Russia. Is it? Do you have knowledge that the Russians got any German scientists who were privy to the same technology that the Germans had even prior to the war?
 
 [02:12:10] Philip J. Corso:  
-Now I discussed the same problem with other German scientists. They claim that the Russians did get some German scientists, but not of the caliber that we had. We had, remember, we had Oberth. Oh yeah, here. Oberth was a genius. He ranks with Goddard. We had von Braun. Actually, Oberth was Graf von Braun's boss, and we had the other Germans. He was a two-eyed on my team. Brilliant. Now they claim that they knew about a lot of these things, but didn't know enough to put them in production. In fact, later in the war, they were working on things. They were forced to work on things like this. But I began to believe, from what they said in my interrogation and the year I spent with them, that the same thing happened over there that happened here. There were groups of combat officers, like we had an affinity between us, right? No paper trail. We cursed each other just from head to head, and nothing was ever nothing ever got because these men were not you couldn't get these men to talk or say anything. And we didn't like the elite in our government because we didn't trust them. And I understand in Germany, there was a similar thing. The scientists did not like the Nazis. And I understand that possibly it was the same thing in Russia. If you read the middle photograph in my book, it shows a picture of General Trudeau myself standing by the flag. On my right, I think, is Edward O'Connor. He is one of Truman's poker playing buddies, and the expert at the White House on Soviet at the desk with the same division I was in. On the other hand is Victor Fediay, Library of Congress librarian. He's one of the top men, and then he went to the Foreign Relations Committee. Great friend of mine, fluent in Russian. Victor was going through Russia, and I told him, Victor, I'm going to give you some questions to ask. Would you ask your KGB general friend these questions? So Victor and Mike, he said, he's all right. He said, before I asked him questions, he looked at me. He said, I know what you want. But Victor, do you want me killed?
+Now I discussed the same problem with other German scientists. They claim that the Russians did get some German scientists, but not of the caliber that we had. We had, remember, we had Oberth
+
+[02:12:23] Art Bell:  
+Oh, yes.
+
+[02:12:24] Philip J. Corso:  
+here.
+
+[02:12:24] Art Bell:  
+Oh, yes.
+
+[02:12:24] Philip J. Corso:  
+Oberth was a genius. He ranks with Goddard. We had von Braun. Actually, Oberth was Graf von Braun's boss, and we had the other Germans. He was a two-eyed on my team. Brilliant. Now they claim that they knew about a lot of these things, but didn't know enough to put them in production. In fact, later in the war, they were working on things. They were forced to work on things like this. But I began to believe, from what they said in my interrogation and the year I spent with them, that the same thing happened over there that happened here. There were groups of combat officers, like we had an affinity between us, right? No paper trail. We cursed each other just from head to head, and nothing was ever nothing ever got because these men were not you couldn't get these men to talk or say anything. And we didn't like the elite in our government because we didn't trust them. And I understand in Germany, there was a similar thing. The scientists did not like the Nazis. And I understand that possibly it was the same thing in Russia. If you read the middle photograph in my book, it shows a picture of General Trudeau myself standing by the flag. On my right, I think, is Edward O'Connor. He is one of Truman's poker playing buddies, and the expert at the White House on Soviet at the desk with the same division I was in. On the other hand is Victor Fediay, Library of Congress librarian. He's one of the top men, and then he went to the Foreign Relations Committee. Great friend of mine, fluent in Russian. Victor was going through Russia, and I told him, Victor, I'm going to give you some questions to ask. Would you ask your KGB general friend these questions? So Victor came back, he said, he's all right. He said, before I asked him questions, he looked at me. He said, I know what you want. But Victor, do you want me killed?
 
 [02:14:30] Art Bell:  
 Well, that would indicate then they had something.
 
-[02:14:33] Philip J. Corso:  
+[02:14:32] Philip J. Corso:  
+Similar thing.
+
+[02:14:33] Art Bell:  
 You betcha.
 
+[02:14:34] Philip J. Corso:  
+Yeah.
+
 [02:14:34] Art Bell:  
-All right, Colonel, I can't let this interview end without asking you. At the end of your first interview, the exclusive interview you did with Dateline, you made a comment about a time machine, and they seemed to use that comment of yours as a way to almost try and discredit. You know, the commentator sort of rolled his eyes to sort of discredit everything else you had said, so I've got to ask you about that. May I ask you about that?
+All right, Colonel, I can't let this interview end without asking you. At the end of your first interview, the exclusive interview you did with Dateline,
+
+[02:14:46] Philip J. Corso:  
+Yes.
+
+[02:14:47] Art Bell:  
+You made a comment about a time machine, and they seemed to use that comment of yours as a way to almost try and discredit. You know, the commentator sort of rolled his eyes to sort of discredit everything else you had said, so I've got to ask you about that. May I ask you about that?
 
 [02:15:04] Philip J. Corso:  
-Well, what did you mean? In the book, there's a part in there where I discussed this with Professor Oberth. We discussed time travel, but it was a discussion in those days about the possibility of time travel, and even the British were working on this. I had some documents and things I looked at, but they weren't. And then, if you go back to the Philadelphia experiment,
+Yes.
+
+[02:15:05] Art Bell:  
+Well, what did you mean?
+
+[02:15:07] Philip J. Corso:  
+In the book, there's a part in there where I discussed this with Professor Oberth. We discussed time travel, but it was a discussion in those days about the possibility of time travel, and even the British were working on this. I had some documents and things I looked at, but they weren't. And then, if you go back to the Philadelphia experiment,
 
 [02:15:34] Art Bell:  
 Yes, sir.

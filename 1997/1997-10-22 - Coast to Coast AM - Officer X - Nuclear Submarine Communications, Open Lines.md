@@ -437,7 +437,13 @@ Having said that, obviously, even in your case as an officer, you would have bee
 Correct.
 
 [00:47:12] Art Bell:  
-I would imagine they even look at your family situation, that sort of thing. Now, you psychologically and philosophically more or less decided that you didn't believe in the mission.
+I would imagine they even look at your family situation,
+
+[00:47:16] Officer X:  
+Certainly.
+
+[00:47:17] Art Bell:  
+that sort of thing. Now, you psychologically and philosophically more or less decided that you didn't believe in the mission.
 
 [00:47:26] Officer X:  
 Correct.
@@ -1273,7 +1279,7 @@ Good morning. How are you doing, Art?
 I'm okay.
 
 [01:56:59] Caller 9:  
-Art. I've been listening to you for years and years.
+Hey, Art, I've been listening to you for years and years.
 
 [01:57:03] Art Bell:  
 Yes, sir.

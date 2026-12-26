@@ -208,13 +208,25 @@ Now, one of the things they couldn't use, you remember the chicken crisis?
 Yes.
 
 [00:16:27] Art Bell:  
-Poor little chicken. Oh.
+Poor little chicken.
+
+[00:16:28] Brittany Petros:  
+Well.
+
+[00:16:29] Art Bell:  
+Yeah.
 
 [00:16:29] Brittany Petros:  
-Yeah. Lucky.
+Lucky.
 
 [00:16:30] Art Bell:  
-Lucky little chicken, I guess. Let me tell you something you might not know. On the web, it came down completely differently, Brittany. The chicken, of course, got its, what, neck-
+Lucky little chicken, I guess.
+
+[00:16:32] Brittany Petros:  
+Lucky.
+
+[00:16:32] Art Bell:  
+Let me tell you something you might not know. On the web, it came down completely differently, Brittany. The chicken, of course, got its, what, neck-
 
 [00:16:44] Brittany Petros:  
 Uh-huh.
@@ -259,13 +271,19 @@ Yeah.
 And most of that conversation got edited. You couldn't even see it on the web.
 
 [00:17:55] Brittany Petros:  
+Wow.
+
+[00:17:56] Art Bell:  
+Did you-
+
+[00:17:56] Brittany Petros:  
 I didn't even think of that.
 
 [00:17:56] Art Bell:  
 You didn't know that, huh?
 
 [00:17:57] Brittany Petros:  
-No, I didn't know that at all.
+No, I didn't know that at all. Yeah.
 
 [00:18:01] Art Bell:  
 Anyway, the chicken I guess survived, and-

@@ -102,10 +102,28 @@ Let's hope it's really very heavy.
 Yeah,
 
 [00:14:00] Whitley Strieber:  
-Because I think the United States sending seven people down there is probably not enough. I mean, because I don't think it's enough. That's one person for every two thousand fires. It looks like.
+Because I think the United States sending seven people down there is probably not enough.
+
+[00:14:05] Jaime Maussan:  
+No.
+
+[00:14:06] Whitley Strieber:  
+I mean, because that's-
+
+[00:14:06] Jaime Maussan:  
+I don't think it's enough.
+
+[00:14:08] Whitley Strieber:  
+That's one person for every two thousand fires. It looks like.
 
 [00:14:12] Art Bell:  
-All right, let me get in here for just one moment, Jaime. First of all, our press, our American press, has almost not touched this story. They are just beginning to tell it a little bit. Some of our Weather Channel is telling a little bit about it, but for some reason, they are very much under-reporting this story. And then there is more. We understand that there is volcanism. That your volcanoes in Mexico and your ground heating because of volcanism is way up. Is that true?
+All right, let me get in here for just one moment, Jaime. We hear about- First of all, our press, our American press, has almost not touched this story. They are just beginning to tell it a little bit. Some of our Weather Channel is telling a little bit about it, but for some reason, they are very much under-reporting this story. And then there is more. We understand
+
+[00:14:35] Whitley Strieber:  
+Yes.
+
+[00:14:35] Art Bell:  
+that there is volcanism. That your volcanoes in Mexico and your ground heating because of volcanism is way up. Is that true?
 
 [00:14:48] Jaime Maussan:  
 Yes, it's true. The Volcan Popocatépetl it became active in 1992, and every day is more and more active. Just last week, we have more than 30 eruptions, big and small, but we had 30 events, four days in a row that has never happened since 1992. We are speaking here about the most dangerous volcano in the world, not just because we know that 23,000 years ago the biggest explosion recorded ever, ever in the history of the world, as we know, it happened here in the volcano Popocatépetl. This volcano has erupted so violently, at least 20 times more violently than the Mount St. Helens in the United States. Then you can understand what kind of volcano is this. We know that there are not big eruptions for sometimes for thousands of years, but if there is one and now the volcano is active, then this is very dangerous. We have been denouncing in our program Third Millennium all this situation. We have a live broadcast from an area close to the volcano where you have a city of half a million or three hundred thousand, excuse me, and people there don't know that there is a phenomenon called the pyroclastic explosions, which is gas over 500 centigrade to 800 centigrade, traveling from 150 to 400 kilometers an hour. This is an event that has happened many times around the volcano. We know there is a little villa that was on the base of this volcano that was completely extinguished 250 years before the Christian era. Then we know that this has happened there, and we know, for example, that in 1640 we have this hot gas coming from the top of the volcano. And we know that 14,000 years ago this volcano covered with a few meters of ash the whole lake of Mexico. Then we have to understand this is serious matter. Then we learn that two or three months ago the other big, huge volcano of Mexico, the Pico de Orizaba, which is the third largest in North America, became also active.
@@ -817,6 +835,9 @@ Apparently, it hit the hill,
 
 [01:41:19] Caller 1 (Mausi):  
 And it just blacked out, and it was over just that quick.
+
+[01:41:22] Art Bell:  
+It just blacked out.
 
 [01:41:24] Art Bell:  
 Doctor Leir, are you there?

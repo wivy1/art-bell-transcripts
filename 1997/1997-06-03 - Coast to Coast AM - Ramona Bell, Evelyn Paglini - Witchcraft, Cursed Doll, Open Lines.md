@@ -308,10 +308,22 @@ Yeah. I had gone to schools. I had gone to schools and it sponsored by you know 
 Well, I'm sure that it was. So you really let go. I mean, how seriously did you let go?
 
 [00:38:50] Caller 1 (Jim):  
-It was a couple of things. Actually, it wasn't just one. I. I always say I kind of laugh now. I say I chewed out the boss one too many times. I. Would let it. I would let it out, no matter who was there, who it was, I didn't play the political game. I spoke my mind, and that's just not accepted anymore.
+It was a couple of things. Actually, it wasn't just one. I. I always say I kind of laugh now. I say I chewed out the boss one too many times. I. Would let it. I would let it out, no matter who was there, who it was, I didn't play the political game. I spoke my mind, and that's just not accepted-
+
+[00:39:10] Art Bell:  
+Anymore.
+
+[00:39:11] Caller 1 (Jim):  
+No.
 
 [00:39:11] Art Bell:  
-All right, Jim, my friend, thank you very very much for coming on the air, and hopefully we will hear from others on this.
+All right, Jim, my friend, thank you very
+
+[00:39:14] Caller 1 (Jim):  
+Well, thank you.
+
+[00:39:14] Art Bell:  
+very much for coming on the air, and hopefully we will hear from others on this.
 
 [00:39:17] Caller 1 (Jim):  
 I really like seeing the pictures of you too in the studio. That's really great.
@@ -2089,13 +2101,25 @@ No, I'm calling in because of that chupacabra mentioning over there in Florida.
 Yes, that sounded actually fairly serious, didn't it?
 
 [02:14:23] Caller 20 (Samantha):  
-Yeah. My husband last or in May, the first of May, was accidentally just flipping the channels on our PrimeStar to the channel Univision. Yes. You know the Mexican channel.
+Yeah. My husband last or in May, the first of May, was accidentally just flipping the channels on our PrimeStar to the channel Univision.
+
+[02:14:33] Art Bell:  
+Yes.
+
+[02:14:33] Caller 20 (Samantha):  
+You know the Mexican channel.
 
 [02:14:35] Art Bell:  
-Yeah. Oh yes.
+Yeah. Oh yes. Uh-huh.
 
 [02:14:35] Caller 20 (Samantha):  
-And there was a little story about that the University of Mexico caught one, and they that they're studying it and they've had it for the last six months. And I was wondering if anyone else has heard about this.
+And there was a little story about that the University of Mexico caught one, and they that they're studying it and they've had it for the last six months.
+
+[02:14:46] Art Bell:  
+Really?
+
+[02:14:46] Caller 20 (Samantha):  
+And I was wondering if anyone else has heard about this.
 
 [02:14:48] Art Bell:  
 The University of New Mexico.
@@ -2104,16 +2128,22 @@ The University of New Mexico.
 Of Mexico.
 
 [02:14:52] Art Bell:  
-Of Mexico, not New Mexico, but Mexico.
+Of Mexico,
 
-[02:14:55] Caller 20 (Samantha):  
-Mexico.
+[02:14:53] Caller 20 (Samantha):  
+Mexico. Uh-huh.
+
+[02:14:53] Art Bell:  
+not New Mexico, but Mexico.
+
+[02:14:54] Caller 20 (Samantha):  
+Not New Mexico. Yeah, Mexico.
 
 [02:14:56] Art Bell:  
 Oh,
 
 [02:14:57] Caller 20 (Samantha):  
-And he heard it, and he called me, and of course I don't understand Spanish, you know. And he was old.
+And he heard it, and he called me, and of course I don't understand Spanish, you know. And he was all excited.
 
 [02:15:01] Art Bell:  
 Well, now wait a minute. Now I hear a little bit of an accent there, a Spanish accent.

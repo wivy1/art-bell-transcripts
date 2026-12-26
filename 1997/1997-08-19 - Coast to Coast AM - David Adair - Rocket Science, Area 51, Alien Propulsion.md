@@ -56,7 +56,13 @@ So I'd work in the shops, and a shop of that nature is extremely close related t
 Oh boy.
 
 [00:13:03] David Adair:  
-You have all the instrumentation, calibrators, everything you need to. Because those shops are built for speed, and even the fuels are the same. For the drag racers, they would have methane, nitro, liquid hydrogen, liquid.
+You have all the instrumentation, calibrators, everything you need to. Because those shops are built for speed, and even the fuels are the same. For the drag racers, they would have methane, nitro,
+
+[00:13:15] Art Bell:  
+Ooh.
+
+[00:13:16] David Adair:  
+Liquid hydrogen, liquid oxygen.
 
 [00:13:17] Art Bell:  
 Oh, you had it all.
@@ -467,13 +473,19 @@ I know.
 If you could have a chicken to grow up size of a German Shepherd, maybe have four legs, and you wonder how it tastes, you'll never know because you can't catch it. Right. However, on the more serious corporate side, I told him I said, " Okay, the chicken could be normal, could be deformed, or we can have a positive DNA change for a good chicken, or if nothing else, when you come back home, it's the first high level multi organism went full term in space, and when you come back here, you'll get a billion dollars worth of free publicity through the news, and you'll blow Ronald McDonald out with Chicken McNugget. But well, they signed before that, we could even get out the door, and unfortunately that project was on Challenger.
 
 [00:39:50] Art Bell:  
-Oh my God, it was on Challenger.
+Space- Oh, oh my God, it was on Challenger.
 
 [00:39:53] David Adair:  
 Right, and now that's why I was there.
 
 [00:39:56] Art Bell:  
-Oh my goodness. All right, that's why you were there. All right, fascinating. All right, hold tight, we're at the top of the hour, and we will be right back. David Adair is my guest. I'm Art Bell. This is CBC.
+Oh my goodness. All right, that's why you were there. All right.
+
+[00:39:59] David Adair:  
+Right.
+
+[00:39:59] Art Bell:  
+Fascinating. All right, hold tight, we're at the top of the hour, and we will be right back. David Adair is my guest. I'm Art Bell. This is CBC.
 
 [00:40:09] Ross Mitchell:  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222.

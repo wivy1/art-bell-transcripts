@@ -1539,16 +1539,34 @@ Well, that.
 So if you're bored now, just you know, get around to a new way of thinking and wait a while, and you'll be you'll have the surprise of your life.
 
 [02:14:12] Caller 13:  
-Okay, could I just say one thing before you hang up? The thing is, is that I would totally be open to it, and I am open to it, and I would, I would, if I could, meet an alien and and converse and and go forward with that. I'm totally ready to do that. But I think I wonder sometimes if we as a society are not addicted to being excited and to hoping for these types of possibilities.
+Okay, could I just say one thing before you hang up?
+
+[02:14:15] Art Bell:  
+Yes.
+
+[02:14:15] Caller 13:  
+The thing is, is that I would totally be open to it, and I am open to it,
+
+[02:14:19] Art Bell:  
+Yes.
+
+[02:14:19] Caller 13:  
+and I would, I would, if I could, meet an alien and and converse and and go forward with that. I'm totally ready to do that. But I think I wonder sometimes if we as a society are not addicted to being excited and to hoping for these types of possibilities.
 
 [02:14:37] Art Bell:  
 Of course, we are.
 
 [02:14:38] Caller 13:  
-Right. And it seems that more that that may be the more simple answer that that we are actually trying to strive to be excited and to get away from being so bored. And it's not necessarily real experience. It's more for our own self. Oh,
+Right. And it seems that more that that may be the more simple answer that that we are actually trying to strive to be excited and to get away from being so bored. And it's not necessarily real experience. It's more
+
+[02:14:57] Art Bell:  
+Oh.
+
+[02:14:58] Caller 13:  
+for our own self to-
 
 [02:15:00] Art Bell:  
-Okay. I disagree with that.
+Oh, I- Okay. I disagree with that.
 
 [02:15:01] Caller 13:  
 Okay, well, I mean, I hope I'm wrong. Honestly, I hope I'm wrong. But it just seems that we're so addicted from Hollywood. All the movies that we see-they're so exciting-and and you know, we're like grown up, you know, to think that we're so special and we can be movie stars and all this stuff.
@@ -1557,10 +1575,10 @@ Okay, well, I mean, I hope I'm wrong. Honestly, I hope I'm wrong. But it just se
 Yeah.
 
 [02:15:19] Caller 13:  
-And it just seems that that more often than not, the more simple answer is true, and the more kind
+And it just seems that that more often than not, the more simple answer is true, and the more kind of-
 
 [02:15:28] Art Bell:  
-Of-that's Occam's Razor, you know.
+That's Occam's Razor, you know.
 
 [02:15:30] Caller 13:  
 I don't know. It just seems that way to me, and and it seems that you know the more interesting kind of topics you have, the more sponsors you can kind of you know create and have commercials for and propagate.
@@ -1839,10 +1857,16 @@ Yes.
 I was just wondering. I'm doing a research project on time travel. What is your opinion on that? Can it be done?
 
 [02:27:42] Art Bell:  
-Generally, on time travel. Yes, my opinion is that it can be done. You want a fast opinion? There it is. Yes. Have I done it? No. Do I think it can be done? Yes. What about the scientists? What about the physicists? What do they think? Well, they think when we get enough power, we'll be able to travel in time. So if there is a future and if time is a linear thing that progresses on, and humans continue, then we will acquire time travel, which may mean that they may be here now. Sure, I think it's possible. Welcome to the Rockies. You're on the air. Hi.
+Generally, on time travel?
+
+[02:27:44] Caller 19:  
+Yep.
+
+[02:27:45] Art Bell:  
+Yes, my opinion is that it can be done. You want a fast opinion? There it is. Yes. Have I done it? No. Do I think it can be done? Yes. What about the scientists? What about the physicists? What do they think? Well, they think when we get enough power, we'll be able to travel in time. So if there is a future and if time is a linear thing that progresses on, and humans continue, then we will acquire time travel, which may mean that they may be here now. Sure, I think it's possible. West of the Rockies. You're on the air. Hi.
 
 [02:28:30] Caller 20:  
-Art.
+Hi, Art.
 
 [02:28:30] Art Bell:  
 Hello.
