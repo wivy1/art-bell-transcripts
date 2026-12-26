@@ -2996,7 +2996,7 @@ I'm really not so sure. I mean, I think I mean due to the like the big I mean th
 All right. Well, what seemed to begin as a taste for chicken and goats, recently seems to have turned to a taste for humans. There's reports now of human beings being attacked.
 
 [02:21:52] Tito Armstrong:  
-Uh huh. And if I mean if one assumes that that that this creature is a species and it exhibits normal species characteristics, which it means that it breeds or it, I mean that that there's more than one, then I guess it would be inevitable for it to have more and more contact with human beings, and then and interaction or altercation is inevitable. Then, but I don't think that necessarily means that the chupacabra is ready to or is starting to attack humans per se. But then again, I mean I would be on my guard just in case.
+Uh huh. And if I mean if one assumes that this creature is a species and it exhibits normal species characteristics, which it means that it breeds or it, I mean that that there's more than one, then I guess it would be inevitable for it to have more and more contact with human beings, and then and interaction or altercation is inevitable. Then, but I don't think that necessarily means that the chupacabra is ready to or is starting to attack humans per se. But then again, I mean I would be on my guard just in case.
 
 [02:22:26] Art Bell:  
 Well, I wouldn't want to meet one.

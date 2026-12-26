@@ -932,7 +932,7 @@ Oh, this is- this is Joe. I can respond to that. I can say most emphatically tha
 Mm-hmm. Then, for that reason, above all the others I've heard so far, it again-it's so hard to imagine that our own government would not do it, knowing there are others out there doing it. So, if I had to make a guess, I'd say we're still doing it. But you guys say no.
 
 [01:43:16] Paul H. Smith:  
-Well, this is Paul. Of course, anything is possible. You know, there's quite an extensive security secrecy infrastructure in the government, and it is, of course, feasible that maybe there is still somewhere very deep inside Langley or someplace a program. I also, like Joe, I've actually made inquiries of some contacts I have fairly deep in the system, and as far as they've been able to determine, there's nothing going on, and I can actually believe that. Just knowing the attitude of many of the very influential people out there in the government who disapproved heartily of the program, I can believe that that that has been written off, not because it didn't work, but because they were not comfortable with it.
+Well, this is Paul. Of course, anything is possible. You know, there's quite an extensive security secrecy infrastructure in the government, and it is, of course, feasible that maybe there is still somewhere very deep inside Langley or someplace a program. I also, like Joe, I've actually made inquiries of some contacts I have fairly deep in the system, and as far as they've been able to determine, there's nothing going on, and I can actually believe that. Just knowing the attitude of many of the very influential people out there in the government who disapproved heartily of the program, I can believe that that has been written off, not because it didn't work, but because they were not comfortable with it.
 
 [01:44:06] Art Bell:  
 Well, then this is a very serious national security question. If China and Russia and Hungary and other countries are doing this, shouldn't we be?
@@ -1070,7 +1070,7 @@ Let me jump in here. This is Paul. I taught myself how to play guitar, and it to
 Sure.
 
 [01:59:05] Paul H. Smith:  
-I kind of echo Lyn's feelings it would be great if it was successful, and I kind of wish Ed's fair amount of success in producing a quality video that that that can help people learn. But nonetheless, there's a lot to be said for having individual instruction, particularly on something as nuanced and as difficult to grasp as this remote viewing functioning is.
+I kind of echo Lyn's feelings it would be great if it was successful, and I kind of wish Ed's fair amount of success in producing a quality video that can help people learn. But nonetheless, there's a lot to be said for having individual instruction, particularly on something as nuanced and as difficult to grasp as this remote viewing functioning is.
 
 [01:59:29] Art Bell:  
 All right.
@@ -1118,7 +1118,7 @@ That is possible, at least based on my sessions. Now I don't know what other vie
 Okay, you just came up with that particular piece of gear. What about O.J. Simpson? Anybody on that one?
 
 [02:04:10] Joseph McMoneagle:  
-No. No. I originally said, and I still stand by it, that while O.J. may have said certain connections to whoever may have killed the two people, that I do not think that he physically did it himself. I believe that that that was done by someone else, and I don't think the real reason for that that occurrence or the death has come to the forefront, and we may never know exactly why they were killed.
+No. No. I originally said, and I still stand by it, that while O.J. may have said certain connections to whoever may have killed the two people, that I do not think that he physically did it himself. I believe that that was done by someone else, and I don't think the real reason for that that occurrence or the death has come to the forefront, and we may never know exactly why they were killed.
 
 [02:04:49] Art Bell:  
 All right, at the top of the hour here, I think you know it's getting late. It's getting toward five o'clock. What I would like to do, if I can, is probably let Joe and Paul go and hold on to Lyn to ask questions of the answering questions of the audience, if that's agreeable, or we can hold on to everybody.

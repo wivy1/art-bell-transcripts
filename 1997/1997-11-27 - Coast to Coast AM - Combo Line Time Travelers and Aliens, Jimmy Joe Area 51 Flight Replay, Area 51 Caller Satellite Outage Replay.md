@@ -2740,7 +2740,7 @@ Well, I can tell you about the communication systems that I was involved with. I
 Yes.
 
 [02:08:19] Caller 23:  
-And, um, uh, they- there's the use of blue-green lasers, which anybody that knows anything about submarines would be familiar with. That's how communications with satellites is conducted, and some aerial objects that that that don't move very fast. And that's all I know.
+And, um, uh, they- there's the use of blue-green lasers, which anybody that knows anything about submarines would be familiar with. That's how communications with satellites is conducted, and some aerial objects that don't move very fast. And that's all I know.
 
 [02:08:38] Art Bell:  
 Mm.

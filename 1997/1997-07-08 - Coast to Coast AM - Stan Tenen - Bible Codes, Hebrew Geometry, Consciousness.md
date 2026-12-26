@@ -1526,7 +1526,7 @@ In other words, you did LSD.
 Oh yes.
 
 [02:51:10] Art Bell:  
-All right. Well, thank you very much. There, I, you know, there are undeniably possible chemical paths to the same things that can be reached otherwise. I think that the chemical path is not necessarily the higher plane, the higher road, to get to the same possible destination. Would you agree with that? I'm not denying the possibility. I'm not in that kind of denial. I merely think that what you heard from Stan this morning is a far more elegant explanation of how to achieve that that that journey. East of the Rockies, you're on the air. Hi.
+All right. Well, thank you very much. There, I, you know, there are undeniably possible chemical paths to the same things that can be reached otherwise. I think that the chemical path is not necessarily the higher plane, the higher road, to get to the same possible destination. Would you agree with that? I'm not denying the possibility. I'm not in that kind of denial. I merely think that what you heard from Stan this morning is a far more elegant explanation of how to achieve that journey. East of the Rockies, you're on the air. Hi.
 
 [02:51:57] Caller 11 (Kevin):  
 Hey, Art. It's Kevin from Sharon, Pennsylvania.

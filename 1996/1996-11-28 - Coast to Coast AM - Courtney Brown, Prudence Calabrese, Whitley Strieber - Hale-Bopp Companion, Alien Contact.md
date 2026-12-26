@@ -47,7 +47,7 @@ All right. Well, here at the Farsight Institute, that's F A R S I G H T, like se
 That was two weeks ago.
 
 [00:08:22] Courtney Brown:  
-Two weeks ago, and we described the object in detail using our using the scientific remote viewing protocols. And again, for those listeners who are new, this is this this type of remote viewing is used has been used by the U.S. military for a couple decades for espionage purposes with accuracy rates of above 85%. On as it now, it's now common knowledge that that that unit did exist in the U.S. military, and now that we have it in a civilian form, it's been modified and so on. Now the point is that after we do these remote viewings, if we do not have complete verification of the target already, such as an advanced target such as this comet and its companion, then we, as an institute, as an educational institute, as scientists, as researchers, as educators, we then proceed to find out more about this target so that we can verify. We always try to verify what we what we do, what we get. And so, after the Art Bell show, remember the remote viewing was done literally that day, right hours before your last show.
+Two weeks ago, and we described the object in detail using our using the scientific remote viewing protocols. And again, for those listeners who are new, this is this this type of remote viewing is used has been used by the U.S. military for a couple decades for espionage purposes with accuracy rates of above 85%. On as it now, it's now common knowledge that that unit did exist in the U.S. military, and now that we have it in a civilian form, it's been modified and so on. Now the point is that after we do these remote viewings, if we do not have complete verification of the target already, such as an advanced target such as this comet and its companion, then we, as an institute, as an educational institute, as scientists, as researchers, as educators, we then proceed to find out more about this target so that we can verify. We always try to verify what we what we do, what we get. And so, after the Art Bell show, remember the remote viewing was done literally that day, right hours before your last show.
 
 [00:09:33] Art Bell:  
 And in fact, you were reading us material that you had not previously read.
@@ -937,7 +937,7 @@ I, well, I talked with Dr. Brown and with Whitley at length about all this, and 
 How did your family advise you?
 
 [01:26:02] Prudence Calabrese:  
-Oh well, we've been interested in remote viewing and on all sorts of things for some time, so we thought that that this was a fine thing to do, considering, you know, that that that my you know my career is with the Farsight Institute at this point, so there really is no career question for me, and.
+Oh well, we've been interested in remote viewing and on all sorts of things for some time, so we thought that that this was a fine thing to do, considering, you know, that my you know my career is with the Farsight Institute at this point, so there really is no career question for me, and.
 
 [01:26:24] Art Bell:  
 And for Professor Brown.
@@ -1105,7 +1105,7 @@ That's Absolutely, because the comet will be completely visible to the naked eye
 What kind of reaction do you expect from a lot of the astronomical community now, Prudence?
 
 [01:36:31] Prudence Calabrese:  
-Right now, I fully expect at least in this interim period before people step forward with their information, I expect a lot of disbelief out in the open, at any rate, and a lot of people saying that this cannot possibly be true. That they themselves haven't seen this. That they themselves haven't heard about this. But there will be some people that really won't say anything at all, and these will be the people that that that know what's going on.
+Right now, I fully expect at least in this interim period before people step forward with their information, I expect a lot of disbelief out in the open, at any rate, and a lot of people saying that this cannot possibly be true. That they themselves haven't seen this. That they themselves haven't heard about this. But there will be some people that really won't say anything at all, and these will be the people that know what's going on.
 
 [01:37:06] Art Bell:  
 All right. I've got the photographs. I'm not an astronomer. I'm not good at interpreting what I see. Clearly, the comet, the corona are visible. The object behind Hale-Bopp is clearly visible, almost meshed or I'm not sure how to put this, but the light from the object is so bright that it seems to be actually almost overcoming the light from Hale-Bopp itself-is that a good assessment?

@@ -3101,7 +3101,7 @@ Yes, and he would have already. It sounds like he's been discommunicated from th
 Well, then how could he know what he knew?
 
 [02:15:26] Caller 22:  
-Well, he knows that that that the Chiru is definitely a society or a smaller society that is put in place to protect the Vatican and its knowledge.
+Well, he knows that the Chiru is definitely a society or a smaller society that is put in place to protect the Vatican and its knowledge.
 
 [02:15:35] Art Bell:  
 That's true.

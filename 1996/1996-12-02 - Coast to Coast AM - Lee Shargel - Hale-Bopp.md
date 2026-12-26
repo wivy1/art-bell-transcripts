@@ -643,7 +643,7 @@ Personal friend of course. I've been listening to you for quite a while, and I h
 Well, that makes two of us. Don't think I haven't had a mixed bag of emotions too over all this.
 
 [00:34:27] Caller 6 (David):  
-I can imagine. I mean, it's excitement, it's fear. It's I was shaking. Actually, the first time you started it, I was terrified. When I first started hearing all this information, I was shaking it uncontrollably. And then, when they mentioned that this object may be hollow, and this other information I've been hearing, I get this feeling for some reason that that if all this is true about actually protecting us, that maybe this object would actually encompass the Earth or surround it. It seems so large that that that it would protect us from whatever would be heading our way, possibly. What do you feel about that?
+I can imagine. I mean, it's excitement, it's fear. It's I was shaking. Actually, the first time you started it, I was terrified. When I first started hearing all this information, I was shaking it uncontrollably. And then, when they mentioned that this object may be hollow, and this other information I've been hearing, I get this feeling for some reason that that if all this is true about actually protecting us, that maybe this object would actually encompass the Earth or surround it. It seems so large that it would protect us from whatever would be heading our way, possibly. What do you feel about that?
 
 [00:35:03] Art Bell:  
 Well, in a way, it is very good analogy on a mission of protection, right, Doctor?

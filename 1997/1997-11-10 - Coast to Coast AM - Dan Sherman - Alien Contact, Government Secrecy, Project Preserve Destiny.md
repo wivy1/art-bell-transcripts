@@ -1676,7 +1676,7 @@ Mm-hmm. I have read it.
 Okay, then you might know the what I'm talking about. In part of the book, they talk about how military linguists are used in alien interaction, reporting on landings throughout the world, and some sort of communication between them. Now, is there? Do you have? Do you know of any, or have you ever worked with any linguists that worked in the same field that you do, or were you in touch with anybody like that, or know something along those lines?
 
 [02:28:31] Dan Sherman:  
-I firmly believe that my career field, the electronic intelligence career field, had absolutely nothing to do with my involvement with the gray project. I think that anybody who is in a career field that can work with the black project that surrounds the gray project, they are the ones that are probably going to be involved with the gray project. So it doesn't necessarily mean that you know you have to be a an E-linter. You could be you know like you said a linguist, any COMINT, any jamming or anything like that that that could be associated with a black project.
+I firmly believe that my career field, the electronic intelligence career field, had absolutely nothing to do with my involvement with the gray project. I think that anybody who is in a career field that can work with the black project that surrounds the gray project, they are the ones that are probably going to be involved with the gray project. So it doesn't necessarily mean that you know you have to be a an E-linter. You could be you know like you said a linguist, any COMINT, any jamming or anything like that that could be associated with a black project.
 
 [02:29:12] Caller 9:  
 Now you know how would somebody go about getting into something like that?

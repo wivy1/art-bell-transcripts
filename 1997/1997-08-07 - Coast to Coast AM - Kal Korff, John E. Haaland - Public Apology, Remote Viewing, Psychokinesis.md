@@ -911,7 +911,7 @@ So again, to be clear, 20 to 30% of the time, you can achieve something that has
 Yeah, it's enough to make you say, "Let's." It should be paid attention to, and it has. It just hasn't been paid attention to in a mainstream way. And the people who have tried to really understand it have had hard time getting a lot of other laboratories to work on it. But there are groups of people now that are more and more seriously looking at it, I think it's just myself. I believe because what's so remarkable about the Princeton, the PEAR Lab's work is they show that the underlying phenomena is similar. That is, in some ways, the mind can alter a random event, a particular kind of random event, a non-deterministic one.
 
 [01:09:10] Art Bell:  
-We will surely go down this path in a moment. But I want to ask you about one other thing. There are some remote viewers, and they're very sensitive on this topic. But they claim that remote influencing is possible. Now that that that obviously is pretty scary stuff. In other words, I might be able to influence you to have a thought.
+We will surely go down this path in a moment. But I want to ask you about one other thing. There are some remote viewers, and they're very sensitive on this topic. But they claim that remote influencing is possible. Now that obviously is pretty scary stuff. In other words, I might be able to influence you to have a thought.
 
 [01:09:37] John E. Haaland:  
 Right. You know, I was interviewed a few months ago by the Discovery Channel for a program on impossible science that'll be aired next spring.
@@ -2480,7 +2480,7 @@ Sheldrake. Sheldrake. Yes. Sheldrake. Morphogenic fields. You know, it's sort of
 And David Bohm, he figures.
 
 [03:16:24] John E. Haaland:  
-Right. That's that that that whole issue of the implicate order. Yep. Again, behind it all, same concept.
+Right. That's that whole issue of the implicate order. Yep. Again, behind it all, same concept.
 
 [03:16:30] Caller 21:  
 Thank you, Art.

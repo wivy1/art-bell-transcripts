@@ -608,7 +608,7 @@ You go. I think number one, they would really want to work on that data very har
 So, so you might not even know.
 
 [01:22:38] Ray Villard:  
-I think when they reach the point that they really thought they had something, they would go ahead and publish. And I can tell you, dealing with the scientific community is very hard to keep secrets. Once you have something really exciting, that that that spreads through the community like wildfire. Gentleman, I don't think I'd immediately know, but I think anything of that nature would be very hard to keep under wraps.
+I think when they reach the point that they really thought they had something, they would go ahead and publish. And I can tell you, dealing with the scientific community is very hard to keep secrets. Once you have something really exciting, that spreads through the community like wildfire. Gentleman, I don't think I'd immediately know, but I think anything of that nature would be very hard to keep under wraps.
 
 [01:23:02] Art Bell:  
 All right, gentlemen. Gentlemen, we're at the end of the second hour. It's not enough. Would either one or both of you like to volunteer to do one more hour?

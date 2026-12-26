@@ -1692,7 +1692,7 @@ Oh my!
 This is unusual. Actually, a caller up in your area, even though the earthquake was not major, you know, by by I guess what our standards would be, but there I noticed something on my thermal change maps, which indicates there's certainly a lot of thermoelectric energy changing hands all the way up from the Aleutians up into Alaska and inland, and I don't know why it's just there.
 
 [01:49:59] Art Bell:  
-All right, well that that that news about lithium batteries going dead like that is fairly serious news, and we're going to have to follow up on that, Stan. All right,
+All right, well that news about lithium batteries going dead like that is fairly serious news, and we're going to have to follow up on that, Stan. All right,
 
 [01:50:09] Stan Deyo:  
 Yeah, I mean to all go down like that together, it's definitely weird.

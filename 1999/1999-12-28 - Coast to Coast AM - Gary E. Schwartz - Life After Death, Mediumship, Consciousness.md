@@ -1817,7 +1817,7 @@ it depends upon the area of research that we're that you that we're speaking of.
 Where do you want to go?
 
 [02:48:43] Gary E. Schwartz:  
-Well, again, again, depends upon whether we're talking about our research in mind-body medicine, energy medicine, or spiritual medicine. If you're asking the spiritual medicine question, or the spirit, you know, the mediumship or the survival question, one of the things that we want to be able to do is to be able to prove definitively that that that conscious individuals from the other side can make choices and participate as true co-equals in experiments. And according, by the way, to one of the mediums who's working with us, they are literally coming up with ideas for experiments. If you can believe that,
+Well, again, again, depends upon whether we're talking about our research in mind-body medicine, energy medicine, or spiritual medicine. If you're asking the spiritual medicine question, or the spirit, you know, the mediumship or the survival question, one of the things that we want to be able to do is to be able to prove definitively that conscious individuals from the other side can make choices and participate as true co-equals in experiments. And according, by the way, to one of the mediums who's working with us, they are literally coming up with ideas for experiments. If you can believe that,
 
 [02:49:21] Art Bell:  
 Oh, I can believe that.
@@ -2207,7 +2207,7 @@ I don't know if—have you ever researched any of that?
 Do you mean like familiars, as in cats, for example, to witches, familiars?
 
 [03:13:54] Caller 10:  
-No, familiar spirits being spirits or demons, depending on your religious background, that that that hang around every person. So the theory is that when a medium or a psychic talks to supposedly the dead, they're actually speaking to
+No, familiar spirits being spirits or demons, depending on your religious background, that hang around every person. So the theory is that when a medium or a psychic talks to supposedly the dead, they're actually speaking to
 
 [03:14:18] Art Bell:  
 Oh I see

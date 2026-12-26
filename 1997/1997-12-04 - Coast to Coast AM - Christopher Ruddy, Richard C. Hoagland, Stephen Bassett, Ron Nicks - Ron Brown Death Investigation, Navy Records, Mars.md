@@ -856,7 +856,7 @@ Oh yeah, let's be clear about that. We have no information whatsoever that there
 Foundation of NASA, early on, the origin of the V-2 rocket program in this country, and the Viking program, and the first satellite, and a lot of other things was destroyed, and that's part of the paper trail that Enterprises is following.
 
 [01:56:53] Stephen Bassett:  
-Oh yeah, I mean we have no specific evidence that that that anything directly impacts UFO evidence, but we know that the material is clearly in the ballpark, all right. But the reason I'm raising this point is that this it just this highlights the fact that there are a lot of things going on in the government that could fall into this category where people that simply are not knowledgeable are aren't in a position where they could be doing damage and they wouldn't even know it. And this is something we forget.
+Oh yeah, I mean we have no specific evidence that anything directly impacts UFO evidence, but we know that the material is clearly in the ballpark, all right. But the reason I'm raising this point is that this it just this highlights the fact that there are a lot of things going on in the government that could fall into this category where people that simply are not knowledgeable are aren't in a position where they could be doing damage and they wouldn't even know it. And this is something we forget.
 
 [01:57:19] Richard C. Hoagland:  
 Or a small group of people, very dedicated to doing damage to getting rid of, shall we say, embarrassing records, could slip one over on the honest guys because the honest guys are too busy to really be tracking the farm.

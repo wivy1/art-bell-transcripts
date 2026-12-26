@@ -1955,7 +1955,7 @@ That's the only thing you see of the horizon.
 Yep. You know here's I've got a question for you, and I want you to think about this. Getting video from there to here is quite a complex job. Yeah. Getting audio from there to here is almost nothing bandwidth wise. Why didn't they put a microphone on that little rover? No telling what you might hear. That's my point. In other words, there is enough atmosphere there apparently to conduct sound. Sound. Yeah. So wouldn't it be really cool to be able to listen?
 
 [02:23:00] Caller 16:  
-Yeah, but I keep waiting for that that that monster pan that they keep talking about.
+Yeah, but I keep waiting for that monster pan that they keep talking about.
 
 [02:23:06] Art Bell:  
 Well, they've done pans.

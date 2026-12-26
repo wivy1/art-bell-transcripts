@@ -1538,7 +1538,7 @@ Oh yes, every single time I lectured, it, I was asked about it, and I still feel
 You bet.
 
 [02:29:17] Whitley Strieber:  
-I'm not at all convinced that that that the comet is just as it seems. I don't think that the Japanese picture was ever adequately explained from the Japanese observatory, and I don't think that Charles Shramek's pictures were ever explained adequately either. Although I'm sorry he didn't release more of them.
+I'm not at all convinced that the comet is just as it seems. I don't think that the Japanese picture was ever adequately explained from the Japanese observatory, and I don't think that Charles Shramek's pictures were ever explained adequately either. Although I'm sorry he didn't release more of them.
 
 [02:29:41] Art Bell:  
 Well, now, of course, with what has occurred, in the mind of the general public, those who paid attention, this hoax eclipses all of the other anomalies in almost every way, and their examination has nearly stopped, and the public says, in their own minds, I'm sure it was all hoaxes, all baloney. There's nothing unusual about this comet. End of story. A classic result of disinformation.
