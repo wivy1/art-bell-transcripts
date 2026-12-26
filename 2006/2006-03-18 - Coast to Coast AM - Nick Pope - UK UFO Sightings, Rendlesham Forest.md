@@ -1191,7 +1191,7 @@ Is there any? Let's talk about the triangle for a second.
 Yeah.
 
 [01:10:43] Art Bell:  
-Was there ever any indication from your military or from intelligence people in Great Britain? And you're never going to be able to answer this, even if if you know the answer to it. But that these triangular craft could be our own.
+Was there ever any indication from your military or from intelligence people in Great Britain? And you're never going to be able to answer this, even if you know the answer to it. But that these triangular craft could be our own.
 
 [01:10:59] Nick Pope:  
 Well, Britain, like America, of course, has prototype aircraft and UAVs being developed and being test flown. But the bottom line is, we know where we fly our own bits of kit. But there is an interesting postscript to the story, which I think will answer your question. Oh! Part of my investigation into these 1993 sightings did involve our contacting the American government through the embassies, and we put the question to them. Look, we've had this sighting.

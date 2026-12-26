@@ -1479,7 +1479,7 @@ My question again is: Was it at high speed?
 Well, I'm thinking really high speed because they're like that at that distance and at those angles. They must have been going 10 miles at a shot.
 
 [01:09:46] Art Bell:  
-Okay. All right. I've got it. Well, what I would say is, if if that's what you had, you would have somebody inside that was jelly. Now, if they were a human, they would be just you know jelly. You can't make sharp turns going really fast without turning biological mass, as we understand it, pretty much into. Now, jelly is a rough term, but you get the idea, right? Let's go here and see what we've got. Hello, on the phone. Hello. Yes. Hello.
+Okay. All right. I've got it. Well, what I would say is, if that's what you had, you would have somebody inside that was jelly. Now, if they were a human, they would be just you know jelly. You can't make sharp turns going really fast without turning biological mass, as we understand it, pretty much into. Now, jelly is a rough term, but you get the idea, right? Let's go here and see what we've got. Hello, on the phone. Hello. Yes. Hello.
 
 [01:10:20] Caller 19 (Nathan):  
 Hello, Art.
@@ -2878,7 +2878,7 @@ No, it could very well be true that something like dinosaurs once existed, but y
 Huh. But but the big bunch of bones that would be a Tyrannosaurus rex, for example, they're frequently put on display. You just don't believe that. You think it's concocted?
 
 [02:14:42] Caller 32:  
-Well, we know actually. If if you look back at the records of archaeologists and paleontologists, that many of the dinosaur species that are still popularly portrayed in you know like the Jurassic Park movies, they actually never existed. They were just concocted.
+Well, we know actually. If you look back at the records of archaeologists and paleontologists, that many of the dinosaur species that are still popularly portrayed in you know like the Jurassic Park movies, they actually never existed. They were just concocted.
 
 [02:15:01] Art Bell:  
 Okay. I guess you can believe that, and that supports your belief in God. In what way?

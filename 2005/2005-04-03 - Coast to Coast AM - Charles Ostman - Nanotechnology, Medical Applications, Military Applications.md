@@ -408,7 +408,7 @@ Yes.
 It's like a big swamp. Only it's full of tar, tar-like substance. It looks like ninety gear oil in sand. And they dig this stuff up, and they heat it and extract the oil, and then they convert that tar. Okay,
 
 [00:33:43] Art Bell:  
-Well, I think that's kind of like the shale oil thing, and it is a supply of energy, but I should tell you that it's kind of a secondary supply. It's the kind of oil you go after when the first half of the oil-that's what they're talking about when they're talking about peak oil. It's bell curve, and at the top, they say we're at the top of that curve worldwide now. And when you get there, you've taken half of all there is to take, and the thing about the second half that's left, which is a lot of oil, admittedly, still a lot of oil, it's not so cheap to get. It's not so easy to get. It's going to be a whole lot more expensive to get, and that's going to have ramifications worldwide for the world's economy. As goes the U.S., goes the world right now. In China, and the rest of the world. So we're entering an interesting time. One of the things that might save our butts, that might. And I, I don't want to offer, false hope, but nanotechnology actually does have the promise to perhaps answer some otherwise unanswerable questions. First-time caller line, you're on the air. Hello.
+Well, I think that's kind of like the shale oil thing, and it is a supply of energy, but I should tell you that it's kind of a secondary supply. It's the kind of oil you go after when the first half of the oil-that's what they're talking about when they're talking about peak oil. It's bell curve, and at the top, they say we're at the top of that curve worldwide now. And when you get there, you've taken half of all there is to take, and the thing about the second half that's left, which is a lot of oil, admittedly, still a lot of oil, it's not so cheap to get. It's not so easy to get. It's going to be a whole lot more expensive to get, and that's going to have ramifications worldwide for the world's economy. As goes the U.S., goes the world right now. In China, and the rest of the world. So we're entering an interesting time. One of the things that might save our butts, that might. And I don't want to offer, false hope, but nanotechnology actually does have the promise to perhaps answer some otherwise unanswerable questions. First-time caller line, you're on the air. Hello.
 
 [00:34:57] Caller 10 (Brian):  
 Hi, this is Brian in Houston, Art. I'm a very longtime listener and first-time caller.
@@ -705,7 +705,7 @@ I've heard of the quantum dots, and I've heard of the Canadian firm, I believe, 
 Yes, they are. And in fact, not to plug my event too much, but we're actually sponsored by a law firm, Townsend, Townsend and Crew, and they're one of the major law firms that's filing IP as we speak.
 
 [00:58:38] Art Bell:  
-And and for how long then are you protected with regard to the use of that specific technology?
+And for how long then are you protected with regard to the use of that specific technology?
 
 [00:58:44] Charles Ostman:  
 Well, no, this is patent law, and I don't want to claim to be an expert in patent law, although I've certainly done my share of reading patents, but but I you know you can file a provisional patent, which lasts for a year, I believe, as a kind of a placeholder, and then you actually file which a regular patent. And I think the statute limitations. Oh gosh, I'm going to get this wrong probably. Some are 7 years and some are 15 years, and I forget which the difference is.
@@ -729,7 +729,7 @@ Yeah, I saw the whole streaming thing. It was damn astounding.
 It was. That would be good set of words. And so I suggest to you, and I offer this to your audience as well, that maybe we're at a point in time where the government bureaucracies are simply too slow, and I use that kind of cautiously, to really match in synchronicity the requirement to get things off the ground, and so if the private sector, through venture capital and through small startup companies, can sort of burst on the scene with their breakthrough versions of whatever entertainment.
 
 [01:00:54] Art Bell:  
-Yes, yes, yes, yes, and and for that reason, there need to be patents, is your argument?
+Yes, yes, yes, yes, and for that reason, there need to be patents, is your argument?
 
 [01:00:59] Charles Ostman:  
 Sure. Now-
@@ -825,7 +825,7 @@ Give me an example how you increase the efficiency with nanotechnology.
 Well, for instance, the simplest answer would be something like, say, carbon nanofibers, which is a spectacular invention. Really, it really revolutionizes the whole concept of strength to weight ratio and how things can be manufactured. And we're not going to see carbon nanotubes in a car tomorrow, although there are tennis rackets made with them now. I should point out.
 
 [01:09:30] Art Bell:  
-And and I want to get the whole story on something. If there's all right, tennis rackets made of what? Nanotubes?
+And I want to get the whole story on something. If there's all right, tennis rackets made of what? Nanotubes?
 
 [01:09:36] Charles Ostman:  
 Yes, carbon nanofibers.
@@ -1263,7 +1263,7 @@ Of course.
 If you let loose the right kind of sort of quasi-viral component, like nano devices, I'll just throw it out as a word, that could instantaneously begin to dissolve these or break these things down to the point where they rupture or fail. Yes, that would be exactly the target goal. The problem with this idea is, I'm sure many people are thinking is well, wait a second. That may sound good for a theoretical battlefield concept, but what if the stuff sort of gets loose or just
 
 [01:35:22] Art Bell:  
-Yeah, yeah. In other words, if if you construct something that eats rubber away and fine gaskets and seals fail, an airplane comes quickly out of the sky. But then this same stuff somehow doesn't get the end of job instruction.
+Yeah, yeah. In other words, if you construct something that eats rubber away and fine gaskets and seals fail, an airplane comes quickly out of the sky. But then this same stuff somehow doesn't get the end of job instruction.
 
 [01:35:41] Charles Ostman:  
 Exactly right, and this is precisely where I have had some particularly heated discussions, saying this is not an area we want to be going in. But you know, I mean, what can I say? I'm just one voice amongst many. But that is an area where I think if there was, and let me continue on in sort of a specific vein with this, because here in this country, in the United States, I think there are a lot of good people who are trying very, very hard, and I mean quite literally the best that they can do, to come up with reasonable protocols and industrial sort of safety codes and that kind of thing to make sure this stuff really doesn't get too crazy.
@@ -2752,7 +2752,7 @@ The whole HAARP idea-if we could, I want to say this carefully-if one dramatical
 Are you admitting that you understand that HAARP is being used for climate modification? I would say I'll
 
 [02:53:14] Charles Ostman:  
-Offer it a very qualified guess. I'll just put it that way. Okay. And and I mean the HAARP is not the only machine like this. There's a number of HAARPs out there in the world. The fact that the Russians wanted to offer as a commercial service business of changing the storm paths of typhoons, that kind of thing, kind of suggests where that's going.
+Offer it a very qualified guess. I'll just put it that way. Okay. And I mean the HAARP is not the only machine like this. There's a number of HAARPs out there in the world. The fact that the Russians wanted to offer as a commercial service business of changing the storm paths of typhoons, that kind of thing, kind of suggests where that's going.
 
 [02:53:33] Art Bell:  
 I'm well aware, buddy. We're all done. Again, your email address is?

@@ -200,7 +200,7 @@ And that's kind of where I'm at, and that's what gets me in some trouble too.
 Yeah, I understand. So anyway, what day in March was it that all of this began to manifest itself over the Phoenix skies, Arizona? Really?
 
 [00:17:55] Frances Emma Barwood:  
-First of all, let me tell you that I did not see it, and I'm so upset with myself because I was in a meeting, but apparently it was on March 13th. It was a Thursday, and apparently it was somewhere between 8:30 and 9:30. And I saw it when I got home. I I got home about 20 minutes to 10, and at the 10 o'clock news, they had it on all of the news channels with the videos.
+First of all, let me tell you that I did not see it, and I'm so upset with myself because I was in a meeting, but apparently it was on March 13th. It was a Thursday, and apparently it was somewhere between 8:30 and 9:30. And I saw it when I got home. I got home about 20 minutes to 10, and at the 10 o'clock news, they had it on all of the news channels with the videos.
 
 [00:18:19] Art Bell:  
 With video, right?
@@ -572,7 +572,7 @@ I think that you know people being fairly sensible most of the time. If the mili
 Okay, so no, but again, going back to my question, do you think it's possible that, in other words, do you behind the scenes have the feeling the mayor might know more than he's saying about this, for example?
 
 [00:46:25] Frances Emma Barwood:  
-I honestly don't know, and I didn't see any clue to that, so I I really don't know.
+I honestly don't know, and I didn't see any clue to that, so I really don't know.
 
 [00:46:32] Art Bell:  
 Okay, let's talk to a few people, at least five, in Phoenix. On the first-time caller line, you're on the air with Frances Barwood. Hello.
@@ -1697,7 +1697,7 @@ Well, okay, so then I take you back then to Christmas, a cross on a mountain, a 
 Right.
 
 [01:58:58] Art Bell:  
-And I know that to remain consistent, you're probably going to tell me that it ought to be allowed on public property, but I'll bet you you've been one of the ones arguing it ought to be removed if, if you're absolutely honest.
+And I know that to remain consistent, you're probably going to tell me that it ought to be allowed on public property, but I'll bet you you've been one of the ones arguing it ought to be removed if you're absolutely honest.
 
 [01:59:10] Caller 15:  
 No, I'd be honest with you, Art. You know, sometimes I just look at things like that and I say, you know, it's kind of pretty. I don't have to necessarily read into it as a religious symbol. It's just a series of lights. And speaking of a series of lights,

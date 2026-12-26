@@ -35,7 +35,7 @@ Well, I think there are some lessons for all of us. I'm realizing as I travel ar
 Well, a better question is, were we all? In other words, I presume that you've reviewed the television coverage, and I'll tell you up front: I was a junkie. I was there every single day. I rearranged my sleep patterns to see that trial, and I wonder if we saw what we saw on television was even a close, accurate representation of what went on.
 
 [00:05:21] Gerald Uelmen:  
-Well, it was close enough to create the impression that we were seeing everything the jury saw, and I think that's one reason so many people are ready to say, "Well, I saw the same thing the jury saw, and I came to a different conclusion and reject the verdict of the jury." But but it was an illusion. You really did not see the trial that that the jury saw. Believe me, I can offer just one example of that. We were all really struck by how the jury was impressed by the view they made of the premises, which was not, of course, televised. How when the jurors walked into OJ's house and saw that the stairway leading up to the second floor and back to his bedroom was covered with white carpet, and and you could just see them almost thinking, well, how could somebody drenched in blood make their way from this door up to that bedroom without leaving a drop of blood on the carpet?
+Well, it was close enough to create the impression that we were seeing everything the jury saw, and I think that's one reason so many people are ready to say, "Well, I saw the same thing the jury saw, and I came to a different conclusion and reject the verdict of the jury." But but it was an illusion. You really did not see the trial that that the jury saw. Believe me, I can offer just one example of that. We were all really struck by how the jury was impressed by the view they made of the premises, which was not, of course, televised. How when the jurors walked into OJ's house and saw that the stairway leading up to the second floor and back to his bedroom was covered with white carpet, and you could just see them almost thinking, well, how could somebody drenched in blood make their way from this door up to that bedroom without leaving a drop of blood on the carpet?
 
 [00:06:31] Art Bell:  
 Right.
@@ -47,7 +47,7 @@ And lots of little things like that, that nuances that you just can't pick up fr
 Were you surprised at all at the verdict, the speed of the verdict, and then the verdict itself?
 
 [00:06:47] Gerald Uelmen:  
-Well, I certainly anticipated a longer wait for the verdict, but because it's, it was because I thought the jury would be more divided than it actually was. You know, the criticism of the jury for reaching a verdict so fast really misapprehends the purpose of jury deliberation. The jurors don't go into the jury room as as twelve empty vessels waiting to be filled as they shuffle through the exhibits. They've been thinking about this all along. They sat through 10 days of argument and and instructions. And ordinarily, the first thing a jury does when they go into the jury room is take a vote and see how far apart they are, and the deliberations are for jurors to persuade each other. But this jury quickly discovered they were not far apart at all, and it wouldn't take a lot of persuading to achieve unanimity.
+Well, I certainly anticipated a longer wait for the verdict, but because it's, it was because I thought the jury would be more divided than it actually was. You know, the criticism of the jury for reaching a verdict so fast really misapprehends the purpose of jury deliberation. The jurors don't go into the jury room as as twelve empty vessels waiting to be filled as they shuffle through the exhibits. They've been thinking about this all along. They sat through 10 days of argument and instructions. And ordinarily, the first thing a jury does when they go into the jury room is take a vote and see how far apart they are, and the deliberations are for jurors to persuade each other. But this jury quickly discovered they were not far apart at all, and it wouldn't take a lot of persuading to achieve unanimity.
 
 [00:07:44] Art Bell:  
 How do you answer the charges that some jurors were intentionally targeted and eliminated the famous letter, and so forth, that resulted in Judge Ito dismissing a juror who might have held out for conviction?
@@ -325,7 +325,7 @@ Good morning, Art. It's an honor, Professor Uelmen. Thank you. One quick comment
 This is an interesting question. In fact, there's an extension of that question, and of course it is. Is justice equal in America in the sense that O.J. Simpson was able to get you and many others, Professor, because he had the money?
 
 [00:36:59] Gerald Uelmen:  
-Yeah, there's no question but that the resources that he had gave him a significant advantage. If someone is indigent and accused of a crime of this nature, of course they can come to the court and say, "Please appoint an expert to assist in my defense," and they'll get a DNA expert, but it'll be halfway to trial before they see that expert. And and I think the real advantage we had with so many lawyers was being able to get this case prepared for trial very quickly, and get our experts on board very early in the proceedings, and and that really made a difference.
+Yeah, there's no question but that the resources that he had gave him a significant advantage. If someone is indigent and accused of a crime of this nature, of course they can come to the court and say, "Please appoint an expert to assist in my defense," and they'll get a DNA expert, but it'll be halfway to trial before they see that expert. And I think the real advantage we had with so many lawyers was being able to get this case prepared for trial very quickly, and get our experts on board very early in the proceedings, and that really made a difference.
 
 [00:37:45] Art Bell:  
 Was he, in effect, able to purchase reasonable doubt? Is that unfair?
@@ -530,7 +530,7 @@ It's going.
 Hey, you know, Dole's not going to get Clinton, but Whitewater might.
 
 [01:19:48] Art Bell:  
-Well, it, it's. I don't think it's going to get Clinton. If if Whitewater gets anybody, it's going to get Mrs. Clinton.
+Well, it, it's. I don't think it's going to get Clinton. If Whitewater gets anybody, it's going to get Mrs. Clinton.
 
 [01:19:55] Caller 4 (Chuck):  
 Yeah, yeah. It. In as a matter of fact, the Journal did a piece today's called "Non- denial Pardon." And I went. I was talking to my attorney today, and he said Clinton cannot afford to give the denial before the election. But he's probably. I mean, the pardon before the election. But he's probably talking to the McDougals and Jim Guy Tucker right now, saying, "Slow down. Once I'm elected, I'll pardon you guys.

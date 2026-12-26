@@ -85,7 +85,7 @@ No, it would be. Are you truly reaching into your psychic center, or is it sort 
 No, it is definitely a matter of a first in U.S. history, and it is most definitely a psychic.
 
 [00:12:48] Art Bell:  
-Well, it's quite a thought. All right, all right. Thank you very, very much. And it is now officially recorded. You imagine that Hillary? You have to admit it's possible she could be elected, and then turn around and make Bill Clinton the vice president. So he would have been then president and vice president. That would make a very strange, perhaps even disturbing kind of U.S. history. And I, I hate to admit that sort of constitutional ignorance, but I, I don't think with what I, I don't think there's would be any prohibition, technically, constitutionally, against her doing that, would there? Would be a horror show though. Wildcard line, you're on the air from Fresno. Hello.
+Well, it's quite a thought. All right, all right. Thank you very, very much. And it is now officially recorded. You imagine that Hillary? You have to admit it's possible she could be elected, and then turn around and make Bill Clinton the vice president. So he would have been then president and vice president. That would make a very strange, perhaps even disturbing kind of U.S. history. And I hate to admit that sort of constitutional ignorance, but I, I don't think with what I, I don't think there's would be any prohibition, technically, constitutionally, against her doing that, would there? Would be a horror show though. Wildcard line, you're on the air from Fresno. Hello.
 
 [00:13:45] Caller 3 (John):  
 Hi, Art. I visited your area recently. I don't get to visit your area very much, and you know, just on conventions and stuff, so you don't have much time to see the area. But I recently did, and I'm sure your wife will enjoy the countryside around there.
@@ -142,7 +142,7 @@ Yes.
 Okay.
 
 [00:16:31] Caller 3 (John):  
-Okay. Thanks a lot. I appreciate it, and and I'm sure you guys will enjoy that all the area.
+Okay. Thanks a lot. I appreciate it, and I'm sure you guys will enjoy that all the area.
 
 [00:16:37] Art Bell:  
 Well, great area. Yes, thank you very much, and that's exactly what I'm going to do. I mean, there are wonders of the world to show Airyn. The Grand Canyon, for example, Boulder Dam, Las Vegas itself. I have not yet other than you know coming in at the airport and driving at night. She didn't get to see much of Las Vegas, so she hasn't seen that yet. And of course, I've had to be here on the air, so she's not seen a whole lot. She's just sort of been adjusting and sleeping. And as you know, we both have a cold. You can probably hear the cold in my voice. It is not possible to take plane flights of the magnitude that I've been taking, and not get a cold. That's what I figured out. Not possible. East of the Rockies, Michael. I believe in Boonsboro, Maryland. You're on the air.
@@ -219,13 +219,13 @@ Oh, that's quite a leap.
 Yeah, I'm not sure if it's, you know, what the extent of it will be, but I'm thinking, you know, definitely, you know, moving something from one building to another.
 
 [00:19:59] Art Bell:  
-And and so you're thinking it would actually be a something, not necessarily a person, but just something.
+And so you're thinking it would actually be a something, not necessarily a person, but just something.
 
 [00:20:04] Caller 5 (Dan):  
 Yeah, just something. I don't know if it'd necessarily be a living thing or an inanimate object, but something.
 
 [00:20:13] Art Bell:  
-Don't you don't you think if if they begin to get it right, the airlines are going to buy it up and put it on the shelf with the carburetor that gets a hundred miles per gallon?
+Don't you don't you think if they begin to get it right, the airlines are going to buy it up and put it on the shelf with the carburetor that gets a hundred miles per gallon?
 
 [00:20:22] Caller 5 (Dan):  
 Well, it's possible. You know, they said they had a light bulb that would never burn out, and they shelved that.
@@ -1092,7 +1092,7 @@ Can tell you right now, I can tell you right now, buddy, that you're off in Frui
 Yeah, but if you use it for good things, I mean, a UFO over the White House isn't a bad thing. Securing the border is a good thing. Okay.
 
 [01:15:22] Art Bell:  
-Yeah, but see, the reason that I'm not using it, sir, if if not yet clear to you, is because I don't understand how the power works. Now, let's take your examples. A UFO over the White House could go wrong in a lot of ways. For example, we could shoot it down. The White House is very sensitive about unknown flying objects over the White House, they don't like it. They have missiles ready to shoot. You know, so that could go wrong. And what was the other one you said? The border.
+Yeah, but see, the reason that I'm not using it, sir, if not yet clear to you, is because I don't understand how the power works. Now, let's take your examples. A UFO over the White House could go wrong in a lot of ways. For example, we could shoot it down. The White House is very sensitive about unknown flying objects over the White House, they don't like it. They have missiles ready to shoot. You know, so that could go wrong. And what was the other one you said? The border.
 
 [01:15:53] Caller 26 (Frenchie):  
 Yeah, but the thing is, if you shoot it over the White House, how do you cover that up?
@@ -1461,7 +1461,7 @@ Well, see
 That that is one of the four. Here's the way it works. I wake up and with my first cup of coffee, I have a cigarette. After that, I begin chewing gum, and I usually do not have another cigarette until oh, say after the afternoon meal. And it's after meals. It's really, really, really hard. And lately, I've been able to cure myself. For example, when the phone rings, I've always picked up a cigarette. And what I've been able to do lately is pick it up, and then realize I'm just, you know, I'm just reacting to a, an impulse and a habit. And so I put it back down again and have my phone call.
 
 [01:41:34] Caller 35 (Bud):  
-Well, I quit when I was 43, and I'm 57 now. And the way I did it is I got up one day, went to go do my laundry, and got sick. You know, I get that cough in the morning from smoking. The first when I got out behind the car and I'm puking up my guts, and I said, "That's it," you know. So I smoked the rest of the day. Well, that night I slept all night. And the next morning I didn't take that first cigarette, and that's the way to start. You've got already that eight hours that it's out of your system, you know, and and it's gone. Just keep right on going, and don't take these pills and them because all you all you're doing is just going from cigarettes to these pills, and that that's
+Well, I quit when I was 43, and I'm 57 now. And the way I did it is I got up one day, went to go do my laundry, and got sick. You know, I get that cough in the morning from smoking. The first when I got out behind the car and I'm puking up my guts, and I said, "That's it," you know. So I smoked the rest of the day. Well, that night I slept all night. And the next morning I didn't take that first cigarette, and that's the way to start. You've got already that eight hours that it's out of your system, you know, and it's gone. Just keep right on going, and don't take these pills and them because all you all you're doing is just going from cigarettes to these pills, and that that's
 
 [01:42:09] Art Bell:  
 Well. Actually, I've gone. I've actually, sir, I've gone from cigarettes to the gum because so I'm still hooked. In other words, I'm still putting nicotine into my system. I'm just doing it with gum now. That, of course, saves your lungs, and I'm not sure that nicotine is all that harmful for you. I'm not a doctor, so I can't really say that with authority. But I don't think it's really that. It's a stimulant of sorts, kind of like coffee, I guess. But it doesn't damage your lungs, so that's what I've been doing. But I fully realize I'm still hooked on the gum, so. I thought I would give this I you know this new drug is getting rave reviews so I thought I would give it a try, and that might actually relieve me of the nicotine habit and if that that would be wonderful if that occurred. Now here is something I have noticed since you brought it up, the first cigarette of the day, is beginning to make me dizzy. Ha ha ha! Now I know what that means. I've been smoking long enough to know what that means. When you take your when you have your first few cigarettes before you actually acquire the habit, it makes you dizzy as hell. And I've noticed that I've begun to get dizzy with that first cigarette. So, I think that's making some progress. International line, Clark from Calgary, Canada. You're on the air.
@@ -1960,7 +1960,7 @@ Hi, this is Jack. I am a psychic, and my visions-they come through dreams. And I
 Yeah, that's okay. However, you do it, that's fine.
 
 [02:11:37] Caller 49 (Jack):  
-Okay. And this dream that I've been having the last few nights-it's a little bit more gossipier than, or gossipier than most of my predictions. But basically, my prediction is that in 2007, one of the news hosts of one of the CNN news programs will be taken off the air due to an inappropriate affair. I, I don't really want to name names because I don't really have it that clear, but I think it's either Nancy.
+Okay. And this dream that I've been having the last few nights-it's a little bit more gossipier than, or gossipier than most of my predictions. But basically, my prediction is that in 2007, one of the news hosts of one of the CNN news programs will be taken off the air due to an inappropriate affair. I don't really want to name names because I don't really have it that clear, but I think it's either Nancy.
 
 [02:12:10] Art Bell:  
 No, no, no, no, no, no, don't, don't give me names. Just and look, if you, we'll just say anchor taken off air. CNN anchor taken off air. Okay. Okay. And and you say it'll be because of an affair.

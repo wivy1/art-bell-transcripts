@@ -1458,7 +1458,7 @@ Hello,
 [01:53:10] Caller 12 (Mark):  
 Dorian.
 
-Aloha. Hey, I'd like to know if what I would call a maximum major magma shift would be enough to lose California back into the ocean, and if that happens, what would be the movement in the Hawaiian Islands? And should we just get our surfboards ready to ride the big one all the way to the the coast of China
+Aloha. Hey, I'd like to know if what I would call a maximum major magma shift would be enough to lose California back into the ocean, and if that happens, what would be the movement in the Hawaiian Islands? And should we just get our surfboards ready to ride the big one all the way to the coast of China
 
 [01:53:36] Art Bell:  
 Or or Nevada?

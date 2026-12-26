@@ -1490,7 +1490,7 @@ Did he?
 Yeah, and this guy has all kind of all. He's quoting a lot of people, and he's here. There's a lot of books out there with.
 
 [01:36:50] Art Bell:  
-Well, I'm sure that Haiti is a drop-off point, a transshipment point for cocaine. I I doubt there's any. I I don't argue that with you.
+Well, I'm sure that Haiti is a drop-off point, a transshipment point for cocaine. I I doubt there's any. I don't argue that with you.
 
 [01:37:00] Caller 18 (Bob):  
 He he said there's a ton of cocaine coming into America, every month.

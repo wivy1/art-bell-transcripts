@@ -673,7 +673,7 @@ Yes. This is Keith in Seattle.
 Hello, Keith.
 
 [00:51:18] Caller 2 (Keith):  
-Hello. I just wanted to chime in on this whole deal about this is this seems to me like between the predictions of Scallion and Larry and everybody. I mean, how many times is the horse going to be killed? You know, we have all this pollution. We have nuclear waste, nuclear this, ozone. You know, it's like beating a dead horse. If if God is giving us a message, I mean, don't you think it's a little... It's not subtle. It's ridiculous. It's coming from every angle. How many times you know you got asteroids coming in? You got floods. You got earthquakes. It just
+Hello. I just wanted to chime in on this whole deal about this is this seems to me like between the predictions of Scallion and Larry and everybody. I mean, how many times is the horse going to be killed? You know, we have all this pollution. We have nuclear waste, nuclear this, ozone. You know, it's like beating a dead horse. If God is giving us a message, I mean, don't you think it's a little... It's not subtle. It's ridiculous. It's coming from every angle. How many times you know you got asteroids coming in? You got floods. You got earthquakes. It just
 
 [00:51:56] Art Bell:  
 Well, I know.

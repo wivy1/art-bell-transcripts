@@ -2360,7 +2360,7 @@ Hi. This is Ron from Dixie, Idaho.
 Yes, Ron.
 
 [02:39:44] Caller 31 (Ron):  
-Seven years ago, and it'll be this February. Seven years, I had three massive heart attacks, and I laid. I went to the emergency hospital in Riverside, California, and I- I remember going, walking into the emergency and telling them that I thought I was having a heart attack.
+Seven years ago, and it'll be this February. Seven years, I had three massive heart attacks, and I laid. I went to the emergency hospital in Riverside, California, and I remember going, walking into the emergency and telling them that I thought I was having a heart attack.
 
 [02:40:13] Art Bell:  
 Right.

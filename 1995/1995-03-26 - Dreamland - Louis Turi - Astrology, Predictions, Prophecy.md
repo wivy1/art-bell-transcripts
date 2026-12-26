@@ -1169,7 +1169,7 @@ You know, nature when she decides to get rid of us, she's like a dog when she sc
 And so we should think of ourselves like fleas on a dog's hide?
 
 [01:09:19] Louis Turi:  
-That's all we are. When you look at it, if, if there is a volcano that blows up next to you, what are you? History.
+That's all we are. When you look at it, if there is a volcano that blows up next to you, what are you? History.
 
 [01:09:25] Art Bell:  
 That's a good point. On the wild card line, you're on the air with Dr. Louis Turi. Hi.

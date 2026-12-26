@@ -1743,7 +1743,7 @@ One, one of the problems and one of the possible reasons for all this cover-up a
 We can't do anything about- They like control. Bob, hold on, we'll be right back to you.
 
 [01:44:43] Art Bell:  
-Good morning, everybody. I'm Art Bell. My guest is Bob Shell. This is the final half hour, and I'm going to devote it as much as possible to your calls. Bob Shell is a photo analyst. Has done consulting work for the, the FBI and many other government agencies. Has been in the CIA. Did a short stint, though, not connected to any of this, and has examined the Roswell. Now there I go again. The film, that shows an autopsy, that may have been either Roswell or a crash that occurred near Socorro, New Mexico.
+Good morning, everybody. I'm Art Bell. My guest is Bob Shell. This is the final half hour, and I'm going to devote it as much as possible to your calls. Bob Shell is a photo analyst. Has done consulting work for the FBI and many other government agencies. Has been in the CIA. Did a short stint, though, not connected to any of this, and has examined the Roswell. Now there I go again. The film, that shows an autopsy, that may have been either Roswell or a crash that occurred near Socorro, New Mexico.
 
 Now, with regard to the last very angry caller, I've got a pretty good answer, I think, that comes from Grants Pass, Oregon, and we'll get to that in just a second. Right now, let me take care of business, and then we'll fly through the final half hour of what has been three hours of very highly packed information about what I consider to be a darn important topic. We'll be right back.
 

@@ -2130,7 +2130,7 @@ Liens? The the Freemen's lien.
 What you call common citizens have been doing these commercial liens, exactly what's happening up in Montana, and the judges that you support, that you like, have been upholding these commercial liens.
 
 [02:16:44] Caller 25 (Jim):  
-How do you know I like those judges? What judges? I don't even know what the liens are. If if those if they took a loan out against their property, and and that loan was secured by the property,
+How do you know I like those judges? What judges? I don't even know what the liens are. If if those if they took a loan out against their property, and that loan was secured by the property,
 
 [02:16:55] Caller 24 (Bob):  
 And

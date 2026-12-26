@@ -1885,7 +1885,7 @@ Yep.
 Well, do you know what that means? Do you know the meaning of that song?
 
 [02:36:42] Art Bell:  
-Well, I I would no. Actually, I don't. So you go ahead and tell us. I I could give you a general rendition, but I won't even try. What does it mean?
+Well, I I would no. Actually, I don't. So you go ahead and tell us. I could give you a general rendition, but I won't even try. What does it mean?
 
 [02:36:50] Caller 18 (Scott):  
 My, my point is, is I don't either. And-

@@ -2309,7 +2309,7 @@ Yeah,
 And you were to compare the two, what do you think you would conclude?
 
 [01:28:57] Caller 32 (Don):  
-That's a good question. I I would say the alcohol would be much worse when you compare the two.
+That's a good question. I would say the alcohol would be much worse when you compare the two.
 
 [01:29:04] Art Bell:  
 Okay, I rest my case. Thank you very much for the call. It's not that marijuana is necessarily good. It's simply that I wish we would stop lying to people about it. And by the way, this on the heels of a big announcement today. There is now available on the market. You can go out and get it. A drug test kit for your children. Would you buy one? Would you hand them a little cup and then send it into a government-approved testing center and await the results? How many of you are going to do that? East of the Rockies, you're on the air.

@@ -3481,7 +3481,7 @@ And-okay, so…
 So you go to a record store and ask for Cusco, and they'll tell you about the albums.
 
 [03:03:18] Caller 56 (Michael):  
-Okay, because, because I bought, ah, Midnight Express.
+Okay, because I bought, ah, Midnight Express.
 
 [03:03:26] Art Bell:  
 Oh, yes. Uh-huh.
@@ -3770,7 +3770,7 @@ Well, I did. Listen, I have a reason why I think some of the Mexican, being Mexi
 Why?
 
 [03:13:07] Caller 59 (José):  
-I, I don't think they comprehend the fact that the California people have spoken. I think they think it's kind of like their government system, where the fix is in on every vote, and somehow they're protesting that they'll change it.
+I don't think they comprehend the fact that the California people have spoken. I think they think it's kind of like their government system, where the fix is in on every vote, and somehow they're protesting that they'll change it.
 
 [03:13:23] Art Bell:  
 Maybe they think that, José. Thank you. I don't know. I don't know. I don't know what good they think. I'll tell you this: anything that's said in Mexico by the Mexican president or the Mexican people in violent protest or burning down McDonald's or you know whatever they're going to do is only going to serve to harden opinion in this country.

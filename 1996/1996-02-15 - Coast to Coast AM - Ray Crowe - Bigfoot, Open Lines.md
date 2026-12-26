@@ -1218,7 +1218,7 @@ If there is no more to it than I'm led, than I understand so far, this whole thi
 No, it's a non-issue to me as far as the information we've been given so far. It doesn't. It's not an issue.
 
 [02:02:05] Art Bell:  
-Okay. If if that's true, and Buchanan said something like that, he said it's a bunch of lies, but he still cut Pratt loose.
+Okay. If that's true, and Buchanan said something like that, he said it's a bunch of lies, but he still cut Pratt loose.
 
 [02:02:12] Caller 12 (Alan):  
 Right. That

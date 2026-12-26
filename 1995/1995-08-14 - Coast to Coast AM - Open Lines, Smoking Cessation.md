@@ -1424,7 +1424,7 @@ Yeah, it would. And what I was thinking is, it would include things like supplem
 Sugar.
 
 [01:24:28] Caller 21:  
-Yeah. It would include a whole whole range of things. And really, if- if they wanted to, you know, start regulating like crazy, that could give them their open door right there.
+Yeah. It would include a whole whole range of things. And really, if they wanted to, you know, start regulating like crazy, that could give them their open door right there.
 
 [01:24:40] Art Bell:  
 That's it. I think you've got it. Thank you very much for the call, sir. It would depend on the definition of food. He accepted that, but that's all.
@@ -3322,7 +3322,7 @@ I don't know anybody that likes him.
 Yeah.
 
 [02:46:44] Caller 46 (Bill):  
-And I know a lot of Republicans. I- I don't happen to be one. I don't claim allegiance to any political party.
+And I know a lot of Republicans. I don't happen to be one. I don't claim allegiance to any political party.
 
 Two- two things really quickly on Hale-Bopp.
 

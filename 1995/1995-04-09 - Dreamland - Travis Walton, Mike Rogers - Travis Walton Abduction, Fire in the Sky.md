@@ -1190,7 +1190,7 @@ Yeah. They went to the right, so you went to the left. Yeah, that'd be my choice
 [00:59:05] Travis Walton:  
 Yeah. Well, I tried to find a way out. And push some buttons and controls and things, you know, trying to open a door, crazy, desperate sort of things.
 
-But this was interrupted by a person, a being, coming in who I took to be human. I figured I was saved, and when he motioned for me to go with him, I, I went, thinking that, you know, he was, you know, saving me, rescued me.
+But this was interrupted by a person, a being, coming in who I took to be human. I figured I was saved, and when he motioned for me to go with him, I went, thinking that, you know, he was, you know, saving me, rescued me.
 
 [00:59:40] Art Bell:  
 Uh-huh.

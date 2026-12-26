@@ -693,7 +693,7 @@ South Carolina.
 Right.
 
 [01:09:39] Dannion Brinkley:  
-Two nine eight zero two, and if just send me a check or you know like a cashier's check, and and tell me what you want me to say in it, and I will write it. And it's a hardback copy, and it's cheaper than you can buy it at the store, and it's personally signed by me. What I'm trying to accomplish is that people have a reference place to build a reference library for the period and the times that come. And it was I spent my money. I said, "Look, I want these books so that I can offer them to people from me and send my heart, my love along with the thing, and they can keep up with it as it unfolds."
+Two nine eight zero two, and if just send me a check or you know like a cashier's check, and tell me what you want me to say in it, and I will write it. And it's a hardback copy, and it's cheaper than you can buy it at the store, and it's personally signed by me. What I'm trying to accomplish is that people have a reference place to build a reference library for the period and the times that come. And it was I spent my money. I said, "Look, I want these books so that I can offer them to people from me and send my heart, my love along with the thing, and they can keep up with it as it unfolds."
 
 [01:10:15] Art Bell:  
 Where are you going to be busy, Dannion Brinkley? Post Office Box One Nine One Nine Aiken A I K E N South Carolina Zip Code Two Nine Eight Zero Two Right

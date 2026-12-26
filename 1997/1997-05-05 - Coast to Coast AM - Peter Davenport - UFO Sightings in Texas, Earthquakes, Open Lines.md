@@ -1837,7 +1837,7 @@ Yeah.
 Yeah. I just want to let you guys know that I thought it was kind of interesting to hear all the different topics, and I was wondering if how you felt about Gerry Adams winning a seat in Parliament.
 
 [01:54:20] Art Bell:  
-How do I feel about Gerry Adams winning a seat in Parliament? I think that I think the British are not going to accept this very well. I think that eventually, it's going to eventually there'll be peace. I hope there'll be peace. I I don't know what else to say other than that. What do you think?
+How do I feel about Gerry Adams winning a seat in Parliament? I think that I think the British are not going to accept this very well. I think that eventually, it's going to eventually there'll be peace. I hope there'll be peace. I don't know what else to say other than that. What do you think?
 
 [01:54:44] Caller 34:  
 I don't know. I think it seems like sort of a good idea, but, you know, you never know how they're going to react or whether- I just want to see everything- everybody stop shooting each other and blowing up and stuff.
@@ -2164,7 +2164,7 @@ I don't know. I didn't. I don't remember.
 Well, then how could you even possibly guess what would be number two?
 
 [02:07:08] Caller 39:  
-Well, because because Limbaugh is on like across the country, and I was going to guess Limbaugh reruns.
+Well, because Limbaugh is on like across the country, and I was going to guess Limbaugh reruns.
 
 [02:07:13] Art Bell:  
 Oh, I see. Oh, I wouldn't have any idea what we're opposite of. No, as a matter of fact, it was not. It was an FM-er, which means it was music. Oh, all right, all right. Hey, cool, man. See ya. See ya. Rush Limbaugh's a great guy, but We have been replacing him and beating him in almost every market across the entire country. But you know he's in reruns at this time of night. And why would you want to listen to what happened yesterday when you can listen to what's going on today? And at any rate, we're not even in competition with Rush. He does an entirely different thing than we do. So there, it's really, it's not a competitive thing, not with Rush. There are a few other late-night talk shows, but I think actually we are the largest live overnight show in America. Isn't that amazing? See, these are the things that I'd rather not think about. except when people get me thinking about them, because it actually starts to make me nervous, and I don't want to be nervous. West of the Rockies, you're on the air. Hello.
@@ -3552,7 +3552,7 @@ Yes.
 Yeah, it was scary.
 
 [02:58:07] Art Bell:  
-All right. Well, then I'm looking forward to it. I I resist that. I don't know how many of you are like that, but when these two-part things come along, I absolutely refuse to be hung up. And the world of the VCR makes it possible that I shall not be hung up. And so I take both parts and sit down and have a real fest of about four hours of watching. So yes, I will watch it. First-time caller line, you're on the air. Hi. Hi. Where are you?
+All right. Well, then I'm looking forward to it. I resist that. I don't know how many of you are like that, but when these two-part things come along, I absolutely refuse to be hung up. And the world of the VCR makes it possible that I shall not be hung up. And so I take both parts and sit down and have a real fest of about four hours of watching. So yes, I will watch it. First-time caller line, you're on the air. Hi. Hi. Where are you?
 
 [02:58:40] Caller 61:  
 Austin.

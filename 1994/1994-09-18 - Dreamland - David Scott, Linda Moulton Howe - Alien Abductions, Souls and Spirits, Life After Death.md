@@ -1460,7 +1460,7 @@ Good evening.
 Yes, ma'am. You're on the air. Go ahead.
 
 [01:47:39] Caller 18:  
-Okay. I've been listening to your program. I've listened a couple times before, but I'm not a regular listener. I think earlier in the show, you were talking about, is the only way to find God or whatever is through Jesus Christ? I would like to just say that I, I found answers that satisfied me through the Edgar Cayce readings, which was that Jesus was the man and that Christ is the power, and the power can be reached through any, through any belief, any faith, whether it be Buddhism, Judaism, Christianity, whatever.
+Okay. I've been listening to your program. I've listened a couple times before, but I'm not a regular listener. I think earlier in the show, you were talking about, is the only way to find God or whatever is through Jesus Christ? I would like to just say that I found answers that satisfied me through the Edgar Cayce readings, which was that Jesus was the man and that Christ is the power, and the power can be reached through any, through any belief, any faith, whether it be Buddhism, Judaism, Christianity, whatever.
 
 [01:48:29] Art Bell:  
 That's a very good point. Where are you calling from?

@@ -1222,7 +1222,7 @@ Speaking of false things, Doctor, is it possible or probable that a person takin
 Yes, yes. In fact, there's a twist to that I'd like to give to it. You can, through exorcism, be rid of a drug habit, because many, in many cases, not all, I'm sure, but in many cases, the lapse into a drug habit, the adoption of a drug habit, is the result of satanic influence, demonic activity. What you can get rid of it.
 
 [02:19:59] Art Bell:  
-What if, if you were to give out sort of a general piece of advice to people who are wondering about possession, what signs do you look for?
+What if you were to give out sort of a general piece of advice to people who are wondering about possession, what signs do you look for?
 
 [02:20:12] Malachi Martin:  
 If, if, if in your life there is some imperative coming out of left field, not of your choice, but commanding you, urging you to do something, to yield, to be controlled, and know that that can herald demonic activity. For instance, let me explain something to you. We heard a lot for a long time. We still hear a lot about transcendental meditation, and the essence of it was that you made your mind blank.

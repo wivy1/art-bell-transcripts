@@ -8,7 +8,7 @@
 From the high desert and the Great American Southwest, I bid you good evening, good morning, good afternoon in all of Earth's time zones, worldwide coverage, and the program is called Coast to Coast AM. I'm Art Bell. It's great to be here. In a moment, we're going to hear from the Amazing Kreskin. Now he has asked for five minutes of air time, so that's what we're going to give him, and it's going to be interesting to see what he has to say. I I assume. No, I don't know what he's going to say. So I assume it's going to have something to do with his prediction, but maybe not. He says, "quote I'm convinced that in May or June of this year, we are then May, right? The largest sighting to date, that's UFO sighting, will take place in the Nevada desert. Probably, he says, the largest sighting in the past century. And he is so convinced of the accuracy of that prediction that he's put up fifty grand to an as yet unnamed charity. If it does not happen, so in a moment, for whatever reason, we're going to have the Amazing Kreskin. He's got an announcement, and I'm every bit as curious as you. Friday night, Saturday morning. In a second, Kreskin. In the next hour, Ed Dames. First item up on the agenda is the Levy case, Chandra Levy. So we'll ask him about that, of course, and then we will move on from there. But any night that has Major Dames included in it is going to be a wild night of talk radio. That would be this night, believe me. Let's let's now see what the man who's got fifty thousand dollars out on the hook, virtually suggesting, saying that a gigantic UFO, perhaps largest ever sighted in the century, will or perhaps may appear above my very head here from I think the Silverton in Las Vegas where he's performing is Kreskin.
 
 [00:02:18] The Amazing Kreskin:  
-Art, how are you? And and my regards too from a writer who I guess is going to be with you, tomorrow, Dannion Brinkley, who came to the show.
+Art, how are you? And my regards too from a writer who I guess is going to be with you, tomorrow, Dannion Brinkley, who came to the show.
 
 [00:02:29] Art Bell:  
 Dannion Brinkley, yeah.
@@ -1018,7 +1018,7 @@ It's a big risk because if we these weapons like this, if they were if they exis
 That's good.
 
 [01:16:06] Edward A. Dames:  
-Okay. If if they exist now, now we tip our hand. We show our hand.
+Okay. If they exist now, now we tip our hand. We show our hand.
 
 [01:16:09] Art Bell:  
 Oh,
@@ -1159,7 +1159,7 @@ No, this one was cracked by an absolute genius, one of my top guns.
 What is it that he depicted, or how specifically did he come up with this answer? Did you end up with a piece of paper showing, you know, a giant crane and a counterbalance? Was that drawn out for you?
 
 [01:26:36] Edward A. Dames:  
-Yeah, the I had had. See, on projects like this, because because professionally I'm so busy with on counterterrorism and missing children projects, I use these projects, these fun projects, for my advanced training students when I teach in my institute in Los Angeles. I use these, right? And so I allow the students to do the work. Now allows me to concentrate on the other thing, the aforementioned.
+Yeah, the I had had. See, on projects like this, because professionally I'm so busy with on counterterrorism and missing children projects, I use these projects, these fun projects, for my advanced training students when I teach in my institute in Los Angeles. I use these, right? And so I allow the students to do the work. Now allows me to concentrate on the other thing, the aforementioned.
 
 [01:27:05] Art Bell:  
 Right,

@@ -1688,7 +1688,7 @@ By the way, I have to compliment you on that very fine book, Stan. Nicely done.
 Well, thank you. Thank you. It's still available from me, even if the bookstores don't carry it anymore.
 
 [01:53:30] Art Bell:  
-Well, everybody's right about limited resources. Now, Doctor Doctor Shuch, if if you have read his book, and if you became convinced that in fact we have been visited and or are being visited right now, why not take your resources and apply them to search for what may be already here or in orbit or has been here or taking your money and trying to prove that it's already happened? And so, what are we looking for?
+Well, everybody's right about limited resources. Now, Doctor Doctor Shuch, if you have read his book, and if you became convinced that in fact we have been visited and or are being visited right now, why not take your resources and apply them to search for what may be already here or in orbit or has been here or taking your money and trying to prove that it's already happened? And so, what are we looking for?
 
 [01:54:01] Stanton Friedman:  
 I think he's using his resources for that, aren't you?
@@ -2006,7 +2006,7 @@ Great. Hey, Stan, Paul. I really appreciate you guys devoting your life to this 
 Actually, actually, caller, let's add to that a little bit. There was an event here in the U.S. in which saucers were seen hovering above ICBM installations, and they shut those damn things down. Now we know that to be true. Then an event occurred in the Soviet Union, a similar event where actually they went into countdown. They ripped those panels apart trying to figure out how it happened, but there were saucers seen there as well. That's true. So yeah, guys.
 
 [02:13:44] Caller 10 (Bob):  
-Exactly. And and guess what came of this? We got SDI, and the Russians are building it. We went together, it's a joint effort between the United States and the Soviet Union. So if we both built a system like SDI, who's the enemy? And I think it's those individuals who are in those craft making our nuclear weapons unable to be launched.
+Exactly. And guess what came of this? We got SDI, and the Russians are building it. We went together, it's a joint effort between the United States and the Soviet Union. So if we both built a system like SDI, who's the enemy? And I think it's those individuals who are in those craft making our nuclear weapons unable to be launched.
 
 [02:14:03] Art Bell:  
 Okay, Stan, you probably let me reset everything once again. Hold on, let's see reset. This is ridiculous that I have to go through this, but I'm willing to do it. Let's see. First, let's do that, and then let's do. See, I think we just we just lost every we lost everybody. Having to pull so many tricks with this telephone system has resulted in my losing both of my guests. I'll tell you what I'm going to do. I'm going to get hold of Stan first because I think he should be the first one to respond to this. It did happen, and we've heard this from all kinds of people. Okay, so let's first get Stan back, and this is going to make it very difficult to take calls because we're going to constantly lose people the way the setup is running right now. Stan, are you there?

@@ -2163,7 +2163,7 @@ But they'd have to have his current blood to compare.
 Well, that's absolutely correct. Maybe maybe they didn't take that, sir, until after he was charged.
 
 [02:27:58] Caller 30 (Jeff):  
-But what I'm saying is that's self-incriminating. If if I left a fingerprint, I mean I don't want to give criminals any more advantage. But if I leave a fingerprint at the scene of a crime, and the way they find out it was me is by taking my fingerprint, didn't I self-incriminate myself by allowing? You know, they got to take my fingerprints. Isn't that self-incrimination?
+But what I'm saying is that's self-incriminating. If I left a fingerprint, I mean I don't want to give criminals any more advantage. But if I leave a fingerprint at the scene of a crime, and the way they find out it was me is by taking my fingerprint, didn't I self-incriminate myself by allowing? You know, they got to take my fingerprints. Isn't that self-incrimination?
 
 [02:28:17] Art Bell:  
 I doubt that would pass legal muster.
@@ -2397,7 +2397,7 @@ Well, it has everything because you cannot simply take away a person's liberties
 safe atmosphere-it would be falsely argued-would be the result. I want to know how you would clamp down on speech. Come on, spit it out.
 
 [02:36:11] Caller 33 (Monarchist):  
-Oh, okay. Here, here goes. If if I were supreme monarch, I would number one arrest, for example, everyone in the ACLU, every card-carrying member of that organization, every everyone who had ever been affiliated with the Democratic Party, everyone in any subversive secret society, including the Communist Party, Socialist Party, anything like that.
+Oh, okay. Here, here goes. If I were supreme monarch, I would number one arrest, for example, everyone in the ACLU, every card-carrying member of that organization, every everyone who had ever been affiliated with the Democratic Party, everyone in any subversive secret society, including the Communist Party, Socialist Party, anything like that.
 
 [02:36:33] Art Bell:  
 Yeah, even
@@ -3420,7 +3420,7 @@ And what you heard the president do yesterday with regard to the Republicans, th
 
 A couple of notes here, very quickly. Time is rapidly escaping, I'm sorry to say, and this program is nearly over. I will be back Sunday, this coming, on many of these same stations, with Dreamland, and this Sunday's Dreamland features Doctor Bruce Maccabee, who is one of the greats when it comes to scientific investigation of UFO evidence. So don't you dare miss that, Doctor Bruce Maccabee, coming this Sunday on Dreamland. It'll be a hot one, beginning at 7 o'clock Pacific time.
 
-If your station does not yet have Dreamland, call and be nice when you do it, and ask your station manager or program director if, if it wouldn't be possible to take Dreamland. Now, it does not always have to air at the time that it airs Sunday, seven to ten. A lot of stations have obligations; they can record it off the network and replay it. And by the way, the network replays Dreamland every Saturday afternoon between 5 and 8 p.m. 5 and 8 o'clock Pacific time. So there are plenty of opportunities. You can tape it. You can play it back one way or the other. I would just like to see it get to the audience. A lot of people want it.
+If your station does not yet have Dreamland, call and be nice when you do it, and ask your station manager or program director if it wouldn't be possible to take Dreamland. Now, it does not always have to air at the time that it airs Sunday, seven to ten. A lot of stations have obligations; they can record it off the network and replay it. And by the way, the network replays Dreamland every Saturday afternoon between 5 and 8 p.m. 5 and 8 o'clock Pacific time. So there are plenty of opportunities. You can tape it. You can play it back one way or the other. I would just like to see it get to the audience. A lot of people want it.
 
 When you call your radio station, be nice. Be polite. I've got some people out there so desperate to get it, they call these radio stations and they say something like this. "You know, what you've got on the air is really a bunch of crap. What a bunch of crappy programming! Why don't you get Dreamland?" Well, there's just a great introduction and way to get Dreamland on the air. You insult the person that you're talking to. Don't do that. You know, one person's trash is another person's treasure, and it may be that if it's some sports show or something, there's a lot of people out there treasuring it, could care less about Dreamland. So be nice, and just express your wish and ask nicely, and say thank you. That's the way to deal with people. You get, what is it, more, more flies with honey than vinegar or something? Not to compare radio station ownership as flies, but you want to be nice to them if you can. So please do.
 

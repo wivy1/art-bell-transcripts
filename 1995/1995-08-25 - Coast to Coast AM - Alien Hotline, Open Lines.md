@@ -2773,7 +2773,7 @@ Yeah, the thing that turned me off the most was the political correctness though
 Yeah,
 
 [02:00:25] Caller 30 (Tom):  
-But if, if conservatives and I'm watching this Congress closely, if the conservatives really move towards a small government, a small government is more able, or is less able rather, to impose its will on the people. So if, if that happens, then I will say yes, they are genuinely less fascist. But there are plenty of examples in the Congress and elsewhere of people who
+But if, if conservatives and I'm watching this Congress closely, if the conservatives really move towards a small government, a small government is more able, or is less able rather, to impose its will on the people. So if that happens, then I will say yes, they are genuinely less fascist. But there are plenty of examples in the Congress and elsewhere of people who
 
 [02:00:52] Art Bell:  
 I know.

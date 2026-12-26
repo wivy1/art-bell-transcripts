@@ -44,7 +44,7 @@ Yeah, well, the fact that he's a Luciferian, I just think you're doing a disserv
 Oh, I disagree completely. I think that the more knowledge we have about what exists in the world, the better informed we are about what's out there. The more we're able to deal with the world directly. So I don't think it's a disservice. I think it's just information. And you know, as I said, warning, warning, warning. You're free to disregard it.
 
 [00:16:24] Caller 1:  
-Right. No, that's true. And I, I will listen tonight. But
+Right. No, that's true. And I will listen tonight. But
 
 [00:16:27] Art Bell:  
 Oh,

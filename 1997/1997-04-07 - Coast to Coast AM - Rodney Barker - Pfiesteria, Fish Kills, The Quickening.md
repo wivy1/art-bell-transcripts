@@ -1067,7 +1067,7 @@ All right. On the other hand, if he were to ask you, should I go swimming?
 The Cape Fear's got its problems too. I mean, all those all those coastal rivers. I mean, it's not one thing; it's another. There's been a variety of bacteria and organisms. They've been found in those rivers. I don't think they're healthy places. I certainly wouldn't. I believe in informed consent. Art, and that's that's what that's what makes me so angry. Here is is that the health and the environmental bureaucracies are do not just don't have the information to be able to provide to citizens and consumers to make them feel meaningfully reassured of what they know what they're eating or what they're swimming.
 
 [01:30:25] Art Bell:  
-All right, caller. So the the word is you don't have to move, but stay informed.
+All right, caller. So the word is you don't have to move, but stay informed.
 
 [01:30:29] Caller 6 (Steve):  
 Okay. One more quick question for you. Sure. How much do you think it's going to get worse?

@@ -1064,7 +1064,7 @@ Pretty dim.
 Why?
 
 [01:24:25] Katharina Wilson:  
-Well, I- you know, I- I was thinking earlier that maybe I should just do a little speculating and not worry so much about you know what everybody's going to say about- you know, Dr. Overlade used to say, "Well, what- what do you think, Katharina? If you just let your fantasy or your imagination, you know, take this information forward?"
+Well, I- you know, I was thinking earlier that maybe I should just do a little speculating and not worry so much about you know what everybody's going to say about- you know, Dr. Overlade used to say, "Well, what- what do you think, Katharina? If you just let your fantasy or your imagination, you know, take this information forward?"
 
 [01:24:53] Art Bell:  
 Yes.

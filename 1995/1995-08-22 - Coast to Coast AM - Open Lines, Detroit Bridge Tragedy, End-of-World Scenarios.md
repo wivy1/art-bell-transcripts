@@ -1202,7 +1202,7 @@ Yes.
 Part of part part of your job. So would you use that?
 
 [01:34:18] Caller 15 (Charlie):  
-Yeah, and actually, actually, if, if society completely deteriorated, I'd have no problem with all with everybody having weapons. Unfortunately, that hasn't happened. I mean, not fortunately, but that hasn't happened yet. So I don't think there's no, there's no need to. But no, I'd have no problem with everybody carrying a weapon if we lived in a Mad Max society.
+Yeah, and actually, actually, if society completely deteriorated, I'd have no problem with all with everybody having weapons. Unfortunately, that hasn't happened. I mean, not fortunately, but that hasn't happened yet. So I don't think there's no, there's no need to. But no, I'd have no problem with everybody carrying a weapon if we lived in a Mad Max society.
 
 [01:34:36] Art Bell:  
 Yeah, but, but according to your world, you're trying to get the guns away from people. So if it did turn into that, they wouldn't have guns.
@@ -1986,7 +1986,7 @@ Oh, well, I'm holding this open for Seattle.
 Well, I guess we'll have to try again.
 
 [02:17:23] Art Bell:  
-All right, thank you. Couple more Seattle's. I mean, I, I sort of halfway think people are screwing with me here a little bit. It's just one of those things that couldn't be true. On my Seattle line, you're on the air. Hello.
+All right, thank you. Couple more Seattle's. I mean, I sort of halfway think people are screwing with me here a little bit. It's just one of those things that couldn't be true. On my Seattle line, you're on the air. Hello.
 
 [02:17:41] Caller 28 (Bill):  
 Yes, this is Bill from Ventura.

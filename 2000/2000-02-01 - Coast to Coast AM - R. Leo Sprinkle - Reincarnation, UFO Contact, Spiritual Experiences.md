@@ -1038,7 +1038,7 @@ Ah, the monster is
 Availed.
 
 [01:46:09] R. Leo Sprinkle:  
-Well, I was wondering if, if in your meditations you can communicate with that aspect and see if you get more knowledge about, not only your own self but about society's shadow side.
+Well, I was wondering if in your meditations you can communicate with that aspect and see if you get more knowledge about, not only your own self but about society's shadow side.
 
 [01:46:21] Caller 4 (Mike):  
 Well, I, I, I read a little book. Some guy I can't remember his name in the 1920s wrote a book about the shadow. But another interesting thing happened where I was asleep in bed.
@@ -1551,7 +1551,7 @@ The thing is, is that I would totally be open to it, and I am open to it,
 Yes.
 
 [02:14:19] Caller 13:  
-and I would, I would, if I could, meet an alien and and converse and and go forward with that. I'm totally ready to do that. But I think I wonder sometimes if we as a society are not addicted to being excited and to hoping for these types of possibilities.
+and I would, I would, if I could, meet an alien and converse and go forward with that. I'm totally ready to do that. But I think I wonder sometimes if we as a society are not addicted to being excited and to hoping for these types of possibilities.
 
 [02:14:37] Art Bell:  
 Of course, we are.
@@ -2106,7 +2106,7 @@ Up you go, right into the bubble.
 Yeah, be absolutely
 
 [02:36:59] Art Bell:  
-Wonderful. What? What a great idea! And and you know, why is it? Have you ever wondered why do humans have all their windows looking out horizontally?
+Wonderful. What? What a great idea! And you know, why is it? Have you ever wondered why do humans have all their windows looking out horizontally?
 
 [02:37:09] Caller 22 (Lowell):  
 Why?

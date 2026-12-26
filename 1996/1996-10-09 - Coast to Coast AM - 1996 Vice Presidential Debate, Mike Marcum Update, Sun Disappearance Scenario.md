@@ -730,7 +730,7 @@ So I'll
 Keep true to my word.
 
 [01:07:31] Art Bell:  
-All right, deal. Let's see you. You see, I don't just do a talk show. I'm a talk show listener. I listen to talk shows, lots of talk shows, and there are some fairly frequent callers like this caller. And I don't frankly mind being slammed. And and and to fill you in, he called me a big sellout. Is what he did. Went on another station, said, "A sellout like Ding Dong, or I forget how he referred to me, Tinker Bell, I think, something like that." Then I'm a sellout because I come on here and tell you what I really believe, as opposed to being some sort of cheerleader. And you know, it's free country, and I'm a public person, and he's welcome to take a shot at me. It's just that I just didn't have him do it face to face. So that was what that was all about. I listen to talk radio too. West of the Rockies, you're on the air.
+All right, deal. Let's see you. You see, I don't just do a talk show. I'm a talk show listener. I listen to talk shows, lots of talk shows, and there are some fairly frequent callers like this caller. And I don't frankly mind being slammed. And to fill you in, he called me a big sellout. Is what he did. Went on another station, said, "A sellout like Ding Dong, or I forget how he referred to me, Tinker Bell, I think, something like that." Then I'm a sellout because I come on here and tell you what I really believe, as opposed to being some sort of cheerleader. And you know, it's free country, and I'm a public person, and he's welcome to take a shot at me. It's just that I just didn't have him do it face to face. So that was what that was all about. I listen to talk radio too. West of the Rockies, you're on the air.
 
 [01:08:40] Caller 11 (Pablo):  
 Hey, Art.
@@ -955,7 +955,7 @@ You know, on CNN.
 What do What do you think?
 
 [01:16:19] Caller 13 (Scott):  
-Well, I think you know, like you say, the quickening. I mean, it's here, as far as I'm concerned. And and if the sun didn't come up,
+Well, I think you know, like you say, the quickening. I mean, it's here, as far as I'm concerned. And if the sun didn't come up,
 
 [01:16:26] Art Bell:  
 Yes,
@@ -1206,7 +1206,7 @@ Yeah. Well, another question. I was listening. I had recorded your show with the
 Oh yes, yes,
 
 [01:30:47] Caller 16 (Michael):  
-Yes. And I have a tape recorder. It's just the way it's set up. I'm blind, and we have four-track long-play tapes, and the way they're set up, it will play regular tapes backwards. And So I thought, why not? I'm going to sit here and see if I can figure out any reversals. And and I found a few, but they were very far spaced. Sounded like when he was talking about his halfway house, I thought I might have heard Hellfire. One that I thought was fascinating with you is you said, "Yeah, right." A light bulb turned on, and I played it backwards, and "Yeah, right," you said it again backwards. Yeah,
+Yes. And I have a tape recorder. It's just the way it's set up. I'm blind, and we have four-track long-play tapes, and the way they're set up, it will play regular tapes backwards. And So I thought, why not? I'm going to sit here and see if I can figure out any reversals. And I found a few, but they were very far spaced. Sounded like when he was talking about his halfway house, I thought I might have heard Hellfire. One that I thought was fascinating with you is you said, "Yeah, right." A light bulb turned on, and I played it backwards, and "Yeah, right," you said it again backwards. Yeah,
 
 [01:31:19] Art Bell:  
 Really.
@@ -2356,7 +2356,7 @@ Oh Yeah. I wonder where you can get them.
 Well, you can get them from David for one place.
 
 [02:31:05] Caller 33:  
-Oh, okay. Okay, I've got that tape. I must have. I've not heard it. I'll have to play it back and and see what he says.
+Oh, okay. Okay, I've got that tape. I must have. I've not heard it. I'll have to play it back and see what he says.
 
 [02:31:13] Art Bell:  
 There you are. He offers a number and address. He said he didn't have stock right now, but probably by now he has it. Okay. So he's your guy.
@@ -2584,10 +2584,10 @@ I have a prophecy that from a psychic friend who had some other psychic friend t
 Well, I agree with you. Thank you. I think that Mr. Clinton is going to be reelected, and I hope to hell he's not impeached. I mean, I've already faced this re-election business. I know that's going to occur. America going through an impeachment. You see, I went through the Richard Nixon years. Believe me, as many of you did. It is so horrible for a country that even with Mr. Clinton, it is the last thing you should ever want or ever hope for or wish for. An impeachment or even a threatened impeachment producing resignation is so terrible that it takes a nation 30 years Or a generation to recover from it. No, you don't want that. Wildcard line, you're on the air. Hi.
 
 [02:42:14] Caller 36:  
-Yeah, I've been listening to you for a while, and I'm surprised how rude you are to your callers and and your speech and how you talk to them. Just Goes to show what kind of a smoker face you really are.
+Yeah, I've been listening to you for a while, and I'm surprised how rude you are to your callers and your speech and how you talk to them. Just Goes to show what kind of a smoker face you really are.
 
 [02:42:26] Art Bell:  
-Who was I rude to? I guess he hung up. Cowardly. I don't think I was rude to anybody. I try not to be rude to people, and I don't know in what way I was rude. And you apparently were too cowardly to stick around and and and say how I was rude to people. You don't like me, so who cares? There's a lot of people that don't like me. You can't say what you feel and say what you really feel without having people dislike you. I also became comfortable with that years ago. So, hate me, sir. It's okay. I know you got to listen, though. You got to keep listening, don't you, to find out how much you really hate me, how much you really can't stand me, what my new level of rudeness in your way of thinking can be, what new low point can Art hit tonight. So you keep listening, don't you? You've got to listen. You're drawn to me like iron filings to a magnet, aren't you? See, I've got you down. He's red faced now and kicking his radio. West of the Rockies, you're on the air.
+Who was I rude to? I guess he hung up. Cowardly. I don't think I was rude to anybody. I try not to be rude to people, and I don't know in what way I was rude. And you apparently were too cowardly to stick around and say how I was rude to people. You don't like me, so who cares? There's a lot of people that don't like me. You can't say what you feel and say what you really feel without having people dislike you. I also became comfortable with that years ago. So, hate me, sir. It's okay. I know you got to listen, though. You got to keep listening, don't you, to find out how much you really hate me, how much you really can't stand me, what my new level of rudeness in your way of thinking can be, what new low point can Art hit tonight. So you keep listening, don't you? You've got to listen. You're drawn to me like iron filings to a magnet, aren't you? See, I've got you down. He's red faced now and kicking his radio. West of the Rockies, you're on the air.
 
 [02:43:36] Caller 37:  
 Hey, Art, the Tyne's Italian. Well, that guy was totally wrong. I think you're the coolest person at this time slot and the best.

@@ -1045,7 +1045,7 @@ I kind of think of your show as the joining, which is the joining of all the min
 There is that. Yeah, sure. There's that aspect of it. I mean, there are many, many plus sides to technology. What I'm doing here, all the rest of it. There's plus sides, not only, but there's a dark side too.
 
 [01:36:57] Caller 16:  
-You bet. And and of course, that's what I want to say about technology. Even an untechnological rock can be used as evil. So you know, it's how you use it.
+You bet. And of course, that's what I want to say about technology. Even an untechnological rock can be used as evil. So you know, it's how you use it.
 
 [01:37:09] Art Bell:  
 It is. But the greater the power, the greater the power for both good and evil. And right now, the power is getting greater, and so the risks are multiplying as well.

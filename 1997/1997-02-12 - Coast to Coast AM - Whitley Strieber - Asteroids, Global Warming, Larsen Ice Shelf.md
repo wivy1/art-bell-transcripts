@@ -227,7 +227,7 @@ Whitley, we had something a planet killer, a killer asteroid, something a mile i
 Oh, we don't. Well, yeah, that could happen.
 
 [00:18:27] Art Bell:  
-Yeah, I'm saying if, if we had noticed that such an asteroid was headed to Earth, probably as they're going to depict in this NBC movie coming up, would you think that we would be better off knowing that it was coming, having some warning, or would mankind subjectively be better off not knowing, just having it happen?
+Yeah, I'm saying if we had noticed that such an asteroid was headed to Earth, probably as they're going to depict in this NBC movie coming up, would you think that we would be better off knowing that it was coming, having some warning, or would mankind subjectively be better off not knowing, just having it happen?
 
 [00:18:52] Whitley Strieber:  
 You mean if it was literally was the end of the world?

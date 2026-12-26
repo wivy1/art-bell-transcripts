@@ -514,7 +514,7 @@ Yeah, but it's like I could have, like, saved my money and bought, and bought th
 How much is a transformer? Just out of curiosity.
 
 [00:19:35] Michael Marcum:  
-Well, I'll give you an idea. When I buy, when I buy them from the factory, I buy them at wholesale. But the, the St. Joseph Light and Power, the power company I stole them from, they're about - they value the six transformers I took, They value them at 13,600 some dollars.
+Well, I'll give you an idea. When I buy, when I buy them from the factory, I buy them at wholesale. But the St. Joseph Light and Power, the power company I stole them from, they're about - they value the six transformers I took, They value them at 13,600 some dollars.
 
 [00:19:51] Art Bell:  
 Oh my! So that's not shoplifting. All right, Michael, hold on a moment. We've got a little business to do here, and we'll get right back to you.

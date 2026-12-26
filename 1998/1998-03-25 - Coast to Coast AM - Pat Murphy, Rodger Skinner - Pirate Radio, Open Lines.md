@@ -2651,7 +2651,7 @@ I plan on applying for a station, and if I get it, I plan on being able to suppo
 That's a wonderful concept, but here comes the tough, hard to answer question. Let's say that the FCC allows such a thing, and low power commercial stations begin to pop up all over the place. Then let's say I'm a guy with money, and I come to you and a lot of other people, and I start buying your stations. Now, would there be some rule in this that would not allow you to sell the station so that the very consolidation that you're so concerned about now would not occur at your level?
 
 [02:09:59] Rodger Skinner:  
-Exactly. If if you read my petition, it's about 25 pages. In there, you'll see ownership restrictions that I have proposed as a starting point. I propose that anyone applying for a low power FM station must live within 50 miles of the station's proposed antenna site. I put 50 miles because I realize some people commute. You know, they live outside the town. They would also not be allowed to sell to anyone who also you know did not meet those local restrictions, so it would guarantee local ownership.
+Exactly. If you read my petition, it's about 25 pages. In there, you'll see ownership restrictions that I have proposed as a starting point. I propose that anyone applying for a low power FM station must live within 50 miles of the station's proposed antenna site. I put 50 miles because I realize some people commute. You know, they live outside the town. They would also not be allowed to sell to anyone who also you know did not meet those local restrictions, so it would guarantee local ownership.
 
 [02:10:38] Art Bell:  
 All right,

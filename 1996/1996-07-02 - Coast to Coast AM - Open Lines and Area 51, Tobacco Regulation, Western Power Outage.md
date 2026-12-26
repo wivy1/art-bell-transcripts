@@ -633,7 +633,7 @@ And I just have a comment on the power outage.
 Okay.
 
 [00:58:10] Caller 11 (Colt):  
-And my thought is, what you know, that we have the power out, and and all that we use during during the day. Excuse me. It's first time caller. that we need during the daytime, and we always take for granted for what we don't or should have.
+And my thought is, what you know, that we have the power out, and all that we use during during the day. Excuse me. It's first time caller. that we need during the daytime, and we always take for granted for what we don't or should have.
 
 [00:58:47] Art Bell:  
 Okay, I'm not not sure I'm clear. Obviously, you're nervous.

@@ -292,7 +292,7 @@ Well, the mainstream press, some of whom we have been quietly polling to see wha
 Yes,
 
 [00:17:07] Richard C. Hoagland:  
-Have bought the NASA story that because of the leaks, they didn't have to put any more data out. End of discussion. I mean, we don't have people who think anymore. They really are not thinking. Can you imagine if if Rumsfeld or someone on the 9/11 problem or the FBI story of yesterday were to pull the same stunt, the the how the press would be all over them and accusing them of cover up.
+Have bought the NASA story that because of the leaks, they didn't have to put any more data out. End of discussion. I mean, we don't have people who think anymore. They really are not thinking. Can you imagine if Rumsfeld or someone on the 9/11 problem or the FBI story of yesterday were to pull the same stunt, the the how the press would be all over them and accusing them of cover up.
 
 [00:17:30] Art Bell:  
 Well, let's think. What's going on? There's this, you know, threatened threatened nuclear war,
@@ -424,7 +424,7 @@ Good.
 You know, then NASA went on and held its press conference, had its panel of experts. Dan Goldin said all the proper cautionary things about not engaging in wild speculation, et cetera, et cetera. Nobody pulled the plug because we, the day before, had upstaged them by talking about implications and what this might mean, including Cydonia.
 
 [00:24:19] Art Bell:  
-Well, if if all they say is that basically that the leaks have said it all, so we don't need to have a press conference, then they then then they've got to be talking about people like you, and that means that what you're saying is probably true.
+Well, if all they say is that basically that the leaks have said it all, so we don't need to have a press conference, then they then then they've got to be talking about people like you, and that means that what you're saying is probably true.
 
 [00:24:36] Richard C. Hoagland:  
 Wouldn't that be logical inference?
@@ -490,7 +490,7 @@ Yeah, I know.
 For the Russians to take an official position where NASA is running for the hills, that that technologically, we can get it together to go with men and women in two or three years. Now, what is this telling us?
 
 [00:27:21] Art Bell:  
-Well, I know already that the Russians have an attitude. I mean, they're their own people. They don't listen to anybody. And and for example, they put the space tourist up there when NASA was having internal hemorrhage about that. And
+Well, I know already that the Russians have an attitude. I mean, they're their own people. They don't listen to anybody. And for example, they put the space tourist up there when NASA was having internal hemorrhage about that. And
 
 [00:27:35] Richard C. Hoagland:  
 Stick it to Goldin and NASA, and
@@ -1611,7 +1611,7 @@ Yeah, but that ain't going to-
 Conventional energy.
 
 [01:37:32] Harvey Wasserman:  
-That ain't going to be the way it goes. You will, you will. What you will be doing is you will have arrays of wind power and arrays of solar cells, photovoltaics, and others that will be producing the hydrogen by separating the the H from the two O.
+That ain't going to be the way it goes. You will, you will. What you will be doing is you will have arrays of wind power and arrays of solar cells, photovoltaics, and others that will be producing the hydrogen by separating the H from the two O.
 
 [01:37:46] Art Bell:  
 Okay, but that's in Harvey Wasserman's dream world.

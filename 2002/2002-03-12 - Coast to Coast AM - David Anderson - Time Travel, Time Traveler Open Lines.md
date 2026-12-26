@@ -92,7 +92,7 @@ To Strongsville?
 Yeah, it's my where I live.
 
 [00:07:01] Art Bell:  
-Well, if if it's a general sort of thing.
+Well, if it's a general sort of thing.
 
 [00:07:03] Caller 1 (Connor):  
 Yeah, I just want to say, vote Connor for senior class president. Since I'm running, and so I just want to say that to anyone who's listening.
@@ -2324,7 +2324,7 @@ I had a comment about the definition of time or what time is. For years now, I'v
 Yogis do that, yes.
 
 [02:08:28] Caller 8 (the Zen Man):  
-Okay, that I might be approximating some level of Satori, which might be considered to be the timeless state where the individual is in direct contact with the collective unconscious. And I wondered if if Doctor Anderson had any comments.
+Okay, that I might be approximating some level of Satori, which might be considered to be the timeless state where the individual is in direct contact with the collective unconscious. And I wondered if Doctor Anderson had any comments.
 
 [02:08:44] Art Bell:  
 Well, yeah, we're moving into the metaphysical a little bit, but it is kind of an interesting question in view of the setup he did on the nature of time as well.

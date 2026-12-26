@@ -2346,7 +2346,7 @@ All right, my friend. Thank you.
 Thank you.
 
 [02:49:13] Art Bell:  
-And take care. I was about to predict myself, Atlanta. I don't know why I think that. Because there is Elway. There is the fact that Elway wants one more win. He wants to go out on top, and I can't say as I blame him. And I, I have all the respect in the world for John Elway. In fact, I'd love to have an Elway signed helmet. God, I would love that. I've got Brett Favre. I'd love to have Elway. But there's something about the spirit of Atlanta. The spirit of Atlanta this year that I think he is. Can you imagine a game going like that, right down to the wire in overtime. A field goal. Atlanta, the underdog by three. Wouldn't that be incredible? Think about it. It's coming up this Sunday. Could it be that good?
+And take care. I was about to predict myself, Atlanta. I don't know why I think that. Because there is Elway. There is the fact that Elway wants one more win. He wants to go out on top, and I can't say as I blame him. And I have all the respect in the world for John Elway. In fact, I'd love to have an Elway signed helmet. God, I would love that. I've got Brett Favre. I'd love to have Elway. But there's something about the spirit of Atlanta. The spirit of Atlanta this year that I think he is. Can you imagine a game going like that, right down to the wire in overtime. A field goal. Atlanta, the underdog by three. Wouldn't that be incredible? Think about it. It's coming up this Sunday. Could it be that good?
 
 [02:50:26] Art Bell:  
 This is about reincarnation, you know.

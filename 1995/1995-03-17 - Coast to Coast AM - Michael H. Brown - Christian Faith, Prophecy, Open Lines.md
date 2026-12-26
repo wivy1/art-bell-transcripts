@@ -676,7 +676,7 @@ I've had experiences and out-of-body experiences, and I've had experiences that 
 All right. Well, it's a good question. Let's frame it this way: evil. Each one of us with individual evil possibilities within versus real evil. And you are convinced, Michael, there is real evil.
 
 [01:03:54] Michael H. Brown:  
-I am, and I- I think there are too many coincidences. Let's start with the the word evil. What does it spell backwards? It spells the word live backwards. And I think that that's really a good definition of what evil is. It twists things around, turns them backwards.
+I am, and I- I think there are too many coincidences. Let's start with the word evil. What does it spell backwards? It spells the word live backwards. And I think that that's really a good definition of what evil is. It twists things around, turns them backwards.
 
 I think there's too much consistency. Whether it's with Charles Manson and all of the symbols associated with him, or going back centuries before to witches in Germany, or like I said, centuries before that to pagan times in old Egypt, a consistent symbols like the swastika that come through old Babylon right to the Nazis and to current-day skinheads who do a lot of evil deeds. I think that there's just too much consistency to say, oh, it's an artifact of our imagination. It's just a convenient way of explaining negativity, and that all we need is a positive frame of mind.
 
@@ -1405,7 +1405,7 @@ I see.
 But no, I find it very interesting that more and more people are beginning to look around and say, "Hey, you know, what's going on?"
 
 [02:15:42] Art Bell:  
-Yeah, yeah, I, I think whether you come at it from the Christian perspective or the secular perspective, it doesn't matter. Both groups are hearing the big knocks at the door right now. They may be looking at it at different. That's why I said these two programs, the one with Scallion and the one we just had on. If you were to take them and break them down and look at both of them, it would scare the hell out of you.
+Yeah, yeah, I think whether you come at it from the Christian perspective or the secular perspective, it doesn't matter. Both groups are hearing the big knocks at the door right now. They may be looking at it at different. That's why I said these two programs, the one with Scallion and the one we just had on. If you were to take them and break them down and look at both of them, it would scare the hell out of you.
 
 [02:16:06] Caller 12 (Sean):  
 Well, let's put it this way: I've had my own experiences, and I've heard people on your show, and it, I more than once have just been, you know, "Wow, you're kidding." You too.
@@ -1992,7 +1992,7 @@ Yeah, I appreciated your guest tonight.
 He was awfully good.
 
 [02:45:40] Caller 24 (Ray):  
-Yeah, I, I think he missed a couple points there. You know, like he said, he's not not an expert, neither am I. But in, see, Mark 24, it tells what Christ said about the same things that he was talking about, and it talks about a, excuse me, a great delusion that's going to be sent by God.
+Yeah, I think he missed a couple points there. You know, like he said, he's not not an expert, neither am I. But in, see, Mark 24, it tells what Christ said about the same things that he was talking about, and it talks about a, excuse me, a great delusion that's going to be sent by God.
 
 He also says that another shall come in my name and be believed. You know, referring to when they didn't believe him when he was here. Yes. And about it. Yep, that's about it.
 
@@ -2124,7 +2124,7 @@ I don't know, there's just something about this song that soothes my soul. I do.
 
 "Hi, Art. I've always reserved the right do whatever I felt was necessary to protect me and mine from harm. The people of New Orleans should do whatever they feel is necessary, and soon."
 
-You know, I, I understand that it's a basic human right and instinct to protect yourself, and I have no problem with it. I own firearms, and I can assure you, given the necessity, I wouldn't hesitate to use them to take anybody out who was prepared to do myself or my family harm. In that, I, I sense that I'm like everybody else. I'm no different.
+You know, I, I understand that it's a basic human right and instinct to protect yourself, and I have no problem with it. I own firearms, and I can assure you, given the necessity, I wouldn't hesitate to use them to take anybody out who was prepared to do myself or my family harm. In that, I sense that I'm like everybody else. I'm no different.
 
 But isn't it something of a shame these days that in places like New Orleans, maybe everywhere now, we have to do it? I guess I feel that it is. You're right to carry a concealed weapon. If you're a legal citizen, you ought to be able to carry a concealed weapon.
 
@@ -2160,7 +2160,7 @@ No.
 And you know, I thought about this years ago. You know, where people just get desperate and don't even care about, you know, offing somebody for nothing.
 
 [02:55:54] Art Bell:  
-Well, I, sir, listen, on the air I mentioned him, and I'll mention to you again. Certain things, I guess, stick in your mind. You know, they just stand out. And God, I, I can't forget the face. He was a Black man, and I can't even remember the program it was on. Now I don't think it matters. It may have been a news. I'm sure it was a news show of some kind.
+Well, I, sir, listen, on the air I mentioned him, and I'll mention to you again. Certain things, I guess, stick in your mind. You know, they just stand out. And God, I can't forget the face. He was a Black man, and I can't even remember the program it was on. Now I don't think it matters. It may have been a news. I'm sure it was a news show of some kind.
 
 But they were interviewing this guy in the inner city, and he just looked into the camera and he said, "You know, I really, I don't give a damn for my life. I really, it's to the point now where I don't care whether I live or die. I really don't." And he meant it, and you could tell he meant it, and he finished up by saying, "And so, if that's the way I feel about my life, imagine the way I feel about yours." And for some reason, that stuck with me. You know, it just, it keeps rolling around in my head.
 

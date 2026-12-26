@@ -770,7 +770,7 @@ Yeah.
 And you stood there and watched it for how long before you ran for the house?
 
 [00:53:54] Monica Watson:  
-Well, I, I turned around as soon as I got out of my car. I turned around and it obviously caught my eye coming up over Camelback Mountain.
+Well, I turned around as soon as I got out of my car. I turned around and it obviously caught my eye coming up over Camelback Mountain.
 
 [00:54:01] Art Bell:  
 Oh yeah.
@@ -797,7 +797,7 @@ And that was how many more people?
 I think there were four, four, four more besides me.
 
 [00:54:46] Art Bell:  
-So four, Mom and, and three others came running out with you.
+So four, Mom and three others came running out with you.
 
 [00:54:50] Monica Watson:  
 Right.

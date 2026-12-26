@@ -992,7 +992,7 @@ Yeah, there's no telling what the end result could be about that. You know. Well
 Yes.
 
 [01:11:28] Caller 7:  
-I don't know if if what he was saying was true or not, but it sounded what he was saying. It sounded like he had great conviction in his voice.
+I don't know if what he was saying was true or not, but it sounded what he was saying. It sounded like he had great conviction in his voice.
 
 [01:11:35] Art Bell:  
 Oh, you bet.
@@ -1031,7 +1031,7 @@ Well, whatever it was you saw, is there any doubt in your mind at all that this 
 It appeared to be so with me. Yeah, it it was it was a very had a very high shine. Even 50 feet up in the air, I could see myself in the reflection. And yeah, that's a very high shine. And I did see myself in the reflection, even though it did zoom off very quickly. I'm just wondering why I didn't have any lights. Probably did, and they weren't on. So I thought I'd let you know.
 
 [01:14:11] Art Bell:  
-Well, that's a very close contact indeed. I appreciate the call and the report. You know, it would be so easy to scoff at this kind of thing until you've had the experience yourself, and I have. And and once you have, you're just you're changed forever, and you it's just you can't scoff at people. You've got to imagine some of these reports may be made up, but not most of them. West of the Rockies, you're on the air. Hello.
+Well, that's a very close contact indeed. I appreciate the call and the report. You know, it would be so easy to scoff at this kind of thing until you've had the experience yourself, and I have. And once you have, you're just you're changed forever, and you it's just you can't scoff at people. You've got to imagine some of these reports may be made up, but not most of them. West of the Rockies, you're on the air. Hello.
 
 [01:14:44] Caller 9 (Olin):  
 This is Olin in Culver City, California.

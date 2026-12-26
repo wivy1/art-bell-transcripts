@@ -1705,7 +1705,7 @@ You mean like in Star Trek?
 Yeah, because you can walk around with this thing. I'm not kidding. You can. Boy, I'm not kidding. No, I'm not. You can walk around with this thing. Yes. With a liquid crystal display, and it will indeed seem to monitor environmental reflections and energy in that.
 
 [01:53:02] Art Bell:  
-And and relay this information to you in what way?
+And relay this information to you in what way?
 
 [01:53:06] John Hutchison:  
 In basically a bar graph. If you walk around, let's say a building, and some kids. What I want to try and do is get out for kids for around $20 or something like that, mass market, like a mass manufacturing.
@@ -2176,7 +2176,7 @@ Because I was thinking, in your defense, I mean, a lot of the stuff that Nikola 
 He was ridiculed the same way too,
 
 [02:15:09] Caller 1:  
-Very much so. And and that that was my point. Even though that we've got so much from him, you know, he was extremely ridiculed. And so I just one of the ways of ending that type of thing. And I was just wondering if if it would be possible if you did any type of workshops or started some type of a network where if you could give engineers, you know, I'm not talking just anybody, but but you know, basically electrical engineers or or anybody who you felt comfortable enough with, kind of like a shopping list of how to reproduce the effect, even if it's just small small types of effects. Would you be open to doing anything like that? And where could we, you know, get a hold of you? I mean, I I go to the, you know, your zero point, your `rumormillnews.com`.
+Very much so. And and that that was my point. Even though that we've got so much from him, you know, he was extremely ridiculed. And so I just one of the ways of ending that type of thing. And I was just wondering if it would be possible if you did any type of workshops or started some type of a network where if you could give engineers, you know, I'm not talking just anybody, but but you know, basically electrical engineers or or anybody who you felt comfortable enough with, kind of like a shopping list of how to reproduce the effect, even if it's just small small types of effects. Would you be open to doing anything like that? And where could we, you know, get a hold of you? I mean, I I go to the, you know, your zero point, your `rumormillnews.com`.
 
 [02:15:57] John Hutchison:  
 Oh, with the
@@ -2440,7 +2440,7 @@ All the team members-
 Human body- since the human body, the- your bloodstream is comprised of iron.
 
 [02:22:04] Art Bell:  
-Yeah, I mean, look what happened with the Philadelphia Experiment, for example. There were, you know, if if all of that is true, some real tragedies occurred, and that's got to be something you thought about every time you turn on that field.
+Yeah, I mean, look what happened with the Philadelphia Experiment, for example. There were, you know, if all of that is true, some real tragedies occurred, and that's got to be something you thought about every time you turn on that field.
 
 [02:22:16] John Hutchison:  
 We were sort of sitting in the you know on our backs here, you know, working, but all of all the team members, including Colonel Alexander and all the others, are all okay, raised healthy families, and none of us suffered any ill effects.

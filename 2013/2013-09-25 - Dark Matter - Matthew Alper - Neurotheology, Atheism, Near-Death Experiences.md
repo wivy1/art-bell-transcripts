@@ -2130,7 +2130,7 @@ Okay, so basically, you all kind of came to the realization. Whoops! He's now de
 Yeah.
 
 [03:02:18] Matthew Alper:  
-Yeah. But I don't, you know. I, I guess that kind of happens, right?
+Yeah. But I don't, you know. I guess that kind of happens, right?
 
 [03:02:22] Art Bell:  
 We're trying to figure it out. I'm gonna, I can take it another notch.

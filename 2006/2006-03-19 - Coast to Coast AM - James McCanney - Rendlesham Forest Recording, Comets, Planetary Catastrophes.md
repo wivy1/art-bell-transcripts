@@ -1200,7 +1200,7 @@ Right,
 There's a very strong possibility that not even bacteria would survive.
 
 [01:23:06] James McCanney:  
-Right. The the other one of my what I call mega projects is to develop space colonies, which literally, I've developed a process for doing this.
+Right. The other one of my what I call mega projects is to develop space colonies, which literally, I've developed a process for doing this.
 
 [01:23:18] Art Bell:  
 Get off the planet.

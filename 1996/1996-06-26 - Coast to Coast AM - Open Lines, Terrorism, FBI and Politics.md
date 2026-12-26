@@ -798,7 +798,7 @@ The rich have always become richer.
 Wait, but they had the laissez-faire trickle-down policies. They know they know how to make money. And they had groups called conservative naturalists who were like the Christian Right. They had a guy named Evans who was against immigration and of people of you know say dark skin, but they liked it when white Europeans came over, and the same as the racism of the KKK. They had the flappers, who didn't represent the majority of people at the time.
 
 [01:02:18] Art Bell:  
-Right, you are. Listen, I've got to run, dear. I, I still maintain the racism today, such as it is, is more like a blind hatred. It's not at all what it was when it was mainly segregationist. We'll be right back.
+Right, you are. Listen, I've got to run, dear. I still maintain the racism today, such as it is, is more like a blind hatred. It's not at all what it was when it was mainly segregationist. We'll be right back.
 
 [01:03:11] Art Bell:  
 Well, from David, I have confirmation. David, thank you. He says, "Art, The Washington Times today reported the story of the Big Brother database?" I guess allegedly down in the basement of the White House, a giant mainframe, probably next-generation Cray, keeping track on all of us, exclusively available, probably by handprint and retinal print, only to the First Lady and to the President, selected people who need dirt. Big Brother, Big Brother database. Boy, would you like to hack your way into that? 

@@ -491,7 +491,7 @@ No, I don't. I don't think they will.
 I've got to tell you, Tom. This virtually cinches it for me. I mean, I had a big question mark over Roswell all my life, but this really does cinch it for me. It honestly does. People, they just don't. Look, I said it to the audience in the first hour, and I'll say it to you now. If he had wanted to make something of this, he was in a position where he could have written books, made a lot of money, done any TV and radio appearance he wished to do, and really just he could have done anything he wanted while he was alive with this. So the fact that he didn't, and and wrote this document, sworn affidavit, and and only to be opened after he was dead, it really does cinch it for me, Tom. What about you?
 
 [00:56:36] Tom Carey:  
-Well, Art, I was convinced before the sealed statement. For me, the sealed statement is sort of the icing on the cake because I already had come to the conclusion of what went down at Roswell because because of our investigation, which is ongoing.
+Well, Art, I was convinced before the sealed statement. For me, the sealed statement is sort of the icing on the cake because I already had come to the conclusion of what went down at Roswell because of our investigation, which is ongoing.
 
 [00:56:58] Art Bell:  
 Okay, and I would like to talk about that. In other words, yes, you were convinced before this. Well, I wasn't, but I'd be very interested in hearing what did it for you. I know you've been investigating for years, so maybe you can sort of, I don't know, lead us through your investigation and get to what actually cinched it for you prior to this.

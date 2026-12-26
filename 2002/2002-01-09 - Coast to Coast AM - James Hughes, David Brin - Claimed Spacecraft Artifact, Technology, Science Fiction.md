@@ -1252,7 +1252,7 @@ Well, again, we have to make decisions ourselves in ways that that well, it goes
 Well, there's one school of thought that would say that such a generation of happy, working slaves would raise the living standard of the American people immeasurably.
 
 [01:11:22] David Brin:  
-And and I would love to see what percentage of the population actually ascribes to that. I'll bet it's about point zero zero zero zero zero one percent.
+And I would love to see what percentage of the population actually ascribes to that. I'll bet it's about point zero zero zero zero zero one percent.
 
 [01:11:32] Art Bell:  
 I think you'd be really surprised. I asked one night on this program if you could have something that would not really, as we understand it, be human, but would be very happy to be doing what it's doing, fulfilled in its life, doing what it's doing, have no other wants or nor needs other than making you happy. We're talking essentially about a biological robot engineered genetically. It could be done. Would you have such? Would you buy and pay for such a being? Well,

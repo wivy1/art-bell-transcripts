@@ -926,7 +926,7 @@ For individuals, I don't think there is any. I mean, if if a government were to,
 As they do with us, by
 
 [01:51:30] Nicholas J. Begich:  
-Absolutely. And and the fact is, when you look at competing entities, I mean, do foreign governments want to see that technology used against their citizens? The answer to that is no. You know, when it comes to the other guy, the answer is absolutely not. But that's what's going to create the discussion for what is, and then that's going to decide on what policy guidelines those things.
+Absolutely. And the fact is, when you look at competing entities, I mean, do foreign governments want to see that technology used against their citizens? The answer to that is no. You know, when it comes to the other guy, the answer is absolutely not. But that's what's going to create the discussion for what is, and then that's going to decide on what policy guidelines those things.
 
 [01:51:52] Art Bell:  
 So, what are we going to end up with? Some sort of mutual assured Mad Max scenario?
@@ -1187,7 +1187,7 @@ You know, there's a couple things. There was a, as I mentioned earlier in the sh
 Oh, we're losing our caller here. Hey, caller, are you there? Now we lost him to a burst of static.
 
 [02:22:12] Nicholas J. Begich:  
-In any case, those drugs are being developed, and and the marketing trends that you see on television right now is doing a lot of things. One one is it's again sort of indoctrinating the next generation with the idea that take a pill for anything. That's where the solutions are. And the other thing that it's doing is it's significantly driving up the price of prescription and patent medicines because that advertising is an expensive element to the entire equation. So it's having two effects, neither of which is necessarily good. And the idea of taking a pill to change your behavior, you know, it's sometimes it's important. I mean, the emotions we're feeling are indicators that you know we need to deal with things, whether they're fear, pleasure, depression, whatever. Those are important human human attributes that are signals to us, you know, in terms of our interpretation of the reality around us. We don't want to be walking around in some semi-zombification state to maintain some level of happiness. That's just as abusive as as as an alcoholic, quite frankly.
+In any case, those drugs are being developed, and the marketing trends that you see on television right now is doing a lot of things. One one is it's again sort of indoctrinating the next generation with the idea that take a pill for anything. That's where the solutions are. And the other thing that it's doing is it's significantly driving up the price of prescription and patent medicines because that advertising is an expensive element to the entire equation. So it's having two effects, neither of which is necessarily good. And the idea of taking a pill to change your behavior, you know, it's sometimes it's important. I mean, the emotions we're feeling are indicators that you know we need to deal with things, whether they're fear, pleasure, depression, whatever. Those are important human human attributes that are signals to us, you know, in terms of our interpretation of the reality around us. We don't want to be walking around in some semi-zombification state to maintain some level of happiness. That's just as abusive as as as an alcoholic, quite frankly.
 
 [02:23:17] Art Bell:  
 Right, you are. First-time caller line, you're on the air with Dr. Begich. Hi.
@@ -1349,7 +1349,7 @@ Doctor, we're at the top of the hour. Again, the book is Earth Rising: The Revol
 That's probably about right. We've covered a lot of ground, but there's an awful lot there.
 
 [02:37:15] Art Bell:  
-And so that dictates the fact that we will do another show, no doubt. If if they leave me on the air, if we can keep keep it up, keep it up, and keep the signal strong. All right, doctor, we will have you on again. I can assure you, and we will do more of this because obviously there is so very much more to do.
+And so that dictates the fact that we will do another show, no doubt. If they leave me on the air, if we can keep keep it up, keep it up, and keep the signal strong. All right, doctor, we will have you on again. I can assure you, and we will do more of this because obviously there is so very much more to do.
 
 [02:37:35] Nicholas J. Begich:  
 All right, all right, sounds good.

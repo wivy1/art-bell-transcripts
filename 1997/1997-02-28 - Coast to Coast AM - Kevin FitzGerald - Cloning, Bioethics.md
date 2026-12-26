@@ -1089,7 +1089,7 @@ From Dubuque, Iowa.
 Hi, Mike.
 
 [02:00:00] Caller 9 (Mike):  
-Hey, I I don't mean to kind of break up the train of thought that you've been running on, but a couple things crossed my mind listening to you. Is did you know that last year was the year marked in the Star Trek world as being the beginning of a eugenics war, meaning a genetically enhanced and cloned soldiers fighting in a war?
+Hey, I don't mean to kind of break up the train of thought that you've been running on, but a couple things crossed my mind listening to you. Is did you know that last year was the year marked in the Star Trek world as being the beginning of a eugenics war, meaning a genetically enhanced and cloned soldiers fighting in a war?
 
 [02:00:34] Art Bell:  
 Mm-hmm. Yeah. Well, there's a trekky for you, but again, it goes back to the question of genetically engineered soldiers, and your your your answer to that was that they would all share a common weakness. But again, Doctor, if you bred for strength, if you bred for aggressiveness, and if you spent a lot of time, as they do with animals, breeding out various weaknesses or as many weaknesses as you could, enhancing the strengths, and then cloned, I'm afraid if I was in the Defense Department, I'd be really interested in that.

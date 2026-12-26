@@ -383,7 +383,7 @@ And now maybe you've got it on film.
 Yeah, although this thing, what I photographed tonight, just showed up. I mean, I have pictures of the comet from last night and the night before. This is a big thing. Not far, I estimate, maybe about 150,000 miles away from Hale-Bopp.
 
 [00:44:47] Chuck Shramek:  
-If if it is as far out as Hale-Bopp, I don't know. Art, it's in the same picture. I'm just making that assumption that it's out there in that neighborhood. Yes. It appears to be several times larger than the Earth. I'd guess about four times larger than the Earth, and there appears to be what looks like Saturn-like rings. They're very flat. It's almost as if we're looking at them on edge. And you know, I ran inside. I thought, no, it's just a star. And I look. I have a computer-generated star map. I can tell ahead of time what stars are going to be in the background.
+If it is as far out as Hale-Bopp, I don't know. Art, it's in the same picture. I'm just making that assumption that it's out there in that neighborhood. Yes. It appears to be several times larger than the Earth. I'd guess about four times larger than the Earth, and there appears to be what looks like Saturn-like rings. They're very flat. It's almost as if we're looking at them on edge. And you know, I ran inside. I thought, no, it's just a star. And I look. I have a computer-generated star map. I can tell ahead of time what stars are going to be in the background.
 
 [00:45:23] Art Bell:  
 Right.

@@ -549,7 +549,7 @@ So, what was it? One of the brothers?
 Well, yes, it turned out to be one of the brothers who had spent time in reform school and some time in prison.
 
 [00:34:54] Art Bell:  
-So Beth encounters bad guy, and and I'll tell you, Beth, I'm not going to submit that to my panel because it's just I don't know. It's just it's a story, but not weird enough. Unfortunate, isn't that strange? I appreciate the story, Beth, but in today's world, the encountering of somebody who would break into your house, Beth, is just not that unusual, isn't that sad? That itself is probably a sort of a sign of the quickening, isn't it? Now, let me try again. Truth or trash line. You're on the air.
+So Beth encounters bad guy, and I'll tell you, Beth, I'm not going to submit that to my panel because it's just I don't know. It's just it's a story, but not weird enough. Unfortunate, isn't that strange? I appreciate the story, Beth, but in today's world, the encountering of somebody who would break into your house, Beth, is just not that unusual, isn't that sad? That itself is probably a sort of a sign of the quickening, isn't it? Now, let me try again. Truth or trash line. You're on the air.
 
 [00:35:32] Caller 13 (Teresa):  
 Hello. Hi, my name is Teresa. I'm from Los Angeles.

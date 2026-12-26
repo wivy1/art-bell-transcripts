@@ -217,7 +217,7 @@ No, no, no. It's okay to vigorously defend someone even though you know that the
 So far, that somebody ought to be taken into the bar.
 
 [00:30:12] Vincent Bugliosi:  
-Well, I'm not going to say that because this type of thing happens in court. It happens in court, and and and lawyers are given tremendous latitude in court. But I don't think it was ethical at all.
+Well, I'm not going to say that because this type of thing happens in court. It happens in court, and lawyers are given tremendous latitude in court. But I don't think it was ethical at all.
 
 [00:30:22] Art Bell:  
 You do what you have to do.
@@ -2424,7 +2424,7 @@ Okay, I bring myself back to walking and chewing gum. We can and should do both.
 But we're having more problems with people blowing us up in this country. I don't get it. I don't understand that reasoning.
 
 [02:47:04] Art Bell:  
-Well, all right. Try this out. Bad as it is, Flight 800. Assume it's terrorism. How many died? If if New York City were to have a nuclear device detonated over it or near ground level, how many would die there?
+Well, all right. Try this out. Bad as it is, Flight 800. Assume it's terrorism. How many died? If New York City were to have a nuclear device detonated over it or near ground level, how many would die there?
 
 [02:47:19] Caller 28:  
 Well, we already know. We don't know about the 800 yet, but we do know about Oklahoma City.

@@ -347,7 +347,7 @@ Because he was really, really tall, really, really fast, and really, really hair
 That would be a clue, all right. Okay, so you saw this tall, lanky, brown-haired, long-haired creature with a human shirt.
 
 [00:31:49] Elaine:  
-Yeah. And and as the crow flies, my house was about a mile and a half across the woods from him, and I began to feel like I was being watched back then.
+Yeah. And as the crow flies, my house was about a mile and a half across the woods from him, and I began to feel like I was being watched back then.
 
 [00:32:02] Art Bell:  
 Right.
@@ -737,7 +737,7 @@ All right. What I'd like to do is pause. When we come back, I want to open the l
 Hi, I'm Asia Bell, and it's very late, so I'm sleeping now. But you’re awake! So call my daddy because he's awake too. The number is 1-952-225-5278. That's one nine five two. Call us.
 
 [01:03:49] Art Bell:  
-That is my daughter, my eight-year-old daughter, Asia. And by the way, word of warning to everybody: It looks like the Bell household may be coming down with the cold. It begins with the little one and works its way up. I'm sure mom is next, and and then comes me. So we'll see. Cross fingers, but she's got a big, deep cough and a temperature. So you know, when you're in the third grade, you bring home homework and viruses. Actually, all right.
+That is my daughter, my eight-year-old daughter, Asia. And by the way, word of warning to everybody: It looks like the Bell household may be coming down with the cold. It begins with the little one and works its way up. I'm sure mom is next, and then comes me. So we'll see. Cross fingers, but she's got a big, deep cough and a temperature. So you know, when you're in the third grade, you bring home homework and viruses. Actually, all right.
 
 Once again to Elaine. But just before I do that, I want to again say, listen to me. Elaine is just a normal person in East Texas, not a broadcaster, not an accomplished radio person. No real reason to come on and tell us all this. And you can ask her what you want to ask her. Yes, they have not obtained photographs yet. It would be easy to fake one. If you wanted to cook a thing up, you could fake a photograph, no problem. They've tried to get photographs unsuccessfully. They do have audio. I understand they do have photographs of footprints as well that we're going to try and get get up for you. They've got a whole lot of audio, actually. So there you have it. 
 

@@ -1102,7 +1102,7 @@ Right.
 Very interesting.
 
 [01:55:49] Art Bell:  
-Yeah, sure is. Thank you very much. Yeah, jurisdiction is always kind of a weird thing. I, you know I, I worked with police for several years as a nine one one dispatcher, and it's I guess it's just part of being human, right? People claim their own territory. They want to hold on to their own territory. They don't want additional people in. In the case where you mentioned, for example, the Green Berets that came in, I imagine somebody in the family connected to the family, or somebody had some connections high up in the military, and just had it done. So those kind of things can occur, and I imagine if that occurs, nobody questions jurisdiction.
+Yeah, sure is. Thank you very much. Yeah, jurisdiction is always kind of a weird thing. I, you know I worked with police for several years as a nine one one dispatcher, and it's I guess it's just part of being human, right? People claim their own territory. They want to hold on to their own territory. They don't want additional people in. In the case where you mentioned, for example, the Green Berets that came in, I imagine somebody in the family connected to the family, or somebody had some connections high up in the military, and just had it done. So those kind of things can occur, and I imagine if that occurs, nobody questions jurisdiction.
 
 [01:56:40] David Paulides:  
 Well, I am I know of two cases in the U.S. where the Green Berets were called.

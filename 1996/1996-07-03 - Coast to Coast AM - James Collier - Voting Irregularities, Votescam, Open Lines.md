@@ -2074,7 +2074,7 @@ I want to tell you a story about New Orleans.
 All right.
 
 [01:35:49] James Collier:  
-And on December 3rd, this last primary, the primary is the twenty first, three weeks before the election. Supervisor was found in the alley with a bullet in his head behind a dumpster. A woman named Sue Bernecker was running against the election supervisor's uncle. His name was Nick Giambelluca, 70 years old councilman in Jefferson Parish. He would fall asleep at council meetings. Sue was real popular. Polls showed she couldn't lose. 41 years old, and and so on election night she loses, and she goes down after the election, and she videotapes the computers in the warehouse, and she pushes a button, and it votes for her. She can tell because there's a liquid crystal display about thigh high that no one would ever look at, and she didn't either until she scanned the machine with the camera, and then she pushed it four times. It voted for her. The fifth, sixth, seventh, and eighth, it voted for Nick Giambelluca. His nephew Anthony Giambelluca was found with a bullet in his head.
+And on December 3rd, this last primary, the primary is the twenty first, three weeks before the election. Supervisor was found in the alley with a bullet in his head behind a dumpster. A woman named Sue Bernecker was running against the election supervisor's uncle. His name was Nick Giambelluca, 70 years old councilman in Jefferson Parish. He would fall asleep at council meetings. Sue was real popular. Polls showed she couldn't lose. 41 years old, and so on election night she loses, and she goes down after the election, and she videotapes the computers in the warehouse, and she pushes a button, and it votes for her. She can tell because there's a liquid crystal display about thigh high that no one would ever look at, and she didn't either until she scanned the machine with the camera, and then she pushed it four times. It voted for her. The fifth, sixth, seventh, and eighth, it voted for Nick Giambelluca. His nephew Anthony Giambelluca was found with a bullet in his head.
 
 [01:36:52] Art Bell:  
 Well, you know,
@@ -2146,7 +2146,7 @@ Right.
 So tell them how to get it.
 
 [01:41:44] James Collier:  
-All right. The book is Votescam: The Stealing of America, and it's James and Kenneth Collier. You can go to your bookstore and they'll order it for you. If if not, you can call it a eight hundred number with your credit card. It's 1-800-888-9999. That's really easy to remember. Or Victoria House Press in New York City. It's in the phone book if you don't have a pencil.
+All right. The book is Votescam: The Stealing of America, and it's James and Kenneth Collier. You can go to your bookstore and they'll order it for you. If not, you can call it a eight hundred number with your credit card. It's 1-800-888-9999. That's really easy to remember. Or Victoria House Press in New York City. It's in the phone book if you don't have a pencil.
 
 Like Queen Victoria, Victoria House Press, and the book's 10 bucks and the tape is twenty. And you can only get the tape through Victoria House in New York City. Just send them a check. And the address is sixty seven Wall Street, sixty seven Wall Street, like where the money is, Suite two four one one, Suite twenty four eleven, and that's New York one triple zero five one zero zero zero five.
 

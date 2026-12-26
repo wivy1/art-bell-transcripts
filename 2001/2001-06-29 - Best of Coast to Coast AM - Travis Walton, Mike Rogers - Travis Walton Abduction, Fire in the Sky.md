@@ -515,7 +515,7 @@ Yeah, I just knew that we needed to look for him before the authorities were not
 Yeah.
 
 [00:29:21] Mike Rogers:  
-And and that was my feeling. So this was a discussion on the way back into town, and so by the time we got there, it was Ken Peterson that called, and the reason he called was because he was very firm. He was the guy in the movie that was even though they changed his name, he was depicted as the choir boy, the steadfast.
+And that was my feeling. So this was a discussion on the way back into town, and so by the time we got there, it was Ken Peterson that called, and the reason he called was because he was very firm. He was the guy in the movie that was even though they changed his name, he was depicted as the choir boy, the steadfast.
 
 [00:29:41] Art Bell:  
 The churchgoing fellow.
@@ -638,7 +638,7 @@ Well, in reality, he had actually had a sighting himself not too long before tha
 Sure,
 
 [00:36:07] Mike Rogers:  
-And it made it possible for them to go out and conduct a, a real search,
+And it made it possible for them to go out and conduct a real search,
 
 [00:36:11] Art Bell:  
 Which which they did. I guess the movie showed helicopters out.
@@ -1200,7 +1200,7 @@ Oh yeah, you know I just ran just as hard as I could down across the bridge. The
 Did you? Let me ask you, Travis. Did you know where you were when you regained consciousness and looked around? Did you recognize where you were?
 
 [01:10:05] Travis Walton:  
-Well, at first I didn't, but I figured out the stretch of road and the lights down there, where I must be. And and then ran down into the town. The closer I got, of course, the more I knew that it was the town.
+Well, at first I didn't, but I figured out the stretch of road and the lights down there, where I must be. And then ran down into the town. The closer I got, of course, the more I knew that it was the town.
 
 [01:10:19] Art Bell:  
 Sure.
@@ -1221,7 +1221,7 @@ Is that? But you did not.
 It was another brother-in-law.
 
 [01:10:38] Art Bell:  
-It was another brother-in-law, and he came and got you. In the movie, it showed your condition was terrible. I mean, you were all curled up and screaming, and and not not very with it. Is that right, or half right, or all Wrong?
+It was another brother-in-law, and he came and got you. In the movie, it showed your condition was terrible. I mean, you were all curled up and screaming, and not not very with it. Is that right, or half right, or all Wrong?
 
 [01:10:52] Travis Walton:  
 Yeah, that was basically how it was. I was dressed though. I thought it was the same night. I didn't realize how much time had gone by.
@@ -1557,7 +1557,7 @@ Married to Mike's sister?
 Yeah, we were dating at the time this happened.
 
 [01:31:20] Art Bell:  
-Right. And and so you got married, and until at least now, living happily ever after.
+Right. And so you got married, and until at least now, living happily ever after.
 
 [01:31:26] Travis Walton:  
 Yeah.
@@ -2006,7 +2006,7 @@ It wasn't either one. It was extremely hectic. I mean, much of what some of the 
 Sure.
 
 [01:59:35] Mike Rogers:  
-You know, you're out there in the woods, and the first time you've ever seen anything like this, especially at 100 feet away, you know, and then you see your friend get blasted by this thing, you know, and we had we couldn't we didn't know what to make of it. All we knew is it was horrifying, and we just we didn't know what the thing was. We didn't know what happened to Travis. We didn't know what was going to happen next. It was terrifying and and perplexing, and and our conversation was very agitated, and it took us quite a while, several minutes, for us to calm down and start becoming coherent enough to actually make sense with each other. And when we did, we were able to finally, you know, Kim I think brought it up first. One of us, me or Kim, that you know we left Travis back there. We need to go go back and get him. It looked like it hurt him. It could have killed him. And that that idea wasn't floating too well right there.
+You know, you're out there in the woods, and the first time you've ever seen anything like this, especially at 100 feet away, you know, and then you see your friend get blasted by this thing, you know, and we had we couldn't we didn't know what to make of it. All we knew is it was horrifying, and we just we didn't know what the thing was. We didn't know what happened to Travis. We didn't know what was going to happen next. It was terrifying and perplexing, and our conversation was very agitated, and it took us quite a while, several minutes, for us to calm down and start becoming coherent enough to actually make sense with each other. And when we did, we were able to finally, you know, Kim I think brought it up first. One of us, me or Kim, that you know we left Travis back there. We need to go go back and get him. It looked like it hurt him. It could have killed him. And that that idea wasn't floating too well right there.
 
 [02:00:26] Art Bell:  
 What kind of a boss were you? I mean, were you the absolute word of the group, the leader of the group, or sort of the loose leader of the group?
@@ -2365,7 +2365,7 @@ Yeah, and you know this hall curved sharply to the right, and so it was it actua
 All right you two hold on right there we'll pick it up right at that point we're headed to the bottom of the hour my guests Mike Rogers Travis Walton their movie was Fire in the Sky but more to the point they've got a book and we'll tell you how to get it their book is called Fire in the Sky the Walton Experience it's almost 400 pages and it's very very well documented as this entire case is.
 
 [02:27:21] Art Bell:  
-Back to my guests Travis Walton, Mike Rogers. Before we resume the story, in the corridor of the ship or whatever it was, I would like you all to know a couple of things. One, there is a web page up for Travis and and Mike, and the whole Fire in the Sky experience. Now I contacted my. quick draw web page master, Keith Rowland, and he has put in a link. So guess what, folks? You can go to my web page and just jump over to the Fire in the Sky web page. I suggest you go take a look. It is incredible. So it's `www.artbell.com`. That's `www.artbell.com`, and you will see a link there to be able to jump right over to the Fire in the Sky web page. In addition, the book, a comprehensive book with a lot of new information, which we are yet to get to, by the way, new information on the whole Fire in the Sky business is now available nationwide in your favorite bookstore. How do they get it, Mike?
+Back to my guests Travis Walton, Mike Rogers. Before we resume the story, in the corridor of the ship or whatever it was, I would like you all to know a couple of things. One, there is a web page up for Travis and Mike, and the whole Fire in the Sky experience. Now I contacted my. quick draw web page master, Keith Rowland, and he has put in a link. So guess what, folks? You can go to my web page and just jump over to the Fire in the Sky web page. I suggest you go take a look. It is incredible. So it's `www.artbell.com`. That's `www.artbell.com`, and you will see a link there to be able to jump right over to the Fire in the Sky web page. In addition, the book, a comprehensive book with a lot of new information, which we are yet to get to, by the way, new information on the whole Fire in the Sky business is now available nationwide in your favorite bookstore. How do they get it, Mike?
 
 [02:28:43] Mike Rogers:  
 Well, you can order direct. Some bookstores have it in stock. If they've already sold out or if they haven't got it yet, just ask the bookstores. Fire in the Sky, the Walton Experience. That's how to get it.
@@ -2558,7 +2558,7 @@ Down into the town. You know, I recognized the stretch of road. I saw some light
 Called your family. All right, Mike. At this point, when did you hear that? Guess what, Travis was back.
 
 [02:40:20] Mike Rogers:  
-I didn't hear it right away. They Travis's brother whisked him away and took him on down to Phoenix and got him away from the police and the media circus that was going on up up there, and and I was included in that group, not deliberately, but I didn't hear for a while, and I wasn't actually able to see him for three days or so after he was returned.
+I didn't hear it right away. They Travis's brother whisked him away and took him on down to Phoenix and got him away from the police and the media circus that was going on up up there, and I was included in that group, not deliberately, but I didn't hear for a while, and I wasn't actually able to see him for three days or so after he was returned.
 
 [02:40:42] Art Bell:  
 Well, you must have received word that Travis is back. We're off the hook, even though we passed the lie detector test. Thank God, no no dead body. My buddy's alive.

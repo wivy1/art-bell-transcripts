@@ -1728,7 +1728,7 @@ I was not in Pleiku, no.
 Okay.
 
 [02:00:08] Art Bell:  
-So unless unless we connected to Da Nang, I doubt it.
+So unless we connected to Da Nang, I doubt it.
 
 [02:00:12] Caller 12:  
 Well, I did go to Da Nang. I was a medic.

@@ -419,7 +419,7 @@ Exactly, exactly, and so the mind is a very, very powerful tool, and we can use 
 Are there many people in your field, or even any? And I certainly don't want names. Thanks. Who you would consider to be less than ethical in the way they practice?
 
 [00:42:07] Elaine Stevens:  
-Ah, I think that there are people who use hypnosis as a power tool, who who do not really communicate accurately how the tool works and does not explain to their client or subject that it is the subject's mind that is being worked with, with techniques that the hypnotist knows. And any changes that are effected, if, if you go to a hypnotist to stop smoking, the hypnotist it can't, it can't lock you in a closet and keep you there to keep you from smoking. The suggestions are planted in your mind, and you then act on those suggestions. So I think that I think the probably the thing that I see.
+Ah, I think that there are people who use hypnosis as a power tool, who who do not really communicate accurately how the tool works and does not explain to their client or subject that it is the subject's mind that is being worked with, with techniques that the hypnotist knows. And any changes that are effected, if you go to a hypnotist to stop smoking, the hypnotist it can't, it can't lock you in a closet and keep you there to keep you from smoking. The suggestions are planted in your mind, and you then act on those suggestions. So I think that I think the probably the thing that I see.
 
 [00:42:52] Art Bell:  
 But that that really does come down to making somebody do something they don't really want to do.

@@ -1010,7 +1010,7 @@ And we're talking about prophecy. My guest is Lori Toye, and she has had a visio
 Yes, I'm here.
 
 [01:08:46] Art Bell:  
-Hi. Hi. All right. Let's continue with the telephones if we can and see what people have to say. I notice Lori, some people are downright ticked off. They get either very threatened by what you're saying, or because because it clashes with their philosophy or their religion, they don't want to hear it.
+Hi. Hi. All right. Let's continue with the telephones if we can and see what people have to say. I notice Lori, some people are downright ticked off. They get either very threatened by what you're saying, or because it clashes with their philosophy or their religion, they don't want to hear it.
 
 [01:09:07] Lori Toye:  
 Well, one thing I've noticed about this information, it's like garlic. You know, you're walking down the street and you smell this fantastic restaurant, and either you're like turned off, you want nothing to do with it, get out of my space,

@@ -1008,7 +1008,7 @@ Getting there.
 Okay.
 
 [01:13:48] Edward A. Dames:  
-Plan C. The statement was made because there was a there's a postulate. How do we if if we can't get contact on their terms, whoever they are, who who own those phenomena, and I can sort and sift through some of that later. But if we can't elicit contact, then let's monkey with them since we're monkeys. And by that I mean, if if you're operating in this neck of the woods, whether you're transdimensional coming in from other dimensions, whether you're extragalactic coming in from another galaxy, could be anything. You have a base of operations in this parsec.
+Plan C. The statement was made because there was a there's a postulate. How do we if if we can't get contact on their terms, whoever they are, who who own those phenomena, and I can sort and sift through some of that later. But if we can't elicit contact, then let's monkey with them since we're monkeys. And by that I mean, if you're operating in this neck of the woods, whether you're transdimensional coming in from other dimensions, whether you're extragalactic coming in from another galaxy, could be anything. You have a base of operations in this parsec.
 
 [01:14:29] Art Bell:  
 Yes.
@@ -1230,7 +1230,7 @@ Okay, but the other reason is less known, and that is because it gives away or t
 Yeah.
 
 [01:34:20] Edward A. Dames:  
-Let's say, for instance, the U.S. had a a secret project to assassinate the leaders of the U.K. or Australia, and that we felt for some reason that we need to take out the prime ministers of those countries or the presidents of those countries. Now you wouldn't want history to know about that, would you?
+Let's say, for instance, the U.S. had a secret project to assassinate the leaders of the U.K. or Australia, and that we felt for some reason that we need to take out the prime ministers of those countries or the presidents of those countries. Now you wouldn't want history to know about that, would you?
 
 [01:34:41] Art Bell:  
 No, but I think it would be more likely France.

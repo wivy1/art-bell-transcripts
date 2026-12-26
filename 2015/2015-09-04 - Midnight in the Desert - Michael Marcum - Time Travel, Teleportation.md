@@ -932,7 +932,7 @@ For the big test.
 Yeah.
 
 [00:52:46] Art Bell:  
-I really wanted to come out there myself. And I've got to be honest with you, Mike. I, I thought you were dead for a long time. I.
+I really wanted to come out there myself. And I've got to be honest with you, Mike. I thought you were dead for a long time. I.
 
 [00:52:57] Michael Marcum:  
 You know what? I bet, I bet, I bet the people that donated to once I ended up disappearing. But we're getting ahead of ourselves, I think.
@@ -1157,7 +1157,7 @@ A cherry picker. So here you are on a cherry picker, and you got to figure out h
 Yep, I ended up just crawling on top of the bucket. So.
 
 [01:08:30] Art Bell:  
-Yeah. And and how long did you sit there and think about it before you jumped?
+Yeah. And how long did you sit there and think about it before you jumped?
 
 [01:08:35] Michael Marcum:  
 Well, that's the thing. I figured if I'd think about too long, I'm going to chicken out here. I mean, normally, like at the like I said, I had almost infinite risk tolerance at the time. I mean, somebody dare me to do something, no matter what it was, I'd probably do it.
@@ -1169,7 +1169,7 @@ So.
 I mean, a lot of 20-year-olds are like that. So.
 
 [01:08:53] Art Bell:  
-They are. And and a lot of them never make thirty.
+They are. And a lot of them never make thirty.
 
 [01:08:56] Michael Marcum:  
 Yeah. But ended up, I don't know. I guess I thought of it about a minute or two. Basically, I made sure everybody made sure the camera is ready. Because, like I said, if I had thought about it too much, I would have said, "Okay, this is dumb. I'm, I'm, I'm not doing it."
@@ -1406,7 +1406,7 @@ Well, basically, eventually, I'm going to try to rebuild that thing and test and
 If you build again, and I have this really strong feeling that you will, would you build to a even larger scale? Would you, in other words, attempt to prove to the scientific community what you say is true, or what would your objective be if you build again?
 
 [01:27:03] Michael Marcum:  
-Well, that was basically keep in mind when this when everything when I said everything's gone, even my documentation for this thing, I don't know what happened to it. So, which kind of I mean, even the time machine itself. If I still had all my notes and stuff from, right? Basically, I could say okay, here. Basically, I could give it to the world, say here's what I did. Repeat it. So, I mean, if if you can't repeat it, it's the whole thing is kind of useless.
+Well, that was basically keep in mind when this when everything when I said everything's gone, even my documentation for this thing, I don't know what happened to it. So, which kind of I mean, even the time machine itself. If I still had all my notes and stuff from, right? Basically, I could say okay, here. Basically, I could give it to the world, say here's what I did. Repeat it. So, I mean, if you can't repeat it, it's the whole thing is kind of useless.
 
 [01:27:30] Art Bell:  
 So, well, not really, not useless, but it would be wonderful to be able to document this. There have been some physicists, theoretical physicists, for example, that commented in the article that we have up on the website about you and about everything that occurred, and they didn't feel like you traveled in time, but they didn't know what happened on the other hand either.
@@ -1725,7 +1725,7 @@ If we have a publisher who would like to do this, how about I have them contact 
 Yeah.
 
 [01:52:24] Art Bell:  
-Right. And and maybe you should make a book deal, Mike.
+Right. And maybe you should make a book deal, Mike.
 
 [01:52:30] Michael Marcum:  
 Somebody. Yeah, I mean, if somebody else is going to write it, I mean, I could write all the technical, basically the meat and potatoes of it, and they can more or less do the rest.

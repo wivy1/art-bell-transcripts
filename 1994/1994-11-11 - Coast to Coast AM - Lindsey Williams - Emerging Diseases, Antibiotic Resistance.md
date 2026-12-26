@@ -1576,7 +1576,7 @@ Well, you're not saying anything at all of value. I'm going to keep waiting. I k
 Well, okay. I hear someone calling in from - sending a fax in from Portland. They - what they do is make a reference to the swine flu, which is a reference to the CIA putting a carcinogen in the pigs, so that -
 
 [02:02:22] Art Bell:  
-Goodbye. Lindsey, that wasn't worth dealing with any further. If you had legitimate criticism, you know we're here to take that, and I allow it because this is an open forum. But that was just so much absolute baloney. I have nowhere. I, I have no idea where the guy was going.
+Goodbye. Lindsey, that wasn't worth dealing with any further. If you had legitimate criticism, you know we're here to take that, and I allow it because this is an open forum. But that was just so much absolute baloney. I have nowhere. I have no idea where the guy was going.
 
 [02:02:38] Lindsey Williams:  
 Now, may I give one?

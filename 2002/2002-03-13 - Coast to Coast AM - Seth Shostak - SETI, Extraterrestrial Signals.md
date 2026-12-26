@@ -1365,7 +1365,7 @@ Would the show be ending?
 Yeah, that's right. Would you have to go?
 
 [01:53:31] Seth Shostak:  
-I don't think so. Curious as that sounds, it's because it's going to begin very sort of simply, very slowly, right? If if we get a signal, suppose we got the real signal. Suppose that happened in the next 10 minutes.
+I don't think so. Curious as that sounds, it's because it's going to begin very sort of simply, very slowly, right? If we get a signal, suppose we got the real signal. Suppose that happened in the next 10 minutes.
 
 [01:53:48] Art Bell:  
 Yes, suppose. What would happen?
@@ -1515,7 +1515,7 @@ Yep.
 Why would it not apply to what you're doing?
 
 [02:02:44] Seth Shostak:  
-Well, I think it's kind of the nature of evidence. I mean, if if something happens in you know on somebody's ranch in New Mexico and you somehow scoop up all the evidence and cart it away, right? Then maybe you could keep that secret. I mean, I don't think that aliens have been kept secret from Roswell, but that's my opinion, and I know other people don't agree. But I mean, I admit that it's possible that if you scoop up all that evidence and bury it somewhere, maybe nobody would ever know. But if you're talking about finding a signal in space, as we've already talked about tonight, the way you would prove that it was truly ET is you'd call up some other observatory, and you'd have them listen. So now you know there's staff at two observatories that know about this signal, and that second observatory, by the way, might not even be in the United States. In fact, it probably wouldn't be. So you know.
+Well, I think it's kind of the nature of evidence. I mean, if something happens in you know on somebody's ranch in New Mexico and you somehow scoop up all the evidence and cart it away, right? Then maybe you could keep that secret. I mean, I don't think that aliens have been kept secret from Roswell, but that's my opinion, and I know other people don't agree. But I mean, I admit that it's possible that if you scoop up all that evidence and bury it somewhere, maybe nobody would ever know. But if you're talking about finding a signal in space, as we've already talked about tonight, the way you would prove that it was truly ET is you'd call up some other observatory, and you'd have them listen. So now you know there's staff at two observatories that know about this signal, and that second observatory, by the way, might not even be in the United States. In fact, it probably wouldn't be. So you know.
 
 [02:03:33] Art Bell:  
 So they might talk.

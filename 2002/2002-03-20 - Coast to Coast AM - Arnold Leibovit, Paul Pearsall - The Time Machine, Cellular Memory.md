@@ -779,7 +779,7 @@ You're kidding.
 The first one when they had this book come out. You know how authors push for it, to get on shows and they want a PR. My concern is to get this data out. And Gary Schwartz and I published this article more than two years ago, and now just now some of the media is picking this up.
 
 [01:00:52] Art Bell:  
-But I mean, this is the great America. This is the place that everybody comes when they're really sick. You know, as a last ditch effort, they fly if they can afford it. They fly to America and they go to the very best. And and so how can this be?
+But I mean, this is the great America. This is the place that everybody comes when they're really sick. You know, as a last ditch effort, they fly if they can afford it. They fly to America and they go to the very best. And so how can this be?
 
 [01:01:10] Paul Pearsall:  
 Well, I'm afraid we can talk. That's be a whole other show. The status of medicine in the United States because it's really a very mechanical approach in medicine. And you know, even with all the modern medical marvels, we can only explain 46% of the variance. That is to say, modern medicine only knows 46% of why a person gets cancer, why they get a heart attack, I just lectured at a medical school the other day, and I pointed out you do realize, don't you, that more than half the people who have a heart attack have none of the heart attack risk factors. What is that?

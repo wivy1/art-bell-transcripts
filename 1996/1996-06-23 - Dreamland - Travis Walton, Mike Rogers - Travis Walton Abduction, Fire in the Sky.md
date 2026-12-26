@@ -353,7 +353,7 @@ The point is, is that they couldn't find his tracks anywhere in any of the roads
 Well, now what was his attitude? You said it was sheriff. Now look, you know, our buddy Travis ran out. He got under this flying saucer and it zapped him. That automatically sounds a little suspicious.
 
 [00:25:07] Mike Rogers:  
-Well, the other two fellows there, the other two policemen, didn't believe it at all, and they don't to this day, I don't think. But the sheriff, it turned out, had had some sort of an encounter himself some time before this, and and although he'd never been abducted or anything like that, never even really told us exactly what had happened to him. Something had happened to him some time previous to this that made him somewhat open-minded, but he was pretty sharp anyway. He, you know, he he at least took it serious to the extent that he conducted a search and didn't just say, "Ah, you guys leave me alone." You know.
+Well, the other two fellows there, the other two policemen, didn't believe it at all, and they don't to this day, I don't think. But the sheriff, it turned out, had had some sort of an encounter himself some time before this, and although he'd never been abducted or anything like that, never even really told us exactly what had happened to him. Something had happened to him some time previous to this that made him somewhat open-minded, but he was pretty sharp anyway. He, you know, he he at least took it serious to the extent that he conducted a search and didn't just say, "Ah, you guys leave me alone." You know.
 
 [00:25:43] Travis Walton:  
 Well, they said they could see, you know, the shock and the emotion in these guys' faces. You know, one of the guys was still crying, so they figured something really bad had happened, but maybe not quite what was being said.
@@ -1004,7 +1004,7 @@ Yeah.
 That'd be the thing of nightmare for me.
 
 [01:08:58] Travis Walton:  
-Yeah. Yeah. You know, basically, you know, I would die if they continued any further. And my brother told me, you know, he advised me not to not to mess with it. And and I haven't.
+Yeah. Yeah. You know, basically, you know, I would die if they continued any further. And my brother told me, you know, he advised me not to not to mess with it. And I haven't.
 
 [01:09:08] Mike Rogers:  
 And there have been people that tried to get him to, myself included, but he just doesn't. He's very, very reluctant.
@@ -1037,7 +1037,7 @@ Oh yeah. As a matter of fact, are you talking about the newly discovered physica
 Yes, sir.
 
 [01:10:15] Mike Rogers:  
-Yeah. In '93, right before the movie came out, they the Paramount sent a bunch of film crews, various people, Hard Copy, Entertainment Tonight, and the like. One of which went out on snowcats in the middle of the winter. There's two and a half foot of snow, or so. And I think it was Entertainment Tonight. And and when we got to the site, it didn't look like the site. I mean, this was a clearing. By clearing, it was specifically it was a clearing in large timber. It had a few small trees, you know, very short and like jack pines, scattered throughout the opening. But basically, it was a clearing except for that. When we went back there, you know, we recognized the road. I mean, the road's even labeled and and it's very recognizable. We've been there many times, especially way back many many years ago. I hadn't been there in several years until then. And this clearing no longer existed due to the fact that these small trees that were in the middle of the opening had grown tremendously, almost to the size of the larger trees around it.
+Yeah. In '93, right before the movie came out, they the Paramount sent a bunch of film crews, various people, Hard Copy, Entertainment Tonight, and the like. One of which went out on snowcats in the middle of the winter. There's two and a half foot of snow, or so. And I think it was Entertainment Tonight. And when we got to the site, it didn't look like the site. I mean, this was a clearing. By clearing, it was specifically it was a clearing in large timber. It had a few small trees, you know, very short and like jack pines, scattered throughout the opening. But basically, it was a clearing except for that. When we went back there, you know, we recognized the road. I mean, the road's even labeled and it's very recognizable. We've been there many times, especially way back many many years ago. I hadn't been there in several years until then. And this clearing no longer existed due to the fact that these small trees that were in the middle of the opening had grown tremendously, almost to the size of the larger trees around it.
 
 [01:11:18] Art Bell:  
 Wow!

@@ -647,7 +647,7 @@ Well, a fault line that is ready to fail doesn't need much to nudge it into acti
 That's right.
 
 [00:38:15] Jim Berkland:  
-It doesn't take much. If if you had a dump truck with the sand in there filled up at the angle of repose, about 34 degrees, and it's all tilted up, but it isn't sliding yet, and say a fellow on a motorcycle hits it from the side, it disturbs the equilibrium there, and it will cause that whole mass to start to slide out of the truck, even though it wasn't the movement wasn't in the direction of the tilt of the sand, the maximum slope.
+It doesn't take much. If you had a dump truck with the sand in there filled up at the angle of repose, about 34 degrees, and it's all tilted up, but it isn't sliding yet, and say a fellow on a motorcycle hits it from the side, it disturbs the equilibrium there, and it will cause that whole mass to start to slide out of the truck, even though it wasn't the movement wasn't in the direction of the tilt of the sand, the maximum slope.
 
 [00:38:44] Art Bell:  
 Well, I've heard a lot of talk lately about scientists wanting to put explosives in fault lines.
@@ -963,7 +963,7 @@ Yes. Well, I have a feeling the fax here, unsigned, other than a real geologist 
 Well, I'm a fellow in the Geological Society of America. I've been a member since 1959, and I am a member of the Seismological Society of America, the Earthquake Engineering Research Institute, the Pacific, the Peninsula Geological Society, the American Association for the Advancement of Science, and I founded the Saber Society, which was a inner. professional group. I operated for about 18 years here, based at San Jose State University. I take my science very seriously, and I find that if you close your mind, you're no longer a scientist.
 
 [01:05:07] Art Bell:  
-Well, there's a lot of closed minds in the scientific community because there's a lot of careers and theorems and so forth that are at stake. You know, complete changes, really, a paradigm changes, and and people just don't want to give up their careers.
+Well, there's a lot of closed minds in the scientific community because there's a lot of careers and theorems and so forth that are at stake. You know, complete changes, really, a paradigm changes, and people just don't want to give up their careers.
 
 [01:05:24] Jim Berkland:  
 Well, let me read my first paragraph of my last newsletter. Hello, folks. With this July issue, we have wrapped up six and a half years of unique communication in matters seismic. You get the information straight from my head and hands, without any attempts at obfuscation, double talk, or interference from what I call the ego sphere—that world-encompassing band of arrogant static from high science, where initiative is stifled, cronyism is encouraged, and facts are fudged in the interest of protecting budgets or behind.
@@ -3001,7 +3001,7 @@ Well, it's a clue. We would add it to the others. Now the sea lions have been ge
 Yes.
 
 [03:01:25] Jim Berkland:  
-And now that that's happened down in Monterey, where they're becoming quite a hazard. So it may be that some of these emboldened sea lions have worked their way further south. But I had a call. A lady was in Mexico, and she heard at the beach, and just sunning herself by Acapulco, and heard somebody yell "Tiburón, Tiburón!" They look and they saw this dorsal fin, and it was a lone dolphin that came into this little shallow water. And a Mexican youth went over and and went up to it and grabbed it by the fin and swam around with it, and everybody was taking pictures. And it reared up out of the water and let out the most plaintive bleat. And they all were wondering about this when this seven magnitude quake came rolling through.
+And now that that's happened down in Monterey, where they're becoming quite a hazard. So it may be that some of these emboldened sea lions have worked their way further south. But I had a call. A lady was in Mexico, and she heard at the beach, and just sunning herself by Acapulco, and heard somebody yell "Tiburón, Tiburón!" They look and they saw this dorsal fin, and it was a lone dolphin that came into this little shallow water. And a Mexican youth went over and went up to it and grabbed it by the fin and swam around with it, and everybody was taking pictures. And it reared up out of the water and let out the most plaintive bleat. And they all were wondering about this when this seven magnitude quake came rolling through.
 
 [03:02:09] Art Bell:  
 Uh huh. So the answer is maybe.

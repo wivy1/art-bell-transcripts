@@ -352,7 +352,7 @@ But I have custody of my kids, and they live with me now.
 Believe me, I understand obsessive behaviour.
 
 [00:29:01] David John Oates:  
-Yes, I'm sure. So, so I found from as early as four months, but the very first word I heard on my kids was where we were at a friend's house playing a game of Trivial Pursuit, and the kids have been crying for 10 minutes or so, and they hadn't been attended to, and and then there was one particular cry that just prompted our attention. And when I later reversed that, it said "mummy," and that was the very first reverse word I heard on my children. And I'm sure a lot of parents that are listening to your program tonight can remember. There's those specific cries from the children that seem to pierce the seem to pierce the pierce the heart. There's one cry that will get your attention, one cry that won't.
+Yes, I'm sure. So, so I found from as early as four months, but the very first word I heard on my kids was where we were at a friend's house playing a game of Trivial Pursuit, and the kids have been crying for 10 minutes or so, and they hadn't been attended to, and then there was one particular cry that just prompted our attention. And when I later reversed that, it said "mummy," and that was the very first reverse word I heard on my children. And I'm sure a lot of parents that are listening to your program tonight can remember. There's those specific cries from the children that seem to pierce the seem to pierce the pierce the heart. There's one cry that will get your attention, one cry that won't.
 
 [00:29:48] Art Bell:  
 That's right.
@@ -2235,7 +2235,7 @@ Yeah.
 And so it's kind of like an adult lifetime work for you, really.
 
 [01:50:08] David John Oates:  
-Oh, it really has been. Yeah, it really has. It's occupied my most of my adult life. It's been said to me by many people. You know, it really no one else could have. It needed one person to be totally committed and dedicated to this to pull it off. You know, and and a lot of people have said that to me. And that's you know that's what I did. I'm a just I'm really just a normal everyday Aussie. I really am, and I got obsessed with it. You know.
+Oh, it really has been. Yeah, it really has. It's occupied my most of my adult life. It's been said to me by many people. You know, it really no one else could have. It needed one person to be totally committed and dedicated to this to pull it off. You know, and a lot of people have said that to me. And that's you know that's what I did. I'm a just I'm really just a normal everyday Aussie. I really am, and I got obsessed with it. You know.
 
 [01:50:39] Art Bell:  
 Well, I was going to say that. I was about to bring up that word obsession.

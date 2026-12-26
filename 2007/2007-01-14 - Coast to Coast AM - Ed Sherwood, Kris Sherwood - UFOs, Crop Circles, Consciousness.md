@@ -1291,7 +1291,7 @@ Ah, I've, I, I, yes, I would, and I would say yes. No, it's a great thought. You
 All right, Greg. Thank you very much. I think so too. We've done so much lately on consciousness, intent, and all the rest of it. And when you get folks like we just had on the air, who sit and meditate, trying to cause these things to appear in the sky, then see them, and to be fair, photograph them as well, and you've got to wonder if possibly they're not the ones producing the apparitions. We'll be right back. JC, if you're out there, meow. Makes me think of my cats on their way back on the eighteenth. Boy, we can't wait to see their furry little faces again. We will be right back. All right, back to the you name it. We'll talk about it. Line first-time caller line. Stephen, you're on the air.
 
 [02:15:38] Caller 18 (Stephen):  
-Hi, Art. I've been listening to you for quite a few years. First time called. Yes, sir. I want to talk about hypnosis. and the process of hypnosis. I remember listening to Dr. David Jacobs on December 15th and Ann Druffel last night, and and how they're able to get people to recall different events by putting them under hypnosis. I wonder if you've ever done a show about hypnosis because
+Hi, Art. I've been listening to you for quite a few years. First time called. Yes, sir. I want to talk about hypnosis. and the process of hypnosis. I remember listening to Dr. David Jacobs on December 15th and Ann Druffel last night, and how they're able to get people to recall different events by putting them under hypnosis. I wonder if you've ever done a show about hypnosis because
 
 [02:16:02] Art Bell:  
 I certainly have. Yes,

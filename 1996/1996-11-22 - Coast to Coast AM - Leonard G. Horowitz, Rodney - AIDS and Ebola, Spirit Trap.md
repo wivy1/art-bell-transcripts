@@ -3825,7 +3825,7 @@ There's always the unknown. Fear of the unknown.
 Yeah, that's exactly right. All right. Well, it's just a manifestation that is similar to you. You're a spirit being.
 
 [03:02:51] Art Bell:  
-And what would you say if, if he flipped the switch and tomorrow you read in the paper there in Arkansas about Rodney's house burning down?
+And what would you say if he flipped the switch and tomorrow you read in the paper there in Arkansas about Rodney's house burning down?
 
 [03:02:58] Caller 29 (Ken):  
 Well, I'd come up and help him. I sure would.

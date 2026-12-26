@@ -1268,7 +1268,7 @@ You know what? There are some copies out there.
 Are there?
 
 [01:28:53] Richard Roeper:  
-Most of them were caught before. You know, they're in the stores, but hadn't been sold or rented out yet. But you know, again, you go on the internet, you go on somewhere like eBay, and you'll you can find bootleg copies, if you will, of the the original Rescuers with the image in it.
+Most of them were caught before. You know, they're in the stores, but hadn't been sold or rented out yet. But you know, again, you go on the internet, you go on somewhere like eBay, and you'll you can find bootleg copies, if you will, of the original Rescuers with the image in it.
 
 [01:29:09] Art Bell:  
 But you think the other ones with the subliminal sex messages and the The extra parts on Robert on the Rabbit and so forth. What about those?
@@ -1634,7 +1634,7 @@ Now I believe you actually have hit on one that Richard wrote about.
 Yeah, really.
 
 [01:47:30] Richard Roeper:  
-Yeah, that's a good one. The Love Rollercoaster Death Scream, which actually is also mentioned in the movie Urban Legend. One of the characters is telling a girl this story, and the the funky hit from the '70s, Love Rollercoaster, does have this very eerie, high pitched scream at one point on it. And the rumor, you know, these things get so detailed. It was supposedly the woman who actually appears on the cover of the album, dripping in honey, and she supposedly had suffered some burns from from the modeling session, and she was so mad that she showed up enraged and showed up at the studio, wielding a knife, and then was disarmed and stabbed to death herself by the manager of the group. And they they loved the sound of her death so much they supposedly put it on the song. And of course, none of this is true.
+Yeah, that's a good one. The Love Rollercoaster Death Scream, which actually is also mentioned in the movie Urban Legend. One of the characters is telling a girl this story, and the funky hit from the '70s, Love Rollercoaster, does have this very eerie, high pitched scream at one point on it. And the rumor, you know, these things get so detailed. It was supposedly the woman who actually appears on the cover of the album, dripping in honey, and she supposedly had suffered some burns from from the modeling session, and she was so mad that she showed up enraged and showed up at the studio, wielding a knife, and then was disarmed and stabbed to death herself by the manager of the group. And they they loved the sound of her death so much they supposedly put it on the song. And of course, none of this is true.
 
 [01:48:14] Caller 5 (Charles):  
 Oh, it's not true.
@@ -2373,7 +2373,7 @@ Oh, it's amazing that you would talk about orbs because a guest of mine, Peter D
 Oh, Art, in '92, I seen an orb very close, and this I want to call it a cloud, but it looked like a fake cloud. It's kind of a dirty cloud, and was oscillating so fast back and forth. I could see the trails of it. It was moving so quick in the sun. It was only maybe four, five, six telephone poles high. We stacked telephone poles on end to end.
 
 [02:20:29] Art Bell:  
-Yeah, yeah. And and so, when are you going back next? For everybody out there who might want to connect with you in the middle of nowhere.
+Yeah, yeah. And so, when are you going back next? For everybody out there who might want to connect with you in the middle of nowhere.
 
 [02:20:38] Chad Martin:  
 I will be going back with possibly within two weeks. Within side of two weeks, yes. I'm going to try to bust my butt at work and get some money together and pay a few bills and then take off.

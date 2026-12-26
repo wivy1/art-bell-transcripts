@@ -2430,7 +2430,7 @@ Yeah,
 He should have known better. Not only is he a blight to hunters, but he's also a blight to Vietnam veterans. He casts the image: the Vietnam veterans are killers, and that's what he did. Oh, for heaven's
 
 [02:18:16] Art Bell:  
-Sakes! All right, enough. Thank you. I was in Vietnam. That's a bunch of crap. He did not. He did not cast some sort of shadow of all Vietnam vets as killers. That's ridiculous. Look, I'm not a hunter. I don't kill things. But that statement is just asinine, and that kind of makes me angry. If you want to know the truth, look. Whatever else you may think of the story, I can easily understand that somebody may have regrets over this. Can't you understand that? Don't you think that you might, if you did such a thing, have regrets about what you did? And the approach that you just came on with that kind of made me angry. I I didn't get that out of it at all. And now I think that your objection to the story is more of one based on some sort of moral judgment that you've made, or perhaps some some guilt that you feel yourself that that tweaked in you. First-time caller line, you're on the air. Hello.
+Sakes! All right, enough. Thank you. I was in Vietnam. That's a bunch of crap. He did not. He did not cast some sort of shadow of all Vietnam vets as killers. That's ridiculous. Look, I'm not a hunter. I don't kill things. But that statement is just asinine, and that kind of makes me angry. If you want to know the truth, look. Whatever else you may think of the story, I can easily understand that somebody may have regrets over this. Can't you understand that? Don't you think that you might, if you did such a thing, have regrets about what you did? And the approach that you just came on with that kind of made me angry. I didn't get that out of it at all. And now I think that your objection to the story is more of one based on some sort of moral judgment that you've made, or perhaps some some guilt that you feel yourself that that tweaked in you. First-time caller line, you're on the air. Hello.
 
 [02:19:32] Caller 37:  
 Hi, Art.
@@ -3095,7 +3095,7 @@ And you've heard those sounds made then?
 At various times.
 
 [02:58:09] Art Bell:  
-Well, I'll tell you. I can only tell you this: if I heard that sound, I would be gone, gone, gone. I, I don't have the apparent, what would be the word, guts of a lot of hunters. You know, to stand there with this high caliber gun and plug away at something, it would just scare the, you know, what out of me. Very simply, that sound is just-it's one of the most horrible sounds. Let me see if I've got that one queued up. Yeah, listen to this. My guest Sunday said yes, that that he believes is the absolute legitimate sound of a Bigfoot. For what it's worth, first-time caller line, you're on the air. Hi.
+Well, I'll tell you. I can only tell you this: if I heard that sound, I would be gone, gone, gone. I don't have the apparent, what would be the word, guts of a lot of hunters. You know, to stand there with this high caliber gun and plug away at something, it would just scare the, you know, what out of me. Very simply, that sound is just-it's one of the most horrible sounds. Let me see if I've got that one queued up. Yeah, listen to this. My guest Sunday said yes, that that he believes is the absolute legitimate sound of a Bigfoot. For what it's worth, first-time caller line, you're on the air. Hi.
 
 [02:59:10] Caller 48 (Pam):  
 Good morning.

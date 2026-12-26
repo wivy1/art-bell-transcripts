@@ -2195,7 +2195,7 @@ Kind of chilling in a way.
 But I also had a comment about Major Dames when he was on. You know, I've heard a lot of talk about the old the silent government. Kind of get a little bit of a glimpse into the possibility that it really exists. You know, when he was talking about, you know, the president not.
 
 [03:10:40] Art Bell:  
-Oh, I, I think it exists, all right. Listen, I'm sorry, I've got to leave you so quickly. We're headed toward the bottom of the hour. I really want to complain about these new cellular phones. I've got one, and if I'm in an area where it's digital, it'll sound just like that phone did. Now, I don't consider this an advance in technology at all. I think they sound like crap. What's the matter with these people? Down with digital, back with what we had. Good, straight old AM or FM modulation. This digital stuff—they just don't have it together yet. We'll be right back.
+Oh, I think it exists, all right. Listen, I'm sorry, I've got to leave you so quickly. We're headed toward the bottom of the hour. I really want to complain about these new cellular phones. I've got one, and if I'm in an area where it's digital, it'll sound just like that phone did. Now, I don't consider this an advance in technology at all. I think they sound like crap. What's the matter with these people? Down with digital, back with what we had. Good, straight old AM or FM modulation. This digital stuff—they just don't have it together yet. We'll be right back.
 
 [03:12:11] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the wildcard line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.

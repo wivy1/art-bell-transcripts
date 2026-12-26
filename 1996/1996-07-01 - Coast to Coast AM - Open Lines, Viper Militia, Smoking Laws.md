@@ -50,7 +50,7 @@ I know.
 Also blends into the problem.
 
 [00:26:15] Art Bell:  
-That's part of it. It is part of it. I mean, there have been the Larry Nichols and people like that who have been on battering, battering, battering, battering, with seemingly important, big breaking stories that go absolutely nowhere. And after a while, the American people get sort of glassy-eyed, and and they get filled to the brim, and they just can't take anymore. And so, when something finally comes along that really does count, they go, "Oh..."
+That's part of it. It is part of it. I mean, there have been the Larry Nichols and people like that who have been on battering, battering, battering, battering, with seemingly important, big breaking stories that go absolutely nowhere. And after a while, the American people get sort of glassy-eyed, and they get filled to the brim, and they just can't take anymore. And so, when something finally comes along that really does count, they go, "Oh..."
 
 [00:26:46] Caller 1 (Ron):  
 Well, I agree. But it's a known fact even today that the registered Democrats outnumber the registered Republicans, and with the majority of the people out there being registered Democrats, and you have this constant pounding. It's kind of a us against them kind of scenario.
@@ -396,7 +396,7 @@ He's reflecting our state of being, our state of conscience.
 I think so.
 
 [00:46:12] Caller 6:  
-I agree with you. Real quickly, the militia arrests. I mean, if these guys are criminals, then they deserve behind bars. But I think it's just a state of moral outrage of the United States now, such as seeing 92 people at Waco killed the way they were, and Ruby Ridge. I mean, people are just simply outraged, and there was no criminal charges filed. Nobody, nobody was convicted of anything. It remains unpunished, and and it's is just it sticks in the craw of people, and they can't get over it. Am I justifying what they're thinking about doing? Not at all, or not at all. The last thing we need is bullets flying in the street. But my goodness, when is someone in the helm going to take responsibility for travesties like that?
+I agree with you. Real quickly, the militia arrests. I mean, if these guys are criminals, then they deserve behind bars. But I think it's just a state of moral outrage of the United States now, such as seeing 92 people at Waco killed the way they were, and Ruby Ridge. I mean, people are just simply outraged, and there was no criminal charges filed. Nobody, nobody was convicted of anything. It remains unpunished, and it's is just it sticks in the craw of people, and they can't get over it. Am I justifying what they're thinking about doing? Not at all, or not at all. The last thing we need is bullets flying in the street. But my goodness, when is someone in the helm going to take responsibility for travesties like that?
 
 [00:47:06] Art Bell:  
 All right, I appreciate your call with regard to Waco. I agree, Ruby Ridge. There has been some action, and I still think there will be. Yeah, I this thing down in Arizona. That's bad. Just a group, a militia group called the Viper Militia. We're going to blow up buildings, kill people. ATF, FBI, IRS, INS, Social Security, National Guard. They were going to target all of those. They had explosives, the ever-present ammonium nitrate, 400 pounds, automatic weapons, in other words, machine guns, that kind of thing. What kind of country do you folks want? You want a country that is like living in Bosnia, where you've got to when you go down the street, you got to run, you got to try to get what cover you can so you don't get shot. Could it happen here? Yep, could. East of the Rockies, you're on the air. Good morning.
@@ -582,7 +582,7 @@ I think it may be part of one of these aircraft, like the stealth.
 Well, I don't-I don't know about stealth, but I suspect it's possible that one of these new generation craft that can go 15 times the speed of sound or whatever it is, it might be one of those, sir.
 
 [00:54:10] Caller 9:  
-Yes, sir. And I believe it's something that is not easily detected by radar and and X-rays because bismuth is used in making shot for waterfowl hunting because it's nontoxic.
+Yes, sir. And I believe it's something that is not easily detected by radar and X-rays because bismuth is used in making shot for waterfowl hunting because it's nontoxic.
 
 [00:54:30] Art Bell:  
 I know that it is next to lead on the elemental scale. That's correct.

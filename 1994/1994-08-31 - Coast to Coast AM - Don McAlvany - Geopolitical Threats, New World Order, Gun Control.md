@@ -223,7 +223,7 @@ It is, it is beyond bizarre that we're doing this, and I think you know it's par
 But the point is, do you, do our listeners, do you, or do I want to have our sons and daughters give their blood and spill their blood on the shores of Haiti to install a Marxist dictatorship in a country that that we have no business, we have no national security interest there? It is a downtrodden, probably the poorest country in the world with AIDS and everything else. What in the world are we invading Haiti for?
 
 [00:26:48] Art Bell:  
-I don't know. And Don, I've thought about this. If if I were Sadrists and I looked at Clinton and I looked at what Clinton's done so far, and I looked at Somalia and how he behaved when he got hurt in Somalia, I would dispense a bunch of people with automatic weapons throughout Port-au-Prince and up into the hills, and I would start a war of attrition and terrorism against USGIs once they hit the island.
+I don't know. And Don, I've thought about this. If I were Sadrists and I looked at Clinton and I looked at what Clinton's done so far, and I looked at Somalia and how he behaved when he got hurt in Somalia, I would dispense a bunch of people with automatic weapons throughout Port-au-Prince and up into the hills, and I would start a war of attrition and terrorism against USGIs once they hit the island.
 
 [00:27:13] Don McAlvany:  
 And I think that's exactly what he will do. And I think it's going to be like Somalia, where we find out there's a lot more resistance than we think, and they're going to start drawing our blood. Exactly, and then eventually we'll move the United Nations in to try to operate the island and the country and so forth.

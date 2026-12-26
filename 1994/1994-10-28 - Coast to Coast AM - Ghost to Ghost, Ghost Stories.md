@@ -961,7 +961,7 @@ Well, I'm in Denver, Art. I can't listen that late on Sundays here.
 No, I understand. Go right ahead. Okay.
 
 [01:09:02] Caller 14:  
-Well, I don't know how scary this is, but it's true. One night I was sleeping and I I woke up to, to find myself- you talk about feeling a presence, and it wasn't a divine presence, but it felt kind of ominous to me. In fact, I was kind of frightened, but I felt like a weight on top of my body, and I started feeling myself spinning on the bed, which, like I said, it did frighten me, and I wasn't having any of it, so I started. Not that I'm particularly, well, I am religious, but anyway, I started reciting the Lord's Prayer, but it wasn't having any effect, and I said to myself, "Well, geez, what a good this does, you know." And-
+Well, I don't know how scary this is, but it's true. One night I was sleeping and I woke up to, to find myself- you talk about feeling a presence, and it wasn't a divine presence, but it felt kind of ominous to me. In fact, I was kind of frightened, but I felt like a weight on top of my body, and I started feeling myself spinning on the bed, which, like I said, it did frighten me, and I wasn't having any of it, so I started. Not that I'm particularly, well, I am religious, but anyway, I started reciting the Lord's Prayer, but it wasn't having any effect, and I said to myself, "Well, geez, what a good this does, you know." And-
 
 [01:09:52] Art Bell:  
 Oh, ye of little faith! Tempted to say. In other words, you tried the Lord's Prayer once, and when the weight was still-
@@ -1939,7 +1939,7 @@ I was- I- I had just come home from work. It was probably around ten. So it was-
 Okay. Yeah. Well, I- my room is about 16 feet from the garage door. And that's from the inside. And I was just getting ready to go to bed, and I heard something- a loud crash in the garage. And I went out there, and we had a workbench out there.
 
 [02:13:28] Caller 28:  
-I- I turned on the light, and there was my cat sitting on the workbench. It had knocked over a can of gasoline, and apparently it drank some.
+I turned on the light, and there was my cat sitting on the workbench. It had knocked over a can of gasoline, and apparently it drank some.
 
 [02:13:37] Art Bell:  
 Okay. Oh boy.
@@ -1960,7 +1960,7 @@ No.
 No. No.
 
 [02:14:01] Caller 28:  
-The- the cat- the cat was screaming at the top of its lungs, and the next thing I know, it heads straight for me, and, you know, I- I had no alternative. I shut the door. So the next thing I hear is like a scraping along the door, and then I hear a smack. Okay, a smack on the roof, and then I heard a loud crash on the floor, and- and that was about it. It- it really- I- I wasn't- I wasn't quite sure what happened until I went out later and found my cat. It- apparently it ran out of gas.
+The- the cat- the cat was screaming at the top of its lungs, and the next thing I know, it heads straight for me, and, you know, I had no alternative. I shut the door. So the next thing I hear is like a scraping along the door, and then I hear a smack. Okay, a smack on the roof, and then I heard a loud crash on the floor, and- and that was about it. It- it really- I- I wasn't- I wasn't quite sure what happened until I went out later and found my cat. It- apparently it ran out of gas.
 
 [02:14:47] Art Bell:  
 I told you it was a joke. I've heard it. Thanks for the call. On the first-time caller line, you're on the air. Hi.

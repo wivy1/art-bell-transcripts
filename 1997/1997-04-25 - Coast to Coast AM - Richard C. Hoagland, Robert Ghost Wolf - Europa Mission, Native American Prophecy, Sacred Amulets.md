@@ -101,7 +101,7 @@ Yeah.
 And at some point, because this is an entirely a battle about credibility, this is all about do I know what I'm talking about, or I'm some kook or flake or idiot. The fact that the mainstream is now recognizing that I'm not those other things, but in fact I do know what I'm talking about, and we are doing careful science and we have found some amazing things. That must be terrifying. Some of those in NASA who would seek to prevent us from knowing what's really out there on Earth's moon.
 
 [00:19:25] Art Bell:  
-Yes. If if what you say about what they're hiding is true, then it would make sense that it would terrify them. No question about it.
+Yes. If what you say about what they're hiding is true, then it would make sense that it would terrify them. No question about it.
 
 [00:19:32] Richard C. Hoagland:  
 And the way you cut it off is you simply canceled missions to the most extraordinary, exciting place bar none. Even Mars, even the Moon. If I had my bet, if they said, "Hoagland, you can go to one of three places." There's no doubt in my mind I want to go to Europa because you see, Art, the biology there should still be there.

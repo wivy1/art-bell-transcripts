@@ -632,7 +632,7 @@ Firing.
 So then these little objects ought to continue in a straight line to where right.
 
 [01:05:45] Richard C. Hoagland:  
-Well, no. If if I think of it as a wind, think of it as leaves blowing in the wind. The reason leaves, you know, wave side force the air blows across them, imparts momentum to the leaves. Right.
+Well, no. If I think of it as a wind, think of it as leaves blowing in the wind. The reason leaves, you know, wave side force the air blows across them, imparts momentum to the leaves. Right.
 
 [01:05:59] Art Bell:  
 Yes.
@@ -1046,7 +1046,7 @@ Well, first of all, let me say that I appreciate this faxer. He makes an extreme
 All right, Tom.
 
 [01:35:15] Tom Van Flandern:  
-Okay. Well, the the key point that your listener was making
+Okay. Well, the key point that your listener was making
 
 [01:35:22] Tom Van Flandern:  
 Was that the pictures only show the one solid nucleus. That's
@@ -1111,7 +1111,7 @@ The other problem is that with a short period comet, and people probably think t
 All right. One of the questions that I asked the two NASA gentlemen last night was if the equivalent of Shoemaker-Levy nine were coming toward Earth. Could we have done anything about it? And they paused and they thought and they basically said, Nope. You know, we might have done something to a piece of it or pieces of it, but basically we would have been impacted. And if we'd been hit by pieces like that, it would have ended all life. You gentlemen agree?
 
 [01:40:52] Tom Van Flandern:  
-I would like to say first an answer to that that Jupiter makes its own problems in this regard. It's like a giant vacuum cleaner out there. Jupiter's gravity gravity is so intense that it grabs everything. If if Shoemaker Levy Nine had come by Earth at the same distance, that's approximately the same distance as Hale-Bopp. Now we'd hardly have
+I would like to say first an answer to that that Jupiter makes its own problems in this regard. It's like a giant vacuum cleaner out there. Jupiter's gravity gravity is so intense that it grabs everything. If Shoemaker Levy Nine had come by Earth at the same distance, that's approximately the same distance as Hale-Bopp. Now we'd hardly have
 
 [01:41:20] Art Bell:  
 Noticed. However, it is possible that something could be on a trajectory that would hit Earth.
@@ -2317,7 +2317,7 @@ We have the beginning of that kind of dialogue possible right now. We really, re
 These people seem to think that they were kind of crazy for even questioning what they do. In other words, we're the scientists. We know what we're doing. You know, you people aren't smart enough to figure out what this is all about. You're not even worth the time to justify what we're doing.
 
 [02:50:19] Art Bell:  
-Yeah, well, if they want to do it, they now have an opportunity. It's like a representative when they go to Washington. They have the best of intentions, but when they get there, they get self-absorbed. They worry about only being reelected and perpetuating their own existence and all the rest of that. So we really do have a golden nugget of an opportunity here. If if NASA is listening and decides they'll participate. All right, bottom of the hour. We'll be right back. My guest is Richard C. Hoagland. The subject or subjects very non-trivial indeed. Maybe we can return some confidence and eliminate some cynicism. What do you think? This is CBC.
+Yeah, well, if they want to do it, they now have an opportunity. It's like a representative when they go to Washington. They have the best of intentions, but when they get there, they get self-absorbed. They worry about only being reelected and perpetuating their own existence and all the rest of that. So we really do have a golden nugget of an opportunity here. If NASA is listening and decides they'll participate. All right, bottom of the hour. We'll be right back. My guest is Richard C. Hoagland. The subject or subjects very non-trivial indeed. Maybe we can return some confidence and eliminate some cynicism. What do you think? This is CBC.
 
 [02:51:11] Ross Mitchell (recording):  
 This is the CBC Radio Network.

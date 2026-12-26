@@ -15,7 +15,7 @@ First, I'd like to welcome a brand new affiliate to the program. That would be 3
 A regular feature of this program is a gal named Linda Moulton Howe, who, you may recall, last week had a death in the family, passing of her father, and was not with us last week, is back this week in Philadelphia, and so without hesitation, let us go to Linda Moulton Howe in Philadelphia and find out how she is. Linda, good evening.
 
 [00:01:47] Linda Moulton Howe:  
-Hi, Art. I, I really appreciate your acknowledgement of my father last week. The funeral on Wednesday turned out to be a large assemblage of people in aviation from all over in Idaho and other parts of the country because he had been very involved in the building of airports for private aviation, and it was... I know someplace he's out there now flying, is out of his pain, and I'm, for that I'm grateful.
+Hi, Art. I really appreciate your acknowledgement of my father last week. The funeral on Wednesday turned out to be a large assemblage of people in aviation from all over in Idaho and other parts of the country because he had been very involved in the building of airports for private aviation, and it was... I know someplace he's out there now flying, is out of his pain, and I'm, for that I'm grateful.
 
 We are also today two weeks away and counting from the Shoemaker-Levy comet pieces...
 
@@ -234,7 +234,7 @@ What about this theory, if you don't mind, Michael, that old habits die hard? An
 [00:20:06] Michael Lindemann:  
 You're quite right. There's no question. Part of it is momentum, Art. Part of it is momentum for the simple reason that these weapons development, these weapons systems, are on a very, very long development curve.
 
-And back when, for example, the alleged Aurora spy plane was, became a priority project, back in those days, the, the Soviet Union was very much a formidable enemy, and the idea of a new supersonic or super high speed hypersonic plane was a very good idea, or at least a feasible idea.
+And back when, for example, the alleged Aurora spy plane was, became a priority project, back in those days, the Soviet Union was very much a formidable enemy, and the idea of a new supersonic or super high speed hypersonic plane was a very good idea, or at least a feasible idea.
 
 Today, we have to say maybe that plane is anachronistic, but I'm not so sure. And we should be, bear in mind, too, that that plane officially does not exist, and yet all of the major aerospace books or magazines in the English language say it does. The U.S. Geological Survey says it does because they can track its movements on their seismographs. Many professional plane spotters say it does. This is a plane which officially doesn't exist. In fact, the Air Force has said vehemently time and again, not only have we not built it, we don't know how. So please, you know, leave it alone.
 
@@ -534,7 +534,7 @@ Well, well, after all, Michael, we did swallow the plutonium pill.
 Yes, that deplorable pill. Quite, quite. It's true, and it may just be that people are so kind of, you know, kind of just generally overwhelmed with, with the rigors of daily life that they're kind of going to yawn and go, "Oh, yeah, right, aliens, no problem."
 
 [00:56:13] Michael Lindemann:  
-Now, of - of course, it's been - there has been a running supposition in government, and we know this from looking at the, the Robertson Panel report from 1953, the CIA report about debunking, the Brookings Institute reports that came out of the late '50s and early '60s, reports from NASA and so forth, telling us unequivocally that the government has assumed that there would be some kind of a very unpredictable social disorder if they simply said, "Well, by - you know, by the way, we've got aliens and we can't catch them and we don't know who they are or what they want. Thought you'd want to know." That, that would probably precipitate a disaster which they were unwilling to take a risk on. I understand that. I think they're probably right.
+Now, of - of course, it's been - there has been a running supposition in government, and we know this from looking at the Robertson Panel report from 1953, the CIA report about debunking, the Brookings Institute reports that came out of the late '50s and early '60s, reports from NASA and so forth, telling us unequivocally that the government has assumed that there would be some kind of a very unpredictable social disorder if they simply said, "Well, by - you know, by the way, we've got aliens and we can't catch them and we don't know who they are or what they want. Thought you'd want to know." That, that would probably precipitate a disaster which they were unwilling to take a risk on. I understand that. I think they're probably right.
 
 But I think, too, we are very different people today than we were then. I think that we're - we now have a generation of adults who grew up with the space age. We have a generation of adults who grew up with fantastic space movies, who've seen all kinds of stuff on Star Trek since it began back in the late '60s. All this kind of thing has changed the picture enormously.
 
@@ -1721,7 +1721,7 @@ That's good. Let me just comment real quickly that, that part of the overall str
 
 At that time, all of the declarations that have been received are going to be compiled, and they will be divided out according to congressional districts. So that copies of the, of, of, of the declaration will be sent. The number that were sent from any district will be sent to that district representative, and the entire thing will also be sent to key members of the administration, including the president and the vice president.
 
-So you're - in effect, caller, you're doing something that's a little redundant, but I think it should be done. I think your representatives should know, and I, I applaud your effort.
+So you're - in effect, caller, you're doing something that's a little redundant, but I think it should be done. I think your representatives should know, and I applaud your effort.
 
 [02:11:01] Art Bell:  
 All right, good. On the toll-free line, you're on the air with Michael Lindemann. Good evening.

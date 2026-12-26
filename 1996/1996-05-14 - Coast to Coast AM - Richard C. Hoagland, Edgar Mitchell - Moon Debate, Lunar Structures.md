@@ -512,7 +512,7 @@ Why is unnatural versus natural a simpler explanation? In your own book, Ed, and
 Richard,
 
 [00:55:04] Richard C. Hoagland:  
-You make the case for the phenomena of ESP and telepathy and and a whole series of avant-garde experiences. Richard, most people are unnatural.
+You make the case for the phenomena of ESP and telepathy and a whole series of avant-garde experiences. Richard, most people are unnatural.
 
 [00:55:15] Art Bell:  
 Richard, you're headed off into a good direction, but I don't want you to unwind it with a break. We're at a break, so gentlemen, relax, get a cup of coffee, whatever. We'll be right back to you, Richard C. Hoagland, and Doctor Edgar. Mitchell, the Apollo 14 astronaut, are my guests. We'll be back.

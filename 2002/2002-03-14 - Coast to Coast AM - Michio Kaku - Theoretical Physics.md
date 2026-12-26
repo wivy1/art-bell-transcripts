@@ -1539,7 +1539,7 @@ Friction is heat.
 And that also probably creates volcano vents as well. So the tidal forces caused by Jupiter's gravity is probably sufficient enough to cause volcanoes, and yeah, there's probably volcano events down there too, which probably give enough energy to perhaps get DNA off the ground.
 
 [01:43:38] Art Bell:  
-Doctor, you said you've got a book coming out. If if you were to recommend one book to the new listener who's enjoyed the program tonight, one of your books, what would it be?
+Doctor, you said you've got a book coming out. If you were to recommend one book to the new listener who's enjoyed the program tonight, one of your books, what would it be?
 
 [01:43:49] Michio Kaku:  
 Well, Hyperspace, talking about higher dimensions, and Visions, talking about the world of 2020 and 2050.

@@ -2325,7 +2325,7 @@ Well, wasn't that interesting, wasn't it? I mean, it was. It was quite remarkabl
 It is true. I wanted to comment that the change of venue for Mr. McVeigh needs to go clear out of the Great Plains states, because those of us who have the roots of our lives here felt the attack upon the people of Oklahoma. Is attack upon all of us.
 
 [02:17:19] Art Bell:  
-Oh, you listen. I feel that way too. And I, you know, I, I could not be an impartial juror. You couldn't bring it here, and you know, I'm out here in Nevada, southern Nevada. You couldn't bring it here. I don't know where you can take it, ma'am. I'm not sure where you could get jurors who would not be prejudiced against this man going in, who could say, "I'll decide based on the evidence, and I, I have no predetermined notions, you know, about his guilt." Where are you going to find those people anywhere in America?
+Oh, you listen. I feel that way too. And I, you know, I could not be an impartial juror. You couldn't bring it here, and you know, I'm out here in Nevada, southern Nevada. You couldn't bring it here. I don't know where you can take it, ma'am. I'm not sure where you could get jurors who would not be prejudiced against this man going in, who could say, "I'll decide based on the evidence, and I, I have no predetermined notions, you know, about his guilt." Where are you going to find those people anywhere in America?
 
 [02:17:52] Caller 41:  
 It'd be difficult. I think that it's my feeling that this bombing in Oklahoma was not just to even up the score at Waco, but was to even it up and then up the ante one more.
@@ -2517,7 +2517,7 @@ All right. Well, I sure agree with that. I hope you were listening to what I sai
 In other words, I don't think it's ended here. I mean, how do you read what the president did? Promoting this guy who was censured because of Waco, censured because of Waco, promotes him to Assistant FBI Director. He's the same guy who's in charge of the Oklahoma City bombing. The same guy, who was at Waco. Now, again, I'm not taking away from this man's qualifications. He may be a hell of a law enforcement officer, and the word that comes from the FBI is that he is. But this is such an obvious, horrible, terrible sign from the White House to allow this to occur. I mean, it's almost like a declaration of war by proxy. This guy is going to go after the militias. It's really not hard to imagine that, is it? And what do you think's going to happen when they go after the militias? What do you think is going to happen? East of the Rockies, you're on the air.
 
 [02:30:09] Caller 44:  
-Hi, Art. Let me turn my radio off. First of all, I heard bits and pieces of that attorney, and I, I just hope McVeigh is tried, you know, and gets a fair trial and a good and a good decision comes from it. Second of all, I just got done hearing you describe other countries in the world that are oppressive.
+Hi, Art. Let me turn my radio off. First of all, I heard bits and pieces of that attorney, and I just hope McVeigh is tried, you know, and gets a fair trial and a good and a good decision comes from it. Second of all, I just got done hearing you describe other countries in the world that are oppressive.
 
 [02:30:32] Art Bell:  
 Ma'am, there's there's there's more of them than not. I mean, they have-
@@ -2684,7 +2684,7 @@ I'm afraid of that. I've been afraid of that for some time. Ah, you just can't e
 Yeah,
 
 [02:47:21] Caller 46:  
-I mean, I, I just can't excuse him at all.
+I mean, I just can't excuse him at all.
 
 [02:47:24] Art Bell:  
 Ma'am, I am sad for us.
@@ -2963,7 +2963,7 @@ Yeah, I think that's what America has to do is is do deal more primarily with th
 [03:01:41] Art Bell:  
 All right, thank you. I my personal belief is that the kind of democracy you just talked about, in its purest form, and you seem to be preaching a purity there, is chaotic, anarchistic, even, or at the least, is a mobocracy. Another and I, I, I, you know, I like the system we have now. There are things wrong with it. You know, as Perot once said, it. You know, maybe it was an oversimplification. You might need to tinker under the hood a little bit. Remember that one. But it's not a bad system. Damn, it's the best one in the world, actually. And we don't have to rip it up and tear it down to rebuild what we think its image ought to be.
 
-The the very idea of America is that we have a structure that allows us to change from within, without having to resort resort to tearing it down and then trying to rise from the ashes like the phoenix. Damn it, we don't have to do that. But it looks like that's where we're headed. Think about it.
+The very idea of America is that we have a structure that allows us to change from within, without having to resort resort to tearing it down and then trying to rise from the ashes like the phoenix. Damn it, we don't have to do that. But it looks like that's where we're headed. Think about it.
 
 West of the Rockies, you're on the air.
 

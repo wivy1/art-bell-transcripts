@@ -299,7 +299,7 @@ Well, basically, he the contact that he had with the the Verdens.
 Oh yes.
 
 [00:40:06] Caller 7:  
-I think that the the Verdens made a mistake with the people they originally selected to represent us. You know.
+I think that the Verdens made a mistake with the people they originally selected to represent us. You know.
 
 [00:40:13] Art Bell:  
 The ambassadors, you mean?

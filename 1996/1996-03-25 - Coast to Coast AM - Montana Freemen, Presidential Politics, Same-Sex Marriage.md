@@ -1502,7 +1502,7 @@ No, I don't want to claim to be something. But didn't you say that you go to a c
 That's teaching them to hate. Lamentations says that in the Bible that the church is going to fade away in the end times. What is? And if you are with Art Bell and read all his little notes and I mean, get his monthly newsletter and all that, and if you keep up with all the subjects that he has, the quickening, the quickening is here. I'm sorry. And yes, the church is going- there is, it even says in the Bible that the church is-
 
 [01:44:17] Caller 17 (Anson):  
-Then why waste your time worrying about why people are gonna get married? If, if this quickening and the apocalypse is coming and God's gonna ride down on a horse and save all the Christians-
+Then why waste your time worrying about why people are gonna get married? If this quickening and the apocalypse is coming and God's gonna ride down on a horse and save all the Christians-
 
 [01:44:23] Caller 18 (Alice):  
 Anson, will you kind of let me [unclear] something once in a while?

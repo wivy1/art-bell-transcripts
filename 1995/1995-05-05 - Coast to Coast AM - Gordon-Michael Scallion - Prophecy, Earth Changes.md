@@ -713,7 +713,7 @@ It's an exponential thing. As my prophecies were that in 1990, that it would beg
 
 So what you are referring to as the quickening, I referred to as a planetary energy release that's going on. And this release, you you can't do anything in the physical Earth without an effect in all of us. We're we're so we're so tied into it.
 
-You know, I I wish that everybody could see the colors that that I see because what you would see would be whatever colors we have on our body is on the earth, and you can see the direct relationship. We know, for example, that all of the minerals that we have on our body are found in the earth.
+You know, I wish that everybody could see the colors that that I see because what you would see would be whatever colors we have on our body is on the earth, and you can see the direct relationship. We know, for example, that all of the minerals that we have on our body are found in the earth.
 
 [01:05:30] Art Bell:  
 Yes.
@@ -832,9 +832,9 @@ And I saw Mill Valley and saw and that whole region out there isolated. I saw a 
 Most people said, "Well, finally, you know, the big one has occurred. We can get on with our life, and we can we can do a rebuilding program, of course."
 
 [01:15:07] Gordon-Michael Scallion:  
-And then the interesting thing is that I I was out in California before the first quakes came and warned about them, and the response was not was not a positive one, and so I decided that probably wasn't what I should do. So I've decided not to return to the West Coast because I had I went there and I said what I had to say, and I figured that that things just have to kind of move their own way, and I would just continue to send information into California as much as I could.
+And then the interesting thing is that I was out in California before the first quakes came and warned about them, and the response was not was not a positive one, and so I decided that probably wasn't what I should do. So I've decided not to return to the West Coast because I had I went there and I said what I had to say, and I figured that that things just have to kind of move their own way, and I would just continue to send information into California as much as I could.
 
-The the interesting thing is that in that same vision, I saw myself out California, right after that quake. I think it had been more than a month after, learned that that's a prophetic part of my life. I usually see visions about what what I'm going to be doing, so I know that right after that happens, that I'm going to be out there.
+The interesting thing is that in that same vision, I saw myself out California, right after that quake. I think it had been more than a month after, learned that that's a prophetic part of my life. I usually see visions about what what I'm going to be doing, so I know that right after that happens, that I'm going to be out there.
 
 And the time period was very difficult to tell. I didn't know whether it was the winter months in California or whether it was the summer. You know, I had no no reference on time. That was the thing I've been trying to wrestle with, try to see if I can nail down a time. I do have the sequences down. I'm quite confident. I have the magnitudes and damage levels.
 

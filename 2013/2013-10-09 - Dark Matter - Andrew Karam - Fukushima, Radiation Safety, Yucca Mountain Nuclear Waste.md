@@ -1670,7 +1670,7 @@ Hey, Art, Roswells and 51s, and I guess now we're doing cesium-137 to Andy.
 Okay.
 
 [02:18:00] Caller 15 (Scott):  
-Um, I, I just wanted to give you one statement and then one comment.
+Um, I just wanted to give you one statement and then one comment.
 
 [02:18:05] Art Bell:  
 All righty, sure.

@@ -1920,7 +1920,7 @@ And I was wondering if there's anything that you could recommend that would be b
 I I think the I think that the the Bugs interview was tops. I mean, it doesn't get any better than that. You've heard the Bugs.
 
 [02:11:58] Caller 19:  
-I heard the Bugs, and I wanted to know if if that was true.
+I heard the Bugs, and I wanted to know if that was true.
 
 [02:12:02] Art Bell:  
 So do I. Ever followed up on my my impression, sir, from having talked to Bugs was yeah, you bet it was true, absolutely true. And if if I'd been that man, I would have made the same final choice at the behest, you recall, of his wife. She said, "No, you don't, buddy. You know I can see what trouble lies ahead, so no, you don't." And it's like you had to respect that. Wildcard line, you're on the air. Hello. Hello. Hello. Hi. Hi.

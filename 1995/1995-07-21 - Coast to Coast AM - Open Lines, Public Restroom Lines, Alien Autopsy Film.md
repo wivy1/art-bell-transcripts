@@ -2110,7 +2110,7 @@ Well, he'd probably get
 [02:32:26] Art Bell:  
 Jail time. Jail time is what he'd get. All right. Thank you very much for the call.
 
-But I think we can all see through it, can't we, guys? The the two women at a time thing is what busted you. See, everything else might be explained. Yeah, sure. A little extra time because you got to fool the dispenser. I'll give you that. But given that, there is still a gigantic disparity to the degree that women are breaking into men's rooms now. And and I say that is caused primarily by two women going at a time. Now, if women would stop that practice, I'll bet you the time in the bathrooms would be cut by-I'm, I'm going to say by half. And how much would that alleviate the problem? Probably totally. Wouldn't even be an issue.
+But I think we can all see through it, can't we, guys? The two women at a time thing is what busted you. See, everything else might be explained. Yeah, sure. A little extra time because you got to fool the dispenser. I'll give you that. But given that, there is still a gigantic disparity to the degree that women are breaking into men's rooms now. And and I say that is caused primarily by two women going at a time. Now, if women would stop that practice, I'll bet you the time in the bathrooms would be cut by-I'm, I'm going to say by half. And how much would that alleviate the problem? Probably totally. Wouldn't even be an issue.
 
 So, we're going to do a little truth this morning about this.
 

@@ -435,7 +435,7 @@ Okay, but everything Ken's been telling us is basically the way you remember it 
 Oh yeah.
 
 [00:31:37] Art Bell:  
-And and even down to the point where after these things would occur, like the radio and the rest of it,
+And even down to the point where after these things would occur, like the radio and the rest of it,
 
 [00:31:43] Sherry:  
 We stayed.
@@ -2015,7 +2015,7 @@ I am. Yeah. Yeah. I was actually a border patrol agent before that, too.
 Okay.
 
 [01:45:15] Caller 7 (Doug):  
-But anyway, so things like that. No one there. I searched around. Couldn't find anything. Stereo turns on a lot on its own. I don't know. This place is crazy. And and you know, listening, you talked to the guy earlier about having other concerns about you know not moving out of a house because of monetary reasons.
+But anyway, so things like that. No one there. I searched around. Couldn't find anything. Stereo turns on a lot on its own. I don't know. This place is crazy. And you know, listening, you talked to the guy earlier about having other concerns about you know not moving out of a house because of monetary reasons.
 
 [01:45:38] Art Bell:  
 Yeah, absolutely.
@@ -2042,7 +2042,7 @@ I don't know at what point, you know, you say enough. I'm the hell out of here.
 Yeah. Well, luckily enough, actually, I guess we're probably moving for good or bad. You know, it has nothing to do with the house. I have another job opportunity somewhere else.
 
 [01:46:17] Art Bell:  
-If if something seven or eight feet tall, black, and obviously not exactly human as we understand it, were to begin approaching you, and you had a gun,
+If something seven or eight feet tall, black, and obviously not exactly human as we understand it, were to begin approaching you, and you had a gun,
 
 [01:46:29] Caller 7 (Doug):  
 Right?

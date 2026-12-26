@@ -3085,7 +3085,7 @@ Okay, and also, well, you know, great show with the vegan tonight. One of the th
 Yeah, he would make the argument that's true, and there is some there's some horrid statistic that I heard once that human beings have like so many pounds of undigested beef or something or another in their intestinal tract, or I don't know what it is. Ah,
 
 [03:01:06] Caller 14 (Scott):  
-yeah, I heard that too. But I, I also know that we need, we have to have a bacterial lining in there to make even digest plant matter. And so.
+yeah, I heard that too. But I also know that we need, we have to have a bacterial lining in there to make even digest plant matter. And so.
 
 [03:01:17] Art Bell:  
 Well, that's true. Yeah. That's absolutely correct. Yes, thank you very much. We do. As a matter of fact, a lot of times when you take antibiotics, let us say you have to take them for some reason, you must rejuvenate the natural bacteria that you must have for proper digestion by eating certain foods. And I don't know that veggies would do that at all. West of the Rockies, you're on the air. Hello.

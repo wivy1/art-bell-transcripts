@@ -236,7 +236,7 @@ My name is Sherry, calling, I'm calling from Winnipeg, Canada.
 Okay. Well, I'm just using you to take up time between now and the break that's coming up when I can get my guest back.
 
 [00:20:07] Caller 1 (Sharon):  
-Well, interesting, very interesting guest. And and by the way, I just wanted to thank you very much.
+Well, interesting, very interesting guest. And by the way, I just wanted to thank you very much.
 
 [00:20:14] Art Bell:  
 Now all the phones are ringing. You're not the one who cast a spell and put the noise in there, were you?

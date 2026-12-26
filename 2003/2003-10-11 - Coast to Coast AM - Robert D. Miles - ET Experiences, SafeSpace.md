@@ -163,7 +163,7 @@ Oh yes.
 And myself, see a pain specialist for chronic severe pain, and I take narcotics only as prescribed by the doctor. But I wouldn't be able to function normally without it.
 
 [00:30:57] Art Bell:  
-Yeah, I, I really, you know, if if somebody doesn't have the trouble, it's impossible to explain to them how horrible it is. It it really is. People just don't buy it, you know. I guess they think of malingerers and insurance scams and crap like that. But I'm telling you, if you really do have severe back problems, you have, they're so intractable. If you didn't have the pain treatment, being dead would be better.
+Yeah, I, I really, you know, if somebody doesn't have the trouble, it's impossible to explain to them how horrible it is. It it really is. People just don't buy it, you know. I guess they think of malingerers and insurance scams and crap like that. But I'm telling you, if you really do have severe back problems, you have, they're so intractable. If you didn't have the pain treatment, being dead would be better.
 
 [00:31:20] Caller 2:  
 Exactly.

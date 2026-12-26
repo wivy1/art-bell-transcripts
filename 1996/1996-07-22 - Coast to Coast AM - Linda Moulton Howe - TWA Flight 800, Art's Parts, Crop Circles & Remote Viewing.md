@@ -2631,7 +2631,7 @@ And I'm very happy you decided to go. It's an excellent place, and I met some ex
 Well, everybody's warning me against it. You know, everybody's saying, "Don't do it. It's too dangerous." Yeah,
 
 [02:09:46] Caller 34 (Joe):  
-It's not. It. I felt safe. I there was never a time where I felt afraid. You know, and and there, as long as you're careful, everything goes fine.
+It's not. It. I felt safe. I there was never a time where I felt afraid. You know, and there, as long as you're careful, everything goes fine.
 
 [02:09:58] Art Bell:  
 Well, I plan to be careful.

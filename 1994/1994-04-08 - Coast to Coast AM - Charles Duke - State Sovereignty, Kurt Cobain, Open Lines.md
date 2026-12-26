@@ -1201,7 +1201,7 @@ And you just have to have the will and the determination to claim it for your ow
 All right, back to the telephones, and on our wild card line, you're on the air with Representative Duke in Colorado. Good morning. Hello there. Going once, going twice, gone. On our toll-free line, you're on the air with Representative Duke. Hello.
 
 [01:37:37] Caller 14:  
-God bless and keep you both, gentlemen. Thank you. From the People's Republic of Washington, you have our profound gratitude for bringing us this glad tidings. Thank you very much. I do have a question for you, Representative Duke. Sure. unless I misunderstood something, this would also mean that the individual states would have the right to abrogate the the federal Indian reservations within the borders of the states.
+God bless and keep you both, gentlemen. Thank you. From the People's Republic of Washington, you have our profound gratitude for bringing us this glad tidings. Thank you very much. I do have a question for you, Representative Duke. Sure. unless I misunderstood something, this would also mean that the individual states would have the right to abrogate the federal Indian reservations within the borders of the states.
 
 [01:38:08] Charles Duke:  
 Well, you know, I haven't really treated. I would not necessarily want to venture a guess there as to what might happen with the Indian nations. That's a special problem all all its own. I've never been happy with the fact that the Indians are not full citizens like the rest of us, and that they have reservations and they're exempt from a lot of other laws. And to me, if we really want to be the melting pot, let's get rid of all that nonsense and grant them every other privilege that every other American citizen has, and get rid of the reservations and go on about our business. So I really would prefer, before answering that explicitly, I'd prefer to hear from some of the legal scholars that might want to tell me what might happen there. Okay, I'm sure that most legislates. We have a lot of Indian reservations here in Colorado.
@@ -1490,7 +1490,7 @@ Only the material that you get on the Patriot Network and what you hear from tal
 That's the way I'm beginning to feel about it. And of course, if there is something like that, it seems to me you're a prime candidate to be one of the first occupants.
 
 [01:58:28] Charles Duke:  
-Oh, I don't think they're going to do anything to me, you know. I'm just a little old state representative here in Colorado, and there's not a whole lot they can do to me. It's if I were them, you know, there, there's only like 2.1 million people under armed forces right now, and I would guess conservatively there are 25 to 50 million patriots ready to step forward to defend me. I, I think the odds are on my side.
+Oh, I don't think they're going to do anything to me, you know. I'm just a little old state representative here in Colorado, and there's not a whole lot they can do to me. It's if I were them, you know, there, there's only like 2.1 million people under armed forces right now, and I would guess conservatively there are 25 to 50 million patriots ready to step forward to defend me. I think the odds are on my side.
 
 [01:58:57] Art Bell:  
 All right, very good. I'm sure they are. And on the toll-free line, you're on the air with Representative Duke in Colorado. Hello.

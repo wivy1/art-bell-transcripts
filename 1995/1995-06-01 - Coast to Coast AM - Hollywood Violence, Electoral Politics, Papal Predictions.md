@@ -687,7 +687,7 @@ Good morning, Art. KWHN, Fort Smith, Arkansas.
 Yes, sir.
 
 [00:58:07] Caller 12:  
-I know you're not going to agree with this, but I I think if Bob Dole- if he gets the nomination, I believe he'll do more harm for the Republican Party than Clinton being in office for another four years.
+I know you're not going to agree with this, but I think if Bob Dole- if he gets the nomination, I believe he'll do more harm for the Republican Party than Clinton being in office for another four years.
 
 [00:58:22] Art Bell:  
 Well, you're right. I don't agree with that.
@@ -914,7 +914,7 @@ I appreciate your call, sir. Thank you. Yeah, I remember that. I remember that s
 
 I voted for Ross Perot. I agonized about that. I mean, I got so angry at Ross Perot when he dropped out, I could almost not go on the air. I was red faced, and then the campaign went on and on and on. I'm looking at George Bush and I'm looking at Bill Clinton. I'm going, I just can't do it. Got to sleep at night, and so I went for Ross Perot. And I can see a scenario building this time when I would go for a third party candidate. Maybe. It depends on who the Republican nominee is. If it's Bob Dole, I may have a problem. Yeah, we'll see.
 
-I tell you, Newt Gingrich and Bill Clinton. Now there you'd have an election. There you'd have something worth the price of admission. There you'd have something that would be a ripum terum election of the century. If if the O.J. Simpson trial is the trial of the century, this would be the election of the century, no doubt about it.
+I tell you, Newt Gingrich and Bill Clinton. Now there you'd have an election. There you'd have something worth the price of admission. There you'd have something that would be a ripum terum election of the century. If the O.J. Simpson trial is the trial of the century, this would be the election of the century, no doubt about it.
 
 First-time caller line, you're on the air.
 

@@ -1418,7 +1418,7 @@ So it is. It is to the extent that people can understand that who have no intere
 Stephen, do you expect the federal judge's ruling to be overturned on Wednesday?
 
 [02:34:56] Stephen Bassett:  
-I think this is going to go to the Supreme Court unless unless they win. They say they win. See, the problem is if they win, the government's got some serious problems because you see, Turley is not going to. I don't believe Turley will stop there. I mean, there were so many things done.
+I think this is going to go to the Supreme Court unless they win. They say they win. See, the problem is if they win, the government's got some serious problems because you see, Turley is not going to. I don't believe Turley will stop there. I mean, there were so many things done.
 
 [02:35:12] Art Bell:  
 So, in other words, you think it's headed to the Supreme Court?

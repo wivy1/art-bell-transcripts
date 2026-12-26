@@ -1876,7 +1876,7 @@ Any significance that you attach to the fact that Paul refers to the devil as th
 Well, a lot. In fact, the final judgment revelation is poured out upon the air, and I think yet there is not something we could summarize in a quick response to your question.
 
 [02:32:30] Mark Eastman:  
-By the way, Art, the Antichrist is also referred to as the Son of Perdition. The word Perdition comes from the Greek word Apollyon, which means destroyer. One of the titles of Satan. If if this stuff is true about angels intermingling with human beings, then the Antichrist may very well be the Son of Satan when he comes.
+By the way, Art, the Antichrist is also referred to as the Son of Perdition. The word Perdition comes from the Greek word Apollyon, which means destroyer. One of the titles of Satan. If this stuff is true about angels intermingling with human beings, then the Antichrist may very well be the Son of Satan when he comes.
 
 [02:32:50] Art Bell:  
 Well, you know, I asked Father Martin the other night when he was on, or no, a caller did, and Father Martin said the Antichrist is now alive.

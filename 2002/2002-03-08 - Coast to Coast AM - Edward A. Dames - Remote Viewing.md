@@ -1603,7 +1603,7 @@ Two separate things. Our prayer is an invocation for an outside, intelligent out
 Intervention.
 
 [02:09:08] Edward A. Dames:  
-Yeah, that's right, intervention. And and the engineers that do that are for all intents and purposes angels. Angels are the ones that interact with the matter.
+Yeah, that's right, intervention. And the engineers that do that are for all intents and purposes angels. Angels are the ones that interact with the matter.
 
 [02:09:17] Art Bell:  
 Then I could translate that to yes.

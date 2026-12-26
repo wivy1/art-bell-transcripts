@@ -2866,7 +2866,7 @@ If you grow up someday to to make to be a millionaire, you're going to think, oh
 Money comes from work. Period. If I do the work and I earn it, it's mine. There should be no reason why I should have to pay it. I'm not making it. You were born. You or other socialist people that believe that the government needs it. I don't think the government needs my wages and my money. Why should they? If people, if it weren't welfare, maybe there is a hard time. They could stand welfare for a couple years, but then they ought to get out and try to find a job and work. It's not that hard. There are jobs everywhere.
 
 [02:36:26] Caller 32 (Socialist from Kansas City):  
-What do you mean? Most of people. This is the hardest working country in the world. Most of these poor people out here working two jobs, sometimes three jobs, and they're doing it because because the man, the man won't won't hire him part time. The man...
+What do you mean? Most of people. This is the hardest working country in the world. Most of these poor people out here working two jobs, sometimes three jobs, and they're doing it because the man, the man won't won't hire him part time. The man...
 
 [02:36:38] Caller 33 (Ben):  
 No, the reason why they have to work two and three jobs is because half their money goes to taxes.

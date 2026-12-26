@@ -1735,7 +1735,7 @@ Well, sir, there's. Look, you're welcome to believe whatever you want to believe
 Well, I'd like to also say that in the Bible, God says that He left an ensign in Gaza for the nations to see, and I would suggest that this ensign would be the pyramids. I mean, it says in Gaza, and I would also like to say that as far as prophecy goes, that thousands of years ago there were prophets in the Bible as well as Christ that predicted the very things that are being talked about by people today. But I would also like to say that according to those prophecies, that the enemy of our own well-being would also prophesy to us in accordance with those things, and then he would also slip in some things there that would not really be entirely correct. And as far as the vision that I had goes, I mean, I saw horrendous things happening on this planet, also.
 
 [02:45:23] Art Bell:  
-Well, look, I only referred to you as Machine Gun John, wasn't? Because, because certainly you would view, in all likelihood, little green guys going back to the conversation yesterday as probably devils or demonic spirits.
+Well, look, I only referred to you as Machine Gun John, wasn't? Because certainly you would view, in all likelihood, little green guys going back to the conversation yesterday as probably devils or demonic spirits.
 
 [02:45:42] Caller 21 (Machine Gun John):  
 Well, sir, if a man, if God says to a man in his spirit, in his psyche, whatever you want to call it, that I put you on a tower to be watchful of an enemy that may be approaching,
@@ -1918,7 +1918,7 @@ I think so. Yes.
 So sure. The Antichrist? Maybe. Sure. I yeah. I mean, what he look what Morning Sky described sounded to me kind of like the walking dude. So, I was being a little flippant, but not really. It fits. And
 
 [02:50:19] Caller 24 (Steve):  
-I was also asking if, if the man from the west would come off like like a prop that maybe like in the The Omen movies, you know, like Damien.
+I was also asking if the man from the west would come off like like a prop that maybe like in the The Omen movies, you know, like Damien.
 
 [02:50:28] Art Bell:  
 Yes.

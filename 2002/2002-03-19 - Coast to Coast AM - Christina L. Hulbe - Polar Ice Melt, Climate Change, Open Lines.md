@@ -501,7 +501,7 @@ Good, Doctor, hold it right there. We're at the bottom of the hour, and we'll be
 Dr. Christina Hulbe is the assistant professor of geology at Portland State University, 1990 B.S. Montana College of Mineral Science and Technology, ’94 her M.S. at Ohio State University, and ’98 her Ph.D. at the University of Chicago in geophysics. She'll be right back. All right. In the same article, quoting the same article, breaking all through the mainstream press, Dr. Scambos says the next shelf to the south, the Larsen C, is very near its stability limit, may start to recede in coming decades if warming trend continues. He said, quote, More importantly, regions of the giant Ross Ice Shelf are just a few degrees Celsius away from being overtaken by the same processes that have destroyed the Larsen, Doctor. I'm looking at a report here from the U.S. Navy that's also breaking at the same time. The headline says: Navy report shows polar cap is shrinking fast. Maritime military may soon face challenge of dealing with new ocean. Now, I'm not smart enough to know if what's going on in the Antarctic or the physics that are going on there may be may have anything to do with the physics going on up at the North. But it does seem odd that the North and the South are both having something pretty big going on right now. I mean, the ice at the North appears to be disappearing.
 
 [01:05:13] Christina L. Hulbe:  
-Well, so you're not alone in not understanding all the intricacies of global climate. That's for sure. But I, I don't know if you can say that they're all happening at the same time. You know, it's an integrated and pretty complex system. The measurements that are being made in the Arctic these days are pretty phenomenal as well. You know, there's been in the satellite age, there's been sort of a cottage industry in looking at tracking the southern extent of the Arctic sea ice and trying to understand that in terms of ongoing climate change. The thing that's new about those measurements that really is pretty dramatic is that they're now measuring changes in the thickness of the Arctic ice pack as well.
+Well, so you're not alone in not understanding all the intricacies of global climate. That's for sure. But I don't know if you can say that they're all happening at the same time. You know, it's an integrated and pretty complex system. The measurements that are being made in the Arctic these days are pretty phenomenal as well. You know, there's been in the satellite age, there's been sort of a cottage industry in looking at tracking the southern extent of the Arctic sea ice and trying to understand that in terms of ongoing climate change. The thing that's new about those measurements that really is pretty dramatic is that they're now measuring changes in the thickness of the Arctic ice pack as well.
 
 [01:06:04] Art Bell:  
 Yeah. Oh,
@@ -573,7 +573,7 @@ That's true. So it's a thing that we need to develop better models to try to und
 Well, you know, a lot of people scoff and really scoff at models. Oh, of course. They they just they have their heads in the sand about the whole thing, and they say this is all baloney.
 
 [01:16:23] Christina L. Hulbe:  
-Well, I'll tell you, you know, if if you're a modeler, you scoff at them too. I mean, one of the jobs of being a scientist is being a skeptic, and so you know certainly when I go to a meeting and stand up and talk about whatever it is that I'm doing, I've got to have some list of well, you know, not not caveats, but this is I'm doing this to the best of my ability. Here, what my limitations are, that's essentially a part of the process. And just as a consumer of scientific information, you need to be looking for that stuff. You know, is this person just making a prediction, or is this person saying,
+Well, I'll tell you, you know, if you're a modeler, you scoff at them too. I mean, one of the jobs of being a scientist is being a skeptic, and so you know certainly when I go to a meeting and stand up and talk about whatever it is that I'm doing, I've got to have some list of well, you know, not not caveats, but this is I'm doing this to the best of my ability. Here, what my limitations are, that's essentially a part of the process. And just as a consumer of scientific information, you need to be looking for that stuff. You know, is this person just making a prediction, or is this person saying,
 
 [01:17:05] Art Bell:  
 Right.
@@ -672,7 +672,7 @@ All right. It's a horrible place to have to break it, but I know we've got one m
 Okay.
 
 [01:23:01] Art Bell:  
-And we will do that coming back. And she's right. If you look at it, you can see the deeper blue areas, and those would be the ponds that she's talking about. And I, I don't want to put words in her mouth, but I think she is going to explain to you how those ponds contribute to the rapid decline of the shelf, the entire shelf itself, from the high desert, just above one of those aquifers she talked about. I'm Art Bell. This is Coast to Coast AM.
+And we will do that coming back. And she's right. If you look at it, you can see the deeper blue areas, and those would be the ponds that she's talking about. And I don't want to put words in her mouth, but I think she is going to explain to you how those ponds contribute to the rapid decline of the shelf, the entire shelf itself, from the high desert, just above one of those aquifers she talked about. I'm Art Bell. This is Coast to Coast AM.
 
 [01:25:44] Art Bell:  
 Professor Christina Hulbe will be with us for one more segment. That's all we could manage on such a short booking notice. She'll be right back. All right, the process then that the good doctor is explaining of the water, and you can see the water in this in the photograph. A lot of it is water up on top of the ice, and you theorize what about that?
@@ -879,7 +879,7 @@ I just feel strange feeling around the world is how it feels. It just it just I'
 Right.
 
 [01:50:08] Caller 9:  
-And and it's strange to be an epileptic at this age. I've made a lot of mistakes in my life.
+And it's strange to be an epileptic at this age. I've made a lot of mistakes in my life.
 
 [01:50:22] Art Bell:  
 What is the prognosis for your epilepsy? You say you're 27 years old now.

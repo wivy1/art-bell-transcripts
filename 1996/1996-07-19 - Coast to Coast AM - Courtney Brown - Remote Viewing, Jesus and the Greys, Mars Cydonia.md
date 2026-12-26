@@ -666,7 +666,7 @@ Well, actually, to be quite honest, we we do teach them how to enter the minds o
 No Fourth Amendment problems here, eh?
 
 [01:24:17] Courtney Brown:  
-Well, we have to understand science is changing, and and you know, you could have said in the old days, you could have said, well, when technology changes, does the rest of the world have to stop? But we now know that when technology changes, and remote viewing is a technology now, our physical realm has to adapt.
+Well, we have to understand science is changing, and you know, you could have said in the old days, you could have said, well, when technology changes, does the rest of the world have to stop? But we now know that when technology changes, and remote viewing is a technology now, our physical realm has to adapt.
 
 [01:24:37] Art Bell:  
 All right, hold it there. We're going to break, and we need one after all that. We'll be right back. Dr. Courtney Brown is my guest. Don't move.

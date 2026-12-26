@@ -1628,7 +1628,7 @@ I have no idea. No, I think that the I appreciate his response because to me it 
 Sure.
 
 [01:56:44] Patrick Combs:  
-But no, I think that the that the that the first caller who really laid into me definitely feels that way because because he actually believes that I have nothing going on in my life and that I'm a loser and that this is the biggest event in my life. And the thing that I've actually kept track of for myself on a database since this exploded in the media is that my life is bigger than this incident.
+But no, I think that the that the that the first caller who really laid into me definitely feels that way because he actually believes that I have nothing going on in my life and that I'm a loser and that this is the biggest event in my life. And the thing that I've actually kept track of for myself on a database since this exploded in the media is that my life is bigger than this incident.
 
 [01:57:11] Art Bell:  
 Are you afraid?

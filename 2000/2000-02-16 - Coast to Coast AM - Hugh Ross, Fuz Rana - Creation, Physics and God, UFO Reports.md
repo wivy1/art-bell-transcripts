@@ -443,7 +443,7 @@ We would consider it a verification, correct?
 Huh.
 
 [00:50:21] Art Bell:  
-And and wouldn't take a thing away from he who created it.
+And wouldn't take a thing away from he who created it.
 
 [00:50:25] Hugh Ross:  
 Well, I mean, what's amazing is that we now have the capacity to look back in time and see what the creator did as early as ten to the minus eighteen seconds after the creation event. So we can get within a millionth of a trillionth of a second of the actual creation instant.

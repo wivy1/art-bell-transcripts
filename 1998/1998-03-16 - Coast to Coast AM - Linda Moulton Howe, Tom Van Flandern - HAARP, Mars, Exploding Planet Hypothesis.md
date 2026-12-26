@@ -2064,7 +2064,7 @@ Well, that's not outrageous to believe. I mean, there are motivations. Now, I'll
 This is true, but which number is she, uh, in the, uh…
 
 [03:10:19] Art Bell:  
-How many is it? I, I really am not sure myself. It may be coming up on four, five, six. I don't know. Quite a few, not not as many as the sergeant, but.
+How many is it? I really am not sure myself. It may be coming up on four, five, six. I don't know. Quite a few, not not as many as the sergeant, but.
 
 [03:10:30] Caller 14 (Rick):  
 It just seems to me, though, that they're kind of jumping on the bandwagon, fabricating stories to make money. And

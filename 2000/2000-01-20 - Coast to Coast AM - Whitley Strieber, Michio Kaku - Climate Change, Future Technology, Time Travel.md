@@ -324,7 +324,7 @@ On.
 Some things never change. Right. French have always been that way.
 
 [00:27:12] Michio Kaku:  
-Right, but you see, prosperity in the future is going to be linked to the internet. All scientists are on the internet. All engineers, all technicians, we're all wired up because, because of course, we created it, the internet to begin with, right? 
+Right, but you see, prosperity in the future is going to be linked to the internet. All scientists are on the internet. All engineers, all technicians, we're all wired up because of course, we created it, the internet to begin with, right? 
 
 And that's why prosperity, wealth, industrial activity, all that is going to be tied to e-commerce, and that's why nations are going to have to allow the internet in, or else be poor in the 21st century.
 

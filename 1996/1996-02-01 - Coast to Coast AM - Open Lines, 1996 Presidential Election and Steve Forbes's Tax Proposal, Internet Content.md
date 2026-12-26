@@ -1131,7 +1131,7 @@ No, we're we're down to
 And there's only one way that that company, if you want to call it that, could stay in business under those conditions, and that is it would be subsidized by the federal government. It's just a sneaky way for the president to get what he wanted all along, anyway, and that's health care for everybody. Period.
 
 [01:01:52] Caller 10 (Forrest):  
-Well, because because of them, they've got four. We've got four plans, and no one can be turned down from them if you can afford them. The majority of the working people, and I am in that class, aren't going to be able to. I'm not going to be able to afford to keep my family insured after my policy runs out in about three months.
+Well, because of them, they've got four. We've got four plans, and no one can be turned down from them if you can afford them. The majority of the working people, and I am in that class, aren't going to be able to. I'm not going to be able to afford to keep my family insured after my policy runs out in about three months.
 
 [01:02:16] Art Bell:  
 Well, yeah, but suppose let's say you can't afford it, so you drop it. Okay, you're uninsured now. You get the big C. You come down with cancer. Well, according to the way I'm reading this, you can go back and get your insurance after you've got the cancer, and they can't turn you down.

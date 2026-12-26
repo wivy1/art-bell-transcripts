@@ -422,7 +422,7 @@ Boy, that's weird. That almost-it might be packet. It might be some kind of pack
 Oh, I'm also inside the house and like conks out some of the reception.
 
 [00:39:45] Art Bell:  
-Okay, well, that's what I would say. It's some kind of digital signal. It kind of sounds like sort of a slow packet. I I don't know exactly what that would be. Weird though, huh? West of the Rockies, you're on the air. Hi.
+Okay, well, that's what I would say. It's some kind of digital signal. It kind of sounds like sort of a slow packet. I don't know exactly what that would be. Weird though, huh? West of the Rockies, you're on the air. Hi.
 
 [00:39:59] Caller 7 (Nate):  
 Hey, is this Art?
@@ -830,7 +830,7 @@ All right, ladies, hold tight. We'll be right back and we'll go to the phones. I
 By the way, I'm going to roll that Mackinac video when we come back out of this break. So, if you have access to streaming video, you might want to get on up there about now. Don't touch that dial.
 
 [01:08:00] Art Bell:  
-Good morning, everybody. Terry and Linda Jamison are here. They are psychic twins, and they've had a look at what's coming for us from the Akashic Records with regard to the automatic writing, they've both done. Whether together or separate, it comes out the same. So obviously, we're about to take a peek into the future and see what awaits us. And I, I can't guess, so we'll ask in a moment.
+Good morning, everybody. Terry and Linda Jamison are here. They are psychic twins, and they've had a look at what's coming for us from the Akashic Records with regard to the automatic writing, they've both done. Whether together or separate, it comes out the same. So obviously, we're about to take a peek into the future and see what awaits us. And I can't guess, so we'll ask in a moment.
 
 [01:09:08] Art Bell:  
 Right, back now to our psychic twins, Terry and Linda Jamison. Welcome back, you two.
@@ -2771,7 +2771,7 @@ Yeah, and so I told this lady in San Francisco, and she said, "Oh, that sounds l
 Sure.
 
 [02:27:35] Caller 34 (Ben):  
-And we finally did something right. And and I know, okay, we might have these construction projects on the freeways going over the passes kind of, you know, slowed down, and some things may not get done, and they may not build a Washington State Ferry every year like they have been for the last 10 years. But it's not the end of the world. It just isn't.
+And we finally did something right. And I know, okay, we might have these construction projects on the freeways going over the passes kind of, you know, slowed down, and some things may not get done, and they may not build a Washington State Ferry every year like they have been for the last 10 years. But it's not the end of the world. It just isn't.
 
 [02:28:00] Art Bell:  
 I agree.

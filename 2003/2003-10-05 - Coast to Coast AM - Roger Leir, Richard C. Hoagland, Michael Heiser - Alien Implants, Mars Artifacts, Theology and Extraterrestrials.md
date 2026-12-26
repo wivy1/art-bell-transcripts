@@ -1592,7 +1592,7 @@ All right, then let me try this approach.
 Can I restart for a sec?
 
 [01:33:17] Art Bell:  
-Well, you may hold on one second, Richard. With what you know about religion, you've studied it, you write, you translate. You must know, Mike, the deep, deep, deep trouble that religion would be in if if ET presence was a reality. Don't you? Do you agree with that or not?
+Well, you may hold on one second, Richard. With what you know about religion, you've studied it, you write, you translate. You must know, Mike, the deep, deep, deep trouble that religion would be in if ET presence was a reality. Don't you? Do you agree with that or not?
 
 [01:33:38] Michael Heiser:  
 Well, I think it depends on a couple things. I think it depends. I don't want this to sound superficial, but it might. But that's not the intention. I think it depends on how it's packaged and what the claims actually are. I mean, to me, theologically, and you know, this isn't new with me. I mean, this goes all the way back into the Middle Ages. The idea that there could be other worlds and other inhabitants of those worlds is an old question that you know the church was divided on. But the mere fact that it was divided means that a lot of people within the church had no problem with it. And there have been some significant theologians along the way that said, "Wow, this would be neat. You know, this this is this would be great."

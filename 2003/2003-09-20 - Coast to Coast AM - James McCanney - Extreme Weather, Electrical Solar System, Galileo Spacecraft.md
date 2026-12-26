@@ -309,7 +309,7 @@ I mean, I don't know. I asked the same question before the war. I said, I'm not.
 Well, you know, I hate to say this, but it's almost like America's like becoming a terrorist nation, while the government-I should say, not the people, but the government-well, in a matter of speaking. You
 
 [00:40:49] Art Bell:  
-Know, from the perspective, perhaps, of somebody in Iraq, that might be true. I'm sure I don't look at it that way. However, I really do question our motivation. It seems to me the only reason that you risk the life of your citizens, your young men and women, is if your nation is in prime danger. You know, if if somebody's threatening you, somebody has attacked you, and you can't pin nine one one on them, so that one didn't work, and and and it doesn't look like they had weapons of mass destruction. We haven't found them yet, anyway, and even if they do, they weren't poised to use them on us. And so, you know, I'm not clear about why we did it. There wasn't enough of an immediate threat to toss American lives into the pot.
+Know, from the perspective, perhaps, of somebody in Iraq, that might be true. I'm sure I don't look at it that way. However, I really do question our motivation. It seems to me the only reason that you risk the life of your citizens, your young men and women, is if your nation is in prime danger. You know, if somebody's threatening you, somebody has attacked you, and you can't pin nine one one on them, so that one didn't work, and and and it doesn't look like they had weapons of mass destruction. We haven't found them yet, anyway, and even if they do, they weren't poised to use them on us. And so, you know, I'm not clear about why we did it. There wasn't enough of an immediate threat to toss American lives into the pot.
 
 [00:41:34] Caller 5 (Max):  
 Well, you know, I'm starting to see this, and I hate to say this, but George Bush Jr. is starting to look a little more and more like Hitler.
@@ -806,7 +806,7 @@ Yeah.
 And you would run your laser beam right up through the middle of it to the ionosphere and cause that electrical current to come down. And there's your cyclone.
 
 [01:19:21] Art Bell:  
-Huh. What about traditional weather theories of formulation of storms like that? That the warm water of the the South Atlantic and and or the South Pacific in the case of typhoons contributes to the building of these storms. It's a factor. I'm sure it has to be right.
+Huh. What about traditional weather theories of formulation of storms like that? That the warm water of the South Atlantic and and or the South Pacific in the case of typhoons contributes to the building of these storms. It's a factor. I'm sure it has to be right.
 
 [01:19:44] James McCanney:  
 Well, unfortunately, if you do a energy calculation, and the only thing that goes into the equation of energy is the fact that you can evaporate water off of that. You can't cause the tremendous amount of energy in a hurricane, which is humongous. It's the equivalent. One hurricane is the equivalent of all the atomic bombs on Earth. A storm like Isabel or Fabian that we had moving across the Atlantic after August 27. So those storms harbor tremendous, tremendous amounts of energy, and then you have examples, for example, Hurricane Floyd 1999, which was followed across the ocean by another hurricane in the exact same path.
@@ -1268,7 +1268,7 @@ Right.
 So I don't just dismiss all of this out of hand. But do you? Is it your view that there is a Planet X coming, or has been here in the past?
 
 [01:58:30] James McCanney:  
-Well, for example, the 3,600-year time frame that people keep quoting is actually related to the Venus event, which was you know what Velikovsky was talking about. And if if it became the planet Venus, then it's not out there to come back again. So true that you know a lot of people mix stuff together is what I'm saying, not realizing that they're contradicting themselves in doing so. So, but it does appear from old you know the Sumerian, the the Egyptian, obviously when Solon went back and talked to the Egyptians from Greece, they told him, yeah, this has happened to us, and it's a major catastrophe. It comes from outside,
+Well, for example, the 3,600-year time frame that people keep quoting is actually related to the Venus event, which was you know what Velikovsky was talking about. And if it became the planet Venus, then it's not out there to come back again. So true that you know a lot of people mix stuff together is what I'm saying, not realizing that they're contradicting themselves in doing so. So, but it does appear from old you know the Sumerian, the the Egyptian, obviously when Solon went back and talked to the Egyptians from Greece, they told him, yeah, this has happened to us, and it's a major catastrophe. It comes from outside,
 
 [01:59:19] James McCanney:  
 And the Hopi Indians from your area of the world talk about that. In fact, I was listening to Robert Ghost Wolf one night. You were talking with him, and of course, being a comet guy, I was listening, and he's talking about the seven levels of Earth change, and

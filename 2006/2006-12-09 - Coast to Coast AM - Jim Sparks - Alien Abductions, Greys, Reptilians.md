@@ -1011,7 +1011,7 @@ Yeah, scales. American, red, white, and blue. Really scales. USA won all the way
 Was there any sense, Jim, that the reptilians and the Greys were from, for example, the same planetary system, or do you think you were experiencing some sort of, for lack of a better phrase, galactic federation ship with creatures from different planetary systems,
 
 [02:23:18] Jim Sparks:  
-They're and you have to use the word sense because they're not real forthcoming when it comes to that. There, I'm more inclined to believe that they're interdimensional, but that that they can they they can work they can be in one dimension. They can be like 60 or 70% in one dimension and 30 or 40% in our dimension to do the work. If they need to be more in this dimension to physically move objects, then they may be 60 or 70% here. And of course, most of the time they can be 100%. I think what I've learned is that these guys just don't die. And if if they do, they live because well, this is the messages later for people that I've gotten and about death, but anyway, they go on for thousands and thousands and thousands of years. So where they're from isn't anything to do with where they're at now. If I'm making sense to you,
+They're and you have to use the word sense because they're not real forthcoming when it comes to that. There, I'm more inclined to believe that they're interdimensional, but that that they can they they can work they can be in one dimension. They can be like 60 or 70% in one dimension and 30 or 40% in our dimension to do the work. If they need to be more in this dimension to physically move objects, then they may be 60 or 70% here. And of course, most of the time they can be 100%. I think what I've learned is that these guys just don't die. And if they do, they live because well, this is the messages later for people that I've gotten and about death, but anyway, they go on for thousands and thousands and thousands of years. So where they're from isn't anything to do with where they're at now. If I'm making sense to you,
 
 [02:24:16] Art Bell:  
 Yes, you are.
@@ -1185,7 +1185,7 @@ Oh, thank you.
 All right, I asked you if you believe they have our best interests at heart, and it was sort of a mixed answer. Is that...
 
 [02:39:51] Jim Sparks:  
-Have a, have a healthy suspicion. And I got to see if if there were 360 degrees, separate degrees to their let's say when I say they let's talk about the Greys and reptilians combined to their agenda.
+Have a, have a healthy suspicion. And I got to see if there were 360 degrees, separate degrees to their let's say when I say they let's talk about the Greys and reptilians combined to their agenda.
 
 [02:40:07] Art Bell:  
 Okay.
@@ -1215,7 +1215,7 @@ I've seen- but I've had one or two little short glimpses and experience with the
 Mm.
 
 [02:41:32] Jim Sparks:  
-But the point being is that that's an investment, meaning that the raw materials necessary to make these things, you know, this the Earth is one of the places for them to get this stuff. And so, like any other farmer, I don't mean to be so crude, but I'm just going to put it in basics. If if you're a farmer and you have cattle, if and you and your cattle on pasture, and that those cattle is that's your livelihood, that's your life, and if they get sick, you're going to want to tend to their health. If to their, but if the pasture becomes polluted or dirty, you're going to do what you can to fix it. And if worse comes to worse, you may collect the semen and the ova from the best breed, store it, and then take it to another pasture. So to speak.
+But the point being is that that's an investment, meaning that the raw materials necessary to make these things, you know, this the Earth is one of the places for them to get this stuff. And so, like any other farmer, I don't mean to be so crude, but I'm just going to put it in basics. If you're a farmer and you have cattle, if and you and your cattle on pasture, and that those cattle is that's your livelihood, that's your life, and if they get sick, you're going to want to tend to their health. If to their, but if the pasture becomes polluted or dirty, you're going to do what you can to fix it. And if worse comes to worse, you may collect the semen and the ova from the best breed, store it, and then take it to another pasture. So to speak.
 
 [02:42:21] Art Bell:  
 Well, and occasionally a crop gets completely ruined and you plow it under. I'd rather not think about that one.
@@ -1233,7 +1233,7 @@ Absolutely, absolutely, and they have longevity. And I'll kind of touch on the l
 Yeah.
 
 [02:43:01] Jim Sparks:  
-You know, and and then we, in the process, we do our best to pass it along to our siblings, our children. But you know, it's our nature, and when you think about children, and it's been going on for tens of thousands, if not hundreds of thousands of years, maybe over and over again, unfortunately, but they seem to have to learn things on their own. You cannot, you know, you can show them 100% of everything, and they may take your word for 20 or 30%, but still, there's that 70% they gotta.
+You know, and then we, in the process, we do our best to pass it along to our siblings, our children. But you know, it's our nature, and when you think about children, and it's been going on for tens of thousands, if not hundreds of thousands of years, maybe over and over again, unfortunately, but they seem to have to learn things on their own. You cannot, you know, you can show them 100% of everything, and they may take your word for 20 or 30%, but still, there's that 70% they gotta.
 
 [02:43:29] Art Bell:  
 Almost always they have to go the hard way.

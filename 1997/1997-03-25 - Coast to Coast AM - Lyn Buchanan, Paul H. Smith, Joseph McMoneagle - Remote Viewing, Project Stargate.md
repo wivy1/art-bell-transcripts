@@ -20,7 +20,7 @@ In both senses of the word.
 All right. In order that you know, this is not TV. So in order that we might tell you apart, if when responding to something you would say, "This is Lyn, or Joe, or Paul. It would be awfully helpful, I think, for the audience. So what I'd like to let you guys do is sort of banter back and forth. And what we must begin with is explaining to the audience what remote viewing is. Who's good at doing that?
 
 [00:09:24] Joseph McMoneagle:  
-This is Joe. Right? Okay. I'd like to answer that if I could. In my opinion, what differentiates remote viewing from normal psychic functioning is that remote viewing is usually done within a controlled protocol, and that protocol has essentially been the same and has been unchanged since the original research into remote viewing in 1972 at SRI. One of the the things that dictates remote that dictates the protocol is that remote viewing is usually done blind with the subject, and that there are specific requirements that go along with the protocol that are generally not violated.
+This is Joe. Right? Okay. I'd like to answer that if I could. In my opinion, what differentiates remote viewing from normal psychic functioning is that remote viewing is usually done within a controlled protocol, and that protocol has essentially been the same and has been unchanged since the original research into remote viewing in 1972 at SRI. One of the things that dictates remote that dictates the protocol is that remote viewing is usually done blind with the subject, and that there are specific requirements that go along with the protocol that are generally not violated.
 
 [00:10:09] Art Bell:  
 Generally not violated. All three of you have gone from the military Stargate program into individual endeavors in civilian life. Have any of the three of you, in any way significant or not, modified the protocols in your civilian endeavors?
@@ -107,7 +107,7 @@ Never has been.
 No, let's be nice.
 
 [00:18:54] Lyn Buchanan:  
-If if you can find someone who can do it 100 of the time, I will believe that the aliens are on the earth because they're not human.
+If you can find someone who can do it 100 of the time, I will believe that the aliens are on the earth because they're not human.
 
 [00:19:02] Art Bell:  
 Well, all right. Then what would the three of you say with regard to percentage of obviously people? I suppose could approach 50 50 on certain things. How far above that does remote viewing go?

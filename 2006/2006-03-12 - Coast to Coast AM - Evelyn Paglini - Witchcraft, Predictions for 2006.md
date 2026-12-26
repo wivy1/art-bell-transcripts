@@ -173,7 +173,7 @@ Yes, sir. Welcome.
 I would like if you would have a guest on that would describe the mechanism that would make it possible to shade the equator and as far north as hurricanes and tornadoes like this evening exist, such that there would be less thermal gradient from the equator to the poles, and you could still have essentially the same weather at the pole, but we wouldn't have these violent windstorms.
 
 [00:17:17] Art Bell:  
-All right. Well, I follow you completely. Thank you. I, I don't know. That's toying an awful lot with Mother Nature. I understand you are fed up with the violent storms. I don't blame you for one second. And it's going to get a lot worse before it gets better. I mean, obviously, I really don't think there are that many people who no longer believe that we're not in a very rapid transitional moment with the weather. We obviously are. However, something of that magnitude - he's talking about shading an actual portion of the Earth from the Sun to allow the poles to remain roughly the same, but to cool things off - we don't know enough about doing that kind of thing. I'm not saying we couldn't do it. We probably have the ability, technically, to launch stuff that could actually accomplish that. But I think you know, messing around with Mother Nature in that way might have consequences. It's kind of like the consciousness thing. We really don't know what would happen. Possibly nothing good. West of the Rockies, you're on the air. Hello.
+All right. Well, I follow you completely. Thank you. I don't know. That's toying an awful lot with Mother Nature. I understand you are fed up with the violent storms. I don't blame you for one second. And it's going to get a lot worse before it gets better. I mean, obviously, I really don't think there are that many people who no longer believe that we're not in a very rapid transitional moment with the weather. We obviously are. However, something of that magnitude - he's talking about shading an actual portion of the Earth from the Sun to allow the poles to remain roughly the same, but to cool things off - we don't know enough about doing that kind of thing. I'm not saying we couldn't do it. We probably have the ability, technically, to launch stuff that could actually accomplish that. But I think you know, messing around with Mother Nature in that way might have consequences. It's kind of like the consciousness thing. We really don't know what would happen. Possibly nothing good. West of the Rockies, you're on the air. Hello.
 
 [00:18:23] Caller 4 (Amos):  
 Hello.
@@ -296,7 +296,7 @@ No. So I -
 Mostly I go through Chicago. Chicago is the kind of place that you know you land at O'Hare and then you take off from O'Hare and you go, wow, that's Chicago under that mess there,
 
 [00:21:01] Caller 5:  
-Absolutely. Yeah. So I, I came up with a gift for you,
+Absolutely. Yeah. So I came up with a gift for you,
 
 [00:21:05] Art Bell:  
 And that would be?
@@ -2087,7 +2087,7 @@ Nice to meet you too. Yes, I have a question art for Evelyn.
 Huh. I my cat. I had two of them that died in the near past, but I have another cat here. She's about two, and she's quite a character. But she's really friendly and very talkative. But one person that came to help me in the house here, knocked on the door and she hissed. And the woman came in, and she started screaming and was attacking her. And now she's been here about three, four times, and I go through the same thing with her.
 
 [01:59:40] Art Bell:  
-All right, hold it right there. I, I, I would only say to you, ma'am, that if, if one of my cats did that to somebody who came in my house, I would invite them out.
+All right, hold it right there. I, I, I would only say to you, ma'am, that if one of my cats did that to somebody who came in my house, I would invite them out.
 
 [01:59:50] Evelyn Paglini:  
 I agree.

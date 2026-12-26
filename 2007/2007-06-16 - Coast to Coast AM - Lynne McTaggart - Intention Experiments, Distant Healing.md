@@ -638,7 +638,7 @@ Right.
 And we had the meditators send intention in a zigzag effect. You know, 10 minutes on, 10 minutes off, and the scientists did not know when we were sending intention. It was over a six-hour period. We sent intention two of those six hours.
 
 [00:51:53] Art Bell:  
-Now, again, let me understand the the algae, the person, they were all stressed in one way or the other, and so they gave off more of this measurable light.
+Now, again, let me understand the algae, the person, they were all stressed in one way or the other, and so they gave off more of this measurable light.
 
 [00:52:06] Lynne McTaggart:  
 Exactly, and our intention was to lower it.

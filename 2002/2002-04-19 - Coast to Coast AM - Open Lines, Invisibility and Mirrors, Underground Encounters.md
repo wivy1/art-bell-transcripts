@@ -3502,7 +3502,7 @@ You know, it's
 Like he looked right through us, and we weren't even there.
 
 [03:34:22] Art Bell:  
-That's really weird, and and you you knew he was looking for the two of you.
+That's really weird, and you you knew he was looking for the two of you.
 
 [03:34:26] Caller 33:  
 Well, he was looking for her mainly, yeah, and he was like peeping in their back window and stuff. And he had gotten down off of there, and we were like, honest to gosh, we were like 4 feet away from each other, eye to eye, and nothing.

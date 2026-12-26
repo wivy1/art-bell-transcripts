@@ -716,7 +716,7 @@ Last last program we talked about remote viewing, the Ark of the Covenant, and s
 Yeah, is it? Oh, that's very interesting. That's very interesting. In other words, we need to give back some aspects of freedom. Read free will. Read right.
 
 [00:56:58] Edward A. Dames:  
-Absolutely. That is what I'm suggesting to you. And and when you think in terms of intervention, when you remote view intervention, it is I had my own ideas about what intervention may be like. For instance, to render all nuclear weapons inert. But when you remote view it, people who are trained in technical remote viewing, they look at the next intervention.
+Absolutely. That is what I'm suggesting to you. And when you think in terms of intervention, when you remote view intervention, it is I had my own ideas about what intervention may be like. For instance, to render all nuclear weapons inert. But when you remote view it, people who are trained in technical remote viewing, they look at the next intervention.
 
 [00:57:22] Art Bell:  
 Yes,
@@ -1694,7 +1694,7 @@ All right.
 I just want to let you know, Ed, my son just barely purchased your tapes, and we're really excited to get started on. Because I have had some experiences as far as remote viewing in a little different way. It's been more on a spiritual nature to where it just kind of came to me. To you know, I was just curious to see if you've had anyone that you know to where your spirit goes places and people talk to you, you know, and let you know specific information.
 
 [02:16:15] Edward A. Dames:  
-That's something else. And and don't don't obfuscate the training methods with the with with that kind of natural I call it talent. It would be good if you train with your son together, but don't interject any of that into the training process at all, because you can't control it. And remote viewing is a controlled process. It's robotic. It's a skill. And what you're talking about is not a skill. It's an innate ability. It's a natural ability that some people have. And if your son doesn't have that, he gains nothing by you adulterating the training process with that kind of thing.
+That's something else. And don't don't obfuscate the training methods with the with with that kind of natural I call it talent. It would be good if you train with your son together, but don't interject any of that into the training process at all, because you can't control it. And remote viewing is a controlled process. It's robotic. It's a skill. And what you're talking about is not a skill. It's an innate ability. It's a natural ability that some people have. And if your son doesn't have that, he gains nothing by you adulterating the training process with that kind of thing.
 
 [02:16:54] Art Bell:  
 All right, we've got to leave it right there. This is Coast to Coast AM.
@@ -1844,7 +1844,7 @@ Can you maybe between now and the break or whatever make it to my website and th
 Oh, it wouldn't. I'm there now, so it's coming up. So no, it wouldn't. It wouldn't take too long to find out some basics about it.
 
 [02:27:33] Art Bell:  
-We don't come across photographs, even if it is a total somehow fraud or something. We don't come across photographs this graphic very frequently. So, I I sort of agree with the caller. I'd love to have you take a look at that. At any rate, at your leisure. And right now, east of the Rockies, you're on the air with Major Ed Dames.
+We don't come across photographs, even if it is a total somehow fraud or something. We don't come across photographs this graphic very frequently. So, I sort of agree with the caller. I'd love to have you take a look at that. At any rate, at your leisure. And right now, east of the Rockies, you're on the air with Major Ed Dames.
 
 [02:27:53] Caller 13 (Steve):  
 Hello.

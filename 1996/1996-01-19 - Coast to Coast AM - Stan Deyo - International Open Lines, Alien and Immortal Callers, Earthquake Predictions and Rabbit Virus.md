@@ -70,7 +70,7 @@ Just too bad. One thing's too bad. You can't come back and tell us.
 Well, why don't we all go there?
 
 [00:29:46] Art Bell:  
-All right. Well, we will. Thank you very much. Except, oh, I'm getting more faxes from people who claim to be immortal. You know, it's a doggedest thing you've ever heard. People claiming to be immortal. There are more of them than you can know, and either they are there are a whole bunch of liars out there, and and I know this is going to give plenty of fodder to those who like throwing snowballs at me. But maybe there is something to it. Maybe there are some people out there. I mean, I've had some very serious, very serious faxes. People who claim they've been here for hundreds of years, or thousands, thousands in some cases, and I just somehow it got brought up one night, and then I began to get the faxes, and I'm not sure what to make of it. Either there are some very articulate, credible-sounding people who absolutely claim to be immortal, or are there are some very articulate, credible-sounding congenital liars out there, and I have no way of knowing which. But I, I really do mildly suspect there may be something to it, and there may be some of those out there that don't simply don't age. That too is a fascinating topic. East of the Great Rockies, you're on the air.
+All right. Well, we will. Thank you very much. Except, oh, I'm getting more faxes from people who claim to be immortal. You know, it's a doggedest thing you've ever heard. People claiming to be immortal. There are more of them than you can know, and either they are there are a whole bunch of liars out there, and and I know this is going to give plenty of fodder to those who like throwing snowballs at me. But maybe there is something to it. Maybe there are some people out there. I mean, I've had some very serious, very serious faxes. People who claim they've been here for hundreds of years, or thousands, thousands in some cases, and I just somehow it got brought up one night, and then I began to get the faxes, and I'm not sure what to make of it. Either there are some very articulate, credible-sounding people who absolutely claim to be immortal, or are there are some very articulate, credible-sounding congenital liars out there, and I have no way of knowing which. But I really do mildly suspect there may be something to it, and there may be some of those out there that don't simply don't age. That too is a fascinating topic. East of the Great Rockies, you're on the air.
 
 [00:31:23] Caller 2:  
 Hi. Hi.
@@ -2692,7 +2692,7 @@ It already does 60 miles to the gallon.
 Not light years, but you are very remote. All you humans are.
 
 [02:29:19] Art Bell:  
-Right, thank you. I, I detect that if you were to continue with that, your voice would suddenly fail and your throat would constrict, and we'd have a medical emergency. West of the Rockies, you're on the air.
+Right, thank you. I detect that if you were to continue with that, your voice would suddenly fail and your throat would constrict, and we'd have a medical emergency. West of the Rockies, you're on the air.
 
 [02:29:32] Caller 22 (John):  
 Oh, oh, Hello. Hello. Hi, Art.

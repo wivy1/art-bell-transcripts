@@ -187,7 +187,7 @@ I bet they hated that.
 Oh, more than you might imagine.
 
 [00:25:19] Art Bell:  
-At any rate, they came to you, and and you took a look, and you said it was clear. In fact, it did turn out to be clear. But in the video piece I saw, they said you found a couple of canisters. What were those, and where were they?
+At any rate, they came to you, and you took a look, and you said it was clear. In fact, it did turn out to be clear. But in the video piece I saw, they said you found a couple of canisters. What were those, and where were they?
 
 [00:25:31] Edward A. Dames:  
 Actually, when you work when you use technical remote viewing, it's uncannily similar to a database search or any library search. So that if you go in looking for one search term, which might go to indicate how the the how information is organized in the universe to begin with, we call that place from whence we derive data the matrix. That's our our own in our own vernacular. This library, if there is information about some topic or subject in one spot, and the information happens to lead you somewhere else that has a very similar search term, then you're going to pick that up. In this case, the term biological warfare in Iraq. The idea of an Iraqi biological warfare weapon took us to Iraq proper, not to Kuwait City.

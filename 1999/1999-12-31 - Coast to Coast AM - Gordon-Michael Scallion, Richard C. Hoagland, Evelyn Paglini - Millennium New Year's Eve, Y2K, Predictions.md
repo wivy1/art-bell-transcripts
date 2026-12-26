@@ -1071,7 +1071,7 @@ It is. It's another sub race of a people, and the changes of the race are due to
 Well, we already have children in Australia who are required to wear headgear when they're outside going to school, whatever, because of the thinning of the ozone. And is that the kind of thing that produces an evolutionary change?
 
 [02:15:08] Gordon-Michael Scallion:  
-That's one of the things that would do it. And if the atmosphere was changed drastically, where we were bringing more solar radiation in, that would do it. I think the thing that I think what happens is that the sun changes, and and therefore the Earth changes, and then the vibration of the Earth, the resonance of the Earth is actually going to change, I believe, and that's going to modify our DNA. And I think this is what brings about the change.
+That's one of the things that would do it. And if the atmosphere was changed drastically, where we were bringing more solar radiation in, that would do it. I think the thing that I think what happens is that the sun changes, and therefore the Earth changes, and then the vibration of the Earth, the resonance of the Earth is actually going to change, I believe, and that's going to modify our DNA. And I think this is what brings about the change.
 
 [02:15:36] Art Bell:  
 Yes, that would do it. That would do it. All right, Wildcard Line, you're on the air with Gordon Michael Scallion in New Hampshire. Hello.
@@ -4649,7 +4649,7 @@ Well, it inspired me anyway. I'd also like to say, Ramona sounds like she's havi
 She is.
 
 [04:46:00] Caller 38:  
-God bless her heart. And and the other thing is, my dog just, now, this sounds funny, but my dog has predicted that Central California is going to have a earthquake.
+God bless her heart. And the other thing is, my dog just, now, this sounds funny, but my dog has predicted that Central California is going to have a earthquake.
 
 [04:46:17] Art Bell:  
 How did he do that? I mean, was it sort of like a six-point earthquake?

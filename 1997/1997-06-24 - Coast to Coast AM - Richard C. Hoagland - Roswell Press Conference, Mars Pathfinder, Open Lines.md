@@ -3267,7 +3267,7 @@ Keep it at keep it at the same pitch. Maybe that's what he was talking about.
 Ah, maybe it is. They actually are able to remove spaces between words and phrases and compress time or music.
 
 [03:15:58] Caller 49 (Keith):  
-Yeah, we did. We did see the the replay here tonight, and it was amazing. Yes, quite amazing, amusing, really
+Yeah, we did. We did see the replay here tonight, and it was amazing. Yes, quite amazing, amusing, really
 
 [03:16:06] Art Bell:  
 amusing.

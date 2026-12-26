@@ -820,7 +820,7 @@ Yeah.
 Whitley, first of all, my first question is: Are you familiar with Arthur C. Clarke's novel, like the series about Rama?
 
 [00:51:19] Whitley Strieber:  
-Yeah, I, I think I may have read one of the books. Okay, well, first of all, Arthur
+Yeah, I think I may have read one of the books. Okay, well, first of all, Arthur
 
 [00:51:24] Caller 9:  
 Arthur's first book was like I think in like the late '60s, and then he collaborated with Gentry Lee, and I think they're on their fourth book right now. And the whole significance of it was like a visitor, kind of like an emissary, that like a huge cylindrical object that came through like in a cometary path that came around the Earth. It was set in the future, and it kept visiting over and over again like a comet.

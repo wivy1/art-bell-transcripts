@@ -7,7 +7,7 @@
 [00:00:00] Art Bell:  
 Expert on crop circle and animal mutilation phenomena, and her studies extend in many directions.
 
-Item number two is item number two. I talk about people as though they're items. They are not. Kevin Randle will give us a short little report. He too has seen some of the the Roswell footage that we talk so much about, and so look forward to that.
+Item number two is item number two. I talk about people as though they're items. They are not. Kevin Randle will give us a short little report. He too has seen some of the Roswell footage that we talk so much about, and so look forward to that.
 
 Then our main guest will be James R. Lewis, who wrote the Encyclopedia of Afterlife Beliefs and Phenomena. That should be interesting indeed. Foreword by Raymond Moody, Doctor Moody, who has also been on the program, and as you well know, one of my favorite subjects.
 
@@ -401,7 +401,7 @@ Yeah.
 But the reincarnated soul is not exactly, in the descriptions I've read, conscious. In other words, that any probing for what may have gone on requires reducing the subject in question to almost an unconscious state to get to it. So where is the continuation of consciousness?
 
 [00:25:43] James R. Lewis:  
-Well, certainly not in memory. But I mean, I think that if if I were to argue the the reincarnation point of view, I would say-
+Well, certainly not in memory. But I mean, I think that if if I were to argue the reincarnation point of view, I would say-
 
 [00:25:53] Art Bell:  
 Do you?
@@ -1383,7 +1383,7 @@ Oh, okay. So I used to work with the one of the people who founded one of the wi
 But was the nature of your study academic, or did it become for you personal? In other words, did you begin to enter the realm?
 
 [01:38:04] James R. Lewis:  
-Well, I mean, I practiced it as when I- when I would attend the gatherings, I would participate in it in the same way one would participate in a church service, although, although Wiccans may or may not like that comparison.
+Well, I mean, I practiced it as when I- when I would attend the gatherings, I would participate in it in the same way one would participate in a church service, although Wiccans may or may not like that comparison.
 
 [01:38:22] Art Bell:  
 So I may be dealing with a warlock here.

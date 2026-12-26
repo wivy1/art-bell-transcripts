@@ -583,7 +583,7 @@ Did you happen to see the Hubble picture?
 Yes.
 
 [00:51:16] Art Bell:  
-Okay, well that was kind of like watching Genesis, sir, in action. That's the way I viewed it. Kind of like watching Genesis in action. God, it was incredible. Absolutely, a stopper. And I called my wife in. I said, "You've got to see this." Just awesome. I've got to have that photograph. I don't care what it takes. I've got to have it. Creation, actual, in progress, creation, albeit 7,000 years ago, but creation. It almost looked like... I would call it... I, I love naming things. The tree of life. Didn't it look like a giant tree trunk with branches, and at the end of the branches, like a lit Christmas tree, the birth of stars. Totally awesome.  
+Okay, well that was kind of like watching Genesis, sir, in action. That's the way I viewed it. Kind of like watching Genesis in action. God, it was incredible. Absolutely, a stopper. And I called my wife in. I said, "You've got to see this." Just awesome. I've got to have that photograph. I don't care what it takes. I've got to have it. Creation, actual, in progress, creation, albeit 7,000 years ago, but creation. It almost looked like... I would call it... I love naming things. The tree of life. Didn't it look like a giant tree trunk with branches, and at the end of the branches, like a lit Christmas tree, the birth of stars. Totally awesome.  
 
 East of the Rockies, you're on the air. Hi. Hello?
 
@@ -1975,7 +1975,7 @@ Forrest Gump on acid. They called you Forrest Gump on acid. Not bad actually.
 Thoughts are things, and things have wings.
 
 [02:00:13] Art Bell:  
-Later. Okay, later. I've been flamed. Flaming means when you go after somebody. It's the internet. The internet expression for going after somebody, and lots of people go after me. I learned long ago not to let it bother me, and it actually moved from that to, it invigorates me. I actually enjoy it. I suppose I ought not tell those who do it that I do, but I do really enjoy it. It's kind of like getting faxes from people who go after me. You know, I, I like reading them.
+Later. Okay, later. I've been flamed. Flaming means when you go after somebody. It's the internet. The internet expression for going after somebody, and lots of people go after me. I learned long ago not to let it bother me, and it actually moved from that to, it invigorates me. I actually enjoy it. I suppose I ought not tell those who do it that I do, but I do really enjoy it. It's kind of like getting faxes from people who go after me. You know, I like reading them.
 
 [02:00:47] Art Bell:  
 It's funny. I learned not to be offended long ago, and actually, if you any talk show host who does not monitor their mail and their email, if they have it and everything else, for a certain amount of hate, if you're not getting that, you better be worried because it probably means you're not doing very much anything at all. Wildcard line, you're on the air. Hello.
@@ -2155,7 +2155,7 @@ right?
 And if they can ignore it, then then everything has changed, and it's still a nice place to live. But, baby, she's not America anymore.
 
 [02:24:28] Caller 24:  
-Right, right. But I, I guess it's puzzling what what would be the motivation to forge a suicide note if it was a suicide. Why? Why? What difference does it make if there was a note or not? The reason you would forge a note would be to cover a murder.
+Right, right. But I guess it's puzzling what what would be the motivation to forge a suicide note if it was a suicide. Why? Why? What difference does it make if there was a note or not? The reason you would forge a note would be to cover a murder.
 
 [02:24:45] Art Bell:  
 Well, did you- do you- Well, yeah, but did you read? Have you ever read the actual contents of the note?

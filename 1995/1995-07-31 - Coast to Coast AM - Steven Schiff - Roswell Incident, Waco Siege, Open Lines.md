@@ -1319,7 +1319,7 @@ Then you're not listening.
 I listen every night.
 
 [01:56:07] Art Bell:  
-Well, if you listen every night, sir, then I, I just pointed out to you: not more than two hours ago, I spent a whole hour on Roswell. Where were you?
+Well, if you listen every night, sir, then I just pointed out to you: not more than two hours ago, I spent a whole hour on Roswell. Where were you?
 
 [01:56:17] Caller 7:  
 I was not. I was not there.
@@ -2123,7 +2123,7 @@ They're listening to too many polls because they think it's a dead heat.
 Yeah.
 
 [02:37:22] Caller 20 (Todd):  
-You know, if, if my own, you know, man-on-the-street opinion's worth anything, the man hasn't - Clinton hasn't got a chance.
+You know, if my own, you know, man-on-the-street opinion's worth anything, the man hasn't - Clinton hasn't got a chance.
 
 [02:37:28] Art Bell:  
 Well, I wish I believed that.
@@ -2325,7 +2325,7 @@ Actually, it certainly is live, unscreened talk radio all night long from the hi
 
 And this: "Art, of course, we're all wondering of what religious belief you adhere to. Sometimes it seems obvious until you deny as well as distance yourself from any commitment from the topics heard on your show. Michael Reagan says he's a Christian. What shall we say of Art, a religious moderate, a believer in Art Bellism?" Yes, Kate in Loves Park, Illinois. It's true. I have a religion. I call it the religion of the mirror, and I go in and I chant at my own reflection in the mirror.
 
-I, Kate, I have no structured religion to answer your question. I don't mind answering it straight out. I believe in a Maker, believe in our God. I believe in Jesus. I guess that makes me a Christian, eh? But I am a privately religious person, Kate. I was baptized a Lutheran. I went to Sunday school when I was kid. I, I have doubts and concerns and worries and hopes and dreams and curiosities about our Maker and about religion. But I have no specific religion, Kate. I spent a lot of my life searching, investigating many religions. Some of them odd, some of them mainstream, and I never settled on any, Kate, so I don't know what that makes me. You imagine the mirror if you wish.
+I, Kate, I have no structured religion to answer your question. I don't mind answering it straight out. I believe in a Maker, believe in our God. I believe in Jesus. I guess that makes me a Christian, eh? But I am a privately religious person, Kate. I was baptized a Lutheran. I went to Sunday school when I was kid. I have doubts and concerns and worries and hopes and dreams and curiosities about our Maker and about religion. But I have no specific religion, Kate. I spent a lot of my life searching, investigating many religions. Some of them odd, some of them mainstream, and I never settled on any, Kate, so I don't know what that makes me. You imagine the mirror if you wish.
 
 East of the Rockies, you're on the air. Hi,
 
@@ -2546,7 +2546,7 @@ Well, it turns out that the converter kits that Koresh was buying comes from Web
 So.
 
 [02:58:59] Caller 26 (Woody):  
-Well, you know, if you followed the the Whitewater story and the Mena connection, that it.
+Well, you know, if you followed the Whitewater story and the Mena connection, that it.
 
 [02:59:05] Art Bell:  
 Oh, I see. So now you're going to. Oh my! All right, thank you. So then, somehow we're going to connect Waco to Whitewater.

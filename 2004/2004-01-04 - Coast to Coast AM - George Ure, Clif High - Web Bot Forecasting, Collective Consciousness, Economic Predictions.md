@@ -863,7 +863,7 @@ And and I have this website. A little background. In 1996, I needed a capstone p
 Yes.
 
 [00:46:46] George Ure:  
-And and you know they're called Kondratiev cycles. And I started corresponding with a number of readers of this website, and it sort of grew word of mouth advertising, I guess, among people who follow the stock market. And one thing led to another, and and suddenly in, well, not quite suddenly, if if four years is suddenly, in 2001, I started corresponding with a fellow, who said there was some interesting technology he was using to forecast economic events.
+And and you know they're called Kondratiev cycles. And I started corresponding with a number of readers of this website, and it sort of grew word of mouth advertising, I guess, among people who follow the stock market. And one thing led to another, and and suddenly in, well, not quite suddenly, if four years is suddenly, in 2001, I started corresponding with a fellow, who said there was some interesting technology he was using to forecast economic events.
 
 [00:47:22] Art Bell:  
 This would be Clif, I think.
@@ -1376,7 +1376,7 @@ On the other hand, I just sent you a an email, so you can actually see the times
 Oh,
 
 [01:27:08] George Ure:  
-And and I forwarded to you a timestamp copy of of which which was sent back to me at my request by some friends in the military, and I forwarded that to you. Please don't use their name or or which unit and and so forth. But it documents that we forecast what seemed like well appears to have been the northeast power outage 45 days before it took place. The timestamp that you have is July two at 1:50 p.m.
+And and I forwarded to you a timestamp copy of of which which was sent back to me at my request by some friends in the military, and I forwarded that to you. Please don't use their name or or which unit and so forth. But it documents that we forecast what seemed like well appears to have been the northeast power outage 45 days before it took place. The timestamp that you have is July two at 1:50 p.m.
 
 [01:27:41] Art Bell:  
 What did you at that time say was going to happen. You looked at all the information and concluded that there was going to be a power outage.
@@ -1862,7 +1862,7 @@ Yeah.
 Wow.
 
 [01:54:37] George Ure:  
-And in fact, it's kind of curious. One of the readers of my website actually sent in the insignia from Fort Lewis, of the particular army group. I mean, we had things that that were associated with military paratrooper kinds of things, including globes circling above and so forth. And to us, you know, it's like okay, we've been there, we've time stamped, and I think really one of our motivations for being on your show tonight is is to put it out there because we're confident there are other researchers. And and for example, Princeton. I mean, if if you if you took the Princeton Egg Project and married it up with our project, you know, it's like getting a number of different perspectives, and if you can then take all of those, yeah, it's like diversity receivers almost.
+And in fact, it's kind of curious. One of the readers of my website actually sent in the insignia from Fort Lewis, of the particular army group. I mean, we had things that that were associated with military paratrooper kinds of things, including globes circling above and so forth. And to us, you know, it's like okay, we've been there, we've time stamped, and I think really one of our motivations for being on your show tonight is is to put it out there because we're confident there are other researchers. And for example, Princeton. I mean, if if you if you took the Princeton Egg Project and married it up with our project, you know, it's like getting a number of different perspectives, and if you can then take all of those, yeah, it's like diversity receivers almost.
 
 [01:55:36] Art Bell:  
 Yeah, absolutely, absolutely, and there may be others out there. Who knows what kind of research is going on? Again, when was that real aha moment? When you when you describe that again, when you realize that instead of just seeing a sort of a return expected on economic data that you were seeking, which is a legitimate reason to have started into all of this, to begin to see these other these other things.
@@ -1955,7 +1955,7 @@ Well, I don't think so because we haven't really had all of the long wave econom
 You got to be careful not to choke the baby in the cradle.
 
 [02:02:14] George Ure:  
-Yeah, exactly, exactly. On the other hand, some of the things, you know, the last time we made a a V12 engine in the U.S. was back in the Depression, and I noticed that I think it's 2004 or 2005, Cadillac's coming out with its V12. Well, you
+Yeah, exactly, exactly. On the other hand, some of the things, you know, the last time we made a V12 engine in the U.S. was back in the Depression, and I noticed that I think it's 2004 or 2005, Cadillac's coming out with its V12. Well, you
 
 [02:02:33] Art Bell:  
 You guys are in the new big business coming for the internet. I mean, you should think that way. Think big, right?
@@ -2030,7 +2030,7 @@ The run that Clif just did. Yes. One interpretation of the run that was just pos
 Yes.
 
 [02:13:08] George Ure:  
-Was that we will an interpretation is that we could see an attack by a male and female attacker using three explosives to set off some form of respiratory distress weapon in a crowded place, which was approached from a tunnel, and it's very unlikely that that's really what's going to happen, but there's something that if if the immediacy reads are correct, might happen over what Clif the next week.
+Was that we will an interpretation is that we could see an attack by a male and female attacker using three explosives to set off some form of respiratory distress weapon in a crowded place, which was approached from a tunnel, and it's very unlikely that that's really what's going to happen, but there's something that if the immediacy reads are correct, might happen over what Clif the next week.
 
 [02:13:41] Clif High:  
 Timing has always been our real issue. I mean, initially we thought the tipping point was going to be closer to July of 2001. I gave it a lesser probability the further we went away from July, but nonetheless within our boundary of 60 days it came near the end. So I would have to say the our most my most abysmal failure has been in predicting the timing involved. But George is correct. We've got a reading at the moment. It has some details. For instance, it says that the attacking pair, the male and the female, will split. The female will pursue a conservative path. The male will question his I don't know mission or whatever you want to say. We also know that of the three falling fruit, which is how it came out this time, that two will be or one will be saved was the actual wording, and that may be able to be interpreted as three projectiles or bombs or something. One of which would be stopped from exploding might be the reverse because we don't know which viewpoint it has. In other words, is this seeing this from the viewpoint of the attackers or from the defenders?
@@ -2144,7 +2144,7 @@ Better, well, right. No major incidents. So maybe, maybe they're doing okay. Tha
 That's inevitable, though. When one looks at things rationally, we're in a very unfortunate position as the receiving end of asymmetric warfare. We simply have to stand there and be ready 100 of the time, 24 by seven, three sixty five. So it is inevitable that that our readiness will be found a hole will be found in it, and something will occur.
 
 [02:20:29] George Ure:  
-The interesting distinction art is how our technology works versus some of the technology that's being pursued publicly by the government. I think everyone's probably heard about Poindexter's you know great marrying of all databases into a single massive lookup, and and that's that's worthwhile technology, but it's very Focused drill down technology. In other words, Art Bell goes out to the airport, and people can see that Art Bell had a speeding ticket in 1903, or you know, whatever. This technology doesn't give you that kind of drill down. Rather, it it says, surveying all the people going to McCarran Airport, look for somebody who smokes cigarettes once in a while, and has a good voice and is about this tall. So, so you know, there are several ways to approach the problem of intelligence, and and Clif characterizes this as really a a fourth order thinking approach versus a a third order thinking approach, which which marrying of databases is
+The interesting distinction art is how our technology works versus some of the technology that's being pursued publicly by the government. I think everyone's probably heard about Poindexter's you know great marrying of all databases into a single massive lookup, and that's that's worthwhile technology, but it's very Focused drill down technology. In other words, Art Bell goes out to the airport, and people can see that Art Bell had a speeding ticket in 1903, or you know, whatever. This technology doesn't give you that kind of drill down. Rather, it it says, surveying all the people going to McCarran Airport, look for somebody who smokes cigarettes once in a while, and has a good voice and is about this tall. So, so you know, there are several ways to approach the problem of intelligence, and and Clif characterizes this as really a a fourth order thinking approach versus a a third order thinking approach, which which marrying of databases is
 
 [02:21:49] Art Bell:  
 Fascinating. You can't smoke in McCarran, save these stupid little rooms where you all choke to death. But aside from that, no, I understand. They do seem to be operating, you know, with that kind of level of data based on their actions. I mean, that's pretty loose, I admit. But after all, we're stopping airliners. We don't know why. We don't know what they're doing.

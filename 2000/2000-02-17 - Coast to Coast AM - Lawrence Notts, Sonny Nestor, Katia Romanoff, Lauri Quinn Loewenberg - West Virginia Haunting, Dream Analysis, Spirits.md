@@ -242,7 +242,7 @@ Yeah. Sort of muffled to where you couldn't understand. It sounded like it might
 Oh, I see. Okay, not English.
 
 [00:09:08] Lawrence Notts:  
-Not English. And and I by trial and error went along for a while. And by trial and error during the lightning storm, I realized it was giving me fits all night long and trying to yank me out of bed and pulling my hair and all kind of crazy stuff.
+Not English. And I by trial and error went along for a while. And by trial and error during the lightning storm, I realized it was giving me fits all night long and trying to yank me out of bed and pulling my hair and all kind of crazy stuff.
 
 [00:09:29] Art Bell:  
 What now? Yanked you off the bed?
@@ -1055,7 +1055,7 @@ Yeah, not not real heavy ones, but just prints and stuff like. Where, like, wher
 Yes,
 
 [00:55:23] Lawrence Notts:  
-I had red marks and stuff left on me. And Be honest with you, I, I got some nerve deals. Got to deal with, help to deal with it.
+I had red marks and stuff left on me. And Be honest with you, I got some nerve deals. Got to deal with, help to deal with it.
 
 [00:55:38] Art Bell:  
 You got some nerve deals.
@@ -1289,7 +1289,7 @@ San Francisco.
 Wow.
 
 [01:12:25] Art Bell:  
-Then I, I mean, what do you say to this man? If if she experienced this until the day she died, this is a 49-year-old man that we just talked to. You know, a disabled man who owns a lot of property, built his own house. He actually built the house with his own hands. His mother's been run out. His his fiancee has been run out. His life has been ruined, and he won't leave. So then, what?
+Then I, I mean, what do you say to this man? If she experienced this until the day she died, this is a 49-year-old man that we just talked to. You know, a disabled man who owns a lot of property, built his own house. He actually built the house with his own hands. His mother's been run out. His his fiancee has been run out. His life has been ruined, and he won't leave. So then, what?
 
 [01:12:56] Katia Romanoff:  
 There's only two options. He's got to make peace with it, or go. If he continues this conflict, he's not going to get anywhere. That's the problem. Our two cultures, the white man, the Native American, has been in conflict for what 300 years now, and it's still not going away. So if he can somehow show them that he's a white man to be trusted, they could rest in peace. But see, they're not resting. They're not resting at all. They're making his life miserable. They're very active.

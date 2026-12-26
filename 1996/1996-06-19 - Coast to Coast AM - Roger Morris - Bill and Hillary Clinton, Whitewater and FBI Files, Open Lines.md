@@ -135,7 +135,7 @@ Well, they don't choose to keep it private. More than 20 of them have come forwa
 Well, and the country, by and large, seems to have decided to pretty much ignore it. You recall President Clinton and Hillary went on 60 Minutes in a campaign saving interview, really, that resulted in his election, in my opinion. Would you agree with that?
 
 [00:27:03] Roger Morris:  
-Yes, it did, and my book describes the origin of all of that. It began with, with as you may remember, Senator Gary Hart's scandal in 1987. He was running for president in '88, 4 years earlier, and and had a sex scandal which drove him out of the race. The Clintons looked at that episode and decided how they would handle it if it erupted in their bid for the presidency, as it did in 1992 with Gennifer Flowers. That was a very contrived appearance and at 60 Minutes, and and was quite successful. But you know, I think the issue here is not so much personal morality, which I think most Americans are willing to excuse an American president as the abuse of power, the exploitation of state troopers and others to act as as guards at these trysts and veritable procurers of young women, the abuse of his office as governor. You know, he swept into county fairs and state conventions and so on and had these conquests, as it were, not just as I said, another man, but but as the governor, as the government itself.
+Yes, it did, and my book describes the origin of all of that. It began with, with as you may remember, Senator Gary Hart's scandal in 1987. He was running for president in '88, 4 years earlier, and and had a sex scandal which drove him out of the race. The Clintons looked at that episode and decided how they would handle it if it erupted in their bid for the presidency, as it did in 1992 with Gennifer Flowers. That was a very contrived appearance and at 60 Minutes, and was quite successful. But you know, I think the issue here is not so much personal morality, which I think most Americans are willing to excuse an American president as the abuse of power, the exploitation of state troopers and others to act as as guards at these trysts and veritable procurers of young women, the abuse of his office as governor. You know, he swept into county fairs and state conventions and so on and had these conquests, as it were, not just as I said, another man, but but as the governor, as the government itself.
 
 [00:28:11] Art Bell:  
 Roger, what do you know about the Clintons' personal relationship? You would think, through all of this and rumors of things with regard to the first lady, that it would be a troubled marriage. Is it?
@@ -165,7 +165,7 @@ Well, I'm not a psychohistorian, and I don't have a license to practice psychoth
 Let me tell you why I ask. Mr. Clinton is chameleon-like. He can say anything, do anything, seemingly lie with a smile at just a moment's notice, almost like he makes it up as he goes along. And at the top of page 50, your book, the Hot Springs chapter, like many other children of alcoholics, he learned quote to lie automatically end quote as one observer put it, without any sense of guilt. Is that is that accurate?
 
 [00:32:58] Roger Morris:  
-That's accurate, and and that observer was a psychotherapist that I consulted in looking at all of this. That there are patterns, of course, of children of alcoholics, children of dysfunctional families like this, and and the president, I think, reflects much of that. But it's a very sad story. It's a tragic childhood, and and I think the moral of that is we have to be careful about how we treat our children. They may grow up to be presidents.
+That's accurate, and that observer was a psychotherapist that I consulted in looking at all of this. That there are patterns, of course, of children of alcoholics, children of dysfunctional families like this, and the president, I think, reflects much of that. But it's a very sad story. It's a tragic childhood, and I think the moral of that is we have to be careful about how we treat our children. They may grow up to be presidents.
 
 [00:33:26] Art Bell:  
 All right. So then he's able to do that in a practiced way as an adult, and has done so on a fairly regular basis to the American people, and yet he leads. He continues to lead down a bit, albeit in the polls, but continues to lead Bob Dole, and you think that will go basically unchanged through the election?
@@ -590,7 +590,7 @@ Right.
 And I'm just saying that what amazes me, and in fact, Roger, here's my compromise. I'll buy your book, but with as much as you're saying bad about the administration, whether you're independent or not, it's going to come down to two people, I think, Bob Dole and Bill Clinton. And Art, are you and and and Roger, are you going to just go ahead and kind of throw up your hands and maybe vote for Bill Clinton just because we don't see a charismatic man in Bob Dole When we have an honorable man, even though we may not think he's real energetic and someone who, you know,
 
 [01:15:08] Art Bell:  
-All right. I, I think we get the idea. It's a fair question, Roger. What about that?
+All right. I think we get the idea. It's a fair question, Roger. What about that?
 
 [01:15:12] Roger Morris:  
 Well, I certainly am not going to vote for Bill Clinton, and I don't know that I could bring myself to vote for Bob Dole, knowing as you said what his record has been in the Senate. He's been in the pocket of special interests himself. If one looks very closely at the Dole record, there's not much to recommend it. But I think this is the end of this system in so many ways. I think that's why we've got to face up to the problem in both parties and reform this system from the ground up. I don't think the Clintons are special cases at all. I think they're emblematic of that failure, and this election is a terrible choice.
@@ -623,7 +623,7 @@ That's what I've run into. I think it's been too hot to handle. I think that a l
 And yet it climbs the bestseller list anyway. Roger, for the record, you sound like a happy, bright, energetic guy. You don't have any suicidal tendencies, do you?
 
 [01:18:02] Roger Morris:  
-No, I, I don't. You know, in doing this book, I had people warn me in Arkansas and elsewhere that there, there was some danger in doing this kind of thing. And, you know, I'm, I was born and raised in the Midwest in Kansas City. I, I guess I'm an old-fashioned patriot who still thinks that you ought to be able to speak your mind in America. And I'm operating on that premise.
+No, I, I don't. You know, in doing this book, I had people warn me in Arkansas and elsewhere that there, there was some danger in doing this kind of thing. And, you know, I'm, I was born and raised in the Midwest in Kansas City. I guess I'm an old-fashioned patriot who still thinks that you ought to be able to speak your mind in America. And I'm operating on that premise.
 
 [01:18:24] Art Bell:  
 And you love life.

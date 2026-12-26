@@ -2268,7 +2268,7 @@ That are actual. That would actually stay off the road. The rest would just driv
 Oh, I see what you're saying. License or not. Yes. What I was trying to get from you was what percentage of people do you think would test positive?
 
 [01:34:35] Caller 32 (Jim):  
-Hey, ah, I, I can't really tell you that. I'm, I wouldn't even hazard a guess.
+Hey, ah, I can't really tell you that. I'm, I wouldn't even hazard a guess.
 
 [01:34:42] Art Bell:  
 I appreciate your call. My guess, 25, 30%. You think that many people are doing drugs? 25, 30%. Art. The media was discussed on PBS tonight. The name of the program was “Why Do People Hate the Media?” And how the consensus was a lot of the media like to rub elbows and socialize with the politicians. Ah. In other words, the media elite. Why do the people hate the media? Well, I don't. I don't hate the media. I take them for what they are, and I understand the leanings of the major media in this country: CBS, ABC, even NBC. NBC has long been my favorite, along with CNN. But I understand their leanings, and I don't hate them. I simply take them for what they are, and if you get enough different sort of input, which you can do very easily by looking at other publications, even other television shows, if that is your main input, I think you'll find that quite generally you can get a good variety in this country. You've got to go out and look for it, and you can't just sit there and watch what comes on the evening news every night. So, I don't hate the media. I enjoy the variety that's out there, and I, you know, I go, I work a little bit. I go out and I find it, and I listen to differing opinions. How about you? Wildcard line, you're on the air.

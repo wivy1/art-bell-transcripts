@@ -2760,7 +2760,7 @@ I didn't get to hear Friday night's show, unfortunately.
 Actually, I framed the check.
 
 [02:05:59] Caller 42:  
-I'm sure you would. Yes. If if one was to clone me, or I was to clone myself,
+I'm sure you would. Yes. If one was to clone me, or I was to clone myself,
 
 [02:06:06] Art Bell:  
 Yeah.

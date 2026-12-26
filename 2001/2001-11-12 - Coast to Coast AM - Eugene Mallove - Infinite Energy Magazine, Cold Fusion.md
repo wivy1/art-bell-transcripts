@@ -1797,7 +1797,7 @@ So now it's sitting in the water like a boat,
 Yeah.
 
 [03:03:29] Caller 24 (Harvey):  
-And you hold it in place as the tide goes out. You hold it in place with a, a stanchion or chains...
+And you hold it in place as the tide goes out. You hold it in place with a stanchion or chains...
 
 [03:03:34] Eugene Mallove:  
 Sure, whatever.

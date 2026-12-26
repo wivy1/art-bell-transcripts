@@ -411,7 +411,7 @@ For sure.
 Hey, what do you think of the letter I got from this guy about this plant?
 
 [00:40:15] Caller 5:  
-Well, it's really strange. You know, it's funny. Suppose like this, these seeds actually also did come from another planet. Suppose somehow he found it, and I think we on the Earth are a little bit spoiled. If if all these plants were nice and benign, you know, and all of a sudden from another planet, this seed is is definitely
+Well, it's really strange. You know, it's funny. Suppose like this, these seeds actually also did come from another planet. Suppose somehow he found it, and I think we on the Earth are a little bit spoiled. If all these plants were nice and benign, you know, and all of a sudden from another planet, this seed is is definitely
 
 [00:40:41] Art Bell:  
 The demon seed.

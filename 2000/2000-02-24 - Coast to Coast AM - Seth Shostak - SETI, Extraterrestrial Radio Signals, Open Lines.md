@@ -1640,7 +1640,7 @@ And unattainable right now.
 And yes, yes. Now, you know, who's to say? I mean, arguments that say it's possible but we can't do it are usually the kind of arguments that don't hold up very well because you know, normally 100 years later you can do it.
 
 [01:52:40] Art Bell:  
-Exactly. And and so then, if we are to suppose there could be a civilization millions, if not billions, of years ahead of us, they would have solved that one a long time ago.
+Exactly. And so then, if we are to suppose there could be a civilization millions, if not billions, of years ahead of us, they would have solved that one a long time ago.
 
 [01:52:52] Seth Shostak:  
 Well, it may be, it may be, but it depends. You know, there may be some limits on how much energy you can get together in one spot. I don't. I don't know. You know, the sun does a pretty good job, but you need more energy than the sun produces, for example. The sun's pretty heavy duty. It's what? It's a million billion billion watts.
@@ -2270,7 +2270,7 @@ Well, let me ask this. I mean, it's not my task here to ask the questions.
 No, you can ask whatever you want.
 
 [02:34:06] Seth Shostak:  
-All right, I'll put one to you. If if this technology came from outer space. then why is it that only the Americans have it? I mean, wouldn't the aliens also be interested in the nightlife in Rio, for example? And maybe the Brazilians have it, or maybe the Iraqis have it, or maybe the Chinese have it. I can't imagine that they confine their attentions to us, although we like to think that. But it just doesn't make much sense to me. So, I would think that there would be, you know, lots of countries that would be having these sorts of experiences and profiting from them.
+All right, I'll put one to you. If this technology came from outer space. then why is it that only the Americans have it? I mean, wouldn't the aliens also be interested in the nightlife in Rio, for example? And maybe the Brazilians have it, or maybe the Iraqis have it, or maybe the Chinese have it. I can't imagine that they confine their attentions to us, although we like to think that. But it just doesn't make much sense to me. So, I would think that there would be, you know, lots of countries that would be having these sorts of experiences and profiting from them.
 
 [02:34:40] Art Bell:  
 Well, that's true. We're talking about movies a lot. Did you ever see a movie called "At Play in the Fields of God"?
@@ -2303,7 +2303,7 @@ Right.
 That that just sort of looks. Now you know the probe itself could be pretty small.
 
 [02:35:53] Art Bell:  
-Because because that's something we would do.
+Because that's something we would do.
 
 [02:35:55] Seth Shostak:  
 Yeah, possibly would. Yeah, you know you have to probably send out a lot of probes. I mean there you know there's some constraints here, but sending a probe the size of a baseball or something like that, you know, that just sort of hangs around in somebody's solar system and takes pictures or listens to the radio or does something until somebody wakes up in that solar system. In other words, until some intelligent life form appears and wakes this probe up.

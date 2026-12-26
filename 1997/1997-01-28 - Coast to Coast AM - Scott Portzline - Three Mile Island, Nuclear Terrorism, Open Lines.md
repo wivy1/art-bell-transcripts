@@ -2538,7 +2538,7 @@ Well, now I don't know about that, but there is predicted to be solar activity a
 I was just wondering if something like that would occur, be an electromagnetic pulse or something of that nature. What would that do to a nuclear reactor?
 
 [02:40:21] Art Bell:  
-I don't have that answer. I don't know. Just a question. I I wish I had the answer for you. I don't know. I doubt that there would be a problem. The problem is obvious for satellites; they don't have the protection that we do in the atmosphere. Even with that protection, long electric lines are indeed subject to surges from sun activity, from flare activity. It is very, very interesting. East of the Rockies, you're on the air. Hi.
+I don't have that answer. I don't know. Just a question. I wish I had the answer for you. I don't know. I doubt that there would be a problem. The problem is obvious for satellites; they don't have the protection that we do in the atmosphere. Even with that protection, long electric lines are indeed subject to surges from sun activity, from flare activity. It is very, very interesting. East of the Rockies, you're on the air. Hi.
 
 [02:40:59] Caller 38:  
 Good morning, Art.

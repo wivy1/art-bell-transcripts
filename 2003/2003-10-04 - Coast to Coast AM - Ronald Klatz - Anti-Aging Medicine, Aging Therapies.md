@@ -2017,7 +2017,7 @@ The guy who's 149.
 Yeah. Well.
 
 [02:29:08] Ronald Klatz:  
-So I, I really question these kind of polls because people don't have any clue what it's like until they're looking the Grim Reaper in the face, and if people were that brave to be willing to you know cut their mortal coil and move on,
+So I really question these kind of polls because people don't have any clue what it's like until they're looking the Grim Reaper in the face, and if people were that brave to be willing to you know cut their mortal coil and move on,
 
 [02:29:28] Art Bell:  
 Yeah,

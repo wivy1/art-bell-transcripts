@@ -695,7 +695,7 @@ Nine years. God, I've been pregnant. I don't even.
 No wonder they're extinct.
 
 [00:50:36] Caller 3 (Barbara):  
-Well, I wondered because because see, I have some special gifts. Yes. And I thought maybe I might be.
+Well, I wondered because see, I have some special gifts. Yes. And I thought maybe I might be.
 
 [00:50:44] Wendy Lockwood:  
 You want to tell me about it?
@@ -1724,7 +1724,7 @@ Unbelievable. Be right back.
 Well, there are times when even I am just stopped cold, and I think we've reached one of those junctures. I have on the line the inventor of the fidget. I got my fidgets yesterday. I took a photograph of my fidgets this evening before showtime and put it up on the studio cam. That's where it still is. Five total fidgets. You're probably sitting there saying, "What the hell is a fidget?" And rightly so that you should be saying that. I will tell you what little I know in a moment, and the man who invented the fidget. Fidget. Incredibly, impossibly, is on the phone, and all I can do is, I swear to you, I swear to all of you, on my honor, with what I do here, this wasn't set up. You know, I plucked this call as I plucked them all without a guest out of thin air, and there he was. He said, and he has said for several days that he can do this at will, and he has proven it. He's proven it. He's just done it again, and so this time I am holding him on the line a little bit because I think I want to know more. If you do, then stay there. All I can tell you is, on my honor, I swear to you, this was no setup. This guy was just there. The truck driver came up and verified he was listening too. So, it's paid off with a fidget too. Anyway, we will get back to our fidget guy in a moment.
 
 [01:45:33] Art Bell:  
-I'm going to tell you a little story about my fidgets in a moment. I, I guess I'm going to have to go ahead and talk about it a little bit. But before I do that, now that I think about it, this man on the line, I'm going to need to get the number of the phone booth where he is and call him back and put him on a guest line. He's not sure that the phone is going to accept a call, and I haven't made it yet. I've got to make it right now. God, this is weird. Radio sometimes is so weird. So I'm going to have to try to call him back to this payphone. If it doesn't accept it, then I've got. He just gave me his home phone, and I can try that in 15 minutes.
+I'm going to tell you a little story about my fidgets in a moment. I guess I'm going to have to go ahead and talk about it a little bit. But before I do that, now that I think about it, this man on the line, I'm going to need to get the number of the phone booth where he is and call him back and put him on a guest line. He's not sure that the phone is going to accept a call, and I haven't made it yet. I've got to make it right now. God, this is weird. Radio sometimes is so weird. So I'm going to have to try to call him back to this payphone. If it doesn't accept it, then I've got. He just gave me his home phone, and I can try that in 15 minutes.
 
 Right now, I'm trying a pay phone, and I can tell it's a pay phone. Let's see if it works.
 
@@ -2913,7 +2913,7 @@ Let me ask you this, ma'am.
 Okay.
 
 [02:29:50] Mr. Fidget:  
-If if you had been born and showed up in life, and by the time you were four, your parents hit the road, and by the time you were ten, you'd been to school in five states more than once, and then you had three sets of foster parents plus your real parents, and then the last set kicked you out when you were sixteen. You spent 10 years on the road, on the street, learning lessons of life the hard way. Wouldn't you feel a little bit ambiguous?
+If you had been born and showed up in life, and by the time you were four, your parents hit the road, and by the time you were ten, you'd been to school in five states more than once, and then you had three sets of foster parents plus your real parents, and then the last set kicked you out when you were sixteen. You spent 10 years on the road, on the street, learning lessons of life the hard way. Wouldn't you feel a little bit ambiguous?
 
 [02:30:10] Caller 18 (Marcia):  
 Oh, I tell you what. Ah, that almost describes my husband's life.

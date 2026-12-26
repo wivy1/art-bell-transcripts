@@ -50,7 +50,7 @@ Yeah,
 And you know, look at all the I don't you know Fox and and MSNBC they're carrying nuclear terror stuff every single
 
 [00:08:31] Art Bell:  
-Hour on the hour. I know. Answer this for me, Stephen. If if if the balloon went up with India and Pakistan, what do you think China's readiness condition would turn to? What do you think the Russians' readiness condition would turn to? And and here in the U.S., do you think that Putin and President got that straightened out when they last talked? I mean, they had to see this conceivably coming, so it had to be like one of the topics.
+Hour on the hour. I know. Answer this for me, Stephen. If if if the balloon went up with India and Pakistan, what do you think China's readiness condition would turn to? What do you think the Russians' readiness condition would turn to? And here in the U.S., do you think that Putin and President got that straightened out when they last talked? I mean, they had to see this conceivably coming, so it had to be like one of the topics.
 
 [00:09:00] Stephen Quayle:  
 Absolutely. Russia, Russia is on India's side. Russia a week ago stated that they would provide an uninterrupted flow of arms and materials into India. China is backing Pakistan. And see, that's the other wild card.
@@ -263,7 +263,7 @@ And where do I go when I leave here?
 That's a great one.
 
 [00:32:37] Bruce Moen:  
-Well, that's yeah, that's definitely the the third of my childhood three great questions.
+Well, that's yeah, that's definitely the third of my childhood three great questions.
 
 [00:32:43] Art Bell:  
 Oh, they are good. Where were you before you were here? That one is answered by many guests that I've had on who claim that we are incarnated again and again and again.

@@ -1367,7 +1367,7 @@ Well, I- there's in the book I have kind of an analogy which I think is really h
 What some call the collective consciousness.
 
 [01:59:52] Walter Semkiw:  
-Yeah, that's a you can use that term, and when we're building our egos, we're focusing on the knot, you know, making the knot bigger and stronger. Or we can, we can, in the book, I call it knot consciousness. Or you can think of it as ego consciousness. On the other hand, if you start looking at yourself, if you try to identify instead with the whole web, then you start developing what people would call Christ consciousness, where you see yourself as all interconnected with everything. And and I think a real useful tool is to always think: Am I thinking in ego consciousness, where I'm thinking of myself, or am I thinking in web consciousness, where I see myself as interconnected with everybody else?
+Yeah, that's a you can use that term, and when we're building our egos, we're focusing on the knot, you know, making the knot bigger and stronger. Or we can, we can, in the book, I call it knot consciousness. Or you can think of it as ego consciousness. On the other hand, if you start looking at yourself, if you try to identify instead with the whole web, then you start developing what people would call Christ consciousness, where you see yourself as all interconnected with everything. And I think a real useful tool is to always think: Am I thinking in ego consciousness, where I'm thinking of myself, or am I thinking in web consciousness, where I see myself as interconnected with everybody else?
 
 [02:00:43] Art Bell:  
 All right, then try this one as we try and think about how people are thinking. He winds up with an appropriate question. We appear to be destroying our Earth with the immaturity of our souls. Does the doctor have any insight on how we can reverse this trend?
@@ -2180,7 +2180,7 @@ Okay. And apparently, their lifespan, if they have an end to it, is much longer 
 Right.
 
 [02:46:44] Caller 17 (Greg):  
-So, what does stop a demon from dwelling within somebody's body and and faithfully chronicling every moment of their life, and then eventually that person dies, that demon moves on and eventually inhabits another body, and and impresses all the memories and thoughts and impressions upon that second person, where they believe that they're they've lived before. You know, the first lie that Satan told to mankind through Eve was, "You shall not surely die." and that and that takes all the weight out of the resurrection. If if we just keep living on and on and on, so we're like cassette recorders.
+So, what does stop a demon from dwelling within somebody's body and faithfully chronicling every moment of their life, and then eventually that person dies, that demon moves on and eventually inhabits another body, and impresses all the memories and thoughts and impressions upon that second person, where they believe that they're they've lived before. You know, the first lie that Satan told to mankind through Eve was, "You shall not surely die." and that and that takes all the weight out of the resurrection. If if we just keep living on and on and on, so we're like cassette recorders.
 
 [02:47:25] Art Bell:  
 Yeah, I can't deny it's eminently possible.

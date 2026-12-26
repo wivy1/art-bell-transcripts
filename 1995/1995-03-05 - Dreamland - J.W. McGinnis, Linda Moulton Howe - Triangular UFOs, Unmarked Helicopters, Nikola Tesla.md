@@ -133,7 +133,7 @@ Sure.
 [00:16:06] J.W. McGinnis:  
 I finally found this area, and I was just really sold on it.
 
-Since I've been here, I've worked as a national sales manager for a computer company out of Palo Alto, California, and then following that, after working there for about approximately one year, I- I had a kind of a family tragedy. I lost my daughter in just a terrible automobile accident, and I knew then that I wasn't really happy with what I was doing or where I was going, and I was looking for something else, something that would, well, where I could, you know, feel proud of what I was doing.
+Since I've been here, I've worked as a national sales manager for a computer company out of Palo Alto, California, and then following that, after working there for about approximately one year, I had a kind of a family tragedy. I lost my daughter in just a terrible automobile accident, and I knew then that I wasn't really happy with what I was doing or where I was going, and I was looking for something else, something that would, well, where I could, you know, feel proud of what I was doing.
 
 [00:16:48] Art Bell:  
 Yes.
@@ -1396,7 +1396,7 @@ Thanks, buddy.
 You bet. Take care. Sorry you didn't get it earlier. On the first-time caller line, you're on the air with J.W. McGinnis. Hi.
 
 [01:42:00] Caller 7 (Scott):  
-Hi there. I, I have a question. This sounds kind of mundane, but this is Scott calling from Seattle, KVI.
+Hi there. I have a question. This sounds kind of mundane, but this is Scott calling from Seattle, KVI.
 
 [01:42:07] Art Bell:  
 Yes, Scott.

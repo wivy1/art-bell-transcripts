@@ -1140,7 +1140,7 @@ Yeah,
 Would you run it or not?
 
 [01:16:25] Caller 20 (Patrick):  
-I think I I would, but first of all, I think this question we're focusing on now of whether or not you know they should have pursued the story and aired it, kind of presupposes that that he did indeed commit suicide. Now you said you were fairly satisfied that he did.
+I think I would, but first of all, I think this question we're focusing on now of whether or not you know they should have pursued the story and aired it, kind of presupposes that that he did indeed commit suicide. Now you said you were fairly satisfied that he did.
 
 [01:16:47] Art Bell:  
 Yes, I am.
@@ -2802,7 +2802,7 @@ Yeah, and you know, I just want to express my opinion as far as that's concerned
 Like that. They generally do. That's true.
 
 [02:35:33] Caller 43 (Wesley):  
-You know, and and the last thing I like to say is, as far as the hate's concerned, I know it's taught, and the only thing I can say is that you just look at the playground where the kids are playing at,
+You know, and the last thing I like to say is, as far as the hate's concerned, I know it's taught, and the only thing I can say is that you just look at the playground where the kids are playing at,
 
 [02:35:44] Art Bell:  
 Yes,

@@ -1418,7 +1418,7 @@ Well, there's something that you can't see on the photographs, and that's someth
 They said it weighs half as much as an equivalent. It's human.
 
 [01:54:49] Ted Robinson:  
-It's like bird bone. It is so light you almost don't know you have anything in your hand, and and we don't know why that is. It's also very porous, as Lloyd indicated, which has been, you know, one of the things that has caused us a great deal of frustration with respect to the DNA testing. But these are characteristics which, you know, do not suggest to me that this is an ordinary human skull.
+It's like bird bone. It is so light you almost don't know you have anything in your hand, and we don't know why that is. It's also very porous, as Lloyd indicated, which has been, you know, one of the things that has caused us a great deal of frustration with respect to the DNA testing. But these are characteristics which, you know, do not suggest to me that this is an ordinary human skull.
 
 [01:55:19] Art Bell:  
 Well, I can't tell you how much I appreciate your coming on the air. We needed somebody of your sort of authority, and here you are. So, thank you for staying up late with us and telling us all you could.
@@ -2128,7 +2128,7 @@ Right? And there's one thing that came up that I've never heard about again. Tha
 Lloyd,
 
 [02:45:12] Lloyd Pye:  
-Well, that he was the the god of the Aztecs,
+Well, that he was the god of the Aztecs,
 
 [02:45:15] Caller 2 (John):  
 And

@@ -415,7 +415,7 @@ Oh, I saw it tonight. It was just absolutely the most awesome movie I think I've
 I know.
 
 [00:37:01] Caller 6:  
-They had about 500 special effects in it, in the whole movie, and and they made they even made some reference to Roswell.
+They had about 500 special effects in it, in the whole movie, and they made they even made some reference to Roswell.
 
 [00:37:09] Art Bell:  
 I heard that. I've also heard, and I'm asking people to listen. I got a fax from a man and his wife, who both say in one of the war room scenes. Now, I don't know what that means. In one of the war room scenes, they heard my name mentioned in background chatter.

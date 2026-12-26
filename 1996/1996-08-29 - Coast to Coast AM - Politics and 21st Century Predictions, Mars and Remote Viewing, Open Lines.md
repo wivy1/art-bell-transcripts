@@ -1655,7 +1655,7 @@ I hate to break your breaking story, but I had that on TWA stationery four days 
 Right. Well, she knew personally this gentleman, and he basically his quote was was that they're going to have to eat it.
 
 [01:50:51] Art Bell:  
-Well, that remains to be seen. I I think that's also not going to be a culinary possibility for anybody. Nobody's going to be able to eat this. Okay. No way. If this is a cover-up and it leaks, which it inevitably will, it's going to be utterly inedible. Believe me. Good morning. You're on the air, Coast to Coast AM with Art Bell. Where are you calling from, please?
+Well, that remains to be seen. I think that's also not going to be a culinary possibility for anybody. Nobody's going to be able to eat this. Okay. No way. If this is a cover-up and it leaks, which it inevitably will, it's going to be utterly inedible. Believe me. Good morning. You're on the air, Coast to Coast AM with Art Bell. Where are you calling from, please?
 
 [01:51:20] Caller 35 (Edwin):  
 Seattle, Washington.
@@ -1803,7 +1803,7 @@ Sensitive radio production secrets regarding Harp, because you have your insider
 No, wait a minute, wait a minute, wait wait a minute. It was NASA that said there was life on Mars.
 
 [01:56:48] Caller 37:  
-That's right, and they're being controlled by forces from within the Soviet Union, where I feel what Soviet Union you have gone back to get your orders from the Kremlin. You are basically just the way you try to tear down Mr. Bob Dole, and and to say that that he cannot win against this this this liberal that is in our White House, who is basically a communist, you told yourself.
+That's right, and they're being controlled by forces from within the Soviet Union, where I feel what Soviet Union you have gone back to get your orders from the Kremlin. You are basically just the way you try to tear down Mr. Bob Dole, and to say that that he cannot win against this this this liberal that is in our White House, who is basically a communist, you told yourself.
 
 [01:57:12] Art Bell:  
 You can't even imagine what they told me in the Kremlin.
@@ -3374,7 +3374,7 @@ Yeah. Your show keeps me sane, so thanks a lot. Well,
 You're welcome.
 
 [03:09:57] Caller 58 (Vicky):  
-I'm surprised by the number of people that listen to you. I talk about how I didn't get much sleep the night before because I listened to the Art Bell show and and it just shocks me. So many people say, "Oh, you listen to Art Bell," and it's and I just don't think you realize how many listeners you really have.
+I'm surprised by the number of people that listen to you. I talk about how I didn't get much sleep the night before because I listened to the Art Bell show and it just shocks me. So many people say, "Oh, you listen to Art Bell," and it's and I just don't think you realize how many listeners you really have.
 
 [03:10:13] Art Bell:  
 Well, I try not to think about it.

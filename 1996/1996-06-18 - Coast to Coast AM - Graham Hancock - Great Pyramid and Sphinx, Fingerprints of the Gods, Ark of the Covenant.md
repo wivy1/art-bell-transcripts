@@ -38,7 +38,7 @@ Well, I am too. And so-
 Richard is a good friend. And Richard and I, together with my co-author Robert Bauval, presented two major conferences recently in England. One at Imperial College London, and the other at Leeds University, where we made common cause with Richard on the issue of freedom of information and freedom of knowledge and freedom of ideas, because the work that Richard is doing, particularly regarding the structures, the apparent structures on Mars, is of enormous importance and enormous interest, and we feel that it's extraordinary that this work has not been followed up by the powers that be, and we've been trying to draw attention to that with him in England, and it has many points in common with the suppression of knowledge regarding the pyramids and the Great Sphinx of Egypt.
 
 [00:02:42] Art Bell:  
-Yes, then you and I have common cause. I have done the same thing with Richard, and I- I guess, Graham, the answer is that a lot of scientific paradigms and careers are challenged by tampering with conventional wisdom.
+Yes, then you and I have common cause. I have done the same thing with Richard, and I guess, Graham, the answer is that a lot of scientific paradigms and careers are challenged by tampering with conventional wisdom.
 
 [00:02:59] Graham Hancock:  
 Yeah.

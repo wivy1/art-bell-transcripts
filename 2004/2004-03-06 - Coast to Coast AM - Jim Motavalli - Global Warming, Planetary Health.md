@@ -484,7 +484,7 @@ I see. All right. Well, since the book is not in hands out there yet, let's see 
 Yes. Well, they've just disclosed that the last summer in Europe was the warmest in 500 years, and 15,000 people died last summer as a result of the heat wave, and just in France alone.
 
 [00:47:56] Art Bell:  
-Right. Right. And and of course, ultimately, should the conveyor belt in the ocean stop, Europe would just freeze. I mean,
+Right. Right. And of course, ultimately, should the conveyor belt in the ocean stop, Europe would just freeze. I mean,
 
 [00:48:06] Jim Motavalli:  
 Right. You could have a dramatic shift from global warming to global cooling in Europe as a result of these changes.
@@ -520,7 +520,7 @@ Yeah, that's right.
 And I visited there, and they have a whole global warming department, and they take it very seriously indeed.
 
 [00:49:50] Art Bell:  
-Obviously, so you should read the article. Yeah, yeah, yeah. And if if the insurance companies are beginning to sweat, then you know there's got to be something on real on the horizon.
+Obviously, so you should read the article. Yeah, yeah, yeah. And if the insurance companies are beginning to sweat, then you know there's got to be something on real on the horizon.
 
 [00:50:01] Jim Motavalli:  
 Well, again, the vast majority of climate scientists are gathered together in the Intergovernmental Panel on Climate Change. There's 2,500 of them, and they've already said that there's a noticeable man-made effect on the climate. Against them, you have a very small number of naysayer scientists, many of them in the pay of the fossil fuel industry. So I don't think we really have a scientific debate anymore.
@@ -1436,7 +1436,7 @@ Well, if you watch the trailer, I think the very end of it says something like "
 Mm-hmm. Well, I don't think that's a far-off scenario. I mean, because when we talk about effects on Western Europe, if we look at the northeastern United States, the northern parts of the Northeast, they're not that far off in latitude from Western Europe. So some of the same effects that that affect Europe could be affecting parts of the United States.
 
 [01:59:07] Art Bell:  
-Well, what? What? Okay, Europe. Let's go back there for a second. If if Europe, which is at the same rough latitude, I think, as Labrador takes on. You know, if this current quits and it takes on the same climate as Labrador, what's going to happen to Europe? I mean, they're going to suddenly have a gigantic need for, unless unless all the Europeans are going to move to northern Africa or something, they're going to need a lot of coal and oil and ways to heat and stay alive because they're going to be frozen there, right?
+Well, what? What? Okay, Europe. Let's go back there for a second. If if Europe, which is at the same rough latitude, I think, as Labrador takes on. You know, if this current quits and it takes on the same climate as Labrador, what's going to happen to Europe? I mean, they're going to suddenly have a gigantic need for, unless all the Europeans are going to move to northern Africa or something, they're going to need a lot of coal and oil and ways to heat and stay alive because they're going to be frozen there, right?
 
 [01:59:39] Jim Motavalli:  
 Right, and they don't have they don't have themselves that kind of natural resources. I mean, they do have some coal resources. Obviously, England has massive coal resources. They don't have oil except in the North Sea. They have some some some oil resources, but I certainly they would be dramatically unprepared for that kind of climatic shift, also it would hugely affect the agricultural cycle and their ability to produce food.

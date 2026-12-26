@@ -557,7 +557,7 @@ Happy birthday to you, and I've got a couple questions.
 One is, which side do you part your hair on?
 
 [00:37:36] Art Bell:  
-My left side, and then I erase the part. I I just do that as part of the trap. And I
+My left side, and then I erase the part. I just do that as part of the trap. And I
 
 [00:37:42] Caller 7:  
 Asked, I've got a couple of pictures of you, and what the pictures are, it's a mirror image. One, you've got your hair part on the right. One, it's on the left. I got that when I set off for the travel stuff, and there were two different pictures, but it's the same picture. Somebody flipped the negative, and I was trying to figure out which one's right.

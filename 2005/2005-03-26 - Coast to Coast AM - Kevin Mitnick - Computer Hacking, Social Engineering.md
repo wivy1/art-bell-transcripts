@@ -260,7 +260,7 @@ Yes.
 Is so so so important to him, and yet his marital vows are obviously of little or no -
 
 [00:37:49] Art Bell:  
-In that he's living with another woman and - all right, you know, I - God, I know. I don't know what to say about all this except that it's been just incredibly traumatic. I don't think since the fiery days of Roe versus Wade that we've had it this rough. And this is precedent-setting. It is precedent-setting. I mean, in a way, that caller was right. Right, right. If if some disease came along that essentially mentally disabled people, to some certain degree, would this case then have precedent, and would we start start starving people to death? And then there's one last thing. Again, with all of these internet things that are floating around, and I certainly don't know what to give credence to, but there is a lot. Shouldn't the courts be reviewing some of these statements and stuff if they really are true from the nurses and all that? And what's the rush? Yeah, I know, all these years, but now all of this because of the national brouhaha. All of this stuff ought to be examined by somebody, shouldn't it? Shouldn't some judge actually look at it? I mean, they're to the stage where they're rejecting even looking at the evidence. You don't want to see it. Don't show us. We've made our rulings. That's it. But if she's really brain dead, like they say, then waiting a little while longer to investigate this stuff-who's it going to hurt? Who's it going to hurt? To examine some of the allegations that have been made might take-I don't know how much of a court's time-but in terms of the significance to America and the precedent setting that's going on here, why would it hurt to wait a little bit? If she's really brain dead, it's not going to hurt her at all, right? But I mean, what if there is something to some of this stuff? Wouldn't hurt to wait. First-time caller line, you're on the air with a lot of noise there. Hello.
+In that he's living with another woman and - all right, you know, I - God, I know. I don't know what to say about all this except that it's been just incredibly traumatic. I don't think since the fiery days of Roe versus Wade that we've had it this rough. And this is precedent-setting. It is precedent-setting. I mean, in a way, that caller was right. Right, right. If some disease came along that essentially mentally disabled people, to some certain degree, would this case then have precedent, and would we start start starving people to death? And then there's one last thing. Again, with all of these internet things that are floating around, and I certainly don't know what to give credence to, but there is a lot. Shouldn't the courts be reviewing some of these statements and stuff if they really are true from the nurses and all that? And what's the rush? Yeah, I know, all these years, but now all of this because of the national brouhaha. All of this stuff ought to be examined by somebody, shouldn't it? Shouldn't some judge actually look at it? I mean, they're to the stage where they're rejecting even looking at the evidence. You don't want to see it. Don't show us. We've made our rulings. That's it. But if she's really brain dead, like they say, then waiting a little while longer to investigate this stuff-who's it going to hurt? Who's it going to hurt? To examine some of the allegations that have been made might take-I don't know how much of a court's time-but in terms of the significance to America and the precedent setting that's going on here, why would it hurt to wait a little bit? If she's really brain dead, it's not going to hurt her at all, right? But I mean, what if there is something to some of this stuff? Wouldn't hurt to wait. First-time caller line, you're on the air with a lot of noise there. Hello.
 
 [00:39:56] Caller 5 (Terry):  
 Hello, Art. How are you tonight?
@@ -317,7 +317,7 @@ I really appreciate you talking to me.
 I enjoy your show.
 
 [00:41:08] Art Bell:  
-Take care. Yeah, that's it. I can't believe it's happening either. I really can't. Take what I said to heart. Why? Why does it matter? Why would it matter if she's really brain dead? To stop and examine some of these incredible allegations. You know, some of them are supposedly signed affidavits, that kind of stuff. If if it's really there, that stuff is real. Then that really does bear examination. Because once she's gone, then that's that, isn't it? What Wildcard line? You're on the air. Hello.
+Take care. Yeah, that's it. I can't believe it's happening either. I really can't. Take what I said to heart. Why? Why does it matter? Why would it matter if she's really brain dead? To stop and examine some of these incredible allegations. You know, some of them are supposedly signed affidavits, that kind of stuff. If it's really there, that stuff is real. Then that really does bear examination. Because once she's gone, then that's that, isn't it? What Wildcard line? You're on the air. Hello.
 
 [00:41:46] Caller 6 (Robert):  
 Hi there. This is Robert from Washington D.C. And I guess you would call me a former contemporary of Mr. Mitnick's. We knew a lot of the same people.
@@ -626,7 +626,7 @@ And and the perpetrator broke into one of those companies and released the sourc
 Holy.
 
 [00:58:24] Kevin Mitnick:  
-And then the guy was, you know, obviously arrested, and I, I don't know what, whatever happened to him. But the, uh, the source code of Microsoft's been out there. The reason that-
+And then the guy was, you know, obviously arrested, and I don't know what, whatever happened to him. But the, uh, the source code of Microsoft's been out there. The reason that-
 
 [00:58:33] Art Bell:  
 This was the entire- portions, you said? Just portions of, like, XP and-
@@ -638,7 +638,7 @@ Portions, yeah. Like, like Internet Explorer.
 Oh,
 
 [00:58:41] Kevin Mitnick:  
-And Internet Explorer is like riddled with security vulnerabilities. That's why. That's why, like a lot of people of the I think even Gartner advise people to switch to Firefox, a different browser, because what happens if if your browser, your Internet Explorer browser, is vulnerable? If you are persuaded or influenced to go to a particular website, or somebody sends you an email with a hyperlink and you click on it, right? And you go to a website that has certain code to exploit that vulnerability, the bad guy could take complete control over your computer by simply installing software like a like like you know common piece of software would be like a keystroke logger, or a piece of spyware that monitors everything you do on your computer.
+And Internet Explorer is like riddled with security vulnerabilities. That's why. That's why, like a lot of people of the I think even Gartner advise people to switch to Firefox, a different browser, because what happens if your browser, your Internet Explorer browser, is vulnerable? If you are persuaded or influenced to go to a particular website, or somebody sends you an email with a hyperlink and you click on it, right? And you go to a website that has certain code to exploit that vulnerability, the bad guy could take complete control over your computer by simply installing software like a like like you know common piece of software would be like a keystroke logger, or a piece of spyware that monitors everything you do on your computer.
 
 [00:59:26] Art Bell:  
 No, let's stop it. Keystroke logger means that every key you hit, whether you're typing an email or doing anything else on your computer, is preserved and then transmitted to somebody else. Yes,
@@ -716,7 +716,7 @@ Well, usually that's not how it's done. Usually, the bad guys are able to get li
 Yes.
 
 [01:04:29] Kevin Mitnick:  
-Or your social security number, and and people think these pieces of information are private, but anybody with an internet connection and a credit card could easily obtain these details and then become you.
+Or your social security number, and people think these pieces of information are private, but anybody with an internet connection and a credit card could easily obtain these details and then become you.
 
 [01:04:42] Art Bell:  
 Those are very important details, Kevin. Hold on, we're at the bottom of the hour. When you call Social Security, talk about Social Security. They want to know your mother's maiden name and a couple other things, and then they know it's you.
@@ -935,7 +935,7 @@ they don't want to take the loss.
 Fascinating. All right, we should be on some sort of track here, and I want to talk a little bit social engineering. I know you do anyway. What do you mean by what? Explain your definition of social engineering.
 
 [01:20:06] Kevin Mitnick:  
-Well, with social engineering, the best definitions or the best information can be found in the the old Art of Deception book. But real quickly, it's basically where the bad guy uses manipulation, deception, and influence tactics. I'm talking about the same influence tactics that sales and marketing people use
+Well, with social engineering, the best definitions or the best information can be found in the old Art of Deception book. But real quickly, it's basically where the bad guy uses manipulation, deception, and influence tactics. I'm talking about the same influence tactics that sales and marketing people use
 
 [01:20:25] Art Bell:  
 To
@@ -1889,7 +1889,7 @@ In other words, would my would my need to know would my need to know interfere w
 Your lust to know overtake your fear of a repeated visit to a facility that you know all too well?
 
 [02:14:36] Kevin Mitnick:  
-No, no, I don't. The I know for a fact. I I definitely would be interested in the answer, but not to the point of violating the law to find out. I would just figure somebody else would do it, and then they would release the information anyway.
+No, no, I don't. The I know for a fact. I definitely would be interested in the answer, but not to the point of violating the law to find out. I would just figure somebody else would do it, and then they would release the information anyway.
 
 [02:14:51] Art Bell:  
 I see.

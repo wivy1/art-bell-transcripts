@@ -1124,7 +1124,7 @@ I don't know that they can stop them from getting here, uh, but they just seem t
 Uh, the fact that they are not prevalent in our society today and, uh, bothering you today is, is probably why. We do not hear to much about them, but we do know they exist.
 
 [01:31:59] Randolph Winters:  
-I, I have upstairs in my office a set of, uh, x-rays supplied to me by a CIA agent of their bodies. Uh. That, we have several of them that we've a - keeping on ice, so to speak.
+I have upstairs in my office a set of, uh, x-rays supplied to me by a CIA agent of their bodies. Uh. That, we have several of them that we've a - keeping on ice, so to speak.
 
 [01:32:14] Art Bell:  
 You have? You have x-rays of alien bodies?

@@ -3295,7 +3295,7 @@ I think I think so.
 Yeah.
 
 [03:04:08] Caller 18 (Mark):  
-And lastly, the the word Christ is often used like a last name or a title, but that's a Greek word that not often defined that describes a an anointing, which means a total saturation, and the description in the Old Testament of that Christ anointing is that which removes burdens and destroys yokes and has dynamic power, and so would not the Antichrist be then one that comes with dynamic power to place burdens on and to yoke people?
+And lastly, the word Christ is often used like a last name or a title, but that's a Greek word that not often defined that describes a an anointing, which means a total saturation, and the description in the Old Testament of that Christ anointing is that which removes burdens and destroys yokes and has dynamic power, and so would not the Antichrist be then one that comes with dynamic power to place burdens on and to yoke people?
 
 [03:04:42] Kathleen A. Keating:  
 Absolutely, he will chain us.

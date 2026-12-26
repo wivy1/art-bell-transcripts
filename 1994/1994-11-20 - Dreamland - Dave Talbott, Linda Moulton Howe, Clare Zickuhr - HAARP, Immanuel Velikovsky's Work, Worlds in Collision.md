@@ -1214,7 +1214,7 @@ I was wanting to ask him what- well, what was the significance of the sun then? 
 [01:49:47] Dave Talbott:  
 Well, I don't have any doubt that the sun was present, but it wasn't the subject of the myths. What the myths were focused on was an evolving, spectacular configuration in the sky. It was immense. It was extremely close to the Earth. It was catastrophic. The fate of man hung in the balance.
 
-The the reason why I say the body we call sun was there is that that configuration of planets involved a spectacular crescent on Saturn. Now, as the Earth was, as the axis of the Earth was turning, that crescent revolved visually around the polar center, and that gave the ancient daily cycle, the relationship of that crescent to the archaic cycle of day and night, is very clearly established.
+The reason why I say the body we call sun was there is that that configuration of planets involved a spectacular crescent on Saturn. Now, as the Earth was, as the axis of the Earth was turning, that crescent revolved visually around the polar center, and that gave the ancient daily cycle, the relationship of that crescent to the archaic cycle of day and night, is very clearly established.
 
 That crescent pointed west, so to speak, and was descending as the sky darkened and that configuration grew bright. It was directly below, as the configuration was most spectacular and bright. Then, as the crescent rose to the right, the sky was surrounding it was brightening, and so the configuration faded. And as the crescent was above, that was the period of diminished light of that spectacular configuration, and I throw this out as a test for anyone.
 
