@@ -2075,10 +2075,10 @@ Like a fish tank.
 Like a fish tank, but all of this is critical to my research, and it's critical that I get this out there tonight. The flooring of the vessel was described by the Wright-Patterson witness, who claimed that he crawled through it, and he compared it to the tiny tubules that you see inside of a kidney dialysis bag when you cut it open, which is very similar to some of the more advanced filtration systems in saltwater aquariums today. And that there was gill-like slits along the floor where the fluid would be sucked down through the floor, and then it would flow back into the cabin through these gill-like slits, you know, and on the bottom of the floor of the crew cabin.
 
 [02:41:12] Art Bell:  
-And what do gills do?
+And what do gills do? Gills...
 
 [02:41:15] William McDonald:  
-Oxygenate, clean, and also pass off? You know the carbon dioxide, and in some cases, if these people are like frogs, and they're receiving nutrients as well as oxygen through the skin, then they're also possibly even urinating through the skin. In other words, passing off of not only carbon dioxide, but uric acid salts, possibly even ammonias, which are then cleaned through the floor decking.
+Oxygenate, clean, and also pass off, you know, the carbon dioxide, and in some cases, if these people are like frogs, and they're receiving nutrients as well as oxygen through the skin, then they're also possibly even urinating through the skin. In other words, passing off of not only carbon dioxide, but uric acid salts, possibly even ammonias, which are then cleaned through the floor decking.
 
 [02:41:44] Art Bell:  
 Sounds like a pool with a thousand kids.

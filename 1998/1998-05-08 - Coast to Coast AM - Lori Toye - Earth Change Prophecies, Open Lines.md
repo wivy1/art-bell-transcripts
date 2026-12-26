@@ -1334,7 +1334,7 @@ I'm from Miami.
 Miami. Okay.
 
 [01:50:30] Caller 8 (James):  
-My name is James.
+Yes, my name is James.
 
 [01:50:31] Art Bell:  
 Okay, James.

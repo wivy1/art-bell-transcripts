@@ -552,7 +552,7 @@ Yes,
 And is that all right to do?
 
 [00:49:34] Edward A. Dames:  
-Yes, please be my guest. And we are now turning our attention to any other targets that are outstanding that this command and control center, this authorizing authority, has on its plate. We want to see if there are any more targets that have not been hit, and that's what we're turning our attention to now.
+Yes, please be my guest. And we are now turning our attention to any other targets that are outstanding that this command and control center, this authorizing authority, has on its plate. We want to see if there are any more targets that have not been hit, and that's what we're turning our attention to now, Art.
 
 [00:49:54] Art Bell:  
 All right. Well, when you get news on that, get hold of me right away, and I'll get you on the air. In the meantime, a lot of people are emailing me and saying, "Well, why didn't the remote viewers know this was going to happen?" Remote viewers are not psychics. They are people who look at specific targets.
@@ -732,13 +732,25 @@ You were saying that you were asking the people how do they feel, you know, towa
 Well, no, not so much. I was asking Americans specifically how they thought it would change America, and it is going to change us, but it's probably going to change you too.
 
 [00:58:21] Caller 11 (Matthew):  
-That's what I meant to say. I'm just a little nervous.
+That's what I meant to say. I'm just a little nervous. Sorry.
 
 [00:58:22] Art Bell:  
-Most of the international flights coming across the Atlantic, I believe all actually, were diverted to Canada, to your country.
+Most of the international flights coming across the Atlantic, I believe all actually, were diverted
+
+[00:58:28] Caller 11 (Matthew):  
+To Canada, yeah.
+
+[00:58:28] Art Bell:  
+To your country.
 
 [00:58:29] Caller 11 (Matthew):  
-Well, we had 15 lands in the city today, and 1,500 passengers arriving. And like it's changed our country a lot. Like, our border crossing was open, but it's the first time I've ever seen snipers on the top of our border crossing.
+Well, we had 15 land in the city today,
+
+[00:58:32] Art Bell:  
+Mm-hmm.
+
+[00:58:32] Caller 11 (Matthew):  
+And 1,500 passengers arriving. And like it's changed our country a lot. Like, our border crossing was open, but it's the first time I've ever seen snipers on the top of our border crossing.
 
 [00:58:44] Art Bell:  
 Snipers.
@@ -1549,7 +1561,13 @@ Hello, Mary.
 Hi. Yeah, I think it kind of finally hit me tonight when I was standing outside, and I know you said it was really quiet over where you're at, but where I'm at, really up high, you can hear the airplanes going by, and you know, looking at the direction they're going to, I'm guessing they're probably going up to Minot or Grand Forks.
 
 [02:07:32] Art Bell:  
-Yeah, you mean obviously all military aircraft. Yeah, yeah. A lot of movement there, yes.
+Yeah, you mean obviously all military aircraft.
+
+[02:07:34] Caller 25 (Mary):  
+Yeah, yeah.
+
+[02:07:35] Art Bell:  
+Yeah. A lot of movement there, yes.
 
 [02:07:37] Caller 25 (Mary):  
 Yes, it's amazing.
@@ -1567,7 +1585,7 @@ Mhm.
 And I haven't cried yet today either. I'm too busy being angry.
 
 [02:08:02] Art Bell:  
-So it turned anger for you very quickly.
+So it turned to anger for you very quickly then.
 
 [02:08:05] Caller 25 (Mary):  
 Oh yeah, yeah. And part of that was reading the internet tonight. Well, not so much anger, but it was really interesting. I've been spending most evening looking on the internet and people basically, the sentiment has been "sign me up," you know, and a lot of flag icons and a lot of the message boards I check and stuff like that, and it's been all real positive and it's just been unbelievable.

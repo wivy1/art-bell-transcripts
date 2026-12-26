@@ -1879,7 +1879,7 @@ I'm aware of it.
 Okay, Bill Gates has put $40 million into biofuels. Arnold Schwarzenegger has put a bill in front of the Californian legislators that calls for a switch to biofuels. The as I said, there are 73 countries - companies that are already producing biofuels in the United States. There are companies like Changing World Technologies that has a pilot plant in Philadelphia that's making these things from garbage. It has another pilot plant in Carthage, Missouri.
 
 [02:01:32] Art Bell:  
-Heard about it?
+Heard about it, yeah.
 
 [02:01:33] Howard Bloom:  
 Right next to a Butterball turkey factory, a Conagra factory. One of the biggest Conagra is one of the two biggest conglomerates in agriculture in the world.

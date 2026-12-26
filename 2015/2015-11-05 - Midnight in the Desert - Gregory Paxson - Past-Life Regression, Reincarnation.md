@@ -1161,7 +1161,7 @@ All right. Next question is: If you go back into this prior life, and let's just
 Well, I don't use the word cure, but I do in some cases follow up with clients over a period of time. I saw that particular client again two weeks later, and he'd already started dating a woman he had known at work for something like five years, but he'd never realized that she was really into him, and all of a sudden he was able to take that in, and he was having a good time.
 
 [01:13:18] Art Bell:  
-But what happens if he gets married, and then a year later it wears off? Sorry.
+Yeah, but what happens if he gets married, and then a year later it wears off? Sorry.
 
 [01:13:24] Gregory Paxson:  
 Well, I've been married a few times, and I know that things can wear off with or without past life regression.

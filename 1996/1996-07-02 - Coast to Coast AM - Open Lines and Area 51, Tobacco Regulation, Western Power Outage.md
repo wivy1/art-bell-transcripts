@@ -874,7 +874,13 @@ Huh? I suppose, I suppose, sir. Thank you. That there could be a last-minute mov
 Let me implement standard operating procedure and turn down my radio.
 
 [01:12:22] Art Bell:  
-That'd be good. Tell us where you're calling from, please. Oh, he's left his phone. Where are you calling? Yes, where are you calling from, please? Let me try it again. Where are you calling from, please?
+That'd be good. Tell us where you're calling from, please. Oh, he's left his phone. Where are you calling fro-
+
+[01:12:30] Caller 17:  
+Hi, Art. Thank you...
+
+[01:12:31] Art Bell:  
+Yes, where are you calling from, please? Let me try it again. Where are you calling from, please?
 
 [01:12:36] Caller 17:  
 Oh, I'm calling from Anchorage.

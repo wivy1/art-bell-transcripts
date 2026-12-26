@@ -77,7 +77,7 @@ Correct. And underneath that, there's a volcano brewing, ready to explode. And y
 Well, the reason I ask is because you know so much we've done so much on the air and that's one aspect that we really can't do on the air. So I really have never known how much of that you run into.
 
 [00:15:34] David John Oates:  
-Ah, right. Well, it's the same amount as I'll run across. Nice. Well, you know what? Actually, there is one word that appears over and over again, and that's a classic four-letter word that we all know very well. And that one word occurs constantly, quite frequently.
+Ah, right. Well, it's the same amount as I'll run across nice stuff. Well, you know what? Actually, there is one word that appears over and over again, and that's a classic four-letter word that we all know very well. And that one word occurs constantly, quite frequently.
 
 [00:15:54] Art Bell:  
 Well, we can do it this way. You can say the S word, the F word.
@@ -367,7 +367,7 @@ Well, our offices was broken into again this week.
 Oh my!
 
 [00:42:37] David John Oates:  
-On Wednesday night, someone got in the office and disabled the alarm system and got they went into the accounting programs and downloaded the accounting files and scrubbed out a couple of client files. I don't know what, quite the I don't know the rhyme or reason behind it.
+Yeah, on Wednesday night, someone got in the office and disabled the alarm system and got... Actually, they went into the accounting programs and downloaded the accounting files and scrubbed out a couple of client files. I don't know what, quite the I don't know the rhyme or reason behind it.
 
 [00:42:55] Art Bell:  
 You're really living on the edge, aren't you?

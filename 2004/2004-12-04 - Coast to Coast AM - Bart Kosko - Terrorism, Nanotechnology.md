@@ -633,7 +633,7 @@ And it looked pretty powerful. And they have a lot of stuff you and I don't have
 Well, since you're a mathematician, I assume that you have played with the actual numbers. What are the odds, Professor, that we will have another major terrorist attack, something as big or bigger than 9/11, perhaps a biological release? I don't know, a dirty bomb. Something.
 
 [00:58:32] Bart Kosko:  
-Art, there's something in probability called the Borel-Cantelli lemma, and it tells us for certain events over time that they occur with virtual certainty, and the only question is how long do we have to wait? We wait long enough, there will be a nuclear mishap. Wait long enough, of course, a bunch of monkeys on typewriters will type out all Shakespeare's plays.
+Art, there's something in probability called the Borel-Cantelli lemma, and it tells us for certain events over time that they occur with virtual certainty, and the only question is how long do we have to wait? If we wait long enough, there will be a nuclear mishap. Wait long enough, of course, a bunch of monkeys on typewriters will type out all Shakespeare's plays.
 
 [00:58:51] Art Bell:  
 Yes, that said, though-

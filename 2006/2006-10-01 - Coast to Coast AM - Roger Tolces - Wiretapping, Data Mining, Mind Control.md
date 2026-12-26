@@ -905,7 +905,7 @@ Oh, sure.
 To a monitoring system, or they can implant chips that can actually affect the inside of your body by sending telemetry to the chip in order to make changes.
 
 [01:44:23] Art Bell:  
-Well, oh, absolutely. I mean, for medical reasons, for example, I know they can put a microchip in that monitors, let's say, your heartbeat. And if something goes radically wrong, the medical authorities are notified and they come get you because you're in big trouble. That kind of thing. But what I was asking about is, you know, actual mind control. I'm not aware that we've really achieved that with microchips.
+Well, oh, absolutely. I mean, for medical reasons, for example, I know they can put a microchip in that monitors, let's say, your heartbeat. And if something goes radically wrong, the medical authorities are notified and they come get you because you're in big trouble. That kind of thing. But what I was asking about is, you know, actual mind control. I'm not aware that we've really achieved that with microchips yet.
 
 [01:44:49] Roger Tolces:  
 Yeah, I'm in agreement with that. I don't think that you're going to have mind control per se from an installed chip. Most of the mind control clients that we deal with are directed are receiving problems through directed energy, being microwave, or other kinds of different electromagnetic field energy.
@@ -983,7 +983,13 @@ Well, the Gauss meters will be good up to 400 hertz, so they're really they're f
 Right?
 
 [01:52:42] Roger Tolces:  
-And so the accuracy levels that we're able to interpret and analyze is so much more in resolution that we can put our fingers on the problem so much.
+And so the accuracy levels that we're able to interpret and analyze is so much more in resolution that we can put our fingers on the problem
+
+[01:52:53] Caller 10:  
+Okay.
+
+[01:52:53] Roger Tolces:  
+So much more.
 
 [01:52:54] Art Bell:  
 Okay, but Roger, you can get a field strength meter that will look at any high-level radiation right up through microwave if you really want one.
@@ -1427,7 +1433,13 @@ Well, I like I told you, it's the minutes thing. As long as they leave my minute
 They would not. It does not interfere with your minutes in any way. So it's okay if anybody pops in and listens on a fishing expedition at any point during the day that you got the phone on.
 
 [02:24:39] Art Bell:  
-Be boring. I'm telling you, it'd be boring. West of the Rockies, you're on the air with Roger Tolces.
+It'd be boring. I'm telling you, it'd be boring.
+
+[02:24:41] Roger Tolces:  
+Okay.
+
+[02:24:42] Art Bell:  
+West of the Rockies, you're on the air with Roger Tolces.
 
 [02:24:45] Caller 19:  
 Hello, Art.
@@ -1436,7 +1448,13 @@ Hello, Art.
 Yes, hello.
 
 [02:24:47] Caller 19:  
-Hi, I've been listening to your guests and I talk about our lack of privacy and the monitoring of the American people. When on the consumer level, it's been going on for years. The POS terminals, the corporations know oftentimes very intimate details of our lives.
+Hi, I've been listening to your guest tonight talk about our lack of privacy and the monitoring of the American people. When on the consumer level, it's been going on for years.
+
+[02:25:02] Art Bell:  
+Well, that's true.
+
+[02:25:02] Caller 19:  
+The POS terminals, the corporations know oftentimes very intimate details of our lives.
 
 [02:25:09] Art Bell:  
 That's absolutely true.

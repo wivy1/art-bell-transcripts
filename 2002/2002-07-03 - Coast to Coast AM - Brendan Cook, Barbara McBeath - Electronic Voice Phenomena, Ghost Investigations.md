@@ -1235,7 +1235,7 @@ Make order from disorder. Yes,
 Exactly. I mean, when we hear these, we automatically try to put them into languages, especially the English language, and make phrases out of them. And that's especially hard when we get voices in, say, German or other languages.
 
 [01:21:45] Art Bell:  
-I've got somebody asking my computer, why you're only getting snatches and parts of sentences and not more complete, you know, soliloquies of some sort, some real big message. You're just getting few words. Why do you think that is? They ask.
+Yeah, I've got somebody asking my computer, why you're only getting snatches and parts of sentences and not more complete, you know, soliloquies of some sort, some real big message. You're just getting few words. Why do you think that is? They ask.
 
 [01:22:06] Brendan Cook:  
 Well, that goes back to what I was saying earlier that I think it really takes an effort on their part to even get these few words out. Very rarely have we got anything over a sentence. In fact, I don't really think we have got anything over a sentence.

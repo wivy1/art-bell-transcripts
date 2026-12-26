@@ -1387,10 +1387,16 @@ Yeah.
 Yeah. Yeah. So if things begin to go wrong with power, with any other of a myriad, the myriad of things that we're going to talk about, are we going to be able to pick up the phone and you know call the vendor?
 
 [01:27:49] Gary North:  
-The phone companies are probably better prepared than anybody else. That may not mean a lot, but they have written better code. AT&T has written better code. Motorola's written better code than most any other industry because they have been geared to digital switching for a long time. The difficulty that you're going to have is the power that supports the phones.
+The phone companies are probably better prepared than anybody else. That may not mean a lot, but they have written better code. AT&T has written better code. Motorola's written better code than most any other industry because they have been geared to digital switching for a long time.
+
+[01:28:12] Art Bell:  
+Mm-hmm.
+
+[01:28:13] Gary North:  
+The difficulty that you're going to have is the power that supports the phones.
 
 [01:28:18] Art Bell:  
-I was going to ask about that.
+Yeah, I was going to ask about that.
 
 [01:28:19] Gary North:  
 That is critical because the phones aren't autonomous. Maybe they can get some diesel power in to keep the local phone system going for a time. But ultimately it hinges on electrical power. Now this doesn't mean that the phones are out of the woods. It's just that if anybody is close to being out of the woods, it probably is the phone system. But then nobody has claimed compliance there either. And there's not just one phone system anymore. There are a lot of companies.

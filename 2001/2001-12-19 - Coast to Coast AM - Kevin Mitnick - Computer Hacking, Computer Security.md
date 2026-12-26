@@ -53,10 +53,10 @@ So how do you know it was the insecticide that did it?
 Because it smelled. It came in through the cracks, and I didn't. I had the windows open.
 
 [00:18:45] Art Bell:  
-But you need more than that.
+Yeah, but you need more than that.
 
 [00:18:47] Caller 1 (Pat):  
-Well, I have a dead body. I mean,
+Well, I have a dead body. I mean, you know...
 
 [00:18:50] Art Bell:  
 Well, no, no, no. I mean, in terms of proving that's what killed your cats, you know, cats do come down with things and pass it from one to the other. Listen to here. Hold on a moment. I'm at a break point here. Let's hold on the line there. You see, I understand that, lady. I mean, if suddenly my cats and I've got four of them, thank you very much, were to die, then I thought it was you know something somebody had sprayed. I'd be after their asses big time, big time. But I don't think we know it was that exactly. Not from what she said. Not yet.
@@ -1937,7 +1937,13 @@ No, no, I just gotta find the right lady.
 Yeah. Have a good night.
 
 [02:31:45] Art Bell:  
-Thank you for calling. Yeah, and if you did have children, what would you? How would you instruct them with regard to technology?
+And if you...
+
+[02:31:45] Kevin Mitnick:  
+Hey, thank you for calling.
+
+[02:31:46] Art Bell:  
+Yeah, and if you did have children, what would you? How would you instruct them with regard to technology?
 
 [02:31:56] Kevin Mitnick:  
 Well, I think a big problem, you know. Well, I guess you're talking about you know with hacking. I, what I think is important what parents need to teach their kids these days is ethics because when I first got involved in phone phreaking and computer hacking, it was encouraged. It was encouraged by parents. It was encouraged by teachers. In fact, one of the first programs that I developed in high school was a program that acted as a login simulator. So it tricked the unsuspecting user into entering their username and password, and it would capture it and it would go ahead and log them into the computer. So they wouldn't know. And the better. And the teacher loved the program. I got an A on it.

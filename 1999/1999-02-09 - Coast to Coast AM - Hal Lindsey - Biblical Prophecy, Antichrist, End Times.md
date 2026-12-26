@@ -599,7 +599,7 @@ Okay, yeah, you know, I'm pretty much of a layman, so you're going to have to pu
 Yes, I would say this that I start getting riled up and concerned when they start trying to determine what other people want to do about it. I mean, if they keep it to themselves, they're at home. Then you know I don't think God called me to go after gays, but I think if they start getting in the legislature and trying to force their will on other people, then just like any other strong lobby group, I'd be opposed to it.
 
 [00:45:34] Art Bell:  
-What do you think about our God? I'll just plunge right in here. In other words, a lot of preachers seem to suggest that God is a vengeful thing, a vengeful entity who will cause us to burn in hell and damnation and fire and all the rest of it if we don't obey the top ten and more. And I just have never been able to work myself into thinking of God in that way as a vengeful-
+What do you think about our God? I'll just plunge right in here. In other words, a lot of preachers seem to suggest that God is a vengeful thing, a vengeful entity who will cause us to burn in hell and damnation and fire and all the rest of it if we don't obey the top ten and more. And I just have never been able to work myself into thinking of God in that way as a vengeful entity.
 
 [00:46:03] Hal Lindsey:  
 No, I certainly don't think of him that way.
@@ -1583,7 +1583,7 @@ Quick question for your guest, Mr. Lindsey. Actually, I got a couple of them. Th
 That's right.
 
 [01:50:26] Caller 8 (Nick):  
-What about cloning? What are his views on?
+What about cloning? What are his views on cloning?
 
 [01:50:28] Art Bell:  
 Oh, that's a very good question. We'll get to that. Your other question?

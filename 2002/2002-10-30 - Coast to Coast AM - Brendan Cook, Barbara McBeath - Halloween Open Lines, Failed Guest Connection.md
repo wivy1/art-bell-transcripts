@@ -424,7 +424,13 @@ Oh, that's good. That's nice. That's nice to know.
 And of course, they gave us a number of tracks that you had recorded in that prison. That's a kind of an interesting story that you went into a prison. Did you talk to the people? Now, of course, prison is no more used as prison, but still, did you go and talk to them before you did this?
 
 [00:45:38] Barbara McBeath:  
-Yes, we contacted the director, and we went there first, and they have the prison open for tours. And we contacted the director of the prison while we were there, right, and asked her if they had had activity reported there, and she said-
+Yes, we contacted the director, and we went there first, and they have the prison open for tours. And we contacted the director of the prison while we were there,
+
+[00:45:54] Art Bell:  
+Right.
+
+[00:45:55] Barbara McBeath:  
+And asked her if they had had activity reported there, and she said-
 
 [00:46:01] Art Bell:  
 I am so sorry. There went the phone connection. Okay. Well, we had such a good program planned for you folks. We had such a superb program planned for you, and all I can say is, I will. I'll tell you what I'll try and do. If the network is able to get me a new telephone unit by tomorrow, which is going to be a challenge. I will try and reschedule for Friday night. Maybe we'll push Friday night's guest and put Barbara and Brendan on Friday night, since obviously tonight they're not going to get on the air. I so deeply apologize to all of you for these technical gremlins. There's just nothing you can do when you do a talk show and you don't have telephones. It's not good. So we're going to have to turn you to tape at the network. And when we get things resolved, don't forget Ghost to Ghost tomorrow night. Ghost to Ghost AM, whatever, you know, and whoever, whether I'm here, whether it's George, it's Ghost to Ghost AM tomorrow night. And what I want is entity attacks. I'm going to concentrate very heavily on entity attacks for tomorrow night. They're particularly frightening, and I'll give you warning ahead of time that if you are easily frightened by this kind of story, then you really are not going to want to listen tomorrow night because this is not going to be the campfire you're going to be around. Nor would it have been tonight with the GIS people. I guarantee you, Friday night you're going to hear some stuff that's going to curl your hair. So we're in the Halloween zone, and perhaps I'm being affected. At any rate, we're not going to be able to do this because we don't have telephones. So I hereby return you to the network, and whatever it is, the network has prepared for you, take it away, network.

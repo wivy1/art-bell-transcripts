@@ -980,7 +980,13 @@ When think in your mind of a wheat stalk that is growing up out of the soil, and
 Basically, cooking them.
 
 [01:46:09] Linda Moulton Howe:  
-Yes, but they don't cook. This is one of the remarkable things about crop formations. He has never, in all of these years and maybe thousands of plants by now, he has never seen a cooked plant. But he has seen many of these expulsion cavities, which are the result of some kind of energy, from the water is being vibrated by the microwave energy, just like you would put coffee into a microwave oven to heat it up.
+Yes, but they don't cook. This is one of the remarkable things about crop formations. He has never, in all of these years and maybe thousands of plants by now, he has never seen a cooked plant. But he has seen many of these expulsion cavities, which are the result...
+
+[01:46:28] Art Bell:  
+Of some kind of energy, right?
+
+[01:46:28] Linda Moulton Howe:  
+He's assuming, from the water is being vibrated by the microwave energy, just like you would put coffee into a microwave oven to heat it up.
 
 [01:46:36] Art Bell:  
 Now that doesn't mean microwaves did it. It means that's the way, the best way we can simulate it.

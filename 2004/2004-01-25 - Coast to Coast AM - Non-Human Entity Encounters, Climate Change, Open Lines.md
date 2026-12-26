@@ -1445,7 +1445,7 @@ Right. Well, I'd be interested to you know hear or see a follow up on you know w
 Well, I'm sure as others pick this up now, there'll be a lot of interviews. I just can't imagine a story of this magnitude with this kind of heavyweight scientific stuff behind it wouldn't get picked up by the big networks. But maybe we ought to make a bet on that. You think? What do you think? Do you think ABC, NBC, CBS, and even CNN will pick it up?
 
 [01:33:34] Caller 19:  
-You know, at 50-50, it depends on what's important to them.
+You know, at 50-50, it depends on what's more important to them.
 
 [01:33:41] Art Bell:  
 Well, Michael Jackson, of course.
@@ -3026,4 +3026,4 @@ So you believe the American government can control the American media to that de
 Well, as far as money goes, I think so.
 
 [02:51:04] Art Bell:  
-Okay, well that'll have to be the last word. That's it. I really enjoyed the open lines. Tonight was a blast. From the high desert, I'm Art Bell. Here in the southwest part of the U.S. Good night all.
+Yeah, okay, well that'll have to be the last word. That's it. I really enjoyed the open lines. Tonight was a blast. From the high desert, I'm Art Bell. Here in the southwest part of the U.S. Good night all.

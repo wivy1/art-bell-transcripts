@@ -2530,7 +2530,7 @@ God knows. The other reason is that you know these creatures are quite muscly, a
 Well, let me tell you this, Ray, and maybe it hit you the same way. I guess you have not been you're not a ufologist. You've not been following this kind of thing at all.
 
 [02:28:21] Ray Santilli:  
-Never seen a UFO or a ghost in my
+I've never seen a UFO or a ghost in my life.
 
 [02:28:23] Art Bell:  
 So when I first saw the stills, Ray, I was shocked, and I was-I guess-I was very impressed because, frankly, it is my idea. You know, you hear of the little Greys, and you hear the light people, and the big beings, and the Nordics, and all the rest of it. And this is sort of almost human, but to me, obviously not human. And I thought it was all the more impressive because of that.
@@ -2935,13 +2935,13 @@ And you know I couldn't get number two on the photo. I tried that twice and it c
 Well. That right. That means - what protocol were you using?
 
 [02:50:30] Caller 39 (Sue):  
-Protocol?
+Oh, what protocol?
 
 [02:50:31] Art Bell:  
-You don't know,
+You don't know, Sue.
 
 [02:50:31] Caller 39 (Sue):  
-My what do you say? One protocol.
+My... What do you... Say one protocol.
 
 [02:50:36] Art Bell:  
 ZMODEM?
