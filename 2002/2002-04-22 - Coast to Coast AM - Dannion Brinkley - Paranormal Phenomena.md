@@ -86,10 +86,10 @@ Eric Roberts played you in the movie. Yeah.
 Yeah. And if you see it, if you can get a copy of it in Japanese, this was on the Fox Television Network, Art, and it went probably into 70 countries. It's seen by 100 million people all over the world. And someone sent me a copy of it dubbed in Japanese, and it is it's really good to watch me speak in Japanese.
 
 [00:08:59] Art Bell:  
-Well, for most people, Dan, the thrill wouldn't be there. They, you know, they'd want to hear the story, and the story is really interesting. I mean, here you are growing up in a real small Southern town, and you were, well, anyway, the movie certainly made you. Who was
+Well, for most people, Dan, the thrill wouldn't be there. They, you know, they'd want to hear the story, and the story is really interesting. I mean, here you are growing up in a real small Southern town, and you were, well, anyway, the movie certainly made you-
 
 [00:09:18] Dannion Brinkley:  
-I, Art?
+Who was I, Art?
 
 [00:09:19] Art Bell:  
 You were, without the town bully.
@@ -259,10 +259,22 @@ The point was at the after this lightning strike and being suspended in the air 
 Well, somebody who discovered you,
 
 [00:17:57] Dannion Brinkley:  
-My wife Sandy. She was standing in the kitchen, preparing dinner, and she heard the lightning bolt, and she stepped in the hallway and yelled that that was a close one. The guy on the other end of the phone, Tommy, which TM, which is my friend for 40 years, he came over because he heard the phone go dead and he heard the thunder, and he only lived about maybe a half a mile from me, a quarter mile.
+My wife Sandy. She was standing in the kitchen, preparing dinner, and she heard the lightning bolt, and she stepped in the hallway-
+
+[00:18:06] Art Bell:  
+Sure.
+
+[00:18:06] Dannion Brinkley:  
+And yelled that that was a close one. The guy on the other end of the phone, Tommy, which TM, which is my friend for 40 years, he came over because he heard the phone go dead and he heard the thunder.
+
+[00:18:16] Art Bell:  
+Yep.
+
+[00:18:16] Dannion Brinkley:  
+And he only lived about maybe a half a mile from me, a quarter mile.
 
 [00:18:20] Art Bell:  
-All right, so you were literally on fire when they found you, were you?
+All right, so you were literally on fire when they found you, weren't you?
 
 [00:18:26] Dannion Brinkley:  
 Well, the clothes were burned,
@@ -271,10 +283,10 @@ Well, the clothes were burned,
 Yeah,
 
 [00:18:28] Dannion Brinkley:  
-And the hair was burned off of mine, but it was like consuming battery acid. I was burning from the inside and out, not only burning from the inside and out. I could not move. I couldn't see. The lightning had put a ball of fire that went around the room. It burnt my eyes so bad, and here I am.
+And the hair was burned off of mine, but it was like consuming battery acid. I was burning from the inside and out, not only burning from the inside and out. I could not move. I couldn't see. The lightning had put a ball of fire that went around the room. It burnt my eyes so bad, and here I am, Art.
 
 [00:18:46] Art Bell:  
-All right. I've seen this happen to cartoon characters, you know, they come out smoking and singed. Well, for a real human with real lightning, it's not so humorous, and it stopped you. Oh. In other words, they found you. They called. What they do?
+I've seen this happen to cartoon characters, you know, they come out smoking and singed. Well, for a real human with real lightning, it's not so humorous, and it stopped you. Oh. In other words, they found you. They called. What they do?
 
 [00:19:01] Dannion Brinkley:  
 Went next door and called the paramedics.
@@ -672,7 +684,13 @@ Yeah. Who cares? I didn't even think about I was dead until I got to the panoram
 All right. So, did you remain there until the emergency crew arrived, or what?
 
 [00:39:53] Dannion Brinkley:  
-Yeah, I stayed. I kept watching them. They had the thing happened so fast because the station, the emergency paramedic station, was not there. wasn't very far from the house. You know, it took them 10 minutes, 8 minutes. They were on their way there. I watched this, but where I was, the place that I was, the place that I was was what's so amazing. I was comfortable. I knew this place. This place was a part of me, and I was a part of it. When I never, when I looked down at myself, and I didn't have an energy field around me like they did and the plants did. And then when the paramedics got there, and their energy fields, they weren't as brilliant, beautiful colors. They weren't like pastels, and they were calm because it was. Now I realized it was just a job for them. They were doing their job, but they had these three bodies do with these eight different colors, and they were reacting to the emotions and all the all of this. It was only until they started moving me toward the ambulance that I decided to look at me, and I looked down at my hand, my right hand, and spread my right hand out to look at it. And as I looked at it, it was energy. It was color. It had form to it. When I like relax my thoughts, that hand would move from a hand as we would look at our hand, like if you put a piece of beautiful silk, dyed beautiful colored silk over your hand, it went from a hand to where it blended into this blue gray place. I never lost consciousness, but I became like a mystical rainbow as opposed to a dense light body, and I took a look at that because I was kind of peeved because I didn't have a body as beautiful as they all had. Well, you know that's that that part that's irritating to you, and so as I looked at that, I was pissed off. I mean, I was angry about it and trying to get a grip on all of this, and it's all brand new to me. But there was a safety factor, Art, a place of comfort and safety. Through all of that, I knew this place. We all know this place. This is the way we leave this world. I mean, I have three of these now, but right now, this is how we leave this world. This is the structure, and these are how the bodies are. Because I'm now two more since that one, over the next 25 years.
+Yeah, I stayed. I kept watching them. They had- the thing happened so fast because the station, the emergency paramedic station, wasn't very far from the house. You know-
+
+[00:40:04] Art Bell:  
+Uh-huh.
+
+[00:40:04] Dannion Brinkley:  
+It took them 10 minutes, 8 minutes. They were on their way there. I watched this, but where I was, the place that I was, the place that I was was what's so amazing. I was comfortable. I knew this place. This place was a part of me, and I was a part of it. When I never, when I looked down at myself, and I didn't have an energy field around me like they did and the plants did. And then when the paramedics got there, and their energy fields, they weren't as brilliant, beautiful colors. They weren't like pastels, and they were calm because it was. Now I realized it was just a job for them. They were doing their job, but they had these three bodies do with these eight different colors, and they were reacting to the emotions and all the all of this. It was only until they started moving me toward the ambulance that I decided to look at me, and I looked down at my hand, my right hand, and spread my right hand out to look at it. And as I looked at it, it was energy. It was color. It had form to it. When I like relax my thoughts, that hand would move from a hand as we would look at our hand, like if you put a piece of beautiful silk, dyed beautiful colored silk over your hand, it went from a hand to where it blended into this blue gray place. I never lost consciousness, but I became like a mystical rainbow as opposed to a dense light body, and I took a look at that because I was kind of peeved because I didn't have a body as beautiful as they all had. Well, you know that's that that part that's irritating to you, and so as I looked at that, I was pissed off. I mean, I was angry about it and trying to get a grip on all of this, and it's all brand new to me. But there was a safety factor, Art, a place of comfort and safety. Through all of that, I knew this place. We all know this place. This is the way we leave this world. I mean, I have three of these now, but right now, this is how we leave this world. This is the structure, and these are how the bodies are. Because I'm now two more since that one, over the next 25 years.
 
 [00:42:20] Art Bell:  
 I know, but was there, Dan? Was there? Sorry to interrupt. A consciousness. In other words, at that moment that you looked at your hand, your little hand or whatever it was, and you actually did see it, but sort of blended in. I want to try to understand whether you had good conscious, cognitive thoughts, or whether it was still sort of all, I don't know.
@@ -2106,13 +2124,25 @@ I could do. I could change and put my hand over watches and, like, LED watches, 
 How do you think that you can really teach people to do what you do without them having had the profound experience that you-
 
 [02:21:01] Dannion Brinkley:  
-Compassion in action. I mean, you know, just the foundation and the trainings. They really are the mat. They disguise. I want everybody to be Harry Potter. I want everybody to have and feel that place.
+Compassion in Action. I mean, you know, just the foundation and the trainings. They really are the mat. They disguise. I want everybody to be Harry Potter. I want everybody to have and feel that place.
 
 [02:21:14] Art Bell:  
-But there's such a difference between describing something in the first person as you could do to somebody who'd be lying on a bed and dying, and somebody trying to do it, having been trained by you. Well, maybe there's got to be such a big difference.
+But there's such a difference between describing something in the first person as you could do to somebody who'd be lying on a bed and dying, and somebody trying to do it-
+
+[02:21:28] Dannion Brinkley:  
+Oh, I-
+
+[02:21:28] Art Bell:  
+Having been trained by you to do it.
+
+[02:21:30] Dannion Brinkley:  
+Well, maybe not.
+
+[02:21:32] Art Bell:  
+There's got to be such a big difference.
 
 [02:21:34] Dannion Brinkley:  
-Well, it is a big difference. But you, there are times like now with compassion action. There's 4,800 of them, and the stories that they tell me that the things that happen to them, and they have to come and tell Daddy, you know, have to come and run it by me, and these are the people who really get out every day, hundreds of hours, aren't you? You know, twenty-seven thousand hours, my people put in in in VAs and places across America. That's twenty-seven thousand one hundred thirty point three documented hours. There's another thirty-four thousand that can't come under the criteria, you know. But the basis of what they have achieved and why, because like me, I've always volunteered for 24 years because I know that's where I am the closest to that world out there.
+Well, it is a big difference. But you, there are times like now with Compassion in Action. There's 4,800 of them, and the stories that they tell me that the things that happen to them, and they have to come and tell Daddy, you know, have to come and run it by me, and these are the people who really get out every day, hundreds of hours, Art. You know, twenty-seven thousand hours, my people put in, in VAs and places across America. That's twenty-seven thousand one hundred thirty point three documented hours. There's another thirty-four thousand that can't come under the criteria, you know. But the basis of what they have achieved and why, because like me, a hospice volunteer for 24 years because I know that's where I am the closest to that world out there.
 
 [02:22:20] Art Bell:  
 I understand. You're passionate about all this, folks. What again? I'm. Well, I want to ask you, Dan. What is your current condition? How are your blood levels?
