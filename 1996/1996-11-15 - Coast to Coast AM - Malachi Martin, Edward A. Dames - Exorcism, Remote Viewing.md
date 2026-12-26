@@ -2181,13 +2181,25 @@ Sure we have, Art. If you're okay, I'm okay.
 Well, you know, at fifty-one, I'm sitting here wondering about your constitution. I guess I need to ask you about that. I don't know how you do it.
 
 [02:28:54] Malachi Martin:  
-Oh, listen, here I'll tell you why I do it, Art. First of all, I know I'm in the hands of a master. I'm not flattering you. I'm telling you the truth. There's nobody like you in this profession. Number one, number two, this is a chance to speak to my fellow human beings. And when am I going to get it again?
+Oh, listen, here I'll tell you why I do it, Art. First of all, I know I'm in the hands of a master. I'm not flattering you. I'm telling you the truth. There's nobody like you in this profession. Number one, number two, this is a chance to speak to my fellow human beings.
 
-[02:29:07] Caller 6:  
-Well,
+[02:29:06] Art Bell:  
+And-
 
-[02:29:11] Art Bell:  
-All right, here we go. Back to Father Martin. A question for you, Father, and then we'll go back to Shone. Is it true, this is a fact, that the greatest collection of astrology manuals are at the Vatican, and why?
+[02:29:06] Malachi Martin:  
+When am I going to get it again?
+
+[02:29:07] Art Bell:  
+And-
+
+[02:29:14] Art Bell:  
+Well, all right, here we go. Back to Father Martin. A question for you, Father, and then we'll go back to phones.
+
+[02:29:17] Malachi Martin:  
+Sure.
+
+[02:29:19] Art Bell:  
+Is it true, this is a fax, that the greatest collection of astrology manuals are at the Vatican, and why?
 
 [02:29:28] Malachi Martin:  
 Well, it is because the formation of the Vatican Library was started very early on, before most other libraries were begun in Europe and in the world. And the popes were avid collectors, collectors of everything. Number one, and number two, when books on astrology, on astrology, were published in countries in Europe mainly, the local bishops sent copies of them to Rome to be vetted.
@@ -2205,7 +2217,7 @@ What?
 Why is it there?
 
 [02:30:19] Malachi Martin:  
-Well, because they were again sent for for for censorship for betting, and they have a principle: don't destroy books there. They don't burn books easily.
+Well, because they were again sent for for for censorship, for vetting, and they have a principle: don't destroy books there. They don't burn books easily.
 
 [02:30:29] Art Bell:  
 Well, I assume that one gets when one gets permission to visit these areas, it's not the most visited of them.
@@ -3195,10 +3207,10 @@ They will, and the pressure now is not from below. You see, up to this in our ce
 And then ultimately global.
 
 [03:02:26] Malachi Martin:  
-Obviously, art. I mean, but the job of this gentleman-it's not a-it's whether it's good or bad. It's here, you know. Well, I
+Obviously, Art. I mean, but the job of this gentleman-it's not a-it's whether it's good or bad. It's here, you know.
 
 [03:02:36] Art Bell:  
-Think it's probably good and bad, like most everything else.
+Well, I, I think it's probably good and bad, like most everything else.
 
 [03:02:39] Malachi Martin:  
 Like every human act, it has its negative side.

@@ -1537,10 +1537,22 @@ Okay. Well, I wanted to ask you because this is just something I had a weird ide
 Uh huh.
 
 [01:16:01] Caller 17 (David):  
-But anyway, I always thought that maybe that we might find a viroid or a bacterial phage that would attack the HIV virus. Yeah, yeah. And that might be our drug of the future. Uh huh. I just wanted to see what you thought of it. I didn't know what I remember studying of all that.
+But anyway, I always thought that maybe that we might find a viroid or a bacterial phage that would attack the HIV virus.
 
-[01:16:22] Ken Goddard:  
-It sounds like a you know that it's a it's something that could happen. Now, what prevents it from happening? I haven't the slightest clue.
+[01:16:13] Ken Goddard:  
+Yeah, yeah.
+
+[01:16:14] Caller 17 (David):  
+And that might be our drug of the future.
+
+[01:16:16] Ken Goddard:  
+Uh huh.
+
+[01:16:17] Caller 17 (David):  
+I just wanted to see what you thought of it. I didn't know-
+
+[01:16:20] Ken Goddard:  
+From what, what I remember studying of all that, it sounds like a you know that it's a it's something that could happen. Now, what prevents it from happening? I haven't the slightest clue.
 
 [01:16:32] Art Bell:  
 How many-

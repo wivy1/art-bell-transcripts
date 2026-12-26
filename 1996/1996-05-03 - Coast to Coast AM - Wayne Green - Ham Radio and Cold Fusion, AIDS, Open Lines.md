@@ -1553,28 +1553,40 @@ He goes through this one after the other.
 I've got you. Where does he theorize then that all the pictures came from some studio, like in Capricorn One?
 
 [01:34:46] Wayne Green:  
-Right, down in in probably in Nevada or New Mexico or Nevada, probably. The moon rocks are exactly like what you find in Antarctica. And so forth. Well, what about the Russians? Just goes through one after the other.
+Right, down in in probably in Nevada or New Mexico or Nevada, probably. The moon rocks are exactly like what you find in Antarctica.
+
+[01:35:01] Art Bell:  
+Huh.
+
+[01:35:02] Wayne Green:  
+And so forth.
+
+[01:35:02] Art Bell:  
+So- Well then, what about the Russians?
+
+[01:35:03] Wayne Green:  
+As I say, this whole- this book just goes through one after the other.
 
 [01:35:05] Art Bell:  
-What about the Russians? They went to the moon. Did they fake it? No,
+What about the Russians? They went to the moon. Did they fake it?
 
 [01:35:07] Wayne Green:  
-They didn't go to the moon.
+No, they didn't go to the moon.
 
 [01:35:10] Art Bell:  
-No, maybe they.
+No, maybe they-
 
 [01:35:11] Wayne Green:  
-No,
+No, they didn't.
 
 [01:35:12] Art Bell:  
-Maybe they didn't.
+Maybe they didn't. Maybe they did not.
 
 [01:35:12] Wayne Green:  
-Maybe they. No, as a matter of fact, the Russians said we can't do it because of the radiation.
+No, as a matter of fact, the Russians said we can't do it because of the radiation.
 
 [01:35:19] Art Bell:  
-I guess that's right. Why did I think the Russians? Well, they sent probes around, and-
+God, I guess that's right. Why did I think the Russians- Well, they sent probes around, and, and-
 
 [01:35:22] Wayne Green:  
 They sent probes, sure.
@@ -2486,22 +2498,28 @@ I'm not going to buy your magazine because-
 Okay, well then you don't want to know.
 
 [02:00:31] Caller 9:  
-Oh, I do know.
+Oh, I do know. It's not-
 
 [02:00:31] Wayne Green:  
-If you don't,
+You don't-
 
 [02:00:32] Caller 9:  
-Oh, you already
+fusion.
 
-[02:00:33] Wayne Green:  
-Know.
+[02:00:32] Wayne Green:  
+Oh, you already know.
 
 [02:00:33] Art Bell:  
-I do. I do think. I rest
+I do, I do think, caller-
+
+[02:00:33] Caller 9:  
+It's not-
 
 [02:00:35] Wayne Green:  
-My case.
+I rest my case.
+
+[02:00:35] Caller 9:  
+No.
 
 [02:00:35] Art Bell:  
 All right. Yeah, I think that it's a little unfair for that caller to sit out there and say it ain't so, and I don't want to read about it and confuse myself with any facts, so that's a little unfair.

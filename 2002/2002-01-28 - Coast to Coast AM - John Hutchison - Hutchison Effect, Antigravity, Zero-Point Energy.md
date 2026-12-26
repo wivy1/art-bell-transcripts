@@ -1552,13 +1552,13 @@ Very.
 Very intriguing.
 
 [01:22:25] John Hutchison:  
-Almost a monkey wrench, and already is a sort of a Pandora's box.
+Almost a monkey wrench, and already is a sort of a Pandora's box of
 
 [01:22:29] Art Bell:  
-Yes,
+Yes.
 
 [01:22:30] John Hutchison:  
-Air pulling kind of experiments.
+hair-pulling kind of experiments.
 
 [01:22:32] Art Bell:  
 All right, east of the Rockies. You're on the air with John Hutchison. Hello.

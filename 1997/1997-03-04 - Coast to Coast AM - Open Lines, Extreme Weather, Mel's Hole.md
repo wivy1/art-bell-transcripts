@@ -2805,48 +2805,52 @@ Call us toll free at 1-800-618-8255.
 Gone, gone like the wind. Wildcard line, you're on the air. Hello.
 
 [02:12:08] Caller 44 (Ten):  
-MGM Century California.
+KQMS, Redding, California.
 
 [02:12:09] Art Bell:  
 There she is. Good morning.
 
 [02:12:10] Caller 44 (Ten):  
-Hey, old brother Mason.
+Hey, hail, Brother Mason.
 
 [02:12:12] Art Bell:  
 Mmm. Oh, Doug. Mason.
 
 [02:12:13] Caller 44 (Ten):  
-You forgot your one world government line.
+You know what? You forgot your one world government line.
 
 [02:12:15] Art Bell:  
 You got to remember, I'm a ninety ninth degree Mason.
 
 [02:12:19] Caller 44 (Ten):  
-Oh
+Oh, yeah.
 
 [02:12:19] Art Bell:  
-Yeah. Right.
+Right?
 
 [02:12:20] Caller 44 (Ten):  
-You're a little bad.
+You're a real bad one.
 
-Hey, you know that guy that called up and said?
+[02:12:21] Art Bell:  
+Mm-hmm.
+
+[02:12:21] Caller 44 (Ten):  
+Hey, you know that guy that called up and said-
 
 [02:12:23] Art Bell:  
 You know what I have in my wallet?
 
 [02:12:25] Caller 44 (Ten):  
-I'm scared.
+I'm scared. What?
 
 [02:12:25] Art Bell:  
 I have I have a card, with a wait wait now, wait now now this little thing I have a card, with a world it's got a picture of the world on it,
 
 [02:12:35] Caller 44 (Ten):  
-And
+Mm-hmm.
 
 [02:12:36] Art Bell:  
-It's got a special secret symbol over it.
+and it's got a special secret symbol over it.
 
 [02:12:39] Caller 44 (Ten):  
 Scary.
@@ -5286,7 +5290,13 @@ Oh well, you know, another illusion bites the dust. But we have a good time on t
 Mm-hmm.
 
 [03:23:27] Caller 74 (Marcus):  
-I also wanted to comment. You had a response from a lady who was Miss Nude Oregon, I believe, on last night's show. Oh yeah. Well, it's a small universe because I also participated as one of the staff people to help produce the Miss Nude Oregon pageant for 1995 and 1996.
+I also wanted to comment. You had a response from a lady who was Miss Nude Oregon, I believe, on last night's show.
+
+[03:23:36] Art Bell:  
+Oh yeah.
+
+[03:23:37] Caller 74 (Marcus):  
+Well, it's a small universe because I also participated as one of the staff people to help produce the Miss Nude Oregon pageant for 1995 and 1996.
 
 [03:23:46] Art Bell:  
 Rough job.
