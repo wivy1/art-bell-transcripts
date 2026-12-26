@@ -1103,13 +1103,13 @@ Good morning, here I am. Good morning, everybody. Richard C. Hoagland is here, A
 That's right.
 
 [01:18:53] Art Bell:  
-All right, fine. Some countries use some countries use fifty cycles. Welcome.
+All right, fine. Some countries use 50 cycles. How come?
 
 [01:19:00] Richard C. Hoagland:  
-Because they weren't weird, Nick. What Tesla?
+Because they weren't weird, Nikola Tesla.
 
 [01:19:02] Art Bell:  
-Uh huh.
+Uh-huh.
 
 [01:19:03] Richard C. Hoagland:  
 I mean, AC will work at any frequency. What Tesla did was to leave us a clue. See, a lot of these people-people who are ahead of their time, people who have figured things out-when they meet a certain amount of opposition, and of course Tesla was treated to extraordinary opposition, particularly in the latter part of his life.

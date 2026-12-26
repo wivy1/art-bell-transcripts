@@ -788,16 +788,19 @@ Oh, I would think so, or something less significant, even than than a black hole
 We really should do more interviews now with people who are physicists and specialty in this whole area of density. I hope to do that myself in the coming week. I feel that we're in an area where it's difficult for us to give any hard answers right now because all of the people that I have talked to so far, who are professionals, are having a difficult time understanding how this density would be 1.6 times. They're having a difficult time with that. So the mechanism of how that would be accomplished, we need to learn more about.
 
 [01:24:53] Art Bell:  
-Okay, wildcard line. You're on the air with Linda Moulton Howe.
+Okay, wildcard line. You're on the air with Linda Moulton Howe. Hi.
 
 [01:24:57] Caller 2 (Reggie):  
-Hi. Good morning, Linda, and good morning, Art.
+Good morning, Linda, and good morning, Art.
 
 [01:24:59] Art Bell:  
 Good morning.
 
+[01:24:59] Linda Moulton Howe:  
+Hi.
+
 [01:25:00] Caller 2 (Reggie):  
-My name is Reggie. I'm calling from Vallejo about. I'm calling concerning the dating of the aluminum pieces that you have. The possibility, well, I'm thinking of in pre-Columbian art, forgeries are identified by taking the cross section and measuring the thickness of a patina, which is the effect of the environment on the material. So if you're electron microc microc
+My name is Reggie. I'm calling from Vallejo about- I'm calling concerning the dating of the aluminum pieces that you have. The possibility, well, I'm thinking of in pre-Columbian art, forgeries are identified by taking the cross section and measuring the thickness of a patina, which is the effect of the environment on the material. So if you're electron microc microc
 
 [01:25:33] Art Bell:  
 Micropsky, I can't say it either.
