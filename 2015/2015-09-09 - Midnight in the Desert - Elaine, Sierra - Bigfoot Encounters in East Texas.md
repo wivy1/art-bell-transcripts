@@ -203,16 +203,28 @@ I'm a mature lady.
 You have observed Bigfoot long enough now, probably, to understand something of Bigfoot's patterns. Would that be true?
 
 [00:19:07] Elaine:  
-Oh yeah. After the encounter, I just was aware of his presence, and so I just started trying to figure out his what he's doing and study him and study his ways and just listen and see what I could hear. And I came to the conclusion that at sunset they come out and at sunrise they go and I believe he goes underground
+Oh yeah. After the encounter, I just was aware of his presence, and so I just started trying to figure out his- what he's doing and study him and study his ways and just listen and see what I could hear. And I came to the conclusion that at sunset they come out.
+
+[00:19:31] Art Bell:  
+Sunset.
+
+[00:19:31] Elaine:  
+And at sunrise they go. And I believe he goes underground.
 
 [00:19:36] Art Bell:  
 Nocturnal, then?
 
 [00:19:38] Elaine:  
-Yeah but he does come out in the daytime because the other day a fire truck went by and it was going round and I could hear him in the woods screaming to the other guys you know the other Bigfoots
+Yeah, but he does come out in the daytime because the other day a fire truck went by and it was going "Rrrow!" And I could hear him in the woods screaming to the other guys, you know, the other Bigfoots.
 
 [00:19:52] Art Bell:  
-All right now you say that Bigfoot has a son Littlefoot we'll call him and and you refer to them both in the male so you know it is obvious when you look at them their sex?
+All right, now you say that Bigfoot has a son. Littlefoot, we'll call him.
+
+[00:19:57] Elaine:  
+Mm-hmm.
+
+[00:19:58] Art Bell:  
+And you refer to them both in the male. So, you know, it is obvious when you look at them, their sex?
 
 [00:20:08] Elaine:  
 No, it's just the feeling I've got. I just got a feeling that he's got the male son that runs around with him at night because there'll be two piles of scats and there'll be two big layers of flattened out grass where they you know sit down or lay down and stuff like that.
@@ -992,10 +1004,16 @@ Hi. I wanted to talk to the guest.
 Oh, you are.
 
 [01:20:50] Caller 5:  
-Don't you think if you're talking about it on the talk show and you're laughing because you like it, that you're putting it in danger because there are always going to be people out there that want to kill it
+Don't you think if you're talking about it on the talk show and you're laughing because you like it, that you're putting it in danger because there are always going to be people out there that want to kill it or find it?
 
 [01:21:00] Art Bell:  
-Number one, we haven't identified the town she's in. We've only said East Texas, and we haven't given a name that would lead anybody to her. So, we're trying to be careful about that.
+Well, caller, number one, we haven't identified the town she's in. We've only-
+
+[01:21:06] Caller 5:  
+Sure.
+
+[01:21:06] Art Bell:  
+Said East Texas, and we haven't given a name that would lead anybody to her. So, we're trying to be careful about that.
 
 [01:21:13] Caller 5:  
 How about this? How about if I'm positive and I go on the other spectrum and ask something else?
@@ -1820,22 +1838,79 @@ And And Elaine, you sound so sweet.
 Oh, thank you very much. I'm just telling my story. I'm not trying to convince of anything or prove anything. It's just my life here.
 
 [02:16:40] Art Bell:  
-Right, right. Thank you for your call.
+Right, right.
+
+[02:16:41] Elaine:  
+Thank you for your call.
 
 [02:16:43] Art Bell:  
 Right, thank you very much. And let's go to I think Gardnerville. Is that right?
 
 [02:16:48] Caller 20:  
-Yes. Hi, Elaine. Hi. I believe you totally, and it's because my nephew lives on Indian reservation, and he has sweat lodges, and they do Sundance out there. So there's quite a few people, and out there, so many times at night, they encountered Bigfoot. Now, when they kept telling me that, I was like, okay, yeah, well, I mean, it is hard to believe, but anyway. So then, one night we had a circle, and there was like six of us sitting in a circle, and we all had our eyes closed. We were in prayer, and all of a sudden there was like five or six, and they were way behind us, but they all. When you hear that sound, when that it's like it echoes the mountains when they're
+Yes. Hi, Elaine.
+
+[02:16:51] Elaine:  
+Hi.
+
+[02:16:52] Caller 20:  
+I believe you totally, and it's because my nephew lives on Indian reservation, and he has sweat lodges, and they do Sundance out there. So there's quite a few people, and out there, so many times at night, they encountered Bigfoot. Now, when they kept telling me that, I was like, okay, yeah, well, I mean, it is hard to believe, but anyway. So then, one night we had a circle, and there was like six of us sitting in a circle, and we all had our eyes closed. We were in prayer, and all of a sudden there was like five or six, and they were way behind us, but they all- When you hear that sound, when that- It's like it echoes the mountains when they're-
 
 [02:17:42] Elaine:  
-It does
+It does.
 
 [02:17:42] Caller 20:  
-It's like really does yeah it's like it's a scream. All of a, I mean, we all opened our eyes. We're staring. Took, I mean, we couldn't move. And I had a drum next to me, and I go and I was thinking, well, the only thing I could do is drum, you know, because we're so scared, we didn't know what to do, and I start drumming, and they did start becoming quieter when I started drumming. But I'm telling you, there had to have been like four out there, and when you hear that sound, it's. But anyway, my nephew had told me so many times they encountered them out there, they saw them, they saw them run everything. But you know, I understand why people have a hard time because you really either if you just hear the sound one time, you know, there's no denying that sound, and if you see them for you know, then you know. But in the beginning, Elaine, did he ever follow you or anything?
+It's like-
+
+[02:17:42] Elaine:  
+It really does.
+
+[02:17:43] Caller 20:  
+Yeah.
+
+[02:17:43] Elaine:  
+It's unreal.
+
+[02:17:43] Caller 20:  
+It's like it's a scream. All of a, I mean, we all opened our eyes. We're staring. Took, I mean, we couldn't move. And I had a drum next to me, and I go and I was thinking, well, the only thing I could do is drum, you know, because we're so scared, we didn't know what to do, and I start drumming, and they did start becoming quieter when I started drumming. But I'm telling you, there had to have been like four out there, and when you hear that sound, it's- But anyway, my nephew had told me so many times they encountered them out there, they saw them, they saw them run everything. But you know, I understand why people have a hard time because you really- Either- If you just hear the sound one time, you know, there's no denying-
+
+[02:18:31] Elaine:  
+Mm.
+
+[02:18:32] Caller 20:  
+That sound. And if you see them for- you know, well, then you know. But-
+
+[02:18:37] Elaine:  
+Mm.
+
+[02:18:38] Caller 20:  
+In the beginning, Elaine, did he ever follow you or anything?
 
 [02:18:44] Elaine:  
-Well, no, I never felt him following me. I just felt his presence, you know. And like I said, he'd come out at sunset and at night. If I felt his presence, I'd maybe go out on the front porch or something, but I didn't really go out. I I you know I don't you know. Yeah. My bloodhound always tells me when he's close by. You know how you can understand a dog by the way they bark. Yes. My bloodhound will cry. He'll go oh when when he's close by. You know, and so I can always tell pretty much. And he will not track him. He will not track Bigfoot. He won't.
+Well-
+
+[02:18:44] Caller 20:  
+When you were out-
+
+[02:18:45] Elaine:  
+No, I never felt him following me. I just felt his presence, you know. And like I said, he'd come out at sunset and at night. If I felt his presence, I'd maybe go out on the front porch or something, but I didn't really go out. I I you know I don't you know. Yeah. My bloodhound always tells me when he's close by. You know-
+
+[02:19:13] Caller 20:  
+Mm-hmm.
+
+[02:19:13] Elaine:  
+How you can understand a dog by the way they bark?
+
+[02:19:17] Caller 20:  
+Yes.
+
+[02:19:17] Elaine:  
+And my bloodhound will cry. He'll go "Oh" when he's close by. You know, and so I can always-
+
+[02:19:23] Caller 20:  
+Mm-hmm.
+
+[02:19:24] Elaine:  
+Tell pretty much. And he will not track him. He will not track Bigfoot. He won't.
 
 [02:19:29] Caller 20:  
 Oh, he doesn't?

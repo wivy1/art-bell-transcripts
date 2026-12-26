@@ -803,13 +803,19 @@ On policy, just in generalities. One technology that I've been real interested i
 Yes.
 
 [01:12:20] Roy Spencer:  
-Where basically you build a big transparent canopy over the ground that covers several square miles, and it's usually in the desert where it's hot and sunny. So basically, that heat that or the solar heating that occurs underneath that panel on the ground can't escape the way it normally does during the day with convective motions in the atmosphere constantly taking the heat away from the ground. It's trapped under that canopy. It all goes towards a central tower and up a chimney, and then the turbines are in the chimney. So it's like a self-contained
+Where basically you build a big transparent canopy over the ground that covers several square miles.
+
+[01:12:29] Art Bell:  
+Uh-huh.
+
+[01:12:29] Roy Spencer:  
+And it's usually in the desert where it's hot and sunny. So basically, that heat that- or the solar heating that occurs underneath that panel on the ground can't escape the way it normally does during the day with convective motions in the atmosphere constantly taking the heat away from the ground. It's trapped under that canopy. It all goes towards a central tower and up a chimney, and then the turbines are in the chimney. So it's like a self-contained-
 
 [01:12:58] Art Bell:  
-Wow
+Wow.
 
 [01:12:59] Roy Spencer:  
-Circulation every day. In fact, it continues at night because the ground is still warm, and generates the design they're working on in Australia is hundreds of megawatts.
+Circulation every day. In fact, it continues at night because the ground is still warm, and generates- The design they're working on in Australia is hundreds of megawatts.
 
 [01:13:11] Art Bell:  
 No kidding.

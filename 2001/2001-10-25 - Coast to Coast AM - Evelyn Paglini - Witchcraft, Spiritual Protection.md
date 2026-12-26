@@ -242,28 +242,34 @@ I'm in New York City. Right. I say no. The terrorist will have really won if we 
 Oh wait a minute. Most of our immigrants are not America haters. They're America lovers. That's why they came here.
 
 [00:20:59] Caller 5:  
-No, but I'm talking about the people who hate America, who are plotting inside America.
+No, but I'm talking about the people who hate America-
+
+[00:21:02] Art Bell:  
+Well-
+
+[00:21:02] Caller 5:  
+Who are plotting inside America.
 
 [00:21:04] Art Bell:  
-But how do you delineate between the two without you know
+But how do you delineate between the two without, you know, really-
 
 [00:21:10] Caller 5:  
-Really without
+Without what?
 
 [00:21:11] Art Bell:  
-Discriminating
+Discriminating.
 
 [00:21:12] Caller 5:  
-Discriminating and stuff like that
+Discriminating and stuff like that?
 
 [00:21:13] Art Bell:  
 Or worse?
 
 [00:21:14] Caller 5:  
-Right, but when you're at war with terrorists right now, I believe securing your country is the most important thing out of all. Hurting people's feelings, whether it's with racial profiling or any situation like that, is total nonsense, Art. First thing is
+Right, but when you're at war with terrorists right now, I believe securing your country is the most important thing out of all. Hurting people's feelings, whether it's with racial profiling or any situation like that, is total nonsense, Art. First thing is, you know-
 
 [00:21:31] Art Bell:  
-You know yeah, but this is of course it's exactly the thinking that got us into the Japanese internment camps.
+You know, yeah, but this is- Of course, it's exactly the thinking that got us into the Japanese internment camps.
 
 [00:21:39] Caller 5:  
 Well, I'm not talking about interning American citizens.
