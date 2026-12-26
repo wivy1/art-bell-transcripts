@@ -2857,7 +2857,13 @@ Well, this is it. I thought first I thought tsunami, but I got a strong impressi
 Right
 
 [02:04:47] Caller 53 (Richard):  
-A few weeks ago because of the burning factories. Yes, I thought, oh, that is what probably had happened. But I still have this nagging conviction that it's a nuclear wind that is sort of airborne. And when I check the map of China, I realize that there's a coast and there is a large conflagration of water around the Leye River inland China and a rise in the topography that would block a wind again, so I guess my prediction is there will be some kind of nuclear, either accident or event, and the winds will sweep across southern China.
+A few weeks ago because of the burning factories.
+
+[02:04:50] Art Bell:  
+Yes.
+
+[02:04:51] Caller 53 (Richard):  
+I thought, oh, that is what probably had happened. But I still have this nagging conviction that it's a nuclear wind that is sort of airborne. And when I check the map of China, I realize that there's a coast and there is a large conflagration of water around the Leye River inland China and a rise in the topography that would block a wind again, so I guess my prediction is there will be some kind of nuclear, either accident or event, and the winds will sweep across southern China.
 
 [02:05:29] Art Bell:  
 Yeah.

@@ -1373,7 +1373,13 @@ Sure
 Listen to talk radio and keep you awake.
 
 [01:23:40] Art Bell:  
-Keeps your brain going. Yes.
+Keeps your brain going.
+
+[01:23:41] Caller 9 (Wayne):  
+Anyway,
+
+[01:23:42] Art Bell:  
+Yes.
 
 [01:23:42] Caller 9 (Wayne):  
 I've heard quite a few of your guests and callers talk about OBEs, but I've never heard anybody reference Jane Roberts or the Seth material.

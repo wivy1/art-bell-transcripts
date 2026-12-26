@@ -1279,6 +1279,9 @@ Yes,
 [01:59:37] James McCanney:  
 And all of a sudden he goes, and of course, it's the blue comets that caused this.
 
+[01:59:41] Art Bell:  
+Mm-hmm.
+
 [01:59:41] James McCanney:  
 And I just about
 

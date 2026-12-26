@@ -199,7 +199,7 @@ Yes
 A cornucopia of listening experiences.
 
 [00:15:26] Art Bell:  
-Have you dabbled with attempting to intercept any traffic out to the test site in Area 51?
+Uh-huh. Have you dabbled with attempting to intercept any traffic out to the test site in Area 51?
 
 [00:15:34] Harry Helms:  
 Unfortunately, they are going toward more and more coded traffic, so it's very difficult to tell what is being said, even when you intercept a transmission.

@@ -1238,10 +1238,16 @@ Exactly.
 Just about in Manhattan, and the results of that would be certainly
 
 [02:01:56] Candice DeLong:  
-Exactly
+And the results... Exactly.
 
 [02:01:57] Art Bell:  
-Predictable. So you'd be balancing these two, and I wonder if there's actual policy in place right now that says what you would and would not do in such a case.
+Predictable. So
+
+[02:01:58] Candice DeLong:  
+Mm-hmm.
+
+[02:01:58] Art Bell:  
+You'd be balancing these two, and I wonder if there's actual policy in place right now that says what you would and would not do in such a case.
 
 [02:02:09] Candice DeLong:  
 I'll bet there is a policy, and I have a feeling there's for some reason it must be closely guarded because I haven't heard of any.

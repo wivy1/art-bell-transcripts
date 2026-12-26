@@ -800,13 +800,22 @@ Well, you know, they set up HAARP. With one of the requirements in the contract 
 Oh, so they don't sit at HAARP and run it. They remotely operate it
 
 [01:22:24] Nick Begich:  
-If they choose to. Absolutely, especially where they have the.
+If they choose to.
 
-[01:22:27] Art Bell:  
+[01:22:25] Art Bell:  
+Uh-huh.
+
+[01:22:25] Nick Begich:  
+Absolutely, especially where they have the...
+
+[01:22:27] Nick Begich:  
 You're talking about the energy and the side lobes and energy that's going to hit
 
+[01:22:31] Art Bell:  
+Absolutely.
+
 [01:22:31] Nick Begich:  
-Absolutely
+People on the ground
 
 [01:22:32] Art Bell:  
 Just in the general area, sure.

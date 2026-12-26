@@ -1256,7 +1256,13 @@ You're not granting the if part. The hypothetical.
 No, no. The whole premise was that you accept it, period, and the you know so.
 
 [02:35:04] Caller 3 (Michael):  
-But you can't accept as true something that is blatantly
+But you can't accept as true
+
+[02:35:06] Art Bell:  
+Okay, but you...
+
+[02:35:06] Caller 3 (Michael):  
+Something that is blatantly
 
 [02:35:08] Art Bell:  
 Okay

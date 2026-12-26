@@ -1847,7 +1847,13 @@ Yeah, but a lot of times you get your enemies going out there writing crap too.
 Well, what's interesting is that more people who get it are writing reviews for Monuments of Mars than people who are enemies, people who are skeptics.
 
 [02:13:06] Art Bell:  
-For example, when I go to the photographs of the pyramids, Richard, I see the incredible. I mean, these are pyramids, and you know, when you compare, it's pretty obvious. I don't know. I need all the math for that. These are.
+For example, when I go to the photographs of the pyramids, Richard, I see the incredible. I mean, these are pyramids, and you know, when you compare, it's pretty obvious.
+
+[02:13:17] Richard C. Hoagland:  
+Okay.
+
+[02:13:17] Art Bell:  
+I don't know. I need all the math for that. These are pretty...
 
 [02:13:19] Richard C. Hoagland:  
 If you scroll down past the strip image,

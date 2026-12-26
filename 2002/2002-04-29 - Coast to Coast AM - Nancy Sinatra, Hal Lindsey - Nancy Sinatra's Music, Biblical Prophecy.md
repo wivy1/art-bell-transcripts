@@ -1385,10 +1385,10 @@ And so will all those who have received the gift of pardon.
 There is some controversy about
 
 [02:45:32] Hal Lindsey:  
-Yeah
+Yeah, about the timing.
 
 [02:45:32] Art Bell:  
-About the timing about all of this about even about all of the Christians suddenly being gone. I mean, is there biblical support for the rapture? Really?
+About all of this about even about all of the Christians suddenly being gone. I mean, is there biblical support for the rapture? Really?
 
 [02:45:45] Hal Lindsey:  
 Yes, yes, there is. I wrote a book called, in fact, it's relatively new. It's a book called "Vanished into Thin Air," and this book goes into all of the different views on it, and I go into why I believe that all Christians will suddenly and without warning be taken out of the world mysteriously, just before this Antichrist is unveiled.

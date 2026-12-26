@@ -746,7 +746,13 @@ Yeah. This is Joe from the Mean Streets of East Los Angeles.
 Yeah. KFI. Yes, Joe.
 
 [00:37:16] Caller 10 (Joe):  
-Anyhow, the reason I want to talk about a certain string of events that happened on your show and the other show, it happened with Lord Maitreya. It seems like you had an exorcist who came after? Do you remember? Father Malachi would mention that the Antichrist would present himself in his exorcisms. Yes. And then the following exorcist would state that he identified something called Lord Maitreya would actually
+Anyhow, the reason I want to talk about a certain string of events that happened on your show and the other show, it happened with Lord Maitreya. It seems like you had an exorcist who came after? Do you remember? Father Malachi would mention that the Antichrist would present himself in his exorcisms.
+
+[00:37:38] Art Bell:  
+Yes.
+
+[00:37:39] Caller 10 (Joe):  
+And then the following exorcist would state that he identified something called Lord Maitreya would actually
 
 [00:37:46] Art Bell:  
 That's right

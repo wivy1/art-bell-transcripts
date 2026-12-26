@@ -1462,16 +1462,40 @@ Exactly. Yeah. I mean, and it was a spectacular flowering.
 A big leap, right?
 
 [01:39:57] David Darling:  
-Yeah. I mean, we just sort of came from nowhere, as it were. I mean, certainly civilization-it happened just in a blink of an eye, really, in you know geological terms. It was
+Yeah. I mean, we just sort of came from nowhere, as it were. I mean, certainly civilization-it happened just in a blink of an eye, really, in you know
+
+[01:40:05] Art Bell:  
+Yes.
+
+[01:40:06] David Darling:  
+Geological terms. It was
 
 [01:40:07] Art Bell:  
 Yes
 
 [01:40:07] David Darling:  
-Fantastic. So yeah, I mean, that's one possibility that you've got sort of some. Well, this is kind of like the 2001 scenario, isn't it, where you get the black monolith that passes on some kind of. But you know, it has been suggested by one pretty mainstream scientist, Paul Davies, who's at the Australian University, that you know there's a lot of our DNA that doesn't seem to do a whole lot. It's called junk DNA, and it's just there. You know, and he says, well, that would be a great place, a great place to put a message. You know, you can store a heck of a lot of information in DNA. I mean, enough to all the instructions for a human being.
+Fantastic. So
+
+[01:40:08] Art Bell:  
+Yes.
+
+[01:40:09] David Darling:  
+Yeah, I mean, that's one possibility that you've got sort of some. Well, this is kind of like the 2001 scenario, isn't it, where you get the black monolith that passes on some kind of. But you know, it has been suggested by one pretty mainstream scientist, Paul Davies, who's at the Australian University, that you know there's a lot of our DNA that doesn't seem to do a whole lot. It's called junk DNA, and it's just there. You know, and he says, well, that would be a great place, a great place to put a message. You know, you can store a heck of a lot of information in DNA. I mean, enough to all the instructions for a human being.
 
 [01:40:46] Art Bell:  
-Oh, brother, we've already got the Bible code, you know, and so now they're going to start looking at the DNA, and they're going to find heaven knows what.
+Oh, brother.
+
+[01:40:47] David Darling:  
+Why not?
+
+[01:40:47] Art Bell:  
+We've already got the Bible code, you know,
+
+[01:40:49] David Darling:  
+Yeah.
+
+[01:40:49] Art Bell:  
+And so now they're going to start looking at the DNA, and they're going to find heaven knows what.
 
 [01:40:54] David Darling:  
 Well, you know, it's a possibility, and what better way to store it if you want to pass on information, right?
