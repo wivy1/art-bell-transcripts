@@ -2769,9 +2769,21 @@ That is true.
 And I think there's today has been there's been two major oppositions to planet Mercury, which rules Gemini and communications. So I think it'll pass real quick, like with this moon.
 
 [02:33:00] Art Bell:  
-Well, I'm a I'm a Gemini. You see, I know that.
+Well, I'm a-
 
-All right, thank you very much. Maybe that's it. The planets blame it on the damn planets. Screwing with Gemini. That's what it is. The planets are messing with me, folks. That in the Couric interview, west of the Rockies, you're on the air.
+[02:33:00] Caller 52 (Michael):  
+Feel better.
+
+[02:33:01] Art Bell:  
+I'm a Gemini, you see.
+
+[02:33:02] Caller 52 (Michael):  
+I know that.
+
+[02:33:02] Art Bell:  
+Mm-hmm.
+
+All right, thank you very much. Maybe that's it. The planets blame it on the damn planets. Screwing with Gemini. That's what it is. The planets are messing with me, folks. That and the Couric interview. West of the Rockies, you're on the air.
 
 [02:33:19] Caller 53 (Steve):  
 Art,
@@ -2780,25 +2792,31 @@ Art,
 Yes.
 
 [02:33:20] Caller 53 (Steve):  
-How you doing, Steve? In Phoenix.
+How you doing? Steve in Phoenix.
 
 [02:33:22] Art Bell:  
-Okay,
+Okay, Steve.
 
 [02:33:22] Caller 53 (Steve):  
-Steve. I've been depressed myself, you know.
+I've been depressed myself, you know.
 
 [02:33:25] Art Bell:  
 Yeah.
 
 [02:33:25] Caller 53 (Steve):  
-Recently, I think it's not so much politics. You know, my politics are secondary to me. I believe whoever it is, they're all going to be the same outcome. But I want to say to you, maybe this will cheer you up. What have happened to the Steve conspiracy? Because I personally have been hearing Steve all over the place. Steve, this, you know, celebrities, radio, whatnot. Do you remember? We we used to chat about that.
+Recently, I think it's not so much politics. You know, my politics are secondary to me. I believe whoever it is, they're all going to be the same outcome. But I want to say to you, maybe this will cheer you up. What have happened to the Steve conspiracy? Because I personally have been hearing Steve all over the place. Steve, this, you know, celebrities, radio, whatnot. Do you remember?
+
+[02:33:49] Art Bell:  
+Of course.
+
+[02:33:49] Caller 53 (Steve):  
+We used to chat about that.
 
 [02:33:50] Art Bell:  
-They've gone undercover. You
+Yeah. They've gone undercover.
 
 [02:33:52] Caller 53 (Steve):  
-Think so?
+You think so?
 
 [02:33:52] Art Bell:  
 Into the closet. The Steve closet.
@@ -2810,10 +2828,22 @@ Yeah. We got how many more days? Three more days for that window, huh?
 Yes. And there have been a couple of earthquakes tonight.
 
 [02:34:07] Caller 53 (Steve):  
-Oh, is that right? Yep. Where? Do you know where?
+Oh, is that right?
+
+[02:34:08] Art Bell:  
+Yep.
+
+[02:34:08] Caller 53 (Steve):  
+Where? Do you know where? I was sleeping.
 
 [02:34:10] Art Bell:  
-I was sleeping near San, San Simeon. Four point oh.
+Near San, San Simeon.
+
+[02:34:14] Caller 53 (Steve):  
+Hmm.
+
+[02:34:14] Art Bell:  
+4.0.
 
 [02:34:15] Caller 53 (Steve):  
 Okay. Thanks, Art.

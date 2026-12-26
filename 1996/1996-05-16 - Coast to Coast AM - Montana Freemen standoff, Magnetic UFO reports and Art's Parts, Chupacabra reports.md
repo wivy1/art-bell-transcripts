@@ -2533,13 +2533,13 @@ Well, okay, I have two sets of comments. The first set of comments relates to th
 Oh, you wait a minute! One thing at a time. Your argument would carry more weight if there was a disproportionately large vote allotted to those with the resources you talked about-the top 1 or 10% or whatever. But in fact, everybody has one vote.
 
 [03:00:29] Caller 42:  
-Except that money controls elections, and the people with the money have a greater opportunity to get their establishment candidates elected. The second point is complexity of the law. The law is so complex that a person with a high school education or even a college education cannot understand it. The cost of legal assistance is beyond most people's ability to pay, and the burden of the legal system with more and more people coming under the weight of more and more laws puts a great burden on prosecutors and the court system, which means they want quick results. All
+Except that money controls elections, and the people with the money have a greater opportunity to get their establishment candidates elected. The second point is complexity of the law. The law is so complex that a person with a high school education or even a college education cannot understand it. The cost of legal assistance is beyond most people's ability to pay, and the burden of the legal system with more and more people coming under the weight of more and more laws puts a great burden on prosecutors and the court system, which means they want quick results.
 
 [03:01:05] Art Bell:  
-Right,
+All right, sir, but we-
 
 [03:01:06] Caller 42:  
-Sir, but we need to sacrifice justice.
+And they're willing to sacrifice justice.
 
 [03:01:07] Art Bell:  
 All right, but we have a system where if you cannot afford an attorney, one is in fact appointed for you.

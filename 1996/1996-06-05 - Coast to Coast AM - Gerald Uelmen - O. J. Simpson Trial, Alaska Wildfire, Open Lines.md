@@ -1965,19 +1965,25 @@ Opinion. Well, thank you. I like the program.
 All right. Thank you. I'm not the Clinton basher. I just, I don't. It's not even worth spending that much time on, frankly. That a lot of people do. It's just not worth it. Clinton is what he is. What he does comes naturally. He is the mighty morphin' president, the guy who can go in any direction he needs to go. The quintessential politician, and so he is just what he is. And I don't, I don't say that's a trivial matter either. What he is is a very electable. Talking about electability, oh, he's very electable because he'll tell you what you want to hear. And that in modern America, that is the way to get elected, isn't it? It's just a sad fact. And the exact opposite of Bill Clinton is Bob Dole, and that's why my view is he doesn't have a chance, unless there's some magic, some conversion, and it would almost have to be magic in Bob Dole that I haven't seen, or Clinton does himself in. That's possible politically. I mean, of course, I meana. It is possible something will catch up with the Clintons, but barring that, he's going to be our president for another four years. Anyway, I'm angry at politics right now. West of the Rockies, you're on the air. Hello.
 
 [02:28:00] Caller 30 (Ben):  
-Hey, how's it going, Art? My name's Ben, and I'm in San Diego.
+Hey, how's it going, Art?
+
+[02:28:01] Art Bell:  
+Okay.
+
+[02:28:01] Caller 30 (Ben):  
+My name's Ben, and I'm in San Diego.
 
 [02:28:03] Art Bell:  
-Yes,
+Yes, Ben.
 
 [02:28:03] Caller 30 (Ben):  
-Ben. I'm calling. I got this buddy, Tom, and he's dying in Minnesota, and he's telling me that now he's hearing reports of the chupacabra up in Minnesota.
+And I'm calling. I got this buddy, Tom, in Edina, Minnesota, and he's telling me that now he's hearing reports of the chupacabra up in Minnesota.
 
 [02:28:12] Art Bell:  
-You've got how much
+You've got-
 
 [02:28:13] Caller 30 (Ben):  
-Truth is there to that, Art?
+How much truth is there to that, Art?
 
 [02:28:14] Art Bell:  
 I haven't heard the report yet of anything as far north as Minnesota.
@@ -1986,7 +1992,13 @@ I haven't heard the report yet of anything as far north as Minnesota.
 Is that possible?
 
 [02:28:19] Art Bell:  
-But I've heard Santa Ana. As a matter of fact, Santa Ana, California. Yeah, that was in the Orange County Register.
+But I've heard Santa Ana. As a matter of fact, that-
+
+[02:28:22] Caller 30 (Ben):  
+Santa Ana, California?
+
+[02:28:23] Art Bell:  
+Yeah, that was in the Orange County Register.
 
 [02:28:25] Caller 30 (Ben):  
 No.
@@ -1998,28 +2010,46 @@ Yes.
 Jeez, now I'm not going to lose any sleep here, you know, if there's about this chupacabra thing.
 
 [02:28:31] Art Bell:  
-Well, you must be. It's what two twenty-five in California, so you're losing sleep now.
+Well, you must be-
+
+[02:28:32] Caller 30 (Ben):  
+But-
+
+[02:28:32] Art Bell:  
+It's what, two twenty-five in California, so you're losing sleep now.
 
 [02:28:35] Caller 30 (Ben):  
-Yeah. All right. I don't know what I'm doing up right now, but yeah. So there have been reports in California.
+Yeah. Art, I don't know what I'm doing up right now, but yeah. So there have been reports in California?
 
 [02:28:43] Art Bell:  
 Many reports.
 
 [02:28:45] Caller 30 (Ben):  
-Whoa, freaky stuff. Yes. So, and what was now? I missed what was that guy saying tonight about a book, or I don't think what was he saying? He heard proof or something of the chupacabra.
+Whoa, freaky stuff.
+
+[02:28:47] Art Bell:  
+Yes.
+
+[02:28:48] Caller 30 (Ben):  
+So, and what was- now I missed- what was that guy saying tonight about a book, or I don't think what was he saying? He heard proof or something of the chupacabra.
 
 [02:28:57] Art Bell:  
 Yeah, he was. Well, and that can't be, as far as I know. I appreciate your call. He was saying he was referring to a book about alien animals. We hardly even know about aliens, and he was saying documentation of alien animals. I don't know how how there could be documentation. He, I guess, he meant a, just a book about alien animals. That there could be documentation on alien animals. The best we've got is that so far on the chupacabra. If it's even alien, we don't even know it's alien. Look, this thing, whatever it is, could have come out of a lab. It could have come. You know, the theories range from time portals to dimension jumps, to a simple evolutionary quirk, to somebody's secret lab somewhere. It could be any of the above or none of the above. But something's out there, and it's not good. East of the Rockies, you're on the air. No, you're not. West of the Rockies, you're on the air. Hi.
 
 [02:29:56] Caller 31:  
-Hey, Art, calling from
+Hey, Art, calling from Calabasas.
 
 [02:29:58] Art Bell:  
-Calabasas. Calabasas. Yes.
+Calabasas. Yes.
 
 [02:30:00] Caller 31:  
-Oh, I always get such bad brain lock when I talk to you. I've made a few notes. I just want to touch on a few subjects that you've been talking about. All right, go ahead. Well, first of all, I noticed that you got your voice distortion gadget, and I like it.
+Oh, I always get such bad brain lock when I talk to you. I've made a few notes. I just want to touch on a few subjects that you've been talking about.
+
+[02:30:08] Art Bell:  
+All right, go ahead.
+
+[02:30:09] Caller 31:  
+Well, first of all, I noticed that you got your voice distortion gadget, and I like it.
 
 [02:30:14] Art Bell:  
 You better believe it.
@@ -2031,12 +2061,9 @@ The second thing I wanted to talk about was about the tax exempt status of the c
 Yes.
 
 [02:30:24] Caller 31:  
-Well, I thought that maybe that caller who called from the
+Well, I thought that maybe that caller who called from the IRS
 
 [02:30:28] Art Bell:  
-IRS.
-
-[02:30:28] Unknown Speaker 6:  
 Yes.
 
 [02:30:28] Caller 31:  
@@ -2082,7 +2109,7 @@ Maybe it is, and maybe it's not. I don't think it is, but I think that love is.
 Okay. Well, listen, I've got to go.
 
 [02:31:26] Caller 31:  
-All right. Thanks, Bart.
+All right. Thanks, Art.
 
 [02:31:27] Art Bell:  
 See you later.
