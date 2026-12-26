@@ -562,7 +562,13 @@ All right. And to that end, they can go to your website. They get a free, everyd
 Or go to your website and click on the link under my name.
 
 [00:39:45] Art Bell:  
-That's right. We have it linked, and so just go there, fill out the little form. You'll get the reports every day. Otherwise, the new newsletter can be yours for a phone call. Peter, you have been wonderful. As always, thank you, and I hope we can break through the wall, my friend.
+That's right.
+
+[00:39:45] Peter Gersten:  
+Either way.
+
+[00:39:46] Art Bell:  
+We have it linked, and so just go there, fill out the little form. You'll get the reports every day. Otherwise, the new newsletter can be yours for a phone call. Peter, you have been wonderful. As always, thank you, and I hope we can break through the wall, my friend.
 
 [00:40:03] Peter Gersten:  
 We will try as hard as we can, my friend.
@@ -586,7 +592,13 @@ All right.
 Thank you, Art.
 
 [00:40:12] Art Bell:  
-Good night, Peter. The pleasure has been mine. That's a man with a really serious mission in life, folks. And who knows? He just might do it. But I mean, here's somebody who's an attorney. The guy could be making gazillions of dollars, and he has sort of tossed that all aside to do this. I mean, that's- it's quite something to do when you think about it. Now, I have received endless faxes, not email because I can't even get to my email right now. Endless faxes saying that, "Hey, Art, did you see yourself on Seven Days, the TV science fiction show Seven Days that ran on UPN tonight?" And the answer is no, I didn't. Damn it! They said it depicted a character, a Nevada-based conspiracy theorist and radio personality. So I had no idea they were going to run that, and if somebody caught it out there, I would appreciate you sending me this particular episode, since apparently I was sort of depicted. Now I guess they didn't do that by name, but Nevada is not exactly a real big place, and in terms of conspiracy theorists, though I don't feature myself that, I know that the public looks at it that way. And radio talk show hosts, there aren't that many in that category, so apparently they did something or another that sort of had to do with me. And if somebody would send me a copy of the program, I'd like that very much. We're going to pause. When we come back, we're going to be talking about who we were and what may have been here before us, and what evidence there is for that. This is really something that demands your attention. Think about it. There may have been an entire civilization, or maybe many of them, that have come and gone for whatever reasons. We may not be the first. So that's coming up. Forbidden Archeology. I'm Art Bell, and this is Coast to Coast AM.
+Pleasure. Good night, Peter.
+
+[00:40:13] Peter Gersten:  
+A pleasure.
+
+[00:40:14] Art Bell:  
+The pleasure has been mine. That's a man with a really serious mission in life, folks. And who knows? He just might do it. But I mean, here's somebody who's an attorney. The guy could be making gazillions of dollars, and he has sort of tossed that all aside to do this. I mean, that's- it's quite something to do when you think about it. Now, I have received endless faxes, not email because I can't even get to my email right now. Endless faxes saying that, "Hey, Art, did you see yourself on Seven Days, the TV science fiction show Seven Days that ran on UPN tonight?" And the answer is no, I didn't. Damn it! They said it depicted a character, a Nevada-based conspiracy theorist and radio personality. So I had no idea they were going to run that, and if somebody caught it out there, I would appreciate you sending me this particular episode, since apparently I was sort of depicted. Now I guess they didn't do that by name, but Nevada is not exactly a real big place, and in terms of conspiracy theorists, though I don't feature myself that, I know that the public looks at it that way. And radio talk show hosts, there aren't that many in that category, so apparently they did something or another that sort of had to do with me. And if somebody would send me a copy of the program, I'd like that very much. We're going to pause. When we come back, we're going to be talking about who we were and what may have been here before us, and what evidence there is for that. This is really something that demands your attention. Think about it. There may have been an entire civilization, or maybe many of them, that have come and gone for whatever reasons. We may not be the first. So that's coming up. Forbidden Archeology. I'm Art Bell, and this is Coast to Coast AM.
 
 [00:45:37] Art Bell:  
 It's a strange night in the desert, folks. The winds are whipping. The computer lines between here and Las Vegas and outward are basically down, so I don't have my ISDN line. They don't have video, and I don't have access to my normal computer stuff. I feel crippled. I'm going to be a victim of Y2K. There's no question about it. Last hour we spent with Peter Gersten, an attorney who has started an organization called CAUS, and he made a statement that I'm never going to forget. He said, "Art, we live in a world, a reality today, virtually infected with a virus." Think about that. What a concept! Reality infected with a virus. In a moment, we're going to talk to Michael Cremo, not about today, but about yesterday, or a lot of yesterdays. Actually, Forbidden Archeology-it's going to be the subject, along with others. We'll talk to him about a lot of things. We'll get underway in a moment. Let me tell you what I just got. This just broke during this last weekend. There were two tornadoes that killed five people in Cuba. That's right, Cuba. The Communist Party daily Granma said that two tornadoes damaged hundreds of homes, and they're just now telling us about this. Electricity, telephone service out in those communities. But two tornadoes in Cuba, of all places. I'm telling you, our weather is going south.
@@ -757,7 +769,13 @@ Yeah. Well, the one- the oldest piece of evidence that Richard Thompson and I en
 Round metallic spheres.
 
 [00:58:39] Michael Cremo:  
-Yeah, and they're found in a mineral deposit. Now, it's a very interesting mineral deposit in which they're found. This mine produces a mineral called pyrophyllite, which is used to make the tiles on the heat shield of the space shuttle.
+Yeah, and they're found in a mineral deposit. Now, it's a very interesting mineral deposit in which they're found. This mine produces a mineral called pyrophyllite,
+
+[00:58:49] Art Bell:  
+Okay.
+
+[00:58:50] Michael Cremo:  
+which is used to make the tiles on the heat shield of the space shuttle.
 
 [00:58:54] Art Bell:  
 Ah.
@@ -2226,11 +2244,11 @@ Yeah. See, and one thing that I don't object to somebody being a Darwinist. I do
 [02:42:54] Art Bell:  
 And literally-
 
-[02:42:56] Michael Cremo:  
-Yeah.
+[02:42:55] Michael Cremo:  
+That's what I object to.
 
 [02:42:56] Art Bell:  
-And literally imposing that, or even another stronger term might be brainwashing.
+Yeah, and literally imposing that, or even another stronger term might be brainwashing.
 
 [02:43:02] Michael Cremo:  
 Yeah, I mean that's what I object to. I think I have said no objection if somebody wants to be a Darwinist. But I don't think they should insist on having- I mean, just like we have separation of church and state, we might have separation of science and state as well. You know, so you don't have one particular group's-

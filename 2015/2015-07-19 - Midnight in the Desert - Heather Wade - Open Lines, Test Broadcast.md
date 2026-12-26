@@ -805,7 +805,7 @@ I am, and you know it would be stored until they had a body that you could be do
 If I was on my way out, anyways, yeah, I'd probably go for it. What you got to lose? But I doubt the technology is gonna be there for a long time to reanimate. What are they putting it now?
 
 [00:53:51] Art Bell:  
-You got a lot to lose. I mean, all right, I'm gonna move on. Thank you very, very much for the call. It is a really really cool question actually, and let's go over here and say hello. You're on the air.
+You got a lot to lose. I mean, all right, I'm gonna move on. Thank you very, very much for the call. It is a really, really cool question actually, and let's go over here and say hello. You're on the air.
 
 [00:54:02] Caller 7 (Andy):  
 Hi, Art.
@@ -2044,7 +2044,7 @@ Well, I'm going to ask you anyway. I mean, he is. Do you know when he first came
 Mm-hmm.
 
 [02:10:57] Art Bell:  
-The Donald was really really interesting. I mean, not that I was necessarily going to vote for him, but I thought he was really interesting. I asked Dr. J, my producer, if he would be kind enough to try and get the Donald on. Well, of course, you know he's still working on that. And now the McCain thing. John McCain was shot down by the North Vietnamese. It looks like to me the Donald shot himself down.
+The Donald was really, really interesting. I mean, not that I was necessarily going to vote for him, but I thought he was really interesting. I asked Dr. J, my producer, if he would be kind enough to try and get the Donald on. Well, of course, you know he's still working on that. And now the McCain thing. John McCain was shot down by the North Vietnamese. It looks like to me the Donald shot himself down.
 
 [02:11:28] Heather Wade:  
 He's not very popular. He's become kind of a character, almost. They say a parody. Once you become a parody of yourself,
