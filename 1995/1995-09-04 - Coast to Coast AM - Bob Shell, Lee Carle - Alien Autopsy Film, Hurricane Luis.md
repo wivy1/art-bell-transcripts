@@ -2603,7 +2603,7 @@ To one of the largest storms in recent history.
 Yes.
 
 [02:38:49] Caller 20 (Charles):  
-This is almost like Gordon Michael Scallion's prophecies coming true. I mean, I'm not even one, you know, bent to that kind of belief. But I, what can I say? I'm beginning to believe it.
+This is almost like Gordon-Michael Scallion's prophecies coming true. I mean, I'm not even one, you know, bent to that kind of belief. But I, what can I say? I'm beginning to believe it.
 
 [02:38:59] Art Bell:  
 I know. You could take me and wring me out right now. Believe me.

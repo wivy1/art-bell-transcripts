@@ -209,7 +209,7 @@ Well, what's happening here? What's happening here? Last 2,000 years, the world 
 You probably heard of the New Age of Aquarius. We are now entering a higher level. The planet which is in charge of this world is much more scientific oriented. It rules anything to do with high tech, the future, the incredible, and the high science of astrology. This planet in charge of the next 2,000 years, which rules the sign of Aquarius, is called Uranus, the planet of the future, and it rules high tech, computers, and it also rules Japan. That's why Japan is so good in producing computers. Anyway, and this planet is also the sudden release of energy and rules earthquakes. That's why Japan has a lot of earthquakes and more volcanoes than anywhere else in the world.
 
 [00:16:33] Art Bell:  
-All right, Doctor. I had Gordon Michael Scallion on the program. I'm sure you know his work.
+All right, Doctor. I had Gordon-Michael Scallion on the program. I'm sure you know his work.
 
 [00:16:38] Louis Turi:  
 I do.

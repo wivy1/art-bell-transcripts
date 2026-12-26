@@ -254,4 +254,4 @@ All right my friend we've done it, times up. Thank you, you've laid it out for u
 Good evening. Thank You.
 
 [00:58:18] Art Bell:  
-All right, everybody, there it was. That was Gordon Michael Scallion. Don't move. In a moment we'll punctuate it with Stan Deyo from Australia. Stay right there.
+All right, everybody, there it was. That was Gordon-Michael Scallion. Don't move. In a moment we'll punctuate it with Stan Deyo from Australia. Stay right there.

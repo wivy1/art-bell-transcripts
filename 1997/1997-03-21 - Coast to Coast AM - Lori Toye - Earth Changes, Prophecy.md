@@ -1610,7 +1610,7 @@ Hello to everybody at work. And real quick, Art, back in one of your previous ne
 Yes.
 
 [01:54:25] Caller 9 (Smoker Dave):  
-You had Gordon Michael Scallion's map of the United States.
+You had Gordon-Michael Scallion's map of the United States.
 
 [01:54:28] Art Bell:  
 Yes.
@@ -1631,7 +1631,7 @@ Yes, it was.
 I really don't know how close. I know they're similar.
 
 [01:54:58] Art Bell:  
-And I don't want anybody to interpret that as any derogatory remark at all about Gordon Michael Scallion. But the fact of the matter is, this lady's map was out first. Wildcard line, you're on the air with Lori Toye. Good morning.
+And I don't want anybody to interpret that as any derogatory remark at all about Gordon-Michael Scallion. But the fact of the matter is, this lady's map was out first. Wildcard line, you're on the air with Lori Toye. Good morning.
 
 [01:55:12] Caller 10:  
 Hi.

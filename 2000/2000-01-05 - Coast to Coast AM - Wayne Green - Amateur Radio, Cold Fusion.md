@@ -2531,7 +2531,7 @@ Thank you.
 Thank you. Right. Thank you. And there is a lot of stuff people are too lazy to do and perfectly willing to pay, probably easily one money in the market to do. Well, I'll tell you, we have. I don't know if you've been watching the markets, but it's like an endless boom, Wayne.
 
 [02:32:23] Wayne Green:  
-That's right. No, it doesn't seem to have a downside yet. Maybe Gordon Michael Scallion will be able to drive it down.
+That's right. No, it doesn't seem to have a downside yet. Maybe Gordon-Michael Scallion will be able to drive it down.
 
 [02:32:33] Art Bell:  
 He's a buddy of yours there in New Hampshire.

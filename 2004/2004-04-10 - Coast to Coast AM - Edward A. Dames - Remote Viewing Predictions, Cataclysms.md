@@ -1079,7 +1079,7 @@ Got you. All right. So a 12-degree wobble, and that's what you asked NOAA about.
 No, it was actually because of the coefficient of friction between the Earth's mantle and the land and the air. So that so it's so loose, it's so light, it'll take about a couple of days for all the energy to be transmitted into the atmosphere. That's when the winds will begin to pick up. So after several days, they'll begin to pick up the 200 miles an hour and then 300 miles an hour. Not all over the globe, but in belts, and that will be sustained for several days before it starts to die back down. So I'm talking about being in a whole protected area like a subway or a basement for up to two weeks.
 
 [01:41:57] Art Bell:  
-That's quite a while. Now, let me note for the audience that what Ed is saying now has real. It really resonates for me when I recall what Gordon Michael Scallion said, and Gordon Michael, for years, another guy that I'm pretty close to and have a lot of respect for, though he saw it in a different way, Ed. He too said the Earth was going to wobble, and he referred to the fluid and the dynamics of the way it works inside the Earth, and he saw all of that unbalancing and sort of causing a wobble of the Earth, and it's pretty close to what you're saying, I guess, in a different. You're imagining different scenarios that will begin this process, but it's exactly otherwise the same thing that Gordon Michael Scallion said.
+That's quite a while. Now, let me note for the audience that what Ed is saying now has real. It really resonates for me when I recall what Gordon-Michael Scallion said, and Gordon Michael, for years, another guy that I'm pretty close to and have a lot of respect for, though he saw it in a different way, Ed. He too said the Earth was going to wobble, and he referred to the fluid and the dynamics of the way it works inside the Earth, and he saw all of that unbalancing and sort of causing a wobble of the Earth, and it's pretty close to what you're saying, I guess, in a different. You're imagining different scenarios that will begin this process, but it's exactly otherwise the same thing that Gordon-Michael Scallion said.
 
 [01:42:54] Edward A. Dames:  
 Well, I don't understand the geophysics, and I'm not certain about the dynamics, but I am telling you right now, after that particular event where space shuttle was forced down because of a meteor shower,
@@ -1190,7 +1190,7 @@ You followed an internal compass.
 Yes, yeah, all that's true. I did. I do. That's what I do. But I-
 
 [01:52:39] Edward A. Dames:  
-Whether or not this you ever knew, you ever heard me say these things before, believed me, or heard Gordon Michael Scallion speak. Whether or not it was true, you'd still probably be okay, because you've all that you followed that internal compass.
+Whether or not this you ever knew, you ever heard me say these things before, believed me, or heard Gordon-Michael Scallion speak. Whether or not it was true, you'd still probably be okay, because you've all that you followed that internal compass.
 
 [01:52:55] Art Bell:  
 But how does that necessarily, with a global disaster of these proportions, save?

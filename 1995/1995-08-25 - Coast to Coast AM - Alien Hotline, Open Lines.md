@@ -618,7 +618,7 @@ I mean, there you are sleeping, and a meteor slams into your home.
 Bad news. Bad luck.
 
 [00:45:13] Caller 8:  
-Well. Okay, and the other article was about the place that Gordon Michael Scallion said to watch in California, Mammoth Lakes.
+Well. Okay, and the other article was about the place that Gordon-Michael Scallion said to watch in California, Mammoth Lakes.
 
 [00:45:24] Art Bell:  
 Yes.
@@ -3945,7 +3945,7 @@ Yeah.
 So,
 
 [02:59:31] Art Bell:  
-All right, sir. Thank you. It is true. Florida is really in for a battering this hurricane season, and that was forecast before it ever began by Gordon Michael Scallion. Say what you will about the man, his predictions have been eerily correct. High 80s. That's why I listen to him. That and the fact that I've talked to him and the man is as sincere and driven and focused in person, in private, as he is in public. He is very special.
+All right, sir. Thank you. It is true. Florida is really in for a battering this hurricane season, and that was forecast before it ever began by Gordon-Michael Scallion. Say what you will about the man, his predictions have been eerily correct. High 80s. That's why I listen to him. That and the fact that I've talked to him and the man is as sincere and driven and focused in person, in private, as he is in public. He is very special.
 
 Wildcard line, you're on the air.
 

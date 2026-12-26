@@ -191,7 +191,7 @@ Mm-hmm.
 and whose tomb it was. There's no room. I mean, there's no room for any form of mysticism or occultism at all with Egyptian authorities. But in my particular case, when I was there, it was really clear what it was, and the structure was built as a giant observatory.
 
 [00:26:31] Art Bell:  
-Observatory. All right, hold it right there, Gordon. As a giant observatory. Now, where have I heard that before? Echoes of guests past. A giant observatory. Something with which to observe the stars. Something to launch spirits. Not a burial ground, indeed. I'm Art Bell. My guest is Gordon Michael Scallion, and we're here early on New Year's Eve as the new year races toward the Atlantic coast.
+Observatory. All right, hold it right there, Gordon. As a giant observatory. Now, where have I heard that before? Echoes of guests past. A giant observatory. Something with which to observe the stars. Something to launch spirits. Not a burial ground, indeed. I'm Art Bell. My guest is Gordon-Michael Scallion, and we're here early on New Year's Eve as the new year races toward the Atlantic coast.
 
 [00:27:34] Unknown Speaker 3 (recording):  
 AM 840 KXNT.
@@ -203,10 +203,10 @@ Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. E
 This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:29:22] Art Bell:  
-Doing an all-night marathon, actually, beginning now through 3 a.m. Pacific time. It'll be an eight-hour program. 3 hours with Gordon Michael Scallion, who's here right now. We'll get back to the pyramids in just a moment.
+Doing an all-night marathon, actually, beginning now through 3 a.m. Pacific time. It'll be an eight-hour program. 3 hours with Gordon-Michael Scallion, who's here right now. We'll get back to the pyramids in just a moment.
 
 [00:29:47] Art Bell:  
-Back to New Hampshire and Gordon Michael Scallion. Gordon, you said an observatory.
+Back to New Hampshire and Gordon-Michael Scallion. Gordon, you said an observatory.
 
 [00:30:00] Gordon-Michael Scallion:  
 Was it was constructed for multiple purposes, but its primary function was that it was to be a method of combining engineering and technology and spirituality, seeing it all as one. So that in its shape, its measurements, its hallways, every element of it reflected a scientific principle or a measurement, right down to a time capsule of prophecies for the future, religious prophecies for the future in the history of man, and it carried itself from the time it was constructed all the way through to the year 1998, and that's where the timeline of the prophecies that are contained in here stop.
@@ -416,10 +416,10 @@ Bill Gasperini in Moscow. Sounds like some people in Asia were actually hoping t
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. Or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:55:18] Art Bell:  
-The millennium is now racing across the final stretch of the cold waters of the Atlantic toward the East Coast, where millions, literally up and down the coast, are gathered. Times Square filled with hundreds of thousands waiting for the new year. My guest is Gordon Michael Scallion. At the moment, we're discussing Egypt. Well, that's not entirely true. We're discussing what was on the earth before the earth was as we know it now. That's what we're really talking about. But there's some pretty interesting stuff occurring in Egypt. We'll get right back to it. This is a special announcement. The C. Crane Company is open right now tonight, New Year's Eve. They're spending their New Year's Eve down there. I already told you last hour. The Zeit clock, the atomic clock. Normally, $79.95. Now $59.95 tonight only. Item two, the BayGen Classic Radio. The BayGen Radio, full size, seven-pound portable radio with a crank on the end. You turn that crank for 30 seconds. This amazing device, then, without power from the wall, without batteries because there's no place to put them. It plays at full room volume on AM, FM, and seven shortwave bands for 30 minutes, and it comes with a light, LED array that it's just incredible actually. And it it you plug it into the back. It now it's going for 30 minutes every time you turn that crank. Radio and light for 30 minutes. Y2K or not, we're getting some pretty bad weather, and the average American goes I don't know through about 72 hours of power loss per year. That's an average. Good thing to have around. On sale right now. Normally $149.95. Right now tonight, now $109.95. If you want one, this is the only time you can impulsively buy from the C. Crane Company. They're actually there right now. 1-800-522-8863 is the number. That's 1-800-522-8863. And again, I stress, they are unusually there at this very moment. Give them a call. Give it a try. 1-800-522-8863. How would you like to look and feel ten years younger in ten weeks? Now there's proof that aging can be slowed down and even reversed. You've heard me talk several times about the incredible age reversing benefits of HGH, human growth hormone. Well, according to many scientific studies, higher HGH levels can help you look and feel younger. That's why I'm taking Ultimate HGH, a natural formula without hormones, designed to boost your body's own production of HGH. If your goal is to help improve energy, stamina, lose unwanted fat, diminish wrinkles, enhance memory, immune function, and vision, then Ultimate HGH is for too. When you order two bottles of Ultimate HGH, you'll get a third bottle absolutely free. That's only $33 a month-a tremendous savings off the typical $100 a month for comparable products. Plus, you receive a free audio cassette tape on the incredible benefits of HGH. So, call Great American Products now at 1-800-557-4627. That's 1-800-557-4627. One more time, 1-800-557-4627.
+The millennium is now racing across the final stretch of the cold waters of the Atlantic toward the East Coast, where millions, literally up and down the coast, are gathered. Times Square filled with hundreds of thousands waiting for the new year. My guest is Gordon-Michael Scallion. At the moment, we're discussing Egypt. Well, that's not entirely true. We're discussing what was on the earth before the earth was as we know it now. That's what we're really talking about. But there's some pretty interesting stuff occurring in Egypt. We'll get right back to it. This is a special announcement. The C. Crane Company is open right now tonight, New Year's Eve. They're spending their New Year's Eve down there. I already told you last hour. The Zeit clock, the atomic clock. Normally, $79.95. Now $59.95 tonight only. Item two, the BayGen Classic Radio. The BayGen Radio, full size, seven-pound portable radio with a crank on the end. You turn that crank for 30 seconds. This amazing device, then, without power from the wall, without batteries because there's no place to put them. It plays at full room volume on AM, FM, and seven shortwave bands for 30 minutes, and it comes with a light, LED array that it's just incredible actually. And it it you plug it into the back. It now it's going for 30 minutes every time you turn that crank. Radio and light for 30 minutes. Y2K or not, we're getting some pretty bad weather, and the average American goes I don't know through about 72 hours of power loss per year. That's an average. Good thing to have around. On sale right now. Normally $149.95. Right now tonight, now $109.95. If you want one, this is the only time you can impulsively buy from the C. Crane Company. They're actually there right now. 1-800-522-8863 is the number. That's 1-800-522-8863. And again, I stress, they are unusually there at this very moment. Give them a call. Give it a try. 1-800-522-8863. How would you like to look and feel ten years younger in ten weeks? Now there's proof that aging can be slowed down and even reversed. You've heard me talk several times about the incredible age reversing benefits of HGH, human growth hormone. Well, according to many scientific studies, higher HGH levels can help you look and feel younger. That's why I'm taking Ultimate HGH, a natural formula without hormones, designed to boost your body's own production of HGH. If your goal is to help improve energy, stamina, lose unwanted fat, diminish wrinkles, enhance memory, immune function, and vision, then Ultimate HGH is for too. When you order two bottles of Ultimate HGH, you'll get a third bottle absolutely free. That's only $33 a month-a tremendous savings off the typical $100 a month for comparable products. Plus, you receive a free audio cassette tape on the incredible benefits of HGH. So, call Great American Products now at 1-800-557-4627. That's 1-800-557-4627. One more time, 1-800-557-4627.
 
 [00:59:56] Art Bell:  
-All right, back now to Gordon Michael Scallion, one of our nation's greatest intuitives. He's been kind of a friend for years now, and on this program tonight, when he could have been elsewhere on networks and who knows where, Gordon, the obvious question that I trailed with as we left the hour was: somehow or another, they did not save themselves. Despite this great technology, this spiritual level they had apparently achieved, they're gone.
+All right, back now to Gordon-Michael Scallion, one of our nation's greatest intuitives. He's been kind of a friend for years now, and on this program tonight, when he could have been elsewhere on networks and who knows where, Gordon, the obvious question that I trailed with as we left the hour was: somehow or another, they did not save themselves. Despite this great technology, this spiritual level they had apparently achieved, they're gone.
 
 [01:00:42] Gordon-Michael Scallion:  
 They are. They are gone. They did have a millennium of use of that technology in that temple site that they had built there, and then there was a great cataclysm when the last remaining portions of Atlantis sank, and it created yet another flood for the world. So in that time period, their culture did reach high levels. They did populate the world and move people around the world, which then generated like sub-races of people, if you will. And it's not too much different if we look at what we know scientifically, archaeologically. We can look Greece, you know.
@@ -611,7 +611,7 @@ So, in other words, even the shielded satellites, if it's a big enough EMP from 
 There's no doubt in my mind that they will go down. All right. The question is,
 
 [01:16:36] Art Bell:  
-How many? How many? Well, it won't take that many. As you point out, we lost one, and nationwide, all the credit card machines wouldn't work, and a lot of other things. I'm Art Bell. My guest is Gordon Michael Scallion, and we'll be right back. AMA forty.
+How many? How many? Well, it won't take that many. As you point out, we lost one, and nationwide, all the credit card machines wouldn't work, and a lot of other things. I'm Art Bell. My guest is Gordon-Michael Scallion, and we'll be right back. AMA forty.
 
 [01:17:37] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the Wild Card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -787,7 +787,7 @@ Oh, you know, I don't think anything is 100%. You know, but I would have to say 
 That does not mean that is the end of civilization. I just, it just means that we're going to see massive, you know, changes on the Earth magnetically, weather-wise. Because when I look to the future, I see, I see people in the civilizations, and people look a little differently, and the technology looks differently. But I see them, you know, and I see communities, and so I know that we get through this time period.
 
 [01:39:46] Art Bell:  
-Man continues. Yeah. All right, as he probably always has in one form or another. All right, we'll break it right here. My guest is Gordon Michael Scallion, and I'm very honored to have him here this night, and I'm very honored to have my wife here, who's in a strange looking hat right now, of some sort. She'll bend down for the camera, and oh, it's a two thousand hat. Really nice. Happy New Year, East Coast. Here it comes. New York. Happy New Year, everybody. It's coming in about 2 minutes and 50 seconds.
+Man continues. Yeah. All right, as he probably always has in one form or another. All right, we'll break it right here. My guest is Gordon-Michael Scallion, and I'm very honored to have him here this night, and I'm very honored to have my wife here, who's in a strange looking hat right now, of some sort. She'll bend down for the camera, and oh, it's a two thousand hat. Really nice. Happy New Year, East Coast. Here it comes. New York. Happy New Year, everybody. It's coming in about 2 minutes and 50 seconds.
 
 [01:41:02] Unknown Speaker 6:  
 Right now you're listening to 840 KXNT. The best in talk radio. But when you're in the mood for some music...
@@ -1000,22 +1000,22 @@ Ah, that's right. It's all done by fellow hams now. Yeah. So things are rapidly 
 Well, although any time there's a hurricane, a flood, a cyclone, a natural disaster of any type, you will find a ham there with his radio relaying messages. That's one of the you know I've been involved with the civil defense for 30 years, and that's one of the parts of ham radio that I always felt very good about. I felt that was a contribution that I could make. You know, so my station is here for our
 
 [02:04:05] Art Bell:  
-Town if they need it. That's right, as is mine. A lot of hams are of course standing by tonight. All right, we're going to break here, and when we come back, I'm going to open up the phone lines for Gordon Michael Scallion. So if you have a question for our nation's premier intuitive, that's what we're going to do when we come back. Gordon Michael Scallion here tonight.
+Town if they need it. That's right, as is mine. A lot of hams are of course standing by tonight. All right, we're going to break here, and when we come back, I'm going to open up the phone lines for Gordon-Michael Scallion. So if you have a question for our nation's premier intuitive, that's what we're going to do when we come back. Gordon-Michael Scallion here tonight.
 
 [02:04:56] Unknown Speaker 3 (recording):  
 AM 840 KXNT
 
 [02:05:22] Art Bell:  
-I'll tell you what, there's a big party going on out there. You got to see New York and Washington, Atlanta. They're going absolutely bonkers with every reason to. It'll never happen to us again. Not the ones here now. We've just flipped the 1,000-year mark on the East Coast. Congratulations to all of you who made it. Going to the phones with Gordon Michael Scallion next.
+I'll tell you what, there's a big party going on out there. You got to see New York and Washington, Atlanta. They're going absolutely bonkers with every reason to. It'll never happen to us again. Not the ones here now. We've just flipped the 1,000-year mark on the East Coast. Congratulations to all of you who made it. Going to the phones with Gordon-Michael Scallion next.
 
 [02:06:00] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:06:36] Art Bell:  
-It is, and we're all on a ride right now. Can't you feel it? It's everywhere around you. You can feel it. It's electric. By the way, the electricity is still on out there. We'll get back to Gordon Michael Scallion going to the phones next. How's your internet provider? Now I'm not talking about Y2K problems. I'm talking about normal times, which, by the way, they are right now. And even in normal times, an awful lot of Y2K, Y2K, awful lot of internet providers out there serve up something less than ideal. Actually, totally foul connections, slow speeds, non-connectivity, people who won't help you when you call and tell tell you generally tell you it's your fault. Call us when you've got it fixed. that kind of thing. Mindspring is such a better place to be. If you would like to email me, that's where you're going to find me, Art Bell. That's me, A R T B E L L at mindspring. dot com. And you ought to be there too. They've got the fast connections, reliable connections, good people. They've got the Spaminator. Now, the Spaminator is something that will eliminate all the crap from your email box. All the unsolicited ads and x-rated stuff, all gone. You don't want your kids seeing that anyway, do you? So please listen to me when I tell you it's a better place. And if you buy one month from them, when you mention my name, Art Bell, they'll give you two months free. And the only way they can do that is if you're absolutely sure you're going to stick around, and they are. So call them, even now at 1-888-677-7464. That's 1-888-677-7464.
+It is, and we're all on a ride right now. Can't you feel it? It's everywhere around you. You can feel it. It's electric. By the way, the electricity is still on out there. We'll get back to Gordon-Michael Scallion going to the phones next. How's your internet provider? Now I'm not talking about Y2K problems. I'm talking about normal times, which, by the way, they are right now. And even in normal times, an awful lot of Y2K, Y2K, awful lot of internet providers out there serve up something less than ideal. Actually, totally foul connections, slow speeds, non-connectivity, people who won't help you when you call and tell tell you generally tell you it's your fault. Call us when you've got it fixed. that kind of thing. Mindspring is such a better place to be. If you would like to email me, that's where you're going to find me, Art Bell. That's me, A R T B E L L at mindspring. dot com. And you ought to be there too. They've got the fast connections, reliable connections, good people. They've got the Spaminator. Now, the Spaminator is something that will eliminate all the crap from your email box. All the unsolicited ads and x-rated stuff, all gone. You don't want your kids seeing that anyway, do you? So please listen to me when I tell you it's a better place. And if you buy one month from them, when you mention my name, Art Bell, they'll give you two months free. And the only way they can do that is if you're absolutely sure you're going to stick around, and they are. So call them, even now at 1-888-677-7464. That's 1-888-677-7464.
 
 [02:09:11] Art Bell:  
-By the way, everybody, Gordon Michael Scallion's book, Notes from the Cosmos, is available. I would assume in stores and `Amazon.com` and all the usual places. Is that still true, Gordon?
+By the way, everybody, Gordon-Michael Scallion's book, Notes from the Cosmos, is available. I would assume in stores and `Amazon.com` and all the usual places. Is that still true, Gordon?
 
 [02:09:23] Gordon-Michael Scallion:  
 It is true. And last year when I was on, all the stores, the Barnes and Nobles, everybody sold out. So this year they said that they were going to make sure they had them in in stock so they can get them to the air. And if they're out of stock or they can't get it, they can always call my office and you know one of our staff would be happy to mail them out a copy.
@@ -1027,7 +1027,7 @@ You want to give out that number?
 Sure. This is a Monday through Friday, 9 to 5 Eastern. The office will be closed until Monday, and it's 603-363-4164. And the royalties from this book goes to charities. My prime one is American Red Cross.
 
 [02:10:09] Art Bell:  
-The American Red Cross. Notes from the Cosmos. Area code 603-363-4164. Or in bookstores, no doubt across America. All right, to the phones we go. First-time caller line, you're on the air with Gordon Michael Scallion. Happy New Year.
+The American Red Cross. Notes from the Cosmos. Area code 603-363-4164. Or in bookstores, no doubt across America. All right, to the phones we go. First-time caller line, you're on the air with Gordon-Michael Scallion. Happy New Year.
 
 [02:10:28] Caller 1 (Donna):  
 Well, Happy New Year to you too.
@@ -1086,7 +1086,7 @@ Well, we already have children in Australia who are required to wear headgear wh
 That's one of the things that would do it. And if the atmosphere was changed drastically, where we were bringing more solar radiation in, that would do it. I think the thing that I think what happens is that the sun changes, and therefore the Earth changes, and then the vibration of the Earth, the resonance of the Earth is actually going to change, I believe, and that's going to modify our DNA. And I think this is what brings about the change.
 
 [02:15:36] Art Bell:  
-Yes, that would do it. That would do it. All right, Wildcard Line, you're on the air with Gordon Michael Scallion in New Hampshire. Hello.
+Yes, that would do it. That would do it. All right, Wildcard Line, you're on the air with Gordon-Michael Scallion in New Hampshire. Hello.
 
 [02:15:42] Caller 2 (Karen):  
 Good day. This is Karen in Houston. How are you doing, Art?
@@ -1122,7 +1122,7 @@ And not only you know computers that they can do you know young people can maste
 Well, I understand what you mean by trust because I do trust that a grand creator does not make mistakes. So everything must be in place, and so I feel like if we can really draw on that, then we will be following the right lead.
 
 [02:20:49] Art Bell:  
-Well, the grand creator may not, but we do. We're capable of mistakes, and so that was good instruction. East of the Rockies, you're on the air with Gordon Michael Scallion. Hello.
+Well, the grand creator may not, but we do. We're capable of mistakes, and so that was good instruction. East of the Rockies, you're on the air with Gordon-Michael Scallion. Hello.
 
 [02:20:58] Caller 3 (John):  
 Happy New Year from New York, Art.
@@ -1209,7 +1209,7 @@ On this night to be here.
 Happy New Year to you. I understand your wife is there. Happy New Year to her, and to all of my students and readers, happy New Year to you as well. Happy New Year.
 
 [02:26:18] Art Bell:  
-Bye bye. Bye bye. That's Gordon Michael Scallion, folks. Ramona Bell's right here. Coming up on midnight.
+Bye bye. Bye bye. That's Gordon-Michael Scallion, folks. Ramona Bell's right here. Coming up on midnight.
 
 [02:26:24] Art Bell:  
 Central time. Central time, that's right. All right, folks. Get ready to celebrate in the middle part of the country because the millennium's about to cross over your head, and it is more than just a date. You can feel it. You can really feel it when you're watching the coverage. I'm Art Bell, and this is Coast to Coast AM Extended Version.
@@ -1725,7 +1725,7 @@ Yes.
 And they had planned this thing. It was, I think, was aluminum superstructure, and it was covered with gold foil, and it was going to be lowered by a helicopter with some lasers for positioning, and guys up there would carefully, you know, set it down. So, I mean, it's not. No, no, that was not the reason. The real reason is somehow lost in the labyrinth of this secret stuff that's going on beneath the surface. We're not supposed to know about.
 
 [03:04:57] Art Bell:  
-Well, Gordon Michael Scallion. Gordon Michael Scallion spent a good part of three hours telling us about what's below, and there is a lot below, and it's about to be discovered, and or already has been.
+Well, Gordon-Michael Scallion. Gordon-Michael Scallion spent a good part of three hours telling us about what's below, and there is a lot below, and it's about to be discovered, and or already has been.
 
 [03:05:08] Richard C. Hoagland:  
 Well, you know, it's so extraordinary, and of course, I did listen, and amongst, you know, doing a bunch of other stuff here tonight to Gordon. The station we normally get that comes from Tennessee, TRN through satellite
@@ -3095,7 +3095,7 @@ I am in Orlando, Florida.
 Orlando, yes, sir. Orlando, yes.
 
 [04:00:49] Caller 23:  
-And we did not get any of the stuff with Gordon Michael Scallion tonight.
+And we did not get any of the stuff with Gordon-Michael Scallion tonight.
 
 [04:00:58] Caller 23:  
 Ah, are you going to repeat that any time soon?
@@ -3347,7 +3347,7 @@ Well, my wife's in one end of the house. My buddy of mine's in the other end of 
 I see. All right.
 
 [04:14:12] Caller 25 (Doug):  
-Gordon Michael Scallion hasn't missed over about 94%, if I remember right.
+Gordon-Michael Scallion hasn't missed over about 94%, if I remember right.
 
 [04:14:16] Art Bell:  
 Yeah, he's got a very high rate of hit.

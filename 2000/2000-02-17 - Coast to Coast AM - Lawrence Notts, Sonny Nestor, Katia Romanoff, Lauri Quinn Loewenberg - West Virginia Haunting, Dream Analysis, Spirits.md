@@ -2594,7 +2594,7 @@ I bet they do, and if they don't, I've got plenty for you on that, ladies. Geome
 Seeing the lights, we have many, many cases reported of seeing those lights. They're considered to be highly spiritual, especially in the meditation circles of Vedanta and Hinduism. Those lights, so often misunderstood, are considered to be a direct connection to the divine. You're supposed to explore them and throw yourself into the geometric patterns. Very unique.
 
 [02:32:36] Art Bell:  
-I would be willing to bet that you gals have heard the name Gordon Michael Scallion, huh?
+I would be willing to bet that you gals have heard the name Gordon-Michael Scallion, huh?
 
 [02:32:40] Katia Romanoff:  
 Yes.
@@ -2606,7 +2606,7 @@ I've interviewed Gordon in great detail, maybe on radio more than anybody else. 
 Definitely,
 
 [02:32:57] Art Bell:  
-he had an experience where he lost his voice, went to the hospital, was awakened in the middle of the night, and began to see these geometric forms, and it progressed from there. And there's a whole story to tell that I'm not going to pass that, but it began for Gordon Michael Scallion with seeing these incredible geometric forms. He could barely form words to describe them to the audience, but that's how it began for him. So that would be my offering. But you're saying it happens to others?
+he had an experience where he lost his voice, went to the hospital, was awakened in the middle of the night, and began to see these geometric forms, and it progressed from there. And there's a whole story to tell that I'm not going to pass that, but it began for Gordon-Michael Scallion with seeing these incredible geometric forms. He could barely form words to describe them to the audience, but that's how it began for him. So that would be my offering. But you're saying it happens to others?
 
 [02:33:33] Katia Romanoff:  
 Yes, and it's very common for it to start in childhood, and we think of sacred geometry, we think of color as being fragments of the light spectrum, of the light. We often hear talk of gods of light, gods of darkness. So we know that light and geometry play a part in the sacred mythos of people. So it's very, very neat. It's like an interface going on there. His, he was plugged in.

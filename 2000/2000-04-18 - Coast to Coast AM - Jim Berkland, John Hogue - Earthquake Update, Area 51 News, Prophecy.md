@@ -857,7 +857,7 @@ Do they say why?
 I must say I've only recently read through the chapter of her book that deals with it has just come out, but some of what I gathered from that reading is that people's energies have changed. There's been what she calls more walk-ins, people who have been inhabited by other higher beings, and have kind of an invasion of higher consciousness, if you will, that has changed the consciousness of the world in such a way that this has modified what is coming. And the guides do seem to say that what is coming is going to be far less drastic than the scenario that I'm explaining here, which is based on their previous works.
 
 [01:44:10] Art Bell:  
-Well, you know what you are explaining here is very much like Gordon Michael Scallion has explained is going to occur, and he too has a map of the world that looks really, really different than the present map of the world.
+Well, you know what you are explaining here is very much like Gordon-Michael Scallion has explained is going to occur, and he too has a map of the world that looks really, really different than the present map of the world.
 
 [01:44:24] John Hogue:  
 Yes, yes, I'm- A lot of these maps. The whole myth of the map, if you will,

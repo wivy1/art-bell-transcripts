@@ -184,7 +184,7 @@ I want to know these things, Stan.
 I appreciate that. I'm I as as I as I said to you, my concern is that the in in kind of good civic duty, some of the things that we might discuss, my might move some of your audience to do things that they shouldn't. I mean, like silly things like stockpiling, hoarding, and dropping out. And I wouldn't want that to happen. This is it's difficult for me to figure out how to say it.
 
 [00:31:15] Art Bell:  
-All right, I let me put your mind at ease. I cannot imagine anything you would say that would be more startling than some of the things John Lear has said or some of the things Gordon Michael Scallion has said regarding Earth changes.
+All right, I let me put your mind at ease. I cannot imagine anything you would say that would be more startling than some of the things John Lear has said or some of the things Gordon-Michael Scallion has said regarding Earth changes.
 
 [00:31:30] Stan Deyo:  
 You got Gordon on the program?
@@ -205,7 +205,7 @@ Oh yeah, yeah, he and I talk and exchange emails, whatever.
 All right. Well, that's amazing. It is a small world, isn't it?
 
 [00:31:48] Stan Deyo:  
-Art, I'm tied into the U.S. government databases with permission to the USGS, and I draw earthquake and volcano information. I also draw data on the sun from Kitt Peak every day. I get a daily feed from them, analyzing and predicting as best we can where the next major quakes are going to be and the intensity. That's why Gordon Michael Scallion and I talk.
+Art, I'm tied into the U.S. government databases with permission to the USGS, and I draw earthquake and volcano information. I also draw data on the sun from Kitt Peak every day. I get a daily feed from them, analyzing and predicting as best we can where the next major quakes are going to be and the intensity. That's why Gordon-Michael Scallion and I talk.
 
 [00:32:10] Art Bell:  
 You are aware, of course, of the large 7.2 earthquake south of Mexico City earlier in the day.
@@ -229,7 +229,7 @@ So. All
 Right. No. All right. Well, certainly that is a major part of it. That is somewhat natural disasters, and there are a lot more of those in the area of asteroids and comets over the next 10 to 12 years that are probably equally as threatening, if not more. Certainly, what Gordon is saying, I agree in this respect. I've been analyzing data from the NASA SeaWif satellite sea surface temperature satellites over the last year, and there is a strange, like heat wave or heat pattern underneath the crust of the Earth's surface that has several hot spots. And one of them is off Mexico and Southern California, Baja California. Another off Florida. In fact, on both sides of Florida, near Georgia, and the other on the east coast of Florida, all along the west coast of Europe to the Atlantic Ridge, the Mediterranean, and Japan is absolutely chock-a-block, and in the Philippines, all these areas are suffering intense crustal activity. As to what is causing the temperature rise, we know that there are magma movements deep down in the surface, but I can't be positive enough about the cause and effect link to say that that's doing it.
 
 [00:34:37] Art Bell:  
-All right. Well, that is very similar to what Gordon Michael Scallion has said regarding a plasma displacement deep within the Earth. So you agree on that, I guess.
+All right. Well, that is very similar to what Gordon-Michael Scallion has said regarding a plasma displacement deep within the Earth. So you agree on that, I guess.
 
 [00:34:47] Stan Deyo:  
 Yes. Well, I can see it. I mean, I guess I'm a pragmatist, and I like to see the data, and I trust NASA's data reasonably well at this point, anyway, on this particular subject.
@@ -247,7 +247,7 @@ We are having in America, in the Caribbean, one of the very worst hurricane seas
 I think so. I know Scientific American put out an article about the magma sheet rising in the Atlantic off the European coast, and so there is a large heat influx there or rise there, and certainly in the Caribbean area or Caribbean, there is a massive heat buildup underneath in the water. Again, I assume that it is plasma activities deep down, you know, five six hundred kilometers down. I don't have enough data to be exact, but it is enough to convince me that when people like Scallion and some of the others start to see this, that there's something happening.
 
 [00:37:44] Art Bell:  
-Gordon Michael Scallion came on my program not very long ago and gave us a specific warning about volcanic activity in the Caribbean.
+Gordon-Michael Scallion came on my program not very long ago and gave us a specific warning about volcanic activity in the Caribbean.
 
 [00:37:54] Stan Deyo:  
 And that I can believe.
@@ -559,7 +559,7 @@ Go for it.
 Okay, Art. Disregarding my history with the government and the flying disc research and all that kind of stuff, if you just start back probably 18 years ago when I started researching why things were being covered up and what was really happening behind the scenes in the world in various areas, I came across some Christian folk and some Jewish folks, some rabbis and things that I studied with, and what has amazed me over the last 18 years is that my scientific research has shown that it is very probable, almost immediately, that things that these prophecies have been talking about will be happening to our planet. And to give you an example of this, I mean, what I'm going to tell you about, I can see happening from scientific evidence in our next decade sometime. Massive earthquake increases in diverse places all over the planet. A comet hitting the Earth in the oceans and polluting the water and a lot of the rivers in around the area and killing a lot of sea life and marine travelers at the time. The Earth actually rocking on its axis, possibly shifting its magnetic polar orientation at the moment, the sun actually going dark either from a dark cloud or dust cloud coming in between it and us, or from the sun emitting particles in the solar wind, which is certainly okay at the moment, but could become unstable. All of these things are mentioned in Christian and Nostradamus and various other prophecies. Mother Shipton in England, as you would have seen possibly if you read Nexus magazine in the states.
 
 [01:06:26] Art Bell:  
-Yes, well, what bothers me, what unnerves me terribly, is that I hear it from Gordon Michael Scallion, I hear it from others who would call themselves prophets or visionaries or intuitives or whatever doesn't matter, it's just a name, and then I hear it from people like you, who are basing it not so much on a prophecy or of any sort, biblical or otherwise, but scientific evidence.
+Yes, well, what bothers me, what unnerves me terribly, is that I hear it from Gordon-Michael Scallion, I hear it from others who would call themselves prophets or visionaries or intuitives or whatever doesn't matter, it's just a name, and then I hear it from people like you, who are basing it not so much on a prophecy or of any sort, biblical or otherwise, but scientific evidence.
 
 [01:06:54] Stan Deyo:  
 I know, and believe me, our people can interpret scientifically data in about a zillion different ways. I have tried to be as objective about as I can. I hate being labeled a prophet or something like that, but I cannot ignore the increase and all the disasters. It has happened as we thought it would so far, and I am concerned that people will not understand what the whole thing is about on the planet before it gets them. That's why I wrote the books. You know, I've tried to explain a lot more. In fact, a lot of the questions that are being answered or asked over the air.

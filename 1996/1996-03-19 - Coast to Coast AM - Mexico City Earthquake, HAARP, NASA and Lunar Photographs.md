@@ -648,7 +648,7 @@ You know, I started listening to your show around January, and when KFSL and fiv
 Oh, yes.
 
 [00:56:11] Caller 11 (Rich):  
-And I started recording the interviews ahead with Gordon Michael Scallion, and then in May I made up my mind that I was going to retire from the federal government and get the hell out of Dodge.
+And I started recording the interviews ahead with Gordon-Michael Scallion, and then in May I made up my mind that I was going to retire from the federal government and get the hell out of Dodge.
 
 [00:56:23] Art Bell:  
 Really?

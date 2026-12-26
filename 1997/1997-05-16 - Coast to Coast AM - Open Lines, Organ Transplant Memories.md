@@ -1974,7 +1974,7 @@ Hello, Art. This is David in Denver.
 David in Denver. Hi, David.
 
 [02:00:13] Caller 25 (David):  
-Yes, I was just wondering, whatever happened to Gordon Michael Scallion?
+Yes, I was just wondering, whatever happened to Gordon-Michael Scallion?
 
 [02:00:17] Art Bell:  
 Well, Gordon is in retreat, and he has been for some time. Gordon began to be affected healthwise by what he was doing, and that's the last word I've had from him. He is not at the moment speaking publicly.

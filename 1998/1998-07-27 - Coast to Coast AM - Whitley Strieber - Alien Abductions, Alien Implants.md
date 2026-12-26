@@ -356,7 +356,7 @@ That's exactly right. Now, let me put it to you this way: if we've got Ed Dames 
 Correct.
 
 [00:25:13] Art Bell:  
-We've got others, people like Gordon Michael Scallion, saying California is going into the ocean along with a lot of the rest of the coastline. It gets a lot of people thinking about what may be coming, and that kind of it kind of sets them on a road toward consideration of the whole thing, and maybe gets them a bit more spiritual, and maybe that's how we avoid the serious consequen—
+We've got others, people like Gordon-Michael Scallion, saying California is going into the ocean along with a lot of the rest of the coastline. It gets a lot of people thinking about what may be coming, and that kind of it kind of sets them on a road toward consideration of the whole thing, and maybe gets them a bit more spiritual, and maybe that's how we avoid the serious consequen—
 
 [00:25:41] Unknown Speaker 1 (recording):  
 Call the wildcard lines, area 702-727-1295.

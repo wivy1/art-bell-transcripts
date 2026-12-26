@@ -1085,7 +1085,7 @@ Sean,
 Dice will come up three.
 
 [01:38:49] Art Bell:  
-Sean, you said you did hear the first hour. Did you hear me read the latest from Gordon Michael Scallion?
+Sean, you said you did hear the first hour. Did you hear me read the latest from Gordon-Michael Scallion?
 
 [01:38:56] Sean David Morton:  
 Well, yes, I did, and it's exactly what we've been talking about.

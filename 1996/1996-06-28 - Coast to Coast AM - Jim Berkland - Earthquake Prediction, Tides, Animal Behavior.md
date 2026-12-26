@@ -389,7 +389,7 @@ Yes.
 And just because we don't have the explanation for it now, that doesn't mean it's not science.
 
 [00:25:44] Art Bell:  
-That's true. You know, of course, of Gordon Michael Scallion.
+That's true. You know, of course, of Gordon-Michael Scallion.
 
 [00:25:47] Jim Berkland:  
 Mm-hmm. Oh, yes.
@@ -2330,7 +2330,7 @@ Well, the problem is with the Ring of Fire having 80% of our major quakes and ha
 Yeah,
 
 [02:24:08] Jim Berkland:  
-And you need a better pattern than that. That's the same thing that Gordon Michael Scallion's been talking about, also.
+And you need a better pattern than that. That's the same thing that Gordon-Michael Scallion's been talking about, also.
 
 [02:24:14] Art Bell:  
 That's right.
@@ -2363,10 +2363,10 @@ Yes.
 So we're above schedule. We're beyond schedule right now, and I would have to say yes, that earthquakes are picking up. We had three great earthquakes last year, and the norm is one. We've had two this year.
 
 [02:26:04] Art Bell:  
-Gordon Michael Scallion is somebody I followed. In fact, he's a friend of mine. Of the people that do prediction by seeing, like Gordon Michael Scallion or that genre of person, is there? What do you, as a geologist, what do you feel about some of these people? I'm sure you've tracked them, followed them. What's your feeling?
+Gordon-Michael Scallion is somebody I followed. In fact, he's a friend of mine. Of the people that do prediction by seeing, like Gordon-Michael Scallion or that genre of person, is there? What do you, as a geologist, what do you feel about some of these people? I'm sure you've tracked them, followed them. What's your feeling?
 
 [02:26:29] Jim Berkland:  
-Gordon Michael Scallion certainly caught my attention in 1992 when he predicted the Yucca Valley 6 magnitude quake in April, instead of be followed by a 7.5, was it 90 miles east of Los Angeles?
+Gordon-Michael Scallion certainly caught my attention in 1992 when he predicted the Yucca Valley 6 magnitude quake in April, instead of be followed by a 7.5, was it 90 miles east of Los Angeles?
 
 [02:26:41] Art Bell:  
 Right.

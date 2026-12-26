@@ -1248,7 +1248,7 @@ Yeah, I got a question for you. This is Randy at KFH Country.
 Yes, sir. Wichita.
 
 [01:33:12] Caller 17 (Randy):  
-Yeah. Okay. Got a question for you about have Have you had any idea about when you're going to be able to get Gordon Michael Scallion back on?
+Yeah. Okay. Got a question for you about have Have you had any idea about when you're going to be able to get Gordon-Michael Scallion back on?
 
 [01:33:24] Art Bell:  
 It's a very good question, and the answer is going to be I'm going to call him soon and try to get him back on soon.

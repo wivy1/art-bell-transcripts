@@ -2008,7 +2008,7 @@ And George Michael Scallion, he says that.
 Gordon, Gordon, Gordon, Michael Scallion.
 
 [03:09:13] Caller 27:  
-Gordon Michael Scallion says that something should happen by December.
+Gordon-Michael Scallion says that something should happen by December.
 
 [03:09:18] Art Bell:  
 By the end of the year.

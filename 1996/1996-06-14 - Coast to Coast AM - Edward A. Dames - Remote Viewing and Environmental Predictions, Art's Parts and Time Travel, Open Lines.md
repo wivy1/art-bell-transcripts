@@ -1137,7 +1137,7 @@ Knowing some events that are coming, and I don't know whether you can, you know,
 That's rather tautological when you think about it, because how would we know? Really, we don't have a way of double checking. We run into a double paradox if we do that. If we remote view something to get feedback on something that we would plan upon doing, did we in fact affect it? What came first, you know, the chicken or the egg? Did we in fact affect the event, or did we effect the event, and that's difficult. It gives me headaches to think about. I don't know how much leeway we have in changing the future. It may be that the things that we as remote viewers perceive are only those things that have reached 100% likelihood in some other dimension and fallen out as data with us. We may not indeed be able to perceive things that that are less than 100% probable. I don't have the answers to those questions yet, nor will I probably ever. I we do not do research. We are we'll allow our students to do that in the future. We're strictly applied.
 
 [01:53:15] Art Bell:  
-Gordon Michael Scallion is a good friend of mine. He's been on the show many times. He does prophecy based on what he describes as seeing three TV screens or three visions. He likens it to three TV screens, with two of them being very pale pictures and one of them being bright and very colorful. Can you imagine that? With what you do as sort of a the more likely future, the more likely scenario?
+Gordon-Michael Scallion is a good friend of mine. He's been on the show many times. He does prophecy based on what he describes as seeing three TV screens or three visions. He likens it to three TV screens, with two of them being very pale pictures and one of them being bright and very colorful. Can you imagine that? With what you do as sort of a the more likely future, the more likely scenario?
 
 [01:53:52] Edward A. Dames:  
 No, we're it's linear in our terms. It's time and trajectories, state space trajectories of entities, in this case Earth and humans, we see as linear. We don't. We are what we perceive as remote viewers. Visa vie the future of the Earth in terms of the next 100 years is grim as hell. There is nothing bright about it.
@@ -1473,7 +1473,7 @@ Well, see, you'd probably sit in there in your living room and figure I'm safe, 
 It could happen. But then, then again, like Major James said, something rose up from the surface of Mars and knocked out Phobos Two. I can't buy that. That's a bit too strange.
 
 [02:15:00] Art Bell:  
-Well, did you know that Gordon Michael Scallion predicted that Phobos would break from its orbit and head toward Earth?
+Well, did you know that Gordon-Michael Scallion predicted that Phobos would break from its orbit and head toward Earth?
 
 [02:15:06] Caller 2:  
 Oh yes, I remember hearing that. That was another one of those. I said, "Give me a break."

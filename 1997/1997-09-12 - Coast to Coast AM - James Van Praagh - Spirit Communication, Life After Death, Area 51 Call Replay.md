@@ -128,7 +128,7 @@ Right.
 The world around you, the world you see, the world you don't see, and you have to take extra care of your physical body, your mental body, emotional body, spiritual body. There's a lot to it. It's not all fun and games.
 
 [00:13:42] Art Bell:  
-Oh, I know that. Yeah. I'm going to have a guest on next week, James, that I haven't had on for a year, and it's because of his physical condition. When he does what he does, it drains him in such a way that he really doesn't function properly for quite a while. He's Gordon Michael Scallion.
+Oh, I know that. Yeah. I'm going to have a guest on next week, James, that I haven't had on for a year, and it's because of his physical condition. When he does what he does, it drains him in such a way that he really doesn't function properly for quite a while. He's Gordon-Michael Scallion.
 
 [00:14:02] James Van Praagh:  
 Mm-hmm.

@@ -1052,7 +1052,7 @@ You don't want to be on a mountain top.
 No, you don't. You want to be in the rolling hills. There's going to be winds probably upwards of 200 miles an hour, and those rolling hills will not only protect you from that, but the weather afterwards will be constantly drizzle and rainy. It's going to strip away some of the atmosphere. It'll take a while to rebuild. So,
 
 [01:12:29] Art Bell:  
-Yeah, yeah. You know what? Have you ever heard Gordon Michael Scallion?
+Yeah, yeah. You know what? Have you ever heard Gordon-Michael Scallion?
 
 [01:12:34] Mark Hazlewood:  
 Well, yes, I referenced him.

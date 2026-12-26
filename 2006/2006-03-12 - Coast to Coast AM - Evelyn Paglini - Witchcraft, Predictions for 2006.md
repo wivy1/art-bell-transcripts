@@ -962,7 +962,7 @@ It's not me. It's a news story. I read a news story, Evelyn. They said Vesuvius 
 Well, I have to agree because I've got the element of earth and the element of fire being ready to display its force by the use of volcanoes becoming very active, and I've got more than one.
 
 [01:01:35] Art Bell:  
-Okay, I've had other intuitives in the past, like Gordon Michael Scallion, who use volcanic eruptions as markers for the rest of their predictions. You know, they say once this happens, then the following is going to happen.
+Okay, I've had other intuitives in the past, like Gordon-Michael Scallion, who use volcanic eruptions as markers for the rest of their predictions. You know, they say once this happens, then the following is going to happen.
 
 [01:01:53] Evelyn Paglini:  
 I would have to agree with them. And now I want to get to the economy.

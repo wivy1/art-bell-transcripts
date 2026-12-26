@@ -1422,7 +1422,7 @@ I've got one last question for you, real quick.
 Sure.
 
 [01:35:14] Caller 19 (Randy):  
-You know, I mean, I know Gordon Michael Scallion just like you know you do, and I heard him on TV. I saw him on TV tonight. Right. What's his percentage on his predictions? I never hear anybody say that.
+You know, I mean, I know Gordon-Michael Scallion just like you know you do, and I heard him on TV. I saw him on TV tonight. Right. What's his percentage on his predictions? I never hear anybody say that.
 
 [01:35:25] Art Bell:  
 About 87%.
@@ -1735,7 +1735,7 @@ Yes.
 I figure about two and a half weeks they'll be here in Portland.
 
 [01:48:42] Art Bell:  
-That makes the two of us. You know, if you watch the march, I mean, it's all pretty obvious. You don't have to be Gordon Michael Scallion to see what's going on.
+That makes the two of us. You know, if you watch the march, I mean, it's all pretty obvious. You don't have to be Gordon-Michael Scallion to see what's going on.
 
 [01:48:50] Caller 23 (Steve):  
 That's right. But you don't have to worry because the Oregon Convention Center's built according to the latest Japanese earthquake standards. Goodbye, Kobe.

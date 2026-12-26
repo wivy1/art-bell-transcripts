@@ -521,13 +521,13 @@ Oh, wonderful. You know, this is the first time I've ever called. I always wonde
 Well, look, look now. You've got to remember, a good night's sleep is just an expression, and a good day's sleep is every bit as good as a good night's sleep.
 
 [01:13:27] Caller 8:  
-I know. Well, you know, the first night I ever heard you was when Gordon Michael Scallion was on.
+I know. Well, you know, the first night I ever heard you was when Gordon-Michael Scallion was on.
 
 [01:13:32] Art Bell:  
 Ah yes.
 
 [01:13:33] Caller 8:  
-That was quite a night to be introduced to your program, and so and I also heard you say something about the reason I called was you had mentioned something about Pat Robertson, and he did he is writing a book called The End of the Age, and in it is a lot of the things that Gordon Michael Scallion is talking about. However, his is more probably from a religious side, but it's amazing how both people of the religious side and the people of you know just people that are wondering about what's happening, the world are all getting the same kind of a feeling that something is in the air.
+That was quite a night to be introduced to your program, and so and I also heard you say something about the reason I called was you had mentioned something about Pat Robertson, and he did he is writing a book called The End of the Age, and in it is a lot of the things that Gordon-Michael Scallion is talking about. However, his is more probably from a religious side, but it's amazing how both people of the religious side and the people of you know just people that are wondering about what's happening, the world are all getting the same kind of a feeling that something is in the air.
 
 [01:14:15] Art Bell:  
 I know something. There's look. There's no question about it. Something is in the air.
@@ -788,7 +788,7 @@ The only software that counts is between your two ears. The rest is just machine
 I don't think it's going to end.
 
 [01:22:32] Caller 10 (Elizabeth):  
-I don't think it's going to end. I think you appreciate the psychological advantage that Chinese culture is going to have because they see time as an ever cycling future. You know, cycling through the seasons. I mean, they're going to be up and producing, and we're going to be bogged down in Gordon Michael Scallion, about which I have a revelation, incidentally.
+I don't think it's going to end. I think you appreciate the psychological advantage that Chinese culture is going to have because they see time as an ever cycling future. You know, cycling through the seasons. I mean, they're going to be up and producing, and we're going to be bogged down in Gordon-Michael Scallion, about which I have a revelation, incidentally.
 
 [01:22:51] Art Bell:  
 Oh.
@@ -812,7 +812,7 @@ And you are aware that in the year 1000, in Europe, Europe went crazy anticipati
 No.
 
 [01:23:18] Caller 10 (Elizabeth):  
-Europe went crazy in the year 1000. You know that's why I wanted people to know that this is the first year of the third millennium. But one thing about Michael Gordon Michael Scallion, and this is a revelation that I'd like to share. Yes. This is very dangerous stuff. These you know millennial, millenistic, apocalyptic, Armageddon kind of scenarios are very dangerous in a quantum universe. If this were a Newtonian, deterministic universe where events were fairly fixed, it would be harmless. But we live in a quantum universe where the future is recreated at the at the microscopic at the micro level at every instant, and these messianic scenarios are very dangerous.
+Europe went crazy in the year 1000. You know that's why I wanted people to know that this is the first year of the third millennium. But one thing about Michael Gordon-Michael Scallion, and this is a revelation that I'd like to share. Yes. This is very dangerous stuff. These you know millennial, millenistic, apocalyptic, Armageddon kind of scenarios are very dangerous in a quantum universe. If this were a Newtonian, deterministic universe where events were fairly fixed, it would be harmless. But we live in a quantum universe where the future is recreated at the at the microscopic at the micro level at every instant, and these messianic scenarios are very dangerous.
 
 [01:24:01] Art Bell:  
 Nevertheless, and I don't necessarily disagree with you regarding the danger. I think he's right.
@@ -1462,7 +1462,7 @@ With with there's going to be a lot of people. Some people that will go out of t
 Sure.
 
 [01:52:13] Caller 19 (Ellen):  
-But I'm a thorough believer, a total believer now. I've even got an M.D. doctor that's become interested in your program and subscribes to Gordon Michael Scallion now. And he's definitely an M.D., a scientist. And I think if people like him are becoming open, then a lot of people are so. And he's going to be watching the program too. So.
+But I'm a thorough believer, a total believer now. I've even got an M.D. doctor that's become interested in your program and subscribes to Gordon-Michael Scallion now. And he's definitely an M.D., a scientist. And I think if people like him are becoming open, then a lot of people are so. And he's going to be watching the program too. So.
 
 [01:52:35] Art Bell:  
 All right. Well, it's a biggie. Thank you.
@@ -2595,7 +2595,7 @@ Good, good. I'm glad to understand the. I think it sounds terrible too, but the 
 That's what the lady said. Yeah.
 
 [02:42:39] Caller 36:  
-Oh, I see. Well, anyway, as far as the Gordon Michael Scallion tape that you were playing the other night,
+Oh, I see. Well, anyway, as far as the Gordon-Michael Scallion tape that you were playing the other night,
 
 [02:42:49] Art Bell:  
 Yes,

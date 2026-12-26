@@ -668,13 +668,13 @@ Yeah, it's Terry from Calgary. Just curious, Earlier, your guest mentioning some
 Yes, you're Calgary, Alberta.
 
 [01:14:20] Caller 8 (Terry):  
-Yeah. Uh huh. Yeah, and I was just curious as to notice the avoidance of people that you've had in your show, like Gordon Michael Scallion, Robert Ghost Wolf. Will folks hang up and listen to his comments most individually?
+Yeah. Uh huh. Yeah, and I was just curious as to notice the avoidance of people that you've had in your show, like Gordon-Michael Scallion, Robert Ghost Wolf. Will folks hang up and listen to his comments most individually?
 
 [01:14:34] Art Bell:  
-All right, Gordon Michael Scallion, Native American prophecy, that sort of thing. Do you look at that, John, along with everything else?
+All right, Gordon-Michael Scallion, Native American prophecy, that sort of thing. Do you look at that, John, along with everything else?
 
 [01:14:44] John Hogue:  
-Oh yes, I look at everything that's going on and study it and see its accuracy. I don't actually put a lot of credibility to a lot of Gordon Michael Scallion's predictions, because actually lately he's had a lot of them not be correct. And I just think the map of the altered America
+Oh yes, I look at everything that's going on and study it and see its accuracy. I don't actually put a lot of credibility to a lot of Gordon-Michael Scallion's predictions, because actually lately he's had a lot of them not be correct. And I just think the map of the altered America
 
 [01:15:13] Art Bell:  
 Future map, yeah,

@@ -5,7 +5,7 @@
 **Topics:** Earth Changes, Solar Flares, Miami Circle  
 
 [00:00:01] Art Bell:  
-Exercise your parental control, or if this sort of thing bothers you, then exercise control over what you're hearing and tune out. Coming up shortly, in a moment, is Gordon Michael Scallion, and I don't make this claim about very many of my guests at all. Dannion Brinkley is one, Gordon is another. Gordon is the real McCoy. You're about to hear the real McCoy. So all I can say is brace yourself. Gordon may be best known for the prediction of the Northridge earthquake, which he made, the Landers California earthquake, the Kobe earthquake in Japan, Hurricane Andrew, and the 1998 global temperature record. He recently predicted the U.S. would see the highest number of tornadoes on record. Guess what? In January, we broke all previous U.S. tornado records. Coming up in a moment, Gordon Michael Scallion. I have a special- But it's real- Going to hear may be disturbing, and you should tune out if you are disturbed by the kind of information you're about to hear. But I mean, we're dealing here with a man who, in addition to predicting Northridge, Landers, Kobe, Hurricane Andrew, the global temperature record, and of course the tornado record, predicted a significant earthquake would hit South America on January 25th. As you know, a devastating earthquake hit South America with great loss of life and property. Gordon-Michael Scallion has been featured on NBC's Ancient Prophecies, Fox TV's Sightings, A&E, the History Channel, The Roseanne Show, E! Entertainment, CNN, The Wall Street Journal, Details Magazine, Rolling Stone Magazine, and numerous other publications, radio and TV shows. He will be featured in upcoming TV episodes of Unsolved Mysteries and the History Channel's The Millennium. Gordon-Michael Scallion is editor of his bi-monthly publication Earth Changes Report, where his predictions and teachings are presented. He is author of the bestselling book Notes from the Cosmos: A Futurist's Insights into the World of Dream Prophecy and Intuition, Now in its fifth printing, an autobiography about his life as a visionary, and containing his global earth change predictions for the years 1991 through 2012. Many, many of you have been waiting for this moment. Here he is, Gordon Michael Scallion. Gordon, welcome.
+Exercise your parental control, or if this sort of thing bothers you, then exercise control over what you're hearing and tune out. Coming up shortly, in a moment, is Gordon-Michael Scallion, and I don't make this claim about very many of my guests at all. Dannion Brinkley is one, Gordon is another. Gordon is the real McCoy. You're about to hear the real McCoy. So all I can say is brace yourself. Gordon may be best known for the prediction of the Northridge earthquake, which he made, the Landers California earthquake, the Kobe earthquake in Japan, Hurricane Andrew, and the 1998 global temperature record. He recently predicted the U.S. would see the highest number of tornadoes on record. Guess what? In January, we broke all previous U.S. tornado records. Coming up in a moment, Gordon-Michael Scallion. I have a special- But it's real- Going to hear may be disturbing, and you should tune out if you are disturbed by the kind of information you're about to hear. But I mean, we're dealing here with a man who, in addition to predicting Northridge, Landers, Kobe, Hurricane Andrew, the global temperature record, and of course the tornado record, predicted a significant earthquake would hit South America on January 25th. As you know, a devastating earthquake hit South America with great loss of life and property. Gordon-Michael Scallion has been featured on NBC's Ancient Prophecies, Fox TV's Sightings, A&E, the History Channel, The Roseanne Show, E! Entertainment, CNN, The Wall Street Journal, Details Magazine, Rolling Stone Magazine, and numerous other publications, radio and TV shows. He will be featured in upcoming TV episodes of Unsolved Mysteries and the History Channel's The Millennium. Gordon-Michael Scallion is editor of his bi-monthly publication Earth Changes Report, where his predictions and teachings are presented. He is author of the bestselling book Notes from the Cosmos: A Futurist's Insights into the World of Dream Prophecy and Intuition, Now in its fifth printing, an autobiography about his life as a visionary, and containing his global earth change predictions for the years 1991 through 2012. Many, many of you have been waiting for this moment. Here he is, Gordon-Michael Scallion. Gordon, welcome.
 
 [00:02:38] Gordon-Michael Scallion:  
 Good evening, or good morning, rather.
@@ -343,7 +343,7 @@ And it's a really good experiment for people to do to go in some kind of a hobby
 Oh my, Gordon, we've had that occur already. Hold on, we're at the top of the hour, and you've got a good break here. We've had really a strange series of reports of sudden fluctuations of the magnetic north to the west by six and seven degrees on this program. We've had that several times. I'm Art Bell. Gordon-Michael Scallion. We'll be right back.
 
 [00:35:43] Art Bell:  
-Did interrupt yourself? I'll probably lose my voice. Breaking news on the Miami Circle, Miami-Dade County Dateline. The mayor there wants to file an eminent domain lawsuit immediately to stop the construction over the Miami Circle. If you want to know more, it's on my website right now, along with the Miami Circle webcam, the Miami photo page, and all kinds of links about the Miami Circle. It looks like they're going to exercise the little-used eminent domain. That's quite a flash of news for you. We will keep you updated. Once again, Gordon Michael Scallion, Gordon. If we went through a shift, a partial shift, the kind you described a little while ago, what would happen to us?
+Did interrupt yourself? I'll probably lose my voice. Breaking news on the Miami Circle, Miami-Dade County Dateline. The mayor there wants to file an eminent domain lawsuit immediately to stop the construction over the Miami Circle. If you want to know more, it's on my website right now, along with the Miami Circle webcam, the Miami photo page, and all kinds of links about the Miami Circle. It looks like they're going to exercise the little-used eminent domain. That's quite a flash of news for you. We will keep you updated. Once again, Gordon-Michael Scallion, Gordon. If we went through a shift, a partial shift, the kind you described a little while ago, what would happen to us?
 
 [00:36:29] Gordon-Michael Scallion:  
 Even a permanent shift of a few degrees would be catastrophic. What happens is that immediately we shift all the elements of the Earth. We're going- It would create the steering winds of the planet would shift very abruptly. If it was 7 degrees, like I see happening three times, or a total of you know twenty some degrees, that would be significant enough so that the weather of the entire planet would change, and it would happen almost instantly. The first thing that would happen is that the shift would occur. Obviously, electrical devices are going to have you know the grid is going to have a problem, especially if it was triggered by a solar flare. That that was the cause of it.
@@ -606,7 +606,7 @@ And in your view, we're already in that process.
 We have begun it.
 
 [01:11:38] Art Bell:  
-We have begun it. All right, hold it right there, Gordon. It's a good long break, and we'll be back, and we'll get as specific as we can. Gordon Michael Scallion is my guest. From the High Desert, this is Coast to Coast AM. Don't touch that dial.
+We have begun it. All right, hold it right there, Gordon. It's a good long break, and we'll be back, and we'll get as specific as we can. Gordon-Michael Scallion is my guest. From the High Desert, this is Coast to Coast AM. Don't touch that dial.
 
 [01:11:58] Art Bell:  
 Michael Scallion. Gordon, I think if we can, you mentioned to me something earlier about Turkey. Before we began the show, you mentioned Turkey, and maybe you'd like to say a couple of words about that.
@@ -1020,7 +1020,7 @@ Okay, good. I've got a lot of people that have been hanging on the line for a lo
 Sure.
 
 [01:46:18] Art Bell:  
-All right, here they come. First-time caller line. You're on the air with Gordon Michael Scallion and Art Bell. Hello.
+All right, here they come. First-time caller line. You're on the air with Gordon-Michael Scallion and Art Bell. Hello.
 
 [01:46:24] Caller 1 (JC):  
 Hi, Art. Is this me?
@@ -1134,7 +1134,7 @@ Yes.
 It may happen again. You'll still be back on path.
 
 [01:55:25] Art Bell:  
-It's an odd thing to contemplate, and I have many times. Wildcard line, you're on the air with Gordon Michael Scallion and Art Bell. Hi.
+It's an odd thing to contemplate, and I have many times. Wildcard line, you're on the air with Gordon-Michael Scallion and Art Bell. Hi.
 
 [01:55:32] Caller 2 (Dan):  
 Hi. This is Dan in Virginia.

@@ -136,7 +136,7 @@ Well, the snakes that live within us are doing it, you might say.
 Mm. Well, I-
 
 [00:24:47] Caller 1 (Brian):  
-As Gordon Michael Scallion says, as we treat each other-
+As Gordon-Michael Scallion says, as we treat each other-
 
 [00:24:50] Art Bell:  
 I think we- Thank you. I-

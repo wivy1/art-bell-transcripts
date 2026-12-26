@@ -1925,7 +1925,7 @@ Yeah. Anyways, about what Major Dames said.
 Yes.
 
 [02:08:15] Caller 28:  
-Doesn't that go along with what Gordon Michael Scallion has been talking about?
+Doesn't that go along with what Gordon-Michael Scallion has been talking about?
 
 [02:08:20] Art Bell:  
 Yes, yes, yes.

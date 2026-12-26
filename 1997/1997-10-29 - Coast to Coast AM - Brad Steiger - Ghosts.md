@@ -389,7 +389,7 @@ That's what everybody says who has this experience. It doesn't hurt.
 I was then moving toward this beautiful light. I realized I was dying. I had a moment of panic and fear, and then an almost ecstatic calm came over me, because I saw something that I cannot put in. This is I've seen when Sherry was doing a healing seminar, and she was using some slides of fractal geometry, and the closest I saw was kind of like some. I saw a symbol. I saw a kind of sign that somehow conveyed to me that there was a meaning and a purpose to life, and that if I did go into the light, it didn't really matter. Life would go on. The Western world and civilization, as we know it, would continue without me. But then I taken to what I suppose you know my kind of ideal concept. I mean, I spent what seemed like the next couple days in this beautiful kind of country village in the mountains and surrounded by animals and friendly people and ice cream vendors and so forth.
 
 [00:47:53] Art Bell:  
-Let me just stop you for one second. Gordon Michael Scallion, Dannion Brinkley, a gazillion other people that I've interviewed, who I considered saw geometric designs. Is there any way you can put into words? Gordon tried also.
+Let me just stop you for one second. Gordon-Michael Scallion, Dannion Brinkley, a gazillion other people that I've interviewed, who I considered saw geometric designs. Is there any way you can put into words? Gordon tried also.
 
 [00:48:10] Brad Steiger:  
 Yeah.
