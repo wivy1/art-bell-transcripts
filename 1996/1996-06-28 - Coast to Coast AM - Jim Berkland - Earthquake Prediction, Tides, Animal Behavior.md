@@ -494,7 +494,19 @@ It's gone beyond scorn to real resentment and anger in some cases. One of my ers
 Yes.
 
 [00:30:37] Jim Berkland:  
-And just as I came in the door, I heard that they had a quake. Well, it happened to be the second day of my April seismic window, and I was wanting to hear about some quakes. We hadn't had any for several weeks, and they said we just had one, and it turned out to be a 3.7. Although the first report was a 3.1, which was beyond below my minimum of 3.5, and so I was a little disappointed. So we went into the meeting, and there they flashed up on the screen 3.8, and I burst out, "All right!" The people suddenly looked at me and and wondered. And so I said, "Well, yes, I predicted at least a 3.5, so that one made it," and then the beeper went off on the speaker's beeper, and he said, "It looks like we've had a little more seismic activity. We'll show you how this new rapid call-up feature works on our computer." So he he plugged away, and all of a sudden his computer crashed because everybody was calling in at the same time, and after 20 minutes, he was able to get through to his own station there, and it turned out to be a 4.7, the strongest in three years in the Bay Area, so that was quite pleasing to me because my range was a three and a half to five and a half, and it was right in the middle, and so I saw this bearded geologist who is actually the one responsible for nearly having me fired when he gave some misinformation to the state geologist. So I saw him walking down the hall, and so I gave him a big smile and I said, "Al, would you like a copy of my newsletter? I just I predicted the quake we just had." He looked stonily ahead and shoved this to one side, and he says, "I don't want to deal with that," and he walked out the first door.
+And just as I came in the door, I heard that they had a quake. Well, it happened to be the second day of my April seismic window, and I was wanting to hear about some quakes. We hadn't had any for several weeks, and they said we just had one, and it turned out to be a 3.7. Although the first report was a 3.1, which was beyond below my minimum of 3.5, and so I was a little disappointed. So we went into the meeting, and there they flashed up on the screen 3.8, and I burst out, "All right!" The people suddenly looked at me and and wondered. And so I said, "Well, yes, I predicted at least a 3.5, so that one made it," and then the beeper went off on the speaker's beeper, and he said, "It looks like we've had a little more seismic activity. We'll show you how this new rapid call-up feature works on our computer." So he he plugged away, and all of a sudden his computer crashed because everybody was calling in at the same time, and after 20 minutes, he was able to get through to his own station there, and it turned out to be a 4.7.
+
+[00:31:39] Art Bell:  
+Oh.
+
+[00:31:39] Jim Berkland:  
+The strongest in three years in the Bay Area, so that was quite pleasing to me because my range was a three and a half to five and a half, and it was right in the middle, and so I saw this bearded geologist who is actually the one responsible for nearly having me fired when he gave some misinformation to the state geologist.
+
+[00:32:03] Art Bell:  
+Mm-hmm.
+
+[00:32:04] Jim Berkland:  
+So I saw him walking down the hall, and so I gave him a big smile and I said, "Al, would you like a copy of my newsletter? I just I predicted the quake we just had." He looked stonily ahead and shoved this to one side, and he says, "I don't want to deal with that," and he walked out the first door.
 
 [00:32:19] Art Bell:  
 Oh, isn't science wonderful? So,

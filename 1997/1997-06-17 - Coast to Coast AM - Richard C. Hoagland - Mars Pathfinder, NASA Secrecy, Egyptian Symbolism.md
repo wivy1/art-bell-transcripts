@@ -1375,7 +1375,13 @@ No, no, I have to add one more data point.
 All right, go ahead.
 
 [01:49:20] Richard C. Hoagland:  
-So now I'm intrigued, and I ran the final calculation. In fact, there are two calculations. One is for Tranquility. Suppose you were able to on that afternoon. Actually, it's afternoon in Greenwich time. It's 4:55 p.m. Greenwich time on the twentieth. Suppose at that moment, with Pathfinder landing on our calculation on Mars, with things at nineteen point five Orion. Suppose you were standing next to the descent module of the Eagle, the lunar module at Tranquility on the moon.
+So now I'm intrigued, and I ran the final calculation. In fact, there are two calculations. One is for Tranquility. Suppose you were able to on that afternoon. Actually, it's afternoon in Greenwich time. It's 4:55 p.m. Greenwich time on the twentieth. Suppose at that moment, with Pathfinder landing on our calculation on Mars, with things at nineteen point five Orion.
+
+[01:49:49] Art Bell:  
+Mm-hmm.
+
+[01:49:50] Richard C. Hoagland:  
+Suppose you were standing next to the descent module of the Eagle, the lunar module at Tranquility on the moon.
 
 [01:49:58] Art Bell:  
 Yes.
@@ -1387,7 +1393,13 @@ What would you see?
 Orion.
 
 [01:50:01] Richard C. Hoagland:  
-You would see Orion at 19.5 degrees above the western horizon.
+You would see Orion at 19.5 degrees-
+
+[01:50:04] Art Bell:  
+Right.
+
+[01:50:05] Richard C. Hoagland:  
+Above the western horizon.
 
 [01:50:06] Art Bell:  
 Right, I recall that.

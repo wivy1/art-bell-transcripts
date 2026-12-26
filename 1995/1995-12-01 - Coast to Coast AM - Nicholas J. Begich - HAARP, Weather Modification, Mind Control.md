@@ -92,7 +92,25 @@ What this new technology has developed is a way to focus the energy so that it s
 At about what frequency are they doing this? Do you know?
 
 [00:17:50] Nicholas J. Begich:  
-I have it in the specs, but it's a broad range. But they've been actually licensed. But the design gives them essentially the complete radio frequency ranges all the way up into microwave ranges. But they are only authorized in certain bands, and I don't have those right in front of me where I can give those to you. But But essentially, what what's going to occur, and what they're doing now is they're focusing that energy up. They're creating a blast of energy in the ionosphere to create, first of all, by pulsing it or modulating it, and in a certain way, they create this ELF for the purpose of communicating with submarines. And since the very beginning, they've acknowledged that's one of the applications that the that they the DoD Department of Defense sees in this particular technology. The other application that they're currently have in the federal budget for 1996 is what's called earth penetrating tomography. And to put that in simple terms, this is where they're going to bounce the signal. They're going to create a plasma mirror, is what they call it, by sending the energy up into the ionosphere. They're going to create sort of an artificial lens, and then from another transmitter located in Alaska near Fairbanks called HAARP, they're going to bounce the signal off of that that man-made plasma lens, and it's going to come back down to the Earth at a coherent, extremely low frequency. It's going to be running in the 1 to 30 hertz range, and with instruments placed on the ground, or traversing the ground in slow-moving aircraft, they're able to look, literally look down into the Earth several kilometers. And what the intention is, and what this is funded under the United States budget, is under non proliferation, counter proliferation.
+I have it in the specs, but it's a broad range. But they've been actually licensed. But the design gives them essentially the complete radio frequency ranges all the way up into microwave ranges. But they are only authorized in certain bands, and I don't have those right in front of me where I can give those to you.
+
+[00:18:12] Art Bell:  
+Okay.
+
+[00:18:12] Nicholas J. Begich:  
+But but essentially, what what's going to occur, and what they're doing now is they're focusing that energy up. They're creating a blast of energy in the ionosphere to create, first of all, by pulsing it or modulating it-
+
+[00:18:26] Art Bell:  
+Mm-hmm.
+
+[00:18:26] Nicholas J. Begich:  
+In, in a certain way, they create this ELF for the purpose of communicating with submarines. And since the very beginning, they've acknowledged that's one of the applications that the that they the DoD Department of Defense sees in this particular technology. The other application that they're currently have in the federal budget for 1996 is what's called earth penetrating tomography. And to put that in simple terms, this is where they're going to bounce the signal. They're going to create a plasma mirror, is what they call it, by sending the energy up into the ionosphere. They're going to create sort of an artificial lens, and then from another transmitter located in Alaska near Fairbanks called HIPAS, they're going to bounce the signal off of that that man-made plasma lens.
+
+[00:19:14] Art Bell:  
+Wow.
+
+[00:19:15] Nicholas J. Begich:  
+And it's going to come back down to the Earth at a coherent, extremely low frequency. It's going to be running in the 1 to 30 hertz range, and with instruments placed on the ground, or traversing the ground in slow-moving aircraft, they're able to look, literally look down into the Earth several kilometers. And what the intention is, and what this is funded under the United States budget, is under non proliferation, counter proliferation.
 
 [00:19:40] Art Bell:  
 All right, I want you to hold it right there. I've got a million questions. We're at the bottom of the hour. Relax, we'll be right back to you and get into this more deeply. Dr. Nick Begich is my guest, author of, co-author of Angels Don't Play This HAARP. We'll be right back. Now listen, this is kind of technical stuff, but don't let that worry you. We'll keep Dr. Begich grounded, and I'll try and help as much as I can. Angels Don't Play This HAARP. It's important. It's about the HAARP Project in Alaska, and it may not be what you think it is or what they're trying to tell us it is. One thing's for sure, it's fascinating, and we'll talk more about it in just a moment.

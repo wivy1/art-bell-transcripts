@@ -362,7 +362,13 @@ I'm not going to do the defending of Kal Korff. I think he could probably do his
 Well, he does that a lot. I mean, he will admit, well, maybe this is true or that is true, but basically, and then he launches into a what can only be termed a total anti-paranormal mode.
 
 [00:18:32] Robert Kiviat:  
-But I will say this: there are very few people - in his defense, there are very few people, not that he needs any, by the way, but very few people who have the tenacity to at least stay on cases, travel to other countries, do his best to try to track down some information and talk to people, take names, you know, as it were, you know. And I'll tell you, we need a little more of that field investigation in the paranormal investigation.
+But I will say this: there are very few people - in his defense, there are very few people, not that he needs any, by the way, but very few people who have the tenacity to at least stay on cases, travel to other countries-
+
+[00:18:44] Art Bell:  
+Mm-hmm.
+
+[00:18:45] Robert Kiviat:  
+Do his best to try to track down some information and talk to people, take names, you know, as it were, you know. And I'll tell you, we need a little more of that field investigation in the paranormal investigation world.
 
 [00:18:58] Art Bell:  
 I agree. I agree.
@@ -371,7 +377,7 @@ I agree. I agree.
 No, I mean, how many people are there? How many can we, you and I, in our different areas, you in radio and me in television and print? How can we chastise a guy who at least is making an attempt? Now, a little overzealous, I think, to be on the negative spin. I think more than not. But there are cases that he and a few other skeptical journalists have touted as being possibly real, which I think is probably overlooked more than it should be.
 
 [00:19:28] Art Bell:  
-Well, there- I- Here's what I'll say. That overzealous, I think, is a good word. And Kal is all right. I've had him on the show. I've had him in debates, and
+Well, there- I- Here's what I'll say. That overzealous, I think, is a good word. And Kal is all right. I've had him on the show. I've had him in debates, and he's a-
 
 [00:19:38] Robert Kiviat:  
 I know.
