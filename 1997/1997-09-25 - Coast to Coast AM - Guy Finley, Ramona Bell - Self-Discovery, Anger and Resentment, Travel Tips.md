@@ -1916,7 +1916,7 @@ I am Sally from Seattle.
 Sally from Seattle.
 
 [02:19:38] Caller 11 (Sally):  
-Right. First time call. Yeah. I enjoyed the conversation. It was a little frustrating because I felt like there was a big gap between the two of you there.
+Right. First-time call. Yeah. I enjoyed the conversation. It was a little frustrating because I felt like there was a big gap between the two of you there.
 
 [02:19:50] Art Bell:  
 Well, there is.

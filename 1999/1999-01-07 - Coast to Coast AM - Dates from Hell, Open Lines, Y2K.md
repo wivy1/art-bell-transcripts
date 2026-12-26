@@ -388,7 +388,7 @@ You know I do. I have the secret power. I have the secret button.
 Maybe.
 
 [00:33:20] Caller 6 (Tommy):  
-Do you know your first time call line?
+Do you know your first-time call line?
 
 [00:33:22] Art Bell:  
 Yes.

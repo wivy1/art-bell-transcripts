@@ -702,7 +702,7 @@ Well, okay. But the point is, they don't have pointed ears. They don't have tail
 Yeah, it's true. The traditional religious view is you go to hell, you're there for
 
 [00:45:21] Bruce Goldberg:  
-Eternity. That's it. One way ticket. One way ticket. And so therefore, so we have. I don't think we. You and I have a semantic difference. Maybe some of your listeners might. But again, you know, most people today think of when they look at their life today, they look at all the negativity going on and diseases floating around. They say, hey, you know, hell can't be a lot worse than this, you know. And I try to empower them to realize they can actually go far beyond that and create their own reality and consciously die and not have to worry about coming back to Earth. Plane.
+Eternity. That's it. One-way ticket. One-way ticket. And so therefore, so we have. I don't think we. You and I have a semantic difference. Maybe some of your listeners might. But again, you know, most people today think of when they look at their life today, they look at all the negativity going on and diseases floating around. They say, hey, you know, hell can't be a lot worse than this, you know. And I try to empower them to realize they can actually go far beyond that and create their own reality and consciously die and not have to worry about coming back to Earth. Plane.
 
 [00:45:46] Art Bell:  
 Well, what do you say to the preachers then, who preach hellfire and brimstone and say there is a worse place than Earth, and if you don't do what you're supposed to do, you're headed there?

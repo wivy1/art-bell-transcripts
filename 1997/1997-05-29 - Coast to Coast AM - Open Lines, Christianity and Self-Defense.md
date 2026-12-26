@@ -867,7 +867,7 @@ All right. The cells, the cults.
 The cells, the cults. First of all, we have a new toll-free number. If anyone is interested in contacting us, it's absolutely free now.
 
 [01:08:53] Art Bell:  
-You have a toll free number now.
+You have a toll-free number now.
 
 [01:08:55] Caller 14 (Tim):  
 We sure do.

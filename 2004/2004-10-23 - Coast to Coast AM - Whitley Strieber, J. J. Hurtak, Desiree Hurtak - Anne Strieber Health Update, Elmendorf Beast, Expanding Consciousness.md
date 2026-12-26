@@ -1094,7 +1094,7 @@ Did you say definitely?
 Yes.
 
 [02:21:37] Art Bell:  
-Yes. Those were actual on air recordings of what HAARP is aiming at our ionosphere.
+Yes. Those were actual on-air recordings of what HAARP is aiming at our ionosphere.
 
 [02:21:46] J. J. Hurtak:  
 Some claim that those sounds have had a triggering mechanism on weather patterns and have had an unsettling effect on animal populations.

@@ -786,7 +786,7 @@ Laramie, Wyoming.
 Laramie. All right. Welcome to the show.
 
 [01:08:13] Caller 3:  
-Thank you. This is a first time call, and I'm very interested. Some of your program I don't get because you fade in and out in our area. But if this question has been addressed, I apologize. But my belief is that we bring into our world what we visualize. And if you have a lot of people visualizing these things coming about, will we bring them about in an untimely manner?
+Thank you. This is a first-time call, and I'm very interested. Some of your program I don't get because you fade in and out in our area. But if this question has been addressed, I apologize. But my belief is that we bring into our world what we visualize. And if you have a lot of people visualizing these things coming about, will we bring them about in an untimely manner?
 
 [01:08:41] Art Bell:  
 No, it's a very good question. In other words, Doctor, put another way, are we, in fact, creating our own future, or is it there and we are simply seeing it? Are we creating it or are we seeing...

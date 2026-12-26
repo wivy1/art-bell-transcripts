@@ -1062,7 +1062,7 @@ Yeah, there actually are a few cases like that. Most of the ones that I've got w
 Thank you so much.
 
 [02:26:38] Art Bell:  
-You're very welcome, and thank you for the first time call too. Take care, and very quickly, Bob on Skype. You've got about a minute.
+You're very welcome, and thank you for the first-time call too. Take care, and very quickly, Bob on Skype. You've got about a minute.
 
 [02:26:48] Caller 20 (Bob):  
 All right, I very much enjoyed the Dr. David Jacobs show. Anybody who perpetuates the black eyed children is purely an urban myth, and anybody who perpetuates that is losing credibility.

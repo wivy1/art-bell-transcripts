@@ -3286,7 +3286,7 @@ Hi, Art.
 Yes, hello. Turn your radio off, please.
 
 [02:47:09] Caller 42:  
-Yes, Sir. I did. First time call. Wow, you're really fast tonight.
+Yes, Sir. I did. First-time call. Wow, you're really fast tonight.
 
 [02:47:12] Art Bell:  
 Oh, I'm trying.

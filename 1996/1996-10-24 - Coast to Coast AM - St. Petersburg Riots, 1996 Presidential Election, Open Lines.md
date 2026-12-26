@@ -1698,7 +1698,7 @@ Oh well, we we could we could perhaps save a few lives if this is the case.
 All right, sir. It's a good idea. It really is a good idea, and it is the kind of thing that he would take up as an issue. I'm certain that is true. It's so mind-boggling, and yet let me tell you something sort of strange. Maybe it's not so strange. I don't know. Wonder how you feel about it. I'm almost getting numb. There is so much going on in so many arenas, so many gotchas, so many things that society seems like it's doing that are wrong. We're eating ourselves alive. Racial problems in Florida, California. Ecological problems that seem absolutely insurmountable. Problems with regard to man doing to man, as we discussed last night. The political situation seems hopeless, and it's just it it gets to the point where you get a little bit numb about it all, at least for me. And then I always manage to reset myself. And as somebody said to me earlier, finally the question is, what's for dinner? You know, first-time caller line, you're on the air. Hi.
 
 [01:33:13] Caller 26 (Chris):  
-Hi. Boy, I'm surprised. My name is Chris. First time call.
+Hi. Boy, I'm surprised. My name is Chris. First-time call.
 
 [01:33:17] Art Bell:  
 Okay, Chris.

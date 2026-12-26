@@ -244,7 +244,7 @@ Okay. I just want to say I've been listening to you for four years. Four years?
 Huh.
 
 [00:31:07] Caller 4:  
-Yeah. And this is my first time call.
+Yeah. And this is my first-time call.
 
 [00:31:11] Art Bell:  
 Well, I'm happy to have you. Where are you?

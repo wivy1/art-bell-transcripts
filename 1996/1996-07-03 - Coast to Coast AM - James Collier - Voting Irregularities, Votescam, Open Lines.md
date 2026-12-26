@@ -48,7 +48,7 @@ That was Superman. He ended up getting sued, as a matter of fact, by DC Comics t
 And
 
 [00:08:08] James Collier:  
-They were 99.99% perfect. And in one case, in the state senate race, four people, They were 100% perfect, right on the nose, and of course that was impossible. And what should have been the end of the book, right there in seventy, has gone on now 25 years, and so the day after the election, we went to the TV stations and we got the on air readout that shows what you actually saw on the air that night. And it said from NBC, it said that the criteria for calling perfect vote totals was one voting machine somewhere in Dade County, and so the people who know Dade County on the west in Pepper's district, the west is Liberty City and Overtown, which is the black area that often burns.
+They were 99.99% perfect. And in one case, in the state senate race, four people, They were 100% perfect, right on the nose, and of course that was impossible. And what should have been the end of the book, right there in seventy, has gone on now 25 years, and so the day after the election, we went to the TV stations and we got the on-air readout that shows what you actually saw on the air that night. And it said from NBC, it said that the criteria for calling perfect vote totals was one voting machine somewhere in Dade County, and so the people who know Dade County on the west in Pepper's district, the west is Liberty City and Overtown, which is the black area that often burns.
 
 [00:09:03] Art Bell:  
 Yes.

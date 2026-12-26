@@ -202,7 +202,7 @@ Yes. Good evening, Art.
 Good evening to you, sir.
 
 [00:17:23] Caller 4:  
-I'm not only a first-time caller, but a first time listener. I wanted to make a couple comments. You mentioned the Prime Directive, Star Trek, a little while ago.
+I'm not only a first-time caller, but a first-time listener. I wanted to make a couple comments. You mentioned the Prime Directive, Star Trek, a little while ago.
 
 [00:17:34] Art Bell:  
 The Prime Directive, yes.

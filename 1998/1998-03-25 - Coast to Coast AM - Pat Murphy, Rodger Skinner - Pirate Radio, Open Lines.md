@@ -2466,7 +2466,7 @@ And I took a single a channel seven modulator. A channel seven modulator, which 
 
 Quite clearly, this was before cable really actively came to Las Vegas, and so a lot of people found us and they watched, and we had my friend did the in front of the camera work. I did the camera work and all the technical stuff, and he sat there with a paper bag over his head. And we had a computer, a little Commodore 64, at the time generating our phone number. Check this out, generating our phone number on the bottom of the screen, and we were taking requests for movies, and then we would play the movies, and we would take calls, and all of this went on for about three or four weeks until one day the phone rang, and it was the Las Vegas Review Journal, and they said we understand you have this wonderful new TV station on. I said, what us?
 
-We we have nothing here, nothing. Well, we'd like to come out and take some photos and do a story. Oh my God! You know, I had licenses at that time, and so needless to say, it was all down and gone the next day. But I mean, we'd take on the air calls and put my home phone number up there. So I have pirated just about everywhere one can pirate, and so I have a lot of sympathy for what we're talking about right now.
+We we have nothing here, nothing. Well, we'd like to come out and take some photos and do a story. Oh my God! You know, I had licenses at that time, and so needless to say, it was all down and gone the next day. But I mean, we'd take on-the-air calls and put my home phone number up there. So I have pirated just about everywhere one can pirate, and so I have a lot of sympathy for what we're talking about right now.
 
 [02:00:33] Pat Murphy:  
 But you did it because you enjoyed it.

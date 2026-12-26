@@ -477,7 +477,7 @@ Right, I know we've got a link, `Amazon.com`. I'm sure has got them also.
 Yes,
 
 [00:53:32] Art Bell:  
-And so you can go that way, or you can call a toll free number, which is
+And so you can go that way, or you can call a toll-free number, which is
 
 [00:53:36] William Thomas:  
 Eight eight eight six nine zero one two seven seven one two seven seven. It's twenty two ninety five post paid to your door. Very important information. All

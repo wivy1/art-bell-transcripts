@@ -2238,7 +2238,7 @@ Nah, we're easy. We're really easy.
 Well, I'm a big fan of you. I really am. I'm a huge fan of you.
 
 [01:50:30] Art Bell:  
-Well, thank you, and thanks for the first time call. Really.
+Well, thank you, and thanks for the first-time call. Really.
 
 [01:50:34] Caller 28 (Sylvia):  
 All right. Have a good evening.

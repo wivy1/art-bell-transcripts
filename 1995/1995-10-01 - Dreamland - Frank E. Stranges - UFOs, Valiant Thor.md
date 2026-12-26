@@ -740,7 +740,7 @@ Uh. My, my, my! I've often wondered about that. Now, if such an offer were to be
 Well, I have a church. I have an organization that I'm the head of. I've got a family. I've got loved ones practically all over the place.
 
 [00:58:12] Art Bell:  
-Ah, that's a good answer. That's a good answer. And uh, in other words, they were offering what, a one way trip? Or.
+Ah, that's a good answer. That's a good answer. And uh, in other words, they were offering what, a one-way trip? Or.
 
 [00:58:29] Frank E. Stranges:  
 They were offering a 10-year period for me in space but I wasn't prepared to take that, right.
