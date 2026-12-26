@@ -278,13 +278,16 @@ Because I'm not a big fan of the Morse code.
 Nor am I.
 
 [00:13:41] Wayne Green:  
-As being a requirement for getting a license, I think Morse code is just dandy for people that enjoy it and want to have fun with it. And it is a lot of fun to sit there with a key or an automatic key and talk in this new language. And it's just it is what it is. No, it
+As being a requirement for getting a license, I think Morse code is just dandy for people that enjoy it and want to have fun with it. And it is a lot of fun to sit there with a key or an automatic key and talk in this new language. And it's-
 
-[00:14:00] Unknown Speaker 1:  
-Is.
+[00:13:58] Art Bell:  
+No-
 
-[00:14:01] Art Bell:  
-It's no fun at all. It's work. I I you know code.
+[00:13:58] Wayne Green:  
+Just, it is- What it is is a different language.
+
+[00:14:00] Art Bell:  
+No, it is- It's no fun at all. It's work. I I you know code.
 
 [00:14:05] Wayne Green:  
 Some people love it.
@@ -455,10 +458,10 @@ Oh, by far,
 Yeah. Yeah, sure. Had gone along with the Federal Communications Commission, or even convinced them-I'm not sure which way-to take my privileges as a general class ham and reduce them and create new classes of license. I was so angry. I was so angry, Wayne, when I came back that I used to go on twenty meters and do broadcast anti-ARRL broadcasts. I was so angry at the league, and I remain angry. Dropped my membership, and I'm still angry about that to this day. I mean, I would go make broadcasts on twenty meters. I was so
 
 [00:27:34] Wayne Green:  
-Well. That was the greatest catastrophe in the history of amateur radio, and it's interesting how it came about. They had one of the board of directors by the name of Mort Kahn W2KR and he was a multi millionaire as a result of having sold his transmitting manufacturing company to Otis Elevator and so he sat on his yacht out in Long Island Sound and became the Hudson Division director from that position he got the the general manager of ARRL fired and right
+Well. That was the greatest catastrophe in the history of amateur radio, and it's interesting how it came about. They had one of the board of directors by the name of Mort Kahn W2KR and he was a multi millionaire as a result of having sold his transmitting manufacturing company to Otis Elevator and so he sat on his yacht out in Long Island Sound and became the Hudson Division director from that position he got the the general manager of ARRL fired and right-
 
-[00:28:18] Art Bell:  
-First time callers call area 702-727-1222
+[00:28:18] Unknown Speaker 1 (recording):  
+First-time callers call area 702-727-1222.
 
 [00:28:24] Wayne Green:  
 But he got him fired and essentially took over the league and in December of 1962, he held an emergency meeting of the board of directors on his yacht and said, "Look, we've got to do something. The membership in the league has not grown in 1962; it's dropped off, and we've got to do something. And we need to do something controversial so that we'll attract attention to the league and get people thinking about it. And they all sat around and said, 'Well, what should we do? What should we do?' And they discussed a number of things. And a fellow by the name of Tom McCann, K2CM, came up with the idea, 'Hey, let's change the license classes and frequencies a bit and go back to the way it was before World War II, where we had really just two classes of license, Class A and Class B, and so they said, "Yeah, hey, that's great." So, in the February 1963 issue of QST, the editorial said, "We've been looking at the situation in amateur radio, and we find that there's some very serious things wrong." They never said what they were, but we found some very serious things wrong. And as a result of that, what we're going to do is propose what we call incentive licensing, and with this, we're going to take away all of the voice frequencies from all except the highest classes of license, the Advanced and extra,
@@ -1801,7 +1804,13 @@ All right. Have you had any communication with God on any ham bands?
 No, not directly. But if you read any of the books, and there are many of them, about near-death experiences, you'll find that most of the people who have near-death experiences experience God, and they come back quite much more religious. But they come back not adhering to any of the commercial religions.
 
 [01:44:35] Art Bell:  
-There you are, west of the Rockies. You're on the air with Wayne Green. Hi. Do the wild thing at 702-727-1295. Well, I guess that was a comment. Wildcard line. You're on the air with Wayne Green. Hello.
+There you are, west of the Rockies. You're on the air with Wayne Green. Hi.
+
+[01:44:40] Unknown Speaker 1 (recording):  
+Do the wild thing at 702-727-1295.
+
+[01:44:45] Art Bell:  
+Well, I guess that was a comment. Wildcard line. You're on the air with Wayne Green. Hello.
 
 [01:44:50] Caller 14 (Ken):  
 Hi, Wayne. Ken here, up in Seattle.

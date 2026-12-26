@@ -3460,7 +3460,25 @@ You know, I wasn't going to say that part. All right, look, I've got to go.
 Okay, nice talking to you.
 
 [02:41:52] Art Bell:  
-Take care, Portland. I mean, KEX at eleven ninety. Come on, folks, fifty thousand watts. Fifty thousand watts. Now, KOMO’s fifty from Seattle, and I'm sure they pour right over Portland like a great blanket. But KEX, I mean, we're talking tooth filling stuff here. You could pick it up on a tooth filling. First time callers, area 702-727-1222. No, no, no! Oh, you made me hit the button, sir. Don't make me hit the button. Let's let's do it all over again. Your name, please.
+Take care, Portland. I mean, KEX at eleven ninety. Come on, folks, fifty thousand watts. Fifty thousand watts. Now, KOMO’s fifty from Seattle, and I'm sure they pour right over Portland like a great blanket. But KEX, I mean, we're talking tooth filling stuff here. You could pick it up on a tooth filling.
+
+[02:42:15] Unknown Speaker 1 (recording):  
+First-time callers, area 702-727-1222.
+
+[02:42:21] Art Bell:  
+No, no, no!
+
+[02:42:21] Caller 42 (Brent):  
+I'm sorry.
+
+[02:42:22] Art Bell:  
+Oh, you made me hit the button, sir. Don't make me hit the button.
+
+[02:42:26] Caller 42 (Brent):  
+I'm sorry.
+
+[02:42:26] Art Bell:  
+Let's let's do it all over again. Your name, please.
 
 [02:42:29] Caller 42 (Brent):  
 This is Brent from Kansas City, Missouri.

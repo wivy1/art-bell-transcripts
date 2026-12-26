@@ -2987,7 +2987,13 @@ A pie what?
 A pie cost.
 
 [03:10:06] Art Bell:  
-I don't know what that is. First time callers, area 702-727-1222. I still don't know what it is. Wildcard line, you're on the air. Hello.
+I don't know what that is.
+
+[03:10:09] Unknown Speaker 2 (recording):  
+First-time callers, area 702-727-1222.
+
+[03:10:16] Art Bell:  
+I still don't know what it is. Wildcard line, you're on the air. Hello.
 
 [03:10:19] Caller 30:  
 Radio Free America.

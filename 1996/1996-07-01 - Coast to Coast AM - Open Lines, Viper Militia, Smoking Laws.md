@@ -641,16 +641,7 @@ Right?
 You know, so it's not just. I think the Clinton situation, although I believe 100 that is a contributing factor. And really, you know, if I hate to say it, but the Republicans seem to have become a bunch of crybabies and poor sports over all this. I just really wish they'd get on with politics. You know.
 
 [00:58:48] Art Bell:  
-All right, sir, I agree with you. Crybabies. That's the same thing as saying crying wolf. Same thing. To some degree, there is validity to that charge. You just can't keep making allegations. I mean, there have been videotapes out there saying the president's dealing drugs, president is a murderer, these sorts of things. And I'll tell you something. I'm beginning to come to the point of view that these things are actually helping Nixon. They are Nixon, Clinton. There, there, there are so many of them, and they are so outrageous that when something really serious does come along, the American people just don't even pay attention. Files, FBI files, and White House.
-
-[00:59:32] Unknown Speaker 1:  
-Yeah,
-
-[00:59:33] Unknown Speaker 2:  
-You
-
-[00:59:34] Art Bell:  
-Know what's that? If you, if, if. So that's my take on it. I've been trying to figure it out for about a week now, and we'll roll over all this again probably in the next hour. In the meantime, love to have your thinking on it.
+All right, sir, I agree with you. Crybabies. That's the same thing as saying crying wolf. Same thing. To some degree, there is validity to that charge. You just can't keep making allegations. I mean, there have been videotapes out there saying the president's dealing drugs, president is a murderer, these sorts of things. And I'll tell you something. I'm beginning to come to the point of view that these things are actually helping Nixon. They are Nixon, Clinton. There, there, there are so many of them, and they are so outrageous that when something really serious does come along, the American people just don't even pay attention. Files? FBI files and White House? Eh. Yeah. You know, what's that? If you, if, if. So that's my take on it. I've been trying to figure it out for about a week now, and we'll roll over all this again probably in the next hour. In the meantime, love to have your thinking on it.
 
 [01:00:15] Art Bell:  
 East of the Rockies, you're on the air. Hello,
@@ -749,14 +740,11 @@ Yes.
 [01:04:17] Art Bell:  
 So I wouldn't say they never go against leftist groups. They do.
 
-[01:04:22] Unknown Speaker 3:  
-Yeah.
-
 [01:04:22] Caller 12:  
-Although they just did settle with them for I think it was $1.3 million for the- Yes,
+Yeah. Although they just did settle with them for I think it was $1.3 million for the-
 
 [01:04:27] Art Bell:  
-That that's correct. But I was simply responding to your statement that they never go after people on the left.
+Yes, that that's correct. But I was simply responding to your statement that they never go after people on the left.
 
 [01:04:33] Caller 12:  
 What I'm always saying is our media doesn't go after them as much as the right is doing.
@@ -999,13 +987,14 @@ Does not regenerate, does not progress, only degenerates. Now you could imagine 
 [01:17:53] Caller 16 (Carolyn):  
 Right.
 
+[01:17:55] Art Bell:  
+Is that-
+
+[01:17:55] Caller 16 (Carolyn):  
 I found that. I found that interesting.
 
-[01:17:58] Unknown Speaker 4:  
-Huh.
-
 [01:17:58] Art Bell:  
-It's as possible as anything else. Who knows?
+Uh-huh. It's as possible as anything else. Who knows?
 
 [01:18:03] Caller 16 (Carolyn):  
 Yeah.
@@ -1352,13 +1341,13 @@ I couldn't tell you. It was in the last few weeks.
 Oh, okay. All right, that was all I wanted to know.
 
 [01:40:50] Art Bell:  
-All right, have a good. First time callers, call area 702-727-1222.
+All right, have a good-
 
-[01:40:57] Unknown Speaker 5:  
-Have
+[01:40:51] Unknown Speaker 1 (recording):  
+First-time callers, call area 702-727-1222.
 
-[01:40:57] Unknown Speaker 6:  
-A.
+[01:40:57] Unknown Speaker 2:  
+Have a-
 
 [01:40:58] Art Bell:  
 East of the Rockies, you're on the air. Good morning.
@@ -1500,7 +1489,7 @@ I just think the mistrust of the government and
 [01:47:14] Art Bell:  
 Yeah, but I think that is a fire fed to some degree by talk radio. How about that? I'm Art Bell. We'll be right back.
 
-[01:48:14] Unknown Speaker 7:  
+[01:48:14] Unknown Speaker 3:  
 Oh.
 
 [01:49:18] Art Bell:  

@@ -196,11 +196,11 @@ Ah, just like a dinner in a microwave. That's good. All right. So then I would p
 [00:15:03] David Kagan:  
 Precisely, it will be patrolled. There will be warnings given out by the FAA on a an hourly basis. The and let's just talk a moment though, what's going to happen on the ground near the rectenna?
 
-[00:15:17] Unknown Speaker 1:  
-Now
+[00:15:17] Art Bell:  
+Mm-hmm.
 
 [00:15:18] David Kagan:  
-We said at 30 to 40,000 foot altitude, we've got 60 kilowatts per square meter. At the ground level, at the focal point of the rectenna, we've got 23 kilowatts per square meter.
+Now we said at 30 to 40,000 foot altitude, we've got 60 kilowatts per square meter. At the ground level, at the focal point of the rectenna, we've got 23 kilowatts per square meter.
 
 [00:15:32] Art Bell:  
 Wow.
@@ -916,7 +916,7 @@ Yes.
 [01:13:30] David Kagan:  
 At 4 p.m. 4 p.m. 4 o'clock in the afternoon.
 
-[01:13:35] Unknown Speaker 1:  
+[01:13:35] Art Bell:  
 Right.
 
 [01:13:35] David Kagan:  
@@ -1030,11 +1030,11 @@ Exactly.
 [01:20:49] David Kagan:  
 Right. They're planning on launching at least a hundred of them all at once over a test area where the ozone has been depleted. Now, Doomwatch, which is based on this project, the area that they choose release the gases is near Edwards Air Force Base, which is by Boron, California, where there is unfortunately a deterioration of the ozone layer above that region.
 
-[01:21:13] Unknown Speaker 2:  
-Now
+[01:21:13] Art Bell:  
+Mm-hmm.
 
 [01:21:13] David Kagan:  
-They can release in the book they release the jets over that area. Now, in reality, this project is very controversial because other researchers have calculated that there's a chance, a good one, that the release of these exotic gases could actually backfire and accelerate ozone depletion. This is what happens in Doom Watch. In Doom Watch, the KC-135 tanker jets are launched aloft. They released. discharge the exotic gases into the atmosphere above Boron, California, near Edwards. Everything seems to go pretty well for a few minutes, but then an uncontrollable chain reaction occurs that produces a lethal acid rain. The first victims in the book are an old man, three one-way children. They are caught in the lethal acid rain. They die very quickly. However, the crisis escalates to nightmarish proportions when this chain reaction spreads and begins boiling away the rest of the ozone above the United States during a period of violent activity on the sun. Now, as you know, as all of your listeners know, the ozone layer above us protects us from deadly ultraviolet and other radiations from the sun.
+Now they can release in the book they release the jets over that area. Now, in reality, this project is very controversial because other researchers have calculated that there's a chance, a good one, that the release of these exotic gases could actually backfire and accelerate ozone depletion. This is what happens in Doom Watch. In Doom Watch, the KC-135 tanker jets are launched aloft. They released. discharge the exotic gases into the atmosphere above Boron, California, near Edwards. Everything seems to go pretty well for a few minutes, but then an uncontrollable chain reaction occurs that produces a lethal acid rain. The first victims in the book are an old man, three one-way children. They are caught in the lethal acid rain. They die very quickly. However, the crisis escalates to nightmarish proportions when this chain reaction spreads and begins boiling away the rest of the ozone above the United States during a period of violent activity on the sun. Now, as you know, as all of your listeners know, the ozone layer above us protects us from deadly ultraviolet and other radiations from the sun.
 
 [01:22:43] Art Bell:  
 All right, hold it right there. We'll pick it up and go to the phones in this next hour. My guest is David Kagan. He wrote Sunstroke. It'll be a movie shortly. His next book is Doom Watch. And we'll be right back.
@@ -1214,12 +1214,15 @@ Right?
 Which is a tremendous amount of power. It will be generated in space and beamed to Earth for their own purposes.
 
 [01:38:36] Art Bell:  
-See now, now, now, there's a difference. I can see, for example, that they could transfer by microwave energy with very little loss in space or from point to point in space.
+See now, now, now, there's a difference. I can see, for example, that they could transfer by microwave energy with very little loss in space or from point to point
 
 [01:38:46] David Kagan:  
 Yes.
 
-[01:38:47] Unknown Speaker 3:  
+[01:38:46] Art Bell:  
+In space.
+
+[01:38:47] David Kagan:  
 Yes.
 
 [01:38:47] Art Bell:  
@@ -1285,7 +1288,7 @@ Sure. Besides atmospheric reentries of satellites and of certain spacecraft comp
 [01:43:44] Art Bell:  
 Oh, that's great to hear, David. Stand by. David Kagan, author of Sunstroke and soon Doom Watch, is my guest, and he will return.
 
-[01:44:11] Unknown Speaker 4:  
+[01:44:11] Unknown Speaker 1:  
 Kagan.
 
 [01:45:47] Art Bell:  
@@ -2288,7 +2291,13 @@ I drool about her a lot on the radio and
 Well you can't be everywhere at once.
 
 [02:46:43] Art Bell:  
-Well, I could have been there if she'd been there. I guarantee you, I'd have found a way to be there. So anyway, thank you very much for the call, sir. And I don't know that I would put that on into the category of breaking news. It would have been heartbreaking news. Would have been in the category of heartbreaking news. On the first first time callers call area 702-727-1222. No no no no no no no no.
+Well, I could have been there if she'd been there. I guarantee you, I'd have found a way to be there. So anyway, thank you very much for the call, sir. And I don't know that I would put that on into the category of breaking news. It would have been heartbreaking news. Would have been in the category of heartbreaking news. On the first t-
+
+[02:47:05] Unknown Speaker 2 (recording):  
+First-time callers call area 702-727-1222.
+
+[02:47:10] Art Bell:  
+No no no no no no no no.
 
 [02:47:12] Caller 18 (Russell):  
 Say again.

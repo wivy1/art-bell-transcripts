@@ -748,7 +748,7 @@ Sure.
 [00:55:38] Steven Schiff:  
 And is it possible that that either all these vehicles coming at the building at one time, or the ensuing panic? I'm trying to picture what it must have been like inside the building, even if some members inside fired shots at the first vehicle. I think that's a possibility. It doesn't mean everybody inside was armed and ready to start shooting.
 
-[00:56:01] Unknown Speaker 1:  
+[00:56:01] Art Bell:  
 Right.
 
 [00:56:02] Steven Schiff:  
@@ -895,7 +895,13 @@ Well, maybe we could think of the news media as the engine.
 Well, I think that helps promote the idea that there are only two views. One is from the Clinton administration, and one is from militias, and I suspect that we all have individual views; they just aren't always put on the put on national morning, you know, news programs for everyone to see. So I think this image is created, which could lead to what you suggest.
 
 [01:11:30] Art Bell:  
-Yes, I'm afraid of that. All right, let's go to the phones. I promise they'll lynch me if I don't do it. West of the Rockies, you're on the air with Congress. First time callers, area 702-727-1222. Okay, John, we're gonna have to. We don't allow last names on the air, so I took that out. Let's begin again. This is John from Seattle.
+Yes, I'm afraid of that. All right, let's go to the phones. I promise they'll lynch me if I don't do it. West of the Rockies, you're on the air with Congress-
+
+[01:11:36] Unknown Speaker 1 (recording):  
+First-time callers, area 702-727-1222.
+
+[01:11:42] Art Bell:  
+Okay, John, we're gonna have to- We don't allow last names on the air, so I took that out. Let's begin again. This is John from Seattle.
 
 [01:11:50] Caller 1 (John):  
 Question for Mr. Zeliff, then.
@@ -1253,13 +1259,10 @@ Yes.
 Yes, I'm calling to say that your format is getting too plain. In my region, I don't get the your after night. You know your other show, and you don't talk more about adverse things like aliens and stuff like that. You're getting too political, like Rush Limbaugh.
 
 [01:55:10] Art Bell:  
-Well, it's a different thing every night, sir. And
-
-[01:55:13] Unknown Speaker 2:  
-Well,
+Well, it's a different thing every night, sir. And-
 
 [01:55:13] Caller 7:  
-I know I listen every night.
+Well, I know. I listen every night.
 
 [01:55:14] Art Bell:  
 Well, then you heard me. Didn't you hear me do an hour with Congressman Schiff on Roswell this morning?
@@ -1395,7 +1398,7 @@ Yes, ma'am.
 [01:59:17] Caller 9 (Susan):  
 Oh, want to talk about The Celestine Prophecy? Talking about things and coincidental things. That's a little more than a gut feeling. Just, just real quick here too. How, how is your cat doing? Is he adjusting any better?
 
-[01:59:30] Unknown Speaker 3:  
+[01:59:30] Art Bell:  
 Oh.
 
 [01:59:31] Caller 9 (Susan):  
@@ -1712,16 +1715,13 @@ That's right.
 So that's why the government strategy was logical. They figured that most people would run for clear air, and that's why they knocked holes in that building so there would be wide openings so people could escape and not die.
 
 [02:16:29] Caller 14 (Peter):  
-It is.
+It is evident to me, Doc Democrat,
 
 [02:16:29] Caller 13 (Doc Democrat):  
-So-
-
-[02:16:29] Unknown Speaker 4:  
-To you people.
+So, see, you people just- You people are so anti-Clinton.
 
 [02:16:30] Caller 14 (Peter):  
-You people are a closet Nazi, just like my kindred. A closet Nazi. Thank you very much, Art Bell. I cannot stomach this son of a bitch any longer.
+That you really are a closet Nazi, just like my kindred. A closet Nazi. Thank you very much, Art Bell. I cannot stomach this son of a bitch any longer.
 
 [02:16:40] Art Bell:  
 All right. Well, I guess that ends the debate there. Well, I guess that could be expected. I wonder if that's a preview of what we're going to get a little later today on Capitol Hill, maybe without some of the epithets. We'll have to wait and see.
@@ -2883,10 +2883,7 @@ Hello. Where are you?
 This is Mike. I'm calling from St. Louis.
 
 [03:23:11] Art Bell:  
-Yes, Mike.
-
-[03:23:11] Unknown Speaker 5:  
-Huh.
+Yes, Mike. Uh-huh.
 
 [03:23:12] Caller 35 (Mike):  
 Yeah, I've listened to you for a couple of years. First time I've ever called. I just can't believe nobody's ever heard of CS gas. It's not tear gas. It's like comparing CS and tear gas is like comparing a BB gun to a .45.

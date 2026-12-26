@@ -1005,10 +1005,16 @@ Well, there was a comet in 1811, and it was supposed to be recorded to be about 
 I'm sorry, I'm ignorant of that, sir.
 
 [01:37:35] Art Bell:  
-Well, that I would be. I don't see how anybody could call that. Well, I guess it could be a comet. I suppose if something was in a rogue, returning orbit, it would be called a comet, no matter its size. But a million miles. Oh my. West, first time callers, call area 702-727-1222. Hold it, hold it.
+Well, that I would be. I don't see how anybody could call that. Well, I guess it could be a comet. I suppose if something was in a rogue, returning orbit, it would be called a comet, no matter its size. But a million miles. Oh my. West-
+
+[01:37:49] Unknown Speaker 2 (recording):  
+First-time callers, call area 702-727-1222.
+
+[01:37:54] Art Bell:  
+Hold it, hold it.
 
 [01:37:55] Caller 12 (Gregory):  
-Okay.
+Oh, okay.
 
 [01:37:56] Art Bell:  
 We are not allowed to put last names on the air. It is but one rule that we must follow. So let's just have you give your first name only.

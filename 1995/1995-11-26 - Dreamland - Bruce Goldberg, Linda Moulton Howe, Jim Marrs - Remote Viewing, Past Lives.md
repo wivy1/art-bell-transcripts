@@ -884,7 +884,7 @@ This is a physical science. Quantum physics is a proven hard science. Yes, just 
 [01:13:44] Art Bell:  
 Yes, but I was relating the possibility false memory syndrome into it or the injection. We're going to have to hold this until we get back. It's very interesting path to follow, as a matter of fact. Doctor Bruce Goldberg is my guest, and I presume most of you, except the ladies, call attention. You don't like him. We'll be back in a moment with Dreamland. I'm Art Bell. Stay right there.
 
-[01:14:08] Unknown Speaker 1:  
+[01:14:08] Unknown Speaker 1 (recording):  
 Radio that makes a difference. Talk radio.
 
 [01:14:23] Ross Mitchell (recording):  
@@ -953,8 +953,8 @@ Right.
 [01:20:34] Bruce Goldberg:  
 And the producer of the show, very nice gentleman, really really knew this field and knew my career very well. He read Past Lives, Future Lives in detail because he was quoting line and verse, and he told me that he was associated with the Association of Past Life Research and Therapy, of which Chet Snow was an officer in. Think he was former president. And he said, "Did you know that we were going to have Chet Snow on a show, but we had you instead?" And I said, "Well, that's fine. You know, it didn't matter, but Chet Snow was in Paris at the time." And he said that, "Well, the reason why we didn't want to have him on is because of his credentials." And I said, "What do you mean?"
 
-[01:21:05] Art Bell:  
-First time callers, call area 702-727-1222.
+[01:21:05] Unknown Speaker 2 (recording):  
+First-time callers, call area 702-727-1222.
 
 [01:21:10] Bruce Goldberg:  
 And I checked it out because you know the producer's nice man, but I want to make sure.
@@ -1123,10 +1123,10 @@ Have you heard anything about the recent chamber that they discovered underneath
 [01:33:37] Art Bell:  
 I've heard a great deal about it. All right, thank you very much. Yes, I have heard, and I heard that there was a portion of the chamber that was damaged in the recent earthquake in Egypt, by the way, that one. There's no argument about the reporting on that one. Actually, the earthquake was in Israel and damaged a portion of a chamber in Egypt. That much I know. Back in a moment from an area near what's called Dreamland, Area 51. This is Dreamland.
 
-[01:34:15] Unknown Speaker 2:  
+[01:34:15] Unknown Speaker 3:  
 The coast a with our step
 
-[01:34:17] Unknown Speaker 3:  
+[01:34:17] Unknown Speaker 4:  
 And Art Bell.
 
 [01:34:19] Art Bell:  
@@ -1257,7 +1257,7 @@ Well. Also, don't forget, social sciences as in behavioral sciences are really n
 [01:46:33] Art Bell:  
 All right, doctor. Hold on, we'll be right back to you. Doctor Bruce Goldberg is my guest.
 
-[01:46:38] Unknown Speaker 4:  
+[01:46:38] Unknown Speaker 5:  
 We are-
 
 [01:46:38] Art Bell:  
