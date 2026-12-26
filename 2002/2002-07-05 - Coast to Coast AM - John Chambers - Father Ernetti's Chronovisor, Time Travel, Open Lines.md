@@ -1651,7 +1651,7 @@ No.
 It was an attempt to make a U.S. ship invisible. That's right. Now the effects, however, may in fact involve time travel. No question about that. But
 
 [01:59:22] Caller 15 (Robert):  
-Everything was based on the work of Tesla. You're talking about frequency and laser light, where the speeds have to. What you are talking about is energy that is required. That is phenomenal because the speed, the speed that you have to go at light is incredible. Light has to reach startling speeds and frequencies.
+Everything was based on the work of Tesla. You're talking about frequency and laser light, where the speeds have to. What you are talking about is energy that is required. That is phenomenal because the speed that you have to go at light is incredible. Light has to reach startling speeds and frequencies.
 
 [01:59:42] Art Bell:  
 You're claiming you've worked on one of these machines.

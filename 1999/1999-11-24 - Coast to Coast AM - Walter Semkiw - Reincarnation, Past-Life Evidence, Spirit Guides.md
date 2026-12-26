@@ -500,7 +500,7 @@ No,
 I was going to say, don't get anywhere near me.
 
 [00:38:46] Caller 5 (Roger):  
-Yeah, I'm telling you. But as I'm telling my friends about this, my wife, my wife has a couple paper out she does in the morning. Okay, that she took over for the kids. That now they got uninterested, and so she took them over. And I'm talking to my friends about this thing that's happened, and I'm like, "Yeah, what do you think the odds are of that?" Blah blah. And my wife says, "You got to be kidding me!" And I was like, "No, why?" She goes, "It happens to me in the temple and the paper out all the time in town. The regular street lights in our small town of Chillicothe, population six thousand. Perhaps
+Yeah, I'm telling you. But as I'm telling my friends about this, my wife has a couple paper out she does in the morning. Okay, that she took over for the kids. That now they got uninterested, and so she took them over. And I'm talking to my friends about this thing that's happened, and I'm like, "Yeah, what do you think the odds are of that?" Blah blah. And my wife says, "You got to be kidding me!" And I was like, "No, why?" She goes, "It happens to me in the temple and the paper out all the time in town. The regular street lights in our small town of Chillicothe, population six thousand. Perhaps
 
 [00:39:26] Art Bell:  
 It's in the blood.

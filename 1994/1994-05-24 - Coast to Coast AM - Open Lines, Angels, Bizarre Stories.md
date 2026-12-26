@@ -3291,7 +3291,7 @@ Well, it was nevertheless a freaky call.
 Yeah, it sure was, and that's actually what prompted me because I feel like this man is in some trouble if he's taking advice from that kind of spirits. The second thing is, people don't become angels, and I know that one of the things that you talked about at the beginning of the show, when I was listening, was that little girl in that show who had been visited periodically by what she thought were angels.
 
 [02:56:19] Art Bell:  
-That's right, and if you remember at the end, her mom, her mom identified for the little girl a name, the aunt or the grandmother, I forget. And the little girl said, "Well, how did you know?"
+That's right, and if you remember at the end, her mom identified for the little girl a name, the aunt or the grandmother, I forget. And the little girl said, "Well, how did you know?"
 
 [02:56:30] Caller 37 (Al):  
 Yeah, and I can't explain that entirely, but I do know that people do not become angels. The angelic beings were all created before the beginning of the world, and...

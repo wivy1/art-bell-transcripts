@@ -473,7 +473,7 @@ That's what I thought. I had a feeling.
 Gabriel's a cross between the angel of death, the messenger of God, the bringer of truth. I kind of like to be all those things in one.
 
 [00:49:17] Art Bell:  
-So you think, yeah, yeah. So it's really an accurate- an accurate description of you.
+So you think, yeah, yeah. So it's really an accurate description of you.
 
 [00:49:23] Gabriel:  
 Mm-hmm. I got to tell you, I am a true fan of yours.

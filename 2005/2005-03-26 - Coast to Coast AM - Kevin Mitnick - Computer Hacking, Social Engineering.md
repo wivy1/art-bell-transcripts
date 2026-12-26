@@ -1055,7 +1055,7 @@ Little notes, property of premier security, right? So listen to this. Imagine yo
 Yeah.
 
 [01:24:58] Kevin Mitnick:  
-What are the chances that somebody you know, you know, that was in the elevator or whomever is going to take that back to their computer and just do a quick check? What do their bosses make? What do their colleagues make? They put in the CD. It comes up with like an Excel, an Excel document. They click on it, and nothing happens. It says it's corrupted or whatever.
+What are the chances that somebody you know, you know, that was in the elevator or whomever is going to take that back to their computer and just do a quick check? What do their bosses make? What do their colleagues make? They put in the CD. It comes up with like an Excel document. They click on it, and nothing happens. It says it's corrupted or whatever.
 
 [01:25:20] Art Bell:  
 They forget it.

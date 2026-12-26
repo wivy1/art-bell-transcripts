@@ -1934,7 +1934,7 @@ There are no ongoing contacts except with regard to generally CIA. CIA likes to 
 Non-trivial. CIA is non-trivial.
 
 [02:31:26] Edward A. Dames:  
-Yes, but what's with army and navy and Air Force intelligence officers, the break the break is clean. You just, I mean, you're not free to discuss operational intelligence. Of course, highly classified things, our nation's systems, and the higher the clearance that you have, the more serious it becomes if you do breach
+Yes, but what's with army and navy and Air Force intelligence officers, the break is clean. You just, I mean, you're not free to discuss operational intelligence. Of course, highly classified things, our nation's systems, and the higher the clearance that you have, the more serious it becomes if you do breach
 
 [02:31:48] Art Bell:  
 That. All right, you folks read between the lines, and we'll leave that subject. Listen, Ed, I've been interviewing Joyce Riley now for I don't know years too, and she is a nurse, and she has been crusading for those Gulf War vets who are claiming that some sort of biological agent was used on them, and they're getting sick in mass. The government's dragging its feet, as it always does. The question is what kind of biological weapons or no? Let's even back up from that. Were there biological agents used against American servicemen during Desert Storm?

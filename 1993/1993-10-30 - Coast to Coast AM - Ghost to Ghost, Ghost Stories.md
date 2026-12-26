@@ -535,7 +535,7 @@ I was in the United States Marine Corps, and I was a sniper, and I was state. I 
 All right, let's. If you don't mind, I want to be sure I understand. You were part of the invasion force. You were a sniper. You were in Grenada.
 
 [00:52:20] Caller 9:  
-Yeah, my job my job was to make sure nobody none of the Cubans got into the students at the university.
+Yeah, my job was to make sure nobody none of the Cubans got into the students at the university.
 
 [00:52:28] Art Bell:  
 Uh huh. And so you were stationed there, and you were just going to take them out if you had to.

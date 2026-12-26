@@ -1489,7 +1489,7 @@ I believe it's going to happen.
 Okay, let's put that in one hand, and then on the other hand, let's talk about the Middle East for a second, because in May, it's my understanding we argue about the dates a little and may have them wrong, but in May, early May, sometime, Yasser Arafat is going to say the Palestinians are now an independent state. Moreover, Jerusalem is their capital. When they say that, all hell's going to break loose.
 
 [01:48:59] Dannion Brinkley:  
-Well, it'll wait till May 13th. See, May 13th, because of when Netanyahu's government collapsed over the Wye - the Wye peace agreement. Okay, then they have to. Then what's got to happen? They have to re-elect a new president.
+Well, it'll wait till May 13th. See, May 13th, because of when Netanyahu's government collapsed over the Wye peace agreement. Okay, then they have to. Then what's got to happen? They have to re-elect a new president.
 
 [01:49:19] Art Bell:  
 Right.

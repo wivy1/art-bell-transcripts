@@ -409,7 +409,7 @@ Jeanette.
 Jeanette. Okay.
 
 [00:39:51] Caller 7 (Jeanette):  
-I was wondering, my brother, my brother listens to your show a lot, and he mentioned something about a Native American guy.
+I was wondering, my brother listens to your show a lot, and he mentioned something about a Native American guy.
 
 [00:39:58] Art Bell:  
 Yes.

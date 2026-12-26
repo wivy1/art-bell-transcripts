@@ -263,7 +263,7 @@ No, definitely not. The ones that we have encountered have all been of a positiv
 So, so positive are that they're like members of people's families. When we go in to investigate something, we have been asked right off if we're there to exorcise because they don't want the entity disturbed. They want it left alone.
 
 [00:21:24] Art Bell:  
-That's interesting. I first of all, I don't even understand the concept of a happy ghost. The way, the way my idea of the spirit world is structured, generally when ghosts have appeared, it has been because of some trauma. Somebody has been murdered. Somebody has died prematurely. Somebody has died with everlasting love, very strong love at a very important moment. In other words, spirit seem to be trapped on Earth, not for happy reasons. So, what then are you dealing with?
+That's interesting. I first of all, I don't even understand the concept of a happy ghost. The way my idea of the spirit world is structured, generally when ghosts have appeared, it has been because of some trauma. Somebody has been murdered. Somebody has died prematurely. Somebody has died with everlasting love, very strong love at a very important moment. In other words, spirit seem to be trapped on Earth, not for happy reasons. So, what then are you dealing with?
 
 [00:22:01] Dave Oester:  
 Well, I think those the ghosts that you're talking about that are trapped here, they may not be happy in that sense, but they are not angry ghosts. They are, they are lost, confused, have unresolved issues that they're attempting to resolve, and in the process, they enjoy pranks.

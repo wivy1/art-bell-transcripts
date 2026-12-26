@@ -2138,7 +2138,7 @@ Well, I think it's a little bit of both. I think it's a little bit of both. I th
 I know. I live in a state like that. Remember Nevada. Remember the screw Nevada bill. This is simply the screw Utah signature.
 
 [02:01:11] Caller 7 (Charlie):  
-Ah, so well, the thing, the thing of it is, is that that's a negative to our system. So you know, these people who are crying for the end of the Electoral College, that is a major thorn right there. Unfortunately, we're going to be stuck with this old worn-out thing until we have another election where somebody gets the majority of the popular vote and loses in the electoral college.
+Ah, so well, the thing of it is, is that that's a negative to our system. So you know, these people who are crying for the end of the Electoral College, that is a major thorn right there. Unfortunately, we're going to be stuck with this old worn-out thing until we have another election where somebody gets the majority of the popular vote and loses in the electoral college.
 
 [02:01:32] Art Bell:  
 I thought you were talking about the president there.

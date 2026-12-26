@@ -495,7 +495,7 @@ Well, he was right, of course, but it didn't have to be the dream. He could have
 I also take it, by the way, that somebody who could consistently pass a lie detector test and lie successfully could have a session with Dr. Goldberg and come away having fooled you.
 
 [00:51:19] Bruce Goldberg:  
-Well, you know something. I've thought of that myself. And a pathological- a pathological liar, or maybe a paranoid schizophrenic, who's very good at that.
+Well, you know something. I've thought of that myself. And a pathological liar, or maybe a paranoid schizophrenic, who's very good at that.
 
 [00:51:25] Art Bell:  
 Yes.

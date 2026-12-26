@@ -34,7 +34,7 @@ Wouldn't work. First,
 Would wouldn't work.
 
 [00:17:46] Art Bell:  
-Wouldn't work. And the reason the reason is that you are wishing to read the reversed speech of the person who gave the address and judge their truthfulness or untruthfulness, lack of it, and the only way you can do that is by that specific person. Different people reading it would give different results.
+Wouldn't work. And the reason is that you are wishing to read the reversed speech of the person who gave the address and judge their truthfulness or untruthfulness, lack of it, and the only way you can do that is by that specific person. Different people reading it would give different results.
 
 [00:18:12] Caller 1:  
 Okay. And I heard him the other night where he gave the where he taped the debate. Is he going to tape the president when he accepts his speech? See how that sounds.

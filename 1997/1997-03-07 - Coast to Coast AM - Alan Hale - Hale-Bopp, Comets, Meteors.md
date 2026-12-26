@@ -1501,7 +1501,7 @@ All right. Overblow that too much. As far as a previous return of Hale-Bopp, yes
 And we don't have the name of the guy who might have seen it the last time it was around.
 
 [01:45:35] Alan Hale:  
-And we and the tradition, the tradition of naming comets for the discoverers goes back two centuries, not millennia.
+And we and the tradition of naming comets for the discoverers goes back two centuries, not millennia.
 
 [01:45:42] Art Bell:  
 Yes.

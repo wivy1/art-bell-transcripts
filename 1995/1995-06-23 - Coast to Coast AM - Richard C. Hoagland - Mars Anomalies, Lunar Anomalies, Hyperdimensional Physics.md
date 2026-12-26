@@ -518,7 +518,7 @@ The- when- well, what was the one when Martians invade with Gene, Gene Barry? Re
 With the- Are you talking about the one with the robot?
 
 [00:35:07] Richard C. Hoagland:  
-Yeah, well, the big the big robot.
+Yeah, well, the big robot.
 
 [00:35:08] Art Bell:  
 Yeah.

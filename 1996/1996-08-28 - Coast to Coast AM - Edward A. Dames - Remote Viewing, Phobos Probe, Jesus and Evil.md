@@ -83,7 +83,7 @@ And by protocols, I mean that the discovery availed itself of the natural proces
 Mm And the military used it for how many years?
 
 [00:05:00] Edward A. Dames:  
-It was used. The team, the team existed from 1977 in the army to 1986 as an army team, and then from 86. about eighty nine as a Defense Intelligence Agency team, and then the CIA took the remnants of the team and researched with it. They did not use it for operations.
+It was used. The team existed from 1977 in the army to 1986 as an army team, and then from 86. about eighty nine as a Defense Intelligence Agency team, and then the CIA took the remnants of the team and researched with it. They did not use it for operations.
 
 [00:05:30] Art Bell:  
 Okay, and until recently, nobody in America knew that all of that had been going on. All the news is fairly recent about remote viewing that they did in fact do it. They seem to suggest they are ending the program, but to me, if the program worked, I would rather imagine that right now, secretly, it would still be going on. What do you imagine?

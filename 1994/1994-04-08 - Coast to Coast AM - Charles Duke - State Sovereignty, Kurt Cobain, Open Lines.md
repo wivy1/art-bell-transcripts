@@ -2020,7 +2020,7 @@ That would be a pretty good reason, I would think.
 Well, I wouldn't. I mean, life goes on with a school lesser than Yale or Princeton or something.
 
 [02:24:28] Caller 28 (George):  
-Yeah, that's true. But you know, if you get your heart set on one of the two the two biggies, you know, they're the two biggies for law.
+Yeah, that's true. But you know, if you get your heart set on one of the two biggies, you know, they're the two biggies for law.
 
 [02:24:33] Art Bell:  
 Yeah.

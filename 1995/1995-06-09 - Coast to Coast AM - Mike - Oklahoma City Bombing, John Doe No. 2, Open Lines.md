@@ -2344,7 +2344,7 @@ Yeah.
 I've always wondered why would he bomb a building in Oklahoma if he was retaliating against something to do with Branch Davidian, it seems like Dallas might be it more.
 
 [02:40:54] Art Bell:  
-Well, and you know what I would say, you know, and I'm really out on a speculative edge here, but it may well have something to do with the Branch Davidian business. In other words, that day may have been picked if there was a conspiracy. There it is, the word between the accused McVeigh and this person they seem to have ided as John Doe number two, and even then John, and wait a minute, and even then John Doe number three. Then what one can easily begin to imagine is an American Iraqi connection. I'm saying this; they're not one in which similar goals were pursued, and the date the date may have been the choice of the American side of the alleged conspiracy.
+Well, and you know what I would say, you know, and I'm really out on a speculative edge here, but it may well have something to do with the Branch Davidian business. In other words, that day may have been picked if there was a conspiracy. There it is, the word between the accused McVeigh and this person they seem to have ided as John Doe number two, and even then John, and wait a minute, and even then John Doe number three. Then what one can easily begin to imagine is an American Iraqi connection. I'm saying this; they're not one in which similar goals were pursued, and the date may have been the choice of the American side of the alleged conspiracy.
 
 [02:41:54] Caller 27 (Steve):  
 Well, I don't know about that, but if the guy here does live in Oklahoma, that would at least explain partially why it took place here, which is something that I was wondering.
@@ -3060,7 +3060,7 @@ Oh, yes, indeed.
 I think it's a shame in this age of fast communications that we still let these two political clubs get together and pick for us Tweedledee and Tweedledum to vote for, and in addition, let Tweedledee and Tweedledum tell us who we're going to get for vice president. When, in the Constitution, I believe if you look very closely, you'll see that we are entitled to vote for the president and the vice president.
 
 [03:15:52] Art Bell:  
-Well, you are. I mean, you know, I mean, the parties, the parties nominate them, and through the party process, and frequently by choice of the candidate, the- you know, they submit the name for vice president. He goes through the nomination process just like the presidential candidate does.
+Well, you are. I mean, you know, I mean, the parties nominate them, and through the party process, and frequently by choice of the candidate, the- you know, they submit the name for vice president. He goes through the nomination process just like the presidential candidate does.
 
 [03:16:10] Caller 39 (Luke):  
 Oh, yes, I understand that, but I think we should have nationwide primaries, and where each state - if you win a state, you get one vote - so that they don't have to campaign in five or five to seven major states' population centers to get elected because then they're the president of New York, Texas, California, and the other populous states, Illinois, whatever they are. But if we had a method for electing our president, vice president that would be a popular vote, no Electoral College, I think that we'd be a lot better off rather than let two clubs get together.

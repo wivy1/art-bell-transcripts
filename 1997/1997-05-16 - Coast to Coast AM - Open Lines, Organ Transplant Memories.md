@@ -1446,7 +1446,7 @@ All right,
 Thanks a lot.
 
 [01:29:01] Art Bell:  
-Thank you. And by the way, my book, my book is going to be physically available to be shipped again. This coming Tuesday, next Tuesday. I heard from my publisher today, and the second printing, the first batch of the second printing, finally is going to be here on Tuesday. So I suppose if you want an autographed copy, this is still the first edition, the second printing of the first edition. If you want an autographed copy of The Quickening before the second edition is gone, you could call now, anticipating they will be physically shipping your book out Tuesday. The number to call, are you ready? Is 1-800-864-7991. That's 1-800-864-7991. It is called The Quickening. And if you if you call an order between now and Monday, it will ship out on Tuesday morning. Name of that tune, East of the Rockies. You're on the air. Hi,
+Thank you. And by the way, my book is going to be physically available to be shipped again. This coming Tuesday, next Tuesday. I heard from my publisher today, and the second printing, the first batch of the second printing, finally is going to be here on Tuesday. So I suppose if you want an autographed copy, this is still the first edition, the second printing of the first edition. If you want an autographed copy of The Quickening before the second edition is gone, you could call now, anticipating they will be physically shipping your book out Tuesday. The number to call, are you ready? Is 1-800-864-7991. That's 1-800-864-7991. It is called The Quickening. And if you if you call an order between now and Monday, it will ship out on Tuesday morning. Name of that tune, East of the Rockies. You're on the air. Hi,
 
 [01:30:26] Caller 19:  
 Art.

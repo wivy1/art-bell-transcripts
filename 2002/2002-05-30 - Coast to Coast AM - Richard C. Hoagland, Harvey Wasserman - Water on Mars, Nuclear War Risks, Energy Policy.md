@@ -1899,7 +1899,7 @@ Why? I mean, it doesn't really matter what energy you use. You can make the fuel
 Well, yes and no. Well, yes. Most of yes. The fuel cells are pretty much designed for a fuel where the hydrogen is pretty easily liberated and the carbon and it's a methane. It's going to start with methane.
 
 [01:59:07] Art Bell:  
-By the way, the vote the vote is down on ANWR, isn't it?
+By the way, the vote is down on ANWR, isn't it?
 
 [01:59:11] Harvey Wasserman:  
 So far, I mean, yeah. So far, we've held our ground on ANWR, but you know I love how. By the way, I love how the Bushes suddenly have bought all these big oil leases off of Florida. You know, here they're telling us we need the oil, we need the fuel, but when it comes to protecting Jeb Bush's backyard, suddenly the money is found to buy up these leases to keep the fossil fuels in the ground. Now I'm all favor- in favor of that, but there's a little bit of hypocrisy here. You know, we can drill in ANWR, but we're not going to touch Jeb Bush's backyard because it might cost him the governorship. I like that. Maybe I wish there was a Bush. Maybe Neil Bush, if he would move to Alaska, you know, would maybe we could save ANWR there that way.

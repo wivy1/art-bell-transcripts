@@ -2752,7 +2752,7 @@ Well, the first problem is you're running on an assumption that all the right wi
 I didn't say that. I said that anybody votes anybody votes for the right is either rich or dumb.
 
 [02:30:24] Caller 33 (Ben):  
-The problem the problem with you is is that you believe that the government, big daddy, will take care of everybody, which it can't possibly do. The millions of people that you have in these United States, big government cannot individually take a single person and work out all their problems. It's just impossible.
+The problem with you is is that you believe that the government, big daddy, will take care of everybody, which it can't possibly do. The millions of people that you have in these United States, big government cannot individually take a single person and work out all their problems. It's just impossible.
 
 [02:30:40] Caller 32 (Socialist from Kansas City):  
 I'll tell you, I don't know about this big daddy stuff, but I know that right after the depression, there was extreme, terrible poverty, and the only way to help these people, the old, the sick, and the weak, and the ordinary, was for government to step in. Well, capitalism sure wasn't going to do it. The thing that pulled us out of the depression was war.

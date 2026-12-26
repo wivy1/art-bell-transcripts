@@ -698,7 +698,7 @@ I don't think they have any problem with keeping keeping this a secret.
 [01:04:00] Art Bell:  
 And even as you point out, when it's openly known, they don't admit it. I lived for many years on the island of Okinawa, out in the Pacific, and every single day and night, many times, KC-135 tankers would take off and refuel B-52s that were en route to Vietnam.
 
-Now, every day, the Okinawan, the Okinawan press, the television stations would go out and they would actually film the 135s taking off, and they would go on the air with it the next day. This went on for years, and they would get a military spokesman who, while he was denying it, saying absolutely not, they're not on the island, the video of the 135 taking off would be on the screen.
+Now, every day, the Okinawan press, the television stations would go out and they would actually film the 135s taking off, and they would go on the air with it the next day. This went on for years, and they would get a military spokesman who, while he was denying it, saying absolutely not, they're not on the island, the video of the 135 taking off would be on the screen.
 
 [01:04:51] Marc Davenport:  
 Yes, that's the standard procedure. That's the way governments work. That's the way military works. And anyone who's ever been involved in any intelligence agency will tell you that that's one of the first lessons that they learn is that if you deny things often enough, people will believe the denial, and that's the objective.

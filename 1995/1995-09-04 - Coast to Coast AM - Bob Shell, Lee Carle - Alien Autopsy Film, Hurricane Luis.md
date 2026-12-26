@@ -951,7 +951,7 @@ Yeah. Debris, wreckage, whatever. When, when, when the thing came down, first of
 Oh, stop there. The very large wound on the leg, which was the only very serious wound that I've discerned, and they talked about in Fox. They said that that might have been some sort of a missile or projectile or something that would produce that kind of wound. So that would be consistent then with perhaps having shot it down.
 
 [00:55:41] Bob Shell:  
-Well, the wound, the wound appears to be from the creature standing too close to an explosion of some sort. The wound goes all the way through the leg. It's a penetrating wound. There's an entry wound about three inches long and about two and a half inches tall on the outer side of the leg. Then there's this enormous chunk of flesh torn out from the inner side of the leg, which suggests an exit wound, possibly a shrapnel piece from an explosion caused this wound.
+Well, the wound appears to be from the creature standing too close to an explosion of some sort. The wound goes all the way through the leg. It's a penetrating wound. There's an entry wound about three inches long and about two and a half inches tall on the outer side of the leg. Then there's this enormous chunk of flesh torn out from the inner side of the leg, which suggests an exit wound, possibly a shrapnel piece from an explosion caused this wound.
 
 [00:56:11] Art Bell:  
 So we may have shot the damn thing down.

@@ -1068,7 +1068,7 @@ Okay. Well, I hope that doesn't happen. Yours is prediction number seventy-seven
 All right. Have a good day.
 
 [01:13:26] Art Bell:  
-Okay, Bosco. Thank you very much for the call, major oil tanker leak in Pacific. You know, we've got to get going with energy, some sort of alternative energy, because as we continue to pump oil in pipelines and carry it in tankers, the inevitable the inevitable will continue to occur. West of the Rockies, again in Alaska, Frenchie. Hello.
+Okay, Bosco. Thank you very much for the call, major oil tanker leak in Pacific. You know, we've got to get going with energy, some sort of alternative energy, because as we continue to pump oil in pipelines and carry it in tankers, the inevitable will continue to occur. West of the Rockies, again in Alaska, Frenchie. Hello.
 
 [01:13:55] Caller 26 (Frenchie):  
 How you doing, Art?

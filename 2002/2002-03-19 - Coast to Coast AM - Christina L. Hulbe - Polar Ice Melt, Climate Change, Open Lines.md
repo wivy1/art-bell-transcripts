@@ -1293,7 +1293,7 @@ Finally, huh?
 Yeah, but I, I, you know, it's a possibility. I, I mean, I, you know, I don't want to, you know, you know, shake anybody up, but I mean, hopefully, you know, the ocean will be able to contain something like that. But
 
 [02:14:08] Art Bell:  
-Anything is possible, I suppose, if a reactor melted down. That you know there is the China syndrome thing, right? So I really don't know how much of an effect a reactor melting down could have, but that something like that could have occurred, I think that's well within the realm of possible things. Could it could have caused something as massive as the melt going on at the top of the world right now? I don't think so. I mean, the Navy, the Navy is talking about an entire new ocean up there, and how it will be pleased, and it's crazy. I mean, to think that both sides of the world, both ends of the world, are beginning to melt. This whole thing is crazy. A wild card line, you're on the air. Hi.
+Anything is possible, I suppose, if a reactor melted down. That you know there is the China syndrome thing, right? So I really don't know how much of an effect a reactor melting down could have, but that something like that could have occurred, I think that's well within the realm of possible things. Could it could have caused something as massive as the melt going on at the top of the world right now? I don't think so. I mean, the Navy is talking about an entire new ocean up there, and how it will be pleased, and it's crazy. I mean, to think that both sides of the world, both ends of the world, are beginning to melt. This whole thing is crazy. A wild card line, you're on the air. Hi.
 
 [02:14:59] Caller 18 (Cat):  
 Good morning, Art.

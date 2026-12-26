@@ -1115,7 +1115,7 @@ Well, what forensic testing can tell you is things like male, female, just gener
 I've got you.
 
 [01:17:46] Lloyd Pye:  
-But what happened was the skull the skull was buried in soil that was very highly acidic, and so it chopped the DNA instead of having nice long strands like the human one had.
+But what happened was the skull was buried in soil that was very highly acidic, and so it chopped the DNA instead of having nice long strands like the human one had.
 
 [01:17:58] Lloyd Pye:  
 The human was a female. The Starchild turned out to be a male. Now the strands, instead of being long and nice and easy to read, they were chopped as if they had been put in a blender by the acid. Now the skull itself, the bone is very highly porous. It's very different from human bone. It weighs half of what human bone weighs. Oh, if you look at it under a microscope, it's put together a little bit differently. So it weighs

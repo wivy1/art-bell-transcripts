@@ -1123,7 +1123,7 @@ We have a daughter who went to school in Long Island and was thinking of staying
 All right, the final series of changes will then occur to the East Coast.
 
 [01:45:46] Gordon-Michael Scallion:  
-On the mid, the mid portion, to answer that question,
+On the mid portion, to answer that question,
 
 [01:45:50] Art Bell:  
 Yes, please.

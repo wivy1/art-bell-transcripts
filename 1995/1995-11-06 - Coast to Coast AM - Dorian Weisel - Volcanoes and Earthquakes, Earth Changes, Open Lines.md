@@ -1171,7 +1171,7 @@ I can't get your Sunday show.
 Well,
 
 [01:25:18] Dorian Weisel:  
-I can't get your Sunday your Sunday show because it's broadcast in the daylight here and it doesn't travel.
+I can't get your Sunday show because it's broadcast in the daylight here and it doesn't travel.
 
 [01:25:22] Art Bell:  
 Oh, I see. Well, the thing about the thing is, and Chet is a great great guy, Doctor Chet Snow. He too believes these changes are coming. He comes at it from a different perspective, and he too feels they're very positive. And I love that kind of talk. It's nice to hear. But bottom line is, it's still going to mean millions of dead people.

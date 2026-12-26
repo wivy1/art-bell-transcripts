@@ -97,7 +97,7 @@ And they try to debunk it with that, and you know, the obvious, quick answer: it
 Yeah,
 
 [00:04:33] Chuck Shramek:  
-Yeah. There is, there is, there is a star there, but a couple, a couple of things. I went back, re-imaged the area, and there's, and I saw the star, and it's very dim there. Another thing is, is the pictures I took the the 161 pictures. Some of they vary in exposure anywhere from one to five seconds. I was snapping all sorts of different times on there. In every case, that thing, the companion, is the same size, and a star would have grown in size. The the why
+Yeah. There is, there is, there is a star there, but a couple of things. I went back, re-imaged the area, and there's, and I saw the star, and it's very dim there. Another thing is, is the pictures I took the the 161 pictures. Some of they vary in exposure anywhere from one to five seconds. I was snapping all sorts of different times on there. In every case, that thing, the companion, is the same size, and a star would have grown in size. The the why
 
 [00:05:10] Whitley Strieber:  
 Would a star have grown in size?

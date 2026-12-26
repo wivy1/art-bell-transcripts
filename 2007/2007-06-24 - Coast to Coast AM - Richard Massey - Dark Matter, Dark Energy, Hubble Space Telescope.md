@@ -278,7 +278,7 @@ They're actually more fatal than guns within their range.
 Oh well, the world is insane. You know, I mean, it's behavior. For as long as people want to kill people, they're going to find a mechanism to do it, banning guns and now knives and probably big rocks and God knows where they're going. You know.
 
 [00:35:23] Caller 5 (Mike):  
-Yeah. Well, the fact the fact is, when they ban weapons, criminals tend to are tend to be encouraged by that. It seems.
+Yeah. Well, the fact is, when they ban weapons, criminals tend to are tend to be encouraged by that. It seems.
 
 [00:35:31] Art Bell:  
 As the saying goes, when they take take away our long pointy knives, then only the criminals will have long pointy knives.

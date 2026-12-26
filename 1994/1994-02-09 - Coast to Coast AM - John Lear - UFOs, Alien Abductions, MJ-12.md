@@ -185,7 +185,7 @@ You you concur with that, huh?
 Yes, I never investigated the mob, but I knew Ned Day very well, and he's the one that gave George most of his contacts.
 
 [00:18:23] Art Bell:  
-Oh, I'm sure that would be so. But nevertheless, that's quite a statement to make, that the fear associated with this ultimately is even bigger than the fear associated with investigating the mob. John, we're going to take a break here at the bottom of the hour, and we'll come back and get into all of this a little a little deeper. Stay right where you are.
+Oh, I'm sure that would be so. But nevertheless, that's quite a statement to make, that the fear associated with this ultimately is even bigger than the fear associated with investigating the mob. John, we're going to take a break here at the bottom of the hour, and we'll come back and get into all of this a little deeper. Stay right where you are.
 
 [00:18:42] John Lear:  
 Great.

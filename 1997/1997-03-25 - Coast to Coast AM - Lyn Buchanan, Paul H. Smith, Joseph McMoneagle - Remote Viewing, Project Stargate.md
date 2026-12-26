@@ -2443,7 +2443,7 @@ Do you have internet access?
 I would presume if she doesn't, she can get it.
 
 [03:29:43] Lyn Buchanan:  
-Okay. I would say the easiest the easiest address to remember is `artbell.com`, and right there is a link to my page, and on my page is my address and phone number.
+Okay. I would say the easiest address to remember is `artbell.com`, and right there is a link to my page, and on my page is my address and phone number.
 
 [03:29:56] Art Bell:  
 All right, there you are, ma'am, and I might add that if you don't have a friend with a computer who can do it, you can go to a public library, and just remember my address, which is `www.artbell.com`.

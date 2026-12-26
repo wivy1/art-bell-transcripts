@@ -1046,7 +1046,7 @@ There's a little bit of tax money that's gone into some of the electronics for r
 What about the rest of the world, Seth? Are they spending any government money anywhere on this?
 
 [01:34:45] Seth Shostak:  
-Yeah, not much, but there is some. The Italians are, you know, it's at a state university, so that's you know tax money. Okay, and the Australians, the Australians had also a university project, and of course that's tax money too. Actually, one of the more interesting things about SETI is that it is mostly an American project and has been, has always been. And coming into the field, I said I was somewhat surprised at that because I come from radio astronomy, which is very much international.
+Yeah, not much, but there is some. The Italians are, you know, it's at a state university, so that's you know tax money. Okay, and the Australians had also a university project, and of course that's tax money too. Actually, one of the more interesting things about SETI is that it is mostly an American project and has been, has always been. And coming into the field, I said I was somewhat surprised at that because I come from radio astronomy, which is very much international.
 
 [01:35:17] Art Bell:  
 Sure.

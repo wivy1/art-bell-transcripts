@@ -2003,7 +2003,7 @@ Yes,
 Which is up on his website, and one of the things that's unique about this particular run, is it focuses on immediacy. So, in other words, back to that Toronto listener's question, what seems to happen is there's the shift in language that happens, let's say 45 to 60 days before a major emotional event, and then a couple of hours before the event. As think of it as this quantum potential for an event moves forward in time, it begins to get into a non-linear curve and begins. The potential rises at an exponential rate, and at some point as it ascends this exponential probability curve, the Princeton eggs go. Yep, that's it. And then the event itself is the actual realization of the quantum change. Does it make sense?
 
 [02:11:36] Art Bell:  
-I believe so. And so potentially your method, your method of sending out these bots, would be better at longer range predictions than what Princeton has demonstrated so far. Would that be fair?
+I believe so. And so potentially your method of sending out these bots, would be better at longer range predictions than what Princeton has demonstrated so far. Would that be fair?
 
 [02:11:54] George Ure:  
 Yeah, that's. I think so, Clif.

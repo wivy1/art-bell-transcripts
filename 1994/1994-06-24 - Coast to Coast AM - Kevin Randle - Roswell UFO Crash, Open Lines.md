@@ -2209,7 +2209,7 @@ Oh yes.
 [02:29:44] Caller 31 (Virginia):  
 I love politics. I have a rounded view, but when it comes to my faith, I'm very centered on it because I know exactly what I believe. But I don't believe in pushing it off on anybody else either.
 
-And I just don't understand the mentality the mentality of somebody that will say, "Bible thumper." What do they mean by that?
+And I just don't understand the mentality of somebody that will say, "Bible thumper." What do they mean by that?
 
 [02:30:06] Art Bell:  
 Jerry Falwell, Leonard, people who are vocal about their faith, and they are as extreme on one side as some of the faith are on the other. That's the way I view it.

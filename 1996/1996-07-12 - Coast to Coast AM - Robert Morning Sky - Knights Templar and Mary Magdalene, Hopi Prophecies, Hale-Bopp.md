@@ -712,7 +712,7 @@ No, we know that, and I cannot begin to tell you. I mean, this last month has be
 Sure.
 
 [01:06:08] Robert Morning Sky:  
-Some of the phone calls that we've gotten there were certainly, as you know, you described at one point, I have been scolded both gently and harshly. That, as you said, does not compare to what our research has found, and I find this a mixed a mixed bag here. It's a blessing and a curse because for me, I have suddenly had several historical problems, you know, unlocked, and it directly ties into what is happening today nineteen ninety six nineteen ninety seven What is occurring, and I cannot tell you how difficult it is to be sitting on this material and not know whether I want to publish this or not.
+Some of the phone calls that we've gotten there were certainly, as you know, you described at one point, I have been scolded both gently and harshly. That, as you said, does not compare to what our research has found, and I find this a mixed bag here. It's a blessing and a curse because for me, I have suddenly had several historical problems, you know, unlocked, and it directly ties into what is happening today nineteen ninety six nineteen ninety seven What is occurring, and I cannot tell you how difficult it is to be sitting on this material and not know whether I want to publish this or not.
 
 [01:06:52] Art Bell:  
 I understand. First-time caller line, you're on the air with Robert Morning Sky. Hello.

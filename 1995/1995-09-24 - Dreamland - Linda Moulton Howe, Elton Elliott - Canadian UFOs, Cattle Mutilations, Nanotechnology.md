@@ -1246,7 +1246,7 @@ Downloading it,
 Down or uploading,
 
 [01:32:21] Elton Elliott:  
-Well, or uploading, either either term. My answer, my answer is, I heard people talk about this in the scientific conferences, and it's always, it it always makes my it makes my skin crawl in the way.
+Well, or uploading, either either term. My answer is, I heard people talk about this in the scientific conferences, and it's always, it it always makes my it makes my skin crawl in the way.
 
 [01:32:35] Art Bell:  
 That's right. It does mine too.
