@@ -982,7 +982,7 @@ KTRH.
 Yeah, exactly. It's about 400 miles away. 400 something miles away.
 
 [01:29:59] Art Bell:  
-Well, fifty thousand watts goes a long way.
+Well, 50,000 watts goes a long way.
 
 [01:30:01] Caller 15:  
 It sure does. Well, I called you because well, I've got a couple of things here. Okay, the chupacabras is first of all, it's in this general area, you know, supposedly, and we've got a ranch and my uncles and stuff, and well, that's one thing.

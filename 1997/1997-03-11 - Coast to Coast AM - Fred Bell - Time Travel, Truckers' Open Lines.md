@@ -2498,7 +2498,7 @@ Taking over your channel in Rochester.
 Uh huh. Yeah, we're on a bunch of Jacor stations all over the country.
 
 [02:09:59] Caller 16:  
-Well, rumor had it at one time that they were going to put on a different show on that fifty thousand watt station. You mean the rumor that reached me?
+Well, rumor had it at one time that they were going to put on a different show on that 50,000 watt station. You mean the rumor that reached me?
 
 [02:10:08] Art Bell:  
 You mean an all night show?
@@ -3146,7 +3146,7 @@ Yes, sir.
 So you manage to hold us pretty much as you drive.
 
 [02:33:44] Caller 29 (Brian):  
-Yeah, the big fifty thousand watt stations help a lot.
+Yeah, the big 50,000 watt stations help a lot.
 
 [02:33:47] Art Bell:  
 Yes, they do. Well, that's one of the reasons I'm doing this because some of the big stations are getting drawn into this truckers' network thing, thinking that that's what truckers listen to.

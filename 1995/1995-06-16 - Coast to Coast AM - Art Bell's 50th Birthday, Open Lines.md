@@ -944,7 +944,7 @@ And I understand there is a birthday greeting here from the man that you just he
 Happy birthday, Art. This is your offstage announcer, Ross Mitchell, reminding you that old people like to give good advice and solace for no longer being able to provide bad examples.
 
 [01:06:53] Art Bell:  
-Ha! Thanks, Ross. That's Ross Mitchell, the voice of the numbers. He's from one of our original affiliates, one of the early affiliates as the network began to blossom, KOH, which then became KOH, KKOH, fifty thousand watts on seven eighty, and remains a very strong, good affiliate in Reno. That's the voice of Ross Mitchell. Thanks, thanks, Ross. Back to a caller I've had on hold. Thanks for holding, sir. You are back on the air.
+Ha! Thanks, Ross. That's Ross Mitchell, the voice of the numbers. He's from one of our original affiliates, one of the early affiliates as the network began to blossom, KOH, which then became KOH, KKOH, 50,000 watts on seven eighty, and remains a very strong, good affiliate in Reno. That's the voice of Ross Mitchell. Thanks, thanks, Ross. Back to a caller I've had on hold. Thanks for holding, sir. You are back on the air.
 
 [01:07:29] Caller 13 (JV):  
 Thanks for allowing me to hold. Well, I've got to get a Cusco tape. I've been enjoying sitting here just listening to that. Oh,

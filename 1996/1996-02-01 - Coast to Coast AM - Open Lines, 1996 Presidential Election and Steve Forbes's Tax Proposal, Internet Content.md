@@ -164,7 +164,7 @@ My question sort of relates to that a little bit lighter than our imminent demis
 Yeah, me too.
 
 [00:26:22] Caller 2 (Frigid Jimmy):  
-In a nutshell, what it is, it's a little show on a little three thousand watt small town FM station once a week for three hours.
+In a nutshell, what it is, it's a little show on a little 3,000 watt small town FM station once a week for three hours.
 
 [00:26:29] Art Bell:  
 Right,

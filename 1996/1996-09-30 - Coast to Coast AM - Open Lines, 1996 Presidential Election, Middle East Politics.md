@@ -2274,7 +2274,7 @@ Right, thirteen ninety on the dial in Washington D.C.
 Thirteen ninety one three nine zero.
 
 [02:20:57] Art Bell:  
-Right, it's five thousand watts in Washington. They'll hear that just fine.
+Right, it's 5,000 watts in Washington. They'll hear that just fine.
 
 [02:21:00] Caller 34 (Art):  
 That's in D.C.

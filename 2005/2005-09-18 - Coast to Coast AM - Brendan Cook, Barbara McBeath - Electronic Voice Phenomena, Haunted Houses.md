@@ -26,7 +26,7 @@ And they had, I think that it's pronounced Yaesu.
 They had Yaesu radios with them. Radios, huh?
 
 [00:22:33] Caller 1 (Wes):  
-Five thousand watt generator, extra gas.
+5,000 watt generator, extra gas.
 
 [00:22:36] Art Bell:  
 I know. I know.

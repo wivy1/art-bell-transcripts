@@ -160,7 +160,7 @@ Yeah, roughly.
 Roughly. All right. With- without, I take it, very much current.
 
 [00:08:23] Michael Marcum:  
-Well, actually, quite a bit. About roughly is about three- it's drawing about three thousand watts. So.
+Well, actually, quite a bit. About roughly is about three- it's drawing about 3,000 watts. So.
 
 [00:08:32] Art Bell:  
 Oh.
