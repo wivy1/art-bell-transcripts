@@ -107,13 +107,25 @@ Miles
 Away, and miles away, and miles away. And does it at some point touch the lunar surface? Are we still talking about something in the lunar quote atmosphere, the lunar environment that's above the surface?
 
 [00:15:27] Richard C. Hoagland:  
-No, it touches the lunar surface. And if you look in the photographs, nine three zero one C or CC, I remember how I coded these. That's the close-up of you putting up the camera. Yep. It's a companion to one of the frames in the mosaic, it's not the same frame as the mosaic. It was taken a few seconds earlier or later. We don't know which. If you look at the inset, that rectangular inset,
+No, it touches the lunar surface. And if you look in the photographs, nine three zero one C or CC, I remember how I coded these.
+
+[00:15:37] Edgar Mitchell:  
+Yep.
+
+[00:15:38] Richard C. Hoagland:  
+That's the close-up of you putting up the camera.
+
+[00:15:41] Edgar Mitchell:  
+Yep.
+
+[00:15:42] Richard C. Hoagland:  
+It's a companion to one of the frames in the mosaic, it's not the same frame as the mosaic. It was taken a few seconds earlier or later. We don't know which. If you look at the inset, that rectangular inset,
 
 [00:15:56] Edgar Mitchell:  
-Yep, I see. You
+Yep, I see.
 
 [00:15:58] Richard C. Hoagland:  
-Will
+You will...
 
 [00:15:58] Edgar Mitchell:  
 Quite
@@ -260,16 +272,10 @@ South of the bright-ray crater Copernicus.
 Yeah, just a bit south of Copernicus, and a little bit to the east of Copernicus. The Apollo 12 mission was almost directly south of Copernicus. We're just a little bit east of that. We're a couple hundred miles apart, or maybe a little more. The immediate location of Apollo 14. Let's picture this. Picture a strip about a mile or a mile and a half running east to west, slightly tilted northeast southwest. About a mile and a half long and maybe a hundred a hundred yards wide. Now that little rectangular strip represents the area of investigation of the Apollo 14 crew.
 
 [00:33:27] Richard C. Hoagland:  
-The area of
-
-[00:33:28] Edgar Mitchell:  
-The
-
-[00:33:28] Richard C. Hoagland:  
-Physical investigation. The area
+The area of the physical investigation?
 
 [00:33:29] Edgar Mitchell:  
-Of physical investigation.
+The area of physical investigation.
 
 [00:33:31] Richard C. Hoagland:  
 Well, let me stop you there. If I take a picture horizontally, looking north or west or east, that ray can go for tens or even a hundred miles before it encounters space.

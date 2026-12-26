@@ -1720,13 +1720,10 @@ Yes. Decide what it is you're going to do, and then don't deviate from that, and
 Focus, and
 
 [01:40:00] Art Bell:  
-That's right. Change
-
-[01:40:01] Unknown Speaker 4:  
-My
+That's right. Focus.
 
 [01:40:01] Caller 16 (the Reverend):  
-Mind.
+Don't change my mind.
 
 [01:40:01] Art Bell:  
 That's right. Focus, focus, focus.
@@ -1749,13 +1746,13 @@ Take care.
 [01:40:07] Art Bell:  
 Have a nice day. All right. That is my advice. That's what I've done. Follow your own. You know, it sounds like something out of the Wizard of Oz or something, but follow your original founding principles. Television, radio, really with any endeavor, it doesn't have to be in the broadcast field. With any endeavor, if you form a company dedicated to quality, then no matter how you grow, you've got to find a way to continue that dedication to quality. And if you do, you will succeed. It is as simple as that. And generally, when people tell you that you can't do what you're doing, if you know they're wrong, then don't listen to them. One of the biggest mistakes you can make is begin to listen to people who think they, now that you've achieved some level of success, they are sure they know what you should do. Well, they don't. You know what you should do. You've always known. So keep doing it. That is my advice. And we'll be right back.
 
-[01:41:50] Unknown Speaker 5:  
+[01:41:50] Unknown Speaker 4:  
 Only
 
 [01:42:59] Art Bell:  
 Associated Press article headline: Huge quake rattles Aleutians, no damage. It was a huge earthquake, and there have been many, many aftershocks. The Aleutians are really shaken.
 
-[01:43:13] Unknown Speaker 6:  
+[01:43:13] Unknown Speaker 5:  
 Whew!
 
 [01:43:15] Art Bell:  
@@ -2562,10 +2559,10 @@ No, now the government had a 20-year program,
 But was it actual technology and science, or was it like Miss Togar's theory?
 
 [02:21:24] Art Bell:  
-Well, they view it with some degree of accuracy
+Well, they view it as science.
 
 [02:21:27] Caller 27:  
-On my dad.
+With some degree of accuracy, I might add.
 
 [02:21:28] Art Bell:  
 Well, they claim a great degree of accuracy, as a matter of fact,
@@ -2595,10 +2592,10 @@ So I don't understand why they pick on Pepsi Togar when that went completely unn
 Well, maybe you're right.
 
 [02:22:28] Caller 27:  
-I
+I hope.
 
 [02:22:28] Art Bell:  
-Hope. Who knows? All right, thank you. Look, I can't substantiate the claims that are made, but the government apparently felt that there was sufficient a reason to believe there was something to it to continue a program for 20 years, and he was in that military program. So you know, I mean, take these things always with a grain of salt. Take them with a grain of salt, and they are presented that way. A controversial and unusual things are presented for you on this program, and you can accept them, reject them, embrace them, file them away, do whatever you want with them, and so it is with Major Dames. I, however, personally attach some credibility, credence, belief. Some, I said, in what he had to say and what he has to say, and I think that you should listen and decide for yourself. First time caller line, you're on the air. Hi.
+Who knows? All right, thank you. Look, I can't substantiate the claims that are made, but the government apparently felt that there was sufficient a reason to believe there was something to it to continue a program for 20 years, and he was in that military program. So you know, I mean, take these things always with a grain of salt. Take them with a grain of salt, and they are presented that way. A controversial and unusual things are presented for you on this program, and you can accept them, reject them, embrace them, file them away, do whatever you want with them, and so it is with Major Dames. I, however, personally attach some credibility, credence, belief. Some, I said, in what he had to say and what he has to say, and I think that you should listen and decide for yourself. First time caller line, you're on the air. Hi.
 
 [02:23:44] Caller 28 (Lewis):  
 All right. You know, I never realized before that you were automatically disconnected after so many rings.
@@ -2801,19 +2798,19 @@ Yeah, listen, KSDA. My name is Andrew.
 Yes, Andrew.
 
 [02:35:59] Caller 33 (Andrew):  
-And I want to bring up the subject of the same-sex marriage. I'm very near to the some of the radical members of the gay community, especially some that belong to or believe in the group called NAMBLA, the North American Man Boy Love Association. I
+And I want to bring up the subject of the same-sex marriage. I'm very near to the some of the radical members of the gay community, especially some that belong to or believe in the group called NAMBLA, the North American Man Boy Love Association.
 
 [02:36:17] Art Bell:  
-Know of it. Yes,
+I know of it. Yes.
 
 [02:36:18] Caller 33 (Andrew):  
 And they are looking forward to having to adopt young boys, and that upset me very much when they were discussing that.
 
 [02:36:25] Art Bell:  
-I imagine it would. I mean, that's that's also and even some of
+I imagine it would. I mean, that's that's also another totally...
 
 [02:36:30] Caller 33 (Andrew):  
-The ones you know, they said they wanted to bring up up their children up gay. They said, "What's wrong with that?" They said that they felt there'd be a more peaceful world if we had more gay people around.
+And even some of the ones you know, they said they wanted to bring up up their children up gay. They said, "What's wrong with that?" They said that they felt there'd be a more peaceful world if we had more gay people around.
 
 [02:36:41] Art Bell:  
 Really? How how do you even equate the adult gay movement with NAMBLA? I think they're not the same thing at all. And most gay people, as far as I know, are not molesters of Children.
@@ -2867,10 +2864,10 @@ Yeah, I think you know when government's basically rotted from the top to the bo
 It is-it is a very good question, and I-I don't know. I guess the only way we prevent something from occurring that is catastrophic, is to take individual action and hope there are enough of us left to do that.
 
 [02:38:48] Caller 34 (David):  
-Nobody seems to want to do anything right now. Everybody just sits around watching television. They don't even want to take care of their own children
+Nobody seems to want to do anything right now. Everybody just sits around watching television. They don't even want to take care of their own children anymore.
 
 [02:38:55] Art Bell:  
-Anymore. Yeah,
+Yeah.
 
 [02:38:56] Caller 34 (David):  
 I mean right now we're looking at our society disintegrate before our eyes.
@@ -2882,13 +2879,13 @@ Well, I can only imagine if I were a church-going person, and I had a church dow
 Well, that's all we need. There is a bunch of people picking up guns.
 
 [02:39:31] Art Bell:  
-That's exactly right. So
+That's exactly right. So...
 
 [02:39:34] Caller 34 (David):  
-Far, as
+The other side pick up guns.
 
 [02:39:35] Art Bell:  
-Nearly as I can tell, the black religious community that has suffered at the hands of this sort of thing has been very restrained in their response. And I wouldn't be so restrained. What what greater insult can there be than burning somebody's church? No, you can't burn their religion. But still, the insult of going after their church. I mean, if somebody burned my church, if I was a regular church goer, and I'm not, I would be. I would be livid. I would be angry enough to start a race war. So I think the restraint thus far has been admirable, and I think they better go after this harder and find out what's going on here. And if it is a general thing that has begun to occur in this country, they better get a handle on it, or else. East of the Rockies, you're on the air.
+So far, as nearly as I can tell, the black religious community that has suffered at the hands of this sort of thing has been very restrained in their response. And I wouldn't be so restrained. What what greater insult can there be than burning somebody's church? No, you can't burn their religion. But still, the insult of going after their church. I mean, if somebody burned my church, if I was a regular church goer, and I'm not, I would be. I would be livid. I would be angry enough to start a race war. So I think the restraint thus far has been admirable, and I think they better go after this harder and find out what's going on here. And if it is a general thing that has begun to occur in this country, they better get a handle on it, or else. East of the Rockies, you're on the air.
 
 [02:40:29] Caller 35 (Kevin):  
 Ah, I knew the thirteenth time would be a charm.
@@ -3001,7 +2998,7 @@ Right. But at least they'll be able to do that to deduct the thing from charity.
 [02:45:02] Art Bell:  
 Well, I doubt they're going to get around to taxing churches at all, frankly, despite what you may have heard. Although, I think there is some constitutional basis for that argument. I don't want it to happen, but I consider it certainly possible. What a mess that would be.
 
-[02:46:11] Unknown Speaker 7:  
+[02:46:11] Unknown Speaker 6:  
 Up.
 
 [02:47:07] Art Bell:  
@@ -3452,7 +3449,7 @@ But as a general rule, I believe that it is our life, your life, my life, and I 
 
 I've got more on this in a moment.
 
-[03:07:51] Unknown Speaker 8:  
+[03:07:51] Unknown Speaker 7:  
 Watson.
 
 [03:08:13] Art Bell:  
@@ -3533,7 +3530,7 @@ That's what he claims. Yes.
 [03:16:40] Caller 44 (Gary):  
 So would that make you a farmer or rancher?
 
-[03:16:42] Unknown Speaker 9:  
+[03:16:42] Unknown Speaker 8:  
 Ha ha.
 
 [03:16:43] Art Bell:  
@@ -3643,7 +3640,7 @@ Well, because
 [03:21:27] Caller 45:  
 We're afraid of the beef.
 
-[03:21:28] Unknown Speaker 10:  
+[03:21:28] Unknown Speaker 9:  
 Thank
 
 [03:21:30] Art Bell:  
@@ -3656,19 +3653,13 @@ Oh, good heavens! Pardon me. Let me get the yes. Got it.
 Thank you.
 
 [03:22:58] Caller 46 (Sandy):  
-There we go. Sandy calling from East St. Louis. Boy, surprise you. Picked that up. Anyway, what I'm calling about is, have you had any luck with Major? Can you spell Dames for me? Is it D
+There we go. Sandy calling from East St. Louis. Boy, surprise you. Picked that up. Anyway, what I'm calling about is, have you had any luck with Major? Can you spell Dames for me? Is it...
 
 [03:23:14] Art Bell:  
-A M E S?
+D A M E S.
 
 [03:23:16] Caller 46 (Sandy):  
-Okay,
-
-[03:23:16] Art Bell:  
-S
-
-[03:23:16] Caller 46 (Sandy):  
-M is in
+Okay, S, M as in...
 
 [03:23:18] Art Bell:  
 Mary.

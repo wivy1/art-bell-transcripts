@@ -2918,13 +2918,13 @@ So we get to the point where we got this tumor out there, and you know he's work
 Yeah.
 
 [02:18:59] Mel Waters:  
-And boy, I'm going to tell you here. He opens it up there, and inside this tumor is what appeared to be a fetal seal. Like you know, like a
+And boy, I'm going to tell you here. He opens it up there, and inside this tumor is what appeared to be a fetal seal. Like you know, like...
 
 [02:19:18] Art Bell:  
-Fetal what? Seal?
+A fetal what?
 
 [02:19:20] Mel Waters:  
-Like a pinniped, a thing that lives in the ocean.
+Seal, like a pinniped, a thing that lives in the ocean.
 
 [02:19:24] Art Bell:  
 Yes.

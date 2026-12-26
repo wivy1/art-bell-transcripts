@@ -811,19 +811,19 @@ Yeah, soon. The Houston area is going to get it soon. Yeah, looks like it's soon
 I killed them off the other day by mistake. It was of course not Houston at all.
 
 [01:50:33] Ed Dames:  
-Oh, did you actually mention
+Oh, did you actually mention Houston?
 
 [01:50:35] Art Bell:  
-Houston? I mentioned Houston by mistake.
+I mentioned Houston by mistake.
 
 [01:50:38] Ed Dames:  
-Oh, you were just premature, I thought.
+Oh, you were just premature, that's all.
 
 [01:50:41] Art Bell:  
-Premature,
+God, I hope not.
 
-[01:50:42] Ed Dames:  
-Yeah, it's coming. But the most important thing I have to say, particularly now since we are not going to be here together in this venue again, the most important thing that I want to leave you with is this: Earth's ozone layer is not going to repair itself. It is decaying at a rate now that's beyond the threshold for self-repair. This ozone layer that took 2.5 billion years to establish on Earth is not going to repair itself in 50 years, no matter what anybody says about discontinuing the use of CFCs and all those catalysts that destroy the ozone layer. It's coming down, and that is the most serious information that the librarian in this grand library in the sky is pointing out to mankind. Anybody that's trained in technical vocabulary, tens of thousands of people now, turn your attention. The most important or most valuable information, most vital message that mankind needs to know. You'll come up with the same thing, and that is destruction of Earth's ozone layer, and that is more serious than anything we can deal with, including nuclear war.
+[01:50:41] Ed Dames:  
+Premature. Yeah, it's coming. But the most important thing I have to say, particularly now since we are not going to be here together in this venue again, the most important thing that I want to leave you with is this: Earth's ozone layer is not going to repair itself. It is decaying at a rate now that's beyond the threshold for self-repair. This ozone layer that took 2.5 billion years to establish on Earth is not going to repair itself in 50 years, no matter what anybody says about discontinuing the use of CFCs and all those catalysts that destroy the ozone layer. It's coming down, and that is the most serious information that the librarian in this grand library in the sky is pointing out to mankind. Anybody that's trained in technical vocabulary, tens of thousands of people now, turn your attention. The most important or most valuable information, most vital message that mankind needs to know. You'll come up with the same thing, and that is destruction of Earth's ozone layer, and that is more serious than anything we can deal with, including nuclear war.
 
 [01:52:01] Art Bell:  
 And the sun is maybe approaching a peak. I don't know. Over the next six months, year, I don't know, and they don't really know either. They sort of guess. They know only when we have passed the peak that the peak has occurred. So they don't really know. But you think this series of flares, very very serious flares, is coming? How soon? I know timelines are the most difficult, but best guess.

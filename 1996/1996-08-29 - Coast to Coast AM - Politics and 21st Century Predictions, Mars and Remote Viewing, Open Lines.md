@@ -439,19 +439,19 @@ Yes, yes, it can.
 Yes, it can?
 
 [00:46:57] Art Bell:  
-Yes, it can. We'll survive, Bill Clinton.
+Yes, it can. We'll survive Bill Clinton.
 
 [00:47:00] Caller 12 (Larry):  
-Pardon me.
+Pardon me?
 
 [00:47:00] Art Bell:  
-We will survive, Bill Clinton.
+We will survive Bill Clinton.
 
 [00:47:02] Caller 12 (Larry):  
-Ah, do you realize that Cuba is trying to build two nuclear power plants
+Ah, do you realize that Cuba is trying to build two nuclear power plants off of Florida?
 
 [00:47:07] Art Bell:  
-Off of Florida? No, they're about half done, actually.
+Well, they're about... No, they're about half done, actually.
 
 [00:47:10] Caller 12 (Larry):  
 Okay. Are you aware that they're using crap they got from Chernobyl?
@@ -993,13 +993,13 @@ Wow.
 Whoa. Like wow, man. All right, thank you very much for the call. That's true. And so, if what the president said is true, then I am confused. First time caller line, you're on the air. Hello. Going once, going twice, gone. Wildcard line, you're on the air. Good morning.
 
 [01:15:09] Caller 23:  
-I'm
+Hey, how you doing, Art?
 
 [01:15:10] Art Bell:  
-Doing okay. A
+I'm doing okay.
 
 [01:15:11] Caller 23:  
-Couple quick comments and questions. One, if the kid bought and used drugs, there's a crime right there. Two, you won't be able to see the lunar eclipse on the west coast. That's just for the east coast and partially in the middle of the country. Unfortunately, it'll be over by the time we get to the moon.
+A couple quick comments and a question. One, if the kid bought and used drugs, there's his crime right there. Two, you won't be able to see the lunar eclipse on the west coast. That's just for the east coast and partially in the middle of the country. Unfortunately, it'll be over by the time we get to see the moon.
 
 [01:15:24] Art Bell:  
 So I'm not going to get to see it.
@@ -1277,10 +1277,16 @@ On the coast of BC, somewhere. I think I think somewhere near Victoria. You know
 Yes.
 
 [01:34:11] Caller 29 (Ron):  
-And it flew about 3 kilometers and banged into some somebody's garage. It hit.
+And it flew about 3 kilometers and banged into some somebody's garage.
 
 [01:34:20] Art Bell:  
-There was no explosion. Wait a minute. It hit somebody's garage.
+It hit...
+
+[01:34:20] Caller 29 (Ron):  
+There was no explosion.
+
+[01:34:21] Art Bell:  
+Wait a minute. It hit somebody's garage?
 
 [01:34:23] Caller 29 (Ron):  
 That's right. Yeah.
@@ -1289,10 +1295,16 @@ That's right. Yeah.
 Now that that would surprise you. I mean, can you imagine sitting there in your living room, all of a sudden your garage is demolished by a missile?
 
 [01:34:34] Caller 29 (Ron):  
-Well, I'm not sure it was demolished. I don't, you know, I don't think there was any warhead on this missile. I know there was no explosion, but the garage was damaged. Why? I
+Well, I'm not sure it was demolished. I don't, you know, I don't think there was any warhead on this missile.
+
+[01:34:40] Art Bell:  
+I know...
+
+[01:34:40] Caller 29 (Ron):  
+There was no explosion, but the garage was damaged.
 
 [01:34:42] Art Bell:  
-Imagine it would be.
+Why, I imagine it would be.
 
 [01:34:45] Caller 29 (Ron):  
 It was the strangest thing, you know, and I didn't catch all the details. I was in another room when this thing was on, and I was just sort of really listening hard, so I didn't see the photos. But it was on CTV News, the evening news at eleven o'clock.
@@ -3094,25 +3106,43 @@ Yeah.
 I mean, I'm very thankful for it, but it's better not to think about because then you get nervous.
 
 [03:10:21] Caller 58 (Vicky):  
-Yeah. Well, I had a thought. Now, I have two two questions. First of all, I'm wondering if maybe you aren't a government employee. That's your hope. Their plan is to get us all so exhausted from staying up all night listening to you that they can control us. Wow. That's a joke. That's a joke.
+Yeah. Well, I had a thought. Now, I have two two questions. First of all, I'm wondering if maybe you aren't a government employee. That's your hope. Their plan is to get us all so exhausted from staying up all night listening to you that they can control us.
+
+[03:10:38] Art Bell:  
+Wow.
+
+[03:10:38] Caller 58 (Vicky):  
+That's a joke. That's a joke.
 
 [03:10:39] Art Bell:  
 Well, it could be true.
 
 [03:10:41] Caller 58 (Vicky):  
-Yeah. And then I was wondering what you think of Al Gore because I'm so confused about who to vote for. But I'm down to the point now where I'm thinking well I think I'll vote for Clinton because he'll probably be impeached and we'll have Al Gore for our next president and he seems like a pretty decent guy. What do you think of Al
+Yeah. And then I was wondering what you think of Al Gore because I'm so confused about who to vote for. But I'm down to the point now where I'm thinking well I think I'll vote for Clinton because he'll probably be impeached and we'll have Al Gore for our next president and he seems like a pretty decent guy. What do you think of Al Gore?
 
 [03:11:00] Art Bell:  
-Gore? Al Gore actually is a pretty decent guy. He's fairly straightforward. He's technologically fairly savvy, as a matter of fact. He actually has a sense of humor, very dry, but he has one. So Al Gore isn't a bad guy, all things considered. I'm not sure that I would want Al Gore as a president, though. I mean, then you'd have four years of Al Gore, and then you'd have four more years of Al Gore, and then you'd probably have Tipper Gore. Then By then you could probably have Chelsea or something.
+Al Gore actually is a pretty decent guy. He's fairly straightforward. He's technologically fairly savvy, as a matter of fact. He actually has a sense of humor, very dry, but he has one. So Al Gore isn't a bad guy, all things considered. I'm not sure that I would want Al Gore as a president, though.
+
+[03:11:27] Caller 58 (Vicky):  
+Mm-hmm.
+
+[03:11:28] Art Bell:  
+I mean, then you'd have four years of Al Gore, and then you'd have four more years of Al Gore, and then you'd probably have Tipper Gore.
+
+[03:11:36] Caller 58 (Vicky):  
+Yeah.
+
+[03:11:36] Art Bell:  
+Then by then you could probably have Chelsea or something.
 
 [03:11:39] Caller 58 (Vicky):  
-Yeah. Can I say one More
+Yeah. Can I say one more thing?
 
 [03:11:43] Art Bell:  
-Thing? That's about it. One more thing, because my show's ending. Okay,
+That's about it. One more thing, because my show's ending.
 
 [03:11:45] Caller 58 (Vicky):  
-I'd like to say hello to my friend Scott, who's one of your most faithful fans. He's in the hospital. Get well soon.
+Okay, I'd like to say hello to my friend Scott, who's one of your most faithful fans. He's in the hospital. Get well soon.
 
 [03:11:51] Art Bell:  
 Get well soon, Scott. All right, I'm going to give you the honors, and we don't get them from Hawaii all the time. So tell them, well, you know what to tell him.

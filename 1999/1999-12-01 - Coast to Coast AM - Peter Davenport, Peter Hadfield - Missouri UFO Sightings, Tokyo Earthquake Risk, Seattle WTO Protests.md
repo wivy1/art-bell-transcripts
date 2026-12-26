@@ -800,10 +800,7 @@ I will be. I don't want to take your audience away from you, but if anyone is li
 10 o'clock in the morning. So we're going to get to see this thing swing around the world. I guess it begins somewhere in the Marshall Islands or something out in the middle of Pacific.
 
 [01:25:45] Peter Hadfield:  
-Yes, or whichever dateline you care to pick. With all these islands that are arguing about where it should be, Tokyo is going to be one of the the first big cities to be hit. Sydney, of course, will be an hour ahead of
-
-[01:25:58] Peter Hadfield:  
-us.
+Yes, or whichever dateline you care to pick. With all these islands that are arguing about where it should be, Tokyo is going to be one of the the first big cities to be hit. Sydney, of course, will be an hour ahead of us.
 
 [01:25:59] Peter Hadfield:  
 But then Tokyo will be next, and it'll be very interesting to see, you know, what happens here. I'll tell you one thing, Art. I don't know. You know, people have the impression this is a very technologically advanced country, and I hate to disillusion you, but it ain't. They are very ill prepared, or they were very ill prepared for Y2K, along the lines that I mentioned. But there is also, you know, a lack of computerisation in this country, which is quite frightening.
@@ -1315,46 +1312,22 @@ Atoka, Oklahoma.
 Atoka, Podunk, Redneck, whatever. Yeah, you're right. The system doesn't work anymore.
 
 [02:23:08] Art Bell:  
-It's insanity. It's insane. I mean, here's somebody wanting to come and kill me and
+It's insanity. It's insane. I mean, here's somebody wanting to come and kill me and my family, has written it down in the most horrible way. A police officer brings it in. He admits, yeah, he's going to do it. Must do it. He wrote it. He gets taken away. Then he gets cut loose. And I and they won't give me. Now I understand that I you know I don't care to have the guy's psychological profile, and I'm sure there are privacy issues.
 
-[02:23:12] Caller 7:  
-My family
+[02:23:36] Caller 7:  
+Of course.
 
-[02:23:14] Art Bell:  
-Has written it down in the most horrible way. A police officer brings it in. He admits, yeah, he's going
-
-[02:23:19] Caller 7:  
-To do it. Must do it. He wrote it. He
-
-[02:23:22] Art Bell:  
-Gets taken away. Then he gets cut loose. And I and they won't give me. Now I understand that I you know I don't care to have the guy's psychological profile, and I'm sure there are privacy issues. Of course. But damn it!
-
-[02:23:37] Caller 7:  
-I mean they protect.
-
-[02:23:39] Art Bell:  
-They protect the the potential
-
-[02:23:42] Caller 7:  
-A
-
-[02:23:43] Art Bell:  
-Criminal. I might add with a history, and they don't. They won't even protect the potential victim, myself and my family, to the degree of telling me whether this guy has been cut loose and may be on the way to kill me. They won't tell me this to protect his privacy.
+[02:23:36] Art Bell:  
+But damn it! I mean they protect. They protect the the potential of a criminal. I might add with a history, and they don't. They won't even protect the potential victim, myself and my family, to the degree of telling me whether this guy has been cut loose and may be on the way to kill me. They won't tell me this to protect his privacy.
 
 [02:24:00] Caller 7:  
-Yes,
-
-[02:24:00] Art Bell:  
-I
-
-[02:24:00] Caller 7:  
-Mean, you
+Yes, I mean, you know...
 
 [02:24:01] Art Bell:  
-Know, give me an effing break. It's
+Give me an effing break.
 
 [02:24:03] Caller 7:  
-It's no different from what's been happening. You know, somebody breaks into someone's home, they sneak up the stairs to rob their jewelry from the bedroom and trip on a skate the kid left out, and they sue the family and win.
+It's, it's no different from what's been happening. You know, somebody breaks into someone's home, they sneak up the stairs to rob their jewelry from the bedroom and trip on a skate the kid left out, and they sue the family and win.
 
 [02:24:15] Art Bell:  
 I know it's insanity and it's really happening.

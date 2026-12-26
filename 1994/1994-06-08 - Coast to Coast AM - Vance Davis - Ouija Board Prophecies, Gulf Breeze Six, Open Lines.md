@@ -133,10 +133,16 @@ What do you mean? What do you mean finished up?
 Well, basically, to finish our research, we were spending most of the time together at work and most of the time off of work, and I'm sure as you know, Art, that you get tired of each other after a while.
 
 [00:06:57] Art Bell:  
-After a while. Yeah. So, all right. So, you were ready to bring this thing to a conclusion. By the way, before we continue, what had you concluded
+After a while.
+
+[00:06:58] Vance Davis:  
+Yeah. So...
+
+[00:06:59] Art Bell:  
+So, all right. So, you were ready to bring this thing to a conclusion. By the way, before we continue, what had you concluded?
 
 [00:07:08] Vance Davis:  
-Over the what we? Oh, over that.
+Over the... what we... Oh, over that.
 
 [00:07:10] Art Bell:  
 Yeah.
@@ -3229,13 +3235,13 @@ Man, this really bothers you, doesn't it? This whole religion thing bothers you,
 Because I honestly believe that there will come a time. You know, if people want to live forever, it probably could be done. You know, the human brain cells can are just like any other brain are just like any other cells. If you cut your arm off and you freeze it, those cells can be brought back. The same thing could probably be done with human brain cells.
 
 [02:14:13] Art Bell:  
-Would you
+Would you like to...
 
 [02:14:13] Caller 25 (Charlie Liberal):  
-Like help? That's how,
+That's how, that's how...
 
 [02:14:14] Art Bell:  
-Charlie, Charlie, would you like to live forever?
+Charlie, hey, Charlie, Charlie, would you like to live forever?
 
 [02:14:17] Caller 25 (Charlie Liberal):  
 No, the only ones that want to live forever again are the Christians. Amazes me, and it amazes me how these people are so afraid of death if they believe in religions of God so much.
@@ -3244,7 +3250,13 @@ No, the only ones that want to live forever again are the Christians. Amazes me,
 Well, since you don't, I would think since you don't, I would think you'd be particularly interested in prolonging what you've got here. So you mean you wouldn't go for it, huh?
 
 [02:14:37] Caller 25 (Charlie Liberal):  
-No, well, well, I'm interested in the scientific part of it, and I do believe that eventually man will be able to bring people back from the dead, but it hasn't happened yet. But it's not going to happen through some religious phenomena. Let me say lastly on Korea. First of all, I think the administration is doing an excellent job in this particular area.
+No, well, well, I'm interested in the scientific part of it, and I do believe that eventually man will be able to bring people back from the dead, but it hasn't happened yet. But it's not going to happen through some religious phenomena. Let me say lastly...
+
+[02:14:51] Art Bell:  
+Lastly.
+
+[02:14:52] Caller 25 (Charlie Liberal):  
+On Korea. First of all, I think the administration is doing an excellent job in this particular area.
 
 [02:14:59] Art Bell:  
 They are. What do you really like about their policy, Charlie?

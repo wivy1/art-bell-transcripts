@@ -8,22 +8,10 @@
 From the high desert and the Great American Southwest, I bid you good evening, good morning, as the case may be, across all these many time zones, from the Asian and Hawaiian island chains, visions of hammocks, native girls, and all that, all the way east to the Caribbean, similar visions. U.S. Virgin Islands, South into South America, and north to the pole, and worldwide on the internet. This is Coast to Coast AM. I'm Art Bell, and it is great to be here. We're going to talk about something from our childhood. Some of us. How many of you remember Three Mile Island? Well, I do. I sure do. Some of it is fairly vague, but I was close to Three Mile Island at the time. And what I remember, what I remember, are lies. Now we've got somebody who knows about Three Mile Island. He's in Harrisburg, Pennsylvania, and that's who we're going to interview. His name is Scott Portzline. But I'm going to sort of test my memories on the subject, and I was living near the Pennsylvania Maryland border at the time. And I remember the news when it began to break. I wonder if you do, any of you who are old enough. And I remember that they began to tell us there was a minor, a very minor problem at Three Mile Island. And that news continued and was repeated again and again. A very calming report. Yes, there is a small problem at Three Mile Island. Nothing to worry about. Not to worry. Well, it was not a small problem, and what I recall at the time is that we were lied to. But maybe my memory is faulty. That's what I remember from Three Mile Island when I was a child, that we were lied to. How about you? Accidents? I think Scott believes we were lied to. We'll find out. Coming up. All right. Again, with respect, before we get to Scott, with respect to the internet, the all-consuming internet, I want to share this with you. I want to be sure you know about it. We talked about it extensively last night and may well later tonight. It is a medical study from 1907, thought long lost. It is a most most remarkable medical study that would appear to confirm the existence of the soul. You can read about six human case studies, which show an absolute and instantaneous weight loss at the precise instant of clinical death. It is a most remarkable article, and I ask you to go on up to the internet and read it. My web address is www. artbell. That's a r t b e l l no space. dot com. That's www.artbell.com on the internet. And before we go to Scott, and while we're on the subject of the internet, I want to try to play you something kind of cute somebody sent me earlier today about the internet. Check this out. Let's try it here. Let's see. There we go. No, it's not going to play. Some reason. Oh, I see why it's not going to play. Let's stop it and try it again. Computers, wonderful computers. Let me see here. This should allow us to play it. All right, let me try it one more time. To the tune of Gilligan's Island.
 
 [00:05:01] Unknown Speaker 1:  
-I
-
-[00:05:01] Unknown Speaker 2:  
-Should
-
-[00:05:01] Unknown Speaker 3:  
-Like to hear a tale
-
-[00:05:10] Unknown Speaker 4:  
-About my virtual trip. It started from my I P N with a simple little click. I tried to surf the internet, but things did not go well. I
-
-[00:05:12] Unknown Speaker 5:  
-Wound up in
+I should like to hear a tale about my virtual trip. It started from my I P N with a simple little click. I tried to surf the internet, but things did not go well. I wound up in
 
 [00:05:54] Art Bell:  
-Hear it? I thought somebody said that to me, and so I thought I would pass it on to you. Ah, the good old internet. But that is a most serious article up there now. Please, please check it out. All right, now to something very serious indeed. Scott Portzline has researched the Three Mile Island nuclear accident-that I guess ought to be in quotes-for 13 years, covering more than thirty thousand pages of documents, testimony, memorandums, and hours of taped depositions obtained at the National Archives and other public document rooms. He has found sufficient evidence to suggest that the accident was no accident. He says there are documents which indicate a cult. Get this: a cult was planning to sabotage the plant months before the accident, and include the date of the planned attack. There's been more than 150 acts of sabotage at U.S. commercial nuclear plants, and he is familiar with many of them. In 1993, he testified to the U.S. Senate, Pennsylvania House of Representatives, the U.S. Nuclear Regulatory Commission, and the Advisory Committee on Reactor Safeguards following a vehicle intrusion at Three Mile Island, which the New York Times reported, and said his research showed how ordinary citizens can use publicly available documents to prepare an act of sabotage against a nuclear plant. Portzline says public documents become a how-to book in the hands of a saboteur. His testimony and video presentation exposed the serious lack of security at commercial nuclear plants. Just 10 months before the intrusion, he warned an NRC advisory panel that the security at Three Mile Island was woefully inadequate. In the past, he has been reluctant to speak out about the problems so as not to give people ideas. But recent events have caused him to go public, and here he is, Scott Portzline. Hi, Scott.
+Cute, I thought. Somebody said that to me, and so I thought I would pass it on to you. Ah, the good old internet. But that is a most serious article up there now. Please, please check it out. All right, now to something very serious indeed. Scott Portzline has researched the Three Mile Island nuclear accident-that I guess ought to be in quotes-for 13 years, covering more than thirty thousand pages of documents, testimony, memorandums, and hours of taped depositions obtained at the National Archives and other public document rooms. He has found sufficient evidence to suggest that the accident was no accident. He says there are documents which indicate a cult. Get this: a cult was planning to sabotage the plant months before the accident, and include the date of the planned attack. There's been more than 150 acts of sabotage at U.S. commercial nuclear plants, and he is familiar with many of them. In 1993, he testified to the U.S. Senate, Pennsylvania House of Representatives, the U.S. Nuclear Regulatory Commission, and the Advisory Committee on Reactor Safeguards following a vehicle intrusion at Three Mile Island, which the New York Times reported, and said his research showed how ordinary citizens can use publicly available documents to prepare an act of sabotage against a nuclear plant. Portzline says public documents become a how-to book in the hands of a saboteur. His testimony and video presentation exposed the serious lack of security at commercial nuclear plants. Just 10 months before the intrusion, he warned an NRC advisory panel that the security at Three Mile Island was woefully inadequate. In the past, he has been reluctant to speak out about the problems so as not to give people ideas. But recent events have caused him to go public, and here he is, Scott Portzline. Hi, Scott.
 
 [00:08:15] Scott Portzline:  
 Hi Art. Very pleased and happy to be on your network.
@@ -287,13 +275,7 @@ It's very simple. Using publicly available documents, I could formulate a dozen 
 Insiders.
 
 [00:32:16] Scott Portzline:  
-And so diesel generators have been sabotaged in the past. And if you lose the diesel generator system and the off-site power supply system, you now have no electricity
-
-[00:32:26] Art Bell:  
-To
-
-[00:32:28] Scott Portzline:  
-Control your plant.
+And so diesel generators have been sabotaged in the past. And if you lose the diesel generator system and the off-site power supply system, you now have no electricity to control your plant.
 
 [00:32:30] Art Bell:  
 What about a more violent approach? For example, in Lebanon, the truck bomb was used to great effect and blew the hell out of a building from quite a distance. I wonder what that size of a bomb in a truck would have done to a containment.
@@ -545,19 +527,19 @@ Good Lord.
 You can see that barrier on my website, which is at http://. There's no www here. That's the odd thing about this. pages.prodigy.com slash nuclear terrorism, so that's http pages.prodigy.com slash nuclear terrorism, and you can see a picture of the gate. You could drive the truck bomb within about 75 feet
 
 [00:58:45] Art Bell:  
-Of
+Oh boy.
 
-[00:58:45] Scott Portzline:  
-The use of the spent fuel pool, and if you detonated a truck bomb from that site of sufficient size, you would have a terrible catastrophe.
+[00:58:46] Scott Portzline:  
+Of the use of the spent fuel pool, and if you detonated a truck bomb from that site of sufficient size, you would have a terrible catastrophe.
 
 [00:58:58] Art Bell:  
 What would you have?
 
 [00:59:00] Scott Portzline:  
-Well, you would have tons of spent fuel, literally boiling the water dry, and then releasing radioactivity into the air. That would all take place within a few hours, if not immediately, depending on what is that fuel?
+Well, you would have tons of spent fuel, literally boiling the water dry, and then releasing radioactivity into the air. That would all take place within a few hours, if not immediately, depending on...
 
 [00:59:16] Art Bell:  
-Is that plutonium?
+What is that fuel? Is that plutonium?
 
 [00:59:18] Scott Portzline:  
 Well, there be some plutonium there. At that point, you have more than 240 nuclear elements. You can go right down the list: strontium, plutonium, uranium, krypton, xenon, and and you know 240.
@@ -779,19 +761,43 @@ Yeah, I agree with him about that. And some things I agree with him on.
 But what do you disagree on?
 
 [01:14:59] Caller 6 (Lenny):  
-What about the reactor is not stainless steel. It's carbon steel. I've I personally did actually work on Calvert Cliffs nuclear power plant and Peach Bottom, which is just down the river from Three Mile Island. Right. I went to work at Calvert Cliffs right after Three Mile Island. They instituted well, let's put it this way: there are three
+What about the reactor is not stainless steel. It's carbon steel. I've I personally did X-ray work on Calvert Cliffs nuclear power plant and Peach Bottom, which is just down the river from Three Mile Island.
 
-[01:15:24] Caller 6 (Lenny):  
-They instituted three diesel generators as backup. Everything is redundant as I'll get out. Chernobyl proved that the China syndrome is not true. It
+[01:15:13] Art Bell:  
+Right.
 
-[01:15:35] Caller 6 (Lenny):  
-Will not melt down through the earth. The containment structures will hold. No, he didn't say that. I did. Oh, I'm sorry. I called. By By the way, I called Chernobyl two weeks before it happened. A friend of mine said, "When's it going to happen?" I said, "Well, every day that they run, there's an accident waiting to happen." Well, you heard his description. I'm sure of what occurred at Three Mile Island. Right. Do you disagree with me? Well, I tell you, I saw the films of what happened, and we had. In fact, I met the guy that did it. The. All
+[01:15:14] Caller 6 (Lenny):  
+I went to work at Calvert Cliffs right after Three Mile Island. They instituted well, let's put it this way: there are three diesel generators as backup. Everything is redundant as all get out. Chernobyl proved that the China syndrome is not true. It will not melt down through the earth. The containment structures will hold.
+
+[01:15:39] Art Bell:  
+No, he didn't say that. I did.
+
+[01:15:42] Caller 6 (Lenny):  
+Oh, I'm sorry. I called. By By the way, I called Chernobyl two weeks before it happened. A friend of mine said, "When's it going to happen?" I said, "Well, every day that they run, there's an accident waiting to happen."
+
+[01:15:53] Art Bell:  
+Well, you heard his description, I'm sure, of what occurred at Three Mile Island.
+
+[01:15:58] Caller 6 (Lenny):  
+Right.
+
+[01:15:58] Art Bell:  
+Do you disagree with the...
+
+[01:15:59] Caller 6 (Lenny):  
+Well, I can tell you, I saw the films of what happened, and we had. In fact, I met the guy that did it. The...
 
 [01:16:08] Art Bell:  
-Right. You didn't let me finish my question. Do you disagree with the chronology of the way he described that accident or whatever it was
+All right. You didn't let me finish my question.
+
+[01:16:10] Caller 6 (Lenny):  
+Oh, I'm sorry.
+
+[01:16:11] Art Bell:  
+Do you disagree with the chronology of the way he described that accident or whatever it was occurred?
 
 [01:16:17] Caller 6 (Lenny):  
-Occurred? Well, it was an accident. There there was no plot. That's been proven over and over. And I disagree. What happened actually is they got a false reading. They had an overpressure.
+Well, it was an accident. There there was no plot. That's been proven over and over. And I disagree. What happened actually is they got a false reading. They had an overpressure.
 
 [01:16:33] Caller 6 (Lenny):  
 The safety valve released. It did not close back. It's supposed to close back. And so the operator and I've met him and talked to him. I met him at Wolf Creek Nuclear Power Plant in Kansas, where I was interviewing to be an instructor. What he said is they couldn't make up their mind to believe which instrument. So what was happening? They didn't. They believed that the safety valve, the release valve, not the safety valve, was closed. So they didn't realize that they were giving all this, venting all this moisture out. This is basically reactor coolant.
@@ -1420,22 +1426,28 @@ I'm a truck driver over the road. I drive a tanker, and about a year and a half 
 No, I think what you're describing is the air exchange. I'm really not sure what you're describing.
 
 [01:56:42] Caller 21 (Clark):  
-Okay, but it was these things that have like steam coming out of them. I guess there's like water that still drains down through them.
+Okay, but it was these things that have like steam coming out of them. I guess there's like water that filtrates down through them.
 
 [01:56:49] Scott Portzline:  
-Yeah,
-
-[01:56:49] Caller 21 (Clark):  
-That sounds like something to
-
-[01:56:50] Scott Portzline:  
-Do with the pumping of the intake water supply through the river, lake, ocean,
+Yeah, that sounds like something to do with the pumping of the intake water supply through the river, lake, ocean, etc.
 
 [01:56:54] Caller 21 (Clark):  
-Etc. Yeah. Well, you know, they put me through this rigorous screening. I had to go through a metal detector. They searched my truck. In fact, the lady that was searching my truck said that you know some truck drivers come through with a bad attitude and they figure, well, heck, you know this is all we got to do all day, and you're trying to get out of here. But you know, it was just amazing how I had one person that was literally with me the whole time. That's good. I'm sorry. That's good. That's the way it should be. Oh, hey, you know, because I was kind of saying, you mean there are people in this country or in the world that would want to do this to
+Yeah. Well, you know, they put me through this rigorous screening. I had to go through a metal detector. They searched my truck. In fact, the lady that was searching my truck said that you know some truck drivers come through with a bad attitude and they figure, well, heck, you know this is all we got to do all day, and you're trying to get out of here. But you know, it was just amazing how I had one person that was literally with me the whole time.
+
+[01:57:17] Scott Portzline:  
+That's good.
+
+[01:57:19] Caller 21 (Clark):  
+I'm sorry?
+
+[01:57:20] Scott Portzline:  
+That's good. That's the way it should be.
+
+[01:57:21] Caller 21 (Clark):  
+Oh, hey, you know, because I was kind of saying, you mean there are people in this country or in the world that would want to do this to us?
 
 [01:57:26] Scott Portzline:  
-Us? It happens every other month. There's an insider act of sabotage every other month.
+It happens every other month. There's an insider act of sabotage every other month.
 
 [01:57:31] Art Bell:  
 Every other month?
@@ -1482,11 +1494,14 @@ Yes.
 [01:58:50] Art Bell:  
 All right, so they can go to your web page and they can send you email from there. That's at least one way to get hold of you. West of the Rockies, you're on the air with Scott Portzline. Hi.
 
-[01:58:59] Caller 21 (Clark):  
-Morning. Good
-
 [01:58:59] Caller 23 (Andy):  
-Morning, Andy in Southern California.
+Morning.
+
+[01:58:59] Art Bell:  
+Good morning.
+
+[01:59:00] Caller 23 (Andy):  
+Andy in Southern California.
 
 [01:59:03] Art Bell:  
 Hi, Andy.
@@ -1494,6 +1509,7 @@ Hi, Andy.
 [01:59:03] Caller 23 (Andy):  
 One question: What about time and distance in case of a nuclear meltdown at a plant?
 
+[01:59:09] Art Bell:  
 Good question.
 
 [01:59:10] Scott Portzline:  
@@ -1503,28 +1519,55 @@ Sure. One thing you might need to do is run as fast as you can.
 There any? I guess it would depend on the speed of the wind, direction of the wind, all kinds of things. So it's a hard question to answer.
 
 [01:59:26] Scott Portzline:  
-It is because you could actually be traveling in the direction of the wind. The wind literally carries the radiation in plumes, so you could literally have radiation on one side of the street be at higher levels than radiation on the other side of the street. Sorry.
+It is because you could actually be traveling in the direction of the wind. The wind literally carries the radiation in plumes, so you could literally have radiation on one side of the street be at higher levels than radiation on the other side of the street.
+
+[01:59:41] Art Bell:  
+All right.
 
 [01:59:43] Caller 23 (Andy):  
-Well, I'm talking about you know distance, also. You know how
+Well, I'm talking about you know distance, also. You know how far?
 
 [01:59:48] Art Bell:  
-Far? Well, what do you mean how far? How far are you from a plant? at Oaktree. Which is how far? All about 60 miles. 60 miles.
+Well, what do you mean how far? How far are you from a plant?
+
+[01:59:52] Caller 23 (Andy):  
+San Onofre.
+
+[01:59:54] Art Bell:  
+Which is how far?
+
+[01:59:55] Caller 23 (Andy):  
+Oh, about 60 miles.
+
+[01:59:57] Art Bell:  
+60 miles.
 
 [01:59:58] Scott Portzline:  
-Well, I'd start to get a little bit comfortable around that distance. The truth is, you know, the size of the state of Pennsylvania. I think that's 240 miles across. I'm not even sure of that, but judging from the turnpike signs, when I'm in Philadelphia, Pittsburgh is about that far away. All right. I don't know how far the
+Well, I'd start to get a little bit comfortable around that distance. The truth is, you know, the size of the state of Pennsylvania. I think that's 240 miles across. I'm not even sure of that, but judging from the turnpike signs, when I'm in Philadelphia, Pittsburgh is about that far away.
 
-[02:00:17] Art Bell:  
-Blowout
+[02:00:15] Art Bell:  
+All right.
 
-[02:00:19] Scott Portzline:  
-From Chernobyl circled the globe.
+[02:00:16] Scott Portzline:  
+I don't know how far the blowout from Chernobyl circled the globe.
 
 [02:00:21] Art Bell:  
-It sure did. East of the Rockies, you're on the air with Scott Portzline. Hi. Yeah, how's it going? It's going.
+It sure did. East of the Rockies, you're on the air with Scott Portzline. Hi.
+
+[02:00:25] Caller 24 (Joe):  
+Yeah, how's it going?
+
+[02:00:26] Art Bell:  
+It's going.
 
 [02:00:27] Caller 24 (Joe):  
-Yeah. This is Joe from Milwaukee. Yes. Yes, I was wondering, how how would be that somebody could get in from? I mean,
+Yeah. This is Joe from Milwaukee.
+
+[02:00:31] Art Bell:  
+Yes.
+
+[02:00:32] Caller 24 (Joe):  
+Yes, I was wondering, how how would be that somebody could get in from? I mean,
 
 [02:00:39] Art Bell:  
 Through a truck
@@ -1533,10 +1576,10 @@ Through a truck
 Through
 
 [02:00:40] Art Bell:  
-The border like that. All right. Well, I'll tell you what. You visit his web page, and the answer is going to be staring you right in the face. That's what I would suggest. Can I
+The border like that. All right. Well, I'll tell you what. You visit his web page, and the answer is going to be staring you right in the face. That's what I would suggest.
 
 [02:00:50] Scott Portzline:  
-Describe the intrusion? Do I have time to do that?
+Can I describe the intrusion? Do I have time to do that?
 
 [02:00:52] Art Bell:  
 Yes, sure.
